@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odstranit sloupec pomocí Aspose.Cells .NET v C#
 
 Ve správě dat je programová aktualizace a manipulace s excelovými soubory často nezbytná. Mazání sloupců z listů na základě měnících se požadavků nebo chybných položek je běžný úkol. Tato příručka vám pomůže bezproblémově mazat sloupce pomocí Aspose.Cells pro .NET ve vašich aplikacích v C#.
@@ -173,12 +166,3 @@ Smazání sloupce z listu aplikace Excel pomocí Aspose.Cells v jazyce C# je efe
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Využitím Aspose.Cells pro .NET můžete efektivně a snadno a přesně spravovat soubory Excelu ve svých aplikacích v C#. Přeji vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

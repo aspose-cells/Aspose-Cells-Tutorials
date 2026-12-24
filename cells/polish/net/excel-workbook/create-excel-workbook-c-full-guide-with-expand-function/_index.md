@@ -62,10 +62,6 @@ title: Tworzenie skoroszytu Excel w C# – Pełny przewodnik z funkcją Expand
 url: /pl/net/excel-workbook/create-excel-workbook-c-full-guide-with-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel C# – Pełny przewodnik z funkcją Expand
 
 Zastanawiałeś się kiedyś, jak **utworzyć Excel workbook C#** bez walki z COM interop lub kombinowania z XML? Nie jesteś jedyny. W wielu projektach .NET musimy wygenerować arkusz kalkulacyjny, wypełnić go formułami i przekazać go użytkownikom nietechnicznym. Dobra wiadomość? Dzięki nowoczesnej bibliotece takiej jak **Aspose.Cells** cały proces to bułka z masłem.
@@ -235,8 +231,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak utworzyć zakresy nazwane o zasięgu skoroszytu w Excel przy użyciu Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Jak tworzyć i używać zakresów Union w Excel z Aspose.Cells .NET (poradnik C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
 - [Utwórz skoroszyt Excel z wykresami przy użyciu Aspose.Cells .NET | przewodnik krok po kroku](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

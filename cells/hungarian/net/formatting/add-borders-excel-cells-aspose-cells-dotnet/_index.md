@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan adhatunk szegélyeket Excel cellákhoz az Aspose.Cells for .NET használatával
 mai adatvezérelt világban kulcsfontosságú az információk világos és hatékony bemutatása. Akár irányítópultokat, pénzügyi kimutatásokat vagy projektterveket készít, a szegélyek hozzáadása jelentősen javíthatja dokumentumai vizuális megjelenését. Ez az oktatóanyag bemutatja, hogyan használhatja az Aspose.Cells for .NET programot stílusos szegélyek hozzáadásához Excel-cellákhoz C# segítségével.
 
@@ -148,11 +141,3 @@ Az Aspose.Cells for .NET használatával cellákhoz szegélyek hozzáadása egy 
 - **Ingyenes próbaverzió**Próbáld ki a könyvtárat egy ingyenes próbaverzióval [itt](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: Igényeljen ideiglenes licencet az összes funkció teljes eléréséhez [itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**Csatlakozz a beszélgetésekhez, vagy tegyél fel kérdéseket a [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

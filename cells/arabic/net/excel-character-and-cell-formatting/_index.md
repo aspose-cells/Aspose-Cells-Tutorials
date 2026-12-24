@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق الأحرف والخلايا في Excel
 
 ## مقدمة
@@ -36,11 +30,3 @@ Aspose.Cells لـ .NET هي مكتبة فعّالة تُمكّن المطوري�
 تعرف على كيفية تنسيق الأحرف المحددة في Excel باستخدام Aspose.Cells for .NET من خلال البرنامج التعليمي الخاص بنا خطوة بخطوة.
 ### [جعل الخلية نشطة برمجيًا في Excel](./making-a-cell-active/)
 تعرف على كيفية تعيين خلية نشطة برمجيًا في Excel باستخدام Aspose.Cells for .NET باستخدام هذا الدليل الشامل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

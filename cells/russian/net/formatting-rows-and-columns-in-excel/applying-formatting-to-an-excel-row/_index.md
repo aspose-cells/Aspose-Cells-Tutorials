@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение форматирования к строке Excel программным способом
 
 ## Введение
@@ -123,12 +117,3 @@ Aspose.Cells предлагает широкий спектр возможнос
 Да, как и в случае со строками, вы можете получить доступ к столбцам с помощью `Columns` коллекцию и применять к ним стили.
 ### Могу ли я использовать Aspose.Cells с приложениями .NET Core?  
 Да, Aspose.Cells полностью совместим с .NET Core, что позволяет использовать его на разных платформах.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

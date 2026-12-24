@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java munkafüzet automatikus helyreállítása: Excel fájlok kezelése az Aspose.Cells segítségével
 
 **Bevezetés**
@@ -180,11 +173,3 @@ Készen állsz arra, hogy átvedd az irányítást az Excel-fájljaid felett? Pr
 - **Ingyenes próbaverzió**: Kezdje egy 30 napos, teljes funkcionalitású próbaidőszakkal a következőn keresztül: [Aspose ingyenes próbaverzió](https://releases.aspose.com/cells/java/).
 - **Ideiglenes engedély**Szerezzen be egyet értékelésre [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Csatlakozz a beszélgetéshez és kérj segítséget a [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

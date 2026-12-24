@@ -43,10 +43,6 @@ title: 使用 Java 为 Excel 单元格分配名称 – 完整指南
 url: /zh/java/range-management/assign-name-to-cell-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 Java 为单元格分配名称 – 完整指南
 
 是否曾想过在不打开 UI 的情况下 **为单元格分配名称**？你并不孤单。许多开发者需要一种编程方式来标记单个单元格，以便公式和其他代码能够通过友好的标识符引用它。在本教程中，我们将逐步演示一个简洁的 Java 解决方案，它不仅为单元格分配名称，还会展示如何 **添加命名范围 Excel**、**创建命名单元格**，以及最终 **将工作簿保存为 XLSX**。
@@ -209,7 +205,6 @@ public class NamedCellDemo {
 
 在本指南中我们
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，帮助你进一步掌握 API 功能并在项目中探索替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -217,8 +212,3 @@ public class NamedCellDemo {
 - [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Master Workbook Cell Manipulation with Aspose.Cells in Java: A Complete Guide to Excel Automation](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Excel Workbook and Cell Iteration with Aspose.Cells Java: A Developer's Guide](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

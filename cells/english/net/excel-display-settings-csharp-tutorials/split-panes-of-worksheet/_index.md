@@ -7,12 +7,6 @@ weight: 130
 url: /net/excel-display-settings-csharp-tutorials/split-panes-of-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Split Panes Of Worksheet
 
 ## Introduction
@@ -114,11 +108,3 @@ Yes, the `Split()` method works for both XLS and XLSX formats.
 
 ### Can I use Aspose.Cells without a license?  
 Yes, but it comes with limitations. For a full experience, it's best to use a [temporary](https://purchase.aspose.com/temporary-license/) or [paid license](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

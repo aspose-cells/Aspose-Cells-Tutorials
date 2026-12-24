@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Requête sur les zones de cellules mappées au chemin de mappage XML à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -104,11 +98,3 @@ Oui, une licence est requise pour profiter de toutes les fonctionnalités. Vous 
 Absolument ! Vous pouvez extraire les données interrogées et les écrire dans un autre fichier Excel ou tout autre format pris en charge par Aspose.Cells.
 ### Est-il possible d'interroger des cartes XML dans des formats autres qu'Excel (.xlsx) ?  
 Le mappage XML est pris en charge dans les fichiers .xlsx. Pour les autres formats, la fonctionnalité peut être limitée, voire inexistante.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

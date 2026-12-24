@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용한 통합 문서 초기화 및 서브스크립트 스타일 마스터링
 
 데이터 조작 분야에서 Excel 파일을 프로그래밍 방식으로 생성하고 스타일을 지정하면 워크플로를 간소화하고 생산성을 향상시킬 수 있습니다. .NET 생태계 내에서 작업하는 개발자를 위해 Aspose.Cells는 이러한 작업을 자동화하는 강력한 솔루션을 제공합니다. 이 튜토리얼에서는 Aspose.Cells for .NET을 사용하여 통합 문서를 초기화하고 아래 첨자 스타일을 적용하는 방법을 안내합니다.
@@ -173,11 +166,3 @@ Aspose.Cells for .NET을 사용하여 통합 문서를 초기화하고 아래 �
 - **지원 포럼**: [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 오늘부터 .NET 애플리케이션에 이러한 기술을 구현하여 Excel 파일 처리 기능을 향상시켜 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

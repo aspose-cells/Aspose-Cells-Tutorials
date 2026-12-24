@@ -22,10 +22,6 @@ title: Create Excel Workbook C# – Add and Fill Comments with Smart Markers
 url: /net/excel-comment-annotation/create-excel-workbook-c-add-and-fill-comments-with-smart-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook C# – Add and Fill Comments with Smart Markers
 
 Ever needed to **create Excel workbook C#** and wondered how to embed a comment that updates itself automatically? You're not the only one. In many reporting scenarios you want a cell comment that says *“Created by Alice on 2024‑07‑15”* without hard‑coding the name or date each time.  
@@ -242,8 +238,3 @@ Experiment with the snippets, swap out the data source, and you’ll quickly mas
 We’ve just walked through the entire process of **create excel workbook c#**, **add comment to excel**, and **fill excel comment** using Smart Markers. The solution is compact, reusable, and ready for production.  
 
 Give it a try, tweak the placeholders, and let the library handle the heavy lifting. If you run into any snags, drop a comment below—happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

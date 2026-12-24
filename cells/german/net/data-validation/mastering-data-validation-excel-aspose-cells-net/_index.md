@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Datenvalidierung in Excel mit Aspose.Cells .NET meistern
 
 ## Einführung
@@ -204,11 +197,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie Verzeichnisse erstellen, eine neue
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung sind Sie nun in der Lage, erweiterte Datenvalidierungsfunktionen in Ihren Excel-Arbeitsmappen mit Aspose.Cells für .NET zu implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

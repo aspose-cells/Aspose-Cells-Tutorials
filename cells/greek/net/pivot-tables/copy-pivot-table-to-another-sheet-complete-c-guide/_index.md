@@ -30,10 +30,6 @@ title: Αντιγραφή Πίνακα Pivot σε Άλλο Φύλλο – Πλή
 url: /el/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή Πίνακα Pivot σε Άλλο Φύλλο – Πλήρης Οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **αντιγράψετε έναν πίνακα pivot σε άλλο φύλλο** αλλά ανησυχείτε ότι θα χάσετε τα slicers, τα υπολογιζόμενα πεδία ή τη μορφοποίηση; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν αυτό το πρόβλημα όταν αυτοματοποιούν αναφορές Excel, και η απογοήτευση είναι πραγματική. Σε αυτόν τον οδηγό θα περάσουμε βήμα‑βήμα από μια καθαρή, ολοκληρωμένη λύση που **διατηρεί τον πίνακα pivot** ακριβώς όπως εμφανίζεται.
@@ -197,8 +193,3 @@ class Program
 - [Πώς να Αλλάξετε τα Δεδομένα Πηγής του Πίνακα Pivot Χρησιμοποιώντας το Aspose.Cells για .NET | Οδηγός Ανάλυσης Δεδομένων](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Κατακτήστε τη Μορφοποίηση Πίνακα Pivot σε .NET Χρησιμοποιώντας το Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
 - [Πρόσβαση σε Εξωτερικές Πηγές Δεδομένων Πίνακα Pivot σε .NET χρησιμοποιώντας το Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

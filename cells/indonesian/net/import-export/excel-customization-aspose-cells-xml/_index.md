@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Meningkatkan Pengalaman Excel Anda: Membaca XML dan Menyesuaikan Pita dengan Aspose.Cells .NET
 
 Dalam dunia yang digerakkan oleh data saat ini, memaksimalkan produktivitas sering kali berarti menyesuaikan alat Anda agar sesuai dengan alur kerja tertentu. Di sinilah kekuatan mengotomatiskan penyesuaian pita Excel menggunakan file XML berperan. Dengan Aspose.Cells untuk .NET, Anda dapat dengan mudah membaca konfigurasi XML dan menerapkannya ke buku kerja Excel Anda, mengubah cara Anda berinteraksi dengan lembar kerja.
@@ -178,11 +171,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membaca file XML dan m
 - [Támogatási fórumok](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti tutorial ini, Anda kini siap untuk menyempurnakan aplikasi Excel Anda dengan Aspose.Cells for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

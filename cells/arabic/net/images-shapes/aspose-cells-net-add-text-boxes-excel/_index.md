@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة مربعات النص والوصول إليها في Excel باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -193,11 +186,3 @@ public static void AccessNamedTextBox()
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 مع هذا الدليل الشامل، أنت جاهز تمامًا لبدء إضافة مربعات النص وإدارتها في مصنفات Excel باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

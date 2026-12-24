@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ανανεώσετε τους ενσωματωμένους Συγκεντρωτικούς Πίνακες χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -150,12 +143,3 @@ new License().SetLicense("Aspose.Cells.lic");
 - **Δωρεάν δοκιμή**: [Ξεκινήστε](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Συμμετοχή σε συζητήσεις](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: كيفية إنشاء مصنف Excel في Java باستخدام بيان�
 url: /ar/java/excel-import-export/how-to-create-excel-workbook-in-java-with-json-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مصنف Excel في Java باستخدام بيانات JSON
 
 إذا كنت بحاجة إلى **create Excel workbook java** غالبًا ما يواجه المطورون تحدي تحميل بيانات JSON إلى جدول بيانات. يوضح هذا الدليل كيفية **populate Excel from JSON**، بما في ذلك كيفية **convert JSON array excel** و **populate workbook from json** بطريقة نظيفة وقابلة للتكرار.
@@ -266,8 +262,3 @@ template.save("ReportFromTemplate.xlsx", SaveFormat.XLSX);
 - [Create Excel from JSON – Full Java Guide with Aspose.Cells](/cells/english/java/excel-import-export/create-excel-from-json-full-java-guide-with-aspose-cells/)
 - [How to use aspose smart markers to convert JSON to Excel in Java](/cells/english/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/)
 - [Load JSON File Java – Full Guide to Convert JSON to Excel](/cells/english/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

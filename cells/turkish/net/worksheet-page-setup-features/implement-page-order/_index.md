@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasında Sayfa Sırasını Uygula
 
 ## giriiş
@@ -75,12 +69,3 @@ Lisans olmadan bazı özellikler sınırlı olabilir. Deneyebilirsiniz [.NET iç
 Aspose.Cells yazdırma ayarlarına izin verse de, Aspose'da doğrudan önizleme olmadığından, kaydedilen dosyayı önizlemek için Excel'de açmanız gerekir.
 ### Bu sayfa sırası ayarı PDF gibi diğer formatlarla uyumlu mu?
 Evet, ayarlandıktan sonra sayfa sırası PDF çıktılarına veya desteklenen diğer formatlara uygulanarak tutarlı sayfa akışı sağlanır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,12 +12,6 @@ url: /vi/java/advanced-features/update-slicers-java-excel-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu Tệp Excel Java & Cập Nhật Slicer Sử Dụng Aspose.Cells for Java
 
 ## Introduction
@@ -253,11 +247,3 @@ Tối ưu hiệu suất là rất quan trọng khi làm việc với các tệp 
 **Cập nhật lần cuối:** 2026-02-27  
 **Kiểm thử với:** Aspose.Cells for Java 25.3  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: C#에서 셀을 자동 줄 바꿈하고 Excel을 PowerPoint로 변환하�
 url: /ko/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 셀을 래핑하고 Excel을 PowerPoint로 변환하는 방법
 
 Excel 시트에서 **셀을 래핑하는 방법**이 필요하고 그 시트를 PowerPoint 프레젠테이션으로 변환하려면, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 보여줍니다. 처음 두 문장이 끝날 때쯤이면 어떤 API 호출이 래핑을 수행하고 어떤 메서드가 파일을 PPTX로 저장하는지 정확히 알게 될 것입니다.
@@ -194,8 +190,3 @@ dotnet run
 - [Aspose.Cells for .NET을 사용하여 Excel을 PowerPoint로 변환하는 방법&#58; 완전 가이드](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET을 사용하여 Excel에서 텍스트 래핑하는 방법 | 포맷팅 튜토리얼](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용하여 Excel 워크북 및 워크시트 속성을 HTML로 내보내기](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

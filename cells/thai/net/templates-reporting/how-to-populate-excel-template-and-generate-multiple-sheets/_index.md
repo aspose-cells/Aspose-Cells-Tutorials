@@ -49,10 +49,6 @@ title: วิธีเติมข้อมูลในเทมเพลต Exc
 url: /th/net/templates-reporting/how-to-populate-excel-template-and-generate-multiple-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเติมข้อมูลลงในเทมเพลต Excel และสร้างหลายชีตด้วย Aspose.Cells
 
 หากคุณต้องการ **เติมข้อมูลลงในเทมเพลต Excel** ด้วยข้อมูลแบบไดนามิก คำแนะนำนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และพร้อมรัน โดยใช้ Smart Marker engine ของ Aspose.Cells คุณสามารถ **สร้างหลายชีต**, บันทึก **Aspose workbook**, และสร้าง **รายงาน master‑detail** อย่างเต็มรูปแบบโดยไม่ต้องคัดลอกด้วยตนเองหรือใช้ VBA macro
@@ -285,8 +281,3 @@ class SmartMarkerDetailSheetDemo
 - [Create master detail report in C# – Populate Excel template with SmartMarker](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
 - [How to generate Excel from template with C# and Aspose.Cells](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
 - [Aspose Cells Smart Markers – Populate Excel Template](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

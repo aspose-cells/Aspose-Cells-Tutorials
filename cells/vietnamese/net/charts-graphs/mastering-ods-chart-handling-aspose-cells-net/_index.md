@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc xử lý biểu đồ ODS với Aspose.Cells cho .NET
 
 Bạn đang gặp khó khăn với các tệp ODS và biểu đồ của chúng trong .NET? Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách tải tệp ODS, truy cập biểu đồ của tệp và lấy phụ đề biểu đồ bằng Aspose.Cells cho .NET. Cuối cùng, bạn sẽ thành thạo trong việc quản lý biểu đồ ODS để nâng cao các dự án trực quan hóa dữ liệu của mình.
@@ -177,11 +170,3 @@ Bây giờ bạn đã nắm vững những điều cơ bản về xử lý tệp
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Khám phá các tài nguyên này để nâng cao hơn nữa sự hiểu biết và khả năng của bạn với Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

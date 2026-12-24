@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel ग्रेडिएंट फिल को HTML में कैसे बदलें
 
 ## परिचय
@@ -143,11 +136,3 @@ A4: मेमोरी प्रबंधन के लिए अपने क�
 - **सहायता**: [Aspose फ़ोरम](https://forum.aspose.com/c/cells/9)
 
 Java के लिए Aspose.Cells में निपुणता प्राप्त करने के लिए अगला कदम उठाएं और अपनी डेटा प्रस्तुति परियोजनाओं को बढ़ाने के लिए इसकी पूरी क्षमता का लाभ उठाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

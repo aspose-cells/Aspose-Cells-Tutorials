@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells 스마트 마커를 사용하여 중첩된 객체 처리
 
 ## 소개
@@ -103,11 +97,3 @@ Aspose.Cells의 스마트 마커를 사용하면 플레이스홀더 마커를 �
 자유롭게 접근하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 문의사항이 있으시면.
 ### 복잡한 중첩된 데이터 구조를 처리할 수 있나요?  
 물론입니다! Aspose.Cells는 복잡하고 중첩된 객체를 효율적으로 처리하도록 설계되었습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

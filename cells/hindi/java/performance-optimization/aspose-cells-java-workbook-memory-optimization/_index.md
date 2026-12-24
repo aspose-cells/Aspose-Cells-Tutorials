@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells के साथ मास्टर वर्कबुक मेमोरी ऑप्टिमाइज़ेशन
 
 स्प्रेडशीट में बड़े डेटासेट का कुशल प्रबंधन डेवलपर्स के सामने आने वाली एक आम चुनौती है। Aspose.Cells for Java के साथ, आप व्यापक डेटा संचालन को सहजता से संभालने के लिए अपनी कार्यपुस्तिका के मेमोरी उपयोग को ठीक कर सकते हैं। यह ट्यूटोरियल आपको Aspose.Cells Java API का उपयोग करके कार्यपुस्तिकाएँ बनाने और कॉन्फ़िगर करने के बारे में मार्गदर्शन करता है, जिसमें मेमोरी सेटिंग को अनुकूलित करने पर ध्यान केंद्रित किया जाता है।
@@ -137,11 +130,3 @@ Workbook wb = new Workbook();
 - **मुफ्त परीक्षण:** निःशुल्क परीक्षण का उपयोग करके सुविधाओं के साथ प्रयोग करें [एस्पोज रिलीज](https://releases.aspose.com/cells/java/)
 - **अस्थायी लाइसेंस:** संपूर्ण सुविधाओं तक अस्थायी पहुंच प्राप्त करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** सहायता के लिए समुदाय से जुड़ें [Aspose फ़ोरम](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

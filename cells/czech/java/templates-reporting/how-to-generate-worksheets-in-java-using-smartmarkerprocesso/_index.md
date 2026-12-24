@@ -55,10 +55,6 @@ title: Jak generovat pracovní listy v Javě pomocí SmartMarkerProcessor
 url: /cs/java/templates-reporting/how-to-generate-worksheets-in-java-using-smartmarkerprocesso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat listy v Javě pomocí SmartMarkerProcessor
 
 Pokud potřebujete **jak generovat listy** v souboru Excel, tento průvodce vám ukáže kompletní, připravené řešení. Po přečtení prvních dvou vět pochopíte, jak generovat listy a dynamické excelové listy z kolekce objektů, a budete mít funkční ukázkový kód, který automatizuje tvorbu excelu jedním voláním metody.
@@ -243,8 +239,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat dynamické názvy listů v Excelu pomocí Javy](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
 - [Jak vytvořit Excel ze šablony a generovat opakované listy](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
 - [Jak generovat report s Excel Smart Markery – kompletní Java průvodce](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

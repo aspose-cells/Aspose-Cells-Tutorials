@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ตั้งค่าพื้นหลังกราฟิกในไฟล์ ODS โดยใช้ Aspose.Cells Java
 
 ## การแนะนำ
@@ -192,11 +185,3 @@ A5: การทดลองใช้ฟรีรวมถึงลายน้�
 - **ฟอรั่มการสนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มสร้างไฟล์ ODS ที่สวยงามตระการตาด้วย Aspose.Cells วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

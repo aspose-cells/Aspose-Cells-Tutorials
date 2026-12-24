@@ -44,10 +44,6 @@ title: Disable Autofilter in Excel with Java – Step‑by‑Step Guide
 url: /java/spreadsheet-automation/disable-autofilter-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Disable Autofilter in Excel with Java – Step‑by‑Step Guide
 
 If you need to **disable autofilter in Excel** using Java, you’re in the right place. Whether you’re cleaning up a report for distribution or simply want a cleaner UI for end‑users, turning off the filter dropdowns is a tiny tweak that makes a big difference. In this tutorial we’ll also show you how to **load excel workbook java** and **remove autofilter from excel table** without breaking anything else in the file.
@@ -231,17 +227,10 @@ We’ve walked through a complete solution that shows how to **disable autofilte
 
 Give it a try, tweak the example for your own files, and let the clean‑looking spreadsheets speak for themselves. If you hit a snag, drop a comment below—happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Automate Excel Filtering with Aspose.Cells in Java: A Comprehensive Guide to AutoFilter Implementation](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

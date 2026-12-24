@@ -50,10 +50,6 @@ title: जापानी कैलेंडर तिथियों के स
 url: /hi/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जापानी कैलेंडर तिथियों के साथ Excel वर्कबुक बनाएं – पूर्ण गाइड
 
 क्या आपको कभी **create Excel workbook** बनाना पड़ा है जो जापानी युग कैलेंडर का सम्मान करता हो? आप अकेले नहीं हैं—कई डेवलपर्स को “令和3年5月1日” जैसी तिथियों को पार्स करके स्प्रेडशीट में डालने में दिक्कत होती है। अच्छी खबर? सही कदम जानने के बाद यह बहुत आसान है।
@@ -248,8 +244,3 @@ class JapaneseDateExcelDemo
 - [Aspose.Cells .NET के साथ Excel ऑटोमेशन: वर्कबुक बनाएं और बाहरी लिंक सेट करें](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके Excel वर्कबुक को ODS के रूप में कैसे बनाएं और सहेजें](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके Excel वर्कबुक लोड करें और प्रिंटर आकार सेट करें](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

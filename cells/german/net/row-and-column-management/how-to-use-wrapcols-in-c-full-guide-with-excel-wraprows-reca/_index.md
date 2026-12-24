@@ -61,10 +61,6 @@ title: Wie man wrapcols in C# verwendet – Vollständige Anleitung mit Excel WR
 url: /de/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man wrapcols in C# – Vollständige Anleitung mit Excel WRAPROWS & Formeln neu berechnen
 
 Haben Sie sich jemals gefragt, **wie man wrapcols** verwendet, wenn Sie eine lange Liste in ein übersichtliches Raster umwandeln müssen? Vielleicht haben Sie den manuellen Kopier‑Einfügen‑Trick ausprobiert, aber er ist langsam, fehleranfällig und ehrlich gesagt mühsam. Die gute Nachricht? Excel‑`WRAPCOLS` (und sein Geschwister `WRAPROWS`) kann die schwere Arbeit für Sie übernehmen—*und* Sie können sie aus C#‑Code heraus steuern.
@@ -292,8 +288,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Aspose.Cells für .NET verwendet, um Zeilen und Spalten in Excel zu gruppieren](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [Wie man Zeilen und Spalten in Excel mit Aspose.Cells .NET ausblendet: Ein umfassender Leitfaden](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
 - [Wie man Excel‑Arbeitsmappen mit Aspose.Cells .NET erstellt und konfiguriert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

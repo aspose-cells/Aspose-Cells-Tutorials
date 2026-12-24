@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ปรับขนาดไฟล์ Excel ให้เหมาะสมด้วยระดับการบีบอัด Aspose.Cells .NET
 
 ## การแนะนำ
@@ -184,12 +177,3 @@ A5: แน่นอน ใช้สคริปต์หรือรวมเข
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 ยกระดับการจัดการไฟล์ Excel ของคุณไปอีกขั้นด้วย Aspose.Cells .NET และเพลิดเพลินไปกับประสิทธิภาพที่ราบรื่นและปรับให้เหมาะสม ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

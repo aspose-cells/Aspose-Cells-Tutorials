@@ -33,10 +33,6 @@ title: Hur man skapar en Excel‑arbetsbok programatiskt med C#
 url: /sv/net/smart-markers-dynamic-data/how-to-create-excel-workbook-programmatically-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar Excel-arbetsbok programatiskt med C#
 
 Om du behöver **skapa Excel-arbetsbok programatiskt**, visar den här handledningen en komplett lösning med Aspose.Cells smart markers och ett JSON‑liknande dataobjekt. Du kommer att se hur du infogar en markör, binder en JSON-array, bearbetar markörerna och sparar resultatet — allt i en enda körbar C#-konsolapp.
@@ -232,8 +228,3 @@ Följande handledningar täcker nära besläktade ämnen som bygger på tekniker
 - [Skapa Excel-arbetsbok programatiskt med Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Skapa Excel-arbetsbok från JSON – Komplett Aspose.Cells‑guide](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Hur man skapar arbetsbok med Smart Markers – Aspose.Cells‑guide](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

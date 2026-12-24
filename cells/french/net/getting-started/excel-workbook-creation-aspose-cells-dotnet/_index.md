@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Création et style de classeurs Excel avec Aspose.Cells pour .NET
 
 Dans l'environnement actuel axé sur les données, générer des rapports Excel précis et attrayants est essentiel pour les entreprises comme pour les développeurs. Qu'il s'agisse d'automatiser la génération de rapports ou de personnaliser l'esthétique de vos feuilles de calcul, maîtriser la création et le style de classeurs dans .NET peut être une véritable révolution. Ce guide complet explore la bibliothèque Aspose.Cells pour .NET, un outil puissant qui simplifie ces tâches.
@@ -186,12 +179,3 @@ Prêt à passer à l’étape suivante ? [Essayez d'implémenter Aspose.Cells](h
 - **Soutien**: https://forum.aspose.com/c/cells/9
 
 Plongez dans les capacités d'Aspose.Cells pour .NET et élevez vos projets liés à Excel vers de nouveaux sommets !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

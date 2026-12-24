@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la hauteur des lignes dans Excel avec Aspose.Cells
 
 ## Introduction
@@ -95,11 +89,3 @@ Aspose.Cells prend en charge de nombreux formats tels que XLSX, XLS, CSV, etc.
 Absolument ! Aspose.Cells est conçu pour gérer diverses applications, y compris le traitement côté serveur.
 ### Où puis-je trouver plus de documentation ?
 Vous pouvez consulter la documentation détaillée d'Aspose.Cells [ici](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

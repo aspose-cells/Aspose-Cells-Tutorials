@@ -25,10 +25,6 @@ title: Salvar pasta de trabalho como CSV em C# – Exportar Excel para CSV
 url: /pt/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar pasta de trabalho como CSV em C# – Exportar Excel para CSV
 
 Já precisou **salvar pasta de trabalho como CSV** mas não tinha certeza de como manter os números organizados? Você não está sozinho. Em muitos cenários de pipelines de dados precisamos **exportar Excel para CSV** preservando um número específico de dígitos significativos, e a biblioteca Aspose.Cells torna isso muito fácil.
@@ -250,8 +246,3 @@ Agora você tem uma receita sólida e pronta para produção para **salvar uma p
 - Explore `CsvLoadOptions` do Aspose.Cells caso você precise ler CSVs de volta para uma pasta de trabalho.  
 
 Sinta-se à vontade para ajustar a precisão, adicionar cabeçalhos personalizados ou conectar o exportador
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

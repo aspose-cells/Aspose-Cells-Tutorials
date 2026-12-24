@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendera sekventiella sidor i Aspose.Cells
 
 ## Introduktion
@@ -105,11 +99,3 @@ För stora filer, överväg att dela upp renderingen i mindre avsnitt för att h
 Ja, `ImageOrPrintOptions` tillåter inställning av DPI för anpassad upplösning med hjälp av `HorizontalResolution` och `VerticalResolution`.
 ### Vad händer om jag bara behöver rendera en del av en sida?  
 Du kan använda `PrintArea` fastighet i `PageSetup` för att definiera specifika områden på ett kalkylblad som ska renderas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

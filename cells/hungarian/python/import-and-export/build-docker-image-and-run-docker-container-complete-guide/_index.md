@@ -50,10 +50,6 @@ title: Docker kép építése és Docker konténer futtatása – Teljes útmuta
 url: /hu/python/import-and-export/build-docker-image-and-run-docker-container-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docker Image építése és Docker Container futtatása – Teljes útmutató
 
 Valaha is elgondolkodtál, hogyan **build docker image** egy egyszerű webalkalmazáshoz, majd hogyan indíthatod el gond nélkül? Nem vagy egyedül – sok fejlesztő ugyanazon a falon ütközik, amikor először próbálkozik a konténerizálással. Ebben a tutorialban végigvezetünk a teljes folyamaton, a Dockerfile írásától a megfelelő port kitettségén át egészen a `docker run` használatáig, amely a portot a gépedhez map-olja. A végére pontosan tudni fogod, hogyan **run docker container** megfelelő porttérképezéssel, és megérted, miért fontos a port kitettsége a Dockerben.
@@ -277,7 +273,6 @@ Mi a következő? Próbáld ki a Flask alkalmazást egy Go binárisra cserélni,
 
 Boldog konténerelést
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -285,8 +280,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Mesteri képrenderelés Excelben az Aspose.Cells for .NET használatával: Átfogó útmutató](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
 - [Hogyan adjunk képet egy diagramhoz az Aspose.Cells for .NET segítségével: Lépésről‑lépésre útmutató](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [Hogyan adjunk képhivatkozásokat .NET munkafüzetekhez az Aspose.Cells használatával a fokozott interaktivitásért](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

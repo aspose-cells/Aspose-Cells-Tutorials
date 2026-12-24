@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sidbrytningsförhandsvisning av kalkylblad
 
 ## Introduktion
@@ -47,7 +41,6 @@ using Aspose.Cells;
 ### Skapa en ny C#-fil
 
 Öppna din Visual Studio eller IDE och skapa en ny C#-fil om du inte redan har gjort det. Det är här vi kommer att skriva vår implementeringskod.
-
 
 Nu ska vi gå igenom koden för att aktivera förhandsgranskning av sidbrytningar i Excel-filer steg för steg.
 
@@ -135,11 +128,3 @@ Absolut! Du kan få hjälp via [Aspose supportforum](https://forum.aspose.com/c/
 
 ### Kan jag använda förhandsgranskningar av sidbrytningar på flera kalkylblad?
 Ja, du kan loopa igenom arbetsbokens kalkylblad och tillämpa samma egenskap för vart och ett individuellt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

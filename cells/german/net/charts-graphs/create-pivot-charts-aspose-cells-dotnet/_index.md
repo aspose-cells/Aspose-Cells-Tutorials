@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen und konfigurieren Sie Pivot-Diagramme in Excel mit Aspose.Cells .NET
 
 ## Einführung
@@ -188,11 +181,3 @@ Sind Sie bereit, dieses Wissen in die Praxis umzusetzen? Versuchen Sie, eine auf
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Erkunden Sie diese Ressourcen für detailliertere Informationen und Unterstützung auf Ihrem Weg mit Aspose.Cells für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

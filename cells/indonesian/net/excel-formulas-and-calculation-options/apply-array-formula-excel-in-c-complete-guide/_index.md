@@ -51,10 +51,6 @@ title: Menerapkan Formula Array Excel di C# – Panduan Lengkap
 url: /id/net/excel-formulas-and-calculation-options/apply-array-formula-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Formula Array Excel di C# – Tutorial Pemrograman Lengkap
 
 Pernah membutuhkan **apply array formula excel** tetapi tidak yakin cara melakukannya dari kode C#? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mencoba menghasilkan spreadsheet yang berisi formula array dinamis seperti `EXPAND` atau `COT`.  
@@ -259,8 +255,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Buat Simpan File Excel Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Cara Menyimpan Halaman Tertentu dari File Excel sebagai PDF Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

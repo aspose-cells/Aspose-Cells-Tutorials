@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells Java para gerenciamento de pastas de trabalho do Excel
 
 ## Como implementar Aspose.Cells Java para manipulação de pastas de trabalho do Excel
@@ -161,11 +154,3 @@ Neste tutorial, exploramos como utilizar o Aspose.Cells para Java para realizar 
 - **Fórum de Suporte**: [Comunidade de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Agora, vá em frente e coloque suas novas habilidades à prova criando ou modificando pastas de trabalho do Excel usando o Aspose.Cells para Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

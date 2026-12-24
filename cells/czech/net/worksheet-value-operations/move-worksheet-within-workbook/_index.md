@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přesun pracovního listu v rámci sešitu pomocí Aspose.Cells
 
 ## Zavedení
@@ -91,11 +85,3 @@ Ano, list můžete přesunout na libovolnou pozici v sešitu zadáním indexu v 
 Aspose.Cells podporuje různé formáty Excelu, včetně XLS, XLSX, CSV a mnoha dalších.
 ### Existuje bezplatná verze Aspose.Cells?  
 Ano, Aspose.Cells nabízí bezplatnou zkušební verzi, kterou si můžete před zakoupením prohlédnout. Zkontrolujte [Odkaz na bezplatnou zkušební verzi](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

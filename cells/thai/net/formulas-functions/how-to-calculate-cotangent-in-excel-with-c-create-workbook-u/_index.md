@@ -22,10 +22,6 @@ title: วิธีคำนวณโคแทนเจนต์ใน Excel ด
 url: /th/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคำนวณ Cotangent ใน Excel ด้วย C# – คู่มือเต็ม
 
 เคยสงสัย **วิธีคำนวณ cotangent** โดยตรงในไฟล์ Excel ที่สร้างด้วย C# ไหม? บางทีคุณอาจกำลังสร้างโมเดลการเงิน รายงานวิทยาศาสตร์ หรือแค่ทำงานอัตโนมัติบนสเปรดชีตที่น่าเบื่อ ข่าวดีคือคุณทำได้ด้วยไม่กี่บรรทัดโค้ด—ไม่ต้องพิมพ์สูตรด้วยมือ ไม่ต้องคัดลอก‑วางแบบซับซ้อน
@@ -208,8 +204,3 @@ workbook.Save(outputPath);
 ขั้นตอนต่อไป? ลองเปลี่ยนมุมในสูตร `COT` ให้อ้างอิงเซลล์ (`=COT(PI()*A1/180)`) เพื่อให้ผู้ใช้ป้อนค่าองศา หรือสำรวจฟังก์ชันคณิตศาสตร์อื่น ๆ เช่น `SIN`, `COS`, และ `ATAN2`—ทั้งหมดทำงานเช่นเดียวกันใน workbook ที่สร้างอัตโนมัติ
 
 ขอให้เขียนโค้ดสนุกและสเปรดชีตของคุณปราศจากข้อผิดพลาด! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

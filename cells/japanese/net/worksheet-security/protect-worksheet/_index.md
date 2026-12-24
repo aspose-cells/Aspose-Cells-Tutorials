@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してワークシート全体を保護する
 
 ## 導入
@@ -90,11 +84,3 @@ Excelワークシートの保護は、機密データを保護する上で不可
 ワークブック内のワークシートをループし、各ワークシートに個別に保護を適用できます。
 ### ワークシートが保護されているかどうかをテストするにはどうすればよいですか?  
 ワークシートが保護されているかどうかを確認するには、 `IsProtected` の財産 `Worksheet` クラス。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

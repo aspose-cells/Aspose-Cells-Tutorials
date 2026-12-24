@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作表中加入主題評論
 
 ## 介紹
@@ -79,11 +73,3 @@ Console.WriteLine("AddThreadedComments executed successfully."); // 確認訊息
 新增評論後，您可以將滑鼠懸停在評論所在的儲存格上或透過評論窗格來查看它們。
 ### 在哪裡可以找到有關 Aspose.Cells 的更多資訊？  
 您可以參考 [Aspose.Cells 文檔](https://reference.aspose.com/cells/net/) 了解更多資訊和詳細範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 Java 中的 Excel 註解列印選項：完整指南
 
 ## 介紹
@@ -199,11 +192,3 @@ A5：它支援多種格式，包括XLS，XLSX，確保多功能性。
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 立即開始使用 Aspose.Cells Java 掌握 Excel 註解列印！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

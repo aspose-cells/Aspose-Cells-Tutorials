@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Megosztott munkafüzet jelszóval való védelme vagy védelem feloldása
 
 ## Bevezetés
@@ -87,11 +81,3 @@ Bár ez az oktatóanyag a .NET-re összpontosít, az Aspose.Cells Java, Python �
 További példákat és részletes dokumentációt talál a következő címen: [Aspose.Cells dokumentációs oldal](https://reference.aspose.com/cells/net/).
 ### Mit tegyek, ha támogatási problémákba ütközöm?
 Ha bármilyen kihívással szembesülsz, nyugodtan látogass el a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösségi támogatásért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастер Aspose.Cells для .NET: упрощение операций Excel
 
 ## Начало работы с Aspose.Cells для .NET
@@ -200,12 +193,3 @@ else
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 
 Попробуйте внедрить эти решения сегодня и посмотрите, как они могут оптимизировать ваши задачи, связанные с Excel, в .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

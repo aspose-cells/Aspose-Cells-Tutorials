@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Çalışma Sayfasına Metin Kutusu Ekleme
 
 ## giriiş
@@ -158,11 +152,3 @@ Kapsamlı belgelere şu adresten erişebilirsiniz: [Aspose.Cells Belgeleri](http
 Kesinlikle! Yardıma ihtiyacınız varsa, şuraya gidin: [Aspose Forum](https://forum.aspose.com/c/cells/9) yardım için.
 ### Lisans olmadan Aspose.Cells'i kullanabilir miyim?
 Ücretsiz deneme sürümünü kullanabilmenize rağmen, tam işlevselliğe erişmek için bir lisans satın almanız gerekecektir. Fiyatlandırmayı kontrol edin [Burada](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

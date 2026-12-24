@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een knop toevoegen aan een werkblad in Excel
 
 ## Invoering
@@ -123,11 +117,3 @@ Gebruik de `PlacementType.Move` eigenschap waarmee de knop mee kan veranderen in
 Absoluut! Je kunt zoveel knoppen toevoegen als je nodig hebt door de `AddButton` methode meerdere keren.
 ### Kan ik het uiterlijk van de knop verder aanpassen?
 Ja, u kunt veel eigenschappen wijzigen, waaronder de achtergrondkleur, de randstijl en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

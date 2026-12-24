@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グラフの軸と単位のカスタマイズ
 
 ## 導入
@@ -33,11 +27,3 @@ Excelのデフォルトの軸設定にイライラしたことはありません
 Aspose.Cells for .NET を使用して、Excel のグラフ軸の自動単位をプロのように操作する方法を学びましょう。ステップバイステップのチュートリアルが含まれています。
 ### [チャートの計算後に軸ラベルを読み取る](./read-axis-labels-after-calculating-chart/)
 Aspose.Cells for .NET であなたの可能性を解き放ちましょう。詳細なステップバイステップガイドで、グラフの軸ラベルを簡単に読み取る方法を学びましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 加密和保护 Excel 工作簿：综合指南
 
 ## 介绍
@@ -179,11 +172,3 @@ workbook.save(outDir + "EncryptingFiles_out.xls"); // 保存加密文件
    - 确保他们有正确的密码并检查是否需要设置任何其他权限。
 3. **我可以使用 Aspose.Cells 批量处理文件吗？**
    - 是的，它支持批量操作，这可以显著提高处理多个文件时的工作效率。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

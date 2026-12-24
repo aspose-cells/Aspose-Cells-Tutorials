@@ -45,10 +45,6 @@ title: Créer une grille de données interactive avec Grid.js – Guide complet 
 url: /fr/python/import-and-export/create-interactive-data-grid-with-grid-js-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créez une grille de données interactive avec Grid.js – Guide complet étape par étape
 
 Vous êtes-vous déjà demandé comment **créer une grille de données interactive** qui permet aux utilisateurs de trier, rechercher et paginer les lignes sans écrire de backend ? Vous n'êtes pas seul. Dans de nombreux tableaux de bord, le principal problème est de transformer un dump JSON statique en un tableau élégant et recherchable—quelque chose d’aussi fluide qu’une feuille de calcul mais qui fonctionne entièrement dans le navigateur.
@@ -274,7 +270,6 @@ Voici le fichier HTML complet que vous pouvez enregistrer sous le nom `index.htm
 </html
 ```
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités d’API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -282,8 +277,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Create & Import XML Data into Excel Using Aspose.Cells for Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

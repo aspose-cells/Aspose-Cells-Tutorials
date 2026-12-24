@@ -73,10 +73,6 @@ title: Ekspor Excel ke HTML – Panduan Lengkap untuk Mempertahankan Panel Beku
 url: /id/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-complete-guide-for-preserving-frozen-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel to HTML – Panduan Lengkap untuk Mempertahankan Frozen Panes
 
 Pernah membutuhkan **export Excel to HTML** tetapi khawatir baris beku Anda akan menghilang di browser? Anda tidak sendirian. Di banyak dasbor pelaporan, baris header teratas tetap terlihat saat Anda menggulir, dan kehilangan perilaku itu membuat UI terasa rusak. Kabar baik? Dengan beberapa baris C# Anda dapat **convert xlsx to HTML**, mempertahankan frozen panes tersebut, dan menghasilkan file yang bersih serta siap ditampilkan di browser.
@@ -322,8 +318,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Export Excel to HTML in .NET with Aspose.Cells: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

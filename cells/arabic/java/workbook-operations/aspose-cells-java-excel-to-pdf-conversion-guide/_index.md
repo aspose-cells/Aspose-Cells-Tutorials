@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells في Java: تحميل مصنفات Excel وتحويلها إلى PDF
 
 ## مقدمة
@@ -172,11 +165,3 @@ public class ExcelToPDF {
 
 **س: كيف يمكنني التعامل مع الإعدادات المحلية المختلفة أو تنسيقات الأرقام عند التحويل إلى PDF؟**
 ج: يدعم Aspose.Cells إعدادات محلية مختلفة، والتي يمكنك تكوينها أثناء عملية الحفظ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

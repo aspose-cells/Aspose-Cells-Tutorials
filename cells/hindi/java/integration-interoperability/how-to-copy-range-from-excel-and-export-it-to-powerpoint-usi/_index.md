@@ -35,10 +35,6 @@ title: जावा का उपयोग करके एक्सेल स�
 url: /hi/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel से रेंज कॉपी करके उसे PowerPoint में Java के माध्यम से निर्यात कैसे करें
 
 यदि आपको **how to copy range** करना है और फिर **export excel to PowerPoint** करना है, तो यह गाइड आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान देता है। आप देखेंगे कि कैसे एक पिवट‑टेबल‑समेत रेंज को कॉपी किया जाए, कॉपी के लिए एक नया वर्कशीट बनाया जाए, और अंत में एक ही मेथड कॉल से **convert Excel to PPTX** किया जाए।
@@ -225,8 +221,3 @@ mvn compile exec:java -Dexec.mainClass=ExcelToPowerPoint
 - [Excel को PowerPoint में निर्यात करने का तरीका – चरण‑दर‑चरण गाइड](/cells/english/net/converting-excel-files-to-other-forms/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [Aspose.Cells Java का उपयोग करके Excel में कई कॉलम कॉपी करने का तरीका : एक पूर्ण गाइड](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Aspose.Cells for .NET का उपयोग करके Excel को PowerPoint में बदलने का तरीका : एक पूर्ण गाइड](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

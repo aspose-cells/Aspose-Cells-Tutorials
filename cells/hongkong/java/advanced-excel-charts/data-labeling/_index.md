@@ -62,12 +62,6 @@ url: /zh-hant/java/advanced-excel-charts/data-labeling/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for Java 從 Excel 活頁簿建立 PDF 並新增標籤
 
 在本教學中，您將學習 **如何使用 Aspose.Cells for Java 程式化地從 Excel 檔案建立 PDF**。我們將逐步說明如何建立新的 Excel 活頁簿、加入標題列、為欄位加上標籤、插入圖片，最後將工作表匯出為 PDF 文件。適當的標籤可將原始數字轉換為有意義的資訊，讓您的試算表更易於閱讀、分析，並與相關人員分享。
@@ -248,11 +242,3 @@ A: 當然可以。使用 `worksheet.getPictures().add(row, column, "imagePath")`
 - [建立與存取 Excel 工作表，使用 Aspose.Cells for Java 新增 PDF 書籤](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 建立並儲存 Excel 活頁簿為 SVG](/cells/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [使用 Aspose.Cells 儲存 Excel 檔案（Java）— 精通活頁簿自動化](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

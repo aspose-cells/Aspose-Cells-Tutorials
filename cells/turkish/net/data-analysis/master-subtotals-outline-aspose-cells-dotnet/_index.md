@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Alt Toplam Uygulaması ve Anahat Kontrolünde Ustalaşma
 
 ## giriiş
@@ -171,12 +164,3 @@ Farklı birleştirme işlevlerini deneyerek veya hücre aralıklarını özel ih
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells'i .NET projelerinizde bugün uygulamaya başlayın ve otomatik Excel veri yönetiminin faydalarını deneyimleyin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

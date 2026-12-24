@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verwalten und Benennen von Textfeldern in Excel mit Aspose.Cells für Java
 
 Die effektive Verwaltung von Textfeldern in Ihren Excel-Arbeitsmappen optimiert die Datenpräsentation und verbessert die Benutzerinteraktion. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Cells für Java zum Verwalten und Benennen von Textfeldern, einem leistungsstarken Tool zur Automatisierung der Excel-Dateibearbeitung.
@@ -193,11 +186,3 @@ Erwägen Sie als nächste Schritte, andere Funktionen von Aspose.Cells zu erkund
 
 **5. Wie behebe ich Laufzeitfehler im Zusammenhang mit fehlenden Abhängigkeiten?**
    - Überprüfen Sie die Build-Konfiguration Ihres Projekts (Maven/Gradle), um sicherzustellen, dass alle erforderlichen Aspose.Cells-Abhängigkeiten korrekt einbezogen sind.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

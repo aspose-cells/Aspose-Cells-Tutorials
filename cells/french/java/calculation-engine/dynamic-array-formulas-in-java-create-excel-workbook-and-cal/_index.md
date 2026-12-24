@@ -34,10 +34,6 @@ title: 'Formules de tableaux dynamiques en Java : créer un classeur Excel et ca
 url: /fr/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formules de tableau dynamiques en Java : créer un classeur Excel et calculer toutes les formules
 
 Vous vous êtes déjà demandé comment fonctionnent les **dynamic array formulas** lorsque vous automatisez Excel depuis Java ? Vous n'êtes pas seul—de nombreux développeurs se heurtent à un mur lorsqu'ils doivent injecter des formules sophistiquées comme `EXPAND` ou `REDUCE` dans un classeur sans ouvrir Excel lui‑même.  
@@ -234,8 +230,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un classeur Excel avec Aspose.Cells en Java : guide étape par étape](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Calculer les formules Excel Java : optimiser avec Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Maîtriser les formules de tableau Excel avec Aspose.Cells Java : simplifier les calculs et le formatage](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

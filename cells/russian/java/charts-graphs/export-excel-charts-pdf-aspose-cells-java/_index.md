@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Экспорт диаграмм Excel в PDF с помощью Aspose.Cells для Java: руководство по пользовательским размерам страниц
 
 Освойте искусство экспорта диаграмм Excel в высококачественные PDF-файлы, сохраняя при этом пользовательские размеры страниц с помощью Aspose.Cells для Java. Это руководство проведет вас через весь процесс, гарантируя, что ваши документы будут визуально привлекательными и профессионально отформатированными.
@@ -176,12 +169,3 @@ A: Настройте параметры рендеринга, такие как
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните свое путешествие с Aspose.Cells для Java сегодня и измените способ обработки данных Excel в своих профессиональных или академических проектах!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

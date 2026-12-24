@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Sayfa Sonları
 
 ## giriiş
@@ -35,11 +29,3 @@ Ya sadece belirli sayfa sonlarını kaldırmak isterseniz? İşte bu konuda eği
 | [Excel Sayfa Sonları Ekle](./excel-add-page-breaks/) | Bu adım adım kılavuzda Aspose.Cells for .NET kullanarak Excel'de sayfa sonlarını nasıl kolayca ekleyeceğinizi öğrenin. Elektronik tablolarınızı kolaylaştırın. |  
 | [Excel Tüm Sayfa Sonlarını Temizle](./excel-clear-all-page-breaks/) | Aspose.Cells for .NET kullanarak Excel'deki tüm sayfa sonlarını temizlemek için basit bir kılavuz keşfedin. Hızlı sonuçlar için adım adım öğreticimizi izleyin. |  
 | [Excel Belirli Sayfa Sonunu Kaldır](./excel-remove-specific-page-break/) | Bu kapsamlı, adım adım kılavuzda Aspose.Cells for .NET'i kullanarak Excel dosyalarındaki belirli sayfa sonlarını nasıl kolayca kaldıracağınızı öğrenin.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

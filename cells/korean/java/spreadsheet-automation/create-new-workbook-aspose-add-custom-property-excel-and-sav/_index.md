@@ -54,10 +54,6 @@ title: Aspose로 새 워크북 만들기 – Excel에 사용자 정의 속성을
 url: /ko/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 새 워크북 Aspose 만들기 – Excel 사용자 정의 속성 추가 및 XLSB로 저장
 
 Java 애플리케이션에서 **create new workbook Aspose**가 필요하다면, 이 가이드는 정확히 어떻게 하는지 보여줍니다. **add custom property Excel**를 추가하고 값을 가져오며, 메타데이터를 잃지 않고 **save workbook as XLSB**하는 방법을 배울 수 있습니다.
@@ -226,8 +222,3 @@ public class CustomPropertiesXlsb {
 - [Aspose Cells Java로 Excel 워크북 만들기 및 저장](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용해 Excel 워크북을 SVG로 만들고 저장하는 방법](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells for Java로 Excel 워크북 만들기 및 레이블 추가](/cells/english/java/advanced-excel-charts/data-labeling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

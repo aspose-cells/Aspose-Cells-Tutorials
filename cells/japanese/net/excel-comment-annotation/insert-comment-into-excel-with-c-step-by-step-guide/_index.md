@@ -73,10 +73,6 @@ title: C#でExcelにコメントを挿入する – ステップバイステッ�
 url: /ja/net/excel-comment-annotation/insert-comment-into-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でExcelにコメントを挿入する – ステップバイステップガイド
 
 If you need to **Excelにコメントを挿入** from a C# application, this guide shows you a complete, ready‑to‑run solution. By using a reusable workbook template you can **Excelテンプレートにデータを入力** cells, add a comment with a smart marker, and finally **C#スタイルでExcelファイルを保存**‑style without manual editing.
@@ -290,8 +286,3 @@ using (var stream = new FileStream(outputPath, FileMode.Create, FileAccess.Write
 - [Excelにコメントを追加 – スマートマーカーでExcelテンプレートにデータを入力する方法](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Aspose.Cells for .NET を使用して Excel に画像を挿入する方法：ステップバイステップガイド](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Aspose.Cells .NET を使用して Excel にリンク画像を挿入する方法](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

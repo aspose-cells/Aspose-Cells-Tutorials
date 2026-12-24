@@ -53,10 +53,6 @@ title: Hogyan használjuk a WRAPCOLS-t egy sor oszlopokra bontásához C#‑ban
 url: /hu/net/row-and-column-management/how-to-use-wrapcols-to-split-a-row-into-columns-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a WRAPCOLS-t egy sor oszlopokra bontásához C#-ban
 
 Ha **how to use WRAPCOLS**-ra van szükséged egy C# projektben, ez az útmutató egy teljes, futtatható megoldást mutat be. Meg fogod látni, hogyan bontsunk egy sort oszlopokra, automatizáljunk egy Excel munkafüzetet, indítsuk el az Excel képlet számítását, és végül mentsük el az Excel fájlt C#‑stílusban.
@@ -244,8 +240,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [hogyan használjuk a wrapcols-t C#‑ban – Teljes útmutató Excel WRAPROWS‑szel és képletek újraszámolásával](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [Hogyan használjuk a WRAPCOLS‑t – Teljes útmutató C# Excel automatizáláshoz](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
 - [Hogyan használjuk a WRAPCOLS‑t C#‑ban – Tömb átalakítása mátrixszá Excelben](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

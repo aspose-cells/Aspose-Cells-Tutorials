@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 共有ブックをパスワードで保護または保護解除する
 
 ## 導入
@@ -87,11 +81,3 @@ Aspose.Cellsは無料トライアルを提供していますが、制限なく�
 さらに多くの例と詳細なドキュメントについては、 [Aspose.Cells ドキュメントページ](https://reference。aspose.com/cells/net/).
 ### サポートの問題が発生した場合はどうすればよいですか?
 何か問題に直面した場合は、お気軽に [Asposeフォーラム](https://forum.aspose.com/c/cells/9) コミュニティのサポートのため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

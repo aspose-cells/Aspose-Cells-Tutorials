@@ -51,10 +51,6 @@ title: Definire l'area della cella in Aspose.Cells e copiare l'intervallo Excel 
 url: /it/net/range-management/define-cell-area-in-aspose-cells-and-copy-excel-range-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definire l'area della cella in Aspose.Cells e copiare l'intervallo Excel in C#
 
 Se hai bisogno di **definire l'area della cella** per un intervallo e poi copiare quell'intervallo nello stesso foglio di lavoro, questa guida ti mostra esattamente come farlo con Aspose.Cells per .NET. Che tu stia spostando un report basato su pivot o duplicando un blocco di dati, imparerai l'intero processo in pochi passaggi.
@@ -212,14 +208,8 @@ Buona programmazione!
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Excel Aspose Cells .NET Copia Dati Intervallo](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells .NET Copia Dati Intervallo](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells .NET Copia Dati Intervallo](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

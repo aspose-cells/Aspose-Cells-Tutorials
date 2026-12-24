@@ -23,10 +23,6 @@ title: Save workbook as CSV in C# – Export Excel to CSV
 url: /net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save workbook as CSV in C# – Export Excel to CSV
 
 Ever needed to **save workbook as CSV** but weren’t sure how to keep the numbers tidy? You’re not alone. In many data‑pipeline scenarios we have to **export Excel to CSV** while preserving a specific number of significant digits, and the Aspose.Cells library makes it a piece of cake.
@@ -248,8 +244,3 @@ You now have a solid, production‑ready recipe for **saving a workbook as CSV**
 - Explore Aspose.Cells’ `CsvLoadOptions` if you ever need to read CSVs back into a workbook.
 
 Feel free to tweak the precision, add custom headers, or hook the exporter
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

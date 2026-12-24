@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء جداول محورية وتنسيقها باستخدام Aspose.Cells لـ .NET: دليل شامل
 
 ## مقدمة
@@ -214,12 +207,3 @@ workbook.Save(outputDir + "outputCreatePivotTableWithFormatting.xlsx");
 - إنشاء جداول محورية باستخدام Aspose.Cells
 - تنسيق بيانات Excel باستخدام Aspose.Cells
 - تحليل البيانات في تطبيقات .NET باستخدام Aspose.Cells
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

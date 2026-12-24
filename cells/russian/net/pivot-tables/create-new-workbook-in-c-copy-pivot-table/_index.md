@@ -47,10 +47,6 @@ title: Создать новую книгу в C# – Копировать св
 url: /ru/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание новой книги в C# – Копирование сводной таблицы
 
 Когда‑нибудь вам нужно было **create new workbook** в C# просто чтобы переместить часть данных, включающую сводную таблицу? Вы не одиноки. Во многих конвейерах отчетности вы берёте несколько строк, возможно несколько столбцов, и ожидаете, что сводная таблица останется точно такой же — без сломанных ссылок, без пропущенных вычислений.
@@ -251,8 +247,3 @@ A: Используйте перегрузки `CopyRows`/`CopyColumns`, при�
 - [Создание новой сводной таблицы программно в .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
 - [Как изменить исходные данные сводной таблицы с помощью Aspose.Cells для .NET | Руководство по анализу данных](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Как управлять совместимостью сводных таблиц Excel с Aspose.Cells для .NET | Руководство по анализу данных](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

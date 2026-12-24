@@ -63,12 +63,6 @@ url: /ar/java/automation-batch-processing/excel-filtering-aspose-cells-java-tuto
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصفية Excel باستخدام Aspose.Cells للـ Java
 
 ## المقدمة
@@ -260,11 +254,3 @@ workbook.save(outDir + "/outSourceSampleCountryNames.xlsx");
 - [إتقان Aspose.Cells للـ Java: تحميل وتعديل دفاتر Excel بكفاءة](/cells/java/workbook-operations/aspose-cells-java-load-modify-excel/)
 - [أتمتة Excel باستخدام Aspose.Cells Java: دليل شامل لتعامل مع دفاتر العمل](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-master-workbook-manipulation/)
 - [تحسين تحميل Excel في Java باستخدام Aspose.Cells: تنفيذ فلاتر مخصصة لأوراق العمل لتعزيز الأداء](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

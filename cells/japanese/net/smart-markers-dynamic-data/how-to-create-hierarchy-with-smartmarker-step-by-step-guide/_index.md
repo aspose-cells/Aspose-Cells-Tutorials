@@ -20,10 +20,6 @@ title: SmartMarkerで階層を作成する方法 – ステップバイステッ
 url: /ja/net/smart-markers-dynamic-data/how-to-create-hierarchy-with-smartmarker-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartMarkerで階層を作成する方法 – 完全ガイド
 
 SmartMarkerテンプレート内で**階層を作成する方法**を、頭を抱えずに知りたくなったことはありませんか？ あなただけではありません。多くのレポートシナリオでは、親子関係が必要です—たとえば部門とその部門で働く人々です。良いニュースは、正しい手順さえ分かればSmartMarkerはとても簡単にしてくれるということです。
@@ -225,8 +221,3 @@ class Program
 ![階層作成図](image.png){alt="部門と従業員の関係を示す階層作成図"}
 
 *Happy coding! もし詰まったら下のコメント欄に書き込んでください—喜んでお手伝いします。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Aspose.Cells Kullanarak PDF Sayfalarını Nasıl Sınırlandırırsınız: Adım Adım Kılavuz
 
 ## giriiş
@@ -140,11 +133,3 @@ Bilginizi daha da artırmak için Aspose.Cells tarafından sunulan veri işleme 
 - **Ücretsiz Deneme**: [Aspose.Cells Ücretsiz Deneme](https://releases.aspose.com/cells/java/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Hücreler için Aspose Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

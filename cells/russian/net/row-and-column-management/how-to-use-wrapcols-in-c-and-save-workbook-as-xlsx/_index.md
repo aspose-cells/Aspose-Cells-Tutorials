@@ -58,10 +58,6 @@ title: Как использовать WRAPCOLS в C# и сохранить кн
 url: /ru/net/row-and-column-management/how-to-use-wrapcols-in-c-and-save-workbook-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать WRAPCOLS в C# и сохранить книгу в формате XLSX
 
 Если вам нужно **как использовать WRAPCOLS** для реорганизации данных в файле Excel, это руководство покажет полное, готовое к запуску решение. Вы увидите **пример excel wrapcols**, узнаете, как **разбить диапазон на строки** с помощью WRAPROWS, и завершите **сохранить книгу в формате XLSX** — всё выполнено **программно**.
@@ -227,8 +223,3 @@ workbook.Save("output.csv", SaveFormat.Csv);   // Export to CSV
 - [как использовать wrapcols в C# – Полное руководство с Excel WRAPROWS и пересчётом формул](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [Как использовать WRAPCOLS в C# – Преобразовать массив в матрицу в Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
 - [Как использовать WRAPCOLS – Полное руководство по автоматизации Excel в C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

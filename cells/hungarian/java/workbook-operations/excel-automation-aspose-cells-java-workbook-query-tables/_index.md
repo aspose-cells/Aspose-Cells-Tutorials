@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel automatizálás elsajátítása Aspose.Cells Java segítségével: Munkafüzetek betöltése és lekérdezési tábla eredményeinek lekérése
 
 ## Bevezetés
@@ -186,12 +179,3 @@ Készen áll a következő lépésre? Próbálja ki ezeket a megoldásokat a pro
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Használja ki az automatizálás erejét az Aspose.Cells Java segítségével, és alakítsa át az Excel-fájlokkal való interakciót alkalmazásaiban. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

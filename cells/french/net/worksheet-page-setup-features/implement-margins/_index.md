@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implémenter les marges dans la feuille de calcul
 
 ## Introduction
@@ -90,11 +84,3 @@ Vous pouvez trouver du soutien via le forum Aspose dédié à [Aspose.Cells](htt
 Absolument ! Aspose.Cells offre de nombreuses options de mise en forme, au-delà des marges, notamment les polices, les couleurs et les bordures.
 ### Comment acheter une licence pour Aspose.Cells ?  
 Vous pouvez acheter une licence directement auprès du [Page d'achat Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

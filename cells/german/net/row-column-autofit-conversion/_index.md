@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatische Zeilen- und Spaltenanpassung
 
 ## Einführung
@@ -50,11 +44,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET Zeilen und Spalten in Excel aut
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET Zeilen für zusammengeführte Zellen automatisch anpassen und Ihre Excel-Automatisierungskenntnisse verbessern.
 ### [Konvertieren Sie Text in Spalten in Aspose.Cells .NET](./convert-text-to-columns/)
 Erfahren Sie in diesem ausführlichen Schritt-für-Schritt-Tutorial, wie Sie mit Aspose.Cells für .NET mühelos Text in Spalten konvertieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

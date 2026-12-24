@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod excelových tabulek do PDF pomocí Aspose.Cells pro .NET: Podrobný návod
 
 ## Zavedení
@@ -200,11 +193,3 @@ tomto tutoriálu jste se naučili, jak automatizovat převod listů aplikace Exc
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Nyní, když máte znalosti pro převod excelových listů do PDF pomocí Aspose.Cells pro .NET, začněte automatizovat svůj pracovní postup ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

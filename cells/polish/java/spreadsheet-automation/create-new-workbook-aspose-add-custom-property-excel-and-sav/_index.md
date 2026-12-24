@@ -55,10 +55,6 @@ title: Utwórz nowy skoroszyt Aspose – dodaj niestandardową właściwość w 
 url: /pl/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nowy skoroszyt Aspose – dodaj własną właściwość Excel i zapisz jako XLSB
 
 Jeśli potrzebujesz **create new workbook Aspose** w aplikacji Java, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Nauczysz się **add custom property Excel**, pobrać wartość i **save workbook as XLSB** bez utraty jakichkolwiek metadanych.
@@ -227,8 +223,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Create Save Excel Workbook Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε ψηφιακές υπογραφές σε αρχεία Excel χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -189,11 +182,3 @@ workbook.dispose();
 **Επόμενα βήματα:**
 - Πειραματιστείτε με διαφορετικούς τύπους πιστοποιητικών
 - Εξερευνήστε πρόσθετες λειτουργίες που παρέχονται από το Aspose.Cells για πιο προηγμένο χειρισμό υπολογιστικών φύλλων
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

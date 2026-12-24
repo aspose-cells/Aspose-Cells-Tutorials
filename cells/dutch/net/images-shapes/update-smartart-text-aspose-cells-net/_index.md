@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u het bijwerken van SmartArt-tekst in Excel-werkmappen kunt automatiseren met Aspose.Cells .NET
 
 ## Invoering
@@ -165,12 +158,3 @@ De volgende stappen zijn het verkennen van meer functies van Aspose.Cells en het
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ontdek deze bronnen om je begrip en implementatie van Aspose.Cells voor .NET in je projecten te verdiepen. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

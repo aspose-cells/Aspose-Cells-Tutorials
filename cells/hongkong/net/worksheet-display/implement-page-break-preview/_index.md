@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作表中實作分頁預覽
 
 ## 介紹
@@ -97,11 +91,3 @@ fstream.Close();
 是的，Aspose.Cells 與 .NET Framework 和 .NET Core 相容，使其適用於各種 .NET 應用程式。
 ### 如果遇到問題，如何獲得支援？  
 Aspose 提供 [支援論壇](https://forum.aspose.com/c/cells/9) 您可以在這裡獲得有關任何問題或疑問的協助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

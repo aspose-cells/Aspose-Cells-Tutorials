@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Fungsi SUM Kustom di Excel Menggunakan Aspose.Cells Java: Tingkatkan Perhitungan Anda
 
 ## Bevezetés
@@ -139,11 +132,3 @@ Untuk mengeksplorasi lebih jauh fitur-fitur Aspose.Cells, pertimbangkan untuk be
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah bereksperimen dengan Aspose.Cells untuk Java hari ini dan buka potensi baru dalam tugas pemrosesan data Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

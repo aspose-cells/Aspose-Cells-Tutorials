@@ -61,10 +61,6 @@ title: Enregistrer le classeur au format CSV – Guide complet pour exporter Exc
 url: /fr/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un classeur au format CSV – Guide complet pour exporter Excel vers CSV en C#
 
 Vous êtes-vous déjà demandé comment **enregistrer un classeur au format CSV** sans perdre de précision ? Peut‑être avez‑vous essayé de glisser un fichier Excel dans un éditeur de texte et vous êtes retrouvé avec des nombres déformés. Cette frustration est bien réelle, surtout lorsque vous avez besoin que la notation scientifique reste intacte pour les analyses en aval. Dans ce tutoriel, nous passerons en revue les étapes exactes pour **exporter Excel vers CSV** en C#, configurer la sortie afin que les nombres conservent leurs cinq chiffres significatifs, et répondre une bonne fois pour toutes à la question « comment enregistrer Excel au format CSV ».
@@ -269,17 +265,10 @@ Si ce guide vous a été utile, donnez‑lui une étoile sur GitHub, partagez‑
 
 ![illustration d’enregistrement d’un classeur au format CSV](https://example.com/images/save-workbook-as-csv.png "illustration d’enregistrement d’un classeur au format CSV")
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Charger et enregistrer Excel CSV avec Aspose Cells .NET](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Aspose Cells Java Charger et enregistrer Excel CSV](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

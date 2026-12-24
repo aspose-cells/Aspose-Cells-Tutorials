@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till båge i kalkylblad i Excel
 
 ## Introduktion
@@ -121,11 +115,3 @@ Ja, du kan prova Aspose.Cells med hjälp av deras [Gratis provperiod](https://re
 Aspose.Cells stöder flera språk, inklusive C#, VB.NET och fler.
 ### Var kan jag få support för Aspose.Cells?
 Du kan få stöd genom [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

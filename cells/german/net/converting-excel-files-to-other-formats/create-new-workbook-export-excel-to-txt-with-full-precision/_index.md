@@ -24,10 +24,6 @@ title: Neue Arbeitsmappe erstellen – Excel nach TXT mit voller Präzision expo
 url: /de/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neues Arbeitsbuch erstellen – Excel nach TXT mit voller Präzision exportieren
 
 Haben Sie jemals **create new workbook** in C# benötigt, nur um einige Daten in eine Nur‑Text‑Datei zu schreiben? Vielleicht holen Sie einen Bericht aus einem Altsystem und das nachgelagerte Tool akzeptiert nur einen `.txt`‑Feed. Die gute Nachricht? Sie müssen die numerische Präzision nicht opfern und Sie müssen sicherlich keine CSV‑Zeichenketten von Hand erstellen.
@@ -185,8 +181,3 @@ Jeder dieser Punkte baut auf dem gleichen Muster `Workbook` → `Worksheet` → 
 Wenn Sie mitgearbeitet haben, wissen Sie jetzt genau, wie Sie **create new workbook**, befüllen und **save worksheet as txt** können, während Sie jede für Sie wichtige Dezimalstelle beibehalten. Es ist ein kleiner Code‑Abschnitt, löst aber ein überraschend häufiges Problem, wenn alte Pipelines Nur‑Text‑Eingaben verlangen.
 
 Probieren Sie es aus, passen Sie die Optionen an und lassen Sie die Daten genau so fließen, wie Sie es benötigen. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

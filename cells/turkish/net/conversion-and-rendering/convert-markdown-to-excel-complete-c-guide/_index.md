@@ -24,10 +24,6 @@ title: Markdown'ı Excel'e Dönüştür – Tam C# Rehberi
 url: /tr/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown'ı Excel'e Dönüştür – Tam C# Rehberi
 
 Hiç **markdown'ı Excel'e dönüştürmek** gerektiğinde nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz. Birçok raporlama hattında, ekipler markdown tabloları olarak veri alır ve ardından bunları elle elektronik tablolara yapıştırmak zorunda kalır—hem zahmetli hem de hataya açık.  
@@ -220,8 +216,3 @@ Bu yöntem manuel kopyala‑yapıştırı ortadan kaldırır, tutarlı biçimlen
 - `importOptions.PreserveFormatting` ile stil seçeneklerini (yazı tipleri, renkler) deneyin.  
 
 **markdown içe aktarma** hakkında daha fazla sorunuz mu var ya da büyük görüntü işleme konusunda yardıma mı ihtiyacınız var? Aşağıya yorum bırakın ya da daha derin özelleştirmeler için Aspose.Cells dokümantasyonuna göz atın. Mutlu kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

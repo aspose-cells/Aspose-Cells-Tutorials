@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen Sie ein Wasserfalldiagramm in .NET mit Aspose.Cells: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -174,11 +167,3 @@ A: Verwenden `chart.NSeries[0].UpBars.Area.ForegroundColor` Und `chart.NSeries[0
 
 **F: Kann ich Aspose.Cells für .NET in einer Webanwendung verwenden?**
 A: Ja, Aspose.Cells für .NET kann in verschiedene Anwendungstypen integriert werden, einschließlich Web-Apps. Stellen Sie sicher, dass Sie über die erforderlichen Berechtigungen und Konfigurationen verfügen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

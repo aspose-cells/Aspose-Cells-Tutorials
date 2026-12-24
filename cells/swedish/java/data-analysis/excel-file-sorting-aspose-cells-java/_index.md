@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här sorterar du Excel-filer efter cellfärg med Aspose.Cells Java: En omfattande guide
 
 ## Introduktion
@@ -180,11 +173,3 @@ Utforska ytterligare funktioner i Aspose.Cells, såsom datafiltrering och diagra
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa med Aspose.Cells idag och förändra hur du hanterar Excel-filer i Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

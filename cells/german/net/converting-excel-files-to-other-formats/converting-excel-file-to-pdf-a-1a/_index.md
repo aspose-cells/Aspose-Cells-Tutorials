@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren einer Excel-Datei in PDF (A-1a) programmgesteuert in .NET
 
 ## Einführung
@@ -85,11 +79,3 @@ Aspose.Cells ist eine kostenpflichtige Bibliothek, aber Sie können es mit einem
 Zusätzlich zu PDF/A-1a unterstützt Aspose.Cells auch PDF/A-1b, einen weiteren Standard für die Dokumentenarchivierung, wenn auch weniger streng als A-1a.
 ### Muss Microsoft Excel installiert sein, um Aspose.Cells zu verwenden?
 Nein, Sie müssen Excel nicht installiert haben. Aspose.Cells ist eine eigenständige .NET-Bibliothek, die Excel-Dateien nicht bearbeitet oder konvertiert.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

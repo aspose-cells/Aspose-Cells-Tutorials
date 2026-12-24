@@ -65,10 +65,6 @@ title: C#でピボットテーブルをコピーする方法 – 完全プログ
 url: /ja/net/pivot-tables/how-to-copy-pivot-table-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でピボットテーブルをコピーする方法 – 完全プログラミングガイド
 
 Excelファイル間で **how to copy pivot table** を行い、基になるデータモデルを失わない方法を考えたことはありませんか？ あなただけではありません。多くのレポートパイプラインでは、ピボットテーブルを複製したり、クライアントに配布したり、アーカイブに保存したりする必要があります。要するに、同じ分析を別のブックで利用したいシナリオです。
@@ -252,7 +248,6 @@ C# で **how to copy pivot table** を実現する方法を解説しました。
 
 *Happy coding! もし問題が発生したり、拡張アイデアがあればコメントで教えてください。会話を続けましょう。*
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
@@ -260,8 +255,3 @@ C# で **how to copy pivot table** を実現する方法を解説しました。
 - [Aspose.Cells for .NET を使用したピボットテーブルのデータソース変更方法 | データ分析ガイド](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用した Excel ピボットテーブルの互換性管理方法 | データ分析ガイド](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [Aspose.Cells for .NET で Excel にピボットテーブルを作成する](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Egyetlen oszlop hatékony másolása Excelben az Aspose.Cells Java használatával
 
 ## Bevezetés
@@ -144,12 +137,3 @@ A következő lépések magukban foglalhatják az Aspose.Cells fejlettebb funkci
 - Ideiglenes engedély: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 
 Merülj el a programozott Excel-automatizálás világában az Aspose.Cells Java segítségével, és egyszerűsítsd az adatkezelési feladataidat úgy, mint még soha!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

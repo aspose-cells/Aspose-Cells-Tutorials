@@ -29,10 +29,6 @@ title: إنشاء قالب دفتر عمل باستخدام Aspose.Cells – د�
 url: /ar/net/templates-reporting/create-workbook-template-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء قالب دفتر عمل باستخدام Aspose.Cells – دليل كامل
 
 هل تساءلت يومًا كيف **create workbook template** التي يمكنها أن تتوسع تلقائيًا لكل قسم أو منطقة أو خط إنتاج؟ لست وحدك. في العديد من سيناريوهات التقارير تحتاج إلى ملف Excel واحد يكرر ورقة عمل لكل صف بيانات — فكر في جداول المبيعات الشهرية أو قوائم الموارد البشرية.  
@@ -239,8 +235,3 @@ Department: Finance    Employees: 12
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

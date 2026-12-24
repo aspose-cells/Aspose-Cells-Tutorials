@@ -47,10 +47,6 @@ title: C#로 Excel에 테이블 추가 – 자동 필터 해제 및 파일 저�
 url: /ko/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 Excel에 표 추가 – 자동 필터 지우고 파일 저장
 
 Excel에 **how to add table to Excel**을 C#로 구현하면서 머리카락을 뽑을 정도로 고민해 본 적 있나요? 당신만 그런 것이 아닙니다. 대부분의 개발자는 구조화된 표를 만든 뒤 AutoFilter를 적용하고, 저장하기 전에 그 필터를 깨끗이 제거해야 한다는 사실을 뒤늦게 깨닫습니다. 이 튜토리얼에서는 표를 Excel에 추가하고, **excel autofilter example c#**를 적용한 뒤, 필터를 지우고, 마지막으로 **save excel file c#**를 수행하는 전체 과정을 단계별로 안내합니다.
@@ -260,8 +256,3 @@ namespace ExcelTableDemo
 - [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [How to Add Slicers to Excel Tables Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/advanced-features/add-slicers-excel-aspose-cells-net/)
 - [How to Add Borders to Excel Cells Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

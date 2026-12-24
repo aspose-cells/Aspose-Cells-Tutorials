@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إلغاء حماية ورقة Excel
 
 ## مقدمة
@@ -33,18 +27,9 @@
 
 من خلال هذه الدروس التعليمية، لن تتعلم فقط كيفية فتح جداول بيانات Excel وإلغاء حمايتها، بل ستكتسب أيضًا فهمًا أعمق للإمكانات المتعددة لـ Aspose.Cells لـ .NET. سواءً للاستخدام الشخصي أو في بيئة مهنية، ستُحسّن هذه المهارات تجربتك في استخدام Excel. هل أنت مستعد للتعمق أكثر؟ اطلع على كل درس تعليمي مُرفق أعلاه، وطوّر طريقة تعاملك مع ملفات Excel اليوم!
 
-
 ## دروس تعليمية 
 | العنوان | الوصف |
 | --- | --- |
 | [فتح ورقة عمل Excel المحمية بكلمة مرور](./unlock-password-protected-excel-worksheet/) | تعلّم كيفية فتح جدول بيانات Excel محمي بكلمة مرور باستخدام Aspose.Cells لـ .NET. دليل خطوة بخطوة بلغة C#. |  
 | [فتح ورقة Excel المحمية](./unlock-protected-excel-sheet/) |تعرف على كيفية إلغاء قفل جداول Excel المحمية باستخدام Aspose.Cells لـ .NET في هذا البرنامج التعليمي خطوة بخطوة المناسب للمبتدئين. |  
 | [إلغاء حماية ورقة Excel البسيطة](./unprotect-simple-excel-sheet/) | تعرّف على كيفية إلغاء حماية جداول بيانات Excel بسهولة باستخدام Aspose.Cells لـ .NET من خلال هذا الدليل المفصّل. استعد وصولك إلى بياناتك بسرعة. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

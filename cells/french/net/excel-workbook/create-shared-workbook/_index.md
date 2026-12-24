@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur partagé
 
 ## Introduction
@@ -125,11 +119,3 @@ Vous pouvez trouver du soutien et poser des questions sur le [Forum d'assistance
 
 ### Comment commencer à utiliser Aspose.Cells ?
 Commencez par télécharger la bibliothèque à partir du [Téléchargements d'Aspose.Cells](https://releases.aspose.com/cells/net/) page et suivez les étapes d'installation mentionnées dans ce guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

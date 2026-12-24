@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกภาพในส่วนหัว ส่วนท้าย ของเวิร์กชีต
 
 ## การแนะนำ
@@ -106,11 +100,3 @@ Aspose.Cells เสนอให้ทดลองใช้งานฟรี แ
 ใช่ ตราบใดที่คุณมีสภาพแวดล้อมรันไทม์ .NET คุณสามารถใช้ Aspose.Cells ในสภาพแวดล้อมการพัฒนาที่เข้ากันได้กับ .NET ได้
 ### ฉันควรทำอย่างไรหากพบปัญหา?
 หากคุณประสบปัญหาใดๆ หรือต้องการความช่วยเหลือ โปรดตรวจสอบ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) เพื่อขอความช่วยเหลือจากชุมชนและนักพัฒนา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

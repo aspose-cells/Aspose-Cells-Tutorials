@@ -40,10 +40,6 @@ title: Cara Menyisipkan Karakter Khusus di Excel – Panduan Langkah demi Langka
 url: /id/net/conversion-and-rendering/how-to-insert-special-characters-in-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyisipkan Karakter Khusus di Excel – Tutorial Lengkap C#
 
 Pernah bertanya-tanya **cara menyisipkan karakter khusus di Excel** tanpa menyalin‑tempel dari halaman web? Anda tidak sendirian. Dalam banyak skenario pelaporan Anda memerlukan not musik, tanda merek dagang, atau bahkan selector variasi langsung di dalam sel, dan kemudian Anda mungkin ingin membagikan lembar tersebut sebagai grafik vektor.  
@@ -254,17 +250,10 @@ Masih ada pertanyaan tentang **menggunakan karakter Unicode di sel Excel** atau 
 
 ![how to insert special characters in excel example](https://example.com/images/unicode-excel.png "contoh cara menyisipkan karakter khusus di excel")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

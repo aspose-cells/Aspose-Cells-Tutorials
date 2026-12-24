@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートに改ページプレビューを実装する
 
 ## 導入
@@ -97,11 +91,3 @@ fstream.Close();
 はい、Aspose.Cells は .NET Framework および .NET Core と互換性があり、さまざまな .NET アプリケーションに幅広く使用できます。
 ### 問題が発生した場合、どうすればサポートを受けることができますか?  
 Asposeは [サポートフォーラム](https://forum.aspose.com/c/cells/9) 問題や質問があればサポートを受けることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí tvorby a stylování sešitů pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -234,11 +227,3 @@ Jste připraveni udělat další krok? Zkuste tato řešení implementovat ješt
 - **Stáhnout**: Získejte přístup k nejnovější verzi z [Aspose Releases](https://releases.aspose.com/cells/net/).
 - **Zakoupení a zkušební licence**Prozkoumejte možnosti nákupu a zkušební licence na [Nákup Aspose](https://purchase.aspose.com/buy) a [Dočasná licence](https://purchase.aspose.com/temporary-license/) stránky.
 - **Fórum podpory**Zapojte se do diskusí nebo se zeptejte na otázky [Komunita podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

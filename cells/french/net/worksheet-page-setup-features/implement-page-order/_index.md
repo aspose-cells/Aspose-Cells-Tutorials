@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implémenter l'ordre des pages dans la feuille de calcul
 
 ## Introduction
@@ -75,12 +69,3 @@ Certaines fonctionnalités peuvent être limitées sans licence. Vous pouvez ess
 Bien qu'Aspose.Cells permette la configuration de l'impression, vous devrez ouvrir le fichier enregistré dans Excel pour le prévisualiser car il n'y a pas d'aperçu direct dans Aspose.
 ### Ce paramètre d’ordre des pages est-il compatible avec d’autres formats comme le PDF ?
 Oui, une fois défini, l'ordre des pages s'appliquera aux exportations PDF ou à d'autres formats pris en charge, garantissant ainsi un flux de pages cohérent.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

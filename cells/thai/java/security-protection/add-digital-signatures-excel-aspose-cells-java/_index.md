@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มลายเซ็นดิจิทัลลงในไฟล์ Excel โดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -189,11 +182,3 @@ workbook.dispose();
 **ขั้นตอนต่อไป:**
 - ทดลองใช้ใบรับรองประเภทต่างๆ
 - สำรวจคุณลักษณะเพิ่มเติมที่ Aspose.Cells จัดเตรียมไว้สำหรับการจัดการสเปรดชีตขั้นสูง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

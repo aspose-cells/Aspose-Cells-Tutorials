@@ -60,10 +60,6 @@ title: วิธีบันทึก Excel เป็นข้อความด
 url: /th/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก Excel เป็นข้อความด้วย Aspose.Cells – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **บันทึก Excel เป็นข้อความ** อย่างรวดเร็ว บทแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนที่ทำใน C# ด้วย Aspose.Cells อย่างชัดเจน คุณจะได้เรียนรู้วิธี **แปลง Excel เป็น txt**, ควบคุมความแม่นยำของตัวเลข, และจัดการกับกรณีขอบทั่วไป—ทั้งหมดในตัวอย่างที่สามารถรันได้หนึ่งเดียว
@@ -267,8 +263,3 @@ if (lines.Length > 0)
 - [บันทึก Excel เป็นไฟล์ข้อความด้วยตัวคั่นกำหนดเองโดยใช้ Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [บันทึก Excel เป็น txt – คู่มือ C# ครบถ้วนสำหรับส่งออกตัวเลขด้วยหลักสำคัญ](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [วิธีบันทึกไฟล์ Excel ในหลายรูปแบบโดยใช้ Aspose.Cells .NET (คู่มือ 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

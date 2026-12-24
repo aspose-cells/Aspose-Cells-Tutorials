@@ -57,10 +57,6 @@ title: Crea foglio di lavoro per elemento – Come ripetere il foglio di lavoro 
 url: /it/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Foglio di Lavoro per Elemento – Come Ripetere il Foglio di Lavoro in C#
 
 Ti sei mai chiesto come **creare foglio di lavoro per elemento** quando esporti un elenco di mesi in Excel? Non sei l’unico. La maggior parte degli sviluppatori si blocca cercando di duplicare un foglio modello per ogni voce di una collezione, e i soliti cicli di copia‑incolla diventano rapidamente un incubo di manutenzione.
@@ -243,8 +239,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
 - [Generate Excel Worksheet Thumbnails Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

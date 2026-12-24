@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-bestand converteren naar HTML met tooltips in .NET
 
 ## Invoering
@@ -111,7 +105,6 @@ Ja, u kunt handmatig aangepaste tooltips voor individuele cellen instellen met A
 ### Is het mogelijk om een Excel-bestand met meerdere werkbladen naar één HTML-bestand te converteren?
 Jazeker! Met Aspose.Cells kunt u bepalen hoe meerdere sheets tijdens de conversie worden verwerkt. U kunt alle sheets exporteren als afzonderlijke HTML-pagina's of ze combineren tot één bestand.
 
-
 ### Kan ik het uiterlijk van de tooltips in HTML aanpassen?
 Aspose.Cells voegt basistooltips toe, maar u kunt deze na de conversie verder opmaken met behulp van CSS en JavaScript in uw HTML-bestand.
 
@@ -120,11 +113,3 @@ Aspose.Cells ondersteunt een breed scala aan Excel-indelingen, waaronder `.xlsx`
 
 ### Kan ik Aspose.Cells gratis uitproberen?
 Ja, Aspose biedt een [Gratis proefperiode](https://releases.aspose.com/) voor al hun producten, zodat u alle mogelijkheden kunt uitproberen voordat u tot aankoop overgaat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

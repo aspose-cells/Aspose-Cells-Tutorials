@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ρύθμιση κύριου μεγέθους χαρτιού στο Aspose.Cells Java: Εύκολη ρύθμιση κεφαλίδων και υποσέλιδων
 
 ## Πώς να ορίσετε το μέγεθος χαρτιού χρησιμοποιώντας το Aspose.Cells Java: Οδηγός για προγραμματιστές
@@ -222,11 +215,3 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 **Περαιτέρω ανάγνωση:**
 - [Τεκμηρίωση Aspose.Cells](https://docs.aspose.com/cells/java/)
 - [Βασικές Αρχές Προγραμματισμού Java](https://docs.oracle.com/javase/tutorial/index.html)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

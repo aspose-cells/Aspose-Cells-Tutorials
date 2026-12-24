@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Använd prenumerationer i Excel med Aspose.Cells för Java
 
 I dagens datadrivna värld är det avgörande att presentera information tydligt och korrekt. En vanlig utmaning som utvecklare möter när de automatiserar Excel-uppgifter är att programmatiskt tillämpa speciell textformatering som nedsänkt eller upphöjd text i celler. Den här omfattande guiden visar dig hur du använder Aspose.Cells-biblioteket i Java för att enkelt tillämpa nedsänkt formatering.
@@ -148,11 +141,3 @@ Nästa steg inkluderar att utforska andra textformateringsalternativ som upphöj
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Experimentera med Aspose.Cells för Java för att låsa upp kraftfulla automatiseringsfunktioner i Excel, och tveka inte att utforska dess omfattande dokumentation för ytterligare insikter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

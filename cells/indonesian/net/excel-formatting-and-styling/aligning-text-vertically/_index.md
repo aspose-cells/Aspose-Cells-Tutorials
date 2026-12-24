@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyelaraskan Teks Secara Vertikal di Sel Excel
 
 ## Bevezetés
@@ -120,11 +114,3 @@ Dokumentasinya dapat ditemukan di [ezt a linket](https://reference.aspose.com/ce
 Tentu saja! Aspose.Cells dapat digunakan dalam berbagai aplikasi .NET, termasuk aplikasi web, aplikasi desktop, dan layanan.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?  
 Jika Anda memiliki pertanyaan atau butuh bantuan, Anda dapat menghubungi forum dukungan Aspose [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

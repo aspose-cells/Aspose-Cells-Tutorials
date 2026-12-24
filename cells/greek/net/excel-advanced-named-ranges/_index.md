@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προηγμένες λειτουργίες με ονομασμένες περιοχές στο Excel
 
 ## Εισαγωγή
@@ -46,11 +40,3 @@
 Μάθετε πώς να ονομάζετε πίνακες Excel και να αποτρέψετε συγκρούσεις ονομάτων με το Aspose.Cells για .NET.
 ### [Μετονομασία ονόματος Excel σε C# και αποφυγή συγκρούσεων ονομάτων πίνακα](./how-to-rename-excel-name-in-c-and-avoid-table-name-conflicts/)
 Μάθετε πώς να μετονομάσετε ένα όνομα Excel σε C# και να αποφύγετε συγκρούσεις ονομάτων πίνακα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

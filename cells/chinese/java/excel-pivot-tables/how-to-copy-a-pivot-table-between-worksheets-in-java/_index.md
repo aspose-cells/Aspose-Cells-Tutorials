@@ -51,10 +51,6 @@ title: 如何在 Java 中在工作表之间复制数据透视表
 url: /zh/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中在工作表之间复制数据透视表
 
 如果您需要 **如何复制数据透视表** 从同一工作簿的一个工作表到另一个工作表，本指南提供了完整、可直接运行的解决方案。您将看到如何复制包含数据透视表的源范围，保持其功能，并验证结果——全部使用 Aspose.Cells for Java。
@@ -236,8 +232,3 @@ Pivot table copied successfully.
 - [How to copy range in Java – Copy Pivot Table with Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
 - [How to Copy Pivot Table in Java – Complete Aspose.Cells Guide](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Copy Pivot Table Excel – Step‑by‑Step Guide Using Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

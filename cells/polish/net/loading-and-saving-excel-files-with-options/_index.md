@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ładowanie i zapisywanie plików Excel z opcjami
 
 ## Wstęp
@@ -36,11 +30,3 @@ Dowiedz się, jak wyłączyć ujawnianie komentarzy niższego poziomu podczas za
 Dowiedz się, jak utworzyć nowy skoroszyt w C# i wczytać plik Excel używający japońskiego kalendarza przy pomocy Aspose.Cells dla .NET.
 ### [Odczyt pliku Excel C# – Jak efektywnie wczytać skoroszyt Excel w C#](./read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 Dowiedz się, jak szybko i efektywnie wczytać plik Excel w C# przy użyciu Aspose.Cells dla .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

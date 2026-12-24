@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Detail Odata
 
 ## Bevezetés
@@ -135,11 +129,3 @@ Meglátogathatod a [Aspose Fórum](https://forum.aspose.com/c/cells/9) untuk duk
 
 ### Hol lehet Aspose.Cells-t vásárolni?
 Anda dapat membeli Aspose.Cells dari mereka [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

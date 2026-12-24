@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertire fogli Excel in immagini JPEG utilizzando Aspose.Cells per .NET
 
 Nel mondo frenetico di oggi, convertire in modo efficiente i fogli di lavoro Excel in immagini può semplificare i flussi di lavoro e migliorare le presentazioni. Questo tutorial vi guiderà nella trasformazione di fogli di lavoro Excel in immagini JPEG utilizzando Aspose.Cells per .NET, una potente libreria che semplifica le attività di manipolazione dei file.
@@ -148,11 +141,3 @@ I prossimi passi includono la sperimentazione di diverse opzioni di rendering e 
 - [Prova gratuita](https://releases.aspose.com/cells/net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

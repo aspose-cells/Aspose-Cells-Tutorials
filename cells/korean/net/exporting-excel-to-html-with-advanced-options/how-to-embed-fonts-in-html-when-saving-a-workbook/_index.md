@@ -46,10 +46,6 @@ title: 워크북을 저장할 때 HTML에 글꼴을 포함하는 방법
 url: /ko/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크북을 저장할 때 HTML에 폰트 삽입하는 방법
 
 스프레드시트를 내보낼 때 **HTML에 폰트를 삽입하는 방법**이 필요하다면, 이 튜토리얼은 완전하고 바로 실행할 수 있는 솔루션을 보여줍니다. 보고 포털을 구축하거나 클라이언트 측 분석 뷰를 만들고 있든, 폰트를 삽입하면 렌더링된 HTML이 원본 워크북과 정확히 동일하게 표시되며, 뷰어가 설치한 폰트와 무관합니다.
@@ -293,8 +289,3 @@ class Program
 - [HTML에 폰트 삽입 – 완전한 C# 가이드](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [Excel을 HTML로 내보내기 – 단계별 가이드](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [PDF에 폰트 삽입 – C#에서 워크북을 PDF로 저장](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

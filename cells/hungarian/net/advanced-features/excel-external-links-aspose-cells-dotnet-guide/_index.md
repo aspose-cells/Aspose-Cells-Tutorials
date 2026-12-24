@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Külső Excel linkek elsajátítása az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -168,12 +161,3 @@ Készen állsz mélyebbre merülni? Kezdd el alkalmazni ezeket a technikákat a 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ez az átfogó útmutató segít elsajátítani az Excel-munkafüzetek kezelésének művészetét az Aspose.Cells for .NET segítségével. Jó programozást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: C# के साथ Excel में पंक्तियों को �
 url: /hi/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में C# के साथ पंक्तियों को कैसे हटाएँ – तालिका हेडर की सुरक्षा
 
 यदि आपको C# का उपयोग करके Excel वर्कशीट में **पंक्तियों को कैसे हटाएँ** पता करना है, तो यह गाइड तालिका हेडर की सुरक्षा करने वाला एक सुरक्षित तरीका दिखाता है। आप यह भी देखेंगे कि **read excel file c#** कैसे किया जाए बिना हेडर को डेटा सेट में लाए, जिससे शीट प्रोसेस करते समय प्रभावी रूप से **skip header rows** किया जा सके।
@@ -179,8 +175,6 @@ class ExcelRowDeletion
 
 ## पूर्ण, चलाने योग्य उदाहरण  
 
-
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API सुविधाओं में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों की खोज करने में मदद करती हैं।
@@ -188,8 +182,3 @@ class ExcelRowDeletion
 - [Aspose.Cells for .NET के साथ Excel में पंक्तियों को जोड़ने और हटाने के बारे में: एक व्यापक गाइड](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Aspose.Cells for .NET का उपयोग करके Excel में पंक्तियों की सुरक्षा: एक पूर्ण गाइड](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
 - [डेटा सफाई के लिए Aspose.Cells .NET का उपयोग करके Excel में खाली पंक्तियों को हटाना](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

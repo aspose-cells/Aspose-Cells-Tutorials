@@ -23,10 +23,6 @@ title: 'Export Data to Excel: Populate a Template from an Array in C#'
 url: /net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Data to Excel: Populate a Template from an Array in C#
 
 Ever needed to **export data to Excel** but weren’t sure how to turn a plain array into a nicely formatted workbook? You’re not alone—most developers hit that wall when they first try to share data with non‑technical stakeholders. The good news is that with a few lines of C# you can **load an Excel template**, sprinkle in your data, and instantly **generate an Excel report** that looks professional.
@@ -227,8 +223,3 @@ We’ve just walked through a complete solution for **export data to Excel** usi
 What’s next? Try swapping the anonymous type for a real `Order` class, add more complex markers like `${OrderDate:MM/dd/yyyy}`, or integrate this logic into a Web API that returns the file on demand. The same pattern works for invoices, inventory sheets, or any tabular output you need to share.
 
 Got questions or a tricky scenario? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

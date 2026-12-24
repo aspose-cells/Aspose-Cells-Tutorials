@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit a uložit sešit ve formátu Excel 97-2003 pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -242,11 +235,3 @@ Prozkoumejte tyto zdroje, abyste prohloubili své znalosti o Aspose.Cells:
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu budete dobře vybaveni k vytváření a manipulaci s excelovými soubory pomocí Aspose.Cells ve vašich .NET aplikacích. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

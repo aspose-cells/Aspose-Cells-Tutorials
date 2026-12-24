@@ -38,10 +38,6 @@ title: Copiar intervalo entre pastas de trabalho em Java – guia passo a passo
 url: /pt/java/range-management/copy-range-between-workbooks-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar intervalo entre pastas de trabalho em Java – guia passo a passo
 
 Se você precisa **copiar intervalo entre pastas de trabalho** em Java, o Aspose.Cells oferece uma API limpa que manipula objetos complexos como tabelas dinâmicas e imagens. Este tutorial mostra como **copiar a pasta de trabalho da tabela dinâmica**, **exportar imagem para PowerPoint** e **remover AutoFilter de uma tabela do Excel** mantendo o código fácil de ler e manter.
@@ -218,17 +214,10 @@ Próximos passos que você pode explorar:
 
 Sinta‑se à vontade para experimentar diferentes endereços de intervalo, múltiplas tabelas dinâmicas ou formatos de imagem personalizados. A API do Aspose.Cells foi projetada para flexibilidade programática, permitindo que você adapte os padrões mostrados aqui a qualquer cenário de automação corporativa do Excel.
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Copy Page Setup Settings Between Worksheets in Excel Using Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
 - [Excel Copy Worksheets Between Workbooks](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

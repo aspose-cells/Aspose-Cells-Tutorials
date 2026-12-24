@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Java 的 Aspose.Cells 将图像添加到 Excel
 
 ## 介绍
@@ -186,12 +179,3 @@ workbook.save(outDir + "AddingPictures_out.xls");
 - **支持：** [Aspose 论坛支持](https://forum.aspose.com/c/cells/9)
 
 尝试在您的下一个项目中实施此解决方案，并看看通过使用 Aspose.Cells for Java 自动将图像插入 Excel 文件可以节省多少时间！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

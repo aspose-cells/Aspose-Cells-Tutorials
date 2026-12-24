@@ -45,10 +45,6 @@ title: 数式付きExcelブックの作成 – 完全ステップバイステッ
 url: /ja/net/excel-formulas-and-calculation-options/create-excel-workbook-with-formulas-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブックを数式付きで作成 – 完全ガイド
 
 プログラムで **create excel workbook** を作成し、ファイルを開いたときに数式がそのまま有効になる方法を考えたことはありませんか？ あなただけではありません。レポートエンジンや請求書ジェネレータを構築している場合でも、日々のデータダンプを自動化している場合でも、セルの数式を設定し、π の数式を計算し、そして **export excel with formulas** できることは、手作業での調整にかかる時間を何時間も節約します。
@@ -228,7 +224,6 @@ namespace ExcelFormulaDemo
 
 ![Create Excel workbook example screenshot](excel-workbook-example.png "Create Excel workbook example showing formulas in A1 and B1")
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法を応用した密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、プロジェクトで代替実装アプローチを探求するのに役立ちます。
@@ -236,8 +231,3 @@ namespace ExcelFormulaDemo
 - [Excel Automation with Aspose.Cells .NET&#58; Mastering Workbook & Formula Calculations](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

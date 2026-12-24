@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat inteligentní markery Aspose.Cells pomocí C# pro dynamické reporty v Excelu
 
 ## Zavedení
@@ -160,11 +153,3 @@ A5: Rozhodně. K úpravě stylu a formátování finální excelové sestavy mů
 - **Podpora**: [Fórum Aspose - Sekce buněk](https://forum.aspose.com/c/cells/9)
 
 Ponořte se do Aspose.Cells .NET a začněte transformovat způsob, jakým pracujete s dokumenty Excelu, ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

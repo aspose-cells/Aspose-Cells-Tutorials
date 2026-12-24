@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel Grafiklerini Yükleyin ve Analiz Edin
 
 ## giriiş
@@ -169,11 +162,3 @@ Aspose.Cells'i diğer sistemlerle entegre ederek veya kapsamlı özellik setine 
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile Excel veri manipülasyonunda ustalaşma yolculuğunuza çıkın ve veri analizi ve raporlamada yeni olasılıkların kilidini açın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

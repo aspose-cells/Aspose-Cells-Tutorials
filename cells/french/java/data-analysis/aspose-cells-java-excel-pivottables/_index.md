@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la création de classeurs et l'implémentation de tableaux croisés dynamiques avec Aspose.Cells pour Java
 
 ## Introduction
@@ -176,11 +169,3 @@ Ensuite, explorez les fonctionnalités supplémentaires d'Aspose.Cells, telles q
 ## Ressources
 - **Documentation:** [Documentation Java d'Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Téléchargements :** Obtenez la dernière version d'Aspose.Cells pour Java sur leur site officiel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

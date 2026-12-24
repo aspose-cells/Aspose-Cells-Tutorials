@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以 2007 xlsb 格式保存 Excel 文件
 
 ## 介绍
@@ -75,11 +69,3 @@ xls 格式较旧，基于二进制文件结构，而 xlsb 是一种较新的格�
 您可以直接从 [Aspose购买页面](https://purchase。aspose.com/buy).
 ### 我如何寻求有关 Aspose.Cells 问题的支持？
 如果您遇到任何问题或有疑问，请随时访问 [支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

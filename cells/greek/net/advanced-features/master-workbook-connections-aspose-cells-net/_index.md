@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Συνδέσεις κύριου βιβλίου εργασίας με το Aspose.Cells για .NET: Προηγμένη διαχείριση δεδομένων στο Excel
 
 ## Εισαγωγή
@@ -230,11 +223,3 @@ for (int j = 0; j < workbook.Worksheets.Count; j++)
 - **Δωρεάν δοκιμή**: [Χαρακτηριστικά δοκιμής](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

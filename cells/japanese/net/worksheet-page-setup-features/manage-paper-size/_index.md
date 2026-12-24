@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートの用紙サイズを管理する
 
 ## 導入
@@ -82,12 +76,3 @@ Aspose.Cells を使用すると、A4 だけに限定されず、さまざまな�
 はい、Aspose.Cellsでは、方向、拡大縮小、余白、ヘッダー/フッターなどの多くの設定を調整できます。 `worksheet。PageSetup`.
 ### Aspose.Cells の無料トライアルを入手するにはどうすればよいですか?
 無料試用版は以下からダウンロードできます。 [Aspose.Cells のダウンロードページ](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converter planilhas do Excel em imagens usando Aspose.Cells para .NET
 
 ## Introdução
@@ -173,12 +166,3 @@ Os próximos passos podem incluir a integração desses recursos em aplicativos 
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Comece a renderizar seus dados do Excel como imagens hoje mesmo e descubra novas possibilidades para compartilhar e apresentar seus insights!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

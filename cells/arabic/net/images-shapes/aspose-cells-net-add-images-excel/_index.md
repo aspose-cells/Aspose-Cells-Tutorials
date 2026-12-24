@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إضافة الصور وتحديد موضعها في Excel باستخدام Aspose.Cells .NET: دليل شامل
 
 **مقدمة**
@@ -148,11 +141,3 @@ workbook.Save(outputPath); // حفظ المصنف
    - تأكد من أن مسار دليل الإخراج صحيح وأنه يحتوي على أذونات الكتابة.
 5. **هل يمكنني تغيير حجم الصورة برمجيًا؟**
    - نعم، استخدم خصائص مثل `picture.WidthScale` و `picture.HeightScale`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

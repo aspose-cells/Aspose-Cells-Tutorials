@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovi fogli di lavoro in base al nome utilizzando Aspose.Cells
 
 ## Introduzione
@@ -85,11 +79,3 @@ Una volta eliminato e salvato un foglio di lavoro, non è possibile recuperarlo 
 ### Come posso ottenere una licenza temporanea per Aspose.Cells?
 È possibile ottenere una licenza temporanea dal [Pagina di acquisto di Aspose](https://purchase.aspose.com/temporary-license/).
 Con Aspose.Cells per .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

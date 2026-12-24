@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java için Excel Veri Doğrulama Eğitimleri
 
 Veri doğrulama eğitimlerimiz, Java için Aspose.Cells kullanarak Excel elektronik tablolarında veri bütünlüğünün nasıl sağlanacağını gösterir. Bu adım adım kılavuzlar, çeşitli doğrulama kurallarının nasıl oluşturulacağını, giriş mesajlarının nasıl özelleştirileceğini, hata uyarılarının nasıl yapılandırılacağını ve doğrulama davranışının programatik olarak nasıl kontrol edileceğini öğretir. Her eğitim, kullanıcıları doğru veri girişine yönlendirirken geçersiz girdileri önleyen uygulamalar oluşturmanıza yardımcı olan yaygın doğrulama senaryoları için eksiksiz Java kod örnekleri içerir.
@@ -22,7 +15,6 @@ Veri doğrulama eğitimlerimiz, Java için Aspose.Cells kullanarak Excel elektro
 - Tam kod örnekleriyle adım adım uygulama
 - En iyi uygulamalar ve optimizasyon teknikleri
 - Veri doğrulamada yaygın zorluklara yönelik çözümler
-
 
 ## Mevcut Eğitimler
 
@@ -56,8 +48,6 @@ Excel'de hata denetimi seçeneklerinin Aspose.Cells for Java ile nasıl yönetil
 ### [Java için Aspose.Cells Kullanarak Excel Açılır Listelerini Doğrulama](./validate-excel-dropdowns-aspose-cells-java/)
 Aspose.Cells for Java kullanarak Excel hücrelerindeki açılır listeleri nasıl doğrulayacağınızı öğrenin. Kapsamlı kılavuzumuzla veri doğrulama sürecinizi kolaylaştırın.
 
-
-
 ## Ek Kaynaklar
 
 - [Java için Aspose.Cells Belgeleri](https://docs.aspose.com/cells/java/)
@@ -65,12 +55,3 @@ Aspose.Cells for Java kullanarak Excel hücrelerindeki açılır listeleri nası
 - [Java için Aspose.Cells'i indirin](https://releases.aspose.com/cells/java/)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

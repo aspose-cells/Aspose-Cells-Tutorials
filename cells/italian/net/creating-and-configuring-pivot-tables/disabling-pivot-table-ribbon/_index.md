@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Disabilitare la barra multifunzione della tabella pivot a livello di programmazione in .NET
 
 ## Introduzione
@@ -93,11 +87,3 @@ Assolutamente! Puoi fare domande e ricevere consigli su Aspose. [foro](https://f
 Aspose.Cells supporta una vasta gamma di formati, tra cui XLS, XLSX, ODS e molti altri.
 ### Come posso ottenere una licenza temporanea per Aspose.Cells?
 È possibile ottenere una licenza temporanea visitando il [pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Ενσωμάτωση γραμματοσειρών σε HTML – Εξαγ�
 url: /el/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενσωμάτωση γραμματοσειρών σε HTML – Εξαγωγή Excel σε HTML με C#
 
 Αναρωτηθήκατε ποτέ πώς να **ενσωματώσετε γραμματοσειρές σε HTML** ενώ εξάγετε ένα βιβλίο εργασίας Excel; Δεν είστε μόνοι. Όταν μοιράζεστε ένα λογιστικό φύλλο ως ιστοσελίδα, η έλλειψη γραμματοσειρών μπορεί να μετατρέψει μια επαγγελματική αναφορά σε ακατάστατο χάος—ιδιαίτερα αν ο θεατής δεν έχει εγκατεστημένη τη αρχική γραμματοσειρά.
@@ -245,8 +241,3 @@ class Program
 - [Μετατροπή Excel σε HTML σε Java χρησιμοποιώντας Aspose.Cells: Οδηγός βήμα‑βήμα](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Εξαγωγή Excel σε HTML χρησιμοποιώντας Aspose.Cells Java: Οδηγός βήμα‑βήμα](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [Μετατροπή Excel σε HTML με Tooltips χρησιμοποιώντας Aspose.Cells Java: Αναλυτικός Οδηγός](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

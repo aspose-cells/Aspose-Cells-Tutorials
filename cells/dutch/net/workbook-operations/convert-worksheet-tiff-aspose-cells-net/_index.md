@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converteer Excel-werkblad naar TIFF-afbeelding met Aspose.Cells voor .NET
 ## Invoering
 Het converteren van Excel-werkbladen naar afbeeldingen is essentieel voor het delen van gegevens op verschillende platforms, met behoud van consistente opmaak. Deze tutorial laat zien hoe u Aspose.Cells voor .NET gebruikt om een Excel-werkblad te converteren naar een hoogwaardige TIFF-afbeelding.
@@ -147,11 +140,3 @@ Probeer deze oplossing eens uit in uw volgende project en zie hoe het het delen 
 - [Gratis proefversie](https://releases.aspose.com/cells/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

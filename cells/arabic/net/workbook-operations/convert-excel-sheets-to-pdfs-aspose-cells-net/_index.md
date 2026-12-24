@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل جداول بيانات Excel إلى ملفات PDF باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -200,11 +193,3 @@ for (int j = 0; j < workbook.Worksheets.Count; j++) {
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 الآن بعد أن أصبحت لديك المعرفة اللازمة لتحويل جداول بيانات Excel إلى ملفات PDF باستخدام Aspose.Cells لـ .NET، ابدأ في أتمتة سير عملك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

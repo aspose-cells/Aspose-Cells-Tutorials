@@ -20,10 +20,6 @@ title: グリッド列で通貨をフォーマットする方法 – ステッ�
 url: /ja/net/number-and-display-formats-in-excel/how-to-format-currency-in-a-grid-column-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # グリッド列で通貨をフォーマットする方法 – 完全プログラミングチュートリアル
 
 グリッド列で **通貨をフォーマットする方法** を、髪の毛をむしり取らずに知りたくありませんか？ あなただけではありません。`1234.5` のような単なる数値を見て、魔法のように `$1,234.50` と表示されればいいと思ったことはありませんか？ その答えは、たいてい数行の設定だけです。  
@@ -224,8 +220,3 @@ Formatted Currency Grid:
 
 - **Dynamic cultures** – ユーザーのロケールに応じてフォーマット文字列を切り替える。  
 - **Conditional
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

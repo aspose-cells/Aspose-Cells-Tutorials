@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel을 TIFF로 변환: 포괄적인 가이드
 
 ## 소개
@@ -145,11 +138,3 @@ wr.toImage("YOUR_OUTPUT_DIRECTORY/outputUseWorkbookRenderForImageConversion.tiff
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 솔루션을 구현하면 .NET 애플리케이션의 기능이 크게 향상되어 Excel 통합 문서를 TIFF 이미지로 손쉽게 변환할 수 있는 강력한 도구를 갖추게 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: C# में Excel को XPS में बदलें और Excel फ�
 url: /hi/net/xps-and-pdf-operations/convert-excel-to-xps-in-c-and-load-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Excel को XPS में बदलें और Excel फ़ाइल लोड करें
 
 यदि आपको **Excel को XPS में बदलने** की आवश्यकता है जबकि आप .NET वातावरण में काम कर रहे हैं, तो यह गाइड आपको बिल्कुल वही दिखाएगा जो करना है। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो C# में एक Excel वर्कबुक लोड करता है और उसे XPS दस्तावेज़ के रूप में सहेजता है, ताकि आप इस परिवर्तन को किसी भी ऑटोमेशन पाइपलाइन में एकीकृत कर सकें।
@@ -253,8 +249,3 @@ class Program
 - [convert excel to xps with C# - Complete Guide](/cells/english/net/xps-and-pdf-operations/convert-excel-to-xps-with-c-complete-guide/)
 - [How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
 - [Convert Excel to XPS Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

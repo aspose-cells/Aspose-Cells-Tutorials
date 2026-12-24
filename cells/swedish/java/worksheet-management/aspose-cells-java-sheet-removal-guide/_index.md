@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titel: Bemästra arkborttagning med Aspose.Cells Java: En omfattande guide
 
 ## Introduktion
@@ -195,11 +188,3 @@ Du har nu lärt dig hur du tar bort ett kalkylblad med dess namn med hjälp av A
 - **Supportforum:** [Aspose-stöd](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden kommer du att vara väl rustad för att effektivt hantera Excel-ark med Aspose.Cells i Java. Börja implementera idag och se hur det kan förbättra dina projekt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

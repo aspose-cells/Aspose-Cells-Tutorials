@@ -24,10 +24,6 @@ title: Criar Pasta de Trabalho do Excel com Tabela Estilizada – Guia Passo a P
 url: /pt/net/excel-workbook/create-excel-workbook-with-styled-table-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel – Tutorial de Programação Completo
 
 Já precisou **create excel workbook** que pareça polido direto do código? Talvez você esteja extraindo dados de um banco de dados e queira que as datas apareçam no formato correto sem ter que mexer no Excel depois. Esse é um ponto de dor comum—especialmente quando o resultado chega na caixa de entrada de um cliente e ele espera que tudo esteja pronto para uso.
@@ -262,8 +258,3 @@ workbook.CalculateFormula();
 Agora você tem uma receita completa, de ponta a ponta, para **create excel workbook**, **import datatable to excel**, **set column style**, **export data to excel** e **format excel cells date**—tudo em menos de uma dúzia de linhas de código C#. A abordagem é rápida, confiável e mantém as preocupações de formatação dentro do código, de modo que a planilha final esteja pronta para os usuários de negócios assim que for aberta.
 
 Pronto para o próximo desafio? Experimente adicionar formatação condicional, inserir gráficos ou converter o
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

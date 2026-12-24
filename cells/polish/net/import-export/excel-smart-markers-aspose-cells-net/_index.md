@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementacja inteligentnych znaczników programu Excel za pomocą Aspose.Cells dla platformy .NET
 
 Dowiedz się, jak bez wysiłku zainicjować nowy skoroszyt programu Excel i przetwarzać inteligentne znaczniki za pomocą Aspose.Cells dla .NET. Ten samouczek przeprowadzi Cię przez proces konfigurowania, dostarczania danych i zapisywania przetworzonych plików programu Excel.
@@ -182,11 +175,3 @@ Gotowy na automatyzację zadań w Excelu? Wdróż Aspose.Cells w swoich projekta
 - [Bezpłatna wersja próbna do pobrania](https://releases.aspose.com/cells/net/)
 - [Informacje o licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia społeczności](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

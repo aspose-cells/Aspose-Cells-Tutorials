@@ -23,10 +23,6 @@ title: Come duplicare Pivot in C# – Guida completa passo passo
 url: /it/net/pivot-tables/how-to-duplicate-pivot-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come duplicare una tabella pivot in C# – Guida completa passo‑passo
 
 Ti sei mai chiesto **come duplicare una pivot** programmaticamente senza trascinarla manualmente in Excel? Non sei l'unico. In molti flussi di reporting è necessario lo stesso layout pivot su un nuovo set di righe, e farlo a mano è una perdita di tempo.  
@@ -184,8 +180,3 @@ Passi successivi? Prova ad adattare lo script per:
 - Integrare il codice in un'API ASP.NET Core così gli utenti possono caricare un file e ricevere immediatamente una versione con pivot duplicata.
 
 Buon coding, e che la tua automazione Excel sia sempre fluida!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

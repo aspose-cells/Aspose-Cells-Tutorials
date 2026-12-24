@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vị trí hình ảnh (Tỷ lệ) trong Excel
 
 ## Giới thiệu
@@ -111,11 +105,3 @@ Bạn có thể truy cập toàn diện [tài liệu](https://reference.aspose.c
 Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm JPEG, PNG, BMP, GIF và TIFF.
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Cells như thế nào?
 Nếu có bất kỳ thắc mắc nào, vui lòng truy cập [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) nơi bạn có thể đặt câu hỏi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

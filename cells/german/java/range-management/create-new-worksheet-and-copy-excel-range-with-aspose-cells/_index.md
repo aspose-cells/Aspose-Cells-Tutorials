@@ -52,10 +52,6 @@ title: Neues Arbeitsblatt erstellen und Excel‑Bereich mit Aspose.Cells kopiere
 url: /de/java/range-management/create-new-worksheet-and-copy-excel-range-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neues Arbeitsblatt erstellen und Excel‑Bereich mit Aspose.Cells kopieren
 
 Wenn Sie **ein neues Arbeitsblatt erstellen** und Daten in einer Excel‑Datei verschieben müssen, macht Aspose.Cells das unkompliziert. Dieser Leitfaden zeigt genau, wie Sie einen Excel‑Bereich von einem Blatt auf ein anderes kopieren, wobei alle Pivot‑Tabellen im Bereich erhalten bleiben.
@@ -221,8 +217,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Formen zwischen Excel‑Blättern mit Aspose.Cells für .NET kopieren: Ein vollständiger Leitfaden](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
 - [Bilder zwischen Blättern in Excel mit Aspose.Cells für Java kopieren: Ein umfassender Leitfaden](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET: Bereichsdaten kopieren](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

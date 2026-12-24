@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以程式設計方式將列印區域匯出到 Excel 中的 HTML
 
 ## 介紹
@@ -104,11 +98,3 @@ Aspose.Cells 是一個功能強大的程式庫，可讓開發人員在 .NET 應�
 絕對地！ Aspose.Cells 為各種 Excel 操作提供了強大的自動化可能性。
 ### 我可以在哪裡找到更多幫助或文件？
 查看 [Aspose.Cells 文檔](https://reference.aspose.com/cells/net/) 或訪問 [支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

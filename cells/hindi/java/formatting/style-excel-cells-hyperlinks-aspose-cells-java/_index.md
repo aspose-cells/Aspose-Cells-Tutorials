@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel कक्षों को स्टाइल कैसे करें और हाइपरलिंक कैसे जोड़ें
 
 ## परिचय
@@ -192,11 +185,3 @@ workbook.save(outDir + "/StyledWorkbook.xls");
 - **सहयता मंच**: [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 अब जब आपके पास सारी जानकारी और संसाधन हैं, तो आगे बढ़ें और Java में Aspose.Cells के साथ गतिशील Excel फ़ाइलें बनाना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

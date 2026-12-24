@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Audyt dostępu do plików
-
 
 ## Wprowadzenie do audytu dostępu do plików
 
@@ -135,11 +128,3 @@ Możesz zaimplementować logikę filtrowania w `FileAccessLogger` klasa. Dodaj w
 ### Jakie inne akcje mogę rejestrować oprócz otwierania i zapisywania plików?
 
 Możesz rozszerzyć `ExcelFileManager` Klasa służąca do rejestrowania innych działań, takich jak edycja, usuwanie lub udostępnianie plików, w zależności od wymagań aplikacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

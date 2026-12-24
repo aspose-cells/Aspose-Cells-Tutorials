@@ -55,10 +55,6 @@ title: Wie man ein Excel‑Arbeitsbuch in C# mit benutzerdefinierter Zahlenforma
 url: /de/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-c-with-custom-number-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Excel‑Arbeitsbuch in C# mit benutzerdefiniertem Zahlenformat erstellt
 
 Wenn Sie **ein Excel‑Arbeitsbuch in C#** erstellen müssen, das Zahlen genau so anzeigt, wie Sie es wünschen, zeigt Ihnen dieses Tutorial in wenigen klaren Schritten, wie das geht. Sie lernen, ein benutzerdefiniertes Zahlenformat anzuwenden, Dezimalstellen einer Zelle festzulegen und schließlich **das Arbeitsbuch als xlsx zu speichern** für die Weiterverwendung.
@@ -280,8 +276,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel‑Arbeitsbuch in C# erstellen – Währungsformat anwenden und DataTable importieren](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Excel‑Arbeitsbuch in C# erstellen – Schritt‑für‑Schritt‑Leitfaden mit bedingter Formatierung](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
 - [Excel‑Arbeitsbuch in C# erstellen – Kommentar hinzufügen & als XLSX speichern](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

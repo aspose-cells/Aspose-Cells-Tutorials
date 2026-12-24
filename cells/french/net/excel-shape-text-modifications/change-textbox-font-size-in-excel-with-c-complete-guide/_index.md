@@ -51,10 +51,6 @@ title: Modifier la taille de police d’une zone de texte dans Excel avec C# –
 url: /fr/net/excel-shape-text-modifications/change-textbox-font-size-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier la taille de police d’une zone de texte dans Excel avec C# – Guide complet
 
 Vous devez **modifier la taille de police d’une zone de texte** dans une feuille Excel depuis C# ? Vous êtes au bon endroit. Que vous génériez des rapports, construisiez un tableau de bord ou simplement ajustiez un modèle, modifier l’apparence d’une zone de texte peut rendre votre classeur beaucoup plus professionnel.
@@ -253,8 +249,3 @@ Si vous préférez un indice visuel rapide, imaginez le diagramme suivant :
 - [Changing Font Size in Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
 - [How to Customize Font Size in Excel Cells Using Aspose.Cells .NET | Complete Guide](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step‑by‑Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

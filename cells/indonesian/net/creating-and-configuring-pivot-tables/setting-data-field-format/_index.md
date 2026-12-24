@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Format Bidang Data Secara Terprogram di .NET
 
 ## Bevezetés
@@ -119,11 +113,3 @@ Mendukung berbagai format termasuk XLS, XLSX, CSV, dan banyak lagi.
 Anda memiliki beberapa pilihan! Anda dapat membeli lisensi di [Vásárlási oldal](https://purchase.aspose.com/buy)Atau, [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) juga tersedia.
 ### Di mana saya dapat menemukan dukungan jika saya mengalami masalah?
 Anda dapat menemukan dukungan di [Támogatási fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

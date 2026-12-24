@@ -42,10 +42,6 @@ title: إنشاء مصنف إكسل في جافا – دليل شامل خطوة
 url: /ar/java/workbook-operations/create-excel-workbook-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل Excel في Java – دليل خطوة‑بخطوة كامل
 
 هل احتجت يوماً إلى **إنشاء دفتر عمل Excel** من الصفر في Java لكن لم تعرف من أين تبدأ؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يكون المتطلب الأول هو “إخراج قيمة الخلية” بعد تطبيق صيغة معقدة. في هذا الدرس سنستعرض مثالاً واقعيًا يوضح لك بالضبط كيفية **تعيين صيغة Excel**، وتحويل **مصفوفة إلى نطاق Excel**، وأخيرًا **إخراج قيمة الخلية** باستخدام الدالة القوية `WRAPROWS`.
@@ -230,8 +226,3 @@ public class WrapDemo {
 - [إنشاء دفتر عمل Excel باستخدام Aspose.Cells Java - دليل كامل](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [كيفية تعيين الخلية النشطة في Excel باستخدام Aspose.Cells for Java: دليل كامل](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [كيفية تنفيذ نطاق مسمى بنطاق دفتر العمل في Aspose.Cells Java لإدارة بيانات Excel محسّنة](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

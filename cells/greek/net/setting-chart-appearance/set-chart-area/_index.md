@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός περιοχής γραφήματος
 
 ## Εισαγωγή
@@ -183,11 +177,3 @@ workbook.Save(outputDir + "outputSettingChartArea.xlsx");
 
 ### Πώς μπορώ να αγοράσω μια άδεια χρήσης;
 Μπορείτε να αγοράσετε μια άδεια χρήσης απευθείας από τον ιστότοπο της Aspose [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

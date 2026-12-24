@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 Excel 파일을 PPTX로 프로그래밍 방식으로 변환
 
 ## 소개
@@ -107,11 +101,3 @@ Aspose.Cells는 변환 과정에서 대부분의 차트, 표 및 기타 시각�
 
 ### 여러 파일의 변환을 자동화하는 것이 가능합니까?
 네, Excel 파일 목록을 반복하고 동일한 단계를 거쳐 PPTX로 변환하면 이 과정을 자동화할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

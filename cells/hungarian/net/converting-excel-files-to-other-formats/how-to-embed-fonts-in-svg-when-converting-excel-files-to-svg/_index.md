@@ -51,10 +51,6 @@ title: Hogyan ágyazzuk be a betűtípusokat SVG-be Excel-fájlok SVG- és Power
 url: /hu/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be betűtípusokat SVG-be Excel-fájlok SVG‑re és PowerPoint‑ra konvertálásakor  
 
 Ha **betűtípusokat kell beágyazni SVG-be** egy Excel-munkafüzet konvertálása során, ez az útmutató pontosan megmutatja, hogyan teheted meg. Megtanulod, hogyan **exportálj Excel-diagramot PowerPointba**, valamint hogyan **konvertálj XLSX‑t SVG‑re** és **konvertálj XLSX‑t PPTX‑re** szerkeszthető diagramokkal.  
@@ -279,17 +275,10 @@ Innen tovább felfedezheted a következő témákat:
 
 Kísérletezz a beállításokkal, igazítsd a kódrészleteket a projektedhez, és élvezd a megbízható Excel‑to‑SVG/PPTX konverziót manuális utófeldolgozás nélkül. Jó kódolást!
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek az API további funkcióinak elsajátításában és alternatív megvalósítási módok felfedezésében saját projektjeidben.
 
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Convert Excel Chart To Svg Aspose Cells Net](/cells/german/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Convert Excel Chart To Svg Aspose Cells Net](/cells/french/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

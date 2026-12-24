@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy chuỗi HTML5 từ ô trong Excel theo chương trình
 
 ## Giới thiệu
@@ -92,11 +86,3 @@ Aspose.Cells hỗ trợ nhiều ngôn ngữ lập trình bao gồm C#, Java và 
 Aspose.Cells được tối ưu hóa về hiệu suất và có thể xử lý hiệu quả các bảng tính lớn, phù hợp với các ứng dụng cấp doanh nghiệp.
 ### Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?  
 Bạn có thể tham khảo đầy đủ [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để biết thêm ví dụ và hướng dẫn chi tiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

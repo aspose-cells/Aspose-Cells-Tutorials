@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 워크시트의 창 분할
 
 ## 소개
@@ -81,12 +75,3 @@ Excel에서 창 분할 기능은 특히 대용량 데이터 세트 작업 시 �
 네, 사용하세요 `RemoveSplit()` 워크시트에서 분할 창을 제거하는 방법입니다.
 ### Aspose.Cells를 사용하려면 라이선스가 필요합니까?  
 네, Aspose.Cells를 무료 체험판으로 사용해 보실 수 있지만, 무제한으로 사용하려면 라이선스가 필요합니다. 임시 라이선스를 구매하실 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

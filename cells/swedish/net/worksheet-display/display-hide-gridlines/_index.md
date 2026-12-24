@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visa eller dölj rutnät i kalkylblad
 
 ## Introduktion
@@ -86,12 +80,3 @@ Aspose.Cells erbjuder en gratis provperiod, men för omfattande användning elle
 Absolut! Aspose.Cells är mycket mångsidigt och erbjuder en mängd olika egenskaper för att manipulera kalkylblad, till exempel formatera celler, lägga till formler och mycket mer.
 ### Var kan jag få support för att använda Aspose.Cells?
 För support och frågor gällande Aspose.Cells kan du besöka [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java 中的自訂主題顏色：綜合教學
 ## 介紹
 您是否希望透過實現自訂主題顏色來提升 Excel 報表的視覺吸引力？使用 Aspose.Cells for Java，創造個人化的配色方案既簡單又有效。本教學將指導您使用 Java 以程式設計方式設定和應用自訂主題顏色。透過遵循這個循序漸進的過程，您將學會如何毫不費力地提高電子表格的美感。
@@ -133,11 +126,3 @@ workbook.save(outDir + "/CustomizingThemes_out.xlsx");
 - 購買許可證： [購買頁面](https://purchase.aspose.com/buy)
 - 免費試用： [免費試用 Aspose](https://releases.aspose.com/cells/java/)
 - 臨時執照： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

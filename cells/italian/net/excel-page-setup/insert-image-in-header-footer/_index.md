@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserisci immagine nell'intestazione o nel piè di pagina
 
 ## Introduzione
@@ -157,11 +151,3 @@ Assicurati che il percorso dell'immagine sia corretto e che il file esista. Cont
 
 ### Dove posso trovare ulteriore documentazione su Aspose.Cells?
 Puoi trovare la documentazione dettagliata [Qui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

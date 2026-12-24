@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверка дат в электронных таблицах
-
 
 ## Введение
 
@@ -115,11 +108,3 @@ workbook.save("updated_excel_file.xlsx");
 ### Где я могу найти больше ресурсов и примеров по Aspose.Cells для Java?
 
 Вы можете обратиться к [Справочник API Aspose.Cells для Java](https://reference.aspose.com/cells/java/) для получения исчерпывающей документации и примеров.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

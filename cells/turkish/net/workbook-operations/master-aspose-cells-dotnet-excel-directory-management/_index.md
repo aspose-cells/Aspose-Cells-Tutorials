@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Çalışma Kitabı ve Dizin Yönetimi için Aspose.Cells .NET'te Ustalaşma
 
 ## giriiş
@@ -194,12 +187,3 @@ A5: Lisansınızı ücretsiz deneme veya satın alma yoluyla edinin, ardından u
 Daha fazla bilgi için şuraya bakın: [Aspose.Cells Kaynakları](https://reference.aspose.com/cells/net/). 
 
 Keyifli kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

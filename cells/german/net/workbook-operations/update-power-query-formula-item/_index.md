@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualisieren des Power Query-Formelelements in der Arbeitsmappe
 
 ## Einführung
@@ -90,12 +84,3 @@ Der beschriebene Prozess konzentriert sich auf die Aktualisierung von Power Quer
 In der Dokumentation finden Sie umfassende Anleitungen und Beispiele. Besuchen Sie die [Dokumentation](https://reference.aspose.com/cells/net/).
 ### Wie melde ich Fehler oder Probleme mit Aspose.Cells?
 Sie können sich an das Support-Forum wenden, um Hilfe bei allen auftretenden Problemen zu erhalten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ url: /de/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beherrschung der Diagrammanpassung in Java mit Aspose.Cells: Datenbeschriftungsformen ändern
 
 ## Einführung
@@ -231,8 +227,6 @@ Antwort: Iterieren Sie über `ws.getCharts()` und wenden Sie die gleiche `setSha
 **Getestet mit:** Aspose.Cells 25.3 für Java  
 **Autor:** Aspose  
 
-
-
 ```java
 Workbook wb = new Workbook("YOUR_DATA_DIRECTORY/sampleSetShapeTypeOfDataLabelsOfChart.xlsx");
 ```
@@ -253,11 +247,3 @@ wb.save("YOUR_OUTPUT_DIRECTORY/outputSetShapeTypeOfDataLabelsOfChart.xlsx");
 - [Excel-Diagrammdatenbeschriftungen mit Aspose.Cells Java ändern](/cells/java/charts-graphs/modify-excel-chart-data-labels-aspose-cells-java/)
 - [Wie man Beschriftungen in Excel-Diagrammen mit Aspose.Cells für Java skaliert](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [Beschriftungen zu Excel-Diagrammen mit Aspose Cells für Java hinzufügen](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

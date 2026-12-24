@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصفية الأسماء المحددة أثناء تحميل المصنف
 
 ## مقدمة
@@ -115,11 +109,3 @@ Aspose.Cells هي مكتبة .NET قوية تسمح لك بإنشاء ملفات
 
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق؟
 يمكنك العثور على وثائق شاملة ومزيد من الأمثلة على صفحة مرجع Aspose.Cells [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κρυπτογράφηση και προστασία βιβλίου εργασίας Excel χρησιμοποιώντας Aspose.Cells Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -179,11 +172,3 @@ workbook.save(outDir + "EncryptingFiles_out.xls"); // Αποθήκευση κρ�
    - Βεβαιωθείτε ότι έχουν τον σωστό κωδικό πρόσβασης και ελέγξτε εάν χρειάζεται να οριστούν πρόσθετα δικαιώματα.
 3. **Μπορώ να χρησιμοποιήσω το Aspose.Cells για μαζική επεξεργασία αρχείων;**
    - Ναι, υποστηρίζει λειτουργίες παρτίδας, οι οποίες μπορούν να βελτιώσουν σημαντικά την παραγωγικότητα κατά τον χειρισμό πολλαπλών αρχείων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

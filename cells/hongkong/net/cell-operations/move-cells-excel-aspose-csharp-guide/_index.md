@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 在 Excel 中移動儲存格區域
 
 ## 介紹
@@ -196,11 +189,3 @@ Aspose.Cells for .NET提供多種應用程序，例如：
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您現在應該能夠在專案中有效地使用 Aspose.Cells for .NET。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

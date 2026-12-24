@@ -59,10 +59,6 @@ title: Werkmap opslaan als CSV – Complete gids voor het exporteren van Excel n
 url: /nl/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkmap opslaan als CSV – Complete gids voor Excel naar CSV exporteren in C#
 
 Heb je je ooit afgevraagd hoe je **werkmap als CSV** kunt opslaan zonder precisie te verliezen? Misschien heb je geprobeerd een Excel‑bestand naar een teksteditor te slepen en kreeg je verwrongen getallen. Die frustratie is echt, vooral wanneer je wetenschappelijke notatie intact wilt houden voor downstream‑analyse. In deze tutorial lopen we stap voor stap door hoe je **Excel naar CSV exporteert** met C#, de uitvoer configureert zodat getallen hun vijf‑significante‑cijfer‑nauwkeurigheid behouden, en beantwoorden we de vraag “hoe sla je Excel op als CSV” een en al.
@@ -267,17 +263,10 @@ Als je deze gids nuttig vond, geef hem een ster op GitHub, deel hem met collega'
 
 ![illustratie van werkmap opslaan als csv](https://example.com/images/save-workbook-as-csv.png "illustratie van werkmap opslaan als csv")
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Smazání více řádků v Excelu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -139,11 +132,3 @@ Pro další čtení a zkoumání:
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Implementujte toto řešení ještě dnes a podívejte se, jak vám Aspose.Cells pro .NET může vylepšit možnosti práce s daty v Excelu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

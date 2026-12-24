@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 Excel에서 PDF로 렌더링할 때 오류 무시
 
 ## 소개
@@ -83,11 +77,3 @@ Console.WriteLine("IgnoreErrorsWhileRenderingExcelToPdf executed successfully.\r
 임시면허를 받을 수 있습니다 [여기](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Cells를 사용한 더 많은 예는 어디에서 볼 수 있나요?
 확인해 보세요 [선적 서류 비치](https://reference.aspose.com/cells/net/) 더 많은 튜토리얼과 예제를 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

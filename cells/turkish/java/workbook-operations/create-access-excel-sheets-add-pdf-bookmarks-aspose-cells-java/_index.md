@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Excel Sayfaları Nasıl Oluşturulur ve Erişilir ve PDF Yer İşaretleri Nasıl Eklenir
 
 ## giriiş
@@ -198,11 +191,3 @@ Bu eğitim, Excel dosyalarını yüklemek, çalışma sayfalarına erişmek, PDF
 - Geçici lisans: [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/) 
 
 Aspose.Cells ile yolculuğunuza bugün başlayın ve Excel verileriyle etkileşiminizi dönüştürün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Título: Classificação de dados do Excel com listas personalizadas usando Aspose.Cells .NET
 
 ## Introdução
@@ -193,11 +186,3 @@ Explore outros recursos do Aspose.Cells para aprimorar suas capacidades de proce
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Comece a implementar essas soluções hoje mesmo e simplifique suas tarefas de gerenciamento de dados do Excel com o Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

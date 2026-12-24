@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML-leképezési útvonalhoz rendelt lekérdezési cellaterületek Aspose.Cells használatával
 
 ## Bevezetés
@@ -104,11 +98,3 @@ Igen, a teljes funkcionalitáshoz licenc szükséges. Kipróbálhat egyet [ingye
 Természetesen! A lekérdezett adatokat kinyerheted és egy másik Excel fájlba vagy bármilyen más, az Aspose.Cells által támogatott formátumba írhatod.
 ### Lehetséges XML-térképeket lekérdezni az Exceltől (.xlsx) eltérő formátumban?  
 Az XML-leképezés támogatott az .xlsx fájlokban. Más formátumok esetén a funkcionalitás korlátozott vagy egyáltalán nem támogatott lehet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

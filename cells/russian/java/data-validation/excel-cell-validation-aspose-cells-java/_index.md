@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение проверки ячеек Excel с помощью Aspose.Cells Java
 
 ## Введение
@@ -211,11 +204,3 @@ public class ValidateCellD1 {
 - Оптимизируйте загрузку и обработку рабочей книги, ограничив количество ячеек, обрабатываемых одновременно.
 - Используйте эффективные структуры данных для управления правилами проверки.
 - Профилируйте свое приложение, чтобы выявить узкие места и соответствующим образом оптимизировать его.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

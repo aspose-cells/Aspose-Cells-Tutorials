@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí převodu z Excelu do obrázků pomocí Aspose.Cells .NET
 
 Hledáte efektivní způsob, jak převést konkrétní stránky excelového listu do obrázků? Zjistěte, jak na to. **Aspose.Cells .NET** může bezproblémově transformovat váš pracovní postup vizualizace dat! Tato příručka vás provede implementací robustního řešení pro přesné vykreslování excelových listů jako obrázků.
@@ -153,12 +146,3 @@ Prozkoumejte další funkce Aspose.Cells, jako je manipulace s grafy a výpočty
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Prozkoumejte tyto zdroje, abyste prohloubili své znalosti a využili plný potenciál Aspose.Cells ve svých .NET aplikacích. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

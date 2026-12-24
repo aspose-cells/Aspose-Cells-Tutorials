@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中添加 URL 链接
 
 ## 介绍
@@ -107,11 +101,3 @@ Aspose.Cells 提供了一套强大的功能来创建、操作和转换 Excel 文
 当然！您可以使用 Aspose.Cells 库设置单元格格式属性来更改字体、颜色或样式。
 ### Aspose.Cells 有社区支持吗？  
 是的！看看他们的 [支持论坛](https://forum.aspose.com/c/cells/9) 寻求帮助和社区建议。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

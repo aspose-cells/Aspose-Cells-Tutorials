@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Técnicas Avançadas de Validação de Dados
-
 
 ## Introdução
 
@@ -111,11 +104,3 @@ Sim, você pode definir listas suspensas com opções predefinidas para validaç
 ### Onde posso encontrar mais documentação sobre Aspose.Cells para Java?
 
 Você pode encontrar documentação detalhada e referências em [Referências da API Aspose.Cells para Java](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

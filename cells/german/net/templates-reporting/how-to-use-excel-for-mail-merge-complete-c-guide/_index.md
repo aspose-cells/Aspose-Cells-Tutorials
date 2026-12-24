@@ -32,10 +32,6 @@ title: Wie man Excel für den Seriendruck nutzt – Vollständiger C#‑Leitfade
 url: /de/net/templates-reporting/how-to-use-excel-for-mail-merge-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Excel für den Seriendruck verwendet – Vollständiger C#‑Leitfaden
 
 Haben Sie sich schon einmal gefragt, **wie man Excel für den Seriendruck verwendet** ohne jedes Mal Excel manuell zu öffnen? Sie sind nicht allein. In vielen Unternehmens‑Dashboards müssen wir Daten in eine vorformatierte Tabelle einstreuen und das Ergebnis dann an einen Kunden oder ein Berichtssystem senden. Die gute Nachricht? Mit ein paar Zeilen C# können Sie ein leeres Arbeitsbuch in eine vollwertige Seriendruck‑Vorlage verwandeln und die Engine die schwere Arbeit erledigen lassen.
@@ -258,8 +254,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man eine Excel‑Zelle per Name mit Aspose.Cells für .NET zugreift: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [Wie man Rahmen zu Excel‑Zellen mit Aspose.Cells für .NET hinzufügt: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
 - [Wie man Seitenumbrüche in Excel mit Aspose.Cells für .NET hinzufügt – Ein umfassender Leitfaden](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

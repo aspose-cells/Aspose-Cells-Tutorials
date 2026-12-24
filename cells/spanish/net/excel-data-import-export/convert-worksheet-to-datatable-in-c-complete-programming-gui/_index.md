@@ -30,10 +30,6 @@ title: Convertir hoja de cálculo a DataTable en C# – Guía completa de progra
 url: /es/net/excel-data-import-export/convert-worksheet-to-datatable-in-c-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir hoja de cálculo a DataTable en C# – Guía completa de programación
 
 ¿Alguna vez necesitaste **convertir hoja de cálculo a DataTable** pero no sabías qué API llamar? No eres el único—muchos desarrolladores se topan con este obstáculo al automatizar informes o al alimentar datos de Excel a una base de datos. ¿La buena noticia? Con unas pocas líneas de C# puedes leer un archivo Excel en un `DataTable` y estar listo para ejecutar consultas LINQ, inserciones masivas o lo que venga después.
@@ -227,17 +223,10 @@ Te hemos llevado de un archivo Excel vacío a un `DataTable` completamente pobla
 
 ¿Tienes preguntas o un archivo Excel complicado que no puedes descifrar? Deja un comentario abajo, ¡y feliz codificación!
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Export Excel Data to DataTable Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Hogyan használjuk a FlatOpcSaveOptions-t C#-ban – Teljes útmutató
 url: /hu/net/saving-and-exporting-excel-files-with-options/how-to-use-flatopcsaveoptions-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a FlatOpcSaveOptions-t C#-ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan használjuk a FlatOpcSaveOptions-t**, amikor egy Excel munkafüzet XML ábrázolására van szükség? Nem vagy egyedül. Sok fejlesztő akad el, amikor megpróbálja exportálni a táblázatot Flat OPC formátumba, mert a dokumentáció szórványos, és a példák félkésznek tűnnek.
@@ -313,8 +309,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Hogyan mentsünk .NET munkafüzeteket szigorú Open XML formátumban az Aspose.Cells segítségével](/cells/english/net/workbook-operations/save-net-workbook-strict-openxml-aspose-cells/)
 - [Hogyan mentsünk Excel fájlokat több formátumban az Aspose.Cells .NET használatával (2023-as útmutató)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Hogyan importáljunk XML adatot Excel-be az Aspose.Cells for .NET segítségével: Lépésről‑lépésre útmutató](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

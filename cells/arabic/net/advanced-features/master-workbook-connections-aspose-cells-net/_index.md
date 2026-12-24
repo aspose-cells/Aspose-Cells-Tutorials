@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # اتصالات مصنفات العمل الرئيسية مع Aspose.Cells لـ .NET: معالجة البيانات المتقدمة في Excel
 
 ## مقدمة
@@ -230,11 +223,3 @@ for (int j = 0; j < workbook.Worksheets.Count; j++)
 - **نسخة تجريبية مجانية**: [ميزات الاختبار](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**: [اطلب هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

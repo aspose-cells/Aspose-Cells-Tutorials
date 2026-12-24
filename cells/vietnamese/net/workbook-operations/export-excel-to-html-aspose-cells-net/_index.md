@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xuất Excel sang HTML mà không cần tập lệnh khung bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -160,12 +153,3 @@ Sẵn sàng thử chưa? Hãy áp dụng các bước này vào dự án của b
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Với những tài nguyên này, bạn sẽ được trang bị để giải quyết mọi thách thức và tận dụng tối đa Aspose.Cells cho .NET. Chúc bạn viết code vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

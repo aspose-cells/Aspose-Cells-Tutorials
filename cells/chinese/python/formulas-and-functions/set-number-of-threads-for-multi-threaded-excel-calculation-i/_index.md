@@ -28,10 +28,6 @@ title: 在 Python 中为多线程 Excel 计算设置线程数
 url: /zh/python/formulas-and-functions/set-number-of-threads-for-multi-threaded-excel-calculation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 为 Python 中的多线程 Excel 计算设置线程数
 
 是否曾想过如何 **set number of threads** 以让你的 Excel 公式更快地计算？你并非唯一——许多数据工程师在大型工作簿导致 CPU 卡住时会遇到瓶颈。好消息是，只需几行 Python 代码，你就可以 **enable multi‑threaded calculation** 并显著 **increase Excel calculation speed**。
@@ -241,8 +237,3 @@ if __name__ == "__main__":
 - [使用 Aspose.Cells Java 优化 Excel 计算：掌握计算链以实现高效工作簿处理](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [使用 Aspose.Cells for .NET 加载 Excel 工作簿并设置打印尺寸](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [设置 Excel 首页页码](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

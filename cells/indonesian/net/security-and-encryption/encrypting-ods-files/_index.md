@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengenkripsi File ODS dalam .NET
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Tentu saja! Anda dapat menyiapkan skrip yang secara otomatis mengenkripsi file b
 Ya, penggunaan komersial memerlukan lisensi, tetapi Anda dapat mencoba opsi uji coba gratis yang tersedia.
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang fitur Aspose.Cells?
 Anda dapat memeriksa secara luas [dokumentáció](https://reference.aspose.com/cells/net/) untuk informasi lebih lanjut tentang fitur dan fungsi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

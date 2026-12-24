@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí operací se soubory Excelu v Javě pomocí Aspose.Cells
 
 ## Zavedení
@@ -188,11 +181,3 @@ Vyzkoušejte implementovat tato řešení ve svých projektech a uvidíte, jak z
 - **Dokumentace:** Prozkoumejte podrobné reference API na adrese [Dokumentace k Aspose.Cells v Javě](https://reference.aspose.com/cells/java/).
 - **Stáhnout:** Získejte nejnovější verzi Aspose.Cells pro Javu z [Stránka s vydáními](https://releases.aspose.com/cells/java/).
 - **Nákup a licencování:** S dotazy ohledně nákupu nebo licencování navštivte [stránka nákupu](https://purchase.aspose.com/buy) a [stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

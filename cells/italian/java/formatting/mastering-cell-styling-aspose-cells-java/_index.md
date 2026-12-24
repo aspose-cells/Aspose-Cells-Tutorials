@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggia lo stile delle celle di Excel in Java con Aspose.Cells
 
 ## Introduzione
@@ -170,12 +163,3 @@ Per ulteriori letture e risorse, consultare:
 - **Forum di supporto:** https://forum.aspose.com/c/cells/9
 
 Questo tutorial ti aiuterà a iniziare a usare lo stile delle celle di Excel in Java usando Aspose.Cells. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

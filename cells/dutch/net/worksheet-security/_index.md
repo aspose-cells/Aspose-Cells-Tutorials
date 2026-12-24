@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkbladbeveiliging
 
 ## Invoering
@@ -77,11 +71,3 @@ Leer hoe u de headerrij van een Excel-werkblad kunt vergrendelen met Aspose.Cell
 Leer in deze stapsgewijze zelfstudie hoe u een auteur kunt opgeven en schrijfbeveiliging kunt toepassen op een Excel-werkmap met Aspose.Cells voor .NET.
 ### [Wachtwoord toevoegen aan Excel – Complete gids voor bladbeveiliging](./add-password-to-excel-complete-sheet-protection-guide/)
 Leer stap voor stap hoe u een wachtwoord toevoegt om een volledig Excel-werkblad te beveiligen met Aspose.Cells voor .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

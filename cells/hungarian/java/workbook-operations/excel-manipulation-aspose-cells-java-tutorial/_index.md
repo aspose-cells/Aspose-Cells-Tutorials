@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Munkafüzet-példányok készítésének és cellastílizálásának elsajátítása Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -183,11 +176,3 @@ V: Látogassa meg a [Aspose weboldal](https://purchase.aspose.com/temporary-lice
 - **Ingyenes próbaverzió**: Kezdje egy ingyenes próbaverzióval innen: [Aspose letöltések](https://releases.aspose.com/cells/java/).
 - **Ideiglenes engedély**: Biztosítsa ideiglenes jogosítványát a következő címen: [Aspose ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Csatlakozz a közösséghez, vagy kérj segítséget a következőn keresztül: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

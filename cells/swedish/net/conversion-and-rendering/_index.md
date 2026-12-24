@@ -7,10 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertering och rendering
 
 ## Introduktion
@@ -55,13 +51,6 @@ Lär dig hur du konverterar Word-dokument till SVG med Aspose.Words för .NET i 
 ### [Bädda in typsnitt i HTML – Fullständig guide för .NET-utvecklare](./embed-fonts-in-html-complete-guide-for-net-developers/)
 Lär dig hur du bäddar in typsnitt i HTML med Aspose.Cells för .NET i en komplett steg-för-steg-guide.
 
-
-
-
-
-
-
-
 ### [Excel-ark till PNG – Exportera en pivottabell som PNG i C#](./excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
 Lär dig hur du exporterar en pivottabell från ett Excel-ark till PNG med Aspose.Cells i C#.
 
@@ -87,10 +76,3 @@ Lär dig hur du bäddar in teckensnitt från ett DOCX-dokument i HTML med Aspose
 Lär dig hur du med C# konverterar JSON till ett Excel-ark med en enda kommaseparerad cell.
 ### [Hur du skapar Excel från Markdown i C# – steg‑för‑steg‑guide](./how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
 Lär dig hur du med C# skapar en Excel-arbetsbok från Markdown-filer i en detaljerad steg‑för‑steg‑guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

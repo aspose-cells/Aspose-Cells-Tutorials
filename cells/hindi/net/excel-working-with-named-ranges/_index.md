@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में नामित श्रेणियों के साथ कार्य करना
 
 ## परिचय
@@ -38,11 +32,3 @@ Excel में नामित श्रेणियाँ शक्ति क�
 इस व्यापक, चरण-दर-चरण ट्यूटोरियल और नमूना कोड के साथ .NET के लिए Aspose.Cells का उपयोग करके Excel में विशिष्ट नामित श्रेणियों तक पहुंचने का तरीका जानें।
 ### [C# के साथ Excel में नामित रेंज परिभाषित करें – वर्कबुक बनाएं](./define-named-range-in-excel-with-c-create-workbook/)
 C# कोड का उपयोग करके नई वर्कबुक में नामित रेंज बनाना और सेट करना सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

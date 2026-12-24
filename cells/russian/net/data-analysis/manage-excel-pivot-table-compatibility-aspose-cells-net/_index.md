@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как управлять совместимостью сводных таблиц Excel с Aspose.Cells для .NET
 ## Введение
 Работа с файлами Excel часто подразумевает решение проблем совместимости при обработке сводных таблиц в различных версиях Excel или на различных платформах. Различия в обработке данных между старыми версиями, такими как Excel 2003, и более новыми версиями могут вызывать осложнения. Это руководство покажет вам, как справиться с этими проблемами с помощью Aspose.Cells for .NET.
@@ -163,12 +156,3 @@ A: Да, вы можете настраивать стили, такие как 
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните осваивать управление файлами Excel с помощью Aspose.Cells для .NET уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

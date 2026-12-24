@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ανάκτηση μοναδικών αναγνωριστικών φύλλων εργασίας χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -185,12 +178,3 @@ A5: Προσφέρει ισχυρά χαρακτηριστικά, όπως υπ�
 - **Φόρουμ Υποστήριξης**: [Φόρουμ Aspose Cells](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε να αξιοποιείτε το Aspose.Cells για Java σήμερα για να βελτιώσετε τις δυνατότητες χειρισμού δεδομένων του Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: HTML'ye Yazı Tiplerini Göm – Aspose.Cells ile Excel Çalışma Kitab�
 url: /tr/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'de Yazı Tiplerini Göm – Aspose.Cells ile Excel Çalışma Kitabını HTML'ye Dışa Aktarma
 
 Excel sayfasını dışa aktarırken **HTML'de yazı tiplerini gömmeyi** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, oluşturulan HTML'nin orijinal Excel stilinin yerine genel bir sans‑serif gösterdiğinde bir çıkmaza takılıyor. İyi haber? Birkaç satır kodla **çalışma kitabını HTML olarak kaydedebilir** ve tüm yazı tiplerini bozulmadan tutabilirsiniz.
@@ -175,17 +171,10 @@ Denemekten çekinmeyin—yazı tiplerini değiştirin, çalışma sayfası seçi
 
 Kodlamanın tadını çıkarın, ve HTML'niz her zaman orijinal Excel sayfası gibi görünsün!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Set Default Font in Excel-to-HTML Conversion with Aspose.Cells for .NET \| Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

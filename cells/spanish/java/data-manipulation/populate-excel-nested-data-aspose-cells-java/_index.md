@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo rellenar Excel con datos anidados usando Aspose.Cells para Java
 
 ## Introducción
@@ -234,11 +227,3 @@ public class ProcessWorkbook {
 Siguiendo esta guía, ha aprendido a administrar y rellenar eficientemente libros de Excel con datos anidados mediante Aspose.Cells para Java. Este enfoque no solo simplifica la gestión de conjuntos de datos complejos, sino que también mejora la flexibilidad de sus procesos de gestión de datos.
 
 Para una mayor exploración, considere profundizar en las funciones más avanzadas de Aspose.Cells o experimentar con diferentes tipos de estructuras de datos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

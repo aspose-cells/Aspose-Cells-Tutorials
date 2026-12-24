@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Sayfasına Veri Aktarırken Formül Alanlarını Belirleyin
 
 ## giriiş
@@ -186,12 +180,3 @@ Ek örnekler ve belgeler şu adreste bulunabilir: [Aspose dokümantasyon sayfas�
 
 ### Aspose kullanırken sorunlarla karşılaşırsam ne olur?
 Aspose destek forumundan yardım alabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

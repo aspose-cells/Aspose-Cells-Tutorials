@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके वर्कशीट में विशिष्ट कक्षों को सुरक्षित करें
 
 ## परिचय
@@ -106,11 +100,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 किसी वर्कशीट को असुरक्षित करने के लिए, का उपयोग करें `Unprotect()` विधि, वैकल्पिक रूप से पासवर्ड प्रदान करना यदि सुरक्षा के दौरान कोई पासवर्ड सेट किया गया था।
 ### क्या मैं अन्य एक्सेल मैनीपुलेशन के लिए Aspose.Cells का उपयोग कर सकता हूं, जैसे कि सूत्र या चार्ट जोड़ना?
 बिल्कुल! Aspose.Cells एक मजबूत लाइब्रेरी है जो आपको एक्सेल ऑपरेशन की एक विस्तृत श्रृंखला करने की अनुमति देती है, जिसमें सूत्र जोड़ना, चार्ट बनाना और बहुत कुछ शामिल है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ορίσετε κείμενο υπομνήματος γραφήματος στο Aspose.Cells Java
 ## Γραφήματα & Διαγράμματα
 
@@ -150,11 +143,3 @@ public class Feature_SetTextOfChartLegend {
 - **Αγορά**Αγοράστε μια άδεια χρήσης για χρήση παραγωγής στο [Αγορά Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Αξιολογήστε τις λειτουργίες με μια δωρεάν δοκιμαστική έκδοση ή μια προσωρινή άδεια χρήσης.
 - **Υποστήριξη**Για βοήθεια, επισκεφθείτε το [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hatékonyan konvertáljon Excelt PDF-be egyéni dátumformátumokkal az Aspose.Cells for Java használatával
 ## Bevezetés
 Nehezen megy az Excel-fájlok PDF-be manuális konvertálása, miközben megőrzik az egyéni dátumformátumokat? Egyszerűsítse ezt a folyamatot könnyedén a következővel: **Aspose.Cells Java-hoz**Ez az útmutató bemutatja, hogyan automatizálható hatékonyan a konverzió, biztosítva az adatok megjelenítésének épségét.
@@ -139,11 +132,3 @@ A4: Teljes mértékben. Integrálja ezt a Java kódot nagyobb kötegelt feldolgo
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 Az útmutató követésével most már felkészülhetsz arra, hogy egyszerűsítsd a dokumentumkonvertálási folyamatokat az Aspose.Cells for Java használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

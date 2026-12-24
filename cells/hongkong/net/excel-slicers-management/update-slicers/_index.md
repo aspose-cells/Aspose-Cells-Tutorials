@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells .NET 中更新切片器
 
 ## 介紹
@@ -111,11 +105,3 @@ Console.WriteLine("UpdatingSlicer executed successfully.");
 是的，您可以透過以下方式獲得支持並與社區建立聯繫 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
 ### 我可以將工作簿儲存為哪些格式？
 Aspose.Cells 支援各種格式，包括 XLS、XLSX、CSV 等！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

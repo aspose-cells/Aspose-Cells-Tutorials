@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Ustalaşma: Düzenli İfadeleri Kullanarak Hücreleri Bulma
 
 ### giriiş
@@ -159,11 +152,3 @@ Bir sonraki adımı atmaya hazır mısınız? Bu teknikleri projelerinizde uygul
 - **Ücretsiz Deneme:** Ücretsiz denemenizi şuradan indirerek başlatın: [Aspose Ücretsiz Denemeler](https://releases.aspose.com/cells/java/).
 - **Geçici Lisans:** Geçici lisans başvurusunda bulunun [Burada](https://purchase.aspose.com/temporary-license/).
 - **Destek:** Aspose topluluk forumuna katılın [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

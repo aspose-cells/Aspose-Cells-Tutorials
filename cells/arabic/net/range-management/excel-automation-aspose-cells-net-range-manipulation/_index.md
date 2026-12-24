@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع النطاقات في Excel باستخدام Aspose.Cells .NET
 ## مقدمة
 استغلّ قوة مايكروسوفت إكسل برمجيًا في تطبيقات .NET باستخدام Aspose.Cells for .NET، وهي مكتبة قوية مصممة لتبسيط عمليات إكسل المعقدة. سواء كنت تُؤتمت مهام معالجة البيانات أو تُنشئ أداة تقارير ديناميكية، فإن فهم كيفية التعامل مع نطاقات إكسل أمر بالغ الأهمية.
@@ -149,11 +142,3 @@ Console.WriteLine("Entire Row: " + rng.EntireRow.Address);
 - **الشراء والتجربة المجانية**: [شراء وتجربة Aspose.Cells](https://purchase.aspose.com/buy)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [مجتمع دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

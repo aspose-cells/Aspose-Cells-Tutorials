@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel betöltése és mentése PDF formátumban az Aspose.Cells Java használatával
 
 ## Bevezetés
@@ -153,11 +146,3 @@ A következő lépések közé tartozik az Aspose.Cells fejlettebb funkcióinak 
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el még ma ezeket a hatékony funkciókat bevezetni, és fejlessze Excel-munkafüzeteinek feldolgozási képességeit az Aspose.Cells for Java segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

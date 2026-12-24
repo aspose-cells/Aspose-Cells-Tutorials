@@ -52,10 +52,6 @@ title: Python ile Çalışma Kitabını Yeniden Hesaplama – Excel Otomasyon Re
 url: /tr/python/formulas-and-functions/how-to-recalculate-workbook-in-python-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Çalışma Kitabını Yeniden Hesaplama – Excel Otomasyon Rehberi
 
 Bir formülü bir sayfaya ekledikten sonra **how to recalculate workbook** merak ettiniz mi? Yalnız değilsiniz. Birçok gerçek‑dünya projesinde, verileri Python'dan gönderir, Excel'e şık bir MAP/LAMBDA kombinasyonu serpiştirirsiniz ve ardından motorun hesaplama motorunu hiç çalıştırmadığı için eski bir sayfaya bakarsınız.  
@@ -221,8 +217,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın 
 - [Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme Aspose.Cells for .NET Kullanarak](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Tanımlı İsimler Olmadan Excel Çalışma Kitabı Yükleme Aspose.Cells for .NET Kullanarak](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Excel Çalışma Kitabı Yükleme ve Yazıcı Boyutlarını Ayarlama Aspose.Cells for .NET Kullanarak](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

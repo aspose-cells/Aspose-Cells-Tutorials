@@ -44,10 +44,6 @@ title: كيفية حفظ ملف PPTX من إكسل – دليل كامل لتص�
 url: /ar/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ PPTX من Excel – دليل كامل لتصدير ورقة Excel إلى PowerPoint
 
 هل تساءلت يومًا **how to save pptx** مباشرةً من مصنف Excel دون العبث بتمارين النسخ‑اللصق؟ لست وحدك. يواجه العديد من المطورين عقبة عندما يحتاجون إلى تحويل جدول بيانات غني بالبيانات إلى عرض تقديمي جاهز، وتصبح الطريقة اليدوية سريعة الاستنزاف للوقت.
@@ -269,7 +265,6 @@ public class ExcelToPptxDemo {
 
 ---
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -277,8 +272,3 @@ public class ExcelToPptxDemo {
 - [كيفية تحويل Excel إلى PowerPoint باستخدام Aspose.Cells for .NET: دليل كامل](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [كيفية حفظ ملفات Excel بصيغ مختلفة باستخدام Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [كيفية تحويل Excel إلى PDF في Java باستخدام Aspose.Cells: دليل خطوة بخطوة](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

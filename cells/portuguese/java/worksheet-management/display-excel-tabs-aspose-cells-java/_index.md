@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gerenciar a visibilidade das guias do Excel com Aspose.Cells em Java
 
 ## Introdução
@@ -145,12 +138,3 @@ Você aprendeu a manipular a visibilidade das guias do Excel usando o Aspose.Cel
 - [Apoiar](https://forum.aspose.com/c/cells/9)
 
 Embarque em sua jornada para dominar a manipulação de guias do Excel com o Aspose.Cells para Java e assuma o controle total de como você gerencia e apresenta seus dados!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

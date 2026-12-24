@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel Dosyalarını Çeşitli Biçimlerde Nasıl Kaydedebilirsiniz
 
 ## giriiş
@@ -174,11 +167,3 @@ Bu eğitimde, Aspose.Cells Java kullanarak Excel dosyalarının birden fazla bi�
 - **Destek Forumu**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells Java ile yolculuğunuza başlayın ve farklı formatlardaki Excel dosyalarını yönetme şeklinizi değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

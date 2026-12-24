@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ocultar planilhas do Excel usando Aspose.Cells Java: um guia passo a passo
 
 Gerenciar planilhas é essencial no ambiente atual, baseado em dados, seja você um gerente de escritório ou um desenvolvedor de software. Às vezes, certas informações em um arquivo do Excel precisam ser ocultadas por motivos de segurança ou simplicidade. Este guia mostrará como ocultar planilhas em arquivos do Excel usando o Aspose.Cells Java, equipando você com ferramentas e técnicas poderosas.
@@ -145,11 +138,3 @@ Agora você aprendeu a ocultar planilhas em arquivos do Excel usando o Aspose.Ce
 - [Teste grátis](https://releases.aspose.com/cells/java/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

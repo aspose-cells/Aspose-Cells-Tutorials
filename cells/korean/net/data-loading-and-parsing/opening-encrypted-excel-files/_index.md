@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 암호화된 Excel 파일 열기
 
 ## 소개
@@ -87,11 +81,3 @@ Aspose.Cells는 .xls, .xlsx, .xlsm 등 다양한 형식을 지원합니다.
 네, Aspose.Cells는 .NET Core 및 .NET Framework와 호환됩니다.
 ### 문제가 발생하면 어디에서 지원을 받을 수 있나요?
 도움을 요청할 수 있습니다 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)사용자와 개발자가 모두 문제를 논의하는 곳입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

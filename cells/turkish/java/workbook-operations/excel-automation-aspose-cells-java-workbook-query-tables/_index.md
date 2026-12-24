@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java ile Excel Otomasyonunda Ustalaşma: Çalışma Kitaplarını Yükleme ve Sorgu Tablosu Sonuçlarını Alma
 
 ## giriiş
@@ -186,12 +179,3 @@ Bir sonraki adımı atmaya hazır mısınız? Bu çözümleri bugün projelerini
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells Java ile otomasyonun gücünü kucaklayın ve uygulamalarınızda Excel dosyalarıyla etkileşiminizi dönüştürün. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegevens verwerken met behulp van een matrixfunctie in Excel
 
 ## Invoering
@@ -120,11 +114,3 @@ Ja, alternatieven zijn onder andere EPPlus en NPOI, maar Aspose.Cells staat beke
 U kunt ondersteuning krijgen via het Aspose-forum [hier](https://forum.aspose.com/c/cells/9) voor het oplossen van problemen of specifieke vragen.
 ### Waar kan ik gedetailleerde documentatie vinden?
 Gedetailleerde documentatie is beschikbaar [hier](https://reference.aspose.com/cells/net/) voor alle functies en functionaliteiten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

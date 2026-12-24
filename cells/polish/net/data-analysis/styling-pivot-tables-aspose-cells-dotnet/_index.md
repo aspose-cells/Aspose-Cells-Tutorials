@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie i stylizowanie komórek tabeli przestawnej za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -186,11 +179,3 @@ Spróbuj wdrożyć to rozwiązanie w swoim kolejnym projekcie i zobacz, jak udos
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, możesz skutecznie używać Aspose.Cells dla .NET, aby ulepszyć prezentację i funkcjonalność swoich tabel przestawnych. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

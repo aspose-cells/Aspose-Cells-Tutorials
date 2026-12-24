@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzáférés adott elnevezett tartományhoz az Excelben
 
 ## Bevezetés
@@ -67,11 +61,3 @@ Igen, több elnevezett tartományhoz is hozzáférhet a meghívással `GetRangeB
 Igen, az Aspose.Cells különböző formátumokat támogat, beleértve az .xls, .xlsx és egyebeket.
 ### Hol kaphatok támogatást az Aspose.Cells-hez?  
 Az Aspose.Cells támogatását itt találod: [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

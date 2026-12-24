@@ -35,10 +35,6 @@ title: Cómo generar Excel a partir de una plantilla con C# y Aspose.Cells
 url: /es/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generar Excel a partir de una plantilla en C# – guía completa paso a paso
 
 Si necesitas **generar Excel a partir de una plantilla** en un proyecto .NET, este tutorial te muestra una solución lista para ejecutar. Usando Aspose.Cells Smart Markers puedes rellenar un libro de trabajo pre‑diseñado con datos maestro‑detalle y producir un informe pulido sin escribir fórmulas específicas de Excel tú mismo.
@@ -321,8 +317,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to generate Excel report by merging an Excel template with Smart Markers](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
 - [How to Generate Excel Report in C# – Full Guide Using SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
 - [Aspose Cells Smart Markers: Generate Excel from Model in C#](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

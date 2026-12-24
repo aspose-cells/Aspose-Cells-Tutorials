@@ -46,10 +46,6 @@ title: วิธีฝังฟอนต์ใน HTML เมื่อบัน�
 url: /th/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์ใน HTML เมื่อบันทึกเวิร์กบุ๊ก
 
 หากคุณต้องการ **วิธีฝังฟอนต์ใน HTML** ขณะส่งออกสเปรดชีต, บทแนะนำนี้จะแสดงวิธีแก้ปัญหาที่สมบูรณ์พร้อมใช้งาน ไม่ว่าคุณจะสร้างพอร์ทัลรายงานหรือมุมมองการวิเคราะห์ฝั่งไคลเอนต์ การฝังฟอนต์จะทำให้ HTML ที่แสดงผลตรงกับเวิร์กบุ๊กต้นฉบับอย่างแม่นยำ ไม่ขึ้นกับฟอนต์ที่ติดตั้งบนเครื่องของผู้ชม
@@ -290,8 +286,3 @@ class Program
 - [วิธีฝังฟอนต์ใน HTML – คู่มือ C# ฉบับสมบูรณ์](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [วิธีส่งออก Excel เป็น HTML – คู่มือขั้นตอนโดยละเอียด](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [วิธีฝังฟอนต์ใน PDF – บันทึกเวิร์กบุ๊กเป็น PDF ใน C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

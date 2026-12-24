@@ -27,10 +27,6 @@ title: สร้างไฟล์ Excel ด้วย C# – จำกัดจ�
 url: /th/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook C# – จำกัดจำนวนหลักสำคัญใน Excel
 
 เคยต้องการ **create excel workbook c#** แต่ไม่แน่ใจว่าจะทำให้ตัวเลขดูเรียบร้อยอย่างไร? คุณไม่ได้เป็นคนเดียว เมื่อคุณใส่ค่า double ดิบลงในเซลล์ Excel จะชอบแสดงทุกตำแหน่งทศนิยม—ดีสำหรับนักวิทยาศาสตร์ แต่ไม่ค่อยเหมาะกับรายงานธุรกิจ  
@@ -162,8 +158,3 @@ class Program
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

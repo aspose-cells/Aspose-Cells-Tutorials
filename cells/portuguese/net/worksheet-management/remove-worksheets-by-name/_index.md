@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover planilhas por nome usando Aspose.Cells
 
 ## Introdução
@@ -85,11 +79,3 @@ Depois que uma planilha é excluída e salva, não é possível recuperá-la do 
 ### Como obtenho uma licença temporária para o Aspose.Cells?
 Você pode obter uma licença temporária no [Página de compra Aspose](https://purchase.aspose.com/temporary-license/).
 Com Aspose.Cells para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

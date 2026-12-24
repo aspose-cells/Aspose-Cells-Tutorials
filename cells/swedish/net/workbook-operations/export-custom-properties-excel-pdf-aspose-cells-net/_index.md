@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man exporterar anpassade egenskaper från Excel till PDF med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -207,11 +200,3 @@ Redo att ta dina färdigheter till nästa nivå? Försök att implementera dessa
 - **Ladda ner**Åtkomst till Aspose.Cells från [Sida med utgåvor](https://releases.aspose.com/cells/net/)
 - **Köp och prova**Få en gratis provperiod eller köp licenser via [Köplänk](https://purchase.aspose.com/buy)
 - **Stöd**Behöver du hjälp? Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

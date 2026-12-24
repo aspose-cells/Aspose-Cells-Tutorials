@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dynamische grafieken maken in .NET met Aspose.Cells
 
 ## Invoering
@@ -183,11 +176,3 @@ Zorg ervoor dat je schrijfrechten hebt voor je uitvoermap. Controleer bestandspa
 - [Download Aspose.Cells voor .NET](https://releases.aspose.com/cells/net/)
 - [Koop een licentie](https://purchase.aspose.com/buy)
 - [Begin met een gratis proefperiode](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Acessando células do Excel por índice usando Aspose.Cells para .NET
 
 Bem-vindo a este guia completo sobre como acessar células do Excel por seus índices de linha e coluna usando o Aspose.Cells para .NET. Se você deseja manipular ou extrair dados de arquivos do Excel programaticamente, este tutorial fornecerá as ferramentas e técnicas necessárias.
@@ -131,11 +124,3 @@ R: Considere usar os recursos de streaming do Aspose.Cells para processar dados 
 - **Fórum de suporte:** Para qualquer dúvida, visite o [Fórum de suporte Aspose](https://forum.aspose.com/c/cells/9).
 
 Embarque em sua jornada com o Aspose.Cells para .NET hoje mesmo e revolucione a maneira como você lida com arquivos do Excel em seus aplicativos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

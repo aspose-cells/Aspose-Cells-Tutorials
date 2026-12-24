@@ -24,10 +24,6 @@ title: PowerPoint készítése Excelből – Lépésről lépésre útmutató
 url: /hu/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint létrehozása Excelből – Teljes programozási útmutató
 
 Valaha is szükséged volt **PowerPoint létrehozására Excelből**, de nem tudtad, melyik API-t kell meghívni? Nem vagy egyedül. Sok fejlesztő akad el, amikor a táblázatokat diavetítéssé akarja alakítani manuális másolás‑beillesztés nélkül.  
@@ -187,8 +183,3 @@ Innen tovább felfedezheted:
 - A kód integrálása egy ASP.NET Core API-ba, hogy a felhasználók feltölthessenek egy Excel fájlt, és azonnal megkapják a PPTX‑et.
 
 Próbáld ki, finomítsd a dia méretét, adj hozzá egy egyedi címet — rengeteg lehetőség van, hogy a kimenet valóban a sajátod legyen. Van kérdésed vagy elakadtál? Hagyj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

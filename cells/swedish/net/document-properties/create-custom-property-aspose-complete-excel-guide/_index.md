@@ -48,10 +48,6 @@ title: Skapa anpassad egenskap i Aspose – Komplett Excel‑guide
 url: /sv/net/document-properties/create-custom-property-aspose-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa anpassad egenskap Aspose – Komplett Excel-guide
 
 Har du någonsin undrat hur man **create custom property aspose** för en Excel-arbetsbok utan att dyka ner i VBA? Du är inte ensam. I många rapporteringsscenarier behöver du märka ett blad med ett *ReportId* eller någon metadata som lever direkt i filen. Lyckligtvis gör Aspose.Cells det enkelt, och i den här handledningen kommer du att se exakt hur man **add custom property excel**, **retrieve custom property value**, och till och med **read excel file aspose** på några rader C#.
@@ -194,8 +190,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Excel‑arbetsbok anpassad egenskapsadministration med Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Spara Excel som textfil med anpassad separator med Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Excel‑arbetsbok egenskapsadministration Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

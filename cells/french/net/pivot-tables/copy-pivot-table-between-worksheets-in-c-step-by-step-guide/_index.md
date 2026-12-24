@@ -35,10 +35,6 @@ title: Copier un tableau croisé dynamique entre feuilles de calcul en C# – gu
 url: /fr/net/pivot-tables/copy-pivot-table-between-worksheets-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier un tableau croisé dynamique entre feuilles de calcul en C# – guide étape par étape
 
 Si vous devez **copier un tableau croisé dynamique** d’une feuille à une autre dans un fichier .xlsx, ce guide vous montre exactement comment le faire avec C#. Vous apprendrez comment **charger un classeur Excel C#**, définir des plages correspondantes, et **copier une plage vers une feuille de calcul** tout en conservant le tableau croisé dynamique intact. La solution fonctionne avec Aspose.Cells .NET, une bibliothèque qui préserve les définitions des tableaux croisés dynamiques lors des opérations de copie.
@@ -171,8 +167,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un nouveau classeur – Comment copier une feuille avec un tableau croisé dynamique](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Créer un nouveau classeur Excel – Copier & dupliquer le tableau croisé dynamique](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Comment copier une plage avec des tableaux croisés dynamiques en C# – Guide complet](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

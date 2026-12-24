@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать Aspose.Cells .NET для создания и управления книгами Excel
 
 В современном мире, где все основано на данных, эффективное управление электронными таблицами имеет решающее значение как для бизнеса, так и для разработчиков. Независимо от того, автоматизируете ли вы отчеты или интегрируете данные в приложения, создание и обработка файлов Excel программным способом может сэкономить время и сократить количество ошибок. Это руководство проведет вас через использование Aspose.Cells для .NET для создания рабочих книг и добавления гиперссылок в ячейки. К концу этой статьи вы будете вооружены знаниями, необходимыми для оптимизации ваших задач Excel в среде .NET.
@@ -190,11 +183,3 @@ workbook.Save(outputDir + "outputAddingLinkToExternalFile.xlsx");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Используя эти ресурсы, вы сможете глубже изучить возможности Aspose.Cells и усовершенствовать свои приложения .NET с помощью мощных функций автоматизации Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

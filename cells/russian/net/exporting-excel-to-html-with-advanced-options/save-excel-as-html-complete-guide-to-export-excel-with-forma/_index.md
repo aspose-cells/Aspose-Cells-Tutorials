@@ -55,10 +55,6 @@ title: Сохранить Excel в формате HTML – Полное ру
 url: /ru/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить Excel как HTML – Полное руководство по экспорту Excel с форматированием
 
 Когда‑нибудь задумывались, как **сохранить Excel как HTML** без потери цветов, границ или форматов чисел? Вы не одиноки. Во многих сценариях отчетности вам нужен готовый к вебу вид рабочей книги, и самый быстрый способ — экспортировать файл напрямую в HTML.  
@@ -277,8 +273,3 @@ for (int i = 0; i < wb.Worksheets.Count; i++)
 - [Как экспортировать Excel в HTML с сеткой линий, используя Aspose.Cells для .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Экспорт Excel в HTML с сохранением стилей границ, используя Aspose.Cells для Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
 - [Конвертация HTML в Excel с помощью Aspose.Cells .NET: Полное руководство](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

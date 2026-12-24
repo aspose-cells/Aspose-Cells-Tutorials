@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 .NET 中的数据透视表：综合指南
 
 ## 介绍
@@ -193,12 +186,3 @@ wb.Save(outputDir + "/outputSpecifyAbsolutePositionOfPivotItem.xlsx");
 ## 资源
 - **文档：** [Aspose.Cells .NET参考](https://reference.aspose.com/cells/net/)
 - **下载：** [Aspose.Cells for .NET](https://www.nuget.org/packages/Aspose.Cells/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

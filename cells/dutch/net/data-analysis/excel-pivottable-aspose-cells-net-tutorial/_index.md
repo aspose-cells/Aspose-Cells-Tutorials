@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-draaitabellen met Aspose.Cells in .NET onder de knie krijgen: laden, sorteren en opslaan
 
 ## Invoering
@@ -186,11 +179,3 @@ Je hebt geleerd hoe je Aspose.Cells voor .NET gebruikt om draaitabellen efficië
 - Gratis proefperiode: [Probeer Aspose.Cells](https://releases.aspose.com/cells/net/)
 - Tijdelijke licentie: [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - Steun: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

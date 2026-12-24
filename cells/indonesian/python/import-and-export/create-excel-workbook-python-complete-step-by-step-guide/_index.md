@@ -55,10 +55,6 @@ title: Buat Workbook Excel dengan Python – Panduan Lengkap Langkah demi Langka
 url: /id/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Excel Workbook Python – Panduan Lengkap Langkah demi Langkah
 
 Perlu **create Excel workbook python**? Dalam tutorial ini kami akan membahas cara membuat workbook dari nol, **add formula to cell**, **concatenate a range with commas**, **calculate workbook formulas**, dan akhirnya **read cell value python**.  
@@ -250,8 +246,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Automasi Excel: Buat Workbook dan Tambahkan ListBox Menggunakan Aspose.Cells untuk .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java \| Panduan Operasi Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Automasi Excel Buat Workbook Tambah Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells .NET: Použití podmíněného formátování na alternativní řádky
 
 ## Zavedení
@@ -191,12 +184,3 @@ Experimentujte s různými styly a podmínkami, abyste si mohli prezentaci dat d
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 tímto průvodcem jste na dobré cestě k zvládnutí podmíněného formátování s Aspose.Cells. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

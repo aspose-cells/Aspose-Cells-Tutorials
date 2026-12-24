@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hücre Formülünü Yerel Olarak Uygulayın Aralık Formülüne Benzer Yerel
 
 ## giriiş
@@ -89,12 +83,3 @@ Evet, özel adları kaldırarak işlev adlarını sıfırlayabilirsiniz. `Global
 Hayır, `GlobalizationSettings` sınıf, özel işlevler oluşturmak için değil, yerleşik Excel işlevlerinin davranışını geçersiz kılmak için tasarlanmıştır. Özel işlevler oluşturmanız gerekiyorsa, şunu kullanabilirsiniz: `UserDefinedFunction` Aspose.Cells'deki sınıf.
 ### Bu özellik Aspose.Cells for .NET'in tüm sürümlerinde mevcut mu?
 Evet, `GlobalizationSettings` Sınıf ve fonksiyon adlarını özelleştirme yeteneği Aspose.Cells for .NET'in tüm sürümlerinde mevcuttur.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

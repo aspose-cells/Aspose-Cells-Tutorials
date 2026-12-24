@@ -47,10 +47,6 @@ title: Как внедрять шрифты при конвертации Excel 
 url: /ru/java/excel-import-export/how-to-embed-fonts-when-converting-excel-to-html-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как внедрять шрифты при конвертации Excel в HTML – Полное руководство
 
 Когда‑то задавались вопросом **как внедрять шрифты**, чтобы HTML, полученный из Excel, выглядел точно так же, как оригинальная таблица? Вы не одиноки. При конвертации файла Excel в HTML по умолчанию часто теряются пользовательские шрифты, и страница выглядит скучно и несоответствующе. Хорошая новость? С несколькими строками Java вы можете сохранить эти шрифты, сделав вывод HTML пиксель‑совершенным.
@@ -207,8 +203,3 @@ import java.io.IOException;
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java: How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

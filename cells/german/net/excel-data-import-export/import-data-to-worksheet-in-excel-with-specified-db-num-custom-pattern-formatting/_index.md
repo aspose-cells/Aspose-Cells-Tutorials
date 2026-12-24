@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importieren Sie Daten mit benutzerdefinierter DB-Nummernmusterformatierung in Excel
 
 ## Einführung
@@ -170,11 +164,3 @@ Aspose.Cells unterstützt eine Vielzahl von Formaten, darunter XLSX, XLS, CSV, P
 
 ### Wo finde ich weitere Unterstützung?  
 Wenn Sie Hilfe benötigen, besuchen Sie deren [Support-Forum](https://forum.aspose.com/c/cells/9) für Hilfe von der Community und Experten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

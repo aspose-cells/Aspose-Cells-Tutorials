@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 파일을 효율적으로 로드하고 수정하세요
 
 ## 소개
@@ -236,11 +229,3 @@ A4: Aspose.Cells는 .xlsb와 같은 이전 버전을 포함하여 다양한 Exce
 
 **질문 5: Aspose.Cells for .NET을 사용하여 차트를 생성할 수 있나요?**
 A5: 네, Aspose.Cells는 데이터를 효과적으로 시각화할 수 있는 포괄적인 차트 기능을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

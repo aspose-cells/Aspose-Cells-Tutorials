@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Link naar URL toevoegen in Excel
 
 ## Invoering
@@ -107,11 +101,3 @@ Aspose.Cells biedt een robuuste set functies voor het maken, bewerken en convert
 Absoluut! Je kunt de eigenschappen van de celopmaak aanpassen om het lettertype, de kleur of de stijl te wijzigen met behulp van de Aspose.Cells-bibliotheek.
 ### Is er communityondersteuning voor Aspose.Cells?  
 Ja! Bekijk hun [ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp en advies van de community.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

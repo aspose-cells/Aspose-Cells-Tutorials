@@ -23,10 +23,6 @@ title: ลบ Autofilter ใน Excel ด้วย C# – คู่มือข�
 url: /th/net/excel-autofilter-validation/remove-autofilter-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบ autofilter ของ Excel ใน C# – คู่มือขั้นตอนเต็ม
 
 เคยต้องการ **remove autofilter excel** จากตารางแต่ไม่แน่ใจว่าจะใช้ API ใด? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจอปัญหานี้เมื่อต้องทำอัตโนมัติรายงาน ข่าวดีคือด้วยไม่กี่บรรทัดของ C# คุณสามารถล้างฟิลเตอร์ รีเซ็ตมุมมอง และทำให้ workbook ของคุณเป็นระเบียบได้.
@@ -221,8 +217,3 @@ foreach (Worksheet ws in workbook.Worksheets)
 ลองทดลองได้ตามสบาย: ลองลบฟิลเตอร์บนหลายตาราง, จัดการไฟล์ที่มีรหัสผ่าน, หรือแม้กระทั่งสลับฟิลเตอร์ตามอินพุตของผู้ใช้ รูปแบบยังคงเหมือนเดิมและผลลัพธ์คือการทำงานอัตโนมัติของ Excel ที่ราบรื่นและคาดเดาได้ง่ายขึ้น
 
 ขอให้สนุกกับการเขียนโค้ด และขอให้ตาราง Excel ของคุณปราศจากฟิลเตอร์เมื่อคุณต้องการ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

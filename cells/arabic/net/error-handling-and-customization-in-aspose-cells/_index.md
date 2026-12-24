@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة الأخطاء والتخصيص في Aspose.Cells
 
 ## مقدمة
@@ -36,11 +30,3 @@
 تعرّف على كيفية تحويل إضافات Office في Excel إلى PDF باستخدام Aspose.Cells لـ .NET. اتبع دليلنا خطوة بخطوة لتحويل المستندات بكفاءة.
 ### [تجاهل الأخطاء في تحويل Excel إلى PDF باستخدام Aspose.Cells](./ignore-errors-while-rendering/)
 قم بتحويل Excel إلى PDF بسهولة في C# باستخدام Aspose.Cells، مع تجاهل أخطاء التحويل وتبسيط سير عملك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

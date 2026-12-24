@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anwenden von Rahmen auf Zellbereiche in Excel
 
 ## Einführung
@@ -96,11 +90,3 @@ Die Dokumentation finden Sie [Hier](https://reference.aspose.com/cells/net/).
 Aspose.Cells kann mit verschiedenen Excel-Formaten arbeiten, darunter XLS, XLSX, ODS und mehr.
 ### Wie erhalte ich Unterstützung bei Aspose.Cells-Problemen?
 Sie erhalten Unterstützung durch den Besuch der [Aspose-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

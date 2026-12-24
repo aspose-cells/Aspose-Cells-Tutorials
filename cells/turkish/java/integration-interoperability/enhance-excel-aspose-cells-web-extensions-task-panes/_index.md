@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Çalışma Kitaplarınızı Aspose.Cells Java ile Nasıl Geliştirebilirsiniz: Web Uzantısı ve Görev Bölmesi Ekleme
 
 ## giriiş
@@ -206,12 +199,3 @@ Aspose'u kontrol edin [destek forumu](https://forum.aspose.com/c/cells/9) Deneyi
 - **Ücretsiz Deneme ve Geçici Lisans**: Mevcut lisanslarla değerlendirin ve test edin [Aspose İndirmeleri](https://releases.aspose.com/cells/java/) Ve [Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 
 Bu kılavuz, Aspose.Cells for Java'yı kullanarak Excel çalışma kitaplarınıza güçlü web uzantıları ve görev bölmeleri entegre etmenizi, işlevselliği ve iş akışı verimliliğini artırmanızı sağlar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

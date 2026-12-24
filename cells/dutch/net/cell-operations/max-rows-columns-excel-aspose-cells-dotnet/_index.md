@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ontdek het maximale aantal rijen en kolommen in Excel met Aspose.Cells .NET
 
 ## Invoering
@@ -172,11 +165,3 @@ Hoewel Aspose.Cells zeer efficiënt is, kunnen extreem grote datasets toch nog z
 ## Bronnen
 - **Documentatie:** [Aspose.Cells voor .NET-documentatie](https://reference.aspose.com/cells/net/)
 - **Downloaden:** [Ontvang de nieuwste release](https://releases.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

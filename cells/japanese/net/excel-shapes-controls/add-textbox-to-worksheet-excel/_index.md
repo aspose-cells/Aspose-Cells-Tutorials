@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelのワークシートにテキストボックスを追加する
 
 ## 導入
@@ -158,11 +152,3 @@ Aspose.Cells for .NET は、開発者が Excel ファイルを簡単に作成、
 もちろんです！ご不明な点がございましたら、 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) 援助をお願いします。
 ### ライセンスなしで Aspose.Cells を使用できますか?
 無料トライアル版をご利用いただけますが、すべての機能にアクセスするにはライセンスを購入する必要があります。価格表をご覧ください。 [ここ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

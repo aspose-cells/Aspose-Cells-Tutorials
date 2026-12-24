@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie konfiguracji stron skoroszytu i arkusza kalkulacyjnego za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -176,12 +169,3 @@ A5: Poznaj kompleksowe [dokumentacja](https://reference.aspose.com/cells/java/) 
 - **Wsparcie**: https://forum.aspose.com/c/cells/9
 
 Teraz Twoja kolej na eksperymentowanie i implementację tych potężnych funkcji w Twoich projektach Java przy użyciu Aspose.Cells. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

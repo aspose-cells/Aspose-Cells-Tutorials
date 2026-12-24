@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Export Excel Charts to PDF Using Aspose.Cells for Java: Custom Page Sizes Guide
 
 Master the art of exporting Excel charts as high-quality PDFs while maintaining custom page sizes with Aspose.Cells for Java. This tutorial will guide you through the process, ensuring that your documents are both visually appealing and professionally formatted.
@@ -181,12 +174,3 @@ A: Customize rendering options like resolution and scaling within Aspose.Cells s
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey with Aspose.Cells for Java today and transform how you handle Excel data in your professional or academic projects!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

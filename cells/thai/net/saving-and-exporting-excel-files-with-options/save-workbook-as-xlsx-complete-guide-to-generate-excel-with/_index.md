@@ -30,10 +30,6 @@ title: บันทึกเวิร์กบุ๊กเป็น XLSX – ค
 url: /th/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx-complete-guide-to-generate-excel-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Workbook เป็น XLSX – คู่มือเต็มสำหรับสร้าง Excel ด้วยข้อมูล
 
 เคยต้องการ **save workbook as XLSX** แต่ไม่แน่ใจว่า API ใดที่จริงๆ แล้วเขียนไฟล์ลงดิสก์? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างแดชบอร์ดรายงานหรือปุ่มส่งออกคลิกเดียว การเชี่ยวชาญวิธี **generate Excel with data** เป็นทักษะที่จำเป็นสำหรับนักพัฒนา .NET ทุกคน
@@ -194,8 +190,3 @@ worksheet.Cells["C1"].PutValue("Result");
 - [สร้างรายงาน Excel แบบไดนามิกโดยใช้ Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [อัตโนมัติ Excel Workbooks ด้วย Aspose.Cells .NET&#58; ใช้ Smart Markers เพื่อการประมวลผลข้อมูลที่มีประสิทธิภาพ](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [สร้างและบันทึก Excel Workbook เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

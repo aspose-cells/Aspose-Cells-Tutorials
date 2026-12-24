@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में टेक्स्टबॉक्स में टैग को टेक्स्ट से बदलें
 
 ## परिचय
@@ -128,11 +122,3 @@ Aspose.Cells मुख्य रूप से टेक्स्ट से स�
 आप इसे XLSX, PDF, CSV आदि सहित विभिन्न प्रारूपों में सहेज सकते हैं।
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?
 आप सहायता पा सकते हैं और प्रश्न पूछ सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

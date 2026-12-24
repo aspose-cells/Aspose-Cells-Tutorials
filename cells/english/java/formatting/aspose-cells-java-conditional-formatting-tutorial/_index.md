@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Conditional Formatting in Aspose.Cells Java: A Complete Guide
 
 ## Introduction
@@ -187,11 +180,3 @@ Yes, you can reference cells across different sheets using standard Excel refere
 
 **Q4: How do I ensure compatibility with older versions of Excel when saving workbooks?**
 Specify the desired save format (e.g., XLS or XLSX) to maintain compatibility with various Excel versions. Aspose.Cells supports multiple formats.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

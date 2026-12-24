@@ -23,10 +23,6 @@ title: Создание Word из Excel — Быстрое руководств�
 url: /ru/net/converting-excel-files-to-other-formats/create-word-from-excel-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Word из Excel – Полный программный учебник
 
 Когда‑нибудь вам нужно было **create word from excel**, но вы не знали, какой API использовать? Вы не одиноки — многие разработчики сталкиваются с тем же, когда пытаются превратить таблицу в оформленный отчет Word.  
@@ -172,8 +168,3 @@ static void BatchConvert(string sourceFolder, string targetFolder)
 - **Export to PDF** после шага DOCX для версии только для чтения (`doc.Save(pdfPath, SaveFormat.Pdf)`).  
 
 Не стесняйтесь экспериментировать и оставлять комментарий, если столкнётесь со сценарием, который мы не охватили. Приятного кодинга и наслаждайтесь превращением таблиц в оформленные отчёты Word!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

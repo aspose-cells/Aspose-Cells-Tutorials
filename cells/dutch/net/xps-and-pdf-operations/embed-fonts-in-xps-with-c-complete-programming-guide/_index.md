@@ -31,10 +31,6 @@ title: Lettertypen insluiten in XPS met C# – Complete programmeergids
 url: /nl/net/xps-and-pdf-operations/embed-fonts-in-xps-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypen insluiten in XPS met C# – Complete Programmeergids
 
 Heb je ooit **lettertypen in XPS moeten insluiten**, maar wist je niet welke API‑vlaggen je moest zetten? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan bij het exporteren van PDF’s of andere documenten naar XPS‑formaat. Het goede nieuws? Met een paar regels C# en de juiste opties kun je die lettertypen in het XPS‑bestand vergrendelen en overal een consistente weergave garanderen.
@@ -217,8 +213,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Exporteer Excel naar XPS met Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Hoe lettertypen uit Excel‑bestanden te extraheren met Aspose.Cells voor .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Render Excel naar PNG, TIFF, PDF met aangepaste lettertypen in .NET met Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

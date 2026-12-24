@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crea e personalizza cartelle di lavoro Excel con Aspose.Cells Java
 ## Introduzione
 Nel mondo della gestione dei dati, creare fogli di calcolo visivamente accattivanti e ben strutturati è fondamentale. Che siate sviluppatori che creano sistemi di report automatizzati o che desideriate semplicemente migliorare le vostre cartelle di lavoro Excel a livello di programmazione, Aspose.Cells per Java offre una soluzione efficiente. Questa guida vi guiderà nell'utilizzo di Aspose.Cells per creare cartelle di lavoro, applicare stili alle celle e salvare documenti in formato PDF con opzioni di personalizzazione avanzate.
@@ -145,11 +138,3 @@ Pronti ad affrontare la prossima sfida? Provate a implementare una soluzione nel
 - [Prova gratuita](https://releases.aspose.com/cells/java/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: 在 Aspose.Cells 中定義儲存格區域並在 C# 中複製 Excel 範圍
 url: /zh-hant/net/range-management/define-cell-area-in-aspose-cells-and-copy-excel-range-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells 中定義儲存格區域並在 C# 複製 Excel 範圍
 
 如果您需要 **定義儲存格區域** 以表示一個範圍，然後在同一工作表上複製該範圍，本教學將示範如何使用 Aspose.Cells for .NET 完成此操作。無論是搬移樞紐分析報表或是複製資料區塊，您只需幾個步驟即可掌握完整流程。
@@ -204,7 +200,6 @@ class Program
 
 祝開發順利！
 
-
 ## 接下來您可以學習什麼？
 
 以下教學與本指南的技巧密切相關，提供完整的程式碼範例與逐步說明，協助您熟悉更多 API 功能並在專案中嘗試其他實作方式。
@@ -212,8 +207,3 @@ class Program
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

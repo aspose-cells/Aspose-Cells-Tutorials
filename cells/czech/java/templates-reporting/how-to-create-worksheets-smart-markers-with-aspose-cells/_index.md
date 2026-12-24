@@ -69,10 +69,6 @@ title: Jak vytvořit chytré značky listů pomocí Aspose.Cells
 url: /cs/java/templates-reporting/how-to-create-worksheets-smart-markers-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit chytré značky listů s Aspose.Cells
 
 Pokud potřebujete **vytvořit chytré značky listů** v Java sešitu, tento průvodce vám ukáže přesné kroky, jak to provést pomocí Aspose.Cells. Uvidíte, jak nakonfigurovat `SmartMarkerOptions`, aby každý detailní list získal jedinečný, předvídatelný název.
@@ -257,8 +253,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Mistrovství Aspose.Cells Java: Využití Smart Markers pro dynamická data v listech](/cells/english/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
 - [Vytvoření dynamických grafů s Smart Markers v Aspose.Cells pro Java | Průvodce krok za krokem](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Aspose Cells Java Smart Markers Listy](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: Créer un classeur Excel en Java – Guide complet étape par étape
 url: /fr/java/workbook-operations/create-excel-workbook-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel en Java – Guide complet étape par étape
 
 Vous avez déjà eu besoin de **créer un classeur Excel** à partir de zéro en Java mais vous ne saviez pas par où commencer ? Vous n’êtes pas seul. De nombreux développeurs se heurtent à un mur lorsque la première exigence est « afficher la valeur d’une cellule » après l’application d’une formule complexe. Dans ce tutoriel, nous parcourrons un exemple réel qui vous montre exactement comment **définir une formule Excel**, transformer un **tableau en plage Excel**, et enfin **afficher la valeur d’une cellule** en utilisant la puissante fonction `WRAPROWS`.
@@ -230,8 +226,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un classeur Excel avec Aspose.Cells Java - Guide complet](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [Comment définir une cellule active dans Excel avec Aspose.Cells pour Java : Guide complet](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Comment implémenter une plage nommée avec portée du classeur dans Aspose.Cells Java pour une meilleure gestion des données Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

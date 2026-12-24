@@ -22,10 +22,6 @@ title: 'Excel로 데이터 내보내기: C# 배열에서 템플릿 채우기'
 url: /ko/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 배열에서 Excel 템플릿 채우기: C#으로 데이터 내보내기
 
 Excel로 **데이터를 내보내**야 하는데 일반 배열을 깔끔하게 포맷된 워크북으로 바꾸는 방법을 몰라 고민한 적 있나요? 혼자가 아닙니다—많은 개발자들이 비기술 이해관계자와 데이터를 공유하려 할 때 이 장벽에 부딪힙니다. 좋은 소식은 몇 줄의 C# 코드만으로 **Excel 템플릿을 로드**하고 데이터를 뿌려서 **전문적인 Excel 보고서**를 즉시 **생성**할 수 있다는 것입니다.
@@ -226,8 +222,3 @@ namespace ExcelExportDemo
 다음은 무엇을 해볼까요? 익명 타입 대신 실제 `Order` 클래스를 사용해 보거나, `${OrderDate:MM/dd/yyyy}`와 같은 복잡한 마커를 추가해 보세요. 혹은 이 로직을 Web API에 통합해 요청 시 파일을 반환하도록 할 수도 있습니다. 동일한 패턴은 청구서, 재고 시트, 혹은 공유가 필요한 모든 표형식 출력에 적용됩니다.
 
 질문이나 어려운 상황이 있으면 아래 댓글에 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

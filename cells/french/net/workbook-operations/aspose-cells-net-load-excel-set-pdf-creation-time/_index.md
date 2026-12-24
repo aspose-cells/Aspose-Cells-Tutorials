@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells : charger Excel et définir l'heure de création du PDF
 
 ## Introduction
@@ -172,11 +165,3 @@ Explorez les fonctionnalités d'Aspose.Cells en vous plongeant dans les options 
 - **Achat:** Acquérir une licence via [Page d'achat d'Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit et licence temporaire :** Essayez Aspose.Cells gratuitement sur [Essai gratuit d'Aspose](https://releases.aspose.com/cells/net/) et demander une licence temporaire à [Page de licence temporaire Aspose](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** Rejoignez la communauté sur [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

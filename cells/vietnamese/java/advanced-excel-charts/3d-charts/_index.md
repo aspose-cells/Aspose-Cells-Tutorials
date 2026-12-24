@@ -61,10 +61,6 @@ url: /vi/java/advanced-excel-charts/3d-charts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu biểu đồ Excel dưới dạng hình ảnh và tạo biểu đồ tròn 3D trong Java
 
 ## Giới thiệu về biểu đồ 3D
@@ -188,13 +184,6 @@ A: Có. Sử dụng `chart.toImage("chart.pdf", ImageFormat.getPdf())` hoặc l�
 - [aspose cells java – Tạo biểu đồ Excel với chú thích](/cells/java/advanced-excel-charts/chart-annotations/)
 - [Thêm nhãn dữ liệu vào biểu đồ Excel với Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 
-
-
-
-
-
-
-
 ```java
 // Initialize Aspose.Cells license
 License license = new License();
@@ -239,10 +228,3 @@ chart.getChartTitle().setText("3D Bar Chart");
 ```java
 workbook.save("3D_Chart.xlsx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

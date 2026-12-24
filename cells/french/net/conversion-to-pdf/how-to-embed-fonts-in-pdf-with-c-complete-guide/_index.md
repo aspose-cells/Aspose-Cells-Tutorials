@@ -54,10 +54,6 @@ title: Comment intégrer des polices dans un PDF avec C# – Guide complet
 url: /fr/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer des polices dans un PDF avec C# – Guide complet
 
 Vous vous êtes déjà demandé **comment intégrer des polices dans un PDF** lors de l'exportation d'un classeur Excel depuis C# ? Vous n'êtes pas le seul. Des glyphes manquants, des substitutions inattendues et ces avertissements redoutés « police introuvable » peuvent transformer un rapport soigné en un désastre.  
@@ -276,8 +272,3 @@ Si vous rencontrez des problèmes, laissez un commentaire ci‑dessous ou consul
 - [Enregistrer le classeur Excel en PDF avec des polices personnalisées en utilisant Aspose.Cells pour .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Comment exporter des graphiques Excel en PDF avec Aspose.Cells pour .NET : guide étape par étape](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Enregistrer le classeur Excel PDF avec des polices personnalisées Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

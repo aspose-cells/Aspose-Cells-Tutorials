@@ -22,10 +22,6 @@ title: Maak een nieuw werkboek in C# – Complete programmeergids
 url: /nl/net/workbook-operations/create-new-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nieuw werkboek maken in C# – Complete programmeergids
 
 Heb je ooit moeten **nieuw werkboek maken** in C# maar wist je niet waar te beginnen? Je bent niet de enige. Of je nu een rapportage‑pipeline automatiseert of gewoon met Excel‑formules in code speelt, de mogelijkheid om een werkboek te creëren, formules zoals `EXPAND` of `COT` toe te voegen, en vervolgens **werkboek opslaan naar bestand** is een kernvaardigheid voor elke .NET‑ontwikkelaar.
@@ -175,8 +171,3 @@ Je weet nu **hoe je een nieuw werkboek** maakt in C#, de kracht van de `EXPAND`�
 Voel je vrij om te experimenteren: wijzig de array‑waarden, pas de hoek aan, of schrijf het resultaat naar een ander blad. De mogelijkheden zijn eindeloos wanneer je C# combineert met de moderne formule‑engine van Excel.
 
 Happy coding, and may your spreadsheets always calculate correctly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

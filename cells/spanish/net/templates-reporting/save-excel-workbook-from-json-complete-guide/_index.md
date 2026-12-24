@@ -23,10 +23,6 @@ title: Guardar libro de Excel desde JSON – Guía completa
 url: /es/net/templates-reporting/save-excel-workbook-from-json-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar Excel Workbook desde JSON – Guía completa
 
 ¿Alguna vez necesitaste **save Excel workbook** que está impulsado por datos JSON dinámicos? No eres el único. En muchos escenarios de informes los datos viven en un servicio web, sin embargo los usuarios de negocio aún quieren un archivo Excel pulido—completo con un diseño de plantilla y una hoja de detalle separada para cada registro.
@@ -226,8 +222,3 @@ Ahora sabes cómo **save Excel workbook** mediante **exporting JSON to Excel**, 
 ![Diagrama del flujo de trabajo SmartMarker que muestra JSON → Processor → Numbered Sheets (save excel workbook)](image-placeholder.png){alt="ejemplo de save excel workbook"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

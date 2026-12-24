@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells dla .NET: Konwersja plików Excel do PDF
 
 ## Wstęp
@@ -169,11 +162,3 @@ A: Ten [Forum Aspose](https://forum.aspose.com/c/cells/9) jest doskonałym miejs
 - **Pobierać**:Pobierz najnowszą wersję Aspose.Cells z [ich strona wydań](https://releases.aspose.com/cells/net/).
 - **Zakup**:Uzyskaj licencję, aby odblokować pełne funkcje za pośrednictwem [Strona zakupu Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna**:Rozpocznij testowanie z [bezpłatne pobieranie wersji próbnej](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

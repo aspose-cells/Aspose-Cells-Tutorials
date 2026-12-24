@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Premiers pas avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -65,12 +58,3 @@ Découvrez des techniques spécialisées pour initialiser des classeurs Excel et
 
 ### [Configurer des répertoires et créer des classeurs avec Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Apprenez à structurer correctement les répertoires de vos projets et à créer des classeurs Excel par programmation avec Aspose.Cells pour .NET. Ce tutoriel présente les bonnes pratiques d'organisation des fichiers et de gestion des classeurs dans les applications .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -86,10 +86,6 @@ url: /th/java/advanced-excel-charts/combined-chart-types/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกแผนภูมิเป็น PNG และเพิ่มชุดข้อมูลสำหรับแผนภูมิรวม
 
 ในบทแนะนำนี้คุณจะ **เพิ่มชุดข้อมูล** ไปยังสมุดงาน Excel, **รวมแผนภูมิเส้นและคอลัมน์** และเรียนรู้วิธี **ส่งออกแผนภูมิเป็น PNG** ด้วย Aspose.Cells for Java เราจะเดินผ่านทุกขั้นตอน—ตั้งแต่การตั้งค่าสมุดงาน, การเพิ่มแผนภูมิลงในแผ่นงาน, การปรับแต่งคำอธิบาย, จนถึง **บันทึกสมุดงานเป็น XLSX** และสร้างภาพ PNG ของแผนภูมิ เมื่อเสร็จคุณจะมีแผนภูมิรวมที่พร้อมใช้งานซึ่งสามารถฝังในรายงานหรือแดชบอร์ดได้
@@ -237,11 +233,3 @@ A: เอกสารครบถ้วนและตัวอย่างเ�
 - [วิธีเพิ่มป้ายกำกับในแผนภูมิ Excel ด้วย Aspose.Cells for Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [วิธีสร้างแผนภูมิ Excel พร้อมเส้นแนวโน้มและส่งออกเป็นภาพโดยใช้ Aspose.Cells for Java](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [ส่งออกแผนภูมิ Excel เป็น PDF ด้วย Aspose.Cells for Java: คู่มือขนาดหน้ากระดาษแบบกำหนดเอง](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

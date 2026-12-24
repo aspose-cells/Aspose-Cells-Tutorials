@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Átfogó útmutató munkafüzetek PDF-be konvertálásához Aspose.Cells Java használatával
 
 ## Bevezetés
@@ -194,11 +187,3 @@ Készen állsz, hogy továbbfejleszd a képességeidet? Merülj el a [Aspose.Cel
 - **Letöltés:** Hozzáférés a legújabb kiadásokhoz innen: [Aspose letöltési oldal](https://releases.aspose.com/cells/java)
 - **Licenc vásárlása:** Közvetlen vásárlási lehetőségek elérhetők a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc:** Fedezze fel a funkciókat ingyenes próbaverzióval, vagy kérjen ideiglenes licencet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

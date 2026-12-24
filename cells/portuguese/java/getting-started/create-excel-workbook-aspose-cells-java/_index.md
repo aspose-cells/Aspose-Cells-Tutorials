@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crie uma pasta de trabalho do Excel usando Aspose.Cells em Java
 ## Um guia passo a passo
 
@@ -197,12 +190,3 @@ Seguindo este guia, você agora tem uma solução robusta para criar e preencher
 - "Aspose.Cells para Java"
 - "Automação de pasta de trabalho do Excel"
 - "Integração Java Excel"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

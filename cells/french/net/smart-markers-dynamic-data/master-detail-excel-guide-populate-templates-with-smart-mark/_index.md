@@ -74,10 +74,6 @@ title: Guide Excel maître‑détail – remplir les modèles avec les Smart Mar
 url: /fr/net/smart-markers-dynamic-data/master-detail-excel-guide-populate-templates-with-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # master detail excel – Remplir un modèle Excel avec des Smart Markers
 
 Vous êtes-vous déjà demandé comment réaliser des rapports **master detail excel** sans vous noyer dans des copier‑coller manuels ? Vous n'êtes pas le seul. Dans de nombreuses entreprises, le besoin de produire un rapport maître‑détail—pensez aux factures avec lignes de détail ou à un catalogue produit avec spécifications—est quotidien. La bonne nouvelle ? En quelques lignes de C#, vous pouvez **populate excel template** automatiquement, laissant les Smart Markers faire le gros du travail.
@@ -245,17 +241,10 @@ Ensuite, essayez d’ajouter des graphiques qui référencent les tables nouvell
 
 Vous avez une variante à partager ? Laissez un commentaire, et bon codage !
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos projets.
 
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Master Dynamic Excel Reporting: Smart Markers & Charts with Aspose.Cells for .NET](/cells/english/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
 - [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

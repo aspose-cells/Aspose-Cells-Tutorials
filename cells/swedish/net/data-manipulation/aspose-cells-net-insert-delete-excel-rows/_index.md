@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Aspose.Cells .NET: Infoga och ta bort Excel-rader effektivt
 
 ## Introduktion
@@ -167,11 +160,3 @@ För vidare utforskning kan du överväga att dyka in i andra funktioner som erb
 - **Köplicens:** För kommersiellt bruk, överväg att köpa en licens [här](https://purchase.aspose.com/buy).
 - **Gratis provperiod och tillfällig licens:** Börja med en gratis provperiod eller begär en tillfällig licens [här](https://releases.aspose.com/cells/net/) och [här](https://purchase.aspose.com/temporary-license/)respektive.
 - **Stöd:** För hjälp, besök Aspose-forumet på [Aspose-stöd](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ställa in teckenstorlek i Excel med Aspose.Cells Java: En omfattande guide
 
 ## Introduktion
@@ -189,12 +182,3 @@ Redo att ta dina färdigheter till nästa nivå? Försök att implementera dessa
 - **Ladda ner:** Få åtkomst till den senaste versionen av Aspose.Cells för Java från [släppsida](https://releases.aspose.com/cells/java/).
 - **Köpa:** Köp en licens direkt från [köpsida](https://purchase.aspose.com/buy) om du behöver fullständig åtkomst.
 - **Gratis provperiod:** Kom igång med en gratis provperiod genom att ladda ner
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

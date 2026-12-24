@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells의 오류 처리 및 사용자 정의
 
 ## 소개
@@ -36,11 +30,3 @@ Excel-to-PDF 렌더링에서 오류를 무시하는 방법을 알아보려면 �
 Aspose.Cells for .NET을 사용하여 Excel의 Office 추가 기능을 PDF로 변환하는 방법을 알아보세요. 효율적인 문서 변환을 위한 단계별 튜토리얼을 따라해 보세요.
 ### [Aspose.Cells를 사용하여 Excel에서 PDF로 렌더링할 때 오류 무시](./ignore-errors-while-rendering/)
 Aspose.Cells를 사용하여 변환 오류를 무시하면서 C#에서 Excel을 PDF로 손쉽게 변환하고 작업 흐름을 간소화하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

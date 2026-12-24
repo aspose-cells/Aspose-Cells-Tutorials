@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके स्मार्ट मार्कर और चार्ट के साथ डायनामिक एक्सेल रिपोर्ट में महारत हासिल करना
 
 ## परिचय
@@ -183,11 +176,3 @@ A3: चुनौतियों में मेमोरी खपत और �
 - **सहायता**: प्रश्नों के लिए, यहां जाएं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
 
 अब जब आप इस ज्ञान से लैस हैं, तो डेटा रिपोर्टिंग को सुव्यवस्थित करने के लिए अपनी परियोजनाओं में इन सुविधाओं को लागू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

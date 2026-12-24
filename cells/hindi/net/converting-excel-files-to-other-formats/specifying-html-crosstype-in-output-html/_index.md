@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में आउटपुट HTML में HTML क्रॉसटाइप को प्रोग्रामेटिक रूप से निर्दिष्ट करना
 
 ## परिचय
@@ -95,11 +89,3 @@ Aspose.Cells एक निःशुल्क परीक्षण संस्�
 आप Aspose.Cells पर विस्तृत दस्तावेज़ पा सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
 ### यदि HTML फ़ाइल को सहेजते समय मुझे कोई त्रुटि आती है तो मुझे क्या करना चाहिए?  
 सुनिश्चित करें कि निर्देशिका पथ सही हैं और आपके पास आउटपुट निर्देशिका के लिए लिखने की अनुमति है। यदि समस्या बनी रहती है, तो सहायता के लिए Aspose समर्थन फ़ोरम देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

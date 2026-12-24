@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisation Excel avec Aspose.Cells Java : création de classeurs et visibilité des colonnes/lignes
 
 ## Introduction
@@ -225,12 +218,3 @@ Vous devriez maintenant maîtriser parfaitement la création et la manipulation 
 - [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 
 Maintenant que vous disposez de toutes les ressources et connaissances, allez-y et commencez à optimiser vos flux de travail Excel avec Aspose.Cells pour Java !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: ส่งออก Excel เป็น txt ใน C# – คู่มื�
 url: /th/net/converting-excel-files-to-other-formats/export-excel-to-txt-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออก Excel เป็นไฟล์ txt ใน C# – คู่มือการเขียนโปรแกรมเต็มรูปแบบ
 
 หากคุณต้องการ **export excel to txt** คุณสามารถทำได้ด้วยไม่กี่บรรทัดของโค้ด C# คู่มือนี้จะแสดงวิธีแปลงเวิร์กบุ๊ก `.xlsx` ให้เป็นไฟล์ plain‑text พร้อมคงรูปแบบข้อมูลที่คุณกำหนดไว้
@@ -241,8 +237,3 @@ class Program
 - [วิธีส่งออกไฟล์ Excel ใน .NET ด้วย Aspose.Cells&#58; คู่มือฉบับสมบูรณ์](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [วิธีส่งออกแถว Excel ที่มองเห็นได้ด้วย Aspose.Cells สำหรับ .NET&#58; คู่มือขั้นตอนต่อขั้น](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [วิธีส่งออกแผนภูมิ Excel เป็น PDF ด้วย Aspose.Cells สำหรับ .NET&#58; คู่มือขั้นตอนต่อขั้น](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

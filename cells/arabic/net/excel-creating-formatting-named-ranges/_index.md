@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء وتنسيق النطاقات المسماة في Excel
 
 ## مقدمة
@@ -44,11 +38,3 @@
 تعرّف على كيفية إنشاء نطاق خلايا مُسمّى بسهولة في Excel باستخدام Aspose.Cells لـ .NET من خلال هذا الدليل المُفصّل. سهّل إدارة بياناتك.
 ### [تنسيق النطاقات في Excel](./format-ranges/)
 أتقن فن تنسيق النطاقات في Excel باستخدام Aspose.Cells لـ .NET مع دليلنا الشامل خطوة بخطوة. ارتقِ بعرض بياناتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

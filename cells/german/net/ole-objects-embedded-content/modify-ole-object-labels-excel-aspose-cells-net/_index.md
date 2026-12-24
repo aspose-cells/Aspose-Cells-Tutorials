@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So greifen Sie mit Aspose.Cells für .NET auf die Beschriftung eines OLE-Objekts zu und ändern sie
 
 ## Einführung
@@ -142,12 +135,3 @@ Sie haben nun gelernt, wie Sie mit Aspose.Cells für .NET auf die Beschriftungen
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Beginnen Sie noch heute mit der Implementierung dieser Techniken, um das volle Potenzial der Excel-Automatisierung mit Aspose.Cells für .NET auszuschöpfen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

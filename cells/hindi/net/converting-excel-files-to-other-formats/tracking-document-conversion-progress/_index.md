@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में प्रोग्रामेटिक रूप से दस्तावेज़ रूपांतरण प्रगति पर नज़र रखना
 
 ## परिचय
@@ -112,11 +106,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 बिल्कुल! कार्यपुस्तिका को सहेजते समय आप अपनी आउटपुट फ़ाइल के लिए कोई भी नाम निर्दिष्ट कर सकते हैं।
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?
 आप यहां जाकर सहायता प्राप्त कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

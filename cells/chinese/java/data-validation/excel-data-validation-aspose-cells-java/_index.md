@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 创建 Excel 数据验证列表
 
 ## 介绍
@@ -203,11 +196,3 @@ Excel 数据验证可以在各种场景中有效使用：
 - **购买：** 通过以下方式获取许可证 [Aspose 购买门户](https://purchase。aspose.com/buy).
 - **免费试用：** 在 Aspose 网站上免费试用以测试其功能。
 - **临时执照：** 申请临时许可证以进行扩展评估 [许可证页面](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 엑셀 시트 자동 명명 – 시트를 쉽게 만드는 방법
 url: /ko/net/smart-markers-dynamic-data/auto-name-excel-sheets-easy-way-to-generate-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 시트 자동 이름 지정 – 완전 C# 튜토리얼
 
 실행 중에 시트 수가 늘어나면서 **excel 시트를 자동으로 이름 지정**하는 방법을 고민해 본 적 있나요? 여러분만 그런 것이 아닙니다. 많은 보고서 프로젝트에서 시트 개수가 런타임에 증가하고, 이름을 깔끔하게 유지하는 것이 골칫거리가 됩니다. 좋은 소식은? Aspose.Cells의 **SmartMarkers**를 사용하면 라이브러리가 이름 지정 작업을 대신해 주며, **시트를 동적으로 생성하는 방법**도 제공합니다.
@@ -254,8 +250,3 @@ class AutoNameExcelSheetsDemo
 이제 Aspose.Cells SmartMarkers를 사용해 **excel 시트를 자동으로 이름 지정**하는 방법을 알게 되었으며, C#에서 **시트를 동적으로 생성**하는 확실한 패턴도 익혔습니다. 핵심은 `SmartMarkerOptions.DetailSheetNewName`을 설정하고 컬렉션을 제공한 뒤, 라이브러리가 나머지를 처리하도록 하는 것입니다. 이 접근법은 반복적인 루프 코드를 없애고, 고유한 이름을 보장하며, 규모가 커져도 부드럽게 확장됩니다.
 
 다음 단계가 준비되셨나요? 데이터 소스를 `Data 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

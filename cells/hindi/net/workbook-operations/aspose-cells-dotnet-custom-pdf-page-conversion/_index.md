@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ कस्टम पीडीएफ पेज रूपांतरण में महारत हासिल करें
 
 कस्टम PDF पेज कन्वर्जन कॉलबैक निष्पादित करने के लिए .NET के लिए Aspose.Cells का उपयोग करने पर इस व्यापक गाइड में आपका स्वागत है। Excel दस्तावेज़ों को PDF में बदलने में सटीकता की आवश्यकता वाले लोगों के लिए बिल्कुल सही - विशेष रूप से जब चुनिंदा पृष्ठों को शामिल या बाहर रखा जाता है - यह ट्यूटोरियल आपको Aspose.Cells की मजबूत सुविधाओं का उपयोग करके Excel वर्कबुक से विशिष्ट पृष्ठों को PDF फ़ाइल में बदलने में सक्षम करेगा।
@@ -157,12 +150,3 @@ workbook.Save("output-file-path.pdf", pdfSaveOptions);
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 अपने नए कौशल को लागू करने के लिए तैयार हैं? अपने अगले प्रोजेक्ट में इस गाइड को लागू करके शुरुआत करें और .NET की पूरी क्षमता के लिए Aspose.Cells का पता लगाएं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

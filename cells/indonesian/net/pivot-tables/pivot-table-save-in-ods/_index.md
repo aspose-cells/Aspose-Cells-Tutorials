@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Tabel Pivot sebagai ODS di Aspose.Cells untuk .NET 
 
 Aspose.Cells untuk .NET menyediakan fitur canggih untuk otomatisasi spreadsheet, termasuk PivotTable. Tutorial ini memandu Anda membuat PivotTable dalam buku kerja, menambahkan data, mengonfigurasi pengaturan PivotTable, dan menyimpannya sebagai file ODS. Dengan implementasi C# yang sederhana, Anda akan dapat membuat laporan dinamis dengan mudah. Baik Anda memproses data keuangan, laporan penjualan, atau informasi tabular apa pun, panduan ini memastikan pembuatan dan ekspor PivotTable yang lancar dalam format ODS.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/pivot-tables/pivot-table-save-in-ods" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások
 Untuk memulai Aspose.Cells untuk .NET, ikuti langkah-langkah berikut:  
 
@@ -42,11 +31,3 @@ Untuk memulai Aspose.Cells untuk .NET, ikuti langkah-langkah berikut:
 Untuk membeli lisensi, kunjungi [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).  
 Untuk dokumentasi lengkap, kunjungi [Aspose.Cells .NET dokumentációhoz](https://docs.aspose.com/cells/net/).  
 Untuk menjelajahi referensi API lengkap, lihat [Aspose.Cells .NET API-referencia](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

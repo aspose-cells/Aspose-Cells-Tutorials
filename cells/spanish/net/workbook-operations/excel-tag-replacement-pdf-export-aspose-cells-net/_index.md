@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominio de la manipulación de libros de trabajo con Aspose.Cells para .NET: Reemplazo de etiquetas de Excel y exportación a PDF
 
 ## Introducción
@@ -203,12 +196,3 @@ Para una mayor exploración de Aspose.Cells:
 - **Foro de soporte:** [Soporte de Aspose](https://forum.aspose.com/c/cells/9) 
 
 ¡Embárquese hoy mismo en su viaje con Aspose.Cells para .NET y desbloquee potentes capacidades de manipulación de Excel en sus aplicaciones!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

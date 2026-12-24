@@ -23,10 +23,6 @@ title: C# ile Excel'de TextBox Metnini Kalın Yap – Adım Adım Rehber
 url: /tr/net/excel-shape-text-modifications/make-textbox-text-bold-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de C# ile TextBox Metnini Kalın Yapma – Adım Adım Kılavuz
 
 C# kullanarak bir Excel dosyasında **TextBox metnini kalın** yapmak mı istiyorsunuz? Bu öğreticide size *Excel çalışma kitabını nasıl yükleyeceğinizi*, **TextBox yazı tipini nasıl değiştireceğinizi** ve şekil metnini Aspose.Cells ile nasıl biçimlendireceğinizi tam olarak göstereceğiz.  
@@ -212,8 +208,3 @@ Sırada ne var? Tüm çalışma sayfalarında döngü oluşturarak tüm textbox'
 Paylaşmak istediğiniz bir farklılık ya da beklenmedik bir hata mı aldınız? Yorum bırakın, sohbeti sürdürelim. Kodlamanın tadını çıkarın! 
 
 ![C# kullanarak Excel'de textbox metnini kalın yapma](/images/make-textbox-text-bold-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

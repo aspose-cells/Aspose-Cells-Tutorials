@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng hiển thị dữ liệu bảng Pivot trong .NET
 
 ## Giới thiệu
@@ -107,11 +101,3 @@ Có, Aspose.Cells cung cấp các tính năng mạnh mẽ để tạo và quản
 Bạn có thể tham khảo toàn diện [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
 ### Tôi phải làm sao nếu gặp vấn đề?
 Nếu bạn gặp bất kỳ vấn đề nào, hãy thoải mái liên hệ với cộng đồng và hỗ trợ trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Modifica in modo efficiente i layout delle tabelle pivot di Excel utilizzando Aspose.Cells per .NET
 
 Nell'attuale mondo basato sui dati, gestire e presentare efficacemente set di dati complessi è fondamentale. Che siate analisti aziendali o sviluppatori software, padroneggiare la manipolazione programmatica dei file Excel può fare davvero la differenza. Questo tutorial vi guiderà nella modifica dei layout delle tabelle pivot utilizzando Aspose.Cells per .NET in C#. Sfruttando questa potente libreria, semplificherete i vostri flussi di lavoro di analisi dei dati.
@@ -177,11 +170,3 @@ Per ulteriori letture e risorse:
 - **Forum di supporto**: [Supporto alla comunità Aspose](https://forum.aspose.com/c/cells/9)
 
 Con questa guida, sei pronto a migliorare le tue presentazioni di tabelle pivot utilizzando Aspose.Cells .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

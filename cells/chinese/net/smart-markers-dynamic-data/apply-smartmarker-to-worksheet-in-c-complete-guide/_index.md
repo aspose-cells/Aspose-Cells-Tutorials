@@ -43,10 +43,6 @@ title: 在 C# 中将 SmartMarker 应用于工作表 – 完整指南
 url: /zh/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将 SmartMarker 应用于工作表 – 完整指南
 
 Ever wondered how to **apply SmartMarker to worksheet** without wrestling with low‑level cell references? You're not the only one. In many reporting scenarios, you have a master‑detail data model and you need the spreadsheet to expand automatically—exactly what SmartMarker shines at.
@@ -242,8 +238,3 @@ The following tutorials cover closely related topics that build on the technique
 - [在 .NET 中的 Excel 自动化：使用 Aspose.Cells 创建 FileStream 并保护工作表](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
 - [如何使用 Aspose.Cells .NET 在 Excel 中拆分工作表窗格以增强数据分析](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [使用 Aspose.Cells for .NET 生成 Excel 工作表缩略图 | 步骤指南](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

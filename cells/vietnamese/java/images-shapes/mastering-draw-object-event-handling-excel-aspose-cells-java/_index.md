@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc xử lý sự kiện đối tượng vẽ trong Excel với Aspose.Cells Java
 
 ## Giới thiệu
@@ -190,12 +183,3 @@ A: Giấy phép tạm thời cho phép truy cập đầy đủ vào các tính n
 - **Diễn đàn hỗ trợ:** [Đặt câu hỏi](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu triển khai các tính năng này ngay hôm nay và xem sự thay đổi trong khả năng xử lý Excel của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

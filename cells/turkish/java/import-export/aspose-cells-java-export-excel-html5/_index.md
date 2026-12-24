@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java ile Excel Verilerini HTML5'e Nasıl Aktarırım
 
 ## giriiş
@@ -173,11 +166,3 @@ A: Katılın [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk ve uzm
 - **Belgeler:** Ayrıntılı kullanım kılavuzlarını keşfedin [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/).
 - **İndirmek:** En son sürümü şu adresten edinin: [Aspose Sürümleri](https://releases.aspose.com/cells/java/).
 - **Satın Alma ve Lisanslama:** Lisanslar ve satın alımlar hakkında daha fazla bilgi edinmek için şu adresi ziyaret edin: [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaten İmzalanmış Bir Excel Dosyasına Dijital İmza Ekleme
 
 ## giriiş
@@ -158,11 +152,3 @@ Kontrol et [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) .NE
 
 ### Aspose.Cells için geçici lisansı nasıl alabilirim?
 Geçici lisans talebinde bulunabilirsiniz [Aspose'un satın alma sayfası](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

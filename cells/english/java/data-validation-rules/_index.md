@@ -7,14 +7,7 @@ weight: 11
 url: /java/data-validation-rules/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Data Validation Rules
-
 
 ## Understanding Data Validation Rules
 Data Validation Rules are a crucial aspect of Excel sheet creation and management. With Aspose.Cells for Java, you can elevate your Excel skills and ensure data accuracy effortlessly. In this tutorial series, we delve deep into the world of Data Validation Rules, guiding you through every step of the process.
@@ -44,11 +37,3 @@ Learn Data Validation in Excel using Aspose.Cells for Java. Implement rules, err
 Learn how to implement conditional data validation using Aspose.Cells for Java. Step-by-step guide with source code for accurate data handling in Excel spreadsheets.
 ### [Input Message in Data Validation](./input-message-in-data-validation/)
 Learn how to enhance data validation in Excel using Aspose.Cells for Java. Step-by-step guide with code examples to improve data accuracy and user guidance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

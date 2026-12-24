@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 實作 Aspose.Cells Java：掌握使用公式的條件格式
 
 ## 介紹
@@ -232,11 +225,3 @@ workbook.save(outDir + "/CFBasedOnFormula_out.xls", SaveFormat.EXCEL_97_TO_2003)
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循這些步驟和資源，您將能夠在專案中有效地實施 Aspose.Cells for Java。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

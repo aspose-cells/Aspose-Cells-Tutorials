@@ -32,10 +32,6 @@ title: Создание условного форматирования в Excel
 url: /ru/net/excel-conditional-formatting/create-conditional-formatting-in-excel-with-aspose-cells-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание условного форматирования в Excel с помощью Aspose.Cells – пошаговое руководство
 
 Когда‑то задавались вопросом, как **создать условное форматирование** в файле Excel без открытия пользовательского интерфейса? Вы не одиноки. Многие разработчики нуждаются в **создании excel workbook** «на лету», и программный подход экономит часы ручной работы. В этом руководстве мы покажем, как **создать условное форматирование**, оформить ячейки и даже ранжировать лучшие значения — все это с помощью мощной библиотеки Aspose.Cells для .NET.
@@ -250,8 +246,3 @@ Aspose.Cells по умолчанию сохраняет в современно�
 - [Automate Excel Conditional Formatting Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java&#58; A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

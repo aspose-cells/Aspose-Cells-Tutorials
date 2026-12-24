@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel Çalışma Sayfasındaki Birden Fazla Sütun Nasıl Kopyalanır
 ## giriiş
 Aspose.Cells for Java ile Excel'deki verileri etkili bir şekilde yeniden düzenleyin. Bu kapsamlı kılavuz, bir çalışma sayfasındaki birden fazla sütunu kopyalamayı otomatikleştirmeyi, zamandan tasarruf etmeyi ve hataları azaltmayı gösterir.
@@ -126,11 +119,3 @@ Bu kılavuz, Aspose.Cells Java kullanarak bir çalışma sayfasındaki birden fa
 - [Ücretsiz Deneme İndirmeleri](https://releases.aspose.com/cells/java/)
 - [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

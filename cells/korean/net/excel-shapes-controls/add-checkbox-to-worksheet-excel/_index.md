@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크시트에 확인란 추가
 
 ## 소개
@@ -109,11 +103,3 @@ Aspose.Cells는 개발자가 Excel 파일을 프로그래밍 방식으로 만들
 전체 문서를 사용할 수 있습니다 [여기](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?
 질문이 있거나 도움이 필요하면 Aspose 지원 포럼을 방문하세요. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Střídavé barvy řádků v C# listech – kompletní průvodce
 url: /cs/net/excel-colors-and-background-settings/alternating-row-colors-in-c-worksheets-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Střídavé barvy řádků v C# listových tabulkách – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak učinit export do Excelu elegantním pomocí **střídavých barev řádků**? Nejste sami – vývojáři se neustále ptají, jak *přidat barvu pozadí* řádkům, aniž by museli psát milion řádků kódu.  
@@ -224,8 +220,3 @@ Vyzkoušejte to ve svém dalším exportním procesu – uživatelé vám poděk
 - [Nastavit výšku řádku v listu pomocí Aspose.Cells pro .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
 - [Převést názvy buněk Excelu na indexy řádků a sloupců pomocí Aspose.Cells pro .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
 - [Nastavit barvy záložek listu v Excelu pomocí Aspose.Cells .NET – Kompletní průvodce](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

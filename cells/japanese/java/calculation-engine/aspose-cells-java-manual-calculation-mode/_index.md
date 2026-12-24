@@ -61,12 +61,6 @@ url: /ja/java/calculation-engine/aspose-cells-java-manual-calculation-mode/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java のマスタリング: 数式計算モードを手動に設定する
 
 ## はじめに
@@ -215,17 +209,8 @@ A: 公式ドキュメントは [Aspose Documentation](https://reference.aspose.c
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Cells Java: カスタム計算エンジンガイド](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [Aspose.Cells Java のマスタリング: Excel ワークブックで数式計算を中断する方法](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Aspose.Cells Java で再帰的セル計算を実装して Excel 自動化を強化する方法](/cells/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

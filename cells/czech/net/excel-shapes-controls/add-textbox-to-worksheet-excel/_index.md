@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání textového pole do listu v Excelu
 
 ## Zavedení
@@ -158,11 +152,3 @@ Komplexní dokumentaci získáte na adrese [Dokumentace k Aspose.Cells](https://
 Rozhodně! Pokud potřebujete pomoc, zamiřte na [Fórum Aspose](https://forum.aspose.com/c/cells/9) o pomoc.
 ### Mohu používat Aspose.Cells bez licence?
 I když můžete používat bezplatnou zkušební verzi, pro přístup k plné funkcionalitě si budete muset zakoupit licenci. Podívejte se na ceny. [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

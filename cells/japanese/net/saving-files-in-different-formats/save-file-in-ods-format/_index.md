@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS形式でファイルを保存
 
 ## 導入
@@ -77,11 +71,3 @@ ODSはOpen Document Spreadsheetの略です。LibreOfficeやOpenOfficeなど、�
 はい、Aspose.Cellsの無料トライアルは以下から入手できます。 [サイト](https://releases。aspose.com/).
 ### Aspose.Cells の一時ライセンスを取得するにはどうすればよいですか?  
 臨時免許証は、 [Aspose 購入ページ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

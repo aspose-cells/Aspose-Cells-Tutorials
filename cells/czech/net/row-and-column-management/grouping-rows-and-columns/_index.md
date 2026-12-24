@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seskupování řádků a sloupců v Excelu pomocí Aspose.Cells
 
 ## Zavedení
@@ -106,12 +100,3 @@ Rozhodně. Zavolejte `GroupRows` nebo `GroupColumns` metodu na každém rozsahu,
 Ano, i když je k dispozici zkušební verze, budete potřebovat licenci k odemčení plné funkčnosti. Můžete získat dočasnou licenci. [zde](https://purchase.aspose.com/temporary-license/).
 ### Mohu seskupit řádky a sloupce pomocí podmíněné logiky?  
 Ano! Podmíněné seskupování můžete vytvořit začleněním logiky do kódu před seskupením v závislosti na datech v každém řádku nebo sloupci.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

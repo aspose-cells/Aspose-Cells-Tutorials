@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo exportar datos de rangos con nombre usando Aspose.Cells para .NET
 
 ## Introducción
@@ -164,11 +157,3 @@ En este tutorial, explicamos cómo usar Aspose.Cells para .NET para automatizar 
 - [Comprar una licencia](https://purchase.aspose.com/buy)
 - [Prueba gratuita y licencias temporales](https://releases.aspose.com/cells/net/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

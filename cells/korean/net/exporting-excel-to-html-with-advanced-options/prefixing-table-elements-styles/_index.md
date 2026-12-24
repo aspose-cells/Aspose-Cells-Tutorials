@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 저장 옵션을 사용하여 테이블 요소 스타일 접두사 지정
 
 ## 소개
@@ -105,11 +99,3 @@ Aspose.Cells는 다음에서 쉽게 다운로드할 수 있습니다. [웹사이
 물론입니다! [무료 체험은 여기를 클릭하세요](https://releases.aspose.com/) 라이브러리를 테스트해 보세요.
 ### Aspose.Cells에 대한 질문을 게시할 수 있나요?  
 네, 질문을 게시하면 커뮤니티 지원을 받을 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

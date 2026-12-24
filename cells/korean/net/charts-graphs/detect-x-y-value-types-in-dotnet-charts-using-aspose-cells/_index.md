@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET 차트에서 X 및 Y 값 유형 감지: 포괄적인 가이드
 ## 소개
 데이터 시각화에서는 차트 데이터 요소의 정확한 특성을 이해하는 것이 매우 중요합니다. 비즈니스 분석가든 개발자든 차트의 X 및 Y 값이 날짜, 범주 또는 숫자인지 아는 것은 분석 및 의사 결정 프로세스에 영향을 줄 수 있습니다. 이 가이드에서는 Aspose.Cells for .NET을 사용하여 Excel 차트에서 이러한 값 유형을 효율적으로 식별하는 방법을 안내합니다.
@@ -121,11 +114,3 @@ Excel 파일에 유효한 차트가 포함되어 있고 필요한 모든 데이�
 - **라이센스 구매**: 라이선스 구매 또는 무료 평가판 이용에 대해 자세히 알아보세요. [Aspose 구매](https://purchase.aspose.com/buy)
 - **지원 및 포럼**: 추가 도움이 필요하면 커뮤니티 지원 및 포럼에 접속하세요.
 이러한 리소스를 활용하면 .NET 애플리케이션에서 Aspose.Cells를 사용하여 데이터 시각화 기능을 향상시킬 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

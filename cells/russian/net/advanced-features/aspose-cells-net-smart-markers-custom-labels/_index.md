@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells .NET: внедрение интеллектуальных маркеров и пользовательских меток для динамических отчетов Excel
 
 ## Введение
@@ -188,12 +181,3 @@ Aspose.Cells можно интегрировать с различными си�
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Готовы сделать следующий шаг? Погрузитесь в Aspose.Cells для .NET и начните преобразовывать генерацию отчетов Excel уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

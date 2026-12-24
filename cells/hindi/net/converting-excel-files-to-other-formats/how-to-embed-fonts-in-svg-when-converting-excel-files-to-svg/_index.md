@@ -51,10 +51,6 @@ title: Excel फ़ाइलों को SVG और PowerPoint में बद
 url: /hi/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel फ़ाइलों को SVG और PowerPoint में बदलते समय SVG में फ़ॉन्ट एम्बेड कैसे करें  
 
 यदि आपको Excel वर्कबुक को बदलते समय **SVG में फ़ॉन्ट एम्बेड** करने की आवश्यकता है, तो यह गाइड आपको ठीक‑ठीक बताता है कि कैसे करना है। आप यह भी सीखेंगे कि **Excel चार्ट को PowerPoint में एक्सपोर्ट** कैसे करें, और **XLSX को SVG** तथा **XLSX को PPTX** को संपादन योग्य चार्ट के साथ कैसे बदलें।  
@@ -286,8 +282,3 @@ class ExcelExportDemo
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Convert Excel Chart To Svg Aspose Cells Net](/cells/german/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Convert Excel Chart To Svg Aspose Cells Net](/cells/french/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

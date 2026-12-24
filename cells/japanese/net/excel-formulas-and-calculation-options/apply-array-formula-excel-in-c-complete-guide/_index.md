@@ -48,10 +48,6 @@ title: C#でExcelの配列数式を適用する – 完全ガイド
 url: /ja/net/excel-formulas-and-calculation-options/apply-array-formula-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel の配列数式を適用する – 完全プログラミングチュートリアル
 
 Excel の **apply array formula excel** を C# のコードから適用したいけれど、やり方が分からないということはありませんか？ あなただけではありません。`EXPAND` や `COT` といった動的配列数式を含むスプレッドシートを生成しようとして、壁にぶつかる開発者は多いです。
@@ -249,7 +245,6 @@ for (int i = 0; i < values.Length; i++)
 
 Happy coding! 🚀
 
-
 ## What Should You Learn Next?
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用できる関連トピックを扱っています。各リソースには、完全な動作コード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、別の実装アプローチを探求したりするのに役立ちます。
@@ -257,8 +252,3 @@ Happy coding! 🚀
 - [Create Save Excel File Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

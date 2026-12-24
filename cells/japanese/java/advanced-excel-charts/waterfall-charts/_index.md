@@ -73,10 +73,6 @@ url: /ja/java/advanced-excel-charts/waterfall-charts/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ウォーターフォールチャート
 
 ## Aspose.Cells for Java を使用したウォーターフォールチャートの概要
@@ -180,14 +176,6 @@ A: はい。セルの値を変更した後、ワークブックを再保存す�
 **テスト環境:** Aspose.Cells for Java (latest)  
 **作者:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 ```
@@ -232,11 +220,3 @@ workbook.save("WaterfallChart.xlsx");
 - [Aspose.Cells for Java を使用した Excel チャート データラベルのカスタマイズ：ステップバイステップ ガイド](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Aspose.Cells Java で Excel チャートにデータラベルを追加](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Aspose.Cells を使用した Java でのチャート作成とエクスポート：完全ガイド](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

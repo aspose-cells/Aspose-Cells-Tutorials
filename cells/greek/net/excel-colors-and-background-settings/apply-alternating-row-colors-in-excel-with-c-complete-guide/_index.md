@@ -57,10 +57,6 @@ title: Εφαρμογή εναλλασσόμενων χρωμάτων γραμμ
 url: /el/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή Εναλλασσόμενων Χρωμάτων Γραμμών στο Excel με C# – Πλήρης Οδηγός
 
 Κάποτε χρειάστηκε να **εφαρμόσετε εναλλασσόμενα χρώματα γραμμών** όταν εξάγετε ένα C# `DataTable` σε Excel; Δεν είστε ο μόνος—οι προγραμματιστές ρωτούν συνεχώς πώς να κάνουν αυτά τα φύλλα εργασίας να φαίνονται επαγγελματικά χωρίς να παρεμβαίνουν χειροκίνητα στο Excel μετά. Τα καλά νέα; Μπορείτε να το κάνετε προγραμματιστικά με λίγες μόνο γραμμές κώδικα.
@@ -302,8 +298,3 @@ Got a twist
 - [Πώς να Εισάγετε DataTable στο Excel Χρησιμοποιώντας Aspose.Cells για .NET (Βήμα‑Βήμα Οδηγός)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Εφαρμογή Χρωμάτων & Φόντων στο Excel χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/formatting/colors-and-background/)
 - [Αυτοματοποιήστε τα Χρώματα Θέματος του Excel Χρησιμοποιώντας Aspose.Cells .NET για Αποδοτική Μορφοποίηση](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

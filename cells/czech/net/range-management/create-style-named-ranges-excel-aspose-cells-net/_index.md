@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit a stylovat pojmenované oblasti v Excelu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -177,12 +170,3 @@ Nyní jste zvládli vytváření a stylování pojmenovaných oblastí v Excelu 
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Doufáme, že vám tento průvodce pomůže efektivně spravovat a upravovat styly dat v Excelu pomocí Aspose.Cells .NET. Máte-li jakékoli dotazy, neváhejte se obrátit na fórum podpory nebo si prohlédnout další dokumentaci od Aspose. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ title: Växlande kolumnfärger i Excel – Importera DataTable med formatering
 url: /sv/java/excel-import-export/alternating-column-colors-in-excel-import-datatable-with-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Växlande kolumnfärger i Excel – Importera DataTable med formatering
 
 Har du någonsin undrat hur du kan ge din Excel-export en visuell polering utan att lämna koden? **Växlande kolumnfärger** är ett snabbt sätt att göra stora tabeller läsbara, och du kan göra det medan du **importera datatable till Excel**. I den här handledningen går vi igenom en komplett Java‑lösning som inte bara för dina data till ett kalkylblad utan också applicerar ett blå‑grönt teckensnittsmönster kolumn för kolumn.
@@ -272,8 +268,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man sorterar Excel‑data efter kolumnfärg med Aspose.Cells Java: En komplett guide](/cells/english/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
 - [Behärska Excel‑kolumnskydd med Aspose.Cells för Java: En omfattande guide](/cells/english/java/security-protection/excel-column-protection-aspose-cells-java/)
 - [Hur man infogar en kolumn i Excel med Aspose.Cells för Java – En omfattande guide](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

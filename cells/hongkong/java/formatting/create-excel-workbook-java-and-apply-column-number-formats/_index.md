@@ -34,10 +34,6 @@ title: 使用 Java 建立 Excel 工作簿並套用欄位數字格式
 url: /zh-hant/java/formatting/create-excel-workbook-java-and-apply-column-number-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 工作簿（Java）並套用欄位數字格式
 
 如果您需要 **create Excel workbook java** 並為數值欄位設定樣式，本指南將完整說明。您將學會將 SQL 資料匯入 Excel、為每個欄位設定數字格式，並使用 Aspose.Cells 函式庫 **save workbook as XLSX**。
@@ -251,8 +247,3 @@ public class CreateExcelWorkbookJava {
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

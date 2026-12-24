@@ -60,10 +60,6 @@ title: Gridjsのレンダリング方法 – 動的テーブルのステップ�
 url: /ja/python/import-and-export/how-to-render-gridjs-step-by-step-guide-for-dynamic-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gridjs のレンダリング方法 – 動的テーブルのステップバイステップガイド
 
 重いフレームワークを導入せずに、プレーンなHTMLページで **Gridjs のレンダリング方法** を疑問に思ったことはありませんか？ あなただけではありません。多くの開発者が、JSONファイルからデータを供給できる軽量でソート可能なテーブルを必要としており、Gridjs はそれを簡単に実現します。このチュートリアルでは、Gridjs ライブラリ CDN の読み込みから、設定 JSON の遅延取得、最終的な render メソッドの呼び出しまで、必要なコードをすべて解説します。
@@ -298,8 +294,3 @@ Gridjs は自動的に ARIA 属性を付与しますが、プレースホルダ�
 - [How to Render Excel Sheets as Images Using Aspose.Cells .NET for Seamless Data Visualization](/cells/english/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
 - [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

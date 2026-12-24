@@ -51,10 +51,6 @@ title: Ekspor Excel ke TXT dalam C# – panduan pemrograman lengkap
 url: /id/net/converting-excel-files-to-other-formats/export-excel-to-txt-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengekspor excel ke txt di C# – panduan pemrograman lengkap
 
 Jika Anda perlu **mengekspor excel ke txt** Anda dapat mencapai hasil tersebut dengan beberapa baris kode C#. Panduan ini menunjukkan cara mengonversi workbook `.xlsx` menjadi file teks biasa sambil mempertahankan format data yang Anda tentukan.
@@ -242,8 +238,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengekspor File Excel di .NET Menggunakan Aspose.Cells: Panduan Komprehensif](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [Cara Mengekspor Baris Excel yang Terlihat Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Cara Mengekspor Diagram Excel ke PDF Menggunakan Aspose.Cells untuk .NET: Panduan Langkah demi Langkah](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

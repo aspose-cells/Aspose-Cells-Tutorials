@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisera villkorsstyrd formatering i Excel med Aspose.Cells för Java
 
 ## Introduktion
@@ -182,11 +175,3 @@ Nästa steg inkluderar att experimentera med olika typer av villkor och utforska
 - Gratis provperiod: [Prova Aspose gratis](https://releases.aspose.com/cells/java/)
 - Tillfällig licens: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - Stöd: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

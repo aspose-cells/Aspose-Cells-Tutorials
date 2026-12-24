@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells 在 .NET 中實現工作表保護設置
 ## 介紹
 管理電子表格中的敏感資料對於防止意外修改或刪除至關重要。本指南將向您展示如何使用 **Aspose.Cells for .NET** 有效地保護您的 Excel 工作表，確保只有授權使用者才能進行更改，同時允許執行特定操作。
@@ -137,11 +130,3 @@ A5：圍繞檔案操作實作 try-catch 區塊，以優雅地管理異常。
 - [免費試用](https://releases.aspose.com/cells/net/)
 - [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

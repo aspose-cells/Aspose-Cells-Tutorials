@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar una hoja de trabajo de un libro a otro usando Aspose.Cells
 
 ## Introducción
@@ -120,12 +114,3 @@ Puedes utilizar el `Cells` propiedad para acceder y manipular celdas específica
 Puede utilizar código personalizado para copiar valores celda por celda si prefiere excluir el formato.
 ### ¿Puedo probar esta función sin una licencia?  
 Sí, Aspose ofrece una [prueba gratuita](https://releases.aspose.com/) para explorar sus funcionalidades sin limitaciones.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

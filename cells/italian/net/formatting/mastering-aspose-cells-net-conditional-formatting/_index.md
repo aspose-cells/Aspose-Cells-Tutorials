@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggia la formattazione condizionale in Excel usando Aspose.Cells .NET
 ## Introduzione
 Desideri evidenziare visivamente i punti dati critici nei tuoi fogli di calcolo Excel utilizzando C#? Questa guida completa ti mostrerà come applicare senza sforzo la formattazione condizionale dinamica con Aspose.Cells per .NET. Sfruttando le sue potenti funzionalità, puoi implementare formati personalizzabili che migliorano sia l'analisi che la presentazione dei dati.
@@ -156,11 +149,3 @@ Visita il [Repository GitHub di Aspose.Cells](https://github.com/aspose-cells) p
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 Seguendo questa guida, sarai pronto a sfruttare appieno il potenziale di Aspose.Cells per .NET nei tuoi progetti Excel. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

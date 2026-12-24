@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java をマスターする: バージョンを表示し、共有ワークブックを作成する
 
 Java アプリケーションで Excel ファイルのパワーを最大限に活用したいとお考えですか？ライブラリのバージョンを追跡したり、共有ブックを効率的に管理したりするのに苦労していませんか？このチュートリアルでは、Aspose.Cells for Java を使用してバージョンを表示し、共有ブックを作成する方法について説明し、この強力なツールを最大限に活用できるようにします。
@@ -175,11 +168,3 @@ A: をご覧ください [Asposeフォーラム](https://forum.aspose.com/c/cell
 - **一時ライセンス:** [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 
 このガイドに従うことで、Aspose.Cells for Java をプロジェクトに効率的に統合し、活用できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

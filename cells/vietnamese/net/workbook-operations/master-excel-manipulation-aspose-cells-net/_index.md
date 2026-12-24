@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác tệp Excel với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -133,11 +126,3 @@ A: Tối ưu hóa việc sử dụng bộ nhớ bằng cách quản lý các đ�
 - **Mua & Cấp phép**: [Mua Aspose.Cells](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí và Giấy phép tạm thời**: Khám phá các tính năng trước khi cam kết sử dụng giấy phép tạm thời.
 - **Ủng hộ**: Để biết thêm thông tin, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

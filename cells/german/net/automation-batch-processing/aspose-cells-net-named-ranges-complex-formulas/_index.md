@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie dynamische Excel-Arbeitsmappen mit Aspose.Cells .NET: Benannte Bereiche und komplexe Formeln
 
 ## Einführung
@@ -170,11 +163,3 @@ Zu den nächsten Schritten gehört das Erkunden weiterer Funktionen von Aspose.C
 - **Support-Forum:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis und die Implementierung von Aspose.Cells für .NET in Ihren Projekten zu vertiefen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

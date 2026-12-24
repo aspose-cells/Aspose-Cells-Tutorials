@@ -60,10 +60,6 @@ title: Wie man einen Bereich in Java mit Aspose.Cells kopiert
 url: /de/java/range-management/how-to-copy-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Bereich in Java mit Aspose.Cells kopiert
 
 Wenn Sie **wie man einen Bereich kopiert** in Java benötigen, macht Aspose.Cells die Aufgabe unkompliziert. Egal, ob Sie einen regulären Zellblock oder eine voll ausgestattete Pivot‑Tabelle verschieben, die Bibliothek übernimmt den Kopiervorgang und behält Formeln, Stile und Pivot‑Cache bei. In diesem Leitfaden lernen Sie, **Pivot‑Tabelle kopieren**, **Pivot‑Tabelle duplizieren** und sogar **Pivot‑Tabelle exportieren** in eine neue Arbeitsmappe mit voller Formatierung.
@@ -272,8 +268,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man die Excel‑Pivot‑Tabellenquelle mit Aspose.Cells für Java aktualisiert: Ein umfassender Leitfaden](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Pivot‑Tabellen‑Laden in Java mit Aspose.Cells optimieren – Ein umfassender Leitfaden](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [Wie man Pivot‑Tabellen in C# kopiert – Excel nach PPTX konvertieren, Bereich kopieren & Textfeld erstellen](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

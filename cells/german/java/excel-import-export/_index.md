@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Import/Export
-
 
 ## Einführung in den Excel-Import und -Export mit Aspose.Cells für Java:
 
@@ -218,11 +211,3 @@ Erfahren Sie, wie Sie Excel‑Arbeitsmappen mit Aspose.Cells in Java in das SVG�
 ### [Exportieren von txt aus Excel mit Java und Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
 
 ... (the rest of the page continues unchanged) ...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

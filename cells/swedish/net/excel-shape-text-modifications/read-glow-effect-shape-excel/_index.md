@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs glödeffekten av en form i Excel
 
 ## Introduktion
@@ -91,11 +85,3 @@ Mer detaljerad dokumentation finns på [Aspose referenssida](https://reference.a
 Du kan söka hjälp på Aspose supportforum [här](https://forum.aspose.com/c/cells/9).
 ### Finns det något sätt att få en tillfällig licens för Aspose.Cells?  
 Ja! Du kan få ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

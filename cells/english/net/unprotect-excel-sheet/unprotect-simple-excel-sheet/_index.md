@@ -7,12 +7,6 @@ weight: 30
 url: /net/unprotect-excel-sheet/unprotect-simple-excel-sheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unprotect Simple Excel Sheet
 
 ## Introduction
@@ -128,11 +122,3 @@ Yes, you can download a free trial of Aspose.Cells [here](https://releases.aspos
 
 ### Where can I find more information on using Aspose.Cells?
 You can refer to the [documentation](https://reference.aspose.com/cells/net/) for detailed guides and API references.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

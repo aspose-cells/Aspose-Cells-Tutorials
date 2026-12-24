@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation des styles et du formatage prédéfinis d'Excel
 
 ## Introduction
@@ -106,11 +100,3 @@ La version d'essai peut limiter certaines fonctionnalités, mais c'est un excell
 Vous pouvez personnaliser les polices, les couleurs, les bordures et bien plus encore, ce qui permet une personnalisation étendue de vos feuilles de calcul.
 ### Où puis-je trouver une documentation plus détaillée ?
 Consultez la fiche complète [documentation](https://reference.aspose.com/cells/net/) pour plus d'exemples et de fonctionnalités.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells .NET: Membuat dan Menyesuaikan Buku Kerja dan Bagan Garis
 
 Apakah Anda ingin meningkatkan keterampilan otomatisasi Excel Anda menggunakan C#? Baik Anda sedang mengembangkan aplikasi bisnis, mengotomatiskan laporan, atau mengeksplorasi kemampuan visualisasi data, menguasai Aspose.Cells for .NET dapat menyederhanakan alur kerja Anda secara signifikan. Tutorial ini akan memandu Anda membuat buku kerja dan menambahkan diagram garis yang dapat disesuaikan di lembar kerja Anda menggunakan Aspose.Cells for .NET.
@@ -220,12 +213,3 @@ Sebagai langkah berikutnya, pertimbangkan untuk menjelajahi jenis bagan yang leb
 
 5. **Di mana saya dapat menemukan sumber daya tambahan untuk mempelajari Aspose.Cells?**
    - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

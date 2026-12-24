@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel konvertálása optimalizált PDF-be Aspose.Cells Java használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -154,11 +147,3 @@ Az útmutató követésével megtanultad, hogyan tölthetsz be egy Excel fájlt 
 - [Támogatás](https://forum.aspose.com/c/cells/9)
 
 Tedd meg a következő lépést a fejlesztési utadon az Aspose.Cells for Java kísérletezésével, és emeld Excelből PDF-be konvertálási folyamataidat még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

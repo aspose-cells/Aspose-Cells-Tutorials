@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ टेक्स्ट बॉक्स लाइन स्पेसिंग कॉन्फ़िगर करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -157,11 +150,3 @@ wb.Save(outputDir + "/outputSetTextboxOrShapeParagraphLineSpacing.xlsx", SaveFor
 
 5. **मैं किसी आकृति के भीतर पाठ को कैसे प्रारूपित करूँ?**
    - तक पहुंच `TextBody` आकृति के गुण का उपयोग करके पाठ गुणों जैसे पंक्ति रिक्ति को संशोधित करें, जैसा कि इस ट्यूटोरियल में दिखाया गया है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

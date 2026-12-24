@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programowe dostosowywanie motywów programu Excel
 
 ## Wstęp
@@ -96,11 +90,3 @@ Nie! Możesz utworzyć tyle niestandardowych motywów, ile potrzebujesz. Pamięt
 Możesz zapisać go w różnych formatach, takich jak XLSX, XLS, CSV i innych!
 ### Gdzie mogę znaleźć dokumentację dotyczącą Aspose.Cells?  
 Można znaleźć kompleksową dokumentację [Tutaj](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

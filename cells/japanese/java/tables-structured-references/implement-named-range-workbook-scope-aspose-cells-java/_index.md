@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用してワークブックスコープで名前付き範囲を実装する方法
 
 ## 導入
@@ -149,11 +142,3 @@ A4: 上記のように、Maven や Gradle などの依存関係管理ツール�
 A5: 競合を避けるために、範囲名がブック全体で一意かつ有効であることを確認してください。
 
 詳細については、以下のリソースをご覧ください。 [Aspose ダウンロード](https://releases.aspose.com/cells/java/) フル機能アクセスのための一時ライセンスの取得を検討してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

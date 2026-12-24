@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить связанные комментарии из рабочего листа
 
 ## Введение
@@ -92,12 +86,3 @@ Aspose.Cells поддерживает цепочечные комментари�
 Да, Aspose.Cells совместим со всеми версиями Excel, включая старые форматы, такие как XLS, и новые XLSX.
 ### Поддерживает ли библиотека многопоточность?
 Aspose.Cells в значительной степени предназначен для однопоточного использования; однако при необходимости вы можете реализовать многопоточность в логике своего приложения.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

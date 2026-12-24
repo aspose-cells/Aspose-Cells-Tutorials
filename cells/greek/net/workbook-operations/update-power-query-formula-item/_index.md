@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενημέρωση στοιχείου τύπου Power Query στο βιβλίο εργασίας
 
 ## Εισαγωγή
@@ -90,12 +84,3 @@ Console.WriteLine("UpdatePowerQueryFormulaItem executed successfully.");
 Ελέγξτε την τεκμηρίωση για αναλυτικές οδηγίες και παραδείγματα. Επισκεφθείτε το [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/).
 ### Πώς μπορώ να αναφέρω σφάλματα ή προβλήματα με το Aspose.Cells;
 Μπορείτε να επικοινωνήσετε στο υποστηριζόμενο φόρουμ τους για βοήθεια σχετικά με τυχόν προβλήματα που αντιμετωπίζετε.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

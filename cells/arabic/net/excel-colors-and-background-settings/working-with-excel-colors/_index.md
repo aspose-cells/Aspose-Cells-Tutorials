@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العمل مع ألوان Excel برمجيًا
 
 ## مقدمة
@@ -158,11 +152,3 @@ Aspose.Cells هي مكتبة قوية تسمح للمطورين بإنشاء م�
 
 ### هل يمكنني الحصول على ترخيص مؤقت لـ Aspose.Cells؟
 نعم، يتيح لك Aspose الحصول على ترخيص مؤقت لأغراض التقييم. يمكنك العثور عليه [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

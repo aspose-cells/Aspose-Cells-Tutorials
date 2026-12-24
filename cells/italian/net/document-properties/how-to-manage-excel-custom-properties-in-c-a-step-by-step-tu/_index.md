@@ -58,10 +58,6 @@ title: Come gestire le proprietà personalizzate di Excel in C# – un tutorial 
 url: /it/net/document-properties/how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial sulle proprietà personalizzate di Excel – guida completa per sviluppatori C#
 
 Se hai bisogno di memorizzare metadati come i nomi dei revisori, i numeri di versione o gli identificatori di progetto all'interno di una cartella di lavoro Excel, questo **excel custom properties tutorial** ti mostra esattamente come farlo con C#. Alla fine della guida sarai in grado di aggiungere, recuperare e conservare proprietà personalizzate in un file *.xlsb* utilizzando la libreria Aspose.Cells.
@@ -258,8 +254,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Crea cartella di lavoro Excel – Aggiungi proprietà personalizzate e salva come XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Come accedere alle proprietà personalizzate del documento in Excel usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Padroneggia le proprietà personalizzate di Excel usando Aspose.Cells .NET per una gestione dati avanzata](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

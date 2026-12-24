@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementera frysrutor i kalkylblad
 
 ## Introduktion
@@ -102,11 +96,3 @@ Absolut! Ring bara `FreezePanes` metoden igen med nya parametrar för att uppdat
 Ja, frysta rutor kommer att bevaras i de flesta Excel-format (t.ex. XLS, XLSX) som stöds av Aspose.Cells.
 ### Kan jag tina upp rutorna?
 För att ta bort frysrutor, ring helt enkelt `UnfreezePanes()` på arbetsbladet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

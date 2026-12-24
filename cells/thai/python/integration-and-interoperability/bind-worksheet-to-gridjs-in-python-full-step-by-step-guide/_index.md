@@ -30,10 +30,6 @@ title: เชื่อมต่อ Worksheet กับ GridJS ใน Python – 
 url: /th/python/integration-and-interoperability/bind-worksheet-to-gridjs-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ผูก Worksheet กับ GridJS ใน Python – คู่มือเต็มขั้นตอน
 
 เคยสงสัยไหมว่าจะแบ่ง **bind worksheet to GridJS** อย่างไรโดยไม่ต้องต่อสู้กับการเขียน JavaScript ที่ซับซ้อน? คุณไม่ได้เป็นคนเดียว นักพัฒนา Python จำนวนมากต้องการวิธีที่รวดเร็วในการแปลงแผ่น Excel ให้เป็นตารางด้านคลายเอ็นท์ที่สวยงาม และการผสมผสานของ workbook `cells` กับ wrapper Python `gridjs` ทำให้เรื่องนี้ง่ายเหมือนเค้ก
@@ -207,8 +203,3 @@ print(config_json)   # In a real app, you’d send this to your template or API
 - [วิธีโหลด Excel Workbook โดยไม่มี Defined Names ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [วิธีโหลด Excel Workbook และตั้งขนาดเครื่องพิมพ์ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [ส่งออกคุณสมบัติของ Excel Workbook และ Worksheet ไปเป็น HTML ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

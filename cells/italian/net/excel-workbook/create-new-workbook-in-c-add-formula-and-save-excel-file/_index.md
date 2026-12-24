@@ -26,10 +26,6 @@ title: Crea una nuova cartella di lavoro in C# – Aggiungi formula e salva il f
 url: /it/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare un nuovo Workbook in C# – Aggiungere una formula e salvare il file Excel
 
 Ti sei mai chiesto come **creare nuovi workbook** da codice senza aprire mai Excel? Non sei il solo. Molti sviluppatori si trovano in difficoltà quando devono generare un foglio di calcolo al volo—magari per un report, un'esportazione o un rapido dump di dati.  
@@ -232,8 +228,3 @@ Ora sai come **creare un nuovo workbook**, **aggiungere una formula alla cella**
 Qual è il prossimo passo? Prova a sostituire l'array costante con un riferimento a un intervallo, sperimenta diverse dimensioni di `EXPAND`, o concatena più formule tra fogli. Lo stesso schema funziona per grafici, stili e persino tabelle pivot—continua a esplorare.
 
 Se hai incontrato problemi, lascia un commento qui sotto. Buon coding e goditi la potenza di Excel programmatico!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

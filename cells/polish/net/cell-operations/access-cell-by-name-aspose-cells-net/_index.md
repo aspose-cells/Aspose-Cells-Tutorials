@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak uzyskać dostęp do komórki Excela według nazwy za pomocą Aspose.Cells dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -167,12 +160,3 @@ Poznaj bardziej zaawansowane funkcje pakietu Aspose.Cells lub zintegruj bibliote
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, będziesz dobrze przygotowany do wdrożenia pakietu Aspose.Cells for .NET w swoich projektach, co usprawni programową interakcję z plikami programu Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

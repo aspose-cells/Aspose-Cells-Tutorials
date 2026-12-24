@@ -65,10 +65,6 @@ title: Cara menambahkan grafik ke Word dengan Aspose – menyematkan grafik Exce
 url: /id/net/chart-rendering-and-conversion/how-to-add-chart-to-word-with-aspose-embed-excel-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan diagram ke Word dengan Aspose – menyematkan diagram Excel
 
 Jika Anda perlu **menambahkan diagram ke Word** dengan cepat, tutorial ini memberikan solusi lengkap yang siap dijalankan. Anda akan melihat cara menyematkan diagram Excel ke dalam file Word, mengekspor diagram dari Excel ke Word, dan akhirnya **menyimpan dokumen Word berisi diagram** dengan hanya beberapa baris kode C#.
@@ -270,8 +266,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara Menyimpan DOCX dari Excel – Panduan Lengkap Mengekspor Diagram ke Word](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
 - [Membuat Workbook Excel dengan Diagram Pai Menggunakan Aspose.Cells .NET - Panduan Komprehensif](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [Membuat Diagram Bubble di Excel Menggunakan Aspose.Cells .NET&#58; Panduan Langkah demi Langkah](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Hur man lägger till anpassade egenskaper i en Excel‑arbetsbok
 url: /sv/net/document-properties/how-to-add-custom-properties-to-an-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till anpassade egenskaper i en Excel-arbetsbok
 
 Om du behöver **lägga till anpassade egenskaper** i en Excel-arbetsbok, visar den här guiden exakt hur du gör det med Aspose.Cells för .NET. Du kommer också att lära dig hur du lägger till ett projekt‑ID, anger ett granskarnamn och senare **läser anpassade egenskaper** från filen.
@@ -277,8 +273,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Skapa Excel‑arbetsbok – Lägg till anpassade egenskaper och spara som XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Hur man får åtkomst till anpassade dokumentegenskaper i Excel med Aspose.Cells för .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Behärska Excel‑anpassade egenskaper med Aspose.Cells .NET för förbättrad datamanagement](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

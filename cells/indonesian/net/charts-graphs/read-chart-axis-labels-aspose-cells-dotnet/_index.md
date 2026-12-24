@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membaca Label Sumbu Bagan Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -164,11 +157,3 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami fitur-fitur Aspose.
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda dengan Aspose.Cells hari ini, dan buka potensi manipulasi file Excel di .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

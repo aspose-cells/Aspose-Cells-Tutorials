@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Dosyasının .NET'te Programatik Olarak Uyumluluğunu Belirleyin
 
 ## giriiş
@@ -248,11 +242,3 @@ Kullanabilirsiniz `StringValue` birinin mülkü `Cell` hücrenin içeriğini alm
 
 ### Satır yüksekliği ve genişliğinin ötesinde hücre biçimlendirmesini özelleştirebilir miyim?  
 Kesinlikle! Aspose.Cells kapsamlı hücre biçimlendirmesine izin verir. Yazı tipi stillerini, renkleri, kenarlıkları, sayı biçimlerini ve çok daha fazlasını şu şekilde değiştirebilirsiniz: `Style` sınıf.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

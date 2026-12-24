@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nagyítási tényező alkalmazása a munkalapra
 
 ## Bevezetés
@@ -137,13 +131,3 @@ Bár használhatsz egy ingyenes próbaverziót, a folyamatos professzionális ha
 
 ### Hol találok további támogatást?  
 Támogatást találhatsz az Aspose fórumon [itt](https://forum.aspose.com/c/cells/9).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

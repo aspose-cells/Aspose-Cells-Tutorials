@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här anger du ett jobbnamn när du skriver ut Excel-filer med Aspose.Cells för .NET
 
 ## Introduktion
@@ -167,11 +160,3 @@ A5: Överväg att läsa och skriva ut i segment eller använda minneseffektiva d
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att behärska dessa tekniker kommer du att vara väl rustad för att hantera komplexa utskriftsuppgifter i dina .NET-applikationer med hjälp av Aspose.Cells. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

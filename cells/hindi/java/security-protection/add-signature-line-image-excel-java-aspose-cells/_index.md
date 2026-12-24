@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा और Aspose.Cells का उपयोग करके Excel में किसी छवि में हस्ताक्षर रेखा कैसे जोड़ें
 
 ## परिचय
@@ -175,12 +168,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 - **दस्तावेज़ीकरण:** विस्तृत मार्गदर्शिका यहां देखें [एस्पोज संदर्भ](https://reference.aspose.com/cells/java/).
 - **डाउनलोड लाइब्रेरी:** नवीनतम संस्करण तक पहुंचें [विज्ञप्ति पृष्ठ](https://releases.aspose.com/cells/java/).
 - **क्रय लाइसेंस:** मिलने जाना [एस्पोज सेल खरीदें](https://purchase.aspose.com/buy) अपना स्थायी लाइसेंस प्राप्त करने के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

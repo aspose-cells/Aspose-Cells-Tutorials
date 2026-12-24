@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwijder de beveiliging van een eenvoudig beveiligd werkblad met Aspose.Cells
 
 ## Invoering
@@ -82,12 +76,3 @@ Nee, Aspose.Cells werkt onafhankelijk van Microsoft Excel. Het is dus niet nodig
 Ja, dat kan. Aspose.Cells ondersteunt meerdere formaten, waaronder `XLSX`. Wijzig gewoon het opslagformaat in de `Save` methode.
 ### Is Aspose.Cells beschikbaar voor andere platforms dan .NET?
 Ja, Aspose.Cells heeft versies voor Java en andere platforms, waardoor vergelijkbare functionaliteit in verschillende programmeeromgevingen mogelijk is.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

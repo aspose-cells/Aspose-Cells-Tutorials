@@ -30,10 +30,6 @@ title: Save Excel as HTML – Full Guide to Exporting and Converting Excel Files
 url: /net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-full-guide-to-exporting-and-converting-ex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Excel as HTML – Complete C# Export Tutorial
 
 Ever tried to **save Excel as HTML** and ended up with a garbled page full of inline styles? You’re not alone. In many projects—think reporting dashboards or web‑based data viewers—being able to **export Excel to HTML** is a daily pain point. The good news? With a few lines of C# and the right library you can **convert Excel to HTML** cleanly, preserving layout, frozen panes, and even formulas.
@@ -236,17 +232,10 @@ What’s next? Try exporting multiple worksheets into a single HTML file, or exp
 
 Feel free to drop a comment if you hit any snags, or share your own tweaks. Happy coding, and enjoy turning those spreadsheets into sleek web pages!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Export Excel to HTML Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

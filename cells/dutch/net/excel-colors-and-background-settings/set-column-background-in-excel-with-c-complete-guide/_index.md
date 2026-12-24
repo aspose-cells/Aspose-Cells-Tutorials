@@ -54,10 +54,6 @@ title: Kolomachtergrond instellen in Excel met C# – Complete gids
 url: /nl/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel kolomachtergrond in Excel met C# – Complete gids
 
 Heb je ooit moeten **set column background** in een Excel-werkblad vanuit C# maar wist je niet waar te beginnen? Je bent niet de enige—veel ontwikkelaars lopen tegen dit probleem aan wanneer ze voor het eerst spreadsheets programmatisch proberen te stylen. Het goede nieuws? Met slechts een paar regels code kun je **style specific column**, de **background color excel column** wijzigen, en zelfs **import datatable excel** in één soepele bewerking.
@@ -272,8 +268,3 @@ Voel je vrij om de kleuren aan te passen, de stijl‑array uit te breiden, of je
 - [Hoe stel je de kolombreedte in Excel in pixels in met Aspose.Cells .NET | Gids voor ontwikkelaars](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
 - [Hoe stel je kolombreedte in Excel in met Aspose.Cells voor .NET - Een complete gids](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
 - [Stel kolombreedtes in Excel in pixels in met Aspose.Cells voor .NET | Stapsgewijze gids](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

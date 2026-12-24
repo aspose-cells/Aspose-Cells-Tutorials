@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabeller och listor
 
 ## Introduktion
@@ -62,23 +58,9 @@ Lär dig ta bort rader i en Excel-tabell och byta namn på den med Aspose.Cells 
 ### [Hur du tar bort en tabell i Excel med C# – steg‑för‑steg‑guide](./how-to-delete-table-from-excel-using-c-step-by-step-guide/)
 Lär dig hur du tar bort en tabell i Excel med C# i denna detaljerade steg‑för‑steg‑guide.
 
-
-
-
-
-
-
-
 ### [Ta bort tabellrubrik i Aspose.Cells – komplett guide](./remove-table-header-in-aspose-cells-complete-guide/)
 Lär dig hur du tar bort rubriker från tabeller i Excel med Aspose.Cells för .NET i denna steg‑för‑steg‑guide.
 ### [Byt namn på tabell i Excel med C# – Steg‑för‑steg‑guide](./how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 Lär dig hur du byter namn på en tabell i Excel med C# i denna detaljerade steg‑för‑steg‑guide.
 ### [Radera flera rader i Word – Komplett guide för att ta bort tabellrader](./delete-multiple-rows-word-complete-guide-to-removing-table-r/)
 Lär dig hur du enkelt tar bort flera rader i en Word‑tabell med Aspose.Words för .NET i denna steg‑för‑steg‑guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

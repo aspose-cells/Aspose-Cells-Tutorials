@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट में पेजों पर फ़िट विकल्प लागू करें
 
 ## परिचय
@@ -86,12 +80,3 @@ The [प्रलेखन](https://reference.aspose.com/cells/net/) पुस�
 बिल्कुल! आप खरीद विकल्प पा सकते हैं [यहाँ](https://purchase.aspose.com/buy).
 ### यदि मुझे Aspose.Cells का उपयोग करते समय कोई समस्या आती है तो मुझे क्या करना चाहिए?
 यदि आपको सहायता की आवश्यकता है, तो आप अपने प्रश्न Aspose पर पोस्ट कर सकते हैं [सहयता मंच](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

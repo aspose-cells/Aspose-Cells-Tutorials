@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ochrana specifických sloupců v pracovním listu pomocí Aspose.Cells
 
 ## Zavedení
@@ -109,12 +103,3 @@ Ano, ochranu jednotlivých buněk můžete aplikovat úpravou stylu buňky a nas
 Ano, můžete procházet rozsah buněk nebo sloupců a odemknout je podobně, jako jsme odemkli všechny sloupce v listu.
 ### Mohu použít různá nastavení ochrany pro různé sloupce?
 Ano, na různé sloupce nebo buňky můžete použít různá nastavení ochrany pomocí kombinace stylů a příznaků ochrany.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Hogyan állítsuk be a nyomtatási területet Excelben, és exportáljuk 
 url: /hu/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan állítsuk be a nyomtatási területet Excelben, és exportáljuk PowerPointba
 
 Ha a **set print area excel** funkciót kell alkalmaznia, mielőtt a adatokat egy diavetítésben megosztaná, ez a bemutató pontosan megmutatja, hogyan teheti meg. Megtanulja, hogyan konfigurálja a nyomtatási területet, majd **export excel to pptx**-t hajtson végre úgy, hogy a szövegdobozok szerkeszthetőek maradnak, így a kapott PowerPoint készen áll a további szerkesztésre.
@@ -170,8 +166,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan állítsunk be nyomtatási területet Excelben az Aspose.Cells for .NET használatával](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Nyomtatási terület beállítása Excelben – Aspose Cells .NET](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Nyomtatási terület beállítása Excelben – Aspose Cells .NET](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

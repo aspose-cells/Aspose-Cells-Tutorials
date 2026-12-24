@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使って Java でピボットテーブルをマスターする
 **Aspose.Cells for Java を使用してピボット テーブルを作成および変更する**
 
@@ -172,11 +165,3 @@ workbook.save(outDir + "ConsolidationFunctions_out.xlsx");
 - **ダウンロード：** [Aspose Cells リリース](https://releases.aspose.com/cells/java/)
 - **購入と試用:** [Aspose 購入と無料トライアル](https://purchase.aspose.com/buy)
 - **一時ライセンス:** [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

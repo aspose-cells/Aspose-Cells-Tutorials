@@ -7,12 +7,6 @@ weight: 11
 url: /net/working-with-fonts-in-spreadsheets/set-default-font-for-pdf-save-options/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Default Font for PDF Save Options
 
 ## Introduction
@@ -110,11 +104,3 @@ Absolutely! Aspose.Cells allows you to convert Excel files to various formats, i
 Aspose.Cells is a commercial product, but you can try it out for free with a limited trial version. For full functionality, you’ll need to purchase a license.
 ### Where can I find support for Aspose.Cells?
 You can find support for Aspose.Cells by visiting the [Aspose forum](https://forum.aspose.com/c/cells/9), where you can ask questions and share insights with other users and developers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

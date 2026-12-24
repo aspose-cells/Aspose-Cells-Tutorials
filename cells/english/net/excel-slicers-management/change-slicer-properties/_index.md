@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-slicers-management/change-slicer-properties/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change Slicer Properties in Aspose.Cells .NET
 
 ## Introduction
@@ -167,11 +161,3 @@ Absolutely! You can reach out on the [support forum](https://forum.aspose.com/c/
 
 ### Can I use Aspose.Cells to create charts too?
 Yes! Aspose.Cells has extensive features for creating and manipulating charts, in addition to slicers and data tables.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

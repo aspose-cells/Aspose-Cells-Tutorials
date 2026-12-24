@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 为已签名的 Excel 文件添加数字签名
 
 ## 介绍
@@ -111,12 +105,3 @@ Console.WriteLine("AddDigitalSignatureToAnAlreadySignedExcelFile executed succes
 如果您尝试将数字签名添加到尚未签名的文档中，它将正常工作，但原始签名将不存在。
 ### 在哪里可以找到有关 Aspose.Cells 的更多信息？
 您可以检查 [Aspose.Cells 文档](https://reference.aspose.com/cells/net/) 以获取详细指南和 API 参考。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

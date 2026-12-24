@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Excel Hücreleri Nasıl Oluşturulur ve Biçimlendirilir
 
 ## giriiş
@@ -216,11 +209,3 @@ A5: Dosya yolunuzun doğru olduğundan ve dizin için yazma izinlerinizin olduğ
 - **Ücretsiz Deneme**: [Ücretsiz Sürümü Deneyin](https://releases.aspose.com/cells/java/)
 - **Geçici Lisans**: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

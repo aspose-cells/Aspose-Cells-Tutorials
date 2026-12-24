@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ingebouwde getalnotaties in Excel programmatisch gebruiken
 
 ## Invoering
@@ -124,12 +118,3 @@ Absoluut! Je kunt stijlen toepassen op hele rijen of kolommen met behulp van de 
 Je kunt de `Range` object om meerdere cellen te selecteren en stijlen op alle cellen tegelijk toe te passen.
 ### Moet ik Microsoft Excel geïnstalleerd hebben om Aspose.Cells te kunnen gebruiken?
 Nee, Aspose.Cells werkt onafhankelijk van Microsoft Excel. U hoeft Excel dus niet op uw computer te hebben geïnstalleerd.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

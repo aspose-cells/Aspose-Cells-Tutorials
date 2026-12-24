@@ -23,10 +23,6 @@ title: 마크다운을 엑셀로 변환 – 완전 C# 가이드
 url: /ko/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 마크다운을 Excel로 변환 – 완전 C# 가이드
 
 마크다운을 **Excel로 변환**하고 싶지만 어디서 시작해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 보고 파이프라인에서 팀은 마크다운 테이블 형태의 데이터를 받아 스프레드시트에 수동으로 붙여넣어야 하는데, 이는 번거롭고 오류가 발생하기 쉽습니다.  
@@ -219,8 +215,3 @@ class Program
 - `importOptions.PreserveFormatting` 을 활용해 글꼴·색상 등 스타일링 옵션 실험.  
 
 **마크다운 가져오기**에 대한 추가 질문이 있거나 큰 이미지 처리에 도움이 필요하면 아래 댓글을 남기거나 Aspose.Cells 문서를 참고하세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

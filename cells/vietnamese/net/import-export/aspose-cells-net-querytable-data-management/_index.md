@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells .NET: Đọc và ghi dữ liệu bảng với QueryTable DataSource
 
 ## Giới thiệu
@@ -173,11 +166,3 @@ Hãy cân nhắc khám phá thêm các tính năng của Aspose.Cells, chẳng h
 - [Hỗ trợ cộng đồng](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ có thể tận dụng toàn bộ sức mạnh của Aspose.Cells cho .NET trong việc quản lý các tệp Excel với nguồn dữ liệu truy vấn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

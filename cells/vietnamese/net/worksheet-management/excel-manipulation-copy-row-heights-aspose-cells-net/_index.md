@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác Excel: Sao chép chiều cao hàng bằng Aspose.Cells cho .NET
 
 Excel là một công cụ mạnh mẽ được các chuyên gia trên toàn thế giới sử dụng để quản lý dữ liệu hiệu quả. Tuy nhiên, việc duy trì định dạng nhất quán trên nhiều trang tính có thể là một thách thức. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng **Aspose.Cells cho .NET** để sao chép chiều cao hàng một cách liền mạch từ phạm vi này sang phạm vi khác trong Excel, đảm bảo tính đồng nhất và cải thiện quy trình làm việc của bạn.
@@ -198,11 +191,3 @@ Khám phá các tính năng khác của Aspose.Cells để tự động hóa và
 - **Dùng thử miễn phí và Giấy phép tạm thời**: Đánh giá sản phẩm bằng bản dùng thử miễn phí hoặc giấy phép tạm thời [đây](https://releases.aspose.com/cells/net/).
 
 Hãy bắt đầu hành trình làm chủ Excel ngay hôm nay bằng cách tận dụng sức mạnh của Aspose.Cells dành cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

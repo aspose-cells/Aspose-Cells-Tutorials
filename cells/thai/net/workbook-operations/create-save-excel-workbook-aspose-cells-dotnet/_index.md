@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างและบันทึกเวิร์กบุ๊ก Excel โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -172,11 +165,3 @@ A5: เยี่ยมชมเอกสารอย่างเป็นทา�
 - **สนับสนุน**:เข้าร่วมการสนทนาบน [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) เพื่อการสนับสนุนชุมชน 
 
 เริ่มต้นการเดินทางของคุณในการสร้างโซลูชัน Excel แบบไดนามิกโดยใช้ Aspose.Cells สำหรับ .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

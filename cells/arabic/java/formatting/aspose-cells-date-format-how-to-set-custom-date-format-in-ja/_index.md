@@ -61,10 +61,6 @@ title: 'تنسيق التاريخ في Aspose Cells: كيفية تعيين تن�
 url: /ar/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل Aspose Cells لتنسيق التاريخ – دليل Java كامل
 
 هل تساءلت يومًا كيف تضبط تنسيق تاريخ مخصص في Aspose Cells for Java؟ لست الوحيد. سواء كنت تُنشئ تقارير لعميل ياباني أو تحتاج فقط إلى نمط تاريخ موحد عبر كامل دفتر العمل، فإن إتقان **aspose cells date format** أمر أساسي.
@@ -317,8 +313,3 @@ public class AsposeCellsDateFormatDemo {
 - [تحويل Excel إلى PDF بكفاءة مع تنسيقات تاريخ مخصصة باستخدام Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
 - [إتقان عرض البيانات في Excel: تنسيق الأرقام وتواريخ مخصصة باستخدام Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [كيفية إنشاء وتنسيق خلايا Excel باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

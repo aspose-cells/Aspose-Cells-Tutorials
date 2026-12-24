@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meistern Sie die Excel-Zellenformatierung in Java mit Aspose.Cells
 
 ## Einführung
@@ -170,12 +163,3 @@ Weitere Informationen und Ressourcen finden Sie unter:
 - **Support-Forum:** https://forum.aspose.com/c/cells/9
 
 Dieses Tutorial soll Ihnen den Einstieg in die Excel-Zellenformatierung in Java mit Aspose.Cells erleichtern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

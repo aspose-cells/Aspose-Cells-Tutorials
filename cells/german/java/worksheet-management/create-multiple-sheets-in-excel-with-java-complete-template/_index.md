@@ -33,10 +33,6 @@ title: Mehrere Arbeitsblätter in Excel mit Java erstellen – Vollständiger vo
 url: /de/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mehrere Arbeitsblätter in Excel mit Java erstellen – Vollständige vorlagenbasierte Anleitung
 
 Haben Sie schon einmal **mehrere Arbeitsblätter** in einer Excel‑Arbeitsmappe aus einer Java‑Anwendung erstellen müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein. Egal, ob Sie eine Reporting‑Engine, ein Daten‑Export‑Utility bauen oder einfach nur eine lästige Tabellenkalkulationsaufgabe automatisieren wollen – das Beherrschen des *Exportierens von Daten in Arbeitsblätter* kann Ihnen Stunden manueller Arbeit ersparen.
@@ -276,14 +272,8 @@ Wenn Sie auf Probleme stoßen, hinterlassen Sie einen Kommentar unten oder stöb
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Export Excel Sheets to Images Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

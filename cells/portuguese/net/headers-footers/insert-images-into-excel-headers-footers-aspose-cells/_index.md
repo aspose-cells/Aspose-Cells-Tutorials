@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como inserir imagens em cabeçalhos e rodapés usando Aspose.Cells .NET
 
 ## Introdução
@@ -183,11 +176,3 @@ Os próximos passos incluem experimentar diferentes configurações de cabeçalh
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Este guia completo deve fornecer a você o conhecimento necessário para usar o Aspose.Cells para .NET com confiança em seus projetos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

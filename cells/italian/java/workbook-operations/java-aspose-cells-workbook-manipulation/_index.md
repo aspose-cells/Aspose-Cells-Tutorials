@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la manipolazione delle cartelle di lavoro in Java con Aspose.Cells
 
 ## Introduzione
@@ -190,11 +183,3 @@ Pronti ad approfondire? Provate a implementare queste funzionalità nel vostro p
 - [Forum di supporto della comunità](https://forum.aspose.com/c/cells/9)
 
 Intraprendi il tuo viaggio con Aspose.Cells ed esplora tutto il potenziale dell'automazione di Excel in Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

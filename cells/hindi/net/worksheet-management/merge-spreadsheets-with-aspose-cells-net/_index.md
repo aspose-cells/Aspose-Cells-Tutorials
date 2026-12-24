@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में वर्कशीट्स को कैसे मर्ज करें: एक व्यापक गाइड
 
 ## परिचय
@@ -169,12 +162,3 @@ Console.WriteLine("CombineMultipleWorksheetsSingleWorksheet executed successfull
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 आज ही .NET के लिए Aspose.Cells के साथ अपनी यात्रा शुरू करें और Excel स्वचालन की पूरी क्षमता को अनलॉक करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

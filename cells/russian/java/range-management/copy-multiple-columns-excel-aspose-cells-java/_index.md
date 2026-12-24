@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как скопировать несколько столбцов на листе Excel с помощью Aspose.Cells Java
 ## Введение
 Эффективно переупорядочивайте данные в Excel с помощью Aspose.Cells для Java. Это подробное руководство покажет вам, как автоматизировать копирование нескольких столбцов в пределах листа, экономя время и уменьшая количество ошибок.
@@ -126,11 +119,3 @@ workbook.save(outDir + "CMultipleColumns_out.xlsx");
 - [Бесплатные пробные загрузки](https://releases.aspose.com/cells/java/)
 - [Заявление на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

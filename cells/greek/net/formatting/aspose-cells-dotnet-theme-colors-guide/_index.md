@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Χρώματα θέματος Master Aspose.Cells .NET: Ένας πλήρης οδηγός για στυλ στο Excel
 
 ## Εισαγωγή
@@ -158,12 +151,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Δοκιμάστε να εφαρμόσετε αυτές τις τεχνικές στο επόμενο έργο σας και δείτε τη διαφορά που μπορούν να κάνουν!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

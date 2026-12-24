@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare i report di Excel: aggiungere punte di freccia in Aspose.Cells per Java
 
 ## Introduzione
@@ -218,11 +211,3 @@ A: Accedi ad essi utilizzando `getWorksheets().get(index)` con l'indice desidera
 
 **D: Ci sono considerazioni sulle prestazioni quando si elaborano cartelle di lavoro di grandi dimensioni?**
 R: Sì, ottimizza il codice riducendo al minimo la creazione di oggetti all'interno dei loop e monitora l'utilizzo della memoria per prevenire perdite. Utilizza strutture dati efficienti fornite da Aspose.Cells per prestazioni migliori.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

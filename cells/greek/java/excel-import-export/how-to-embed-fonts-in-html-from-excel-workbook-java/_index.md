@@ -55,10 +55,6 @@ title: Πώς να ενσωματώσετε γραμματοσειρές σε HT
 url: /el/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-workbook-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ενσωματώσετε Γραμματοσειρές σε HTML από Φύλλο Εργασίας Excel – Java
 
 Έχετε αναρωτηθεί **πώς να ενσωματώσετε γραμματοσειρές** σε HTML όταν μετατρέπετε ένα φύλλο εργασίας Excel με Java; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν το παραγόμενο HTML επιστρέφει σε γενικές γραμματοσειρές, σπάζοντας το σχεδιασμό που δημιουργήθηκε με προσοχή στο Excel.  
@@ -197,8 +193,6 @@ Workbook workbook = new Workbook("YOUR_DIRECTORY/fonts.xlsx", loadOptions);
 
 Παρακάτω βρίσκεται μια πλήρης, αυτόνομη κλάση Java που μπορείτε να μεταγλωττίσετε και να εκτελέσετε. Δείχνει **πώς να ενσωματώσετε γραμματοσειρές**, **enable font embedding**, **embed fonts html**, **convert workbook html**, και **load excel workbook java**—όλα σε ένα σημείο.
 
-
-
 ## Τι Θα Μάθετε Στη Σύντομη Μελλοντική Σας
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε πρόσθετες δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
@@ -206,8 +200,3 @@ Workbook workbook = new Workbook("YOUR_DIRECTORY/fonts.xlsx", loadOptions);
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convert Excel to HTML Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

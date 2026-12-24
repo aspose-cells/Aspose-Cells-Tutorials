@@ -36,10 +36,6 @@ title: Convertir le jeu de données en Excel et remplir un modèle Excel
 url: /fr/net/templates-reporting/convert-dataset-to-excel-and-populate-an-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir un DataSet en Excel et remplir un modèle Excel
 
 Si vous devez **convertir un DataSet en Excel** et remplir automatiquement un classeur existant, ce guide vous montre comment le faire avec Aspose.Cells pour .NET. Vous apprendrez comment **charger un modèle Excel**, remplacer les smart markers par des données, et **générer un Excel à partir du modèle** en quelques lignes de code seulement.
@@ -206,17 +202,10 @@ En maîtrisant **convertir un DataSet en Excel**, **remplir un modèle Excel**, 
 
 ---
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Ajouter un commentaire Excel – Comment remplir un modèle Excel avec des Smart Markers](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Comment charger un modèle et créer un rapport Excel avec SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
 - [Tutoriels sur les modèles Excel et le reporting pour Aspose.Cells Java](/cells/english/java/templates-reporting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

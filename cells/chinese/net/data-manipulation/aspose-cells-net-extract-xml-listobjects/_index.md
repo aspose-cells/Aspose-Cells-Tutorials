@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 从 Excel ListObjects 中提取 XML 路径
 
 ## 介绍
@@ -157,12 +150,3 @@ Console.WriteLine(url);
 - **支持论坛**： [Aspose 支持社区](https://forum.aspose.com/c/cells/9)
 
 踏上 Aspose.Cells 之旅，高效简化您的数据管理任务！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

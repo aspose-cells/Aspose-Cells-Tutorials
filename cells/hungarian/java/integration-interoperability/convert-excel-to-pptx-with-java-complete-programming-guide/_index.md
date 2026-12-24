@@ -46,10 +46,6 @@ title: Excel konvertálása PPTX-re Java-val – Teljes programozási útmutató
 url: /hu/java/integration-interoperability/convert-excel-to-pptx-with-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel konvertálása PPTX-re Java-val – Teljes programozási útmutató
 
 Valaha szükséged volt **Excel konvertálására PPTX-re**, de nem tudtad, melyik könyvtár tudja ezt megoldani anélkül, hogy tucatnyi megoldásra lenne szükség? Nem vagy egyedül. Sok vállalati projektben felmerül a **munkafüzet mentése PowerPointként**, amikor a jelentési műszerfalakat Excel‑t nem használó felhasználókkal kell megosztani.  
@@ -226,8 +222,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan konvertáljunk Excel diagramokat SVG-re Aspose.Cells Java-val](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [Hogyan hozzunk létre és konfiguráljunk szövegdobozokat Excelben Aspose.Cells Java-val a jobb adatmegjelenítéshez](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
 - [Hogyan hozzunk létre és mentsünk egy Excel munkafüzetet SVG-ként Aspose.Cells for Java használatával](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

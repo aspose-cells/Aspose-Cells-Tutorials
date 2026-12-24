@@ -48,10 +48,6 @@ title: Maak een Excel-werkmap met C# – Complete gids voor het gebruik van EXPA
 url: /nl/net/excel-workbook/create-excel-workbook-with-c-complete-guide-to-using-expand/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkmap maken met C# – Complete gids voor het gebruik van EXPAND
 
 Heb je je ooit afgevraagd hoe je **create excel workbook** vanaf nul kunt maken met C#? In deze tutorial laten we je precies dat zien, plus **how to use expand** om een **dynamic array formula** te bouwen. We behandelen ook de stappen voor **write excel file** en **add sample data**, zodat je het resultaat meteen kunt zien.  
@@ -193,14 +189,8 @@ Voel je vrij om de rij‑/kolomtellingen aan te passen, de bron van de voorbeeld
 
 Heb je vragen of wil je een cool use‑case delen? Laat een reactie achter hieronder, en happy coding!
 
-
 ## Related Tutorials
 
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

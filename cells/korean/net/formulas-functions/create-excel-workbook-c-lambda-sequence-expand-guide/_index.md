@@ -22,10 +22,6 @@ title: C#로 Excel 워크북 만들기 – Lambda, SEQUENCE 및 EXPAND 가이드
 url: /ko/net/formulas-functions/create-excel-workbook-c-lambda-sequence-expand-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook C# – Lambda, SEQUENCE & EXPAND Guide
 
 자동 보고서를 위해 **create Excel workbook C#** 가 필요했지만 어떤 API 호출을 사용해야 할지 몰랐던 적이 있나요? 처음으로 프로그래밍 방식 Excel 생성을 시도하는 개발자들은 같은 벽에 부딪히곤 합니다. 이 가이드에서는 새로운 **SEQUENCE function Excel**부터 강력한 **LAMBDA function Excel**, 그리고 **expand array Excel** 결과까지 모두 다루는 완전 실행 가능한 예제를 보여드립니다.  
@@ -204,8 +200,3 @@ Workbook saved to: C:\Users\YourName\Desktop\NewFunctions.xlsx
 
 - **Saving to a stream instead of a file?**  
   `work
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

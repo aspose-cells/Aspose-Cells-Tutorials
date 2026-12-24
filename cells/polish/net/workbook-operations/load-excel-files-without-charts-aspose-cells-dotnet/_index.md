@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektywne ładowanie plików Excel bez wykresów za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -179,11 +172,3 @@ Gotowy, aby rozpocząć optymalizację przetwarzania w programie Excel? Spróbuj
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose.Cells .NET](https://reference.aspose.com/cells/net/).
 - **Pobierz Aspose.Cells**:Pobierz najnowszą wersję z [Strona wydań](https://releases.aspose.com/cells/net/).
 - **Kup licencję**:Kup licencję na pełny dostęp do [Strona zakupów Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

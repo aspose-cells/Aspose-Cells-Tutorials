@@ -27,10 +27,6 @@ title: 'تحديث خلية إكسل باستخدام بايثون: دليل ك�
 url: /ar/python/import-and-export/python-update-excel-cell-full-guide-with-left-shift-bits/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديث خلية Excel باستخدام Python – دليل خطوة بخطوة كامل
 
 هل احتجت يوماً إلى **python update excel cell** القيم من سكريبت لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك. سواءً كنت تبني خط أنابيب بيانات أو تقوم بأتمتة تقرير صغير، فإن القدرة على الكتابة إلى Excel وتشغيل صيغة **left shift bits excel** يمكن أن توفر عليك الكثير من العمل اليدوي.
@@ -227,8 +223,3 @@ if os.path.exists(tmp_file):
 - [كيفية الوصول إلى خلية Excel بالاسم باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [تحويل مرجع خلية Excel باستخدام Aspose.Cells .NET: دليل شامل](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
 - [إتقان معالجة خلايا دفتر العمل باستخدام Aspose.Cells في Java: دليل كامل لأتمتة Excel](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

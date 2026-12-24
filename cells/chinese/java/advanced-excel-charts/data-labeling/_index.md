@@ -62,12 +62,6 @@ url: /zh/java/advanced-excel-charts/data-labeling/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for Java 从 Excel 工作簿创建 PDF 并添加标签
 
 在本教程中，您将学习如何使用 Aspose.Cells for Java 以编程方式 **从 Excel 创建 PDF** 文件。我们将演示如何创建新的 Excel 工作簿、添加标题行、为列添加标签、插入图像，最后将工作表导出为 PDF 文档。正确的标签将原始数字转化为有意义的信息，使您的电子表格更易于阅读、分析，并与利益相关者共享。
@@ -247,12 +241,3 @@ workbook.save("labeled_data.pdf");
 - [创建并访问 Excel 工作表，使用 Aspose.Cells for Java 添加 PDF 书签](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 将 Excel 工作簿创建并保存为 SVG](/cells/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [使用 Aspose.Cells 保存 Excel 文件（Java）——掌握工作簿自动化](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Áp dụng chỉ số dưới trong Excel bằng Aspose.Cells cho Java
 
 Trong thế giới dữ liệu ngày nay, việc trình bày thông tin một cách rõ ràng và chính xác là rất quan trọng. Một thách thức phổ biến mà các nhà phát triển phải đối mặt khi tự động hóa các tác vụ Excel là áp dụng định dạng văn bản đặc biệt như chỉ số dưới hoặc chỉ số trên trong các ô theo chương trình. Hướng dẫn toàn diện này sẽ chỉ cho bạn cách sử dụng thư viện Aspose.Cells trong Java để áp dụng định dạng chỉ số dưới một cách dễ dàng.
@@ -148,11 +141,3 @@ Các bước tiếp theo bao gồm khám phá các tùy chọn định dạng v�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy thử nghiệm Aspose.Cells for Java để mở khóa các khả năng tự động hóa Excel mạnh mẽ và đừng ngần ngại khám phá tài liệu toàn diện của nó để biết thêm thông tin chi tiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

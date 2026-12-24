@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ระบุผู้เขียนขณะเขียนการปกป้องสมุดงานโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -85,12 +79,3 @@ Aspose.Cells เป็นไลบรารี .NET อันทรงพลั�
 ใช่ Aspose.Cells เข้ากันได้กับแอปพลิเคชัน .NET ต่าง ๆ รวมถึงเดสก์ท็อป เว็บ และโปรเจ็กต์ที่เน้นบริการ
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.Cells ได้จากที่ใด
 เอกสารประกอบที่ครอบคลุมสามารถดูได้ที่ [คู่มืออ้างอิง Aspose.Cells](https://reference-aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

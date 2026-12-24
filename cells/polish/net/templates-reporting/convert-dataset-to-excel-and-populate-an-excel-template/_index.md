@@ -37,10 +37,6 @@ title: Konwertuj zestaw danych do Excela i wypełnij szablon Excela
 url: /pl/net/templates-reporting/convert-dataset-to-excel-and-populate-an-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie zestawu danych do Excela i wypełnianie szablonu Excel
 
 Jeśli potrzebujesz **konwertować zestaw danych do Excela** i automatycznie wypełnić istniejący skoroszyt, ten przewodnik pokaże Ci, jak zrobić to przy użyciu Aspose.Cells for .NET. Nauczysz się **ładować szablon Excela**, zastępować inteligentne znaczniki danymi oraz **generować Excel z szablonu** w zaledwie kilku linijkach kodu.
@@ -214,8 +210,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Dodaj komentarz Excel – Jak wypełnić szablon Excel przy użyciu Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Jak załadować szablon i utworzyć raport Excel z SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
 - [Samouczki szablonów Excel i raportowania dla Aspose.Cells Java](/cells/english/java/templates-reporting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

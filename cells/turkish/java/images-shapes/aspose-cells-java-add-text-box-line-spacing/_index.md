@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java Kullanarak Excel'de Metin Kutusu Ekleme ve Satır Aralığını Ayarlama
 
 ## giriiş
@@ -280,12 +273,3 @@ Aspose.Cells for Java kullanarak bir Excel çalışma kitabına metin kutusu ekl
 - "Excel'de Satır Aralığını Ayarla"
 - "Stillendirilmiş Metinli Excel Çalışma Kitabı"
 - "Java ve Aspose.Cells"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

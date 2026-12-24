@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come modificare i dati di origine della tabella pivot utilizzando Aspose.Cells per .NET
 
 Nell'attuale mondo basato sui dati, la gestione e l'aggiornamento dei file Excel a livello di programmazione possono far risparmiare innumerevoli ore che altrimenti verrebbero spese in aggiornamenti manuali. Questo tutorial vi guiderà nella modifica dei dati di origine in una tabella pivot utilizzando la libreria Aspose.Cells per .NET, un potente strumento per l'automazione delle attività di Excel.
@@ -191,12 +184,3 @@ R: Convalida i nuovi dati prima di applicarli, assicurandoti che nessuna modific
 - **Prova gratuita**: [Inizia con una prova gratuita](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea**: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

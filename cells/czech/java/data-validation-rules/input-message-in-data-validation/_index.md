@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vstupní zpráva při ověření dat
-
 
 ## Úvod do validace dat
 
@@ -151,11 +144,3 @@ Ano, v Aspose.Cells pro Javu můžete nastavit různé chybové zprávy pro růz
 ### Kde najdu více informací o Aspose.Cells pro Javu?
 
 Více informací o Aspose.Cells pro Javu a jeho funkcích naleznete v dokumentaci na adrese [zde](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai Autofilter trong Aspose.Cells cho Java: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -200,12 +193,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách khai
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Với những tài nguyên này, bạn đã được trang bị đầy đủ để tiếp tục hành trình với Aspose.Cells for Java và khai thác hết tiềm năng của nó. Chúc bạn lập trình vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

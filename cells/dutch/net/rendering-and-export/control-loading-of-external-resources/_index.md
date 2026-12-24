@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheer externe bronnen in Excel naar PDF in Aspose.Cells
 
 ## Invoering
@@ -115,11 +109,3 @@ Ja! U kunt een gratis proefperiode krijgen door naar de [Gratis proefpagina](htt
 Voor alle ondersteuningsgerelateerde vragen kunt u terecht op de [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
 ### Hoe kan ik een tijdelijke licentie voor Aspose.Cells verkrijgen?  
 U kunt een tijdelijke vergunning aanvragen [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

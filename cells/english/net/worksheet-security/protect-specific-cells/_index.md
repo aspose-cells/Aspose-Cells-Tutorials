@@ -7,12 +7,6 @@ weight: 14
 url: /net/worksheet-security/protect-specific-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protect Specific Cells in Worksheet using Aspose.Cells
 
 ## Introduction
@@ -106,11 +100,3 @@ Yes, Aspose.Cells allows you to lock entire rows or columns by modifying the `Is
 To unprotect a worksheet, use the `Unprotect()` method, optionally providing the password if one was set during protection.
 ### Can I use Aspose.Cells for other Excel manipulations, such as adding formulas or charts?
 Absolutely! Aspose.Cells is a robust library that allows you to perform a wide range of Excel operations, including adding formulas, creating charts, and much more.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

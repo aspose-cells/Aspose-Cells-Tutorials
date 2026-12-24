@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कार्यपुस्तिका लोड करते समय परिभाषित नामों को फ़िल्टर करें
 
 ## परिचय
@@ -115,11 +109,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 
 ### मैं और अधिक उदाहरण और दस्तावेज कहां पा सकता हूं?
 आप Aspose.Cells संदर्भ पृष्ठ पर व्यापक दस्तावेज़ीकरण और अधिक उदाहरण पा सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

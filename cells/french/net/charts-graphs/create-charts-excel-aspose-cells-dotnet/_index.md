@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer des graphiques dans Excel avec Aspose.Cells pour .NET : Guide du développeur
 
 ## Introduction
@@ -236,11 +229,3 @@ Mettez en œuvre ces techniques dans votre prochain projet et voyez comment elle
    - Oui, il prend en charge une large gamme de types de graphiques, notamment les graphiques à colonnes, les graphiques linéaires, les graphiques à secteurs, etc.
 4. **Quels langages de programmation peuvent être utilisés avec Aspose.Cells ?**
    - Il prend principalement en charge C# et VB.NET, mais propose également des API pour Java, Python et d'autres langages.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

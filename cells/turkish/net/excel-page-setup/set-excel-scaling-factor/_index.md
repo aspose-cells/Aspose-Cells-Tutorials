@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Ölçekleme Faktörünü Ayarla
 
 ## giriiş
@@ -134,11 +128,3 @@ Belgeler bulunabilir [Burada](https://reference.aspose.com/cells/net/).
 
 ### Aspose.Cells için teknik desteği nasıl alabilirim?  
 Yardım için şuraya ulaşabilirsiniz: [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

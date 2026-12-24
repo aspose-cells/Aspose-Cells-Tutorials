@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel で 3D 図形の書式設定を適用する方法
 
 ## 導入
@@ -170,12 +163,3 @@ Java で Aspose.Cells を使用する場合:
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9) 
 
 Aspose.Cells Java のパワーを活用して、Excel データのプレゼンテーションを今すぐ変革しましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

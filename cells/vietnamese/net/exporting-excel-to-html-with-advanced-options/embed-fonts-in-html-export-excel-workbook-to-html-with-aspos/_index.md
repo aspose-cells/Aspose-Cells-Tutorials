@@ -30,10 +30,6 @@ title: Nhúng phông chữ trong HTML – Xuất sổ làm việc Excel sang HTM
 url: /vi/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhúng phông chữ trong HTML – Xuất Workbook Excel sang HTML với Aspose.Cells
 
 Bạn đã bao giờ tự hỏi cách **nhúng phông chữ trong HTML** khi xuất một bảng tính Excel chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi HTML được tạo ra hiển thị phông chữ sans‑serif chung thay vì kiểu dáng gốc của Excel. Tin tốt là gì? Chỉ với vài dòng mã, bạn có thể **lưu workbook dưới dạng HTML** và giữ nguyên mọi phông chữ.
@@ -181,8 +177,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 - [Cách tạo và xuất Excel sang HTML bằng Aspose.Cells Java \| Hướng dẫn thao tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Đặt phông chữ mặc định trong chuyển đổi Excel sang HTML với Aspose.Cells cho .NET \| Hướng dẫn thao tác Workbook](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Cách xuất Excel sang HTML với đường viền lưới bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

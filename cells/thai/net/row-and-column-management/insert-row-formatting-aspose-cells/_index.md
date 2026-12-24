@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกแถวด้วยการจัดรูปแบบใน Aspose.Cells .NET
 
 ## การแนะนำ
@@ -105,12 +99,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 Aspose.Cells รองรับรูปแบบต่างๆ รวมถึง XLSX, CSV และ PDF เป็นต้น
 ### ฉันจะเรียนรู้เพิ่มเติมเกี่ยวกับคุณลักษณะ Aspose.Cells ได้อย่างไร
 คุณสามารถสำรวจคุณสมบัติและฟังก์ชันเพิ่มเติมได้โดยเยี่ยมชม [เอกสารประกอบ](https://reference-aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

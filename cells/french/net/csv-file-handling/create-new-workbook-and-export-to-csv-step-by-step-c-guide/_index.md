@@ -25,10 +25,6 @@ title: Créer un nouveau classeur et exporter en CSV – Guide C# étape par ét
 url: /fr/net/csv-file-handling/create-new-workbook-and-export-to-csv-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouveau classeur et exporter en CSV – Tutoriel complet C#
 
 Vous avez déjà eu besoin de **create new workbook** en C# seulement pour vous demander *how to export CSV* sans perdre de précision ? Vous n'êtes pas le seul. Dans de nombreux projets de pipelines de données, l'étape finale est un fichier CSV propre, et obtenir le bon formatage peut être un casse‑tête.  
@@ -213,8 +209,3 @@ Nous avons couvert tout ce dont vous avez besoin pour **create new workbook**, l
 N'hésitez pas à expérimenter ces idées, et laissez un commentaire si vous rencontrez des problèmes. Bon codage, et que vos exportations CSV conservent toujours le bon nombre de chiffres significatifs ! 
 
 ![Illustration d'un classeur C# enregistré au format CSV – créer un nouveau classeur](/images/create-new-workbook-csv.png "illustration créer nouveau classeur")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

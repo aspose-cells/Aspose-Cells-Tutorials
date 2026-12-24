@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabının Kesinti veya İptal Formülü Hesaplaması
 
 ## giriiş
@@ -89,12 +83,3 @@ Hayır, kesinlikle hayır! Aspose.Cells, uygulamanıza sorunsuz bir şekilde ent
 Evet! Bu eğitimde gösterildiği gibi hesaplamaları kesme koşulları da dahil olmak üzere uygulamanızın ihtiyaçlarına göre çeşitli mantık ve hesaplamalar uygulayabilirsiniz.
 ### Aspose.Cells için desteği nereden bulabilirim?
 Aspose forumundan destek alabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Zapisz skoroszyt jako PDF za pomocą Aspose.Cells – Kompletny przewodni
 url: /pl/net/conversion-to-pdf/save-workbook-as-pdf-with-aspose-cells-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz skoroszyt jako pdf – Kompletny przewodnik krok po kroku
 
 Kiedykolwiek potrzebowałeś **save workbook as pdf**, ale nie byłeś pewien, która biblioteka zachowa Twoje liczby nienaruszone? Nie jesteś sam. W wielu projektach musimy przekształcić dane z Excela w elegancki PDF, a zrobienie tego w odpowiedni sposób oszczędza godziny debugowania.  
@@ -240,8 +236,3 @@ Got a twist you’d like to try? Maybe you need to password‑protect the PDF or
 *Happy coding! If you ran into any snags, drop a comment below and we’ll troubleshoot together.*
 
 ![save workbook as pdf screenshot](/images/save-workbook-as-pdf.png){alt="save workbook as pdf example showing the generated PDF file"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

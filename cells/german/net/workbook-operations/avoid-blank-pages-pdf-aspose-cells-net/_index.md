@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So vermeiden Sie leere Seiten in der PDF-Ausgabe mit Aspose.Cells für .NET
 
 ## Einführung
@@ -165,11 +158,3 @@ Ja, Aspose.Cells kann in verschiedene Systeme wie Datenbanken oder Webdienste in
 - **Unterstützung**: [Aspose-Foren](https://forum.aspose.com/c/cells/9)
 
 Versuchen Sie noch heute, die Lösung zu implementieren, und sehen Sie, wie Aspose.Cells Ihre Dokumentverarbeitungsfunktionen verbessern kann!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

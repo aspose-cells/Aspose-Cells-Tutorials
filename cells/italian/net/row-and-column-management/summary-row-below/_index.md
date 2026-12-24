@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea una riga di riepilogo qui sotto con Aspose.Cells per .NET
 
 ## Introduzione
@@ -80,12 +74,3 @@ Assolutamente! Puoi raggruppare tutte le righe che ti servono. Basta regolare i 
 Supporta vari formati tra cui XLSX, XLS, CSV e altri.
 ### Dove posso trovare maggiori informazioni su Aspose.Cells?  
 Puoi visitare il [documentazione](https://reference.aspose.com/cells/net/) per guide dettagliate e riferimenti API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

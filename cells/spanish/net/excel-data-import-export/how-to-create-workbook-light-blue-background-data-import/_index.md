@@ -24,10 +24,6 @@ title: Cómo crear un libro de trabajo – Fondo azul claro, importación de dat
 url: /es/net/excel-data-import-export/how-to-create-workbook-light-blue-background-data-import/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear Workbook – Fondo azul claro, importación de datos
 
 ¿Alguna vez te has preguntado **cómo crear workbook** en C# que se vea un poco más atractivo directamente al abrirlo? Tal vez hayas extraído una `DataTable` de una base de datos y estés cansado de las celdas blancas y sin estilo por defecto. En este tutorial recorreremos la creación de un nuevo workbook, la adición de un fondo azul claro a una columna y la importación de datos con encabezados, todo ello usando el estilo predeterminado que Excel proporciona.
@@ -193,8 +189,3 @@ sheet.Cells.ImportDataTable(dataTable, false, 1, 0); // start at row 2 (index 1)
 ```
 
 ## Ejemplo completo funcionando (All
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

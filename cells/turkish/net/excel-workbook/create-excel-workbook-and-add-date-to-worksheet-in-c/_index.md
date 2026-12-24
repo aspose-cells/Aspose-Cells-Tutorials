@@ -36,10 +36,6 @@ title: Excel çalışma kitabı oluşturun ve C#'ta çalışma sayfasına tarih 
 url: /tr/net/excel-workbook/create-excel-workbook-and-add-date-to-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Excel çalışma kitabı oluşturma ve çalışma sayfasına tarih ekleme
 
 Programlı olarak **create excel workbook** oluşturmanız gerekiyorsa, bu kılavuz **write date to excel** ve **save excel file** işlemlerinin nasıl yapılacağını *.xlsx* çalışma kitabı olarak gösterir. Japon imparatorluk dönemi dizesini ayrıştıran ve elde edilen `DateTime` değerini A1 hücresine kaydeden tam, çalıştırılabilir bir örnek göreceksiniz.
@@ -233,7 +229,6 @@ Artık Aspose.Cells kullanarak C#'ta **create excel workbook**, **write date to 
 
 Buradan itibaren şunları yapabilirsiniz
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olmak için adım adım açıklamalar içeren tam çalışan kod örnekleri sunar.
@@ -241,8 +236,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Excel Çalışma Kitabı Oluştur C# – Yorum Ekle ve XLSX Olarak Kaydet](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [C#'ta Yeni Çalışma Kitabı Oluştur – Formül Ekle ve Excel Dosyasını Kaydet](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Excel Çalışma Kitabı Oluştur – Sütunları Kaydır ve XLSX Olarak Kaydet](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

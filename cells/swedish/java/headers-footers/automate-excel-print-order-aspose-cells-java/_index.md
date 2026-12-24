@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisera utskriftsorder i Excel med Aspose.Cells för Java
 
 ## Introduktion
@@ -179,12 +172,3 @@ Du har lärt dig hur du automatiserar konfigurationen av utskriftsordrar i Excel
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Med dessa resurser är du väl rustad att börja implementera Aspose.Cells i dina Java-projekt. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zmienić identyfikatory arkuszy Excela w .NET przy użyciu Aspose.Cells
 
 Zarządzanie plikami Excel programowo jest kluczowe w dzisiejszych środowiskach zorientowanych na dane. Zmiana identyfikatorów arkuszy Excel może zwiększyć spójność między systemami, co sprawia, że ten samouczek jest niezbędny dla programistów integrujących funkcjonalność Excela z aplikacjami lub automatyzujących raporty. Tutaj przyjrzymy się, jak skutecznie zmieniać identyfikatory arkuszy Excela przy użyciu Aspose.Cells dla .NET.
@@ -138,12 +131,3 @@ Gotowy na kolejny krok? Wdrażaj te techniki w swoich aplikacjach!
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/cells/net/)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś teraz wyposażony, aby zarządzać identyfikatorami arkuszy Excela z pewnością siebie, używając Aspose.Cells dla .NET. Udanego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

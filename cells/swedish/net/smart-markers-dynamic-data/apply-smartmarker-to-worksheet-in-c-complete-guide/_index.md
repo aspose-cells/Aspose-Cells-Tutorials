@@ -43,10 +43,6 @@ title: Använd SmartMarker på kalkylblad i C# – Komplett guide
 url: /sv/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tillämpa SmartMarker på arbetsblad i C# – Komplett guide
 
 Har du någonsin undrat hur du **apply SmartMarker to worksheet** utan att kämpa med lågnivå cellreferenser? Du är inte ensam. I många rapporteringsscenarier har du en master‑detail datamodell och du behöver att kalkylbladet expanderar automatiskt—precis vad SmartMarker utmärker sig i.
@@ -238,8 +234,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Excel‑automatisering i .NET: Använda Aspose.Cells för FileStream‑skapande och bladskydd](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
 - [Hur man delar upp arbetsblads‑paneler i Excel med Aspose.Cells .NET för förbättrad dataanalys](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Generera miniatyrbilder av Excel‑arbetsblad med Aspose.Cells för .NET | Steg‑för‑steg‑guide](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعيين لون الخط في ملفات .NET Excel باستخدام Aspose.Cells
 
 ## مقدمة
@@ -182,11 +175,3 @@ A2: قم بتثبيت Aspose.Cells كحزمة NuGet وقم بتهيئتها دا
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 باستخدام Aspose.Cells لـ .NET، يمكنك تحسين وظائف ومظهر ملفات Excel بشكل ملحوظ. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

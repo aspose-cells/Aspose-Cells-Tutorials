@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してシンプルシートの保護を解除する
 
 ## 導入
@@ -75,12 +69,3 @@ Aspose.Cells は無料試用版を提供していますが、試用期間後に�
 はい、Aspose.Cells は XLS、XLSX など、幅広い Excel 形式をサポートしています。 
 ### Aspose.Cells のサポートはどこで受けられますか?
 サポートについては、 [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

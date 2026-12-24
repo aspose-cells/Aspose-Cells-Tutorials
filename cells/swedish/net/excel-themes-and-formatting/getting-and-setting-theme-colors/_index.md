@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta och ställa in temafärger i Excel
 
 ## Introduktion
@@ -103,11 +97,3 @@ Ja, du kan manipulera temafärgerna för enskilda blad i arbetsboken genom att l
 Ja, om du vill återgå till standardtemafärgerna kan du hämta och återställa dem med samma metoder som GetThemeColor och SetThemeColor.
 ### Kan jag automatisera den här processen för flera arbetsböcker?
 Absolut! Med Aspose.Cells kan du programmatiskt tillämpa temaändringar i flera arbetsböcker i en batchprocess.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

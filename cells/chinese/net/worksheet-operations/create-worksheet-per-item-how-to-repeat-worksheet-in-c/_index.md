@@ -54,10 +54,6 @@ title: 为每个项目创建工作表 – 如何在 C# 中重复工作表
 url: /zh/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 为每个项目创建工作表 – 如何在 C# 中重复工作表
 
 有没有想过在将月份列表导出到 Excel 时，如何**为每个项目创建工作表**？你并不孤单。大多数开发者在尝试为集合中的每个条目复制模板工作表时都会遇到瓶颈，而常规的复制‑粘贴循环很快就会变成维护噩梦。
@@ -240,8 +236,3 @@ foreach (var sheetInfo in data.Sheets)
 - [如何在 Excel 中使用 Aspose.Cells .NET 拆分工作表窗格以增强数据分析](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [如何使用 Aspose.Cells for .NET 创建和样式化 Excel 工作簿（2023 指南）](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
 - [使用 Aspose.Cells for .NET 生成 Excel 工作表缩略图 | 步骤指南](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tích hợp .NET DataTable với Aspose.Cells Smart Markers: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -176,12 +169,3 @@ Hướng dẫn này trình bày cách tạo và điền dữ liệu vào DataTab
 - **Tải về**: [Aspose.Cells phát hành](https://releases.aspose.com/cells/net/)
 - **Mua giấy phép**: [Mua Aspose.Cells](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Nhận bản dùng thử miễn phí](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

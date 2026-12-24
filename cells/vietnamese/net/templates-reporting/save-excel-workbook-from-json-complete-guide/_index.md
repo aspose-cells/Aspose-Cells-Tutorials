@@ -22,10 +22,6 @@ title: Lưu sổ làm việc Excel từ JSON – Hướng dẫn toàn diện
 url: /vi/net/templates-reporting/save-excel-workbook-from-json-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Workbook Excel từ JSON – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **lưu workbook Excel** được tạo dựa trên dữ liệu JSON động chưa? Bạn không phải là người duy nhất. Trong nhiều trường hợp báo cáo, dữ liệu nằm trong một dịch vụ web, nhưng người dùng kinh doanh vẫn muốn có một tệp Excel hoàn chỉnh — với bố cục mẫu và một sheet chi tiết riêng cho mỗi bản ghi.
@@ -227,8 +223,3 @@ Có câu hỏi hoặc muốn chia sẻ biến thể của bạn? Để lại bì
 ![Diagram of the SmartMarker workflow showing JSON → Processor → Numbered Sheets (save excel workbook)](image-placeholder.png){alt="save excel workbook example"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

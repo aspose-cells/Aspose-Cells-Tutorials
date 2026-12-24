@@ -54,10 +54,6 @@ title: C# में फ्रीज़्ड पेन के साथ xlsx क
 url: /hi/net/exporting-excel-to-html-with-advanced-options/how-to-export-xlsx-to-html-with-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to export xlsx to html with frozen panes in C#
 
 यदि आपको मूल फ्रोज़न पेन को बनाए रखते हुए **xlsx को html में एक्सपोर्ट** करना है, तो यह गाइड आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान दिखाता है। आप देखेंगे कि फ्रोज़न पेन को संरक्षित करना क्यों महत्वपूर्ण है, सेव विकल्पों को कैसे कॉन्फ़िगर करें, और परिणामी HTML कैसा दिखता है।
@@ -234,8 +230,3 @@ Export finished. HTML saved to: C:\Exports\frozen.html
 - [C# में फ्रोज़न पेन को संरक्षित करते हुए Excel को HTML में एक्सपोर्ट कैसे करें](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Aspose.Cells for .NET का उपयोग करके ग्रिड लाइनों के साथ Excel को HTML में एक्सपोर्ट कैसे करें](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके Excel को HTML में एक्सपोर्ट: एक पूर्ण गाइड](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

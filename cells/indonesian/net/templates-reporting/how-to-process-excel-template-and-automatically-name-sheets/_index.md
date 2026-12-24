@@ -57,10 +57,6 @@ title: Cara memproses templat Excel dan secara otomatis menamai lembar kerja di 
 url: /id/net/templates-reporting/how-to-process-excel-template-and-automatically-name-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memproses template Excel dan secara otomatis menamai sheet di C#
 
 Jika Anda perlu **memproses template Excel** dalam aplikasi .NET, panduan ini menunjukkan cara yang andal untuk menghasilkan workbook dan **secara otomatis menamai sheet**. Dengan menggunakan `SmartMarkerProcessor` dari GroupDocs.Parser Anda dapat mengikat data ke template, membuat sheet detail secara dinamis, dan menjaga workbook tetap rapi tanpa harus menamai ulang secara manual.
@@ -300,8 +296,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Create Excel from Template – Step‑by‑Step Guide for .NET Developers](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Link Sheets in Excel with SmartMarker – Step‑by‑Step Guide](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

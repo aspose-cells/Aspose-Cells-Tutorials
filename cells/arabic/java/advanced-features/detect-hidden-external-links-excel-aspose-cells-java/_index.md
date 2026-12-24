@@ -13,12 +13,6 @@ url: /ar/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية العثور على الروابط الخارجية المخفية في دفاتر Excel باستخدام Aspose.Cells للغة Java
 
 ## المقدمة
@@ -209,11 +203,3 @@ public class CheckWorkbookContainsHiddenExternalLinks {
 **آخر تحديث:** 2026-05-03  
 **تم الاختبار مع:** Aspose.Cells for Java 25.3  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

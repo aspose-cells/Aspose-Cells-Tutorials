@@ -22,10 +22,6 @@ title: C#에서 템플릿으로 워크북 만들기 – 단계별 가이드
 url: /ko/net/templates-reporting/create-workbook-from-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 템플릿으로 워크북 만들기 – 완전 프로그래밍 가이드
 
 템플릿으로 **create workbook from template** 해야 할 때가 있었지만 어디서 시작해야 할지 몰랐나요? 빈 스프레드시트, 사전 서식이 적용된 인보이스, 혹은 반복해서 사용하고 싶은 데이터 덤프가 있을 수도 있습니다. 이 튜토리얼에서는 기존 템플릿에서 새로운 Excel 파일을 생성하고, Excel 스타일로 범위를 복사하고, 결과를 XLSX 파일로 저장하며, 심지어 PDF로 내보내는 방법을 Aspose.Cells를 사용해 C#으로 단계별로 안내합니다.
@@ -197,8 +193,3 @@ class Program
 - **Streaming large workbooks** (`Workbook.LoadOptions`와 `MemoryOptimization`을 활용해 메모리 사용량 최소화)
 
 이 아이디어들을 자유롭게 실험해 보고, 커뮤니티에 결과를 공유해 주세요. 즐거운 코딩 되시고, 스프레드시트가 언제나 깔끔하게 유지되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

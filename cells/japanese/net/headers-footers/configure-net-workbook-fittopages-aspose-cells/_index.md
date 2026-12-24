@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使用して .NET ワークブックを印刷用に構成および保存する方法: FitToPages ガイド
 
 ## 導入
@@ -179,11 +172,3 @@ A5: Asposeサポートフォーラムは以下からご利用いただけます�
 - **購入**完全なアクセスについては、 [Aspose 購入](https://purchase。aspose.com/buy).
 - **無料トライアルと一時ライセンス**トライアルから始めるか、一時ライセンスをリクエストしてください。 [一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
 - **サポート**ヘルプが必要ですか？コミュニティのディスカッションに参加してください [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

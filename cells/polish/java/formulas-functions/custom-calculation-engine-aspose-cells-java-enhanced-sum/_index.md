@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tytuł: Implementacja niestandardowego silnika obliczeniowego w Aspose.Cells Java: Ulepsz swoją funkcjonalność SUM
 
 ## Wstęp
@@ -219,11 +212,3 @@ W kolejnym kroku rozważ zapoznanie się z bardziej zaawansowanymi funkcjami pak
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Teraz, gdy opanowałeś już implementację niestandardowego silnika obliczeniowego w Aspose.Cells Java, możesz sprawdzić swoje umiejętności i zacząć optymalizować arkusze kalkulacyjne w zupełnie nowy sposób!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

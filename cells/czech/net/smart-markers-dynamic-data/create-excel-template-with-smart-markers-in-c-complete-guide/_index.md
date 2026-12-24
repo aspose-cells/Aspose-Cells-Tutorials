@@ -30,10 +30,6 @@ title: Vytvořte šablonu Excelu se Smart Markery v C# – kompletní průvodce
 url: /cs/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte Excel šablonu se Smart Markery v C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **vytvořit excel šablonu**, která dokáže reagovat na data za běhu? Nejste v tom sami — mnoho vývojářů narazí na problém, když potřebují opakovaně použitelné tabulky, které mění svůj obsah podle vstupních hodnot.
@@ -233,17 +229,10 @@ Nebojte se experimentovat — měňte podmíněnou logiku, napojte skutečno
 
 Šťastné kódování! 🚀
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční kódové příklady s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
 
 - [Excel Automation&#58; Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

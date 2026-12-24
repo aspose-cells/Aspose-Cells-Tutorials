@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép elhelyezése (arányos) Excelben
 
 ## Bevezetés
@@ -111,11 +105,3 @@ Hozzáférhet az átfogó [dokumentáció](https://reference.aspose.com/cells/ne
 Az Aspose.Cells számos formátumot támogat, beleértve a JPEG, PNG, BMP, GIF és TIFF fájlokat.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Bármilyen kérdés esetén látogassa meg a [támogató fórum](https://forum.aspose.com/c/cells/9) ahol felteheted a kérdéseidet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

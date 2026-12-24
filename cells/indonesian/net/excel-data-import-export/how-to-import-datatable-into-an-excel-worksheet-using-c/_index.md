@@ -39,10 +39,6 @@ title: Cara mengimpor DataTable ke lembar kerja Excel menggunakan C#
 url: /id/net/excel-data-import-export/how-to-import-datatable-into-an-excel-worksheet-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengimpor DataTable ke lembar kerja Excel menggunakan C#
 
 Jika Anda perlu **cara mengimpor datatable** ke lembar kerja Excel, panduan ini menunjukkan langkah‑langkah tepat dalam C#. Baik Anda membangun mesin pelaporan atau mengekspor data grid, Anda akan melihat cara mempertahankan header kolom dan gaya sel dengan Aspose.Cells. Solusi ini bekerja dengan .NET 6+ dan hanya memerlukan beberapa baris kode.
@@ -237,17 +233,10 @@ Anda kini memiliki jawaban lengkap dan siap produksi untuk **cara mengimpor data
 
 Siap mengotomatisasi alur kerja pelaporan Anda? Cobalah mengganti `DataTable` contoh dengan kueri basis data nyata, bereksperimen dengan gaya sel khusus, dan integrasikan metode ini ke lapisan layanan yang sudah ada. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to Import Arrays into Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
 - [How to Import XML Data into Excel with Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
 - [How to Import HTML-Formatted DataTables into Excel Using Aspose.Cells for .NET](/cells/english/net/import-export/aspose-cells-net-data-table-import-html-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

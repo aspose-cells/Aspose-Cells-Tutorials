@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Export Excelu do HTML bez rámečkových skriptů pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -160,12 +153,3 @@ Jste připraveni to vyzkoušet? Implementujte tyto kroky ve svém projektu a uvi
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 S těmito zdroji budete vybaveni k řešení jakýchkoli výzev a k tomu, abyste Aspose.Cells pro .NET využili naplno. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Colores alternados de filas en hojas de cálculo C# – Guía completa
 url: /es/net/excel-colors-and-background-settings/alternating-row-colors-in-c-worksheets-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Colores de fila alternados en hojas de cálculo C# – Guía completa
 
 ¿Alguna vez te has preguntado cómo lograr que tu exportación de Excel se vea pulida usando **colores de fila alternados**? No estás solo—los desarrolladores preguntan constantemente cómo *agregar color de fondo* a las filas sin escribir un millón de líneas de código.  
@@ -226,8 +222,3 @@ A partir de aquí podrías:
 - [Establecer altura de fila en la hoja de cálculo con Aspose.Cells para .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
 - [Convertir nombres de celdas de Excel a índices de fila y columna usando Aspose.Cells para .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
 - [Establecer colores de pestaña de hoja de cálculo en Excel usando Aspose.Cells .NET - Guía completa](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

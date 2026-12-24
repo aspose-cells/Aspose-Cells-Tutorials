@@ -25,10 +25,6 @@ title: 在 GridJs 中取得選取儲存格位址 – 完整 JavaScript 教學
 url: /zh-hant/python/integration-and-interoperability/get-selected-cell-address-in-gridjs-full-javascript-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得選取儲存格位址 – 完整 GridJs JavaScript 教學
 
 是否曾需要從 GridJs 表格中 **取得選取儲存格位址**，卻不確定該使用哪個 API 呼叫？你並非唯一遇到此問題的人。在許多管理介面中，使用者點擊儲存格、在彈出視窗中編輯值，並期望表格立即顯示變更。本教學將完整示範如何取得該位址、從輸入欄位讀取新價格，並 **更新表格儲存格值** 而不需重新載入頁面。
@@ -217,8 +213,6 @@ document.getElementById('cancelBtn').addEventListener('click', () => {
 
 以下是完整程式碼，可直接複製貼上至單一 HTML 檔案。於瀏覽器開啟後，點擊任意儲存格、修改價格，即可即時看到表格更新。
 
-
-
 ## 接下來你可以學習什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎延伸。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -226,8 +220,3 @@ document.getElementById('cancelBtn').addEventListener('click', () => {
 - [取得整個 Excel 範圍的位址、儲存格數量與偏移量](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [取得整個 Excel 範圍的位址、儲存格數量與偏移量](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [取得整個 Excel 範圍的位址、儲存格數量與偏移量](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

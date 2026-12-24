@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Programatik Olarak Sınır Ayarlama
 
 ## giriiş
@@ -157,11 +151,3 @@ Kesinlikle! Kapsamlı dokümantasyona erişebilirsiniz [Burada](https://referenc
 
 ### Sorun yaşarsam nereden destek alabilirim?  
 Herhangi bir sorunuz veya karşılaştığınız sorun için Aspose destek forumunu ziyaret edebilirsiniz: [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

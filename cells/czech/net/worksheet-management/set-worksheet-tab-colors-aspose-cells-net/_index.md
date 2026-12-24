@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí manipulace s Excelem pomocí Aspose.Cells .NET: Nastavení barev záložek pracovního listu
 
 ## Zavedení
@@ -165,12 +158,3 @@ Naučili jste se, jak otevírat, přistupovat k sešitům aplikace Excel a uprav
 - **Fórum podpory:** [Zapojte se do diskuse](https://forum.aspose.com/c/cells/9)
 
 Šťastné programování a ať vaše excelovské soubory září přehledností a organizovaností!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

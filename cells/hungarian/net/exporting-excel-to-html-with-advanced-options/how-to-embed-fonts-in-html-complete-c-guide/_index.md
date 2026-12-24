@@ -24,10 +24,6 @@ title: Hogyan ágyazzunk be betűtípusokat HTML-be – Teljes C# útmutató
 url: /hu/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be betűtípusokat HTML‑be – Teljes C# útmutató
 
 Gondolkodtál már azon, **hogyan ágyazzunk be betűtípusokat HTML‑be** egy Excel‑munkafüzet exportálásakor? Nem vagy egyedül. Sok fejlesztő szembesül azzal a problémával, hogy a generált HTML a saját gépén rendben néz ki, de egy másik eszközön már elveszíti a tipográfiát. A jó hír? Az Aspose.Cells for .NET segítségével a pontos betűtípus‑fájlokat közvetlenül a HTML‑kimenetbe ágyazhatod – többé nem lesznek hiányzó karakterek.
@@ -214,8 +210,3 @@ A betűtípusok beágyazása körülbelül 100‑200 KB‑ot ad minden betűt�
 Készen állsz a következő lépésre? Próbáld ki a beágyazott betűtípust egy egyedi, márkaspecifikus betűtípussal, vagy kísérletezz a `Subset` ágyazási móddal, hogy a HTML‑od könnyű maradjon. Ugyanez a minta PDF‑ek, képek és akár CSV exportok esetén is működik – csak a megfelelő `SaveOptions` osztályt kell használnod.
 
 További kérdéseid vannak a betűtípus‑ágyazásról, képletkezelésről vagy nyomtatási területekről? Írj egy megjegyzést alább, vagy keress meg a Aspose közösségi fórumain. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

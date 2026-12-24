@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการอัปเดตรายการตัวแบ่งส่วน Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -204,12 +197,3 @@ wb.Save(outputDir + "outputUpdatingSlicer.xlsx", SaveFormat.Xlsx);
 - **ทดลองใช้งานฟรี**:ทดสอบคุณสมบัติต่างๆ ด้วยการทดลองใช้ฟรีโดยดาวน์โหลดจาก [ดาวน์โหลด Aspose](https://releases-aspose.com/cells/net/).
 - **ใบอนุญาตชั่วคราว**:ขอใบอนุญาตชั่วคราวเพื่อประเมินผลได้ที่ [ใบอนุญาตชั่วคราว Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:เข้าถึงการสนับสนุนผ่านทางฟอรัม Aspose หรือติดต่อฝ่ายบริการลูกค้า
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

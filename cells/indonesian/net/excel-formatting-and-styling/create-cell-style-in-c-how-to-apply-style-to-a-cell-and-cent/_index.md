@@ -24,10 +24,6 @@ title: Buat gaya sel di C# – Cara menerapkan gaya pada sel dan memusatkan teks
 url: /id/net/excel-formatting-and-styling/create-cell-style-in-c-how-to-apply-style-to-a-cell-and-cent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat gaya sel di C# – Panduan Lengkap untuk Menerapkan Gaya dan Memusatkan Teks
 
 Pernah perlu **membuat gaya sel** di lembar kerja Excel tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Dalam banyak proyek otomasi, kemampuan untuk **menerapkan gaya ke sel** menjadi perbedaan antara spreadsheet yang membosankan dan laporan yang rapi.  
@@ -246,8 +242,3 @@ Jika Anda penasaran dengan langkah selanjutnya, coba:
 Ingat, pemformatan tidak hanya tentang estetika tetapi juga keterbacaan. Bereksperimen, iterasi, dan segera spreadsheet Anda akan tampak seprofesional kode Anda.
 
 *Selamat coding!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

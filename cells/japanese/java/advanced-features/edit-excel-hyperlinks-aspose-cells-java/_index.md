@@ -53,12 +53,6 @@ url: /ja/java/advanced-features/edit-excel-hyperlinks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ハイパーリンクの編集 Java – 複数ファイルの処理
 
 ワークブックのバッチで **edit Excel hyperlinks Java** が必要な場合、手作業はミスが起きやすく時間がかかります。企業ウェブサイトの移行、古くなった URL の修正、またはデータ移行後の壊れたリンクのクリーンアップを行う場合でも、Aspose.Cells for Java を使用すれば、Excel workbook Java オブジェクトをプログラムでロードし、ハイパーリンクの URL を変更し、壊れた Excel リンクを安全に削除できます—すべてを単一の自動実行で行えます。このガイドでは、プロジェクトのセットアップから更新されたファイルの保存まで、全体のワークフローを順に説明します。
@@ -270,16 +264,8 @@ A: Aspose ダッシュボードで定期的にサブスクリプション状態�
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Cells for Java のマスター: Excel ワークブックを効率的にロードおよび変更する方法](/cells/java/workbook-operations/aspose-cells-java-load-modify-excel/)
 - [Aspose.Cells for Java のマスター: Excel ファイルを効率的にロードおよび保存する方法](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-files/)
 - [Aspose.Cells for Java で Excel から URL を抽出 – データ接続のロード](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

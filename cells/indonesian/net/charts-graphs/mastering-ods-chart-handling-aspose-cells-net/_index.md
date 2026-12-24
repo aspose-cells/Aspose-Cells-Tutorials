@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Penanganan Bagan ODS dengan Aspose.Cells untuk .NET
 
 Kesulitan dengan file ODS dan grafiknya dalam .NET? Panduan lengkap ini akan memandu Anda memuat file ODS, mengakses grafiknya, dan mengambil subjudul grafik menggunakan Aspose.Cells untuk .NET. Pada akhirnya, Anda akan mahir mengelola grafik ODS untuk menyempurnakan proyek visualisasi data Anda.
@@ -177,11 +170,3 @@ Anda kini telah menguasai dasar-dasar penanganan berkas ODS dengan Aspose.Cells 
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Jelajahi sumber daya ini untuk lebih meningkatkan pemahaman dan kemampuan Anda dengan Aspose.Cells for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

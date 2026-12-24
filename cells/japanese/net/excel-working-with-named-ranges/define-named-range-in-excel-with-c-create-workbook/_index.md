@@ -34,10 +34,6 @@ title: C#でExcelの名前付き範囲を定義する – ワークブックの�
 url: /ja/net/excel-working-with-named-ranges/define-named-range-in-excel-with-c-create-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel の名前付き範囲を定義 – ワークブックの作成
 
 C# のコードから **Excel の名前付き範囲を定義** したい場合、このチュートリアルで手順をすべて解説します。また、**ワークシートにテーブルを追加** し、ワークブックを **プログラムから作成**、最終的に **IDE を離れずにファイルへ保存** する方法も紹介します。
@@ -215,17 +211,10 @@ class Program
 
 次は、**ワークシートへのチャート追加**、**PDF へのエクスポート**、または **既存ワークブックの読み取り** といった関連トピックを探求してください。これらはすべて本ガイドで扱った基礎に基づいているため、より高度な自動化シナリオへ拡張する準備が整います。コーディングを楽しんでください！
 
-
 ## 次に学ぶべきこと
-
 
 以下のチュートリアルは、本ガイドで示した手法を基にした、密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能をマスターしたり、プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
 
 - [Create Named Range of Cells in Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
 - [How to Implement Named Range Formulas in .NET using Aspose.Cells for Excel Automation](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

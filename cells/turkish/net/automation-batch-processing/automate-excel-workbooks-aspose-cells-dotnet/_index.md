@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel Çalışma Kitaplarını Verimli Şekilde Otomatikleştirin
 
 ## giriiş
@@ -200,11 +193,3 @@ A5: Keşfet [Aspose'un Belgeleri](https://reference.aspose.com/cells/net/) veya 
 - **Destek Forumu**: [Aspose Topluluk Forumuna katılın](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile yolculuğunuza başlayın ve Excel otomasyon yeteneklerinizi bugün geliştirin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

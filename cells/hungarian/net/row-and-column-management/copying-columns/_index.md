@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oszlopok másolása az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -86,11 +80,3 @@ Nem, az Aspose.Cells az Exceltől függetlenül működik, így nincs szükség 
 Igen, külön munkafüzetek betöltésével könnyedén másolhat adatokat az egyik munkafüzet munkalapjáról a másikra.
 ### Hogyan kaphatok támogatást, ha problémákba ütközöm?  
 Meglátogathatod a [Aspose.Cells támogatói fórum](https://forum.aspose.com/c/cells/9) segítségért és útmutatásért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

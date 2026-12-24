@@ -22,10 +22,6 @@ title: SmartMarker로 템플릿을 로드하고 Excel 보고서를 만드는 방
 url: /ko/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartMarker로 템플릿 로드 및 Excel 보고서 생성 방법
 
 몇 줄의 C# 코드만으로 **템플릿 로드 방법**을 궁금해 본 적 있나요? 여러분만 그런 것이 아닙니다—많은 개발자들이 보고서 자동화를 처음 시도할 때 이 문제에 부딪힙니다. 좋은 소식은 Aspose.Cells SmartMarker를 사용하면 **excel 템플릿 처리** 파일을 자동으로 시트 이름을 바꾸고, Excel을 열지 않고도 완성된 워크북을 출력할 수 있다는 것입니다.
@@ -243,8 +239,3 @@ class ExcelReportGenerator
 질문이 있거나 까다로운 사례를 발견했나요? 아래에 댓글을 남겨 주세요—대화를 이어갑시다. 즐거운 코딩 되세요! 
 
 ![How to load template in Excel using SmartMarker](/images/how-to-load-template-excel.png "how to load template")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

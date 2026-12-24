@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vista previa del salto de página de la hoja de cálculo
 
 ## Introducción
@@ -47,7 +41,6 @@ using Aspose.Cells;
 ### Crear un nuevo archivo C#
 
 Abre Visual Studio o IDE y crea un nuevo archivo de C# si aún no lo has hecho. Aquí escribiremos nuestro código de implementación.
-
 
 Ahora, analicemos el código para habilitar la vista previa de salto de página en archivos de Excel paso a paso.
 
@@ -135,11 +128,3 @@ Puede [Compra Aspose.Cells aquí](https://purchase.aspose.com/buy).
 
 ### ¿Puedo aplicar vistas previas de saltos de página en varias hojas de trabajo?
 Sí, puedes recorrer las hojas de trabajo de tu libro y aplicar la misma propiedad para cada una individualmente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

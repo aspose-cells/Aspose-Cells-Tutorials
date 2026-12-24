@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να διαγράψετε μια γραμμή Excel χρησιμοποιώντας το Aspose.Cells .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -194,11 +187,3 @@ workbook.Save(outputPath);
 - **Λήψη**: Αποκτήστε την τελευταία έκδοση από [Σελίδα κυκλοφοριών](https://releases.aspose.com/cells/net/).
 - **Αγορά και Άδεια Χρήσης**: Επίσκεψη [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy) για περισσότερες πληροφορίες.
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Ξεκινήστε με μια δωρεάν δοκιμή ή αποκτήστε μια προσωρινή άδεια χρήσης στο [Σελίδα Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

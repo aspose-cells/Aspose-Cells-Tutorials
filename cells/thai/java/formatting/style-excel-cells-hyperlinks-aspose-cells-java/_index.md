@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีกำหนดสไตล์เซลล์ Excel และเพิ่มไฮเปอร์ลิงก์โดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -192,11 +185,3 @@ A: ใช่ Aspose.Cells พร้อมใช้งานสำหรับ .N
 - **ฟอรั่มสนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ตอนนี้คุณมีข้อมูลและทรัพยากรทั้งหมดแล้ว โปรดเริ่มสร้างไฟล์ Excel แบบไดนามิกด้วย Aspose.Cells ใน Java ได้เลย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

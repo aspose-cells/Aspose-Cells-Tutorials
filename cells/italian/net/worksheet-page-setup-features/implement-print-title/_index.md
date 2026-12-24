@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementa il titolo di stampa nel foglio di lavoro
 
 ## Introduzione
@@ -79,11 +73,3 @@ Puoi controllare la documentazione [Qui](https://reference.aspose.com/cells/net/
 Puoi scaricarlo da [questo collegamento](https://releases.aspose.com/cells/net/).
 ### Esiste un modo per ottenere supporto per Aspose.Cells?
 Sì, per supporto, puoi visitare il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per assistenza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

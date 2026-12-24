@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spaltenbreite in Pixeln mit Aspose.Cells für .NET festlegen
 
 ## Einführung
@@ -90,12 +84,3 @@ Nein, das Ändern der Spaltenbreite wirkt sich nur auf das jeweilige Arbeitsblat
 Aspose.Cells ist in erster Linie für .NET-Sprachen konzipiert, es gibt aber auch Versionen für Java, Android und andere Plattformen.
 ### Gibt es eine Möglichkeit, die von mir vorgenommenen Änderungen rückgängig zu machen?
 Wenn Sie Änderungen an einer neuen Datei speichern, bleibt das Original unverändert. Erstellen Sie immer eine Sicherungskopie Ihrer Änderungen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

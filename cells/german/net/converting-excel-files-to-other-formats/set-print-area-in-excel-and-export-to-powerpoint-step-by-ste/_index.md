@@ -25,10 +25,6 @@ title: Druckbereich in Excel festlegen und nach PowerPoint exportieren – Schri
 url: /de/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Druckbereich in Excel festlegen und nach PowerPoint exportieren – Vollständiges Programmier‑Tutorial
 
 Haben Sie schon einmal **den Druckbereich** in einem Excel‑Arbeitsblatt festlegen und diesen Ausschnitt dann in eine PowerPoint‑Folie umwandeln müssen? Sie sind nicht allein. In vielen Reporting‑Pipelines sollen dieselben Daten, die sich schön drucken lassen, auch in einer Präsentation erscheinen, oft mit der ersten Zeile als Titel wiederholt. Die gute Nachricht? Mit ein paar Zeilen C# können Sie **excel to powerpoint konvertieren**, alle Textfelder editierbar halten und sogar **die Titelzeile automatisch wiederholen**.
@@ -179,8 +175,3 @@ Wir haben gezeigt, wie man **den Druckbereich** in einem Excel‑Arbeitsblatt fe
 Bereit für den nächsten Schritt? Automatisieren Sie die Stapelkonvertierung Dutzender Berichte oder fügen Sie nach dem Export benutzerdefinierte Folien‑Layouts mit dem PowerPoint‑SDK hinzu. Der Himmel ist das Limit – experimentieren Sie, brechen Sie Dinge und genießen Sie die Macht der programmatischen Dokumentengenerierung.
 
 Wenn Ihnen dieses Tutorial gefallen hat, teilen Sie es, hinterlassen Sie einen Kommentar mit Ihren eigenen Anpassungen oder entdecken Sie unsere anderen Anleitungen zu **export excel to pptx** und verwandten Automatisierungsthemen. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

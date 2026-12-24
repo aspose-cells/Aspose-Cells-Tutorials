@@ -7,12 +7,6 @@ weight: 16
 url: /net/excel-slicers-management/render-slicers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render Slicers in Aspose.Cells .NET
 
 ## Introduction
@@ -104,11 +98,3 @@ Yes! You can start with a free trial available [here](https://releases.aspose.co
 Yes, you can set the print area to a range that includes multiple slicers and render them together.
 ### Where can I find support for Aspose.Cells?  
 You can get community support at the [Aspose forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

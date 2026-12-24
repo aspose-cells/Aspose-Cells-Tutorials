@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Változó tömb implementálása intelligens jelölőkkel Aspose.Cells
 
 ## Bevezetés
@@ -94,12 +88,3 @@ Abszolút! Az intelligens jelölők bármilyen adattípushoz használhatók, ame
 Támogatást találhatsz a [Aspose fórum](https://forum.aspose.com/c/cells/9), ahol a közösség és a személyzet segíthet a kérdéseivel.
 ### Van ingyenes próbaverzió az Aspose.Cells-hez?  
 Igen, ingyenesen kipróbálhatod az Aspose.Cells próbaverzióját! [Töltsd le itt](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

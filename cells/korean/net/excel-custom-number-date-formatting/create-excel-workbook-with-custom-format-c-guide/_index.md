@@ -77,10 +77,6 @@ title: 맞춤 형식으로 Excel 워크북 만들기 – C# 가이드
 url: /ko/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 사용자 지정 형식으로 Excel 워크북 만들기 – C# 가이드
 
 처음부터 **Excel 워크북을 만들고**, 셀에 숫자를 넣은 뒤 그 파일을 CSV로 내보내야 할 때가 있나요? 당신만 그런 것이 아닙니다. 많은 보고 파이프라인에서 Excel 파일을 생성하는 목적은 CSV만 이해하는 다른 시스템에 전달하는 것이며, 형식을 맞추는 것이 번거로울 수 있습니다.  
@@ -224,8 +220,3 @@ A: Aspose.Cells는 .NET Standard 2.0 이상을 지원하므로 .NET 6과 �
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hindi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/hindi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

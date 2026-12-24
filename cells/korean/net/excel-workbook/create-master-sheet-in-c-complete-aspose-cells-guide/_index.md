@@ -21,10 +21,6 @@ title: C#에서 마스터 시트 만들기 – 완전 Aspose.Cells 가이드
 url: /ko/net/excel-workbook/create-master-sheet-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 마스터 시트 만들기 – 완전한 Aspose.Cells 가이드
 
 Excel 파일에서 **마스터 시트**를 만들어야 했지만, 같은 기본 이름을 공유하는 여러 상세 시트를 어떻게 처리해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 보고 시나리오에서 수십 개의 상세 탭이 생기며, 대부분의 라이브러리는 두 시트가 동일한 이름이 될 경우 예외를 발생시킵니다.  
@@ -237,8 +233,3 @@ namespace MasterSheetDemo
 | 팁 | 중요한 이유 |
 |-----|----------------|
 | **Dispose `Workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

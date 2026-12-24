@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Koneksi Buku Kerja Master dengan Aspose.Cells untuk .NET: Penanganan Data Lanjutan di Excel
 
 ## Bevezetés
@@ -230,11 +223,3 @@ Anda kini telah menguasai cara memuat buku kerja Excel dan memeriksa koneksi dat
 - **Ingyenes próbaverzió**: [Fitur Uji](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 字元和儲存格格式
 
 ## 介紹
@@ -36,11 +30,3 @@ Aspose.Cells for .NET 是一個功能強大的程式庫，可讓開發人員輕�
 透過我們的逐步教學學習如何使用 Aspose.Cells for .NET 在 Excel 中格式化選定的字元。
 ### [在 Excel 中以程式設計方式啟動儲存格](./making-a-cell-active/)
 透過本綜合指南了解如何使用 Aspose.Cells for .NET 以程式設計方式在 Excel 中設定活動儲存格。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

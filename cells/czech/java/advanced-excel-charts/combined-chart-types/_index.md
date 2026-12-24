@@ -87,10 +87,6 @@ url: /cs/java/advanced-excel-charts/combined-chart-types/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportovat graf do PNG a přidat datové řady pro kombinovaný graf
 
 V tomto tutoriálu **přidáte datové řady** do sešitu Excel, **zkombinujete prvky čárového a sloupcového grafu** a naučíte se, jak **exportovat graf do PNG** pomocí Aspose.Cells pro Java. Provedeme vás každým krokem – od nastavení sešitu, přidání grafu do listu, úpravy legendy, až po **uložení sešitu jako XLSX** a vytvoření PNG obrázku grafu. Na konci budete mít připravený kombinovaný graf, který můžete vložit do zpráv nebo dashboardů.
@@ -238,11 +234,3 @@ A: Kompletní dokumentace a další ukázky jsou k dispozici na referenčním we
 - [Jak přidat popisky do grafů Excel pomocí Aspose.Cells pro Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Jak vytvořit graf Excel s trendovou čárou a exportovat do obrázku pomocí Aspose.Cells pro Java](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [Exportovat grafy Excel do PDF pomocí Aspose.Cells pro Java: Průvodce vlastními velikostmi stránek](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

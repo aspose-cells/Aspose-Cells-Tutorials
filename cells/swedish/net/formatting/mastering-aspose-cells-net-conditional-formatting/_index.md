@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra villkorsstyrd formatering i Excel med hjälp av Aspose.Cells .NET
 ## Introduktion
 Vill du visuellt markera viktiga datapunkter i dina Excel-kalkylblad med hjälp av C#? Den här omfattande guiden visar dig hur du enkelt tillämpar dynamisk villkorsstyrd formatering med Aspose.Cells för .NET. Genom att utnyttja dess kraftfulla funktioner kan du implementera anpassningsbara format som förbättrar både dataanalys och presentation.
@@ -156,11 +149,3 @@ Besök [Aspose.Cells GitHub-arkiv](https://github.com/aspose-cells) för en omfa
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 Genom att följa den här guiden är du väl rustad att utnyttja Aspose.Cells fulla potential för .NET i dina Excel-projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

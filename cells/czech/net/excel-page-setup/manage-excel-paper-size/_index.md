@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa velikosti papíru v Excelu
 
 ## Zavedení
@@ -128,11 +122,3 @@ Kód můžete zabalit do bloku try-catch, který bude ošetřovat všechny výji
 
 ### Kde najdu další zdroje a podporu pro Aspose.Cells?
 Více informací naleznete v [dokumentace](https://reference.aspose.com/cells/net/) nebo navštivte [fórum podpory](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

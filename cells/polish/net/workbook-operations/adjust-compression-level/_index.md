@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosuj poziom kompresji w skoroszycie
 
 ## Wstęp
@@ -104,11 +98,3 @@ Aspose.Cells obsługuje wiele poziomów kompresji: od Poziomu 1 (najniższy pozi
 Tak! Możesz otrzymać bezpłatną wersję próbną Aspose.Cells [Tutaj](https://releases.aspose.com/).
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?  
 przypadku pytań lub potrzeby wsparcia możesz odwiedzić forum pomocy technicznej Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

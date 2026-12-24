@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo deshabilitar la cinta de opciones de la tabla dinámica con Aspose.Cells para .NET
 
 ## Introducción
@@ -182,11 +175,3 @@ R: Deshabilitar los elementos de la interfaz de usuario puede mejorar levemente 
 - **Apoyo**: [Foros de Aspose](https://forum.aspose.com/c/cells/9)
 
 Esperamos que este tutorial te haya sido útil. ¡Intenta implementar estas soluciones en tus proyectos y explora Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

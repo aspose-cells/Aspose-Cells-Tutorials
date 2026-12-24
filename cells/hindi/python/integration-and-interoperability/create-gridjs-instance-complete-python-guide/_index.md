@@ -30,10 +30,6 @@ title: GridJs इंस्टेंस बनाएं – पूर्ण प�
 url: /hi/python/integration-and-interoperability/create-gridjs-instance-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJs इंस्टेंस बनाएं – पूर्ण Python गाइड
 
 क्या आपने कभी सोचा है कि Python से **create gridjs instance** कैसे बनाएं बिना सिर खुजाने के? आप अकेले नहीं हैं। चाहे आप एक एडमिन डैशबोर्ड, एक प्रोडक्ट कैटलॉग, या एक त्वरित‑देख स्प्रेडशीट बना रहे हों, GridJs को सेट अप करना पहला बाधा है।
@@ -250,8 +246,3 @@ if __name__ == "__main__":
 - [Aspose.Cells .NET के साथ Excel वर्कबुक बनाना और कॉन्फ़िगर करना: चरण‑दर‑चरण गाइड](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Aspose.Cells .NET के साथ कस्टम साइज चार्ट PDF बनाना: चरण‑दर‑चरण गाइड](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
 - [Aspose.Cells Java में कस्टम स्टैटिक वैल्यू फ़ंक्शन बनाना](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

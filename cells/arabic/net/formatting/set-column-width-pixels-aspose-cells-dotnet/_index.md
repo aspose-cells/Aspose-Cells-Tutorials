@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعيين عرض العمود بالبكسل باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -173,11 +166,3 @@ workbook.Save(outDir + "SetColumnViewWidthInPixels_Out.xlsx");
 - **يدعم**:انضم إلى منتدى المجتمع للحصول على الدعم والمناقشات.
 
 باتباع هذا الدليل الشامل، يمكنك ضبط عرض الأعمدة بالبكسل في ملفات Excel بثقة باستخدام Aspose.Cells .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

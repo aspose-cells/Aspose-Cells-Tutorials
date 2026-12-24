@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET 中的 Excel 页眉和页脚
 
 专业的 Excel 文档需要细致的页面布局和打印设置。Aspose.Cells for .NET 提供强大的功能，可以通过编程配置页眉、页脚、页边距和其他页面设置选项，从而增强文档的呈现效果。这些教程将指导您实施全面的页面布局解决方案，确保您的电子表格无论在屏幕上显示还是打印出来，都拥有精美的外观。
@@ -19,7 +12,6 @@
 您将学习以下技巧：使用文本、图像和动态字段创建自定义页眉和页脚；调整页边距以获得最佳内容显示效果；设置打印区域以聚焦相关数据；根据不同的输出需求配置纸张尺寸；以及控制分页符以实现合理的内容分隔。这些页面设置功能对于生成专业报告、正式文档和可打印电子表格至关重要，这些文档和电子表格能够在不同的查看环境中保持一致的外观。
 
 无论您需要创建带有品牌标题的公司报告、准备具有一致页面布局的财务报表，还是使用适当的打印设置生成数据导出，这些教程都提供了使用 Aspose.Cells for .NET 以编程方式掌握 Excel 页面设置功能所需的实用指导。
-
 
 ## 页眉和页脚教程
 
@@ -109,13 +101,3 @@ Aspose.Cells Net 代码教程
 
 ### [如何使用 Aspose.Cells 在 .NET Excel 中设置纸张尺寸以实现精确打印](./tutorial-set-paper-size-net-excel-aspose-cells)
 了解如何使用 Aspose.Cells 调整 .NET Excel 文档中的纸张尺寸设置，以确保精确的打印格式，如 A4 或 Letter。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

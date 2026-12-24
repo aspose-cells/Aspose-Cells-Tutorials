@@ -34,10 +34,6 @@ title: Как удалить строки в Excel с помощью C# – з
 url: /ru/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как удалить строки в Excel с помощью C# – защита заголовка таблицы
 
 Если вам нужно знать **how to delete rows** в листе Excel с использованием C#, это руководство покажет безопасный подход, который защищает заголовок таблицы. Вы также увидите, как **read excel file c#** без включения заголовка в ваш набор данных, эффективно **skip header rows** при обработке листа.
@@ -179,8 +175,6 @@ class ExcelRowDeletion
 
 ## Полный, исполняемый пример  
 
-
-
 ## Что вам стоит изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, которые опираются на техники, продемонстрированные в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
@@ -188,8 +182,3 @@ class ExcelRowDeletion
 - [Как вставлять и удалять строки в Excel с помощью Aspose.Cells для .NET: Полное руководство](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Как защищать строки в Excel с использованием Aspose.Cells для .NET: Полное руководство](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
 - [Как удалять пустые строки в Excel с помощью Aspose.Cells .NET для очистки данных](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

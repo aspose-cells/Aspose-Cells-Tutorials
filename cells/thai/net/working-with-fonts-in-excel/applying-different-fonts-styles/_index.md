@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้แบบอักษรที่แตกต่างกันใน Excel
 
 ## การแนะนำ
@@ -123,11 +117,3 @@ Aspose.Cells เสนอให้ทดลองใช้งานฟรี ห
 Aspose.Cells รองรับรูปแบบต่างๆ รวมถึง XLSX, XLS, CSV และอื่นๆ
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน  
 คุณสามารถขอความช่วยเหลือได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) สำหรับข้อสงสัยใด ๆ ที่เกี่ยวข้องกับห้องสมุด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

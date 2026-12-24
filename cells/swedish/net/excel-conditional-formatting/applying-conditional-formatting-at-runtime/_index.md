@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda villkorsstyrd formatering vid körning i Excel
 
 ## Introduktion
@@ -159,12 +153,3 @@ Du kan få stöd genom att besöka [Aspose supportforum](https://forum.aspose.co
 
 ### Behöver jag en licens för att använda Aspose.Cells?
 Ja, en licens krävs för kommersiellt bruk, men du kan begära en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

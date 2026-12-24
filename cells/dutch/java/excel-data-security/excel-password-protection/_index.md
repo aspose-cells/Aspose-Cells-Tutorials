@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-wachtwoordbeveiliging
-
 
 ## Inleiding tot Excel-wachtwoordbeveiliging
 
@@ -131,11 +124,3 @@ Ja, u kunt het wachtwoord voor een reeds beveiligd Excel-bestand wijzigen door h
 ### Zijn er beperkingen aan wachtwoordbeveiliging in Excel-bestanden?
 
 Wachtwoordbeveiliging voor Excel-bestanden is een sterke beveiligingsmaatregel, maar om de beveiliging te maximaliseren, is het essentieel om sterke wachtwoorden te kiezen en deze vertrouwelijk te houden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

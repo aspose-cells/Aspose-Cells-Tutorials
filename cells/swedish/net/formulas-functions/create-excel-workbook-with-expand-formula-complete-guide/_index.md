@@ -34,10 +34,6 @@ title: Skapa Excel-arbetsbok med EXPAND-formel – Komplett guide
 url: /sv/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok med EXPAND-formel – Komplett guide
 
 Har du någonsin funderat på hur man **create excel workbook** programatiskt och låter en enda formel fylla en hel tabell åt dig? Du är inte ensam. I många rapporterings- eller data‑export‑scenarier måste du släppa en arbetsbok i en användares mapp för Nedladdningar, strö en formel över celler och låta den utvärderas automatiskt.  
@@ -231,8 +227,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man skapar arbetsboks‑omfattande namngivna områden i Excel med Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel‑automatisering med Aspose.Cells .NET&#58; Skapa arbetsbok och sätt externa länkar](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Hur man laddar en Excel‑arbetsbok och sätter utskriftsstorlekar med Aspose.Cells för .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

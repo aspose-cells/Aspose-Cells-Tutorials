@@ -50,10 +50,6 @@ title: Autofilter uit Excel verwijderen in C# – volledige gids
 url: /nl/net/excel-autofilter-validation/remove-autofilter-from-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwijder autofilter uit Excel in C# – volledige gids
 
 Als je **autofilter uit Excel** moet verwijderen tijdens het programmatisch verwerken van bestanden, laat deze gids je precies zien hoe. Je leert de snelste manier om Excel-filter uit te schakelen, Excel-tabelfilter te verwijderen en Excel-tabelautofilter te wissen met behulp van de Aspose.Cells-bibliotheek.
@@ -243,8 +239,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Filter‑UI in Excel wissen met C# – Verwijder AutoFilter‑knop](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [Hoe AutoFilter in Excel implementeren met Aspose.Cells voor .NET (Data‑analyse‑gids)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Hoe Excel‑Autofilter 'EndsWith' implementeren met Aspose.Cells voor .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

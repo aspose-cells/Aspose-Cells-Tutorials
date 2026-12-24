@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트 렌더링 및 변환
 
 ## 소개
@@ -54,11 +48,3 @@ Aspose.Cells for .NET을 사용해 C# 코드로 Excel 차트를 PowerPoint 슬�
 Aspose.Cells를 사용해 Excel 차트를 PowerPoint 슬라이드로 변환하는 전체 과정을 안내합니다. C# 예제로 쉽게 구현할 수 있습니다.
 ### [Aspose로 차트를 Word에 추가하기 – Excel 차트 삽입](./how-to-add-chart-to-word-with-aspose-embed-excel-chart/)
 ### [C#를 사용하여 Excel 차트를 PowerPoint로 내보내기](./how-to-export-excel-charts-to-powerpoint-using-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

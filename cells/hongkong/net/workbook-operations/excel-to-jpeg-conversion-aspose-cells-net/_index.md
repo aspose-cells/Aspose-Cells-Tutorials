@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 將 Excel 工作表轉換為 JPEG 影像
 
 在當今快節奏的世界中，有效地將 Excel 工作表轉換為圖像可以簡化工作流程並增強簡報。本教學將指導您使用 Aspose.Cells for .NET（一個簡化檔案操作任務的強大函式庫）將 Excel 工作表轉換為 JPEG 影像。
@@ -148,11 +141,3 @@ bitmap.Save(outputDir + "SheetImage.out.jpg");
 - [免費試用](https://releases.aspose.com/cells/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

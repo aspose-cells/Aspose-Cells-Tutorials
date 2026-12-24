@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Subtotal di Excel
 
 ## Bevezetés
@@ -90,11 +84,3 @@ Tentu saja! Aspose.Cells memungkinkan Anda untuk melakukan berbagai operasi Exce
 Kamu bisa [coba percobaan gratis](https://releases.aspose.com/) Aspose.Cells untuk menjelajahi fitur-fiturnya sebelum memutuskan untuk membeli.
 ### Pilihan dukungan apa yang tersedia?
 Untuk masalah apa pun, Anda dapat mengunjungi [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) untuk mendapatkan bantuan dan berbagi wawasan dengan komunitas pengguna dan pengembang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Hogyan töltsünk fel egy Excel sablont, és generáljunk több munkalapo
 url: /hu/net/templates-reporting/how-to-populate-excel-template-and-generate-multiple-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk fel Excel sablont és generáljunk több munkalapot az Aspose.Cells segítségével
 
 Ha dinamikus adatokkal szeretné **kitölteni az Excel sablont**, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Az Aspose.Cells Smart Marker motorjával **generálhat több munkalapot**, elmentheti az **Aspose munkafüzetet**, és létrehozhat egy teljes **master‑detail jelentést** manuális másolás vagy VBA makrók nélkül.
@@ -286,8 +282,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Master‑detail jelentés létrehozása C#‑ban – Excel sablon kitöltése SmartMarkerrel](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
 - [Hogyan generáljunk Excel-t sablonból C#‑val és Aspose.Cells‑szel](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
 - [Aspose Cells Smart Markerek – Excel sablon kitöltése](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

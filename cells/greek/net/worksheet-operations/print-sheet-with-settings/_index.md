@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκτύπωση φύλλου με πρόσθετες ρυθμίσεις
 
 ## Εισαγωγή
@@ -97,11 +91,3 @@ sheetRender.ToPrinter(printerSettings);
 Μπορείτε να προσαρμόσετε τις ρυθμίσεις και τις επιλογές εκτύπωσης μέσω του `ImageOrPrintOptions` και `PrinterSettings` μαθήματα σύμφωνα με τις απαιτήσεις σας.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;  
 Μπορείτε να ζητήσετε βοήθεια από την κοινότητα Aspose επισκεπτόμενοι την ιστοσελίδα τους. [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

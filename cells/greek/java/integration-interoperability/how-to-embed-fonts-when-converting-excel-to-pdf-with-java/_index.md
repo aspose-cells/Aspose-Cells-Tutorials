@@ -33,10 +33,6 @@ title: πώς να ενσωματώσετε γραμματοσειρές κατ�
 url: /el/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να ενσωματώσετε γραμματοσειρές κατά τη μετατροπή Excel σε PDF με Java
 
 Έχετε αναρωτηθεί **πώς να ενσωματώσετε γραμματοσειρές** ώστε το PDF σας να φαίνεται ακριβώς όπως το αρχικό φύλλο Excel σε οποιονδήποτε υπολογιστή; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν το πρόβλημα όπου το παραγόμενο PDF επιστρέφει σε προεπιλεγμένες γραμματοσειρές, σπάζοντας τη διάταξη. Τα καλά νέα είναι ότι με μερικές γραμμές κώδικα Aspose.Cells Java μπορείτε να **μετατρέψετε Excel σε PDF** και να διατηρήσετε κάθε γραμματοσειρά ακριβώς όπως είναι.
@@ -231,8 +227,3 @@ PDF created successfully with embedded fonts at: C:/Documents/varPdf.pdf
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convert Excel to Optimized PDF using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

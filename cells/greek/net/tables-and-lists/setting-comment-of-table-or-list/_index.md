@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός σχολίου για πίνακα ή λίστα στο Excel
 
 ## Εισαγωγή
@@ -86,12 +80,3 @@ workbook.Save(dataDir + "SetCommentOfTableOrListObject_out.xlsx", SaveFormat.Xls
 Απολύτως! Μπορείτε να ζητήσετε βοήθεια στο φόρουμ υποστήριξής τους [εδώ](https://forum.aspose.com/c/cells/9).
 ### Πού μπορώ να βρω περισσότερες λεπτομέρειες σχετικά με τις λειτουργίες του Aspose.Cells;  
 Για πλήρη τεκμηρίωση, επισκεφθείτε την ιστοσελίδα [Σελίδα τεκμηρίωσης Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

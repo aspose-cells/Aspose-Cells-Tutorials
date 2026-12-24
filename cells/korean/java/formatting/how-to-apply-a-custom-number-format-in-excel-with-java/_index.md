@@ -34,10 +34,6 @@ title: Java로 Excel에서 사용자 지정 숫자 형식을 적용하는 방법
 url: /ko/java/formatting/how-to-apply-a-custom-number-format-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 Excel에서 사용자 정의 숫자 서식 적용하기
 
 Excel 워크시트에서 열에 **사용자 정의 숫자 서식**을 적용해야 한다면, 이 가이드는 Java를 사용하여 정확히 수행하는 방법을 보여줍니다. 재무 보고서를 생성하거나 회계 데이터를 내보내는 경우, 첫 번째 열을 통화 형식으로 서식 지정하면 출력이 즉시 읽기 쉬워집니다.
@@ -271,8 +267,3 @@ public class CustomNumberFormatDemo {
 - [Java에서 Excel 숫자 서식 설정 – 완전 가이드](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
 - [Java에서 Excel 숫자 서식 적용 – 완전 Aspose.Cells 가이드](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
 - [Java에서 통화 서식 및 굵은 글꼴이 적용된 Excel 워크북 만들기](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

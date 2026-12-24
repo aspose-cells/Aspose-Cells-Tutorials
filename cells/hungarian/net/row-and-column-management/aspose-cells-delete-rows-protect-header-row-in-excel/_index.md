@@ -23,10 +23,6 @@ title: Aspose Cells sorok törlése – Fejlécsor védelme Excelben
 url: /hu/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells sorok törlése – Fejléc sor védelme Excelben
 
 Már próbálta **aspose cells delete rows** egy táblából, csak hogy a fejléc eltűnjön? Ez egy gyakori buktató, amikor programozottan manipulálunk Excel munkalapokat. Ebben az útmutatóban végigvezetünk egy teljes, futtatható megoldáson, amely **védi a fejléc sort**, megmutatja, hogyan **retrieve first table**, és biztonságosan **delete Excel table rows** anélkül, hogy megbontaná a szerkezetet.
@@ -274,8 +270,3 @@ Ha hasznosnak találta ezt az útmutatót, nyomjon egy lájkot, ossza meg kollé
 ---
 
 ![Aspose Cells Delete Rows Example – Header Row Protected](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

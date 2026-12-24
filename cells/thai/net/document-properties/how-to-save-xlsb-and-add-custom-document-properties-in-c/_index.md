@@ -30,10 +30,6 @@ title: วิธีบันทึกไฟล์ XLSB และเพิ่ม�
 url: /th/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก XLSB และเพิ่มคุณสมบัติเบื้องต้นของเอกสารใน C#
 
 เคยสงสัย **วิธีบันทึก XLSB** โดยไม่สูญเสียเมทาดาต้าที่คุณใส่ลงไปอย่างละเอียดหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ สายงานรายงานรูปแบบไบนารี XLSB เป็นสิ่งจำเป็นเพราะเร็วและกะทัดรัด แต่บ่อยครั้งนักพัฒนาต้องเจออุปสรรคเมื่อจำเป็นต้องแนบข้อมูลเพิ่มเติม—เช่น รหัสโครงการ, ธงการตรวจสอบ, หรือสแตมป์เวอร์ชัน
@@ -207,8 +203,3 @@ class Program
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: كيفية جمع صف باستخدام Aspose.Cells GridJs في بايث
 url: /ar/python/workbook-operations/how-to-sum-row-with-aspose-cells-gridjs-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية جمع صف باستخدام Aspose.Cells GridJs في بايثون
 
 هل تساءلت يومًا **كيف تجمع صفًا** في ورقة إكسل ضخمة دون أن ينهار المتصفح؟ لست وحدك—شبكات البيانات الكبيرة يمكن أن تصبح بطيئة في لحظة. الخبر السار؟ مع Aspose.Cells GridJs يمكنك تحميل الصفوف بشكل كسول، إضافة قائمة سياق مخصصة لـ GridJs، وحساب مجموع الصف فورًا داخل المتصفح.
@@ -282,8 +278,3 @@ print(grid_config_json)   # export GridJs JSON
 - [كيفية حذف صف إكسل باستخدام Aspose.Cells .NET: دليل شامل](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [كيفية إخفاء رؤوس الصفوف والأعمدة في إكسل باستخدام Aspose.Cells for .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
 - [كيفية إلغاء تجميع الصفوف والأعمدة في إكسل باستخدام Aspose.Cells Java: دليل خطوة بخطوة](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Comment utiliser wrapcols et intégrer les polices lors de l’enregistre
 url: /fr/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser wrapcols et incorporer des polices lors de l’enregistrement d’Excel en HTML
 
 Si vous devez **utiliser wrapcols** dans une formule Aspose.Cells, ce guide vous montre les étapes exactes. Vous apprendrez également comment **incorporer des polices dans le HTML** et **enregistrer Excel en HTML** afin que le rendu soit identique sur tous les navigateurs.  
@@ -145,8 +141,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment utiliser WRAPCOLS en C# – Créer un classeur Excel avec des fonctions de wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Comment incorporer des polices dans le HTML – Convertir Excel en HTML avec C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
 - [Comment convertir des fichiers Excel en HTML avec Aspose.Cells pour .NET : Masquer le contenu superposé](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

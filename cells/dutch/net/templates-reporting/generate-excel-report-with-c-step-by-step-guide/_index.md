@@ -53,10 +53,6 @@ title: Excel‑rapport genereren met C# – Stapsgewijze handleiding
 url: /nl/net/templates-reporting/generate-excel-report-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Genereer Excel‑rapport – Volledige C# Tutorial
 
 Heb je ooit een **Excel‑rapport moeten genereren** vanuit een lijst met bestellingen, maar wist je niet waar je moest beginnen? Je bent niet de enige. In veel line‑of‑business apps is het grootste pijnpunt het omzetten van ruwe objecten naar een mooi opgemaakt spreadsheet dat niet‑technische gebruikers met één klik kunnen openen.  
@@ -325,8 +321,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe je selectievakjes maakt in Excel met Aspose.Cells voor .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells .NET Excel‑gegevens invullen](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [Hoe je Excel maakt en exporteert naar HTML met Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

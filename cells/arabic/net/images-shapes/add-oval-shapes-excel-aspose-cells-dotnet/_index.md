@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة أشكال بيضاوية إلى أوراق عمل Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -236,12 +229,3 @@ excelbook.Save(Path.Combine(dataDir, "OvalShapeExampleWithCircle.xls"));
 ## موارد
 - [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [تنزيل Aspose.Cells لـ .NET](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengekstrak File Molekul Tertanam dari Excel Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -171,12 +164,3 @@ Tentu saja! Aspose.Cells untuk .NET sangat kompatibel dengan berbagai kerangka k
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Kami harap panduan ini bermanfaat. Cobalah terapkan solusinya dan pelajari lebih lanjut untuk meningkatkan kemampuan pemrosesan data Anda menggunakan Aspose.Cells for .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

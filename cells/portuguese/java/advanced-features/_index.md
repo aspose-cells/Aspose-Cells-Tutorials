@@ -7,12 +7,6 @@ url: /pt/java/advanced-features/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Congelar Painéis no Excel Java – Tutoriais Avançados do Aspose.Cells
 
 Se você está criando soluções sofisticadas de planilhas com **Aspose.Cells for Java**, dominar recursos como **freeze panes** — e saber **how to freeze panes** — pode melhorar drasticamente a experiência do usuário final. Este hub reúne todos os tutoriais avançados de Excel que você precisa para criar pastas de trabalho interativas e orientadas a dados — abrangendo desde slicers e hyperlinks até conexões de dados externas e, claro, congelar painéis no Excel usando Java.
@@ -102,11 +96,3 @@ A: Chame `worksheet.freezePanes(0, 0)` para limpar qualquer configuração de co
 **Última Atualização:** 2026-02-14  
 **Testado com:** Aspose.Cells for Java (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

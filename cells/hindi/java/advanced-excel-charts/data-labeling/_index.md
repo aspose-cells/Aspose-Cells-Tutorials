@@ -63,12 +63,6 @@ url: /hi/java/advanced-excel-charts/data-labeling/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel वर्कबुक से PDF बनाएं और Aspose.Cells for Java के साथ लेबल जोड़ें
 
 इस ट्यूटोरियल में आप Aspose.Cells for Java का उपयोग करके प्रोग्रामेटिक रूप से **Excel से PDF कैसे बनाएं** सीखेंगे। हम एक नया Excel वर्कबुक बनाना, हेडर रो जोड़ना, कॉलम्स को लेबल करना, इमेजेस डालना, और अंत में शीट को PDF दस्तावेज़ में एक्सपोर्ट करना दिखाएंगे। उचित लेबलिंग कच्चे संख्याओं को अर्थपूर्ण जानकारी में बदल देती है, जिससे आपके स्प्रेडशीट पढ़ने, विश्लेषण करने और स्टेकहोल्डर्स के साथ साझा करने में आसान हो जाता है।
@@ -248,12 +242,3 @@ A: बिल्कुल। `worksheet.getPictures().add(row, column, "imagePath
 - [Excel शीट्स बनाएं और एक्सेस करें, Aspose.Cells for Java का उपयोग करके PDF बुकमार्क जोड़ें](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Aspose.Cells for Java का उपयोग करके Excel वर्कबुक को SVG के रूप में बनाना और सहेजना](/cells/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells के साथ Excel फ़ाइल को Java में सहेजें – वर्कबुक ऑटोमेशन में महारत](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

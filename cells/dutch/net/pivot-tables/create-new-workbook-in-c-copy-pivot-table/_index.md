@@ -47,10 +47,6 @@ title: Nieuw werkboek maken in C# – Draaitabel kopiëren
 url: /nl/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nieuwe Werkmap Maken in C# – Kopieer Pivottabel
 
 Heb je ooit een **create new workbook** in C# moeten maken alleen om een deel van gegevens te verplaatsen dat een pivottabel bevat? Je bent niet de enige. In veel rapportage‑pijplijnen pak je een handvol rijen, misschien een paar kolommen, en je verwacht dat de pivot precies blijft zoals hij was—geen gebroken verwijzingen, geen ontbrekende berekeningen.  
@@ -251,8 +247,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create a New Pivot Table Programmatically in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Aspose.Cells를 사용하여 정확한 서식으로 워크북을 CSV로 �
 url: /ko/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 정확한 형식으로 워크북을 CSV로 저장하는 방법
 
 특정 유효숫자 자리수만 유지하면서 **save workbook as CSV**가 필요하다면, 이 가이드가 정확히 방법을 보여줍니다. **CSV export options**를 구성하고, **significant digits** 수를 설정하며, C# 몇 줄만으로 깔끔한 숫자 CSV 파일을 생성하는 방법을 배울 수 있습니다.
@@ -218,8 +214,3 @@ namespace CsvExportDemo
 - [Save Workbook to Text CSV Format](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

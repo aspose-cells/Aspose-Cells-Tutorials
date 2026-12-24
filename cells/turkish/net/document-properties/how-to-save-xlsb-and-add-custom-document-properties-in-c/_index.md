@@ -30,10 +30,6 @@ title: XLSB'yi Kaydetme ve C#'ta Özel Belge Özellikleri Ekleme
 url: /tr/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta XLSB Nasıl Kaydedilir ve Özel Belge Özellikleri Nasıl Eklenir
 
 Hiç **XLSB nasıl kaydedilir** sorusunu, titizlikle eklediğiniz meta verileri kaybetmeden sorup sormadınız? Tek başınıza değilsiniz. Birçok raporlama hattında ikili XLSB formatı, ışık hızında ve kompakt olması nedeniyle vazgeçilmezdir, ancak geliştiriciler ekstra bilgi eklemek zorunda kaldıklarında — proje kimlikleri, inceleme bayrakları veya sürüm damgaları gibi — sıkıntı yaşayabilirler.  
@@ -207,8 +203,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın 
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

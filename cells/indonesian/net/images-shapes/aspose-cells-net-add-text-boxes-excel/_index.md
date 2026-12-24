@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan dan Mengakses Kotak Teks di Excel menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -193,11 +186,3 @@ Bereksperimenlah dengan mengintegrasikan teknik-teknik ini ke dalam proyek Anda 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan panduan lengkap ini, Anda akan siap untuk mulai menambahkan dan mengelola kotak teks di buku kerja Excel Anda menggunakan Aspose.Cells for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

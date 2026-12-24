@@ -48,10 +48,6 @@ title: Как переименовать таблицу в C# – Полное 
 url: /ru/net/tables-and-lists/how-to-rename-table-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как переименовать таблицу в C# – Полное руководство
 
 Когда‑нибудь задумывались **как переименовать таблицу** в документе Word, пиша автоматизацию на C#? Вы не одиноки — разработчики постоянно сталкиваются с тем, что таблица уже имеет имя, и API бросает исключение. В этом руководстве мы пройдём чистый, защищённый способ переименовать таблицу, **set table name c#** безопасно, и даже **assign unique name to table**, когда возникают конфликты.
@@ -299,8 +295,3 @@ Document saved successfully.
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Remove Excel Worksheets by Name Using Aspose.Cells in .NET for Efficient File Management](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
 - [How to Customize Single Sheet Tab Name in HTML Using Aspose.Cells for .NET](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

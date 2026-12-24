@@ -56,10 +56,6 @@ title: 如何將 Excel 匯出為 HTML – 完整程式設計指南
 url: /zh-hant/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 Excel 匯出為 HTML – 完整程式指南
 
 曾經想過 **如何將 Excel** 檔案直接匯出成可在網頁上使用的格式而不失去版面細節嗎？你並不孤單——開發人員經常需要與可能未安裝 Excel 的使用者分享試算表。好消息是，只要幾行程式碼，你就能 **convert spreadsheet to HTML**，保留凍結窗格，最終得到瀏覽器喜愛的乾淨 HTML 檔案。
@@ -269,8 +265,3 @@ namespace ExcelToHtmlDemo
 - [如何使用 Aspose.Cells for .NET 匯出帶格線的 Excel 為 HTML](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 匯出相似邊框樣式的 Excel 為 HTML](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [使用 Aspose.Cells for .NET 匯出 Excel 活頁簿與工作表屬性為 HTML](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

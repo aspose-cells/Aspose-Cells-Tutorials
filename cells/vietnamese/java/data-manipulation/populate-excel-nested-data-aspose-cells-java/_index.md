@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Điền dữ liệu lồng nhau vào Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -234,11 +227,3 @@ public class ProcessWorkbook {
 Bằng cách làm theo hướng dẫn này, bạn đã học cách quản lý và điền dữ liệu lồng nhau vào sổ làm việc Excel một cách hiệu quả bằng Aspose.Cells for Java. Cách tiếp cận này không chỉ đơn giản hóa việc xử lý các tập dữ liệu phức tạp mà còn tăng cường tính linh hoạt của quy trình quản lý dữ liệu của bạn.
 
 Để khám phá sâu hơn, hãy cân nhắc tìm hiểu thêm các tính năng nâng cao hơn của Aspose.Cells hoặc thử nghiệm các loại cấu trúc dữ liệu khác nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bearbeta data med hjälp av arrayfunktionen i Excel
 
 ## Introduktion
@@ -120,11 +114,3 @@ Ja, alternativ inkluderar EPPlus och NPOI, men Aspose.Cells är känt för sina 
 Du kan få stöd från Aspose-forumet [här](https://forum.aspose.com/c/cells/9) för eventuell felsökning eller specifika frågor.
 ### Var kan jag hitta detaljerad dokumentation?
 Detaljerad dokumentation finns tillgänglig [här](https://reference.aspose.com/cells/net/) för alla funktioner och funktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

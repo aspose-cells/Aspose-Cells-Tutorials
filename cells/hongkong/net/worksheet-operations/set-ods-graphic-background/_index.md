@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 ODS 檔案中設定圖形背景
 
 ## 介紹
@@ -162,12 +156,3 @@ Aspose.Cells 提供免費試用，但您需要許可證才能繼續使用。查�
 
 ### 是否有針對 Aspose.Cells 的支援？
 是的，您可以在 [Aspose.Cells 論壇](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: C#'ta Çalışma Kitabı Nasıl Oluşturulur – Adım Adım Rehber
 url: /tr/net/excel-workbook/how-to-create-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Çalışma Kitabı Nasıl Oluşturulur – Tam Programlama Öğreticisi
 
 Ever wondered **how to create workbook** in C# without spending hours hunting for examples? You're not alone. In many projects—whether you're building a reporting engine, an invoice generator, or a data‑export tool—being able to spin up an Excel file on the fly is a real productivity booster.
@@ -333,8 +329,3 @@ Manuel döngü, sayfalar oluşturmanızı, stilleri kopyalamanızı ve satır in
 * **Pro tip:** Anlamlı sayfa adları (`Detail_${MasterId}`) kullanarak son kullanıcıların gezinmesini kolaylaştırın.  
 * **Watch out for:** İki master satırı aynı ID’yi paylaştığında yinelenen sayfa adlarına dikkat edin. Master anahtarınızın gerçekten benzersiz olduğundan emin olun.  
 * **Performance tip:** Binlerce satır üretiyorsanız, işleme başlamadan önce `Workbook.BeginUpdate()` ve `Workbook.EndUpdate` çağırın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

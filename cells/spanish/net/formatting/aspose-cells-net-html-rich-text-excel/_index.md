@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Agregue texto enriquecido HTML a Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -204,11 +197,3 @@ Para seguir explorando lo que ofrece Aspose.Cells, considere explorar funciones 
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Con esta guía, ya está preparado para mejorar sus archivos de Excel con Aspose.Cells para .NET. ¡Explore las posibilidades y cree documentos más dinámicos y visualmente atractivos hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

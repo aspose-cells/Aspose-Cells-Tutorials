@@ -23,10 +23,6 @@ title: كيفية حساب القاطع المثلثي في إكسل باستخ�
 url: /ar/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حساب الظل المقلوب (Cotangent) في Excel باستخدام C# – دليل كامل
 
 هل تساءلت يومًا **كيفية حساب الظل المقلوب** مباشرة داخل ورقة Excel من تطبيق C#؟ ربما تقوم ببناء نموذج مالي، أو حاسبة علمية، أو مجرد أتمتة تقرير، وتحتاج إلى الظل المقلوب لزاوية دون نقل البيانات إلى أداة منفصلة. الخبر السار؟ ببضع أسطر من الشيفرة يمكنك **إنشاء دفتر عمل Excel**، وإدراج صيغة `COT` في خلية، ومشاهدة Excel يقوم بالحساب لك.
@@ -235,8 +231,3 @@ double cotValue = worksheet.Cells["B1"].DoubleValue; // should be 1.0
 غطينا كل ما تحتاج معرفته حول **كيفية حساب الظل المقلوب** في Excel باستخدام C#. من **إنشاء دفتر عمل Excel** إلى **كيفية استخدام expand**، ومن **تعيين صيغة الخلية** إلى **كيفية حفظ Excel**، المثال الكامل القابل للتنفيذ الآن في متناول يدك. افتح الملف، عدل الصيغ، وشاهد Excel يقوم بالعمل الشاق.
 
 إذا واجهت أي صعوبات، اترك تعليقًا أدناه أو راجع وثائق Aspose.Cells للحصول على تفاصيل أعمق حول الـ API. برمجة سعيدة، ولتُعيد جداولك دائمًا القيم الصحيحة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

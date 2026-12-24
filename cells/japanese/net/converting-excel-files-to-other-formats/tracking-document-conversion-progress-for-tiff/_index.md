@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でプログラム的に TIFF ドキュメントの変換進行状況を追跡する
 
 ## 導入
@@ -114,11 +108,3 @@ Aspose.Cells は、幅広い形式と機能をサポートし、Excel ファイ�
 訪問することができます [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9) コミュニティと Aspose チームからのサポートに感謝します。
 ### Aspose.Cells を使い始めるにはどうすればよいですか?  
 ライブラリをダウンロードして、 [ドキュメント](https://reference.aspose.com/cells/net/) チュートリアルと例については、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

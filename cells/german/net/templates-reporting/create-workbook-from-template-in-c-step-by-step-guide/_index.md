@@ -23,10 +23,6 @@ title: Arbeitsmappe aus Vorlage in C# erstellen – Schritt‑für‑Schritt‑A
 url: /de/net/templates-reporting/create-workbook-from-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsmappe aus Vorlage in C# erstellen – Vollständiger Programmierleitfaden
 
 Haben Sie jemals **Arbeitsmappe aus Vorlage erstellen** benötigt, waren sich aber nicht sicher, wo Sie anfangen sollen? Vielleicht haben Sie eine leere Tabelle, eine vorformatierte Rechnung oder einen Daten‑Dump, den Sie immer wieder verwenden möchten. In diesem Tutorial führen wir Sie Schritt für Schritt durch genau das – wie Sie eine neue Excel‑Datei aus einer bestehenden Vorlage erzeugen, einen Bereich Excel‑artig kopieren, das Ergebnis als XLSX‑Datei speichern und sogar als PDF exportieren – alles mit Aspose.Cells in C#.
@@ -194,8 +190,3 @@ Als Nächstes könnten Sie erkunden:
 - **Streaming großer Arbeitsmappen**, um den Speicherverbrauch zu reduzieren (`Workbook.LoadOptions` mit `MemoryOptimization`)
 
 Probieren Sie diese Ideen aus und teilen Sie der Community mit, wie es bei Ihnen funktioniert. Viel Spaß beim Coden und mögen Ihre Tabellen immer ordentlich bleiben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

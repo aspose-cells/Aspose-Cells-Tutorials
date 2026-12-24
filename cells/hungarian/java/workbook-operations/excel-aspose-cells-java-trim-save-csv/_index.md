@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel fájlok vágása és mentése CSV formátumban az Aspose.Cells használatával Java-ban
 
 mai adatvezérelt környezetben az Excel-fájlok hatékony kezelése és CSV formátumba konvertálása elengedhetetlen a zökkenőmentes adatfeldolgozáshoz és integrációhoz. Ez az oktatóanyag végigvezeti Önt az Aspose.Cells Java könyvtár használatán, amellyel betölthet egy Excel-munkafüzetet, kivághatja a felesleges üres sorokat és oszlopokat, és CSV-fájlként mentheti el, mindezt a teljesítmény vagy a pontosság feláldozása nélkül.
@@ -154,11 +147,3 @@ További felfedezésért érdemes lehet megfontolni az Aspose.Cells által kín�
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη διαχείριση συγκεντρωτικών πινάκων Excel με το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -210,11 +203,3 @@ workbook.save(outDir + "DPTableFromWorksheet_out.xlsx");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε να εξερευνάτε τις δυνατότητες του Aspose.Cells για Java σήμερα και αναβαθμίστε τις διαδικασίες διαχείρισης δεδομένων σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

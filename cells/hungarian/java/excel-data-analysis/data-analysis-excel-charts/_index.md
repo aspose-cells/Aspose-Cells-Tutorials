@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatelemzés Excel-diagramok
-
 
 ## Bevezetés
 
@@ -121,11 +114,3 @@ Az Aspose.Cells for Java számos diagramtípust támogat, beleértve az oszlopdi
 ### Hol találok további forrásokat és oktatóanyagokat az Aspose.Cells for Java-ról?
 
 További forrásokért és oktatóanyagokért az Aspose.Cells for Java-val kapcsolatban látogassa meg a dokumentációt a következő címen: [itt](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

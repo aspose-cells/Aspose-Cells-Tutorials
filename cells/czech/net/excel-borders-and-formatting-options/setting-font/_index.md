@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení písma programově v Excelu
 
 ## Zavedení
@@ -114,11 +108,3 @@ Aspose.Cells je komerční produkt, ale můžete si ho vyzkoušet zdarma s omeze
 Ano! Formátování celého řádku nebo sloupce můžete nastavit na základě hodnoty konkrétní buňky pomocí podmíněného formátování.
 ### Kde najdu více informací o Aspose.Cells?  
 Rozsáhlou dokumentaci a zdroje naleznete na [Stránka s dokumentací k Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

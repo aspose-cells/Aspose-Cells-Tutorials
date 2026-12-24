@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 将图片平铺为形状内的纹理
 
 ## 介绍
@@ -150,11 +143,3 @@ Console.WriteLine("TilePictureAsTextureInsideShape executed successfully.\r\n");
 - **购买许可证：** [购买 Aspose.Cells](https://purchase.aspose.com/buy)
 - **免费试用和临时许可证：** [免费试用或获取临时许可证](https://releases.aspose.com/cells/net/)
 - **支持论坛：** [Aspose.Cells社区支持](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

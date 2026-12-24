@@ -58,12 +58,6 @@ url: /de/java/charts-graphs/aspose-cells-java-workbook-chart-customization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meistern der Arbeitsmappenerstellung und Diagrammanpassung mit Aspose.Cells Java
 
 ## Einleitung
@@ -223,17 +217,8 @@ A: Auf jeden Fall – Diagrammobjekte stellen Eigenschaften für Typ, Stil, Pale
 **Getestet mit:** Aspose.Cells 25.3 für Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Erstellen einer Excel‑Arbeitsmappe mit einem Button mithilfe von Aspose.Cells für Java: Ein umfassender Leitfaden](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Excel‑Datei in Java mit Aspose.Cells speichern – Meisterung der Arbeitsmappautomatisierung](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Erstellen von Excel‑Arbeitsmappen & Diagrammen mit Aspose.Cells für Java: Ein umfassender Leitfaden](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

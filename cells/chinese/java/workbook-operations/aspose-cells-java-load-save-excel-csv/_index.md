@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 加载 Excel 并将其保存为 CSV
 ## 介绍
 将 Excel 数据集转换为 CSV 等文本格式，同时保留分隔符等特定细节可能颇具挑战性。本指南将全面演示如何使用 Aspose.Cells for Java 高效地加载、配置 Excel 工作簿并将其保存为 CSV 文件。学完本教程后，您将能够在 Java 应用程序中熟练掌握这些操作。
@@ -124,11 +117,3 @@ Aspose.Cells for Java 提供试用版和商业版许可证。 [免费试用](htt
 - [免费试用](https://releases.aspose.com/cells/java/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 建立 Excel 活頁簿 C# – 加入並填寫帶有智慧標記的註解
 url: /zh-hant/net/excel-comment-annotation/create-excel-workbook-c-add-and-fill-comments-with-smart-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 工作簿 C# – 使用智慧標記新增與填入註解
 
 有沒有曾經需要 **create Excel workbook C#**，卻想知道如何嵌入會自動更新的註解？你並非唯一有此需求的人。在許多報表情境下，你會希望儲存格註解顯示 *「Created by Alice on 2024‑07‑15」*，而不必每次都硬寫姓名或日期。  
@@ -240,8 +236,3 @@ A: 取得目標工作表 (`workbook.Worksheets["MySheet"]`) 後，在該工作�
 我們剛剛完整說明了使用 Smart Markers 進行 **create excel workbook c#**、**add comment to excel** 與 **fill excel comment** 的全流程。此解決方案簡潔、可重用，且已可投入生產。
 
 試試看，調整佔位符，讓函式庫負責繁重的工作。若遇到任何問題，歡迎在下方留言——祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

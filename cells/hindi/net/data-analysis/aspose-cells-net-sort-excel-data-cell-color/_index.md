@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके सेल रंग द्वारा सॉर्टिंग कैसे लागू करें
 
 ## परिचय
@@ -165,11 +158,3 @@ workbook.Save(outputDir + "outputsampleBackGroundFile.xlsx");
 - **अस्थायी लाइसेंस:** विस्तारित परीक्षण और विकास के लिए अस्थायी लाइसेंस प्राप्त करें।
 
 इन संसाधनों का उपयोग करके, आपके पास .NET के लिए Aspose.Cells के साथ आरंभ करने के लिए आवश्यक सब कुछ होगा। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

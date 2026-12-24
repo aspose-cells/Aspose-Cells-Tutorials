@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zkontrolovat, zda je projekt VBA chráněn v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -150,11 +143,3 @@ A5: Pečlivě sledujte využití zdrojů a optimalizujte svůj kód pro efektivn
 - **Bezplatná zkušební verze**Vyzkoušejte si funkce s bezplatnou zkušební verzí [zde](https://releases.aspose.com/cells/java/).
 - **Dočasná licence**Požádejte o dočasnou licenci prostřednictvím [tento odkaz](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Potřebujete pomoc? Kontaktujte nás prostřednictvím [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

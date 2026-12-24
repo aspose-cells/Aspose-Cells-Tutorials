@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt số trang đầu tiên của trang tính
 
 ## Giới thiệu
@@ -79,12 +73,3 @@ Có, để có đầy đủ chức năng trong môi trường sản xuất, bạ
 Có, Aspose.Cells cho phép bạn kiểm soát nhiều thuộc tính khác nhau của bảng tính như đầu trang, chân trang và lề.
 ### Tôi có thể tìm thêm tài liệu về Aspose.Cells ở đâu?  
 Để biết hướng dẫn chi tiết và tài liệu tham khảo API, hãy truy cập [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

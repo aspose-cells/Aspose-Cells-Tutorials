@@ -62,10 +62,6 @@ title: สร้างสมุดงาน Excel ใหม่ – คู่ม�
 url: /th/net/xps-and-pdf-operations/create-new-excel-workbook-unicode-xps-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook ใหม่ – คู่มือการส่งออก Unicode & XPS
 
 เคยสงสัยไหมว่า **create new excel workbook** จะทำอย่างไรให้รองรับอักขระพิเศษและยังสามารถพิมพ์เป็นไฟล์ XPS ได้? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาจำนวนมากมักเจออุปสรรคเมื่อต้องเก็บ Unicode glyph—เช่นคันจิญี่ปุ่นที่มี variation selector—ไว้ในเซลล์ Excel แล้วส่งออกเป็นเอกสาร XPS คุณภาพสูง  
@@ -240,14 +236,8 @@ A: ผลกระทบค่อนข้างน้อย Aspose.Cells ปร
 
 ![Screenshot of the XPS output showing the special Unicode character – create new excel workbook](/images/xps-unicode-output.png)
 
-
 ## What Should You Learn Next?
 
 - [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [สร้างและบันทึก Excel Workbook เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [ส่งออก Excel Workbook เป็น Image ด้วย Aspose.Cells for Java: คู่มือขั้นตอน‑ต่อ‑ขั้นตอน](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

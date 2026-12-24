@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java के लिए Aspose.Cells के साथ वर्कबुक XML भागों को कैसे प्रबंधित करें: एक व्यापक गाइड
 
 ## परिचय
@@ -202,11 +195,3 @@ Aspose.Cells for Java के साथ कार्यपुस्तिका X
 - **खरीद और लाइसेंसिंग**: अस्थायी लाइसेंस खरीदने या प्राप्त करने के विकल्प तलाशें [Aspose खरीद](https://purchase.aspose.com/buy) और [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 
 आज ही Aspose.Cells for Java के साथ अपनी यात्रा शुरू करें, और अपने अनुप्रयोगों में Excel कार्यपुस्तिकाओं को संभालने के तरीके को बदलें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

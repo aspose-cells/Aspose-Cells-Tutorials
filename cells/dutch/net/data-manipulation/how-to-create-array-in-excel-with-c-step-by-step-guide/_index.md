@@ -23,10 +23,6 @@ title: Hoe maak je een array in Excel met C# – Stapsgewijze handleiding
 url: /nl/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een array te maken in Excel met C# – Stapsgewijze gids
 
 Heb je je ooit afgevraagd **hoe je een array** in Excel met C# kunt maken zonder uren te zoeken in documentatie? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een dynamisch spill‑bereik nodig hebben, een snelle trigonometrische waarde, of gewoon een schoon XLSX‑bestand dat op schijf wordt opgeslagen. In deze tutorial lossen we dat probleem meteen op—door een klein werkboek te bouwen dat een uitklapende array‑formule schrijft, een cotangens‑berekening invoegt, en alles opslaat als een XLSX‑bestand.  
@@ -209,8 +205,3 @@ Daar heb je het—**hoe je een array maakt** in Excel met C# vanaf nul, reeksenu
 4. Bewaar het resultaat met `SaveFormat.Xlsx` om een universeel leesbaar bestand te krijgen.
 
 Klaar voor de volgende stap? Probeer `COT(PI()/4)` te vervangen
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

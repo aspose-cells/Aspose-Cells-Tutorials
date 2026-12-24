@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Piramisdiagram létrehozása Excelben az Aspose.Cells for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -181,11 +174,3 @@ Igen, az Aspose.Cells támogatja az adatok exportálását különféle formátu
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Indulj el az Aspose.Cells for .NET segítségével még ma, és alakítsd át az adatvizualizáció kezelését az Excelben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

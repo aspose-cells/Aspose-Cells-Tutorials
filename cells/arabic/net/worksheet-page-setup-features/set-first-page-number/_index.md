@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين رقم الصفحة الأولى من ورقة العمل
 
 ## مقدمة
@@ -79,12 +73,3 @@ workbook.Save(dataDir + "SetFirstPageNumber_out.xls");
 نعم، يسمح لك Aspose.Cells بالتحكم في خصائص ورقة العمل المختلفة مثل الرؤوس والتذييلات والهوامش.
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.Cells؟  
 للحصول على أدلة تفصيلية ومراجع API، قم بزيارة [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

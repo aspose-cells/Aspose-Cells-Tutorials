@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feuille de calcul Excel Move
 
 ## Introduction
@@ -136,11 +130,3 @@ Vous pouvez visiter le [Forum d'assistance Aspose](https://forum.aspose.com/c/ce
 
 ### Puis-je générer des rapports Excel avec Aspose.Cells ?
 Oui ! Aspose.Cells fournit des fonctionnalités puissantes pour créer et générer des rapports Excel complexes de manière transparente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

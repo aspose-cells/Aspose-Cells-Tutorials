@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan konvertálhatunk Excel-diagramokat SVG-vé az Aspose.Cells for .NET használatával?
 
 ## Bevezetés
@@ -167,12 +160,3 @@ Megtanultad, hogyan konvertálhatsz egy Excel-diagramot SVG formátumba az Aspos
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdd el Excel-diagramjaid SVG-vé konvertálását még ma, és emeld adatvizualizációs készségeidet a következő szintre!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

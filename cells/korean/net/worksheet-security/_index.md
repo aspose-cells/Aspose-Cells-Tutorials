@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트 보안
 
 ## 소개
@@ -77,11 +71,3 @@ Aspose.Cells for .NET을 사용하여 Excel에서 고급 보호 설정을 구현
 이 단계별 가이드를 통해 Aspose.Cells for .NET을 사용하여 Excel에서 셀을 잠그는 방법을 알아보세요. 자세한 코드 예제와 쉬운 설명으로 데이터를 보호하세요.
 ### [Aspose.Cells를 사용하여 통합 문서 쓰기 보호 중 작성자 지정](./specify-author-write-protect-workbook/)
 이 단계별 자습서에서는 Aspose.Cells for .NET을 사용하여 Excel 통합 문서에 쓰기 보호를 설정하는 동시에 작성자를 지정하는 방법을 알아봅니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

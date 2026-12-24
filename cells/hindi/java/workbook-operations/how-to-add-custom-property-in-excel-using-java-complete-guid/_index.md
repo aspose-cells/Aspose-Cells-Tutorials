@@ -65,10 +65,6 @@ title: जावा का उपयोग करके एक्सेल म�
 url: /hi/java/workbook-operations/how-to-add-custom-property-in-excel-using-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Custom Property in Excel Using Java – Complete Guide
 
 क्या आपने कभी **Excel workbook में Java से custom property जोड़ने** के बारे में सोचा है? शायद आप एक रिपोर्टिंग इंजन बना रहे हैं और प्रत्येक फ़ाइल को प्रोजेक्ट पहचानकर्ता, संस्करण संख्या, या कोई भी मेटाडेटा टैग करना चाहते हैं जिसे आपका डाउनस्ट्रीम प्रोसेस बाद में पढ़ सके। अच्छी खबर? सही लाइब्रेरी मिलने पर यह काफी आसान है।
@@ -242,17 +238,10 @@ ProjectId = 12345
 
 ![Diagram showing how to add custom property to an Excel workbook using Java](/images/add-custom-property-diagram.png "How to add custom property example diagram")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

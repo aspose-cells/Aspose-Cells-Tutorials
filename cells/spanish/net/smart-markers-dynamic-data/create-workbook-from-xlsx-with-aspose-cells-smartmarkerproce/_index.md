@@ -44,10 +44,6 @@ title: Crear libro de trabajo desde XLSX con Aspose.Cells SmartMarkerProcessor
 url: /es/net/smart-markers-dynamic-data/create-workbook-from-xlsx-with-aspose-cells-smartmarkerproce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de trabajo a partir de XLSX con Aspose.Cells SmartMarkerProcessor
 
 ¿Alguna vez necesitaste **crear un libro de trabajo a partir de XLSX** pero no estabas seguro de qué llamada de API usar primero? No estás solo—la mayoría de los desarrolladores se topan con esa barrera al pasar de una simple lectura de archivo a un motor de plantillas completo.  
@@ -214,8 +210,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Cómo crear rangos con nombre con alcance de libro en Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Automatización de Excel: crear un libro y añadir un ListBox usando Aspose.Cells para .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

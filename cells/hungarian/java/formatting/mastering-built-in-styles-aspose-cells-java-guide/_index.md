@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells beépített stílusok elsajátítása Java-ban: Átfogó útmutató
 
 ## Bevezetés
@@ -164,12 +157,3 @@ A5: Kötegelt feldolgozás és hatékony stílusalkalmazási technikák alkalmaz
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Készen állsz arra, hogy beépített stílusokkal gazdagítsd Excel-fájljaidat? Alkalmazd ezeket a technikákat, és fedezd fel az Aspose.Cells for Java teljes potenciálját!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

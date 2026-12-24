@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من صحة التاريخ في جداول البيانات
-
 
 ## مقدمة
 
@@ -115,11 +108,3 @@ workbook.save("updated_excel_file.xlsx");
 ### أين يمكنني العثور على المزيد من الموارد والأمثلة لـ Aspose.Cells for Java؟
 
 يمكنك الرجوع إلى [مرجع واجهة برمجة تطبيقات Aspose.Cells لـ Java](https://reference.aspose.com/cells/java/) للحصول على توثيقات شاملة وأمثلة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

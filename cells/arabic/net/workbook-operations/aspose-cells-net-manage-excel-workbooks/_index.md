@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دليل إدارة مصنفات Excel باستخدام Aspose.Cells لـ .NET
 ## مقدمة
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ إدارة مصنفات Excel بكفاءة أمرًا بالغ الأهمية للشركات والمطورين على حد سواء. سواء كنت تُنشئ تقارير، أو تُؤتمت مهام، أو تُدمج أنظمة، فإن استخدام أداة فعّالة مثل Aspose.Cells for .NET يُوفّر لك الوقت ويُقلّل الأخطاء. سيُرشدك هذا البرنامج التعليمي الشامل خلال إنشاء مصنفات Excel وإدارتها باستخدام Aspose.Cells for .NET، وهي مكتبة متعددة الاستخدامات تُبسّط هذه العمليات. بنهاية هذا البرنامج التعليمي، ستكون مُجهّزًا لإنشاء مصنفات جديدة، وإدارة جداول البيانات وقيم الخلايا، ودمج الصيغ، وتحديث المراجع بكفاءة.
@@ -155,11 +148,3 @@ wb.CalculateFormula(); // إعادة حساب الصيغ بعد التعديلا
 - **نسخة تجريبية مجانية**:ابدأ باستخدام الإصدار التجريبي في [الإصدارات](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**:اطلب واحدًا للتقييم الموسع في [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**:انضم إلى المجتمع واحصل على الدعم [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

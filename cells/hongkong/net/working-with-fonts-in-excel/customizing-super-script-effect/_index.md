@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中自訂文字的超級腳本效果
 
 ## 介紹
@@ -112,12 +106,3 @@ Aspose.Cells 是一個功能強大的函式庫，可讓開發人員以程式設�
 您可以參與社群論壇尋求協助 [這裡](https://forum。aspose.com/c/cells/9).
 ### 哪裡可以下載 Aspose.Cells？
 您可以輕鬆地從網站下載它 [這裡](https://releases。aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

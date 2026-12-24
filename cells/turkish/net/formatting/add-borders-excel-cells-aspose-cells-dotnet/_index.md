@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Excel Hücrelerine Kenarlıklar Nasıl Eklenir
 Günümüzün veri odaklı dünyasında, bilgileri açık ve etkili bir şekilde sunmak hayati önem taşır. Panolar, finansal tablolar veya proje planları oluşturuyor olun, kenarlıklar eklemek belgelerinizin görsel çekiciliğini önemli ölçüde artırabilir. Bu eğitim, C# ile Excel hücrelerine şık kenarlıklar eklemek için Aspose.Cells for .NET'i kullanma konusunda size rehberlik eder.
 
@@ -148,11 +141,3 @@ Aspose.Cells for .NET kullanarak hücrelere kenarlık eklemek, verilerinizin sun
 - **Ücretsiz Deneme**: Ücretsiz deneme sürümüyle kütüphaneyi test edin [Burada](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: Tüm özelliklere tam erişim için geçici bir lisans talep edin [Burada](https://purchase.aspose.com/temporary-license/)
 - **Destek**Tartışmalara katılın veya sorular sorun [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ title: Cómo aplicar formato condicional de período de tiempo en Excel usando P
 url: /es/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo aplicar formato condicional de período de tiempo en Excel usando Python
 
 Si necesitas **formato condicional de período de tiempo** en un archivo Excel, este tutorial te muestra exactamente cómo hacerlo con Python. Verás un ejemplo completo y ejecutable que crea un libro de trabajo, resalta las fechas de ayer y **guarda el libro de trabajo como XLSX** en solo unas pocas líneas de código.
@@ -254,8 +250,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Dominar el formato condicional en Excel usando Aspose.Cells .NET: una guía completa](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [Dominar Aspose.Cells .NET: aplicar formato condicional a filas alternas en Excel](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
 - [Dominar el formato condicional con fuentes personalizadas en Excel usando Aspose.Cells para .NET y C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

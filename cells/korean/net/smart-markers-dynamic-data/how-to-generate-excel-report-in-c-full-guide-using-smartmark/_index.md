@@ -23,10 +23,6 @@ title: C#에서 Excel 보고서 생성 방법 – SmartMarker를 활용한 전�
 url: /ko/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 보고서 생성 방법 – SmartMarker를 사용한 전체 가이드
 
 끝없이 셀 단위 코드를 작성하지 않고 C#에서 **Excel 보고서를 생성하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 대부분의 개발자는 마스터‑디테일 관계(예: 주문 및 라인 아이템)를 반영하는 깔끔한 다중 시트 보고서가 필요하지만, 매번 휠을 다시 만들고 싶지는 않습니다.
@@ -255,8 +251,3 @@ smartMarkerOptions.EndTag = ">>";
 - API 또는 데이터베이스에서 데이터를 가져오는 **c# excel automation** 파이프라인 자동화.
 
 시도해 보고 템플릿을 조정해 보세요. 원시 데이터를 빠르게 깔끔한 Excel 보고서로 변환하는 모습을 확인할 수 있습니다. 질문이나 멋진 사용 사례가 있나요? 아래에 댓글을 남겨 주세요—코딩 즐겁게!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

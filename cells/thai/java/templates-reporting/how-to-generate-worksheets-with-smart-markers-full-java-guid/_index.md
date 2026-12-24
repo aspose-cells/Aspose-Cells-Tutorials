@@ -50,10 +50,6 @@ title: วิธีสร้างแผ่นงานด้วย Smart Marker
 url: /th/java/templates-reporting/how-to-generate-worksheets-with-smart-markers-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง worksheets ด้วย Smart Markers – คู่มือเต็ม Java
 
 เคยสงสัย **วิธีสร้าง worksheets** อัตโนมัติจากเทมเพลต Excel เพียงไฟล์เดียวหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องมีแผ่นงานแยกสำหรับแต่ละรายการในรายการ—เช่น รายงานพนักงาน, ใบแจ้งยอดรายเดือน, หรือแคตาล็อกสินค้า ข่าวดีคือ Smart markers ทำให้คุณทำได้ด้วยเพียงไม่กี่บรรทัดของโค้ด.
@@ -221,8 +217,3 @@ for (Worksheet ws : workbook.getWorksheets()) {
 - [วิธีอัตโนมัติ Smart Markers ใน Excel ด้วย Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [วิธีเพิ่ม Worksheets ใน Excel ด้วย Aspose.Cells for Java: คู่มือเต็ม](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [วิธีแปลง Excel เป็น PDF ใน Java ด้วย Aspose.Cells: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

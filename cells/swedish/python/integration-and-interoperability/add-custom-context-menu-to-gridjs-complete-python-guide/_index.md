@@ -31,10 +31,6 @@ title: Lägg till anpassad kontextmeny i GridJs – Komplett Python-guide
 url: /sv/python/integration-and-interoperability/add-custom-context-menu-to-gridjs-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till anpassad snabbmeny i GridJs – Komplett Python‑guide
 
 Har du någonsin funderat på hur man **lägger till anpassade snabbmeny‑element** i ett GridJs‑bord som drivs av en Excel‑arbetsbok? Du är inte ensam. I många dataintensiva appar behöver du den där högerklick‑menyn för att låta användare flagga rader, markera objekt som granskade eller starta en server‑sidåtgärd—utan att lämna rutnätet.  
@@ -289,17 +285,10 @@ def index():
 def command(name):
 ```
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Lägg till anpassade innehållstypsegenskaper i Excel‑arbetsböcker med Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Lägg till anpassade XML‑delar med ID i arbetsboken](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java anpassade laddningsfilter för Excel‑export](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn quản lý đối tượng OLE trong Excel bằng Aspose.Cells cho .NET
 
 ## Cách lấy và thiết lập mã định danh lớp của các đối tượng OLE nhúng bằng Aspose.Cells cho .NET
@@ -158,11 +151,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách quản lý hi
 - **Dùng thử miễn phí**: Tải xuống phiên bản dùng thử để kiểm tra các tính năng của Aspose.Cells [đây](https://releases.aspose.com/cells/net/).
 - **Giấy phép tạm thời**: Yêu cầu cấp giấy phép tạm thời cho mục đích đánh giá [đây](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Để được trợ giúp thêm, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

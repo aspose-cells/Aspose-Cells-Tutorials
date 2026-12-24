@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cel vergrendelen in Excel-werkblad
 
 ## Invoering
@@ -121,11 +115,3 @@ Absoluut! Je kunt cellen ontgrendelen door de `IsLocked` eigendom van `false` en
 
 ### Is Aspose.Cells gratis te gebruiken?
 Aspose.Cells biedt een gratis proefperiode voor gebruikers. Voor continu gebruik moet u echter een licentie aanschaffen. Bezoek de [Aspose-aankooppagina](https://purchase.aspose.com/buy) voor meer details.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

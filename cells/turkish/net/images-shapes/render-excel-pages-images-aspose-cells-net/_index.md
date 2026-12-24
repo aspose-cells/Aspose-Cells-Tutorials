@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel Sayfalarını Resim Olarak Oluşturun
 Günümüzün veri odaklı dünyasında, bilgileri görsel olarak çekici bir şekilde sunmak hayati önem taşır. Excel sayfalarını görsellere dönüştürmek okunabilirliği ve erişilebilirliği artırır ve bu da raporları veya sunumları paylaşmak için ideal hale getirir. Bu kapsamlı kılavuz, .NET için güçlü Aspose.Cells kitaplığını kullanarak bir Excel dosyasının belirli sayfalarını görsel olarak nasıl oluşturacağınızı gösterecektir.
 
@@ -168,11 +161,3 @@ Başlamaya hazır mısınız? Bu adımları uygulayın ve bunların veri sunumu 
 - [Ücretsiz Deneme](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man infogar bilder och lägger till signaturrader i Excel med hjälp av Aspose.Cells för .NET
 
 I dagens digitala tidsålder är automatisering av dokumentarbetsflöden avgörande för utvecklare som strävar efter att öka produktiviteten. Oavsett om du genererar fakturor, rapporter eller kontrakt kan inbäddning av bilder och signaturrader i Excel-arbetsböcker avsevärt effektivisera dina processer. Den här handledningen guidar dig genom att använda Aspose.Cells för .NET – ett kraftfullt bibliotek – för att infoga en bild i en arbetsbok och effektivt lägga till en digital signaturrad.
@@ -153,11 +146,3 @@ A: En testversion finns tillgänglig, men för full funktionalitet måste en lic
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden har du tagit det första steget mot att bemästra dokumentautomation med Aspose.Cells för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

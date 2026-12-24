@@ -5,13 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells ile Hücre İşlemleri
 
 ## giriiş
@@ -102,11 +95,3 @@ Aspose.Cells for .NET ile Excel'de birleştirilmiş hücrelerin nasıl birleşti
 ### [Paylaşılan Excel'de Aspose.Cells ile Revizyon Günlüğü Günlerini Güncelleyin](./update-revision-logs-days-aspose-cells-net)
 
 ### [Excel Okuma Yazma C# – Excel Hücrelerini Okuma ve Yazma Tam Kılavuzu](./read-write-excel-c-complete-guide-to-reading-and-writing-exc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

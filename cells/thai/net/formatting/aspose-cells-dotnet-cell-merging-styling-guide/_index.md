@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การผสานและจัดรูปแบบเซลล์ใน Aspose.Cells สำหรับ .NET: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -224,11 +217,3 @@ A4: ถึงแม้จะไม่มีการดูตัวอย่า�
 
 **คำถามที่ 5: ฉันจะจัดการชุดข้อมูลขนาดใหญ่อย่างมีประสิทธิภาพด้วย Aspose.Cells ได้อย่างไร**
 A5: เพื่อประสิทธิภาพสูงสุดกับชุดข้อมูลขนาดใหญ่ ควรพิจารณาใช้เทคนิคที่ใช้หน่วยความจำอย่างมีประสิทธิภาพ เช่น การประมวลผลข้อมูลแบบสตรีม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pijlpunt toevoegen aan vorm in Excel
 
 ## Invoering
@@ -127,11 +121,3 @@ Nee, Aspose.Cells is een zelfstandige bibliotheek. Zorg ervoor dat u er correct 
 Absoluut! Aspose.Cells ondersteunt verschillende vormen, waaronder rechthoeken, ellipsen en meer.
 ### Waar kan ik aanvullende documentatie vinden?
 U kunt uitgebreide documentatie vinden over het gebruik van Aspose.Cells voor .NET [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

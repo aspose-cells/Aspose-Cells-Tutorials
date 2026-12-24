@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحميل مصنف Excel وتعيين أحجام الطابعة باستخدام Aspose.Cells لـ .NET
 ## مقدمة
 هل ترغب في إنشاء تقارير من بيانات Excel وتخصيصها لمتطلبات طباعة محددة مباشرةً من تطبيق .NET الخاص بك؟ سيرشدك هذا الدليل الشامل إلى كيفية استخدام الأداة القوية **Aspose.Cells لـ .NET** ستتعلم كيفية تحميل المصنفات من تدفقات الذاكرة، وتعيين أحجام الطابعة المخصصة مثل A3 أو A5، وتصديرها إلى تنسيق PDF - كل ذلك دون مغادرة بيئة التطوير الخاصة بك.
@@ -141,11 +134,3 @@ workbook.Save(outputDir + "outputLoadWorkbookWithPrinterSize-A3.pdf");
 - **منتدى الدعم:** [دعم مجتمع Aspose](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، يمكنك الاستفادة من قوة Aspose.Cells لإدارة بيانات Excel وطباعتها بكفاءة باستخدام إعدادات مخصصة في تطبيقات .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

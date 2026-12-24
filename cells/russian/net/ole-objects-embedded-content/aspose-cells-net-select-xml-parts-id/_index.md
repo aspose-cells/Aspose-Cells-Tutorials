@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells .NET: выбор пользовательских частей XML по идентификатору
 
 ## Введение
@@ -200,11 +193,3 @@ A: Реализуйте проверки XML-данных перед добав�
 - **Форум поддержки**: Присоединяйтесь к обсуждению на [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните свой путь к освоению Aspose.Cells для .NET и откройте новые возможности управления данными Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

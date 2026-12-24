@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Travailler avec les propriétés du type de contenu du classeur
 
 ## Introduction
@@ -85,11 +79,3 @@ Vous pouvez acheter Aspose.Cells en visitant le [lien d'achat ici](https://purch
 Absolument ! Vous pouvez essayer l'essai gratuit sur [ce lien](https://releases.aspose.com/).
 ### Où puis-je trouver du support pour Aspose.Cells ?
 Pour toute question d'assistance, vous pouvez nous contacter sur le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

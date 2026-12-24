@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # コンテンツタイプのプロパティの操作
 
 ## 導入
@@ -129,11 +123,3 @@ Aspose.Cells for .NET は、.NET アプリケーションで Excel ファイル�
 
 ### さらに詳しいドキュメントはどこで見つかりますか?
 詳しいガイダンスについては、 [Aspose.Cells ドキュメント](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

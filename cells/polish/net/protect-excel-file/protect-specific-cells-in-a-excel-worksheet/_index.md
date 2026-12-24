@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chroń określone komórki w arkuszu kalkulacyjnym programu Excel
 
 ## Wstęp
@@ -158,11 +152,3 @@ Możesz zapisać plik Excel w różnych formatach, w tym XLSX, XLS, CSV i innych
 
 ### Gdzie mogę znaleźć bardziej szczegółową dokumentację dotyczącą Aspose.Cells?  
 Więcej informacji na temat Aspose.Cells dla .NET można znaleźć w dokumentacji [Tutaj](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

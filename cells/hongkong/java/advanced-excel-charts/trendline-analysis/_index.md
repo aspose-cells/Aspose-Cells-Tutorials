@@ -74,10 +74,6 @@ url: /zh-hant/java/advanced-excel-charts/trendline-analysis/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在圖表中加入趨勢線並匯出為圖像
 
 在本教學中，您將學會如何 **在圖表中加入趨勢線**、顯示 R 平方值，並使用 Aspose.Cells for Java 將視覺圖形匯出為 PNG 或 JPEG 檔案。您將了解趨勢線的重要性、如何準備活頁簿，以及產生可嵌入報告、電子郵件或網頁的高解析度圖像的具體步驟。
@@ -200,11 +196,3 @@ A: 支援。呼叫 `chart.toImage()` 時可指定 DPI，並在儲存前調整圖
 - [Add Data Labels to Excel Chart with Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Export Excel Charts to PDF Using Aspose.Cells for Java&#58; Custom Page Sizes Guide](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

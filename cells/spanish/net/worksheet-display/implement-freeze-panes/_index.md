@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar la función de congelar paneles en la hoja de trabajo
 
 ## Introducción
@@ -102,11 +96,3 @@ Aspose.Cells generará una excepción, así que asegúrese de que sus valores es
 Sí, los paneles congelados se conservarán en la mayoría de los formatos de Excel (por ejemplo, XLS, XLSX) compatibles con Aspose.Cells.
 ### ¿Puedo descongelar los cristales?
 Para eliminar los paneles congelados, simplemente llame `UnfreezePanes()` en la hoja de trabajo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

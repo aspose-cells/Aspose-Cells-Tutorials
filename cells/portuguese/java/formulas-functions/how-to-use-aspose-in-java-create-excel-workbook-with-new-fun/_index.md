@@ -35,10 +35,6 @@ title: Como usar Aspose em Java – criar pasta de trabalho Excel com novas fun�
 url: /pt/java/formulas-functions/how-to-use-aspose-in-java-create-excel-workbook-with-new-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como usar Aspose em Java – criar pasta de trabalho Excel com novas funções
 
 Se você precisa **como usar Aspose** para Java para gerar arquivos Excel, este guia mostra o fluxo de trabalho completo. Você aprenderá como **criar pasta de trabalho Excel Java** código que insere as funções mais recentes do Excel, incluindo **uso de função lambda java** dentro de uma fórmula `REDUCE` e **calcular função cot**.
@@ -231,8 +227,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/english/java/calculation-engine/)
 - [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
 - [Aspose.Cells for Java&#58; How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

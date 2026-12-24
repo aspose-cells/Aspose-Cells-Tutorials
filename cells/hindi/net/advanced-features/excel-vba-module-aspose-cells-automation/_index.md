@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # एक्सेल ऑटोमेशन में महारत हासिल करना: .NET के लिए Aspose.Cells का उपयोग करके एक्सेल वर्कबुक में VBA मॉड्यूल जोड़ें
 
 ## परिचय
@@ -156,11 +149,3 @@ Aspose.Cells for .NET एक लाइब्रेरी है जो डेव
 - **सहयता मंच:** [एस्पोज सेल्स सपोर्ट](https://forum.aspose.com/c/cells/9)
 
 इस व्यापक गाइड के साथ, आप .NET के लिए Aspose.Cells का उपयोग करके Excel में VBA मॉड्यूल को लागू करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

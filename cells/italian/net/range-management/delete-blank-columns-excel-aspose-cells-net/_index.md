@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come eliminare le colonne vuote in Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -168,12 +161,3 @@ Per informazioni più dettagliate, visita queste risorse:
 - **Prova gratuita e licenze temporanee**: [Ottieni una prova gratuita o una licenza temporanea](https://releases.aspose.com/cells/net/)
 
 Esplora queste risorse per approfondire la tua conoscenza di Aspose.Cells per .NET e sfruttarne appieno le potenzialità. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

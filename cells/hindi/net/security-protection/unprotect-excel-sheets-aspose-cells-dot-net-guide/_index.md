@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel वर्कशीट को कैसे असुरक्षित करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -172,11 +165,3 @@ Aspose.Cells का उपयोग करते समय, इन सुझा�
 - **लाइसेंस खरीदें:** [अभी खरीदें](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण एवं अस्थायी लाइसेंस:** [शुरू हो जाओ](https://releases.aspose.com/cells/net/) और [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** प्रश्नों के लिए कृपया यहां जाएं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

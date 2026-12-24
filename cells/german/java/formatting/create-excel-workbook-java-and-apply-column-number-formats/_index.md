@@ -38,10 +38,6 @@ title: Excel-Arbeitsmappe in Java erstellen und Spaltenzahlformate anwenden
 url: /de/java/formatting/create-excel-workbook-java-and-apply-column-number-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel‑Arbeitsmappe in Java erstellen und Spaltenzahlformate anwenden
 
 Wenn Sie **create Excel workbook java** und numerische Spalten formatieren müssen, zeigt Ihnen dieser Leitfaden genau, wie es geht. Sie lernen, SQL‑Daten in Excel zu importieren, für jede Spalte ein Zahlenformat festzulegen und **save workbook as XLSX** mit der Aspose.Cells‑Bibliothek.
@@ -255,8 +251,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man eine Excel‑Arbeitsmappe als SVG erstellt und speichert mit Aspose.Cells für Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Excel‑Arbeitsmappe erstellen und speichern Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Excel‑Arbeitsmappe erstellen und speichern Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

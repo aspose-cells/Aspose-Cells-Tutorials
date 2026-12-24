@@ -35,10 +35,6 @@ title: Java에서 워크북 간 범위 복사 – 단계별 가이드
 url: /ko/java/range-management/copy-range-between-workbooks-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 워크북 간 범위 복사 – 단계별 가이드
 
 Java에서 **워크북 간 범위 복사**가 필요하다면, Aspose.Cells는 피벗 테이블 및 그림과 같은 복잡한 객체를 처리하는 깔끔한 API를 제공합니다. 이 튜토리얼에서는 **피벗 테이블 워크북 복사**, **그림을 PowerPoint로 내보내기**, 그리고 **Excel 테이블에서 AutoFilter 제거**를 코드가 읽기 쉽고 유지 관리하기 쉬운 상태로 수행하는 방법을 보여줍니다.
@@ -220,8 +216,3 @@ JSON으로 보고서를 생성할 때, Aspose.Cells는 전체 배열을 단일 �
 - [Aspose.Cells for Java를 사용한 Excel 시트 간 이미지 복사: 종합 가이드](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Aspose.Cells Java를 사용한 Excel 워크시트 간 페이지 설정 복사](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
 - [워크북 간 Excel 워크시트 복사](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Aspose.Cells を使用した C# での和暦日付の解析 – 完全ガ
 url: /ja/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Aspose.Cells を使用した和暦日付の解析 – 完全ガイド
 
 Excel シートから直接 **parse japanese era date** 文字列を解析したことがありますか？レガシーシステムから「令和3年5月12日」のようなデータを取得し、レポート作成のためにクリーンな `DateTime` が必要な場合に便利です。このチュートリアルでは、和暦形式の文字列を正しい C# の日付に変換する、完全に実行可能なサンプルをステップバイステップで解説します。推測は一切不要です。
@@ -271,8 +267,3 @@ Strict parse: 2021-05-12
 - [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
 - [Change Excel Date System to 1904 using Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
 - [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

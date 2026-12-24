@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u de beveiliging van Excel-werkbladen opheft met Aspose.Cells voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -172,11 +165,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u de beveiliging van Excel-w
 - **Koop een licentie:** [Nu kopen](https://purchase.aspose.com/buy)
 - **Gratis proefversie en tijdelijke licentie:** [Aan de slag](https://releases.aspose.com/cells/net/) En [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** Voor vragen kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

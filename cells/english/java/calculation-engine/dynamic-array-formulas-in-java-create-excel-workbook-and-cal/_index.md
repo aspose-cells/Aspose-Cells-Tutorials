@@ -31,10 +31,6 @@ title: 'Dynamic Array Formulas in Java: Create Excel Workbook and Calculate All 
 url: /java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamic Array Formulas in Java: Create Excel Workbook and Calculate All Formulas
 
 Ever wondered how **dynamic array formulas** work when you’re automating Excel from Java? You’re not alone—many developers hit a wall when they need to push sophisticated formulas like `EXPAND` or `REDUCE` into a workbook without opening Excel itself.  
@@ -224,17 +220,10 @@ All of these build on the same concepts we covered—just replace the formula st
 
 In this guide we showed exactly how to **create Excel workbook Java**,
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Calculate Excel Formulas Java: Optimize with Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

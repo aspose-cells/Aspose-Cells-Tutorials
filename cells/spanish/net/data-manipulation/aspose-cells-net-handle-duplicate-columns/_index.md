@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Administrar columnas duplicadas en Excel con Aspose.Cells .NET
 ## Introducción
 Gestionar datos eficientemente en hojas de cálculo es esencial, especialmente al trabajar con columnas duplicadas en archivos de Excel. Automatizar la creación de libros, la asignación de nombres a las columnas, la inserción y la exportación de datos, mientras se gestionan los duplicados, puede ser un desafío. Afortunadamente, Aspose.Cells para .NET ofrece una solución eficaz para agilizar estas tareas. En este tutorial, exploraremos cómo usar Aspose.Cells para crear libros, gestionar datos sin problemas y gestionar columnas duplicadas eficazmente.
@@ -137,11 +130,3 @@ En este tutorial, exploramos cómo Aspose.Cells para .NET puede simplificar la c
 - [Prueba gratuita](https://releases.aspose.com/cells/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

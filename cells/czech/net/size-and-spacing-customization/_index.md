@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobení velikosti a rozteče
 
 ## Zavedení
@@ -62,11 +56,3 @@ Odemkněte sílu Aspose.Cells pro .NET a naučte se, jak nastavit šířku všec
 Naučte se, jak nastavit šířku sloupce v souboru aplikace Excel pomocí knihovny Aspose.Cells pro .NET. Postupujte podle našeho podrobného návodu a snadno tuto funkci začleňte do svých aplikací.
 ### [Nastavení šířky všech sloupců pomocí Aspose.Cells pro .NET](./setting-width-of-all-columns/)
 Naučte se, jak nastavit šířku všech sloupců v excelovém listu pomocí Aspose.Cells pro .NET v našem podrobném tutoriálu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

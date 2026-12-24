@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-weergave-instellingen
 
 ## Invoering
@@ -69,11 +63,3 @@ Het vinden van de aanpak die het beste bij je past, is essentieel. Duik in de tu
 | [Pagina-einde voorbeeld van werkblad](./page-break-preview-of-worksheet/) | Leer hoe u Aspose.Cells voor .NET kunt gebruiken om pagina-eindevoorbeelden in Excel-werkbladen in te schakelen via een eenvoudige, stapsgewijze zelfstudie. |  
 | [Vensters van werkblad verwijderen](./remove-panes-of-worksheet/) Ontdek hoe u moeiteloos deelvensters uit een Excel-werkblad verwijdert met Aspose.Cells voor .NET met behulp van onze stapsgewijze handleiding. |  
 | [Gesplitste panelen van werkblad](./split-panes-of-worksheet/) | Leer hoe je werkbladvensters kunt splitsen in Aspose.Cells voor .NET met onze stapsgewijze handleiding. Verbeter de navigatie in Excel-bestanden met deze eenvoudige tutorial. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

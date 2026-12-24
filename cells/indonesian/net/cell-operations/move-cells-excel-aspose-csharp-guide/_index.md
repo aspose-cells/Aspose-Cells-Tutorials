@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memindahkan Rentang Sel di Excel Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -196,11 +189,3 @@ Jelajahi fitur Aspose.Cells lainnya seperti perhitungan rumus, pembuatan bagan, 
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda sekarang akan dapat menggunakan Aspose.Cells for .NET secara efektif dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

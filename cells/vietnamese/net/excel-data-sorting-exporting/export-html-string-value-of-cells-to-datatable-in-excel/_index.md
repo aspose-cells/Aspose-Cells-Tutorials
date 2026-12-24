@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất giá trị chuỗi HTML của ô vào DataTable trong Excel
 
 ## Giới thiệu
@@ -142,11 +136,3 @@ Chắc chắn rồi! Bạn có thể tùy chỉnh `ExportTableOptions` để ph�
 
 ### Tôi có thể tìm tài liệu chi tiết hơn về Aspose.Cells ở đâu?  
 Bạn có thể tìm thấy tài liệu mở rộng [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

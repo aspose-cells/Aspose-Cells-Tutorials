@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benoemde bereiken kopiëren in Excel
 
 ## Invoering
@@ -121,11 +115,3 @@ Aspose.Cells biedt verschillende versies voor verschillende talen, waaronder Jav
 U kunt de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp of om vragen te stellen.
 ### Waar kan ik de documentatie vinden?
 De [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) biedt uitgebreide informatie over alle beschikbare klassen en methoden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

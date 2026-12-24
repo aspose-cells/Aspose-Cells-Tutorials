@@ -29,10 +29,6 @@ title: Java'da WRAPCOLS Kullanımı – Matris Dönüştürme İçin Tam Rehber
 url: /tr/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-for-matrix-conver/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da WRAPCOLS Kullanımı – Matris Dönüştürme İçin Tam Kılavuz
 
 Düz bir değer listesini düzenli bir tabloya dönüştürmeniz gerektiğinde **WRAPCOLS nasıl kullanılır** diye merak ettiniz mi? Belki formülü elle yazmayı denediniz ve korkunç “#VALUE!” hatasıyla takıldınız. Bu öğreticide, formülü bir hücreye yazma, formül hesaplamasını zorla çalıştırma ve sonunda dize sonucunu okuma adımlarını Aspose.Cells for Java kullanarak adım adım göstereceğiz.
@@ -194,8 +190,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.Cells for Java ile Excel Hücre Adlarını İndekslerine Dönüştürme&#58; Adım Adım Kılavuz](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Aspose.Cells for Java Kullanarak Excel'de Hücre Aralıklarını Seçme (2023 Kılavuzu)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 - [Aspose.Cells for Java ile Excel'de Aktif Hücre Ayarlama&#58; Tam Kılavuz](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

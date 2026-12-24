@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحويل التعدادات إلى سلاسل في Excel باستخدام Aspose.Cells لـ Java
 ## مقدمة
 قد يكون التعامل مع ملفات Excel برمجيًا معقدًا، خاصةً عند الحاجة إلى تحكم دقيق في تمثيل البيانات. يرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لـ Java لعرض إصدار المكتبة وتحويل قيم التعداد متعددة الأنواع في HTML إلى سلاسل نصية. تُحسّن هذه الوظائف الدقة والمرونة في إدارة ملفات Excel.
@@ -151,11 +144,3 @@ wb.save(outDir + "/out" + strHtmlCrossStringType + ".htm", opts);
 - [تنزيل النسخة التجريبية المجانية](https://releases.aspose.com/cells/java/)
 - [معلومات الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

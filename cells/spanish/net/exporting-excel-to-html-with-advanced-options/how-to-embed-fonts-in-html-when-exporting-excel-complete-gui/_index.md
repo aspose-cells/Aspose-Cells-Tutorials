@@ -24,10 +24,6 @@ title: Cómo incrustar fuentes en HTML al exportar Excel – Guía completa
 url: /es/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-exporting-excel-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo incrustar fuentes en HTML al exportar Excel – Guía completa
 
 ¿Alguna vez te has preguntado **cómo incrustar fuentes en HTML** mientras conviertes un libro de Excel en una página lista para la web? No eres el único. Muchos desarrolladores se topan con una pared cuando el HTML generado se ve bien en su máquina pero se muestra con fuentes genéricas de reemplazo en el navegador. ¿La buena noticia? Con unas pocas líneas de C# y las opciones de guardado correctas, puedes enviar la tipografía exacta que diseñaste en Excel.
@@ -193,8 +189,3 @@ R: Absolutamente. Las fórmulas se evalúan antes de generar el HTML, por lo que
 R: Sí. Configura `htmlOptions.ExportToSingleFile = false` y Aspose.Cells creará una carpeta con CSS y archivos de fuentes separados, lo que algunos equipos prefieren para control de versiones.
 
 **P: ¿Qué pasa si necesito incrustar
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

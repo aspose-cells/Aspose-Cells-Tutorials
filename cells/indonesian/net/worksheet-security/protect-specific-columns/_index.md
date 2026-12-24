@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Védje meg a munkalap egyes oszlopait az Aspose.Cells használatával
 
 ## Bevezetés
@@ -109,12 +103,3 @@ Igen, az egyes cellákra is alkalmazhat védelmet a cellastílus módosításáv
 Igen, a munkalap összes oszlopának feloldásához hasonlóan végigmehet egy cellatartományon vagy oszlopon, és feloldhatja azok zárolását.
 ### Alkalmazhatok különböző védelmi beállításokat különböző oszlopokra?
 Igen, különböző oszlopokra vagy cellákra eltérő védelmi beállításokat alkalmazhat stílusok és védelmi jelzők kombinációjának használatával.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

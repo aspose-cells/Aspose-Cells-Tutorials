@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí automatizace Excelu s Aspose.Cells .NET: Přidávání textu, komentářů a obrázků do buněk Excelu
 
 V dnešním světě plném dat může automatizace úkolů v aplikaci Microsoft Excel ušetřit drahocenný čas a zvýšit produktivitu. Ať už jste vývojář, který chce zefektivnit zpracování dat, nebo kancelářský profesionál usilující o efektivitu, zvládnutí automatizace v Excelu je klíčové. Tento tutoriál vás provede používáním nástroje Aspose.Cells pro .NET k snadnému přidávání textu, komentářů a obrázků do buněk aplikace Excel.
@@ -199,11 +192,3 @@ Integrací Aspose.Cells pro .NET do vašeho pracovního postupu můžete efektiv
 - **Podpora**: Připojte se k komunitnímu fóru pro podporu a diskuze. [Navštivte fórum podpory](https://forum.aspose.com/c/cells/9)
 
 S touto příručkou jste dobře vybaveni k vylepšení automatizovaných úloh v Excelu pomocí Aspose.Cells pro .NET. Začněte implementovat tyto funkce ještě dnes a uvidíte výrazné zvýšení produktivity!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

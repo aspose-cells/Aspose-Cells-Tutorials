@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 Excel에 페이지 나누기 추가: 포괄적인 가이드
 
 데이터 관리 및 보고 분야에서는 정보를 명확하게 표현하는 것이 중요합니다. 긴 스프레드시트는 서식이 제대로 지정되지 않으면 다루기 어려워지는 경우가 많습니다. 이 튜토리얼에서는 Aspose.Cells for Java를 사용하여 Excel 파일에 가로 및 세로 페이지 나누기를 효율적으로 추가하는 방법을 보여줌으로써 이러한 문제를 해결합니다.
@@ -181,12 +174,3 @@ Aspose.Cells for Java의 페이지 나누기 기능을 숙달하면 Excel에서 
 - [지원하다](https://forum.aspose.com/c/cells/9)
 
 이 포괄적인 가이드를 따라 하면 Excel 관련 프로젝트에서 Aspose.Cells for Java의 강력한 기능을 활용하는 데 큰 도움이 될 것입니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

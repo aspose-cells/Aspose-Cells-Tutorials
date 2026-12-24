@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm ngắt trang trong trang tính bằng Aspose.Cells
 
 ## Giới thiệu
@@ -80,12 +74,3 @@ Bạn có thể xóa ngắt trang bằng cách sử dụng `HhoặcizontalPageBr
 Aspose.Cells không cung cấp tính năng tự động thêm ngắt trang dựa trên kích thước nội dung, nhưng bạn có thể tính toán theo chương trình vị trí ngắt trang dựa trên số lượng hàng/cột.
 ### Tôi có thể thiết lập ngắt trang dựa trên phạm vi ô cụ thể không?
 Có, bạn có thể chỉ định ngắt trang cho bất kỳ ô hoặc phạm vi nào bằng cách cung cấp tham chiếu ô tương ứng, chẳng hạn như "A1" hoặc "B15".
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Подробное руководство: скрытие нулевых значений в Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -171,11 +164,3 @@ workbook.save(dataDir + "HDOfZeroValues_out.xls");
 - **Скачать**: Доступ к последним релизам на [Загрузки Aspose](https://releases.aspose.com/cells/java/)
 - **Покупка и лицензия**: Доступны варианты [Покупка Aspose](https://purchase.aspose.com/buy) и [Временные лицензии](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: Обратитесь за помощью на форумы сообщества Aspose по адресу [Форум Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

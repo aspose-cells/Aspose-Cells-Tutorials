@@ -54,10 +54,6 @@ title: Cara menghapus baris dari tabel Excel dengan C#
 url: /id/net/row-and-column-management/how-to-delete-rows-from-excel-table-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghapus baris dari tabel Excel dengan C#
 
 Jika Anda perlu menghapus baris dari tabel Excel menggunakan C#, panduan ini menunjukkan langkah‑langkahnya secara tepat. Anda juga akan melihat cara menghapus beberapa baris dari lembar Excel tanpa memengaruhi data lain.
@@ -227,8 +223,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [cara menghapus baris di Excel dengan C# – lindungi header tabel](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [Cara menggunakan Aspose.Cells untuk menghapus baris dalam tabel Excel sambil mempertahankan](/cells/english/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
 - [Muat File Excel C# – Cara Menghapus Baris dan Menghapus Baris Tertentu](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come eliminare le righe vuote in Excel utilizzando Aspose.Cells .NET per la pulizia dei dati
 
 ## Introduzione
@@ -171,11 +164,3 @@ A5: Visita il [Documentazione di Aspose.Cells](https://reference.aspose.com/cell
 - **Prova gratuita**: Prova le funzionalità con la prova gratuita disponibile sul loro sito web.
 - **Licenza temporanea**: Richiedi una licenza temporanea per valutare tutte le funzionalità.
 - **Supporto**: Per ulteriore assistenza, visita il forum di supporto di Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

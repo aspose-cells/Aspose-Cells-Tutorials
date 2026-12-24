@@ -22,10 +22,6 @@ title: إنشاء دفتر عمل جديد في C# – دليل البرمجة �
 url: /ar/net/workbook-operations/create-new-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل جديد في C# – دليل برمجة شامل
 
 هل احتجت يوماً إلى **إنشاء دفتر عمل جديد** في C# لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك. سواءً كنت تُؤتمت خط أنابيب تقارير أو مجرد تجربة صيغ Excel في الكود، فإن القدرة على إنشاء دفتر عمل، وإدراج صيغ مثل `EXPAND` أو `COT`، ثم **حفظ دفتر العمل إلى ملف** هي مهارة أساسية لأي مطور .NET.
@@ -175,8 +171,3 @@ Excel يعرف بالفعل كيفية التعامل مع التحويل الم
 لا تتردد في التجربة: غيّر قيم المصفوفة، عدّل الزاوية، أو اكتب النتيجة في ورقة مختلفة. السماء هي الحد عندما تجمع بين C# ومحرك الصيغ الحديث في Excel.
 
 برمجة سعيدة، ولتُحسب جداولك دائمًا بشكل صحيح!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

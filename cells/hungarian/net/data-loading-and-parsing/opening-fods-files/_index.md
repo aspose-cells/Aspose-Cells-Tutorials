@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # FODS fájlok megnyitása
 
 ## Bevezetés
@@ -80,11 +74,3 @@ Abszolút! Az Aspose.Cells támogatja mind a .NET Framework, mind a .NET Core re
 A teljes dokumentációhoz hozzáférhet [itt](https://reference.aspose.com/cells/net/).
 ### Mit tegyek, ha hibát tapasztalok egy FODS fájl megnyitásakor?
 Ellenőrizd a fájl elérési útját, győződj meg róla, hogy létezik, és hogy nem sérült. Segítséget is kérhetsz a következő címen: [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

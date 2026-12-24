@@ -62,10 +62,6 @@ title: Créer des feuilles de détail en Java avec les marqueurs intelligents d�
 url: /fr/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer des feuilles de détail en Java avec les smart markers d'Aspose.Cells
 
 Si vous devez **créer des feuilles de détail** dans une application Java, ce tutoriel vous montre comment le faire avec les smart markers d'Aspose.Cells. Vous verrez un exemple complet et exécutable qui **java create worksheets**, dérive le **sheet name from field**, et **process data source** en seulement quelques lignes de code.
@@ -236,8 +232,6 @@ Pour des milliers de lignes, envisagez d'augmenter le tas JVM (`-Xmx2g`) et d'ap
 
 ## Code source complet (prêt à copier)
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités d'API supplémentaires et à explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -245,8 +239,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Créer des graphiques dynamiques avec les smart markers dans Aspose.Cells pour Java | Guide étape par étape](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Créer et accéder aux feuilles Excel, ajouter des signets PDF avec Aspose.Cells pour Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Comment créer et fusionner des classeurs Excel avec Aspose.Cells pour Java | Guide complet](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

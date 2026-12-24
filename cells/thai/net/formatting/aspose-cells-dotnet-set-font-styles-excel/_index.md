@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการตั้งค่ารูปแบบอักษรใน Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -173,11 +166,3 @@ workbook.Save(outputPath, SaveFormat.Excel97To2003);
 - **ทดลองใช้งานฟรี**:ทดสอบคุณสมบัติต่างๆ โดยไม่มีข้อจำกัด [เริ่มต้นที่นี่](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**:ขยายระยะเวลาทดลองใช้ของคุณด้วยใบอนุญาตชั่วคราว [สมัครเลยตอนนี้](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**: เข้าร่วมชุมชนเพื่อถามคำถามและพูดคุย [เยี่ยมชมฟอรั่ม](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

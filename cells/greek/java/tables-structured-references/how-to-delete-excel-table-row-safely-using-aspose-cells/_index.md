@@ -49,10 +49,6 @@ title: Πώς να διαγράψετε με ασφάλεια μια γραμμ�
 url: /el/java/tables-structured-references/how-to-delete-excel-table-row-safely-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαγράψετε με ασφάλεια μια σειρά πίνακα Excel χρησιμοποιώντας το Aspose.Cells
 
 Αν χρειάζεστε **how to delete Excel table row** χωρίς να σπάσετε τη δομή του πίνακα, αυτός ο οδηγός δείχνει μια αξιόπιστη προσέγγιση με το Aspose.Cells για Java. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που εντοπίζει την εξαίρεση ασφαλείας και αποθηκεύει το βιβλίο εργασίας μετά την προσπάθεια διαγραφής.
@@ -287,8 +283,3 @@ public class SafeTableDeletion {
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [How to Delete a Column in Excel Using Aspose.Cells .NET in C# - A Comprehensive Guide](/cells/english/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как вставить столбец в Excel с помощью Aspose.Cells .NET: подробное руководство
 
 В быстро меняющемся деловом мире автоматизация задач может сэкономить время и сократить количество ошибок. Программное управление файлами Excel является критически важным навыком, особенно для создания отчетов или обновления финансовых данных. Это всеобъемлющее руководство покажет вам, как использовать Aspose.Cells для .NET для эффективной вставки столбцов в файл Excel.
@@ -159,12 +152,3 @@ Aspose.Cells для .NET можно использовать в различны
 - **Поддерживать**: Присоединяйтесь к [Форум Aspose](https://forum.aspose.com/c/cells/9) для поддержки сообщества. 
 
 Начните свое путешествие с Aspose.Cells сегодня и откройте для себя мощные возможности автоматизации Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

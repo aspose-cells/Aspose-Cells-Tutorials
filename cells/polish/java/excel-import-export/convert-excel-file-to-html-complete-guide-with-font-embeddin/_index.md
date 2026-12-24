@@ -56,10 +56,6 @@ title: Konwertuj plik Excel do HTML – Kompletny przewodnik z osadzaniem czcion
 url: /pl/java/excel-import-export/convert-excel-file-to-html-complete-guide-with-font-embeddin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertowanie pliku Excel do HTML – Kompletny przewodnik z osadzaniem czcionek
 
 Czy kiedykolwiek potrzebowałeś **konwertować plik Excel do HTML**, ale obawiałeś się, że czcionki będą wyglądały nieprawidłowo w przeglądarce? Nie jesteś sam. W wielu scenariuszach raportowania układ jest idealny w Excelu, jednak wynikowy HTML używa ogólnych czcionek, psując projekt.  
@@ -263,17 +259,10 @@ Masz problematyczny plik Excel, z którym nie możesz sobie poradzić? zostaw ko
 
 ![Przykładowy wynik konwersji pliku Excel do HTML](https://example.com/images/convert-excel-to-html.png "konwersja pliku excel do html")
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz krok‑po‑kroku wyjaśnienia, pomagające opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
 
 - [Konwertowanie Excel do HTML przy użyciu Aspose.Cells Java: Przewodnik krok po kroku](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Konwertowanie Excel do HTML z podpowiedziami przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Eksportowanie komentarzy podczas zapisywania pliku Excel jako HTML](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

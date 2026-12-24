@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение работы с файлами Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -157,11 +150,3 @@ A5: Посетите [Форум Aspose](https://forum.aspose.com/c/cells/9) д�
 - **Покупка:** Чтобы купить лицензию, посетите [Портал покупок Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия:** Начните с бесплатной пробной версии на [Бесплатные пробные версии Aspose](https://releases.aspose.com/cells/net/)
 - **Временная лицензия:** Получите временную лицензию от [временная страница лицензии](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

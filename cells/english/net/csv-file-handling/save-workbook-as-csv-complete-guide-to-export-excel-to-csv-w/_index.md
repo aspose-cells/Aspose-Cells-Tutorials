@@ -37,10 +37,6 @@ title: Save Workbook as CSV – Complete Guide to Export Excel to CSV with Contr
 url: /net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Workbook as CSV – Complete Guide to Export Excel to CSV with Controlled Digits
 
 Ever wondered **how to limit CSV** output when you export an Excel workbook? Maybe you’ve tried to **write number to cell** and the resulting CSV looks messy, with a wall of decimal places you don’t need. The good news is that with Aspose.Cells you can **save workbook as CSV** while precisely controlling the number of significant digits. In this tutorial we’ll walk through every step, from creating a workbook to configuring `CsvSaveOptions` so the file contains exactly the data you want.
@@ -197,17 +193,10 @@ Remember: the key property is `SignificantDigits`, and it works hand‑in‑hand
 
 Got more questions about Aspose.Cells, CSV formatting, or data export strategies? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

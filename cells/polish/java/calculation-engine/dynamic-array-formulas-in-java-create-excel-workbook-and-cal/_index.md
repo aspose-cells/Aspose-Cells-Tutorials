@@ -33,10 +33,6 @@ title: 'Dynamiczne formuły tablicowe w Javie: Tworzenie skoroszytu Excel i obli
 url: /pl/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formuły dynamicznych tablic w Javie: Tworzenie skoroszytu Excel i obliczanie wszystkich formuł
 
 Zastanawiałeś się kiedyś, jak działają **dynamic array formulas**, gdy automatyzujesz Excel z Javy? Nie jesteś sam — wielu programistów napotyka problem, gdy muszą wstawić zaawansowane formuły takie jak `EXPAND` czy `REDUCE` do skoroszytu bez otwierania samego Excela.  
@@ -233,8 +229,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Obliczanie formuł Excel w Javie: optymalizacja z Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Opanuj formuły tablicowe Excel z Aspose.Cells Java: usprawnij obliczenia i formatowanie](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

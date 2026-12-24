@@ -83,10 +83,6 @@ url: /zh-hant/java/advanced-features/aspose-cells-java-excel-data-connections/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 從 Excel 中提取 URL
 
 ## 如何使用 Aspose.Cells for Java 從 Excel 中提取 URL
@@ -300,10 +296,3 @@ A: 使用串流方式、設定適當的記憶體選項，並在處理完畢後�
        // Access the URL with webQuery.getUrl()
    }
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

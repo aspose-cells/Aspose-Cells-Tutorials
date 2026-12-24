@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak sloučit excelovské listy do jednoho textového souboru pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -188,12 +181,3 @@ Pro více informací a zdrojů:
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Experimentujte s těmito nástroji a technikami a zvládněte správu dat v Excelu v aplikacích .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

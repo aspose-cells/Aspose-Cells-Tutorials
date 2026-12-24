@@ -23,10 +23,6 @@ title: How to Export Charts from Word – Complete C# Guide
 url: /net/chart-rendering-and-conversion/how-to-export-charts-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export Charts from Word – Complete C# Guide
 
 Ever needed **how to export charts** from a Word document but weren’t sure where to start? You’re not alone; many developers hit this snag when automating reports. In this tutorial we’ll walk through a practical, end‑to‑end solution that not only shows you **how to export charts**, but also explains **how to include charts** in the exported file. By the end you’ll be able to export charts from Word with just a few lines of C#.
@@ -157,8 +153,3 @@ We’ve just covered **how to export charts** from a Word document using Aspose.
 What’s next? Try extracting only selected charts, converting them to PNG for web use, or automating a batch process that walks through a folder of Word files and exports their charts in one go. Each of those extensions builds on the core technique you’ve just mastered.
 
 Feel free to drop a comment if you hit any snags, or share how you’ve adapted this pattern for your own projects. Happy coding, and may your charts always render perfectly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rijen en kolommen zichtbaar maken in Aspose.Cells .NET
 
 ## Invoering
@@ -108,11 +102,3 @@ Absoluut! Je kunt een gratis proefversie downloaden via de [Aspose-website](http
 Je kunt meerdere rijen in een lus zichtbaar maken en indien nodig verschillende hoogtes opgeven. Vergeet niet de rij-indices in je lus aan te passen.
 ### Wat moet ik doen als er een fout optreedt tijdens het werken met Excel-bestanden?  
 Als je problemen ondervindt, controleer dan de foutmelding voor aanwijzingen. Je kunt ook hulp krijgen via het Aspose-ondersteuningsforum voor probleemoplossing.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

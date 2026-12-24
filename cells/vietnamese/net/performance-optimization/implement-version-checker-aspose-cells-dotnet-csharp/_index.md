@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai Trình kiểm tra phiên bản cho Aspose.Cells bằng C#: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -147,11 +140,3 @@ Hướng dẫn này bao gồm việc thiết lập và sử dụng trình kiểm
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn toàn diện này, bạn có thể tích hợp Aspose.Cells cho .NET vào các dự án của mình một cách liền mạch và duy trì một hệ thống mạnh mẽ. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

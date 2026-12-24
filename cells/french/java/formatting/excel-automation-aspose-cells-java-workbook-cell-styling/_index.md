@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'automatisation d'Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -228,11 +221,3 @@ Dans ce guide, vous avez appris à créer et configurer des classeurs Excel, à 
    - Oui, vous pouvez appliquer des styles aux plages en utilisant le `StyleFlag` classe.
 3. **Quels formats de fichiers Aspose.Cells prend-il en charge pour Java ?**
    - Il prend en charge divers formats Excel, notamment XLSX et CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: 如何在 Java Excel 工作流中启用 GridJS 并在网页上提供文�
 url: /zh/java/integration-interoperability/how-to-enable-gridjs-in-a-java-excel-workflow-and-serve-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java Excel 工作流中启用 GridJS 并为 Web 提供文件
 
 如果您需要 **how to enable GridJS** 用于将在浏览器中显示的电子表格，本指南将向您准确展示操作方法。您将学习 **load Excel workbook Java**，打开 GridJS 协作标志，并 **save Excel for web** 为 GridJS 能即时消费的格式。
@@ -209,8 +205,3 @@ Workbook saved for web at: YOUR_DIRECTORY/GridJsReady.xlsx
 - [如何使用 Aspose.Cells Java 创建并导出 Excel 为 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [如何使用 Aspose.Cells Java 将 Excel 文件保存为多种格式](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 加载并保存 Excel 为 CSV：完整指南](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

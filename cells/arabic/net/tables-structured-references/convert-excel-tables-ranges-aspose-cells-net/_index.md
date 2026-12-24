@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان جداول Excel: التحويل إلى نطاقات باستخدام Aspose.Cells .NET
 
 في عالم إدارة البيانات، يُمكن أن يُحدث تحويل جداول Excel إلى نطاقات نقلة نوعية عندما تحتاج إلى مرونة أكبر أو وظائف مُحددة لا تُوفرها ميزات الجداول القياسية. سيُرشدك هذا الدليل الشامل إلى كيفية استخدام Aspose.Cells لـ .NET لتحويل جدول Excel إلى نطاق بسلاسة. سواءً كنت تُؤتمت التقارير، أو تُدمجها مع أنظمة أخرى، أو تُحسّن مهاراتك في معالجة البيانات باستخدام C#، فهذا البرنامج التعليمي مُصمم خصيصًا لك.
@@ -160,11 +153,3 @@ workbook.Save(dataDir + "output.xlsx");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells لـ .NET اليوم واكتشف الإمكانات الكاملة لمعالجة بيانات Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,12 +6,6 @@ url: /ja/java/advanced-features/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フリーズ ペイン Excel Java – 高度な Aspose.Cells チュートリアル
 
 **Aspose.Cells for Java** を使用して高度なスプレッドシートソリューションを構築している場合、**freeze panes** のような機能をマスターし、**how to freeze panes** を知っていることは、エンドユーザー体験を大幅に向上させます。このハブは、インタラクティブでデータ駆動型のワークブックを作成するために必要なすべての高度な Excel チュートリアルを集めています—スライサーやハイパーリンク、外部データ接続、そしてもちろん Java を使用した Excel のフリーズ ペインまで幅広くカバーしています。
@@ -102,11 +96,3 @@ A: `worksheet.freezePanes(0, 0)` を呼び出すことで、既存のフリー�
 **最終更新日:** 2026-02-14  
 **テスト環境:** Aspose.Cells for Java (latest)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Εξαγωγή περιοχής Excel ως εικόνα – Πλήρης 
 url: /el/net/image-and-chart-operations/export-excel-range-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή περιοχής Excel ως εικόνα – Πλήρης οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **export excel range as image** αλλά δεν ήξερες ποια κλήση API να χρησιμοποιήσεις; Δεν είστε μόνοι. Είτε δημιουργείτε έναν πίνακα αναφοράς είτε χρειάζεστε ένα στιγμιότυπο ενός πίνακα pivot για διαφάνεια PowerPoint, η μετατροπή ενός μπλοκ κελιών σε PNG είναι ένα χρήσιμο κόλπο.
@@ -307,8 +303,3 @@ Worksheet exported to: YOUR_DIRECTORY/FullSheet.png
 - [Εξαγωγή κελιών Excel ως εικόνα χρησιμοποιώντας Aspose.Cells .NET: Οδηγός βήμα‑βήμα](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Εξαγωγή βιβλίου εργασίας Excel ως εικόνα χρησιμοποιώντας Aspose Cells για Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

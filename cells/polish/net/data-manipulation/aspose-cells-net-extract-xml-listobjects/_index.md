@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wyodrębnianie ścieżek XML z obiektów ListObject programu Excel za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -157,12 +150,3 @@ Gotowy, aby wykorzystać swoje nowe umiejętności w działaniu? Spróbuj wdroż
 - **Forum wsparcia**: [Społeczność wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij swoją przygodę z Aspose.Cells i usprawnij skutecznie zadania związane z zarządzaniem danymi!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

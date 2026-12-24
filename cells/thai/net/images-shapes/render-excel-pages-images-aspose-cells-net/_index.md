@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรนเดอร์หน้า Excel เป็นรูปภาพด้วย Aspose.Cells สำหรับ .NET
 ในโลกปัจจุบันที่ข้อมูลถูกขับเคลื่อน การนำเสนอข้อมูลในลักษณะที่ดึงดูดสายตาถือเป็นสิ่งสำคัญ การแปลงแผ่นงาน Excel เป็นรูปภาพจะช่วยให้สามารถอ่านและเข้าถึงข้อมูลได้ง่ายขึ้น จึงเหมาะอย่างยิ่งสำหรับการแชร์รายงานหรือการนำเสนอ คู่มือฉบับสมบูรณ์นี้จะแสดงวิธีการแสดงหน้าเฉพาะของไฟล์ Excel เป็นรูปภาพโดยใช้ไลบรารี Aspose.Cells อันทรงพลังสำหรับ .NET
 
@@ -168,11 +161,3 @@ for (int i = opts.PageIndex; i < opts.PageIndex + opts.PageCount; i++)
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

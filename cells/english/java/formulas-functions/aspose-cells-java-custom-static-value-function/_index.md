@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create a Custom Static Value Function in Aspose.Cells Java
 
 ## Introduction
@@ -184,12 +177,3 @@ In this tutorial, we've explored how to extend the `AbstractCalculationEngine` i
 ## FAQ Section
 1. **What is Aspose.Cells for Java?**
    - A library that allows developers to create, modify, and convert Excel files programmatically.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

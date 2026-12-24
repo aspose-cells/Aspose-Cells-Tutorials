@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ जावा में पिवट टेबल ग्लोबलाइजेशन और पीडीएफ निर्यात को अनुकूलित करें
 
 ## परिचय
@@ -188,12 +181,3 @@ Workbook workbook = new Workbook("path/to/excel/file.xlsx");
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java के साथ अपने डेटा प्रबंधन यात्रा में अगला कदम उठाएं!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

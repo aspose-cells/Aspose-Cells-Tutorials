@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modyfikacje kształtu i tekstu w programie Excel
 
 ## Wstęp
@@ -73,11 +67,3 @@ Naucz się uzyskiwać dostęp do nieprymitywnych kształtów w programie Excel z
 Dowiedz się, jak odświeżać obiekty OLE w programie Excel za pomocą Aspose.Cells dla platformy .NET, korzystając z przewodnika krok po kroku. Dzięki temu bezproblemowo rozwiniesz swoje umiejętności automatyzacji w programie Excel.
 ### [Pogrub tekst w polu tekstowym w programie Excel przy użyciu C# – przewodnik krok po kroku](./make-textbox-text-bold-in-excel-with-c-step-by-step-guide/)
 Dowiedz się, jak pogrubić tekst w polu tekstowym w Excelu przy pomocy Aspose.Cells dla .NET i C# w prostym przewodniku krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

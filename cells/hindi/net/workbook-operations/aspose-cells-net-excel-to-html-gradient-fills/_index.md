@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel ग्रेडिएंट फिल्स को HTML में बदलें
 
 ## परिचय
@@ -146,11 +139,3 @@ A5: मूल्यांकन के लिए एक निःशुल्क
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 आज ही Aspose.Cells for .NET का उपयोग करके ग्रेडिएंट फिल के साथ अपनी Excel फ़ाइलों को HTML में निर्यात करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Çalışma Sayfasına Liste Kutusu Ekleme
 
 ## giriiş
@@ -115,11 +109,3 @@ Liste kutusuna erişebilir ve onu kaldırabilirsiniz. `Shapes` koleksiyon kullan
 Evet, sadece şunu değiştirin: `LinkedCell` Seçili değeri görüntülemek istediğiniz herhangi bir hücreye özelliği ekleyin.
 ### Liste kutusuna nasıl daha fazla öğe ekleyebilirim?  
 Belirtilen hücrelere daha fazla değer girerek giriş aralığını güncelleyin, liste kutusu otomatik olarak güncellenecektir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

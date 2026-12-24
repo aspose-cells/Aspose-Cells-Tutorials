@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Enkripsi dan Dekripsi File ODS Menggunakan Aspose.Cells untuk Java
 
 Dalam dunia yang digerakkan oleh data saat ini, mengamankan informasi sensitif adalah hal yang terpenting. Baik Anda berurusan dengan laporan keuangan atau data pribadi, memastikan file Anda terlindungi adalah hal yang penting. Panduan lengkap ini akan memandu Anda melalui proses enkripsi dan dekripsi file ODS menggunakan Aspose.Cells untuk Java—pustaka tangguh yang menyederhanakan tugas-tugas ini.
@@ -172,11 +165,3 @@ Anda kini telah mempelajari cara mengenkripsi dan mendekripsi file ODS menggunak
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda akan siap menerapkan enkripsi dan dekripsi file di aplikasi Java Anda menggunakan Aspose.Cells. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

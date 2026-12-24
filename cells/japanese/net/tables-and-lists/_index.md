@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 表とリスト
 
 ## 導入
@@ -63,10 +59,3 @@ Aspose.Words for .NET を使用して、Word テーブルの行を削除する�
 ### [C# で Excel テーブルの行を削除し、名前を変更する方法](./how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
 
 ### [C# を使用して Excel のテーブルを削除する – ステップバイステップ ガイド](./how-to-delete-table-from-excel-using-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

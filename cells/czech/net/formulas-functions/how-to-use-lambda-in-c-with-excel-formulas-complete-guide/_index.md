@@ -25,10 +25,6 @@ title: Jak používat lambda v C# s Excelovými vzorci – kompletní průvodce
 url: /cs/net/formulas-functions/how-to-use-lambda-in-c-with-excel-formulas-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat lambda v C# s Excelovými vzorci – Kompletní průvodce
 
 Už jste se někdy zamysleli **jak používat lambda**, když automatizujete Excel z C#? Nejste sami. Mnoho vývojářů narazí na problém, když potřebují zkombinovat sílu nových dynamických polecích funkcí Excelu s možností `LAMBDA` v C#. Dobrá zpráva? Je to ve skutečnosti docela jednoduché, jakmile vidíte, jak se jednotlivé části doplňují.
@@ -250,8 +246,3 @@ Klidně naplňte `B1:C2` vlastními čísly před spuštěním — matice bu
 - **Hraniční případ:** Když sešit obsahuje vzorce závislé na volatilních funkcích (např. `NOW()`), zavolejte `workbook.Calculate()` po nastavení všech vzorců, aby byl výsledek aktuální.
 - **Poznámka o výkonu:** Pro velké rozšíření zvažte omezení velikosti v volání `EXPAND`; jinak můžete alokovat více paměti, než je potřeba.
 - **Kompatibilita:** The `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 소계 만들기
 
 ## 소개
@@ -90,11 +84,3 @@ Aspose.Cells for .NET은 개발자가 .NET 애플리케이션에서 Excel 파일
 당신은 할 수 있습니다 [무료 체험판을 사용해 보세요](https://releases.aspose.com/) 구매하기 전에 Aspose.Cells의 기능을 살펴보세요.
 ### 어떤 지원 옵션을 이용할 수 있나요?
 문제가 있는 경우 다음을 방문할 수 있습니다. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 사용자 및 개발자 커뮤니티에서 도움을 받고 통찰력을 공유하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

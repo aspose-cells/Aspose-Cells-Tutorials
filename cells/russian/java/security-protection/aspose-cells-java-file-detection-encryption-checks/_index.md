@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение проверки обнаружения и шифрования файлов с помощью Aspose.Cells Java
 
 ## Введение
@@ -187,11 +180,3 @@ System.out.println("The file is encrypted: " + info.isEncrypted());
 - **Форум поддержки:** [Поддержка Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Поднимите свое программирование на Java на новый уровень, используя мощь Aspose.Cells. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

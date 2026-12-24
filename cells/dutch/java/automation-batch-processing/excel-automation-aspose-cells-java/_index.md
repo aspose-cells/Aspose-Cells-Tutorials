@@ -84,12 +84,6 @@ url: /nl/java/automation-batch-processing/excel-automation-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheersen van Excel-automatisering: Maak een Excel-werkmap en voeg grafieken toe met Aspose.Cells Java
 
 ## Inleiding
@@ -334,12 +328,3 @@ A: Koop een eeuwigdurende licentie, een abonnement, of vraag een verlengde tijde
 - [Maak een werkmap & voeg grafieken toe met Aspose.Cells voor Java: Een uitgebreide gids](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Aspose.Cells Java: Werkboeken maken en opslaan - Een stapsgewijze gids](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Excel‑automatisering en batchverwerking tutorials voor Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

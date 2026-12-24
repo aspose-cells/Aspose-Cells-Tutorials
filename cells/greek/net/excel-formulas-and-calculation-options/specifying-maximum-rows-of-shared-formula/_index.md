@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθορισμός μέγιστων γραμμών κοινόχρηστου τύπου στο Excel
 
 ## Εισαγωγή
@@ -105,11 +99,3 @@ Console.WriteLine("SpecifyMaximumRowsOfSharedFormula executed successfully.");
 Το Aspose.Cells επιτρέπει τον απρόσκοπτο χειρισμό αρχείων Excel, συμπεριλαμβανομένης της δημιουργίας, τροποποίησης και μετατροπής αρχείων χωρίς να απαιτείται η εγκατάσταση του Microsoft Excel.
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.Cells;
 Μπορείτε να εξερευνήσετε την ολοκληρωμένη τεκμηρίωση [εδώ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exporter un segment Excel au format PDF avec Aspose.Cells pour Java
 
 ### Introduction
@@ -136,12 +129,3 @@ En suivant ce guide, vous avez appris à exporter efficacement des graphiques de
 - **Soutien**: Pour obtenir de l'aide, visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 En suivant ces conseils et en utilisant Aspose.Cells pour Java, vous serez parfaitement équipé pour transformer efficacement vos slicers Excel en PDF. Commencez à implémenter cette solution dans vos projets dès aujourd'hui !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

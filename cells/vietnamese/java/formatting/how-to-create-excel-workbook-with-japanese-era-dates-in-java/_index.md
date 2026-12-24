@@ -35,10 +35,6 @@ title: Cách tạo workbook Excel với ngày theo niên hiệu Nhật trong Jav
 url: /vi/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo workbook Excel với ngày theo niên hiệu Nhật Bản trong Java
 
 Nếu bạn cần **tạo workbook Excel** lưu trữ ngày theo niên hiệu Nhật Bản, hướng dẫn này sẽ chỉ cho bạn các bước chi tiết. Bạn sẽ thấy cách định dạng ô thành General, áp dụng kiểu dáng cho ô Excel, và cuối cùng **lưu workbook XLSX** để ngày được diễn giải đúng.
@@ -199,8 +195,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Khởi tạo Workbook Excel & Định dạng ô bằng Aspose.Cells Java: Hướng dẫn toàn diện](/cells/english/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/)
 - [Cách Tạo và Lưu Workbook Excel dưới dạng SVG bằng Aspose.Cells cho Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Cách Tạo và Lưu Workbook Excel dưới dạng ODS bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

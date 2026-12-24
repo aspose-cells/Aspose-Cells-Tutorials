@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in Excel-skalningsfaktor
 
 ## Introduktion
@@ -134,11 +128,3 @@ Dokumentationen kan hittas [här](https://reference.aspose.com/cells/net/).
 
 ### Hur kan jag få teknisk support för Aspose.Cells?  
 Du kan kontakta oss för hjälp via [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

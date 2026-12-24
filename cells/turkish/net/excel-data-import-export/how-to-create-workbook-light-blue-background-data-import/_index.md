@@ -23,10 +23,6 @@ title: Çalışma Kitabı Nasıl Oluşturulur – Açık Mavi Arka Plan, Veri İ
 url: /tr/net/excel-data-import-export/how-to-create-workbook-light-blue-background-data-import/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabı Nasıl Oluşturulur – Açık Mavi Arka Plan, Veri İçe Aktarma
 
 C#'ta **how to create workbook**'in kutudan çıktığı gibi biraz daha şık görünmesini hiç merak ettiniz mi? Belki bir veritabanından bir `DataTable` çektiniz ve sıradan, varsayılan beyaz hücrelerden sıkıldınız. Bu öğreticide yeni bir çalışma kitabı oluşturmayı, bir sütuna açık mavi arka plan eklemeyi ve başlıklarla veri içe aktarmayı adım adım göstereceğiz — tüm bunları Excel'in sağladığı varsayılan stil ile yapacağız.
@@ -190,8 +186,3 @@ sheet.Cells.ImportDataTable(dataTable, false, 1, 0); // start at row 2 (index 1)
 ```
 
 ## Full Working Example (All
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

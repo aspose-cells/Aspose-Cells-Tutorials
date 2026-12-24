@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automação do Excel com Aspose.Cells Java: Criação de Pasta de Trabalho e Visibilidade de Colunas/Linhas
 
 ## Introdução
@@ -225,12 +218,3 @@ Agora, você já deve ter uma sólida compreensão de como criar e manipular pas
 - [Pedido de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 
 Agora que você tem todos os recursos e conhecimento, vá em frente e comece a otimizar seus fluxos de trabalho do Excel com o Aspose.Cells para Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

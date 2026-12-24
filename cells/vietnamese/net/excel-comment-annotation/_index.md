@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bình luận và chú thích Excel
 
 ## Giới thiệu
@@ -43,16 +39,10 @@ Tìm hiểu cách thêm bình luận vào ô Excel bằng Aspose.Cells C# cho .N
 ### [Thêm bình luận vào Excel bằng C# – Hướng dẫn chi tiết từng bước](./add-comment-to-excel-with-c-complete-step-by-step-guide/)
 Tìm hiểu cách thêm bình luận vào Excel bằng C# sử dụng Aspose.Cells cho .NET. Hướng dẫn chi tiết từng bước.
 
-
-
-
 ### [Chèn bình luận vào Excel bằng C# – hướng dẫn từng bước](./insert-comment-into-excel-with-c-step-by-step-guide/)
 Hướng dẫn chi tiết cách chèn bình luận vào tệp Excel bằng C# sử dụng Aspose.Cells.
 ### [Cách thêm bình luận vào Excel bằng Smart Markers Aspose.Cells](./how-to-add-comment-to-excel-using-aspose-cells-smart-markers/)
 Hướng dẫn cách sử dụng Smart Markers để tự động thêm bình luận vào tệp Excel bằng Aspose.Cells cho .NET.
-
-
-
 
 ### [Tạo Workbook Excel C# – Thêm Bình luận & Lưu dưới dạng XLSX](./create-excel-workbook-c-add-comment-save-as-xlsx/)
 Tìm hiểu cách tạo workbook Excel bằng C#, thêm bình luận và lưu dưới dạng XLSX bằng Aspose.Cells cho .NET.
@@ -71,10 +61,3 @@ Tìm hiểu cách chèn bình luận vào Excel bằng C# sử dụng SmartMarke
 Tìm hiểu cách chèn bình luận vào Excel bằng Aspose.Cells cho .NET. Hướng dẫn nhanh giúp bạn thêm ghi chú vào ô.
 ### [Cách chèn bình luận Excel bằng Smart Markers của Aspose.Cells](./how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
 Hướng dẫn chi tiết cách chèn bình luận vào tệp Excel bằng Smart Markers của Aspose.Cells cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Japanische Ära‑Daten in Excel parsen – Vollständiger Leitfaden für
 url: /de/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Japanische Ära‑Daten parsen – Vollständiges C#‑Tutorial
 
 Haben Sie jemals **parse Japanese era dates** aus einem Excel‑Blatt parsen müssen und sich gefragt, warum die Werte in seltsame Zahlen umgewandelt werden? Sie sind nicht allein. Viele Entwickler stoßen auf dieses Problem, wenn der Standard‑`DateTime`‑Parser den Stil „Reiwa 1/04/01“, der in japanischen Kalendern verwendet wird, nicht erkennt.  
@@ -239,8 +235,3 @@ Haben Sie eine andere Ära oder ein gemischtes Kalender‑Spreadsheet? Tauschen 
 Probieren Sie es aus, passen Sie die Optionen an und lassen Sie die Bibliothek die schwere Arbeit übernehmen. Viel Spaß beim Coden!  
 
 ![Screenshot von geparsten japanischen Ära‑Daten in einem Konsolenfenster – Beispiel für parse japanese era dates example](/images/parse-japanese-era-dates.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

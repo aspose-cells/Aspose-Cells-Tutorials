@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dostęp do komórek programu Excel według indeksu przy użyciu Aspose.Cells dla języka Java
 
 W dziedzinie manipulacji danymi dostęp do określonych komórek w pliku Excela programowo jest niezbędny do zadań takich jak automatyzacja raportów lub integracja danych z różnych źródeł. Ten samouczek przeprowadzi Cię przez korzystanie z Aspose.Cells dla Java w celu wydajnego dostępu do komórek za pomocą indeksów wierszy i kolumn. Pod koniec będziesz biegły w wykorzystywaniu Aspose.Cells w swoich aplikacjach Java.
@@ -176,12 +169,3 @@ Teraz nauczyłeś się, jak uzyskiwać dostęp do komórek za pomocą indeksów 
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu samouczkowi jesteś na dobrej drodze do opanowania Aspose.Cells dla Java. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

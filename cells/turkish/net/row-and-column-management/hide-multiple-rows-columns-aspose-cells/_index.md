@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET'te Birden Fazla Satır ve Sütunu Gizle
 
 ## giriiş
@@ -109,11 +103,3 @@ Hayır, satırları veya sütunları gizlemek dosya boyutunu etkilemez, çünkü
 Aspose.Cells, XLS, XLSX, CSV ve daha fazlası dahil olmak üzere çeşitli dosya biçimlerini destekler. Kontrol edin [belgeleme](https://reference.aspose.com/cells/net/) Tam liste için.
 ### Aspose.Cells'i ücretsiz olarak nasıl deneyebilirim?  
 Bir tane indirebilirsiniz [ücretsiz deneme](https://releases.aspose.com/) veya başvuruda bulunun [geçici lisans](https://purchase.aspose.com/temporary-license/) Aspose.Cells için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

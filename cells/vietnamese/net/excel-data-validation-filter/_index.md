@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác thực và lọc dữ liệu Excel
 
 ## Giới thiệu
@@ -32,11 +26,3 @@ Bây giờ, chúng ta hãy đi sâu vào xác thực dữ liệu. Nếu bạn đ
 Tìm hiểu cách áp dụng bộ lọc nâng cao trong Excel bằng C# và Aspose.Cells. Có hướng dẫn từng bước để triển khai dễ dàng.
 ### [Thêm vùng xác thực vào ô trong Excel](./add-validation-area-to-cells-in-excel/)
 Tìm hiểu cách thêm vùng xác thực trong Excel bằng Aspose.Cells cho .NET với hướng dẫn từng bước của chúng tôi. Nâng cao tính toàn vẹn dữ liệu của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة إشارات مرجعية لملفات PDF مع وجهات مسماة في Aspose.Cells
 
 ## مقدمة
@@ -117,11 +111,3 @@ Aspose.Cells هي مكتبة قوية للعمل مع ملفات Excel، مما 
 يمكنه العمل مع تنسيقات مختلفة، بما في ذلك XLSX، XLS، CSV، PDF، وغيرها الكثير.
 ### أين يمكنني الحصول على المساعدة إذا واجهت مشاكل؟
 يمكنك العثور على الدعم في [منتديات Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

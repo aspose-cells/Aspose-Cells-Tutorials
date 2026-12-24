@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการดึงผลลัพธ์ของตารางแบบสอบถามโดยใช้ Aspose.Cells สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -161,11 +154,3 @@ Console.WriteLine(wb.Worksheets[0].QueryTables[0].ResultRange.Address);
 - **ใบสมัครใบอนุญาตชั่วคราว**:ขอใบอนุญาตชั่วคราวได้ที่ [หน้าใบอนุญาตชั่วคราวของ Aspose](https://purchase.aspose.com/temporary-license/)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Cells .NET และปลดล็อกความเป็นไปได้ใหม่ๆ ในการจัดการข้อมูล Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

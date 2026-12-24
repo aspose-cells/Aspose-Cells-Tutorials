@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Игнорируйте ошибки при преобразовании Excel в PDF с помощью Aspose.Cells
 
 ## Введение
@@ -83,11 +77,3 @@ Console.WriteLine("IgnoreErrorsWhileRenderingExcelToPdf executed successfully.\r
 Вы можете получить временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
 ### Где я могу найти больше примеров использования Aspose.Cells?
 Проверьте [документация](https://reference.aspose.com/cells/net/) для получения дополнительных руководств и примеров.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

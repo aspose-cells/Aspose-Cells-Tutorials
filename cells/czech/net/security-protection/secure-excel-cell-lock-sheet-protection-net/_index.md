@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak uzamknout buňky a chránit listy v Excelu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -147,11 +140,3 @@ V tomto tutoriálu jsme prozkoumali, jak uzamknout jednotlivé buňky a chránit
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Implementujte tyto funkce ještě dnes a zvyšte zabezpečení svých sešitů aplikace Excel pomocí Aspose.Cells pro .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

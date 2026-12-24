@@ -30,10 +30,6 @@ title: Python으로 Excel에서 곱셈표 만들기 – 전체 가이드
 url: /ko/python/import-and-export/create-multiplication-table-in-excel-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 Excel에서 구구표 만들기 – 전체 가이드
 
 Excel에서 **구구표 만들기**를 수동으로 입력하지 않고도 할 수 있는 방법이 궁금하셨나요? 혼자가 아닙니다. 많은 보고서 상황에서 5×5(또는 그보다 큰) 제품 그리드가 필요하지만, 손으로 입력하면 시간 낭비가 됩니다.  
@@ -204,8 +200,3 @@ Row5     5    10    15    20    25
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Aspose.Cells .NET Tutorial: How to Create and Modify Excel Workbooks Easily](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
 - [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

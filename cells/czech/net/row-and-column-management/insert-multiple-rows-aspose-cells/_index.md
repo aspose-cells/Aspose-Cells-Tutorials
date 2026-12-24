@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení více řádků do Aspose.Cells .NET
 
 ## Zavedení
@@ -86,11 +80,3 @@ Aspose.Cells je komerční produkt, ale můžete si ho vyzkoušet zdarma ve zku�
 Licenci si můžete zakoupit od [Koupit stránku](https://purchase.aspose.com/buy) nebo požádat o dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
 ### Kde najdu více informací a podporu?
 Podrobnou dokumentaci naleznete [zde](https://reference.aspose.com/cells/net/) a ptát se na fóru podpory [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

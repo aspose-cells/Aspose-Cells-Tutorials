@@ -7,12 +7,6 @@ weight: 13
 url: /net/excel-shapes-controls/add-label-to-worksheet-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add a Label to Worksheet in Excel
 
 ## Introduction
@@ -104,11 +98,3 @@ Yes, while you can try Aspose.Cells for free with limitations, a license is requ
 Yes, you can customize the font, size, and color of the label’s text, as well as its background and border styles.
 ### How do I handle errors when saving the workbook?
 Ensure that the directory you’re saving to exists and that you have write permissions. You can also handle exceptions in your code to catch any issues.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS-Hintergrundbild lesen
 
 ## Einführung
@@ -98,11 +92,3 @@ Ja, Sie können mehrere Arbeitsblätter und ihre jeweiligen Hintergründe durchl
 Absolut! Aspose.Cells unterstützt zahlreiche Formate wie XLS, XLSX, CSV und mehr.
 ### Wo finde ich Hilfe, wenn ich nicht weiterkomme?
 Besuchen Sie die [Aspose-Supportforum](https://forum.aspose.com/c/cells/9) für die Hilfe der Community und der Entwickler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

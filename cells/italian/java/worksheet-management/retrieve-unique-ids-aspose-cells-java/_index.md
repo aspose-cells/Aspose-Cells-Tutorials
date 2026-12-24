@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Recupera gli ID univoci del foglio di lavoro utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -185,12 +178,3 @@ Per informazioni più dettagliate:
 - **Forum di supporto**: [Forum sulle cellule Aspose](https://forum.aspose.com/c/cells/9)
 
 Inizia subito a sfruttare Aspose.Cells per Java per migliorare le tue capacità di manipolazione dei dati Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

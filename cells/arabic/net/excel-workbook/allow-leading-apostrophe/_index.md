@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # السماح باستخدام الفاصلة العليا
 
 ## مقدمة
@@ -162,11 +156,3 @@ Aspose.Cells عبارة عن مكتبة .NET قوية لإنشاء ملفات Ex
 
 ### كيف يمكنني شراء ترخيص لـ Aspose.Cells؟
 يمكنك شراء ترخيص لـ Aspose.Cells مباشرةً من صفحة الشراء الخاصة بهم [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

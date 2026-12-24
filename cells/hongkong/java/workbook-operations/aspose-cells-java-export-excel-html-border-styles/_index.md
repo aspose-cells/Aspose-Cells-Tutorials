@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 將 Excel 匯出為 HTML 並保留邊框樣式
 
 ## 介紹
@@ -208,11 +201,3 @@ Aspose.Cells for Java 功能多樣，可用於各種場景：
 - **文件**：查看詳細指南 [Aspose 的參考網站](https://reference。aspose.com/cells/java/).
 - **下載**：從取得最新版本 [Aspose 版本](https://releases。aspose.com/cells/java/).
 - **購買**：購買許可證 [Aspose 購買頁面](https://purchase.aspose.com/temporary-license/) 可供長期使用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

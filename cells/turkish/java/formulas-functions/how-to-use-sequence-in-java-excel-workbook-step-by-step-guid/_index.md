@@ -44,10 +44,6 @@ title: Java Excel Çalışma Kitabında SEQUENCE Kullanımı – Adım Adım Reh
 url: /tr/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Excel Çalışma Kitabında SEQUENCE Nasıl Kullanılır – Adım Adım Kılavuz
 
 Hiç **sequence nasıl kullanılır** diye merak ettiniz mi, bir döngü yazmadan hücre aralığını doldurmak için? Tek başınıza değilsiniz. Modern Excel'de `SEQUENCE` işlevi sayıların bir spill‑aralığını oluşturur ve Java ile bu gücü doğrudan bir çalışma kitabına aktarabilirsiniz.  
@@ -219,8 +215,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose.Cells for Java ile Excel Çalışma Kitabı Kaydet – Tam Kılavuz](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Aspose.Cells for Java Kullanarak Excel'i CSV Olarak Yükleme ve Kaydetme&#58; Kapsamlı Rehber](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells Java&#58; XML Haritaları Ekleme ve XLSX Olarak Kaydetme (2023 Rehberi)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

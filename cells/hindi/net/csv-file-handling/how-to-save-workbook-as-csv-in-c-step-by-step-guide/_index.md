@@ -35,10 +35,6 @@ title: C# में वर्कबुक को CSV के रूप में 
 url: /hi/net/csv-file-handling/how-to-save-workbook-as-csv-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में वर्कबुक को CSV के रूप में सहेजें – चरण‑दर‑चरण गाइड
 
 यदि आपको **वर्कबुक को CSV के रूप में जल्दी सहेजना** है, तो यह ट्यूटोरियल आपको बिल्कुल वही दिखाता है। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो एक Excel फ़ाइल को CSV फ़ाइल में बदलता है जबकि संख्यात्मक सटीकता को सीमित करता है।  
@@ -238,8 +234,3 @@ public IActionResult ConvertToCsv()
 - [वर्कबुक को CSV के रूप में सहेजें – Excel को CSV में निर्यात करने के लिए पूर्ण गाइड C# में](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
 - [Aspose.Cells के साथ C# में Excel वर्कबुक को CSV में निर्यात कैसे करें](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
 - [Aspose.Cells का उपयोग करके सटीक फ़ॉर्मेटिंग के साथ वर्कबुक को CSV में कैसे सहेजें](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

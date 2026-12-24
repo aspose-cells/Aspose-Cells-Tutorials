@@ -22,10 +22,6 @@ title: Akıllı İşaretçilerle Çalışma Kitabı Oluşturma – Aspose.Cells 
 url: /tr/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Markers ile Çalışma Kitabı Oluşturma – Aspose.Cells Rehberi
 
 Hiç **çalışma kitabı oluşturmanın** JSON kaynağından otomatik olarak veri doldurmasını merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli olarak dizilerden değer çeken işaretçilerin nasıl ekleneceğini soruyor, özellikle Aspose.Cells ile çalışırken. İyi haber? Akıllı‑işaretçi (smart‑marker) kavramını kavradığınızda oldukça basit. Bu öğreticide bir çalışma kitabı oluşturmayı, işaretçileri eklemeyi, bir JSON dizisi kullanmayı ve Aspose.Cells içinde akıllı işaretçileri yapılandırmayı adım adım göstereceğiz, böylece anlık olarak Excel dosyaları üretebileceksiniz.
@@ -202,8 +198,3 @@ Bu konuların her biri doğal olarak **smart markers aspose.cells** içerdiği i
 Kodu deneyin, JSON'u değiştirin ve ek işaretçiler ekleyerek oynayın. Bu yapı taşlarını ustalaştığınızda, karmaşık Excel raporları üretmek çocuk oyuncağı olur. Sorularınız veya paylaşmak istediğiniz ilginç bir kullanım durumu varsa, aşağıya yorum bırakın—mutlu kodlamalar!
 
 ![Diagram showing how to create workbook with smart markers in Aspose.Cells](https://example.com/images/create-workbook-smart-markers.png "how to create workbook with Aspose.Cells smart markers")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

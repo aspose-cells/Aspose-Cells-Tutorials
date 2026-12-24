@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การป้องกันด้วยรหัสผ่านหรือการยกเลิกการรักษาความปลอดภัยสมุดงานที่แชร์
 
 ## การแนะนำ
@@ -87,11 +81,3 @@ Aspose.Cells ให้ทดลองใช้งานฟรี แต่หา
 คุณสามารถค้นหาตัวอย่างเพิ่มเติมและเอกสารรายละเอียดได้ที่ [หน้าเอกสาร Aspose.Cells](https://reference-aspose.com/cells/net/).
 ### ฉันควรทำอย่างไรหากพบปัญหาการสนับสนุน?
 หากคุณเผชิญกับความท้าทายใดๆ อย่าลังเลที่จะเยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) เพื่อการสนับสนุนชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

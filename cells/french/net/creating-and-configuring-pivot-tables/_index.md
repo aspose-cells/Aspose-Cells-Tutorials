@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Création et configuration de tableaux croisés dynamiques
 
 ## Introduction
@@ -93,11 +87,3 @@ Apprenez à trier par programmation des tableaux croisés dynamiques dans .NET a
 Découvrez comment créer et gérer les classements de format d'affichage des données de tableau croisé dynamique dans .NET à l'aide d'Aspose.Cells avec ce guide étape par étape.
 ### [Comment créer un tableau croisé dynamique en C# – Guide complet avec Aspose.Cells](./how-to-create-pivot-in-c-full-guide-with-aspose-cells/)
 Apprenez à créer un tableau croisé dynamique en C# avec Aspose.Cells grâce à ce guide complet étape par étape.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

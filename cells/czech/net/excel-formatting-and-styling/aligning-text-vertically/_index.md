@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Svislé zarovnání textu v buňkách aplikace Excel
 
 ## Zavedení
@@ -120,11 +114,3 @@ Dokumentaci naleznete na adrese [tento odkaz](https://reference.aspose.com/cells
 Rozhodně! Aspose.Cells lze použít v různých .NET aplikacích, včetně webových aplikací, desktopových aplikací a služeb.
 ### Jak získám podporu pro Aspose.Cells?  
 Pokud máte dotazy nebo potřebujete pomoc, můžete se obrátit na fórum podpory Aspose. [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

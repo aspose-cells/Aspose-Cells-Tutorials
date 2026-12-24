@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 .NET 中创建动态图表
 
 ## 介绍
@@ -183,11 +176,3 @@ Aspose.Cells 支持多种 3D 图表类型，包括面积图和条形图。您可
 - [下载 Aspose.Cells for .NET](https://releases.aspose.com/cells/net/)
 - [购买许可证](https://purchase.aspose.com/buy)
 - [从免费试用开始](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

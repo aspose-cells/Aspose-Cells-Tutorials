@@ -71,10 +71,6 @@ title: Hogyan hozzunk létre okos marker adatokat és töltsük ki az Excel sabl
 url: /hu/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre okos marker adatot és töltsünk ki Excel sablon adatot
 
 Ha **okos marker adatot** kell létrehoznod egy Excel munkafüzethez, az Aspose.Cells okos markerek egyszerűvé teszik a feladatot. Ez az útmutató bemutatja, hogyan **töltsd ki az Excel sablon adatot** okos markerek segítségével néhány C# sorban.
@@ -271,8 +267,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Excel munkafüzetek automatizálása Aspose.Cells .NET‑tel: Okos markerek használata a hatékony adatfeldolgozáshoz](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Az Aspose.Cells .NET okos markerek és DataTable integrációjának elsajátítása az Excelben a hatékony adatkezeléshez](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
 - [Excel adatösszefésülés C#‑ban – Teljes okos marker útmutató](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

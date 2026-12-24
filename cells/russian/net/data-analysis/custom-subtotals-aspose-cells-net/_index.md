@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать пользовательские промежуточные итоги в Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -166,12 +159,3 @@ book.Save("outputCustomLabelsSubtotals.xlsx");
 - [Форум поддержки сообщества](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы теперь готовы использовать мощь Aspose.Cells для .NET для создания настраиваемых промежуточных итогов и т. д. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

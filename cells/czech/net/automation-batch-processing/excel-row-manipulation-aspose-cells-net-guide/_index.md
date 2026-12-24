@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizace kopírování řádků v Excelu pomocí Aspose.Cells .NET: Kompletní průvodce
 
 ## Zavedení
@@ -157,12 +150,3 @@ A5: Výkon je obecně podobný, ale doporučuje se testování ve vašem specifi
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Teď, když máte všechny informace na dosah ruky, proč tyto techniky neimplementovat ve svém dalším projektu? Přeji vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

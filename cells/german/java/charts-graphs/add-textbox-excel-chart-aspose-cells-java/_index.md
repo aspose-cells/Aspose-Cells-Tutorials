@@ -14,12 +14,6 @@ url: /de/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Textfeld zu einem Excel-Diagramm mit Aspose.Cells Java hinzufügt
 
 ## Einführung
@@ -249,10 +243,3 @@ Durch Befolgen dieses Leitfadens können Sie Aspose.Cells effizient in Ihre Java
 **Zuletzt aktualisiert:** 2026-04-05  
 **Getestet mit:** Aspose.Cells Java 25.3  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

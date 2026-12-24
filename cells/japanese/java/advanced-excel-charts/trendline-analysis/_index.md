@@ -74,10 +74,6 @@ url: /ja/java/advanced-excel-charts/trendline-analysis/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # チャートにトレンドラインを追加して画像としてエクスポートする
 
 このチュートリアルでは、**チャートにトレンドラインを追加**し、R‑squared 値を表示し、Aspose.Cells for Java を使用して PNG または JPEG ファイルとしてビジュアルをエクスポートする方法を学びます。トレンドラインが重要な理由、ワークブックの準備方法、レポートやメール、ウェブページに埋め込める高解像度画像を生成する正確な手順を確認できます。
@@ -200,10 +196,3 @@ A: はい。`chart.toImage()` 呼び出し時に DPI を指定し、保存前に
 - [Aspose.Cells Java を使用した Excel チャートへのデータラベルの追加](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Aspose.Cells Java を使用して Excel チャートを SVG としてエクスポートする方法（スケーラブルベクターグラフィックス）](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Aspose.Cells for Java&#58; カスタムページサイズガイドを使用した Excel チャートの PDF へのエクスポート](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

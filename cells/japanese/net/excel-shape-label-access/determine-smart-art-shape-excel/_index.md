@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで図形がスマートアートかどうかを判断する
 
 ## 導入
@@ -96,11 +90,3 @@ Aspose.Cellsは試用版もありますが、有料ライブラリです。フ�
 助けを求めるには [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells の詳細なドキュメントはどこで入手できますか?
 包括的なドキュメントが利用可能 [ここ](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

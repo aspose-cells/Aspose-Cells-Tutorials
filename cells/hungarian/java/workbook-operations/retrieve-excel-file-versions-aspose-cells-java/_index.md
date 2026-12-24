@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel fájlverziók lekérése az Aspose.Cells for Java használatával: Fejlesztői útmutató
 
 ## Bevezetés
@@ -225,11 +218,3 @@ Készen állsz arra, hogy elkezdd alkalmazni ezt a megoldást a projektjeidben? 
    - Igen, használhatod `Workbook` egy `LoadOptions` objektum jelszavak megadásához.
 3. **Milyen gyakori buktatók merülhetnek fel az Excel különböző verzióival való munka során?**
    - Ügyeljen a fájlformátum-specifikációk közötti eltérésekre a verziók között, például a VBA-projektek vagy makrók kezelésével kapcsolatban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

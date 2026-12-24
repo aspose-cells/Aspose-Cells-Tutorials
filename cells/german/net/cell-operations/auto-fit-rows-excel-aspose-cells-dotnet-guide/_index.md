@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatische Zeilenanpassung in Excel mit Aspose.Cells für .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -167,12 +160,3 @@ Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) um H
 - **Temporäre Lizenz:** [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 
 Dieser Leitfaden vermittelt Ihnen das Wissen, wie Sie Ihre Excel-Dokumente mit Aspose.Cells für .NET verbessern können. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

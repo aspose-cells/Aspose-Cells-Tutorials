@@ -36,10 +36,6 @@ title: Ustaw niestandardowy separator komórek – Eksportuj tabelę Excel do TX
 url: /pl/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw niestandardowy separator komórek – Eksportuj tabelę Excel do TXT
 
 Ustawienie niestandardowego separatora komórek to tajny składnik, którego potrzebujesz, gdy chcesz uzyskać schludny zrzut tekstowy z arkusza Excel. Czy kiedykolwiek zastanawiałeś się, jak **export excel table to txt** bez skończenia z chaotycznym bałaganem przecinków i znaków nowej linii? W tym samouczku przeprowadzimy Cię przez cały proces przy użyciu Aspose.Cells for Java, od wczytania skoroszytu po **save worksheet as txt file** z wybranym separatorem.
@@ -174,8 +170,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel Text Custom Separator Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel Text Custom Separator Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

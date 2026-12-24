@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tải các trang tính cụ thể bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -175,12 +168,3 @@ Trong hướng dẫn này, bạn đã học cách sử dụng **Aspose.Cells cho
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình làm chủ Aspose.Cells cho .NET ngay hôm nay và khai thác toàn bộ tiềm năng của việc xử lý dữ liệu Excel trong các ứng dụng của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

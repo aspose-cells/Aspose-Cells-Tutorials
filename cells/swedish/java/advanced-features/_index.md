@@ -7,12 +7,6 @@ url: /sv/java/advanced-features/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Freeze Panes Excel Java – Avancerade Aspose.Cells-handledningar
 
 Om du bygger sofistikerade kalkylblads‑lösningar med **Aspose.Cells for Java**, kan behärskning av funktioner som **freeze panes**—och att veta **how to freeze panes**—dramatiskt förbättra slutanvändarupplevelsen. Denna hub samlar alla avancerade Excel‑handledningar du behöver för att skapa interaktiva, datadrivna arbetsböcker—från slicers och hyperlänkar till externa datakopplingar och naturligtvis att frysa rutor i Excel med Java.
@@ -102,11 +96,3 @@ A: Anropa `worksheet.freezePanes(0, 0)` för att rensa eventuell befintlig frysn
 **Senast uppdaterad:** 2026-02-14  
 **Testat med:** Aspose.Cells for Java (latest)  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

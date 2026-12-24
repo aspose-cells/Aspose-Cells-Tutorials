@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování souborů
 
 ## Zavedení
@@ -36,11 +30,3 @@ Odemkněte sílu ukládání souborů v .NET pomocí Aspose.Cells. Naučte se be
 Naučte se, jak uložit soubor aplikace Excel do streamu pomocí Aspose.Cells pro .NET s tímto podrobným návodem plným příkladů.
 ### [Uložení textového souboru s vlastním oddělovačem](./file-saving-text-file-with-custom-separator/)
 Naučte se, jak uložit textový soubor s vlastním oddělovačem pomocí Aspose.Cells pro .NET. Součástí je podrobný návod a tipy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

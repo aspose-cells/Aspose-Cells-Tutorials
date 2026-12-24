@@ -13,12 +13,6 @@ url: /el/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Δεικτών Γραμμής και Στήλης Κελιού Excel με Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -197,11 +191,3 @@ workbook.dispose();
 - [Δωρεάν Δοκιμή](https://releases.aspose.com/cells/java/)  
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)  
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

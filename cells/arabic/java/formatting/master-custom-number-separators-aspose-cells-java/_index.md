@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان فواصل الأرقام المخصصة في Excel باستخدام Aspose.Cells لـ Java
 ## مقدمة
 عند العمل مع مجموعات بيانات كبيرة في ملفات Excel، يُعدّ الحفاظ على الوضوح أمرًا بالغ الأهمية، وخاصةً عند تنسيق الأرقام. غالبًا ما تستخدم الإعدادات الافتراضية الفواصل كفاصلات عشرية والنقاط للآلاف، مما قد يُربك المستخدمين الدوليين المعتادين على تنسيقات مختلفة. بإتقان فواصل الأرقام المخصصة باستخدام Aspose.Cells لـ Java، يمكنك تخصيص ملفات Excel الخاصة بك لتلبية المعايير الإقليمية المختلفة بسلاسة.
@@ -125,12 +118,3 @@ workbook.save("SpecifyingCustomSeparators_out.pdf");
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [دعم مجتمع Aspose](https://forum.aspose.com/c/cells/9)
 يُمكّنك هذا البرنامج التعليمي من تحسين تطبيقاتك المستندة إلى Excel باستخدام تنسيق أرقام مخصص، مما يضمن عرض البيانات بأوضح صورة وأكثرها ملاءمةً لأي جمهور. ابدأ التجربة اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

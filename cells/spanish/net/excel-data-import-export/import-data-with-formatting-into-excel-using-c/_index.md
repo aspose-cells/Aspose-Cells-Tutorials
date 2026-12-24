@@ -21,10 +21,6 @@ title: Importar datos con formato a Excel usando C#
 url: /es/net/excel-data-import-export/import-data-with-formatting-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importar datos con formato en Excel usando C#
 
 ¿Alguna vez necesitaste **importar datos con formato** en un libro de Excel pero seguías obteniendo una hoja simple y aburrida? No estás solo. La mayoría de los desarrolladores se topan con ese problema cuando descubren que la importación predeterminada elimina todos los colores y estilos que cuidadosamente configuraron en sus datos de origen.
@@ -283,8 +279,3 @@ Ejecuta el programa (`dotnet run`) y abre el *Report.xlsx* generado para ver los
 ## Conclusión
 
 Ahora tienes una base sólida, end
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

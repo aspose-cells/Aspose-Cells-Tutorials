@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar el tamaño de fuente en Excel
 
 ## Introducción
@@ -123,11 +117,3 @@ Aspose.Cells es una potente biblioteca para crear y manipular archivos Excel en 
 Puede guardar en varios formatos, incluidos XLS, XLSX, CSV y otros.
 ### ¿Dónde puedo comprar Aspose.Cells?
 Puedes comprar la licencia en [página de compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

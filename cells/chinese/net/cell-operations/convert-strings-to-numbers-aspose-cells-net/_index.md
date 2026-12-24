@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 将 Excel 中的字符串转换为数字：综合指南
 
 ## 介绍
@@ -147,11 +140,3 @@ A5：Aspose.Cells 支持各种语言环境；确保正确的设置以便正确�
 - **支持论坛**： [Aspose 支持社区](https://forum.aspose.com/c/cells/9)
 
 按照本指南操作，您现在可以使用 Aspose.Cells for .NET 高效地处理字符串到数字的转换。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Преобразование Excel в PowerPoint – Полное рук�
 url: /ru/java/integration-interoperability/convert-excel-to-powerpoint-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование Excel в PowerPoint – Полное руководство на Java
 
 Вы когда‑нибудь задумывались, как **convert Excel to PowerPoint** без ручного копирования каждой диаграммы? Вы не одиноки — команды, которые еженедельно готовят отчёты, часто тратят слишком много времени на воссоздание визуалов в слайдах.  
@@ -198,17 +194,10 @@ public class Main {
 
 Оставьте комментарий ниже или напишите мне на GitHub. Счастливого кодинга и приятного превращения таблиц в эффектные презентации всего за несколько нажатий клавиш!
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом пособии. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Как конвертировать диаграммы Excel в SVG с помощью Aspose.Cells для Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [Как конвертировать Excel в PowerPoint с помощью Aspose.Cells для .NET: Полное руководство](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Как конвертировать диаграммы Excel в SVG с помощью Aspose.Cells для .NET (пошаговое руководство)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

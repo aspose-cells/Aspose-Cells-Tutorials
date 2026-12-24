@@ -22,10 +22,6 @@ title: Save Excel as HTML with Frozen Panes – Complete C# Guide
 url: /net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Excel as HTML – Complete C# Guide
 
 Ever needed to **save Excel as HTML** but worried the frozen rows or columns would disappear? You’re not alone. In this guide we’ll walk through **how to export Excel HTML** while preserving those handy freeze panes, using the popular Aspose.Cells library for .NET.
@@ -246,8 +242,3 @@ class FullExportDemo
 ```
 
 Run the program (`dotnet run`) and you’ll end up with
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: नया वर्कबुक बनाएं और एक्सेल
 url: /hi/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नया वर्कबुक बनाएं – सटीक संख्यात्मक फ़ॉर्मेटिंग के साथ Excel को TXT में निर्यात करें
 
 क्या आपने कभी सोचा है कि **नया वर्कबुक** ऑब्जेक्ट C# में कैसे बनाएं और तुरंत उसे प्लेन‑टेक्स्ट फ़ाइल में डंप करें? आप अकेले नहीं हैं। कई डेटा‑पाइपलाइन परिदृश्यों में हमें **Excel को TXT में निर्यात** करना पड़ता है जबकि संख्याओं को पढ़ने योग्य रखना होता है, अर्थात दशमलव के बाद दिखने वाले अंकों की संख्या को सीमित करना।  
@@ -216,8 +212,3 @@ class Program
 ---
 
 ![Create new workbook example](/images/create-new-workbook.png "C# IDE में नया वर्कबुक कोड दिखाते हुए स्क्रीनशॉट")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

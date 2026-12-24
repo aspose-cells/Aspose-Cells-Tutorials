@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une zone de groupe à une feuille de calcul dans Excel
 
 ## Introduction
@@ -151,11 +145,3 @@ Absolument ! Aspose.Cells offre de nombreuses options pour styliser les formes,
 Oui ! Vous pouvez l'essayer gratuitement en visitant [Essai gratuit d'Aspose](https://releases.aspose.com/).
 ### Où puis-je trouver plus de ressources ou d'assistance pour Aspose.Cells ?
 Le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) est un excellent endroit pour demander de l'aide et partager des connaissances avec la communauté.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přidání odkazů do projektů VBA pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -142,11 +135,3 @@ tomto tutoriálu jste se naučili, jak přidat registrované reference do projek
 - Bezplatná zkušební verze: [Zahájit bezplatnou zkušební verzi](https://releases.aspose.com/cells/net/)
 - Dočasná licence: [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - Fórum podpory: [Komunita Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

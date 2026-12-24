@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertera effektivt Excel till PDF med anpassade datumformat med hjälp av Aspose.Cells för Java
 ## Introduktion
 Har du problem med manuell konvertering av Excel-filer till PDF-filer som bevarar anpassade datumformat? Effektivisera processen utan ansträngning med **Aspose.Cells för Java**Den här guiden visar hur du automatiserar konverteringen effektivt och säkerställer att din datapresentation förblir intakt.
@@ -139,11 +132,3 @@ A5: Besök Aspose-forumen för community-hjälp eller kontakta deras kundsupport
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 Genom att följa den här guiden är du nu rustad att effektivisera dina dokumentkonverteringsprocesser med Aspose.Cells för Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

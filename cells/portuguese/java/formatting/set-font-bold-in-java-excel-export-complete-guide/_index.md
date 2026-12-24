@@ -56,10 +56,6 @@ title: Definir Fonte em Negrito na Exportação de Excel em Java – Guia Comple
 url: /pt/java/formatting/set-font-bold-in-java-excel-export-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir Fonte em Negrito na Exportação Excel em Java – Guia Completo
 
 Já se perguntou **como definir fonte em negrito** para colunas específicas ao **importar datatable excel**? Você não está sozinho. Muitos desenvolvedores encontram dificuldades quando precisam de uma planilha bem formatada sem ajustar manualmente cada célula. A boa notícia? Com algumas linhas de Java você pode importar um `DataTable`, aplicar fontes em negrito e até incluir um pouco de **conditional formatting code** — tudo programaticamente.
@@ -332,8 +328,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Automatizar Formatação Condicional no Excel usando Aspose.Cells para Java: Guia Completo](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
 - [Como Implementar Configurações de Fonte Personalizadas no Aspose.Cells Java para Formatação de Excel](/cells/english/java/formatting/aspose-cells-java-custom-fonts/)
 - [Definir Tamanho da Fonte no Excel usando Aspose.Cells Java - Guia Abrangente](/cells/english/java/formatting/aspose-cells-java-set-font-size-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

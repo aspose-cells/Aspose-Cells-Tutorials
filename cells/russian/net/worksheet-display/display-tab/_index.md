@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отображение вкладки на рабочем листе с помощью Aspose.Cells
 
 ## Введение
@@ -80,11 +74,3 @@ Aspose.Cells — это мощная библиотека .NET для созда
 Нет, Aspose.Cells предназначен для работы независимо от Microsoft Excel.
 ### Где я могу найти дополнительную поддержку Aspose.Cells?
 Вы можете получить поддержку или задать вопросы в [Форумы Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

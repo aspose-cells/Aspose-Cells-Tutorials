@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TextBox-Steuerelement zum Diagramm hinzufügen
 
 ## Einführung
@@ -166,11 +160,3 @@ Sie haben Zugriff auf eine umfassende Dokumentation [Hier](https://reference.asp
 
 ### Wie erhalte ich Unterstützung, wenn Probleme auftreten?
 Sie können über das Aspose-Supportforum Hilfe suchen [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Как экспортировать Excel в HTML — полное рук
 url: /ru/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать Excel в HTML – Полное руководство по программированию
 
 Когда‑нибудь задавались вопросом **how to export Excel** файлов напрямую в веб‑готовый формат без потери особенностей макета? Вы не одиноки — разработчики постоянно вынуждены делиться таблицами с пользователями, у которых может не быть установленного Excel. Хорошая новость в том, что с помощью нескольких строк кода вы можете **convert spreadsheet to HTML**, сохранить замороженные области и получить чистый HTML‑файл, который любят браузеры.
@@ -271,8 +267,3 @@ namespace ExcelToHtmlDemo
 - [Как экспортировать Excel в HTML с линиями сетки с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Как экспортировать похожие стили границ из Excel в HTML с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Экспорт свойств книги и листов Excel в HTML с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Aspose.Cells (Java)로 마스터‑디테일 워크북 만들기
 url: /ko/java/templates-reporting/create-master-detail-workbook-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells (Java)로 마스터‑디테일 워크북 만들기
 
 Java에서 **마스터‑디테일 워크북**을 만들어야 한다면, 여기가 바로 정답입니다. 판매 대시보드, 청구서 생성기, 또는 마스터‑디테일 뷰가 필요한 모든 보고 도구를 만들고 있든, 이 가이드는 전체 과정을 단계별로 안내합니다—불필요한 내용 없이, 바로 실행 가능한 코드를 제공합니다.
@@ -201,8 +197,3 @@ The concepts of **master‑
 - [Aspose.Cells를 사용해 Java에서 Excel 워크북 만들기: 단계별 가이드](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java를 활용한 마스터 Excel 파일 조작 | 워크북 작업 가이드](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Aspose.Cells Java를 사용해 Excel을 HTML로 생성 및 내보내는 방법 | 워크북 작업 가이드](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

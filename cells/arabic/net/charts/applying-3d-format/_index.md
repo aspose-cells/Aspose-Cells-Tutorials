@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء وتنسيق المخططات ثلاثية الأبعاد في Excel باستخدام Aspose.Cells 
 
 Aspose.Cells for .NET هي مكتبة فعّالة تُمكّن المطورين من إنشاء ملفات Excel وتعديلها وتنسيقها برمجيًا. يوضح هذا المثال كيفية إنشاء مصنف Excel جديد، وإدراج بيانات في ورقة عمل، وإضافة مخطط بياني، وتطبيق تنسيق ثلاثي الأبعاد على سلسلة المخططات. باتباع هذا الدليل، ستتعلم كيفية إعداد بيانات الفئات، وتكوين خصائص المخطط البياني، وتحسين التصور باستخدام تأثيرات ثلاثية الأبعاد باستخدام لغة C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/applying-3d-format" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت  
 لاستخدام Aspose.Cells لـ .NET، اتبع الخطوات التالية:  
 
@@ -47,11 +36,3 @@ Aspose.Cells for .NET هي مكتبة فعّالة تُمكّن المطورين
      using System;
      using System.Drawing;
      ```  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

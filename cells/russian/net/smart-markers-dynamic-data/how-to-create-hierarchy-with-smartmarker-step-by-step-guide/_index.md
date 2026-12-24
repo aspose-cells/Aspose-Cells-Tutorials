@@ -23,10 +23,6 @@ title: Как создать иерархию с помощью SmartMarker – 
 url: /ru/net/smart-markers-dynamic-data/how-to-create-hierarchy-with-smartmarker-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать иерархию с помощью SmartMarker – Полное руководство
 
 Ever wondered **как создать иерархию** inside a SmartMarker template without pulling your hair out? You're not the only one. In many reporting scenarios you need a parent‑child relationship—think departments and the people that work in them. The good news is that SmartMarker makes it a piece of cake once you know the right steps.
@@ -228,8 +224,3 @@ Ready for the next challenge? Try swapping the anonymous types for strongly‑ty
 ![Как создать иерархию диаграмма](image.png){alt="Диаграмма, показывающая связь отдел‑сотрудник"}
 
 *Счастливого кодинга! Если столкнётесь с проблемами, оставьте комментарий ниже — я с радостью помогу.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

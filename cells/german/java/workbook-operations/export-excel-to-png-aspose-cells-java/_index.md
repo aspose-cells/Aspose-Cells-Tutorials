@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So exportieren Sie ein Excel-Arbeitsblatt mit Aspose.Cells Java in PNG
 
 ## Einführung
@@ -168,12 +161,3 @@ Entdecken Sie zusätzliche Funktionen von Aspose.Cells, wie z. B. PDF-Konvertier
 - **Kostenlose Testversion:** [Kostenlose Testversion starten](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz:** [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose-Foren](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

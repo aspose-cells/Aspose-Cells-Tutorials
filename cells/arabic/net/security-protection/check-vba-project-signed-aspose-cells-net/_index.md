@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية التحقق من توقيع مشروع VBA في ملفات Excel باستخدام Aspose.Cells .NET لتحسين الأمان
 
 ## مقدمة
@@ -170,12 +163,3 @@ Console.WriteLine("VBA Project is Signed: " + isSigned);
 - **منتدى الدعم:** [مجتمع دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 نأمل أن يُمكّنك هذا البرنامج التعليمي من تحسين قدراتك في التعامل مع ملفات Excel باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

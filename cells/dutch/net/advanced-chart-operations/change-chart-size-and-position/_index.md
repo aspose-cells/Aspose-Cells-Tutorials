@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wijzig de grootte en positie van het diagram
 
 ## Invoering
@@ -139,11 +133,3 @@ U kunt ondersteuning vinden in hun toegewijde [Ondersteuningsforum](https://foru
 
 ### Is er een tijdelijke licentie beschikbaar?  
 Ja, u kunt een tijdelijke licentie verkrijgen om Aspose.Cells voor een korte periode te evalueren, die beschikbaar is [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

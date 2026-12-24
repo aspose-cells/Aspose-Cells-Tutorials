@@ -31,10 +31,6 @@ title: 'Jak eksportować Excel: Przewodnik krok po kroku konwersji do CSV'
 url: /pl/java/excel-import-export/how-to-export-excel-step-by-step-guide-to-csv-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak eksportować Excel: Kompletny samouczek konwersji do CSV
 
 Zastanawiałeś się kiedyś **jak eksportować Excel** bez ręcznego otwierania arkusza? Nie jesteś sam — wielu programistów potrzebuje szybkiego, programowego sposobu na przekształcenie skoroszytu *.xlsx* w zwykły plik CSV. W tym przewodniku przeprowadzimy Cię przez konwersję skoroszytu Excel do CSV, eksport określonego zakresu i w końcu zapisanie tego ciągu CSV do pliku. Po zakończeniu będziesz mieć samodzielny fragment Java, który robi dokładnie to.
@@ -191,8 +187,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/french/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

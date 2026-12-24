@@ -36,10 +36,6 @@ title: C#로 Excel을 HTML로 내보낼 때 폰트를 포함하는 방법
 url: /ko/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel을 HTML로 내보낼 때 글꼴을 포함하는 방법
 
 If you need to **how to embed fonts** in an HTML file generated from an Excel workbook, this tutorial shows the exact steps. Exporting Excel to HTML often strips custom fonts, which breaks the visual fidelity of the original spreadsheet. By configuring the right options you can preserve every typeface directly in the HTML output.
@@ -223,8 +219,3 @@ class Program
 - [How to Export Excel to HTML – Complete Programming Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
 - [How to Export Excel to HTML – Step‑by‑Step Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [How to Embed Fonts When Converting Excel to PDF – Complete Guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

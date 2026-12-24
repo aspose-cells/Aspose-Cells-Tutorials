@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение формы метки данных диаграммы в Excel с помощью Aspose.Cells
 В этом уроке мы рассмотрим, как изменить тип формы меток данных в диаграмме Excel с помощью Aspose.Cells для .NET. Метки данных в диаграммах помогают обеспечить лучшую визуализацию, а изменение их формы может улучшить читаемость. В этом примере показано, как получить доступ к существующей диаграмме Excel, извлечь метки данных серий и изменить их тип формы на Speech Bubble Oval (Wedge Ellipse Callout). С помощью нескольких строк кода C# вы можете эффективно улучшить визуальную привлекательность ваших диаграмм Excel.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/set-shape-type-of-data-labels-of-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке:  
 
 Чтобы использовать Aspose.Cells для .NET в своем проекте, выполните следующие действия:  
@@ -51,11 +40,3 @@
 Чтобы приобрести лицензию, перейдите по ссылке [Страница покупки Aspose](https://purchase.aspose.com/buy).  
 Для получения полной документации посетите [Документация Aspose.Cells для .NET](https://docs.aspose.com/cells/net/).  
 Чтобы изучить полный справочник API, посетите [Справочник API Aspose.Cells для .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

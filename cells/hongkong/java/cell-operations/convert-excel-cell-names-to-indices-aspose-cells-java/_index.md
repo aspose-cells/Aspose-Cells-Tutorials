@@ -11,12 +11,6 @@ url: /zh-hant/java/cell-operations/convert-excel-cell-names-to-indices-aspose-ce
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for Java 轉換 Excel 儲存格列與欄索引
 
 ## Introduction
@@ -195,11 +189,3 @@ A: 試用版提供完整功能，但正式環境需購買商業授權。
 - [Free Trial](https://releases.aspose.com/cells/java/)  
 - [Temporary License](https://purchase.aspose.com/temporary-license/)  
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

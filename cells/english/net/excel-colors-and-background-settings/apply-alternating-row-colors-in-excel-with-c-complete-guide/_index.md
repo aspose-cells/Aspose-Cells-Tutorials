@@ -56,10 +56,6 @@ title: Apply Alternating Row Colors in Excel with C# – Complete Guide
 url: /net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Alternating Row Colors in Excel with C# – Complete Guide
 
 Ever needed to **apply alternating row colors** when you export a C# `DataTable` to Excel? You're not the only one—developers constantly ask how to make those spreadsheets look polished without manually fiddling with Excel afterwards. The good news? You can do it programmatically in just a few lines of code.
@@ -294,17 +290,10 @@ Next steps? Try swapping the two styles for a custom theme, or turn the range in
 
 Got a twist
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Apply Colors & Backgrounds in Excel using Aspose.Cells for .NET](/cells/english/net/formatting/colors-and-background/)
 - [Automate Excel Theme Colors Using Aspose.Cells .NET for Efficient Formatting](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

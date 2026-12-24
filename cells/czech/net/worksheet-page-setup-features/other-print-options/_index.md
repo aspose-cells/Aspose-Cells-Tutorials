@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Další možnosti tisku v pracovním listu
 
 ## Zavedení
@@ -112,11 +106,3 @@ Ano, podporuje širokou škálu formátů, včetně XLSX, CSV a HTML.
 Dočasnou licenci můžete získat od Aspose [Stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/).
 ### Kde najdu podporu pro Aspose.Cells?  
 Pomoc můžete získat od komunity Aspose na jejich [Fórum podpory](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

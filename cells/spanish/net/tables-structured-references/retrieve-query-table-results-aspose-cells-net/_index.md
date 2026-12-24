@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo recuperar resultados de una tabla de consulta con Aspose.Cells para .NET: guía paso a paso
 
 ## Introducción
@@ -161,11 +154,3 @@ Ya ha aprendido a recuperar resultados de tablas de consulta con Aspose.Cells pa
 - **Solicitud de licencia temporal**:Solicite una licencia temporal en [Página de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/)
 
 ¡Embárcate en tu viaje con Aspose.Cells .NET y descubre nuevas posibilidades en la manipulación de datos de Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

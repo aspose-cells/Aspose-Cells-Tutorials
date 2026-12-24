@@ -23,10 +23,6 @@ title: C# में पिवट को डुप्लिकेट कैसे
 url: /hi/net/pivot-tables/how-to-duplicate-pivot-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में पिवट को डुप्लिकेट कैसे करें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी **how to duplicate pivot** तालिकाओं को प्रोग्रामेटिकली बिना Excel में मैन्युअली ड्रैग किए बनाने के बारे में सोचा है? आप अकेले नहीं हैं। कई रिपोर्टिंग पाइपलाइन में एक ही पिवट लेआउट को नई पंक्तियों के सेट पर चाहिए, और इसे हाथ से करना समय की बर्बादी है।  
@@ -200,8 +196,3 @@ worksheet.Cells.CopyRows(sourceStart, sourceEnd, destStart, new CopyOptions { Co
 - कोड को ASP.NET Core API में इंटीग्रेट करें ताकि उपयोगकर्ता फ़ाइल अपलोड कर सकें और तुरंत डुप्लिकेट‑पिवट संस्करण प्राप्त कर सकें।
 
 कोडिंग का आनंद लें, और आपकी Excel ऑटोमेशन हमेशा सुगम रहे!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

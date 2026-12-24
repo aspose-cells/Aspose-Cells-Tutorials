@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Campi calcolati nelle tabelle pivot
 
 ## Introduzione
@@ -85,11 +79,3 @@ Congratulazioni! Hai imparato a creare campi calcolati nelle tabelle pivot utili
 
 ### Dove posso trovare altre risorse su Aspose.Cells per Java?
    Puoi esplorare la documentazione API su [Documentazione di Aspose.Cells per Java](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

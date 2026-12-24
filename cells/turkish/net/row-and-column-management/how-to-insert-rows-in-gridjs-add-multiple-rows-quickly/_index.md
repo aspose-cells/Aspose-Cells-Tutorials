@@ -23,10 +23,6 @@ title: GridJs'te Satır Ekleme – Birden Fazla Satırı Hızlıca Ekleyin
 url: /tr/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJs'de Satır Ekleme – Birden Fazla Satırı Hızlıca Ekleyin
 
 Hiç **satır eklemenin** bir GridJs veri‑ızgarasına, sonsuza kadar süren bir döngü yazmadan nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz. Birçok kurumsal uygulamada, toplu bir içe aktarma, bir şablon ya da gelecekteki veriler için bir yer tutucu oluşturmanız gerektiğinde bu noktaya gelirsiniz. İyi haber? GridJs, sizin için ağır işi yapan tek bir yöntem sunar.
@@ -204,8 +200,3 @@ Bu programı çalıştırdığınızda, konsolda satır sayısını ve ilk yer t
 Sonraki adımlar? Bu tekniği CSV dosyalarından toplu veri içe aktarmalarıyla birleştirin ya da kullanıcı girdisine dayalı koşullu satır oluşturmayı deneyin. Satır silme, sıralama veya koşullu biçimlendirme gibi konular, aynı API yüzeyinin doğal uzantılarıdır.
 
 İyi kodlamalar, ve ızgaralarınız her zaman mükemmel boyutta olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

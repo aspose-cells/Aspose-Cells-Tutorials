@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การส่งออกแผนภูมิ Excel ไปยัง PDF โดยใช้ Aspose.Cells สำหรับ Java: คำแนะนำเกี่ยวกับขนาดหน้าแบบกำหนดเอง
 
 เรียนรู้ศิลปะในการส่งออกแผนภูมิ Excel เป็น PDF คุณภาพสูงพร้อมทั้งรักษาขนาดหน้าแบบกำหนดเองด้วย Aspose.Cells สำหรับ Java บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการเพื่อให้แน่ใจว่าเอกสารของคุณทั้งดูน่าสนใจและมีการจัดรูปแบบอย่างมืออาชีพ
@@ -176,12 +169,3 @@ A: แน่นอน คุณสามารถเขียนสคริป�
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Cells สำหรับ Java วันนี้และเปลี่ยนแปลงวิธีการจัดการข้อมูล Excel ในโครงการทางวิชาชีพหรือทางวิชาการของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

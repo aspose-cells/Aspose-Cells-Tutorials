@@ -23,10 +23,6 @@ title: كيفية تصدير المخططات من Word – دليل C# الكا
 url: /ar/net/chart-rendering-and-conversion/how-to-export-charts-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير المخططات من Word – دليل C# كامل
 
 هل احتجت يومًا **كيفية تصدير المخططات** من مستند Word لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك؛ العديد من المطورين يواجهون هذه المشكلة عند أتمتة التقارير. في هذا الدرس سنستعرض حلًا عمليًا من البداية إلى النهاية لا يوضح لك فقط **كيفية تصدير المخططات**، بل يشرح أيضًا **كيفية تضمين المخططات** في الملف المُصدَّر. في النهاية ستتمكن من تصدير المخططات من Word ببضع أسطر من C#.
@@ -155,8 +151,3 @@ namespace ExportChartsDemo
 ما التالي؟ جرّب استخراج المخططات المحددة فقط، تحويلها إلى PNG للاستخدام على الويب، أو أتمتة عملية دفعة تمر عبر مجلد من ملفات Word وتصدّر مخططاتها دفعة واحدة. كل من هذه الإضافات يبني على التقنية الأساسية التي إتقنتها الآن.
 
 لا تتردد في ترك تعليق إذا واجهت أي صعوبات، أو مشاركة كيفية تعديلك لهذا النمط في مشاريعك الخاصة. برمجة سعيدة، ولتظهر مخططاتك دائمًا بشكل مثالي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

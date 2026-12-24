@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add an Image to a Chart Using Aspose.Cells for .NET
 
 ## Introduction
@@ -154,12 +147,3 @@ Ready to try it out? Dive into the [Aspose documentation](https://reference.aspo
 - **Purchase License:** [Aspose Purchase](https://purchase.aspose.com/buy)
 - **Free Trial & Temporary License:** [Free Trial Downloads](https://releases.aspose.com/cells/net/) and [Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum:** [Aspose Support](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

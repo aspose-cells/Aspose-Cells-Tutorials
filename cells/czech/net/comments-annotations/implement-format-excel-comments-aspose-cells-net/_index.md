@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat a formátovat komentáře v Excelu pomocí Aspose.Cells pro .NET: Podrobný návod
 
 Programová správa souborů Excelu může být náročná, zejména pokud jde o přidávání komentářů, které jsou funkční i vizuálně přitažlivé. S Aspose.Cells pro .NET můžete snadno vytvářet sešity, přidávat pracovní listy a přesně spravovat komentáře. Tento tutoriál vás provede procesem implementace a formátování komentářů v Excelu pomocí Aspose.Cells pro .NET.
@@ -165,11 +158,3 @@ Pro další zkoumání viz:
 - **Stáhnout**: [Nejnovější vydání](https://releases.aspose.com/cells/net/)
 - **Nákup a zkušební verze**Prozkoumejte možnosti na [Stránka nákupu](https://purchase.aspose.com/buy) a [Stáhnout zkušební verzi zdarma](https://releases.aspose.com/cells/net/).
 - **Správa licencí**Získejte dočasnou licenci od [Stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/)..
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

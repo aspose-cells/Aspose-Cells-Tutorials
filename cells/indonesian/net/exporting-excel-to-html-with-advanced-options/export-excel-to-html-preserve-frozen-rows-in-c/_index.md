@@ -25,10 +25,6 @@ title: Ekspor Excel ke HTML – Pertahankan Baris yang Dibekukan di C#
 url: /id/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Excel ke HTML – Pertahankan Baris yang Dibekukan di C#
 
 Pernahkah Anda perlu **mengekspor Excel ke HTML** dan bertanya-tanya apakah baris yang dibekukan yang Anda habiskan berjam‑jam untuk mengaturnya akan tetap ada setelah konversi? Anda tidak sendirian. Di banyak dasbor pelaporan, baris paling atas tetap dipasang saat pengguna menggulir, dan kehilangan tata letak itu di tampilan HTML menjadi masalah yang nyata.  
@@ -204,8 +200,3 @@ Ingat, langkah‑langkah kuncinya adalah:
 Dari sini Anda dapat mengeksplorasi lebih jauh—mungkin memproses batch seluruh folder, menyuntikkan CSS Anda sendiri, atau menyematkan HTML ke portal pelaporan yang lebih besar. Pola yang sama bekerja untuk **save workbook as html** di proyek .NET mana pun, baik Anda menargetkan utilitas desktop atau layanan cloud.
 
 Punya pertanyaan tentang menangani diagram, gambar, atau melindungi data sensitif selama ekspor? Tinggalkan komentar atau lihat tutorial terkait kami tentang **convert xlsx to html** dengan styling khusus dan **export excel with freeze** untuk workbook multi‑sheet. Selamat coding, dan nikmati transisi mulus dari Excel ke web!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 시트를 이미지로 변환
 
 ## 소개
@@ -173,12 +166,3 @@ Aspose.Cells를 사용할 때 최적의 성능을 보장하려면:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 오늘부터 Excel 데이터를 이미지로 렌더링하여 통찰력을 공유하고 발표할 수 있는 새로운 가능성을 열어보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

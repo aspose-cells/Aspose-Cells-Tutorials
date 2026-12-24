@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells InterruptMonitor 管理 Java 中的长操作
 
 ## 介绍
@@ -169,12 +162,3 @@ A5：它通过其 API 无缝集成，支持常见的 Java 库和框架以增强�
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 
 通过本指南，您将能够使用 Aspose.Cells 有效地管理 Java 中的长操作。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

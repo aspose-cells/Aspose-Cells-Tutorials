@@ -23,10 +23,6 @@ title: C#'ta Pivot Tablolarla Aralığı Kopyalama – Tam Rehber
 url: /tr/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Pivot Tablolarıyla Aralığı Kopyalama – Tam Kılavuz
 
 Pivot tablo içeren bir **how to copy range**'i, kaynak veriye olan bağlantıyı bozmadan kopyalamayı hiç merak ettiniz mi? Tek başınıza değilsiniz. Gerçek dünyadaki birçok projede bu sorunu yaşadım—Excel dosyaları gelişmiş pivot tablolarla geliyor ve bu tabloları yeniden konumlandırmak ya da verileri başka bir yere kopyalamak gerekiyor.  
@@ -196,8 +192,3 @@ Kendi dosyalarınızla deneyin, hedef adresi ayarlayın ve farklı pivot yapıla
 ![Aynı çalışma sayfasında A1:G20 kaynak aralığının A25'e kopyalandığını gösteren diyagram – how to copy range with pivot tables](/images/how-to-copy-range-diagram.png "how to copy range with pivot tables")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

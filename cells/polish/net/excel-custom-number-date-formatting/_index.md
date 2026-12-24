@@ -7,10 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Niestandardowe formatowanie liczb i dat w programie Excel
 
 ## Wstęp
@@ -59,9 +55,6 @@ Dowiedz się, jak w C# utworzyć skoroszyt Excel i zastosować własne formaty l
 ### [Jak przekonwertować datę w erze japońskiej na kalendarz gregoriański w C#](./how-to-convert-japanese-era-date-to-gregorian-in-c/)
 Dowiedz się, jak przekształcić daty w japońskiej erze na daty gregoriańskie w C# przy użyciu Aspose.Cells.
 
-
-
-
 ### [Parsowanie DateTime z panowaniem japońskiego cesarza przy użyciu Aspose.Cells](./parse-datetime-with-japanese-emperor-reign-using-aspose-cell/)
 Dowiedz się, jak parsować wartości daty i czasu w Excelu uwzględniając japońskie ery cesarskie przy pomocy Aspose.Cells.
 ### [Ustaw niestandardowy format komórki w C# – Kompletny przewodnik po zapisywaniu i odczytywaniu dat w Excelu](./set-cell-custom-format-in-c-complete-guide-to-writing-readin/)
@@ -94,10 +87,3 @@ Dowiedz się, jak wykorzystać CultureInfo japońskiego kalendarza w C# do zapis
 Dowiedz się, jak zastosować własny format liczbowy w Excelu przy użyciu Aspose.Cells w C# – krok po kroku.
 ### [Ustaw format waluty podczas importowania danych do Excela przy użyciu C#](./set-currency-format-while-importing-data-into-excel-using-c/)
 Dowiedz się, jak zastosować format waluty przy importowaniu danych do arkusza Excel przy pomocy Aspose.Cells i C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

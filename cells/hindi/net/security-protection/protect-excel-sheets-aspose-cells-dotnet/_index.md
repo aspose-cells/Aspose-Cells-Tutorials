@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके .NET में वर्कशीट सुरक्षा सेटिंग्स को कैसे लागू करें
 ## परिचय
 स्प्रेडशीट में संवेदनशील डेटा को प्रबंधित करना अनजाने में होने वाले संशोधनों या विलोपन को रोकने के लिए महत्वपूर्ण है। यह व्यापक गाइड आपको दिखाएगा कि इसका उपयोग कैसे करें **.NET के लिए Aspose.Cells** अपनी एक्सेल शीट को प्रभावी ढंग से सुरक्षित करने के लिए, यह सुनिश्चित करें कि केवल अधिकृत उपयोगकर्ता ही विशिष्ट कार्यों की अनुमति देते हुए परिवर्तन कर सकें।
@@ -137,11 +130,3 @@ A5: अपवादों को सुचारू रूप से प्र�
 - [निःशुल्क परीक्षण पहुँच](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

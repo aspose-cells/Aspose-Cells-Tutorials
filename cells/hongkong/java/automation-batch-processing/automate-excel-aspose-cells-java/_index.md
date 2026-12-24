@@ -65,12 +65,6 @@ url: /zh-hant/java/automation-batch-processing/automate-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 建立 Excel 工作簿（Java） – 完整指南
 
 ## 介紹
@@ -314,11 +308,3 @@ A: 可以，API 提供 `ConditionalFormattingCollection` 以定義根據儲存�
 - [使用 Aspose.Cells 的 Java 儲存 Excel 檔案 – 精通工作簿自動化](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [使用 Aspose.Cells for Java 的 Excel 自動化：工作簿與儲存格樣式指南](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [精通 Aspose.Cells 在 Java 中的工作簿儲存格操作：Excel 自動化完整指南](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Crea modello di cartella di lavoro con Aspose.Cells – Guida completa
 url: /it/net/templates-reporting/create-workbook-template-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea modello di cartella di lavoro con Aspose.Cells – Guida completa
 
 Ti sei mai chiesto come **creare modello di cartella di lavoro** che possa espandersi magicamente per ogni dipartimento, regione o linea di prodotto? Non sei l'unico. In molti scenari di reporting è necessario un unico file Excel che ripeta un foglio di lavoro per ogni riga di dati—pensa a fogli di vendita mensili o elenchi del personale.  
@@ -243,8 +239,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come caricare una cartella di lavoro Excel senza nomi definiti usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Come caricare una cartella di lavoro Excel e impostare le dimensioni della stampante usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Crea una cartella di lavoro Excel usando Aspose.Cells in Java: Guida passo‑passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

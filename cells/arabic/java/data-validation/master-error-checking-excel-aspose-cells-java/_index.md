@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # التحقق من الأخطاء الرئيسية في Excel باستخدام Aspose.Cells Java
 
 تُعدّ إدارة الأخطاء في جداول بيانات Excel تحديًا شائعًا يواجهه المطورون والمحللون. سواءً كنتَ تتعامل مع تناقضات البيانات أو تُعدّ التقارير، فإنّ ضمان الدقة والاتساق يُوفّر الوقت ويُقلّل الأخطاء. سيُرشدك هذا الدليل الشامل إلى كيفية تطبيق خيارات تدقيق الأخطاء في ملفات Excel باستخدام مكتبة Aspose.Cells القوية للغة Java.
@@ -183,12 +176,3 @@ A5: نعم، يدعم Aspose.Cells تنسيقات متعددة بما في ذل�
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 استكشف هذه الموارد لتعميق فهمك وقدراتك مع Aspose.Cells لجافا. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

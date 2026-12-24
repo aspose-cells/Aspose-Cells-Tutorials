@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中以编程方式导出类似的边框样式
 
 ## 介绍
@@ -90,11 +84,3 @@ Aspose.Cells 是一个功能强大的 .NET 库，用于管理 Excel 文件，允
 可通过以下方式获得支持 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 为社区提供援助。
 ### 如何下载 Aspose.Cells？
 您可以直接从 [Aspose.Cells 发布页面](https://releases。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

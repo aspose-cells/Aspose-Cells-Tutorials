@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a formatação condicional no Aspose.Cells Java: um guia completo
 Libere o poder da apresentação de dados dominando a formatação condicional no Excel usando o Aspose.Cells para Java. Este guia o guiará pelos fundamentos, permitindo que você aprimore suas planilhas com formatos dinâmicos e visualmente atraentes.
 
@@ -216,11 +209,3 @@ public class SetBorderStyle {
 - **Painéis de desempenho**: Destaque os principais indicadores de desempenho em tempo real.
 
 Integrar o Aspose.Cells com outros sistemas, como bancos de dados ou serviços em nuvem, pode melhorar ainda mais sua funcionalidade, permitindo que você crie soluções de dados mais abrangentes e automatizadas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

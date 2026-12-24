@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skydda celler och områden i kalkylblad med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -104,11 +98,3 @@ För att skydda hela arket använder du helt enkelt `Protect()` metod med eller 
 Absolut! Du kan lägga till så många redigerbara intervall som du behöver genom att anropa `allowRanges.Add()` flera gånger.
 ### Vilka andra säkerhetsfunktioner erbjuder Aspose.Cells?
 Aspose.Cells stöder olika säkerhetsfunktioner som kryptering av arbetsböcker, inställning av lösenord för filer och skydd av celler och ark.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

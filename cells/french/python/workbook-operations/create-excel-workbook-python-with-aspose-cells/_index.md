@@ -32,10 +32,6 @@ title: Créer un classeur Excel en Python avec Aspose.Cells
 url: /fr/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel Python avec Aspose.Cells
 
 Vous vous êtes déjà demandé comment **create Excel workbook python** sans vous battre avec les objets COM ou bricoler des astuces CSV ? Vous n'êtes pas seul. Dans de nombreux projets lourds en données, vous avez besoin d’une méthode propre et programmatique pour créer une feuille de calcul, déposer des lignes de nombres, et laisser Excel faire le travail lourd — comme additionner des colonnes avec une seule formule.  
@@ -203,8 +199,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un classeur Excel avec graphiques en utilisant Aspose.Cells .NET | Guide étape par étape](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Créer un classeur Excel avec diagramme circulaire en utilisant Aspose.Cells .NET - Guide complet](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [Comment créer et fusionner des classeurs Excel en utilisant Aspose.Cells pour Java | Guide complet](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

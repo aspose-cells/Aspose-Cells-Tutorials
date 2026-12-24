@@ -36,10 +36,6 @@ title: Создать книгу Excel в Python с условным форма�
 url: /ru/python/formatting/create-excel-workbook-in-python-with-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание рабочей книги Excel в Python с условным форматированием
 
 Если вам нужно **create Excel workbook python** для задачи отчётности, это руководство покажет, как создать рабочую книгу и применить правило условного форматирования, которое выделяет даты вчерашнего дня. Вы увидите точный код, почему каждая строка существует, и как адаптировать решение для других диапазонов дат.
@@ -226,8 +222,6 @@ print(f"Workbook saved to {output_path}")
 
 Если вы хотите подтвердить форматирование без открытия Excel, вы можете проверить стиль ячейки после сохранения:
 
-
-
 ## Что изучать дальше?
 
 Следующие руководства охватывают тесно связанные темы, основанные на техниках, продемонстрированных в этом руководстве. Каждый ресурс включает полные рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы к реализации в ваших проектах.
@@ -235,8 +229,3 @@ print(f"Workbook saved to {output_path}")
 - [Excel Automation&#58; Создание рабочей книги и добавление ListBox с помощью Aspose.Cells для .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Создание рабочей книги Excel и добавление меток с Aspose.Cells для Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Excel Automation: Создание рабочей книги, добавление ListBox, Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

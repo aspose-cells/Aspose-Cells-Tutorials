@@ -29,10 +29,6 @@ title: Tạo Sổ làm việc Excel với Định dạng Động trong Java – 
 url: /vi/java/formatting/create-excel-workbook-with-dynamic-formatting-in-java-full-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Sổ Làm Việc Excel với Định Dạng Động trong Java – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi làm sao **create excel workbook** một cách lập trình đồng thời áp dụng định dạng số *conditional* chưa? Có thể bạn đang xây dựng một engine báo cáo cần làm nổi bật các mức giá vượt quá một ngưỡng nhất định, hoặc bạn chỉ đơn giản muốn tạo hoá đơn mà không cần chỉnh sửa thủ công. Tin tốt là gì? Chỉ với vài dòng Java và Aspose.Cells, bạn có thể làm được điều đó—không cần giao diện Excel.
@@ -243,8 +239,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách Tạo và Lưu Sổ Làm Việc Excel dưới dạng SVG bằng Aspose.Cells cho Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

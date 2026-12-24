@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkblad binnen werkmap verplaatsen met Aspose.Cells
 
 ## Invoering
@@ -91,11 +85,3 @@ Ja, u kunt een werkblad naar elke gewenste positie in de werkmap verplaatsen doo
 Aspose.Cells ondersteunt verschillende Excel-indelingen, waaronder XLS, XLSX, CSV en nog veel meer.
 ### Bestaat er een gratis versie van Aspose.Cells?  
 Ja, Aspose.Cells biedt een gratis proefversie aan die u kunt uitproberen voordat u tot aankoop overgaat. Bekijk de [Link naar gratis proefperiode](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

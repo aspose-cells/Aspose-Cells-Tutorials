@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converti Excel in CSV utilizzando Aspose.Cells .NET
 ## Introduzione
 Hai difficoltà a gestire grandi set di dati in Excel? Convertirli in CSV può semplificare l'elaborazione e l'integrazione dei dati. **Aspose.Cells per .NET** rende efficiente questa attività consentendo di caricare cartelle di lavoro Excel, convertirle in formato CSV e tagliare righe o colonne vuote non necessarie.
@@ -131,11 +124,3 @@ Sperimenta le diverse opzioni di risparmio offerte da `TxtSaveOptions` Per perso
 - [Prova gratuita](https://releases.aspose.com/cells/net/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

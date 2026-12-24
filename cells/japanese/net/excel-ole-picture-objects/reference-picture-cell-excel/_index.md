@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelの参照画像セル
 
 ## 導入
@@ -112,11 +106,3 @@ Aspose.Cells は Excel ファイルを管理するための .NET ライブラリ
 Aspose.Cells は、XLSX、XLS、CSV、PDF など、さまざまな形式をサポートしています。
 ### 問題が発生した場合、どのようにサポートを受けることができますか?
 サポートを受けるには [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)では、コミュニティと Aspose スタッフがあなたの質問にお答えします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

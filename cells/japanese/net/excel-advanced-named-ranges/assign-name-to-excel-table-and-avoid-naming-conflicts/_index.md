@@ -29,10 +29,6 @@ title: Excelテーブルに名前を付け、名前の競合を回避する
 url: /ja/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel テーブルに名前を付け、名前の競合を回避する方法
 
 C# プロジェクトで **Excel テーブルに名前を付ける** 必要がある場合、本ガイドでは正確な手順を示します。また、**名前付き範囲の定義方法** を正しく理解し、**ワークシートにテーブルを追加** したときの影響も把握できます。
@@ -218,7 +214,6 @@ static void AddTableWithUniqueName(Worksheet ws, string baseName, int rows, int 
 
 *さらに Excel の自動化に挑戦したいですか？「Aspose.Cells でのチャート操作」や「ワークブックを PDF にエクスポート」や「数式をプログラムで使用」などの関連トピックもぜひご覧ください。*
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能を習得したり、独自プロジェクトで代替実装を検討したりするのに役立ちます。
@@ -226,8 +221,3 @@ static void AddTableWithUniqueName(Worksheet ws, string baseName, int rows, int 
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Convert Table to Range in Excel](/cells/english/net/tables-and-lists/converting-table-to-range/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

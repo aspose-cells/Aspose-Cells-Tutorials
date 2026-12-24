@@ -57,10 +57,6 @@ title: Come copiare una tabella pivot in una nuova cartella di lavoro in Java
 url: /it/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come copiare una tabella pivot in una nuova cartella di lavoro in Java
 
 Se hai bisogno di **copy pivot table** da un file Excel a un altro, questa guida ti mostra una soluzione completa e eseguibile. Vedrai come preservare la definizione della pivot, mantenere tutta la formattazione e evitare le insidie più comuni quando si copia un intervallo Excel.
@@ -190,8 +186,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Create New Workbook in Java – Full Guide to Copy Pivot Table](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [Copy Pivot Table Between Workbooks – Step‑by‑Step Java Guide](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

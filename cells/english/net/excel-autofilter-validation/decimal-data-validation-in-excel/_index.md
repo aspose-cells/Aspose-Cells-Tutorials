@@ -7,12 +7,6 @@ weight: 11
 url: /net/excel-autofilter-validation/decimal-data-validation-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Decimal Data Validation in Excel
 
 ## Introduction
@@ -78,7 +72,6 @@ Workbook workbook = new Workbook();
 Think of a workbook as a blank canvas for your data. At this point, it has no content but is ready to be painted.
 
 ## Step 4: Create and Access the Worksheet
-
 
 Now, let’s create a worksheet and access the first sheet in the workbook:
 
@@ -218,11 +211,3 @@ With Aspose.Cells, you can validate various data types including integers, decim
 
 ### Where can I find more Aspose.Cells documentation?
 You can explore the extensive documentation [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

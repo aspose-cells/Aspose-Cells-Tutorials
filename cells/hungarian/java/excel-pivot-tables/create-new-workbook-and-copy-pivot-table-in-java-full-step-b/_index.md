@@ -59,10 +59,6 @@ title: Új munkafüzet létrehozása és pivot tábla másolása Java-ban – Te
 url: /hu/java/excel-pivot-tables/create-new-workbook-and-copy-pivot-table-in-java-full-step-b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új munkafüzet létrehozása és pivot tábla másolása Java‑ban – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan **create new workbook**-ot hozhatsz létre úgy, hogy megőrzöd egy meglévő fájlból egy összetett pivot táblát? Ha már valaha Excel táblázatot néztél, és azt gondoltad: „Szükségem van erre a pivotra egy másik munkafüzetben”, és a fejedet vakarodtad, nem vagy egyedül. A jó hír, hogy az Aspose.Cells for Java segítségével néhány sorban megduplikálhatod a pivot táblát.
@@ -274,8 +270,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel Pivot Table Manipulation with Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

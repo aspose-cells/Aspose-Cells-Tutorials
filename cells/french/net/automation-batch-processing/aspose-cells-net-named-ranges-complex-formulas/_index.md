@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer des classeurs Excel dynamiques avec Aspose.Cells .NET : plages nommées et formules complexes
 
 ## Introduction
@@ -170,11 +163,3 @@ Les prochaines étapes incluent l’exploration d’autres fonctionnalités d’
 - **Forum d'assistance :** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Explorez ces ressources pour approfondir votre compréhension et votre implémentation d'Aspose.Cells pour .NET dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

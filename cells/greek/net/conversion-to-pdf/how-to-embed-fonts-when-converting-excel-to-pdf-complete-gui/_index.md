@@ -27,10 +27,6 @@ title: Πώς να ενσωματώσετε γραμματοσειρές κατ�
 url: /el/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ενσωματώσετε Γραμματοσειρές Κατά τη Μετατροπή Excel σε PDF – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενσωματώσετε γραμματοσειρές** ώστε η μετατροπή σας από Excel σε PDF να φαίνεται ακριβώς το ίδιο σε κάθε μηχάνημα; Δεν είστε ο μόνος. Οι ελλιπείς γραμματοσειρές είναι οι σιωπηλοί δράστες που μετατρέπουν ένα τέλεια μορφοποιημένο φύλλο εργασίας σε ακατάστατο χάος μόλις εμφανιστεί σε έναν προβολέα PDF.  
@@ -223,8 +219,3 @@ pdfOptions.FontConfigs = fontConfigs;
 - Διερευνήστε την **συμμόρφωση PDF/A** αν χρειάζεστε αρχειοθετημένα PDF.  
 
 Έχετε περισσότερες ερωτήσεις ή μια δύσκολη περίπτωση; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

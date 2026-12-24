@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utvärdera IsBlank med smarta markörer i Aspose.Cells
 
 ## Introduktion
@@ -118,11 +112,3 @@ Om datamängden är tom kommer de smarta markörerna inte att fyllas med några 
 Även om det finns en gratis provperiod tillgänglig, kräver fortsatt användning en köpt licens. Mer information finns. [här](https://purchase.aspose.com/buy).
 ### Var kan jag få support för Aspose.Cells?
 Du kan hitta stöd i [Aspose-forumet](https://forum.aspose.com/c/cells/9) där communityn och den tekniska supporten är aktiva.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

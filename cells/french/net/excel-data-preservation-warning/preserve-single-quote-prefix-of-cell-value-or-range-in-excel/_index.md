@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conserver le préfixe entre guillemets simples de la valeur ou de la plage de cellules dans Excel
 
 ## Introduction
@@ -205,11 +199,3 @@ Vous pouvez visiter le [forum d'assistance](https://forum.aspose.com/c/cells/9) 
 
 ### Puis-je essayer Aspose.Cells sans acheter ?  
 Absolument ! Vous pouvez bénéficier d'un essai gratuit. [ici](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

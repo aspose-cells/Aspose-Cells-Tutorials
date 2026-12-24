@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengatur Faktor Zoom Lembar Kerja Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -146,12 +139,3 @@ Langkah selanjutnya dapat mencakup penjelajahan manipulasi Excel yang lebih komp
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah meningkatkan penanganan berkas Excel Anda hari ini dengan memanfaatkan fitur-fitur canggih Aspose.Cells untuk Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してワークシート内のセルと範囲を保護する
 
 ## 導入
@@ -104,11 +98,3 @@ book.Save(dataDir + "protectedrange.out.xls");
 もちろんです！編集可能な範囲を必要なだけ追加するには、 `allowRanges.Add()` 複数回。
 ### Aspose.Cells には他にどのようなセキュリティ機能がありますか?
 Aspose.Cells は、ワークブックの暗号化、ファイル パスワードの設定、セルとシートの保護など、さまざまなセキュリティ機能をサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

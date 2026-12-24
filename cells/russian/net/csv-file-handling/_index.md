@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка CSV-файлов
 
 ## Введение
@@ -26,7 +22,6 @@
 Просто представьте, что вы устраиваете вечеринку — вам нужно знать, сколько гостей прибудет, какие закуски приготовить и как расставить стулья. С Aspose.Cells вы — хозяин, который организует все эффективно, гарантируя, что ваша «вечеринка данных» пройдет гладко! 
 
 Для получения дополнительной информации ознакомьтесь с нашими подробными руководствами по [открытие CSV-файлов](./csv-file-opening-csv-files/) и [использование предпочитаемых парсеров](./csv-file-opening-csv-files-with-preferred-parser/). Удачного кодирования, и пусть ваша обработка CSV будет всегда эффективной!
-
 
 ## Учебники по работе с CSV-файлами
 ### [How to save workbook as CSV in C# – step‑by‑step guide](./how-to-save-workbook-as-csv-in-c-step-by-step-guide/)
@@ -46,16 +41,10 @@
 ### [Создание CSV из Excel с помощью Aspose.Cells в C#](./how-to-create-csv-from-excel-using-aspose-cells-in-c/)
 Узнайте, как преобразовать книгу Excel в CSV с помощью Aspose.Cells на C# быстро и просто.
 
-
-
-
 ### [Экспорт книги Excel в CSV с Aspose.Cells на C#](./how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
 Узнайте, как экспортировать книгу Excel в CSV с помощью Aspose.Cells на C#.
 ### [Как экспортировать Excel в CSV на C# с Aspose.Cells](./how-to-export-excel-to-csv-in-c-with-aspose-cells/)
 Узнайте, как экспортировать файлы Excel в CSV с помощью Aspose.Cells для .NET на C#.
-
-
-
 
 ### [Экспорт таблицы в CSV – Полное руководство C# с пользовательскими форматами чисел](./export-table-to-csv-complete-c-guide-with-custom-number-form/)
 Узнайте, как экспортировать таблицу в CSV с помощью C#, включая настройку пользовательских форматов чисел для точного отображения данных.
@@ -79,10 +68,3 @@
 Узнайте, как сохранить книгу Excel в CSV с пользовательским форматированием, используя Aspose.Cells для .NET и C#.
 ### [Сохранение рабочей книги в CSV на C# – Полное руководство по программированию](./save-workbook-as-csv-in-c-complete-programming-guide/)
 Узнайте, как сохранить книгу Excel в CSV с помощью Aspose.Cells для .NET, используя C# и полное пошаговое руководство.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

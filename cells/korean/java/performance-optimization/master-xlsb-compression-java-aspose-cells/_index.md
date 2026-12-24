@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 XLSB 파일 압축 최적화
 
 오늘날의 데이터 중심 환경에서 대용량 Excel 파일을 효율적으로 관리하는 것은 기업과 개발자 모두에게 매우 중요합니다. 재무 보고서든 방대한 데이터 세트든, 성능 저하 없이 파일 크기를 최적화하는 것은 매우 중요합니다. 이 종합 가이드에서는 **자바용 Aspose.Cells** XLSB(Excel Binary Workbook) 파일의 압축 수준을 조정하여 더 빠른 처리와 저장 공간 필요성 감소를 보장합니다.
@@ -193,11 +186,3 @@ XLSB 압축 수준을 조정하는 것이 유익한 실제 시나리오는 다�
 - [무료 체험](https://releases.aspose.com/cells/java/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

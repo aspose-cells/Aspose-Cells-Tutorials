@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie formatowania komórek w programie Excel i zarządzania skoroszytami za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -199,12 +192,3 @@ A5: Możesz uzyskać dostęp do kompleksowego [forum wsparcia](https://forum.asp
 - **Wsparcie**:W przypadku pytań i wsparcia społeczności odwiedź stronę [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, będziesz dobrze wyposażony do bardziej wydajnego zarządzania danymi Excela przy użyciu Aspose.Cells dla .NET. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

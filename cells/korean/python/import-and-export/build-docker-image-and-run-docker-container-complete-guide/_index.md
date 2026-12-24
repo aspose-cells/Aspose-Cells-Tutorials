@@ -48,10 +48,6 @@ title: Docker 이미지 빌드 및 Docker 컨테이너 실행 – 완전 가이�
 url: /ko/python/import-and-export/build-docker-image-and-run-docker-container-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docker 이미지 빌드 및 Docker 컨테이너 실행 – 완전 가이드
 
 간단한 웹 앱을 위한 **build docker image**를 어떻게 만들고, 문제 없이 실행할 수 있는지 궁금하셨나요? 처음 컨테이너화를 시도하는 많은 개발자들이 같은 벽에 부딪히곤 합니다. 이 튜토리얼에서는 Dockerfile 작성부터 올바른 포트 노출, `docker run`을 사용해 포트를 호스트에 매핑하는 전체 과정을 단계별로 안내합니다. 마지막까지 따라오시면 **run docker container**를 올바른 포트 매핑과 함께 실행하는 방법을 정확히 알게 되고, Docker에서 포트를 노출하는 것이 왜 중요한지도 이해하게 됩니다.
@@ -279,7 +275,6 @@ docker rmi myflaskapp
 
 컨테이너와 함께 즐거운 시간 보내세요
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 배운 기술을 확장하고, 추가 API 기능을 마스터하거나 프로젝트에 적용할 수 있는 다양한 구현 방식을 탐구하도록 설계되었습니다.
@@ -287,8 +282,3 @@ docker rmi myflaskapp
 - [Aspose.Cells for .NET을 사용한 Excel 이미지 렌더링 마스터: 종합 가이드](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
 - [Aspose.Cells for .NET으로 차트에 이미지 추가하기: 단계별 가이드](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [Aspose.Cells를 사용한 .NET 워크북에 이미지 하이퍼링크 추가하기: 향상된 인터랙티브 기능](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

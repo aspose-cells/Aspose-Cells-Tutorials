@@ -64,10 +64,6 @@ title: Wie man Gridjs rendert – Schritt‑für‑Schritt‑Leitfaden für dyna
 url: /de/python/import-and-export/how-to-render-gridjs-step-by-step-guide-for-dynamic-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So rendern Sie Gridjs – Schritt‑für‑Schritt‑Anleitung für dynamische Tabellen
 
 Haben Sie sich schon einmal gefragt, **wie man Gridjs** auf einer einfachen HTML‑Seite rendert, ohne ein schweres Framework zu verwenden? Sie sind nicht allein. Viele Entwickler benötigen eine leichte, sortierbare Tabelle, die Daten aus einer JSON‑Datei bezieht, und Gridjs macht das zum Kinderspiel. In diesem Tutorial gehen wir jede Zeile durch, die Sie benötigen – vom Laden des Gridjs‑Bibliotheks‑CDN über das lazy‑Fetching einer Konfigurations‑JSON bis hin zum Aufruf der Render‑Methode.
@@ -302,8 +298,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Render Excel Sheets as Images Using Aspose.Cells .NET for Seamless Data Visualization](/cells/english/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
 - [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

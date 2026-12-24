@@ -84,12 +84,6 @@ url: /tr/java/automation-batch-processing/excel-automation-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Otomasyonunda Uzmanlaşma: Aspose.Cells Java Kullanarak Excel Çalışma Kitabı Oluşturma ve Grafik Ekleme
 
 ## Giriş
@@ -338,11 +332,3 @@ A: Sürekli bir lisans, bir abonelik satın alın veya Aspose portalı üzerinde
 - [Aspose.Cells for Java ile Çalışma Kitabı Oluşturma ve Grafik Ekleme: Kapsamlı Rehber](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)  
 - [Aspose.Cells Java: Excel Çalışma Kitapları Oluşturma ve Kaydetme - Adım Adım Rehber](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)  
 - [Aspose.Cells Java için Excel Otomasyonu ve Toplu İşleme Öğreticileri](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

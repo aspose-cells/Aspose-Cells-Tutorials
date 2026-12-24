@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wykres PDF z żądanym rozmiarem strony
 
 ## Wstęp
@@ -147,11 +141,3 @@ Możesz szukać pomocy u społeczności Aspose na ich stronie [forum wsparcia](h
 
 ### Jak mogę kupić Aspose.Cells?  
 Możesz kupić Aspose.Cells w [strona zakupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

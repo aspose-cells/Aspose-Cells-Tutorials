@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 3D 格式应用于图表
 
 ## 介绍
@@ -220,11 +214,3 @@ Aspose.Cells for .NET 是一个功能强大的库，允许开发人员以编程�
 
 ### 在哪里可以找到对 Aspose.Cells 的支持？
 如需支持，您可以访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 寻求社区援助和帮助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

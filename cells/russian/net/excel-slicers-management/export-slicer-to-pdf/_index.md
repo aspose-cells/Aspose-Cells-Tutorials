@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт слайсера в PDF с помощью Aspose.Cells .NET
 
 ## Введение
@@ -73,11 +67,3 @@ Aspose.Cells поддерживает различные форматы, вкл�
 Aspose.Cells совместим с .NET Standard, что означает, что он работает в различных реализациях .NET.
 ### Как я могу получить поддержку по Aspose.Cells?
 Вы можете получить поддержку через доступные форумы Aspose. [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

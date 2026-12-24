@@ -58,10 +58,6 @@ title: Java에서 wrapcols를 사용하여 리스트를 여러 열로 변환하�
 url: /ko/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 wrapcols를 사용하여 목록을 여러 열로 변환하는 방법
 
 Java 프로젝트에서 **wrapcols 사용 방법**이 필요하다면, 이 가이드는 정확한 단계들을 보여줍니다. 수식을 설정하고, 목록을 열로 변환하며, 수동 복사‑붙여넣기 없이 다중 열 레이아웃을 만드는 방법을 배울 수 있습니다.
@@ -221,8 +217,3 @@ Item 3    Item 36    Item 69    Item 102
 - [Java에서 WRAPCOLS 사용 방법 – Excel 배열 수식 완전 가이드](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [Java에서 WRAPCOLS 사용 방법 – 완전한 Excel WRAPCOLS 예제](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
 - [Java와 함께 Excel에서 Reduce 사용 방법 – 람다 수식 가이드](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

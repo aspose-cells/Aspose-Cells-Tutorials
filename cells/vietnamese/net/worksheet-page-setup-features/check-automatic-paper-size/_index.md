@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm tra xem Kích thước giấy của trang tính có tự động không
 
 ## Giới thiệu
@@ -94,11 +88,3 @@ Bạn có thể mua giấy phép thông qua trang mua hàng của họ được 
 Bạn có thể làm việc với nhiều định dạng Excel khác nhau, bao gồm XLS, XLSX, CSV và nhiều định dạng khác.
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể tìm thấy các diễn đàn hỗ trợ và tài nguyên [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

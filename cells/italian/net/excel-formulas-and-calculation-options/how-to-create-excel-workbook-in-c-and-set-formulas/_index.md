@@ -35,10 +35,6 @@ title: Come creare una cartella di lavoro Excel in C# e impostare le formule
 url: /it/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-and-set-formulas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare una cartella di lavoro Excel in C# e impostare formule
 
 Se hai bisogno di **creare una cartella di lavoro Excel C#** che scriva una formula in una cella, questa guida ti mostra esattamente come fare. Vedrai come impostare una formula in un foglio di lavoro, utilizzare la funzione integrata PI e calcolare la cotangente di un angolo—tutto con Aspose.Cells.
@@ -178,8 +174,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Calculate Cotangent in Excel with C# – Create Workbook, Use EXPAND](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

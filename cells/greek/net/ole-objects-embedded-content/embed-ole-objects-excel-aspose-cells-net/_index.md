@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εισαγάγετε αντικείμενα OLE χρησιμοποιώντας το Aspose.Cells .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -198,11 +191,3 @@ workbook.Save(dataDir + "output.out.xls");
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Αυτό το σεμινάριο έχει σχεδιαστεί για να σας καθοδηγήσει στις λεπτομέρειες της εισαγωγής αντικειμένων OLE χρησιμοποιώντας το Aspose.Cells για .NET, παρέχοντας τόσο τεχνικό βάθος όσο και πρακτικές γνώσεις. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

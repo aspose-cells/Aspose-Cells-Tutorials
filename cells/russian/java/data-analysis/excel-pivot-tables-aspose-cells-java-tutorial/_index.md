@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение сводных таблиц в Excel с использованием Aspose.Cells для Java: полное руководство по анализу данных
 
 ## Как загружать, сохранять и изменять сводные таблицы в Excel с помощью Aspose.Cells для Java
@@ -175,12 +168,3 @@ Aspose.Cells для Java может стать мощным союзником �
 
 ## Ресурсы
 - [Документация по Aspose.Cells для Java](https://reference.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

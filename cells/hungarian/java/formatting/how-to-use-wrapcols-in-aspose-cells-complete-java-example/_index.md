@@ -86,10 +86,6 @@ title: Hogyan használjuk a WRAPCOLS-t az Aspose.Cells-ben – Teljes Java péld
 url: /hu/java/formatting/how-to-use-wrapcols-in-aspose-cells-complete-java-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a WRAPCOLS-t az Aspose.Cells-ben – Teljes Java példa
 
 Valaha is elgondolkodtál **hogyan kell használni a WRAPCOLS-t**, amikor egy sík listát kell rendezett oszlopelrendezéssé alakítani Excelben? Nem vagy egyedül. Sok Java fejlesztő találkozik ezzel a problémával az Aspose.Cells-szel jelentések generálásakor. A jó hír? A megoldás néhány sor kódból áll, és itt láthatod a teljes **Excel WRAPCOLS példát**, valamint a kapcsolódó **WRAPROWS** technikát, a képlet számítását, és azt, hogyan **mentse a munkafüzetet XLSX**.
@@ -286,8 +282,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Use Aspose Cells – Excel Engine Tutorials for Java](/cells/english/java/calculation-engine/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

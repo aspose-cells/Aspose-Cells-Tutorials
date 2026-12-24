@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepast papierformaat implementeren in werkblad voor rendering
 
 ## Invoering
@@ -95,11 +89,3 @@ U kunt uw werkmap in verschillende formaten opslaan, waaronder XLSX, XLS en PDF.
 Aspose.Cells biedt een gratis proefperiode aan; voor voortgezet gebruik na de proefperiode is echter een licentie vereist. U kunt meer informatie vinden. [hier](https://purchase.aspose.com/buy).
 ### Waar kan ik ondersteuning krijgen als ik problemen ondervind?
 U kunt ondersteuning krijgen en contact maken met de community op de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Excel 中的附加函数处理数据
 
 ## 介绍
@@ -115,11 +109,3 @@ Aspose.Cells 是一个 .NET 库，使开发人员能够以编程方式创建、�
 您可以通过以下方式获得对 Aspose.Cells 的支持 [支持论坛](https://forum。aspose.com/c/cells/9).
 ### 在哪里可以买到 Aspose.Cells？
 您可以直接从网站购买 Aspose.Cells [这里](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

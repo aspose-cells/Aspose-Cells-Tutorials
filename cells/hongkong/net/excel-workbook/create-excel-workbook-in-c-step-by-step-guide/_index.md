@@ -20,10 +20,6 @@ title: 在 C# 中建立 Excel 工作簿 – 步驟指南
 url: /zh-hant/net/excel-workbook/create-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立 Excel 工作簿 – 步驟教學
 
 是否曾需要在 C# 中 **建立 Excel 工作簿** 以供報表工具使用，但不知從何下手？你並不孤單——許多開發者在首次嘗試自動化試算表時都會卡關。好消息是，只要幾行程式碼就能產生工作簿、控制數字顯示方式、寫入儲存格值，並將檔案寫入磁碟。
@@ -195,8 +191,3 @@ Open the file in Excel to see the rounded value in A1.
 準備好進一步挑戰了嗎？試著將 Aspose.Cells 換成 EPPlus，觀察 API 差異；或是嘗試加入樣式（字型、顏色）讓產生的試算表更具專業感。**c# generate excel file** 的世界相當廣闊，而你已踏出最重要的第一步。
 
 祝開發順利，願你的試算表永遠精確無誤！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

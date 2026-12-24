@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hỗ trợ công thức phạm vi được đặt tên trong ngôn ngữ tiếng Đức
 
 ## Giới thiệu
@@ -81,11 +75,3 @@ Có, Aspose.Cells cho .NET cung cấp các phương pháp để chuyển đổi 
 Có, Aspose.Cells for .NET là một thư viện mạnh mẽ cho phép bạn tạo, đọc và sửa đổi các tệp Excel theo chương trình. Bạn có thể thực hiện nhiều thao tác, chẳng hạn như tạo bảng tính, định dạng ô và áp dụng các công thức và hàm.
 ### Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Cells cho .NET ở đâu?
 Bạn có thể tìm thấy tài liệu về Aspose.Cells cho .NET trên [Trang web tài liệu Aspose](https://reference.aspose.com/cells/net/). Ngoài ra, bạn có thể tải xuống phiên bản mới nhất của thư viện từ [Trang tải xuống Aspose.Cells cho .NET](https://releases.aspose.com/cells/net/). Nếu bạn cần thêm trợ giúp hoặc có bất kỳ câu hỏi nào, bạn có thể liên hệ với nhóm hỗ trợ Aspose thông qua [Diễn đàn Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

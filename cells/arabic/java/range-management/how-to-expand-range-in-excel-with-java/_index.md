@@ -33,10 +33,6 @@ title: كيفية توسيع النطاق في Excel باستخدام Java
 url: /ar/java/range-management/how-to-expand-range-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية توسيع النطاق في Excel باستخدام Java
 
 إذا كنت بحاجة إلى **كيفية توسيع النطاق** في ورقة عمل Excel من خلال Java، فإن هذا الدليل يقدم لك حلاً كاملاً قابلاً للتنفيذ. ستتعرف على كيفية **automate excel calculations**، قراءة ملف Excel باستخدام Java، وتطبيق دالة `EXPAND` دون مغادرة بيئة التطوير المتكاملة الخاصة بك.
@@ -178,8 +174,3 @@ public class ExpandRangeDemo {
 
 - [كيفية استخدام دالة expand في معالجة Excel باستخدام Java](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
 - [كيفية استخدام Expand في Java – دليل Excel كامل](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

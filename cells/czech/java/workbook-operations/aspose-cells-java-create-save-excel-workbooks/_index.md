@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Vytváření a ukládání sešitů Excelu – Podrobný návod
 
 ## Zavedení
@@ -202,11 +195,3 @@ Chcete-li se hlouběji ponořit do možností Aspose.Cells, zvažte prozkoumán�
 
 2. **Mohu použít Aspose.Cells s jinými nástroji pro sestavení kromě Maven/Gradle?**
    - Ano, soubory JAR si můžete ručně stáhnout a přidat do třídní cesty vašeho projektu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

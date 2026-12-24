@@ -25,10 +25,6 @@ title: Создание Excel из шаблона — пошаговое рук�
 url: /ru/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel из шаблона – Полный .NET учебник
 
 Когда‑нибудь вам нужно было **create Excel from template**, но вы застряли, пытаясь управлять данными JSON и именами листов? Вы не одиноки. Во многих проектах отчетности шаблон задает макет, а полезная нагрузка JSON определяет фактические значения, и заставить их взаимодействовать может быть головной болью.  
@@ -268,8 +264,3 @@ namespace ExcelTemplateDemo
 Мы рассмотрели всё, что вам нужно для **create Excel from template**, **map JSON to Excel**, **populate Excel from JSON**, использования **dynamic worksheet naming excel** и, наконец, **generate Excel using JSON**. Код полностью готов, объяснения показывают *почему* важна каждая строка, и теперь у вас есть надёжная база для построения более крупных конвейеров отчётности.  
 
 Есть идея, которую хотите реализовать? Оставьте комментарий ниже, и давайте разберём её вместе. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So legen Sie die Textausrichtung in Excel mit Aspose.Cells für .NET fest
 
 ## Einführung
@@ -165,11 +158,3 @@ A: Erkunden Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/ne
 - **Support-Forum:** [Aspose Cells Forum](https://forum.aspose.com/c/cells/9)
 
 Nachdem Sie nun über Kenntnisse zur Textausrichtung in Excel mit Aspose.Cells für .NET verfügen, wenden Sie diese Fähigkeiten auf Ihre Projekte an!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

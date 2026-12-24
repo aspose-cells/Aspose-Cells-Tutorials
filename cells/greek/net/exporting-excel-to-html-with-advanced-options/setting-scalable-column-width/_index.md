@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση κλιμακούμενου πλάτους στήλης μέσω προγραμματισμού στο Excel
 
 ## Εισαγωγή
@@ -103,11 +97,3 @@ Console.WriteLine("SetScalableColumnWidth executed successfully.\r\n");
 Εκτός από HTML, μπορείτε να μετατρέψετε αρχεία Excel σε μορφές όπως XLSX, CSV, PDF και πολλά άλλα!
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Μπορείτε να λάβετε υποστήριξη επισκεπτόμενοι το Aspose [δικαστήριο](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

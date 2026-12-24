@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Copiar la configuración de página entre hojas de cálculo en Excel usando Aspose.Cells Java
 
 ## Introducción
@@ -179,11 +172,3 @@ Como próximos pasos, considere explorar otras características de Aspose.Cells,
 - **Prueba gratuita:** [Comience con una prueba gratuita](https://releases.aspose.com/cells/java/)
 - **Licencia temporal:** [Solicitar Temporalmente](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** [Soporte comunitario de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

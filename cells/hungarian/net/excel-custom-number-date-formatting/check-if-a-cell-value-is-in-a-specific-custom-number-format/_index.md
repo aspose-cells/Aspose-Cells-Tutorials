@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellaérték egyedi számformátumban való megjelenítésének ellenőrzése
 
 ## Bevezetés
@@ -147,11 +141,3 @@ Az Aspose.Cells elsősorban a .NET nyelveket támogatja, mint például a C# és
 
 ### Hogyan jelenthetek problémát vagy kérhetek támogatást?
 Kérdéseket tehet fel vagy problémákat jelenthet a következő címen: [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

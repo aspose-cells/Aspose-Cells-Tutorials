@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีเพิ่มประสิทธิภาพการใช้รูปแบบซ้ำในไฟล์ Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -168,11 +161,3 @@ workbook.Save(dataDir + "StyledWorkbook.xlsx");
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 การนำรูปแบบการใช้งานซ้ำมาใช้ใน Aspose.Cells สำหรับ .NET จะช่วยปรับปรุงการจัดการไฟล์ Excel ของคุณได้อย่างมาก ทำให้รักษาความสม่ำเสมอและประสิทธิภาพได้ง่ายขึ้น ขอให้สนุกกับการใช้รูปแบบการใช้งาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

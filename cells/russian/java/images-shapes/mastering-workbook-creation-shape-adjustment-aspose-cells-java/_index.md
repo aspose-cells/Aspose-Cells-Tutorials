@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастерство создания рабочих книг и корректировки форм с помощью Aspose.Cells Java
 
 ## Введение
@@ -177,12 +170,3 @@ Aspose.Cells для Java можно применять в различных р�
 - **Бесплатная пробная версия**: [Начните здесь](https://releases.aspose.com/cells/java/)
 - **Временная лицензия**: [Получите временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

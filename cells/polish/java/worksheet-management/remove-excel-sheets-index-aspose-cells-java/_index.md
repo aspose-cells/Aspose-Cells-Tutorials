@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektywne usuwanie arkuszy Excela według indeksu za pomocą Aspose.Cells dla Java
 ## Wstęp
 Zarządzanie skoroszytami programu Excel programowo może być trudne, zwłaszcza gdy trzeba wydajnie usuwać niepotrzebne arkusze. Ten samouczek pokazuje, jak używać **Aspose.Cells dla Javy** aby szybko i skutecznie usuwać arkusze kalkulacyjne według ich indeksu.
@@ -135,11 +128,3 @@ Aby uzyskać bardziej szczegółowe przewodniki i dokumentację:
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/cells/9)
 Mamy nadzieję, że ten samouczek pozwoli Ci wykorzystać pełen potencjał Aspose.Cells for Java w Twoich zadaniach zarządzania danymi. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

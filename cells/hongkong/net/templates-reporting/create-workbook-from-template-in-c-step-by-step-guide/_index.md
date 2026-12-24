@@ -22,10 +22,6 @@ title: 在 C# 中從範本建立活頁簿 – 步驟指南
 url: /zh-hant/net/templates-reporting/create-workbook-from-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從範本建立活頁簿 – 完整程式指南
 
 有沒有需要 **從範本建立活頁簿**，卻不知道從哪裡開始？也許你手上有一個空白試算表、預先格式化好的發票，或是一份想要重複使用的資料匯出。在本教學中，我們將一步步說明——如何從既有範本產生新的 Excel 檔案、以 Excel 方式複製範圍、將結果儲存為 XLSX，甚至匯出成 PDF——全部使用 Aspose.Cells 搭配 C#。
@@ -193,8 +189,3 @@ class Program
 - 使用 `Workbook.LoadOptions` 搭配 `MemoryOptimization` **串流大型活頁簿**，降低記憶體使用
 
 歡迎自行實驗這些想法，並在社群分享你的成果。祝程式開發順利，讓你的試算表永遠保持整潔！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

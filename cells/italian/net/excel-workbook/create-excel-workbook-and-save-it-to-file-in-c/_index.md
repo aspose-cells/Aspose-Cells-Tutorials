@@ -54,10 +54,6 @@ title: Crea una cartella di lavoro Excel e salvala su file in C#
 url: /it/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare una cartella di lavoro Excel e salvarla su file in C#
 
 Se devi **creare una cartella di lavoro Excel** da zero, questo tutorial ti mostra come farlo in C# usando Aspose.Cells. Vedrai un esempio conciso, end‑to‑end, che non solo crea la cartella di lavoro ma anche **salva la cartella di lavoro su file** e dimostra come **creare un file Excel programmaticamente**.
@@ -222,8 +218,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come creare e salvare una cartella di lavoro Excel come ODS usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Creare e salvare una cartella di lavoro Excel come PDF in ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

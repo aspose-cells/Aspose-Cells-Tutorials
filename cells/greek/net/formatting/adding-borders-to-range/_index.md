@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη περιγραμμάτων σε μια περιοχή στο Excel χρησιμοποιώντας το Aspose.Cells
   
 Το Aspose.Cells για .NET είναι μια ισχυρή βιβλιοθήκη που επιτρέπει στους προγραμματιστές να δημιουργούν, να χειρίζονται και να μορφοποιούν αρχεία Excel μέσω προγραμματισμού. Σε αυτό το παράδειγμα, παρουσιάζουμε πώς να προσθέτετε περιγράμματα σε μια συγκεκριμένη περιοχή κελιών μέσα σε ένα βιβλίο εργασίας του Excel χρησιμοποιώντας C#. Θα μάθετε πώς να δημιουργείτε ένα βιβλίο εργασίας, να έχετε πρόσβαση σε ένα φύλλο εργασίας, να ορίζετε μια περιοχή και να εφαρμόζετε παχιά περιγράμματα σε διαφορετικές κατευθύνσεις. Αυτό το σεμινάριο παρέχει μια πρακτική προσέγγιση στη μορφοποίηση του Excel, διευκολύνοντας τη βελτίωση της οπτικής δομής των υπολογιστικών φύλλων σας.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/adding-borders-to-range" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης:  
 Για να χρησιμοποιήσετε το Aspose.Cells για .NET, ακολουθήστε τα παρακάτω βήματα εγκατάστασης:  
 
@@ -49,11 +38,3 @@
 Για να αγοράσετε μια άδεια χρήσης, μεταβείτε στη διεύθυνση [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy).  
 Για πλήρη τεκμηρίωση, επισκεφθείτε την ιστοσελίδα [Τεκμηρίωση Aspose.Cells για .NET](https://docs.aspose.com/cells/net/).  
 Για να εξερευνήσετε την πλήρη αναφορά API, ανατρέξτε στο [Aspose.Cells για αναφορά API .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

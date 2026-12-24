@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ khoảng cách ký tự trong hình dạng Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -180,11 +173,3 @@ Hãy thử áp dụng những kỹ thuật này vào dự án của bạn ngay h
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy thực hiện bước tiếp theo để thành thạo Aspose.Cells cho Java và khám phá những tiềm năng mới trong việc thao tác với tệp Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

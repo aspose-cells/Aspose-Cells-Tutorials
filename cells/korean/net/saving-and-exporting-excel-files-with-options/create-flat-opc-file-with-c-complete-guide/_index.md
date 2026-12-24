@@ -44,10 +44,6 @@ title: C#로 플랫 OPC 파일 만들기 – 완전 가이드
 url: /ko/net/saving-and-exporting-excel-files-with-options/create-flat-opc-file-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 로 플랫 OPC 파일 만들기 – 완전 가이드
 
 XML을 직접 다루지 않고 **플랫 OPC 파일을 만들** 수 있는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 버전 관리, 자동 테스트, 혹은 단순한 호기심을 위해 Excel 워크북의 가벼운 표현이 필요하든, Flat OPC 형식은 유용한 도구입니다.  
@@ -243,8 +239,3 @@ class Program
 - [Aspose Cells .NET으로 Excel 파일 저장하기](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Aspose Cells .NET으로 Excel 파일 저장하기](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Aspose Cells .NET으로 Excel 파일 저장하기](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel の「テキストを数値として扱う」エラー チェックを無効にする
 
 ## 導入
@@ -175,12 +168,3 @@ A5: 訪問 [Aspose サポートフォーラム](https://forum.aspose.com/c/cells
 - **無料トライアル**試してみる [無料試用ライセンス](https://releases.aspose.com/cells/net/)
 
 今すぐ Aspose.Cells for .NET の実装を開始して、Excel 自動化タスクを効率化しましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

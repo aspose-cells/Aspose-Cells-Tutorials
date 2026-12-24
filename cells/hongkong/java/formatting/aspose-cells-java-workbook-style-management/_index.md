@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 實作 Aspose.Cells for Java：工作簿與樣式管理
 
 ## 介紹
@@ -270,11 +263,3 @@ A5：HtmlSaveOptions 物件配置 Excel 檔案如何儲存為 HTML，包括排�
 - **支持：** [Aspose.Cells 論壇](https://forum.aspose.com/c/cells/9)
 
 透過學習本教程，您可以在專案中充分利用 Aspose.Cells for Java，從而提高生產力和效率。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 27
 url: /net/worksheet-operations/utilize-sheet-sheetid-property/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilize Sheet_SheetId Property of OpenXml in Worksheet
 
 ## Introduction
@@ -97,12 +91,3 @@ No, but having an understanding of OpenXml can enhance your experience when work
 You can get support on the [Aspose support forum](https://forum.aspose.com/c/cells/9).
 ### Can I create Excel files from scratch using Aspose.Cells?
 Absolutely! Aspose.Cells allows you to create, modify, and convert Excel files programmatically.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

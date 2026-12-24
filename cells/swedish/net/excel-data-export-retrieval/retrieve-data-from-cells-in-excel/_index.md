@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta data från celler i Excel
 
 ## Introduktion
@@ -46,7 +40,6 @@ När dessa namnrymder har importerats är du redo att börja koda. Låt oss dela
 
 Det första steget är att definiera sökvägen till din dokumentkatalog där din Excel-fil finns. Detta är avgörande eftersom det talar om för programmet var den fil du vill arbeta med ska finnas.
 
-
 ```csharp
 // Sökvägen till dokumentkatalogen.
 string dataDir = "Your Document Directory";
@@ -57,7 +50,6 @@ Ersätta `"Your Document Directory"` med den faktiska vägen dit din `book1.xls`
 ## Steg 2: Öppna den befintliga arbetsboken
 
 Nu när du har konfigurerat dokumentkatalogen är nästa steg att öppna arbetsboken (Excel-filen) som du vill arbeta med.
-
 
 ```csharp
 // Öppna en befintlig arbetsbok
@@ -70,7 +62,6 @@ Här skapar vi en `Workbook` objektet genom att skicka hela sökvägen till Exce
 
 Efter att du har öppnat arbetsboken vill du komma åt det specifika kalkylbladet som du vill hämta data från. I det här fallet kommer vi att komma åt det första kalkylbladet.
 
-
 ```csharp
 // Åtkomst till första arbetsbladet
 Worksheet worksheet = workbook.Worksheets[0];
@@ -81,7 +72,6 @@ De `Worksheets` samlingen låter dig komma åt olika ark i arbetsboken. Indexet 
 ## Steg 4: Loopa igenom celler
 
 Nu när du har kalkylbladet är det dags att loopa igenom varje cell för att hämta data. Det är här magin händer!
-
 
 ```csharp
 foreach (Cell cell1 in worksheet.Cells)
@@ -161,11 +151,3 @@ Du kan få stöd genom att besöka [Aspose-forumet](https://forum.aspose.com/c/c
 
 ### Finns det en tillfällig licens tillgänglig?  
 Ja, Aspose erbjuder en tillfällig licens för utvärderingsändamål. Du kan hitta mer information. [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Simpan Workbook sebagai PDF dengan Flask – Panduan Python Excel ke PDF
 url: /id/python/import-and-export/save-workbook-as-pdf-with-flask-python-excel-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Workbook sebagai PDF dengan Flask – Panduan Python Excel ke PDF
 
 Perlu **save workbook as PDF** dari layanan web? Anda bukan satu-satunya yang bertanya-tanya bagaimana mengubah file Excel yang diunggah menjadi PDF yang rapi secara langsung. Dalam panduan ini kami akan menjelaskan cara menyimpan workbook sebagai PDF menggunakan Flask dan Aspose.Cells, sekaligus membahas cara **convert XLSX to PDF**, auto‑fit kolom Excel, dan akhirnya mengirimkan hasilnya dengan `flask send_file pdf`.
@@ -231,8 +227,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 - [Cara Menyimpan Halaman Spesifik dari File Excel sebagai PDF Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Simpan Workbook Excel sebagai PDF dengan Font Kustom menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Konversi Excel ke PDF dengan Fit Columns di Java menggunakan Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

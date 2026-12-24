@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-táblázatok létrehozása és formázása az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -202,12 +195,3 @@ Készen állsz kipróbálni? Kezdd el bevezetni ezeket a megoldásokat a projekt
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével jelentős lépést tettél az Aspose.Cells for .NET elsajátítása felé. Fedezd fel tovább, hogy kiaknázd a benne rejlő összes lehetőséget!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

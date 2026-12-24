@@ -24,10 +24,6 @@ title: Táblázat exportálása CSV-be C#-ban – Teljes útmutató
 url: /hu/net/csv-file-handling/export-table-to-csv-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Table to CSV – Complete Programming Guide
 
 Valaha szükséged volt **export table to CSV** egy Excel munkalapról, de nem tudtad, melyik beállítást kell módosítani? Nem vagy egyedül. Sok valós alkalmazásban előfordul, hogy egy strukturált táblázatból adatot nyersz ki, és egy másik rendszernek adod át, amely csak egyszerű szöveges CSV‑fájlokat ért.
@@ -209,8 +205,3 @@ Ez a kódrészlet bemutatja a teljes körutazást: Excel → CSV → Excel, ami 
 | **File path not writable** | `UnauthorizedAccessException` kivétel dobódik. | Ellenőrizd, hogy a célmappa létezik, és a folyamatnak van írási joga. |
 
 > **Emlékezz:** Az **export table to csv** művelet I/O‑korlátú, nem CPU‑korlátú.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

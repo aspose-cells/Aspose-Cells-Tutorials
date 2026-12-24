@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में केवल दृश्यमान शीट कैसे लोड करें
 ## परिचय
 जब आपको सभी डेटा की आवश्यकता नहीं होती है तो बड़ी एक्सेल वर्कबुक से निपटना बोझिल हो सकता है। केवल दृश्यमान शीट लोड करने से प्रदर्शन और दक्षता में काफी वृद्धि होती है। यह ट्यूटोरियल आपको उपयोग करने के तरीके के बारे में बताता है **.NET के लिए Aspose.Cells** इसे प्राप्त करने के लिए, एक शक्तिशाली लाइब्रेरी जो .NET वातावरण में एक्सेल फाइलों के साथ सहज बातचीत की अनुमति देती है।
@@ -130,11 +123,3 @@ Aspose.Cells विंडोज, लिनक्स और मैकओएस �
 - [मुफ्त परीक्षण](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

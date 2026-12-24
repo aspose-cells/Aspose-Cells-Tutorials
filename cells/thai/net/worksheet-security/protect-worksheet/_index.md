@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปกป้องเวิร์กชีตทั้งหมดโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -90,11 +84,3 @@ fstream.Close();
 คุณสามารถวนซ้ำผ่านเวิร์กชีตในเวิร์กบุ๊กของคุณและป้องกันแต่ละแผ่นได้
 ### ฉันจะทดสอบว่าเวิร์กชีตได้รับการป้องกันหรือไม่ได้อย่างไร  
 คุณสามารถตรวจสอบว่าเวิร์กชีตได้รับการป้องกันหรือไม่โดยใช้ `IsProtected` ทรัพย์สินของ `Worksheet` ระดับ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

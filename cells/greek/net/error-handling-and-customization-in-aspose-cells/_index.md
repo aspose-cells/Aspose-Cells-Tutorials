@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός σφαλμάτων και προσαρμογή στο Aspose.Cells
 
 ## Εισαγωγή
@@ -36,11 +30,3 @@
 Μάθετε πώς να αποδίδετε πρόσθετα του Office στο Excel σε PDF χρησιμοποιώντας το Aspose.Cells για .NET. Ακολουθήστε τον αναλυτικό οδηγό μας για αποτελεσματική μετατροπή εγγράφων.
 ### [Αγνόηση σφαλμάτων στην απόδοση Excel σε PDF με το Aspose.Cells](./ignore-errors-while-rendering/)
 Μετατρέψτε εύκολα το Excel σε PDF σε C# χρησιμοποιώντας το Aspose.Cells, αγνοώντας τα σφάλματα μετατροπής και βελτιστοποιήστε τη ροή εργασίας σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

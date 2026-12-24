@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 시트를 단일 텍스트 파일로 결합하는 방법
 
 ## 소개
@@ -188,12 +181,3 @@ A5: 물론입니다. 설정할 수 있습니다. `opts.Separator` 귀하의 사�
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이러한 도구와 기술을 실험하여 .NET 애플리케이션에서 Excel 데이터 관리를 마스터해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

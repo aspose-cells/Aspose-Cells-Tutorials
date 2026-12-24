@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tách nhóm các hàng và cột trong Excel bằng Aspose.Cells Java
 
 ## Giới thiệu
@@ -166,12 +159,3 @@ Việc tách nhóm các hàng và cột trong Excel bằng Aspose.Cells Java r�
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/cells/java/)
 
 Hãy thoải mái liên hệ với chúng tôi qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) nếu bạn có thêm câu hỏi hoặc cần hỗ trợ. Hãy bắt đầu triển khai các giải pháp này ngay hôm nay và hợp lý hóa việc quản lý dữ liệu Excel của bạn với Aspose.Cells Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

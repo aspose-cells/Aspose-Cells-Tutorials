@@ -23,10 +23,6 @@ title: วิธีเพิ่มคุณสมบัติกำหนดเ�
 url: /th/net/document-properties/how-to-add-custom-property-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่ม Custom Property ใน Excel ด้วย C# – คู่มือขั้นตอนโดยละเอียด
 
 เคยสงสัย **how to add custom property** ไปยังไฟล์ Excel ด้วย C# หรือไม่? ในบทแนะนำนี้เราจะอธิบายการโหลด Excel workbook, การเข้าถึง custom properties, และการพิมพ์ผลลัพธ์ไปยัง console. นี่เป็นสถานการณ์ที่พบได้บ่อยเมื่อคุณต้องการแท็กแผ่นงานด้วย metadata เช่น “Department” หรือ “Budget” โดยไม่ต้องเปลี่ยนแปลงข้อมูลที่มองเห็นได้
@@ -226,8 +222,3 @@ worksheet.CustomProperties.Remove("Department");
 ต่อไป, คุณอาจสำรวจ **access custom properties c#** ที่ระดับ workbook, หรือทดลองกับประเภทข้อมูลที่ซับซ้อนเช่นวันที่และบูลีน. หากคุณสนใจการสร้างรายงานอัตโนมัติ, ดูคู่มือของเราที่ **write console output c#** สำหรับการบันทึกชุดข้อมูลขนาดใหญ่, หรือเจาะลึกซีรีส์ **load excel workbook c#** สำหรับการจัดการแผ่นงานขั้นสูง.
 
 คุณสามารถปรับชื่อ property, เพิ่ม metadata ของคุณเอง, และผสานรูปแบบนี้เข้าสู่ pipeline การประมวลผลข้อมูลที่ใหญ่ขึ้นได้ตามต้องการ. ขอให้เขียนโค้ดอย่างสนุกสนาน, และขอให้สเปรดชีตของคุณเต็มไปด้วยคำอธิบายที่ครบถ้วน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

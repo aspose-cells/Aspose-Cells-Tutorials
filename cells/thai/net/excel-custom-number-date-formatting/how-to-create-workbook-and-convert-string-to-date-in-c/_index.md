@@ -22,10 +22,6 @@ title: วิธีสร้างเวิร์กบุ๊กและแป�
 url: /th/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง workbook และแปลงสตริงเป็นวันที่ใน C#
 
 เคยสงสัย **วิธีสร้าง workbook** ที่เปลี่ยนข้อความธรรมดาอย่าง `"R3-04-01"` ให้เป็นค่า `DateTime` จริงหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจอปัญหานี้เมื่อต้องดึงข้อมูลจากระบบเก่าหรือจากการป้อนของผู้ใช้ ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# และ Aspose.Cells คุณทำได้อย่างรวดเร็วโดยไม่ต้องเขียนโค้ดแปลงเอง
@@ -185,8 +181,3 @@ targetCell.PutValue(cleaned);
 พร้อมจะก้าวต่อ? ลองใช้รูปแบบตัวเลขกำหนดเอง (`Number = 22`) เพื่อแสดงวันที่เป็น `yyyy-mm-dd` หรือสำรวจยูทิลิตี้ `DateTimeConversion` ของ Aspose.Cells สำหรับกรณีซับซ้อนอื่น ๆ
 
 เขียนโค้ดให้สนุก! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

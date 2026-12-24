@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personnalisation de la taille et de l'espacement
 
 ## Introduction
@@ -62,11 +56,3 @@ Libérez la puissance d'Aspose.Cells pour .NET et apprenez à définir la largeu
 Découvrez comment définir la largeur d'une colonne dans un fichier Excel à l'aide de la bibliothèque Aspose.Cells pour .NET. Suivez notre guide étape par étape pour intégrer facilement cette fonctionnalité à vos applications.
 ### [Définir la largeur de toutes les colonnes avec Aspose.Cells pour .NET](./setting-width-of-all-columns/)
 Apprenez à définir la largeur de toutes les colonnes d'une feuille Excel à l'aide d'Aspose.Cells pour .NET avec notre didacticiel étape par étape.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

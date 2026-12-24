@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إدراج صف مع التنسيق باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -158,11 +151,3 @@ workbook.save(dataDir + "InsertingARowWithFormatting_out.xlsx");
 - **يدعم**: [منتديات أسبوزي](https://forum.aspose.com/c/cells/9)
 
 هل أنت مستعد لتطبيق هذا الحل في تطبيق جافا الخاص بك؟ جرّبه وشاهد كيف يُسهّل Aspose.Cells معالجة ملفات Excel لديك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

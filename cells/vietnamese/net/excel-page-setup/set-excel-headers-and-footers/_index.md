@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập tiêu đề và chân trang Excel
 
 ## Giới thiệu
@@ -167,11 +161,3 @@ Bạn có thể kiểm tra tài liệu chi tiết tại [Tài liệu Aspose.Cell
 
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Cells?
 Để được hỗ trợ, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

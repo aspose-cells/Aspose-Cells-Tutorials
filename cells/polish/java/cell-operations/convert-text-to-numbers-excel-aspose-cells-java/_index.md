@@ -12,12 +12,6 @@ url: /pl/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak konwertować tekst na liczby w Excelu przy użyciu Aspose.Cells dla Javy
 
 Konwersja **tekstu na liczby** w Excelu to powszechny krok czyszczenia danych, który zapobiega błędom w obliczeniach i utrzymuje raporty w wiarygodnym stanie. W tym samouczku zobaczysz dokładnie, jak używać **Aspose.Cells dla Javy** do masowej konwersji wartości tekstowych w Excelu na prawdziwe typy numeryczne oraz zapisania skoroszytu z poprawionymi danymi.
@@ -165,11 +159,3 @@ O: Aspose.Cells zapewnia bogatsze wsparcie formatów, szybsze operacje wsadowe o
 **Ostatnia aktualizacja:** 2026-03-20  
 **Testowane z:** Aspose.Cells 25.3 dla Javy  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

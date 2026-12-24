@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-advanced-named-ranges/identify-cells-in-named-range/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identify Cells in Named Range in Excel
 
 ## Introduction
@@ -135,11 +129,3 @@ While it's not mandatory, having basic knowledge of C# or .NET will help you uti
 
 ### Where can I find more information about Aspose.Cells?
 Check the [Aspose.Cells documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and API references.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

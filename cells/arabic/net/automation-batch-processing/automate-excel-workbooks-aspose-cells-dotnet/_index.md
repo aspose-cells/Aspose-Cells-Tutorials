@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة مصنفات Excel بكفاءة باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -200,11 +193,3 @@ workbook.Save(outputDir + "output.out.xls");
 - **منتدى الدعم**: [انضم إلى منتدى مجتمع Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells لـ .NET وقم بتحسين قدرات أتمتة Excel الخاصة بك اليوم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

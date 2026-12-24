@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestire la visibilità delle schede di Excel con Aspose.Cells in Java
 
 ## Introduzione
@@ -145,12 +138,3 @@ Hai imparato a gestire la visibilità delle schede di Excel utilizzando Aspose.C
 - [Supporto](https://forum.aspose.com/c/cells/9)
 
 Intraprendi il tuo viaggio per padroneggiare la manipolazione delle schede di Excel con Aspose.Cells per Java e prendi il pieno controllo del modo in cui gestisci e presenti i tuoi dati!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 凍結工作表窗格
 
 ## 介紹
@@ -146,11 +140,3 @@ Aspose.Cells 提供免費試用，但您需要購買授權才能長期使用。�
 
 ### 我可以在不同的平台上使用 Aspose.Cells 嗎？
 Aspose.Cells for .NET 旨在與 .NET Framework、.NET Core 和 .NET Standard 搭配使用，使其能夠靈活適用於不同的應用程式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

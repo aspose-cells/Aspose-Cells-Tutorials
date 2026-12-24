@@ -53,10 +53,6 @@ title: Alternating Row Colors in C# Worksheets – Complete Guide
 url: /net/excel-colors-and-background-settings/alternating-row-colors-in-c-worksheets-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alternating Row Colors in C# Worksheets – Complete Guide
 
 Ever wondered how to make your Excel export look polished by using **alternating row colors**? You’re not alone—developers constantly ask how to *add background color* to rows without writing a million lines of code.  
@@ -219,14 +215,8 @@ From here you might:
 
 Give it a try in your next export routine—your users will thank you for the cleaner, more readable spreadsheets. Happy coding!
 
-
 ## What Should You Learn Next?
 
 - [Set Row Height in Worksheet with Aspose.Cells for .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
 - [Convert Excel Cell Names to Row and Column Indices Using Aspose.Cells for .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
 - [Set Worksheet Tab Colors in Excel Using Aspose.Cells .NET - A Comprehensive Guide](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

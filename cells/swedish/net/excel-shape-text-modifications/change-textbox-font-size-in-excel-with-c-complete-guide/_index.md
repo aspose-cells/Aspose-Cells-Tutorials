@@ -47,10 +47,6 @@ title: Ändra textrutans teckenstorlek i Excel med C# – Komplett guide
 url: /sv/net/excel-shape-text-modifications/change-textbox-font-size-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra textrutans teckenstorlek i Excel med C# – Komplett guide
 
 Behöver du **ändra textrutans teckenstorlek** i ett Excel‑arbetsblad från C#? Du har kommit till rätt ställe. Oavsett om du genererar rapporter, bygger en instrumentpanel eller bara finjusterar en mall, kan justering av en textrutas utseende få ditt kalkylblad att se mycket mer professionellt ut.
@@ -246,15 +242,8 @@ Om du föredrar en snabb visuell ledtråd, föreställ dig följande diagram:
 
 När vi sätter ihop allt, här är en enda fil som du kan kopiera‑klistra in i ett konsolprojekt och köra direkt (uppdatera bara filsökvägen och bladnamnet).
 
-
-
 ## Vad bör du lära dig härnäst?
 
 - [Ändra teckenstorlek i Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
 - [Hur man anpassar teckenstorlek i Excel‑celler med Aspose.Cells .NET \| Komplett guide](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
 - [Hur man ställer in teckensnittsstilar i Excel med Aspose.Cells för .NET (Steg‑för‑steg‑guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

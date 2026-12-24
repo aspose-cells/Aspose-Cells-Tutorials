@@ -34,10 +34,6 @@ title: Hur man konverterar markdown till Excel och använder expand‑funktionen
 url: /sv/net/conversion-and-rendering/how-to-convert-markdown-to-excel-and-use-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du konverterar markdown till Excel och använder expand‑funktionen
 
 Om du behöver **konvertera markdown till Excel**, visar den här guiden en komplett, körbar lösning med Aspose.Cells för .NET. Samtidigt får du se hur du **använder expand‑funktionen i Excel** för att generera dynamiska arrayer utan VBA. Båda uppgifterna är vanliga när du bygger rapporteringspipelines som börjar med lättviktig markdown‑dokumentation och slutar med rika Excel‑arbetsböcker.
@@ -241,8 +237,3 @@ Följande handledningar täcker närliggande ämnen som bygger vidare på teknik
 - [Hur du använder Aspose.Cells ImportFromMarkdown för att skapa Excel från Markdown i C# – steg‑för‑steg‑guide](/cells/english/net/conversion-and-rendering/how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
 - [Konvertera Markdown till Excel – komplett guide med Aspose.Cells](/cells/english/java/excel-import-export/convert-markdown-to-excel-complete-guide-using-aspose-cells/)
 - [Hur du laddar Markdown och konverterar det till Excel – steg‑för‑steg‑guide](/cells/english/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

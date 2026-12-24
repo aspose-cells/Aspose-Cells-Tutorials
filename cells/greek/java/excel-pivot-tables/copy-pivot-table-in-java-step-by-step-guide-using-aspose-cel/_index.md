@@ -54,10 +54,6 @@ title: Αντιγραφή συγκεντρωτικού πίνακα σε Java �
 url: /el/java/excel-pivot-tables/copy-pivot-table-in-java-step-by-step-guide-using-aspose-cel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή πίνακα pivot σε Java – βήμα‑βήμα οδηγός με χρήση Aspose.Cells
 
 Αν χρειάζεστε **να αντιγράψετε έναν πίνακα pivot** από ένα φύλλο εργασίας σε άλλο σε Java, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.Cells. Είτε δημιουργείτε αναφορές προγραμματιστικά είτε χτίζετε ένα εργαλείο μεταφοράς δεδομένων, θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που διατηρεί τον ορισμό και τα δεδομένα του πίνακα pivot.
@@ -202,8 +198,3 @@ workbook.save("YOUR_DIRECTORY/FullCopy.xlsx");
 - [Πώς να Ενημερώσετε την Πηγή του Πίνακα Pivot του Excel με Aspose.Cells για Java: Ένας Πλήρης Οδηγός](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Διαχείριση Πίνακα Pivot Excel Aspose Cells Java](/cells/hongkong/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [Δημιουργία Νέου Βιβλίου Εργασίας Excel – Αντιγραφή & Διπλασιασμός Πίνακα Pivot](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

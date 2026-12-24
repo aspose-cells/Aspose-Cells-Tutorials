@@ -43,10 +43,6 @@ title: cara menyimpan PDF dengan selector variasi font – panduan lengkap
 url: /id/net/conversion-to-pdf/how-to-save-pdf-with-font-variation-selectors-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara menyimpan pdf dengan font variation selectors – panduan lengkap
 
 Pernah bertanya-tanya **cara menyimpan pdf** sambil mempertahankan setiap detail tipografi? Dalam tutorial ini kami akan memandu Anda melalui langkah‑langkah tepat untuk **menyimpan pdf** menggunakan Aspose.Words, dengan *font variation selectors* diaktifkan sehingga dokumen yang diekspor ke pdf terlihat pixel‑perfect.  
@@ -229,8 +225,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Menyimpan Halaman Spesifik dari File Excel sebagai PDF Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Simpan Workbook Excel sebagai PDF dengan Font Kustom menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Buat dan Simpan Workbook Excel sebagai PDF di ASP.NET Menggunakan Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ Aspose.Cells .NET لتطبيق مرشحات Excel المتقدمة
 
 ## مقدمة
@@ -173,11 +166,3 @@ Aspose.Cells عبارة عن مكتبة .NET لإدارة ملفات Excel دو�
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 استكشف هذه الموارد لتعزيز فهمك وتطبيقك لـ Aspose.Cells في مشاريع .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

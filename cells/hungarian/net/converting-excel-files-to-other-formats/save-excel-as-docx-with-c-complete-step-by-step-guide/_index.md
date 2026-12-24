@@ -24,10 +24,6 @@ title: Excel mentése Docx formátumba C#‑val – Teljes lépésről‑lépés
 url: /hu/net/converting-excel-files-to-other-formats/save-excel-as-docx-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel mentése Docx formátumba C#‑val – Teljes lépésről‑lépésre útmutató
 
 Valaha szükséged volt **Excel mentése Docx**-ként, de nem tudtad, hol kezdj? Nem vagy egyedül – sok fejlesztő ugyanabba a helyzetbe került, amikor *Excel átalakítása Word‑be* szeretné a diagramokat érintetlenül tartva. Ebben az útmutatóban végigvezetünk a szükséges kódon, elmagyarázzuk, miért fontos minden sor, és megmutatjuk, hogyan ágyazhatod be az Excel diagramokat minőségromlás nélkül.
@@ -244,8 +240,3 @@ Készen állsz a következő kihívásra? Próbáld meg automatizálni a kötege
 Van kérdésed vagy egy nehéz munkafüzet, amely nem konvertálódik? Hagyj megjegyzést, és együtt megoldjuk. Boldog kódolást!  
 
 ![Diagram showing the flow from Excel workbook to Word DOCX file – save excel as docx process illustration](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Avaliar fórmula do Excel com intervalo de soma dinâmico usando variáve
 url: /pt/net/excel-formulas-and-calculation-options/evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avaliar fórmula do Excel com um intervalo de soma dinâmico usando variáveis
 
 Se você precisa **avaliar fórmula do Excel** que se adapta a dados em mudança, este guia mostra como fazer isso com um **intervalo de soma dinâmico**. Ao usar **variáveis na fórmula** você pode **automatizar a criação da fórmula de soma** sem codificar endereços de célula, tornando suas planilhas mais fáceis de manter e seu código mais reutilizável.
@@ -227,7 +223,6 @@ Sinta‑se à vontade para experimentar:
 
 * Alterar `StartRow` e `EndRow` para
 
-
 ## O que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -235,8 +230,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [Generate Excel File Java – Excel SUM Formula Guide](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
 - [How to create Excel workbook C# with a dynamic array formula](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [Create Excel Workbook with EXPAND Formula – Complete Guide](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

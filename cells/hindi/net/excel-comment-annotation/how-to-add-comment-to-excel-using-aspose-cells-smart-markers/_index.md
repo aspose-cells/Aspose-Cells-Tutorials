@@ -51,10 +51,6 @@ title: Aspose.Cells स्मार्ट मार्कर्स का उप
 url: /hi/net/excel-comment-annotation/how-to-add-comment-to-excel-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells स्मार्ट मार्कर्स का उपयोग करके Excel में टिप्पणी कैसे जोड़ें
 
 यदि आपको **Excel में टिप्पणी जोड़नी** है प्रोग्रामेटिकली, तो यह गाइड Aspose.Cells स्मार्ट मार्कर्स का उपयोग करके एक संक्षिप्त, प्रोडक्शन‑रेडी तरीका दिखाता है। चाहे आप रिपोर्ट जनरेट कर रहे हों, डेटा पर टिप्पणी कर रहे हों, या ऑडिट ट्रेल बना रहे हों, आप देखेंगे कि मैन्युअल एडिटिंग के बिना सेल में टिप्पणी कैसे डाली जाती है।
@@ -223,8 +219,3 @@ Comment in A1: Reviewed on 9/27/2026
 - [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Comment automatiser les Smart Markers Excel avec Aspose.Cells pour Java](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

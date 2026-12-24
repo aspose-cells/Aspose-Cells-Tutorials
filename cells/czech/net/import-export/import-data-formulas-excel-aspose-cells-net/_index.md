@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Import dat se vzorci do Excelu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -206,12 +199,3 @@ Nyní jste se naučili, jak importovat data se vzorci do excelových listů pomo
 - **Podpora**Navštivte [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Tato příručka vás vybaví pro efektivní implementaci importu dat se vzorci pomocí Aspose.Cells .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

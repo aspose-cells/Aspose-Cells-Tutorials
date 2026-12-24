@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как задать имя вкладки отдельного листа в HTML с помощью Aspose.Cells Java
 
 ## Введение
@@ -176,11 +169,3 @@ wb.save(outDir + "outputSampleSingleSheet.htm", options);
 - **Лицензия на покупку:** Получите полную лицензию от [Покупка Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия и временная лицензия:** Начните с бесплатной пробной версии или запросите временную лицензию на сайте [Лицензии Aspose](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** Присоединяйтесь к обсуждениям и получайте помощь по [Форум Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

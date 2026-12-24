@@ -37,10 +37,6 @@ title: Cách tạo quy tắc định dạng có điều kiện cho ngày trong P
 url: /vi/python/formatting/how-to-create-conditional-formatting-rule-for-dates-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo quy tắc định dạng có điều kiện cho ngày trong Python
 
 Nếu bạn cần **tạo quy tắc định dạng có điều kiện** phản hồi với ngày tháng, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng Aspose.Cells cho Python. Dù bạn đang xây dựng bảng điều khiển báo cáo hay một bảng tính tự động, bạn sẽ thấy cách làm nổi bật ngày hôm qua, áp dụng màu nền tùy chỉnh, và **tự động điều chỉnh độ rộng cột** để kết quả trông chuyên nghiệp.
@@ -227,8 +223,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Master Conditional Formatting in Excel Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [How to Extract Conditional Formatting Colors Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-conditional-formatting-colors-aspose-cells-net/)
 - [Master Conditional Formatting with Custom Fonts in Excel using Aspose.Cells for .NET and C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

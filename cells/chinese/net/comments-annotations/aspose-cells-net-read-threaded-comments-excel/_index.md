@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何实现 Aspose.Cells .NET 读取 Excel 工作表中的线程注释
 
 ## 介绍
@@ -131,11 +124,3 @@ foreach (ThreadedComment comment in threadedComments)
 - **购买**：有关许可选项，请访问 [Aspose 购买页面](https://purchase.aspose.com/buy)
 - **免费试用**：从试用版开始 [Aspose 免费试用](https://releases.aspose.com/cells/net/)
 - **临时执照**：申请临时驾照 [许可证页面](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

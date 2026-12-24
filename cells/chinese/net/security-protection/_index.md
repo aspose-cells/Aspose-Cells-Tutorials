@@ -5,13 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET 中的 Excel 安全和保护
 
 保护敏感的电子表格数据是许多商业应用程序的关键需求。Aspose.Cells for .NET 提供强大的功能，可实施各种安全措施，保护 Excel 文档免遭未经授权的访问和修改。这些教程演示了如何以编程方式应用全面的安全解决方案，在保护电子表格内容的同时，为授权用户提供适当的访问权限。
@@ -19,7 +12,6 @@
 您将学习以下技术：使用强密码加密工作簿、应用数字签名进行身份验证和完整性验证、实施工作表保护以防止结构更改、锁定特定单元格同时允许编辑其他单元格、保护 VBA 项目免遭篡改以及管理文档权限。这些安全功能使应用程序能够满足合规性要求、保护知识产权并在共享 Excel 文档时保持数据机密性。
 
 无论您需要保护财务电子表格、保护报告模板、实施基于角色的访问控制还是确保文档的真实性，这些教程都为您在 .NET 应用程序中有效实施 Excel 安全措施提供了实用指导。
-
 
 ## 安全与保护教程
 
@@ -130,13 +122,3 @@ Aspose.Cells Net 代码教程
 
 ### [使用 Aspose.Cells for .NET 验证和保护工作表密码](./verify-password-protection-aspose-cells-net)
 了解如何使用 Aspose.Cells for .NET 验证 Excel 工作表的密码保护。本指南涵盖设置、实施和故障排除。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: 如何使用 Aspose.Cells：新增自訂屬性並儲存為 XLSB
 url: /zh-hant/java/spreadsheet-automation/how-to-use-aspose-cells-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells – 新增自訂屬性並儲存為 XLSB
 
 有沒有想過 **how to use Aspose.Cells** 在試算表中加入一些中繼資料，然後將它們以緊湊的二進位檔案形式傳送？你並非唯一有此需求的人。在許多企業情境下，我們需要為活頁簿加上專案識別碼，然後交給只能辨識 XLSB 格式的下游系統。  
@@ -208,8 +204,3 @@ ProjectId read from file: 12345
 - [如何使用 Aspose.Cells for Java 建立並儲存 Excel 活頁簿為 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [如何使用 Aspose.Cells Java 建立並匯出 Excel 為 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [如何使用 Aspose.Cells 在 Java 中儲存 Excel 活頁簿](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

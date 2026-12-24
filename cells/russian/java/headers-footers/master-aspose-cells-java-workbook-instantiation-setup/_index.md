@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells Java: создание и настройка рабочих книг Excel для настройки страницы
 
 ## Введение
@@ -203,11 +196,3 @@ Aspose.Cells предлагает универсальные возможнос�
 - **Скачать:** Получите последнюю версию с сайта [Страница загрузки Aspose](https://releases.aspose.com/cells/java/).
 - **Покупка:** Приобретайте лицензии напрямую через [Портал покупок Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия:** Протестируйте функции с помощью бесплатной пробной версии.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvoření nesekvenčních rozsahů pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -195,11 +188,3 @@ Pro další čtení a zdroje:
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto tutoriálu jste na dobré cestě k efektivní správě a využití nesekvenčních rozsahů v Excelu pomocí Aspose.Cells pro .NET. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

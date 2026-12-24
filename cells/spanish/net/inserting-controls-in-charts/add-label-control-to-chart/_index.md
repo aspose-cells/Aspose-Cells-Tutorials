@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar control de etiquetas al gráfico
 
 ## Introducción
@@ -167,11 +161,3 @@ Si se configura el tipo de ubicación como fijo, se moverá con los datos del gr
 
 ### ¿Dónde puedo encontrar documentación más detallada de Aspose.Cells?
 Echa un vistazo a la [documentación](https://reference.aspose.com/cells/net/) para guías completas y referencias API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Export Excel Cells to Image with Aspose.Cells .NET
 
 ## How to Export a Range of Cells from an Excel Worksheet to an Image Using Aspose.Cells .NET
@@ -199,12 +192,3 @@ Explore the [Aspose Documentation](https://reference.aspose.com/cells/net/) for 
 - **Support**: [Aspose Forums](https://forum.aspose.com/c/cells/9)
 
 By mastering this technique, you're now equipped to handle specialized Excel data export tasks with ease and precision. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

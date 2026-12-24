@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells ile Excel Sayfalarının Dizinle Etkin Bir Şekilde Kaldırılması
 ## giriiş
 Excel çalışma kitaplarını programatik olarak yönetmek, özellikle gereksiz sayfaları etkili bir şekilde kaldırmanız gerektiğinde zor olabilir. Bu eğitim, nasıl kullanılacağını gösterir **Java için Aspose.Cells** çalışma sayfalarını dizinlerine göre hızlı ve etkili bir şekilde kaldırmak için.
@@ -135,11 +128,3 @@ Daha kapsamlı kılavuzlar ve belgeler için:
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Topluluk Desteği](https://forum.aspose.com/c/cells/9)
 Bu eğitimin, veri yönetimi görevlerinizde Aspose.Cells for Java'nın tüm potansiyelinden yararlanmanızı sağlamasını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

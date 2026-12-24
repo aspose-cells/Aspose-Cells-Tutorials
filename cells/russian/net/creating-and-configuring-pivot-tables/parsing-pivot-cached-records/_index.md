@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Анализ кэшированных записей Pivot при загрузке файла Excel в .NET
 
 ## Введение
@@ -131,11 +125,3 @@ Aspose.Cells — мощная библиотека .NET, используема�
 Подробную документацию вы можете найти [здесь](https://reference.aspose.com/cells/net/).
 ### Как получить поддержку по Aspose.Cells?
 Для получения поддержки вы можете посетить форум Aspose. [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

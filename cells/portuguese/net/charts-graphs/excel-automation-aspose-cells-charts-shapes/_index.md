@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a automação do Excel: crie gráficos e formas em pastas de trabalho do Excel usando Aspose.Cells para .NET
 
 ## Introdução
@@ -171,12 +164,3 @@ Neste tutorial, você aprendeu a automatizar a criação de planilhas do Excel e
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia, você estará preparado para criar pastas de trabalho sofisticadas no Excel usando o Aspose.Cells para .NET. Comece a explorar e expandir seus recursos de automação hoje mesmo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

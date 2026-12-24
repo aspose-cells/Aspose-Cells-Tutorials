@@ -61,10 +61,6 @@ title: Thêm bình luận vào Excel bằng C# – Hướng dẫn chi tiết t�
 url: /vi/net/excel-comment-annotation/add-comment-to-excel-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm bình luận vào Excel bằng C# – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi làm thế nào để **thêm bình luận vào Excel** từ một ứng dụng C# mà không cần mở file thủ công chưa? Bạn không đơn độc. Nhiều nhà phát triển cần **ghi bình luận vào ô** một cách lập trình—cho dù là để ghi lại lịch sử audit, ghi chú của người xem, hay báo cáo động. Trong tutorial này chúng ta sẽ đi qua một giải pháp sạch sẽ, từ đầu đến cuối, sử dụng tính năng Smart Marker của Aspose.Cells, đồng thời giải thích “tại sao” mỗi bước lại cần thiết để bạn có thể áp dụng mẫu này vào dự án của mình.
@@ -327,8 +323,3 @@ Chúng ta đã khám phá cách **thêm bình luận vào Excel** bằng C#, tr�
 - [Thêm bình luận có hình ảnh trong Excel](/cells/english/net/excel-comment-annotation/add-comment-with-image-excel/)
 - [Thêm hình ảnh vào bình luận Excel với Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Thêm bình luận có hình ảnh Excel](/cells/german/net/excel-comment-annotation/add-comment-with-image-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

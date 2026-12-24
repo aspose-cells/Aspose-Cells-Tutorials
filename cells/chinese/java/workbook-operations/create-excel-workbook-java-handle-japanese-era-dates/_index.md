@@ -34,10 +34,6 @@ title: 使用 Java 创建 Excel 工作簿：处理日本纪元日期
 url: /zh/java/workbook-operations/create-excel-workbook-java-handle-japanese-era-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Excel 工作簿（Java）：处理日本元号日期
 
 如果您需要 **create excel workbook java** 并处理日本元号日期，本教程将手把手教您。您将学习如何输入类似 “R3/05/01” 的日期，让 Aspose.Cells 将其解释为公历日期，然后 **save workbook as xlsx**。
@@ -171,17 +167,10 @@ java -cp ".:path/to/aspose-cells-23.10.jar" JapaneseEraExample
 
 欢迎尝试其他元号、自定义格式，或将此技术与基于公式的报表相结合。祝编码愉快！
 
-
 ## What Should You Learn Next?
-
 
 以下教程涵盖与本指南技术紧密相关的主题，可帮助您在项目中进一步使用 API 功能并探索替代实现方式。
 
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

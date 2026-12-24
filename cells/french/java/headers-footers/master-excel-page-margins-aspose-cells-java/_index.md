@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment définir les marges d'une page Excel avec Aspose.Cells en Java
 
 ## Introduction
@@ -173,11 +166,3 @@ Ce guide vous a permis d'acquérir les connaissances nécessaires pour configure
    - Il offre des fonctionnalités complètes avec des performances élevées et une prise en charge de divers formats Excel, ce qui le rend polyvalent pour différents besoins.
 5. **Comment résoudre les erreurs liées aux dépendances manquantes dans mon projet ?**
    - Assurez-vous que votre configuration de build (Maven ou Gradle) inclut l'entrée de dépendance correcte pour Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

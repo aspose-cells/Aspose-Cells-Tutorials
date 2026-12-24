@@ -8,12 +8,6 @@ url: /ru/java/calculation-engine/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать Aspose Cells – учебники по Excel Engine для Java
 
 Если вы разрабатываете Java‑приложения, которым необходимо читать, записывать или обрабатывать Excel‑книги, **how to use Aspose Cells** — вопрос, с которым вы столкнётесь в самом начале. Aspose.Cells for Java предоставляет мощный расчётный движок, который может оценивать сложные формулы, обрабатывать пользовательские функции и давать вам тонкий контроль над поведением пересчёта. В этом руководстве мы пройдём через самые популярные сценарии, покажем, где найти готовые примеры, и объясним, почему расчётный движок является краеугольным камнем надёжной автоматизации Excel.
@@ -106,11 +100,3 @@ A: По умолчанию он использует локаль книги; е
 **Последнее обновление:** 2026-01-27  
 **Тестировано с:** Aspose.Cells for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

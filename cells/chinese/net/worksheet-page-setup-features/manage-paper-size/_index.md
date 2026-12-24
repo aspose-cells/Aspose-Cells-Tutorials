@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 管理工作表的纸张大小
 
 ## 介绍
@@ -82,12 +76,3 @@ workbook.Save(dataDir + "ManagePaperSize_out.xls");
 是的，Aspose.Cells 允许您通过以下方式调整许多设置，如方向、缩放、边距和页眉/页脚 `worksheet。PageSetup`.
 ### 如何获得 Aspose.Cells 的免费试用版？
 您可以从 [Aspose.Cells下载页面](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

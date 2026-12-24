@@ -38,10 +38,6 @@ title: Cómo guardar el libro de trabajo como CSV y exportar Excel a TXT con for
 url: /es/net/converting-excel-files-to-other-formats/how-to-save-workbook-as-csv-and-export-excel-to-txt-with-cus/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar un libro de trabajo como CSV y exportar Excel a TXT con formato personalizado en C#
 
 Si necesitas **guardar un libro de trabajo como CSV** mientras también exportas una hoja de cálculo como texto plano y aplicas un formato numérico personalizado, esta guía te muestra una solución completa y lista para ejecutar. Verás cómo mantener la precisión numérica, convertir cada valor de celda a mayúsculas y manejar fechas del era japonesa, todo con Aspose.Cells para .NET.
@@ -253,17 +249,10 @@ Siéntete libre de adaptar el código a tus propias canalizaciones de datos, y d
 
 ---
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Save Workbook To Text Csv Format](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在 Excel 中格式化清單對象
 
 ## 介紹
@@ -113,11 +107,3 @@ Aspose.Cells 提供多種 `TableStyleType` 表格樣式選項。嘗試不同的�
 絕對地！您可以使用 `ListColumn.TotalsCalculation` 屬性來應用特定的計算，如總和、平均值或自訂公式。
 ### 不安裝 Excel 是否可以自動化 Excel 檔案？
 是的，Aspose.Cells 是一個獨立的 API，不需要在執行程式碼的伺服器或機器上安裝 Microsoft Excel。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

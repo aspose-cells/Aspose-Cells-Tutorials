@@ -47,10 +47,6 @@ title: Cómo exportar un libro de Excel a CSV con Aspose.Cells en C#
 url: /es/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar libro de Excel a CSV con Aspose.Cells en C#
 
 Si necesitas **exportar un libro de Excel a CSV**, esta guía te muestra cómo hacerlo con Aspose.Cells en C#. También verás cómo **convertir un archivo xlsx a CSV** controlando los separadores decimales y los dígitos significativos.
@@ -319,8 +315,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Exportar Excel a CSV con filas en blanco usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Convertir Excel a CSV usando Aspose.Cells .NET: Guía completa](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Guardar libro como CSV en C# – Exportar Excel a CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

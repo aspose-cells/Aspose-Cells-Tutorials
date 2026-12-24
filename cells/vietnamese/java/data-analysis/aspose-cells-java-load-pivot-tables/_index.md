@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells Java: Tải và truy cập hiệu quả các bảng Pivot trong Excel
 
 ## Giới thiệu
@@ -199,11 +192,3 @@ A1: Đối với các tệp lớn, hãy cân nhắc tối ưu hóa việc sử d
 
 **Câu hỏi 2: Tôi có thể sử dụng Aspose.Cells cho Java với các dịch vụ đám mây không?**
 A2: Có, Aspose.Cells có thể được tích hợp vào các ứng dụng được lưu trữ trên nhiều nền tảng đám mây khác nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

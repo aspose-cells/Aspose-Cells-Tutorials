@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中向单元格或形状添加注释
 
 ## 介绍
@@ -114,11 +108,3 @@ Aspose.Cells 提供免费试用，但要使用全部功能，您可能需要购�
 您可以通过访问 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
 ### 如何获得 Aspose.Cells 的临时许可证？
 临时驾照可从 [Aspose 许可证页面](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

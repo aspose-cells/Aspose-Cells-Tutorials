@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XMLマップ操作
 
 ## 導入
@@ -38,11 +32,3 @@ Excelを次のレベルに引き上げる準備はできていますか？Excel�
 Aspose.Cells for .NET を使用して、Excel のリストオブジェクトテーブルから XML パスを取得する方法を学びます。.NET 開発者向けのステップバイステップガイドです。
 ### [Aspose.Cells を使用して XML マップ パスにマップされたセル領域をクエリする](./query-cell-areas-mapped-to-xml-map-path/)
 Aspose.Cells for .NET を使用して、Excel の XML マッピングされたセル領域をクエリする方法を学びます。このステップバイステップガイドは、構造化された XML データをシームレスに抽出するのに役立ちます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

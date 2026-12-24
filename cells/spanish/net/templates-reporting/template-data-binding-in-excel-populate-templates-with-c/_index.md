@@ -24,10 +24,6 @@ title: 'Vinculación de datos de plantillas en Excel: poblar plantillas con C#'
 url: /es/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vinculación de datos de plantilla en Excel – Poblar plantillas con C#
 
 ¿Alguna vez te has preguntado cómo hacer **vinculación de datos de plantilla** en Excel sin escribir interminables bucles VBA? No estás solo. Muchos desarrolladores se quedan atascados cuando necesitan rellenar un informe de Excel desde código, especialmente cuando el diseño ya está creado. ¿La buena noticia? Con unas pocas líneas de C# puedes poblar una plantilla de Excel, automatizar la generación de informes en Excel y generar un informe a partir de una plantilla en segundos.
@@ -252,8 +248,3 @@ Experimenta, rompe cosas y luego arréglalas—porque así es como realmente dom
 ¿Tienes preguntas o un caso complicado? Deja un comentario abajo, ¡y feliz codificación! 
 
 ![ejemplo de vinculación de datos de plantilla en Excel](https://example.com/images/template-data-binding.png "ejemplo de vinculación de datos de plantilla en Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

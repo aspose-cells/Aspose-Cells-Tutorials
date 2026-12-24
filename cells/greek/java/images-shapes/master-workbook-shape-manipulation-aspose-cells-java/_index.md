@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το βιβλίο εργασίας και τη διαχείριση σχημάτων σε Java με το Aspose.Cells
 
 ## Εισαγωγή
@@ -203,11 +196,3 @@ public class FeatureRetrieveConnectionPoints {
 - [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Λήψη Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [Αγοράστε μια άδεια χρήσης](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: c# 엑셀 파일 만들기 – 조건부 로직을 포함한 단계별 �
 url: /ko/net/excel-formulas-and-calculation-options/c-create-excel-file-step-by-step-guide-with-conditional-logi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# create excel file – 조건부 논리를 활용한 완전 튜토리얼
 
 매크로를 작성하지 않고도 가격을 “High” 또는 “Low”로 자동 태깅하는 **c# create excel file**이 필요했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 보고 시나리오에서 숫자 목록이 있지만, 비즈니스 규칙—price > 100 → “High”, 그렇지 않으면 “Low”—을 스프레드시트에 직접 삽입해야 합니다.  
@@ -181,8 +177,3 @@ Aspose는 워터마크가 포함된 무료 평가판을 제공합니다. 실제 
 - Smart Markers를 차트와 결합하여 풍부한 대시보드 만들기.
 
 한번 시도해 보고, 조건을 조정해 보세요. 원시 데이터를 빠르게 정제된 Excel 보고서로 변환하는 모습을 확인할 수 있습니다. 문제가 발생하면 아래에 댓글을 남겨 주세요—코딩 즐겁게!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

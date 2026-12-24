@@ -24,10 +24,6 @@ title: Lưu sổ làm việc dưới dạng PDF với Aspose.Cells – Hướng 
 url: /vi/net/conversion-to-pdf/save-workbook-as-pdf-with-aspose-cells-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu workbook dưới dạng pdf – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ cần **save workbook as pdf** nhưng không chắc thư viện nào sẽ giữ nguyên số liệu của bạn? Bạn không đơn độc. Trong nhiều dự án chúng ta phải chuyển dữ liệu Excel thành một file PDF hoàn chỉnh, và làm đúng cách sẽ tiết kiệm hàng giờ gỡ lỗi.  
@@ -241,8 +237,3 @@ Có ý tưởng nào muốn thử? Có thể bạn muốn bảo mật PDF bằng
 ![save workbook as pdf screenshot](/images/save-workbook-as-pdf.png){alt="save workbook as pdf example showing the generated PDF file"}
 
 *Happy coding! If you ran into any snags, drop a comment below and we’ll troubleshoot together.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

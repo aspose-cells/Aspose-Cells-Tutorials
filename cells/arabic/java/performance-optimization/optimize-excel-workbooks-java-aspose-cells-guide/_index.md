@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين مصنفات Excel في Java باستخدام Aspose.Cells: دليل الأداء
 
 ## مقدمة
@@ -199,12 +192,3 @@ wb.save(outDir + "/Demo_out.xlsx", opt);
 3. **هل يمكنني استخدام Aspose.Cells مجانًا؟**
    - نعم، يمكنك تنزيل ترخيص مؤقت لأغراض التقييم أو شراء ترخيص كامل للاستخدام التجاري.
 4. **ما هي الفوائد الرئيسية؟
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

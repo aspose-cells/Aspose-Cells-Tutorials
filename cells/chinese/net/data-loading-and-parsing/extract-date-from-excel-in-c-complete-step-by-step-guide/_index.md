@@ -21,10 +21,6 @@ title: 在 C# 中从 Excel 提取日期 – 完整分步指南
 url: /zh/net/data-loading-and-parsing/extract-date-from-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 Excel 提取日期 – 完整编程演练
 
 是否曾经需要 **extract date from Excel**，却不确定该如何处理特定文化的日期格式？你并不孤单。无论是从日文电子表格中提取财政期间，还是仅仅为报告管道统一日期格式，关键在于正确加载工作簿、读取正确的单元格，并告诉 .NET 使用哪个文化。
@@ -211,8 +207,3 @@ class ExcelDateExtractor
 ---  
 
 ![从 Excel 提取日期示例](image.png "从 Excel 提取日期"){: alt="从 Excel 提取日期"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

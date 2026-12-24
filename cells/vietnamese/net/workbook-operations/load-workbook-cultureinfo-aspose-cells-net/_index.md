@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tải một sổ làm việc với định dạng số CultureInfo cụ thể bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -167,11 +160,3 @@ Bước tiếp theo, hãy thử nghiệm với các nền văn hóa khác nhau h
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình cùng Aspose.Cells cho .NET ngay hôm nay và tự tin giải quyết các thách thức về định dạng khu vực!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

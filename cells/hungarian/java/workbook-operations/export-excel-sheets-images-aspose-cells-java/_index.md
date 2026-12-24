@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-táblázatok exportálása képekbe az Aspose.Cells for Java használatával
 ## Átfogó útmutató
 ### Bevezetés
@@ -151,11 +144,3 @@ Készen áll arra, hogy ezeket a megoldásokat megvalósítsa projektjeiben? Pr�
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 Merülj el mélyebben az Aspose.Cells világában, és kezdd el Excel-táblázataidat képként exportálni még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

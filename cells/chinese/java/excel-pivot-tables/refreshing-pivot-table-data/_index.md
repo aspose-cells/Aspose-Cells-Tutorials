@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刷新数据透视表数据
-
 
 数据透视表是数据分析中强大的工具，它允许您汇总和可视化复杂的数据集。然而，为了最大限度地发挥其作用，保持数据更新至关重要。在本分步指南中，我们将向您展示如何使用 Aspose.Cells for Java 刷新数据透视表数据。
 
@@ -92,11 +85,3 @@ workbook.save(outputFilePath);
    - 是的，您可以使用 Aspose.Cells 和 Java 调度库来安排自动数据刷新。这使您无需手动干预即可保持数据透视表的更新。
 
 现在您已经掌握了在 Aspose.Cells for Java 中刷新数据透视表的知识。确保您的分析准确无误，并在数据驱动的决策中保持领先地位。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

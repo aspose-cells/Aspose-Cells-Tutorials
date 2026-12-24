@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo combinar hojas de Excel en un único archivo de texto usando Aspose.Cells para .NET
 
 ## Introducción
@@ -188,12 +181,3 @@ Para más información y recursos:
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 ¡Experimente con estas herramientas y técnicas para dominar la gestión de datos de Excel en aplicaciones .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

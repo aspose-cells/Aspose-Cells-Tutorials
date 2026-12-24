@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη δημιουργία βιβλίου εργασίας και την αναδίπλωση κειμένου στο Aspose.Cells για Java
 
 Θέλετε να αξιοποιήσετε τη δύναμη του Aspose.Cells για Java για να δημιουργήσετε δυναμικά βιβλία εργασίας του Excel; Αυτό το σεμινάριο θα σας καθοδηγήσει στη δημιουργία ενός βιβλίου εργασίας, στη διαμόρφωση φύλλων εργασίας, στην προσαρμογή των διαστάσεων των κελιών, στην προσθήκη κειμένου με σαφείς αλλαγές γραμμής, στη διαμόρφωση κελιών για αναδίπλωση κειμένου και στην αποθήκευση της εργασίας σας—όλα αυτά χρησιμοποιώντας το Aspose.Cells. Μέχρι το τέλος αυτού του οδηγού, θα είστε σε θέση να αξιοποιήσετε αποτελεσματικά αυτές τις λειτουργίες στις εφαρμογές Java που χρησιμοποιείτε.
@@ -218,11 +211,3 @@ wb.save(outDir + "/UseExplicitLineBreaks_out.xls", FileFormatType.EXCEL_97_TO_20
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον οδηγό, θα πρέπει να είστε καλά προετοιμασμένοι για να εφαρμόσετε ισχυρές λειτουργίες του Excel χρησιμοποιώντας το Aspose.Cells για Java στα έργα σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

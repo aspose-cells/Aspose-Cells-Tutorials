@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar assinatura digital a um arquivo Excel já assinado
 
 ## Introdução
@@ -158,11 +152,3 @@ Verifique o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/
 
 ### Como posso obter uma licença temporária para o Aspose.Cells?
 Você pode solicitar uma licença temporária em [Página de compras da Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

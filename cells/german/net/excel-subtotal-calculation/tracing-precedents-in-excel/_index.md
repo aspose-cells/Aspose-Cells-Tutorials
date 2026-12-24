@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Präzedenzfälle in Excel verfolgen
 
 ## Einführung
@@ -94,12 +88,3 @@ Ja, das können Sie. Durchlaufen Sie einfach die `ReferredAreaCollection` um auf
 Ja, Aspose.Cells unterstützt .NET Core, sodass Sie es in verschiedenen .NET-Frameworks verwenden können.
 ### Wo finde ich Unterstützung für Aspose.Cells?  
 Hilfe erhalten Sie auf der [Aspose-Supportforum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: كيفية تضمين الخطوط في HTML – تحويل Excel إلى 
 url: /ar/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط في HTML – تحويل Excel إلى HTML باستخدام C#
 
 هل تساءلت يومًا **كيف يتم تضمين الخطوط في HTML** بحيث يبدو تحويل Excel إلى HTML مثاليًا من حيث البكسل؟ لست الوحيد. عند تصدير مصنف إلى HTML، السلوك الافتراضي هو الإشارة إلى خطوط النظام، مما قد يسبب كسر التخطيط على الأجهزة التي لا تتوفر فيها تلك الخطوط.  
@@ -200,8 +196,3 @@ class EmbedFontsDemo
 جرّبه، عدّل الخيارات، ودع الخطوط المضمّنة تقوم بالعمل الشاق. إذا واجهت أي مشاكل، اترك تعليقًا—برمجة سعيدة!  
 
 ![مثال على كيفية تضمين الخطوط في HTML](https://example.com/images/embed-fonts.png "كيفية تضمين الخطوط في HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

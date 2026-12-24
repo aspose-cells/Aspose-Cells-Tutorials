@@ -70,10 +70,6 @@ title: Πώς να ενσωματώσετε γραμματοσειρές κατ�
 url: /el/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενσωματώσετε γραμματοσειρές κατά τη μετατροπή Excel σε PDF – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενσωματώσετε γραμματοσειρές κατά τη μετατροπή Excel σε PDF** ώστε το αποτέλεσμα να φαίνεται ακριβώς όπως το αρχικό φύλλο εργασίας; Δεν είστε μόνοι—η έλλειψη ή η αντικατάσταση γραμματοσειρών είναι ένα συχνό πρόβλημα, ειδικά όταν μοιράζεστε PDFs με συναδέλφους που δεν έχουν εγκατεστημένες τις ίδιες γραμματοσειρές. Σε αυτόν τον οδηγό θα περάσουμε από μια σύντομη, πλήρως λειτουργική λύση που όχι μόνο **convert Excel to PDF** αλλά επίσης εγγυάται ότι οι γραμματοσειρές μεταφέρονται μαζί με το αρχείο.
@@ -244,8 +240,3 @@ A: Ναι. Χρησιμοποιήστε `pdfOptions.FontEmbeddingMode = FontEmbe
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

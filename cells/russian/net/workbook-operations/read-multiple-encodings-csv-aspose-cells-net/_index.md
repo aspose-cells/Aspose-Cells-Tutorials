@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как читать CSV-файлы с несколькими кодировками с помощью Aspose.Cells .NET
 
 ## Введение
@@ -207,11 +200,3 @@ Console.WriteLine("Workbook saved successfully.");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Мы надеемся, что этот урок поможет вам более эффективно работать с CSV-файлами с несколькими кодировками. Если у вас есть дополнительные вопросы, не стесняйтесь обращаться на форум Aspose или изучать нашу исчерпывающую документацию для получения дополнительных идей и поддержки. Счастливого кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

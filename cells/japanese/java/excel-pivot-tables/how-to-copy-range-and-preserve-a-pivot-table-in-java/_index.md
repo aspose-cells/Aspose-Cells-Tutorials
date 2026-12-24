@@ -71,10 +71,6 @@ title: Javaで範囲をコピーし、ピボットテーブルを保持する方
 url: /ja/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで範囲をコピーし、ピボットテーブルを保持する方法
 
 ピボットテーブルを含む **how to copy range** が必要な場合、このガイドではピボットをそのまま保持する信頼できる方法を示します。データをエクスポートするとピボットが失われてしまうことに悩む開発者は多いですが、以下のアプローチを使えば **copy pivot table** データを機能を壊さずにコピーできます。このチュートリアルの最後までに、**preserve pivot table** の構造を保持し、**export pivot table** ファイルを作成し、さまざまなシナリオで **how to preserve pivot** を理解できるようになります。
@@ -263,8 +259,3 @@ Pivot table copied successfully. File saved as DestWithPivot.xlsx
 - [Javaでピボットテーブルをコピー – 保持してPPTXにエクスポート](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
 - [Aspose.Cells for JavaでExcelピボットテーブルのソースを更新する方法：包括的ガイド](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [C#でピボットテーブルを画像としてエクスポートする方法 – ステップバイステップガイド](/cells/english/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

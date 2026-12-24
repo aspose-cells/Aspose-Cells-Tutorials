@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bỏ bảo vệ Bảo vệ Sheet bằng Aspose.Cells
 
 ## Giới thiệu
@@ -96,12 +90,3 @@ Chắc chắn rồi! Aspose.Cells tương thích với VB.NET, F# và các ngôn
 Nếu mật khẩu không đúng, một ngoại lệ sẽ được đưa ra, ngăn chặn truy cập trái phép. Đảm bảo mật khẩu được cung cấp khớp với mật khẩu được sử dụng để bảo vệ trang tính.
 ### Aspose.Cells có tương thích với các định dạng tệp Excel khác nhau không?  
 Có, Aspose.Cells hỗ trợ nhiều định dạng Excel, bao gồm XLSX, XLS và XLSM, giúp bạn linh hoạt khi làm việc với nhiều loại tệp khác nhau.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

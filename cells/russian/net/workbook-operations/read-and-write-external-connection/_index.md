@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение и запись внешнего соединения файла XLSB
 
 ## Введение
@@ -131,11 +125,3 @@ Console.WriteLine("ReadAndWriteExternalConnectionOfXLSBFile executed successfull
 
 ### Могу ли я получить временную лицензию для Aspose.Cells?  
 Да, Aspose предоставляет [временная лицензия](https://purchase.aspose.com/temporary-license/) для пользователей, желающих оценить программное обеспечение перед покупкой.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

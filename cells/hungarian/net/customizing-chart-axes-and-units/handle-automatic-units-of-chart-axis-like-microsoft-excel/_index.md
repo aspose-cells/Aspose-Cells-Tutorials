@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A diagramtengelyek automatikus mértékegységeinek kezelése, mint a Microsoft Excelben
 
 ## Bevezetés
@@ -160,11 +154,3 @@ Abszolút! Az Aspose.Cells különféle formátumokat támogat, például XLSX-e
 
 ### Hol találok támogatást, ha problémáim vannak?
 Segítséget kérhetsz az Aspose közösségtől [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

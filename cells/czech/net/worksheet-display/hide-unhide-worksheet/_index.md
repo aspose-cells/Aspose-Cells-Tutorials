@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skrýt, zobrazit pracovní list pomocí Aspose.Cells
 
 ## Zavedení
@@ -93,11 +87,3 @@ Rozhodně! Můžete implementovat logiku C# k určení, zda má být list skryt 
 Můžete jednoduše zkontrolovat `IsVisible` vlastnost listu. Pokud vrátí `false`, pracovní list je skrytý.
 ### Kde mohu získat podporu pro problémy s Aspose.Cells?
 V případě jakýchkoli problémů nebo dotazů můžete navštívit [Fórum podpory Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

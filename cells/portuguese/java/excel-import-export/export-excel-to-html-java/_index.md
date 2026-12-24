@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar Excel para HTML Java
 
 No tutorial de hoje, vamos nos aprofundar no processo de exportação de arquivos do Excel para o formato HTML usando a API Aspose.Cells para Java. Este guia passo a passo guiará você por todo o processo, desde a configuração do seu ambiente de desenvolvimento até a escrita do código e a geração de arquivos HTML a partir de planilhas do Excel. Então, vamos começar!
@@ -65,7 +59,6 @@ Parabéns! Você exportou com sucesso um arquivo do Excel para HTML usando o Asp
 
 Para recursos mais avançados e opções de personalização, consulte a documentação do Aspose.Cells para Java.
 
-
 ## Perguntas frequentes
 
 ###	P: Posso exportar arquivos do Excel com formatação complexa para HTML?
@@ -82,11 +75,3 @@ Para recursos mais avançados e opções de personalização, consulte a documen
 
 ### P: Onde posso encontrar mais exemplos e recursos para Aspose.Cells para Java?
    - R: Visite a documentação e os fóruns do Aspose.Cells para obter diversos exemplos, tutoriais e suporte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

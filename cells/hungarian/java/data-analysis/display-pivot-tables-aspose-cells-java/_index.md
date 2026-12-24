@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pivot táblázatok megjelenítése az Aspose.Cells segítségével Java: Kompakt, vázlatos és táblázatos formák
 
 ## Bevezetés
@@ -185,12 +178,3 @@ Fedezze fel az Aspose.Cells fejlettebb funkcióit az átfogó áttekintéssel [d
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/) 
 
 Próbáld meg megvalósítani ezeket a megoldásokat a projektjeidben, és fedezd fel az Aspose.Cells Java hatékony képességeit. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

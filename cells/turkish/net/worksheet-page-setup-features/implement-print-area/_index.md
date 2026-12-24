@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasının Yazdırma Alanını Uygula
 
 ## giriiş
@@ -82,11 +76,3 @@ Evet, Aspose.Cells for .NET hem .NET Framework hem de .NET Core ortamlarıyla uy
 Kesinlikle. Her çalışma sayfasının kendine ait `PageSetup` Her biri için benzersiz yazdırma alanları ayarlamanıza olanak tanıyan özellikler.
 ### Aspose.Cells için ücretsiz deneme sürümünü nasıl edinebilirim?  
 Ücretsiz deneme alabilirsiniz [Burada](https://releases.aspose.com/) veya bir talepte bulunun [geçici lisans](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

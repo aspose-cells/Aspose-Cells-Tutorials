@@ -20,10 +20,6 @@ title: JSONからExcelワークブックを保存する – 完全ガイド
 url: /ja/net/templates-reporting/save-excel-workbook-from-json-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON から Excel ワークブックを保存する – 完全ガイド
 
 動的な JSON データで駆動される **Excel ワークブックを保存** したことがありますか？ あなただけではありません。多くのレポートシナリオではデータは Web サービスに存在しますが、ビジネスユーザーはテンプレートレイアウトとレコードごとの個別の詳細シートが揃った洗練された Excel ファイルを求めます。
@@ -209,8 +205,3 @@ class Program
 ![SmartMarker ワークフローの図（JSON → プロセッサ → 番号付きシート（Excel ワークブックを保存））](image-placeholder.png){alt="Excel ワークブックを保存 の例"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

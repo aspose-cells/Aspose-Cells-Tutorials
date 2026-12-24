@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akıllı İşaretleyicilerde Genel Listeyi Kullanın Aspose.Cells
 
 ## giriiş
@@ -170,12 +164,3 @@ Evet! Aspose, PDF, Word ve diğer formatlar için kütüphaneler sunarak belge y
 Akıllı İşaretleyiciler, Aspose.Cells tarafından işlendiğinde gerçek verilerle değiştirilen Excel şablonlarındaki yer tutuculardır.
 ### Aspose.Cells büyük veri kümeleri için uygun mudur?
 Kesinlikle! Aspose.Cells performans için optimize edilmiştir ve bu sayede büyük veri kümelerini verimli bir şekilde işleyebilir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

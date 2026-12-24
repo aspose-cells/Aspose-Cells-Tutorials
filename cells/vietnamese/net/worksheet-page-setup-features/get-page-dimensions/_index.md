@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy kích thước trang của trang tính
 
 ## Giới thiệu
@@ -85,11 +79,3 @@ Kích thước giấy mặc định thường là A4. Tuy nhiên, kích thước
 Mặc dù Aspose.Cells không cung cấp bản xem trước đồ họa, bạn vẫn có thể thiết lập bố cục theo chương trình và sử dụng bản xem trước khi in trong Excel.
 ### Làm thế nào để cài đặt Aspose.Cells cho .NET?  
 Bạn có thể cài đặt Aspose.Cells bằng NuGet Package Manager trong Visual Studio hoặc tải xuống DLL từ [Trang tải xuống Aspose.Cells](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

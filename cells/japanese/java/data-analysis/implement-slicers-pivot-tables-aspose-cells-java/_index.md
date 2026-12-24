@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用してピボットテーブルにスライサーを実装する方法：包括的なガイド
 
 ## 導入
@@ -210,11 +203,3 @@ class FeatureAddSlicerToPivotTable {
 **説明：**
 - **パラメータと戻り値:** かかる `Worksheet` そして `PivotTable` 入力として使用され、値は返されませんが、スライサーを追加してワークシートを変更します。
 - **目的：** ピボット テーブル内のデータのインタラクティブ性を高めるためにスライサーを追加します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

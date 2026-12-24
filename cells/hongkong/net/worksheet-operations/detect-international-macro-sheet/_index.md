@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 偵測工作簿中的國際宏表
 
 ## 介紹
@@ -84,11 +78,3 @@ Aspose.Cells 是一個 .NET 函式庫，可讓開發人員以程式設計方式�
 Aspose.Cells 支援多種 Excel 格式，包括 `.xls`， `.xlsx`， `.xlsm`， `.csv`等等。
 ### 我可以在哪裡獲得 Aspose.Cells 的支援？
 您可以透過 Aspose 論壇獲得支持 [這裡](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

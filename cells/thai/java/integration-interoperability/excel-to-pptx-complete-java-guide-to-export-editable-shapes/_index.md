@@ -53,10 +53,6 @@ title: 'excel to pptx: คู่มือ Java ครบวงจรสำหร
 url: /th/java/integration-interoperability/excel-to-pptx-complete-java-guide-to-export-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel to pptx: Complete Java Guide to Export Editable Shapes
 
 เคยสงสัยไหมว่า **excel to pptx** จะทำอย่างไรโดยไม่สูญเสียความสามารถในการแก้ไขข้อความในกล่องข้อความภายหลัง? บางทีคุณอาจสร้างเวิร์กบุ๊กรายงานใน Excel เพิ่มแผนภูมิหลายอัน แล้วต้องการนำภาพเหล่านั้นไปใส่ในสไลด์ PowerPoint ที่ทีมของคุณสามารถปรับแต่งได้ทันที ข่าวดีคือ คุณสามารถทำได้โดยใช้โปรแกรมกับ Aspose Cells และ Aspose Slides และคุณจะยังคงได้กล่องข้อความที่แก้ไขได้, แปลงรูปแบบแผนภูมิเป็น shape, และแม้กระทั่งฝังรูปภาพ pptx ไปด้วย
@@ -225,8 +221,3 @@ public class ExportEditableShapes {
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Add and Access Text Boxes in Excel using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step‑By‑Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

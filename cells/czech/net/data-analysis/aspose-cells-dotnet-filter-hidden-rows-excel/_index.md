@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells .NET: Filtrování a načítání indexů skrytých řádků
 
 V dnešním světě založeném na datech je efektivní práce s excelovými soubory klíčová jak pro firmy, tak pro vývojáře. Ať už automatizujete reporty nebo analyzujete datové sady, schopnost programově manipulovat s excelovými tabulkami vám může ušetřit nespočet hodin. Tento tutoriál vás provede používáním Aspose.Cells .NET k efektivnímu použití filtrů a načítání skrytých indexů řádků.
@@ -172,11 +165,3 @@ Jste připraveni jít ještě dál? Prozkoumejte další funkce Aspose.Cells pon
 - **Nákup a zkušební verze**Pro licencování navštivte [Nákup Aspose](https://purchase.aspose.com/buy) a zkuste s [Bezplatná zkušební licence](https://releases.aspose.com/cells/net/)
 
 Vydejte se na cestu k zvládnutí manipulace s daty v Excelu pomocí Aspose.Cells pro .NET ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

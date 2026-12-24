@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So verschieben Sie einen Zellbereich in Excel mit Aspose.Cells .NET
 
 ## Einführung
@@ -196,11 +189,3 @@ Entdecken Sie weitere Funktionen von Aspose.Cells wie Formelberechnungen, Diagra
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung sind Sie nun in der Lage, Aspose.Cells für .NET effektiv in Ihren Projekten einzusetzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εισαγάγετε εικόνες στο Excel χρησιμοποιώντας Java και Aspose.Cells
 
 ## Εισαγωγή
@@ -235,11 +228,3 @@ A4: Βεβαιωθείτε ότι υπάρχουν διαδρομές καταλ
 
 **Ε5: Μπορεί το Aspose.Cells να χειριστεί διαφορετικές μορφές εικόνας;**
 A5: Ναι, υποστηρίζει διάφορες μορφές, όπως JPEG, PNG, BMP, GIF και άλλες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

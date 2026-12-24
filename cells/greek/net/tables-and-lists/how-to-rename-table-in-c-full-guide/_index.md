@@ -49,10 +49,6 @@ title: Πώς να μετονομάσετε έναν πίνακα σε C# – Π
 url: /el/net/tables-and-lists/how-to-rename-table-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Μετονομάσετε Πίνακα σε C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να μετονομάσετε πίνακα** σε ένα έγγραφο Word ενώ γράφετε κώδικα αυτοματοποίησης C#; Δεν είστε οι μόνοι—οι προγραμματιστές συχνά αντιμετωπίζουν το πρόβλημα όπου ένας πίνακας έχει ήδη όνομα και το API ρίχνει εξαίρεση. Σε αυτό το tutorial θα περάσουμε βήμα-βήμα μια καθαρή, προφυλακτική μέθοδο για να μετονομάσετε αυτόν τον πίνακα, **set table name c#** με ασφάλεια, και ακόμη **assign unique name to table** όταν προκύπτουν συγκρούσεις.
@@ -300,8 +296,3 @@ Document saved successfully.
 - [Πώς να Συγχωνεύσετε και Να Μετονομάσετε Φύλλα Excel Χρησιμοποιώντας Aspose.Cells για .NET&#58; Οδηγός Βήμα‑Βήμα](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Πώς να Αφαιρέσετε Φύλλα Excel με Όνομα Χρησιμοποιώντας Aspose.Cells σε .NET για Αποδοτική Διαχείριση Αρχείων](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
 - [Πώς να Προσαρμόσετε Το Όνομα Καρτέλας Μονού Φύλλου σε HTML Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

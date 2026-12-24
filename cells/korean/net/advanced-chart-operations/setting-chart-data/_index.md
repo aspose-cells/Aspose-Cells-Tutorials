@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트 데이터 설정
 
 ## 소개
@@ -166,11 +160,3 @@ Aspose.Cells는 사용자가 Excel 파일을 만들고, 조작하고, 변환하�
 
 ### Aspose.Cells에 대한 기술 지원을 받으려면 어떻게 해야 하나요?  
 지원을 받으려면 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Εξαγωγή γραφήματος στο PowerPoint με C# – Πλή�
 url: /el/net/chart-rendering-and-conversion/export-chart-to-powerpoint-with-c-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Διαγράμματος σε PowerPoint – Πλήρης Προγραμματιστική Εκπαίδευση
 
 Έχετε αναρωτηθεί ποτέ πώς να **εξάγετε διάγραμμα σε PowerPoint** χωρίς να χάσετε τη δυνατότητα επεξεργασίας; Σε πολλές περιπτώσεις αναφοράς χρειάζεστε ένα ζωντανό διάγραμμα μέσα σε μια παρουσίαση, αλλά η αντιγραφή‑επικόλληση χειροκίνητα είναι κουραστική. Τα καλά νέα είναι ότι μπορείτε να το κάνετε προγραμματιστικά με λίγες γραμμές C#.
@@ -233,8 +229,3 @@ class ExportChartDemo
 Αν αντιμετωπίσετε δυσκολίες, αφήστε ένα σχόλιο παρακάτω ή ελέγξτε την επίσημη τεκμηρίωση του Aspose.Cells για τις τελευταίες αλλαγές API. Καλή προγραμματιστική δουλειά και απολαύστε τη μετατροπή των διαγραμμάτων Excel σε επαγγελματικές παρουσιάσεις PowerPoint με λίγες μόνο γραμμές C#!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Copier le classeur en C# – Exporter le tableau vers une autre feuille d
 url: /fr/net/excel-copy-worksheet/copy-workbook-in-c-export-table-to-another-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier un classeur en C# – Exporter un tableau vers une autre feuille
 
 Vous êtes-vous déjà demandé comment **copier un classeur en C#** tout en déplaçant une plage de données spécifique vers une nouvelle feuille ? Vous n'êtes pas seul. De nombreux développeurs rencontrent ce problème lorsqu'ils automatisent des rapports, des factures ou des migrations de données. Bonne nouvelle : avec quelques lignes de code Aspose.Cells, vous pouvez à la fois dupliquer le classeur et **exporter un tableau vers une autre feuille** dans un workflow propre et unique.
@@ -197,17 +193,10 @@ Essayez, ajustez la plage et constatez comment cette technique simplifie vos pip
 
 ![Diagramme d’exemple de copie de classeur en C#](https://example.com/images/copy-workbook-diagram.png "Diagramme d’exemple de copie de classeur en C# montrant les étapes source, export et destination")
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Copy Data Within Workbook using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

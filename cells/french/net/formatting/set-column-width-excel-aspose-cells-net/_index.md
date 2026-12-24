@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment définir la largeur des colonnes dans Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -160,12 +153,3 @@ Pour en savoir plus et obtenir des ressources supplémentaires :
 - [Soutien communautaire](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide complet, vous serez désormais équipé pour exploiter pleinement le potentiel d'Aspose.Cells pour .NET et gérer efficacement vos documents Excel. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Criar Pasta de Trabalho Excel C# – Aplicar Formato de Moeda e Importar 
 url: /pt/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Excel Workbook C# – Aplicar Formato de Moeda e Importar DataTable
 
 Já precisou **create Excel workbook C#** que já pareça um relatório bem elaborado? Talvez você esteja extraindo números de vendas de um banco de dados e queira que a coluna de preço apareça em dólares sem ter que mexer manualmente no Excel. Soa familiar? Você não está sozinho—a maioria dos desenvolvedores encontra esse obstáculo ao automatizar exportações para Excel pela primeira vez.
@@ -278,8 +274,3 @@ A partir daqui você pode explorar:
 Experimente, e você rapidamente se tornará a pessoa de referência para relatórios Excel em sua equipe. Tem uma variação que gostaria de compartilhar? Deixe um comentário abaixo — feliz codificação!  
 
 ![create excel workbook c# screenshot](image.png "create excel workbook c#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

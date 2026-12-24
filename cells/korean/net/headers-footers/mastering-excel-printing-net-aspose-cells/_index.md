@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET에서 Excel 인쇄 마스터하기: 로딩부터 렌더링까지
 
 오늘날 데이터 중심 환경에서 Excel 통합 문서를 효율적으로 관리하고 인쇄하는 것은 개발자들이 흔히 겪는 과제입니다. Aspose.Cells for .NET을 사용하면 이러한 작업을 손쉽게 자동화하여 고품질 인쇄 결과물을 확보할 수 있습니다. 이 종합 가이드에서는 Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 로드하고, 시트 렌더링 옵션을 구성하고, 프린터로 전송하는 방법을 안내합니다.
@@ -167,12 +160,3 @@ sheetRender.ToPrinter(printerSettings); // 지정된 설정으로 워크시트 �
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 오늘부터 Aspose.Cells for .NET을 사용하여 Excel 처리 능력을 향상시켜 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

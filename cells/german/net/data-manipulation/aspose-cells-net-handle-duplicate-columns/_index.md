@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verwalten doppelter Spalten in Excel mit Aspose.Cells .NET
 ## Einführung
 Die effiziente Verwaltung von Daten in Tabellenkalkulationen ist unerlässlich, insbesondere bei doppelten Spalten in Excel-Dateien. Die Automatisierung der Erstellung von Arbeitsmappen, das Schreiben von Spaltennamen, das Einfügen von Daten und der Export bei gleichzeitiger Verarbeitung von Duplikaten kann eine Herausforderung sein. Glücklicherweise bietet Aspose.Cells für .NET eine leistungsstarke Lösung zur Optimierung dieser Aufgaben. In diesem Tutorial erfahren Sie, wie Sie mit Aspose.Cells Arbeitsmappen erstellen, Daten nahtlos verwalten und doppelte Spalten effektiv verarbeiten.
@@ -137,11 +130,3 @@ In diesem Tutorial haben wir untersucht, wie Aspose.Cells für .NET die Erstellu
 - [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất riêng CSS của trang tính trong HTML đầu ra
 
 ## Giới thiệu
@@ -101,11 +95,3 @@ Có, Aspose.Cells cung cấp nhiều tùy chọn khác nhau để tùy chỉnh �
 Chắc chắn rồi! Aspose.Cells cho phép bạn thao tác biểu đồ, hình ảnh và nhiều thành phần khác trong bảng tính.
 ### Tôi có thể tìm thêm tài nguyên ở đâu?
 Kiểm tra các [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để biết hướng dẫn chi tiết và tài liệu tham khảo API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -43,10 +43,6 @@ title: hoe PDF op te slaan met lettertypevariatie‑selectors – complete gids
 url: /nl/net/conversion-to-pdf/how-to-save-pdf-with-font-variation-selectors-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe pdf op te slaan met fontvariatie‑selectors – volledige gids
 
 Heb je je ooit afgevraagd **hoe je pdf kunt opslaan** terwijl je elk klein typografisch detail behoudt? In deze tutorial lopen we de exacte stappen door om **pdf op te slaan** met Aspose.Words, met *fontvariatie‑selectors* ingeschakeld zodat het geëxporteerde document naar pdf er pixel‑perfect uitziet.  
@@ -229,8 +225,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

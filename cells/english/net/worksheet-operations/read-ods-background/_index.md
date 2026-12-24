@@ -7,12 +7,6 @@ weight: 20
 url: /net/worksheet-operations/read-ods-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read ODS Background Image
 
 ## Introduction
@@ -98,11 +92,3 @@ Yes, you can loop through multiple worksheets and their respective backgrounds t
 Absolutely! Aspose.Cells supports numerous formats like XLS, XLSX, CSV, and more.
 ### Where can I find help if I get stuck?
 You can visit the [Aspose support forum](https://forum.aspose.com/c/cells/9) for help from the community and the developers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

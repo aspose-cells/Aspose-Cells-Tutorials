@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm điều khiển ActiveX vào Excel bằng Aspose.Cells Java: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -199,11 +192,3 @@ A: Mặc dù được tối ưu hóa cho hiệu suất, nhiều hình dạng và
 - **Mua**: Mua giấy phép qua [Trang web mua hàng của Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí và Giấy phép tạm thời**Bắt đầu bằng quyền truy cập miễn phí hoặc tạm thời thông qua các liên kết được cung cấp.
 - **Ủng hộ**Tham gia thảo luận hoặc đặt câu hỏi trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

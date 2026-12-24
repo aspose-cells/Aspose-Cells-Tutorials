@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skrytí pracovních listů aplikace Excel pomocí Aspose.Cells v Javě: Podrobný návod
 
 Správa tabulek je v dnešním datově orientovaném prostředí nezbytná, ať už jste vedoucí kanceláře nebo vývojář softwaru. Někdy je třeba určité informace v souboru Excel skrýt z důvodu zabezpečení nebo jednoduchosti. Tato příručka vás provede skrýváním listů v souborech Excel pomocí Aspose.Cells Java a vybaví vás výkonnými nástroji a technikami.
@@ -145,11 +138,3 @@ Nyní jste se naučili, jak skrýt pracovní listy v souborech Excelu pomocí kn
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/java/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

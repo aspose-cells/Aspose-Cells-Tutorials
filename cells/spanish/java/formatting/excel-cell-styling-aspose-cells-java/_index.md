@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando el estilo y la alineación de celdas en Excel con Aspose.Cells Java
 
 ## Introducción
@@ -197,11 +190,3 @@ En esta guía, aprendió a usar Aspose.Cells Java para cargar archivos de Excel,
 - **Prueba gratuita**: [Pruebe Aspose gratis](https://releases.aspose.com/cells/java/)
 - **Licencia temporal**: [Adquirir Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Foros de soporte**: [Comunidad de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

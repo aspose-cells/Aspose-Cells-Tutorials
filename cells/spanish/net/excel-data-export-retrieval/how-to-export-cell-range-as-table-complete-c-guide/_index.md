@@ -37,10 +37,6 @@ title: Cómo exportar un rango de celdas como tabla – Guía completa de C#
 url: /es/net/excel-data-export-retrieval/how-to-export-cell-range-as-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo Exportar un Rango de Celdas como Tabla – Guía Completa en C#
 
 ¿Alguna vez te has preguntado **cómo exportar un rango de celdas como tabla** sin volverte loco con los problemas de formato? No eres el único. Ya sea que estés alimentando datos a una canalización de informes o simplemente necesites una descarga rápida al estilo CSV, dominar el proceso de exportación puede ahorrarte horas de copiar‑pegar manual.
@@ -206,14 +202,8 @@ Pruébalos y convertirás una simple exportación de celda en un motor versátil
 
 ## ¿Qué deberías aprender a continuación?
 
-
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [How to Export Excel Files in .NET Using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

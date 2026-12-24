@@ -54,10 +54,6 @@ title: Wie man Schriftarten beim Konvertieren von Excel nach XPS aktiviert – V
 url: /de/net/xps-and-pdf-operations/how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So aktivieren Sie Schriftarten beim Konvertieren von Excel zu XPS – Komplettanleitung
 
 Haben Sie sich jemals gefragt, **wie man Schriftarten aktiviert**, damit Ihre Excel‑zu‑XPS‑Konvertierung genau wie die ursprüngliche Arbeitsmappe aussieht? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn die resultierende XPS‑Datei benutzerdefinierte Schriftvarianten weglässt und das Dokument dadurch fade wirkt.  
@@ -199,8 +195,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

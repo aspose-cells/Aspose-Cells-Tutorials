@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างรายการตรวจสอบข้อมูล Excel โดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -203,11 +196,3 @@ System.out.println("Process completed successfully.");
 - **ซื้อ:** รับใบอนุญาตผ่านทาง [พอร์ทัลการซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี:** ทดสอบคุณสมบัติต่างๆ ด้วยการทดลองใช้ฟรีบนเว็บไซต์ของ Aspose
 - **ใบอนุญาตชั่วคราว:** ขอใบอนุญาตชั่วคราวเพื่อประเมินผลขยายเวลาได้ที่ [หน้าใบอนุญาต](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

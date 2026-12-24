@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डेटा विश्लेषण एक्सेल फ़ार्मुले
-
 
 ## Java के लिए Aspose.Cells का परिचय
 
@@ -117,11 +110,3 @@ Aspose.Cells for Java बड़ी Excel फ़ाइलों को आसा�
 ### मैं Aspose.Cells for Java के लिए और अधिक ट्यूटोरियल और संसाधन कहां पा सकता हूं?
 
 आप Aspose.Cells for Java पर अतिरिक्त ट्यूटोरियल और दस्तावेज़ देख सकते हैं [Aspose.Cells जावा API संदर्भ](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

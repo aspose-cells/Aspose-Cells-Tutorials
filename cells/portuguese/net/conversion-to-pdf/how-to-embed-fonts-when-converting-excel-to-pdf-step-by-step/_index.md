@@ -67,10 +67,6 @@ title: Como incorporar fontes ao converter Excel para PDF – Guia passo a passo
 url: /pt/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como incorporar fontes ao converter Excel para PDF – Tutorial Completo
 
 Já se perguntou **como incorporar fontes ao converter Excel para PDF** para que a saída fique exatamente como a planilha original? Você não está sozinho—fontes ausentes ou substituídas são uma dor de cabeça comum, especialmente quando você compartilha PDFs com colegas que não têm os mesmos tipos de letra instalados. Neste guia, vamos percorrer uma solução concisa e totalmente funcional que não apenas **converte Excel para PDF**, mas também garante que as fontes viajem com o arquivo.  
@@ -255,8 +251,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Salvar Pasta de Trabalho Excel como PDF com Fontes Personalizadas usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Salvar Pasta de Trabalho Excel PDF Fontes Personalizadas Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Salvar Pasta de Trabalho Excel PDF Fontes Personalizadas Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

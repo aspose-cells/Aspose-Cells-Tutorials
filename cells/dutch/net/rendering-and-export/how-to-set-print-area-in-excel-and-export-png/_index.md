@@ -35,10 +35,6 @@ title: Hoe je het afdrukgebied in Excel instelt en PNG exporteert
 url: /nl/net/rendering-and-export/how-to-set-print-area-in-excel-and-export-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe set print area excel in Excel en PNG exporteren
 
 Als je **set print area excel** moet uitvoeren voordat je een afbeelding maakt, laat deze gids je precies zien hoe je dat doet. Je leert ook **how to export png** bestanden vanuit een specifiek bereik, **save range as image**, en **add picture to worksheet** in één herhaalbare workflow.
@@ -192,8 +188,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Printgebied instellen in Excel en exporteren naar PowerPoint – Stapsgewijze gids](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Excel‑printgebied exporteren naar HTML met Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
 - [Hoe een print area in Excel instellen met Aspose.Cells voor .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

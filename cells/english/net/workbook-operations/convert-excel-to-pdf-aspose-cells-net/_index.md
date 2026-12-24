@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convert Excel Workbooks to Styled PDFs Using Aspose.Cells for .NET
 
 ## Introduction
@@ -185,12 +178,3 @@ This tutorial guided you through creating and styling Excel workbooks with Aspos
 
 ## Resources
 - **Documentation**: Explore detailed usage guides at [Aspose Documentation](https://docs.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

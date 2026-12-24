@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Полное руководство по добавлению элемента управления ComboBox в .NET с использованием Aspose.Cells
 
 ### Введение
@@ -183,11 +176,3 @@ workbook.Save(dataDir + "book1.out.xls");
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Это всеобъемлющее руководство должно снабдить вас знаниями и инструментами для эффективной реализации элементов управления ComboBox в ваших .NET-приложениях с использованием Aspose.Cells. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

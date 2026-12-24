@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Achsenbeschriftungen nach der Diagrammberechnung lesen
 
 ## Einführung
@@ -153,11 +147,3 @@ Sie können das Aspose-Forum für Support besuchen [Hier](https://forum.aspose.c
 
 ### Kann ich eine vorläufige Lizenz erhalten?
 Ja! Aspose bietet eine temporäre Lizenz an, die Sie bei [dieser Link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

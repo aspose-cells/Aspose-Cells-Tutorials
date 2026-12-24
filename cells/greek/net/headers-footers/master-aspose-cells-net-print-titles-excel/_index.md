@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Αυτοματοποίηση εκτύπωσης τίτλων σε φύλλα εργασίας Excel
 
 ## Εισαγωγή
@@ -168,12 +161,3 @@ workbook.Save(outputDir + "/SetPrintTitle_out.xls");
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Τώρα που είστε εξοπλισμένοι με τις απαραίτητες γνώσεις, γιατί να μην εφαρμόσετε αυτήν τη λειτουργία και να δείτε πώς μπορεί να μεταμορφώσει τη διαχείριση εγγράφων Excel; Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

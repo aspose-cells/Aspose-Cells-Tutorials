@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak PivotTable'lar Nasıl Oluşturulur ve Biçimlendirilir: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -214,12 +207,3 @@ Aspose.Cells for .NET kullanarak PivotTable'ları nasıl oluşturacağınızı v
 - "Aspose.Cells ile PivotTable'lar Oluşturun"
 - "Aspose.Cells kullanarak Excel Verilerini Biçimlendir"
 - "Aspose.Cells ile .NET uygulamalarındaki verileri analiz edin"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

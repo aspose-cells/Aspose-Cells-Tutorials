@@ -37,12 +37,6 @@ url: /pt/java/advanced-features/excel-slicer-modifications-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar Segmentação a Tabela Dinâmica no Excel Usando Aspose.Cells para Java
 
 ## Introdução
@@ -213,17 +207,8 @@ Pronto para implementar essas técnicas em seu próprio projeto? Experimente hoj
 **Testado com:** Aspose.Cells 25.3 para Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Domine Aspose.Cells para Java: Carregue e Acesse Tabelas Dinâmicas no Excel](/cells/java/data-analysis/aspose-cells-java-load-pivot-tables/)
 - [Salvar Arquivo Excel Java & Atualizar Segmentações com Aspose.Cells](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Atualizar Segmentação do Excel e Personalizar com Aspose.Cells para Java](/cells/java/advanced-features/customize-slicers-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

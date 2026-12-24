@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή γραφήματος σε εικόνα σε .NET
 
 ## Εισαγωγή
@@ -127,11 +121,3 @@ System.Console.WriteLine("Image generated successfully.");
 Ναι, μπορείτε να κάνετε επανάληψη σε πολλά γραφήματα μέσα σε ένα βιβλίο εργασίας και να τα μετατρέψετε όλα σε εικόνες σε λίγες μόνο γραμμές κώδικα.
 ### Υπάρχει όριο στον αριθμό των γραφημάτων που μπορώ να μετατρέψω;
 Δεν υπάρχει εγγενές όριο που επιβάλλεται από το Aspose.Cells, αλλά η επεξεργασία μεγάλων ποσοτήτων δεδομένων μπορεί να εξαρτάται από τη μνήμη και τις δυνατότητες απόδοσης του συστήματός σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

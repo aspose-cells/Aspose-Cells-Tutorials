@@ -88,10 +88,6 @@ url: /tr/java/advanced-excel-charts/combined-chart-types/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiği PNG olarak dışa aktar ve birleşik grafik için veri serisi ekle
 
 Bu öğreticide Excel çalışma kitabına **veri serisi ekle**, **çizgi ve sütun grafiğini birleştir** ve Aspose.Cells for Java kullanarak **grafiği PNG olarak dışa aktar** öğreneceksiniz. Çalışma kitabını kurmaktan, bir çalışma sayfasına grafiği eklemeye, lejandı özelleştirmeye, **çalışma kitabını XLSX olarak kaydet** ve grafiğin PNG görüntüsünü oluşturmaya kadar her adımı adım adım göstereceğiz. Sonunda, raporlara veya panolara yerleştirebileceğiniz hazır bir birleşik grafik elde edeceksiniz.
@@ -239,11 +235,3 @@ chart.toImage("CombinedChart.png", ImageFormat.getPng());
 - [Aspose.Cells for Java kullanarak Excel Grafiklerine Etiket Ekleme](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Aspose.Cells for Java kullanarak Trend Çizgili Excel Grafiği Oluşturma ve Görüntü Olarak Dışa Aktarma](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [Aspose.Cells for Java kullanarak Excel Grafiklerini PDF'ye Dışa Aktarma: Özel Sayfa Boyutları Rehberi](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nastavení obrázku na pozadí v Excelu pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -163,12 +156,3 @@ V tomto tutoriálu jsme se podívali na to, jak nastavit obrázek pozadí pro li
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) 
 
 Ponořte se do Aspose.Cells v Javě a odemkněte si výkonné funkce pro práci s tabulkami ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

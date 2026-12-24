@@ -22,10 +22,6 @@ title: Werkmap opslaan als PDF in C# – Exporteer Excel naar PDF/A‑3b
 url: /nl/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkmap opslaan als PDF in C# – Export Excel naar PDF/A‑3b
 
 Moet je **workbook opslaan als PDF** vanuit een C#‑applicatie? Dan ben je op de juiste plek. Of je nu een rapportage‑engine bouwt, een factureringssysteem, of gewoon snel een `.xlsx`‑bestand wilt omzetten naar een nette PDF, deze tutorial leidt je door het volledige proces.
@@ -226,8 +222,3 @@ class PdfAExportDemo
 ## Conclusie
 
 We hebben zojuist laten zien hoe je **workbook opslaat als PDF** met C#, waarbij we alles hebben behandeld van de basis **xlsx naar pdf**‑stroom tot het meer geavanceerde **XMP‑metadata pdf insluiten**‑scenario voor PDF/A‑3b‑conformiteit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

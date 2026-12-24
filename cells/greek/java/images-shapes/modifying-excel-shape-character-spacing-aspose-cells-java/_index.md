@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με την απόσταση χαρακτήρων σε σχήματα του Excel χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -180,11 +173,3 @@ wb.save(outDir + "/CCSpacing_out.xlsx", SaveFormat.XLSX);
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Κάντε το επόμενο βήμα στην εκμάθηση του Aspose.Cells για Java και ξεκλειδώστε νέες δυνατότητες στον χειρισμό αρχείων Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

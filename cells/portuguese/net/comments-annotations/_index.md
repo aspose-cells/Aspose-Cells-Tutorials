@@ -5,13 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comentários e anotações do Excel no Aspose.Cells para .NET
 
 Comentários e anotações são essenciais para o trabalho colaborativo em documentos do Excel, fornecendo contexto, feedback e explicações em planilhas. O Aspose.Cells para .NET oferece recursos abrangentes para adicionar, editar e gerenciar comentários programaticamente, permitindo que desenvolvedores implementem recursos de revisão e anotação de documentos em seus aplicativos. Estes tutoriais orientam você a trabalhar com comentários e discussões encadeadas em arquivos do Excel.
@@ -19,7 +12,6 @@ Comentários e anotações são essenciais para o trabalho colaborativo em docum
 Você aprenderá a criar e formatar comentários de células com texto personalizado, informações do autor e configurações de visibilidade, trabalhar com comentários encadeados modernos para discussões com várias pessoas, editar comentários existentes para atualizar feedbacks e extrair informações de comentários para acompanhamento de revisões. Esses recursos de anotação permitem que os aplicativos implementem fluxos de trabalho de revisão de documentos, acompanhem alterações, forneçam ajuda contextual e facilitem a colaboração em equipe em arquivos do Excel.
 
 Quer você esteja criando sistemas de documentos colaborativos, implementando processos de revisão ou adicionando orientação contextual a planilhas, estes tutoriais fornecem exemplos práticos para gerenciar comentários e anotações do Excel de forma eficaz em seus aplicativos .NET sem precisar do Microsoft Excel.
-
 
 ## Tutoriais de Comentários e Anotações
 ### [Adicionar comentários a tabelas do Excel usando Aspose.Cells .NET: um guia passo a passo](./aspose-cells-net-add-comments-excel-tables)
@@ -54,13 +46,3 @@ Aprenda a ler eficientemente comentários encadeados de arquivos do Excel usando
 
 ### [Remover comentários encadeados de arquivos do Excel usando Aspose.Cells para .NET](./remove-threaded-comments-aspose-cells-net)
 Aprenda a remover comentários encadeados de pastas de trabalho do Excel com eficiência usando o Aspose.Cells para .NET. Este guia aborda dicas de configuração, implementação e desempenho.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

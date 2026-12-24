@@ -44,10 +44,6 @@ title: Create New Worksheet in C# – Complete Guide to Dynamic Array Formulas
 url: /net/excel-worksheet-csharp-tutorials/create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create New Worksheet in C# – Complete Guide to Dynamic Array Formulas
 
 Ever wondered how to **create new worksheet** in C# without opening Excel manually? You’re not the only one. Many developers need to generate reports, sort data on the fly, and ship the result as an .xlsx file—all from code.  
@@ -263,14 +259,8 @@ Give it a try, tweak the source range, swap `SORT` for `FILTER`, or pipe the out
 
 Happy coding, and may your spreadsheets always stay sorted!
 
-
 ## Related Tutorials
 
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

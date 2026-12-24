@@ -51,10 +51,6 @@ title: Exportera Excel till HTML – Komplett guide med frysta rutor
 url: /sv/java/excel-import-export/export-excel-to-html-complete-guide-with-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera Excel till HTML – Komplett guide med frysta rutor
 
 Behöver du **exportera Excel till HTML**? Du är inte den enda som jagar det perfekta web‑klara kalkylbladet. I den här handledningen går vi igenom hur du **exporterar Excel till HTML** med Aspose.Cells för Java, och vi visar också hur du **sparar Excel som HTML** samtidigt som du behåller de praktiska frysta rutorna intakta.
@@ -204,7 +200,6 @@ Har du frågor om att finjustera exporten, eller är nyfiken på att exportera d
 
 ---
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -212,8 +207,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Exportera Excel-arbetsbok och arbetsbladsegenskaper till HTML med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
 - [Hur man exporterar Excel till HTML med rutnätlinjer med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Exportera Excel till HTML med bevarade kantstilar med Aspose.Cells för Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

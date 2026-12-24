@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der Arbeitsmappen-Metadatenverwaltung in Java mit Aspose.Cells
 
 ## Einführung
@@ -179,11 +172,3 @@ A5: Besuch [Asposes Support-Forum](https://forum.aspose.com/c/cells/9) für geme
 - **Kostenlose Testversion:** Beginnen Sie mit einer kostenlosen Testversion, um die Funktionen von Aspose.Cells zu testen.
 - **Temporäre Lizenz:** Beantragen Sie eine vorübergehende Lizenz für eine eingehende Evaluierung.
 - **Unterstützung:** Erhalten Sie Community- und professionelle Unterstützung durch die [Aspose-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

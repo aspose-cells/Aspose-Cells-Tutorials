@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 自动执行 Excel 文本替换
 ## 介绍
 厌倦了在大型电子表格中手动搜索和替换文本？自动化此任务可以节省您的时间并减少错误，尤其是在专注于特定单元格区域时。本教程将指导您使用强大的 `Aspose.Cells for Java` 库可以有效地搜索和替换 Excel 工作表中定义区域内的文本。
@@ -124,11 +117,3 @@ workbook.save("SRDataInRange_out.xlsx");
 - [购买选项](https://purchase.aspose.com/buy)
 - [免费试用和许可](https://purchase.aspose.com/temporary-license/)
 如有任何疑问，请访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9).祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

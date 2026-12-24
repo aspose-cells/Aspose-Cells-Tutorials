@@ -51,10 +51,6 @@ title: Aplicar Fórmula de Matriz do Excel em C# – Guia Completo
 url: /pt/net/excel-formulas-and-calculation-options/apply-array-formula-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar Fórmula de Matriz no Excel em C# – Tutorial Completo de Programação
 
 Já precisou **aplicar fórmula de matriz excel** mas não sabia como fazer isso a partir do código C#? Você não está sozinho. Muitos desenvolvedores se deparam com dificuldades ao tentar gerar uma planilha que contém fórmulas de matriz dinâmicas como `EXPAND` ou `COT`.  
@@ -252,7 +248,6 @@ Sinta‑se à vontade para experimentar – troque `EXPAND` por `SEQUENCE`, test
 
 Boa codificação! 🚀
 
-
 ## O que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -260,8 +255,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [Create Save Excel File Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

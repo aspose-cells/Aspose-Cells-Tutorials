@@ -35,10 +35,6 @@ title: Hogyan konvertáljuk a markdownot Excelbe, és használjuk az EXPAND füg
 url: /hu/net/conversion-and-rendering/how-to-convert-markdown-to-excel-and-use-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk markdownot Excelbe és használjuk az expand függvényt
 
 Ha **markdownot Excelbe kell konvertálni**, ez az útmutató egy teljes, futtatható megoldást mutat be az Aspose.Cells for .NET használatával. Egyidejűleg megmutatja, hogyan **használhatja az expand függvényt Excelben** dinamikus tömbök létrehozásához VBA nélkül. Mindkét feladat gyakori a jelentéskészítő csővezetékek építésekor, amelyek könnyű markdown dokumentációval indulnak és gazdag Excel munkafüzetekkel végződnek.
@@ -240,8 +236,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to use Aspose.Cells ImportFromMarkdown to create Excel from Markdown in C# – step‑by‑step guide](/cells/english/net/conversion-and-rendering/how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
 - [Convert Markdown to Excel – Complete Guide Using Aspose.Cells](/cells/english/java/excel-import-export/convert-markdown-to-excel-complete-guide-using-aspose-cells/)
 - [How to Load Markdown and Convert It to Excel – Step‑by‑Step Guide](/cells/english/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

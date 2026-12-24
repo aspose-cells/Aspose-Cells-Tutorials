@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Aspose.Cells Java implementálása: VBA projektvédelem ellenőrzése
 
 ## Bevezetés
@@ -175,11 +168,3 @@ Cselekedjen most, és próbálja meg megvalósítani ezt a megoldást a projektj
 - **Támogatás:** [Fórumtámogatás](https://forum.aspose.com/c/cells/9)
 
 Indulj el az Aspose.Cells-szel, és hozd ki a legtöbbet az Excel feldolgozásából Java nyelven!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

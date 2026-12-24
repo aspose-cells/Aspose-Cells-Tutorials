@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับเปลี่ยนป้ายชื่อวัตถุ Ole ใน Excel โดยใช้ Aspose.Cells
 
 ตัวอย่างนี้สาธิตวิธีการเข้าถึงและปรับเปลี่ยนป้ายกำกับของอ็อบเจ็กต์ Ole ภายในไฟล์ Excel โดยใช้ไลบรารี Aspose.Cells สำหรับ .NET นักพัฒนาสามารถจัดการอ็อบเจ็กต์ Ole อัปเดตป้ายกำกับ และบันทึกการเปลี่ยนแปลงอย่างมีประสิทธิภาพได้โดยทำตามสไนปเป็ตโค้ดที่ให้มา ความสามารถนี้มีความจำเป็นสำหรับการปรับปรุงไฟล์ Excel แบบไดนามิกในแอปพลิเคชัน
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/access-and-modify-label-of-ole-object" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง
 1. ติดตั้ง Aspose.Cells สำหรับ .NET: ใช้ตัวจัดการแพ็กเกจ NuGet เพื่อติดตั้งไลบรารี Aspose.Cells ในโปรเจ็กต์ของคุณ
    ```
@@ -40,11 +29,3 @@
 หากต้องการซื้อใบอนุญาต ให้ไปที่ [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).  
 สำหรับเอกสารประกอบทั้งหมด กรุณาเยี่ยมชม [เอกสาร Aspose.Cells สำหรับ .NET](https://docs-aspose.com/cells/net/).  
 หากต้องการสำรวจข้อมูลอ้างอิง API แบบเต็ม โปรดดู [เอกสารอ้างอิง API Aspose.Cells สำหรับ .NET](https://reference-aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

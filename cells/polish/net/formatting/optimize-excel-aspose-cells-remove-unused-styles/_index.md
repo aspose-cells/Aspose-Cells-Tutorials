@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zoptymalizuj swoje skoroszyty programu Excel za pomocą Aspose.Cells: Usuń nieużywane style
 
 ## Wstęp
@@ -162,11 +155,3 @@ Odwiedź [oficjalna dokumentacja](https://reference.aspose.com/cells/net/) i zap
 - **Bezpłatna wersja próbna**: [Rozpocznij](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Złóż wniosek tutaj](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Zadaj pytania](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat megjelenítése fül
 
 ## Bevezetés
@@ -101,11 +95,3 @@ Igen, az Aspose.Cells támogatja az Excel fájlok konvertálását különféle 
 
 ### Van ingyenes próbaverzió az Aspose.Cells-hez?
 Igen, letölthet egy [ingyenes próba itt](https://releases.aspose.com/) hogy vásárlás előtt megismerkedjen az Aspose.Cells összes funkciójával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

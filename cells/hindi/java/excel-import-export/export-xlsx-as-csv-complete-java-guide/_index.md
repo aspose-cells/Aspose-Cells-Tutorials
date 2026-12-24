@@ -32,10 +32,6 @@ title: XLSX को CSV के रूप में निर्यात कर�
 url: /hi/java/excel-import-export/export-xlsx-as-csv-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export XLSX as CSV – Complete Java Guide
 
 क्या आप कभी सोचते थे कि **XLSX को CSV के रूप में निर्यात** कैसे किया जाए बिना मैन्युअल कॉपी‑पेस्ट के? आप अकेले नहीं हैं। चाहे आपको डेटा को किसी लेगेसी सिस्टम में फीड करना हो, डेटा‑वेयरहाउस पाइपलाइन में डालना हो, या सिर्फ़ एक गैर‑तकनीकी सहयोगी को साधारण टेक्स्ट फ़ाइल देना हो, Excel को CSV में बदलना कई डेवलपर्स के लिए रोज़मर्रा का काम है।
@@ -251,8 +247,3 @@ java -cp ".:path/to/aspose-cells-24.10.jar" ExcelToCsvDemo
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 新增矩形控制項
 
 在當今快節奏的世界中，在 Excel 中自動執行任務可以節省時間並顯著減少錯誤。新增矩形控制項等互動元素可增強使用者互動和功能。本教學將指導您使用 Aspose.Cells 將矩形控制項整合到您的 .NET 應用程式中。
@@ -149,11 +142,3 @@ A5：確保您已在專案中設定有效的許可證文件以避免限制。
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/cells/9)
 
 透過遵循這份全面的指南，您可以有效地將 Aspose.Cells 的矩形控制功能整合到您的 .NET 應用程式中。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

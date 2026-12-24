@@ -25,10 +25,6 @@ title: Fatura Oluşturmayı Otomatikleştir – C#'ta Dinamik Çalışma Sayfas�
 url: /tr/net/smart-markers-dynamic-data/automate-invoice-generation-dynamic-worksheet-naming-repeati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fatura Oluşturmayı Otomatikleştirme – Dinamik Çalışma Sayfası Adlandırma ve Tekrarlama C#'ta
 
 Hiç **fatura oluşturmayı otomatikleştirme**yi, her sipariş için sayfaları manuel olarak kopyalamadan nasıl yapabileceğinizi merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, her fatura için ayrı bir çalışma sayfasına ihtiyaç duyduğunda ve sayfa adının sipariş numarasını yansıtmasını istediğinde bir engelle karşılaşıyor. Bu öğreticide, SmartMarker’ın `SmartMarkerProcessor`ını kullanarak bu sorunu çözecek ve **çalışma sayfalarını dinamik olarak adlandırma** ile **her kayıt için çalışma sayfasını tekrarlama** konularını göstereceğiz. Sonunda, her faturanın kendi, güzel adlandırılmış sekmesinde bulunduğu bir çalışma kitabı üreten, çalıştırmaya hazır bir C# örneğine sahip olacaksınız.
@@ -277,8 +273,3 @@ SmartMarker’ın çalışma sayfasını tekrarlama özelliği ve akıllı bir a
 Veri çekmekten, şablon oluşturmak, `SmartMarkerOptions` yapılandırmak ve kenar durumlarını ele almaya kadar, artık eksiksiz, çalıştırılabilir bir çözümünüz var. Sonraki adımda satır‑ögesi tabloları eklemeyi, koşullu biçimlendirme uygulamayı veya aynı verileri PDF'ye dışa aktararak tam otomatik bir faturalama hattı oluşturmayı deneyin.
 
 Bir üst seviyeye geçmeye hazır mısınız? “Aspose.Cells ile toplu Excel dışa aktarımı”, “çalışma sayfalarının PDF dönüşümü” veya “C# üzerinden oluşturulan faturaları doğrudan e‑posta ile gönderme” gibi ilgili konuları keşfedin. Sınır yok—iyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

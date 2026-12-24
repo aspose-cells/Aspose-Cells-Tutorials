@@ -63,12 +63,6 @@ url: /cs/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Čtení souboru Excel v Javě – Ovládání manipulace s buňkami sešitu pomocí Aspose.Cells
 
 ## Úvod
@@ -261,17 +255,8 @@ V tomto průvodci jsme pokryli vše, co potřebujete k **čtení souboru Excel v
 **Testováno s:** Aspose.Cells for Java 25.3  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Mistrovství operací sešitu Excel s Aspose.Cells Java: komplexní průvodce pro vývojáře](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-creation/)
 - [Mistrovství Aspose.Cells Java pro správu sešitu Excel: komplexní průvodce](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-manipulation/)
 - [Mistrovství stylování buněk Excel s Aspose.Cells pro Java: komplexní průvodce](/cells/java/formatting/aspose-cells-java-cell-styling-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

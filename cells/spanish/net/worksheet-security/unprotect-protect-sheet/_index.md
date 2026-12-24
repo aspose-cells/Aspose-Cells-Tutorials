@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desproteger hoja de protección usando Aspose.Cells
 
 ## Introducción
@@ -96,12 +90,3 @@ Aspose.Cells no ofrece una función integrada de recuperación de contraseña. S
 Si la contraseña es incorrecta, se genera una excepción que impide el acceso no autorizado. Asegúrese de que la contraseña proporcionada coincida con la utilizada para proteger la hoja.
 ### ¿Aspose.Cells es compatible con diferentes formatos de archivos de Excel?  
 Sí, Aspose.Cells admite varios formatos de Excel, incluidos XLSX, XLS y XLSM, lo que le brinda flexibilidad para trabajar con diferentes tipos de archivos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में महारत हासिल करें: Excel स्वचालन के लिए स्मार्ट मार्कर और फ़ॉर्मूले लागू करें
 
 ## परिचय
@@ -205,11 +198,3 @@ Aspose.Cells के साथ काम करते समय प्रदर�
 - **डाउनलोड करना:** नवीनतम संस्करण प्राप्त करें [एस्पोज रिलीज](https://releases.aspose.com/cells/java/).
 - **खरीदना:** विभिन्न लाइसेंसिंग विकल्पों तक पहुंचें [Aspose खरीद](https://purchase.aspose.com/buy).
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस:** निःशुल्क परीक्षण के साथ आरंभ करें या अस्थायी लाइसेंस प्राप्त करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/cells/java/) और [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

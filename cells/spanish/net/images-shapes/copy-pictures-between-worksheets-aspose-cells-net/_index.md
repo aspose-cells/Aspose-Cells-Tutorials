@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Copiar imágenes entre hojas de cálculo de Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -165,11 +158,3 @@ Exploramos cómo copiar imágenes entre hojas de cálculo de Excel con Aspose.Ce
 - [Descargas de prueba gratuitas](https://releases.aspose.com/cells/net/)
 - [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

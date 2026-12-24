@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Điều chỉnh mức độ nén trong Workbook
 
 ## Giới thiệu
@@ -104,11 +98,3 @@ Aspose.Cells hỗ trợ nhiều mức nén khác nhau, từ Mức 1 (nén thấp
 Có! Bạn có thể dùng thử miễn phí Aspose.Cells [đây](https://releases.aspose.com/).
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?  
 Đối với bất kỳ thắc mắc hoặc hỗ trợ nào, bạn có thể truy cập diễn đàn hỗ trợ Aspose [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

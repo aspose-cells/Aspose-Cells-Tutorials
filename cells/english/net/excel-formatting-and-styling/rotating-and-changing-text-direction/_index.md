@@ -7,12 +7,6 @@ weight: 22
 url: /net/excel-formatting-and-styling/rotating-and-changing-text-direction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotating and Changing Text Direction in Excel
 
 ## Introduction
@@ -127,11 +121,3 @@ Aspose.Cells supports various formats like XLSX, CSV, and PDF.
 Only the Aspose.Cells library needs to be added to your project.
 ### Where can I find more information on Aspose.Cells?  
 You can check the [documentation](https://reference.aspose.com/cells/net/) for comprehensive guides and API references.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

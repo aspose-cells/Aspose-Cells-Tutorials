@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeile im Excel-Arbeitsblatt schützen
 
 ## Einführung
@@ -142,11 +136,3 @@ Absolut! Aspose.Cells kann Arbeitsmappen in verschiedene Formate konvertieren un
 
 ### Wo erhalte ich Support für Aspose.Cells?
 Besuchen Sie die [Aspose-Supportforum](https://forum.aspose.com/c/cells/9) für Unterstützung und Community-Beratung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 自動化：綜合教學課程
 
 ## 介紹
@@ -242,12 +235,3 @@ Aspose.Cells 中的智慧標記允許動態資料插入和分組，從而方便�
 - “使用 Aspose.Cells 實現 Excel 自動化”
 - “Aspose.Cells .NET”
 - “Excel 中的智慧標記處理”
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

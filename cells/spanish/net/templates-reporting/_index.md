@@ -5,12 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Plantillas de Excel y generación de informes
 
 ## Introducción
@@ -84,11 +78,3 @@ Aprenda a crear archivos Excel a partir de una plantilla y generar hojas repetid
 
 ### [Cómo poblar una plantilla de Excel y generar múltiples hojas con Aspose.Cells](./how-to-populate-excel-template-and-generate-multiple-sheets)
 Aprenda a rellenar una plantilla de Excel y crear varias hojas automáticamente usando Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

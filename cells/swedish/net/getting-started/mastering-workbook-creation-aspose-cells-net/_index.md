@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra skapande och styling av arbetsböcker med Aspose.Cells .NET
 
 ## Introduktion
@@ -234,11 +227,3 @@ Redo att ta nästa steg? Försök att implementera dessa lösningar idag!
 - **Ladda ner**Få åtkomst till den senaste versionen från [Aspose-utgåvor](https://releases.aspose.com/cells/net/).
 - **Köp och provlicenser**Utforska köpalternativ och testlicenser på [Aspose-köp](https://purchase.aspose.com/buy) och [Tillfällig licens](https://purchase.aspose.com/temporary-license/) sidor.
 - **Supportforum**Delta i diskussioner eller ställ frågor i [Aspose Support Community](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

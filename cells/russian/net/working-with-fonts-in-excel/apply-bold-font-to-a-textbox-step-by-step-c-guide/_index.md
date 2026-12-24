@@ -24,10 +24,6 @@ title: Применить полужирный шрифт к текстовом�
 url: /ru/net/working-with-fonts-in-excel/apply-bold-font-to-a-textbox-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применение полужирного шрифта к Textbox – Полный C#‑урок
 
 Когда‑то вам нужно было **применить полужирный шрифт** к textbox, но вы не знали, с чего начать? Вы не одиноки. Во многих UI‑фреймворках API выглядит разрозненно, а слово «bold» может скрываться за свойствами `Bold`, `Weight` или даже отдельным перечислением `FontStyle`.  
@@ -233,8 +229,3 @@ namespace BoldFontDemo
 Экспериментируйте, улучшайте и позволяйте вашему UI говорить громче с помощью полужирного текста там, где это действительно нужно. Приятного кодинга!  
 
 ![Скриншот окна с полужирным textbox “Note” – пример применения полужирного шрифта](https://example.com/images/bold-font-textbox.png "пример применения полужирного шрифта")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

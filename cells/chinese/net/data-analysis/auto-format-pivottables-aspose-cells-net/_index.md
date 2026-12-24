@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 在 Excel 中自动格式化数据透视表
 
 ## 介绍
@@ -130,11 +123,3 @@ Aspose.Cells for .NET 功能多样：
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 尝试这些资源来加深您对使用 Aspose.Cells for .NET 以编程方式处理 Excel 文件的理解和能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

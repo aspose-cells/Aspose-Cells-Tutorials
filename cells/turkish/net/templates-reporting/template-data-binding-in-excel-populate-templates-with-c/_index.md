@@ -24,10 +24,6 @@ title: 'Excel''de Şablon Veri Bağlama: Şablonları C# ile Doldurma'
 url: /tr/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Şablon Veri Bağlama – Şablonları C# ile Doldurma
 
 Hiç **template data binding**'i Excel'de sonsuz VBA döngüleri yazmadan nasıl yapabileceğinizi merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, özellikle düzen zaten tasarlandığında, koddan bir Excel raporu doldurmaya çalışırken bir duvara çarpar. İyi haber? Birkaç C# satırıyla bir Excel şablonunu doldurabilir, Excel raporlamasını otomatikleştirebilir ve şablondan saniyeler içinde bir rapor oluşturabilirsiniz.
@@ -252,8 +248,3 @@ Deneyin, hatalar yapın ve ardından düzeltin—çünkü **how to populate spre
 Sorularınız veya zor bir senaryonuz mu var? Aşağıya bir yorum bırakın, iyi kodlamalar!
 
 ![template data binding example in Excel](https://example.com/images/template-data-binding.png "template data binding example in Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Kopiowanie tabeli przestawnej w Excelu – Przewodnik krok po kroku z uż
 url: /pl/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiowanie tabeli przestawnej Excel – samouczek Java
 
 Zastanawiałeś się kiedyś, jak **copy pivot table excel** pliki bez utraty podstawowych połączeń danych? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy próbują przenieść tabelę przestawną z jednego skoroszytu do drugiego, kończąc z statycznym zakresem lub zepsutym odwołaniem.  
@@ -268,8 +264,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automate Excel Pivot Table Styling and Saving with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
 - [Excel Pivot Table Manipulation with Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

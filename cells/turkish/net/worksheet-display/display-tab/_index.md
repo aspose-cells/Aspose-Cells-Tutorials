@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Çalışma Sayfasında Sekmeyi Görüntüle
 
 ## giriiş
@@ -80,11 +74,3 @@ Lisansı doğrudan şu adresten satın alabilirsiniz: [Aspose'un satın alma say
 Hayır, Aspose.Cells Microsoft Excel'den bağımsız olarak çalışmak üzere tasarlanmıştır.
 ### Aspose.Cells için ek desteği nerede bulabilirim?
 Destek alabilir veya soru sorabilirsiniz. [Aspose forumları](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

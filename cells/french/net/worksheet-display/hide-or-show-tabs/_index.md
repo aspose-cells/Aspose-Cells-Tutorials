@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Masquer ou afficher les onglets dans une feuille de calcul à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -129,11 +123,3 @@ Absolument ! Vous pouvez accéder à un [essai gratuit](https://releases.aspose.
 
 ### Comment puis-je obtenir de l’aide si je rencontre des problèmes ?
 Vous pouvez demander de l'aide sur le forum d'assistance dédié trouvé [ici](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

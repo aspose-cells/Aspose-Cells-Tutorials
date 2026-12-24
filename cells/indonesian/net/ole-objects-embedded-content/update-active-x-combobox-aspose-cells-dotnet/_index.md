@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memperbarui Kontrol ActiveX ComboBox Menggunakan Aspose.Cells untuk .NET
 Apakah Anda kesulitan memperbarui kontrol ActiveX dalam file Excel secara terprogram? Panduan langkah demi langkah ini akan menunjukkan kepada Anda cara memperbarui kontrol ComboBox menggunakan Aspose.Cells untuk .NET, memastikan aplikasi Anda dapat menangani data dinamis secara efisien.
 
@@ -172,11 +165,3 @@ A5: Meskipun sangat serbaguna, pastikan versi Anda mendukung semua fitur yang in
 - **Ingyenes próbaverzió**: [Aspose ingyenes kiadás](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedélykérelem**: [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

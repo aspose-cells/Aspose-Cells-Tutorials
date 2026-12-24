@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ordinamento doppio efficiente dei dati in Excel con Aspose.Cells per Java: una guida passo passo
 
 ## Introduzione
@@ -192,12 +185,3 @@ Per approfondire le potenzialità di Aspose.Cells, ti consigliamo di consultare 
 - [Download di prova gratuiti](https://releases.aspose.com/cells/java/)
 - [Informazioni sulla licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

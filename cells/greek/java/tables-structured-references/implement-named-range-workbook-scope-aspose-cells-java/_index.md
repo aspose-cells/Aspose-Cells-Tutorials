@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να υλοποιήσετε μια ονομασμένη περιοχή με πεδίο εφαρμογής βιβλίου εργασίας χρησιμοποιώντας το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -149,11 +142,3 @@ A4: Χρησιμοποιήστε εργαλεία διαχείρισης εξα�
 A5: Βεβαιωθείτε ότι τα ονόματα περιοχών είναι μοναδικά και έγκυρα σε ολόκληρο το βιβλίο εργασίας για να αποφύγετε διενέξεις.
 
 Για περισσότερες πληροφορίες, εξερευνήστε τους διαθέσιμους πόρους στη διεύθυνση [Λήψεις Aspose](https://releases.aspose.com/cells/java/) και εξετάστε το ενδεχόμενο απόκτησης προσωρινής άδειας χρήσης για πρόσβαση σε πλήρεις λειτουργίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

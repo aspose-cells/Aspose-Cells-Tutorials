@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvataggio della cartella di lavoro nel formato di foglio di calcolo Open XML rigoroso in .NET
 
 ## Introduzione
@@ -94,11 +88,3 @@ Puoi consultare la documentazione per guide dettagliate e riferimenti API [Qui](
 Se hai domande o hai bisogno di assistenza, puoi visitare il forum di supporto [Qui](https://forum.aspose.com/c/cells/9).
 ### Posso salvare la cartella di lavoro in formati diversi?
 Assolutamente sì! Aspose.Cells ti permette di salvare la tua cartella di lavoro in vari formati come PDF, CSV e altri, a seconda delle tue esigenze.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

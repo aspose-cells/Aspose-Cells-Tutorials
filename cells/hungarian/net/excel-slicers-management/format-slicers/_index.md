@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátumszeletelők az Aspose.Cells .NET-ben
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Licenc vásárlása lehetséges [itt](https://purchase.aspose.com/buy) vagy szer
 Természetesen! A szeletelők lehetővé teszik a felhasználók számára, hogy interaktívan szűrjék és böngésszék az adatokat az Excel-fájlokban.
 ### Milyen formátumban menthetem el a munkafüzetemet?  
 Az Aspose.Cells különféle formátumokat támogat, például XLSX, XLS és CSV fájlokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

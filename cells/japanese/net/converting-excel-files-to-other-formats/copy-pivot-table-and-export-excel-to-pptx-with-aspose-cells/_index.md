@@ -35,10 +35,6 @@ title: Aspose.Cellsでピボットテーブルをコピーし、ExcelをPPTXに�
 url: /ja/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ピボットテーブルをコピーして Excel を PPTX にエクスポートする方法（Aspose.Cells 使用）
 
 1 つのワークシートから別のワークシートへピボットテーブルをコピーし、その後 Excel ファイルを PowerPoint プレゼンテーションにエクスポートしたい場合、本ガイドで手順を示します。Aspose.Cells を使用すれば、数行の C# コードで編集可能な PPTX を生成し、ブックを PPTX として保存できます。
@@ -187,7 +183,6 @@ Pivot table copied and workbook exported to PPTX successfully.
 
 ---
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックを扱っており、ステップバイステップのコード例と解説が含まれています。これらを活用して、API の追加機能を習得し、独自プロジェクトで代替実装アプローチを検討してください。
@@ -195,8 +190,3 @@ Pivot table copied and workbook exported to PPTX successfully.
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

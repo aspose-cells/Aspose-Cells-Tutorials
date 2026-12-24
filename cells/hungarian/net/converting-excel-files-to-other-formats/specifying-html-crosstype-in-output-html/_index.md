@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML CrossType megadása a kimeneti HTML-ben programozottan .NET-ben
 
 ## Bevezetés
@@ -95,11 +89,3 @@ Az Aspose.Cells programot a Visual Studio NuGet csomagkezelőjén keresztül tel
 Átfogó dokumentációt az Aspose.Cells oldalon talál. [itt](https://reference.aspose.com/cells/net/).
 ### Mit tegyek, ha hibát tapasztalok a HTML fájl mentése közben?  
 Győződjön meg arról, hogy a könyvtár elérési utak helyesek, és hogy rendelkezik írási jogosultságokkal a kimeneti könyvtárhoz. Ha a probléma továbbra is fennáll, tekintse meg az Aspose támogatási fórumát segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

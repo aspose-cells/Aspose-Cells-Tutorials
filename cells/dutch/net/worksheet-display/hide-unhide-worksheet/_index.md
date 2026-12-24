@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkblad verbergen en zichtbaar maken met Aspose.Cells
 
 ## Invoering
@@ -93,11 +87,3 @@ Absoluut! Je kunt C#-logica implementeren om te bepalen of een werkblad verborge
 U kunt eenvoudig de `IsVisible` eigenschap van een werkblad. Als het retourneert `false`, is het werkblad verborgen.
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells-problemen?
 Voor eventuele problemen of vragen kunt u terecht op de [Aspose.Cells Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: Hogyan menthet PDF-et egy Excel munkafüzetből az Aspose.Cells segítsé
 url: /hu/net/conversion-to-pdf/how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el a PDF-et egy Excel munkafüzetből az Aspose.Cells használatával
 
 Ha **hogyan mentse el a PDF-et** egy Excel munkafüzetből, ez az útmutató egy termelésre kész munkafolyamatot mutat be az Aspose.Cells for .NET használatával. Megtanulja, hogyan bővítsen ki egy tartományt dinamikusan, hogyan őrizze meg a Unicode betűtípus‑variációs szelektorokat mentéskor, hogyan importáljon egy Markdown dokumentumot közvetlenül egy munkalapba, és hogyan alkalmazzon Smart Marker logikát feltételes kifejezésekkel.
@@ -277,8 +273,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan mentse el egy Excel fájl konkrét oldalait PDF‑ként az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Excel munkafüzet mentése PDF‑ként egyedi betűtípusokkal az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Hogyan exportáljon PDF‑et Excel‑ből – Teljes útmutató a munkafüzet PDF‑ként mentéséhez](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo hướng dẫn SEO phong phú: Tùy chỉnh màu sắc của sổ làm việc với Aspose.Cells Java
 
 ## Giới thiệu
@@ -226,11 +219,3 @@ Hãy thử áp dụng những tùy chỉnh này vào dự án của bạn và xe
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) 
 
 Hãy bắt đầu hành trình cùng Aspose.Cells ngay hôm nay và thay đổi cách bạn xử lý dữ liệu bảng tính!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

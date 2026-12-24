@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här signerar du digitalt Excel VBA-projekt med Aspose.Cells för .NET: En komplett guide
 
 ## Introduktion
@@ -184,12 +177,3 @@ Redo att implementera den här lösningen? Gå till de officiella resurserna ned
 ## Resurser
 - [Aspose.Cells-dokumentation](https://docs.aspose.com/cells/net/)
 - [Översikt över digitala signaturer](https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.x509certificates.x509certificate2?view=net-7.0)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

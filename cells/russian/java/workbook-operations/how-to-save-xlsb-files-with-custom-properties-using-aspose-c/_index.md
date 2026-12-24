@@ -59,10 +59,6 @@ title: Как сохранить файлы xlsb с пользовательск
 url: /ru/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить файлы xlsb с пользовательскими свойствами, используя Aspose.Cells для Java
 
 Если вам нужно знать **how to save xlsb** при сохранении дополнительных метаданных, этот учебник предоставляет полное, готовое к запуску решение. Вы узнаете, как создать книгу, добавить пользовательское свойство и записать его так, чтобы оно сохранялось при конвертации в XLSB.  
@@ -272,8 +268,3 @@ Workbook saved successfully to output/WorkbookWithCustomProp.xlsb
 - [Как сохранять файлы Excel в различных форматах с помощью Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Как сохранить книгу Excel в Java с использованием Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [Как сохранить XLSB с пользовательским свойством – пошаговое руководство C#](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

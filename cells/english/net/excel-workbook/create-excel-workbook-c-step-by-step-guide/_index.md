@@ -23,10 +23,6 @@ title: Create Excel Workbook C# – Step‑by‑Step Guide
 url: /net/excel-workbook/create-excel-workbook-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook C# – Step‑by‑Step Guide
 
 Ever needed to **create Excel workbook C#** code that writes formulas and saves the file, but weren’t sure where to start? You’re not alone. In this tutorial we’ll walk through a complete, runnable example that shows **how to use expand**, **how to calculate cotangent**, and exactly **how to write formula to cell** using the popular Aspose.Cells library. By the end you’ll have a .xlsx you can open in Excel and see the results instantly.
@@ -215,8 +211,3 @@ Next, you might want to explore:
 * Exporting the workbook to PDF or CSV for reporting pipelines.
 
 Give those ideas a try, experiment with other Excel functions, and let the automation do the heavy lifting. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

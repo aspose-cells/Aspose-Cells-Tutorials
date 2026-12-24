@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopieren Sie Daten innerhalb der Arbeitsmappe mit Aspose.Cells
 
 ## Einführung
@@ -80,11 +74,3 @@ Absolut! Aspose.Cells unterstützt sowohl .NET Framework- als auch .NET Core-Umg
 Der `AddCopy` Bei dieser Methode bleiben der gesamte Inhalt und die Formatierung erhalten, sodass Ihr kopiertes Blatt genauso aussieht wie das Original.
 ### Was ist, wenn ich ein Blatt in eine andere Arbeitsmappe kopieren möchte?
 Sie können die `Copy` Methode mit einem Verweis auf eine andere Arbeitsmappe, wie `sheets.Add().Copy(wb.Worksheets["Sheet1"]);`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

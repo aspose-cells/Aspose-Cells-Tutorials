@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wstawiać obrazy i dodawać linie podpisu w programie Excel za pomocą Aspose.Cells dla .NET
 
 W dzisiejszej erze cyfrowej automatyzacja przepływów pracy nad dokumentami jest kluczowa dla programistów, którzy chcą zwiększyć produktywność. Niezależnie od tego, czy generujesz faktury, raporty czy umowy, osadzanie obrazów i wierszy podpisu w skoroszytach programu Excel może znacznie usprawnić Twoje procesy. Ten samouczek przeprowadzi Cię przez korzystanie z Aspose.Cells dla .NET — potężnej biblioteki — w celu wydajnego wstawiania obrazu do skoroszytu i dodawania wiersza podpisu cyfrowego.
@@ -153,11 +146,3 @@ O: Dostępna jest wersja próbna, ale w celu uzyskania pełnej funkcjonalności 
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, wykonałeś pierwszy krok w kierunku opanowania automatyzacji dokumentów za pomocą Aspose.Cells dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

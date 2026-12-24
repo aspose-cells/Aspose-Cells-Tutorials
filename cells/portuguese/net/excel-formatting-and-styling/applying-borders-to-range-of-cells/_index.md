@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicando Bordas a Intervalos de Células no Excel
 
 ## Introdução
@@ -96,11 +90,3 @@ Você pode encontrar a documentação [aqui](https://reference.aspose.com/cells/
 Aspose.Cells pode trabalhar com vários formatos do Excel, incluindo XLS, XLSX, ODS e muito mais.
 ### Como posso obter suporte para problemas do Aspose.Cells?
 Você pode obter suporte visitando o [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

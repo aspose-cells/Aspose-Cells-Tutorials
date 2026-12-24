@@ -69,10 +69,6 @@ url: /th/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เชี่ยวชาญการปรับแต่งแผนภูมิใน Java ด้วย Aspose.Cells: ปรับเปลี่ยนรูปแบบป้ายข้อมูล
 
 ## บทนำ
@@ -227,8 +223,6 @@ A: วนลูปผ่าน `ws.getCharts()` และใช้ตรรก�
 **ทดสอบด้วย:** Aspose.Cells 25.3 สำหรับ Java  
 **ผู้เขียน:** Aspose  
 
-
-
 ```java
 Workbook wb = new Workbook("YOUR_DATA_DIRECTORY/sampleSetShapeTypeOfDataLabelsOfChart.xlsx");
 ```
@@ -249,11 +243,3 @@ wb.save("YOUR_OUTPUT_DIRECTORY/outputSetShapeTypeOfDataLabelsOfChart.xlsx");
 - [แก้ไขป้ายข้อมูลแผนภูมิ Excel ด้วย Aspose.Cells Java](/cells/java/charts-graphs/modify-excel-chart-data-labels-aspose-cells-java/)
 - [วิธีปรับขนาดป้ายในแผนภูมิ Excel ด้วย Aspose.Cells for Java](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [เพิ่มป้ายให้กับแผนภูมิ Excel ด้วย Aspose Cells for Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

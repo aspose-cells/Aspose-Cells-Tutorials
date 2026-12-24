@@ -49,10 +49,6 @@ title: C#'de Excel'i HTML'ye Dönüştürme – Tam Rehber
 url: /tr/net/exporting-excel-to-html-with-advanced-options/convert-excel-to-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i HTML'e Dönüştürme C# ile – Tam Kılavuz
 
 Hiç .NET uygulamasında **Excel'i HTML'e dönüştürmek** gerekti ama nereden başlayacağını bilemedin mi? Yalnız değilsin—birçok geliştirici, elektronik tablo verilerini ağır istemci‑tarafı kütüphanelerini kullanmadan bir web sayfasında göstermek istediğinde bu engelle karşılaşıyor.  
@@ -248,8 +244,3 @@ Deneyin—giriş dosyasını değiştirin, `HtmlSaveOptions`’ı ayarlayın ve 
 - [Aspose.Cells for .NET&#58; Üst Üste Gelen İçeriği Gizleyerek Excel Dosyalarını HTML'e Dönüştürme](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
 - [Aspose.Cells for .NET&#58; Araç İpuçlarıyla Excel'i HTML'e Dönüştürme – Adım Adım Kılavuz](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Aspose.Cells .NET&#58; HTML'i Excel'e Dönüştürme – Kapsamlı Kılavuz](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

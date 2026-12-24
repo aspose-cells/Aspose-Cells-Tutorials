@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ định dạng bảng Pivot trong .NET bằng cách sử dụng Aspose.Cells
 
 ## Giới thiệu
@@ -161,12 +154,3 @@ Sẵn sàng áp dụng vào thực tế chưa? Hãy thử và xem nó có thể 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bằng cách tận dụng Aspose.Cells, bạn có thể đưa khả năng thao tác Excel của ứng dụng .NET lên một tầm cao mới. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

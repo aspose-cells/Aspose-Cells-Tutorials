@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvoření kontingenčních tabulek v souborech ODS pomocí Aspose.Cells .NET: Podrobný návod
 
 ## Zavedení
@@ -175,12 +168,3 @@ Další kroky? Zkuste integrovat Aspose.Cells s jinými systémy nebo prozkoumat
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Nyní, když máte nástroje a znalosti, začněte vytvářet dynamické pivotní tabulky v souborech ODS s Aspose.Cells pro .NET ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

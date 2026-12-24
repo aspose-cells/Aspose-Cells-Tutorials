@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # De taal van een Excel-bestand opgeven met Aspose.Cells .NET
 In de huidige wereldwijde zakelijke omgeving is het beheren van documenten in meerdere talen cruciaal. Of u nu rapporten opstelt voor internationale stakeholders of zorgt voor naleving van lokale regelgeving, het instellen van de taal van uw Excel-bestanden kan een eenvoudige maar essentiële taak zijn. Deze handleiding begeleidt u bij het moeiteloos specificeren van de taal van een Excel-bestand met Aspose.Cells voor .NET.
 
@@ -141,11 +134,3 @@ Voor meer gedetailleerde informatie en geavanceerde functies kunt u de volgende 
 - **Gratis proefperiode**: [Probeer Aspose.Cells gratis](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

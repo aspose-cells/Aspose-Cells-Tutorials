@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # データ検証ルール
-
 
 ## データ検証ルールを理解する
 データ検証ルールは、Excelシートの作成と管理において重要な要素です。Aspose.Cells for Javaを使えば、Excelスキルを向上させ、データの正確性を簡単に確保できます。このチュートリアルシリーズでは、データ検証ルールの世界を深く掘り下げ、プロセスの各ステップを丁寧に解説します。
@@ -44,11 +37,3 @@ Aspose.Cells for Javaを使用してExcelのデータ検証を学習します。
 Aspose.Cells for Javaを使用して条件付きデータ検証を実装する方法を学びます。Excelスプレッドシートで正確なデータ処理を実現するための、ソースコード付きのステップバイステップガイドです。
 ### [データ検証の入力メッセージ](./input-message-in-data-validation/)
 Aspose.Cells for Javaを使用してExcelのデータ検証を強化する方法を学びましょう。データ精度とユーザーガイダンスを向上させるためのコード例を交えたステップバイステップガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

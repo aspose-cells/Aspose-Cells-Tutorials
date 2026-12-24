@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้การจัดการข้อมูลใน Excel อย่างเชี่ยวชาญด้วย Aspose.Cells Java
 
 ## การแนะนำ
@@ -211,12 +204,3 @@ Aspose.Cells สำหรับ Java สามารถนำไปใช้ใ�
 - **การจัดซื้อและการออกใบอนุญาต**:สำรวจตัวเลือกการซื้อและรับใบอนุญาตชั่วคราวบน [หน้าการซื้อของ Aspose](https://purchase-aspose.com/buy).
 
 ทดลองกับสิ่งที่คุณได้เรียนรู้ในวันนี้ และอย่าลังเลที่จะติดต่อ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) หากมีคำถามหรือต้องการความช่วยเหลือ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

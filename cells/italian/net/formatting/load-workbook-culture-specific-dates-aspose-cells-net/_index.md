@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Caricare cartelle di lavoro Excel con date specifiche della cultura utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -184,11 +177,3 @@ I prossimi passi prevedono l'esplorazione di ulteriori funzionalità di Aspose.C
 
 5. **Dove posso trovare altre risorse su Aspose.Cells?**
    - Visita il [documentazione ufficiale](https://reference.aspose.com/cells/net/) per guide complete e riferimenti API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

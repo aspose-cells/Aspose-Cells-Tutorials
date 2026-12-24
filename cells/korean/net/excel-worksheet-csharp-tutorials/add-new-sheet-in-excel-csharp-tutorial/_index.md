@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel C# 튜토리얼에 새 시트 추가
 
 ## 소개
@@ -134,11 +128,3 @@ Aspose.Cells for .NET은 Microsoft Excel을 설치하지 않고도 Excel 파일�
 
 ### 더 많은 정보와 지원은 어디에서 찾을 수 있나요?  
 당신은 탐험할 수 있습니다 [선적 서류 비치](https://reference.aspose.com/cells/net/) 자세한 가이드를 보려면 커뮤니티 지원에 참여하세요. [법정](https://forum.aspose.com/c/cells/9). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

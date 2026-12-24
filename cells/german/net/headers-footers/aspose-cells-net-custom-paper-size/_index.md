@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So legen Sie in Aspose.Cells .NET eine benutzerdefinierte Papiergröße für die PDF-Wiedergabe fest
 ## Einführung
 Haben Sie Probleme mit den Standardpapiergrößen beim Rendern von Arbeitsblättern in PDFs mithilfe von .NET-Bibliotheken? Mit Aspose.Cells für .NET können Sie die Papiergrößen an spezifische Geschäfts- oder Druckanforderungen anpassen. Dieses Tutorial führt Sie durch die Festlegung einer benutzerdefinierten Papiergröße für die Arbeitsblattdarstellung.
@@ -144,11 +137,3 @@ Bereit, es selbst auszuprobieren? Beginnen Sie noch heute mit der Implementierun
 - **Temporäre Lizenz**: [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 Übernehmen Sie mit Aspose.Cells die Kontrolle über Ihr Dokument-Rendering und beginnen Sie noch heute mit der Optimierung Ihres Workflows!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Excel'i HTML'ye Nasıl Dışa Aktarılır – Tam Programlama Rehberi
 url: /tr/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i HTML'ye Dışa Aktarma – Tam Programlama Rehberi
 
 Hiç **Excel'i nasıl dışa aktaracağınızı** doğrudan web‑hazır bir formata, düzen bozulmalarını kaybetmeden merak ettiniz mi? Tek değilsiniz—geliştiriciler sürekli olarak Excel yüklü olmayan kullanıcılarla elektronik tabloları paylaşmak zorunda kalıyor. İyi haber şu ki, birkaç satır kodla **elektronik tabloyu HTML'ye dönüştürerek**, donmuş bölmeleri koruyarak, tarayıcıların sevdiği temiz bir HTML dosyası elde edebilirsiniz.
@@ -264,7 +260,6 @@ Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın veya daha 
 
 ![Excel'i HTML'ye dışa aktarma örneği](/images/export-excel-html.png "Excel'i HTML'ye dışa aktarma – oluşturulan HTML dosyasının ön izlemesi")
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
@@ -272,8 +267,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın 
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

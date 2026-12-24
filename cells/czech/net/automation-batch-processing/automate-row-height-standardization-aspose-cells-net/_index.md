@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nastavit výšku všech řádků v listu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -157,12 +150,3 @@ A5: Je navržen pro efektivní správu velkých datových sad pomocí optimalizo
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Prozkoumejte tyto zdroje, abyste se hlouběji ponořili do Aspose.Cells a vylepšili své možnosti správy souborů v Excelu.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

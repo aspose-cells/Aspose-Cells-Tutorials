@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementieren Sie die lokale Zellformel ähnlich wie die lokale Bereichsformel
 
 ## Einführung
@@ -89,12 +83,3 @@ Ja, Sie können die Funktionsnamen zurücksetzen, indem Sie entweder die benutze
 Nein, die `GlobalizationSettings` Die Klasse ist dafür konzipiert, das Verhalten integrierter Excel-Funktionen zu überschreiben, nicht aber, benutzerdefinierte Funktionen zu erstellen. Wenn Sie benutzerdefinierte Funktionen erstellen müssen, können Sie die `UserDefinedFunction` Klasse in Aspose.Cells.
 ### Ist diese Funktion in allen Versionen von Aspose.Cells für .NET verfügbar?
 Ja, die `GlobalizationSettings` Klasse und die Möglichkeit, Funktionsnamen anzupassen, sind in allen Versionen von Aspose.Cells für .NET verfügbar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Hogyan hozzunk létre több munkalapot egy Excel-fájlban C#-val
 url: /hu/net/worksheet-management/how-to-create-multiple-sheets-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre több munkalapot egy Excel-fájlban C#‑al
 
 Ha **több munkalapot** szeretnél létrehozni egy Excel-munkafüzetben C#‑ból, ez a tutorial egy azonnal futtatható megoldást nyújt. A útmutató végére egy programod lesz, amely létrehozza a fő munkalapot, részletes munkalapokat smart marker‑ekkel, és elmenti az eredményt **XLSX** fájlként – miközben biztonságosan kezeli a **duplikált munkalapneveket**.
@@ -249,8 +245,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Create excel workbook and save it to file in C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

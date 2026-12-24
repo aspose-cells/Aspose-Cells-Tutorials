@@ -38,10 +38,6 @@ title: Comment supprimer le filtre automatique d’un tableau et gérer les tâc
 url: /fr/net/advanced-features/how-to-remove-autofilter-from-table-and-handle-advanced-work/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment supprimer le filtre automatique d’un tableau et gérer des tâches avancées de classeur en C#
 
 Si vous devez **supprimer le filtre automatique d’un tableau** dans un fichier Excel, ce guide montre les étapes exactes à l’aide d’Aspose.Cells pour .NET. Vous verrez également comment **copier une plage vers un classeur**, **exporter des graphiques vers PowerPoint**, et **enregistrer le classeur au format pptx** tout en conservant les formes éditables. Le code complet, exécutable, est inclus afin que vous puissiez le placer directement dans votre projet et voir les résultats immédiatement.
@@ -245,8 +241,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to remove autofilter from table in Excel using Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
 - [How to copy range from Excel and export it to PowerPoint using Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
 - [How to Save PPTX from Excel – Complete Guide to Export Excel Sheet PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

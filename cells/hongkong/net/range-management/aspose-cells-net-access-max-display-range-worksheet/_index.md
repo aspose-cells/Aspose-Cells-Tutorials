@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 存取 Excel 中的最大顯示範圍
 
 ## 介紹
@@ -175,12 +168,3 @@ A5：使用 Aspose.Cells 的廣泛 API 根據整合任務的需要匯出、匯�
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即開始探索 Aspose.Cells for .NET 的可能性，並將您的 Excel 自動化提升到新的水平！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

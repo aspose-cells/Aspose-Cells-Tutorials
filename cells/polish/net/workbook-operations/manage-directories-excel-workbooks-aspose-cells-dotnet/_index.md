@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie zarządzania katalogiem .NET i skoroszytem programu Excel za pomocą Aspose.Cells
 
 Zarządzanie katalogami i tworzenie złożonych skoroszytów programu Excel to typowe zadania w rozwoju oprogramowania, zwłaszcza w przypadku aplikacji o dużej ilości danych. Ten samouczek przeprowadzi Cię przez proces sprawdzania istnienia katalogów, tworzenia katalogów, jeśli to konieczne, i zarządzania skoroszytami programu Excel przy użyciu Aspose.Cells dla .NET.
@@ -202,11 +195,3 @@ W celu dalszych eksploracji:
 - [Forum wsparcia społeczności](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij już dziś podróż w kierunku zarządzania katalogiem głównym i skoroszytem programu Excel dzięki Aspose.Cells dla platformy .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

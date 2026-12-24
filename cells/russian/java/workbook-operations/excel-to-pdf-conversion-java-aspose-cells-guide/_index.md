@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективное преобразование Excel в PDF в Java с использованием Aspose.Cells
 
 ## Введение
@@ -136,11 +129,3 @@ A5: Проверьте пути к файлам, убедитесь, что у �
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Теперь, когда у вас есть инструменты и знания, начните эффективно конвертировать файлы Excel в PDF с помощью Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

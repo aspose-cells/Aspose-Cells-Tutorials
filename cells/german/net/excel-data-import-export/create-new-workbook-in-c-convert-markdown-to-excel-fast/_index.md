@@ -49,10 +49,6 @@ title: Neues Arbeitsbuch in C# erstellen – Markdown schnell in Excel konvertie
 url: /de/net/excel-data-import-export/create-new-workbook-in-c-convert-markdown-to-excel-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstelle neue Arbeitsmappe in C# – Markdown schnell nach Excel konvertieren
 
 Haben Sie sich jemals gefragt, wie man **create new workbook** aus einer Markdown‑Quelle erstellt, ohne sich die Haare zu raufen? Sie sind nicht allein. Eine einfache `.md`‑Datei in ein vollwertiges Excel‑Blatt zu verwandeln, ist ein überraschend häufiger Bedarf – denken Sie an wöchentliche Berichte, datenbasierte Newsletter oder sogar einen schnellen Budget‑Tracker.  
@@ -293,15 +289,8 @@ class MarkdownToExcel
 
 **Erwartete Ausgabe** (Konsole):
 
-
-
 ## Verwandte Tutorials
 
 - [Wie man Excel‑Arbeitsmappen mit Aspose.Cells .NET erstellt und konfiguriert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Excel nach Markdown konvertieren mit Aspose.Cells .NET: Ein umfassender Leitfaden](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
 - [Wie man Arrays mit Aspose.Cells für .NET in Excel importiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

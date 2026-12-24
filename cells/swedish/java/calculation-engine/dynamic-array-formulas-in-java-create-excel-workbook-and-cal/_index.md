@@ -32,10 +32,6 @@ title: 'Dynamiska matrisformler i Java: Skapa en Excel‑arbetsbok och beräkna 
 url: /sv/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamiska arrayformler i Java: Skapa Excel‑arbetsbok och beräkna alla formler
 
 Har du någonsin undrat hur **dynamiska arrayformler** fungerar när du automatiserar Excel från Java? Du är inte ensam – många utvecklare fastnar när de måste föra in avancerade formler som `EXPAND` eller `REDUCE` i en arbetsbok utan att öppna Excel.  
@@ -232,8 +228,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [Skapa en Excel‑arbetsbok med Aspose.Cells i Java: En steg‑för‑steg‑guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Beräkna Excel‑formler i Java: Optimera med Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Mästra Excel‑arrayformler med Aspose.Cells Java: Strömlinjeforma beräkningar och formatering](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

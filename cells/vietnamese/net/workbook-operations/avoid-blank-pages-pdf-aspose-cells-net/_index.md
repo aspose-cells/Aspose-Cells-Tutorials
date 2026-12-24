@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tránh trang trống trong đầu ra PDF với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -165,11 +158,3 @@ Có, Aspose.Cells có thể được tích hợp với nhiều hệ thống khá
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy thử triển khai giải pháp ngay hôm nay và xem Aspose.Cells có thể nâng cao khả năng xử lý tài liệu của bạn như thế nào!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

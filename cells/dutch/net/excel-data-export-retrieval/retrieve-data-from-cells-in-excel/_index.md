@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegevens ophalen uit cellen in Excel
 
 ## Invoering
@@ -46,7 +40,6 @@ Nu je deze naamruimten hebt geïmporteerd, ben je klaar om te beginnen met coder
 
 De eerste stap is het definiëren van het pad naar de documentenmap waar uw Excel-bestand zich bevindt. Dit is cruciaal omdat het de applicatie vertelt waar het bestand staat waarmee u wilt werken.
 
-
 ```csharp
 // Het pad naar de documentenmap.
 string dataDir = "Your Document Directory";
@@ -57,7 +50,6 @@ Vervangen `"Your Document Directory"` met het werkelijke pad waar je `book1.xls`
 ## Stap 2: Open de bestaande werkmap
 
 Nu u de documentenmap hebt ingesteld, opent u de werkmap (Excel-bestand) waarmee u wilt werken.
-
 
 ```csharp
 // Een bestaande werkmap openen
@@ -70,7 +62,6 @@ Hier creëren we een `Workbook` object door het volledige pad van het Excel-best
 
 Nadat u de werkmap hebt geopend, wilt u het specifieke werkblad openen waaruit u gegevens wilt ophalen. In dit geval openen we het eerste werkblad.
 
-
 ```csharp
 // Toegang tot het eerste werkblad
 Worksheet worksheet = workbook.Worksheets[0];
@@ -81,7 +72,6 @@ De `Worksheets` Met de index kunt u verschillende werkbladen in de werkmap opene
 ## Stap 4: Loop door cellen
 
 Nu je het werkblad hebt, is het tijd om elke cel te doorlopen om de gegevens op te halen. Dit is waar de magie gebeurt!
-
 
 ```csharp
 foreach (Cell cell1 in worksheet.Cells)
@@ -161,11 +151,3 @@ U kunt ondersteuning krijgen door de [Aspose-forum](https://forum.aspose.com/c/c
 
 ### Is er een tijdelijke licentie beschikbaar?  
 Ja, Aspose biedt een tijdelijke licentie aan voor evaluatiedoeleinden. Meer informatie vindt u hier. [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

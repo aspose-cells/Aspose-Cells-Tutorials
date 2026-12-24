@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tegelafbeelding als textuur in vorm in Excel
 
 ## Invoering
@@ -92,11 +86,3 @@ Absoluut! U kunt de stappen herhalen om verschillende texturen toe te passen op 
 Voor hulp kunt u terecht op het ondersteuningsforum van Aspose. Wij helpen u graag bij het oplossen van eventuele problemen of vragen.
 ### Waar kan ik een licentie voor Aspose.Cells kopen?
 U kunt een licentie rechtstreeks bij de [Aspose-aankooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

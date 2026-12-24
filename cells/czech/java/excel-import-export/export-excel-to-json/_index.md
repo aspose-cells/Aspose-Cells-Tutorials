@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excelu do JSONu
-
 
 V tomto tutoriálu vás provedeme procesem exportu dat z Excelu do formátu JSON pomocí knihovny Aspose.Cells pro Javu. Tato podrobná příručka vám poskytne příklady zdrojového kódu, které vám pomohou snadno převést soubory Excelu do formátu JSON.
 
@@ -78,11 +71,3 @@ Gratulujeme! Úspěšně jste exportovali data z Excelu do formátu JSON pomocí
    Ano, zkušební verzi Aspose.Cells pro Javu si můžete stáhnout z jejich webových stránek a vyzkoušet si její funkce.
 
 Neváhejte prozkoumat další možnosti s Aspose.Cells pro Javu, které vám pomohou vylepšit vaše schopnosti zpracování dat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

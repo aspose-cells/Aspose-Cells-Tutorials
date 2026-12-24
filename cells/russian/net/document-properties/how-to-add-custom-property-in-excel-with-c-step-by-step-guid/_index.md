@@ -25,10 +25,6 @@ title: Как добавить пользовательское свойство
 url: /ru/net/document-properties/how-to-add-custom-property-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить пользовательское свойство в Excel с помощью C# – Пошаговое руководство
 
 Когда‑нибудь задумывались **how to add custom property** в файле Excel с использованием C#? В этом руководстве мы пройдем процесс загрузки рабочей книги Excel, доступа к пользовательским свойствам и вывода результата в консоль. Это довольно распространенный сценарий, когда нужно пометить лист метаданными, например «Department» или «Budget», не изменяя видимые данные.
@@ -228,8 +224,3 @@ worksheet.CustomProperties.Remove("Department");
 Далее вы можете исследовать **access custom properties c#** на уровне рабочей книги или поэкспериментировать с более сложными типами данных, такими как даты и логические значения. Если вам интересна автоматизация генерации отчетов, ознакомьтесь с нашим руководством по **write console output c#** для логирования больших наборов данных, либо погрузитесь в серию **load excel workbook c#** для продвинутой работы с листами.
 
 Не стесняйтесь менять имена свойств, добавлять свои метаданные и интегрировать этот шаблон в более крупные конвейеры обработки данных. Приятного кодинга, и пусть ваши таблицы будут богато аннотированы!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

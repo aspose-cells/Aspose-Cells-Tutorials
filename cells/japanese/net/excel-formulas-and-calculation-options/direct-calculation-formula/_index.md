@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelでプログラム的に直接計算する式
 
 ## 導入
@@ -93,11 +87,3 @@ Aspose.Cells for .NET は、Excel ファイルをプログラムで管理する�
 包括的なドキュメントが見つかります [ここ](https://reference。aspose.com/cells/net/).
 ### Aspose.Cells のサポートを受けるにはどうすればよいですか?
 サポートが必要な場合は、お気軽にお問い合わせください。 [サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

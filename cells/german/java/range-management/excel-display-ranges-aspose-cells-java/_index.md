@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen von Excel-Anzeigebereichen in Java mit Aspose.Cells
 
 ## Einführung
@@ -198,11 +191,3 @@ Um die Erkundung weiter voranzutreiben, können Sie sich mit den erweiterten Fun
 
 **F4: Was passiert, wenn mein Datensatz zu groß für den JVM-Speicher ist?**
 - Erwägen Sie den Einsatz von Techniken wie Datenstreaming oder die Optimierung Ihres Codes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

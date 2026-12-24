@@ -62,10 +62,6 @@ title: 如何使用 Aspose 在 Word 中加入圖表 – 嵌入 Excel 圖表
 url: /zh-hant/net/chart-rendering-and-conversion/how-to-add-chart-to-word-with-aspose-embed-excel-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose 在 Word 中加入圖表 – 嵌入 Excel 圖表
 
 如果您需要快速 **add chart to Word**，本教學提供完整、可直接執行的解決方案。您將會看到如何將 Excel 圖表嵌入 Word 檔案、將圖表從 Excel 匯出至 Word，最後僅用幾行 C# 即可 **save chart Word document**。
@@ -267,8 +263,3 @@ class AddChartToWord
 - [如何從 Excel 儲存 DOCX – 匯出圖表至 Word 完整指南](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
 - [使用 Aspose.Cells .NET 建立含圓餅圖的 Excel 活頁簿 – 完整指南](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [使用 Aspose.Cells .NET 建立氣泡圖 – 步驟說明指南](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

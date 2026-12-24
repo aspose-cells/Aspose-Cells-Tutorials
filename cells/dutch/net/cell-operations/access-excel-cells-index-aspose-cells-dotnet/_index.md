@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Toegang tot Excel-cellen via index met Aspose.Cells voor .NET
 
 Welkom bij deze uitgebreide handleiding over het benaderen van Excel-cellen via hun rij- en kolomindexen met Aspose.Cells voor .NET. Als u programmatisch gegevens uit Excel-bestanden wilt manipuleren of extraheren, biedt deze tutorial u de benodigde tools en technieken.
@@ -131,11 +124,3 @@ A: Overweeg om de streamingfuncties van Aspose.Cells te gebruiken om gegevens in
 - **Ondersteuningsforum:** Voor vragen kunt u terecht op de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9).
 
 Begin vandaag nog met Aspose.Cells voor .NET en verander de manier waarop u Excel-bestanden in uw toepassingen verwerkt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

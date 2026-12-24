@@ -55,10 +55,6 @@ title: Vkládání fontů do HTML – Kompletní průvodce pro vývojáře .NET
 url: /cs/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-for-net-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # vkládání fontů do html – Kompletní průvodce pro .NET vývojáře
 
 Už jste se někdy zamýšleli, jak **embed fonts in html** tak, aby vaše webové stránky vypadaly přesně jako originální dokument Word? Nejste v tom sami. Když potřebujete **convert docx to html** pro klientský portál nebo e‑learning platformu, chybějící fonty jsou tichými zabijáky věrnosti designu.  
@@ -236,8 +232,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Efektivní převod Excelu do HTML pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
 - [Převod Excelu do HTML s vylepšenou prezentací pomocí Aspose.Cells v .NET](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
 - [Převod Excelu do HTML pomocí Aspose.Cells Java: krok za krokem průvodce](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

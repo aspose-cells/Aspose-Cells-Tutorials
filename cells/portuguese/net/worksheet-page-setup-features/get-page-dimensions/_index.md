@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter dimensões da página da planilha
 
 ## Introdução
@@ -85,11 +79,3 @@ O tamanho de papel padrão normalmente é A4. No entanto, isso pode depender das
 Embora o Aspose.Cells não ofereça uma visualização gráfica, você pode configurar layouts programaticamente e usar visualizações de impressão no Excel.
 ### Como instalo o Aspose.Cells para .NET?  
 Você pode instalar o Aspose.Cells usando o Gerenciador de Pacotes NuGet no Visual Studio ou baixar a DLL do [Página de download do Aspose.Cells](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

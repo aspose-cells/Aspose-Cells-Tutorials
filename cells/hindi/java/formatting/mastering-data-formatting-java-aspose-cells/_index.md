@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ जावा में डेटा फ़ॉर्मेटिंग में महारत हासिल करें
 
 जावा के लिए Aspose.Cells की शक्ति का दोहन करने में आपकी मदद करने के लिए डिज़ाइन की गई एक व्यापक मार्गदर्शिका में आपका स्वागत है, जो डेटा फ़ॉर्मेटिंग क्षमताओं पर ध्यान केंद्रित करती है। चाहे आप वित्तीय रिपोर्ट तैयार कर रहे हों, चालान बना रहे हों या डेटासेट का विश्लेषण कर रहे हों, इन तकनीकों में महारत हासिल करने से आपका वर्कफ़्लो सुव्यवस्थित होगा और उत्पादकता बढ़ेगी।
@@ -211,11 +204,3 @@ Aspose.Cells के साथ, आप जावा में Excel डेटा 
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 आज ही Aspose.Cells for Java के साथ एक्सेल में महारत हासिल करने की अपनी यात्रा शुरू करें और डेटा प्रबंधन के तरीके में क्रांतिकारी बदलाव लाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

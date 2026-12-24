@@ -34,10 +34,6 @@ title: Aspose를 사용하여 Java 워크북에서 명명된 범위를 만들고
 url: /ko/java/tables-structured-references/how-to-create-named-range-aspose-and-manage-tables-in-a-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java 워크북에서 named range aspose 생성 및 테이블 관리 방법
 
 If you need to **create named range aspose** while working with Excel files in Java, this tutorial shows you a ready‑to‑run solution. You’ll see how to add a table, give the table a display name, define a separate named range, handle a naming conflict, and finally **save workbook xlsx**. By the end, you’ll have a functional **aspose workbook example** that you can copy into your project.
@@ -274,8 +270,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 
   **Aspose.Cells for Java를 사용해 Excel 워크북을 SVG로 생성 및 저장하는 방법**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

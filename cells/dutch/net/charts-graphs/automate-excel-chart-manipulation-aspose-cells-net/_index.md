@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiseer Excel-grafiekmanipulatie met Aspose.Cells .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -173,12 +166,3 @@ Voor verdere verkenning van de mogelijkheden van Aspose.Cells:
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Duik in deze bronnen om je begrip te verdiepen en je toepassingen met Aspose.Cells te verbeteren. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

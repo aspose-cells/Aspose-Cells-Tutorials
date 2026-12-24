@@ -24,10 +24,6 @@ title: Jak wczytać Markdown i przekonwertować go na Excel – Przewodnik krok 
 url: /pl/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wczytać Markdown i przekonwertować go na Excel – przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś **jak wczytać markdown** i od razu uzyskać plik Excel? Nie jesteś sam. Wielu programistów napotyka problem, gdy muszą zamienić dokumentację, raporty lub nawet proste notatki zapisane w Markdown na arkusz kalkulacyjny, którym mogą posługiwać się użytkownicy biznesowi.  
@@ -240,8 +236,3 @@ Co dalej? Spróbuj rozbudować skrypt, aby:
 Śmiało eksperymentuj, dziel się wynikami lub zadawaj pytania w komentarzach. Szczęśliwego kodowania i ciesz się przekształcaniem markdown w potężne arkusze kalkulacyjne!  
 
 ![Diagram showing how a markdown file flows through MarkdownLoadOptions into a Workbook and finally an Excel file – illustrating how to load markdown and convert it to Excel]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

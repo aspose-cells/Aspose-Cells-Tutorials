@@ -24,10 +24,6 @@ title: PDF'ye Yazı Tipi Gömme – Çalışma Kitabını C#'ta PDF Olarak Kayde
 url: /tr/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF'de Yazı Tiplerini Gömme – Çalışma Kitabını C#'ta PDF Olarak Kaydetme
 
 Excel elektronik tablosunu PDF olarak dışa aktarırken **yazı tiplerini nasıl gömeceğinizi** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, çalışma kitabını PDF olarak kaydettikten sonra korkunç “yazı tipi eksik” uyarısı alıyor ve son dosyanın başka bir makinede yanlış göründüğünü fark ediyor.  
@@ -221,8 +217,3 @@ Bunu `Program.cs` olarak kaydedin, projeyi derleyin ve çalıştırın. PDF, `ou
 **yazı tiplerini gömme** ve **çalışma kitabını pdf olarak kaydetme** işlemini Aspose.Cells kullanarak nasıl yapacağınızı, her kod satırını adım adım inceledik ve güvenilir bir **convert excel to pdf** iş akışı için gömmenin neden önemli olduğunu açıkladık. Artık **export spreadsheet to pdf** nasıl yapılır, gömme nasıl doğrulanır ve özel yazı tipleri ya da büyük çalışma kitapları gibi tipik kenar durumları nasıl yönetilir biliyorsunuz.  
 
 Sonraki adımda başlık/altbilgi eklemeyi, PDF'i parola ile korumayı ya da birden fazla çalışma kitabını tek çalıştırmada toplu işlemeyi keşfedebilirsiniz. Each
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

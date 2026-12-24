@@ -49,10 +49,6 @@ title: Δημιουργία νέου βιβλίου εργασίας σε C# –
 url: /el/net/excel-data-import-export/create-new-workbook-in-c-convert-markdown-to-excel-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία νέου βιβλίου εργασίας σε C# – Γρήγορη μετατροπή Markdown σε Excel
 
 Έχετε αναρωτηθεί ποτέ πώς να **create new workbook** από μια πηγή Markdown χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε ο μόνος. Η μετατροπή ενός απλού αρχείου `.md` σε ένα πλήρες φύλλο Excel είναι μια εκπληκτικά συχνή ανάγκη—σκεφτείτε εβδομαδιαίες αναφορές, ενημερωτικά δελτία βασισμένα σε δεδομένα ή ακόμη και έναν γρήγορο παρακολουθητή προϋπολογισμού.  
@@ -284,15 +280,8 @@ class MarkdownToExcel
 
 **Αναμενόμενη έξοδος** (console):
 
-
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να δημιουργήσετε και να διαμορφώσετε βιβλία εργασίας Excel με Aspose.Cells .NET: Οδηγός βήμα‑βήμα](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Μετατροπή Excel σε Markdown με Aspose.Cells .NET: Αναλυτικός Οδηγός](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
 - [Πώς να εισάγετε πίνακες (arrays) στο Excel χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός βήμα‑βήμα](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

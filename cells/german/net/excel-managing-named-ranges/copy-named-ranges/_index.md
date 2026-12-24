@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Benannte Bereiche in Excel kopieren
 
 ## Einführung
@@ -121,11 +115,3 @@ Aspose.Cells bietet verschiedene Versionen für verschiedene Sprachen, darunter 
 Besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) um Hilfe zu erhalten oder Fragen zu stellen.
 ### Wo finde ich die Dokumentation?
 Der [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) bietet umfassende Informationen zu allen verfügbaren Klassen und Methoden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

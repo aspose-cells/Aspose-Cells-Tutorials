@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial Aspose.Cells .NET: come creare e modificare cartelle di lavoro di Excel
 
 ## Introduzione
@@ -175,11 +168,3 @@ Padroneggiando le funzionalità e le tecniche descritte in questa guida, potrete
 - [Opzioni di prova gratuita e licenza temporanea](https://releases.aspose.com/cells/net/)
 
 Con questa guida, sarai sulla buona strada per padroneggiare la manipolazione dei file Excel con Aspose.Cells per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

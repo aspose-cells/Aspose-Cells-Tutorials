@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉ định Phông chữ Viễn Đông và La tinh trong Excel
 
 ## Giới thiệu
@@ -107,11 +101,3 @@ Có, Aspose cung cấp bản dùng thử miễn phí. Bạn có thể [tải xu�
 Bạn có thể yêu cầu hỗ trợ và tìm các nguồn tài nguyên có giá trị trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
 ### Tôi có thể mua Aspose.Cells ở đâu?
 Bạn có thể mua Aspose.Cells trực tiếp từ [Trang web Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

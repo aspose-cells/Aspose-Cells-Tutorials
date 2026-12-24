@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wypełnianie programu Excel zagnieżdżonymi danymi przy użyciu Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -234,11 +227,3 @@ public class ProcessWorkbook {
 Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie zarządzać i wypełniać skoroszyty programu Excel zagnieżdżonymi danymi przy użyciu Aspose.Cells for Java. To podejście nie tylko upraszcza obsługę złożonych zestawów danych, ale także zwiększa elastyczność procesów zarządzania danymi.
 
 Jeśli chcesz dowiedzieć się więcej, rozważ zapoznanie się z bardziej zaawansowanymi funkcjami Aspose.Cells lub eksperymentowanie z różnymi typami struktur danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

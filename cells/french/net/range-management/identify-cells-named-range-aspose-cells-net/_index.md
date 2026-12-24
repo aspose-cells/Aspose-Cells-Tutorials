@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment identifier les cellules d'une plage nommée avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -173,12 +166,3 @@ Envisagez d'explorer davantage de fonctionnalités d'Aspose.Cells, telles que la
 - **Forum d'assistance :** [Communauté de soutien Aspose](https://forum.aspose.com/c/cells/9)
 
 Grâce à ce guide, vous serez parfaitement équipé pour exploiter la puissance d'Aspose.Cells dans vos applications .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

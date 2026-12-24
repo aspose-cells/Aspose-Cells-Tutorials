@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで名前付き範囲を管理する
 
 ## 導入
@@ -32,11 +26,3 @@ Excelで作業する際、名前付き範囲を管理すると、作業効率が
 Aspose.Cells for .NET を使って Excel の名前付き範囲をコピーする方法を、詳細なステップバイステップガイドで学びましょう。初心者の方にも最適です。
 ### [Excelで名前付き範囲を削除する](./remove-named-range/)
 Aspose.Cells for .NET を使用して Excel の名前付き範囲を削除する方法を、詳細な手順とともに学習します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

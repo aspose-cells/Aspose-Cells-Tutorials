@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel टेबल्स में स्लाइसर कैसे जोड़ें
 ## परिचय
 स्लाइसर का उपयोग करके गतिशील डेटा फ़िल्टर जोड़कर अपनी एक्सेल रिपोर्ट को बेहतर बनाएँ। यह व्यापक गाइड आपको दिखाएगा कि प्रोग्रामेटिक रूप से एक्सेल टेबल में स्लाइसर कैसे जोड़ें **.NET के लिए Aspose.Cells**, स्थिर शीट्स को इंटरैक्टिव डैशबोर्ड में बदलना।
@@ -140,11 +133,3 @@ Aspose.Cells को अन्य प्रणालियों के साथ
 - [मुफ्त परीक्षण](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Cells समर्थन फ़ोरम](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

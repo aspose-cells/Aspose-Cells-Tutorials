@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αλλάξτε το σύστημα ημερομηνιών του Excel σε 1904 χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -152,12 +145,3 @@ A5. Απολύτως! Προσφέρει δυνατότητες για δημι�
 - **Δωρεάν δοκιμή**: [Ξεκινήστε με τις δωρεάν δοκιμές](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

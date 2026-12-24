@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でプログラム的にピボットテーブルをカスタム並べ替えする
 
 ## 導入
@@ -136,11 +130,3 @@ Visual StudioのNuGet経由でインストールするか、直接ダウンロ�
 もちろんです！要件に応じて複数のフィールドを追加したり並べ替えたりできます。
 ### Aspose.Cells のサポートはどこで見つかりますか?
 コミュニティは非常に活発で、フォーラムで質問することができます。 [ここ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

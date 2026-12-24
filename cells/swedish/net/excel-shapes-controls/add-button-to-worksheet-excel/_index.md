@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till en knapp i ett kalkylblad i Excel
 
 ## Introduktion
@@ -123,11 +117,3 @@ Använd `PlacementType.Move` egenskap för att tillåta att knappen ändrar stor
 Absolut! Du kan lägga till så många knappar du behöver genom att anropa `AddButton` metoden flera gånger.
 ### Kan jag anpassa knappens utseende ytterligare?
 Ja, du kan ändra många egenskaper, inklusive bakgrundsfärg, kantlinjeformat med mera.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

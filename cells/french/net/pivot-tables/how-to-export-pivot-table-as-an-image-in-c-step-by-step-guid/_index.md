@@ -26,10 +26,6 @@ title: Comment exporter un tableau croisé dynamique en image en C# – Guide é
 url: /fr/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter un tableau croisé dynamique en tant qu'image en C# – Guide complet
 
 Vous vous êtes déjà demandé **comment exporter un tableau croisé dynamique en tant qu'image en C#** sans recourir à des outils de capture d'écran tiers ? Vous n'êtes pas seul — les développeurs ont souvent besoin d'une image nette d'un graphique croisé dynamique à intégrer dans des PDF, des pages web ou des rapports email. Bonne nouvelle : avec quelques lignes de code, vous pouvez extraire le tableau croisé dynamique d'un fichier Excel et l'enregistrer au format PNG.
@@ -280,8 +276,3 @@ Toutes ces extensions s’appuient sur les mêmes concepts de base présentés i
 Nous avons couvert tout ce qu’il faut savoir sur **comment exporter un tableau croisé dynamique en tant qu'image en C#** : charger le classeur, extraire la plage du pivot et l’enregistrer comme fichier image. L’exemple complet et exécutable ci‑dessus montre les étapes exactes, explique le « pourquoi » de chaque appel et signale les pièges courants.
 
 Essayez-le avec vos propres fichiers Excel, ajustez la résolution ou parcourez plusieurs pivots—les possibilités sont nombreuses.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

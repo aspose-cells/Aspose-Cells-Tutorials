@@ -7,10 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi và Kết xuất
 
 ## Giới thiệu
@@ -58,13 +54,6 @@ Học cách chuyển đổi tài liệu Word (docx) sang định dạng SVG mộ
 ### [Nhúng phông chữ trong HTML – Hướng dẫn đầy đủ cho nhà phát triển .NET](./embed-fonts-in-html-complete-guide-for-net-developers/)
 Tìm hiểu cách nhúng phông chữ vào tài liệu HTML bằng Aspose.Words cho .NET, đảm bảo hiển thị chính xác trên mọi trình duyệt.
 
-
-
-
-
-
-
-
 ### [excel sheet to png – Xuất Pivot Table dưới dạng PNG trong C#](./excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
 Hướng dẫn xuất Pivot Table từ Excel sang PNG bằng C# và Aspose.Cells.
 
@@ -88,10 +77,3 @@ Hướng dẫn chi tiết cách nhúng phông chữ từ tài liệu DOCX vào t
 Hướng dẫn chi tiết cách chuyển đổi dữ liệu JSON thành file Excel trong C# với một ô duy nhất chứa các giá trị được ngăn cách bằng dấu phẩy.
 ### [Cách tạo Excel từ Markdown trong C# – hướng dẫn từng bước](./how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
 Hướng dẫn chi tiết cách tạo tệp Excel từ nội dung Markdown bằng C# và Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Wie man eine benutzerdefinierte Eigenschaft in Java mit Aspose.Cells abru
 url: /de/java/workbook-operations/how-to-get-custom-property-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man custom property java mit Aspose.Cells abruft
 
 Wenn Sie **get custom property java** für eine XLSB‑Arbeitsmappe benötigen, zeigt Ihnen dieses Tutorial eine vollständige Lösung. Wir gehen Schritt für Schritt durch, wie man **retrieve custom property value** aus einem Arbeitsblatt mit Aspose.Cells für Java abruft.
@@ -233,8 +229,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

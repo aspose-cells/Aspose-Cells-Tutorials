@@ -29,10 +29,6 @@ title: 動的Excelレポート用のスマートマーカーを使用したExcel
 url: /ja/net/smart-markers-dynamic-data/how-to-create-excel-workbook-with-smart-markers-for-a-dynami/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スマートマーカーを使用した動的Excelレポート用のExcelブック作成方法
 
 If you need to **create excel workbook** programmatically, this guide shows you exactly how. By using smart markers you can **insert data into excel** without writing cell‑by‑cell code, which makes generating a **dynamic excel report** fast and maintainable.
@@ -211,8 +207,3 @@ The following tutorials cover closely related topics that build on the technique
 - [スマートマーカーを使用したプログラムによる Excel ブック作成](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [C# で Excel ブックを作成 – 配列をセルに挿入する完全ガイド](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
 - [C# で Excel ブックを作成しデータを書き込む – 完全ステップバイステップガイド](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

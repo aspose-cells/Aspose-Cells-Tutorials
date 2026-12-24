@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan lehet figyelmen kívül hagyni a hibákat Excel PDF-be renderelésekor az Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -175,11 +168,3 @@ Következő lépésként érdemes lehet az Aspose.Cells egyéb funkcióit is fel
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével most már magabiztosan tudod majd az Aspose.Cells for .NET implementálását a projektjeidben, hogy zökkenőmentesen kezelhesd az Excel-ből PDF-be konvertálásokat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

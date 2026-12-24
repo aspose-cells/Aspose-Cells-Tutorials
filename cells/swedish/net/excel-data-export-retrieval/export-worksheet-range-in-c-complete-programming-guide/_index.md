@@ -23,10 +23,6 @@ title: Exportera arbetsbladsområde i C# – Komplett programmeringsguide
 url: /sv/net/excel-data-export-retrieval/export-worksheet-range-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera kalkylbladsintervall i C# – Komplett programmeringsguide
 
 Har du någonsin behövt **exportera kalkylbladsintervall** men standardutdata var inte vad du ville ha? Du är inte ensam – många utvecklare stöter på samma hinder när de försöker dra ett block med celler till en CSV‑ eller JSON‑fil. Den goda nyheten? Med några få rader C# kan du inte bara **exportera excel‑intervall** utan också **anpassa cellexport** så att den matchar vilket efterföljande format som helst.
@@ -179,8 +175,3 @@ Vi har gått igenom **hur du exporterar kalkylbladsintervall** med full kontroll
 Nästa steg? Prova att byta ut hakparentes‑omslaget mot ett JSON‑vänligt format, eller experimentera med villkorlig logik som hoppar över dolda rader. Du kan också utforska export direkt till en `MemoryStream` för webb‑API‑svar – utan temporära filer.
 
 Om du har följt med har du nu ett robust, återanvändbart mönster för att exportera vilket kalkylbladsintervall som helst exakt på det sätt du behöver. Lycka till med kodandet, och lämna gärna en kommentar om du stöter på problem!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

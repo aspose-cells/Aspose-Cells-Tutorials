@@ -69,12 +69,6 @@ url: /el/java/automation-batch-processing/aspose-cells-java-excel-label-shape-au
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε βιβλίο εργασίας Excel με Aspose.Cells for Java: Προσθήκη σχήματος ετικέτας
 
 ## Εισαγωγή
@@ -280,11 +274,3 @@ A: Επισκεφθείτε το φόρουμ κοινότητας στο [Aspos
 - [Aspose.Cells Java: Δημιουργία και Αποθήκευση Βιβλίων Εργασίας Excel - Οδηγός Βήμα προς Βήμα](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Δημιουργία Βιβλίου Εργασίας Excel με Κουμπί χρησιμοποιώντας Aspose.Cells for Java: Αναλυτικός Οδηγός](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Δημιουργία Βιβλίου Εργασίας Excel με Aspose.Cells Java - Πλήρης Οδηγός](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

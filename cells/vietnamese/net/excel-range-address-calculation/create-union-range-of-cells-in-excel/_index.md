@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo dãy ô hợp nhất trong Excel
 
 ## Giới thiệu
@@ -88,11 +82,3 @@ Không hề! Aspose.Cells cho .NET cung cấp một [dùng thử miễn phí](ht
 Có! Aspose.Cells có sẵn cho nhiều ngôn ngữ, bao gồm Java, Python và nhiều ngôn ngữ khác. Bạn có thể tìm thấy hỗ trợ cho ngôn ngữ bạn chọn trong tài liệu Aspose.
 ### Có cách nào để có được giấy phép tạm thời cho Aspose.Cells không?
 Vâng, bạn có thể có được một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) cho mục đích đánh giá.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

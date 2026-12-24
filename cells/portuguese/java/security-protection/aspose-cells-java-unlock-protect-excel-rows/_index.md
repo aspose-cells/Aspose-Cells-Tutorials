@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como desbloquear e proteger linhas de planilha no Excel com Aspose.Cells para Java
 
 ## Introdução
@@ -180,11 +173,3 @@ R5: O teste gratuito permite acesso total, mas adiciona uma marca d'água. Solic
 - **Download**: Última versão de [Página de download do Aspose](https://releases.aspose.com/cells/java/).
 - **Comprar**: Compre uma licença diretamente através de [Portal de compras da Aspose](https://purchase.aspose.com/buy) para acesso ininterrupto.
 - **Apoiar**: Visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para qualquer dúvida.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

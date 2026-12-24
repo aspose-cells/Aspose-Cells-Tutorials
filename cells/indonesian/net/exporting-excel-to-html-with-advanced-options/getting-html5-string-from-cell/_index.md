@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendapatkan String HTML5 dari Sel di Excel Secara Terprogram
 
 ## Bevezetés
@@ -92,11 +86,3 @@ Aspose.Cells mendukung beberapa bahasa pemrograman termasuk C#, Java, dan Python
 Aspose.Cells dioptimalkan untuk kinerja dan dapat menangani lembar kerja besar secara efisien, membuatnya cocok untuk aplikasi tingkat perusahaan.
 ### Hol találok további példákat az Aspose.Cells használatára?  
 Anda dapat merujuk ke lengkapnya [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) untuk contoh lebih lanjut dan tutorial mendalam.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

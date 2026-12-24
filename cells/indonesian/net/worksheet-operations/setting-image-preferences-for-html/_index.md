@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képbeállítások megadása HTML-hez .NET-ben
 
 ## Bevezetés
@@ -159,11 +153,3 @@ Az Aspose.Cells több képformátumot támogat exportáláshoz, beleértve a PNG
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 
 Támogatásért látogassa meg a következőt: [Aspose fórum](https://forum.aspose.com/c/cells/9) ahol a közösség és a támogató csapatok segíthetnek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

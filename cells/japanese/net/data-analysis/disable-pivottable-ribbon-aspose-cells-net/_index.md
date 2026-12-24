@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET でピボットテーブル リボンを無効にする方法
 
 ## 導入
@@ -182,11 +175,3 @@ A: UI 要素を無効にすると、特に多くのインタラクティブな�
 - **サポート**： [Aspose フォーラム](https://forum.aspose.com/c/cells/9)
 
 このチュートリアルがお役に立てば幸いです。これらのソリューションをプロジェクトに実装し、Aspose.Cells for .NET をさらに活用してみてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

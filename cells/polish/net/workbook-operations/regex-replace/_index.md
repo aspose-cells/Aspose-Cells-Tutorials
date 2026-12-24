@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zamień wyrażenia regularne w skoroszycie za pomocą Aspose.Cells
 
 ## Wstęp
@@ -136,11 +130,3 @@ Aspose.Cells jest stworzony dla platformy .NET. Można jednak uruchamiać aplika
 
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?
 Możesz uzyskać pomoc odwiedzając stronę [Forum Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy lub odpowiedzi na pytania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

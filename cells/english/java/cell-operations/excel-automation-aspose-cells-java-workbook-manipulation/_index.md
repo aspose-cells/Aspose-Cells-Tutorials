@@ -10,10 +10,6 @@ keywords:
 - workbook manipulation
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Find Cell by Value in Excel with Aspose.Cells Java: Workbook Creation and Advanced Cell Manipulation
 
 ## Introduction
@@ -248,11 +244,3 @@ A: Yes, a commercial license is required for production deployments. A free tria
 **Last Updated:** 2026-03-20  
 **Tested With:** Aspose.Cells 25.3 (Java)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

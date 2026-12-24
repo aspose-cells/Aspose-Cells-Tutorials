@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รูปร่างและตัวควบคุมของ Excel
 
 ## การแนะนำ
@@ -50,7 +44,6 @@ Aspose.Cells สำหรับ .NET คือไลบรารีที่ค�
 ด้วย Aspose.Cells คุณสามารถทำอะไรได้มากกว่าการป้อนข้อมูลพื้นฐาน ต้องการเพิ่ม [กล่องกลุ่ม](./add-group-box-to-worksheet-excel/) เพื่อให้การควบคุมที่เกี่ยวข้องอยู่ด้วยกันหรือ [ช่องกาเครื่องหมาย](./add-checkbox-to-worksheet-excel/) เพื่อทำเครื่องหมายงานว่าเสร็จแล้วหรือไม่? เพียงแค่เขียนโค้ดไม่กี่บรรทัด และหากคุณต้องการสร้างแบบฟอร์มเชิงโต้ตอบ [ปุ่มตัวเลือก](./add-radio-button-to-worksheet-excel/) บทช่วยสอนนี้จะแสดงวิธีการเพิ่มตัวเลือกแบบตัวเลือกเดียวได้อย่างราบรื่น
 
 ## การลดความซับซ้อนของการโต้ตอบข้อมูล
-
 
 การ [แถบเลื่อน](./add-scroll-bar-to-worksheet-excel/) ฟีเจอร์นี้เหมาะอย่างยิ่งสำหรับชุดข้อมูลขนาดใหญ่ ซึ่งผู้ใช้จำเป็นต้องนำทางอย่างรวดเร็วโดยไม่สูญเสียตำแหน่ง และยังมีบทช่วยสอนโดยละเอียดเกี่ยวกับการควบคุมทุกประเภท ตั้งแต่รูปทรงพื้นฐาน เช่น [ลูกศร](./add-arrow-head-to-shape-excel/) ไปจนถึงวัตถุที่ซับซ้อนเช่น [การควบคุมรูปสี่เหลี่ยมผืนผ้า](./add-rectangle-control-to-worksheet-excel/)คุณจะได้เรียนรู้วิธีปรับปรุงทุกแง่มุมของไฟล์ Excel ของคุณ
 
@@ -97,11 +90,3 @@ Aspose.Cells สำหรับ .NET คือไลบรารีที่ค�
 เรียนรู้การเพิ่มและปรับแต่งตัวควบคุมบรรทัดในเวิร์กชีต Excel โดยใช้ Aspose.Cells สำหรับ .NET ในบทช่วยสอนที่ครอบคลุมนี้
 ### [เพิ่มการควบคุมส่วนโค้งด้วยจุดเชื่อมต่อ](./add-arc-control-with-connection-points/)
 ค้นพบวิธีการเพิ่มตัวควบคุมส่วนโค้งที่มีจุดเชื่อมต่อโดยใช้ Aspose.Cells สำหรับ .NET ในคู่มือโดยละเอียดนี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

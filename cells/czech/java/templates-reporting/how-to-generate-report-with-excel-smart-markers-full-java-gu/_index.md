@@ -54,10 +54,6 @@ title: Jak vytvořit zprávu pomocí Excel Smart Markers – Kompletní průvodc
 url: /cs/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat zprávu pomocí Excel Smart Markers – Kompletní průvodce pro Javu
 
 Už jste se někdy zamysleli **jak generovat zprávu** z Excel šablony, aniž byste museli psát milion řádků smyčkového kódu? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují načíst data z databáze, vložit je do sešitu master‑detail a zároveň zachovat vzhled profesionální.
@@ -274,8 +270,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak automatizovat Excel Smart Markers s Aspose.Cells pro Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Naplnit Excel daty pomocí Aspose.Cells a Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Jak vytvořit kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

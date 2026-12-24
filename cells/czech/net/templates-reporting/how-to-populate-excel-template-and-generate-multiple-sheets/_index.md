@@ -49,10 +49,6 @@ title: Jak naplnit šablonu Excel a vytvořit více listů pomocí Aspose.Cells
 url: /cs/net/templates-reporting/how-to-populate-excel-template-and-generate-multiple-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak naplnit šablonu Excel a vygenerovat více listů pomocí Aspose.Cells
 
 Pokud potřebujete **naplnit šablonu Excel** dynamickými daty, tento průvodce vám ukáže kompletní, připravené řešení. Pomocí Smart Marker enginu Aspose.Cells můžete **vytvořit více listů**, uložit **sešit Aspose**, a vytvořit kompletní **master‑detail report** bez ručního kopírování nebo VBA maker.
@@ -283,8 +279,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit master detail report v C# – Naplnit šablonu Excel pomocí SmartMarker](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
 - [Jak generovat Excel ze šablony pomocí C# a Aspose.Cells](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
 - [Aspose Cells Smart Markers – Naplnit šablonu Excel](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Excel Sekme Çubuğu Genişliği Nasıl Ayarlanır
 
 ## giriiş
@@ -186,11 +179,3 @@ Bu çözümleri kendi projelerinizde uygulamanızı ve faydalarını ilk elden d
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzun, Aspose.Cells for .NET kullanarak Excel sekme çubuğu genişliğini ayarlamada yardımcı olmasını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

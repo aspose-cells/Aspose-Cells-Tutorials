@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So konvertieren Sie Enumerationen in Zeichenfolgen in Excel mit Aspose.Cells für Java
 ## Einführung
 Die programmgesteuerte Verarbeitung von Excel-Dateien kann komplex sein, insbesondere wenn Sie eine präzise Kontrolle über die Datendarstellung benötigen. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Cells für Java, um die Bibliotheksversion anzuzeigen und HTML-Cross-Type-Enumerationswerte in Zeichenfolgen zu konvertieren. Diese Funktionen erhöhen die Präzision und Flexibilität bei der Verwaltung von Excel-Dateien.
@@ -151,11 +144,3 @@ Sie haben nun gelernt, wie Sie die Version von Aspose.Cells für Java anzeigen u
 - [Kostenloser Testdownload](https://releases.aspose.com/cells/java/)
 - [Informationen zur temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

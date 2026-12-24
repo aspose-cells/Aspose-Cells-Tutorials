@@ -24,10 +24,6 @@ title: 'Wie man Text in Excel umbricht: Text in Zelle umbrechen, Auto‑Fit & Sp
 url: /de/net/excel-data-alignment-formatting/how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Text in Excel umbricht: Wrap Text in Cell, Auto‑Fit & Speichern
 
 Haben Sie sich jemals gefragt, **wie man Text** in einem Excel-Arbeitsblatt umbricht, ohne die Spaltenbreiten manuell anzupassen? Sie sind nicht der Einzige. In vielen Reporting‑Szenarien muss eine lange Beschreibung in einer einzigen Zelle bleiben, aber Sie möchten dennoch, dass die Spalte gerade breit genug wird, um jede Zeile sauber anzuzeigen. Die gute Nachricht? Mit Aspose.Cells können Sie programmgesteuert Text in einer Zelle umbrechen, die Spalte auto‑fitten, wobei die umgebrochenen Zeilen berücksichtigt werden, und dann **die Excel‑Datei speichern** in einem reibungslosen Ablauf.
@@ -194,8 +190,3 @@ All diese Themen erweitern die hier behandelten Konzepte natürlich und helfen I
 ---
 
 *Viel Spaß beim Coden! Wenn Sie auf Probleme stoßen, hinterlassen Sie einen Kommentar unten oder kontaktieren Sie mich auf Twitter @YourHandle. Lassen Sie uns die Tabellen sauber halten und Ihren Code noch sauberer.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

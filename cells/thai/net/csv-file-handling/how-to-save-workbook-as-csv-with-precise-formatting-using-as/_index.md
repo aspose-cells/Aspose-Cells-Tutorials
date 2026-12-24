@@ -34,10 +34,6 @@ title: วิธีบันทึกเวิร์กบุ๊กเป็น 
 url: /th/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก workbook เป็น CSV ด้วยการจัดรูปแบบที่แม่นยำโดยใช้ Aspose.Cells
 
 หากคุณต้องการ **save workbook as CSV** พร้อมกับคงจำนวนหลักสำคัญที่กำหนดไว้เท่านั้น คู่มือนี้จะแสดงวิธีทำอย่างละเอียด คุณจะได้เรียนรู้การกำหนดค่า **CSV export options**, ตั้งค่าจำนวน **significant digits**, และสร้างไฟล์ CSV ตัวเลขที่สะอาดในไม่กี่บรรทัดของ C#.
@@ -219,8 +215,3 @@ namespace CsvExportDemo
 - [Save Workbook to Text CSV Format](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

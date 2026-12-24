@@ -22,10 +22,6 @@ title: Vytvořit sešit Excel – přidat vlastní vlastnosti a uložit jako XLS
 url: /cs/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit Excel sešit – Přidat vlastní vlastnosti a uložit jako XLSB
 
 Už jste někdy potřebovali **create Excel workbook** programově, ale také si zachovat připojená metadata? Možná budujete reportingový engine, který označuje každý soubor ID zprávy, jménem autora nebo číslem verze. V takovém případě se vám výuka, jak **add custom properties** při **set worksheet name** a nakonec **save as XLSB**, ušetří spoustu ručního post‑processingu.
@@ -238,8 +234,3 @@ Neváhejte zanechat komentář, pokud narazíte na problémy, nebo podělit se, 
 ---  
 
 ![Create Excel workbook screenshot](image.png){alt="Vytvořit Excel sešit s vlastními vlastnostmi"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: GridJsOptions इंस्टेंस बनाएं – ग्रि�
 url: /hi/net/link-and-configuration-operations/create-gridjsoptions-instance-configure-grid-options-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJsOptions इंस्टेंस बनाएं – ग्रिड विकल्प जावास्क्रिप्ट कॉन्फ़िगर करें
 
 क्या आप कभी सोचते थे कि **create GridJsOptions instance** को बिखरे दस्तावेज़ों में खोजे बिना कैसे बनाया जाए? आप अकेले नहीं हैं। जब आपको वेब पेज पर एक चिकनी, सॉर्टेबल टेबल चाहिए, तो ग्रिड विकल्प जावास्क्रिप्ट को कॉन्फ़िगर करना एक पॉलिश्ड UI की ओर पहला कदम है।
@@ -258,8 +254,3 @@ grid.render(document.getElementById("grid-wrapper"));
 - [Aspose.Cells .NET के साथ Excel वर्कबुक बनाना और कॉन्फ़िगर करना: चरण‑दर‑चरण गाइड](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके Excel टेबल बनाना और स्टाइल करना | चरण‑दर‑चरण गाइड](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [Aspose.Cells for Java का उपयोग करके Excel सेल बनाना और फ़ॉर्मेट करना: चरण‑दर‑चरण गाइड](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

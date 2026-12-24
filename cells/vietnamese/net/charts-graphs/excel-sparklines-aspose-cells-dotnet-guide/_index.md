@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Excel Sparklines với Aspose.Cells trong .NET: Đọc & Thêm
 
 Biểu đồ tia lửa Excel là biểu diễn đồ họa ngắn gọn về xu hướng dữ liệu trong các ô, cung cấp thông tin chi tiết nhanh chóng mà không chiếm nhiều dung lượng trên bảng tính của bạn. Nhưng quản lý chúng theo chương trình có thể là một thách thức. Hướng dẫn này sẽ hướng dẫn bạn cách đọc và thêm biểu đồ tia lửa vào bảng tính Excel bằng Aspose.Cells cho .NET, đơn giản hóa quy trình làm việc của bạn và nâng cao năng suất.
@@ -183,11 +176,3 @@ A5: Có nhiều thư viện khác, nhưng Aspose.Cells cung cấp các tính nă
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách tận dụng các tài nguyên này, bạn có thể hiểu sâu hơn và nâng cao ứng dụng của mình với Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

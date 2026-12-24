@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 마스터하기: 효율적인 Excel 주석 관리
 
 ## 소개
@@ -172,11 +165,3 @@ Java에서 Aspose.Cells를 사용할 때 다음 팁을 고려하세요.
    - 네, 다음과 같은 방법을 사용합니다. `addThreadedComment(String cellName, String text)` 에 `CommentCollection`.
 5. **대용량 통합 문서를 효율적으로 처리하려면 어떻게 해야 하나요?**
    - 필요한 시트만 로드하고 데이터를 청크 단위로 처리하여 메모리 사용을 최적화합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

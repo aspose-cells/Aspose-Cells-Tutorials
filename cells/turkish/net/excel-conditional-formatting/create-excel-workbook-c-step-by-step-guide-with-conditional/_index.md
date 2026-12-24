@@ -25,10 +25,6 @@ title: C# ile Excel Çalışma Kitabı Oluşturma – Koşullu Biçimlendirme il
 url: /tr/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabı Oluşturma C# – Tam Programlama Eğitimi
 
 Hiç **create excel workbook c#**'ı anında oluşturmanız gerekti ama nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz—birçok geliştirici raporları otomatikleştirirken bu engelle karşılaşıyor. Bu rehberde, Aspose.Cells ile **create excel workbook c#** nasıl yapılır, koşullu biçimlendirme nasıl uygulanır, **import datatable to excel** nasıl içe aktarılır ve sonunda çalışma kitabı xlsx olarak nasıl kaydedilir, adım adım göstereceğiz.  
@@ -219,8 +215,3 @@ Farklı koşullu kurallar, renkler denemekten veya formüllerle bir toplam satı
 ---
 
 *Kendiniz denemeye hazır mısınız? Kodu alın, çalıştırın ve oluşturulan `SmartMarkersConditional.xlsx` dosyasını açın. Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın—iyi kodlamalar!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

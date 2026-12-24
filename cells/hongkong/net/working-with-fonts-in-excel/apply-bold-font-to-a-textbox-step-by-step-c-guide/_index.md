@@ -20,10 +20,6 @@ title: 將粗體字體套用至文字方塊 – C# 步驟指南
 url: /zh-hant/net/working-with-fonts-in-excel/apply-bold-font-to-a-textbox-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在文字方塊套用粗體字型 – 完整 C# 教學
 
 有沒有曾經想要 **套用粗體字型** 到文字方塊，但不知從何下手？你並不孤單。在許多 UI 框架中，API 可能顯得零散，而「粗體」這個詞常隱藏在 `Bold`、`Weight`，甚至是獨立的 `FontStyle` 列舉之中。  
@@ -229,8 +225,3 @@ namespace BoldFontDemo
 多加實驗、反覆調整，讓你的 UI 在關鍵位置以粗體文字更有說服力。祝開發愉快！  
 
 ![顯示粗體「Note」文字方塊的視窗截圖 – 套用粗體字型範例](https://example.com/images/bold-font-textbox.png "套用粗體字型範例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartalomdokumentum-tulajdonságra mutató hivatkozás konfigurálása .NET-ben
 
 ## Bevezetés
@@ -152,11 +146,3 @@ Igen, de az ingyenes verziónak vannak korlátai. Szerezhetsz egy [ideiglenes en
 
 ### Használhatom ezt a funkciót más dokumentumformátumokkal, például CSV-vel?
 Nem, ez a funkció kifejezetten Excel-fájlokhoz használható, mivel a CSV-fájlok nem támogatják az egyéni dokumentumtulajdonságokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

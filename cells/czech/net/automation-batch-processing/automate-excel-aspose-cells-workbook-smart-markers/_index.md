@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizujte sešity aplikace Excel pomocí Aspose.Cells .NET: Využijte inteligentní značky pro efektivní zpracování dat
 ## Zavedení
 Už vás nebaví manuální, opakující se úkoly v Excelu? Zjednodušte si pracovní postup s Aspose.Cells pro .NET. Tato příručka vás provede nastavením a automatizací sešitů pomocí inteligentních značek, které vám ušetří čas a sníží počet chyb.
@@ -142,11 +135,3 @@ A5: I když je všestranný, může mít omezení založená na kompatibilitě v
 - **Bezplatná zkušební verze**: [Začněte s bezplatnou verzí](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

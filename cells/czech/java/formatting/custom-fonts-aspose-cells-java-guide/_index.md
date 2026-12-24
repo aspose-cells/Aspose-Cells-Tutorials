@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementace vlastních písem v Aspose.Cells pro Javu: Zajištění konzistentního vykreslování sešitu
 
 ## Zavedení
@@ -200,11 +193,3 @@ Doporučujeme vám vyzkoušet implementaci těchto řešení ve vašich projekte
 
 4. **Jak aktualizuji Aspose.Cells v Mavenu?**
    - Změňte číslo verze ve vašem `pom.xml` soubor na nejnovější verzi a aktualizujte závislosti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

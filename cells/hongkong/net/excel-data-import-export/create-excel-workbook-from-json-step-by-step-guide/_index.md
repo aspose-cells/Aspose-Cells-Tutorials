@@ -23,10 +23,6 @@ title: 從 JSON 建立 Excel 工作簿 – 步驟指南
 url: /zh-hant/net/excel-data-import-export/create-excel-workbook-from-json-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 JSON 建立 Excel 工作簿 – 完整 C# 教程
 
 是否曾經需要 **create excel workbook** 從 JSON 資料負載，但不知從何開始？你並不孤單；許多開發者在將 API 資料轉換成整齊的試算表時，都會卡在這一步。好消息是，只要寫幾行 C# 程式碼並使用 Aspose.Cells，就能 **export json to xlsx**、**generate excel from json**，以及 **populate excel from json**，而不必依賴第三方轉換工具。
@@ -260,8 +256,3 @@ chart.Title.Text = "Scores by Name";
 接下來可以嘗試把靜態 JSON 換成 API 呼叫、根據分數加入條件格式，或為不同資料領域產生多個工作表。同樣的模式也適用於 CSV、XML，甚至資料庫結果集——只要更換來源字串並調整 SmartMarker 代碼即可。
 
 祝開發順利，願你的試算表永遠保持整潔！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

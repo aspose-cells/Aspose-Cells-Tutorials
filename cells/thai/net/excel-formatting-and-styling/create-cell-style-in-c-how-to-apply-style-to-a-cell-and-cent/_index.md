@@ -22,10 +22,6 @@ title: สร้างสไตล์เซลล์ใน C# – วิธี�
 url: /th/net/excel-formatting-and-styling/create-cell-style-in-c-how-to-apply-style-to-a-cell-and-cent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างสไตล์เซลล์ใน C# – คู่มือฉบับสมบูรณ์สำหรับการใช้สไตล์และการจัดศูนย์ข้อความ
 
 เคยต้องการ **create cell style** ในแผ่นงาน Excel แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการอัตโนมัติ ความสามารถในการ **apply style to cell** กับอ็อบเจกต์เป็นสิ่งที่ทำให้สเปรดชีตธรรมดากลายเป็นรายงานที่ดูดี
@@ -244,8 +240,3 @@ class Program
 จำไว้ว่า การจัดสไตล์ไม่ได้มีแค่เรื่องความสวยงาม แต่ยังเกี่ยวกับการอ่านง่าย ทดลอง ปรับปรุง แล้วสเปรดชีตของคุณจะดูเป็นมืออาชีพเท่ากับโค้ดของคุณ
 
 *Happy coding!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dostosować marginesy kształtu w programie Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -209,12 +202,3 @@ W kolejnym kroku rozważ zapoznanie się z bardziej zaawansowanymi funkcjami pak
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose.Cells Java](https://reference.aspose.com/cells/java/)
 - **Pobierać**:Pobierz najnowsze wersje z [Wydania Aspose](https://releases.aspose.com/cells/java/)
 - **Zakup**:Aby kupić licencję, odwiedź oficjalną stronę Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

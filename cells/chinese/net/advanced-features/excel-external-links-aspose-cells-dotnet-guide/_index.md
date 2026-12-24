@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握 Excel 外部链接
 
 ## 介绍
@@ -168,12 +161,3 @@ for (int i = 0; i < links.Count; i++)
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 本指南全面易懂，助您掌握使用 Aspose.Cells for .NET 管理 Excel 工作簿的技巧。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Python'da koşullu biçimlendirme ile Excel çalışma kitabı oluştur
 url: /tr/python/formatting/create-excel-workbook-in-python-with-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Koşullu Biçimlendirme ile Excel Çalışma Kitabı Oluşturma
 
 Raporlama görevi için **create Excel workbook python**'a ihtiyacınız varsa, bu kılavuz bir çalışma kitabı oluşturmayı ve dün tarihlerini vurgulayan bir koşullu biçimlendirme kuralı uygulamayı gösterir. Tam kodu, her satırın neden mevcut olduğunu ve çözümü diğer tarih aralıkları için nasıl uyarlayacağınızı göreceksiniz.
@@ -226,8 +222,6 @@ print(f"Workbook saved to {output_path}")
 
 Excel'i açmadan biçimlendirmeyi onaylamak isterseniz, kaydettiğiniz dosyayı yükledikten sonra bir hücrenin stilini inceleyebilirsiniz:
 
-
-
 ## Sonraki Öğrenmeniz Gerekenler
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalarla tam çalışan kod örnekleri içerir ve ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olur.
@@ -235,8 +229,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Excel Automation&#58; Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

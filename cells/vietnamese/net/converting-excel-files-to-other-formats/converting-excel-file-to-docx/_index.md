@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi tệp Excel sang DOCX theo chương trình trong .NET
 
 ## Giới thiệu
@@ -125,11 +119,3 @@ Có, bạn có thể lưu đầu ra vào luồng thay vì lưu dưới dạng t�
 
 ### Bố cục tệp Excel có ảnh hưởng đến việc chuyển đổi DOCX không?
 Bố cục của tệp Excel được giữ nguyên càng nhiều càng tốt trong quá trình chuyển đổi. Tuy nhiên, định dạng phức tạp có thể yêu cầu một số điều chỉnh thủ công sau khi chuyển đổi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

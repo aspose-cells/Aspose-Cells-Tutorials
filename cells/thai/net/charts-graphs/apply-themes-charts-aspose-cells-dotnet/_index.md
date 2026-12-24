@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้ธีมกับแผนภูมิ Excel ด้วย Aspose.Cells .NET
 
 ## การแนะนำ
@@ -154,11 +147,3 @@ Console.WriteLine("ApplyingThemesInChart executed successfully.");
 - **ดาวน์โหลด**: รับเวอร์ชันล่าสุดได้จาก [การเปิดตัว Aspose](https://releases-aspose.com/cells/net/).
 - **ซื้อ**:รับใบอนุญาตเพื่อใช้งานต่อผ่าน [การซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:ลองใช้ Aspose.Cells ด้วยการทดลองใช้ฟรีหรือใบอนุญาตชั่วคราวที่ [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/cells/net/) และ [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

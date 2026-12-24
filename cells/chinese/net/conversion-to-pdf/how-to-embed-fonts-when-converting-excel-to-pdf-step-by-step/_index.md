@@ -65,10 +65,6 @@ title: 将 Excel 转换为 PDF 时如何嵌入字体——一步一步指南
 url: /zh/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 转 PDF 时嵌入字体 – 完整教程
 
 是否曾经想过 **在 Excel 转 PDF 时如何嵌入字体**，以便输出的文件看起来与原始电子表格完全一致？你并不孤单——缺失或被替代的字体是常见的烦恼，尤其是在将 PDF 与没有相同字体的同事共享时。本文将一步步演示一个简洁、可直接运行的解决方案，既能 **convert Excel to PDF**，又能确保字体随文件一起携带。
@@ -253,8 +249,3 @@ catch (Exception ex)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

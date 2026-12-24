@@ -29,10 +29,6 @@ title: Excel munkafüzet létrehozása C# – Jelentős számjegyek korlátozás
 url: /hu/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása C#‑ban – Jelentős számjegyek korlátozása Excelben
 
 Volt már, hogy **excel workbook c#**‑t kellett létrehozni, de nem tudtad, hogyan tartsd rendezettnek a számokat? Nem vagy egyedül. Ha egy nyers double‑t teszel egy cellába, az Excel minden tizedesjegyet megjelenít – nagyszerű a tudósoknak, de kevésbé alkalmas üzleti jelentésekhez.  
@@ -164,8 +160,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

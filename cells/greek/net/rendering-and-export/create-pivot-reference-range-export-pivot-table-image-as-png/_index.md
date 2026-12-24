@@ -25,10 +25,6 @@ title: Δημιουργία περιοχής αναφοράς συγκεντρω
 url: /el/net/rendering-and-export/create-pivot-reference-range-export-pivot-table-image-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία περιοχής αναφοράς Pivot – Εξαγωγή εικόνας πίνακα Pivot ως PNG
 
 Χρειάζεστε **να δημιουργήσετε περιοχή αναφοράς pivot** σε ένα βιβλίο εργασίας Excel χρησιμοποιώντας C#; Μπορείτε επίσης **να εξάγετε εικόνα πίνακα pivot** και **να αποθηκεύσετε περιοχή Excel ως png** με λίγες μόνο γραμμές κώδικα. Από την εμπειρία μου, η μετατροπή ενός ζωντανού pivot σε στατική εικόνα είναι ένας πρακτικός τρόπος να ενσωματώσετε αναλύσεις σε αναφορές, email ή dashboards χωρίς να μεταφέρετε ολόκληρο το βιβλίο εργασίας.
@@ -231,8 +227,3 @@ doc.Save("YOUR_DIRECTORY/report.docx");
 Από εδώ μπορείτε να εξερευνήσετε μαζική εξαγωγή, διαφορετικές μορφές εικόνας (SVG, JPEG), ή ακόμη και ενσωμάτωση του PNG σε PDF ή Word. Ο ουρανός είναι το όριο μόλις έχετε το pivot ως στατικό γραφικό.
 
 Έχετε ερωτήσεις ή κάποιο δύσκολο σενάριο; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική δουλειά!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Hogyan duplikálhatunk pivot táblákat Excelben Java-val – lépésről
 url: /hu/java/excel-pivot-tables/how-to-duplicate-pivot-tables-in-excel-with-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan duplikáljunk pivot táblákat Excelben Java‑val – lépésről‑lépésre útmutató
 
 Ha **hogyan duplikáljuk a pivot** táblákat kell duplikálnod egy Excel munkafüzetben, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Az Aspose.Cells for Java használatával egy pivot táblát a forrásadataival együtt másolhatsz az alapul szolgáló tartomány másolásával, majd az eredményt új munkafüzetként mentheted.
@@ -228,8 +224,6 @@ destSheet.getCells().copyRange(srcRange, "A1", options);
 
 ## Full source listing (ready to compile)
 
-
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -237,8 +231,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Hogyan másoljunk pivot táblát Java‑ban – Teljes Aspose.Cells útmutató](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Hogyan hozzunk létre pivot táblákat Excelben az Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Hogyan frissítsük az Excel pivot tábla forrását az Aspose.Cells for Java‑val: Átfogó útmutató](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

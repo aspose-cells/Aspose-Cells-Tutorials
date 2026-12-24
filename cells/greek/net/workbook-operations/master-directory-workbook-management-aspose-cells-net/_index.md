@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Διαχείριση κύριου καταλόγου και βιβλίου εργασίας σε .NET χρησιμοποιώντας Aspose.Cells για αυτοματοποίηση Excel
 
 ## Εισαγωγή
@@ -196,11 +189,3 @@ workbook.Save(OutputDir + "/book1.out.xls", SaveFormat.Auto);
 - **Φόρουμ υποστήριξης:** [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Με αυτόν τον οδηγό, είστε πλέον εξοπλισμένοι για να δημιουργείτε και να διαχειρίζεστε καταλόγους και να προσαρμόζετε βιβλία εργασίας του Excel χρησιμοποιώντας το Aspose.Cells σε .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

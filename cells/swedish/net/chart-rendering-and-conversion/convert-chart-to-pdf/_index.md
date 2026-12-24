@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera diagram till PDF
 
 ## Introduktion
@@ -175,11 +169,3 @@ Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) fö
 
 ### Finns det en gratis testversion tillgänglig?
 Ja! Du kan ladda ner en gratis provversion från [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

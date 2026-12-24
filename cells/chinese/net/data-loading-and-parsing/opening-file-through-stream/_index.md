@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 通过流打开文件
 
 ## 介绍
@@ -78,11 +72,3 @@ Aspose.Cells 是一个 .NET 库，允许开发人员读取、写入和修改 Exc
 当然！你可以查看 [免费试用](https://releases.aspose.com/) 看看它是否满足您的需求。
 ### 如何购买 Aspose.Cells？
 您可以直接从 [购买链接](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

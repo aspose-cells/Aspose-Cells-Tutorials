@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat lapjainak elrejtése
 
 ## Bevezetés
@@ -123,11 +117,3 @@ Nem, a fülek elrejtése az Excel fájlformátumokra jellemző, mint például `
 
 ### Az Aspose.Cells a legjobb eszköz az Excel fájlok programozott kezeléséhez?  
 Az Aspose.Cells az egyik leghatékonyabb függvénykönyvtár az Excel fájlok .NET-ben történő kezeléséhez. Számos funkciót kínál, és anélkül is működik, hogy a gépen telepítve kellene lennie a Microsoft Excelnek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 23
 url: /net/worksheet-security/implement-advanced-protection-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implement Advanced Protection Settings in Worksheet using Aspose.Cells
 
 ## Introduction
@@ -105,12 +99,3 @@ Aspose.Cells supports a wide range of formats including XLS, XLSX, CSV, and many
 Yes, Aspose.Cells allows you to selectively lock and unlock cells as needed.
 ### Where can I find support for Aspose.Cells?
 You can visit the [Aspose Forum](https://forum.aspose.com/c/cells/9) for community support and inquiries.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

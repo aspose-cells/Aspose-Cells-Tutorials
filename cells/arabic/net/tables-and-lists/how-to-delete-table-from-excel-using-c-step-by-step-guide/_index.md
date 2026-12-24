@@ -33,10 +33,6 @@ title: كيفية حذف جدول من Excel باستخدام C# – دليل خ
 url: /ar/net/tables-and-lists/how-to-delete-table-from-excel-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حذف جدول من Excel باستخدام C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **حذف جدول من Excel** برمجيًا، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام C#. سترى مثالًا كاملًا قابلًا للتنفيذ يقوم بتحميل مصنف Excel، وإزالة الجدول الأول، وحفظ النتيجة. النمط نفسه يغطي أيضًا **read excel file c#** و **load excel workbook c#**، بحيث يمكنك تكييفه مع أي سيناريو أتمتة.
@@ -241,8 +237,3 @@ Modified workbook saved to YOUR_DIRECTORY\output.xlsx
 - [قراءة ملف Excel C# – كيفية تحميل مصنف Excel C# بكفاءة](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 - [كيفية حذف الصفوف من جدول Excel وتغيير اسمه في C#](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
 - [كيفية إعادة تسمية جدول في Excel باستخدام C# – دليل خطوة بخطوة](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

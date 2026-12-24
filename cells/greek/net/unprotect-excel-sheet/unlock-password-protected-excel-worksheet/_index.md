@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ξεκλείδωμα φύλλου εργασίας Excel με προστασία κωδικού πρόσβασης
 
 ## Εισαγωγή
@@ -154,11 +148,3 @@ catch (Exception ex)
 
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Cells;  
 Μπορείτε να βρείτε υποστήριξη από την κοινότητα στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

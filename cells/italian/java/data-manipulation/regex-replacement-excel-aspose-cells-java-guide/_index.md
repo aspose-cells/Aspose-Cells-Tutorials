@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come eseguire la sostituzione di espressioni regolari in Excel utilizzando Aspose.Cells per Java: una guida completa
 
 ## Introduzione
@@ -171,11 +164,3 @@ Prendi in considerazione l'esplorazione di altre funzionalità di Aspose.Cells, 
 - Prova gratuita: [Ottieni una prova gratuita](https://releases.aspose.com/cells/java/)
 - Licenza temporanea: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - Supporto: [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

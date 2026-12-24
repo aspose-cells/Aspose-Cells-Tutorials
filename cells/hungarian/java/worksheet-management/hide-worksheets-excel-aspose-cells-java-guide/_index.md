@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel munkalapok elrejtése az Aspose.Cells Java használatával: lépésről lépésre útmutató
 
 A táblázatok kezelése elengedhetetlen a mai adatvezérelt környezetben, akár irodavezetőről, akár szoftverfejlesztőről van szó. Előfordulhat, hogy egy Excel-fájlban bizonyos információkat biztonsági vagy egyszerűségi okokból el kell rejteni. Ez az útmutató végigvezeti Önt a munkalapok Excel-fájlokban való elrejtésén az Aspose.Cells Java használatával, hatékony eszközökkel és technikákkal felvértezve Önt.
@@ -145,11 +138,3 @@ Most már megtanultad, hogyan rejthetsz el munkalapokat Excel fájlokban az Aspo
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creare un grafico a bolle in Excel utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -182,12 +175,3 @@ Abbiamo trattato gli elementi essenziali per creare un grafico a bolle utilizzan
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, dovresti essere pronto a creare e manipolare grafici a bolle in Excel utilizzando Aspose.Cells per .NET. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

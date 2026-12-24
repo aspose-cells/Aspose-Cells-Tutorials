@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การใช้ Aspose.Cells .NET เพื่อกรองข้อมูลอัตโนมัติใน Excel: การใช้ Autofilter Non-Blank
 
 **การวิเคราะห์ข้อมูลหลักอัตโนมัติ**กรองรายการที่ไม่ว่างใน Excel อย่างมีประสิทธิภาพโดยใช้ไลบรารี Aspose.Cells อันทรงพลังสำหรับ .NET
@@ -133,11 +126,3 @@ workbook.Save(OutputDir + "/outSampleNonBlank.xlsx"); // บันทึกส�
 - [ทดลองใช้ Aspose.Cells ฟรี](https://releases.aspose.com/cells/net/)
 - [ข้อมูลใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

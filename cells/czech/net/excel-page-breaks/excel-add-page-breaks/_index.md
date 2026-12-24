@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání zalomení stránek v Excelu
 
 ## Zavedení
@@ -127,11 +121,3 @@ Soubory můžete ukládat ve formátech jako .xls, .xlsx, .csv a několika dalš
 ### Existuje nějaká komunita pro podporu Aspose?
 
 Rozhodně! Pro podporu a diskuzi můžete využít fórum komunity Aspose. [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

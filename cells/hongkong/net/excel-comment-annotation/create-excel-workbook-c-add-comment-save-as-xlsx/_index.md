@@ -21,10 +21,6 @@ title: 使用 C# 建立 Excel 活頁簿 – 加入註解並另存為 XLSX
 url: /zh-hant/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 工作簿 C# – 新增註解並儲存為 XLSX
 
 有沒有需要 **create Excel workbook C#** 並在儲存格內貼上一則備註，但卻不知從何開始？你並非唯一的開發者——大家常常會問 *how to add comment*，而不想手動開啟 Excel。
@@ -188,8 +184,3 @@ comment.Note = "Directly added comment";
 從 C# 為 Excel 檔案新增註解不必是繁雜的工作。透過 Aspose.Cells 的 Smart Marker 引擎，你可以以簡潔、資料驅動的方式 **add excel comment**、**generate excel comment**，並 **save workbook as xlsx**，且僅需最少的樣板程式碼。  
 
 試試看，調整 JSON，即可快速將原始資料轉換為精緻、充滿註解的試算表。祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

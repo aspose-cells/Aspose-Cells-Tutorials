@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 優化 Java 中的 XLSB 檔案壓縮
 
 在當今數據驅動的環境中，高效管理大型 Excel 文件對於企業和開發人員都至關重要。無論您處理的是財務報告還是大量資料集，在不影響效能的情況下優化文件大小都可以帶來變革。本綜合指南將指導您使用 **Aspose.Cells for Java** 調整 XLSB（Excel 二進位工作簿）檔案的壓縮級別，確保更快的處理速度並減少儲存需求。
@@ -193,11 +186,3 @@ workbook.save(outDir + "/LargeSampleFile_level_9_out.xlsb", options);
 - [免費試用](https://releases.aspose.com/cells/java/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

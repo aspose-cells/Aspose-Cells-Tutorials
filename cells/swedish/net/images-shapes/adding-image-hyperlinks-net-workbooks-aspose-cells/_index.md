@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till bildhyperlänkar i .NET-arbetsböcker med hjälp av Aspose.Cells för förbättrad interaktivitet
 
 ## Introduktion
@@ -216,12 +209,3 @@ För vidare utforskning:
 - **Supportforum:** [Aspose Community Forum](https://forum.aspose.com/c/cells/9)
 
 Den här omfattande guiden ger dig de verktyg som behövs för att effektivt använda Aspose.Cells för .NET i dina applikationer. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

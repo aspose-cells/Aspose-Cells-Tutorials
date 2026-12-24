@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Export XML Data from Excel with Aspose.Cells in Java
 
 ## Introduction
@@ -158,11 +151,3 @@ Consider exploring additional functionalities like reading, modifying, or saving
 - **Purchase**: Acquire a commercial license via [Aspose Purchase](https://purchase.aspose.com/buy) for full product access.
 - **Free Trial**: Start with a free trial to evaluate the features at [Aspose Free Trials](https://releases.aspose.com/cells/java/).
 - **Temporary License**: Obtain a temporary license from [Aspose Temporary Licenses](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

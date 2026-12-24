@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě: Dotazování a manipulace s mapovými daty XML v Excelu
 
 ## Zavedení
@@ -149,11 +142,3 @@ Zvládnutím knihovny Aspose.Cells pro dotazování mapových dat XML v Excelu m
 - **Fórum podpory**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Díky tomuto tutoriálu budete dobře vybaveni k využití síly Aspose.Cells pro Javu při dotazování mapových dat XML v souborech Excelu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Konwertuj Excel na PowerPoint i ustaw obszar wydruku
 url: /pl/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj Excel do PowerPoint i ustaw obszar wydruku
 
 Jeśli potrzebujesz **convert Excel to PowerPoint**, ten przewodnik pokazuje dokładnie, jak to zrobić w C#. Definiując najpierw obszar wydruku, kontrolujesz, które komórki pojawią się na każdym slajdzie, a końcowy plik PPTX odpowiada Twoim oczekiwaniom co do układu. Rozwiązanie odpowiada również na pytania „how to export Excel” i „how to set print area”, używając tej samej bazy kodu.
@@ -247,8 +243,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak ustawić obszar wydruku w Excelu przy użyciu Aspose.Cells dla .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Ustaw obszar wydruku w Excelu i eksportuj do PowerPoint – przewodnik krok po kroku](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Ustaw obszar wydruku Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

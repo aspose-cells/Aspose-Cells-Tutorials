@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Etichetta dell'oggetto OLE di Access in Excel
 
 ## Introduzione
@@ -131,11 +125,3 @@ Sì! Puoi provarlo [Qui](https://releases.aspose.com/).
 Assolutamente! Puoi scorrere `ws.OleObjects` per accedere a tutti gli oggetti OLE incorporati in un foglio di lavoro.
 ### Come posso acquistare una licenza per Aspose.Cells?  
 Puoi acquistare una licenza direttamente da [Qui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

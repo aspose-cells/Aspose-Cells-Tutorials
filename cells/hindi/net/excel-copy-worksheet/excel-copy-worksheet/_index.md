@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल कॉपी वर्कशीट
 
 ## परिचय
@@ -134,11 +128,3 @@ Aspose.Cells एक्सेल प्रारूपों की एक वि
 
 ### क्या मैं .NET कोर पर Aspose.Cells चला सकता हूँ?
 हां, Aspose.Cells .NET फ्रेमवर्क और .NET कोर दोनों के साथ पूरी तरह से संगत है, जो इसे क्रॉस-प्लेटफॉर्म अनुप्रयोगों के लिए बहुमुखी बनाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

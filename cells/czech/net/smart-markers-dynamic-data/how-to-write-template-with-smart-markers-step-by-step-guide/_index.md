@@ -22,10 +22,6 @@ title: Jak vytvořit šablonu s chytrými značkami – krok za krokem průvodce
 url: /cs/net/smart-markers-dynamic-data/how-to-write-template-with-smart-markers-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak psát šablonu pomocí Smart Markers – kompletní tutoriál  
 
 Už jste se někdy zamýšleli **jak psát šablonu**, která se automaticky rozšiřuje na základě vašich dat? Nejste v tom sami – mnoho vývojářů narazí na problém, když potřebují dynamický Excel report, ale neví, kterou funkci API použít. Dobrá zpráva? S Aspose.Cells Smart Markers můžete vytvořit šablonu v jedné buňce, svázat hierarchická data a nechat knihovnu opakovat řádky za vás. V tomto průvodci také pokryjeme **jak opakovat řádky**, **jak svázat data** a dokonce **jak generovat report** soubory bez ručního procházení listů.
@@ -286,8 +282,3 @@ Odpověděli jsme na **jak psát šablonu** pomocí Aspose.Cells Smart Markers
 Neváhejte experimentovat – vyměňte zdroj dat, přidejte další vnořené úrovně nebo kombinujte s formuláři. Flexibilita Smart Markers znamená, že strávíte méně času psaním smyček a více času dodáváním hodnoty.
 
 *Šťastné kódování! Pokud narazíte na problémy, zanechte komentář níže nebo mě kontaktujte na Stack Overflow s tagem `aspose-cells`. Pojďme konverzaci udržet živou.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

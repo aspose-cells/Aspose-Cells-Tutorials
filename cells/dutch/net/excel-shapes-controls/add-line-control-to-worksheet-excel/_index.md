@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lijnbesturingselement toevoegen aan werkblad in Excel
 
 ## Invoering
@@ -135,11 +129,3 @@ Aspose.Cells is een betaalde bibliotheek, maar u kunt beginnen met een [gratis p
 Absoluut! Je kunt de kleureigenschappen van lijnen instellen met behulp van de lijn. `LineColor` eigendom.
 ### Waar kan ik technische ondersteuning krijgen?
 U kunt ondersteuning krijgen van de [Aspose-forum](https://forum.aspose.com/c/cells/9) waar communityleden en Aspose-teamleden gebruikers helpen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

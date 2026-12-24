@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में Excel फ़ाइल लोड करते समय चेतावनियाँ प्राप्त होना
 
 ## परिचय
@@ -92,11 +86,3 @@ Aspose.Cells माइक्रोसॉफ्ट एक्सेल की आ�
 आप विभिन्न चेतावनियों जैसे डुप्लिकेट परिभाषित नाम, सूत्र चेतावनियाँ और शैली चेतावनियाँ को संभाल सकते हैं `WarningCallback`.
 ### मैं Aspose.Cells पर दस्तावेज़ कहां पा सकता हूं?
 आप विस्तृत जानकारी देख सकते हैं [दस्तावेज़ यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

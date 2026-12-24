@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Slicers to Excel Tables Using Aspose.Cells for .NET
 ## Introduction
 Enhance your Excel reports by adding dynamic data filters using slicers. This comprehensive guide will show you how to add slicers to Excel tables programmatically with **Aspose.Cells for .NET**, turning static sheets into interactive dashboards.
@@ -145,11 +138,3 @@ By following this guide, you've learned how to load an Excel file, access specif
 - [Free Trial](https://releases.aspose.com/cells/net/)
 - [Temporary License Application](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Cells Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

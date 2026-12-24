@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट में अन्य प्रिंट विकल्प
 
 ## परिचय
@@ -112,11 +106,3 @@ Aspose.Cells .NET अनुप्रयोगों में प्रोग्
 आप Aspose से अस्थायी लाइसेंस प्राप्त कर सकते हैं [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?  
 आप Aspose समुदाय से उनकी वेबसाइट पर सहायता प्राप्त कर सकते हैं [सहयता मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

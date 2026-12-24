@@ -5,13 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutoriales de imágenes y formas de Excel para Aspose.Cells Java
 
 Nuestros tutoriales de imágenes y formas le muestran cómo mejorar sus hojas de cálculo de Excel con elementos visuales usando Aspose.Cells en Java. Estas guías prácticas explican cómo insertar y formatear imágenes, crear formas personalizadas, implementar diagramas y administrar objetos de dibujo dentro de las hojas de cálculo. Cada tutorial incluye ejemplos detallados de código Java para escenarios comunes de mejora visual, lo que le ayudará a crear aplicaciones de hojas de cálculo más atractivas que combinen eficazmente datos con elementos gráficos.
@@ -22,7 +15,6 @@ Nuestros tutoriales de imágenes y formas le muestran cómo mejorar sus hojas de
 - Implementación paso a paso con ejemplos de código completos
 - Mejores prácticas y técnicas de optimización
 - Soluciones a desafíos comunes en imágenes y formas
-
 
 ## Tutoriales disponibles
 
@@ -147,12 +139,3 @@ Aprenda a exportar una hoja de cálculo de Excel como imagen usando Aspose.Cells
 - [Descargar Aspose.Cells para Java](https://releases.aspose.com/cells/java/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

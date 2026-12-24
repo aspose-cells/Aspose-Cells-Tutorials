@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí automatizace v Excelu: Vytváření grafů a tvarů v sešitech Excelu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -171,12 +164,3 @@ V tomto tutoriálu jste se naučili, jak automatizovat vytváření sešitů apl
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu jste nyní vybaveni k vytváření sofistikovaných sešitů aplikace Excel pomocí Aspose.Cells pro .NET. Začněte objevovat a rozšiřovat své automatizační možnosti ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

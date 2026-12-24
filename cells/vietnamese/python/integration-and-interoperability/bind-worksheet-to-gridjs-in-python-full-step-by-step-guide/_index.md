@@ -30,10 +30,6 @@ title: Liên kết Worksheet với GridJS trong Python – Hướng dẫn chi ti
 url: /vi/python/integration-and-interoperability/bind-worksheet-to-gridjs-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết nối Worksheet với GridJS trong Python – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi làm sao **kết nối worksheet với GridJS** mà không phải vật lộn với các thủ thuật JavaScript? Bạn không phải là người duy nhất. Nhiều nhà phát triển Python cần một cách nhanh chóng để biến một bảng Excel thành một bảng hiển thị phía client mượt mà, và sự kết hợp giữa workbook `cells` và wrapper Python `gridjs` giúp việc này trở nên dễ dàng.
@@ -223,8 +219,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách tải Workbook Excel mà không có Defined Names bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Cách tải Workbook Excel & thiết lập kích thước máy in bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Xuất thuộc tính Workbook và Worksheet sang HTML bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

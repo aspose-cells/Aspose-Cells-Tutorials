@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Objetos OLE do Excel e conteúdo incorporado no Aspose.Cells .NET
 
 Trabalhar com objetos OLE (Object Linking and Embedding) e conteúdo incorporado é essencial para a criação de documentos Excel ricos e interativos. O Aspose.Cells para .NET oferece recursos poderosos para gerenciar programaticamente esses elementos com precisão e flexibilidade. Estes tutoriais guiarão você pela incorporação de vários tipos de arquivo, extração de objetos OLE, gerenciamento de partes XML personalizadas e manipulação de controles ActiveX em suas pastas de trabalho do Excel.
@@ -19,7 +12,6 @@ Trabalhar com objetos OLE (Object Linking and Embedding) e conteúdo incorporado
 tecnologia OLE permite incorporar diversos tipos de conteúdo — como arquivos de áudio, documentos ou aplicativos — diretamente em suas planilhas, mantendo a funcionalidade original. Ao dominar essas técnicas, você criará documentos do Excel mais dinâmicos e interativos, aprimorará a apresentação de dados e otimizará os fluxos de trabalho de documentos. Seja para incorporar arquivos WAV, extrair objetos incorporados ou manipular partes XML personalizadas, o Aspose.Cells para .NET oferece soluções abrangentes para automatizar esses processos sem a necessidade de instalação do Microsoft Excel.
 
 Siga estes tutoriais passo a passo para aprender a trabalhar perfeitamente com objetos OLE, conteúdo incorporado, arquivos vinculados e anexos em seus aplicativos .NET.
-
 
 ## Tutoriais de Objetos OLE e Conteúdo Incorporado
 
@@ -55,13 +47,3 @@ Aprenda a remover facilmente controles ActiveX do Excel usando o Aspose.Cells pa
 
 ### [Atualizar ActiveX ComboBox no Excel usando Aspose.Cells para .NET - Um guia passo a passo](./update-active-x-combobox-aspose-cells-dotnet)
 Aprenda a atualizar um controle ActiveX ComboBox no Excel usando o Aspose.Cells para .NET com este guia completo. Ideal para desenvolvedores que precisam de soluções de dados dinâmicos.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

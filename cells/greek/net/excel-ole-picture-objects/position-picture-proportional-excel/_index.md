@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εικόνα θέσης (αναλογική) στο Excel
 
 ## Εισαγωγή
@@ -111,11 +105,3 @@ workbook.Save(dataDir + "book1.out.xls");
 Το Aspose.Cells υποστηρίζει διάφορες μορφές, όπως JPEG, PNG, BMP, GIF και TIFF.
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Για οποιαδήποτε απορία, μη διστάσετε να επισκεφθείτε το [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9) όπου μπορείτε να κάνετε τις ερωτήσεις σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

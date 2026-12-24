@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка данных категории
 
 ## Введение
@@ -190,11 +184,3 @@ Aspose.Cells — это библиотека .NET для управления ф
 
 ### Где я могу найти больше примеров использования Aspose.Cells?
 Вы можете изучить больше примеров и подробную документацию на сайте [Страница документации Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

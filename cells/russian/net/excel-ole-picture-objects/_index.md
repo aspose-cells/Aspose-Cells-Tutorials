@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel OLE и объекты изображений
 
 ## Введение
@@ -46,11 +40,3 @@
 Узнайте, как пропорционально размещать изображения в Excel с помощью Aspose.Cells для .NET. Сделайте свои таблицы более визуально привлекательными.
 ### [Ссылка на ячейку изображения в Excel](./reference-picture-cell-excel/)
 Узнайте, как ссылаться на ячейку изображения в Excel с помощью Aspose.Cells для .NET с помощью этого пошагового руководства. Улучшите свои электронные таблицы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

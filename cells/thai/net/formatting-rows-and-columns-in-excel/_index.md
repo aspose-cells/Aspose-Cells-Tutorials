@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดรูปแบบแถวและคอลัมน์ใน Excel
 
 ## การแนะนำ
@@ -27,7 +21,6 @@
 
 ตอนนี้คอลัมน์ของคุณดูดีขึ้นแล้ว อย่าลืมแถวด้วย! การจัดรูปแบบแถวสามารถทำให้ข้อมูลของคุณมีชีวิตชีวาขึ้น ช่วยเน้นแนวโน้มหรือตัวชี้วัดที่สำคัญ ด้วย Aspose.Cells การจัดรูปแบบแถว Excel ด้วยโปรแกรมเป็นเรื่องง่ายมาก เพียงแค่เขียนโค้ดไม่กี่บรรทัด คุณก็สามารถสร้างผลลัพธ์ที่น่าทึ่งได้ บทช่วยสอนของเราเกี่ยวกับ [การใช้การจัดรูปแบบกับแถว Excel ด้วยโปรแกรม](./applying-formatting-to-an-excel-row/) ถูกออกแบบมาเพื่อช่วยคุณตลอดกระบวนการนี้โดยราบรื่น 
 
-
 ## การจัดรูปแบบแถวและคอลัมน์ในบทช่วยสอน Excel
 ### [การปรับแต่งการตั้งค่ารูปแบบของคอลัมน์](./customizing-a-column/)
 เรียนรู้วิธีปรับแต่งรูปแบบคอลัมน์ใน Excel โดยใช้ Aspose.Cells สำหรับ .NET ด้วยคู่มือทีละขั้นตอนนี้ เหมาะสำหรับนักพัฒนาที่ต้องการทำงานอัตโนมัติใน Excel
@@ -39,11 +32,3 @@
 เรียนรู้วิธีจัดรูปแบบคอลัมน์ Excel ด้วย C# โดยใช้ Aspose.Cells สำหรับ .NET ผ่านคู่มือฉบับสมบูรณ์
 ### [วิธีใช้ wrapcols ใน C# เพื่อห่อข้อมูลใน Excel](./how-to-use-wrapcols-in-c-to-wrap-data-in-excel/)
 เรียนรู้วิธีใช้ wrapcols ใน C# เพื่อห่อข้อมูลใน Excel ด้วย Aspose.Cells สำหรับ .NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

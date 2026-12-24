@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel konvertálása kompatibilis PDF-vé az Aspose.Cells használatával Java-ban
 
 ## Bevezetés
@@ -197,11 +190,3 @@ Készen állsz arra, hogy a tanultakat a gyakorlatba is átültesd? Próbáld ki
 
 5. **Hol találok további információt a különböző PDF/A szabványokról?**
    - Felfedezheted a [Nemzetközi Szabványügyi Szervezet (ISO)](https://www.iso.org/standards.html) weboldalán részletes dokumentációt talál a különböző PDF/A megfelelőségi szintekről.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

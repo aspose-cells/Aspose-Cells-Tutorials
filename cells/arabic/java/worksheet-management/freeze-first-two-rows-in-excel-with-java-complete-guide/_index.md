@@ -34,10 +34,6 @@ title: تجميد الصفين الأولين في إكسل باستخدام ج�
 url: /ar/java/worksheet-management/freeze-first-two-rows-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تجميد الصفين الأولين في Excel باستخدام Java – دليل كامل
 
 هل احتجت يوماً إلى **تجميد الصفين الأولين** في ورقة Excel أثناء إنشاء التقارير برمجياً؟ لست وحدك—لا شيء يسبب الإحباط أكثر من تمرير الصفحة بعيداً عن صف العنوان وفقدان السياق. الخبر السار هو أنه باستخدام Aspose.Cells for Java يمكنك قفل تلك الصفوف العليا في مكانها وحتى **save workbook as HTML** بحيث يبقى حالة التجميد محفوظة في عرض الويب.
@@ -221,8 +217,3 @@ public class HtmlFreezeTopRows {
 - [كيفية تجميد الألواح في Excel باستخدام Java – Aspose.Cells](/cells/english/java/advanced-features/)
 - [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [تحويل Excel إلى HTML باستخدام Aspose.Cells Java: دليل خطوة بخطوة](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

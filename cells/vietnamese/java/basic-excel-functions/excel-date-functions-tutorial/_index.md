@@ -72,12 +72,6 @@ url: /vi/java/basic-excel-functions/excel-date-functions-tutorial/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn các hàm ngày trong Excel
 
 Trong hướng dẫn toàn diện này, **calculate date difference java** là trọng tâm chính của chúng tôi. Chúng tôi sẽ hướng dẫn cách sử dụng Aspose.Cells cho Java để làm việc với các hàm ngày trong Excel, từ việc tạo ngày đến việc lấy ngày hiện tại, tính toán sự chênh lệch và tìm ngày cuối tháng. Dù bạn đang cải thiện một công cụ báo cáo hay tự động hoá bảng tính, những kỹ thuật này sẽ giúp bạn tiết kiệm thời gian và giảm lỗi. Hãy bắt đầu!
@@ -260,20 +254,11 @@ Tutorial này đã cung cấp cho bạn cái nhìn sâu sắc về các hàm ng�
 **Tác giả:** Aspose  
 **Tài nguyên liên quan:** API Reference [here](https://reference.aspose.com/cells/java/) | Download Free Trial [here](https://releases.aspose.com/cells/java/)
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Làm chủ hệ thống ngày 1904 trong Excel bằng Aspose.Cells Java để thực hiện các thao tác ô hiệu quả](/cells/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [Làm chủ việc trình bày dữ liệu trong Excel: Định dạng số và ngày tùy chỉnh với Aspose.Cells cho Java](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Hướng dẫn công thức và hàm Excel cho Aspose.Cells Java](/cells/java/formulas-functions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 // Create a date style

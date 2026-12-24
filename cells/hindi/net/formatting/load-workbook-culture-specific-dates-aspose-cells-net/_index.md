@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके संस्कृति-विशिष्ट तिथियों के साथ Excel कार्यपुस्तिकाएँ लोड करें
 
 ## परिचय
@@ -184,11 +177,3 @@ Aspose.Cells को एकीकृत करने से सुचारू �
 
 5. **मुझे Aspose.Cells के बारे में अधिक संसाधन कहां मिलेंगे?**
    - दौरा करना [आधिकारिक दस्तावेज](https://reference.aspose.com/cells/net/) व्यापक गाइड और एपीआई संदर्भ के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

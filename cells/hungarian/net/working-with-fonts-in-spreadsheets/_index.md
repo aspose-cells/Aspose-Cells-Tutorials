@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűtípusok használata táblázatokban
 
 ## Bevezetés
@@ -40,11 +34,3 @@ Tanuld meg, hogyan állíthatsz be alapértelmezett betűtípusokat a PDF menté
 Ismerje meg, hogyan adhat meg egyéni betűtípusokat a munkafüzetek rendereléséhez az Aspose.Cells for .NET használatával. Lépésről lépésre útmutató a tökéletes PDF‑kimenet biztosításához.
 ### [Szövegdoboz betűtípusának módosítása rácsban – Teljes lépésről‑lépésre útmutató](./change-textbox-font-in-a-grid-complete-step-by-step-guide/)
 Tanuld meg, hogyan módosíthatod a szövegdoboz betűtípusát egy rácsban az Aspose.Cells for .NET segítségével, lépésről‑lépésre.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí rozšíření třídy Java s Aspose.Cells
 ## Zavedení
 Při práci se složitými daty je efektivní organizace struktur klíčová. Tento tutoriál demonstruje rozšiřování tříd pomocí objektově orientovaného programování (OOP) v Javě se zaměřením na... `Person` třída v aplikacích využívajících **Aspose.Cells pro Javu**Kombinací principů OOP s Aspose.Cells můžete efektivně spravovat a manipulovat s daty.
@@ -143,11 +136,3 @@ A5: Můžete začít s bezplatnou zkušební verzí, ale pro komerční použit�
 - **Bezplatná zkušební verze**: [Začněte s bezplatnou zkušební verzí](https://releases.aspose.com/cells/java/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

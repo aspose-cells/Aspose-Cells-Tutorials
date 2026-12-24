@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Пользовательская сортировка в сводных таблицах с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -165,11 +158,3 @@ pivotTable.CalculateData();
 - **Временная лицензия**: Получите временную лицензию, чтобы разблокировать полные функции для оценки от [Страница временной лицензии Aspose](https://purchase.aspose.com/temporary-license/)
 
 Погрузитесь в Aspose.Cells .NET и улучшите свои навыки работы с данными Excel уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

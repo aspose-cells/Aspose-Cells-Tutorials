@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Kullanarak .NET Excel Dosyalarında Yazı Tipi Rengi Nasıl Ayarlanır
 
 ## giriiş
@@ -182,11 +175,3 @@ Aspose.Cells for .NET hakkında daha detaylı bilgi ve kaynaklar için:
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET'i kullanarak Excel dosyalarınızın işlevselliğini ve görünümünü önemli ölçüde geliştirebilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 마스터링: 개발자와 분석가를 위한 Excel 차트 조작 간소화
 
 ## 소개
@@ -193,11 +186,3 @@ Excel 자동화 기술을 한 단계 더 발전시킬 준비가 되셨나요? �
 - **지원 포럼:** [Aspose 지원](https://forum.aspose.com/c/cells/9)
 
 이 튜토리얼을 따라하면 Aspose.Cells for Java를 능숙하게 다룰 수 있게 되어 프로젝트에서 Excel 차트를 손쉽게 조작할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Word에서 여러 행 삭제 – 표 행 제거 완전 가이드
 url: /ko/net/tables-and-lists/delete-multiple-rows-word-complete-guide-to-removing-table-r/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete Multiple Rows Word – 테이블 행 삭제 완전 가이드
 
 문서에서 **delete multiple rows word** 를 해야 하는데 어떤 API 호출을 사용해야 할지 몰라 고민한 적 있나요? 혼자가 아닙니다—대부분의 개발자는 헤더는 유지하면서 테이블을 정리하려 할 때 같은 문제에 부딪힙니다.  
@@ -204,8 +200,3 @@ class Program
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Delete Multiple Rows in Excel with Aspose.Cells .NET: A Comprehensive Guide for Data Manipulation](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Delete Multiple Rows in Aspose.Cells .NET](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

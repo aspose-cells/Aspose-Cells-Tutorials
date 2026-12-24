@@ -23,10 +23,6 @@ title: 匯出 Excel 為 HTML – 在 C# 中保留凍結列
 url: /zh-hant/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出 Excel 為 HTML – 保留凍結列（C#）
 
 是否曾需要 **匯出 Excel 為 HTML**，卻擔心花了好幾個小時設定的凍結列在轉換後會不會保留下來？你並不孤單。在許多報表儀表板中，最上方的列會被固定住，使用者捲動時仍保持在視窗頂部，而在 HTML 檢視中失去這種版面配置是個真正的痛點。  
@@ -201,8 +197,3 @@ namespace ExcelToHtmlExport
 從此您可以進一步探索——例如批次處理整個資料夾、注入自訂 CSS，或將 HTML 嵌入更大的報表平台。相同的模式適用於任何 .NET 專案的 **save workbook as html**，無論是桌面工具還是雲端服務。
 
 對於匯出時處理圖表、圖片，或保護敏感資料有任何疑問嗎？歡迎留言或參考我們的相關教學，內容包括 **convert xlsx to html** 搭配自訂樣式，以及 **export excel with freeze** 的多工作表活頁簿。祝編程愉快，享受 Excel 到 Web 的順暢轉換！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

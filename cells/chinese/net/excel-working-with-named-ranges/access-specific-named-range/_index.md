@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中访问特定的命名范围
 
 ## 介绍
@@ -67,11 +61,3 @@ Aspose.Cells for .NET 是一个功能强大的库，允许开发人员以编程�
 是的，Aspose.Cells 支持不同的格式，包括 .xls、.xlsx 等。
 ### 我可以在哪里获得 Aspose.Cells 的支持？  
 您可以在以下位置找到对 Aspose.Cells 的支持 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

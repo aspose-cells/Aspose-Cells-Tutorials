@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 將 Excel 檔案匯出為 HTML
 
 ## 介紹
@@ -215,12 +208,3 @@ A5：是的，如果您提供正確的密碼，它支援開啟加密檔案。
 - **支援論壇：** [Aspose.Cells 支持](https://forum.aspose.com/c/cells/9)
 
 利用這些資源來加深您的理解並增強您對 Aspose.Cells for Java 的使用。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

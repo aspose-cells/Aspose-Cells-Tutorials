@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してワークシートの行を保護する
 
 ## 導入
@@ -112,11 +106,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 行が保護されている場合、シートの保護を解除しない限り、Excel ではロックされたセルへの編集ができなくなります。
 ### 特定の範囲を連続して保護することはできますか?  
 はい！設定することで、行内の個々の範囲をロックできます。 `IsLocked` 範囲内の特定のセルのプロパティ。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: C#로 Excel에서 날짜 형식 설정 – 전체 가져오기 서식 가
 url: /ko/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용한 Excel 날짜 형식 설정 – 전체 가져오기 서식 가이드
 
 Excel 시트를 C# 코드로 생성하면서 **날짜 형식 설정**을 해야 하고, 동시에 열에 사용자 지정 배경색이나 텍스트 색상을 지정하고 싶었던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 보고 시나리오에서 데이터베이스에서 `DataTable`을 가져와 워크시트에 넣은 뒤, 날짜를 올바르게 표시하고 열을 원하는 색상으로 강조하기 위해 고군분투합니다.  
@@ -271,8 +267,6 @@ foreach (DataRow row in dataTable.Rows)
 
 아래는 복사‑붙여넣기만 하면 되는 완전한 프로그램입니다. 콘솔 앱으로 실행하면 깔끔하게 서식이 적용된 Excel 파일이 생성됩니다.
 
-
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 추가 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 완전한 코드 예제와 단계별 설명을 제공합니다.
@@ -280,8 +274,3 @@ foreach (DataRow row in dataTable.Rows)
 - [Aspose.Cells for .NET을 사용한 Excel 셀의 글꼴 색상 설정](/cells/english/net/formatting/setting-font-color/)
 - [Aspose.Cells를 이용한 .NET Excel에서 글꼴 색상 설정](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
 - [Aspose.Cells for .NET을 사용해 픽셀 단위로 Excel 열 너비 설정 | 단계별 가이드](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel वर्कशीट को अनलॉक और सुरक्षित कैसे करें
 Aspose.Cells for .NET का उपयोग करके कॉलम अनलॉक करने, पंक्तियों को लॉक करने और वर्कशीट को सुरक्षित करने के तरीके में महारत हासिल करके अपनी एक्सेल स्प्रेडशीट की पूरी क्षमता को अनलॉक करें। यह व्यापक गाइड आपको इन सुविधाओं को प्रभावी ढंग से लागू करने में मदद करेगी, जिससे आपके डेटा प्रबंधन कार्यों में लचीलापन और सुरक्षा दोनों सुनिश्चित होंगे।
 
@@ -191,11 +184,3 @@ Aspose.Cells की क्षमताओं को और बेहतर त�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 आज ही Aspose.Cells for .NET के साथ Excel स्वचालन में महारत हासिल करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

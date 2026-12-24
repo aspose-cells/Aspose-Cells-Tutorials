@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képletek kiszámítása Excelben programozottan
 
 ## Bevezetés
@@ -118,11 +112,3 @@ Természetesen! Ingyenes próbaverziót kaphatsz [itt](https://releases.aspose.c
 Igen, az Aspose.Cells lehetővé teszi meglévő Excel fájlok betöltését és szükség szerinti módosítását.
 ### Hol találok további dokumentációt az Aspose.Cells for .NET-ről?
 Átfogó dokumentációt találhat [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

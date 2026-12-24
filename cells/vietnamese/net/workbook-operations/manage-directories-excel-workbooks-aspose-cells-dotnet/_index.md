@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ .NET Directory và Quản lý sổ làm việc Excel với Aspose.Cells
 
 Quản lý thư mục và tạo sổ làm việc Excel phức tạp là những nhiệm vụ phổ biến trong phát triển phần mềm, đặc biệt là khi xử lý các ứng dụng có nhiều dữ liệu. Hướng dẫn này sẽ hướng dẫn bạn quy trình kiểm tra sự tồn tại của thư mục, tạo thư mục nếu cần và quản lý sổ làm việc Excel bằng Aspose.Cells cho .NET.
@@ -202,11 +195,3 @@ Bằng cách làm chủ quản lý thư mục và tạo sổ làm việc Excel v
 - [Diễn đàn hỗ trợ cộng đồng](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình quản lý thư mục chính và bảng tính Excel của bạn ngay hôm nay với Aspose.Cells dành cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

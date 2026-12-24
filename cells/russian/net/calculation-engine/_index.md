@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Механизм вычислений Excel для приложений .NET
 
 ## Обзор
@@ -74,13 +69,3 @@ Aspose.Cells for .NET предлагает надежный механизм в�
 - Решения бизнес-аналитики, требующие реализации индивидуальных формул
 
 Изучите наши руководства, чтобы освоить возможности вычислительного движка в Aspose.Cells для .NET и вывести автоматизацию Excel на новый уровень.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: C#'de XLSX'i CSV'ye Dönüştür – Tam Adım Adım Rehber
 url: /tr/net/converting-excel-files-to-other-formats/convert-xlsx-to-csv-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX'yi C#'ta CSV'ye Dönüştür – Tam Adım‑Adım Kılavuz
 
 Hiç **C#'ta XLSX'yi CSV'ye dönüştürmeyi** saatlerce COM interop ile uğraşmadan merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, bir Excel çalışma kitabından düz metin CSV'ye veri aktarmaları gerektiğinde bir duvara çarpar ve geleneksel Office otomasyonu yaklaşımı ağır gelir.  
@@ -211,8 +207,3 @@ Köşe durumları ya da alternatif kütüphaneler hakkında sorularınız mı va
 - [Excel CSV'yi Yükle ve Kaydet Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Excel CSV'yi Yükle ve Kaydet Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Excel CSV'yi Yükle ve Kaydet Aspose Cells .NET](/cells/german/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

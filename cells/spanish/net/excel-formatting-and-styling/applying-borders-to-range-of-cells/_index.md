@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo aplicar bordes a un rango de celdas en Excel
 
 ## Introducción
@@ -96,11 +90,3 @@ Puede encontrar la documentación [aquí](https://reference.aspose.com/cells/net
 Aspose.Cells puede trabajar con varios formatos de Excel, incluidos XLS, XLSX, ODS y más.
 ### ¿Cómo puedo obtener ayuda para los problemas con Aspose.Cells?
 Puede obtener ayuda visitando el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

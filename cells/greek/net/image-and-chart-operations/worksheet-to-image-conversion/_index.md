@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή φύλλου εργασίας σε εικόνα σε .NET
 
 ## Εισαγωγή
@@ -114,11 +108,3 @@ System.Console.WriteLine("Conversion to Image(s) completed.");
 Μπορείτε να αποκτήσετε πρόσβαση στο φόρουμ υποστήριξης για το Aspose.Cells [εδώ](https://forum.aspose.com/c/cells/9).
 ### Πώς μπορώ να αποκτήσω μια προσωρινή άδεια χρήσης για το Aspose.Cells;
 Μπορείτε να λάβετε προσωρινή άδεια επισκεπτόμενοι το [σελίδα προσωρινής άδειας](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

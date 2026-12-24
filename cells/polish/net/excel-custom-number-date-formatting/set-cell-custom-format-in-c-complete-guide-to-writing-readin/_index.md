@@ -25,10 +25,6 @@ title: Ustaw niestandardowy format komórki w C# – Kompletny przewodnik po zap
 url: /pl/net/excel-custom-number-date-formatting/set-cell-custom-format-in-c-complete-guide-to-writing-readin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw niestandardowy format komórki – zapisywanie i odczytywanie dat w Excelu przy użyciu C#
 
 Czy kiedykolwiek potrzebowałeś **ustawić niestandardowy format komórki** w pliku Excel z poziomu C#, ale nie wiedziałeś od czego zacząć? Nie jesteś sam. W wielu narzędziach raportujących lub utilitach eksportu danych data musi być wyświetlana w określonej lokalizacji — pomyśl o datach w japońskim systemie ery, kalendarzach fiskalnych lub ciągach ISO‑8601.
@@ -201,8 +197,3 @@ Pokażemy, jak **ustawić niestandardowy format komórki** w C# aby wyświetlać
 - Spróbuj **odczytywać duże pliki CSV** i konwertować je na Excel przy użyciu tej samej logiki obsługi dat.  
 
 Śmiało eksperymentuj z różnymi lokalizacjami, niestandardowymi wzorcami lub nawet strefami czasowymi. Jeśli napotkasz problemy, zostaw komentarz poniżej — happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

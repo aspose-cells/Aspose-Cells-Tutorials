@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nevezett tartományképletek kezelése német nyelven az Aspose.Cells Java segítségével
 
 ## Bevezetés
@@ -163,11 +156,3 @@ A készségeid fejlesztéséhez fedezd fel az Aspose.Cells haladóbb funkcióit,
 - **Vásárlás**Fontolja meg a teljes licenc beszerzését a széleskörű használathoz a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**: Tesztelje a funkciókat egy [ingyenes próba](https://releases.aspose.com/cells/java/) vagy szerezzen be egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Csatlakozz a közösséghez és kapj támogatást a következő címen: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

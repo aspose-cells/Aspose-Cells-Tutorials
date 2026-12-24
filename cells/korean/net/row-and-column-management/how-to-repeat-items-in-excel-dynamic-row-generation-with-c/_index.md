@@ -20,10 +20,6 @@ title: Excel에서 항목 반복하기 – C#를 이용한 동적 행 생성
 url: /ko/net/row-and-column-management/how-to-repeat-items-in-excel-dynamic-row-generation-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 항목 반복하기 – C#을 이용한 동적 행 생성
 
 수동으로 행을 복사하지 않고 **Excel에서 항목을 반복하는 방법**이 궁금하셨나요? 주문 목록이 있고 각 주문에 여러 라인 아이템이 있다면 자동으로 확장되는 깔끔한 워크시트가 필요할 겁니다. 이 튜토리얼에서는 바로 그 과정을 보여드립니다: Aspose.Cells의 강력한 Smart Marker 기능을 사용해 Excel 행을 동적으로 생성하고 **C#으로 Excel 템플릿을 채우는** 방법을 다룹니다.
@@ -229,8 +225,3 @@ What’s next? Try adding totals, conditional formatting, or exporting the same 
 If you found this guide helpful, give it a star on GitHub, share it with teammates, or drop a comment below. Happy coding, and enjoy the power of automated Excel generation! 
 
 ![생성된 Excel 행의 스크린샷 – Excel에서 항목을 반복하는 방법](/images/repeat-items-excel.png "Excel에서 항목을 반복하는 방법")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

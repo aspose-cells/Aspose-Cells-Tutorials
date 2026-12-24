@@ -33,10 +33,6 @@ title: Comment enregistrer un fichier XLSB et ajouter des propriétés de docume
 url: /fr/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un fichier XLSB et ajouter des propriétés de document personnalisées en C#
 
 Vous êtes-vous déjà demandé **comment enregistrer un XLSB** sans perdre les métadonnées que vous avez ajoutées avec tant de soin ? Vous n'êtes pas le seul. Dans de nombreux pipelines de reporting, le format binaire XLSB est indispensable parce qu'il est ultra‑rapide et compact, mais les développeurs se heurtent souvent lorsqu'ils doivent attacher des informations supplémentaires : identifiants de projet, indicateurs de révision ou horodatages de version.  
@@ -205,14 +201,8 @@ Vous avez une variante à partager ? Laissez un commentaire, expérimentez, et
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

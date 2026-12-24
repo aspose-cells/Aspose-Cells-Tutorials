@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc tạo và xuất biểu đồ Excel với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -223,12 +216,3 @@ Thử nghiệm với các kiểu biểu đồ bổ sung và khám phá các tín
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn đã trang bị cho mình kiến thức để tạo biểu đồ Excel hấp dẫn bằng Aspose.Cells cho .NET. Chúc bạn lập trình vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

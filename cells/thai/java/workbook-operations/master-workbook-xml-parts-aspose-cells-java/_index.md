@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีจัดการส่วน XML ของเวิร์กบุ๊กด้วย Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -202,11 +195,3 @@ public class InitializeWorkbook {
 - **การจัดซื้อและการออกใบอนุญาต**:สำรวจตัวเลือกในการซื้อหรือรับใบอนุญาตชั่วคราวได้ที่ [การซื้อ Aspose](https://purchase.aspose.com/buy) และ [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Cells สำหรับ Java วันนี้ และเปลี่ยนแปลงวิธีการจัดการเวิร์กบุ๊ก Excel ในแอปพลิเคชันของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

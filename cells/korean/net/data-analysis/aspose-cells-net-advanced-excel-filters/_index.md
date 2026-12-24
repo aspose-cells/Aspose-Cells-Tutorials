@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 고급 Excel 필터 적용을 위한 Aspose.Cells .NET 구현 방법
 
 ## 소개
@@ -173,11 +166,3 @@ Aspose.Cells는 성능을 위해 최적화되어 있지만, 매우 큰 파일을
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 .NET 프로젝트에서 Aspose.Cells에 대한 이해와 활용도를 높여줄 다음 자료들을 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

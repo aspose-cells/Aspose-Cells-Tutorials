@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 OLE 개체를 새로 고치는 방법
 
 ## 소개
@@ -168,11 +161,3 @@ Aspose.Cells를 사용할 때 성능을 최적화하기 위해 다음 팁을 고
 - **지원하다**: [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따르면 Excel 통합 문서의 OLE 개체를 효율적으로 관리하고 새로 고칠 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

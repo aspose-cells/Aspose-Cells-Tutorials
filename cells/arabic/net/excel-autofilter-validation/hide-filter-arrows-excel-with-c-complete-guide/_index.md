@@ -22,10 +22,6 @@ title: إخفاء أسهم الفلتر في إكسل باستخدام C# – د
 url: /ar/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إخفاء أسهم الفلتر في Excel باستخدام C# – دليل كامل
 
 هل تساءلت يومًا كيف **hide filter arrows excel** دون النقر يدويًا على كل عمود؟ لست وحدك—فهذه الأسهم الصغيرة القابلة للسحب قد تكون مزعجة عندما تقوم بتضمين ورقة عمل في تقرير أو مشاركة ملف مع مستخدمين غير تقنيين. الخبر السار هو أنه يمكنك إيقافها برمجيًا في بضع أسطر فقط من C#.
@@ -243,8 +239,3 @@ package.SaveAs(new FileInfo(outputPath));
 Happy coding, and may your spreadsheets stay tidy! 
 
 ![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

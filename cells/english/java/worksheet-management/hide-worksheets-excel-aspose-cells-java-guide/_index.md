@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hide Excel Worksheets Using Aspose.Cells Java: A Step-by-Step Guide
 
 Managing spreadsheets is essential in today's data-driven environment, whether you're an office manager or a software developer. There are times when certain information within an Excel file needs to be hidden for security or simplicity reasons. This guide will walk you through hiding worksheets in Excel files using Aspose.Cells Java, equipping you with powerful tools and techniques.
@@ -150,11 +143,3 @@ You've now learned how to hide worksheets in Excel files using Aspose.Cells Java
 - [Free Trial](https://releases.aspose.com/cells/java/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

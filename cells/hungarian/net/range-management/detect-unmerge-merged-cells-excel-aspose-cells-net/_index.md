@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Egyesített cellák észlelése és szétválasztása Excelben az Aspose.Cells for .NET segítségével
 ## Tartománykezelési útmutató
 
@@ -149,11 +142,3 @@ Exportálás előtt a fenti logika segítségével győződjön meg arról, hogy
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
 
 Emeld magasabb szintre Excel fájlkezelésedet az Aspose.Cells for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

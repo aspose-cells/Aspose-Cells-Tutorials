@@ -30,10 +30,6 @@ title: Cara Menyimpan XLSB dan Menambahkan Properti Dokumen Kustom di C#
 url: /id/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan XLSB dan Menambahkan Properti Dokumen Kustom di C#
 
 Pernah bertanya-tanya **cara menyimpan XLSB** tanpa kehilangan metadata yang telah Anda tambahkan dengan susah payah? Anda bukan satu-satunya. Dalam banyak pipeline pelaporan, format biner XLSB wajib karena sangat cepat dan kompak, namun pengembang sering mengalami kesulitan ketika harus melampirkan informasi tambahan—misalnya ID proyek, flag review, atau cap versi.  
@@ -202,14 +198,8 @@ Ada variasi yang ingin Anda bagikan? Tinggalkan komentar, bereksperimen, dan bia
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Cara Mengakses Properti Dokumen Kustom di Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Cara Mengekspor Properti Excel Kustom ke PDF Menggunakan Aspose.Cells untuk Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Menambahkan Properti Tipe Konten Kustom ke Workbook Excel Menggunakan Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

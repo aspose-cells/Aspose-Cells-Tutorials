@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ActiveX-besturingselementen toevoegen aan Excel met Aspose.Cells Java: een complete handleiding
 
 ## Invoering
@@ -199,11 +192,3 @@ A: Hoewel geoptimaliseerd voor prestaties, kunnen talloze complexe vormen en bes
 - **Aankoop**: Koop een licentie via [De aankoopsite van Aspose](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie**Start met gratis of tijdelijke toegang via de aangeboden links.
 - **Steun**Neem deel aan discussies of stel vragen op de [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 如何從 Excel 儲存為 DOCX – 匯出圖表至 Word 完整指南
 url: /zh-hant/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 Excel 儲存 DOCX – 完整的圖表匯出至 Word 指南
 
 有沒有想過 **如何直接從 Excel 工作簿儲存 DOCX**，而不需要手動複製貼上？也許你正在建立報表引擎，需要自動將圖表顯示在 Word 文件中。好消息是，只要使用合適的函式庫，這件事輕而易舉。在本教學中，我們將示範如何將 `.xlsx` 檔案轉換為 `.docx`，將整個工作簿 **以及** 其圖表匯出至 Word——只需幾行 C# 程式碼。
@@ -244,8 +240,3 @@ docxOptions.MemorySetting = MemorySetting.MemoryPreference; // uses disk cache
 現在你已了解如何 **從 Excel 工作簿儲存 DOCX**、如何 **convert Excel to DOCX**，以及如何使用 Aspose.Cells for .NET **export chart to Word**。核心步驟——載入、設定、儲存——簡單易懂，同時具備足夠彈性，適用於產出客戶就緒報告或自動化文件流程等實務情境。
 
 還有其他問題嗎？或許你需要 **export Excel workbook word** 並加入自訂標頭，亦或想了解匯出後如何合併多個 DOCX 檔案。歡迎自行查閱 Aspose 文件或在下方留言。祝開發順利，盡情將試算表自動轉換為可編輯的 Word 文件，省去任何手動操作！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: 创建自定义属性 Aspose – 完整的 Excel 指南
 url: /zh/net/document-properties/create-custom-property-aspose-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建自定义属性 Aspose – 完整 Excel 指南
 
 是否曾想过在不编写 VBA 的情况下 **创建自定义属性 aspose** 于 Excel 工作簿？你并不孤单。在许多报表场景中，需要在工作表上标记一个 *ReportId* 或其他元数据，并且这些信息直接存放在文件内部。幸运的是，Aspose.Cells 让这变得轻而易举，在本教程中，你将看到如何 **add custom property excel**、**retrieve custom property value**，甚至几行 C# 代码即可 **read excel file aspose**。
@@ -193,8 +189,3 @@ After reload – ReportId: 12345
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Excel Workbook Property Management Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

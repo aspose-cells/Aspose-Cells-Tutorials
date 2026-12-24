@@ -73,10 +73,6 @@ title: كيفية نسخ النطاق والحفاظ على جدول محوري 
 url: /ar/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية نسخ النطاق والحفاظ على جدول محوري في Java
 
 إذا كنت بحاجة إلى **how to copy range** التي تحتوي على جدول محوري، فإن هذا الدليل يوضح لك طريقة موثوقة للحفاظ على الجدول المحوري دون تغيير. يواجه العديد من المطورين مشكلة فقدان الجدول المحوري عند تصدير البيانات، لكن النهج أدناه يتيح لك **copy pivot table** البيانات دون كسر وظيفتها. بحلول نهاية هذا الشرح ستتمكن من **preserve pivot table** الهيكل، **export pivot table** الملفات، وفهم **how to preserve pivot** في سيناريوهات مختلفة.
@@ -267,8 +263,3 @@ Pivot table copied successfully. File saved as DestWithPivot.xlsx
 - [Copy Pivot Table in Java – Preserve It, Export to PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Export Pivot Table as an Image in C# – Step‑by‑Step Guide](/cells/english/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

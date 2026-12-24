@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wyodrębnianie obiektów OLE z programu Excel za pomocą Aspose.Cells w języku Java
 
 ### Wstęp
@@ -214,12 +207,3 @@ A5: Odwiedź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, jesteś dobrze wyposażony, aby wykorzystać moc Aspose.Cells Java do wyodrębniania obiektów OLE i ulepszania przepływów pracy przetwarzania danych. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

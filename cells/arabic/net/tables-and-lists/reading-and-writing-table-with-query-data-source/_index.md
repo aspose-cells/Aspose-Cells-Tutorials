@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة وكتابة الجدول باستخدام مصدر بيانات الاستعلام
 
 ## مقدمة
@@ -97,11 +91,3 @@ Aspose.Cells عبارة عن مكتبة .NET قوية مصممة لإنشاء م
 يمكنك العثور على الوثائق الكاملة [هنا](https://reference.aspose.com/cells/net/).
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Cells؟  
 لأي أسئلة أو مشكلات، يمكنك زيارة منتدى دعم Aspose [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

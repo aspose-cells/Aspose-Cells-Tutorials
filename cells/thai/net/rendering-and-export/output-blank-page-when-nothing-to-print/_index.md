@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกหน้าว่างถ้าไม่มีอะไรจะพิมพ์ใน Aspose.Cells
 
 ## การแนะนำ
@@ -87,11 +81,3 @@ Aspose.Cells เป็นไลบรารี .NET อันทรงพลั�
 ใช่ คุณสามารถขอรับใบอนุญาตชั่วคราวสำหรับ Aspose.Cells ได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
 ### ฉันควรทำอย่างไรหากพบปัญหา?  
 ตรวจสอบ [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9) หากต้องการความช่วยเหลือจากชุมชนหรือติดต่อฝ่ายสนับสนุน Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

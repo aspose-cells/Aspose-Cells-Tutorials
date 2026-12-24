@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment récupérer la version d'Aspose.Cells en Java : guide étape par étape
 
 ## Introduction
@@ -148,12 +141,3 @@ Vous savez maintenant comment vérifier la version de la bibliothèque Aspose.Ce
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Nous espérons que ce guide vous a été utile. Pour plus d'informations et d'assistance, n'hésitez pas à nous contacter via les forums d'assistance ou à consulter la documentation complémentaire disponible sur le site web d'Aspose. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

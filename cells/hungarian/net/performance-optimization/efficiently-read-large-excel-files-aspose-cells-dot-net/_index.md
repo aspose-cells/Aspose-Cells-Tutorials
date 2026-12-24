@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan olvassunk hatékonyan nagyméretű Excel fájlokat az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -150,12 +143,3 @@ Nyugodtan alkalmazd ezt a megoldást a projektjeidben, és fedezd fel az Aspose.
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9) kérdések és megbeszélések esetén
 
 Ez az útmutató átfogó képet ad a nagyméretű Excel-fájlok Aspose.Cells segítségével történő olvasásáról, biztosítva a hatékony megoldásokat a .NET-alkalmazásokban.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

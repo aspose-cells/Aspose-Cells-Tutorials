@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 워크북 및 워크시트 분석 마스터하기
 
 ## 소개
@@ -207,11 +200,3 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 
 **질문 2: 대용량 통합 문서를 효율적으로 처리하려면 어떻게 해야 하나요?**
 스트리밍 API를 사용하고 처리를 더 작은 작업으로 나누어 메모리 사용량을 효과적으로 관리하는 것을 고려하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

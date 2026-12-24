@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 ODS 파일 암호화 및 복호화
 
 오늘날 데이터 중심 사회에서는 민감한 정보의 보안이 무엇보다 중요합니다. 재무 보고서든 개인 정보든, 파일을 안전하게 보호하는 것은 매우 중요합니다. 이 종합 가이드는 이러한 작업을 간소화하는 강력한 라이브러리인 Aspose.Cells for Java를 사용하여 ODS 파일을 암호화하고 복호화하는 과정을 안내합니다.
@@ -172,11 +165,3 @@ ODS 파일을 암호화하고 복호화하는 것이 유익한 실제 시나리�
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따라 하면 Aspose.Cells를 사용하여 Java 애플리케이션에서 파일 암호화 및 복호화를 구현할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

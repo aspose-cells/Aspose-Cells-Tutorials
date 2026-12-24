@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý các đối tượng lồng nhau với Smart Markers Aspose.Cells
 
 ## Giới thiệu
@@ -103,11 +97,3 @@ Bạn có thể thử một [dùng thử miễn phí tại đây](https://releas
 Hãy thoải mái truy cập vào [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) cho bất kỳ thắc mắc nào.
 ### Tôi có thể xử lý các cấu trúc dữ liệu lồng nhau phức tạp không?  
 Chắc chắn rồi! Aspose.Cells được thiết kế để xử lý các đối tượng lồng nhau phức tạp một cách hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

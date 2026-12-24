@@ -49,10 +49,6 @@ title: Jak použít vlastní číselný formát v Excelu v C#
 url: /cs/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít vlastní číselný formát v Excelu v C#
 
 Pokud potřebujete **custom number format excel**, který zobrazuje konkrétní počet významných číslic, tento průvodce vám přesně ukáže, jak to provést v C#. Uvidíte, jak nastavit významné číslice, vytvořit Excel sešit a uložit jej jako soubor XLSX – vše pomocí několika řádků kódu.
@@ -204,8 +200,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vlastní číselný formát Excel v C# – Kompletní průvodce](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
 - [Vytvoření Excel sešitu C# – Omezení významných číslic v Excelu](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
 - [Jak použít číselný formát excel s Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

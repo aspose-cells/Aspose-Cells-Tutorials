@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells Java: Carregando e convertendo pastas de trabalho do Excel em PDF
 
 ## Introdução
@@ -172,11 +165,3 @@ R: Com certeza! Você pode iterar facilmente sobre uma coleção de arquivos do 
 
 **P: Como lidar com diferentes localidades ou formatos numéricos ao converter para PDF?**
 R: O Aspose.Cells suporta várias configurações de localidade, que você pode configurar durante a operação de salvamento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

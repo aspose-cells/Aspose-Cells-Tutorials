@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Ustalaşma: Excel'in Yazdırma Alanını HTML'ye Yükleme ve Dışa Aktarma
 
 ## giriiş
@@ -228,11 +221,3 @@ Bu çözümleri uygulamaya hazır mısınız? Tarafından sağlanan belgelere g�
 - **Ücretsiz Deneme:** Özellikleri test etmek için deneme lisanslarına erişin [Aspose Ücretsiz Denemeler](https://releases.aspose.com/cells/java/)
 - **Geçici Lisans:** Genişletilmiş değerlendirme için geçici bir lisans talep edin [Lisans Sayfası](https://purchase.aspose.com/temporary-license/).
 - **Destek:** Topluluktan veya Aspose destek ekibinden yardım alın [Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

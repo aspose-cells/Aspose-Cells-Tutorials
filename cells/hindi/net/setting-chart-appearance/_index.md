@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट का स्वरूप सेट करना
 
 ## परिचय
@@ -52,11 +46,3 @@
 इस चरण-दर-चरण मार्गदर्शिका के साथ, कोड उदाहरणों और युक्तियों के साथ, .NET के लिए Aspose.Cells का उपयोग करके चार्ट में शीर्षक और अक्ष सेट करना सीखें।
 ### [चार्ट को संरक्षित करना – PowerPoint C# में चार्ट फ़ॉर्मेटिंग को संरक्षित करें](./how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/)
 हमारे चरण-दर-चरण मार्गदर्शिका के साथ .NET के लिए Aspose.Slides का उपयोग करके PowerPoint में चार्ट फ़ॉर्मेटिंग को संरक्षित करना सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

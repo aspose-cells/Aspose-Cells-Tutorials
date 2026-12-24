@@ -66,10 +66,6 @@ title: Удалить AutoFilter в Excel с помощью C# – пошаг�
 url: /ru/net/excel-autofilter-validation/remove-autofilter-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удаление AutoFilter в Excel с помощью C# – пошаговое руководство
 
 Если вам нужно **удалить AutoFilter в Excel**, это руководство покажет, как удалить фильтр с помощью C#. Вы также узнаете, как очистить фильтр таблицы Excel, сохранить Excel после фильтрации и загрузить книгу Excel C# без потери данных. Решение работает с библиотекой Aspose.Cells for .NET, которая предоставляет богатый API для работы с Excel.
@@ -264,8 +260,3 @@ Filter successfully removed.
 - [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [Remove AutoFilter from Excel – Complete C# Guide](/cells/english/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
 - [Add Table to Excel with C# – Clear Autofilter and Save File](/cells/english/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

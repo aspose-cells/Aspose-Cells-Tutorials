@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # HTML-terek optimalizálása és oszlopok automatikus illesztése Excelben az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -203,11 +196,3 @@ Készen állsz arra, hogy Java projektjeidet a következő szintre emeld? Prób�
 ## Erőforrás
 - [Aspose.Cells Java dokumentáció](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells letöltése Java-hoz](https://downloads.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

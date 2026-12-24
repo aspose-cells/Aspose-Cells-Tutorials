@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان مصنفات Excel باستخدام Aspose.Cells لـ Java: التحميل والوصول والحفظ بكفاءة!
 
 ## مقدمة
@@ -203,11 +196,3 @@ workbook.save(outDir + "MROfCellsInWorksheet_out.xls", SaveFormat.EXCEL_97_TO_20
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 يُمكّنك هذا الدليل الشامل من الاستفادة القصوى من إمكانات Aspose.Cells لجافا، مما يُحسّن إدارة ملفات Excel في تطبيقات جافا. ابدأ اليوم واكتشف مستويات إنتاجية جديدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

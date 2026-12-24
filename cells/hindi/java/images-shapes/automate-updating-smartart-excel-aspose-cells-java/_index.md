@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells के साथ Excel में स्मार्टआर्ट ग्राफ़िक्स को स्वचालित रूप से अपडेट करें
 
 ## परिचय
@@ -175,11 +168,3 @@ A5: विजिट करें [Aspose का दस्तावेज़ी�
 - **खरीद लाइसेंस**: सुविधाओं तक पूर्ण पहुंच के लिए लाइसेंस खरीदने पर विचार करें।
 - **मुफ्त परीक्षण**: Aspose.Cells की वेबसाइट पर उपलब्ध निःशुल्क परीक्षण के साथ उसका परीक्षण करें।
 - **सहायता फ़ोरम**: चर्चा में शामिल हों और मदद लें [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyświetlać formuły arkusza kalkulacyjnego za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -141,11 +134,3 @@ A: Aspose.Cells jest w pełni kompatybilny i można go zintegrować ze Springiem
 - **Bezpłatna wersja próbna**: [Wypróbuj za darmo](https://releases.aspose.com/cells/java/)
 - **Poproś o licencję tymczasową**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

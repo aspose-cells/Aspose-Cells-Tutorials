@@ -36,10 +36,6 @@ title: วิธีบันทึกเวิร์กบุ๊กเป็น 
 url: /th/java/templates-reporting/how-to-save-workbook-as-pdf-and-embed-fonts-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกเวิร์กบุ๊กเป็น PDF และฝังฟอนต์ด้วย Java
 
 หากคุณต้องการ **บันทึกเวิร์กบุ๊กเป็น PDF** และรับประกันว่าไฟล์ที่ได้จะแสดงฟอนต์เดียวกันบนอุปกรณ์ใด ๆ คำแนะนำนี้จะแสดงวิธีทำอย่างละเอียด การฝังฟอนต์ช่วยป้องกันปัญหา glyph หายเมื่อเปิด PDF บนระบบที่ไม่มีแบบอักษรต้นฉบับติดตั้งไว้ ในคู่มือนี้คุณจะได้เรียนรู้ **วิธีฝังฟอนต์ใน PDF** ขณะ **แปลง Excel workbook เป็น PDF** ด้วยเพียงสามบรรทัดของโค้ด
@@ -243,8 +239,3 @@ public class SaveWorkbookAsPdf {
 - [How to Embed Fonts in PDF – Save Workbook as PDF in C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
 - [how to embed fonts when converting Excel to PDF with Java](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
 - [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

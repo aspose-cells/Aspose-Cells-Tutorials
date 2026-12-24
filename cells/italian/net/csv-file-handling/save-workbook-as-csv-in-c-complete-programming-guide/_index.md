@@ -31,10 +31,6 @@ title: Salva cartella di lavoro come CSV in C# – Guida completa alla programma
 url: /it/net/csv-file-handling/save-workbook-as-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva Cartella di Lavoro come CSV in C# – Guida Completa di Programmazione
 
 Ti sei mai chiesto come **save workbook as CSV** senza perdere la preziosa precisione numerica? Non sei l'unico. In molte pipeline di reporting, la necessità di **export worksheet to CSV** compare quotidianamente, e gli sviluppatori spesso lottano per mantenere intatti i decimali.  
@@ -304,7 +300,6 @@ Total,9876.54
 
 ## Conclusione
 
-
 ## Cosa Dovresti Imparare Dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -312,8 +307,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Carica Salva Excel Csv Aspose Cells .NET](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Salva Cartella di Lavoro in Formato Testo Csv](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Aspose Cells Java Carica Salva Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

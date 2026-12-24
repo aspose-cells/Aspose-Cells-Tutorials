@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memasukkan Kontrol ke dalam Bagan
 
 ## Bevezetés
@@ -48,11 +42,3 @@ Pelajari cara mudah menambahkan gambar ke bagan Excel menggunakan Aspose.Cells f
 Pelajari cara menambahkan TextBox ke bagan di Excel menggunakan Aspose.Cells for .NET. Sempurnakan visualisasi data Anda dengan mudah.
 ### [Sisipkan Kotak Centang di Lembar Bagan](./insert-checkbox-in-chart-sheet/)
 Pelajari cara mudah menyisipkan kotak centang di lembar bagan Excel menggunakan Aspose.Cells untuk .NET dengan tutorial langkah demi langkah ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

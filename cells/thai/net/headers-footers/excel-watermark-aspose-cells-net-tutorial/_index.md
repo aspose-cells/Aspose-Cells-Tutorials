@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มลายน้ำใน Excel โดยใช้ Aspose.Cells .NET
 
 ในโลกดิจิทัลทุกวันนี้ การปกป้องข้อมูลที่ละเอียดอ่อนของคุณถือเป็นสิ่งสำคัญเมื่อต้องแชร์เอกสาร เช่น สเปรดชีต การเพิ่มลายน้ำซึ่งเป็นสัญลักษณ์ทางภาพที่ละเอียดอ่อนแต่ทรงพลังสามารถบ่งบอกถึงความลับหรือความเป็นเจ้าของได้ คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ .NET เพื่อเพิ่มและปรับแต่งเอฟเฟกต์ข้อความลายน้ำในแผ่นงาน Excel
@@ -171,12 +164,3 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY\output_out.xlsx");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ตอนนี้คุณมีความรู้แล้ว ถึงเวลาที่จะนำเทคนิคเหล่านี้ไปปฏิบัติและรักษาเอกสาร Excel ของคุณอย่างมีประสิทธิภาพ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

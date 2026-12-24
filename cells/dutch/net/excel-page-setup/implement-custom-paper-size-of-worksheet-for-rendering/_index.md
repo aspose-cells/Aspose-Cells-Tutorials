@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepast papierformaat van werkblad implementeren voor rendering
 
 ## Invoering
@@ -145,11 +139,3 @@ kunt contact opnemen via het Aspose-ondersteuningsforum [hier](https://forum.asp
 
 ### Kan ik andere aspecten van het werkblad aanpassen met Aspose.Cells?
 Absoluut! Aspose.Cells biedt een uitgebreide set functies voor het aanpassen van werkbladen, waaronder stijlen, formules en nog veel meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

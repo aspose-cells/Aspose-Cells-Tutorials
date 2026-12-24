@@ -29,10 +29,6 @@ title: เพิ่มเมนูคอนเท็กซ์แบบกำห�
 url: /th/python/integration-and-interoperability/add-custom-context-menu-to-gridjs-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเมนูบริบทแบบกำหนดเองใน GridJs – คู่มือ Python ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **เพิ่มรายการเมนูบริบทแบบกำหนดเอง** ลงในตาราง GridJs ที่เชื่อมต่อกับไฟล์ Excel workbook อย่างไร? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ ในแอปที่มีข้อมูลจำนวนมากหลายแอปคุณต้องการเมนูคลิกขวาเพื่อให้ผู้ใช้ทำเครื่องหมายแถว, ระบุรายการว่าได้รับการตรวจสอบแล้ว, หรือเรียกการทำงานฝั่งเซิร์ฟเวอร์—โดยไม่ต้องออกจากกริด  
@@ -287,17 +283,10 @@ def index():
 def command(name):
 ```
 
-
 ## What Should You Learn Next?
-
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
 
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Add Custom XML Parts with ID to Workbook](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

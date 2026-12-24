@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Excel باستخدام Aspose.Cells لـ .NET
 ## الميزات المتقدمة في إدارة المصنفات والخلايا في Excel
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ إدارة ملفات Excel بكفاءة أمرًا بالغ الأهمية للشركات والمطورين على حد سواء. سواء كنت تُنشئ التقارير، أو تُؤتمت سير العمل، أو تُنظّم البيانات، فإن إتقان التعامل مع ملفات Excel يُوفّر الوقت ويُقلّل الأخطاء. سيُرشدك هذا البرنامج التعليمي خلال إنشاء مُصنّف عمل Excel وإدارة الخلايا باستخدام Aspose.Cells for .NET، وهي مكتبة فعّالة تُبسّط العمل مع ملفات Excel برمجيًا.
@@ -140,12 +133,3 @@ worksheet1.FirstVisibleRow = 1; // للصف الثاني
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 اتخذ الخطوة التالية واكتشف كيف يمكن لـ Aspose.Cells إحداث ثورة في مهام التعامل مع Excel الخاصة بك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

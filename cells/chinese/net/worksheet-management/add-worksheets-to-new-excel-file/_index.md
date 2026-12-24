@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 将工作表添加到新的 Excel 文件
 
 ## 介绍
@@ -109,11 +103,3 @@ Aspose.Cells for .NET 是一个功能强大的库，允许您在 .NET 应用程�
 使用 `worksheet.Name = "New Name";` 为每个工作表指定一个自定义名称。
 ### 5. 如果遇到问题，我可以在哪里获得支持？
 如有任何问题，请查看 [Aspose.Cells 支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

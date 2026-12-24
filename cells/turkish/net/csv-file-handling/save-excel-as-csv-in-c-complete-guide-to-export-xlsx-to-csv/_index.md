@@ -25,10 +25,6 @@ title: Excel'i C#'ta CSV Olarak Kaydet – Xlsx'i CSV'ye Dönüştürme Tam Kıl
 url: /tr/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i CSV Olarak Kaydet – Tam C# Rehberi
 
 Excel'i **CSV olarak kaydetmek** gerektiğinde ama hangi API çağrısının işe yaradığını bilemediğiniz oldu mu? Tek başınıza değilsiniz. Bir veri hattı oluşturuyor, eski bir sistemi besliyor ya da sadece hızlı bir metin dökümü ihtiyacınız varsa, bir `.xlsx` dosyasını `.csv` dosyasına dönüştürmek birçok geliştirici için yaygın bir engeldir.
@@ -227,8 +223,3 @@ Sıfırdan bir C# projesinden, **excel'i csv olarak kaydet** yeteneğine sahip t
 Deneyin, `SignificantDigits` ya da ayırıcıyı değiştirin; Aspose.Cells API'sinin günlük veri dışa aktarma görevleri için ne kadar esnek olduğunu çabucak göreceksiniz. Farklı bir dil ya da platformda **xlsx'yi csv'ye dışa aktarmanız** mı gerekiyor? Aynı kavramlar geçerli—sadece .NET kütüphanesini Java ya da Python karşılığıyla değiştirin.
 
 Kodlamanın tadını çıkarın, CSV dosyalarınız her zaman temiz, doğru biçimlendirilmiş ve veri hattınızın bir sonraki aşamasına hazır olsun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

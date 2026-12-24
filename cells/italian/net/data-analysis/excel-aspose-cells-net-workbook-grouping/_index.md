@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Raggruppamento e riepilogo delle cartelle di lavoro principali in Excel con Aspose.Cells .NET
 
 Excel è uno strumento indispensabile per l'analisi dei dati, ma gestire set di dati di grandi dimensioni può essere impegnativo. Con Aspose.Cells per .NET, puoi inizializzare cartelle di lavoro, raggruppare righe o colonne, impostare colonne di riepilogo e salvare i file in modo efficiente senza problemi. Questa guida ti guiderà attraverso queste funzionalità per migliorare la gestione dei file Excel.
@@ -193,11 +186,3 @@ Pronti a portare le vostre competenze in Excel a un livello superiore? Provate a
 ---
 
 Seguendo questa guida, sarai sulla buona strada per padroneggiare la manipolazione dei file Excel con Aspose.Cells per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

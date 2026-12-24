@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-grafieken maken en exporteren met Aspose.Cells voor .NET
 
 ## Invoering
@@ -223,12 +216,3 @@ Experimenteer met extra grafiekstijlen en verken andere functies van Aspose.Cell
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, beschikt u over de kennis om aantrekkelijke Excel-grafieken te maken met Aspose.Cells voor .NET. Veel plezier met programmeren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

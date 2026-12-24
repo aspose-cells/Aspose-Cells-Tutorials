@@ -34,10 +34,6 @@ title: Java Excel ワークフローで GridJS を有効にし、Web 用にフ�
 url: /ja/java/integration-interoperability/how-to-enable-gridjs-in-a-java-excel-workflow-and-serve-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Excel ワークフローで GridJS を有効化し、Web 用にファイルを提供する方法
 
 スプレッドシートをブラウザで表示するために **GridJS を有効化する方法** が必要な場合、本ガイドで手順をすべて解説します。**Excel workbook Java のロード**、GridJS のコラボレーティブフラグの有効化、そして **Web 用に Excel を保存** して GridJS が即座に利用できる形式に変換する方法を学びます。
@@ -208,8 +204,3 @@ Workbook saved for web at: YOUR_DIRECTORY/GridJsReady.xlsx
 - [Aspose.Cells Java を使用して Excel を HTML にエクスポートする方法 | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells Java でさまざまな形式に Excel ファイルを保存する方法](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Aspose.Cells for Java を使用した Excel の CSV へのロードと保存：包括的ガイド](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

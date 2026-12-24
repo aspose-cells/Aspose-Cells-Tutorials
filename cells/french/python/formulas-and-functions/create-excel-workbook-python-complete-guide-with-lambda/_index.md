@@ -29,10 +29,6 @@ title: Créer un classeur Excel en Python – Guide complet avec Lambda
 url: /fr/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel avec Python – Guide complet avec Lambda
 
 Vous êtes-vous déjà demandé comment **créer des classeurs Excel Python** qui automatisent les calculs fastidieux ? Vous n’êtes pas seul — de nombreux développeurs se heurtent à un mur lorsqu’ils doivent générer une feuille, y placer une formule, puis récupérer les résultats dans leur code.  
@@ -201,8 +197,6 @@ Les deux approches renvoient la même liste `[6, 15, 24]`, confirmant que **how 
 
 ## Exemple complet (prêt à copier‑coller)
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et à explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -210,8 +204,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un classeur Excel avec Aspose.Cells Java – Guide complet](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [Créer un classeur Excel & automatiser les rapports avec Aspose.Cells](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
 - [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

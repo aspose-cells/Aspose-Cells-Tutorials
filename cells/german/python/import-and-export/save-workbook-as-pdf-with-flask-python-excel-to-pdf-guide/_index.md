@@ -50,10 +50,6 @@ title: Arbeitsmappe als PDF mit Flask speichern – Python Excel‑zu‑PDF‑An
 url: /de/python/import-and-export/save-workbook-as-pdf-with-flask-python-excel-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsmappe als PDF speichern mit Flask – Python Excel zu PDF Anleitung
 
 Möchten Sie **eine Arbeitsmappe als PDF** aus einem Webservice speichern? Sie sind nicht der Einzige, der sich fragt, wie man eine hochgeladene Excel‑Datei im Handumdrehen in ein elegantes PDF verwandelt. In diesem Leitfaden zeigen wir, wie man eine Arbeitsmappe als PDF mit Flask und Aspose.Cells speichert, dabei **XLSX zu PDF konvertiert**, Excel‑Spalten automatisch anpasst und schließlich das Ergebnis mit `flask send_file pdf` liefert.
@@ -230,8 +226,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man bestimmte Seiten einer Excel‑Datei als PDF speichert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Excel‑Arbeitsmappe als PDF mit benutzerdefinierten Schriften speichern mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Excel zu PDF mit Spaltenanpassung in Java konvertieren mit Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

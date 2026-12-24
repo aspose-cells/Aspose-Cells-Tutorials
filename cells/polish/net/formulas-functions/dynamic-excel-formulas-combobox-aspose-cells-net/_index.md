@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementacja dynamicznych formuł i pól kombi w programie Excel za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -173,12 +166,3 @@ Nauczyłeś się, jak tworzyć nazwane zakresy, dodawać pola kombi połączone 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Ten przewodnik pomoże Ci z łatwością tworzyć dynamiczne i interaktywne raporty Excela. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

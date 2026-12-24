@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formateurs dans Aspose.Cells .NET
 
 ## Introduction
@@ -114,11 +108,3 @@ Vous pouvez acheter une licence [ici](https://purchase.aspose.com/buy) ou obteni
 Absolument ! Les segments permettent aux utilisateurs de filtrer et d'explorer de manière interactive les données de vos fichiers Excel.
 ### Dans quels formats puis-je enregistrer mon classeur ?  
 Aspose.Cells prend en charge divers formats tels que XLSX, XLS et CSV, entre autres.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: ตั้งค่ารูปแบบวันที่ใน Excel ด
 url: /th/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งรูปแบบวันที่ใน Excel – คู่มือ C# ฉบับสมบูรณ์
 
 เคยเจอปัญหาในการ **set excel date format** ขณะสร้างสเปรดชีตแบบไดนามิกหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอ ปัญหานี้มักเกิดขึ้นเมื่อเซลล์แสดงเป็นสตริงดิบแทนวันที่ที่ถูกต้อง โดยเฉพาะกับวันที่ตามยุคญี่ปุ่นหรือสตริงตามโลคัลที่กำหนดเอง  
@@ -177,8 +173,3 @@ static List<DateTime> ExtractAllDates(string filePath)
 - **Time‑zone aware dates:** ผสาน `DateTimeOffset` กับเลขซีเรียลของ Excel สำหรับแอปพลิเคชันระดับโลก  
 
 ทดลองปรับแต่ง เพิ่มการจัดรูปแบบตามเงื่อนไข หรือบันทึกวันที่ลงฐานข้อมูลได้ตามใจ หากเจออุปสรรคใด ๆ คอมเมนต์ไว้ได้เลย — Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Como incorporar fontes em HTML a partir do Excel – Guia completo
 url: /pt/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Incorporar Fontes em HTML a partir do Excel – Guia Completo
 
 Já se perguntou **como incorporar fontes** em um arquivo HTML gerado a partir de uma pasta de trabalho do Excel? Você não está sozinho. Muitos desenvolvedores encontram um obstáculo quando o HTML exportado parece bom na máquina deles, mas perde a tipografia original em outro dispositivo. A boa notícia? A solução é bastante simples com o Aspose.Cells, e você pode ter suas fontes incorporadas diretamente na saída HTML.
@@ -195,8 +191,3 @@ Neste guia abordamos **como incorporar fontes** em HTML ao **exportar Excel para
 - **Geração dinâmica de HTML em ASP.NET Core** – transmita o HTML diretamente ao navegador sem tocar no sistema de arquivos.
 
 Sinta‑se à vontade para experimentar as opções, deixe um comentário se encontrar algum problema, e boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

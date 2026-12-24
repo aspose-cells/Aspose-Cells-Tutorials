@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie preferencji obrazów dla HTML w .NET
 
 ## Wstęp
@@ -159,11 +153,3 @@ Aspose.Cells obsługuje wiele formatów obrazów do eksportu, w tym PNG, JPEG i 
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 
 Aby uzyskać pomoc, możesz odwiedzić stronę [Forum Aspose](https://forum.aspose.com/c/cells/9) gdzie zespoły społeczności i wsparcia mogą Ci pomóc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

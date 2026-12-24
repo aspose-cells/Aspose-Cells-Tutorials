@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange bredd på en kolumn i Excel med Aspose.Cells
 
 ## Introduktion
@@ -77,12 +71,3 @@ Du kan ställa in kolumnbredden till valfritt värde, och enheten är i tecken. 
 För att ställa in bredden på en rad kan du använda `SetRowHeight` metod istället för `SetColumnWidth` metod.
 ### Finns det ett sätt att dölja en kolumn i en Excel-fil med hjälp av Aspose.Cells?
 Ja, du kan dölja en kolumn genom att ställa in dess bredd till 0 med hjälp av `SetColumnWidth` metod.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

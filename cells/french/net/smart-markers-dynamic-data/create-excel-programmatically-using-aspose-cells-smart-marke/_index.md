@@ -33,10 +33,6 @@ title: Créer un fichier Excel de façon programmatique avec les Smart Markers d
 url: /fr/net/smart-markers-dynamic-data/create-excel-programmatically-using-aspose-cells-smart-marke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un fichier Excel programmatique avec les Smart Markers d’Aspose.Cells
 
 Vous êtes-vous déjà demandé comment **créer un fichier Excel programmatique** sans vous enliser dans du code fastidieux cellule par cellule ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils essaient d'*écrire le contenu d’un fichier Excel* qui doit s’adapter à des jeux de données changeants. La bonne nouvelle ? Les **smart markers** d’Aspose.Cells vous permettent de définir une formule une fois et la bibliothèque remplira les valeurs pour vous.  
@@ -215,17 +211,10 @@ Essayez, modifiez les données, ajoutez d’autres marqueurs, et constatez à qu
 
 ---
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [How to Implement Aspose.Cells Smart Markers in C# for Dynamic Excel Reporting](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

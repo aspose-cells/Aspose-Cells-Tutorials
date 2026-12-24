@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chỉnh sửa chú thích luồng trong Excel bằng Aspose.Cells .NET
 
 Trong môi trường kinh doanh phát triển nhanh như hiện nay, sự cộng tác hiệu quả là chìa khóa. Thông thường, các thành viên trong nhóm để lại bình luận trong các tệp Excel được chia sẻ để làm rõ các điểm dữ liệu hoặc đề xuất thay đổi—dẫn đến sự lộn xộn của các bình luận theo luồng trong các ô quan trọng. Nếu bạn đang tìm kiếm một cách hiệu quả để quản lý và chỉnh sửa các bình luận theo luồng này theo chương trình, Aspose.Cells .NET cung cấp một giải pháp mạnh mẽ. Hướng dẫn này sẽ hướng dẫn bạn cách chỉnh sửa các bình luận theo luồng trong Excel bằng Aspose.Cells cho .NET.
@@ -192,11 +185,3 @@ Chỉnh sửa chú thích theo luồng trong Excel bằng Aspose.Cells giúp đ�
 - **Ủng hộ:** Tương tác với các nhà phát triển khác và nhận hỗ trợ về [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để tận dụng Aspose.Cells .NET để nâng cao các ứng dụng dựa trên Excel của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

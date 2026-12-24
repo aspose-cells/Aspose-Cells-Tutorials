@@ -33,10 +33,6 @@ title: 如何在 Excel 中使用 Java 擴展範圍
 url: /zh-hant/java/range-management/how-to-expand-range-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中擴展 Excel 的範圍
 
 如果你需要在 Java 中 **how to expand range** Excel 工作表的範圍，本指南提供完整、可執行的解決方案。你將看到如何自動化 Excel 計算、在 Java 中讀取 Excel 檔案，以及在不離開 IDE 的情況下套用 `EXPAND` 函數。
@@ -178,8 +174,3 @@ public class ExpandRangeDemo {
 
 - [如何在 Java Excel 處理中使用 expand 函數](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
 - [如何在 Java 中使用 Expand – 完整 Excel 指南](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

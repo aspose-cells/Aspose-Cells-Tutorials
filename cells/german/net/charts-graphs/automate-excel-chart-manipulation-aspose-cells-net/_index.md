@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisieren Sie die Excel-Diagrammbearbeitung mit Aspose.Cells .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -173,12 +166,3 @@ Zur weiteren Erkundung der Aspose.Cells-Funktionen:
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Tauchen Sie ein in diese Ressourcen, um Ihr Verständnis zu vertiefen und Ihre Anwendungen mit Aspose.Cells zu verbessern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

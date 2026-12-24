@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenha intervalo com links externos na planilha
 
 ## Introdução
@@ -103,12 +97,3 @@ Ele suporta uma ampla variedade de formatos de arquivo, incluindo XLS, XLSX, CSV
 Sim, você pode usar o `GetReferredAreas` método para acessar referências externas vinculadas a um intervalo nomeado.
 ### Existe um teste gratuito do Aspose.Cells?
 Sim, você pode começar com um [teste gratuito aqui](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

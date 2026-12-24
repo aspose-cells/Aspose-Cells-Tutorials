@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Detekce a zrušení sloučení buněk v Excelu pomocí Aspose.Cells pro .NET
 ## Průvodce správou porostu
 
@@ -149,11 +142,3 @@ Před exportem použijte výše uvedenou logiku k zajištění toho, aby všechn
 - **Fórum podpory**: [Komunita podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Posuňte správu souborů v Excelu na vyšší úroveň s Aspose.Cells pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

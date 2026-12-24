@@ -24,10 +24,6 @@ title: Jak skopiować arkusz w C# przy użyciu Aspose.Cells – kompletny przewo
 url: /pl/net/excel-copy-worksheet/how-to-copy-worksheet-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skopiować arkusz w C# przy użyciu Aspose.Cells – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **how to copy worksheet** w C# bez utraty żadnej tabeli przestawnej ani formuły? Nie jesteś sam — wielu programistów napotyka problem, gdy muszą zduplikować arkusz, zachowując wszystkie elementy w niezmienionej formie. W tym samouczku przeprowadzimy Cię przez praktyczne, kompleksowe rozwiązanie, które nie tylko kopiuje dane, ale także zachowuje **copy worksheet pivot table**, obsługuje **copy cell range** i pokazuje **add new worksheet code**, którego będziesz potrzebował.
@@ -261,8 +257,3 @@ class Program
 
 **Q: Czy to działa z plikami .xlsx utworzonymi w Excel 2019?**  
 A: Zdecydowanie tak. Aspose.Cells obsługuje wszystkie współczesne formaty Excel, więc ten sam kod działa dla plików `.xlsx`, `.xlsm`, a nawet starszych `.xls`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Excel 轉 PPTX：完整 Java 指南，匯出可編輯形狀
 url: /zh-hant/java/integration-interoperability/excel-to-pptx-complete-java-guide-to-export-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel to pptx：完整 Java 指南：匯出可編輯形狀
 
 有沒有想過如何 **excel to pptx** 同時保留日後編輯文字方塊的能力？也許你已在 Excel 中建立了報告工作簿，加入了幾個圖表，現在需要將這些視覺效果放入 PowerPoint 簡報，讓團隊即時調整。好消息是，你可以使用 Aspose Cells 與 Aspose Slides 以程式方式完成，且會保留可編輯的文字方塊、將圖表轉換為形狀，甚至在過程中嵌入 images pptx。
@@ -222,8 +218,3 @@ public class ExportEditableShapes {
 - [如何使用 Aspose.Cells for .NET 將 Excel 轉換為 PowerPoint：完整指南](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [如何在 Excel 中使用 Aspose.Cells .NET 新增與存取文字方塊 | 步驟說明指南](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [如何使用 Aspose.Cells .NET 將 Excel 工作表轉換為圖片（步驟說明指南）](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

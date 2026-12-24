@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استيراد وتصدير إكسل
-
 
 ## مقدمة إلى استيراد وتصدير Excel باستخدام Aspose.Cells لـ Java:
 
@@ -30,7 +23,6 @@
 
 ## دروس الاستيراد والتصدير في Excel
 ### [How to export txt from Excel using Java and Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
-
 
 ### [استيراد البيانات المجمعة إلى Excel](./bulk-data-import-excel/)
 تعرّف على كيفية استيراد بيانات مجمعة من Excel باستخدام واجهة برمجة تطبيقات Aspose.Cells لـ Java. بسّط معالجة بياناتك باتباع هذا الدليل المفصل.
@@ -207,11 +199,3 @@
 تعرّف على كيفية تصدير ملفات إكسل إلى نص بتنسيق مفصول بعلامات التبويب باستخدام Aspose.Cells لجافا.
 
 ### [كيفية تضمين الخطوط عند حفظ إكسل كملف HTML – دليل كامل](./how-to-embed-fonts-when-saving-excel-as-html-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

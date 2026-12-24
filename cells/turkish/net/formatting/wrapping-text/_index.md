@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Kullanarak Excel Hücrelerindeki Metni Sarma 
 
 Excel hücrelerinde metni sarmak, uzun metin girdilerinin sütun genişliğini genişletmeden tamamen görünür olmasını sağlar. .NET için Aspose.Cells'i kullanarak, Excel çalışma sayfasındaki herhangi bir hücreye programatik olarak metin sarma uygulayabilirsiniz. Bu eğitim, yeni bir Excel çalışma kitabı oluşturma, çalışma sayfası ekleme, hücreye metin ekleme ve metin sarmayı etkinleştirme konusunda size rehberlik eder. Bu adımları izleyerek, C# uygulamalarınızda Excel belgelerini etkili bir şekilde biçimlendirebilirsiniz.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/wrapping-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Kurulum Talimatları:  
 Aspose.Cells for .NET'i kullanmak için şu adımları izleyin:  
 
@@ -44,11 +33,3 @@ Aspose.Cells for .NET'i kullanmak için şu adımları izleyin:
 Lisans satın almak için şuraya gidin: [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy).  
 Tam dokümantasyon için şu adresi ziyaret edin: [Aspose.Cells for .NET Belgeleri](https://docs.aspose.com/cells/net/).  
 Tam API referansını keşfetmek için şuraya göz atın: [Aspose.Cells for .NET API Başvurusu](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء وتصميم مصنفات Excel في Java باستخدام Aspose.Cells
 
 ## مقدمة
@@ -254,12 +247,3 @@ workbook.save(outDir + "/StyledCellBorders_out.xls");
 - الكلمة الأساسية: "Aspose.Cells Java"
 - الكلمة الأساسية الثانوية 1: "إنشاء مصنف Excel"
 - الكلمة الأساسية الثانوية 2: "تصميم خلايا Excel باستخدام Java"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

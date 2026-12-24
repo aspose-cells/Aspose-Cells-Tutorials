@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 数据透视表
 
 Excel 数据透视表是强大的数据分析和报告工具。使用 Aspose.Cells for Java，您可以充分发挥其潜力，成为数据透视表专家。在本教程中，我们将指导您了解基本概念和操作。
@@ -88,11 +82,3 @@ Aspose.Cells for Java 使您能够自动化数据透视表操作并将其无缝�
 学习使用 Aspose.Cells for Java 复制数据透视表的步骤和技巧。
 ### [如何使用 Aspose.Cells Java 复制数据透视表](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
 学习如何使用 Aspose.Cells for Java 复制数据透视表，实现快速复制和重用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

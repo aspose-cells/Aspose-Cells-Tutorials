@@ -68,10 +68,6 @@ title: Εξαγωγή Excel σε PowerPoint με το Aspose.Cells – πλήρ�
 url: /el/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-aspose-cells-complete-progra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Excel σε PowerPoint με Aspose.Cells – πλήρης προγραμματιστικός οδηγός
 
 Αν χρειάζεστε **εξαγωγή Excel σε PowerPoint** προγραμματιστικά, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.Cells για .NET. Θα μάθετε επίσης πώς να **υπολογίζετε τύπους Excel σε κώδικα**, να αντιγράφετε πίνακες Pivot χωρίς να χάνετε τις ορισμούς τους και να χρησιμοποιείτε τη νέα λειτουργία Office‑365 EXPAND για δυναμικούς πίνακες.
@@ -219,7 +215,6 @@ workbook.Save("YOUR_DIRECTORY/result.xlsx");
 
 ---
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίησή σας.
@@ -227,8 +222,3 @@ workbook.Save("YOUR_DIRECTORY/result.xlsx");
 - [Automate Excel Data Export Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Export Excel Cells to Image Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

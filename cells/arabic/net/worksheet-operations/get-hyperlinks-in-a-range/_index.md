@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على ارتباطات تشعبية في نطاق في .NET
 
 ## مقدمة
@@ -113,11 +107,3 @@ Aspose.Cells عبارة عن مكتبة .NET للتعامل مع ملفات Exce
 يوصى بمعرفة البرمجة الأساسية في C# أو .NET للاستفادة من المكتبة بشكل فعال.
 ### كيف يمكنني الحصول على الدعم إذا واجهت مشاكل مع Aspose.Cells؟
 يمكنك الوصول إلى منتدى الدعم [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

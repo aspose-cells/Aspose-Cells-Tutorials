@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng hiệu ứng tô màu gradient trong Excel
 
 ## Giới thiệu
@@ -137,11 +131,3 @@ Bạn có thể truy cập diễn đàn hỗ trợ [đây](https://forum.aspose.
 Bản dùng thử miễn phí có một số hạn chế, bao gồm hình mờ trên các tệp đầu ra. Hãy cân nhắc mua giấy phép để có đầy đủ chức năng.
 ### Tôi có thể tìm tài liệu về Aspose.Cells ở đâu?
 Bạn có thể tìm thấy tài liệu toàn diện [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

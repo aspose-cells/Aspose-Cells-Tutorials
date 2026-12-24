@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создайте строку сводки ниже с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -80,12 +74,3 @@ Aspose.Cells для .NET — это библиотека .NET, которая п
 Поддерживает различные форматы, включая XLSX, XLS, CSV и другие.
 ### Где я могу найти более подробную информацию об Aspose.Cells?  
 Вы можете посетить [документация](https://reference.aspose.com/cells/net/) для получения подробных руководств и ссылок на API.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

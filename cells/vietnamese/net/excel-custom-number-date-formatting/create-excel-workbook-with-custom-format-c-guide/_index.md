@@ -77,10 +77,6 @@ title: Tạo Sổ làm việc Excel với Định dạng Tùy chỉnh – Hướ
 url: /vi/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Excel Workbook với Định dạng Tùy chỉnh – Hướng dẫn C#
 
 Bạn đã bao giờ **create excel workbook** từ đầu, nhập một số vào ô, rồi xuất file dưới dạng CSV chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình báo cáo, mục tiêu của việc tạo file Excel là để chuyển giao cho hệ thống khác chỉ hiểu CSV, và việc định dạng đúng có thể gây phiền toái.  
@@ -224,8 +220,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Tạo và Lưu Excel Workbook Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Tạo và Lưu Excel Workbook PDF Aspnet Aspose Cells](/cells/hindi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel Automation: Tạo Workbook và Thêm Listbox Aspose Cells](/cells/hindi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

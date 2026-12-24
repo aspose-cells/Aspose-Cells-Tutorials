@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Laporan Excel Dinamis
-
 
 Laporan Excel yang dinamis merupakan cara yang ampuh untuk menyajikan data yang dapat beradaptasi dan diperbarui seiring perubahan data Anda. Dalam panduan ini, kita akan membahas cara membuat laporan Excel yang dinamis menggunakan Aspose.Cells for Java API. 
 
@@ -88,7 +81,6 @@ Laporan Excel yang dinamis merupakan aset berharga bagi bisnis yang mengandalkan
 
 Kini, Anda memiliki dasar untuk membuat laporan dinamis yang disesuaikan dengan kebutuhan spesifik Anda. Bereksperimenlah dengan berbagai fitur, dan Anda akan dapat membuat laporan Excel yang kuat dan berbasis data.
 
-
 ## Tanya Jawab Umum
 
 ### 1. Apa keuntungan menggunakan Aspose.Cells untuk Java?
@@ -110,12 +102,3 @@ Ukuran laporan dinamis Anda mungkin dibatasi oleh memori dan sumber daya sistem 
 ### 5. Dapatkah saya mengekspor laporan dinamis ke format lain?
 
 Ya, Aspose.Cells untuk Java memungkinkan Anda mengekspor laporan Excel dinamis ke berbagai format, termasuk PDF, HTML, dan lainnya, untuk memudahkan berbagi dan distribusi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentum tulajdonságai
 
 ## Bevezetés
@@ -40,22 +36,8 @@ Tanulja meg, hogyan menthet XLSB fájlt egyedi dokumentumtulajdonságokkal C#‑
 ### [Hogyan adjon hozzá egyéni tulajdonságokat egy Excel munkafüzethez](./how-to-add-custom-properties-to-an-excel-workbook/)
 Ismerje meg, hogyan adhat hozzá egyéni tulajdonságokat egy Excel munkafüzethez az Aspose.Cells for .NET segítségével.
 
-
-
-
-
-
-
-
 ### [Hogyan mentse el az XLSB fájlt – Egyéni tulajdonság hozzáadása C#-ban](./how-to-save-xlsb-add-custom-property-in-c/)
 Ismerje meg, hogyan menthet XLSB fájlt, és adhat hozzá egyéni tulajdonságot C#-ban az Aspose.Cells for .NET segítségével.
-
-
-
-
-
-
-
 
 ### [Hogyan mentse el az XLSB fájlt egy egyéni tulajdonsággal – Lépésről lépésre C# útmutató](./how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
 Ismerje meg, hogyan menthet XLSB fájlt egyedi tulajdonsággal az Aspose.Cells for .NET segítségével C#-ban.
@@ -71,10 +53,3 @@ Tanulja meg, hogyan hozhat létre egyéni tulajdonságokat az Excelben az Aspose
 Tanulja meg, hogyan mentse el az XLSB fájlt és adjon hozzá egyéni dokumentumtulajdonságokat C#-ban az Aspose.Cells for .NET segítségével.
 ### [Excel egyéni tulajdonságok kezelése C#‑ban – lépésről lépésre útmutató](./how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/)
 Tanulja meg, hogyan kezelheti az Excel egyéni tulajdonságokat C#‑ban lépésről lépésre.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

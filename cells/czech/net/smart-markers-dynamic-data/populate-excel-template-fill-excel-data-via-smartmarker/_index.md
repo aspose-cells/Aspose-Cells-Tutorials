@@ -42,10 +42,6 @@ title: Vyplnit šablonu Excel – Vyplnit data v Excelu pomocí SmartMarkeru
 url: /cs/net/smart-markers-dynamic-data/populate-excel-template-fill-excel-data-via-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyplnění šablony Excel – Naplnění dat v Excelu pomocí SmartMarker
 
 Už jste někdy potřebovali **vyplnit šablonu Excel**, ale nebyli jste si jisti, jak proces automatizovat? V tomto tutoriálu vám ukážeme, jak **naplnit Excel daty** pomocí Aspose.Cells SmartMarker — nástroje, který promění statický sešit na dynamický generátor reportů.
@@ -218,15 +214,8 @@ processor.Process(ws, data, new SmartMarkerOptions {
 
 Níže je kompletní, samostatný program, který můžete zkopírovat a vložit do konzolové aplikace. Obsahuje všechny `using` direktivy, přípravu dat, zpracování i uložení.
 
-
-
 ## Co byste se měli naučit dál?
 
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [How to Populate Excel Cells with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [Automate Excel Data Export Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

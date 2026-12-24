@@ -7,10 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 変換とレンダリング
 
 ## 導入
@@ -78,10 +74,3 @@ Aspose.Cells for .NET を使用して、Excel のピボットテーブルから 
 Aspose.Cells for .NET を使用して、DOCX を HTML に変換し、フォントを埋め込む方法をステップバイステップで解説します。
 ### [DOCX から HTML へフォントを埋め込む方法 – 完全ガイド](./how-to-embed-fonts-in-html-from-a-docx-complete-guide/)
 Aspose.Words を使用して DOCX ファイルから HTML にフォントを埋め込み、正確な表示を実現する完全ガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

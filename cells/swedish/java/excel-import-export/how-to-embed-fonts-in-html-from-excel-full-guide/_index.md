@@ -47,10 +47,6 @@ title: Hur man bäddar in typsnitt i HTML från Excel – Fullständig guide
 url: /sv/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in typsnitt i HTML från Excel – Fullständig guide
 
 Har du någonsin undrat **hur man bäddar in typsnitt** när du behöver dela ett kalkylblad som en webbsida? Du är inte ensam. När du exporterar en Excel-arbetsbok till HTML, tar standardbeteendet ofta bort de ursprungliga teckensnitten, vilket lämnar dig med generiska systemtypsnitt som inte ser ut som originalet.  
@@ -218,8 +214,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Export Excel to HTML using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [How to Disable Frame Scripts and Document Properties in HTML Export Using Aspose.Cells for Java](/cells/english/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Jak exportovat Excel do DataTable v C# – průvodce krok za krokem
 url: /cs/net/excel-data-import-export/how-to-export-excel-to-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat Excel do DataTable v C# – Průvodce krok za krokem
 
 Už jste se někdy zamysleli, **jak exportovat Excel** data do `DataTable` bez ztráty formátování? Nejste jediní – vývojáři často potřebují načíst část tabulky do paměti pro reportování, validaci nebo hromadné vkládání. Dobrá zpráva? Několika řádky C# můžete exportovat přesný rozsah (např. *A1:F11*), vynutit, aby každá buňka byla považována za řetězec, a dokonce použít vlastní formát čísel.
@@ -270,8 +266,3 @@ Neváhejte experimentovat: změňte rozsah, přepněte `ExportAsString` nebo př
 - **Formátování buněk při exportu** – prozkoumejte `ExportTableOptions` dále pro formáty data, vlastní nastavení kultury a další.
 
 Máte otázky nebo jiný případ použití? Zanechte komentář a pojďme konverzaci dál. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

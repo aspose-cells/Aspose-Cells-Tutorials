@@ -23,10 +23,6 @@ title: Как вычислить котангенс в Excel с помощью C
 url: /ru/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вычислить котангенс в Excel с помощью C# – Полное руководство
 
 Когда‑нибудь задумывались **как вычислить котангенс** непосредственно в файле Excel, созданном с помощью C#? Возможно, вы создаёте финансовую модель, научный отчёт или просто автоматизируете скучную работу с таблицами. Хорошая новость? Это можно сделать в несколько строк кода — без ручных формул, без копипаст‑акробатики.
@@ -209,8 +205,3 @@ workbook.Save(outputPath);
 Что дальше? Попробуйте заменить угол в формуле `COT` на ссылку на ячейку (`=COT(PI()*A1/180)`), чтобы пользователи могли вводить градусы. Или изучите другие математические функции, такие как `SIN`, `COS` и `ATAN2` — они работают точно так же в сгенерированной книге.
 
 Счастливого кодинга, и пусть ваши таблицы остаются без ошибок! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

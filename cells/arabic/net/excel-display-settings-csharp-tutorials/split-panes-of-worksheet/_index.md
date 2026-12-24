@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقسيم أجزاء ورقة العمل
 
 ## مقدمة
@@ -114,11 +108,3 @@ book.Save(dataDir + "output.xls");
 
 ### هل يمكنني استخدام Aspose.Cells بدون ترخيص؟  
 نعم، ولكن له حدود. للحصول على تجربة كاملة، يُفضل استخدام [مؤقت](https://purchase.aspose.com/tempأوary-license/) or [رخصة مدفوعة](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

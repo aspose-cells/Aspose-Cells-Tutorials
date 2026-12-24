@@ -22,10 +22,6 @@ title: كيفية تكرار Pivot في C# – دليل خطوة بخطوة كا
 url: /ar/net/pivot-tables/how-to-duplicate-pivot-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تكرار Pivot في C# – دليل خطوة بخطوة كامل
 
 هل تساءلت يومًا **how to duplicate pivot** عن جداول Pivot برمجيًا دون سحبها يدويًا في Excel؟ لست وحدك. في العديد من خطوط تقارير البيانات يُحتاج إلى نفس تخطيط Pivot على مجموعة جديدة من الصفوف، والقيام بذلك يدويًا مضيعة للوقت.  
@@ -183,8 +179,3 @@ worksheet.Cells.CopyRows(sourceStart, sourceEnd, destStart, new CopyOptions { Co
 - دمج الكود في API مبني على ASP.NET Core بحيث يمكن للمستخدمين رفع ملف والحصول فورًا على نسخة مكررة من الـ Pivot.
 
 برمجة سعيدة، ولتكن أتمتة Excel لديك سلسة دائمًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

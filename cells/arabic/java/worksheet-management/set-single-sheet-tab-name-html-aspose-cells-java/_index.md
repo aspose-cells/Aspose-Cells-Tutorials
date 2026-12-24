@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعيين اسم علامة تبويب ورقة واحدة في HTML باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -176,11 +169,3 @@ wb.save(outDir + "outputSampleSingleSheet.htm", options);
 - **رخصة الشراء:** احصل على ترخيص كامل من [شراء Aspose](https://purchase.aspose.com/buy)
 - **النسخة التجريبية المجانية والترخيص المؤقت:** ابدأ بفترة تجريبية مجانية أو اطلب ترخيصًا مؤقتًا على [تراخيص Aspose](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** انضم إلى المناقشات واحصل على المساعدة بشأن [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

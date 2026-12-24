@@ -23,10 +23,6 @@ title: C#에서 워크북을 CSV로 저장 – Excel을 CSV로 내보내기
 url: /ko/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 워크북을 CSV로 저장 – Excel을 CSV로 내보내기
 
 Ever needed to **save workbook as CSV** but weren’t sure how to keep the numbers tidy? You’re not alone. In many data‑pipeline scenarios we have to **export Excel to CSV** while preserving a specific number of significant digits, and the Aspose.Cells library makes it a piece of cake.
@@ -248,8 +244,3 @@ class CsvExporter
 - CSV를 워크북으로 다시 읽어야 할 경우 Aspose.Cells의 `CsvLoadOptions` 를 살펴보세요.
 
 정밀도를 자유롭게 조정하고, 사용자 정의 헤더를 추가하거나, 익스포터를 연결해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

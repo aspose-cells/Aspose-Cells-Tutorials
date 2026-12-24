@@ -24,10 +24,6 @@ title: Hogyan töltsük be a Markdownot és konvertáljuk Excelbe – Lépésrő
 url: /hu/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be Markdown-t és konvertáljuk Excelbe – Lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan töltsünk be markdown-t**, és azonnal Excel‑fájlt kapjunk belőle? Nem vagy egyedül. Sok fejlesztő akad el, amikor dokumentációt, jelentéseket vagy akár egyszerű jegyzeteket kell Markdown‑ban átalakítani egy olyan táblázatba, amelyet az üzleti felhasználók kezelhetnek.  
@@ -226,8 +222,3 @@ Mi következik? Próbáld meg kibővíteni a szkriptet a következőkre:
 Nyugodtan kísérletezz, oszd meg eredményeidet, vagy tegyél fel kérdéseket a megjegyzésekben. Boldog kódolást, és élvezd, ahogy a markdown‑odat erőteljes táblázatokká alakítod!
 
 ![Diagram, amely bemutatja, hogyan folyik egy markdown fájl a MarkdownLoadOptions‑on keresztül egy Workbook‑ba, majd végül egy Excel fájlba – ábrázolva, hogyan töltsünk be markdown‑t és konvertáljuk Excelbe]()
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

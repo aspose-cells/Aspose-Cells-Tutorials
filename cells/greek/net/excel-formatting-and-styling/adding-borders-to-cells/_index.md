@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη περιγραμμάτων σε κελιά στο Excel
 
 ## Εισαγωγή
@@ -118,11 +112,3 @@ workbook.Save(dataDir + "book1.out.xls");
 Ναι, μπορείτε να ζητήσετε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
 ### Μπορώ να προσαρμόσω περισσότερα από απλά περιγράμματα χρησιμοποιώντας το Aspose.Cells;
 Απολύτως! Μπορείτε να αλλάξετε χρώματα κελιών, γραμματοσειρές, τύπους και πολλά άλλα. Οι δυνατότητες είναι ατελείωτες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

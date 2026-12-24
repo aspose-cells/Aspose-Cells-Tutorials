@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kleurinstellingen en aanpassingen in Excel
 
 ## Invoering
@@ -28,11 +22,3 @@ Een fascinerende functie van Excel is voorwaardelijke opmaak. Excel kiest automa
 ## Kleurinstellingen en aanpassingen in Excel-zelfstudies
 ### [Bereken de door MS Excel gekozen kleur programmatisch](./compute-color-chosen-by-ms-excel/)
 Leer hoe u de door MS Excel gekozen kleur berekent met Aspose.Cells voor .NET. Volg deze stapsgewijze handleiding om programmatisch toegang te krijgen tot de voorwaardelijke opmaakkleur van Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

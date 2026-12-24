@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel चार्ट को PDF में कैसे निर्यात करें
 
 ## परिचय
@@ -153,12 +146,3 @@ Aspose.Cells की अतिरिक्त सुविधाओं का अ
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 अपनी समझ को गहरा करने और अपनी कार्यान्वयन प्रक्रिया को सरल बनाने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

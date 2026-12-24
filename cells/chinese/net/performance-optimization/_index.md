@@ -5,13 +5,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 优化 Excel 性能
 
 高效处理大型 Excel 文件需要专门的技术来管理内存消耗并优化执行速度。Aspose.Cells for .NET 提供了多种方法来提升处理大型电子表格时的性能。这些教程将指导您完成实用的优化策略，从而显著提高应用程序的响应速度和资源利用率。
@@ -19,7 +12,6 @@
 您将学习如何实现内存高效的加载选项、优化公式计算、利用多线程功能、压缩工作簿以及使用 LightCells API 处理大型数据集。这些性能技巧对于处理大量数据或需要高效扩展的企业级应用程序至关重要。通过应用这些优化方法，您可以缩短处理时间、最大限度地减少内存占用，并创建响应速度更快的 Excel 自动化解决方案。
 
 无论您是处理文件大小缩减、处理 OutOfMemoryExceptions 还是提高计算性能，这些教程都提供了实用的基于代码的解决方案，以应对在 .NET 应用程序中使用 Excel 文件时常见的性能挑战。
-
 
 ## 性能优化教程
 
@@ -82,13 +74,3 @@ Aspose.Cells Net 代码教程
 
 ### [如何解决 Aspose.Cells for .NET 中的 OutOfMemoryException：处理大型 Excel 文件](./resolve-outofmemoryexception-aspose-cells-large-excel-files)
 了解如何使用 Aspose.Cells for .NET 处理大型 Excel 文件，避免出现 OutOfMemoryException 异常。遵循我们的分步指南，优化内存使用并确保数据处理顺畅。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

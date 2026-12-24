@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσαρμόσετε το μέγεθος κελιού του Excel σε pixel χρησιμοποιώντας το Aspose.Cells για .NET
 
 Καλώς ορίσατε σε αυτόν τον ολοκληρωμένο οδηγό για την προσαρμογή του μεγέθους των κελιών σε pixel με το Aspose.Cells για .NET. Τελειοποιήστε τη διάταξη των υπολογιστικών φύλλων σας για παρουσιάσεις ή αναφορές, κατακτώντας την δυναμική αλλαγή μεγέθους.
@@ -147,11 +140,3 @@ workbook.Save(OutputDir + "output_out.xlsx");
 - [Δωρεάν δοκιμαστική πρόσβαση](https://releases.aspose.com/cells/net/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

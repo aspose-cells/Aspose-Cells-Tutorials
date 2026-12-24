@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare gli intervalli denominati in Excel con Aspose.Cells per Java
 
 Sfrutta la potenza degli intervalli denominati in Excel utilizzando Aspose.Cells per Java per semplificare le attività di gestione dei dati.
@@ -192,11 +185,3 @@ Ora hai imparato a creare e utilizzare intervalli denominati con Aspose.Cells pe
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, sarai pronto a sfruttare la potenza degli intervalli denominati con Aspose.Cells per Java nei tuoi progetti. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

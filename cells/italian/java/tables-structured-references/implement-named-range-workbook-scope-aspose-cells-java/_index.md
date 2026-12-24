@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come implementare un intervallo denominato con ambito cartella di lavoro utilizzando Aspose.Cells Java
 
 ## Introduzione
@@ -149,11 +142,3 @@ A4: Utilizzare strumenti di gestione delle dipendenze come Maven o Gradle come m
 A5: Assicurarsi che i nomi degli intervalli siano univoci e validi nell'intera cartella di lavoro per evitare conflitti.
 
 Per ulteriori informazioni, esplora le risorse disponibili su [Download di Aspose](https://releases.aspose.com/cells/java/) e valutare l'acquisto di una licenza temporanea per un accesso completo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schützen Sie bestimmte Zellen im Arbeitsblatt mit Aspose.Cells
 
 ## Einführung
@@ -106,11 +100,3 @@ Ja, Aspose.Cells ermöglicht es Ihnen, ganze Zeilen oder Spalten zu sperren, ind
 Um den Schutz eines Arbeitsblatts aufzuheben, verwenden Sie die `Unprotect()` Methode, optional Angabe des Kennworts, falls während des Schutzes eines festgelegt wurde.
 ### Kann ich Aspose.Cells für andere Excel-Manipulationen verwenden, beispielsweise zum Hinzufügen von Formeln oder Diagrammen?
 Absolut! Aspose.Cells ist eine robuste Bibliothek, mit der Sie eine Vielzahl von Excel-Operationen durchführen können, darunter das Hinzufügen von Formeln, das Erstellen von Diagrammen und vieles mehr.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

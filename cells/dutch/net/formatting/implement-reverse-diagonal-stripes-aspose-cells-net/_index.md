@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Omgekeerde diagonale strepen toepassen in Excel met Aspose.Cells voor .NET
 
 ## Invoering
@@ -164,11 +157,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Aspose.Cells kunt gebruike
 - **Gratis proefperiode**: [Ontvang een gratis proefversie](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: Doe mee met de [Aspose Forums](https://forum.aspose.com/c/cells/9) voor hulp en discussies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

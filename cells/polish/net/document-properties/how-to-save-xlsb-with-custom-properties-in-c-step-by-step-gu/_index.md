@@ -23,10 +23,6 @@ title: Jak zapisać plik XLSB z własnymi właściwościami w C# – Przewodnik 
 url: /pl/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać XLSB z własnymi właściwościami w C# – przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś, **jak zapisać XLSB**, zachowując dodatkowe metadane dołączone do arkusza? Nie jesteś sam. W wielu scenariuszach korporacyjnych potrzebny jest binarny plik Excel, który nadal przechowuje własne pary klucz/wartość — pomyśl o identyfikatorze umowy, fladze przetwarzania lub tagu wersji.  
@@ -225,8 +221,3 @@ Od tego momentu możesz rozważyć:
 Wypróbuj te pomysły i szybko zostaniesz osobą, do której zespół zwróci się w sprawie automatyzacji Excela. Masz pytania lub trudny scenariusz? zostaw komentarz poniżej i powodzenia w kodowaniu!  
 
 ![Jak zapisać XLSB z własną właściwością](/images/how-to-save-xlsb.png)   <!-- Image alt includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

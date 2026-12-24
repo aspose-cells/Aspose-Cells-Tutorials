@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSV-bestanden openen met de voorkeursparser
 
 ## Invoering
@@ -134,11 +128,3 @@ U kunt de `Encoding` eigendom van `TxtLoadOptions` naar elk coderingsschema zoal
 U kunt de specifieke datumnotatie definiëren met behulp van een aangepaste parser. Zo bent u verzekerd van een correcte verwerking van datumwaarden.
 ### Kan ik de werkmap in andere formaten opslaan?
 Ja, met Aspose.Cells kunt u de werkmap opslaan in verschillende formaten, zoals XLSX, CSV, PDF en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

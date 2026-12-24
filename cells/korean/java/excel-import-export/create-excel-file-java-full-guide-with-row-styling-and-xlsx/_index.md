@@ -48,10 +48,6 @@ title: Java로 엑셀 파일 만들기 – 행 스타일링 및 XLSX 내보내�
 url: /ko/java/excel-import-export/create-excel-file-java-full-guide-with-row-styling-and-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Excel 파일 만들기 – 행 스타일링 및 XLSX 내보내기 전체 가이드
 
 아무리 **create excel file java**가 바로 사용할 수 있을 정도로 깔끔하게 보이게 만드는 방법이 궁금했나요? 당신만 그런 것이 아닙니다—개발자들은 종종 Excel을 직접 열지 않고도 표 형식 데이터를 깔끔하게 포맷된 스프레드시트로 빠르게 변환할 방법이 필요합니다. 이 튜토리얼에서는 `DataTable`에서 데이터를 가져오고, **alternating row shading excel**을 적용한 뒤, 마지막으로 **save workbook as xlsx** 하는 전체 솔루션을 단계별로 살펴보겠습니다. 끝까지 보면 어떤 Java 프로젝트에도 바로 넣어 사용할 수 있는 재사용 가능한 스니펫을 얻게 됩니다.
@@ -248,8 +244,3 @@ fc.setStyle(conditionStyle);
 - [Aspose.Cells를 사용한 Java Excel 워크북 만들기: 단계별 가이드](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java를 이용한 Excel 행 높이 설정 방법 - 완전 가이드](/cells/english/java/formatting/mastering-excel-row-heights-aspose-cells-java/)
 - [Aspose.Cells로 Excel 파일 Java 생성 및 스타일링 방법](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

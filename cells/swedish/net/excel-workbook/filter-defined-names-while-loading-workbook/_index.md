@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filtrera definierade namn vid inläsning av arbetsbok
 
 ## Introduktion
@@ -115,11 +109,3 @@ Ja, du kan få en gratis provperiod av Aspose.Cells för att testa dess funktion
 
 ### Var kan jag hitta fler exempel och dokumentation?
 Du hittar omfattande dokumentation och fler exempel på referenssidan för Aspose.Cells. [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

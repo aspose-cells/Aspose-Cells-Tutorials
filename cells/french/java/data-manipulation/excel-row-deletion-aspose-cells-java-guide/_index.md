@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la suppression de lignes dans Excel avec Aspose.Cells Java : un guide complet
 
 ## Introduction
@@ -180,11 +173,3 @@ Ce tutoriel vous a montré comment supprimer efficacement plusieurs lignes d'une
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Ce guide fournit une compréhension approfondie de la suppression de lignes dans Excel à l'aide d'Aspose.Cells pour Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

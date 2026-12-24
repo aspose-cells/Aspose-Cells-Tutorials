@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как визуализировать таблицы Excel в виде изображений с помощью Aspose.Cells .NET для бесшовной визуализации данных
 
 В современном мире, управляемом данными, эффективная передача идей из сложных наборов данных имеет решающее значение. Визуальные представления данных, такие как диаграммы и изображения, облегчают передачу результатов. Если вы работаете с файлами Excel в приложениях .NET и вам нужен простой способ преобразования рабочих листов в изображения, этот урок для вас. Здесь мы рассмотрим, как использовать Aspose.Cells для .NET для рендеринга листов Excel в виде изображений с настраиваемыми параметрами.
@@ -216,11 +209,3 @@ A: Да, установив `OnlyArea` в конфигурации рендер�
 - **Бесплатная пробная версия:** [Бесплатные пробные версии Aspose](https://releases.aspose.com/cells/net/)
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум Aspose для .Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

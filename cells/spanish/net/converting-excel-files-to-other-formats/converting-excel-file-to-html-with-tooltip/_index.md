@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir un archivo de Excel a HTML con información sobre herramientas en .NET
 
 ## Introducción
@@ -111,7 +105,6 @@ Sí, puedes configurar manualmente información sobre herramientas personalizada
 ### ¿Es posible convertir un archivo Excel con varias hojas en un solo archivo HTML?
 ¡Sí! Aspose.Cells te permite controlar cómo se gestionan varias hojas durante la conversión. Puedes exportar todas las hojas como páginas HTML independientes o combinarlas en un solo archivo.
 
-
 ### ¿Puedo personalizar la apariencia de la información sobre herramientas en HTML?
 Si bien Aspose.Cells agrega información sobre herramientas básicas, puedes darles más estilo usando CSS y JavaScript en tu archivo HTML después de la conversión.
 
@@ -120,11 +113,3 @@ Aspose.Cells admite una amplia gama de formatos de Excel, incluidos `.xlsx`, `.x
 
 ### ¿Puedo probar Aspose.Cells gratis?
 Sí, Aspose ofrece una [Prueba gratuita](https://releases.aspose.com/) para todos sus productos, para que pueda explorar todas las capacidades antes de comprometerse con una compra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

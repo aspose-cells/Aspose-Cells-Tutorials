@@ -11,12 +11,6 @@ url: /ar/java/charts-graphs/aspose-cells-java-copy-chart-worksheets/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية نسخ المخطط بين الأوراق باستخدام Aspose.Cells للـ Java
 
 ## مقدمة
@@ -222,11 +216,3 @@ workbook.save(temporaryFile);
 **آخر تحديث:** 2026-04-05  
 **تم الاختبار مع:** Aspose.Cells 25.3 للـ Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Cores Alternadas nas Linhas de Planilhas C# – Guia Completo
 url: /pt/net/excel-colors-and-background-settings/alternating-row-colors-in-c-worksheets-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cores Alternadas nas Linhas de Planilhas C# – Guia Completo
 
 Já se perguntou como deixar a exportação do Excel mais elegante usando **cores alternadas nas linhas**? Você não está sozinho — desenvolvedores perguntam constantemente como *adicionar cor de fundo* às linhas sem escrever milhares de linhas de código.  
@@ -226,8 +222,3 @@ Experimente na sua próxima rotina de exportação — seus usuários agradecer�
 - [Set Row Height in Worksheet with Aspose.Cells for .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
 - [Convert Excel Cell Names to Row and Column Indices Using Aspose.Cells for .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
 - [Set Worksheet Tab Colors in Excel Using Aspose.Cells .NET - A Comprehensive Guide](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # classeur Excel
 
 ## Introduction
@@ -63,7 +59,6 @@ En résumé, Aspose.Cells pour .NET ouvre un monde de possibilités à quiconque
 
 Alors pourquoi ne pas saisir cette occasion d'améliorer vos compétences Excel ? Chaque tutoriel vous fournit non seulement des instructions, mais vous permet également de vous impliquer dans le processus d'apprentissage. Avec ces outils à portée de main, vous serez parfaitement équipé pour relever tous les défis qui se présenteront à vous. 
 
-
 ## Tutoriels 
 | Titre | Description |
 | --- | --- |
@@ -93,13 +88,7 @@ Alors pourquoi ne pas saisir cette occasion d'améliorer vos compétences Excel�
 | [Créer un classeur Excel C# – Guide complet avec fonction d'extension](./create-excel-workbook-c-full-guide-with-expand-function/) | Apprenez à créer un classeur Excel en C# avec la fonction d'extension, étape par étape, grâce à Aspose.Cells pour .NET. |  
 | [Créer un classeur Excel et l'enregistrer dans un fichier en C#](./create-excel-workbook-and-save-it-to-file-in-c/) | Apprenez à créer un classeur Excel et à l'enregistrer dans un fichier en C# avec Aspose.Cells pour .NET. |
 
-
-
-
 | [Créer un classeur Excel avec tableau stylisé – Guide étape par étape](./create-excel-workbook-with-styled-table-step-by-step-guide/) | Apprenez à créer un classeur Excel contenant un tableau formaté avec Aspose.Cells pour .NET, grâce à un guide détaillé pas à pas. |  
-
-
-
 
 | [Créer un nouveau classeur en C# – Guide étape par étape](./create-new-workbook-in-c-step-by-step-guide/) | Apprenez à créer un nouveau classeur Excel en C# avec Aspose.Cells pour .NET grâce à ce guide détaillé étape par étape. |  
 | [Créer un nouveau classeur Excel en C# – Guide étape par étape](./create-new-excel-workbook-in-c-step-by-step-guide/) | Apprenez à créer un nouveau classeur Excel en C# avec Aspose.Cells pour .NET grâce à ce guide détaillé étape par étape. |
@@ -114,10 +103,3 @@ Alors pourquoi ne pas saisir cette occasion d'améliorer vos compétences Excel�
 | [Créer un nouveau classeur – Convertir Markdown en Excel en C#](./create-new-workbook-convert-markdown-to-excel-in-c/) | Apprenez à créer un classeur Excel à partir d'un fichier Markdown en C# avec Aspose.Cells pour .NET. |
 | [Comment créer un classeur en C# – écrire une valeur et formater un nombre](./how-to-create-workbook-in-c-write-value-format-number/) | Apprenez à créer un classeur Excel en C#, écrire des valeurs et formater les nombres avec Aspose.Cells pour .NET. |
 | [Créer un classeur Excel et écrire des données en C# – Guide complet étape par étape](./create-excel-workbook-and-write-data-in-c-full-step-by-step/) | Apprenez à créer un classeur Excel et à y écrire des données en C# grâce à un guide complet et détaillé étape par étape. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

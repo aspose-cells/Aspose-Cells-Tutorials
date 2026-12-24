@@ -54,10 +54,6 @@ title: Hogyan ágyazzunk be betűtípusokat PDF-be C#-ban – Teljes útmutató
 url: /hu/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzuk be a betűtípusokat PDF-be C#-al – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan ágyazzuk be a betűtípusokat PDF-be**, amikor egy Excel munkafüzetet exportálsz C#-ból? Nem vagy egyedül. Hiányzó glifek, váratlan helyettesítések és a rettegett „betűtípus nem található” figyelmeztetések egy kifinomult jelentést is rendetlenné tehetnek.  
@@ -278,8 +274,3 @@ Ha elakadsz, hagyj egy megjegyzést alább, vagy nézd meg az Aspose.Cells dokum
 - [Excel munkafüzet mentése PDF-be egyedi betűtípusokkal az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Hogyan exportáljunk Excel diagramokat PDF-be az Aspose.Cells for .NET használatával: lépésről lépésre útmutató](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Excel munkafüzet mentése PDF-be egyedi betűtípusokkal – Aspose Cells .NET](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

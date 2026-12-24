@@ -55,10 +55,6 @@ title: Jak zaimportować listę do Excela i stylować kolumny w Javie
 url: /pl/java/excel-import-export/how-to-import-list-to-excel-and-style-columns-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zaimportować listę do Excela i sformatować kolumny w Javie
 
 Jeśli potrzebujesz **zaimportować listę do Excela** z aplikacji Java, ten przewodnik pokaże Ci kompletną, gotową do uruchomienia rozwiązanie. Zobaczysz, jak utworzyć skoroszyt Excel, zaimportować listę map jako tabelę danych, zastosować pogrubiony styl w konkretnej kolumnie oraz zapisać wynik jako plik **xlsx**.
@@ -233,8 +229,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak stworzyć listę walidacji danych w Excelu przy użyciu Aspose.Cells for Java: przewodnik krok po kroku](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Tworzenie i importowanie danych XML do Excela przy użyciu Aspose.Cells for Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
 - [Samouczki importu i eksportu danych Excel dla Aspose.Cells Java](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

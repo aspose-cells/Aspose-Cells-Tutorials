@@ -20,10 +20,6 @@ title: 如何使用 WRAPCOLS：在 C# 中建立雙欄佈局
 url: /zh-hant/net/row-and-column-management/how-to-use-wrapcols-create-a-two-column-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 WRAPCOLS：在 C# 中建立雙欄佈局
 
 有沒有想過 **how to use WRAPCOLS**，在需要快速在 Excel 風格工作表中呈現雙欄視圖時該怎麼做？你並不孤單。許多開發者在嘗試把產生的清單切分成整齊欄位時，會卡在必須為每個儲存格寫迴圈的問題。好消息是？只要使用 `WRAPCOLS` 函式，你只需要在 `A1` 放入一個公式，讓 Excel（或相容的引擎）自行完成繁重的工作。
@@ -227,8 +223,3 @@ namespace WrapColsDemo
 - 在完成佈局後 **Exporting to CSV**，供後續處理使用。
 
 試著調整欄數，快速原型出複雜的試算表吧。祝程式開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

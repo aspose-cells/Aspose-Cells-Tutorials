@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání ovládacího prvku řádku do listu v Excelu
 
 ## Zavedení
@@ -135,11 +129,3 @@ Aspose.Cells je placená knihovna, ale můžete začít s [bezplatná zkušební
 Rozhodně! Vlastnosti barev čar můžete nastavit pomocí parametrů čar. `LineColor` vlastnictví.
 ### Kde mohu požádat o technickou podporu?
 Podporu můžete získat od [Fórum Aspose](https://forum.aspose.com/c/cells/9) kde členové komunity a týmu Aspose pomáhají uživatelům.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

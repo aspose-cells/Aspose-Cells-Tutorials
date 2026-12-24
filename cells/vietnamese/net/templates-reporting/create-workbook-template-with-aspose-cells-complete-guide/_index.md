@@ -29,10 +29,6 @@ title: Tạo mẫu Workbook với Aspose.Cells – Hướng dẫn toàn diện
 url: /vi/net/templates-reporting/create-workbook-template-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Mẫu Sổ làm việc với Aspose.Cells – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create workbook template** có thể tự động mở rộng cho mỗi phòng ban, khu vực hoặc dòng sản phẩm chưa? Bạn không phải là người duy nhất. Trong nhiều kịch bản báo cáo, bạn cần một tệp Excel duy nhất lặp lại một worksheet cho mỗi hàng dữ liệu — hãy nghĩ đến các bảng bán hàng hàng tháng hoặc danh sách nhân sự.  
@@ -239,8 +235,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

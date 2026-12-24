@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detectando Referência Circular no Excel Programaticamente
 
 ## Introdução
@@ -125,11 +119,3 @@ Você precisa do Visual Studio, do .NET Framework e da biblioteca Aspose.Cells i
 Sim, o Aspose.Cells oferece um teste gratuito que você pode usar para explorar seus recursos.
 ### Onde posso encontrar mais informações sobre o Aspose.Cells?
 Você pode visitar o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) para obter informações detalhadas e exemplos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

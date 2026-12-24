@@ -24,10 +24,6 @@ title: excel munkalap png-re – Pivot tábla exportálása PNG-ként C#-ban
 url: /hu/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel sheet to png – Pivot tábla exportálása PNG-ként C#-ban
 
 Szükséged volt már arra, hogy egy **excel sheet to png**-t készíts, de nem tudtad, hogyan rögzítsd csak a pivot táblát? Nem vagy egyedül. Sok jelentéskészítési folyamatban a pivot vizualizáció a főszereplő, és a PNG‑ként való exportálás lehetővé teszi, hogy e‑mailben, műszerfalakon vagy dokumentációban ágyazd be anélkül, hogy az egész munkafüzetet magaddal vinnéd.
@@ -224,8 +220,3 @@ Mi a következő? Próbáld meg a PNG-t egy nagy felbontású PDF‑re (`ImageFo
 Van valami saját trükköd, amit meg szeretnél osztani? Írj egy megjegyzést, vagy nézd meg a következő útmutatót, ahol a **export worksheet to image**-t vizsgáljuk teljes lapképekhez, beleértve a diagramokat és a feltételes formázást. Jó kódolást!  
 
 <img src="pivot.png" alt="excel sheet to png example of pivot table export">
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

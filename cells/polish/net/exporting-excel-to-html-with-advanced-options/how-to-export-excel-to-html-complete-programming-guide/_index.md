@@ -58,10 +58,6 @@ title: Jak wyeksportować Excel do HTML – kompletny przewodnik programistyczny
 url: /pl/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować Excel do HTML – Kompletny przewodnik programistyczny
 
 Zastanawiałeś się kiedyś **jak wyeksportować Excel** do formatu gotowego na stronę internetową bez utraty drobnych szczegółów układu? Nie jesteś sam — programiści stale muszą udostępniać arkusze kalkulacyjne użytkownikom, którzy mogą nie mieć zainstalowanego Excela. Dobrą wiadomością jest to, że kilkoma liniami kodu możesz **przekształcić arkusz kalkulacyjny do HTML**, zachować zamrożone okna i otrzymać czysty plik HTML, który pokochają przeglądarki.
@@ -266,7 +262,6 @@ If you run into any hiccups, drop a comment below or check the Aspose.Cells docu
 
 ![Przykład eksportu Excel do HTML](/images/export-excel-html.png "Jak wyeksportować Excel do HTML – podgląd wygenerowanego pliku HTML")
 
-
 ## Co warto nauczyć się dalej?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -274,8 +269,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Jak wyeksportować Excel do HTML z liniami siatki przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Jak wyeksportować podobne style obramowań z Excela do HTML przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Eksportuj właściwości skoroszytu i arkusza Excela do HTML przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

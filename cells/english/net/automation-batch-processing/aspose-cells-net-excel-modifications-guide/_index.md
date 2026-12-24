@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automate Excel Modifications with Aspose.Cells in .NET
 ## Introduction
 Are you looking to streamline your workflow by automating Excel modifications using .NET? Whether you're a developer working on data integration projects or someone who frequently updates spreadsheets, mastering programmatic manipulation of Excel files can significantly enhance productivity. This comprehensive guide will demonstrate how to load an existing Excel file, insert columns, and save the updated workbook—all with Aspose.Cells for .NET.
@@ -145,11 +138,3 @@ Ready to start automating your Excel tasks? Dive into the world of Aspose.Cells 
 - [Free Trial](https://releases.aspose.com/cells/net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

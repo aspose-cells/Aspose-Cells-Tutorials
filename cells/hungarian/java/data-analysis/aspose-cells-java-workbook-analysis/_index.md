@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Munkafüzet- és munkalapelemzés elsajátítása Java nyelven az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -207,11 +200,3 @@ Igen, integrálható felhőszolgáltatásokkal, például az AWS S3-mal vagy az 
 
 **2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű munkafüzeteket?**
 A memóriahasználat hatékony kezelése érdekében érdemes lehet streamelési API-kat használni, és a feldolgozást kisebb feladatokra bontani.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

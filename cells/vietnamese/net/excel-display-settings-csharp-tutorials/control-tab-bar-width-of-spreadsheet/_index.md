@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thanh Tab Điều Khiển Chiều Rộng Của Bảng Tính
 
 ## Giới thiệu
@@ -115,11 +109,3 @@ Chỉ cần thiết lập lại `workbook.Settings.SheetTabBarWidth` theo giá t
 
 ### Aspose.Cells có hỗ trợ các tùy chọn tùy chỉnh khác cho các tab không?
 Có, bạn cũng có thể kiểm soát màu tab, khả năng hiển thị và các tùy chọn hiển thị khác bằng Aspose.Cells cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

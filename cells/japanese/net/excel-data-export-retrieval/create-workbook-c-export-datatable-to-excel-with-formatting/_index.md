@@ -20,10 +20,6 @@ title: C#でワークブックを作成 – DataTableを書式付きでExcelに�
 url: /ja/net/excel-data-export-retrieval/create-workbook-c-export-datatable-to-excel-with-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Workbook を作成 C# – DataTable を Excel にエクスポート（書式設定付き）
 
 カスタムスタイルで `DataTable` を Excel に書き出すために **create workbook C#** が必要だったことはありませんか？ あなただけではありません。多くの業務アプリケーションでは、非技術者でもすぐに開いて理解できる、見栄えの良いスプレッドシートを出力する必要があります。  
@@ -283,8 +279,3 @@ class ExcelExporter
         // Optional polish
         worksheet.AutoFitColumns();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

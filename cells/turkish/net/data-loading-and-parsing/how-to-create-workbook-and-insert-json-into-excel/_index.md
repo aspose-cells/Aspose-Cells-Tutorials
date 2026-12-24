@@ -24,10 +24,6 @@ title: Çalışma Kitabı Oluşturma ve JSON'u Excel'e Ekleme
 url: /tr/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabı Nasıl Oluşturulur ve JSON Excel'e Nasıl Eklenir
 
 Hiç **çalışma kitabının nasıl oluşturulacağını** merak ettiniz mi, zaten ihtiyacınız olan verileri içeren, satırları manuel olarak kopyala‑yapıştırmadan? Belki bir web hizmetinden gelen bir JSON yükünüz var ve bunu bir Excel sayfasında anında görmek istiyorsunuz. Bu öğreticide tam olarak bunu adım adım göstereceğiz—**çalışma kitabının nasıl oluşturulacağını**, JSON'u Excel'e yüklemeyi ve hatta SmartMarker seçeneklerini ayarlamayı, böylece diziler beklediğiniz gibi davranır.
@@ -210,8 +206,3 @@ Bir sonraki meydan okumaya hazır mısınız? Canlı bir REST uç noktasından J
 Sorularınız veya paylaşmak istediğiniz ilginç bir kullanım senaryonuz mu var? Aşağıya bir yorum bırakın, sohbeti sürdürelim. Kodlamanın tadını çıkarın!  
 
 ![how to create workbook illustration](workbook-json.png){alt="çalışma kitabı örneği"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

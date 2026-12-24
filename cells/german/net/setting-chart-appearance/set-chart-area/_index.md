@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagrammbereich festlegen
 
 ## Einführung
@@ -183,11 +177,3 @@ Sie können Hilfe und Unterstützung von der Aspose.Cells-Community und den verf
 
 ### Wie kann ich eine Lizenz erwerben?
 Sie können eine Lizenz direkt von der Aspose-Website erwerben [Hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

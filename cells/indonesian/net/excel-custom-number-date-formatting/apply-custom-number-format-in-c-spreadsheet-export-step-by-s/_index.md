@@ -23,10 +23,6 @@ title: Terapkan Format Angka Kustom dalam Ekspor Spreadsheet C# – Panduan Lang
 url: /id/net/excel-custom-number-date-formatting/apply-custom-number-format-in-c-spreadsheet-export-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Format Angka Kustom dalam Ekspor Spreadsheet C# – Tutorial Lengkap
 
 Pernah perlu **apply custom number format** pada sebuah sel dan kemudian mengambil string yang sudah diformat itu dari spreadsheet? Anda tidak sendirian. Banyak pengembang mengalami kebingungan ketika nilai mentah yang keluar bukan string yang cantik dan sesuai locale yang mereka harapkan. Dalam panduan ini kami akan menunjukkan secara tepat cara **format number in spreadsheet** pada sel spreadsheet dan cara mengekspor nilai sel sebagai string yang diformat menggunakan perpustakaan spreadsheet C# yang populer.
@@ -207,8 +203,3 @@ Anda kini tahu cara **apply custom number format** ke sel spreadsheet, **format 
 Siap untuk tantangan berikutnya? Cobalah menggabungkan teknik ini dengan **how to format numeric cell** untuk tanggal, simbol mata uang, atau pemformatan bersyarat. Atau jelajahi mengekspor beberapa sel sebagai CSV sambil mempertahankan format kustom masing‑masing. Langit adalah batasnya, dan dengan dasar ini Anda memiliki fondasi yang kuat.
 
 Selamat coding, dan jangan lupa bereksperimen—kadang‑kadang jawaban terbaik muncul ketika Anda mengutak‑atik string format sedikit saja!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

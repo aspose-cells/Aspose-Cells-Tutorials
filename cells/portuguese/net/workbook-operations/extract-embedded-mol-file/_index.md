@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair arquivo MOL incorporado da pasta de trabalho
 
 ## Introdução
@@ -99,11 +93,3 @@ Sim, desde que o formato do arquivo seja suportado pelo Aspose.Cells.
 Com certeza! Você pode automatizar esse processo inserindo o código em uma tarefa agendada ou em um script.
 ### Onde posso encontrar mais documentação sobre o Aspose.Cells?
 Você pode conferir o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) para mais detalhes e exemplos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

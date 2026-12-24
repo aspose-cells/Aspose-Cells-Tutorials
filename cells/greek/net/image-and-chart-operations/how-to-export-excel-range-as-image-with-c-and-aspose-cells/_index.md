@@ -46,10 +46,6 @@ title: Πώς να εξάγετε μια περιοχή του Excel ως εικ
 url: /el/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε περιοχή Excel ως εικόνα με C# και Aspose.Cells
 
 Αν χρειάζεστε **να εξάγετε περιοχή Excel ως εικόνα** σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Είτε δημοσιεύετε έναν πίνακα ελέγχου, ενσωματώνετε έναν πίνακα Pivot σε μια ιστοσελίδα, είτε δημιουργείτε μια μικρογραφία αναφοράς, μπορείτε να μετατρέψετε οποιαδήποτε περιοχή φύλλου εργασίας σε PNG (ή JPEG) με λίγες μόνο γραμμές κώδικα C#.
@@ -267,8 +263,3 @@ class Program
 - [Export Excel Cells to Image Using Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

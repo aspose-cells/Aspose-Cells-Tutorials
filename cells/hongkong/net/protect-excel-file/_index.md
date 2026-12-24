@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保護 Excel 文件
 
 ## 介紹
@@ -45,8 +39,6 @@
 
 總之，Aspose.Cells for .NET 的世界豐富多樣，充滿了增強 Excel 相關任務的可能性。透過我們全面的教程，您將找到提高技能、自動化流程和確保資料安全所需的一切。那麼，您還在等什麼呢？深入了解我們的資源，探索每個教學課程，並改變您使用 Excel 的方式！如果好奇心襲來，別忘了 [閱讀更多](./protect-excel-worksheet/) 了解特定功能以進一步增強您的知識。
 
-
-
 ## 教學 
 |標題 |描述 |
 | --- | --- |
@@ -59,11 +51,3 @@
 | [保護 Excel 工作表中的特定儲存格](./protect-specific-cells-in-a-excel-worksheet/) |透過本逐步教學了解如何使用 Aspose.Cells for .NET 保護 Excel 工作表中的特定儲存格。 |  
 | [保護 Excel 工作表中的特定列](./protect-specific-column-in-excel-worksheet/) |了解如何使用 Aspose.Cells for .NET 有效地保護 Excel 中的特定列，確保您的資料保持安全且不可變更。 |  
 | [保護 Excel 工作表中的特定行](./protect-specific-row-in-excel-worksheet/) |了解如何使用 Aspose.Cells for .NET 保護 Excel 工作表中的特定行。為開發人員量身定制的分步指南。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

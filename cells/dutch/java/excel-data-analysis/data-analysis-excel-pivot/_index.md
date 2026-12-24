@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegevensanalyse Excel Pivot
-
 
 ## Inleiding tot Aspose.Cells voor Java
 
@@ -118,11 +111,3 @@ Absoluut! Met Aspose.Cells voor Java kunt u data-analysetaken automatiseren door
 ### Zijn er licentievereisten voor Aspose.Cells voor Java?
 
 Ja, Aspose.Cells voor Java is een commerciële bibliotheek en u hebt een geldige licentie nodig om deze in uw projecten te gebruiken. Bezoek de Aspose-website voor licentiedetails en prijsinformatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

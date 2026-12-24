@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine a automação do Excel em Java usando Aspose.Cells: um guia completo
 
 ## Introdução
@@ -225,11 +218,3 @@ Neste tutorial, você aprendeu a utilizar o Aspose.Cells para Java para executar
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java)
 - [Aspose.Cells para repositório Java no GitHub](https://github.com/aspose-cells/Aspose.Cells-for-Java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

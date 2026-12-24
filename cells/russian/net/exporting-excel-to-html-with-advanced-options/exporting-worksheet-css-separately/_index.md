@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт CSS-файла рабочего листа отдельно в выходной HTML-файл
 
 ## Введение
@@ -101,11 +95,3 @@ Aspose.Cells — это мощная библиотека .NET, которая �
 Конечно! Aspose.Cells позволяет вам манипулировать диаграммами, изображениями и многими другими элементами в электронной таблице.
 ### Где я могу найти дополнительные ресурсы?
 Проверьте [Документация Aspose.Cells](https://reference.aspose.com/cells/net/) для получения подробных руководств и ссылок на API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

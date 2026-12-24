@@ -37,12 +37,6 @@ url: /nl/java/advanced-features/excel-slicer-modifications-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slicer toevoegen aan draaitabel in Excel met Aspose.Cells voor Java
 
 ## Inleiding
@@ -214,17 +208,8 @@ Klaar om deze technieken in je eigen project toe te passen? Probeer het vandaag 
 **Getest met:** Aspose.Cells 25.3 for Java  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 
 - [Beheers Aspose.Cells voor Java: efficiënt laden en benaderen van draaitabellen in Excel](/cells/java/data-analysis/aspose-cells-java-load-pivot-tables/)
 - [Excel‑bestand opslaan Java & slicers bijwerken met Aspose.Cells](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Excel‑slicer vernieuwen en aanpassen met Aspose.Cells voor Java](/cells/java/advanced-features/customize-slicers-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

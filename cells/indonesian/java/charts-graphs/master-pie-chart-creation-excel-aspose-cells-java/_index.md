@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat Diagram Lingkaran di Excel Menggunakan Aspose.Cells untuk Java
 ## Bevezetés
 Membuat diagram lingkaran yang menarik dan informatif di Excel dapat mengubah data mentah menjadi wawasan yang kuat, sehingga Anda dapat membuat keputusan bisnis yang tepat dengan cepat. Kesulitan dengan fitur bawaan Microsoft Excel atau mencari solusi yang dapat diskalakan yang terintegrasi dengan lancar dengan aplikasi Java Anda? Aspose.Cells untuk Java hadir untuk membantu.
@@ -178,11 +171,3 @@ Untuk penjelajahan lebih lanjut, pertimbangkan untuk mempelajari jenis bagan lai
    - Tentu saja! Anda dapat membuat diagram batang, diagram garis, dan lainnya dengan menyesuaikan `ChartType`.
 3. **Bagaimana cara menangani kumpulan data besar di Excel dengan Java?**
    - Gunakan teknik pemuatan data yang efisien dan pertimbangkan streaming untuk file yang sangat besar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

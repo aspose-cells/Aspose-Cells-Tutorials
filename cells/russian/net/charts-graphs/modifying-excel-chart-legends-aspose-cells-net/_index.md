@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Изменение легенд диаграмм Excel с помощью Aspose.Cells для .NET
 ## Подробное руководство
 Откройте для себя возможности легкого изменения легенд диаграмм Excel с помощью Aspose.Cells для .NET. Это всеобъемлющее руководство проведет вас через загрузку существующей рабочей книги, доступ к определенным диаграммам и рабочим листам, изменение свойств легенды и сохранение изменений. Узнайте, как улучшить свои навыки визуализации данных в Java с помощью этой надежной библиотеки.
@@ -160,11 +153,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/outputChartLegendEntry.xlsx", SaveFormat.XL
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 
 Удачного кодирования и получайте удовольствие от улучшения работы с файлами Excel с помощью Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

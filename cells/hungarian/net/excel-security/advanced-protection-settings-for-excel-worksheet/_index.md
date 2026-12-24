@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Speciális védelmi beállítások Excel-munkalaphoz
 
 ## Bevezetés
@@ -166,11 +160,3 @@ Ha ismeri a munkalaphoz beállított jelszót, a megfelelő módszert kell haszn
 
 ### Van támogatói fórum az Aspose.Cells-hez?
 Természetesen! Közösségi támogatást és forrásokat találhatsz a következő oldalon: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 15
 url: /net/tables-and-lists/reading-and-writing-table-with-query-data-source/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read and Write Table with Query Data Source
 
 ## Introduction
@@ -97,11 +91,3 @@ A temporary license is available [here](https://purchase.aspose.com/temporary-li
 You can find the complete documentation [here](https://reference.aspose.com/cells/net/).
 ### How can I seek support for Aspose.Cells?  
 For any questions or issues, you can visit the Aspose support forum [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

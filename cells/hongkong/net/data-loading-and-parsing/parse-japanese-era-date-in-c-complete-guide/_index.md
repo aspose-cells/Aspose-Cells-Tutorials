@@ -44,10 +44,6 @@ title: 在 C# 中解析日本年號日期 – 完整指南
 url: /zh-hant/net/data-loading-and-parsing/parse-japanese-era-date-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中解析日本元號日期 – 完整指南
 
 是否曾在 .NET 應用程式中需要 **parse Japanese era date**，卻發現結果怪怪的？你並不孤單。在許多舊有系統中，日期以 “R3‑04‑01” 形式出現，而你需要將它轉換成乾淨的 **format datetime yyyy-mm-dd** 字串，以供 API 或資料庫使用。  
@@ -236,8 +232,3 @@ Converted ISO date: 2021-04-01
 - [如何在 .NET 使用 Aspose.Cells 實作日期驗證：完整指南](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
 - [使用 Aspose.Cells .NET 將 Excel 日期系統改為 1904](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
 - [如何在 .NET 使用 Aspose.Cells 實作與格式化 Excel 註解：逐步教學](/cells/english/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

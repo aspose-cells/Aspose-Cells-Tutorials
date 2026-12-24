@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel'de OLE Nesneleri Nasıl Yenilenir
 
 ## giriiş
@@ -168,11 +161,3 @@ Bu çözümü uygulamaya koymaya hazır mısınız? Dinamik veri yönetiminin g�
 - **Destek**: [Aspose Topluluk Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, Excel çalışma kitaplarınızdaki OLE nesnelerini verimli bir şekilde yönetmek ve yenilemek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

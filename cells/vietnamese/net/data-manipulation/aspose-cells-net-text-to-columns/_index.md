@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chuyển đổi văn bản thành cột trong .NET bằng Aspose.Cells
 
 ## Giới thiệu
@@ -161,12 +154,3 @@ Hãy thử và xem chức năng này có thể hợp lý hóa các tác vụ x�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy thoải mái liên hệ trên diễn đàn hỗ trợ nếu bạn có bất kỳ câu hỏi nào khác hoặc cần trợ giúp về Aspose.Cells. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

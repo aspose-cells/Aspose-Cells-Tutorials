@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение работы с файлами Excel с помощью Aspose.Cells .NET: создание потока и вставка строк
 
 В современном мире, управляемом данными, программная обработка файлов Excel является обычной задачей, с которой сталкиваются многие разработчики. Независимо от того, автоматизируете ли вы отчеты или интегрируете системы, эффективное управление документами Excel может быть сложной задачей без правильных инструментов. Это руководство проведет вас через использование мощной библиотеки Aspose.Cells for .NET для создания потоков файлов и вставки строк с параметрами форматирования в файлы Excel.
@@ -208,12 +201,3 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY/InsertingARowWithFormatting.out.xls");
 - **Покупка и пробная версия**: Доступ к различным вариантам лицензирования через [Покупка Aspose](https://purchase.aspose.com/buy) и [Бесплатные пробные версии](https://releases.aspose.com/cells/net/).
 
 Для получения дополнительной поддержки посетите [Форум Aspose](https://forum.aspose.com/c/cells/9). Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

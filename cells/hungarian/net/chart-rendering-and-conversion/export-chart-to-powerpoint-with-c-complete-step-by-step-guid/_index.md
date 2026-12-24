@@ -24,10 +24,6 @@ title: Diagram exportálása PowerPointba C#‑val – Teljes lépésről‑lép
 url: /hu/net/chart-rendering-and-conversion/export-chart-to-powerpoint-with-c-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Chart to PowerPoint – Complete Programming Tutorial
 
 Valaha is elgondolkodtál, hogyan **exportálj diagramot PowerPointba** anélkül, hogy elveszítenéd a szerkeszthetőséget? Sok jelentéskészítési helyzetben élő diagramra van szükség egy diavetítésben, de a manuális másolás‑beillesztés fájdalmas. A jó hír, hogy néhány C# sorral programozottan is megoldható.
@@ -233,8 +229,3 @@ Az ingyenes értékelő verzió működik, de az első diára vízjelet helyez. 
 Ha bármi gondba ütközöl, írj egy megjegyzést alább, vagy nézd meg az Aspose.Cells hivatalos dokumentációját a legújabb API‑változásokért. Boldog kódolást, és élvezd, ahogy néhány C# sorral Excel diagramjaidat elegáns PowerPoint‑prezentációkká varázsolod!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

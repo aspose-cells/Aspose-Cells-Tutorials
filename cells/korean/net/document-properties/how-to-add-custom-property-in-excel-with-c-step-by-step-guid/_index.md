@@ -23,10 +23,6 @@ title: C#로 Excel에 사용자 정의 속성 추가하는 방법 – 단계별 
 url: /ko/net/document-properties/how-to-add-custom-property-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel에 사용자 정의 속성 추가하기 – 단계별 가이드
 
 Excel 파일에 **사용자 정의 속성을 추가하는 방법**이 궁금하셨나요? 이 튜토리얼에서는 Excel 워크북을 로드하고, 사용자 정의 속성에 접근한 뒤, 결과를 콘솔에 출력하는 과정을 단계별로 안내합니다. 시트에 “Department”(부서)나 “Budget”(예산)과 같은 메타데이터를 표시하고 싶지만, 화면에 보이는 데이터는 변경하고 싶지 않을 때 흔히 사용되는 시나리오입니다.
@@ -246,8 +242,3 @@ worksheet.CustomProperties.Remove("Department");
 다음 단계로는 **access custom properties c#**를 워크북 수준에서 활용해 보거나, 날짜·불리언 같은 복합 데이터 타입을 실험해 볼 수 있습니다. 대규모 데이터 로깅을 위한 **write console output c#** 가이드를 확인하거나, 고급 시트 조작을 위한 **load excel workbook c#** 시리즈를 탐색해 보세요.
 
 속성 이름을 자유롭게 바꾸고, 자체 메타데이터를 추가하며, 이 패턴을 더 큰 데이터 처리 파이프라인에 통합해 보세요. 즐거운 코딩 되시고, 스프레드시트가 풍부하게 주석 달린 상태로 오래 유지되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

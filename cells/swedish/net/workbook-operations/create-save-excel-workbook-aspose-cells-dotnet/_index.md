@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar och sparar en Excel-arbetsbok med Aspose.Cells .NET
 
 ## Introduktion
@@ -172,11 +165,3 @@ A5: Besök deras officiella dokumentation på [Aspose.Cells-dokumentation](https
 - **Stöd**Delta i diskussioner om [Aspose-forumet](https://forum.aspose.com/c/cells/9) för samhällsstöd. 
 
 Ge dig ut på din resa för att skapa dynamiska Excel-lösningar med Aspose.Cells för .NET idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

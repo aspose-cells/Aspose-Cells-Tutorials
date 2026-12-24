@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkboekontwerp en SmartMarker-verwerking onder de knie krijgen met Aspose.Cells Java
 
 Welkom bij de ultieme gids over het gebruik van Aspose.Cells voor Java om werkmappen te ontwerpen en slimme markers efficiënt te verwerken! Als u Excel-automatiseringstaken wilt stroomlijnen, met name bij het werken met datagestuurde rapporten, dan leidt deze tutorial u door alles wat u nodig hebt. Aan het einde van deze reis bent u bedreven in het maken van dynamische Excel-rapporten met behulp van SmartMarker-technologie.
@@ -202,11 +195,3 @@ De volgende stappen omvatten het experimenteren met complexere sjablonen of het 
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 
 Omarm de kracht van Aspose.Cells voor Java en transformeer uw gegevensverwerkingstaken met gemak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

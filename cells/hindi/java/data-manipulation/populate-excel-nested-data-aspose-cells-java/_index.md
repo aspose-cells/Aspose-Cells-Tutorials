@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके नेस्टेड डेटा के साथ Excel को पॉप्युलेट करें
 
 ## परिचय
@@ -234,11 +227,3 @@ public class ProcessWorkbook {
 इस गाइड का पालन करके, आपने सीखा है कि Aspose.Cells for Java का उपयोग करके नेस्टेड डेटा के साथ Excel वर्कबुक को कुशलतापूर्वक कैसे प्रबंधित और पॉप्युलेट किया जाए। यह दृष्टिकोण न केवल जटिल डेटासेट को संभालना आसान बनाता है बल्कि आपकी डेटा प्रबंधन प्रक्रियाओं की लचीलापन भी बढ़ाता है।
 
 आगे की खोज के लिए, Aspose.Cells की अधिक उन्नत सुविधाओं में गोता लगाने या विभिन्न प्रकार की डेटा संरचनाओं के साथ प्रयोग करने पर विचार करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

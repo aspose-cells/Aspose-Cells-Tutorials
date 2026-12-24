@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Экспорт книг Excel в SpreadsheetML с использованием Aspose.Cells для .NET
 
 ## Введение
@@ -143,11 +136,3 @@ SpreadsheetML — это основанный на XML формат файлов
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Не стесняйтесь обращаться на форум поддержки, если у вас возникнут какие-либо проблемы или у вас появятся дополнительные вопросы. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

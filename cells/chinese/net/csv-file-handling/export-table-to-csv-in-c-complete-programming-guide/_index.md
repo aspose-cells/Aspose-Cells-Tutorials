@@ -58,10 +58,6 @@ title: 在 C# 中将表导出为 CSV – 完整编程指南
 url: /zh/net/csv-file-handling/export-table-to-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中将表导出为 CSV – 完整编程指南
 
 是否曾经需要 **导出表为 CSV**，但默认的输出并不能满足需求？也许你想在前面添加货币符号、修改分隔符，或跳过某些列。在本教程中，我们将展示如何使用强大的 `TableExportOptions` 类和自定义 *单元格导出处理器* 来 **导出表为 CSV**——无需外部脚本。
@@ -304,8 +300,3 @@ class Program
 - [Load CSV & Export to JSON Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

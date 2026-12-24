@@ -57,10 +57,6 @@ title: Cách xuất CSV từ Excel bằng C# – Hướng dẫn đầy đủ
 url: /vi/net/csv-file-handling/how-to-export-csv-from-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Xuất CSV từ Excel bằng C# – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách xuất csv** trực tiếp từ một workbook Excel mà không cần mở Excel chưa? Bạn không phải là người duy nhất. Trong nhiều kịch bản pipeline dữ liệu, bạn cần **lưu workbook dưới dạng csv** nhanh chóng, giữ độ chính xác số, và tự động hoá hoàn toàn quá trình. Bài hướng dẫn này sẽ chỉ cho bạn cách làm—cách xuất CSV bằng C#, cấu hình xuất để **đặt số chữ số có ý nghĩa**, và xử lý các vấn đề khi chuyển đổi XLSX sang CSV.
@@ -284,14 +280,8 @@ Bạn cứ để lại bình luận nếu gặp khó khăn, hoặc chia sẻ cá
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật đã được trình bày trong bài viết này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [How to Open and Cleanse CSV Files Using Aspose.Cells for .NET (Data Manipulation Tutorial)](/cells/english/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
 - [Load CSV & Export to JSON Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

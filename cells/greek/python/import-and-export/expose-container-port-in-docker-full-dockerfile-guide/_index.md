@@ -60,10 +60,6 @@ title: Αποκάλυψη Θύρας Κοντέινερ στο Docker – Πλή
 url: /el/python/import-and-export/expose-container-port-in-docker-full-dockerfile-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εκθέστε τη Θύρα του Container σε Docker – Πλήρης Οδηγός Dockerfile
 
 Έχετε αναρωτηθεί ποτέ πώς να **expose container port** όταν κάνετε containerize ένα Python API; Δεν είστε μόνοι. Οι περισσότεροι προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα: η εφαρμογή τρέχει τοπικά, αλλά μόλις βρίσκεται μέσα σε Docker, ο έξω κόσμος δεν μπορεί να την προσεγγίσει. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από ένα πλήρες Dockerfile που όχι μόνο **expose container port** αλλά και **set working directory docker**, **dockerfile copy app**, και **copy source into container**—όλα τα στοιχεία που χρειάζεστε για να **dockerize python api** χωρίς κόπο.
@@ -294,8 +290,3 @@ docker run -d -p 5000:5000 -e SECRET_KEY=supersecret my-python-api
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Copy Data in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

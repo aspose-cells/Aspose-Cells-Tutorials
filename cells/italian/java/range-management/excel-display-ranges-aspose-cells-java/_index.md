@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare gli intervalli di visualizzazione di Excel in Java utilizzando Aspose.Cells
 
 ## Introduzione
@@ -198,11 +191,3 @@ Per approfondire ulteriormente, valuta la possibilità di approfondire le funzio
 
 **D4: Cosa succede se il mio set di dati è troppo grande per la memoria JVM?**
 - Prendi in considerazione l'utilizzo di tecniche come lo streaming di dati o l'ottimizzazione del codice.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

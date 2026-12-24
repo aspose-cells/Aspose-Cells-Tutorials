@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkafüzet nyomtatási előnézete
 
 ## Bevezetés
@@ -149,11 +143,3 @@ Bővebb dokumentációt tekinthet meg a következő címen: [Aspose.Cells dokume
 
 ### Mi van, ha problémákba ütközöm az Aspose.Cells használata közben?
 Ha bármilyen problémába ütközik, vagy kérdése van, az Aspose fórumon keresztül kérhet segítséget: [Aspose támogatás](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

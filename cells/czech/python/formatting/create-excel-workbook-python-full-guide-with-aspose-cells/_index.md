@@ -38,10 +38,6 @@ title: Vytvoření Excel sešitu v Pythonu – Kompletní průvodce s Aspose.Cel
 url: /cs/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu v Pythonu – Kompletní průvodce s Aspose.Cells
 
 Už jste se někdy zamýšleli, jak **vytvořit Excel workbook python** skripty, které vypadají profesionálně, aniž byste museli ručně otevírat Excel? Nejste v tom sami. Ať už budujete reportingový dashboard nebo automatizujete denní výpisy dat, schopnost generovat Excel soubor z Pythonu je skutečná revoluce.
@@ -205,8 +201,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Auto-Fit Rows & Columns in Excel using Aspose.Cells Java for Seamless Workbook Management](/cells/english/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Automate Excel Column Widths&#58; Auto-Fit Columns using Aspose.Cells for .NET](/cells/english/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

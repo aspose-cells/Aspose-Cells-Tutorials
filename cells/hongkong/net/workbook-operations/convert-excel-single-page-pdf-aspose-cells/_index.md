@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 將 Excel 轉換為單頁 PDF：逐步指南
 
 ## 介紹
@@ -160,11 +153,3 @@ workbook.Save(outputDir + pdfFileName, pdfSaveOptions);
 - **免費試用**：免費試用測試功能 [Aspose 下載](https://releases。aspose.com/cells/net/).
 - **臨時執照**：取得完整存取權限 [Aspose 臨時許可證](https://purchase。aspose.com/temporary-license/).
 - **支援**：加入社區 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

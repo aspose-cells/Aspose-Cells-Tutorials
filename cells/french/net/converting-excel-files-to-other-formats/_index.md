@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion de fichiers Excel vers d'autres formats
 
 ## Introduction
@@ -188,10 +182,3 @@ Apprenez à enregistrer un classeur Excel au format texte (TXT) en utilisant Asp
 
 ### [Comment enregistrer Excel au format PowerPoint avec Aspose.Cells en C#](./how-to-save-excel-as-powerpoint-with-aspose-cells-in-c/)
 Apprenez à enregistrer un classeur Excel au format PowerPoint en C# avec Aspose.Cells, étape par étape.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

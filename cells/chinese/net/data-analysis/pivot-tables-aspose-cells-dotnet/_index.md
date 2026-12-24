@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 创建和格式化数据透视表：综合指南
 
 ## 介绍
@@ -214,12 +207,3 @@ workbook.Save(outputDir + "outputCreatePivotTableWithFormatting.xlsx");
 - “使用 Aspose.Cells 创建数据透视表”
 - “使用 Aspose.Cells 格式化 Excel 数据”
 - “使用 Aspose.Cells 分析 .NET 应用程序中的数据”
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

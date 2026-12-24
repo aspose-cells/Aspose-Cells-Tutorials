@@ -44,10 +44,6 @@ title: Aspose.Cells를 사용하여 Java 워크북에서 로케일 설정하는 
 url: /ko/java/workbook-operations/how-to-set-locale-in-a-java-workbook-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 Java 워크북에서 로케일 설정하는 방법
 
 Java 워크북에서 로케일을 설정하는 것은 스프레드시트를 다양한 지역에 맞게 조정해야 할 때 흔히 요구되는 작업입니다. 이 가이드에서는 Aspose.Cells API를 사용하여 로케일을 설정하고, 워크북 언어를 변경하며, 캘린더를 일본식으로 설정하는 방법을 배웁니다.
@@ -246,8 +242,3 @@ public class FullLocaleExample {
 - [Aspose Cells 날짜 형식: Java에서 사용자 정의 날짜 형식 설정 방법](/cells/english/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/)
 - [다국어 지원을 위한 Aspose.Cells .NET을 사용한 Excel 파일 언어 설정 방법](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Aspose.Cells를 사용하여 C#에서 셀 숫자 형식 설정 및 일본 날짜 변환 방법](/cells/english/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

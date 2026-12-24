@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přidání textového pole a nastavení řádkování v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -280,12 +273,3 @@ public class ExcelDemo {
 - "Nastavení řádkování v Excelu"
 - "Sešit aplikace Excel se stylizovaným textem"
 - „Java a Aspose.Cells“
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznat mezinárodní list maker v sešitu
 
 ## Zavedení
@@ -84,11 +78,3 @@ Ano, kompletní dokumentaci k Aspose.Cells najdete zde. [zde](https://reference.
 Aspose.Cells podporuje různé formáty Excelu, včetně `.xls`, `.xlsx`, `.xlsm`, `.csv`, a další.
 ### Kde mohu získat podporu pro Aspose.Cells?
 Podporu můžete získat prostřednictvím fóra Aspose. [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

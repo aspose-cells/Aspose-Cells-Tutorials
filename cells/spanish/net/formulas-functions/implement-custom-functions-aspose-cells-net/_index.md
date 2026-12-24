@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo implementar funciones personalizadas en Aspose.Cells para .NET: una guía completa
 
 ## Introducción
@@ -192,11 +185,3 @@ R: Las funciones personalizadas creadas con Aspose.Cells son específicas para e
 
 **P: ¿Qué pasa si mi función personalizada necesita acceder a fuentes de datos externas?**
 A: Asegúrese de que su lógica tenga en cuenta la latencia potencial y el manejo de errores al acceder a estas fuentes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

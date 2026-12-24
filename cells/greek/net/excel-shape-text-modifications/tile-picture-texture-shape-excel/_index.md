@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εικόνα πλακιδίων ως υφή σε σχήμα στο Excel
 
 ## Εισαγωγή
@@ -92,11 +86,3 @@ Console.WriteLine("TilePictureAsTextureInsideShape executed successfully.\r\n");
 Μπορείτε να ζητήσετε βοήθεια από το φόρουμ υποστήριξης της Aspose για να επιλύσετε τυχόν προβλήματα ή απορίες που μπορεί να έχετε.
 ### Πού μπορώ να αγοράσω μια άδεια χρήσης για το Aspose.Cells;
 Μπορείτε να αγοράσετε μια άδεια χρήσης απευθείας από το [Σελίδα αγοράς Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

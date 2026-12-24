@@ -54,10 +54,6 @@ title: إنشاء خيارات حفظ HTML في C# – دليل كامل
 url: /ar/net/exporting-excel-to-html-with-advanced-options/create-html-save-options-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء خيارات حفظ HTML في C# – دليل كامل
 
 هل تساءلت يومًا كيف **إنشاء خيارات حفظ HTML** التي تحافظ على كل خط يبدو تمامًا كما هو في Excel؟ لست وحدك. يواجه العديد من المطورين مشكلة عندما يتجاهل HTML المُصدَّر الخطوط المخصصة، مما يجعل الصفحة تبدو باهتة. الخبر السار؟ ببضع أسطر من C# يمكنك **تضمين جميع الخطوط في HTML** و**حفظ المصنف كـ HTML** دون أي مشاكل.
@@ -228,8 +224,3 @@ Directory.CreateDirectory(Path.GetDirectoryName(outputPath));
 - [إضافة بادئة لأنماط عناصر الجدول باستخدام خيارات حفظ HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
 - [تعيين الخط الافتراضي في تحويل Excel إلى HTML باستخدام Aspose.Cells لـ .NET | دليل عمليات المصنف](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [تصدير خصائص مصنف Excel وورقة العمل إلى HTML باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

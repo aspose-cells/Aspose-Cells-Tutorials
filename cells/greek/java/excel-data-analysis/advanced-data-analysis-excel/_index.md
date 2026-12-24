@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προηγμένη Ανάλυση Δεδομένων Excel
-
 
 ## Εισαγωγή
 
@@ -208,11 +201,3 @@ workbook.save("data.csv", SaveFormat.CSV);
 ### Σε ποιες μορφές μπορώ να εξαγάγω τα αποτελέσματα της ανάλυσής μου;
 
 Το Aspose.Cells για Java υποστηρίζει την εξαγωγή αποτελεσμάτων ανάλυσης σε διάφορες μορφές, συμπεριλαμβανομένων PDF και CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

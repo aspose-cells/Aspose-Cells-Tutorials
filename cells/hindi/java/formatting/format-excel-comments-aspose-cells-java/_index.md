@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel टिप्पणी स्वरूपण में महारत हासिल करना
 
 ## परिचय
@@ -202,12 +195,3 @@ Aspose.Cells का उपयोग करके Excel में बड़े �
 
 **3. मैं बड़ी एक्सेल फ़ाइलों को कुशलतापूर्वक कैसे संभालूँ?**
 - प्रदर्शन संबंधी विचार अनुभाग में वर्णित अनुसार मेमोरी उपयोग और डेटा संरचनाओं को अनुकूलित करें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

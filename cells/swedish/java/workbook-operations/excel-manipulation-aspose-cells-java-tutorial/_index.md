@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra arbetsboksinstansiering och cellstilering med Aspose.Cells för Java
 
 ## Introduktion
@@ -183,11 +176,3 @@ A: Besök [Aspose webbplats](https://purchase.aspose.com/temporary-license/) fö
 - **Gratis provperiod**Börja med en gratis provperiod från [Aspose-nedladdningar](https://releases.aspose.com/cells/java/).
 - **Tillfällig licens**Säkra ditt tillfälliga körkort på [Aspose tillfälliga licenser](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Gå med i gemenskapen eller få hjälp via [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

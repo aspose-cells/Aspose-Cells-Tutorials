@@ -54,10 +54,6 @@ title: Πώς να δημιουργήσετε PowerPoint από το Excel χρ�
 url: /el/net/converting-excel-files-to-other-formats/how-to-create-powerpoint-from-excel-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε PowerPoint από το Excel χρησιμοποιώντας το Aspose.Cells
 
 Αν χρειάζεστε να δημιουργήσετε PowerPoint από το Excel, αυτός ο οδηγός σας δείχνει μια σύντομη, ολοκληρωμένη λύση. Θα δείτε πώς να αντιγράψετε έναν πίνακα Pivot, να εξάγετε μια επιλεγμένη περιοχή και να αποθηκεύσετε το αποτέλεσμα ως αρχείο PPTX με λίγες μόνο γραμμές κώδικα C#.
@@ -207,8 +203,3 @@ namespace ExcelToPowerPointDemo
 - [Πώς να αντιγράψετε πίνακα Pivot σε C# – Μετατροπή Excel σε PPTX, Αντιγραφή Περιοχής & Δημιουργία Πλαισίου Κειμένου](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Δημιουργία Νέου Βιβλίου Εργασίας – Πώς να αντιγράψετε ένα φύλλο εργασίας με πίνακα Pivot](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Πώς να δημιουργήσετε και να αποθηκεύσετε αρχεία Excel με Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

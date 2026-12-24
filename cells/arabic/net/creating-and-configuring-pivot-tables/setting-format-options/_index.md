@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط خيارات التنسيق لجدول المحور في .NET
 
 ## مقدمة
@@ -112,11 +106,3 @@ workbook.Save(dataDir + "output.xls");
 Aspose.Cells هي مكتبة مدفوعة الأجر، ولكن تتوفر نسخة تجريبية مجانية منها.
 ### أين يمكنني العثور على مزيد من وثائق Aspose.Cells؟
 تحقق من [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/) للحصول على أدلة وأمثلة متعمقة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

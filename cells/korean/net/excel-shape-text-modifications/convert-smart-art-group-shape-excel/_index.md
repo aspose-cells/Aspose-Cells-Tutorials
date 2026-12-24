@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 스마트 아트를 그룹 모양으로 변환
 
 ## 소개
@@ -103,11 +97,3 @@ Aspose.Cells는 무료 평가판을 제공하지만 계속 사용하려면 라�
 네, 도움이 되는 리소스와 지원을 찾을 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells를 NuGet 패키지로 다운로드할 수 있나요?
 네, NuGet 패키지 관리자를 통해 프로젝트에 쉽게 추가할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

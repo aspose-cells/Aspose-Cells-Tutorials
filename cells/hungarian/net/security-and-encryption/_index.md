@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biztonság és titkosítás
 
 ## Bevezetés
@@ -38,11 +32,3 @@ Ismerje meg, hogyan lehet hatékonyan felismerni a titkosított fájlok formátu
 Védje Excel-fájljait jelszóval az Aspose.Cells for .NET használatával. Ez az útmutató lépésről lépésre bemutatja a titkosítást.
 ### [ODS fájlok titkosítása .NET-ben](./encrypting-ods-files/)
 Ismerje meg, hogyan titkosíthatja és fejtheti vissza az ODS-fájlokat az Aspose.Cells for .NET használatával. Lépésről lépésre útmutató az adatai védelméhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

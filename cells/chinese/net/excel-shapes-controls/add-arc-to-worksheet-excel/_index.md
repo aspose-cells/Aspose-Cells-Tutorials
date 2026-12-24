@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中将圆弧添加到工作表
 
 ## 介绍
@@ -121,11 +115,3 @@ Aspose.Cells 是一个功能强大的库，允许开发人员以编程方式创�
 Aspose.Cells 支持多种语言，包括 C#、VB.NET 等。
 ### 我可以在哪里获得 Aspose.Cells 的支持？
 您可以通过以下方式获得支持 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

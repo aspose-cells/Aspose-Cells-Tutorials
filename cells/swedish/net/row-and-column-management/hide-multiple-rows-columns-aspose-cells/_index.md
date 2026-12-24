@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dölj flera rader och kolumner i Aspose.Cells .NET
 
 ## Introduktion
@@ -109,11 +103,3 @@ Nej, att dölja rader eller kolumner påverkar inte filstorleken, eftersom infor
 Aspose.Cells stöder olika filformat inklusive XLS, XLSX, CSV med flera. Kontrollera [dokumentation](https://reference.aspose.com/cells/net/) för hela listan.
 ### Hur kan jag prova Aspose.Cells gratis?  
 Du kan ladda ner en [gratis provperiod](https://releases.aspose.com/) eller ansöka om en [tillfällig licens](https://purchase.aspose.com/temporary-license/) för Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

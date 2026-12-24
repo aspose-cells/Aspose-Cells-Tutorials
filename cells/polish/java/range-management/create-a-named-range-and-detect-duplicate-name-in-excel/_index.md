@@ -34,10 +34,6 @@ title: Utwórz nazwany zakres i wykryj duplikat nazwy w Excelu
 url: /pl/java/range-management/create-a-named-range-and-detect-duplicate-name-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz zakres nazwany i wykryj duplikat nazwy w Excelu
 
 Jeśli potrzebujesz **create a named range** w skoroszycie Excel i chcesz uniknąć kolizji nazw, ten przewodnik pokazuje dokładnie, jak to zrobić przy użyciu Aspose.Cells for Java. Nauczysz się **add named range**, **create Excel table**, **set table name** oraz **detect duplicate name** błędów w jednym, samodzielnym przykładzie.
@@ -219,8 +215,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz stylowany zakres nazwany Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Utwórz stylowany zakres nazwany Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Utwórz stylowany zakres nazwany Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

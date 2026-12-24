@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controlar a largura da barra de guias na planilha usando Aspose.Cells
 
 ## Introdução
@@ -86,12 +80,3 @@ O Aspose.Cells tem como alvo principal as linguagens .NET, mas tem bibliotecas s
 Contexto `ShowTabs` para falso ocultará todas as guias de planilha na pasta de trabalho, o que pode melhorar o layout visual se você não precisar delas.
 ### Como obtenho suporte técnico para o Aspose.Cells?
 Você pode buscar suporte visitando o [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strategie blokowania komórek
-
 
 ## Wstęp
 
@@ -140,11 +133,3 @@ Tak, możesz warunkowo blokować komórki na podstawie określonych kryteriów, 
 ### Jak mogę przetestować strategie blokowania komórek?
 
 Aby zapewnić skuteczność strategii blokowania komórek, dokładnie przetestuj je w różnych scenariuszach i rolach użytkowników. Sprawdź, czy reguły blokowania są zgodne z celami bezpieczeństwa danych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

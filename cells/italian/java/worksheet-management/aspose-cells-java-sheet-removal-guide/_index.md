@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titolo: Padroneggiare la rimozione dei fogli con Aspose.Cells Java: una guida completa
 
 ## Introduzione
@@ -195,11 +188,3 @@ Ora hai imparato come rimuovere un foglio di lavoro in base al suo nome utilizza
 - **Forum di supporto:** [Supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, sarai pronto a gestire in modo efficiente i fogli Excel utilizzando Aspose.Cells in Java. Inizia subito a implementarlo e scopri come può migliorare i tuoi progetti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe Aspose.Cells Java te implementeren voor het samenvoegen van gegevens met meldingen
 
 ## Invoering
@@ -221,12 +214,3 @@ Hier volgen enkele praktijkscenario's waarin het samenvoegen van gegevens met me
 ## Conclusie
 
 Door deze handleiding te volgen, hebt u geleerd hoe u Aspose.Cells voor Java effectief kunt gebruiken om gegevens samen te voegen in Excel-sjablonen en tegelijkertijd realtime meldingen te ontvangen. Deze functionaliteit is van onschatbare waarde in scenario's die dynamische inhoudsupdates vereisen met toezicht op elke stap.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Schriftarten in HTML einbetten – Excel nach HTML exportieren mit C#
 url: /de/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftarten in HTML einbetten – Excel mit C# nach HTML exportieren
 
 Haben Sie sich jemals gefragt, wie man **Schriftarten in HTML einbettet**, während man eine Excel-Arbeitsmappe exportiert? Sie sind nicht allein. Wenn Sie eine Kalkulationstabelle als Webseite teilen, können fehlende Schriftarten einen professionellen Bericht in ein wirres Durcheinander verwandeln – besonders wenn der Betrachter die ursprüngliche Schriftart nicht installiert hat.  
@@ -245,8 +241,3 @@ Viel Spaß beim Coden, und möge Ihre Kalkulationstabelle stets genau so aussehe
 - [Excel nach HTML in Java mit Aspose.Cells konvertieren: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Excel nach HTML exportieren mit Aspose.Cells Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [Excel nach HTML mit Tooltips konvertieren mit Aspose.Cells Java: Ein umfassender Leitfaden](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

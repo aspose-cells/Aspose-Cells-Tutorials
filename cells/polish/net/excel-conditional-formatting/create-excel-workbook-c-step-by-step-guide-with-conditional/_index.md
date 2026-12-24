@@ -24,10 +24,6 @@ title: Tworzenie skoroszytu Excel w C# – Przewodnik krok po kroku z formatowan
 url: /pl/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie skoroszytu Excel w C# – Kompletny samouczek programistyczny
 
 Kiedykolwiek potrzebowałeś **create excel workbook c#** „na żywo”, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam — wielu programistów napotyka ten problem, gdy po raz pierwszy automatyzują raporty. W tym przewodniku pokażemy dokładnie, jak **create excel workbook c#** przy użyciu Aspose.Cells, zastosować formatowanie warunkowe, zaimportować DataTable do Excela i w końcu zapisać skoroszyt jako xlsx.  
@@ -218,8 +214,3 @@ Jeśli utkniesz przy konkretnej funkcji — np. dodawaniu wykresu lub zabezpiecz
 ---
 
 *Gotowy, aby spróbować sam? Pobierz kod, uruchom go i otwórz wygenerowany `SmartMarkersConditional.xlsx`. Jeśli napotkasz problemy, zostaw komentarz poniżej — powodzenia w kodowaniu!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

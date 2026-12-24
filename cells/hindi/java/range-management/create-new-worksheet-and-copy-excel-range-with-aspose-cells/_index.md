@@ -51,10 +51,6 @@ title: Aspose.Cells के साथ नया वर्कशीट बना�
 url: /hi/java/range-management/create-new-worksheet-and-copy-excel-range-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नया वर्कशीट बनाएं और Aspose.Cells के साथ Excel रेंज कॉपी करें
 
 यदि आपको **नया वर्कशीट बनाएं** है और Excel फ़ाइल में डेटा को स्थानांतरित करना है, तो Aspose.Cells इसे सरल बनाता है। यह गाइड दिखाता है कि कैसे एक शीट से दूसरी शीट में Excel रेंज को कॉपी किया जाए जबकि रेंज के भीतर मौजूद किसी भी पिवट टेबल को संरक्षित रखा जाए। आप सीखेंगे कि कैसे **Excel रेंज कॉपी करें**, कैसे **शीटों के बीच रेंज कॉपी करें**, और क्यों Aspose.Cells का `copy` मेथड पिवट टेबल परिभाषाओं को अपरिवर्तित रखता है। कोई बाहरी टूल आवश्यक नहीं है—सिर्फ Aspose.Cells लाइब्रेरी के साथ एक Java प्रोजेक्ट।
@@ -216,8 +212,3 @@ public class ExcelRangeCopy {
 - [Aspose.Cells for .NET का उपयोग करके Excel शीट्स के बीच शैप्स कॉपी करना: एक पूर्ण गाइड](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
 - [Aspose.Cells for Java का उपयोग करके Excel में शीट्स के बीच इमेजेज कॉपी करना: एक व्यापक गाइड](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET रेंज डेटा कॉपी करना](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

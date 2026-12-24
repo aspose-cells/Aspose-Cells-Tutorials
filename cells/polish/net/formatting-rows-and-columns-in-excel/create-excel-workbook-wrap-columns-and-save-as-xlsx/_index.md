@@ -23,10 +23,6 @@ title: Utwórz skoroszyt Excel – Zawijaj kolumny i zapisz jako XLSX
 url: /pl/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel – Zawijaj kolumny i zapisz jako XLSX
 
 Czy kiedykolwiek potrzebowałeś **utworzyć skoroszyt Excel** programowo i zastanawiałeś się, jak sprawić, by dane ładnie pasowały do układu wielokolumnowego? Nie jesteś sam. W tym samouczku przeprowadzimy Cię przez tworzenie skoroszytu, zastosowanie formuły `WRAPCOLS` do **zawijania kolumn w Excelu**, wymuszenie obliczenia wyniku oraz w końcu **zapisanie skoroszytu jako XLSX**, abyś mógł otworzyć go w dowolnym programie arkusza kalkulacyjnego.
@@ -206,8 +202,3 @@ Teraz wiesz, **jak tworzyć obiekty skoroszytu Excel** w C#, zastosować potęż
 - Zintegruj tę logikę z endpointem ASP.NET Core, aby użytkownicy mogli pobrać spersonalizowany raport jednym kliknięciem.
 
 Śmiało dostosuj liczbę kolumn, zakres źródłowy lub ścieżkę wyjściową, aby pasowały do potrzeb Twojego projektu. Jeśli napotkasz problemy, zostaw komentarz poniżej — miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

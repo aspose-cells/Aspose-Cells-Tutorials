@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση χρώματος γραμματοσειράς στο Excel
 
 ## Εισαγωγή
@@ -122,11 +116,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 Η τεκμηρίωση παρέχει πληθώρα παραδειγμάτων και οδηγών. Μπορείτε να την δείτε. [εδώ](https://reference.aspose.com/cells/net/).
 ### Τι γίνεται αν χρειαστώ υποστήριξη;  
 Εάν αντιμετωπίσετε προβλήματα, μπορείτε να επισκεφθείτε την [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) για βοήθεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

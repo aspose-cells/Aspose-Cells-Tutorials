@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как изменить исходные данные сводной таблицы с помощью Aspose.Cells для .NET
 
 В современном мире, где все основано на данных, программное управление и обновление файлов Excel может сэкономить вам бесчисленное количество часов, которые в противном случае пришлось бы тратить на ручные обновления. Это руководство проведет вас через изменение исходных данных в сводной таблице с помощью библиотеки Aspose.Cells для .NET — мощного инструмента для автоматизации задач Excel.
@@ -191,12 +184,3 @@ A: Проверьте новые данные перед их применени
 - **Бесплатная пробная версия**: [Начните с бесплатной пробной версии](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: [Подать заявку на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

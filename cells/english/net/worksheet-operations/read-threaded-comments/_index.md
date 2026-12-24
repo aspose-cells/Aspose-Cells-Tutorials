@@ -7,12 +7,6 @@ weight: 22
 url: /net/worksheet-operations/read-threaded-comments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read Threaded Comments in Worksheet
 
 ## Introduction
@@ -92,12 +86,3 @@ Yes! You can try Aspose.Cells for free. Find the trial [here](https://releases.a
 Absolutely! You can ask questions and find assistance in the [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
 ### Where can I buy Aspose.Cells?
 If you decide to purchase Aspose.Cells, you can do so [here](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

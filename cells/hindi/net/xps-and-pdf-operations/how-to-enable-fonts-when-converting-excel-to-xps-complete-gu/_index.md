@@ -50,10 +50,6 @@ title: एक्सेल को XPS में बदलते समय फ़�
 url: /hi/net/xps-and-pdf-operations/how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को XPS में कन्वर्ट करते समय फ़ॉन्ट कैसे एनेबल करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **फ़ॉन्ट कैसे एनेबल करें** ताकि आपका Excel‑to‑XPS कन्वर्ज़न मूल वर्कबुक जैसा ही दिखे? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है कि परिणामी XPS फ़ाइल कस्टम फ़ॉन्ट वैरिएशन को छोड़ देती है, जिससे दस्तावेज़ फीका दिखता है।  
@@ -195,8 +191,3 @@ CI पाइपलाइन के हिस्से के रूप में
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

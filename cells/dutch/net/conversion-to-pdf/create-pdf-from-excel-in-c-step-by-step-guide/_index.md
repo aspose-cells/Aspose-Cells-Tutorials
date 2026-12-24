@@ -25,10 +25,6 @@ title: PDF maken vanuit Excel in C# – Stapsgewijze handleiding
 url: /nl/net/conversion-to-pdf/create-pdf-from-excel-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF maken vanuit Excel in C# – Complete Programmeertutorial
 
 Heb je ooit **PDF maken vanuit Excel** nodig gehad, maar wist je niet welke bibliotheek of instellingen je moest kiezen? Je bent niet de enige. In veel kantoor‑automatiseringsprojecten vraagt de baas om een één‑klik export, en de ontwikkelaar moet vervolgens door de documentatie speuren naar een betrouwbare oplossing.  
@@ -216,8 +212,3 @@ Als je verder wilt gaan, overweeg dan:
 * **PDF’s combineren** – Na conversie kun je meerdere PDFs samenvoegen met **Aspose.Pdf** voor één rapport.
 
 Experimenteer gerust met de geavanceerde `PdfSaveOptions` die we hebben aangestipt, of laat een reactie achter als je ergens vastloopt. Veel programmeerplezier, en geniet van de eenvoud om spreadsheets om te zetten in verzorgde PDFs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

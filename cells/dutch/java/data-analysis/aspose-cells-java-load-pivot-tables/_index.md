@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: draaitabellen in Excel efficiënt laden en openen
 
 ## Invoering
@@ -199,11 +192,3 @@ A1: Bij grote bestanden kunt u overwegen het geheugengebruik te optimaliseren do
 
 **V2: Kan ik Aspose.Cells voor Java gebruiken met cloudservices?**
 A2: Ja, Aspose.Cells kan worden geïntegreerd in applicaties die op verschillende cloudplatforms worden gehost.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

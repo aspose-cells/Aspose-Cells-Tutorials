@@ -67,10 +67,6 @@ title: Come arrotondare i numeri durante la conversione da Excel a PDF – Guida
 url: /it/net/conversion-to-pdf/how-to-round-numbers-when-converting-excel-to-pdf-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come arrotondare i numeri durante la conversione da Excel a PDF – Guida completa C# 
 
 Ti sei mai chiesto **come arrotondare i numeri** quando converti una cartella di lavoro Excel in PDF? Non sei l'unico—gli sviluppatori spesso hanno bisogno di mantenere i dati finanziari ordinati o i dati scientifici leggibili, e la conversione predefinita può lasciarti con una massa di decimali ingombranti.  
@@ -256,8 +252,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come convertire Excel in PDF/A usando Aspose.Cells per .NET (Guida completa)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Come esportare i grafici Excel in PDF usando Aspose.Cells per .NET: Guida passo‑passo](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Come salvare pagine specifiche di un file Excel come PDF usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

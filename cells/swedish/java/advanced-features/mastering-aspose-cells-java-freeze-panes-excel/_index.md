@@ -34,12 +34,6 @@ url: /sv/java/advanced-features/mastering-aspose-cells-java-freeze-panes-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så använder du Aspose.Cells för att frysa rutor i Excel (Java)
 
 ## Introduktion
@@ -188,12 +182,3 @@ För djupare utforskning—såsom diagramgenerering, datavalidering eller pivott
 - [Behärska arbetsboksoperationer i Java: Ladda Excel‑filer och hantera namngivna områden med Aspose.Cells](/cells/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/)
 - [Spara Excel‑fil i Java med Aspose.Cells – Behärska arbetsboksautomatisering](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Extrahera URL från Excel med Aspose.Cells för Java – Ladda datakopplingar](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

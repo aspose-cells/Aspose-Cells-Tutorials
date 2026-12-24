@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 미리 정의된 스타일 및 서식 사용
 
 ## 소개
@@ -106,11 +100,3 @@ workbook.Save(dataDir + "book1.out.xlsx");
 글꼴, 색상, 테두리 등의 스타일을 지정하여 스프레드시트를 광범위하게 사용자 정의할 수 있습니다.
 ### 더 자세한 문서는 어디에서 찾을 수 있나요?
 종합적인 내용을 확인하세요 [선적 서류 비치](https://reference.aspose.com/cells/net/) 더 많은 예와 기능을 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

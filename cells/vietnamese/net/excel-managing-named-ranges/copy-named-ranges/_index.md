@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép các phạm vi được đặt tên trong Excel
 
 ## Giới thiệu
@@ -121,11 +115,3 @@ Aspose.Cells cung cấp nhiều phiên bản khác nhau cho nhiều ngôn ngữ,
 Bạn có thể ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ hoặc đặt câu hỏi.
 ### Tôi có thể tìm tài liệu ở đâu?
 Các [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) cung cấp thông tin toàn diện về tất cả các lớp học và phương pháp có sẵn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 单元格中垂直对齐文本
 
 ## 介绍
@@ -120,11 +114,3 @@ Aspose.Cells 是一个用于在 .NET 中操作 Excel 文件的强大库，使开
 当然！Aspose.Cells 可用于各种 .NET 应用程序，包括 Web 应用程序、桌面应用程序和服务。
 ### 如何获得 Aspose.Cells 的支持？  
 如果您有疑问或需要帮助，可以联系 Aspose 支持论坛 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

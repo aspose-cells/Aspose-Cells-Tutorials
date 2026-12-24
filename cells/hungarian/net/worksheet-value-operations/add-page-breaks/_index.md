@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldaltörések hozzáadása a munkalaphoz az Aspose.Cells használatával
 
 ## Bevezetés
@@ -80,12 +74,3 @@ Oldaltörést a következővel távolíthat el: `HvagyizontalPageBreaks.RemoveAt
 Az Aspose.Cells nem biztosít automatikus oldaltörések hozzáadására szolgáló funkciót a tartalom mérete alapján, de programozottan kiszámítható, hogy hol legyenek oldaltörések a sorok/oszlopok száma alapján.
 ### Beállíthatok oldaltöréseket egy adott cellatartomány alapján?
 Igen, bármely cellához vagy tartományhoz megadhat oldaltöréseket a megfelelő cellahivatkozás, például „A1” vagy „B15” megadásával.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

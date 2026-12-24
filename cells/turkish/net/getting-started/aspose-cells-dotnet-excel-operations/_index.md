@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells'i Ustalaştırın: Excel İşlemleri Kolaylaştırıldı
 
 ## .NET için Aspose.Cells'e Başlarken
@@ -200,12 +193,3 @@ Artık Aspose.Cells for .NET'i kullanarak farklı ölçütlere göre belirli hü
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 
 Bu çözümleri bugün uygulamaya çalışın ve .NET'te Excel ile ilgili görevlerinizi nasıl kolaylaştırabileceğini görün!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

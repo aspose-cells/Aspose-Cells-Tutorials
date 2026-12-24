@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for .NET 設定工作表中的行高
 
 ## 介紹
@@ -85,11 +79,3 @@ Aspose.Cells 是一個功能強大的程式庫，用於在 .NET 應用程式中�
 絕對地！您可以根據單元格中的內容計算高度，然後使用循環設定它以根據需要調整每一行。
 ### 在哪裡可以找到更多文件？
 您可以找到大量文檔 [這裡](https://reference.aspose.com/cells/net/) 協助您進行進一步的 Excel 操作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

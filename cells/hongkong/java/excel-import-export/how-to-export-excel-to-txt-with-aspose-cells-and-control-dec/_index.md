@@ -33,10 +33,6 @@ title: 如何使用 Aspose.Cells 將 Excel 匯出為 TXT 並控制小數位數
 url: /zh-hant/java/excel-import-export/how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 將 Excel 匯出為 TXT 並控制小數位精度
 
 如果您需要 **將 Excel 匯出為 TXT**，且必須確保輸出符合特定的小數位數，本教學提供完整解決方案。您將學會如何限制小數位、保留有效位數，並使用 Aspose.Cells for Java **將活頁簿儲存為 TXT**。
@@ -182,8 +178,3 @@ public class ExportExcelToTxtDemo {
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Save Excel as Text – Complete C# Guide to Export Excel to TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

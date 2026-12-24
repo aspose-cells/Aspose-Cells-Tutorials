@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créer un classeur Excel avec Aspose.Cells en Java
 ## Un guide étape par étape
 
@@ -197,12 +190,3 @@ En suivant ce guide, vous disposez désormais d'une solution robuste pour créer
 - « Aspose.Cells pour Java »
 - « Automatisation du classeur Excel »
 - « Intégration Java Excel »
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

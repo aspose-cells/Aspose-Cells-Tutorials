@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 파일을 만들고 저장하는 방법 가이드
 
 ## 소개
@@ -165,11 +158,3 @@ A: 파일을 쓰기 전에 디렉터리가 있는지 확인하세요. 또한 파
 - **구입:** 정식 라이선스에 관심이 있으신가요? 방문하세요 [Aspose 구매 페이지](https://purchase.aspose.com/buy)
 - **무료 체험:** 무료 체험판으로 시작하세요 [Aspose 무료 체험판](https://releases.aspose.com/cells/net/)
 - **임시 면허:** 확장 평가를 위한 임시 라이센스를 요청하세요. [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

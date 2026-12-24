@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Querycelgebieden toegewezen aan XML-kaartpad met behulp van Aspose.Cells
 
 ## Invoering
@@ -104,11 +98,3 @@ Ja, voor volledige functionaliteit is een licentie vereist. U kunt een [gratis p
 Absoluut! U kunt de opgevraagde gegevens extraheren en naar een ander Excel-bestand of een ander formaat schrijven dat door Aspose.Cells wordt ondersteund.
 ### Is het mogelijk om XML-kaarten in andere formaten dan Excel (.xlsx) te raadplegen?  
 XML-toewijzing wordt ondersteund in .xlsx-bestanden. Voor andere formaten kan de functionaliteit beperkt of niet ondersteund zijn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

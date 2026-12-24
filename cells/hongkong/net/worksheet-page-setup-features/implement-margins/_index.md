@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作表中實作邊距
 
 ## 介紹
@@ -90,11 +84,3 @@ Aspose.Cells 是一個功能強大的程式庫，旨在在 .NET 應用程式中�
 絕對地！ Aspose.Cells 允許除邊距之外的廣泛格式化選項，包括字體、顏色和邊框。
 ### 如何購買 Aspose.Cells 的許可證？  
 您可以直接從 [Aspose購買頁面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

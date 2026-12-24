@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET で Excel スマート マーカーを実装する
 
 Aspose.Cells for .NET を使用して、新しい Excel ブックを簡単に初期化し、スマートマーカーを処理する方法を学びましょう。このチュートリアルでは、設定、データの提供、処理済みの Excel ファイルの保存方法について解説します。
@@ -182,11 +175,3 @@ Excel タスクを自動化する準備はできていますか? 今すぐプロ
 - [無料トライアルダウンロード](https://releases.aspose.com/cells/net/)
 - [一時ライセンス情報](https://purchase.aspose.com/temporary-license/)
 - [コミュニティサポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

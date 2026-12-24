@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ορίσετε το μέγεθος χαρτιού στο .NET Excel χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -160,12 +153,3 @@ workbook.Save(dataDir + "ManagePaperSize_out.xls");
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Εξερευνήστε αυτούς τους πόρους για περισσότερες πληροφορίες και υποστήριξη σε βάθος. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

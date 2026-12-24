@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak używać Autofiltra Nie zawiera z Aspose.Cells .NET
 
 ## Wstęp
@@ -175,11 +168,3 @@ O: Tak, Aspose.Cells obsługuje formatowanie warunkowe, które można stosować 
 - **Wsparcie**:Dołącz do dyskusji i poszukaj pomocy w [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
 
 Postępując zgodnie z tym przewodnikiem, jesteś teraz wyposażony, aby udoskonalić swoje zadania przetwarzania danych w programie Excel za pomocą Aspose.Cells. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

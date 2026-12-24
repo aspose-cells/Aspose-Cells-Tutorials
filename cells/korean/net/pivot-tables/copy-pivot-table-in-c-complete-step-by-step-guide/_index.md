@@ -23,10 +23,6 @@ title: C#에서 피벗 테이블 복사 – 완전한 단계별 가이드
 url: /ko/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 피벗 테이블 복사 – 완전 단계별 가이드
 
 한 워크북에서 다른 워크북으로 **copy pivot table**을 복사해야 했고, 피벗 로직이 이동 후에도 유지되는지 궁금했던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 보고 파이프라인에서 우리는 마스터 워크북을 생성한 뒤, 최종 사용자가 데이터를 슬라이스할 수 있는 가벼운 복사본을 배포합니다. 좋은 소식은? 몇 줄의 C# 코드와 Aspose.Cells만 있으면 바로 구현할 수 있습니다—수동으로 조작할 필요가 없습니다.
@@ -230,8 +226,3 @@ C#와 Aspose.Cells를 사용해 **copy pivot table**을 수행하는 데 필요�
 이제 *how to copy pivot*을 프로그래밍적으로 알게 되었으니, 보고서 배포 자동화, 템플릿 생성기 구축, 혹은 Excel 분석을 더 큰 .NET 서비스에 통합할 수 있습니다. 다음 단계로 **export pivot table file**을 다른 형식(PDF, CSV)으로 변환하거나 워크북을 웹 API에 삽입해 실시간 분석을 제공하는 것을 탐색해 볼 수 있습니다.
 
 공유하고 싶은 팁이 있나요? 예를 들어 다른 Excel 버전 간 피벗 복사나 PowerPivot 모델 처리 등. 댓글을 남겨 주세요. 계속 이야기를 나눠요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

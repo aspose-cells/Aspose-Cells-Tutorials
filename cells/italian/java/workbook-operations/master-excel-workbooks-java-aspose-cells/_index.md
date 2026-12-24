@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells Java: carica, salva cartelle di lavoro Excel e forme di fogli di lavoro Access
 
 ## Introduzione
@@ -196,11 +189,3 @@ Come passaggi successivi, valuta la possibilità di approfondire funzionalità p
 - **Supporto**: Unisciti alla comunità e fai domande su [Forum Aspose](https://forum.aspose.com/c/cells/9).
 
 Pronto a implementare la tua soluzione? Segui questi passaggi, esplora le risorse fornite e inizia subito a migliorare le tue applicazioni Java con Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

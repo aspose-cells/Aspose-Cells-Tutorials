@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak HTML'de Excel Tablolarına Nasıl Stil Verilir
 
 ## giriiş
@@ -133,11 +126,3 @@ Bu eğitim size Excel tablolarını biçimlendirmek ve bunları özel CSS ile HT
 - Ücretsiz deneme: [Aspose Hücrelerini deneyin](https://releases.aspose.com/cells/net/)
 - Geçici lisans: [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - Destek: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

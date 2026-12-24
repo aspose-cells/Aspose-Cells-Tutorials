@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skydda Excel-fil
 
 ## Introduktion
@@ -45,8 +39,6 @@ Ett av de bästa sätten att förstå vilken teknik som helst är att gräva dju
 
 Sammanfattningsvis är Aspose.Cells värld för .NET rik och varierad, full av möjligheter att förbättra dina Excel-relaterade uppgifter. Med våra omfattande handledningar hittar du allt du behöver för att förbättra dina färdigheter, automatisera processer och säkerställa datasäkerhet. Så vad väntar du på? Dyk ner i våra resurser, utforska varje handledning och förändra ditt sätt att arbeta med Excel idag! Om nyfikenheten slår till, glöm inte att... [läs mer](./protect-excel-worksheet/) om specifika funktioner för att ytterligare utöka dina kunskaper.
 
-
-
 ## Handledningar 
 | Titel | Beskrivning |
 | --- | --- |
@@ -59,11 +51,3 @@ Sammanfattningsvis är Aspose.Cells värld för .NET rik och varierad, full av m
 | [Skydda specifika celler i ett Excel-arbetsblad](./protect-specific-cells-in-a-excel-worksheet/) | Lär dig hur du skyddar specifika celler i ett Excel-ark med hjälp av Aspose.Cells för .NET med den här steg-för-steg-handledningen. |  
 | [Skydda specifik kolumn i Excel-arbetsblad](./protect-specific-column-in-excel-worksheet/) | Lär dig hur du effektivt skyddar specifika kolumner i Excel med Aspose.Cells för .NET, så att dina data förblir säkra och oföränderliga. |  
 | [Skydda specifik rad i Excel-arbetsblad](./protect-specific-row-in-excel-worksheet/) | Lär dig hur du skyddar specifika rader i Excel-kalkylblad med Aspose.Cells för .NET. En steg-för-steg-guide skräddarsydd för utvecklare. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

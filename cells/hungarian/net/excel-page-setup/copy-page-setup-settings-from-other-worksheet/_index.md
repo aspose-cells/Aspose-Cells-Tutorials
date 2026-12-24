@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalbeállítások másolása másik munkalapról
 
 ## Bevezetés
@@ -158,11 +152,3 @@ A támogatást a következőn keresztül veheti igénybe: [Aspose fórum](https:
 
 ### Kaphatok ideiglenes licencet az Aspose.Cells-hez?  
 Természetesen! Kérhet egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) hogy értékelje a terméket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

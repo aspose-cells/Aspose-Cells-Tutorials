@@ -24,10 +24,6 @@ title: กำหนดพื้นที่พิมพ์ใน Excel และ
 url: /th/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งพื้นที่พิมพ์ใน Excel และส่งออกเป็น PowerPoint – คู่มือการเขียนโปรแกรมเต็มรูปแบบ
 
 เคยต้องการ **set print area** ในแผ่นงาน Excel แล้วแปลงส่วนนั้นเป็นสไลด์ PowerPoint หรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายกระบวนการรายงาน ข้อมูลเดียวกันที่พิมพ์ออกมาดีก็ต้องปรากฏในงานนำเสนอด้วย โดยมักจะทำให้แถวแรกทำซ้ำเป็นหัวเรื่อง ข่าวดีคือ ด้วยไม่กี่บรรทัดของ C# คุณสามารถ **convert excel to powerpoint**, ทำให้กล่องข้อความทั้งหมดแก้ไขได้, และแม้กระทั่ง **repeat title row** โดยอัตโนมัติ.
@@ -176,8 +172,3 @@ namespace ExcelToPowerPointDemo
 พร้อมสำหรับขั้นตอนต่อไปหรือยัง? ลองทำการแปลงเป็นชุดของหลายสิบรายงานอัตโนมัติ, หรือเพิ่มเลย์เอาต์สไลด์แบบกำหนดเองโดยใช้ PowerPoint SDK หลังการส่งออก. ไม่มีขีดจำกัด—ทดลอง, ทำลายสิ่งต่าง ๆ, และสนุกกับพลังของการสร้างเอกสารแบบโปรแกรม.
 
 หากคุณพบว่าบทเรียนนี้มีประโยชน์, แชร์ให้คนอื่น, แสดงความคิดเห็นพร้อมการปรับแต่งของคุณ, หรือสำรวจคู่มืออื่น ๆ ของเราที่เกี่ยวกับ **export excel to pptx** และหัวข้อการทำอัตโนมัติเกี่ยวข้อง. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

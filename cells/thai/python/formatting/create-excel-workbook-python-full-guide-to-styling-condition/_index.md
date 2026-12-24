@@ -52,10 +52,6 @@ title: สร้าง Excel Workbook ด้วย Python – คู่มือ
 url: /th/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook ด้วย Python – คู่มือเต็มสำหรับการจัดรูปแบบและการกำหนดรูปแบบตามเงื่อนไข
 
 เคยสงสัยไหมว่า **create Excel workbook Python** ทำอย่างไรจากศูนย์โดยไม่ต้องเปิด Excel ด้วยตัวเอง? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น นักพัฒนาหลายคนต้องการสร้างรายงาน, แดชบอร์ด, หรือแม้แต่บันทึกข้อมูลอย่างง่ายแบบเรียลไทม์ และการทำแบบโปรแกรมมิ่งช่วยประหยัดเวลาหลายชั่วโมงจากการทำมือ
@@ -340,7 +336,6 @@ class ConditionalFormatting:
     def get_cell_area_by_name(name:
 ```
 
-
 ## สิ่งที่คุณควรเรียนต่อไป
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานครบถ้วนพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานทางเลือกในโปรเจกต์ของคุณเอง
@@ -348,8 +343,3 @@ class ConditionalFormatting:
 - [การทำอัตโนมัติ Excel ด้วย Aspose.Cells .NET: สร้าง Workbook & ตั้งค่า External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [เชี่ยวชาญการจัดรูปแบบเซลล์ Excel และการจัดการ Workbook ด้วย Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [การทำอัตโนมัติ Excel: สร้าง Workbook และเพิ่ม ListBox ด้วย Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

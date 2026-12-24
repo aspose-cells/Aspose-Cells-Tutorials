@@ -51,10 +51,6 @@ title: Δημιουργία βιβλίου εργασίας Excel με ημερ�
 url: /el/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία βιβλίου εργασίας Excel με ημερομηνίες Ιαπωνικού ημερολογίου – Οδηγός πλήρους έκδοσης
 
 Κάποτε χρειάστηκε να **δημιουργήσετε βιβλίο εργασίας Excel** που να σέβεται το ημερολόγιο εποχής της Ιαπωνίας; Δεν είστε μόνοι—πολλοί προγραμματιστές συναντούν δυσκολίες όταν προσπαθούν να αναλύσουν ημερομηνίες όπως “令和3年5月1日” και να τις τοποθετήσουν σε ένα φύλλο. Τα καλά νέα; Είναι πανεύκολο μόλις γνωρίζετε τα σωστά βήματα.
@@ -251,8 +247,3 @@ class JapaneseDateExcelDemo
 - [Αυτοματοποίηση Excel με Aspose.Cells .NET&#58; Δημιουργία βιβλίου εργασίας & Ορισμός εξωτερικών συνδέσμων](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως ODS χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Πώς να φορτώσετε ένα βιβλίο εργασίας Excel & ορίσετε μεγέθη εκτυπωτή χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

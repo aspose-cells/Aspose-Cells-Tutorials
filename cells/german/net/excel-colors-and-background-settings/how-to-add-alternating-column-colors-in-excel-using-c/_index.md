@@ -36,10 +36,6 @@ title: Wie man in Excel mit C# abwechselnde Spaltenfarben hinzufügt
 url: /de/net/excel-colors-and-background-settings/how-to-add-alternating-column-colors-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man wechselnde Spaltenfarben in Excel mit C# hinzufügt
 
 Wenn Sie **alternating column colors excel** in einem von Ihrer Anwendung erzeugten Bericht benötigen, zeigt Ihnen dieser Leitfaden eine vollständige Lösung. Sie sehen, wie man eine Excel-Datei aus einer `DataTable` erstellt, die Zellenhintergrundfarbe im C#‑Stil festlegt und eine DataTable nach Excel importiert, während für jede Spalte ein unterschiedlicher Stil angewendet wird.
@@ -254,8 +250,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Spaltenhintergrund in Excel mit C# festlegen – Vollständige Anleitung](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
 - [Hintergrundfarbe in Excel hinzufügen – Wechselnde Zeilenstile in C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
 - [Workbook erstellen C# – DataTable nach Excel mit Stilen importieren](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

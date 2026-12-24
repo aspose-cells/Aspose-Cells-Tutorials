@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ ملف نصي باستخدام فاصل مخصص
 
 ## مقدمة
@@ -87,11 +81,3 @@ wb.Save(dataDir + "output.csv", options);
 تحقق من مسارات ملفاتك وتأكد من عدم فتح ملفات Excel في برنامج آخر. إذا استمرت المشكلة، يمكنك طلب المساعدة من [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
 ### هل يمكنني الحفظ بتنسيقات أخرى غير CSV؟
 بالتأكيد! يدعم Aspose.Cells تنسيقات مختلفة، بما في ذلك XLSX وXLS وحتى PDF. ما عليك سوى تغيير امتداد الملف عند الحفظ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: 스마트 마커 데이터를 만들고 Excel 템플릿 데이터를 채�
 url: /ko/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스마트 마커 데이터를 생성하고 Excel 템플릿 데이터를 채우는 방법
 
 Excel 워크북에 **스마트 마커 데이터**를 생성해야 한다면, Aspose.Cells 스마트 마커를 사용하면 손쉽게 할 수 있습니다. 이 튜토리얼에서는 몇 줄의 C# 코드로 **Excel 템플릿 데이터를 채우는** 방법을 보여줍니다.
@@ -269,8 +265,3 @@ namespace SmartMarkerDemo
 - [Aspose.Cells .NET으로 Excel 워크북 자동화: 효율적인 데이터 처리를 위한 스마트 마커 활용](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Aspose.Cells .NET 스마트 마커 및 DataTable 통합 마스터: Excel에서 효율적인 데이터 관리](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
 - [C#에서 Excel 데이터 병합 – 완전한 스마트 마커 가이드](/cells/english/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

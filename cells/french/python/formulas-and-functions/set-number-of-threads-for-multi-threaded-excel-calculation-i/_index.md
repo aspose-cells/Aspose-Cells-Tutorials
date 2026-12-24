@@ -31,10 +31,6 @@ title: Définir le nombre de threads pour le calcul Excel multithreadé en Pytho
 url: /fr/python/formulas-and-functions/set-number-of-threads-for-multi-threaded-excel-calculation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le nombre de threads pour le calcul Excel multi‑threadé en Python
 
 Vous vous êtes déjà demandé comment **set number of threads** afin que vos formules Excel s'exécutent plus rapidement ? Vous n'êtes pas le seul—de nombreux data‑engineers rencontrent un mur lorsque de gros classeurs ralentissent le CPU. Bonne nouvelle ? En quelques lignes de Python, vous pouvez **enable multi‑threaded calculation** et **increase Excel calculation speed** de façon spectaculaire.
@@ -242,8 +238,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Optimiser les calculs Excel avec Aspose.Cells Java : Maîtriser les chaînes de calcul pour un traitement efficace des classeurs](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Comment charger un classeur Excel et définir les tailles d'imprimante avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Définir le numéro de première page Excel](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

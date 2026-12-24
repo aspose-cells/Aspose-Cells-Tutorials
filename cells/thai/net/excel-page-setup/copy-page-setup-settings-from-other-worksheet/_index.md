@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอกการตั้งค่าหน้าจากเวิร์กชีตอื่น
 
 ## การแนะนำ
@@ -158,11 +152,3 @@ Aspose.Cells รองรับภาษา .NET เป็นหลัก แต
 
 ### ฉันสามารถรับใบอนุญาตชั่วคราวสำหรับ Aspose.Cells ได้หรือไม่  
 แน่นอน! คุณสามารถร้องขอได้ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) เพื่อประเมินผลิตภัณฑ์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

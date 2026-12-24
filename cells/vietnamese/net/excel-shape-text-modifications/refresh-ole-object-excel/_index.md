@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm mới đối tượng OLE trong Excel
 
 ## Giới thiệu
@@ -76,11 +70,3 @@ Có, bất kỳ IDE nào hỗ trợ C# và .NET framework đều hoạt động 
 Aspose.Cells không miễn phí, nhưng có bản dùng thử miễn phí. Bạn có thể tải xuống [đây](https://releases.aspose.com/).
 ### Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?
 Diễn đàn hỗ trợ Aspose là nguồn tài nguyên tuyệt vời cho bất kỳ câu hỏi hoặc khắc phục sự cố nào mà bạn có thể cần trợ giúp ([Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

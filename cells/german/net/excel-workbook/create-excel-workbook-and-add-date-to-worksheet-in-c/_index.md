@@ -36,10 +36,6 @@ title: Excel-Arbeitsmappe erstellen und Datum zum Arbeitsblatt in C# hinzufügen
 url: /de/net/excel-workbook/create-excel-workbook-and-add-date-to-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create excel workbook and add date to worksheet in C#
 
 Wenn Sie programmgesteuert **create excel workbook** benötigen, zeigt Ihnen dieser Leitfaden, wie Sie **write date to excel** und **save excel file** als *.xlsx*-Arbeitsmappe speichern. Sie sehen ein vollständiges, ausführbares Beispiel, das einen japanischen kaiserlichen Ära-String analysiert und das resultierende `DateTime` in Zelle A1 speichert.
@@ -240,8 +236,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel-Arbeitsmappe in C# erstellen – Kommentar hinzufügen & als XLSX speichern](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Neue Arbeitsmappe in C# erstellen – Formel hinzufügen und Excel-Datei speichern](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Excel-Arbeitsmappe erstellen – Spalten umbrechen und als XLSX speichern](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

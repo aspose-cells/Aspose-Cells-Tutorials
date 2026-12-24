@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feuille de travail sur les opérations de valeur
 
 ## Introduction
@@ -48,11 +42,3 @@ Découvrez comment copier des feuilles de calcul entre des classeurs Excel avec 
 Apprenez à déplacer des feuilles de calcul dans des classeurs Excel avec Aspose.Cells pour .NET grâce à ce tutoriel étape par étape. Améliorez la gestion de vos fichiers Excel.
 ### [Supprimer un saut de page spécifique d'une feuille de calcul à l'aide d'Aspose.Cells](./remove-specific-page-break/)
 Apprenez à supprimer des sauts de page spécifiques dans les feuilles de calcul Excel à l'aide d'Aspose.Cells pour .NET avec ce guide détaillé étape par étape.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

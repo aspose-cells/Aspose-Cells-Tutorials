@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 Excel 中添加弧形
 
 ## 介绍
@@ -193,12 +186,3 @@ excelbook.Save(outputDir + "/book1.out.xls");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 通过尝试这些强大的功能，将您的 Excel 自动化提升到一个新的水平 `Aspose.Cells for .NET`！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

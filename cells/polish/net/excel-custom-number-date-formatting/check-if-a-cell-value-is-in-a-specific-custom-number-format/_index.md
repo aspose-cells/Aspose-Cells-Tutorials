@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sprawdź, czy wartość komórki ma określony niestandardowy format liczbowy
 
 ## Wstęp
@@ -147,11 +141,3 @@ Aspose.Cells obsługuje przede wszystkim języki .NET, takie jak C# i VB.NET.
 
 ### Jak mogę zgłosić problem lub uzyskać pomoc?
 Możesz zadawać pytania i zgłaszać problemy na [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

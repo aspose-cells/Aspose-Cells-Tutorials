@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรนเดอร์หน้าลำดับใน Aspose.Cells
 
 ## การแนะนำ
@@ -105,11 +99,3 @@ Aspose.Cells รองรับรูปแบบต่างๆ มากมา
 ใช่, `ImageOrPrintOptions` ช่วยให้สามารถตั้งค่า DPI สำหรับความละเอียดที่กำหนดเองได้โดยใช้ `HorizontalResolution` และ `VerticalResolution`-
 ### จะเกิดอะไรขึ้นหากฉันต้องการเรนเดอร์เพียงบางส่วนของหน้า?  
 คุณสามารถใช้ `PrintArea` ทรัพย์สินใน `PageSetup` เพื่อกำหนดพื้นที่เฉพาะบนเวิร์กชีตที่จะเรนเดอร์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

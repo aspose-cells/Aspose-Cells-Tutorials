@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Указание версии документа файла Excel программным способом в .NET
 
 ## Введение
@@ -81,11 +75,3 @@ Aspose.Cells поддерживает широкий спектр формато
 Да, Aspose.Cells можно использовать как в настольных, так и в веб-приложениях. Он очень универсален и хорошо интегрируется с веб-фреймворками .NET.
 ### Где я могу получить поддержку по Aspose.Cells?  
 Вы можете получить доступ к сообществу и поддержке через [Форум поддержки Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

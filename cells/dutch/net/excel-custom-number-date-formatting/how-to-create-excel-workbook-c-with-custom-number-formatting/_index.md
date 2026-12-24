@@ -53,10 +53,6 @@ title: Hoe een Excel-werkboek te maken in C# met aangepaste getalopmaak
 url: /nl/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-c-with-custom-number-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Excel-werkmap C# te maken met aangepaste getalopmaak
 
 Als je een **excel workbook c#** moet maken die getallen precies weergeeft zoals je wilt, laat deze gids je zien hoe je dat in een paar duidelijke stappen doet. Je leert een aangepaste getalopmaak toe te passen, het aantal decimalen van een cel in te stellen, en uiteindelijk **workbook opslaan als xlsx** voor downstream gebruik.
@@ -280,8 +276,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel-werkmap maken C# – Valuta‑opmaak toepassen en DataTable importeren](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Excel-werkmap maken C# – Stapsgewijze gids met voorwaardelijke opmaak](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
 - [Excel-werkmap maken C# – Opmerking toevoegen & opslaan als XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

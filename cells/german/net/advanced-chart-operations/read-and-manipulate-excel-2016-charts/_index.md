@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lesen und Bearbeiten von Excel 2016-Diagrammen
 
 ## Einführung
@@ -150,11 +144,3 @@ Ja, Aspose bietet eine kostenlose Testversion an, auf die Sie zugreifen können 
 
 ### Wo erhalte ich Support für Aspose.Cells?
 Support und Community-Diskussionen finden Sie im Aspose-Forum [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

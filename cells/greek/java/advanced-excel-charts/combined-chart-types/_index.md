@@ -90,10 +90,6 @@ url: /el/java/advanced-excel-charts/combined-chart-types/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή διαγράμματος σε PNG και προσθήκη σειράς δεδομένων για συνδυαστικό διάγραμμα
 
 Σε αυτό το μάθημα θα **προσθέσετε σειρά δεδομένων** σε ένα βιβλίο εργασίας Excel, θα **συνδυάσετε στοιχεία γραμμικού και στήλης διαγράμματος**, και θα μάθετε πώς να **εξάγετε το διάγραμμα σε PNG** χρησιμοποιώντας το Aspose.Cells for Java. Θα περάσουμε βήμα‑βήμα από τη δημιουργία του βιβλίου εργασίας, την προσθήκη του διαγράμματος σε ένα φύλλο εργασίας, την προσαρμογή της υπομνήσεως, μέχρι το **αποθήκευση του βιβλίου εργασίας ως XLSX** και τη δημιουργία εικόνας PNG του διαγράμματος. Στο τέλος, θα έχετε ένα έτοιμο συνδυαστικό διάγραμμα που μπορείτε να ενσωματώσετε σε αναφορές ή πίνακες ελέγχου.
@@ -236,10 +232,3 @@ chart.toImage("CombinedChart.png", ImageFormat.getPng());
 - [Πώς να προσθέσετε ετικέτες σε διαγράμματα Excel χρησιμοποιώντας Aspose.Cells for Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Πώς να δημιουργήσετε διάγραμμα Excel με γραμμή τάσης και εξαγωγή σε εικόνα χρησιμοποιώντας Aspose.Cells for Java](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [Εξαγωγή διαγραμμάτων Excel σε PDF χρησιμοποιώντας Aspose.Cells for Java: Οδηγός προσαρμοσμένων μεγεθών σελίδας](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Étendez Excel avec Aspose.Cells : enregistrez et appelez des fonctions définies par l'utilisateur (UDF) dans .NET
 
 ## Introduction
@@ -148,12 +141,3 @@ Vous êtes désormais équipé pour étendre les fonctionnalités d'Excel grâce
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide complet, vous serez parfaitement équipé pour exploiter la puissance des fonctions définies par l'utilisateur (UDF) dans vos classeurs Excel grâce à Aspose.Cells pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 범위 수식 로컬과 유사한 셀 수식 로컬 구현
 
 ## 소개
@@ -89,12 +83,3 @@ Console.WriteLine("Formula Local: " + cell.FormulaLocal);
 아니, `GlobalizationSettings` 클래스는 사용자 지정 함수를 만드는 것이 아니라 기본 제공 Excel 함수의 동작을 재정의하도록 설계되었습니다. 사용자 지정 함수를 만들어야 하는 경우 다음을 사용할 수 있습니다. `UserDefinedFunction` Aspose.Cells의 클래스.
 ### 이 기능은 모든 버전의 Aspose.Cells for .NET에서 사용할 수 있나요?
 네, `GlobalizationSettings` 클래스와 함수 이름을 사용자 정의하는 기능은 모든 버전의 Aspose.Cells for .NET에서 사용할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

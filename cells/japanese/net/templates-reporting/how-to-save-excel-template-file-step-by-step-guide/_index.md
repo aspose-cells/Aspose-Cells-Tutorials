@@ -48,10 +48,6 @@ title: Excelテンプレートファイルの保存方法 – ステップバイ
 url: /ja/net/templates-reporting/how-to-save-excel-template-file-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel テンプレート ファイルの保存方法 – 完全 C# チュートリアル
 
 同じレイアウトを何度も再利用したいと **how to save Excel template file** を考えたことはありませんか？ あなたは一人ではありません。多くの開発者が、後で実データで埋め込むスプレッドシートをクリーンに配布する方法を求めており、そのコツはワークブック内にプレースホルダーを埋め込むことです。
@@ -258,8 +254,3 @@ Aspose.Cells を使った **how to save Excel template file** の手順、**crea
 - [Aspose.Cells for .NET で Excel ファイルを作成・保存する完全ガイド](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Aspose.Cells .NET を使って Excel ファイルを複数フォーマットで保存する方法（2023 年ガイド）](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Aspose.Cells を使用した Java での Excel ワークブック保存方法](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

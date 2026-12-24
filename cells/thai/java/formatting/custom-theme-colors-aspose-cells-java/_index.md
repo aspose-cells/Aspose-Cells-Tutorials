@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้สีธีมแบบกำหนดเองใน Aspose.Cells Java: บทช่วยสอนที่ครอบคลุม
 ## การแนะนำ
 คุณกำลังมองหาวิธีเพิ่มความน่าสนใจให้กับรายงาน Excel ของคุณโดยการใช้สีธีมที่กำหนดเองหรือไม่ ด้วย Aspose.Cells สำหรับ Java การสร้างรูปแบบสีส่วนตัวนั้นเป็นเรื่องง่ายและมีประสิทธิภาพ บทช่วยสอนนี้จะแนะนำคุณตลอดขั้นตอนการตั้งค่าและการใช้สีธีมที่กำหนดเองในการเขียนโปรแกรมโดยใช้ Java เมื่อทำตามขั้นตอนทีละขั้นตอนนี้ คุณจะเรียนรู้วิธีปรับปรุงคุณภาพความสวยงามของสเปรดชีตของคุณได้อย่างง่ายดาย
@@ -133,11 +126,3 @@ workbook.save(outDir + "/CustomizingThemes_out.xlsx");
 - ซื้อใบอนุญาต: [หน้าการสั่งซื้อ](https://purchase.aspose.com/buy)
 - ทดลองใช้งานฟรี: [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/cells/java/)
 - ใบอนุญาตชั่วคราว: [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

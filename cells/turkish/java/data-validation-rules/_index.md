@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Veri Doğrulama Kuralları
-
 
 ## Veri Doğrulama Kurallarını Anlama
 Veri Doğrulama Kuralları, Excel sayfa oluşturma ve yönetiminin önemli bir yönüdür. Java için Aspose.Cells ile Excel becerilerinizi geliştirebilir ve veri doğruluğunu zahmetsizce sağlayabilirsiniz. Bu eğitim serisinde, Veri Doğrulama Kuralları dünyasına derinlemesine inerek, sürecin her adımında size rehberlik ediyoruz.
@@ -44,11 +37,3 @@ Aspose.Cells for Java kullanarak Excel'de Veri Doğrulamayı öğrenin. Kurallar
 Java için Aspose.Cells'i kullanarak koşullu veri doğrulamasını nasıl uygulayacağınızı öğrenin. Excel elektronik tablolarında doğru veri işleme için kaynak kodlu adım adım kılavuz.
 ### [Veri Doğrulamada Giriş Mesajı](./input-message-in-data-validation/)
 Aspose.Cells for Java kullanarak Excel'de veri doğrulamasını nasıl geliştireceğinizi öğrenin. Veri doğruluğunu ve kullanıcı rehberliğini iyileştirmek için kod örnekleriyle adım adım kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

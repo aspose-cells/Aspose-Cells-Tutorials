@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Protect Specific Cells in Excel Using Aspose.Cells for .NET
 
 In today's data-driven world, securing sensitive information within Excel files is essential. Whether you're managing financial records or personal data, keeping specific cells protected from unauthorized changes ensures confidentiality. This tutorial will guide you through using Aspose.Cells for .NET to protect specific cells in your worksheets effectively.
@@ -175,12 +168,3 @@ A: Yes, it's designed for performance and can manage large datasets with proper 
 - **Support**: [Community Forum](https://forum.aspose.com/c/cells/9)
 
 We hope this guide empowers you to implement robust data protection in your Excel files. Try it out and explore the full potential of Aspose.Cells for .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

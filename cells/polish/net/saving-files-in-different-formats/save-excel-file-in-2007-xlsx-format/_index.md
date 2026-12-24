@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz plik Excel w formacie xlsx 2007
 
 ## Wstęp
@@ -67,11 +61,3 @@ Przykłady i szczegółowe informacje na temat Aspose.Cells można znaleźć w d
 Tak, możesz używać Aspose.Cells w dowolnym środowisku zgodnym z platformą .NET, nie tylko w programie Visual Studio.
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Możesz uzyskać dostęp do wsparcia społeczności poprzez [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

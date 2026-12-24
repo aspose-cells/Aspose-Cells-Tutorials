@@ -45,10 +45,6 @@ title: SmartMarker로 여러 시트 생성 – 완전 C# 가이드
 url: /ko/net/smart-markers-dynamic-data/generate-multiple-sheets-with-smartmarker-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartMarker로 여러 시트 생성 – 완전 C# 가이드
 
 한 개의 템플릿에서 **여러 시트를 생성**해야 하는데, 동적으로 처리하는 방법을 몰라 고민한 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 Excel 자동화 작업 중에 이 장벽에 부딪힙니다. 다행히 Aspose.Cells의 **SmartMarker** 엔진을 사용하면 **동적 시트 생성**을 손쉽게 구현할 수 있어, 복잡한 루프 코드를 작성할 필요가 없습니다.
@@ -256,8 +252,3 @@ Generated sheets:
 - [Aspose.Cells for .NET을 사용해 Excel 시트를 병합하고 이름 바꾸는 방법&#58; 단계별 가이드](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용해 Excel 시트를 단일 텍스트 파일로 결합하는 방법](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용해 Excel 시트를 PDF로 변환하는 방법&#58; 단계별 가이드](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

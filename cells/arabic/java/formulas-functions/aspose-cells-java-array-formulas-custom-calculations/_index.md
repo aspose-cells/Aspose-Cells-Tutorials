@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان صيغ المصفوفات والحسابات المخصصة باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -233,11 +226,3 @@ workbook.save(outDir + "output.pdf");
 - [توثيق Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [تنزيل Aspose.Cells لـ Java](https://releases.aspose.com/cells/java/)
 - [شراء ترخيص](https://purchase.aspose.com/pricing/aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

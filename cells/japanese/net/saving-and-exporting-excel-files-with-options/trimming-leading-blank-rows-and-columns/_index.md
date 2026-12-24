@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # エクスポート時に先頭の空白行と列をトリミングする
 
 ## 導入
@@ -89,11 +83,3 @@ CSV、XLSX、PDF など、さまざまな形式でエクスポートできます
 さまざまなチュートリアルやドキュメントをご覧いただけます。 [Aspose.Cells ドキュメント サイト](https://reference。aspose.com/cells/net/).
 ### Aspose.Cells で問題が発生した場合はどうすればよいですか?
 サポートやアドバイスを求めるには、 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) コミュニティから助けを得るため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

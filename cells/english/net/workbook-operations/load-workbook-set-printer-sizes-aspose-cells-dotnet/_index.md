@@ -12,13 +12,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET
 ## Introduction
 Are you looking to generate reports from Excel data and customize them for specific printing requirements directly within your .NET application? This comprehensive guide will walk you through using the powerful **Aspose.Cells for .NET** library. You'll learn how to load workbooks from memory streams, set custom printer sizes such as A3 or A5, and export them to PDF format—all without leaving your development environment.
@@ -147,11 +140,3 @@ A: Aspose.Cells efficiently handles large workbooks, but ensure your system has 
 - **Support Forum:** [Aspose Community Support](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you can harness the power of Aspose.Cells to efficiently manage and print Excel data with customized settings in your .NET applications. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Frys de två första raderna i Excel med Java – Komplett guide
 url: /sv/java/worksheet-management/freeze-first-two-rows-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lås de två första raderna i Excel med Java – Komplett guide
 
 Har du någonsin behövt **låsa de två första raderna** i ett Excel‑ark medan du genererar rapporter programatiskt? Du är inte ensam—inget är mer frustrerande än att scrolla förbi en rubrikrad och förlora sammanhanget. Den goda nyheten är att med Aspose.Cells for Java kan du låsa de översta raderna på plats och till och med **spara arbetsbok som HTML** så att det frysta tillståndet överlever i en webbläsare.
@@ -219,8 +215,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man fryser rutor i Excel med Java – Aspose.Cells](/cells/english/java/advanced-features/)
 - [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Konvertera Excel till HTML med Aspose.Cells Java: En steg‑för‑steg‑guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

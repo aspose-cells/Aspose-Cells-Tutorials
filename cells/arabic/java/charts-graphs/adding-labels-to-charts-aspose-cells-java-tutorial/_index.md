@@ -11,12 +11,6 @@ url: /ar/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل شامل: إضافة تسميات إلى مخططات Excel باستخدام Aspose Cells for Java
 
 ## مقدمة
@@ -180,11 +174,3 @@ A: نعم، زر [منتدى Aspose](https://forum.aspose.com/c/cells/9) للم�
 **آخر تحديث:** 2026-03-31  
 **تم الاختبار مع:** Aspose Cells 25.3 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

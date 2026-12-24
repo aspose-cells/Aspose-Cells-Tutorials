@@ -20,10 +20,6 @@ title: C#で新しいワークブックを作成 – スピル数式付きステ
 url: /ja/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spilled-formul/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新しいワークブックを作成する C# – 完全プログラミングウォークスルー
 
 COMインタープロを使わずに **create new workbook C#** を行う方法を考えたことはありませんか？ あなたは一人ではありません。多くのプロジェクトでは、Excelファイルをその場で作成し、動的配列数式を挿入し、すべてを自動的に更新させる必要があります。  
@@ -186,8 +182,3 @@ Now that you know how to **create new workbook C#**, you can:
 ---  
 
 *このチュートリアルが役に立ったと思ったら、リポジトリにスターを付けたり、チームメンバーと共有したり、下にコメントを残したりしてください。皆様のフィードバックが今後のガイドの原動力になります！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

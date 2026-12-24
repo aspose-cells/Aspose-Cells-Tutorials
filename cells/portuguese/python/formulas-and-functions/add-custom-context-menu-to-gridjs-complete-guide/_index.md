@@ -32,10 +32,6 @@ title: Adicionar Menu de Contexto Personalizado ao GridJs – Guia Completo
 url: /pt/python/formulas-and-functions/add-custom-context-menu-to-gridjs-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar Menu de Contexto Personalizado ao GridJs – Guia Completo
 
 Quer **adicionar um menu de contexto personalizado** a um componente GridJs? Neste tutorial vamos guiá‑lo passo a passo e mostrar como **exportar a grade para CSV** usando um **blob de arquivo CSV para download**. Seja construindo um painel administrativo rápido ou um painel de relatórios completo, um menu de clique‑direito que permite aos usuários extrair dados como CSV pode ser um grande aumento de produtividade.
@@ -200,8 +196,6 @@ Abaixo está o código completo e executável que você pode copiar‑colar em u
 
 **`app.py`**
 
-
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -209,8 +203,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Carregar arquivos CSV com analisadores personalizados Aspose Cells Java](/cells/hindi/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
 - [Código de exportação CSV em Java](/cells/hindi/java/excel-import-export/csv-export-java-code/)
 - [Exportar Excel CSV linhas em branco Aspose Cells .NET](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

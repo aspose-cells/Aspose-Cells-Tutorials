@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verknüpfen von Excel-Zellen mit XML-Daten mit Aspose.Cells .NET
 ## Einführung
 Die Integration dynamischer Daten aus einer XML-Quelle in Ihre Excel-Tabellen kann eine Herausforderung sein, insbesondere wenn Echtzeit-Updates erforderlich sind. Mit Aspose.Cells für .NET können Sie Excel-Zellen einfach mit XML-Map-Elementen verknüpfen und so die Automatisierung Ihrer Daten-Workflows verbessern. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Cells zur effektiven Verknüpfung von Excel-Zellen mit XML-Daten.
@@ -127,11 +120,3 @@ A: Nutzen Sie effiziente Speicherverwaltungsverfahren und optimieren Sie Datenve
 - **Temporäre Lizenz**: [Erhalten Sie eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum - Zellen-Support](https://forum.aspose.com/c/cells/9)
 Mit dieser umfassenden Anleitung sind Sie bestens gerüstet, Aspose.Cells in Ihre .NET-Anwendungen zu integrieren und so die Excel-Automatisierung zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

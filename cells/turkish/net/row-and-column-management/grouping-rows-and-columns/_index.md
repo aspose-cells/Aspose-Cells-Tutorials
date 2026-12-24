@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile Excel'de Satır ve Sütunları Gruplama
 
 ## giriiş
@@ -106,12 +100,3 @@ Kesinlikle. Arayın `GroupRows` veya `GroupColumns` Gruplamak istediğiniz her a
 Evet, deneme sürümü mevcut olsa da, tam işlevselliğin kilidini açmak için bir lisansa ihtiyacınız olacak. Geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
 ### Koşullu mantıkla satır ve sütunları gruplayabilir miyim?  
 Evet! Her satır veya sütundaki verilere bağlı olarak, gruplamadan önce kodunuza mantık ekleyerek koşullu gruplama oluşturabilirsiniz.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

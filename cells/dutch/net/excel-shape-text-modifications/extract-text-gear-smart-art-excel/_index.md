@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tekst uit Smart Art-tandwieltype halen in Excel
 
 ## Invoering
@@ -121,11 +115,3 @@ Aspose.Cells biedt een gratis proefperiode aan, maar voor langdurig gebruik is e
 Absoluut! Je kunt community-ondersteuning vinden op de [Aspose.Cells forum](https://forum.aspose.com/c/cells/9).
 ### Kan ik met deze methode andere SmartArt-typen extraheren?
 Ja, met kleine aanpassingen kunt u tekst uit verschillende SmartArt-vormen halen door de voorwaarden in uw code te wijzigen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

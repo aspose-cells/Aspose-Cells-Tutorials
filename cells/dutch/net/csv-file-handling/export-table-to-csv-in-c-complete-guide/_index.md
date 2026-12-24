@@ -23,10 +23,6 @@ title: Export tabel naar CSV in C# – Complete gids
 url: /nl/net/csv-file-handling/export-table-to-csv-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabel exporteren naar CSV – Complete programmeergids
 
 Heb je ooit **tabel exporteren naar CSV** nodig gehad vanuit een Excel-werkblad maar wist je niet welke vlaggen je moet instellen? Je bent niet de enige. In veel real‑world toepassingen zul je gegevens uit een gestructureerde tabel halen en deze aan een ander systeem voeren dat alleen platte‑tekst CSV‑bestanden begrijpt.
@@ -208,8 +204,3 @@ Dat fragment toont de volledige round‑trip: Excel → CSV → Excel, wat handi
 | **Bestandspad niet schrijfbaar** | `UnauthorizedAccessException` gegooid. | Controleer of de doelmap bestaat en het proces schrijfrechten heeft. |
 
 > **Onthoud:** De **export table to csv**‑operatie is I/O‑bound, niet CPU‑bound.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

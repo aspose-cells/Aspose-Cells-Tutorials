@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení šířky sloupce v pixelech pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -90,12 +84,3 @@ Ne, změna šířky sloupce ovlivní pouze konkrétní list, na kterém pracujet
 Aspose.Cells je primárně navržen pro programovací jazyky .NET, ale existuje i verze pro Javu, Android a další platformy.
 ### Existuje způsob, jak vrátit provedené změny zpět?
 Pokud uložíte změny do nového souboru, originál zůstane nezměněn. Při provádění úprav si vždy uchovávejte zálohy.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ρύθμιση παραμέτρων επιλογών Συγκεντρωτικού Πίνακα με το Aspose.Cells για Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -167,11 +160,3 @@ wb.save("SettingPivotTableOption_out.xlsx");
 - **Δωρεάν δοκιμή**: Δοκιμή χαρακτηριστικών με ένα [δωρεάν δοκιμαστική έκδοση](https://releases.aspose.com/cells/java/)
 
 Αυτός ο οδηγός θα σας δώσει τη δυνατότητα να αξιοποιήσετε πλήρως τις δυνατότητες του Aspose.Cells για Java στην αποτελεσματική διαμόρφωση Συγκεντρωτικών Πινάκων. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

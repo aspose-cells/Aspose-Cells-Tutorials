@@ -7,14 +7,7 @@ weight: 12
 url: /java/excel-data-security/workbook-encryption-methods/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Workbook Encryption Methods
-
 
 ## Introduction to Workbook Encryption Methods
 
@@ -104,11 +97,3 @@ No, decryption of an encrypted workbook without the correct password is not poss
 ### Does Aspose.Cells for Java support encryption for other file formats?
 
 Aspose.Cells for Java primarily focuses on Excel workbooks, but it may offer encryption support for other file formats as well. Check the documentation for more details.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

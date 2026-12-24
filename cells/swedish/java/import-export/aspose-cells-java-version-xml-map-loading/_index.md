@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Kontrollera versioner och ladda XML-mappningar
 
 ## Introduktion
@@ -215,11 +208,3 @@ A2: Se till att filsökvägen är korrekt och att XML-schemat matchar det förv�
 
 **F3: Kan jag använda Aspose.Cells utan licens för produktionsmiljöer?**
 A3: En tillfällig eller köpt licens är avgörande för att ta bort utvärderingsbegränsningar i produktionsmiljöer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

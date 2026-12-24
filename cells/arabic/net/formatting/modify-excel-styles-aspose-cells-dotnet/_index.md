@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعديل أنماط Excel باستخدام Aspose.Cells في .NET
 
 ## مقدمة
@@ -177,12 +170,3 @@ cells["C8"].PutValue(43105); // مثال على قيمة التاريخ كرقم
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 لا تتردد في استكشاف هذه الموارد لمزيد من المعلومات والدعم. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

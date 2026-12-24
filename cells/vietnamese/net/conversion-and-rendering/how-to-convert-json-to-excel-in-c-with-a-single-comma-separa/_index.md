@@ -52,10 +52,6 @@ title: Cách chuyển đổi JSON sang Excel trong C# với một ô duy nhất 
 url: /vi/net/conversion-and-rendering/how-to-convert-json-to-excel-in-c-with-a-single-comma-separa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chuyển đổi JSON sang Excel trong C# với một ô chứa các giá trị phân tách bằng dấu phẩy
 
 Nếu bạn cần **convert JSON to Excel** trong một dự án C#, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ học cách **load JSON file C#**, **deserialize JSON string array**, và **save JSON as Excel** trong đó toàn bộ mảng xuất hiện dưới dạng một **comma separated Excel cell**. Cách tiếp cận này sử dụng tính năng Smart Marker của Aspose.Cells, loại bỏ việc lặp lại thủ công và giữ cho mã ngắn gọn.
@@ -256,8 +252,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [dữ liệu json sang excel – Hướng dẫn đầy đủ để chuyển đổi JSON Array sang Excel](/cells/english/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
 - [Chuyển đổi JSON sang Excel với C# – Hướng dẫn từng bước](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
 - [Tạo Excel Workbook C# – Chèn JSON và lưu dưới dạng XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

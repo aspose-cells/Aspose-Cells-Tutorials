@@ -42,10 +42,6 @@ title: 使用 Java 停用 Excel 自動篩選 – 逐步指南
 url: /zh-hant/java/spreadsheet-automation/disable-autofilter-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 Java 停用自動篩選 – 步驟指南
 
 如果您需要使用 Java **disable autofilter in Excel**，您來對地方了。無論是為了清理要發佈的報告，或只是想為最終使用者提供更乾淨的 UI，關閉篩選下拉選單是一個微小的調整卻能帶來巨大差異。在本教學中，我們還會示範如何 **load excel workbook java** 以及 **remove autofilter from excel table**，且不會破壞檔案中的其他內容。
@@ -236,8 +232,3 @@ table.setShowAutoFilter(true);
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Automate Excel Filtering with Aspose.Cells in Java: A Comprehensive Guide to AutoFilter Implementation](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

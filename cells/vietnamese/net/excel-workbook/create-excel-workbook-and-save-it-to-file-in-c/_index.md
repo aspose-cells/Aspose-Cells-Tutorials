@@ -53,10 +53,6 @@ title: Tạo workbook Excel và lưu vào tệp trong C#
 url: /vi/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo workbook Excel và lưu nó vào tệp trong C#
 
 Nếu bạn cần **tạo workbook Excel** từ đầu, hướng dẫn này sẽ chỉ cho bạn cách thực hiện trong C# bằng Aspose.Cells. Bạn sẽ thấy một ví dụ ngắn gọn, toàn diện không chỉ tạo workbook mà còn **lưu workbook vào tệp** và minh họa cách **tạo tệp excel một cách lập trình**.
@@ -214,17 +210,10 @@ Bây giờ bạn đã biết cách **tạo workbook Excel**, chèn một mảng 
 
 Hãy tự do điều chỉnh mã cho các kịch bản xuất dữ liệu của riêng bạn, và chúc bạn lập trình vui vẻ!
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã đầy đủ với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

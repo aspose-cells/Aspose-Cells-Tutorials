@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rij beveiligen in Excel-werkblad
 
 ## Invoering
@@ -142,11 +136,3 @@ Absoluut! Aspose.Cells kan werkmappen converteren en opslaan in verschillende fo
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells?
 U kunt de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp en begeleiding vanuit de gemeenschap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

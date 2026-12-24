@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Referenční obrázek buňky v Excelu
 
 ## Zavedení
@@ -112,11 +106,3 @@ Rozhodně! Zkušební verzi si můžete zdarma vyzkoušet na [Zkušební stránk
 Aspose.Cells podporuje různé formáty, včetně XLSX, XLS, CSV, PDF a dalších.
 ### Jak mohu vyhledat podporu, pokud narazím na problémy?
 Podporu můžete získat prostřednictvím [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9), kde vám komunita a zaměstnanci Aspose mohou pomoci s vašimi dotazy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

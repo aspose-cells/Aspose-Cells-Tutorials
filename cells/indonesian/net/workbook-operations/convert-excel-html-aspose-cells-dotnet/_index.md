@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel konvertálása HTML-be továbbfejlesztett megjelenítéssel .NET-ben az Aspose.Cells használatával
 
 mai adatvezérelt világban kulcsfontosságú az információk világos és vonzó bemutatása. Ha valaha is szembesültél azzal a kihívással, hogy egy Excel-fájlt webbarát formátumba konvertálj anélkül, hogy elveszítenéd professzionális megjelenését, akkor ez az oktatóanyag neked szól. Az Aspose.Cells for .NET kihasználásával zökkenőmentes konverziót érhetsz el továbbfejlesztett megjelenítési lehetőségekkel.
@@ -148,11 +141,3 @@ V5: Igen, integrálja a .NET-megoldását build szerverekkel az Excel HTML-re ko
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével felkészült leszel arra, hogy Excel-adataidat vizuálisan vonzó HTML-dokumentumokká alakítsd az Aspose.Cells for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

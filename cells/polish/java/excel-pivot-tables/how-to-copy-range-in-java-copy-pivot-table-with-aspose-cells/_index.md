@@ -54,10 +54,6 @@ title: Jak skopiować zakres w Javie – kopiowanie tabeli przestawnej przy uży
 url: /pl/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak skopiować zakres w Javie – kopiowanie tabeli przestawnej przy użyciu Aspose.Cells
 
 Zastanawiałeś się kiedyś **jak skopiować zakres** z jednego skoroszytu Excel do drugiego, nie tracąc integralności tabeli przestawnej? Nie jesteś sam. W wielu przepływach raportowania potrzeba *zduplikowania zakresu Excel* przy zachowaniu logiki przestawnej jest codziennym problemem. Na szczęście Aspose.Cells dla Javy robi to prostym ruchem, a w tym samouczku przeprowadzimy Cię przez kompletny, gotowy do uruchomienia przykład, który pokaże także, jak **załadować skoroszyt Excel**, skopiować tabelę przestawną i zapisać wynik.
@@ -251,17 +247,10 @@ Masz pytania lub chcesz podzielić się własnymi modyfikacjami? zostaw komentar
 
 ![Diagram illustrating how a range with a pivot table is copied from one workbook to another](https://example.com/images/how-to-copy-range-diagram.png "how to copy range diagram")
 
-
 ## Co warto nauczyć się dalej?
-
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [How to Copy Multiple Columns in Excel Using Aspose.Cells Java: A Complete Guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

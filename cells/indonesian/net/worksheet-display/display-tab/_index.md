@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tab megjelenítése a munkalapon az Aspose.Cells használatával
 
 ## Bevezetés
@@ -80,11 +74,3 @@ Licenc vásárlása közvetlenül a [Az Aspose vásárlási oldala](https://purc
 Nem, az Aspose.Cells úgy lett kialakítva, hogy a Microsoft Exceltől függetlenül működjön.
 ### Hol találok további támogatást az Aspose.Cells-hez?
 Támogatást kérhet, vagy kérdéseket tehet fel a [Aspose fórumok](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

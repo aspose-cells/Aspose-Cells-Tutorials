@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells .NET: Menerapkan Pemformatan Bersyarat ke Baris Alternatif
 
 ## Bevezetés
@@ -191,12 +184,3 @@ Bereksperimenlah dengan berbagai gaya dan kondisi untuk menyesuaikan presentasi 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan panduan ini, Anda akan menguasai pemformatan bersyarat dengan Aspose.Cells. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

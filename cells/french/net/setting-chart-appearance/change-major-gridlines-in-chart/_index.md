@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier les lignes principales de la grille dans le graphique
 
 ## Introduction
@@ -199,11 +193,3 @@ Aspose.Cells prend en charge plusieurs formats de fichiers, notamment XLSX, XLS,
 
 ### Où puis-je trouver la documentation pour Aspose.Cells ?  
 Vous pouvez vous référer à la documentation détaillée à l'adresse [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

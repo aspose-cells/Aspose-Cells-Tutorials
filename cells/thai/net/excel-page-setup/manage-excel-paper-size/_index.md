@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการขนาดกระดาษ Excel
 
 ## การแนะนำ
@@ -128,11 +122,3 @@ Aspose.Cells เป็นไลบรารีเชิงพาณิชย์ 
 
 ### ฉันสามารถค้นหาทรัพยากรและการสนับสนุนเพิ่มเติมสำหรับ Aspose.Cells ได้จากที่ใด
 คุณสามารถหาข้อมูลเพิ่มเติมได้ใน [เอกสารประกอบ](https://reference.aspose.com/cells/net/) หรือเยี่ยมชม [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

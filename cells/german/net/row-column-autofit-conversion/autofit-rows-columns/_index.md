@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatische Anpassung von Zeilen und Spalten in Aspose.Cells .NET
 
 ## Einführung
@@ -87,11 +81,3 @@ Absolut! Sie können mit einer kostenlosen Testversion von Aspose.Cells beginnen
 Sie können alle Funktionen von Aspose.Cells im Detail erkunden auf ihrer [Dokumentationsseite](https://reference.aspose.com/cells/net/).
 ### Was ist, wenn bei der Verwendung von Aspose.Cells Probleme auftreten?
 Bei Fragen oder Problemen erhalten Sie Unterstützung im Aspose-Forum [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

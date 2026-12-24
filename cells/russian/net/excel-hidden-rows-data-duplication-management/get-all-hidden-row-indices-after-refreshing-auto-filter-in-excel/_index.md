@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить скрытые индексы строк после обновления автоматического фильтра в Excel
 
 ## Введение
@@ -138,11 +132,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 
 ### Где я могу найти документацию по Aspose.Cells?
 Полная документация доступна [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

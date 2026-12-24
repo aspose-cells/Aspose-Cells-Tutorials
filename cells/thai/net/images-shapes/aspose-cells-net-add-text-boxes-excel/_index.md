@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มและเข้าถึงกล่องข้อความใน Excel โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -193,11 +186,3 @@ public static void AccessNamedTextBox()
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ด้วยคู่มือที่ครอบคลุมนี้ คุณจะพร้อมแล้วสำหรับการเริ่มต้นเพิ่มและจัดการกล่องข้อความในเวิร์กบุ๊ก Excel ของคุณโดยใช้ Aspose.Cells สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

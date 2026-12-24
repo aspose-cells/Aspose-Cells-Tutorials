@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सुरक्षा और एन्क्रिप्शन
 
 ## परिचय
@@ -38,11 +32,3 @@
 .NET के लिए Aspose.Cells का उपयोग करके अपनी Excel फ़ाइलों को पासवर्ड सुरक्षा के साथ सुरक्षित करें। यह मार्गदर्शिका आपको चरण-दर-चरण एन्क्रिप्शन के बारे में बताती है।
 ### [.NET में ODS फ़ाइलों को एन्क्रिप्ट करना](./encrypting-ods-files/)
 .NET के लिए Aspose.Cells का उपयोग करके ODS फ़ाइलों को एन्क्रिप्ट और डिक्रिप्ट करना सीखें। अपने डेटा को सुरक्षित करने के लिए चरण-दर-चरण मार्गदर्शिका।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

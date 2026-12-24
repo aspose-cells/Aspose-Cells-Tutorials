@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí správy kontingenčních tabulek v Excelu s Aspose.Cells v Javě
 
 ## Zavedení
@@ -210,11 +203,3 @@ Dodržováním tohoto průvodce nyní máte nástroje potřebné k efektivní sp
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Začněte ještě dnes objevovat možnosti Aspose.Cells pro Javu a vylepšete své procesy správy dat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

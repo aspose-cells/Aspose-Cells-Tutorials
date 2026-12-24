@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트의 눈금선 표시 및 숨기기
 
 ## 소개
@@ -142,11 +136,3 @@ Excel Interop 라이브러리를 사용해야 하지만 Aspose.Cells는 더 효�
 
 ### Aspose.Cells는 어떤 파일 형식을 지원하나요?  
 Aspose.Cells는 다음을 포함한 광범위한 형식을 지원합니다. `.xls`, `.xlsx`, `.csv`, `.pdf`, 그리고 더 많은 것들.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

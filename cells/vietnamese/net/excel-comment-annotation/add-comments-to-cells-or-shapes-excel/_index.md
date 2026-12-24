@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm chú thích vào ô hoặc hình dạng trong Excel
 
 ## Giới thiệu
@@ -114,11 +108,3 @@ Aspose.Cells cung cấp bản dùng thử miễn phí, nhưng để có đầy �
 Bạn có thể nhận được hỗ trợ bằng cách truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
 ### Làm thế nào tôi có thể xin được giấy phép tạm thời cho Aspose.Cells?
 Có thể xin giấy phép tạm thời từ [Trang giấy phép Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

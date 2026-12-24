@@ -24,10 +24,6 @@ title: Comment intégrer des polices dans HTML – Convertir Excel en HTML avec 
 url: /fr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer des polices dans HTML – Convertir Excel en HTML avec C#
 
 Vous êtes‑vous déjà demandé **comment intégrer des polices dans HTML** afin que votre conversion d'Excel en HTML soit pixel‑parfait ? Vous n'êtes pas le seul. Lorsque vous exportez un classeur en HTML, le comportement par défaut est de référencer les polices système, ce qui peut casser la mise en page sur les machines qui n'ont pas ces polices installées.  
@@ -202,8 +198,3 @@ Ensuite, vous pourriez explorer **create HTML from Excel** pour plusieurs feuill
 Essayez, ajustez les options, et laissez les polices intégrées faire le travail lourd. Si vous rencontrez des problèmes, laissez un commentaire—bon codage !  
 
 ![Exemple d'intégration de polices dans HTML](https://example.com/images/embed-fonts.png "Intégration de polices dans HTML")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

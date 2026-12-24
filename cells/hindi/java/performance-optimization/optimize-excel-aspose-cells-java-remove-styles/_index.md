@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ Excel फ़ाइलों को अनुकूलित करें: बेहतर प्रदर्शन के लिए अप्रयुक्त शैलियों को हटाना
 
 ## परिचय
@@ -192,11 +185,3 @@ A5: विजिट करें [Aspose का आधिकारिक दस�
 - **मुफ्त परीक्षण**निःशुल्क परीक्षण के साथ सुविधाओं का परीक्षण करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/cells/java/).
 - **अस्थायी लाइसेंस**: अपने अस्थायी लाइसेंस के लिए आवेदन करें [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**समर्थन के लिए सामुदायिक मंच से जुड़ें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

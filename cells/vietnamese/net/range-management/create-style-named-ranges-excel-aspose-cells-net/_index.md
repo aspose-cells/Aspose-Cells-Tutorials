@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo và định dạng phạm vi được đặt tên trong Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -177,12 +170,3 @@ Bây giờ bạn đã thành thạo việc tạo và định dạng các phạm 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn quản lý và định dạng dữ liệu Excel hiệu quả bằng Aspose.Cells .NET. Nếu bạn có bất kỳ câu hỏi nào, hãy liên hệ trên diễn đàn hỗ trợ hoặc khám phá thêm tài liệu do Aspose cung cấp. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программная настройка тем Excel
 
 ## Введение
@@ -96,11 +90,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 Вы можете сохранить его в различных форматах, таких как XLSX, XLS, CSV и других!
 ### Где я могу найти документацию по Aspose.Cells?  
 Вы можете найти полную документацию [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

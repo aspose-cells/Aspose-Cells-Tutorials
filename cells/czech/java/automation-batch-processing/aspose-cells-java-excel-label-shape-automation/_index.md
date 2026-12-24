@@ -69,12 +69,6 @@ url: /cs/java/automation-batch-processing/aspose-cells-java-excel-label-shape-au
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit Excel sešit pomocí Aspose.Cells pro Java: Přidání tvaru popisku
 
 ## Úvod
@@ -280,12 +274,3 @@ Postupným sledováním tohoto průvodce získáte pevný základ pro **vytvoře
 - [Aspose.Cells Java: Vytvoření a uložení Excel sešitů – krok za krokem](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Vytvoření Excel sešitu s tlačítkem pomocí Aspose.Cells pro Java: Komplexní průvodce](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Vytvoření Excel sešitu s Aspose.Cells Java – Kompletní průvodce](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

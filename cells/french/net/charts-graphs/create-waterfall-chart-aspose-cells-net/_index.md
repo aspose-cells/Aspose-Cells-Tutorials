@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer un graphique en cascade dans .NET avec Aspose.Cells : guide étape par étape
 
 ## Introduction
@@ -174,11 +167,3 @@ A : Utiliser `chart.NSeries[0].UpBars.Area.ForegroundColor` et `chart.NSeries[0]
 
 **Q : Puis-je utiliser Aspose.Cells pour .NET dans une application Web ?**
 R : Oui, Aspose.Cells pour .NET peut être intégré à différents types d'applications, y compris les applications web. Assurez-vous de disposer des autorisations et des configurations nécessaires.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

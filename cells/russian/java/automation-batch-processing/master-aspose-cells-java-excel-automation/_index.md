@@ -74,10 +74,6 @@ url: /ru/java/automation-batch-processing/master-aspose-cells-java-excel-automat
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как пакетно обрабатывать файлы Excel с помощью Aspose.Cells и Java
 
 В современных конвейерах данных **пакетная обработка файлов Excel** является распространённым требованием — независимо от того, нужно ли вам генерировать ежемесячные отчёты, мигрировать устаревшие книги или применять одну и ту же VBA‑макрос к тысячам таблиц. Aspose.Cells for Java позволяет автоматизировать каждый шаг без установки Microsoft Office, предоставляя полный контроль от простого консольного приложения до облачно‑нативного микросервиса. В этом руководстве вы увидите, как вывести версию библиотеки, создать книги с нуля, загрузить файлы, содержащие VBA‑макросы и пользовательские формы, копировать листы, копировать элементы VBA‑проекта, переносить VBA‑модули и, наконец, сохранить обновлённые файлы. Всё это работает на любой ОС, поддерживающей Java 8+.
@@ -302,12 +298,6 @@ A: Одна лицензия покрывает все среды, где исп
 **Тестировано с:** Aspose.Cells 25.3 for Java  
 **Автор:** Aspose  
 
-
-
-
-
-
-
 ```java
    // Load the Aspose.Cells for Java library
    import com.aspose.cells.*;
@@ -330,11 +320,3 @@ A: Одна лицензия покрывает все среды, где исп
 - [Обработать несколько файлов Excel — редактировать гиперссылки с Aspose.Cells Java](/cells/java/advanced-features/edit-excel-hyperlinks-aspose-cells-java/)
 - [Мастер автоматизации Excel с Aspose.Cells for Java: Полное руководство](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-tutorial/)
 - [Мастер оптимизации книг Excel с Aspose.Cells Java: Производительность и улучшения VBA](/cells/java/performance-optimization/excel-workbook-optimization-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

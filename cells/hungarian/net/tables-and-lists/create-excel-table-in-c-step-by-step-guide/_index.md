@@ -24,10 +24,6 @@ title: Excel-tábla létrehozása C#‑ban – Lépésről lépésre útmutató
 url: /hu/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel táblázat létrehozása C#‑ban – Lépésről‑lépésre útmutató
 
 Valaha szükséged volt már arra, hogy **Excel táblázatot** hozz létre programozottan C#‑ban? Az Excel táblázat létrehozása gyerekjáték, ha ismered a megfelelő lépéseket. Ebben az útmutatóban egy teljes, futtatható példán keresztül mutatjuk be, hogyan **adjunk hozzá táblázatot**, **definiáljuk a táblázat tartományát**, **elrejtsük a táblázat fejléceit**, és még **letiltjuk a táblázat szűrőjét** – mindezt anélkül, hogy elhagynád a fejlesztői környezetet.
@@ -228,8 +224,3 @@ Most már mindent megtanultál, ami a **Excel táblázat létrehozásához** sz�
 Következő lépésként felfedezheted, hogyan **adjunk hozzá táblázatot** dinamikus adatokkal, alkalmazz egyedi stílusokat, vagy exportáld ugyanazt a munkafüzetet PDF‑be. Ezek a témák mind a most megszerzett alapokra épülnek, így bátran kísérletezz és igazítsd a kódrészletet saját projektjeidhez.
 
 Van valami saját megoldásod, amit meg szeretnél osztani? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

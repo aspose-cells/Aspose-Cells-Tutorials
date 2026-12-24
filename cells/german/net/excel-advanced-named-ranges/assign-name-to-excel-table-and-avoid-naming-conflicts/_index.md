@@ -33,10 +33,6 @@ title: Excel‑Tabelle benennen und Namenskonflikte vermeiden
 url: /de/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Name für Excel‑Tabelle zuweisen und Namenskonflikte vermeiden
 
 Wenn Sie in einem C#‑Projekt **einen Namen für eine Excel‑Tabelle zuweisen** müssen, zeigt Ihnen dieser Leitfaden die genauen Schritte. Sie werden außerdem sehen, **wie man einen benannten Bereich definiert** und die Auswirkungen verstehen, wenn Sie **eine Tabelle zum Arbeitsblatt hinzufügen**.
@@ -222,7 +218,6 @@ Experimentieren Sie mit verschiedenen Namensschemata, mehreren Arbeitsblättern 
 
 *Bereit, weitere Excel‑Aufgaben zu automatisieren? Erkunden Sie verwandte Themen wie „Arbeiten mit Diagrammen in Aspose.Cells“, „Arbeitsmappe nach PDF exportieren“ und „Formeln programmgesteuert verwenden“.*
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -230,8 +225,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Convert Table to Range in Excel](/cells/english/net/tables-and-lists/converting-table-to-range/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

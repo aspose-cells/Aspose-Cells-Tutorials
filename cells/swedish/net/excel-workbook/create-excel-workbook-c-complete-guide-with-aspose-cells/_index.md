@@ -44,10 +44,6 @@ title: Skapa Excel‑arbetsbok i C# – Komplett guide med Aspose.Cells
 url: /sv/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok C# – Komplett guide med Aspose.Cells
 
 Har du någonsin behövt **skapa Excel-arbetsbok C#** från grunden och undrat hur du kan injicera levande formler utan att öppna Excel själv? Du är inte ensam. Oavsett om du bygger en rapportmotor, en fakturagenerator eller bara automatiserar data‑bearbetning, sparar det timmar av manuellt arbete att kunna **skriva Excel‑formler** programatiskt.
@@ -248,14 +244,8 @@ Vad blir nästa steg? Du kan:
 
 Känn dig fri att experimentera, och tveka inte att lämna en kommentar om du stöter på problem. Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
 
 - [Display Formulas in Excel Using Aspose.Cells .NET: A Comprehensive Guide for Efficient Workbook Management](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

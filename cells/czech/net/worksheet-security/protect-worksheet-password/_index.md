@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chraňte celý pracovní list heslem pomocí Aspose.Cells
 
 ## Zavedení
@@ -112,11 +106,3 @@ Můžete omezit akce, jako je úprava struktury, formátování buněk nebo doko
 Rozhodně! Můžete snadno zavolat `Unprotect` metodu na listu, když chcete zrušit ochranu.
 ### Mohu si Aspose.Cells před zakoupením vyzkoušet?
 Ano! Aspose.Cells nabízí [bezplatná zkušební verze](https://releases.aspose.com/) abyste si mohli prozkoumat jeho možnosti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

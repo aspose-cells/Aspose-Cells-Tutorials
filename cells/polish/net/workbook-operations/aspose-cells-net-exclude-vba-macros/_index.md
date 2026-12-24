@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ładowanie plików Excel bez makr VBA przy użyciu Aspose.Cells dla .NET | Podręcznik operacji skoroszytu
 
 ## Wstęp
@@ -169,12 +162,3 @@ Dalsze informacje i narzędzia znajdziesz pod poniższymi linkami:
 - **Bezpłatna wersja próbna i licencja tymczasowa:** [Strona licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 
 Współpracuj ze społecznością i wspieraj ją poprzez [Forum Aspose](https://forum.aspose.com/c/cells/9) w razie pytań lub chęci podzielenia się swoimi doświadczeniami. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

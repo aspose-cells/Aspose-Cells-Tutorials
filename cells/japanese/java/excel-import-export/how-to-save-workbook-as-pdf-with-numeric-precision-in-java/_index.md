@@ -31,10 +31,6 @@ title: Javaで数値精度を保ったままワークブックをPDFとして保
 url: /ja/java/excel-import-export/how-to-save-workbook-as-pdf-with-numeric-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで数値精度を保ってワークブックをPDFとして保存する方法
 
 正確な数値形式を保持しながら **save workbook as pdf** が必要な場合、このガイドで具体的な手順を示します。**export excel to pdf** の方法、 有効数字の数を制御する方法、 そして生成された PDF がスプレッドシートの精度と一致することを学びます。
@@ -158,8 +154,3 @@ import com.aspose.cells.PdfSaveOptions;
 - [Excel から PDF をエクスポートする方法 – ワークブックを PDF として保存する完全ガイド](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
 - [C# で PDF オプションを設定する方法 – 完全制御で Excel を PDF にエクスポート](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
 - [C# でワークブックを PDF として保存 – Excel を PDF/A‑3b にエクスポート](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

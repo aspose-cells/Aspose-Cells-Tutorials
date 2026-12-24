@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel Yorumları Nasıl Uygulanır ve Biçimlendirilir: Adım Adım Kılavuz
 
 Excel dosyalarını programatik olarak yönetmek, özellikle hem işlevsel hem de görsel olarak çekici yorumlar eklemeye gelince zor olabilir. Aspose.Cells for .NET ile kolayca çalışma kitapları oluşturabilir, çalışma sayfaları ekleyebilir ve yorumları hassas bir şekilde yönetebilirsiniz. Bu eğitim, Aspose.Cells for .NET kullanarak Excel yorumlarını uygulama ve biçimlendirme sürecinde size rehberlik edecektir.
@@ -165,11 +158,3 @@ Daha detaylı bilgi için şuraya bakınız:
 - **İndirmek**: [Son Sürümler](https://releases.aspose.com/cells/net/)
 - **Satın Alma ve Deneme**: Seçenekleri keşfedin [Satın Alma Sayfası](https://purchase.aspose.com/buy) Ve [Ücretsiz Deneme İndir](https://releases.aspose.com/cells/net/).
 - **Lisans Yönetimi**: Geçici bir lisans alın [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/)..
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

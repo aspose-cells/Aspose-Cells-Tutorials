@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 有效率地建立 Excel 文件
 
 以程式設計方式建立多個 Excel 檔案通常看起來令人生畏，尤其是在處理大型資料集和需要高效能時。本教學將引導您完成使用 Aspose.Cells for .NET 高效產生 Excel 檔案的過程。我們將探討如何設定您的環境、實施解決方案以及最佳化效能。
@@ -173,12 +166,3 @@ Aspose.Cells 可用於各種場景：
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 本綜合指南將為您提供使用 Aspose.Cells for .NET 高效建立 Excel 檔案所需的知識和工具。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

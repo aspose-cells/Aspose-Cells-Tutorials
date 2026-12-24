@@ -59,10 +59,6 @@ title: Export table to CSV in C# – Complete Programming Guide
 url: /net/csv-file-handling/export-table-to-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export table to CSV in C# – Complete Programming Guide
 
 Ever needed to **export table to CSV** but the default output just didn’t cut it? Maybe you wanted to prepend a currency symbol, change delimiters, or skip certain columns. In this tutorial we’ll show you exactly how to **export table to CSV** using the powerful `TableExportOptions` class and a custom *cell export handler*—no external scripts required.
@@ -298,17 +294,10 @@ What’s next? Try swapping the `$` for other prefixes, outputting dates in ISO 
 
 Got questions about edge cases like multilingual data or special characters? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Load CSV & Export to JSON Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

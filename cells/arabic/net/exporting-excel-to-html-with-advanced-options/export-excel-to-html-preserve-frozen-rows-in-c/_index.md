@@ -24,10 +24,6 @@ title: تصدير Excel إلى HTML – الحفاظ على الصفوف الم�
 url: /ar/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير Excel إلى HTML – الحفاظ على الصفوف المثبتة في C#
 
 هل احتجت يومًا إلى **export Excel to HTML** وتساءلت ما إذا كانت الصفوف المثبتة التي قضيت ساعات في إعدادها ستبقى بعد التحويل؟ لست وحدك. في العديد من لوحات التقارير، تبقى الصفوف العليا مثبتة بينما يقوم المستخدمون بالتمرير، وفقدان هذا التخطيط في عرض HTML يمثل مشكلة حقيقية.  
@@ -201,8 +197,3 @@ namespace ExcelToHtmlExport
 من هنا يمكنك الاستكشاف أكثر — ربما معالجة مجموعة ملفات دفعةً، إدراج CSS الخاص بك، أو تضمين HTML في بوابة تقارير أكبر. النمط نفسه يعمل مع **save workbook as html** في أي مشروع .NET، سواء كنت تستهدف أداة سطح مكتب أو خدمة سحابية.
 
 هل لديك أسئلة حول التعامل مع المخططات، الصور، أو حماية البيانات الحساسة أثناء التصدير؟ اترك تعليقًا أو اطلع على دروسنا المتعلقة بـ **convert xlsx to html** مع تنسيق مخصص و **export excel with freeze** للمصنفات متعددة الأوراق. ترميز سعيد، واستمتع بالانتقال السلس من Excel إلى الويب!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

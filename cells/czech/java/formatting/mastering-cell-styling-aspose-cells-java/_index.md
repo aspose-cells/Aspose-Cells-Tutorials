@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte stylování buněk v Excelu v Javě s Aspose.Cells
 
 ## Zavedení
@@ -170,12 +163,3 @@ Pro další čtení a zdroje se podívejte na:
 - **Fórum podpory:** https://forum.aspose.com/c/cells/9
 
 Tento tutoriál by vám měl pomoci začít se stylováním buněk v Excelu v Javě pomocí Aspose.Cells. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применить цвет темы Microsoft в серии диаграмм
 
 ## Введение
@@ -176,11 +170,3 @@ Aspose.Cells — мощная библиотека, используемая д�
 
 ### Могу ли я получить поддержку, если у меня возникнут проблемы?
 Да! Вы можете посетить форум Aspose [здесь](https://forum.aspose.com/c/cells/9) для поддержки сообщества и получения помощи по вашим вопросам.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

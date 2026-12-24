@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zarządzanie arkuszami kalkulacyjnymi programu Excel za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -157,11 +151,3 @@ Dowiedz się, jak używać Aspose.Cells for .NET do dzielenia paneli arkusza kal
 
 ### [Jak używać SmartMarkerProcessor – Zmiana nazwy istniejącego arkusza w Excelu](./how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/)
 Dowiedz się, jak przy użyciu SmartMarkerProcessor zmienić nazwę istniejącego arkusza w pliku Excel przy pomocy Aspose.Cells dla .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

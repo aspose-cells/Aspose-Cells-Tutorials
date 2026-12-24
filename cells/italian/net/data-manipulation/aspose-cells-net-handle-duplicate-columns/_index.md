@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestione delle colonne duplicate in Excel con Aspose.Cells .NET
 ## Introduzione
 Gestire i dati in modo efficiente nei fogli di calcolo è essenziale, soprattutto quando si hanno colonne duplicate nei file Excel. Automatizzare il processo di creazione di cartelle di lavoro, scrittura dei nomi delle colonne, inserimento dei dati ed esportazione, gestendo al contempo i duplicati, può essere impegnativo. Fortunatamente, Aspose.Cells per .NET offre una soluzione potente per semplificare queste attività. In questo tutorial, esploreremo come utilizzare Aspose.Cells per creare cartelle di lavoro, gestire i dati in modo fluido e gestire efficacemente le colonne duplicate.
@@ -137,11 +130,3 @@ In questo tutorial, abbiamo esplorato come Aspose.Cells per .NET possa semplific
 - [Prova gratuita](https://releases.aspose.com/cells/net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

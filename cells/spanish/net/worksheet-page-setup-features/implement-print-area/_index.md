@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar el área de impresión de la hoja de trabajo
 
 ## Introducción
@@ -82,11 +76,3 @@ Sí, Aspose.Cells para .NET es compatible con entornos .NET Framework y .NET Cor
 Por supuesto. Cada hoja de trabajo tiene su propia `PageSetup` propiedades, lo que le permite establecer áreas de impresión únicas para cada una.
 ### ¿Cómo puedo obtener una prueba gratuita de Aspose.Cells?  
 Puedes obtener una prueba gratuita [aquí](https://releases.aspose.com/) o solicitar una [licencia temporal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

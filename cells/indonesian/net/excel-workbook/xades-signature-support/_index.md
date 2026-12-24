@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dukungan Tanda Tangan Xades
 
 ## Bevezetés
@@ -131,11 +125,3 @@ Aspose.Cells mendukung berbagai versi kerangka kerja .NET. Periksa [dokumentáci
 
 ### Hol kaphatok támogatást, ha problémákba ütközöm?
 Meglátogathatod a [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk dukungan dan bantuan masyarakat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

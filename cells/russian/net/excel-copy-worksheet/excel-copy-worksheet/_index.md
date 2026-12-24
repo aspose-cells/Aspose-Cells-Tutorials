@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Копировать рабочий лист
 
 ## Введение
@@ -134,11 +128,3 @@ Aspose.Cells поддерживает широкий спектр формато
 
 ### Могу ли я запустить Aspose.Cells на .NET Core?
 Да, Aspose.Cells полностью совместим с .NET Framework и .NET Core, что делает его универсальным для кроссплатформенных приложений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Cách chèn hàng trong GridJs – Thêm nhiều hàng vào Grid một c�
 url: /vi/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách chèn hàng trong GridJs – Thêm nhiều hàng vào lưới một cách hiệu quả
 
 Bạn đã bao giờ tự hỏi **cách chèn hàng** vào một bảng GridJs khổng lồ mà không làm UI bị treo chưa? Có thể bạn đã gặp khó khăn khi **thêm hàng** từng cái một và hiệu năng nhanh chóng sụp đổ. Tin tốt là GridJs cung cấp một API batch cho phép bạn **thêm nhiều hàng vào lưới** trong một lần gọi, giữ cho mọi thứ luôn mượt mà ngay cả khi bạn phải xử lý hàng triệu mục dữ liệu.
@@ -252,8 +248,3 @@ Chúng ta đã tìm hiểu **cách chèn hàng** trong GridJs bằng API batch, 
 Tiếp theo, bạn có thể khám phá **cách xóa hàng**, triển khai **undo/redo** cho các batch edit, hoặc tích hợp GridJs với dịch vụ back‑end truyền dữ liệu theo yêu cầu. Tất cả các chủ đề này dựa trên những khái niệm bạn vừa học.
 
 Hãy thoải mái thử nghiệm—thay đổi kích thước batch, chèn ở đầu lưới, hoặc kết hợp nhiều batch trong một giao dịch. Càng thực hành, bạn sẽ càng tự tin với các lưới lớn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

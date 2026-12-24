@@ -78,10 +78,6 @@ title: Copiar Tabela Dinâmica em Java com Aspose.Cells – Guia Completo
 url: /pt/java/excel-pivot-tables/copy-pivot-table-in-java-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar Tabela Dinâmica em Java com Aspose.Cells – Guia Completo
 
 Já precisou **copiar tabela dinâmica** de um arquivo Excel para outro, mas não sabia por onde começar? Você não está sozinho. Em muitos pipelines de relatórios, precisamos mover um resumo baseado em tabela dinâmica de uma planilha mestre para um arquivo leve para distribuição, e fazer isso manualmente é um incômodo.  
@@ -283,7 +279,6 @@ Experimente com seus próprios arquivos, ajuste o intervalo e veja a tabela din�
 
 ![Copy pivot table diagram showing source and destination workbooks](https://example.com/images/copy-pivot-table-diagram.png)
 
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -291,8 +286,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Como atualizar a fonte da tabela dinâmica do Excel com Aspose.Cells para Java: Um guia abrangente](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Otimizar o carregamento de tabelas dinâmicas em Java usando Aspose.Cells: Um guia abrangente](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [Manipulação de tabelas dinâmicas do Excel com Aspose.Cells Java: Um guia abrangente](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

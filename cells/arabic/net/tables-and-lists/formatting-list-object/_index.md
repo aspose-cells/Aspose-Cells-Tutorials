@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق كائن القائمة في Excel باستخدام Aspose.Cells
 
 ## مقدمة
@@ -113,11 +107,3 @@ Aspose.Cells هي مكتبة .NET مصممة لمساعدة المطورين ع�
 بالتأكيد! يمكنك تعيين صيغ مخصصة باستخدام `ListColumn.TotalsCalculation` خاصية لتطبيق حسابات محددة مثل المجموع أو المتوسط أو الصيغ المخصصة.
 ### هل من الممكن أتمتة ملفات Excel دون تثبيت Excel؟
 نعم، Aspose.Cells عبارة عن واجهة برمجة تطبيقات مستقلة لا تتطلب تثبيت Microsoft Excel على الخادم أو الجهاز الذي يقوم بتشغيل الكود.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

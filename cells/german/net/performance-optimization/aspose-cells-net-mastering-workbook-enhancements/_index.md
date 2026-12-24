@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Arbeitsmappen- und Formverbesserungen mit Aspose.Cells für .NET meistern
 
 Möchten Sie Ihre Excel-Arbeitsmappen programmgesteuert optimieren? Ob Sie die Berichterstellung automatisieren oder interaktive Tabellen erstellen – die Beherrschung der Excel-Automatisierung ist entscheidend. Diese umfassende Anleitung führt Sie durch die Verwendung von Aspose.Cells für .NET zum Erstellen und Konfigurieren von Arbeitsmappen, zum Hinzufügen von Formen wie Textfeldern und zum Anwenden von Stilen wie WordArt.
@@ -193,11 +186,3 @@ Sie haben nun erfahren, wie Sie Excel-Arbeitsmappen mit Aspose.Cells für .NET e
 - **Support-Forum**: [Fragen stellen](https://forum.aspose.com/c/cells/9)
 
 Jetzt, da Sie über das Wissen und die Tools verfügen, um anspruchsvolle Excel-Arbeitsmappen zu erstellen, probieren Sie es doch einfach aus! Entdecken Sie die Funktionen von Aspose.Cells für .NET und sehen Sie, wie es Ihre Arbeitsabläufe optimieren kann!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

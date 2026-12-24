@@ -49,10 +49,6 @@ title: نسخ دفتر العمل في C# – تصدير الجدول إلى و�
 url: /ar/net/excel-copy-worksheet/copy-workbook-in-c-export-table-to-another-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ دفتر العمل في C# – تصدير جدول إلى ورقة عمل أخرى
 
 هل تساءلت يومًا كيف **copy workbook in C#** مع أيضًا نقل نطاق محدد من البيانات إلى ورقة جديدة؟ لست وحدك. يواجه العديد من المطورين هذه المشكلة عند أتمتة التقارير، الفواتير، أو ترحيل البيانات. الخبر السار؟ باستخدام بضع أسطر من كود Aspose.Cells يمكنك كل من تكرار دفتر العمل و **export table to another worksheet** في تدفق عمل واحد ومنظم.
@@ -199,8 +195,3 @@ static void ExportRangeToWorkbook(Workbook src, string range, Workbook dest, str
 - [نسخ ورقة عمل من دفتر عمل إلى آخر باستخدام Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [نسخ الأوراق داخل دفتر العمل باستخدام Aspose.Cells for .NET - دليل خطوة بخطوة](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [نسخ البيانات داخل دفتر العمل باستخدام Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

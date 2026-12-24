@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как получить версию Aspose.Cells в Java: пошаговое руководство
 
 ## Введение
@@ -148,12 +141,3 @@ public class FeatureCheckVersion {
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Надеемся, это руководство было полезным. Для получения дополнительной информации и помощи не стесняйтесь обращаться на форумы поддержки или изучать дополнительную документацию, доступную на веб-сайте Aspose. Счастливого кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

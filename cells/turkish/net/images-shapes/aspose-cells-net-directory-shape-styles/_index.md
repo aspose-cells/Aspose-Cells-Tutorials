@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel'de Dizin Oluşturma ve Şekil Stili Konusunda Uzmanlaşma
 
 ## giriiş
@@ -222,11 +215,3 @@ Bu eğitim boyunca, Java'nın Excel dosyalarındaki dizinleri yönetmek ve veri 
 
 3. **Aspose.Cells'deki önceden tanımlanmış seçeneklerin ötesinde çizgi stilini özelleştirebilir miyim?**
    - Düz veya kesikli gibi standart stiller olmasına rağmen, özelleştirmeler yerleşik yöntemlerin dışında ek mantık gerektirebilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

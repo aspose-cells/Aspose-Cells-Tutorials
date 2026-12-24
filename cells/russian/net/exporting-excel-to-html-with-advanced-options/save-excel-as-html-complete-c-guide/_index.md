@@ -25,10 +25,6 @@ title: Сохранить Excel в формате HTML – Полное руко
 url: /ru/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить Excel как HTML – Полное руководство на C#
 
 Когда‑то вам нужно **сохранить Excel как HTML**, но вы не знаете, какой API выбрать? Вы не одиноки. Многие разработчики смотрят на файл `.xlsx`, задаются вопросом, как вывести его в веб, и потом обнаруживают, что обычный диалог «Сохранить как» недоступен в безголовом сервисе.  
@@ -245,8 +241,3 @@ namespace ExcelToHtmlDemo
 Экспериментируйте с параметрами — можно отключить встроенные изображения и обслуживать их отдельно, либо подправить CSS под тему сайта. При возникновении проблем обратитесь к документации Aspose.Cells и форумам сообщества.
 
 Счастливого кодинга и приятного превращения таблиц в стильные веб‑страницы!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

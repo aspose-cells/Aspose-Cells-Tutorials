@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm các phần XML tùy chỉnh có ID vào Workbook
 
 ## Giới thiệu
@@ -113,12 +107,3 @@ Chắc chắn rồi! Bạn có thể thêm bao nhiêu phần XML tùy chỉnh t�
 Nếu bạn không biết ID, bạn có thể lặp qua `CustomXmlParts` bộ sưu tập để xem các bộ phận có sẵn và ID của chúng, giúp xác định và truy cập chúng dễ dàng hơn.
 ### Tôi có thể tìm thêm tài nguyên hoặc hỗ trợ cho Aspose.Cells ở đâu?  
 Bạn có thể kiểm tra [tài liệu](https://reference.aspose.com/cells/net/) để được hướng dẫn chi tiết hoặc truy cập [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) để được cộng đồng giúp đỡ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

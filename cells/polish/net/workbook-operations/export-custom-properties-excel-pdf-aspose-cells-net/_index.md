@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak eksportować niestandardowe właściwości z programu Excel do pliku PDF za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -207,11 +200,3 @@ Gotowy, aby przenieść swoje umiejętności na wyższy poziom? Spróbuj wdroży
 - **Pobierać**: Dostęp do Aspose.Cells z [Strona wydań](https://releases.aspose.com/cells/net/)
 - **Zakup i wersja próbna**:Uzyskaj bezpłatną wersję próbną lub kup licencje za pośrednictwem [Link do zakupu](https://purchase.aspose.com/buy)
 - **Wsparcie**: Potrzebujesz pomocy? Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

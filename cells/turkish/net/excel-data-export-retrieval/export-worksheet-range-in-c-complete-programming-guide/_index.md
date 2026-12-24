@@ -24,10 +24,6 @@ title: C#'de Çalışma Sayfası Aralığını Dışa Aktarma – Tam Programlam
 url: /tr/net/excel-data-export-retrieval/export-worksheet-range-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Çalışma Sayfası Aralığını Dışa Aktarma – Tam Programlama Rehberi
 
 Hiç **export worksheet range** ihtiyacınız oldu mu, ancak varsayılan çıktı istediğiniz gibi değildi? Tek başınıza değilsiniz—birçok geliştirici, hücre bloğunu bir CSV veya JSON dosyasına çekmeye çalıştığında bu engelle karşılaşıyor. İyi haber? Birkaç C# satırıyla sadece **export excel range** değil, aynı zamanda **customize cell export** da yapabilirsiniz, böylece herhangi bir sonraki formatla eşleşir.
@@ -180,8 +176,3 @@ Tek bir `ExportTable` çağrısıyla doğrudan mümkün değildir. Her aralık d
 Sonraki adımlar? Köşeli parantez sarmalayıcısını JSON‑uyumlu bir formatla değiştirmeyi deneyin veya gizli satırları atlayan koşullu mantıkla deney yapın. Ayrıca web‑API yanıtları için doğrudan bir `MemoryStream`'e dışa aktarmayı keşfedebilirsiniz—geçici dosyalara gerek yok.
 
 Eğer bu adımları izlediyseniz, artık ihtiyacınıza tam olarak uyan herhangi bir çalışma sayfası aralığını dışa aktarmak için sağlam, yeniden kullanılabilir bir modele sahipsiniz. Kodlamanın tadını çıkarın ve bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

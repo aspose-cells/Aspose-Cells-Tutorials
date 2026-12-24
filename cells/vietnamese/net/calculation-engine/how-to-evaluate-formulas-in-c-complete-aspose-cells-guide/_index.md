@@ -46,10 +46,6 @@ title: Cách Đánh Giá Công Thức trong C# – Hướng Dẫn Toàn Diện A
 url: /vi/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đánh Giá Công Thức trong C# – Hướng Dẫn Toàn Diện Aspose.Cells
 
 Bạn đã bao giờ tự hỏi **cách đánh giá công thức** trong một bảng tính mà không cần mở Excel chưa? Có thể bạn cần tạo báo cáo trên máy chủ, hoặc đang xây dựng một pipeline dữ liệu xuất file Excel một cách tự động. Nói tóm lại, bạn cần một cách đáng tin cậy để tính toán các ô một cách lập trình.  
@@ -306,14 +302,8 @@ Chúng ta đã đi qua **cách đánh giá công thức** trong C# bằng Aspose
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Implement Named Range Formulas in .NET using Aspose.Cells for Excel Automation](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

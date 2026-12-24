@@ -48,10 +48,6 @@ title: 如何保存 Excel 模板文件 – 步骤指南
 url: /zh/net/templates-reporting/how-to-save-excel-template-file-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何保存 Excel 模板文件 – 完整 C# 教程
 
 有没有想过 **如何保存 Excel 模板文件**，以便一次又一次地复用相同的布局？你并不孤单。许多开发者都需要一种简洁的方式来交付电子表格，随后再填充真实数据，而技巧就在于直接在工作簿中嵌入占位符。
@@ -258,8 +254,3 @@ class ExcelTemplateDemo
 - [How to Create and Save Excel Files with Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET で Aspose.Cells を使用して Excel の小計を自動化する
 
 ## 導入
@@ -172,11 +165,3 @@ workbook.Save(outputDir + "output.out.xls");
 - **サポートフォーラム**： [Aspose サポート](https://forum.aspose.com/c/cells/9) 
 
 これらのリソースを調べることで、Aspose.Cells の理解を深め、機能を拡張して、さらに複雑なデータ処理のニーズを満たすことができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

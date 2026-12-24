@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel을 HTML로 변환: 단계별 가이드
 
 Excel 스프레드시트는 데이터 분석에 필수적이지만, 통찰력을 공유하려면 HTML처럼 접근성이 더 높은 형식으로 변환해야 하는 경우가 많습니다. 이 가이드에서는 Aspose.Cells for Java를 사용하여 Excel 파일을 프레젠테이션 품질을 유지하면서 HTML로 변환하는 방법을 보여줍니다.
@@ -137,11 +130,3 @@ Aspose.Cells for Java를 활용하면 Excel 스프레드시트를 프레젠테�
 - **다운로드**: [Aspose.Cells 출시](https://releases.aspose.com/cells/java/)
 - **구매 및 라이센스**: [Aspose.Cells 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [Aspose.Cells 무료 출시](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

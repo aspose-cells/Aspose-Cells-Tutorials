@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ngắt hoặc Hủy công thức tính toán của Workbook
 
 ## Giới thiệu
@@ -89,12 +83,3 @@ Không hề! Aspose.Cells cung cấp tài liệu và ví dụ tuyệt vời đ�
 Có! Bạn có thể áp dụng nhiều logic và phép tính khác nhau dựa trên nhu cầu của ứng dụng, bao gồm các điều kiện để ngắt phép tính như được trình bày trong hướng dẫn này.
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể nhận được hỗ trợ thông qua diễn đàn Aspose [đây](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

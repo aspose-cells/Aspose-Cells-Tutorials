@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi Excel sang MHTML bằng Aspose.Cells cho Java: Hướng dẫn toàn diện
 
 Trong thời đại kỹ thuật số ngày nay, việc chuyển đổi các bảng tính phức tạp sang các định dạng thân thiện với web là rất quan trọng để chia sẻ và tích hợp dữ liệu liền mạch. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.Cells for Java để chuyển đổi tệp Excel sang định dạng MHTML một cách hiệu quả.
@@ -116,11 +109,3 @@ Bây giờ bạn có các công cụ để chuyển đổi tệp Excel sang MHTM
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Khám phá thế giới chuyển đổi Excel một cách dễ dàng bằng Aspose.Cells và thay đổi cách bạn chia sẻ và quản lý dữ liệu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

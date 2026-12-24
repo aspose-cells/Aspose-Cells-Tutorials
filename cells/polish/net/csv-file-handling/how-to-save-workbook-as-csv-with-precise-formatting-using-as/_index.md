@@ -34,10 +34,6 @@ title: Jak zapisać skoroszyt jako CSV z precyzyjnym formatowaniem przy użyciu 
 url: /pl/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać skoroszyt jako CSV z precyzyjnym formatowaniem przy użyciu Aspose.Cells
 
 Jeśli potrzebujesz **save workbook as CSV** zachowując tylko określoną liczbę cyfr znaczących, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Nauczysz się konfigurować **CSV export options**, ustawiać liczbę **significant digits** i generować czysty plik CSV z danymi liczbowymi w zaledwie kilku linijkach C#.
@@ -219,8 +215,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Save Workbook to Text CSV Format](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

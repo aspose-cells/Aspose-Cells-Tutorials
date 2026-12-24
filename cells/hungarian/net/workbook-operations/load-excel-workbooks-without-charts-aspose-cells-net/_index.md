@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET elsajátítása: Munkafüzetek betöltése diagramadatok nélkül
 
 A mai adatvezérelt világban az Excel-munkafüzetek hatékony kezelése kulcsfontosságú azoknak a vállalkozásoknak, amelyek egyszerűsíteni szeretnék adatfeldolgozási munkafolyamataikat. A nagyméretű Excel-fájlok betöltése azonban néha erőforrás-igényes és felesleges lehet, különösen akkor, ha nincs szükség a munkafüzet minden elemére, például a diagramokra. Ez az oktatóanyag végigvezeti Önt az Aspose.Cells for .NET használatán, hogy az Excel-munkafüzeteket a diagramadatok kizárásával tölthesse be – ez a funkció jelentősen növeli a teljesítményt és a hatékonyságot.
@@ -165,11 +158,3 @@ Készen állsz kipróbálni? Vezesd be ezt a megoldást, és nézd meg, hogyan o
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Hajtsa végre ezeket a lépéseket az alkalmazás adatkezelési képességeinek javításához az Aspose.Cells for .NET használatával!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

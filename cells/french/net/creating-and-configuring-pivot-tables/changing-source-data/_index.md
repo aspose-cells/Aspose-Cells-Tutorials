@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier les données sources d'un tableau croisé dynamique par programmation dans .NET
 
 ## Introduction
@@ -113,11 +107,3 @@ Non ! Aspose.Cells est une bibliothèque autonome, ce qui signifie que vous n'a
 Aspose.Cells propose une version d'essai gratuite, mais pour bénéficier de toutes les fonctionnalités, vous devrez acheter une licence. Vous trouverez plus de détails ici. [ici](https://purchase.aspose.com/buy).
 ### Où puis-je trouver plus d’exemples et de soutien ?
 Pour plus d'exemples et de support, consultez le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) et leur forum communautaire [ici](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

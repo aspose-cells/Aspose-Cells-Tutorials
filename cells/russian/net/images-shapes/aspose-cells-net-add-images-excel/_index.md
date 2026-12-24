@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Добавление и размещение изображений в Excel с помощью Aspose.Cells .NET: подробное руководство
 
 **Введение**
@@ -148,11 +141,3 @@ workbook.Save(outputPath); // Сохраните рабочую книгу
    - Убедитесь, что путь к выходному каталогу указан правильно и имеются разрешения на запись.
 5. **Можно ли изменить размер изображения программно?**
    - Да, используйте такие свойства, как `picture.WidthScale` и `picture.HeightScale`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

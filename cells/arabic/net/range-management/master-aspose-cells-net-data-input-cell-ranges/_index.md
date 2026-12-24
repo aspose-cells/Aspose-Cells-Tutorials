@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إدخال البيانات بكفاءة في Excel باستخدام Aspose.Cells .NET
 ## مقدمة
 هل تواجه صعوبة في إدخال البيانات يدويًا في جداول بيانات كبيرة؟ سواءً كان الأمر يتعلق باستيراد قوائم جهات الاتصال، أو معالجة السجلات المالية، أو إدارة المخزون، فإن إدخال البيانات بكفاءة يُعدّ أساسًا للإنتاجية. مع Aspose.Cells .NET، يمكنك أتمتة هذه العملية وتبسيطها بسهولة. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لإدخال البيانات في نطاق خلايا وإنشاء نطاقات مُسمّاة، مما يوفر الوقت ويقلل الأخطاء.
@@ -128,11 +121,3 @@ workbook.Save(outputDir + "outputInputDataInCellsInRange.xlsx");
 - نسخة تجريبية مجانية: [تنزيلات Aspose.Cells](https://releases.aspose.com/cells/net/)
 - رخصة مؤقتة: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 باتباع هذا الدليل الشامل، ستكون جاهزًا تمامًا للاستفادة من وظائف Aspose.Cells القوية في .NET في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

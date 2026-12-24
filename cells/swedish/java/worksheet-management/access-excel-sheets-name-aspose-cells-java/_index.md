@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effektiv åtkomst till Excel-kalkylblad efter namn med hjälp av Aspose.Cells i Java
 
 ## Introduktion
@@ -151,11 +144,3 @@ För mer detaljerad information och dokumentation:
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Utforska gärna dessa resurser när du fortsätter din resa med Aspose.Cells och Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

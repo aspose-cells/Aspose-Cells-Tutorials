@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách đọc hiệu ứng Shape Glow trong Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện
 
 Trong thế giới dữ liệu ngày nay, việc tạo ra các bài thuyết trình hấp dẫn về mặt hình ảnh là rất quan trọng để truyền tải thông tin hiệu quả. Trích xuất và thao tác các thuộc tính hình ảnh như hiệu ứng phát sáng hình dạng từ các tệp Excel theo chương trình có thể là một thách thức. Hướng dẫn này hướng dẫn bạn sử dụng Aspose.Cells cho .NET để đọc màu của hiệu ứng phát sáng hình dạng trong C#. Cuối cùng, bạn sẽ khai thác thành thạo thư viện mạnh mẽ này để nâng cao các tác vụ tự động hóa Excel của mình.
@@ -144,12 +137,3 @@ A5: Có, diễn đàn Aspose là nguồn thông tin tuyệt vời để tìm ki�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình làm chủ khả năng tự động hóa Excel với Aspose.Cells cho .NET ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: 複製樞紐分析表並使用 Aspose.Cells 將 Excel 匯出為 PPTX
 url: /zh-hant/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 複製樞紐分析表並將 Excel 匯出為 PPTX（使用 Aspose.Cells）
 
 如果您需要將樞紐分析表從一個工作表複製到另一個工作表，然後將 Excel 檔案匯出為 PowerPoint 簡報，本指南將教您如何操作。使用 Aspose.Cells，您只需幾行 C# 程式碼即可產生可編輯的 PPTX，並將活頁簿另存為 PPTX。
@@ -187,7 +183,6 @@ Pivot table copied and workbook exported to PPTX successfully.
 
 ---
 
-
 ## 您接下來應該學習什麼？
 
 以下教學涵蓋與本指南技術緊密相關的主題，並在此基礎上延伸。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -195,8 +190,3 @@ Pivot table copied and workbook exported to PPTX successfully.
 - [如何在 C# 中複製樞紐分析表 – 將 Excel 轉為 PPTX、複製範圍與建立文字方塊](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [建立新 Excel 活頁簿 – 複製與重製樞紐分析表](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [使用 Aspose.Cells for .NET 在 Excel 中建立樞紐分析表](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

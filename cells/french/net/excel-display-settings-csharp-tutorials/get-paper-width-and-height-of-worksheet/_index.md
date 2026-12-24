@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir la largeur et la hauteur du papier de la feuille de calcul
 
 ## Introduction
@@ -114,11 +108,3 @@ Des connaissances de base en codage sont utiles, mais vous pouvez suivre des tut
 
 ### Où puis-je trouver plus d’exemples ?
 Le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) offre une multitude d'exemples et de tutoriels.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

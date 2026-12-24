@@ -23,10 +23,6 @@ title: Tạo sổ làm việc từ mẫu trong C# – Hướng dẫn từng bư�
 url: /vi/net/templates-reporting/create-workbook-from-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo workbook từ mẫu trong C# – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ cần **create workbook from template** nhưng không chắc bắt đầu từ đâu? Có thể bạn có một bảng tính trống, một hoá đơn đã được định dạng trước, hoặc một đống dữ liệu mà bạn muốn tái sử dụng liên tục. Trong hướng dẫn này, chúng tôi sẽ đi qua chính xác điều đó—cách tạo một tệp Excel mới từ một mẫu hiện có, sao chép một vùng theo kiểu Excel, lưu kết quả dưới dạng tệp XLSX, và thậm chí xuất ra PDF—tất cả đều bằng Aspose.Cells trong C#.
@@ -194,8 +190,3 @@ Tiếp theo, bạn có thể khám phá:
 - **Streaming large workbooks** to avoid high memory consumption (`Workbook.LoadOptions` with `MemoryOptimization`)
 
 Bạn cứ tự do thử nghiệm các ý tưởng này, và cho cộng đồng biết cách chúng hoạt động với bạn. Chúc lập trình vui vẻ, và hy vọng các bảng tính của bạn luôn gọn gàng!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

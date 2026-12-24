@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Het wachtwoord van een versleuteld Excel-bestand verifiëren met Aspose.Cells .NET
 
 ## Invoering
@@ -201,11 +194,3 @@ Klaar om dieper te duiken? Probeer de oplossing te implementeren en ontdek de ui
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, bent u nu goed toegerust om gecodeerde Excel-bestanden in uw .NET-toepassingen te verwerken met Aspose.Cells. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

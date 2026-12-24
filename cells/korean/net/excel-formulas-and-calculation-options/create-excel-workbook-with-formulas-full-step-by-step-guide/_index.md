@@ -47,10 +47,6 @@ title: 수식이 포함된 엑셀 워크북 만들기 – 전체 단계별 가�
 url: /ko/net/excel-formulas-and-calculation-options/create-excel-workbook-with-formulas-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북을 수식과 함께 만들기 – 완전 가이드
 
 프로그램matically **Excel 워크북을 만들고** 파일을 열 때 수식이 살아 있도록 하는 방법이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 보고서 엔진을 구축하든, 청구서 생성기를 만들든, 혹은 매일 덤프를 자동화하든, 셀 수식을 설정하고, π 수식을 계산한 뒤 **수식이 포함된 Excel을 내보내기** 하면 수작업을 몇 시간 절약할 수 있습니다.
@@ -230,7 +226,6 @@ namespace ExcelFormulaDemo
 
 ![Excel 워크북 예제 스크린샷](excel-workbook-example.png "Excel 워크북 예제 – A1 및 B1에 수식 표시")
 
-
 ## 다음에 배울 내용은?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 추가적인 API 기능을 마스터하고 다양한 구현 방식을 탐색할 수 있도록 도와줍니다.
@@ -238,8 +233,3 @@ namespace ExcelFormulaDemo
 - [Aspose.Cells .NET을 활용한 Excel 자동화: 워크북 및 수식 계산 마스터하기](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Aspose.Cells .NET을 활용한 Excel 자동화: 워크북 생성 및 외부 링크 설정](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용해 Excel 워크북을 ODS 형식으로 저장하기](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

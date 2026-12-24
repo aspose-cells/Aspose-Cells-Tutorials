@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Оптимизируйте управление ресурсами .NET с помощью Aspose.Cells: подробное руководство
 
 ## Введение
@@ -150,12 +143,3 @@ The `using` оператор обрабатывает процесс утили�
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Внедрите эти методы управления ресурсами в свои проекты .NET уже сегодня и увидите, как это повысит эффективность и стабильность вашего приложения!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

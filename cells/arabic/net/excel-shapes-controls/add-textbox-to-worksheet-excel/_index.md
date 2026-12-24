@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة مربع نص إلى ورقة العمل في Excel
 
 ## مقدمة
@@ -158,11 +152,3 @@ Aspose.Cells for .NET هي مكتبة قوية تسمح للمطورين بإن�
 بالتأكيد! إذا كنت بحاجة إلى مساعدة، توجه إلى [منتدى أسبوزي](https://forum.aspose.com/c/cells/9) للحصول على المساعدة.
 ### هل يمكنني استخدام Aspose.Cells بدون ترخيص؟
 يمكنك استخدام نسخة تجريبية مجانية، ولكن للاستفادة من جميع الوظائف، ستحتاج إلى شراء ترخيص. اطلع على الأسعار. [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

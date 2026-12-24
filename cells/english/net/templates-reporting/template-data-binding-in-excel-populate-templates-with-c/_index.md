@@ -23,10 +23,6 @@ title: 'Template Data Binding in Excel: Populate Templates with C#'
 url: /net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Template Data Binding in Excel – Populate Templates with C#
 
 Ever wondered how to do **template data binding** in Excel without writing endless VBA loops? You're not alone. Many developers hit a wall when they need to fill an Excel report from code, especially when the layout is already designed. The good news? With a few lines of C# you can populate an Excel template, automate Excel reporting, and generate a report from template in seconds.
@@ -251,8 +247,3 @@ Experiment, break things, and then fix them—because that’s how you truly mas
 Got questions or a tricky scenario? Drop a comment below, and happy coding! 
 
 ![template data binding example in Excel](https://example.com/images/template-data-binding.png "template data binding example in Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

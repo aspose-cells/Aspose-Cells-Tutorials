@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zobrazení kontingenčních tabulek s Aspose.Cells v Javě: Kompaktní, Osnovní a Tabulární Formy
 
 ## Zavedení
@@ -185,12 +178,3 @@ Prozkoumejte pokročilejší funkce Aspose.Cells ponořením se do jeho komplexn
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/) 
 
 Vyzkoušejte implementovat tato řešení ve svých projektech a prozkoumejte výkonné možnosti Aspose.Cells v Javě. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

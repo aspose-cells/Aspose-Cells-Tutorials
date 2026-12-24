@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange standardteckensnitt för PDF-sparalternativ
 
 ## Introduktion
@@ -110,11 +104,3 @@ Absolut! Aspose.Cells låter dig konvertera Excel-filer till olika format, inklu
 Aspose.Cells är en kommersiell produkt, men du kan prova den gratis med en begränsad testversion. För full funktionalitet måste du köpa en licens.
 ### Var kan jag hitta support för Aspose.Cells?
 Du kan hitta support för Aspose.Cells genom att besöka [Aspose-forumet](https://forum.aspose.com/c/cells/9), där du kan ställa frågor och dela insikter med andra användare och utvecklare.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

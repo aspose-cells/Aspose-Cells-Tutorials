@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان اتجاه النص في خلايا Excel باستخدام Aspose.Cells لـ Java: دليل شامل
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ إدارة محتوى جداول البيانات وتخصيصه بكفاءة أمرًا بالغ الأهمية لعمليات الأعمال ووضوحها. سواء كنت مطورًا يعمل على تطبيقات المؤسسات أو مستقلًا يُؤتمت التقارير، يُقدّم Aspose.Cells for Java ميزات فعّالة للتعامل مع ملفات Excel برمجيًا. يُركّز هذا البرنامج التعليمي على ضبط اتجاه النص في خلايا مُصنّف Excel باستخدام Aspose.Cells، لضمان توافق عرض بياناتك تمامًا مع توقعات المستخدم.
@@ -218,12 +211,3 @@ workbook.save(dataDir + "/ChangeTextDirection_out.xls");
 - **يدعم:** انضم إلى المناقشات أو اطلب المساعدة على [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 باستخدام Aspose.Cells لجافا، ستتمكن من تحسين تطبيقاتك باستخدام إمكانيات معالجة ملفات Excel القوية. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

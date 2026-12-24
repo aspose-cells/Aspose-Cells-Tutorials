@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 HTML에서 단일 시트 탭 이름을 사용자 지정하는 방법
 
 ## 소개
@@ -149,12 +142,3 @@ A: 콘솔 출력과 로그에서 오류 메시지를 확인하세요. 모든 경
 - **지원하다:** [Aspose 포럼 지원](https://forum.aspose.com/c/cells/9)
 
 이 가이드가 도움이 되었기를 바랍니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

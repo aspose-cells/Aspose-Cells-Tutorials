@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel nyomtatási terület beállítása
 
 ## Bevezetés
@@ -123,11 +117,3 @@ Igen, az Aspose kínál egy [ingyenes próba](https://releases.aspose.com/) hogy
 
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Bármilyen kérdés vagy probléma esetén forduljon a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

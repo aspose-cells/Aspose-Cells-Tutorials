@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Combine Excel Sheets into a Single Text File Using Aspose.Cells for .NET
 
 ## Introduction
@@ -193,12 +186,3 @@ For more information and resources:
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Experiment with these tools and techniques to master Excel data management in .NET applications!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

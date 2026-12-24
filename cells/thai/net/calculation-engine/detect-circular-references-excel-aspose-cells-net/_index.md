@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การตรวจจับการอ้างอิงแบบวงกลมใน Excel ด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -196,11 +189,3 @@ Aspose.Cells จัดการการใช้หน่วยความจ�
 
 **คำถามที่ 4: การคำนวณแบบวนซ้ำใน Aspose.Cells คืออะไร**
 การคำนวณแบบวนซ้ำช่วยให้สามารถประเมินสูตรที่ขึ้นอยู่กับเซลล์ที่คำนวณอื่นได้ซ้ำๆ จนกว่าผลลัพธ์จะคงที่หรือถึงจำนวนการวนซ้ำสูงสุด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

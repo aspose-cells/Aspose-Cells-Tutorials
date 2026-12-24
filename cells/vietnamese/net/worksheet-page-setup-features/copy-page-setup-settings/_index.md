@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép thiết lập trang từ nguồn đến trang tính đích
 
 ## Giới thiệu
@@ -92,11 +86,3 @@ Bạn có thể truy cập hỗ trợ kỹ thuật thông qua [Diễn đàn hỗ
 Có, nếu bạn muốn kiểm tra toàn bộ khả năng của Aspose.Cells, bạn có thể đăng ký [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để sử dụng thư viện trong thời gian có hạn.
 ### Tôi có thể tùy chỉnh các tùy chọn thiết lập trang của mình không?
 Chắc chắn rồi! Aspose.Cells cung cấp nhiều tùy chọn để tùy chỉnh thiết lập trang—bao gồm lề, đầu trang, chân trang và nhiều tùy chọn khác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

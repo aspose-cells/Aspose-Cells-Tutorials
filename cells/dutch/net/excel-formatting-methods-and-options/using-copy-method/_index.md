@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # De kopieermethode programmatisch gebruiken in Excel
 
 ## Invoering
@@ -114,11 +108,3 @@ Aspose.Cells biedt een gratis proefperiode aan, maar voor verder gebruik moet ee
 U kunt hulp krijgen via het Aspose-ondersteuningsforum dat u hier kunt vinden [hier](https://forum.aspose.com/c/cells/9).
 ### Waar kan ik de Aspose.Cells-bibliotheek downloaden?
 U kunt de bibliotheek downloaden vanaf de releasepagina [hier](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

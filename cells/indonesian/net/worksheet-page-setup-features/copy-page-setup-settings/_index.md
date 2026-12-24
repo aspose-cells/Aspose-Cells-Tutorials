@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalbeállítások másolása a forráslapról a céllapra
 
 ## Bevezetés
@@ -92,11 +86,3 @@ Műszaki támogatást a következőn keresztül érhet el: [Aspose támogatói f
 Igen, ha szeretnéd kipróbálni az Aspose.Cells teljes képességeit, jelentkezhetsz egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) korlátozott ideig használhatja a könyvtárat.
 ### Testreszabhatom az oldalbeállításaimat?
 Abszolút! Az Aspose.Cells széleskörű lehetőségeket kínál az oldalbeállítások testreszabására – beleértve a margókat, fejléceket, lábléceket és egyebeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

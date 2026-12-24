@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET téma színeinek mesteri kezelése: Átfogó útmutató az Excel stílusának beállításához
 
 ## Bevezetés
@@ -158,12 +151,3 @@ Fedezd fel az Aspose.Cells további funkcióit a kiterjedt dokumentációjának 
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Próbáld ki ezeket a technikákat a következő projektedben, és nézd meg, milyen különbséget tudnak elérni!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

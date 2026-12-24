@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Cells के साथ सभी कॉलम की चौड़ाई सेट करें
 
 ## परिचय
@@ -89,11 +83,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 बिल्कुल! आप इसका निःशुल्क परीक्षण संस्करण यहाँ से देख सकते हैं [इस लिंक](https://releases.aspose.com/).
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त करूं?
 आप सहायता के लिए यहां संपर्क कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9), जहां एक मददगार समुदाय और टीम सहायता के लिए तैयार है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

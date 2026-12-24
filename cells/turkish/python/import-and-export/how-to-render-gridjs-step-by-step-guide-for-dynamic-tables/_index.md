@@ -63,10 +63,6 @@ title: Gridjs Nasıl Render Edilir – Dinamik Tablolar İçin Adım Adım Kıla
 url: /tr/python/import-and-export/how-to-render-gridjs-step-by-step-guide-for-dynamic-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gridjs Nasıl Render Edilir – Dinamik Tablolar için Adım‑Adım Kılavuz
 
 Hiç **Gridjs’in nasıl render edileceğini** ağır bir çerçeve (framework) kullanmadan düz bir HTML sayfasında merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, JSON dosyasından veri alabilen hafif ve sıralanabilir bir tabloya ihtiyaç duyuyor ve Gridjs bunu çocuk oyuncağı haline getiriyor. Bu öğreticide, Gridjs kütüphanesini CDN üzerinden yüklemekten, yapılandırma JSON dosyasını tembel (lazy) bir şekilde çekmeye ve sonunda render metodunu çağırmaya kadar ihtiyacınız olan her satırı adım adım inceleyeceğiz.
@@ -294,17 +290,10 @@ Sırada ne var? Şunları deneyin:
 
 Denemeler yapmaktan çekinmeyin; bir sorunla karşılaşırsanız aşağıya yorum bırakın. Mutlu kodlamalar!
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalar içeren tam çalışan kod örnekleri sunar.
 
 - [How to Render Excel Sheets as Images Using Aspose.Cells .NET for Seamless Data Visualization](/cells/english/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
 - [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

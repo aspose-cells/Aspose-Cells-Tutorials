@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells 整合實作 Java 產品類
 
 ## 介紹
@@ -209,11 +202,3 @@ class Product implements Serializable {
 
 **問題4：** 如何使用 Aspose.Cells 自訂 Excel 中的資料輸出？
 - **A4：** 使用 Aspose.Cells 提供的儲存格樣式選項來格式化數字、文字等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

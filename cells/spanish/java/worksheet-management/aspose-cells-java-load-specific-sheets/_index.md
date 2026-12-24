@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Carga eficiente de hojas específicas con Aspose.Cells para Java
 
 ## Introducción
@@ -203,12 +196,3 @@ En este tutorial, aprendió a cargar eficientemente hojas específicas de un lib
 - **Prueba gratuita**: [Empieza aquí](https://releases.aspose.com/cells/java/)
 - **Licencia temporal**: [Aplicar ahora](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de la comunidad](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

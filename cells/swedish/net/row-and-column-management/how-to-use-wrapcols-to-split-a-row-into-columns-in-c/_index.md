@@ -50,10 +50,6 @@ title: Hur man använder WRAPCOLS för att dela upp en rad i kolumner i C#
 url: /sv/net/row-and-column-management/how-to-use-wrapcols-to-split-a-row-into-columns-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder WRAPCOLS för att dela upp en rad i kolumner i C#
 
 Om du behöver **how to use WRAPCOLS** i ett C#-projekt, visar den här guiden en komplett, körbar lösning. Du kommer att se hur du delar upp en rad i kolumner, automatiserar en Excel-arbetsbok, triggar beräkning av Excel-formler och slutligen sparar Excel-filen på C#‑sätt.
@@ -243,8 +239,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [hur man använder wrapcols i C# – Fullständig guide med Excel WRAPROWS & omberäkning av formler](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [Hur man använder WRAPCOLS – Komplett guide för C# Excel‑automatisering](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
 - [Hur man använder WRAPCOLS i C# – Omforma en array till en matris i Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

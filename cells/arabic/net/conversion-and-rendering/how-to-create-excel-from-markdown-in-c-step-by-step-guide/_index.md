@@ -51,10 +51,6 @@ title: كيفية إنشاء ملف إكسل من ماركداون في C# – �
 url: /ar/net/conversion-and-rendering/how-to-create-excel-from-markdown-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء Excel من Markdown في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء Excel من markdown**، يوضح لك هذا الدليل حلاً كاملاً جاهزًا للتنفيذ. ستتعلم كيفية **قراءة ملف markdown**، **تحويل markdown إلى Excel**، وأخيرًا **حفظه كملف Excel** باستخدام مكتبة Aspose.Cells لـ .NET.
@@ -302,8 +298,3 @@ Success! Excel file created at 'C:\Path\To\Project\output.xlsx'.
 - [تحويل markdown إلى Excel – دليل C# كامل](/cells/english/net/conversion-and-rendering/convert-markdown-to-excel-complete-c-guide/)
 - [كيفية تحميل markdown إلى Excel – دليل C# كامل](/cells/english/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/)
 - [كيفية تحميل markdown إلى Excel – استيراد ملف markdown باستخدام Aspose.Cells](/cells/english/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

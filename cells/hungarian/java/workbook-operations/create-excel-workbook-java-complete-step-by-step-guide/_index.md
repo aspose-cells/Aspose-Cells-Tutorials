@@ -32,10 +32,6 @@ title: Excel munkafüzet létrehozása Java‑ban – Teljes lépésről‑lép�
 url: /hu/java/workbook-operations/create-excel-workbook-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása Java‑ban – Teljes lépésről‑lépésre útmutató
 
 Valaha is elgondolkodtál, hogyan **create Excel workbook Java** alkalmazásokat készíthetsz anélkül, hogy alacsony szintű fájlfolyamokkal küzdenél? Nem vagy egyedül. Sok fejlesztő akad el, amikor gyorsan kell táblázatokat generálni, különösen olyan képletekkel, mint a `WRAPCOLS`.
@@ -269,8 +265,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozzunk létre és mentsünk Excel munkafüzetet SVG‑ként az Aspose.Cells for Java segítségével](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Excel munkafüzet létrehozása és mentése Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Excel munkafüzet létrehozása és mentése Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

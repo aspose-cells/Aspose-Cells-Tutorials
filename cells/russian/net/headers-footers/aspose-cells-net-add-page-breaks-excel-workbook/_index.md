@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить разрывы страниц в Excel с помощью Aspose.Cells для .NET
 
 В современном мире, управляемом данными, эффективное управление большими электронными таблицами имеет решающее значение. Отчеты и документы часто становятся сложными, что делает разрывы страниц необходимыми для улучшения читаемости и организации. Это руководство покажет вам, как использовать Aspose.Cells для .NET для вставки горизонтальных и вертикальных разрывов страниц в ваши книги Excel, оптимизируя ваш рабочий процесс и улучшая представление данных.
@@ -177,11 +170,3 @@ workbook.Save(outputFilePath);
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET meistern: Benutzerdefinierte Objekte in zusammengeführte Zellen importieren
 
 ## Einführung
@@ -187,11 +180,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Cells für .NET benutz
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Viel Spaß beim Programmieren und entdecken Sie das volle Potenzial von Aspose.Cells für Ihre .NET-Anwendungen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

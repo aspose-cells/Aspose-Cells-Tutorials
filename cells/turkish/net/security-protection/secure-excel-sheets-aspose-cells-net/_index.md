@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells ile Excel Çalışma Sayfalarını Koruyun: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -196,11 +189,3 @@ Aspose.Cells hakkında daha fazla araştırma ve detaylı dokümantasyon için:
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzun, Aspose.Cells kullanarak Excel dosyalarınız için sağlam güvenlik önlemleri uygulamanıza yardımcı olmasını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

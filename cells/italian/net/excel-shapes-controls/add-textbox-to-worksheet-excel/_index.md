@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere una casella di testo al foglio di lavoro in Excel
 
 ## Introduzione
@@ -158,11 +152,3 @@ Puoi accedere alla documentazione completa su [Documentazione di Aspose.Cells](h
 Assolutamente! Se hai bisogno di aiuto, vai su [Forum Aspose](https://forum.aspose.com/c/cells/9) per assistenza.
 ### Posso usare Aspose.Cells senza licenza?
 Sebbene sia possibile utilizzare una versione di prova gratuita, per accedere a tutte le funzionalità è necessario acquistare una licenza. Scopri i prezzi. [Qui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

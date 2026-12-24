@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelölőnégyzet beszúrása a diagramlapba
 
 ## Bevezetés
@@ -149,11 +143,3 @@ Az Aspose.Cells-t megvásárolhatod a következő helyről: [vásárlási link](
 
 ### Hogyan kaphatok támogatást, ha problémákba ütközöm?  
 Az Aspose egy támogatói fórumot biztosít, ahol kérdéseket tehet fel és megoldásokat találhat. Nézze meg a következőt: [támogatási oldal](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,12 +56,6 @@ url: /ar/java/charts-graphs/aspose-cells-java-load-customize-excel-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير المخطط إلى PNG باستخدام Aspose.Cells Java
 
 ## المقدمة
@@ -254,20 +248,11 @@ chart.toImage(outDir + "CustomTextforOtherLabelofPieChart_out.png", options);
 **تم الاختبار مع:** Aspose.Cells 25.3 for Java  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [كيفية تصدير مخططات Excel كـ SVG باستخدام Aspose.Cells Java للرسومات المتجهة القابلة للتوسع](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [تصدير مخططات Excel إلى PDF باستخدام Aspose.Cells للـ Java: دليل أحجام الصفحات المخصصة](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [كيفية تخصيص مخططات Excel بألوان السمة باستخدام Aspose.Cells Java](/cells/java/charts-graphs/customize-excel-charts-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```text
 // Direct answer (no code block needed here as per preservation rules)

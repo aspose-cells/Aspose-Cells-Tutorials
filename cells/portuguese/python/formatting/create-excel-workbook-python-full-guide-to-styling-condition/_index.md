@@ -56,10 +56,6 @@ title: Criar Pasta de Trabalho Excel em Python – Guia Completo de Estilizaçã
 url: /pt/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie Workbook Excel Python – Guia Completo de Estilização e Formatação Condicional
 
 Já se perguntou como **criar Excel workbook Python** do zero sem abrir o Excel manualmente? Você não está sozinho. Muitos desenvolvedores precisam gerar relatórios, dashboards ou até mesmo logs de dados simples em tempo real, e fazer isso programaticamente economiza horas de trabalho manual.
@@ -344,7 +340,6 @@ class ConditionalFormatting:
     def get_cell_area_by_name(name:
 ```
 
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -352,8 +347,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Automação Excel com Aspose.Cells .NET: Criar Workbook e Definir Links Externos](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Domine a Formatação de Células Excel e Gerenciamento de Workbooks com Aspose.Cells para .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Automação Excel: Crie um Workbook e Adicione um ListBox Usando Aspose.Cells para .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

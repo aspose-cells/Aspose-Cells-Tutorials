@@ -5,12 +5,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลอัตโนมัติและชุด Excel
 
 ## การแนะนำ
@@ -199,11 +193,3 @@
 
 ### [ตั้งค่าไดเรกทอรีและสร้างเวิร์กบุ๊กด้วย Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 บทช่วยสอนเกี่ยวกับโค้ดสำหรับ Aspose.Cells Net
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

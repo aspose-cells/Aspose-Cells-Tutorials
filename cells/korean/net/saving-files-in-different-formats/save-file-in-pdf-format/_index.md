@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF 형식으로 파일 저장
 
 ## 소개
@@ -90,11 +84,3 @@ PDF 외에도 XLSX, CSV, HTML 등 다양한 형식으로 파일을 저장할 수
 당신은 그들을 통해 연락할 수 있습니다 [지원 포럼](https://forum.aspose.com/c/cells/9) 도움이 필요하면.
 ### Aspose.Cells를 사용한 더 많은 예는 어디에서 볼 수 있나요?
 그만큼 [Aspose 문서](https://reference.aspose.com/cells/net/) 다양한 코드 예제와 튜토리얼을 제공하는 훌륭한 리소스입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

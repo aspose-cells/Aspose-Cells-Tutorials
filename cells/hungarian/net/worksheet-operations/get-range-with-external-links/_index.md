@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartomány lekérése külső hivatkozásokkal a munkalapon
 
 ## Bevezetés
@@ -103,12 +97,3 @@ Számos fájlformátumot támogat, beleértve az XLS, XLSX, CSV és másokat.
 Igen, használhatod a `GetReferredAreas` metódus egy elnevezett tartományhoz kapcsolt külső hivatkozások eléréséhez.
 ### Van ingyenes próbaverzió az Aspose.Cells-hez?
 Igen, elkezdheted egy [ingyenes próba itt](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

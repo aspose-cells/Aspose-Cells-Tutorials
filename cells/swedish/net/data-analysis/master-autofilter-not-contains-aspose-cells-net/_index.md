@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man använder autofilter som inte innehåller med Aspose.Cells .NET
 
 ## Introduktion
@@ -175,11 +168,3 @@ A: Ja, Aspose.Cells stöder villkorsstyrd formatering som kan tillämpas efter f
 - **Stöd**Delta i diskussioner och sök hjälp med [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
 
 Genom att följa den här guiden är du nu rustad att förbättra dina Excel-databehandlingsuppgifter med Aspose.Cells. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

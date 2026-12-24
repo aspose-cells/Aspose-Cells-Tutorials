@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างบทช่วยสอนที่เน้น SEO: การปรับแต่งสีของเวิร์กบุ๊กด้วย Aspose.Cells Java
 
 ## การแนะนำ
@@ -226,11 +219,3 @@ workbook.save("ColorsAndPalette_out.xls", SaveFormat.EXCEL_97_TO_2003);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9) 
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Cells วันนี้และเปลี่ยนแปลงวิธีการจัดการข้อมูลสเปรดชีตของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

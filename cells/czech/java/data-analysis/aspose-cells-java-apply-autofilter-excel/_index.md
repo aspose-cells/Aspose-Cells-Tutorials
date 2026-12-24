@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizace filtrování Excelu pomocí Aspose.Cells v Javě: Komplexní průvodce
 
 ## Zavedení
@@ -154,11 +147,3 @@ Zvládli jste automatizaci úloh filtrování v Excelu pomocí Aspose.Cells pro 
 - **Stáhnout**Získejte nejnovější verzi od [Aspose Releases](https://releases.aspose.com/cells/java/).
 - **Nákup a zkušební verze**Navštivte [Nákup Aspose](https://purchase.aspose.com/buy) pro licence a [Bezplatné zkušební verze](https://releases.aspose.com/cells/java/) začít.
 - **Podpora**Připojte se ke komunitnímu fóru na adrese [Podpora Aspose](https://forum.aspose.com/c/cells/9) o pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

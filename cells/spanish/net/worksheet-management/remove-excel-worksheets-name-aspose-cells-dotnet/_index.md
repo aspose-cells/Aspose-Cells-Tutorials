@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo eliminar hojas de cálculo de Excel por nombre usando Aspose.Cells en .NET
 
 ## Introducción
@@ -160,11 +153,3 @@ A5: Los problemas comunes incluyen rutas de archivos incorrectas y nombres de ho
 - **Apoyo:** [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Al aprovechar Aspose.Cells para .NET, puede administrar archivos de Excel de forma eficiente y optimizar sus operaciones con datos. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

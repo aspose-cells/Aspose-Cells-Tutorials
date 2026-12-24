@@ -50,10 +50,6 @@ url: /ar/java/advanced-features/aspose-cells-java-excel-hyperlinks-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخراج الروابط التشعبية من إكسل – إدارة متقدمة
 
 في عالم اليوم القائم على البيانات، **how to extract hyperlinks from Excel** بسرعة وموثوقية هو مطلب أساسي لأي شخص يقوم بأتمتة تقارير إكسل. سواء كنت تبني لوحة تحكم مالية، أو أداة ترحيل بيانات، أو خدمة توليد مستندات، فإن التعامل مع دفاتر العمل المملوءة بالروابط التشعبية يمكن أن يكون تحديًا شائعًا. في هذا الدرس ستتعلم كيفية تحميل دفتر إكسل، والوصول إلى أوراق العمل الخاصة به، و**retrieve hyperlinks from Excel** باستخدام Aspose.Cells for Java. في النهاية، ستكون جاهزًا لدمج معالجة الروابط التشعبية في تطبيقاتك الخاصة وحتى **batch process Excel files** لسيناريوهات واسعة النطاق.
@@ -257,11 +253,3 @@ A: أعد استخدام نسخة واحدة من `Workbook` عندما يكون
 - [كيفية إضافة رابط تشعبي في إكسل باستخدام Aspose.Cells for Java – دليل خطوة بخطوة](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [معالجة ملفات إكسل الكبيرة: إدارة الروابط التشعبية عبر Aspose.Cells](/cells/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [كيفية العثور على الروابط الخارجية المخفية في دفاتر إكسل باستخدام Aspose.Cells for Java](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

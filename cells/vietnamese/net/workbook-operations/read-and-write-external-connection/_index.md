@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc và ghi kết nối bên ngoài của tệp XLSB
 
 ## Giới thiệu
@@ -131,11 +125,3 @@ Vâng! Bạn có thể tham gia [Diễn đàn hỗ trợ Aspose.Cells](https://f
 
 ### Tôi có thể nhận được giấy phép tạm thời cho Aspose.Cells không?  
 Có, Aspose cung cấp một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) dành cho người dùng muốn đánh giá phần mềm trước khi mua.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

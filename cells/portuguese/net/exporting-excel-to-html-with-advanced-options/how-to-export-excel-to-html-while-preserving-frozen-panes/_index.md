@@ -36,10 +36,6 @@ title: Como exportar o Excel para HTML preservando painéis congelados
 url: /pt/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-while-preserving-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar Excel para HTML preservando painéis congelados
 
 Se você precisa exportar Excel para HTML e manter os painéis congelados visíveis, este guia mostra exatamente como fazer isso. Você aprenderá a converter Excel para HTML, salvar a pasta de trabalho como HTML e preservar os painéis congelados sem pós‑processamento extra.
@@ -187,8 +183,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [Save Excel as HTML with Frozen Panes – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
 - [How to Export Excel to HTML – Preserve Frozen Panes in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Export Excel to HTML – Preserve Frozen Rows in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

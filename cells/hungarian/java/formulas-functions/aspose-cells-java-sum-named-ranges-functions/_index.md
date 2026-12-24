@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Értékek összegzése elnevezett tartományokkal az Aspose.Cells Java-ban: Átfogó oktatóanyag
 
 ## Bevezetés
@@ -179,11 +172,3 @@ Ez az oktatóanyag bemutatta, hogyan használhatók az elnevezett tartományok a
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ez az oktatóanyag átfogó ismereteket nyújt a névvel ellátott tartományok és összegfüggvények megvalósításáról az Aspose.Cells for Java használatával. Próbáld ki, hogy kihasználhasd az Excel automatizálásának teljes potenciálját az alkalmazásaidban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

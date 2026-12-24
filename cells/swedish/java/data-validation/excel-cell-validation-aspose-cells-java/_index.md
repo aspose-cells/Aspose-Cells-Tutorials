@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra cellvalidering i Excel med Aspose.Cells Java
 
 ## Introduktion
@@ -211,11 +204,3 @@ När man arbetar med stora Excel-filer eller komplexa valideringsregler kan pres
 - Optimera inläsning och hantering av arbetsböcker genom att begränsa antalet celler som bearbetas samtidigt.
 - Använd effektiva datastrukturer för att hantera valideringsregler.
 - Profilera din applikation för att identifiera flaskhalsar och optimera därefter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

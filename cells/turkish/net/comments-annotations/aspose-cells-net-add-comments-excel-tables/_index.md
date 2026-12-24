@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel Tablolarına Yorum Ekleme: Adım Adım Kılavuz
 
 Excel elektronik tablolarında netliği artırmak, etkili veri yönetimi ve raporlaması için çok önemlidir. Bu eğitim, Aspose.Cells .NET kullanarak Excel dosyalarındaki tablolara veya liste nesnelerine yorum ekleme konusunda size rehberlik ederek, veri sunumunuzun hem net hem de bilgilendirici olmasını sağlar.
@@ -135,11 +128,3 @@ Bu kavramları deneyerek projelerinize nasıl uyduğunu görün.
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Jak vytvořit více listů v souboru Excel pomocí C#
 url: /cs/net/worksheet-management/how-to-create-multiple-sheets-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit více listů v souboru Excel pomocí C#
 
 Pokud potřebujete **vytvořit více listů** v sešitu Excel z C#, tento tutoriál vám poskytne připravené řešení k okamžitému spuštění. Na konci průvodce budete mít program, který generuje hlavní list, vytváří podrobné listy pomocí smart markerů a uloží výsledek jako soubor **XLSX** — přičemž bezpečně ošetřuje **duplicitní názvy listů**.  
@@ -243,8 +239,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Excel sešit C# – krok za krokem průvodce zápisem dat a uložením jako XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
 - [Vytvořit nový sešit v C# – přidat vzorec a uložit Excel soubor](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Vytvořit excel sešit a uložit jej do souboru v C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

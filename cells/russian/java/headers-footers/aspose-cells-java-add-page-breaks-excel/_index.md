@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Добавление разрывов страниц в Excel с помощью Aspose.Cells для Java: подробное руководство
 
 В сфере управления данными и отчетности четкое представление информации является ключевым моментом. Часто длинные электронные таблицы могут стать громоздкими, если они не отформатированы должным образом. В этом руководстве рассматривается эта проблема, демонстрируя, как использовать Aspose.Cells для Java для эффективного добавления горизонтальных и вертикальных разрывов страниц в файлы Excel.
@@ -181,12 +174,3 @@ public class AddVerticalPageBreak {
 - [Поддерживать](https://forum.aspose.com/c/cells/9)
 
 Следуя этому всеобъемлющему руководству, вы будете на пути к использованию мощи Aspose.Cells для Java в ваших проектах, связанных с Excel. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

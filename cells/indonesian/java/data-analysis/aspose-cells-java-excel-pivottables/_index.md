@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pembuatan Buku Kerja dan Implementasi PivotTable Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -176,11 +169,3 @@ Sebagai langkah selanjutnya, jelajahi lebih lanjut fungsi Aspose.Cells seperti p
 ## Erőforrás
 - **Dokumentáció:** [Dokumentasi Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Letöltések:** Dapatkan versi terbaru Aspose.Cells untuk Java dari situs resmi mereka.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

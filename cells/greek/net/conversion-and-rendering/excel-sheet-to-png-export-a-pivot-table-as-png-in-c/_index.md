@@ -24,10 +24,6 @@ title: Φύλλο Excel σε PNG – Εξαγωγή Πίνακα Pivot ως PNG 
 url: /el/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel sheet to png – Εξαγωγή Πίνακα Pivot ως PNG σε C#
 
 Ποτέ χρειάστηκε να μετατρέψετε ένα **excel sheet to png** αλλά δεν ήσασταν σίγουροι πώς να καταγράψετε μόνο τον πίνακα pivot; Δεν είστε μόνοι. Σε πολλές αλυσίδες αναφοράς το οπτικό ενός pivot είναι το αστέρι, και η εξαγωγή του ως PNG σας επιτρέπει να το ενσωματώσετε σε email, πίνακες ελέγχου ή τεκμηρίωση χωρίς να χρειάζεται να μεταφέρετε ολόκληρο το βιβλίο εργασίας.
@@ -251,8 +247,3 @@ Got a twist you’d like to share? Drop a comment, or fire up the next tutorial 
 Έχετε μια ιδέα που θέλετε να μοιραστείτε; Αφήστε ένα σχόλιο ή ξεκινήστε το επόμενο tutorial όπου θα εξερευνήσουμε το **export worksheet to image** για στιγμιότυπα ολόκληρου φύλλου, συμπεριλαμβανομένων διαγραμμάτων και μορφοποίησης υπό όρους. Καλό κώδικα!
 
 <img src="pivot.png" alt="παράδειγμα excel sheet to png εξαγωγής πίνακα pivot">
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

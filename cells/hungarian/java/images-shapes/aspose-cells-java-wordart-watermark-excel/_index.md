@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan adhatunk hozzá WordArt vízjelet az Excelhez az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -235,11 +228,3 @@ Fedezze fel az Aspose.Cells további funkcióit más rendszerekkel való integr�
 - **Ingyenes próbaverzió**: Próbalicenc beszerzése a következőn keresztül: [Aspose ingyenes próbaverziók](https://releases.aspose.com/cells/java/).
 - **Ideiglenes engedély**: Ideiglenes hozzáférés kérése a következőn keresztül: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatási fórum**: Lépjen kapcsolatba a közösséggel a következő oldalon: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

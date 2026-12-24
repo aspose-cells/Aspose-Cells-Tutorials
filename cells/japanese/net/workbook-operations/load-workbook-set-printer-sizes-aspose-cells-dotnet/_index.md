@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel ブックを読み込み、プリンターのサイズを設定する方法
 ## 導入
 Excelデータからレポートを作成し、.NETアプリケーション内で直接特定の印刷要件に合わせてカスタマイズしたいとお考えですか？この包括的なガイドでは、強力な **Aspose.Cells .NET 版** ライブラリ。開発環境を離れることなく、メモリストリームからワークブックを読み込み、A3やA5などのカスタムプリンターサイズを設定し、PDF形式にエクスポートする方法を学習します。
@@ -141,11 +134,3 @@ A: Aspose.Cells は大規模なワークブックを効率的に処理します�
 - **サポートフォーラム:** [Aspose コミュニティ サポート](https://forum.aspose.com/c/cells/9)
 
 このガイドに従うことで、Aspose.Cells のパワーを活用し、.NET アプリケーションでカスタマイズされた設定を使用して Excel データを効率的に管理および印刷できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

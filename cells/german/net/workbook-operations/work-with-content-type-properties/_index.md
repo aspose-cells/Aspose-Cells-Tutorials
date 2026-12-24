@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeiten mit Inhaltstypeigenschaften der Arbeitsmappe
 
 ## Einführung
@@ -85,11 +79,3 @@ Sie können Aspose.Cells kaufen, indem Sie die [Kauflink hier](https://purchase.
 Absolut! Sie können die kostenlose Testversion hier testen. [dieser Link](https://releases.aspose.com/).
 ### Wo finde ich Unterstützung für Aspose.Cells?
 Bei Supportanfragen erreichen Sie uns unter [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

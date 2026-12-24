@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 C# 中实现 Aspose.Cells 版本检查器：综合指南
 
 ## 介绍
@@ -147,11 +140,3 @@ namespace Aspose.Cells.Examples.CSharp.Introduction
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 通过遵循这份全面的指南，您可以将 Aspose.Cells for .NET 无缝集成到您的项目中，并维护一个强大的系统。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

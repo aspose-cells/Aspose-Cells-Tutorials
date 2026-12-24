@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση αρχείου σε μορφή HTML
 
 ## Εισαγωγή
@@ -85,11 +79,3 @@ workbook.Save(dataDir + "output.html", SaveFormat.Html);
 Απολύτως! Μπορείτε να βρείτε βοήθεια στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
 ### Πώς μπορώ να αποκτήσω προσωρινή άδεια οδήγησης;
 Μπορείτε να ζητήσετε προσωρινή άδεια μέσω αυτού του συνδέσμου: [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

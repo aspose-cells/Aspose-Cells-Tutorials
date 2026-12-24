@@ -56,10 +56,6 @@ title: Cách tạo danh sách báo cáo Excel với smart markers của Aspose.C
 url: /vi/net/smart-markers-dynamic-data/how-to-create-excel-report-list-with-aspose-cells-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo danh sách báo cáo excel với Aspose.Cells smart markers
 
 Nếu bạn cần **tạo danh sách báo cáo excel** từ dữ liệu đơn hàng lồng nhau, hướng dẫn này cung cấp cho bạn một giải pháp sẵn sàng chạy. Bạn sẽ thấy cách **xuất đơn hàng ra excel** bằng cách tận dụng Aspose.Cells smart markers, vì vậy toàn bộ quá trình kết thúc chỉ với một lời gọi phương thức duy nhất.
@@ -291,8 +287,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Tạo Đối tượng Danh sách Excel bằng Aspose.Cells .NET: Hướng dẫn từng bước](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Cách Tạo và Định dạng Bảng Excel bằng Aspose.Cells cho .NET \| Hướng dẫn từng bước](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [Cách Xuất Các Hàng Excel Có Thể Nhìn Thấy bằng Aspose.Cells cho .NET: Hướng dẫn từng bước](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

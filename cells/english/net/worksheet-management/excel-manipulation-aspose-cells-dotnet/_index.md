@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Sheet Manipulation with Aspose.Cells .NET: Copy and Move Worksheets Within and Between Workbooks
 
 ## Introduction
@@ -201,12 +194,3 @@ Explore further features of Aspose.Cells, such as data manipulation and formatti
 ## Resources
 - [Documentation](https://reference.aspose.com/cells/net/)
 - [Downloads](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

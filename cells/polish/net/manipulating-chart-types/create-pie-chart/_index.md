@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wykres kołowy
 
 ## Wstęp
@@ -205,11 +199,3 @@ Tak, możesz zastosować różne kolory do każdego wycinka, ustawiając `IsColo
 
 ### Czy mogę zautomatyzować generowanie wielu wykresów w jednym skoroszycie?
 Tak, w jednym pliku Excela można tworzyć i dostosowywać dowolną liczbę wykresów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

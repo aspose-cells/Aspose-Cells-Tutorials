@@ -54,10 +54,6 @@ title: วิธีคัดลอกตาราง Pivot ไปยังเว
 url: /th/java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคัดลอก pivot table ไปยัง workbook ใหม่ใน Java
 
 หากคุณต้องการ **copy pivot table** จากไฟล์ Excel หนึ่งไปยังอีกไฟล์หนึ่ง คู่มือนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และสามารถรันได้ คุณจะได้เห็นวิธีการรักษาการกำหนด pivot, รักษาการจัดรูปแบบทั้งหมด, และหลีกเลี่ยงข้อผิดพลาดทั่วไปเมื่อคัดลอกช่วง Excel
@@ -187,8 +183,3 @@ srcSheet.getCells().copyRange("A1:G15", destSheet.getCells(), "A1", copyOptions)
 - [สร้าง Workbook ใหม่ใน Java – คู่มือเต็มการคัดลอก Pivot Table](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [คัดลอก Pivot Table ระหว่าง Workbook – คู่มือ Java ทีละขั้นตอน](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
 - [วิธีคัดลอกช่วงและรักษา Pivot Table ใน Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

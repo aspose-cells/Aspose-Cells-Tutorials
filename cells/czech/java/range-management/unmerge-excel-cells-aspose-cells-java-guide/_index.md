@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rozdělení buněk Excelu v Javě pomocí Aspose.Cells: Podrobný návod
 
 ## Zavedení
@@ -172,11 +165,3 @@ Jste připraveni posunout své dovednosti dále? Zkuste toto řešení implement
 - **Bezplatná zkušební verze:** Začněte experimentovat se zkušební verzí od [Bezplatná zkušební verze Aspose](https://releases.aspose.com/cells/java/).
 - **Dočasná licence:** Požádejte o prodloužené testování prostřednictvím [Stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/).
 - **Podpora:** Zapojte se do komunity a získejte pomoc na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

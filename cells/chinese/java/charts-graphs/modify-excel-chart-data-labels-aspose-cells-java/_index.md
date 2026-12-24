@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 修改 Excel 图表数据标签
 
 ## 介绍
@@ -202,11 +195,3 @@ Aspose.Cells for Java 为各行各业提供了强大的解决方案。以下是�
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 利用 Aspose.Cells for Java，您可以精准、轻松地自动化和增强与 Excel 相关的工作流程。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

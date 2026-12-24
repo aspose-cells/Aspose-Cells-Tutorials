@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Tablolar ve Yapılandırılmış Referanslar
 
 Tablolar ve yapılandırılmış referanslar, ham verileri düzenli, dinamik ve kolayca yönetilebilir bilgilere dönüştüren güçlü Excel özellikleridir. .NET için Aspose.Cells, geliştiricilerin karmaşık tablo işlemlerini otomatikleştirmesini, dinamik adlandırılmış aralıklar oluşturmasını ve karmaşık veri yönetimi stratejileri uygulamasını sağlar. Bu eğitimler, veri analizi, raporlama ve iş zekası iş akışlarını geliştirmek için yapılandırılmış referanslardan yararlanma konusunda size rehberlik edecektir. Excel tablolarını programatik olarak nasıl oluşturacağınızı, biçimlendireceğinizi ve işleyeceğinizi, özel veri aralıklarını nasıl uygulayacağınızı ve Excel'in veri düzenleme yeteneklerinin tüm potansiyelini minimum kodlama çabasıyla nasıl ortaya çıkaracağınızı öğrenin.    
@@ -40,13 +34,3 @@ Aspose.Cells for .NET kullanarak Excel'de özel veri tablolarını nasıl uygula
 
 ### [.NET için Aspose.Cells Kullanarak Sorgu Tablosu Sonuçlarını Nasıl Alırsınız: Kapsamlı Bir Kılavuz](./retrieve-query-table-results-aspose-cells-net)
 Bu kapsamlı kılavuzla Aspose.Cells for .NET'i kullanarak Excel dosyalarından sorgu tablosu sonuçlarını etkili bir şekilde nasıl alabileceğinizi öğrenin.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

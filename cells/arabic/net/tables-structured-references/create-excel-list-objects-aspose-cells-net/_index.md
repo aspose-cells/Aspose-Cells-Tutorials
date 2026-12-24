@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء كائنات قائمة Excel باستخدام Aspose.Cells .NET
 
 إنشاء جداول بيانات إكسل ديناميكية وتفاعلية أمرٌ أساسي لتحليل البيانات وإعداد التقارير وتنفيذ مهام الأتمتة بفعالية. باستخدام Aspose.Cells لـ .NET، يمكنك برمجيًا إضافة عناصر قوائم، مثل جداول المجاميع والمرشحات، إلى ملفات إكسل بكفاءة. سيوضح لك هذا الدليل التفصيلي كيفية استخدام Aspose.Cells لإنشاء عناصر قوائم في إكسل والتحكم فيها.
@@ -167,12 +160,3 @@ workbook.Save(dataDir + "output.xls");
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/cells/net/)
 
 استكشف هذه الموارد لتعزيز فهمك وقدراتك مع Aspose.Cells. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

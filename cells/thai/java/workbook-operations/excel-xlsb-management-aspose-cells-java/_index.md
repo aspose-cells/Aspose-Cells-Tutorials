@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการไฟล์ Excel XLSB ด้วย Aspose.Cells ใน Java
 จัดการไฟล์ Excel ของคุณได้อย่างง่ายดายโดยเรียนรู้วิธีโหลดและแก้ไขการเชื่อมต่อฐานข้อมูลในรูปแบบ XLSB โดยใช้ Aspose.Cells สำหรับ Java
 
@@ -162,12 +155,3 @@ wb.save(outDir + "/outputExternalConnection_XLSB.xlsb", SaveFormat.AUTO);
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/cells/java/)
 
 สำรวจแหล่งข้อมูลเหล่านี้เพื่อทำความเข้าใจ Aspose.Cells สำหรับ Java ให้ลึกซึ้งยิ่งขึ้น เขียนโค้ดให้สนุก!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

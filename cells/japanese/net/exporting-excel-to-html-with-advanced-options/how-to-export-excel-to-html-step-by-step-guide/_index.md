@@ -21,10 +21,6 @@ title: Excel を HTML にエクスポートする方法 – ステップバイ�
 url: /ja/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を HTML にエクスポートする方法 – 完全 C# チュートリアル
 
 **Excel をエクスポート** して、Excel がインストールされていないブラウザでも表示できるか気になったことはありませんか？ あなたは一人ではありません。多くの開発者が、技術的でないステークホルダーとスプレッドシートを共有する必要があるときに壁にぶつかります。Excel の「HTML として保存」オプションは、大きなブックや固定ウィンドウ（フローズンペイン）には全く向いていません。
@@ -232,8 +228,3 @@ Aspose.Cells を使って、Excel をクリーンなブラウザ対応 HTML フ�
 ぜひ試してみて、いくつか失敗した後にオプションを微調整してください。実験すればするほど、Aspose.Cells API の柔軟性の高さを実感できるはずです。
 
 Happy coding! 🎉
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Αξιολόγηση τύπου Excel με δυναμικό εύρος α
 url: /el/net/excel-formulas-and-calculation-options/evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αξιολόγηση τύπου Excel με δυναμικό εύρος αθροίσματος χρησιμοποιώντας μεταβλητές
 
 Αν χρειάζεστε **evaluate Excel formula** που προσαρμόζεται σε μεταβαλλόμενα δεδομένα, αυτός ο οδηγός δείχνει πώς να το κάνετε με **dynamic sum range**. Χρησιμοποιώντας **variables in the formula** μπορείτε να **automate sum formula** χωρίς να κωδικοποιείτε σκληρά τις διευθύνσεις κελιών, καθιστώντας τα φύλλα εργασίας πιο συντηρήσιμα και τον κώδικά σας πιο επαναχρησιμοποιήσιμο.
@@ -229,7 +225,6 @@ The dynamic sum of B2:B10 is 54
 
 * Αλλάξτε το `StartRow` και το `EndRow` σε
 
-
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
@@ -237,8 +232,3 @@ The dynamic sum of B2:B10 is 54
 - [Generate Excel File Java – Excel SUM Formula Guide](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
 - [How to create Excel workbook C# with a dynamic array formula](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [Create Excel Workbook with EXPAND Formula – Complete Guide](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

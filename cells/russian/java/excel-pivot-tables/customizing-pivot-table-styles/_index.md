@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка стилей сводной таблицы
-
 
 Сводные таблицы — это мощные инструменты для обобщения и анализа данных в электронной таблице. С помощью API Aspose.Cells for Java вы можете не только создавать сводные таблицы, но и настраивать их стили, чтобы сделать представление данных визуально привлекательным. В этом пошаговом руководстве мы покажем вам, как этого добиться, с примерами исходного кода.
 
@@ -89,11 +82,3 @@ workbook.save("output.xlsx");
    Вы можете обратиться к документации API по адресу [Ссылки на API Aspose.Cells для Java](https://reference.aspose.com/cells/java/) для получения подробной информации.
 
 Теперь у вас есть знания для создания и настройки стилей сводных таблиц в Aspose.Cells для Java. Исследуйте дальше и сделайте свои презентации данных действительно исключительными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การใช้งาน Aspose.Cells สำหรับ Java: เวิร์กบุ๊กและการจัดการรูปแบบ
 
 ## การแนะนำ
@@ -270,11 +263,3 @@ A5: อ็อบเจ็กต์ HtmlSaveOptions จะกำหนดค่�
 - **สนับสนุน:** [ฟอรั่ม Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 หากทำตามบทช่วยสอนนี้ คุณก็พร้อมที่จะใช้ Aspose.Cells สำหรับ Java ในโปรเจ็กต์ของคุณแล้ว ซึ่งจะช่วยเพิ่มประสิทธิผลและประสิทธิภาพการทำงาน ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

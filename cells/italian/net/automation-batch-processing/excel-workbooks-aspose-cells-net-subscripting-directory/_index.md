@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare cartelle di lavoro Excel con Aspose.Cells .NET: indicizzazione delle celle e gestione delle directory
 
 Nell'attuale mondo basato sui dati, automatizzare la creazione di cartelle di lavoro Excel può migliorare significativamente la produttività e garantire la coerenza nella formattazione dei documenti. Se desideri sfruttare questi vantaggi utilizzando C# e Aspose.Cells per .NET, questa guida completa è qui per aiutarti. Questo tutorial ti guiderà nella creazione di una cartella di lavoro Excel da zero, nella configurazione degli stili delle celle e nella gestione efficiente delle directory.
@@ -188,11 +181,3 @@ Pronti ad approfondire? Provate a implementare queste tecniche nei vostri proget
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Questa guida ti ha fornito le conoscenze necessarie per padroneggiare la creazione e la manipolazione di cartelle di lavoro Excel utilizzando Aspose.Cells per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Aspose.Cells Java ile Excel tablosunu güvenli bir şekilde yeniden adlan
 url: /tr/java/tables-structured-references/how-to-safely-rename-excel-table-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java ile Excel tablosunu güvenli bir şekilde yeniden adlandırma
 
 Eğer workbook‑level adlandırma çakışmalarına neden olmadan **rename excel table** yapmanız gerekiyorsa, bu rehber Java’da bunu tam olarak nasıl yapacağınızı gösterir. Aspose.Cells bir ad çakışmasını tespit edebilir ve bir istisna fırlatır, bu yüzden çalışma kitabını istikrarlı tutmak için durumu ele almanız gerekir.
@@ -237,8 +233,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [Aspose.Cells ile Java’da Excel Sorgu Tablosu Yönetimini Ustalaştırın: Kapsamlı Rehber](/cells/english/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
 - [Aspose.Cells for Java ile Excel Pivot Tablo Kaynağını Güncelleme: Kapsamlı Rehber](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel Sorgu Tablosu Yönetimi Aspose Cells Java](/cells/hongkong/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

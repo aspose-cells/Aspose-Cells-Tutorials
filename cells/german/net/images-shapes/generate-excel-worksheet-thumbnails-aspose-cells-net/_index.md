@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Generieren Sie Miniaturansichten von Excel-Arbeitsblättern mit Aspose.Cells für .NET
 
 ## Einführung
@@ -159,11 +152,3 @@ A: Überprüfen Sie Ihre `ImageOrPrintOptions` Einstellungen und stellen Sie sic
 - **Kostenlose Testversion**: [Hier beginnen](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adatsávok generálása .NET-ben az Aspose.Cells használatával
 
 ## Bevezetés
@@ -168,11 +161,3 @@ Részletesebb információkért látogassa meg a következő forrásokat:
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Indulj el adatvizualizációs utadra az Aspose.Cells segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

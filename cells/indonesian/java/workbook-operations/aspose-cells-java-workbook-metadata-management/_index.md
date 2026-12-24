@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manajemen Metadata Buku Kerja di Java dengan Aspose.Cells
 
 ## Bevezetés
@@ -179,11 +172,3 @@ A5: Kunjungi [Forum dukungan Aspose](https://forum.aspose.com/c/cells/9) közös
 - **Ingyenes próbaverzió:** Mulailah dengan uji coba gratis untuk menguji kemampuan Aspose.Cells.
 - **Ideiglenes engedély:** Ajukan permohonan lisensi sementara untuk evaluasi mendalam.
 - **Támogatás:** Akses dukungan komunitas dan profesional melalui [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

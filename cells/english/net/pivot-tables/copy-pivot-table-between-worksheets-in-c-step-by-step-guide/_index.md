@@ -32,10 +32,6 @@ title: Copy pivot table between worksheets in C# – step‑by‑step guide
 url: /net/pivot-tables/copy-pivot-table-between-worksheets-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copy pivot table between worksheets in C# – step‑by‑step guide
 
 If you need to **copy pivot table** from one sheet to another in a .xlsx file, this guide shows you exactly how to do it with C#. You will learn how to **load Excel workbook C#**, define matching ranges, and **copy range to worksheet** while keeping the pivot intact. The solution works with Aspose.Cells .NET, a library that preserves pivot definitions during copy operations.
@@ -161,17 +157,10 @@ You now know how to **copy pivot table** between worksheets in C# using Aspose.C
 
 Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [How to copy range with pivot tables in C# – Complete Guide](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

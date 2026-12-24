@@ -26,10 +26,6 @@ title: एक्सेल में पंक्तियों को कॉप
 url: /hi/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # copy rows excel – पिवट टेबल को संरक्षित रखते हुए पंक्तियों की प्रतिलिपि बनाना
 
 क्या आपको कभी **copy rows excel** करने की ज़रूरत पड़ी है जबकि पिवट टेबल को अपरिवर्तित रखना है? इस ट्यूटोरियल में हम एक पूर्ण, चलाने योग्य समाधान के माध्यम से चलेंगे जो आपको **how to copy rows** दिखाता है, **preserve pivot table** व्यवहार को जीवित रखता है, और यहाँ तक कि **duplicate rows with pivot** को शीट्स के बीच Aspose.Cells for .NET का उपयोग करके दर्शाता है।
@@ -220,8 +216,3 @@ A: Not directly with `CopyRows`. Loop over each range or build a temporary works
 <img src="copy-rows-excel.png" alt="copy rows excel आरेख" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

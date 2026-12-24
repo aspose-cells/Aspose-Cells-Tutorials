@@ -7,12 +7,6 @@ weight: 10
 url: /net/customizing-chart-axes-and-units/handle-automatic-units-of-chart-axis-like-microsoft-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Handle Automatic Units of Chart Axis like Microsoft Excel
 
 ## Introduction
@@ -160,11 +154,3 @@ Absolutely! Aspose.Cells supports various formats such as XLSX, HTML, and images
 
 ### Where can I find support if I run into issues?
 You can seek help from the Aspose community [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

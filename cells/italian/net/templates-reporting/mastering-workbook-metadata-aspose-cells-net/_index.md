@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare i metadati delle cartelle di lavoro con Aspose.Cells .NET
 
 Nell'attuale mondo basato sui dati, gestire e organizzare i fogli di calcolo è fondamentale per un'analisi e un reporting efficienti. Un aspetto spesso trascurato della gestione dei fogli di calcolo è l'utilizzo di metadati, ovvero informazioni sulle informazioni, che possono migliorare significativamente il monitoraggio dei dati, la conformità e la collaborazione. Questo tutorial vi guiderà nell'impostazione dei metadati delle cartelle di lavoro utilizzando Aspose.Cells .NET, una potente libreria per la manipolazione di file Excel in C#. Che siate sviluppatori esperti o alle prime armi con C#, questa guida dettagliata vi aiuterà a sfruttare appieno il potenziale di Aspose.Cells per gestire efficacemente le proprietà dei documenti.
@@ -177,11 +170,3 @@ Pronti ad approfondire? Scoprite il [Documentazione di Aspose.Cells](https://ref
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, sarai pronto a sfruttare al meglio la potenza di Aspose.Cells per gestire i metadati delle cartelle di lavoro nelle tue applicazioni .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

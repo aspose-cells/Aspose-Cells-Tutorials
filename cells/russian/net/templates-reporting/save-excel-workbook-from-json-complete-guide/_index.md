@@ -22,10 +22,6 @@ title: Сохранение Excel‑книги из JSON — Полное рук
 url: /ru/net/templates-reporting/save-excel-workbook-from-json-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить книгу Excel из JSON – Полное руководство
 
 Когда‑нибудь вам нужно было **save Excel workbook**, управляемый динамическими данными JSON? Вы не одиноки. Во многих сценариях отчётности данные находятся в веб‑службе, однако бизнес‑пользователи всё равно хотят отшлифованный файл Excel — полностью с макетом шаблона и отдельным листом деталей для каждой записи.
@@ -209,8 +205,3 @@ class Program
 Есть вопросы или хотите поделиться своими вариантами? Оставьте комментарий ниже — happy coding! 
 
 ![Диаграмма рабочего процесса SmartMarker, показывающая JSON → Processor → Numbered Sheets (save excel workbook)](image-placeholder.png){alt="save excel workbook example"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě: Jak vkládat řádky do sešitů aplikace Excel
 
 ## Zavedení
@@ -199,11 +192,3 @@ Gratulujeme! Naučili jste se, jak efektivně vkládat řádky do sešitů aplik
 - **Podpora:** Zapojte se do diskusí a vyhledejte pomoc [Fórum Aspose](https://forum.aspose.com/c/cells/9).
 
 Vydejte se na svou cestu s Aspose.Cells pro Javu ještě dnes a zrevolucionizujte způsob, jakým pracujete s daty v Excelu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

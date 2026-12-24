@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تطبيق شطب النص في Excel باستخدام Aspose.Cells .NET مع C#
 
 ## مقدمة
@@ -168,11 +161,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 - **نسخة تجريبية مجانية**:جرب Aspose.Cells مع النسخة التجريبية المجانية المتوفرة [هنا](https://releases.aspose.com/cells/net/).
 - **رخصة مؤقتة**:تقدم بطلب للحصول على ترخيص مؤقت عبر [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:لأي أسئلة، توجه إلى [منتدى الدعم](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

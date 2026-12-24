@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تغيير تخطيطات جدول Pivot في Excel بكفاءة باستخدام Aspose.Cells لـ .NET
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ إدارة مجموعات البيانات المعقدة وعرضها بفعالية أمرًا بالغ الأهمية. سواء كنت محلل أعمال أو مطور برامج، فإن إتقان التعامل البرمجي مع ملفات Excel يُمكن أن يُحدث نقلة نوعية. سيُرشدك هذا البرنامج التعليمي خلال تغيير تخطيطات جداول البيانات المحورية باستخدام Aspose.Cells لـ .NET بلغة C#. بالاستفادة من هذه المكتبة الفعّالة، ستُبسّط سير عمل تحليل البيانات لديك.
@@ -177,11 +170,3 @@ A4: مع إدارة الذاكرة المناسبة، يتعامل Aspose.Cells 
 - **منتدى الدعم**: [دعم مجتمع Aspose](https://forum.aspose.com/c/cells/9)
 
 مع هذا الدليل، أنت جاهز لتحسين عروض PivotTable التقديمية باستخدام Aspose.Cells .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

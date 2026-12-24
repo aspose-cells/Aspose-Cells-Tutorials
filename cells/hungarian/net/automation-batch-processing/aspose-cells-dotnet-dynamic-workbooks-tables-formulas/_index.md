@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dinamikus Excel-munkafüzetek az Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -182,11 +175,3 @@ Ez az oktatóanyag átfogó útmutatást nyújtott dinamikus munkafüzetek létr
    - Egy hatékony függvénykönyvtár, amely lehetővé teszi a fejlesztők számára, hogy Excel-táblázatokkal dolgozzanak .NET környezetben, olyan funkciókat kínálva, mint a munkafüzetek létrehozása, az adatkezelés és a képletszámítások.
 2. **Hogyan telepíthetem az Aspose.Cells for .NET-et?**
    - Használja a fent megadott .NET CLI vagy Package Manager Console parancsokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

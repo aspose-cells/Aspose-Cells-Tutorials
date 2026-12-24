@@ -22,10 +22,6 @@ title: วิธีบันทึกไฟล์ XLSB – เพิ่มคุ
 url: /th/net/document-properties/how-to-save-xlsb-add-custom-property-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก XLSB – เพิ่ม Custom Property ใน C#
 
 เคยสงสัย **วิธีบันทึกไฟล์ xlsb** พร้อมกับใส่เมตาดาต้าไว้ข้างในไหม? บางทีคุณอาจกำลังสร้างเครื่องมือรายงานที่ต้องการ ProjectId ที่ซ่อนอยู่, หรือแค่ต้องการแท็ก worksheet เพื่อการประมวลผลต่อไป **วิธีบันทึก xlsb** ไม่ใช่เรื่องยาก, แต่การผสมกับ custom property จะทำให้เกิดความซับซ้อนเล็กน้อยที่หลายคนมักมองข้าม
@@ -267,8 +263,3 @@ A: ไม่ได้แสดงโดยตรง. ผู้ใช้สาม
 ลองปรับเปลี่ยนชื่อ property, หรือสลับไปใช้ฟอร์แมต XLSX หากต้องการความเข้ากันได้กว้างกว่า. มีสถานการณ์ที่ท้าทาย? แสดงความคิดเห็น, เราจะช่วยกันแก้ไข. Happy coding!  
 
 ![how to save xlsb example](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

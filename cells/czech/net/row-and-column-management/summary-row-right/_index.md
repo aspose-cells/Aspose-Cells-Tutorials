@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte souhrnný řádek vpravo pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -94,11 +88,3 @@ Aspose.Cells dokáže pracovat s různými formáty aplikace Excel, včetně XLS
 Podporu můžete získat návštěvou [Fórum podpory Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Mohu vytvářet grafy pomocí Aspose.Cells?
 Rozhodně! Aspose.Cells podporuje vytváření široké škály grafů, což vám umožňuje efektivně vizualizovat data.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

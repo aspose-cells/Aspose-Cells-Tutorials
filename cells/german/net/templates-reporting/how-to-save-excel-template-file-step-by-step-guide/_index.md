@@ -52,10 +52,6 @@ title: Wie man eine Excel‑Vorlagendatei speichert – Schritt‑für‑Schritt
 url: /de/net/templates-reporting/how-to-save-excel-template-file-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Excel-Vorlagendatei speichert – Vollständiges C#-Tutorial
 
 Haben Sie sich jemals gefragt, **wie man Excel-Vorlagendatei speichert**, um dasselbe Layout immer wieder zu verwenden? Sie sind nicht allein. Viele Entwickler benötigen eine saubere Methode, um eine Tabellenkalkulation zu liefern, die später mit echten Daten gefüllt wird, und der Trick besteht darin, Platzhalter direkt im Arbeitsbuch zu integrieren.
@@ -260,8 +256,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Excel-Dateien mit Aspose.Cells für .NET erstellt und speichert: Ein vollständiger Leitfaden](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Wie man Excel-Dateien in mehreren Formaten mit Aspose.Cells .NET speichert (2023‑Leitfaden)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Wie man Excel‑Arbeitsmappen in Java mit Aspose.Cells speichert](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

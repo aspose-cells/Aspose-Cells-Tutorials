@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opcje drukowania w programie Excel z Aspose.Cells .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -215,11 +208,3 @@ O: Tak, wystarczy otworzyć żądany arkusz kalkulacyjny i zastosować ustawieni
 
 **P: Jak obsługiwać duże pliki Excela za pomocą Aspose.Cells?**
 A: Podziel zadania przetwarzania na mniejsze części lub zwiększ zasoby systemowe, aby skutecznie zarządzać większymi plikami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

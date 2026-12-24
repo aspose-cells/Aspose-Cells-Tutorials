@@ -62,10 +62,6 @@ title: إنشاء مصنف إكسل C# – دليل كامل مع وظيفة ا�
 url: /ar/net/excel-workbook/create-excel-workbook-c-full-guide-with-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل Excel C# – دليل كامل مع دالة EXPAND
 
 هل تساءلت يومًا كيف **إنشاء دفتر عمل Excel C#** دون التعامل مع COM interop أو العبث بـ XML؟ لست الوحيد. في العديد من مشاريع .NET نحتاج إلى إنشاء جدول بيانات، ملئه بالمعادلات، وتسليمه للمستخدمين غير التقنيين. الخبر السار؟ باستخدام مكتبة حديثة مثل **Aspose.Cells** العملية كلها سهلة كقطعة من الكعك.
@@ -235,8 +231,3 @@ ws.AutoFitColumns(0, ws.Cells.MaxColumn);
 - [كيفية إنشاء نطاقات مسماة محلية للدفتر في Excel باستخدام Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [كيفية إنشاء واستخدام نطاقات الاتحاد في Excel مع Aspose.Cells .NET (دليل C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
 - [إنشاء دفتر عمل Excel مع مخططات باستخدام Aspose.Cells .NET | دليل خطوة بخطوة](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

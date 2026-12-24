@@ -30,10 +30,6 @@ title: Maak een XLSB-werkmap programmatisch – Volledige Java-gids
 url: /nl/java/workbook-operations/create-xlsb-workbook-programmatically-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSB-werkmap programmatically maken – volledige Java-gids
 
 Heb je je ooit afgevraagd hoe je **create XLSB workbook programmatically** zonder eerst Excel te openen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een binair Excel‑bestand nodig hebben dat extra metadata bevat—denk aan project‑ID's, eigenaren, of een aangepaste vlag—en toch volledig code‑first blijven.
@@ -192,8 +188,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak werkmap en stel aangepaste papiergrootte in met Aspose.Cells voor Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
 - [Aangepaste content‑type‑eigenschappen toevoegen aan Excel‑werkmappen met Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Hoe Excel maken en exporteren naar HTML met Aspose.Cells Java | Werkmap‑operaties gids](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

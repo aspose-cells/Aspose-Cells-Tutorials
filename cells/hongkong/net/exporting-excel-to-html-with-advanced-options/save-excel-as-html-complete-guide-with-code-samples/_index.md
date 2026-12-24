@@ -53,10 +53,6 @@ title: 將 Excel 儲存為 HTML – 完整指南與程式碼範例
 url: /zh-hant/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-with-code-samples/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Excel 儲存為 HTML – 完整指南與程式碼範例
 
 有沒有想過 **如何在不失去格式的情況下將 Excel 儲存為 HTML**？或許你曾嘗試從 Excel 複製貼上到網頁，結果卻得到一堆破碎的表格。好消息是，只要幾行 C# 程式碼，就能直接把 *.xlsx* 工作簿匯出成乾淨的 HTML，並保留凍結列、樣式與公式。
@@ -284,8 +280,3 @@ A: Aspose.Cells 會以串流方式處理資料，但建議將 `MemorySetting` �
 - [Export Excel to HTML Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

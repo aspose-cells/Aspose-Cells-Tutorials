@@ -25,10 +25,6 @@ title: Hoe rijen invoegen in GridJs – Voeg meerdere rijen efficiënt toe aan d
 url: /nl/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe rijen in GridJs in te voegen – Meerdere rijen in een raster efficiënt toevoegen
 
 Heb je je ooit afgevraagd **hoe je rijen kunt invoegen** in een enorme GridJs‑tabel zonder de UI te laten bevriezen? Misschien ben je tegen een muur aangelopen bij het proberen **rijen toe te voegen** één voor één en valt de prestaties gewoon uit elkaar. Het goede nieuws is dat GridJs een batch‑API biedt waarmee je **meerdere rijen in een raster kunt toevoegen** in één enkele oproep, waardoor alles snel blijft, zelfs wanneer je met miljoenen items werkt.
@@ -253,8 +249,3 @@ We’ve covered **how to insert rows** in GridJs using the batch API, demonstrat
 Next, you might want to explore **how to delete rows**, implement **undo/redo** for batch edits, or integrate GridJs with a back‑end service that streams data on demand. All of those topics build directly on the concepts you’ve just learned.
 
 Feel free to experiment—change the batch size, try inserting at the very beginning of the grid, or combine multiple batches in a single transaction. The more you play, the more comfortable you’ll become with large
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

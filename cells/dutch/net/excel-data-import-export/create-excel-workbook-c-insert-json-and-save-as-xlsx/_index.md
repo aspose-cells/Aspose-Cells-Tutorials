@@ -24,10 +24,6 @@ title: Excel-werkboek maken met C# – JSON invoegen en opslaan als XLSX
 url: /nl/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkmap maken in C# – JSON invoegen en opslaan als XLSX
 
 Heb je ooit **een Excel-werkmap in C# moeten maken** en wat JSON direct in een cel moeten dumpen? Je bent niet de enige—ontwikkelaars staan vaak voor hetzelfde vraagstuk wanneer ze API‑payloads of configuratiebestanden hebben die in een spreadsheet moeten belanden voor rapportage of delen.  
@@ -226,8 +222,3 @@ Je weet nu hoe je **een Excel‑werkmap in C# kunt maken**, een JSON‑payload k
 Klaar voor de volgende stap? Probeer de JSON‑array om te zetten in een echte tabel (stel `ArrayAsSingle = false` in) of verken het stylen van het blad na invoeging. dezelfde aanpak werkt voor CSV, XML, of zelfs aangepaste objecten—pas gewoon het Smart Marker‑type aan.
 
 Veel plezier met coderen, en voel je vrij om te experimenteren! Als je tegen problemen aanloopt, laat dan een reactie achter of bekijk de officiële documentatie van Aspose voor diepere duiken in Smart Markers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

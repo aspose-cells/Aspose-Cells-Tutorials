@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java ve Aspose.Cells Kullanarak Excel'e Resim Ekleme
 
 ## giriiş
@@ -235,11 +228,3 @@ C4: Dizin yollarının mevcut olduğundan ve uygun yazma izinlerine sahip olduğ
 
 **S5: Aspose.Cells farklı görüntü formatlarını işleyebilir mi?**
 C5: Evet, JPEG, PNG, BMP, GIF ve diğerleri de dahil olmak üzere çeşitli formatları destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

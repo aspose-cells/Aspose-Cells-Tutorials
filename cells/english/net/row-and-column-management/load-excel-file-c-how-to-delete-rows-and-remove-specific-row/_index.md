@@ -22,10 +22,6 @@ title: Load Excel File C# – How to Delete Rows and Remove Specific Rows
 url: /net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Load Excel File C# – How to Delete Rows and Remove Specific Rows
 
 Ever needed to **load Excel file C#** and then prune away rows that you don't need? Maybe you're cleaning up a data dump, or you have a template where certain rows must disappear before you ship the workbook to a client. Either way, the problem is the same: you have an `.xlsx` sitting on disk, you want to open it in .NET, and you need to **delete rows** without breaking any hidden tables or list objects.
@@ -213,8 +209,3 @@ We’ve walked through a practical scenario of **load excel file c#**, demonstra
 Give it a try on a real dataset—maybe clean up a sales report or strip out test rows from a template. Once you’re comfortable, experiment with conditional deletions and table‑aware operations. The API is robust enough for both simple scripts and enterprise‑grade batch processors.
 
 Happy coding, and feel free to drop a comment if you hit any snags!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

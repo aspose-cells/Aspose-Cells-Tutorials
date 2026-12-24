@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí automatizace Excelu s Aspose.Cells pro Javu: Správa vlastností a ukládání souborů
 
 ## Zavedení
@@ -206,12 +199,3 @@ A5: Návštěva [Dokumentace Aspose](https://reference.aspose.com/cells/java/) p
 - **Fórum podpory**: [Připojte se ke komunitě](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells pro Javu a odemkněte nové možnosti automatizace Excelu!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

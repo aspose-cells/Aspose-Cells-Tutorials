@@ -34,10 +34,6 @@ title: إنشاء مصنف إكسل في بايثون باستخدام التن�
 url: /ar/python/formatting/create-excel-workbook-in-python-using-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel في Python باستخدام التنسيق الشرطي
 
 إذا كنت بحاجة إلى سكريبتات **create Excel workbook python** التي تبرز التواريخ تلقائيًا، فإن هذا الدليل يوضح لك بالضبط كيفية ذلك. سترى كيفية **set cell background color**، إضافة قاعدة “Yesterday”، وحفظ الملف — كل ذلك باستخدام Aspose.Cells for Python.
@@ -251,8 +247,3 @@ print(f"Workbook saved to: {output_path}")
 - [إتقان تنسيق خلايا Excel وإدارة المصنفات باستخدام Aspose.Cells لـ .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [أتمتة Excel باستخدام Aspose.Cells .NET: إنشاء مصنف وتعيين روابط خارجية](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [كيفية إنشاء نطاقات مسماة محلية للمصنف في Excel باستخدام Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

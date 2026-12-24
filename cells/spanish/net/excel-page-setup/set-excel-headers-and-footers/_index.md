@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer encabezados y pies de página de Excel
 
 ## Introducción
@@ -167,11 +161,3 @@ Puede consultar la documentación detallada en [Documentación de Aspose.Cells](
 
 ### ¿Cómo puedo obtener soporte para Aspose.Cells?
 Para obtener ayuda, visite el sitio [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

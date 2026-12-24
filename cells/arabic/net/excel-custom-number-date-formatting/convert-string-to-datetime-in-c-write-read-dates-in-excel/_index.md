@@ -22,10 +22,6 @@ title: تحويل السلسلة إلى تاريخ ووقت في C# – كتاب
 url: /ar/net/excel-custom-number-date-formatting/convert-string-to-datetime-in-c-write-read-dates-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل السلسلة إلى DateTime – كتابة وقراءة التواريخ في Excel باستخدام C#
 
 هل احتجت يوماً إلى **convert string to DateTime** أثناء العمل مع ملفات Excel في C#؟ ربما استلمت تاريخاً بالتنسيق `"R3/04/01"` من نظام خارجي ولست متأكدًا من كيفية تحويله إلى كائن `DateTime` صحيح. الخبر السار هو أن الحل بسيط للغاية—بضع أسطر من الشيفرة وحيلة صغيرة لـ “force formula calculation”.
@@ -181,8 +177,3 @@ class ExcelDateDemo
 لا تتردد في التجربة: غيّر سلسلة الإدخال، جرّب لغات محلية مختلفة، أو وسّع المنطق ليشمل عمودًا كاملًا. عندما تتقن هذه الأساسيات، يصبح التعامل مع التواريخ في Excel أمرًا سهلًا.
 
 **الخطوات التالية** – استكشف مواضيع ذات صلة مثل **تنسيق الخلايا كتاريخ**، **استخدام تنسيقات رقمية مخصصة**، أو **تصدير المصنف إلى تدفق للواجهات البرمجية على الويب**. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

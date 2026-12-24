@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excelu do XML v Javě
-
 
 tomto komplexním průvodci vás provedeme procesem exportu dat z Excelu do XML pomocí Aspose.Cells pro Javu. Díky podrobnému vysvětlení a příkladům zdrojového kódu zvládnete tento zásadní úkol raz dva.
 
@@ -124,11 +117,3 @@ Gratulujeme! Úspěšně jste se naučili, jak exportovat data z Excelu do XML v
 
 ### 5. Existují nějaké licenční požadavky pro používání Aspose.Cells pro Javu?
    Ano, pro používání knihovny v produkčním prostředí budete muset získat platnou licenci od společnosti Aspose. Podrobnosti o licencování naleznete na jejich webových stránkách.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

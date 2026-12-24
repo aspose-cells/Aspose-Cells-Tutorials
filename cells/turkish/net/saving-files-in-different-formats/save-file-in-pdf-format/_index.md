@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dosyayı PDF Formatında Kaydet
 
 ## giriiş
@@ -90,11 +84,3 @@ PDF'in yanı sıra, XLSX, CSV ve HTML gibi çeşitli formatlarda da dosyaları k
 Onlara şu adresten ulaşabilirsiniz: [destek forumu](https://forum.aspose.com/c/cells/9) yardım için.
 ### Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?
 The [Aspose belgeleri](https://reference.aspose.com/cells/net/) Çeşitli kod örnekleri ve eğitimler için mükemmel bir kaynaktır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

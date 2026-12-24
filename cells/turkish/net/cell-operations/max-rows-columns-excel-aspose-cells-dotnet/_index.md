@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel'de Maksimum Satır ve Sütunları Keşfedin
 
 ## giriiş
@@ -172,11 +165,3 @@ Aspose.Cells son derece verimli olmasına rağmen, aşırı büyük veri kümele
 ## Kaynaklar
 - **Belgeler:** [Aspose.Cells for .NET Belgeleri](https://reference.aspose.com/cells/net/)
 - **İndirmek:** [En Son Sürümü Alın](https://releases.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 實現高效的 Excel 資料管理：載入、存取和驗證 ODS 檔案中的數據
 
 ## 介紹
@@ -149,11 +142,3 @@ Aspose.Cells for .NET可以整合到各種實際場景：
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 
 透過遵循本指南，您應該能夠順利掌握使用 Aspose.Cells for .NET 進行 Excel 資料管理。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

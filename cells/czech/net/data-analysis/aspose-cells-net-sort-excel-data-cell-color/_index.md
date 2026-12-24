@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat řazení podle barvy buněk pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -165,11 +158,3 @@ Jste připraveni to vyzkoušet? Implementujte toto řešení ve svých projektec
 - **Dočasná licence:** Zajistěte si dočasnou licenci pro delší testování a vývoj.
 
 Využitím těchto zdrojů budete mít vše, co potřebujete k zahájení práce s Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

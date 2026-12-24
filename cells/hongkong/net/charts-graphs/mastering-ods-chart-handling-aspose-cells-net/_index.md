@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握 ODS 圖表處理
 
 在 .NET 中處理 ODS 檔案及其圖表時遇到困難？本綜合指南將引導您使用 Aspose.Cells for .NET 載入 ODS 檔案、存取其圖表以及檢索圖表字幕。最後，您將熟練地管理 ODS 圖表以增強您的資料視覺化專案。
@@ -177,11 +170,3 @@ Console.WriteLine("Chart Subtitle: " + chartSubtitle);
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 探索這些資源以進一步增強您對 Aspose.Cells for .NET 的理解和能力。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

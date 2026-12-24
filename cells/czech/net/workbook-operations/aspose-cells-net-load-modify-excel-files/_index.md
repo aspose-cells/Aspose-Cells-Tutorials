@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní načítání a úprava souborů Excelu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -236,11 +229,3 @@ A4: Aspose.Cells podporuje různé formáty souborů aplikace Excel, včetně st
 
 **Q5: Mohu generovat grafy pomocí Aspose.Cells pro .NET?**
 A5: Ano, Aspose.Cells poskytuje komplexní možnosti tvorby grafů pro efektivní vizualizaci dat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

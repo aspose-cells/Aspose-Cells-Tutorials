@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الجدول إلى نطاق في Excel
 
 ## مقدمة
@@ -75,12 +69,3 @@ Aspose.Cells هي مكتبة .NET قوية تسمح للمطورين بإنشا�
 يمكنك العثور على وثائق وأمثلة شاملة على [صفحة توثيق Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### ماذا لو واجهت مشكلة أثناء استخدام Aspose.Cells؟
 يمكنك طلب الدعم من خلال زيارة منتدى Aspose للحصول على المساعدة والرؤى [هنا](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

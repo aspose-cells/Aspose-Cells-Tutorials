@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع مصنفات العمل باستخدام Aspose.Cells لـ .NET: استبدال علامات Excel وتصدير ملفات PDF
 
 ## مقدمة
@@ -203,12 +196,3 @@ A5: قم بتقسيم سلسلة العلامات والمرور عبر كل م�
 - **منتدى الدعم:** [دعم Aspose](https://forum.aspose.com/c/cells/9) 
 
 ابدأ رحلتك مع Aspose.Cells لـ .NET اليوم، وافتح إمكانيات معالجة Excel القوية في تطبيقاتك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

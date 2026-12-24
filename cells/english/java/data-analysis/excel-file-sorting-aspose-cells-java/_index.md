@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Sort Excel Files by Cell Color Using Aspose.Cells Java: A Comprehensive Guide
 
 ## Introduction
@@ -185,11 +178,3 @@ Explore additional features of Aspose.Cells, such as data filtering and chart ge
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey with Aspose.Cells today and transform how you handle Excel files in Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

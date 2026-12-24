@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hantera Excel-arbetsböcker och utsnitt med Aspose.Cells för Java
 ## Introduktion
 Är du trött på att manuellt hantera komplexa Excel-arbetsböcker fyllda med utskärare? Oavsett om du är dataanalytiker, affärsproffs eller mjukvaruutvecklare kan automatisering av dessa uppgifter spara dig otaliga timmar. Den här omfattande guiden visar dig hur du använder det kraftfulla Aspose.Cells för Java-biblioteket för att hantera dina Excel-filer programmatiskt.
@@ -185,11 +178,3 @@ Nästa steg: Implementera ett litet projekt med hjälp av dessa funktioner för 
    - En utsnittare erbjuder ett interaktivt sätt att filtrera data och visualisera den i pivottabeller.
 3. **Kan jag använda Aspose.Cells utan licens?**
    - Ja, men med begränsningar. Överväg att ansöka om en tillfällig eller permanent licens för alla funktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells för .NET: Konvertera Excel-filer till PDF
 
 ## Introduktion
@@ -169,11 +162,3 @@ A: Den [Aspose-forumet](https://forum.aspose.com/c/cells/9) är ett bra ställe 
 - **Ladda ner**Hämta den senaste versionen av Aspose.Cells från [deras utgivningssida](https://releases.aspose.com/cells/net/).
 - **Köpa**Skaffa en licens för att låsa upp alla funktioner via [Asposes köpsida](https://purchase.aspose.com/buy).
 - **Gratis provperiod**Börja testa med [gratis provversion nedladdning](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

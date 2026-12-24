@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การตรวจสอบเซลล์ Excel อย่างเชี่ยวชาญด้วย Aspose.Cells Java
 
 ## การแนะนำ
@@ -211,11 +204,3 @@ public class ValidateCellD1 {
 - เพิ่มประสิทธิภาพการโหลดและการจัดการเวิร์กบุ๊กด้วยการจำกัดจำนวนเซลล์ที่ประมวลผลในครั้งเดียว
 - ใช้โครงสร้างข้อมูลที่มีประสิทธิภาพในการจัดการกฎการตรวจสอบ
 - สร้างโปรไฟล์แอปพลิเคชันของคุณเพื่อระบุคอขวดและเพิ่มประสิทธิภาพให้เหมาะสม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

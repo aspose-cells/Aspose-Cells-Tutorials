@@ -35,12 +35,6 @@ url: /ja/java/automation-batch-processing/create-excel-workbook-button-aspose-ce
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java の使用方法 – Excel にボタンを追加する
 
 ## はじめに
@@ -216,17 +210,8 @@ String dataDir = "YOUR_DATA_DIRECTORY"; // Replace with actual directory path.
 workbook.save(dataDir + "/AddingButtonControl_out.xls", SaveFormat.AUTO);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Cells for Java で Excel ワークブックを作成する方法 - ラベル形状の追加](/cells/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
 - [Aspose.Cells を使用して Java で Excel ワークブックを作成する: ステップバイステップガイド](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java を使用して Excel にチェックボックスを追加する方法: ステップバイステップガイド](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

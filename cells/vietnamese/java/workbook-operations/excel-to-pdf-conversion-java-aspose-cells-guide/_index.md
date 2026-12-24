@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi Excel sang PDF hiệu quả trong Java bằng Aspose.Cells
 
 ## Giới thiệu
@@ -136,11 +129,3 @@ A5: Kiểm tra đường dẫn tệp, đảm bảo bạn có quyền chính xác
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Bây giờ bạn đã có các công cụ và kiến thức, hãy bắt đầu chuyển đổi tệp Excel sang PDF hiệu quả bằng Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

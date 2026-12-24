@@ -65,10 +65,6 @@ title: C#에서 엑셀 데이터 병합 – 완전한 스마트 마커 가이드
 url: /ko/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 데이터 병합 – 완전한 Smart Marker 가이드
 
 C#에서 지루한 루프를 작성하지 않고 **excel data merging**을 수행해야 했던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 지속적으로 물어봅니다, *“중첩 컬렉션을 단일 워크북으로 병합하고 깔끔한 상세 시트를 유지하려면 어떻게 해야 하나요?”* 좋은 소식은 Aspose.Cells의 **Smart Marker** 엔진이 이를 모두 처리해 주며, 이 가이드는 정확한 단계별 과정을 안내합니다.
@@ -268,8 +264,3 @@ namespace ExcelDataMergingDemo
 - [Aspose.Cells for Java를 사용한 중첩 데이터로 Excel 채우기: 종합 가이드](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Aspose.Cells Java: 데이터 통합 및 분석을 위한 Excel 워크북 연결 마스터링](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
 - [Aspose.Cells Java에서 워크북 범위로 명명된 범위 구현하기: 향상된 Excel 데이터 관리](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

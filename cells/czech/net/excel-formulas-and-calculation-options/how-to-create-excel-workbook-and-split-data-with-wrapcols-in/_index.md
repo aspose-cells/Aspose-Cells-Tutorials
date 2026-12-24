@@ -56,10 +56,6 @@ title: Jak vytvořit sešit Excel a rozdělit data pomocí WRAPCOLS v C#
 url: /cs/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit Excel sešit a rozdělit data pomocí WRAPCOLS v C#
 
 Pokud potřebujete **vytvořit Excel sešit** programově, tento průvodce vám přesně ukáže, jak to provést a jak **rozdělit data pole** přes sloupce pomocí funkce `WRAPCOLS`. Získáte kompletní, spustitelný příklad, který vytvoří soubor `.xlsx` s daty rozdělenými do tří sloupců.
@@ -254,8 +250,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak použít WRAPCOLS v C# – Vytvořit Excel sešit s funkcemi Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Vytvořit Excel sešit – Převést pole na matici s WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
 - [Vytvořit Excel sešit C# – Průvodce krok za krokem](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

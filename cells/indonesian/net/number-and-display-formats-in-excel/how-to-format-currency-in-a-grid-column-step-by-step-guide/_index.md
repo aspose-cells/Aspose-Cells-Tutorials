@@ -24,10 +24,6 @@ title: Cara memformat mata uang di Kolom Grid – Panduan Langkah demi Langkah
 url: /id/net/number-and-display-formats-in-excel/how-to-format-currency-in-a-grid-column-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cara memformat mata uang di Kolom Grid – Tutorial Pemrograman Lengkap
 
 Pernah bertanya-tanya **bagaimana cara memformat mata uang** di kolom grid tanpa membuat rambut Anda rontok? Anda bukan satu-satunya. Ketika Anda melihat angka biasa seperti `1234.5` dan berharap angka tersebut secara ajaib muncul sebagai `$1,234.50`, jawabannya biasanya hanya beberapa baris konfigurasi.  
@@ -228,8 +224,3 @@ Jika Anda siap melanjutkannya, coba:
 
 - **Dynamic cultures** – ubah string format berdasarkan locale pengguna.  
 - **Conditional
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guide complet : Masquer les valeurs nulles dans Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -171,11 +164,3 @@ Prêt à essayer ? Suivez ces étapes et découvrez comment elles optimisent la
 - **Télécharger**:Accédez aux dernières sorties sur [Téléchargements d'Aspose](https://releases.aspose.com/cells/java/)
 - **Achat et licence**: Options disponibles sur [Achat Aspose](https://purchase.aspose.com/buy) et [Licences temporaires](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: Contactez les forums communautaires Aspose pour obtenir de l'aide à [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter des paramètres de police personnalisés dans Aspose.Cells Java pour le formatage Excel
 
 Découvrez comment intégrer facilement des polices personnalisées à vos documents Excel grâce à Aspose.Cells pour Java. Ce guide vous aidera à configurer efficacement les sources de polices, garantissant ainsi que vos applications utilisent la typographie précise requise.
@@ -195,12 +188,3 @@ Prêt à implémenter ? Commencez par configurer votre environnement et personn
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Grâce à ce guide complet, vous êtes désormais équipé pour implémenter efficacement des paramètres de police personnalisés dans Aspose.Cells pour Java. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

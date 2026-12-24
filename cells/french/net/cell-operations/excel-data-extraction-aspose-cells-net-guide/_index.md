@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser l'extraction de données Excel : un guide complet avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -189,11 +182,3 @@ Assurez-vous que les valeurs des cellules sont compatibles avec `Double` convers
 
 **2. Puis-je exporter des données non numériques à l'aide d'Aspose.Cells ?**
 Oui, utilisez des types de données appropriés ou convertissez-les en chaînes pour plus de compatibilité.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

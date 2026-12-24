@@ -47,10 +47,6 @@ title: C#'ta Çalışma Kitabını XPS Olarak Kaydet – Adım Adım Rehber
 url: /tr/net/xps-and-pdf-operations/save-workbook-as-xps-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabını XPS Olarak Kaydetme – Tam Programlama Rehberi
 
 Hiç **çalışma kitabını XPS olarak kaydet**meye çalışıp belgelerin belirsiz olduğu için takıldıysanız? Tek başınıza değilsiniz. Finansal bir raporun yazdırılabilir XPS sürümüne ihtiyacınız olsun ya da vektör‑tabanlı formatlarla deneme yapıyor olun, bir Excel çalışma kitabını XPS belgesine dönüştürmek, doğru API çağrılarını bildiğinizde şaşırtıcı derecede basit.
@@ -251,17 +247,10 @@ Aspose.Cells kullanarak C#’ta **çalışma kitabını XPS olarak kaydet**mek i
 
 Deneyin, hatalar yapın ve yorumlarda sorularınızı sorun. Kodlamanın tadını çıkarın ve XPS’in keskin, yazdırılabilir çıktısının keyfini sürün!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayalı olarak yakın ilişkili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
 - [Export Excel to XPS with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-xps/)
 - [Export Excel Xps Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Export Excel Xps Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

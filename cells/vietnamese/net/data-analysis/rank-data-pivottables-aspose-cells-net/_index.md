@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xếp hạng dữ liệu trong .NET PivotTables bằng Aspose.Cells
 
 ## Giới thiệu
@@ -194,11 +187,3 @@ Có, Aspose.Cells có thể được tích hợp vào các ứng dụng web đư
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Triển khai các biện pháp này để tận dụng tối đa Aspose.Cells trong các ứng dụng .NET của bạn và nâng cao khả năng quản lý dữ liệu Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

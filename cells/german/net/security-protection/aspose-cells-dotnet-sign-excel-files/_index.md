@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So signieren und validieren Sie Excel-Dateien mit Aspose.Cells f체r .NET: Ein umfassender Leitfaden
 
 ## Einf체hrung
@@ -156,12 +149,3 @@ A5: Obwohl Aspose.Cells das Entfernen digitaler Signaturen nicht direkt unterst�
 - **Kostenlose Testversion**: [Testen Sie Aspose.Cells kostenlos](https://releases.aspose.com/cells/net/)
 - **Tempor채re Lizenz**: [Holen Sie sich eine tempor채re Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterst체tzung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

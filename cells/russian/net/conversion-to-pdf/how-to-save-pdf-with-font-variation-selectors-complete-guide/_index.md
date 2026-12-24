@@ -43,10 +43,6 @@ title: Как сохранить PDF с селекторами вариаций 
 url: /ru/net/conversion-to-pdf/how-to-save-pdf-with-font-variation-selectors-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # как сохранить pdf с селекторами вариаций шрифтов – полное руководство
 
 Задумывались ли вы когда‑нибудь **как сохранить pdf**, сохраняя каждую мелкую типографскую деталь? В этом руководстве мы пройдёмся по точным шагам, как **сохранить pdf** с помощью Aspose.Words, включив *font variation selectors*, чтобы экспортированный документ в pdf выглядел пиксельно‑идеально.  
@@ -229,8 +225,3 @@ foreach (var file in files)
 - [Как сохранить отдельные страницы Excel‑файла в PDF с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Сохранить книгу Excel в PDF с пользовательскими шрифтами, используя Aspose.Cells для .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Создать и сохранить книгу Excel в PDF в ASP.NET с использованием Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Kualitas Cetak Excel
 
 ## Bevezetés
@@ -117,11 +111,3 @@ Ya, kualitas cetak yang lebih tinggi biasanya menghasilkan ukuran berkas yang le
 
 ### Hol találok további forrásokat az Aspose.Cells-szel kapcsolatban?  
 Anda dapat menjelajahi dokumentasinya [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

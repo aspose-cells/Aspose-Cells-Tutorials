@@ -47,10 +47,6 @@ title: إضافة تعليق إلى إكسل باستخدام جافا – دل�
 url: /ar/java/comments-annotations/add-comment-to-excel-using-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تعليق إلى Excel باستخدام Java – دليل خطوة‑بخطوة كامل
 
 هل احتجت يومًا إلى **إضافة تعليق إلى Excel** من تطبيق Java لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك—المطورون يسألون باستمرار، “كيف يمكنني إدراج تعليق برمجيًا دون فتح الملف يدويًا؟” الخبر السار هو أنه باستخدام Aspose.Cells يمكنك القيام بذلك في بضع أسطر فقط.
@@ -224,8 +220,3 @@ public class AddCommentExample {
 - [إضافة صورة إلى تعليق Excel باستخدام Aspose.Cells for Java: دليل كامل](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [إضافة صورة إلى تعليق Excel Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [إضافة صورة إلى تعليق Excel Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

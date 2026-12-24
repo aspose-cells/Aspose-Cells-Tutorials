@@ -37,10 +37,6 @@ title: Definir separador de célula personalizado – Exportar tabela do Excel p
 url: /pt/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir Separador de Célula Personalizado – Exportar Tabela do Excel para TXT
 
 Definir separador de célula personalizado é o ingrediente secreto que você precisa quando deseja um despejo de texto organizado a partir de uma planilha Excel. Já se perguntou como **export excel table to txt** sem acabar com uma bagunça de vírgulas e quebras de linha? Neste tutorial vamos percorrer todo o processo usando Aspose.Cells for Java, desde o carregamento de uma pasta de trabalho até **save worksheet as txt file** com um delimitador que você escolher.
@@ -175,8 +171,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel Text Custom Separator Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel Text Custom Separator Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: How to export Excel to PowerPoint with Aspose.Cells – step‑by‑step 
 url: /java/excel-import-export/how-to-export-excel-to-powerpoint-with-aspose-cells-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to export Excel to PowerPoint with Aspose.Cells – step‑by‑step guide
 
 If you need to **how to export Excel** into a PowerPoint presentation, this tutorial shows a complete, ready‑to‑run solution. By the end of the first two sentences you’ll know exactly which API calls turn an `.xlsx` file into an editable `.pptx`. The approach works for any workbook that contains charts, pictures, or other shapes, and it requires only a few lines of Java code.
@@ -284,17 +280,10 @@ You now know **how to export Excel** into a PowerPoint deck, **convert Excel to 
 
 This tutorial demonstrated **how to export Excel** to PowerPoint using Aspose.Cells, covering every step from loading the workbook to saving an editable `.pptx`. You can now **convert Excel to PPTX**, **create PowerPoint from Excel**, and **save Excel as PowerPoint** in your Java applications with confidence. Experiment with the optional settings to tailor the output to your exact presentation requirements. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Export Excel to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [How to Export Excel to PowerPoint with C# – Complete Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

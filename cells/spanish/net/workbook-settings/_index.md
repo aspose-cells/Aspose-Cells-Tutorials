@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración del libro de trabajo
 
 ## Introducción
@@ -55,11 +49,3 @@ Aprenda a habilitar el análisis de eras japonesas en C# usando Aspose.Cells par
 
 ### [Crear libro de trabajo japonés en C# – Guía completa paso a paso](./create-japanese-workbook-in-c-complete-step-by-step-guide/)
 Aprenda a crear libros de trabajo en japonés con Aspose.Cells para .NET usando C# paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

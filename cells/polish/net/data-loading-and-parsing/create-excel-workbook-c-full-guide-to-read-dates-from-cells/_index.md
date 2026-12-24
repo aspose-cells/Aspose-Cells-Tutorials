@@ -49,10 +49,6 @@ title: Tworzenie skoroszytu Excel w C# – Pełny przewodnik po odczytywaniu dat
 url: /pl/net/data-loading-and-parsing/create-excel-workbook-c-full-guide-to-read-dates-from-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel C# – Pełny przewodnik odczytywania dat z komórek
 
 Kiedykolwiek potrzebowałeś **utworzyć skoroszyt Excel C#**, ale nie wiedziałeś, jak wyciągnąć datę z komórki? Nie jesteś sam. Niezależnie od tego, czy importujesz dane legacy, budujesz narzędzie raportujące, czy po prostu automatyzujesz arkusz kalkulacyjny, prawidłowe obchodzenie się z datami może być prawdziwą udręką — zwłaszcza gdy źródło używa kalendarza nie‑gregoriańskiego.
@@ -276,8 +272,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Master Excel Manipulation with Aspose.Cells for Java: Workbook Operations and Cell Styling Tutorial](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Excel Operations Aspose Cells Java Workbook Cell Iteration](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Excel Operations Aspose Cells Java Workbook Loading Cell Counting](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

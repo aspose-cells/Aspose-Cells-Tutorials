@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java で Aspose.Cells を使用してカスタム小数点書式を設定する
 Aspose.Cells を使えば、Java アプリケーションで Excel スタイルの数値書式設定の威力を発揮できます。この包括的なガイドでは、カスタム小数点数 (DBNum) 書式設定を実装し、正確でプロフェッショナルなデータプレゼンテーションを実現する方法を解説します。
 
@@ -179,11 +172,3 @@ Aspose.Cellsを使用してJavaでカスタム小数点フォーマットを実�
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 今すぐ Aspose.Cells を使い始め、Java で Excel データを処理する方法を強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

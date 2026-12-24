@@ -55,10 +55,6 @@ title: Hur man infogar en Excel‑kommentar med Aspose.Cells smarta markörer
 url: /sv/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man infogar Excel‑kommentar med Aspose.Cells smart markers
 
 Om du behöver **infoga Excel‑kommentar** programatiskt, ger Aspose.Cells smart markers ett rent, data‑drivet sätt att göra det. I den här handledningen kommer du att se exakt **hur man lägger till en kommentar** i ett kalkylblad genom att placera en smart‑marker‑platshållare, bygga en modell och bearbeta markörerna. Det kompletta, körbara exemplet fungerar med .NET 6+ och det senaste Aspose.Cells for .NET‑biblioteket.
@@ -247,8 +243,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Lägg till kommentarcells i Excel med Aspose.Cells Smart Marker](/cells/english/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
 - [Lägg till kommentar till Excel‑cell med Aspose.Cells C#](/cells/english/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
 - [Hur man infogar kommentar i Excel med Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

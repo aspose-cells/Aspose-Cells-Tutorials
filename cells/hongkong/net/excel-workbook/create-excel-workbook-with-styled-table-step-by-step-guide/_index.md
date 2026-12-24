@@ -21,10 +21,6 @@ title: 建立帶樣式表格的 Excel 活頁簿 – 步驟教學
 url: /zh-hant/net/excel-workbook/create-excel-workbook-with-styled-table-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 工作簿 – 完整程式教學
 
 有沒有曾經需要 **create excel workbook**，而且直接從程式碼產生的檔案就已經很精緻？也許你正從資料庫抓取資料，想讓日期自動以正確格式顯示，而不必之後再在 Excel 裡手動調整。這是常見的痛點——尤其是當輸出直接寄到客戶的信箱，對方期望檔案一打開就能直接使用。
@@ -264,8 +260,3 @@ workbook.CalculateFormula();
 現在你已擁有一套完整、端到端的流程，能 **create excel workbook**、**import datatable to excel**、**set column style**、**export data to excel**，以及 **format excel cells date**——全部只需不到十行 C# 程式碼。此方法快速、可靠，且將格式化工作全部寫在程式碼中，讓最終的試算表在使用者打開的瞬間即已準備好供商業使用。
 
 準備好接受下一個挑戰了嗎？試著加入條件格式、插入圖表，或是轉換
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट की प्रिंट गुणवत्ता लागू करें
 
 ## परिचय
@@ -78,12 +72,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जिसे Microso
 हाँ! प्रश्नों और सहायता के लिए, आप यहाँ जा सकते हैं [Aspose.Cells फ़ोरम](https://forum.aspose.com/c/cells/9).
 ### मैं अस्थायी लाइसेंस कैसे प्राप्त कर सकता हूँ?
 आप अस्थायी लाइसेंस के लिए आवेदन कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

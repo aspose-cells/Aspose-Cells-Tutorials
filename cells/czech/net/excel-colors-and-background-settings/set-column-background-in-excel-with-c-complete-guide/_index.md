@@ -54,10 +54,6 @@ title: Nastavení pozadí sloupce v Excelu pomocí C# – Kompletní průvodce
 url: /cs/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení pozadí sloupce v Excelu pomocí C# – Kompletní průvodce
 
 Už jste někdy potřebovali **set column background** v listu Excelu z C#, ale nebyli jste si jisti, kde začít? Nejste v tom sami — mnoho vývojářů narazí na tento problém, když poprvé zkusí programově stylovat tabulky. Dobrá zpráva? Pouhých několik řádků kódu vám umožní **style specific column**, změnit **background color excel column** a dokonce **import datatable excel** v jedné plynulé operaci.
@@ -272,8 +268,3 @@ Neváhejte upravit barvy, rozšířit pole stylů nebo připojit vlastní zdroj 
 - [How to Set Excel Column Width in Pixels Using Aspose.Cells .NET | Guide for Developers](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
 - [How to Set Column Width in Excel Using Aspose.Cells for .NET - A Complete Guide](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
 - [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

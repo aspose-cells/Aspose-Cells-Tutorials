@@ -22,10 +22,6 @@ title: 使用 C# 从 JSON 生成 Excel – 步骤指南
 url: /zh/net/excel-data-import-export/generate-excel-from-json-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中从 JSON 生成 Excel – 步骤指南
 
 是否曾经需要 **从 JSON 生成 Excel**，却不确定哪个库能够胜任？你并不是唯一的遇到这种情况的人。在许多企业应用中，我们会收到 JSON 负载，然后必须将这些数据写入格式良好的电子表格——比如销售报告、库存导出或审计日志。好消息是：借助 Aspose.Cells 的 SmartMarker 引擎，你只需几行代码就能把 JSON 字符串转换为完整的 Excel 文件。
@@ -262,8 +258,3 @@ return File(ms, "application/vnd.openxmlformats-officedocument.spreadsheetml.she
 现在，你已经掌握了在 C# 中 **从 JSON 生成 Excel** 的完整端到端方案。通过配置 `SmartMarkerOptions`，我们演示了如何 **允许重复工作表名称**、控制 **明细工作表** 的命名，并最终 **以 C# 方式保存工作簿**。该方法完全自包含——无需外部服务，仅依赖一个 NuGet 包。
 
 下一步？尝试将 JSON 源换成真实的 API 调用，进一步扩展你的业务场景。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

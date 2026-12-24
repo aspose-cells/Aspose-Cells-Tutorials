@@ -50,10 +50,6 @@ title: كيفية تعبئة قالب Excel بالبيانات باستخدام 
 url: /ar/java/templates-reporting/how-to-populate-excel-template-with-data-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعبئة قالب Excel بالبيانات باستخدام Aspose.Cells
 
 إذا كنت بحاجة إلى **populate Excel template with data**, يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. سترى أيضًا كيفية **generate Excel report from template** بمجرد حل العلامات، حتى تتمكن من تسليم دفتر عمل نهائي للمستخدمين أو الأنظمة المت downstream.
@@ -262,8 +258,3 @@ for (int i = 0; i < customerGroups.size(); i++) {
 - [ربط البيانات بالقالب في Excel: تعبئة القوالب باستخدام C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
 - [تصدير البيانات إلى Excel: تعبئة قالب من مصفوفة في C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [تكرار البيانات في Excel – تعبئة القالب باستخدام SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

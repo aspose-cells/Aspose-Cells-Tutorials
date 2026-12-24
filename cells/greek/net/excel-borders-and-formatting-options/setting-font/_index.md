@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση γραμματοσειράς μέσω προγραμματισμού στο Excel
 
 ## Εισαγωγή
@@ -114,11 +108,3 @@ workbook.Save(dataDir + "output.xlsx");
 Ναι! Μπορείτε να ορίσετε τη μορφοποίηση για μια ολόκληρη γραμμή ή στήλη με βάση την τιμή ενός συγκεκριμένου κελιού χρησιμοποιώντας μορφοποίηση υπό όρους.
 ### Πού μπορώ να βρω περισσότερες πληροφορίες για το Aspose.Cells;  
 Μπορείτε να βρείτε εκτενή τεκμηρίωση και πόρους στο [Σελίδα τεκμηρίωσης Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: 从模板创建 Excel – .NET 开发者逐步指南
 url: /zh/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从模板创建 Excel – 完整 .NET 教程
 
 是否曾经需要 **create Excel from template**，但在处理 JSON 数据和工作表名称时感到束手无策？你并不是唯一遇到这种情况的人。在许多报表项目中，模板负责布局，而 JSON 负载提供实际数值，让它们相互配合往往是一大难题。  
@@ -268,8 +264,3 @@ namespace ExcelTemplateDemo
 我们已经覆盖了 **create Excel from template**、**map JSON to Excel**、**populate Excel from JSON**、使用 **dynamic worksheet naming excel**，以及最终的 **generate Excel using JSON** 所需的全部内容。代码完整，解释阐明了每行代码的 *why*，现在你拥有了构建更大报表管道的坚实基础。
 
 有想实现的特殊需求吗？在下方留下评论，让我们一起排查。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การส่งออก Excel เป็น HTML โดยไม่ใช้สคริปต์เฟรมโดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -160,12 +153,3 @@ Console.WriteLine("HtmlExportFrameScripts executed successfully.");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ด้วยทรัพยากรเหล่านี้ คุณจะพร้อมรับมือกับความท้าทายต่างๆ และใช้ประโยชน์จาก Aspose.Cells สำหรับ .NET อย่างเต็มที่ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

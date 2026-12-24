@@ -47,10 +47,6 @@ title: วิธีใช้ SmartMarkerProcessor สำหรับการต
 url: /th/java/worksheet-management/how-to-use-smartmarkerprocessor-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ SmartMarkerProcessor สำหรับการตั้งชื่อแผ่นงานแบบไดนามิก
 
 เคยสงสัย **วิธีใช้ SmartMarkerProcessor** เมื่อคุณต้องสร้างแผ่นรายละเอียดหลายแผ่นจากเทมเพลตหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักเจอปัญหาในการจัดการชื่อแผ่นงานให้เป็นระเบียบขณะที่ข้อมูลสร้างแถวหลายสิบแถว ข่าวดีคือ ด้วยเพียงไม่กี่บรรทัดของ Java คุณสามารถให้ SmartMarkerProcessor ทำงานหนักและตั้งชื่อแผ่นงานที่สร้างขึ้นโดยอัตโนมัติอย่างมีความหมาย
@@ -230,8 +226,3 @@ processor.setDetailSheetNewName("Report_{0}_{1}");
 - [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
 - [How to Use Aspose to Manage Excel Hyperlinks in Java](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

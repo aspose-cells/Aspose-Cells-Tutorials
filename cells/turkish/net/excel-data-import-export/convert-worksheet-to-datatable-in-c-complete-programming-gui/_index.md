@@ -30,10 +30,6 @@ title: C#'de Çalışma Sayfasını DataTable'a Dönüştür – Tam Programlama
 url: /tr/net/excel-data-import-export/convert-worksheet-to-datatable-in-c-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasını DataTable'a Dönüştürme C# – Tam Programlama Rehberi
 
 Hiç **convert worksheet to DataTable** yapmanız gerektiğinde hangi API'yi çağıracağınızı bilemediniz mi? Tek başınıza değilsiniz—birçok geliştirici rapor otomasyonu yaparken ya da Excel verisini bir veritabanına beslerken bu engelle karşılaşıyor. İyi haber? Birkaç satır C# kodu ile bir Excel dosyasını `DataTable` içine okuyabilir ve LINQ sorguları, toplu eklemeler ya da sonraki adımları çalıştırmaya hazır hâle gelebilirsiniz.
@@ -232,8 +228,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells for .NET ile DataTable'ı Excel'e Aktarma (Adım Adım Kılavuz)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Excel Verilerini DataTable'a Dışa Aktarma: Tam Kılavuz](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Excel'den DataTable'a HTML Dizesi Dışa Aktarma: Adım Adım Kılavuz](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

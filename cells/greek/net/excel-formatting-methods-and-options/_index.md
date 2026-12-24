@@ -7,12 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μέθοδοι και επιλογές μορφοποίησης Excel
 
 ## Εισαγωγή 
@@ -26,11 +20,3 @@
 ## Εκπαιδευτικά σεμινάρια για μεθόδους και επιλογές μορφοποίησης Excel
 ### [Χρήση της μεθόδου αντιγραφής μέσω προγραμματισμού στο Excel](./using-copy-method/)
 Μάθετε πώς να χρησιμοποιείτε τη μέθοδο αντιγραφής στο Aspose.Cells για .NET για να χειρίζεστε αρχεία Excel αποτελεσματικά. Περιλαμβάνεται οδηγός βήμα προς βήμα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

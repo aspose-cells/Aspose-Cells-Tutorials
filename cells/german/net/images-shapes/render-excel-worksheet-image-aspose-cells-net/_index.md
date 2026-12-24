@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertieren Sie ein Excel-Arbeitsblatt mit Aspose.Cells für .NET in ein Bild
 
 Excel ist ein leistungsstarkes Tool, doch manchmal benötigen Sie Ihre Arbeitsblätter als Bild für Präsentationen oder Berichte. In dieser umfassenden Anleitung zeigen wir Ihnen, wie Sie mit Aspose.Cells für .NET ein Excel-Arbeitsblatt in ein Bild konvertieren. Am Ende dieses Tutorials wissen Sie, wie Sie mit Aspose.Cells Ihre Datenvisualisierung verbessern können.
@@ -167,11 +160,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Cells für .NET ein Exc
 - **Kostenlose Testversion**: [Testen Sie die kostenlose Version](https://releases.aspose.com/cells/net/)
 
 Wir hoffen, dass dieses Tutorial Ihnen hilft, Aspose.Cells für .NET effektiv zu nutzen und Ihre Excel-Datenverarbeitungsfunktionen zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: 在 C# 中将 XLSX 转换为 CSV – 完整的逐步指南
 url: /zh/net/converting-excel-files-to-other-formats/convert-xlsx-to-csv-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 XLSX 转换为 CSV（C#） – 完整分步指南
 
 有没有想过如何 **在 C# 中将 XLSX 转换为 CSV**，而不需要花费数小时去摆弄 COM 互操作？你并不孤单。许多开发者在需要将 Excel 工作簿导出为纯文本 CSV 以供下游处理时会遇到瓶颈，而常规的 Office 自动化方式显得笨重。
@@ -209,8 +205,3 @@ largeWb.Save(@"C:\Big\huge.csv", SaveFormat.Csv);
 - [加载 保存 Excel CSV Aspose Cells .NET（印地语）](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [加载 保存 Excel CSV Aspose Cells .NET（西班牙语）](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [加载 保存 Excel CSV Aspose Cells .NET（德语）](/cells/german/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

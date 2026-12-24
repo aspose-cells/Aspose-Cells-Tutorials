@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o gerenciamento de tabelas dinâmicas do Excel com Aspose.Cells Java
 
 ## Introdução
@@ -210,11 +203,3 @@ Seguindo este guia, você agora tem as ferramentas necessárias para gerenciar t
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Comece a explorar os recursos do Aspose.Cells para Java hoje mesmo e eleve seus processos de gerenciamento de dados!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

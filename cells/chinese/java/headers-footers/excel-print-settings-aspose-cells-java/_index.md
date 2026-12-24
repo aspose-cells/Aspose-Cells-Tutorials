@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 掌握 Excel 打印设置
 
 ## 介绍
@@ -183,11 +176,3 @@ workbook.save(outDir + "HandlingPrintErrors_andPageOrder_out.xls");
    - 检查您的打印设置配置，例如页面大小、方向和边距，以确保它们符合您的期望。
 4. **Aspose.Cells 适合大规模 Excel 处理吗？**
    - 当然！它旨在高效处理大型数据集。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

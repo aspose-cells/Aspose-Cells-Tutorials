@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 목록 개체 만들기
 
 효과적인 데이터 분석, 보고 및 자동화 작업을 위해서는 동적이고 인터랙티브한 Excel 워크시트를 만드는 것이 필수적입니다. Aspose.Cells for .NET을 사용하면 합계 및 필터가 있는 표와 같은 목록 객체를 Excel 파일에 효율적으로 프로그래밍 방식으로 추가할 수 있습니다. 이 단계별 가이드에서는 Aspose.Cells를 사용하여 Excel에서 목록 객체를 만들고 조작하는 방법을 보여줍니다.
@@ -167,12 +160,3 @@ workbook.Save(dataDir + "output.xls");
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/cells/net/)
 
 Aspose.Cells에 대한 이해와 역량을 더욱 향상시켜 줄 다음 자료들을 살펴보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

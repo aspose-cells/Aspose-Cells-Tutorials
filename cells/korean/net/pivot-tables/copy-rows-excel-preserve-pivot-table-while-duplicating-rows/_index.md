@@ -22,10 +22,6 @@ title: Excel에서 행 복사 – 행 복제 시 피벗 테이블 유지
 url: /ko/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # copy rows excel – 행 복제 시 피벗 테이블 유지
 
 피벗 테이블을 그대로 유지하면서 **copy rows excel**이 필요했던 적이 있나요? 이 튜토리얼에서는 Aspose.Cells for .NET을 사용하여 **how to copy rows**를 보여주고, **preserve pivot table** 동작을 유지하며, 심지어 **duplicate rows with pivot**를 시트 간에 복제하는 완전하고 실행 가능한 솔루션을 단계별로 안내합니다.
@@ -198,8 +194,3 @@ A: `CopyRows`만으로는 직접 할 수 없습니다. 각 범위를 반복해�
 <img src="copy-rows-excel.png" alt="copy rows excel diagram" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

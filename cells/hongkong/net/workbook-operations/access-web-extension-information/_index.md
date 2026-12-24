@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 存取 Excel Web 擴充訊息
 
 ## 介紹
@@ -102,11 +96,3 @@ Aspose.Cells 是一個 .NET 函式庫，它不需要 Microsoft Excel 就可以�
 您可以探索 [文件](https://reference.aspose.com/cells/net/) 以獲取詳細的指南和資源。
 ### Aspose.Cells 有免費試用版嗎？
 是的！您可以免費試用 [這裡](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

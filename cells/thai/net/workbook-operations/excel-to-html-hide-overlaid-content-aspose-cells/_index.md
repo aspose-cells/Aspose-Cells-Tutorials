@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีแปลงไฟล์ Excel เป็น HTML โดยใช้ Aspose.Cells สำหรับ .NET: การซ่อนเนื้อหาที่ซ้อนทับ
 
 ในโลกปัจจุบันที่ข้อมูลเป็นปัจจัยสำคัญในการแปลงไฟล์ Excel ที่ซับซ้อนให้เป็นรูปแบบที่เป็นมิตรกับเว็บ เช่น HTML บทช่วยสอนนี้เน้นที่การใช้ Aspose.Cells สำหรับ .NET เพื่อโหลดไฟล์ Excel และบันทึกเป็น HTML ขณะจัดการเนื้อหาที่ซ้อนทับโดยซ่อนองค์ประกอบเฉพาะ คุณจะได้เรียนรู้วิธีการกำหนดค่า `HtmlSaveOptions` เพื่อให้บรรลุฟังก์ชันนี้ คุณต้องแน่ใจว่าไฟล์ที่แปลงแล้วนั้นทั้งดูสวยงามและใช้งานได้จริง
@@ -140,11 +133,3 @@ A: ใช่ คุณสามารถดาวน์โหลดรุ่น�
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose Cells ฟรี](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

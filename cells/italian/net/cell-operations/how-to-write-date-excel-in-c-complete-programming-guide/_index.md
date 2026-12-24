@@ -31,10 +31,6 @@ title: Come scrivere la data in Excel con C# – Guida completa alla programmazi
 url: /it/net/cell-operations/how-to-write-date-excel-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come scrivere date Excel in C# – Guida completa di programmazione
 
 Ti sei mai chiesto **come scrivere date Excel** nelle celle da C# senza impazzire con i formati di stringa? Non sei l'unico. Molti sviluppatori si trovano in difficoltà quando il calendario dell'Imperatore giapponese o altre date specifiche di locale si insinuano nei loro fogli di calcolo. La buona notizia? Con poche righe di codice puoi **impostare il valore della cella data** correttamente, e l'intero workbook può essere creato, caricato e salvato tutto all'interno del tuo progetto .NET.
@@ -272,8 +268,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come caricare una cartella di lavoro Excel e impostare le dimensioni della stampante usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Come creare e salvare una cartella di lavoro Excel come ODS usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Master Workbook Operations in Aspose.Cells .NET: Caricare file Excel e tracciare i precedenti delle celle in modo efficace](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

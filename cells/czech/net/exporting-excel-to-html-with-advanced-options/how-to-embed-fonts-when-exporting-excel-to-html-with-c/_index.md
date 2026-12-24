@@ -39,10 +39,6 @@ title: Jak vložit písma při exportu Excelu do HTML pomocí C#
 url: /cs/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit písma při exportu Excelu do HTML pomocí C#
 
 Pokud potřebujete **jak vložit písma** do HTML souboru vygenerovaného z Excel sešitu, tento tutoriál ukazuje přesné kroky. Exportování Excelu do HTML často odstraňuje vlastní písma, což narušuje vizuální věrnost původní tabulky. Správným nastavením možností můžete zachovat každé písmo přímo v HTML výstupu.
@@ -226,8 +222,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak exportovat Excel do HTML – Kompletní programovací průvodce](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
 - [Jak exportovat Excel do HTML – Průvodce krok za krokem](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [Jak vložit písma při konverzi Excelu do PDF – Kompletní průvodce](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

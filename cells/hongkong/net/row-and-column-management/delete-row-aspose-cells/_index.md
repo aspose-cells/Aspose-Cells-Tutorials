@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells .NET 中刪除一行
 
 ## 介紹
@@ -87,12 +81,3 @@ fstream.Close();
 絕對地。您可以使用條件語句根據特定儲存格中的資料或值來識別和刪除行。
 ### 如何免費獲得 Aspose.Cells？  
 您可以免費試用 Aspose.Cells [臨時執照](https://purchase.aspose.com/temporary-license/) 或下載 [免費試用版](https://releases。aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

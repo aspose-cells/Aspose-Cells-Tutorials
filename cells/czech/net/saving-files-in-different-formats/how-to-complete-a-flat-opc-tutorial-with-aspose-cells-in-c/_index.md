@@ -52,10 +52,6 @@ title: Jak dokončit tutoriál flat OPC s Aspose.Cells v C#
 url: /cs/net/saving-files-in-different-formats/how-to-complete-a-flat-opc-tutorial-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flat OPC tutoriál – uložení sešitu Excel jako Flat OPC pomocí Aspose.Cells
 
 Pokud hledáte **flat OPC tutoriál**, tento průvodce vám přesně ukáže, jak **načíst sešit Excel** a exportovat jej do formátu Flat OPC pomocí Aspose.Cells pro C#. Ať už potřebujete lehkou, XML‑založenou reprezentaci souboru XLSX pro správu verzí nebo vlastní zpracování, níže uvedené kroky poskytují kompletní, spustitelné řešení.
@@ -242,8 +238,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Load Excel Files Without VBA Macros Using Aspose.Cells for .NET | Workbook Operations Guide](/cells/english/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

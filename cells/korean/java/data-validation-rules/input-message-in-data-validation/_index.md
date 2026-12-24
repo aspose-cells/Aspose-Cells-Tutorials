@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 데이터 검증의 입력 메시지
-
 
 ## 데이터 검증 소개
 
@@ -151,11 +144,3 @@ Java용 Aspose.Cells는 사용자 정의 수식 및 계단식 유효성 검사�
 ### Aspose.Cells for Java에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 
 Aspose.Cells for Java 및 해당 기능에 대한 자세한 내용은 다음 문서를 참조하세요. [여기](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

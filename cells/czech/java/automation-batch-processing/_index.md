@@ -8,12 +8,6 @@ url: /cs/java/automation-batch-processing/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu Java – Zpracování s Aspose.Cells
 
 V této sbírce se naučíte, jak **create Excel workbook Java** aplikace s Aspose.Cells pro Java, což vám umožní **generate Excel report Java** a automatizovat hromadné zpracování ve velkém měřítku. Tyto praktické průvodce vás provádějí reálnými scénáři—hromadné zpracování desítek tabulek, propojení automatizace pracovních toků a plánování opakujících se operací v Excelu—abyste mohli vytvořit robustní, nízkoúdržbová řešení.
@@ -141,11 +135,3 @@ A: Ano—použijte `PdfSaveOptions options = new PdfSaveOptions(); workbook.save
 **Poslední aktualizace:** 2026-03-01  
 **Testováno s:** Aspose.Cells for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

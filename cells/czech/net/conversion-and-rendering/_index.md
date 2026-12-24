@@ -7,10 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konverze a vykreslování
 
 ## Zavedení
@@ -55,13 +51,6 @@ Naučte se, jak vložit písma do HTML při převodu Excelu pomocí Aspose.Cells
 ### [Jak převést Excel do SVG pomocí Aspose.Cells – krok za krokem](./how-to-convert-excel-to-svg-with-aspose-cells-step-by-step-g/)
 Naučte se převést soubory Excel do SVG pomocí Aspose.Cells krok za krokem.
 
-
-
-
-
-
-
-
 ### [Excel list do PNG – Export kontingenční tabulky jako PNG v C#](./excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
 Naučte se exportovat kontingenční tabulku z Excelu do formátu PNG pomocí Aspose.Cells v C#.
 
@@ -87,10 +76,3 @@ Naučte se převést JSON do Excel v C# pomocí jedné buňky s čárkou odděle
 Naučte se pomocí Aspose.Cells v C# převést soubor Markdown na sešit Excel v podrobném krok‑za‑krokem návodu.
 ### [Jak převést markdown do Excelu a použít funkci expand](./how-to-convert-markdown-to-excel-and-use-the-expand-function/)
 Naučte se převést soubory Markdown do Excelu a využít funkci expand pomocí Aspose.Cells v .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

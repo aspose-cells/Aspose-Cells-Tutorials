@@ -70,10 +70,6 @@ title: Cara Menggunakan AutoFilter dalam Otomatisasi Excel C# – Panduan Langka
 url: /id/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan AutoFilter dalam Otomasi Excel C# – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara menggunakan AutoFilter** ketika Anda menghasilkan file Excel dari kode C#? Anda tidak sendirian—banyak pengembang mengalami masalah ini ketika mereka perlu menyembunyikan baris yang tidak cocok dengan kriteria tertentu.  
@@ -295,8 +291,3 @@ Siap untuk tantangan berikutnya? Coba:
 - [Cara Menerapkan AutoFilter di Excel menggunakan Aspose.Cells untuk .NET (Panduan Analisis Data)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Cara Menggunakan Autofilter Not Contains di Aspose.Cells .NET untuk Analisis Data Excel](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
 - [Cara Menerapkan Excel Autofilter 'EndsWith' Menggunakan Aspose.Cells untuk .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

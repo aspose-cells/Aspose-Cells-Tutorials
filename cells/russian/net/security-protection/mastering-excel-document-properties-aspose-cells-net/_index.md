@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение свойств документа Excel с помощью Aspose.Cells для .NET
 
 В современном мире, основанном на данных, управление свойствами документа в Excel может значительно улучшить организацию и доступность. Этот урок научит вас добавлять и извлекать пользовательские свойства документа с помощью **Aspose.Cells для .NET**— мощная библиотека, разработанная для улучшения ваших возможностей управления файлами Excel.
@@ -176,11 +169,3 @@ A5: Хотя это руководство посвящено пользоват
 - **Поддерживать**: Присоединяйтесь к [Форум Aspose](https://forum.aspose.com/c/cells/9) за поддержку и руководство сообщества.
 
 Освоив эти возможности, вы будете хорошо подготовлены к решению сложных задач управления файлами Excel с помощью Aspose.Cells с .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

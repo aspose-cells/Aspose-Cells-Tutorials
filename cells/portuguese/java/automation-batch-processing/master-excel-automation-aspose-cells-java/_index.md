@@ -70,12 +70,6 @@ url: /pt/java/automation-batch-processing/master-excel-automation-aspose-cells-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel Java – Arquivos Grandes com Aspose.Cells
 
 Neste tutorial você aprenderá como **criar excel workbook java** enquanto manipula planilhas massivas de forma eficiente. Gerenciar arquivos Excel programaticamente pode ser um desafio, especialmente quando você precisa **manusear arquivos Excel grandes**. Com a ferramenta certa—**Aspose.Cells for Java**—você pode automatizar a criação, modificação e proteção de pastas de trabalho com confiança. Vamos percorrer a criação de uma pasta de trabalho Excel, gerar um arquivo vazio e protegê-lo com senha, tudo mantendo o desempenho em mente para grandes conjuntos de dados.
@@ -249,17 +243,8 @@ A: Explore a documentação oficial do [Aspose.Cells documentation](https://refe
 **Testado com:** Aspose.Cells for Java 25.3  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Manipulando Arquivos Excel Grandes de Forma Eficiente em Java com Aspose.Cells](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
 - [Domine o Gerenciamento de Pastas de Trabalho no Aspose.Cells para Java: Gerencie Versões e Formatos Excel de Forma Eficiente](/cells/java/workbook-operations/aspose-cells-java-workbook-management-guide/)
 - [Automação Excel com Aspose.Cells Java: Gerenciando Propriedades da Pasta de Trabalho e Salvando Arquivos de Forma Eficiente](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

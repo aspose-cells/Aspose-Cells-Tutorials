@@ -34,10 +34,6 @@ title: كيفية تصدير Excel إلى TXT باستخدام Aspose.Cells وا
 url: /ar/java/excel-import-export/how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير Excel إلى TXT باستخدام Aspose.Cells والتحكم في دقة الفاصلة العشرية
 
 إذا كنت بحاجة إلى **تصدير Excel إلى TXT** وضمان أن الناتج يحترم عددًا محددًا من الأماكن العشرية، فإن هذا الدليل يوفر حلاً كاملاً. سترى كيفية تحديد عدد الأماكن العشرية، الحفاظ على الأرقام ذات الدلالة، و**حفظ المصنف كملف TXT** باستخدام مكتبة Aspose.Cells للغة Java.
@@ -183,8 +179,3 @@ public class ExportExcelToTxtDemo {
 - [كيفية إنشاء وتصدير Excel إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [حفظ Excel كنص – دليل C# كامل لتصدير Excel إلى TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [تصدير مصنف Excel كصورة باستخدام Aspose.Cells للغة Java&#58; دليل خطوة بخطوة](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

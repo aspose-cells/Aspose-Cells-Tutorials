@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć skoroszyty programu Excel z przyciskami radiowymi przy użyciu Aspose.Cells .NET
 
 ## Wstęp
@@ -199,11 +192,3 @@ A: Tak, rozważ użycie list rozwijanych lub pól wyboru w zależności od potrz
 Więcej informacji i zasobów znajdziesz pod następującymi linkami:
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net)
 - [Aspose.Cells .NET API Referencyjny](https://apireference.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

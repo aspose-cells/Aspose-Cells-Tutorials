@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel'e OLE Nesneleri Nasıl Eklenir: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -198,11 +191,3 @@ Aspose.Cells'in sunduğu olanakları daha ayrıntılı incelemek için dokümanl
 - [Ücretsiz Deneme Lisansı](https://releases.aspose.com/cells/java/)
 - [Geçici Lisans Bilgileri](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

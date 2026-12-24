@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap elrejtése és megjelenítése az Aspose.Cells használatával
 
 ## Bevezetés
@@ -93,11 +87,3 @@ Természetesen! C# logikát alkalmazhatsz annak meghatározására, hogy egy mun
 Egyszerűen ellenőrizheted a `IsVisible` egy munkalap tulajdonsága. Ha visszaadja `false`, a munkalap rejtett.
 ### Hol kaphatok támogatást az Aspose.Cells-zel kapcsolatos problémákhoz?
 Bármilyen probléma vagy kérdés esetén látogassa meg a [Aspose.Cells támogatói fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

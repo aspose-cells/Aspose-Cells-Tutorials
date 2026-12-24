@@ -24,10 +24,6 @@ title: Hur man exporterar Excel med formatering – bevara talformat
 url: /sv/net/number-and-display-formats-in-excel/how-to-export-excel-with-formatting-preserve-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man exporterar Excel med formatering – bevara talformat
 
 Har du någonsin funderat **hur man exporterar Excel**‑data samtidigt som varje cells utseende behålls exakt som du ser det i arbetsboken? Kanske behöver du skicka en rapport till en kund, fylla ett rutnät‑kontroll eller bara lagra värdena i en databas. Smärtan är oftast att talformatet går förlorat eller att formler blir till rena strängar.  
@@ -247,8 +243,3 @@ Från här kan du:
 Känn dig fri att experimentera med olika format (valuta, procent) och större datamängder. Om du stöter på några konstigheter, gå tillbaka till tabellen **vanliga fallgropar** – den täcker de mest frekventa hindren när du **exporterar Excel med formatering**.
 
 Lycka till med kodandet, och må dina exporterade kalkylblad alltid se lika polerade ut som originalen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -77,12 +77,6 @@ url: /cs/java/charts-graphs/aspose-cells-java-excel-charts-customization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládání Aspose.Cells Java: Vytváření a přizpůsobení grafů v Excelu
 
 ## Úvod
@@ -301,17 +295,8 @@ A: Ano, knihovna je plně kompatibilní s Java 8 až Java 17 a podporuje
 **Testováno s:** Aspose.Cells 24.10 pro Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vytvořte Excel sešit pomocí Aspose.Cells v Javě: Průvodce krok za krokem](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Vytvořte dynamické Excel grafy s Aspose.Cells Java: Kompletní průvodce pro vývojáře](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Vytvořte bublinové grafy v Excelu pomocí Aspose.Cells pro Java: Průvodce krok za krokem](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

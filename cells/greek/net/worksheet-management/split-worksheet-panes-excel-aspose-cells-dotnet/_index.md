@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να διαιρέσετε τα παράθυρα φύλλων εργασίας στο Excel χρησιμοποιώντας το Aspose.Cells .NET
 
 **Βελτιώστε την ανάλυση δεδομένων σας διαχωρίζοντας τα παράθυρα φύλλων εργασίας με το Aspose.Cells για .NET**
@@ -181,11 +174,3 @@ book.Worksheets[0].Split();
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells για .NET και φέρτε επανάσταση στον τρόπο που χειρίζεστε δεδομένα Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

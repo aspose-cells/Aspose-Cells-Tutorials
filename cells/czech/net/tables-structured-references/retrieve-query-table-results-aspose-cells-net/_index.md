@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak načíst výsledky tabulky dotazů pomocí Aspose.Cells pro .NET: Podrobný návod
 
 ## Zavedení
@@ -161,11 +154,3 @@ Jste připraveni implementovat, co jste se naučili? Zkuste si vytvořit malý p
 - **Žádost o dočasnou licenci**Požádejte o dočasnou licenci na adrese [Stránka s dočasnou licencí Aspose](https://purchase.aspose.com/temporary-license/)
 
 Vydejte se na cestu s Aspose.Cells .NET a odemkněte nové možnosti manipulace s daty v Excelu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

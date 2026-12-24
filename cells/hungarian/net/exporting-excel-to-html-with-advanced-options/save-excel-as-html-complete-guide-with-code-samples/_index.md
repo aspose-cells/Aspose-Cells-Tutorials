@@ -57,10 +57,6 @@ title: Az Excel mentése HTML‑ként – Teljes útmutató kódmintákkal
 url: /hu/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-with-code-samples/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel mentése HTML‑ként – Teljes útmutató kódmintákkal
 
 Gondolkodtál már azon, **hogyan lehet az Excelt HTML‑ként menteni** anélkül, hogy elveszítené a formázást? Lehet, hogy már megpróbáltad a másolás‑beillesztést az Exceltől egy weboldalra, és egy összeomló táblázatokkal teli káoszt kaptál. A jó hír? Néhány C# sorral exportálhatod a *.xlsx* munkafüzetet közvetlenül tiszta HTML‑be, megőrizve a rögzített sorokat, a stílusokat és a képleteket.
@@ -270,8 +266,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel exportálása HTML‑re Aspose.Cells for .NET‑tel: Teljes útmutató](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Excel exportálása HTML‑re rácsvonalakkal Aspose.Cells for .NET‑tel](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Hasonló szegélystílusok exportálása Excelből HTML‑re Aspose.Cells for .NET‑tel](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

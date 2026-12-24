@@ -58,10 +58,6 @@ title: เปิดพอร์ตคอนเทนเนอร์ใน Docker
 url: /th/python/import-and-export/expose-container-port-in-docker-full-dockerfile-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปิดพอร์ตคอนเทนเนอร์ใน Docker – คู่มือ Dockerfile ฉบับเต็ม
 
 เคยสงสัยไหมว่าอย่างไรจึงจะ **expose container port** เมื่อคุณกำลังทำคอนเทนเนอร์ไอพีเอพี Python? คุณไม่ได้เป็นคนเดียว นักพัฒนาส่วนใหญ่เจอปัญหาเดียวกัน: แอปทำงานในเครื่องท้องถิ่น แต่เมื่ออยู่ใน Docker แล้วโลกภายนอกไม่สามารถเข้าถึงได้ ในบทแนะนำนี้เราจะพาเดินผ่าน Dockerfile ฉบับเต็มที่ไม่เพียงแต่ **expose container port** แต่ยังรวมถึง **set working directory docker**, **dockerfile copy app**, และ **copy source into container**—ทุกอย่างที่คุณต้องการเพื่อ **dockerize python api** อย่างง่ายดาย
@@ -292,8 +288,3 @@ docker run -d -p 5000:5000 -e SECRET_KEY=supersecret my-python-api
 - [คัดลอกแผ่นงานภายในเวิร์กบุ๊กโดยใช้ Aspose.Cells สำหรับ .NET - คู่มือขั้นตอน](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [คัดลอกข้อมูลใน Excel โดยใช้ Aspose.Cells สำหรับ .NET: คู่มือขั้นตอน](/cells/english/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [วิธีนำเข้า DataTable ไปยัง Excel โดยใช้ Aspose.Cells สำหรับ .NET (คู่มือขั้นตอน)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

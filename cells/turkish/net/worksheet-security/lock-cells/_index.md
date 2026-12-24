@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Çalışma Sayfasındaki Hücreleri Kilitleme
 
 ## giriiş
@@ -31,7 +25,6 @@ Install-Package Aspose.Cells
 2. Geliştirme Ortamı: Bu eğitim, .NET geliştirme ortamı (Visual Studio gibi) kullandığınızı varsayar. C# kodunu çalıştırmaya hazır ve kurulu olduğundan emin olun.
 
 3. Lisans Kurulumu (İsteğe bağlı): Aspose.Cells ücretsiz deneme sürümüyle kullanılabilmesine rağmen, tam işlevsellik için bir lisansa ihtiyacınız olacak. [burada geçici lisans](https://purchase.aspose.com/temporary-license/) Eğer tüm özellik setini test etmek istiyorsanız.
-
 
 ## Paketleri İçe Aktar
 
@@ -116,11 +109,9 @@ Bu kod:
 - Çalışma kitabını, kilitli hücrelerle birlikte, adlı yeni bir dosyaya kaydeder `output.xlsx` belirtilen dizinde.
 - Orijinal dosyanın üzerine yazmak istiyorsanız, bunun yerine orijinal dosya adını kullanabilirsiniz.
 
-
 ## Çözüm
 
 Ve işte bu kadar! Aspose.Cells for .NET kullanarak bir çalışma sayfasındaki belirli hücreleri başarıyla kilitlediniz. Bu adımları izleyerek, Excel dosyalarınızdaki önemli verileri koruyabilir ve yalnızca seçtiğiniz hücrelerin düzenlenebilir olmasını sağlayabilirsiniz. Aspose.Cells, bu işlevselliği minimum kodla eklemeyi kolaylaştırır ve belgelerinizi daha güvenli ve profesyonel hale getirir.
-
 
 ## SSS
 
@@ -138,12 +129,3 @@ Ayarlayabilirsiniz `IsLocked` ile `false` Hücrenin stilini seçerek kilidini a�
 
 ### Çalışma sayfasını şifreyle korumak mümkün müdür?
 Evet, Aspose.Cells çalışma sayfasını korurken parola eklemenize olanak tanır ve bu da ekstra bir güvenlik katmanı sağlar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menyalin Rentang Bernama di C# Menggunakan Aspose.Cells: Panduan Langkah demi Langkah
 
 ## Bevezetés
@@ -167,12 +160,3 @@ A5: Terapkan blok try-catch di sekitar kode Anda untuk mengelola pengecualian de
 - **Támogatási fórum**: [Aspose.Cells közösségi támogatás](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda dengan Aspose.Cells dan ubah cara Anda mengelola data Excel dalam aplikasi .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

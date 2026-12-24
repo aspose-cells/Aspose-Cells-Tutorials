@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie zarządzania plikami XLSB w programie Excel za pomocą Aspose.Cells w języku Java
 Z łatwością zarządzaj plikami Excela, ucząc się, jak ładować i modyfikować połączenia z bazami danych w formacie XLSB przy użyciu Aspose.Cells for Java.
 
@@ -162,12 +155,3 @@ Warto zapoznać się z innymi funkcjami, takimi jak manipulowanie wykresami lub 
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/cells/java/)
 
 Przeglądaj te zasoby, aby pogłębić swoją wiedzę na temat Aspose.Cells dla Java. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

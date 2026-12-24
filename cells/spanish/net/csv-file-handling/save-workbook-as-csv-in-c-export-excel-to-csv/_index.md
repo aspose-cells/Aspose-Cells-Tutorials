@@ -25,10 +25,6 @@ title: Guardar libro de trabajo como CSV en C# – Exportar Excel a CSV
 url: /es/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar libro de trabajo como CSV en C# – Exportar Excel a CSV
 
 ¿Alguna vez necesitaste **guardar libro de trabajo como CSV** pero no estabas seguro de cómo mantener los números ordenados? No estás solo. En muchos escenarios de canalización de datos tenemos que **exportar Excel a CSV** mientras preservamos un número específico de dígitos significativos, y la biblioteca Aspose.Cells lo hace muy fácil.
@@ -250,8 +246,3 @@ Ahora tienes una receta sólida y lista para producción para **guardar un libro
 - Explora `CsvLoadOptions` de Aspose.Cells si alguna vez necesitas leer CSVs de vuelta a un libro de trabajo.
 
 Siéntete libre de ajustar la precisión, añadir encabezados personalizados o conectar el exportador
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Effacer tous les sauts de page
 
 ## Introduction
@@ -113,11 +107,3 @@ Vous pouvez demander une licence temporaire pour débloquer toutes les fonctionn
 
 ### Quels formats Aspose.Cells prend-il en charge ?
 Aspose.Cells prend en charge divers formats de feuille de calcul, notamment XLS, XLSX, CSV, etc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

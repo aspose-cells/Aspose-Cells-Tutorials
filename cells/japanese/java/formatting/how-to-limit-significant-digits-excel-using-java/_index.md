@@ -33,10 +33,6 @@ title: Java を使用して Excel の有効数字を制限する方法
 url: /ja/java/formatting/how-to-limit-significant-digits-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java を使用して Excel の有効数字を制限する方法
 
 大規模なデータセットで **limit significant digits excel** が必要な場合、本ガイドでは完全なソリューションを示します。固定された有効数字の数に数値を丸め、ワークシートを整頓し、下流の計算エラーを防ぐ方法が分かります。
@@ -235,8 +231,3 @@ System.out.println("Rounded value: " + testCell.getDoubleValue());
 - [Aspose.Cells for Java を使用して Excel ファイルを開く方法：完全ガイド](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [Aspose.Cells for Java を使用して Excel にワークシートを追加する方法：完全ガイド](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [Aspose.Cells for Java を使用して Excel を CSV としてロード・保存する方法：包括的ガイド](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Saída de página em branco se não houver nada para imprimir em Aspose.Cells
 
 ## Introdução
@@ -87,11 +81,3 @@ Você pode comprar Aspose.Cells no [página de compra](https://purchase.aspose.c
 Sim, você pode adquirir uma licença temporária para Aspose.Cells [aqui](https://purchase.aspose.com/temporary-license/).
 ### O que devo fazer se tiver problemas?  
 Verifique o [fórum de suporte](https://forum.aspose.com/c/cells/9) para obter ajuda da comunidade ou entre em contato com o suporte da Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

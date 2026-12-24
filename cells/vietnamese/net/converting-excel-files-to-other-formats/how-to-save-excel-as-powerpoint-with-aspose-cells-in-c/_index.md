@@ -39,10 +39,6 @@ title: Cách lưu Excel thành PowerPoint bằng Aspose.Cells trong C#
 url: /vi/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu Excel thành PowerPoint với Aspose.Cells trong C#
 
 Nếu bạn cần **lưu Excel thành PowerPoint** một cách lập trình, hướng dẫn này cung cấp cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Dù bạn đang xây dựng một công cụ báo cáo hay một trình tạo slide tự động, các bước dưới đây cho phép bạn chuyển đổi một worksheet Excel thành một slide PPTX có thể chỉnh sửa chỉ trong vài dòng mã.
@@ -209,8 +205,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách lưu Excel thành PowerPoint bằng C# và Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
 - [Cách lưu PPTX từ Excel – Hướng dẫn đầy đủ để xuất Sheet Excel sang PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
 - [Chuyển đổi Excel sang PowerPoint – Hướng dẫn chi tiết từng bước](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

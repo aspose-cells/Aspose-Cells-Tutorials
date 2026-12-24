@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar rótulos personalizados com marcadores inteligentes no Aspose.Cells
 
 ## Introdução
@@ -91,11 +85,3 @@ Você pode instalar o Aspose.Cells para .NET usando o gerenciador de pacotes NuG
 Sim, o Aspose.Cells para .NET oferece uma [teste gratuito](https://releases.aspose.com/) que permite que você avalie os recursos e a funcionalidade da biblioteca antes de fazer uma compra.
 ### Onde posso encontrar mais informações e suporte para o Aspose.Cells para .NET?
 Você pode encontrar o [documentação](https://reference.aspose.com/cells/net/) e [suporte do fórum](https://forum.aspose.com/c/cells/9) para Aspose.Cells para .NET no site da Aspose. Além disso, você pode comprar [uma licença](https://purchase.aspose.com/buy) ou [solicitar uma licença temporária](https://purchase.aspose.com/temporary-license/) se você precisar usar a biblioteca em um projeto comercial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

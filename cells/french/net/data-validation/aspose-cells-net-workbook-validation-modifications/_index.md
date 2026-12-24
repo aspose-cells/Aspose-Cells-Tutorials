@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les modifications de validation des classeurs dans Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -164,12 +157,3 @@ Explorez davantage avec ces précieuses ressources :
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 En exploitant Aspose.Cells pour .NET, vous pouvez gérer facilement les fichiers Excel et la validation au sein de vos applications. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

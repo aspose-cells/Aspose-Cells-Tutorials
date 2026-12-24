@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตรวจสอบว่ารูปร่างเป็น Smart Art ใน Excel หรือไม่
 
 ## การแนะนำ
@@ -96,11 +90,3 @@ Smart Art เป็นฟีเจอร์ใน Excel ที่ช่วยใ
 คุณสามารถติดต่อขอความช่วยเหลือได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
 ### ฉันสามารถหาเอกสารเพิ่มเติมสำหรับ Aspose.Cells ได้จากที่ใด
 มีเอกสารประกอบที่ครอบคลุม [ที่นี่](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

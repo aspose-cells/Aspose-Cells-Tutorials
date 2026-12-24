@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή πλαισίου ελέγχου σε φύλλο γραφήματος
 
 ## Εισαγωγή
@@ -149,11 +143,3 @@ workbook.Save(outputDir + "InsertCheckboxInChartSheet_out.xlsx");
 
 ### Πώς μπορώ να λάβω υποστήριξη σε περίπτωση που αντιμετωπίσω προβλήματα;  
 Το Aspose παρέχει ένα φόρουμ υποστήριξης όπου μπορείτε να κάνετε ερωτήσεις και να βρείτε λύσεις. Δείτε το [σελίδα υποστήριξης](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zjistěte, zda je projekt VBA chráněn pomocí Aspose.Cells
 
 ## Zavedení
@@ -81,11 +75,3 @@ Ne, ochrana projektu VBA vyžaduje heslo. Nezapomeňte si vybrat heslo, které s
 Aspose.Cells nabízí bezplatnou zkušební verzi, ale pro dlouhodobé používání je nutné zakoupit licenci. Můžete se podívat na [možnosti cen zde](https://purchase.aspose.com/buy).
 ### Kde mohu najít další podporu?  
 Můžete se obrátit na komunitu podpory pro Aspose.Cells [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

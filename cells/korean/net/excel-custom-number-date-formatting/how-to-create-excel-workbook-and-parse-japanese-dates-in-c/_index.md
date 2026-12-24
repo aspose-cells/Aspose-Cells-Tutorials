@@ -34,10 +34,6 @@ title: C#에서 Excel 워크북을 생성하고 일본식 날짜를 파싱하는
 url: /ko/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 워크북을 만들고 일본식 날짜를 파싱하는 방법
 
 처음부터 **create Excel workbook**(Excel 워크북을 생성)해야 한다면, 이 가이드는 정확한 방법을 보여줍니다. 일본 연호 날짜 문자열을 사용해 **set cell value**(셀 값 설정), 연호를 인식하는 **apply custom format**(맞춤 형식 적용), 그리고 마지막으로 **read date cell**(날짜 셀 읽기)를 통해 .NET `DateTime`을 얻는 방법을 배울 수 있습니다. 전체 예제는 최신 Aspose.Cells for .NET과 함께 동작하므로 코드를 복사‑붙여넣기만 하면 어떤 C# 프로젝트에서도 사용할 수 있습니다.
@@ -194,8 +190,3 @@ class JapaneseDateExample
 - [C#에서 Excel 워크북 만들기 – 맞춤 숫자 형식 적용](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [맞춤 형식으로 Excel 워크북 만들기 – C# 가이드](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Aspose.Cells .NET를 이용한 Excel 자동화: 워크북 생성 및 외부 링크 설정](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

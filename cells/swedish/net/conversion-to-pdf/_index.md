@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertering till PDF
 
 ## Introduktion
@@ -79,11 +73,3 @@ Lär dig hur du konverterar Excel-filer till PDF i C# med en komplett programmer
 Lär dig hur du sparar PDF-filer med teckensnittvariationselektorer med Aspose.PDF för .NET i vår kompletta steg-för-steg‑guide.
 ### [Hur du sparar arbetsbok som PDF med Aspose.Cells i C#](./how-to-save-workbook-as-pdf-with-aspose-cells-in-c/)
 Lär dig hur du sparar en arbetsbok som PDF med Aspose.Cells i C# i en komplett steg‑för‑steg‑guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spécifier un avertissement de tri lors du tri des données dans Excel
 
 ## Introduction
@@ -153,11 +147,3 @@ Absolument ! Vous pouvez essayer l'essai gratuit. [ici](https://releases.aspose
 
 ### Comment puis-je obtenir de l'aide pour Aspose.Cells ?  
 Vous pouvez obtenir de l'aide sur le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

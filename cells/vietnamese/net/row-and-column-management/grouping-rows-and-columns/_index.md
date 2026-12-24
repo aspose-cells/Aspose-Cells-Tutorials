@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhóm các hàng và cột trong Excel với Aspose.Cells
 
 ## Giới thiệu
@@ -106,12 +100,3 @@ Chắc chắn rồi. Gọi `GroupRows` hoặc `GroupColumns` phương pháp trê
 Có, trong khi phiên bản dùng thử có sẵn, bạn sẽ cần giấy phép để mở khóa đầy đủ chức năng. Bạn có thể nhận được giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 ### Tôi có thể nhóm các hàng và cột bằng logic có điều kiện không?  
 Có! Bạn có thể tạo nhóm có điều kiện bằng cách đưa logic vào mã của mình trước khi nhóm, tùy thuộc vào dữ liệu trong mỗi hàng hoặc cột.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

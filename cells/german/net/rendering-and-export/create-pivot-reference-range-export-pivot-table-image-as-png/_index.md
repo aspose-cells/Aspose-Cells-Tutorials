@@ -24,10 +24,6 @@ title: Pivot-Referenzbereich erstellen – Pivot-Tabellenbild als PNG exportiere
 url: /de/net/rendering-and-export/create-pivot-reference-range-export-pivot-table-image-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot-Referenzbereich erstellen – Pivot-Tabellenbild als PNG exportieren
 
 Möchten Sie **create pivot reference range** in einer Excel-Arbeitsmappe mit C# erstellen? Sie können außerdem **export pivot table image** und **save Excel range as png** mit nur wenigen Codezeilen. Nach meiner Erfahrung ist das Umwandeln einer Live‑Pivot in ein statisches Bild eine praktische Möglichkeit, Analysen in Berichte, E‑Mails oder Dashboards einzubetten, ohne die gesamte Arbeitsmappe mitzunehmen.
@@ -228,8 +224,3 @@ Sie haben gerade gelernt, wie man **create pivot reference range**, **export piv
 Ab hier können Sie Batch‑Export, verschiedene Bildformate (SVG, JPEG) oder sogar das Einbetten des PNG in PDFs oder Word‑Dokumente erkunden. Der Himmel ist die Grenze, sobald Sie die Pivot als statische Grafik erfasst haben.
 
 Haben Sie Fragen oder ein kniffliges Szenario? Hinterlassen Sie unten einen Kommentar, und viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Comment exporter Excel en texte avec une sortie délimitée par des tabul
 url: /fr/java/excel-import-export/how-to-export-excel-as-text-with-tab-delimited-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter Excel en texte avec une sortie à délimitation par tabulation
 
 Si vous devez **exporter Excel en texte**, ce tutoriel vous guide à travers le processus complet de création d'un fichier à délimitation par tabulation à partir d'un classeur. Que vous construisiez un pipeline de migration de données ou que vous ayez besoin d'un export rapide de type CSV pour le traitement en aval, les étapes ci‑dessous vous permettent de **sauvegarder le texte d'une feuille de calcul** avec un contrôle total sur les délimiteurs et le quoting.
@@ -204,8 +200,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [comment exporter excel – Guide du texte à tabulation](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
 - [Enregistrer Excel en fichier texte avec séparateur personnalisé utilisant Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Comment enregistrer Excel en texte avec Aspose.Cells – guide étape par étape](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

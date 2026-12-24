@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατάργηση ομαδοποίησης γραμμών και στηλών στο Excel με το Aspose.Cells
 
 ## Εισαγωγή
@@ -102,11 +96,3 @@ fstream.Close();
 Μπορείτε να βρείτε υποστήριξη επισκεπτόμενοι το [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9), όπου μπορείτε να κάνετε ερωτήσεις και να βρείτε λύσεις.
 ### Μπορώ να χρησιμοποιήσω το Aspose.Cells χωρίς άδεια χρήσης;
 Ναι, μπορείτε να χρησιμοποιήσετε το Aspose.Cells δωρεάν με ορισμένους περιορισμούς και μπορείτε να ξεκινήσετε με ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) για πλήρη λειτουργικότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

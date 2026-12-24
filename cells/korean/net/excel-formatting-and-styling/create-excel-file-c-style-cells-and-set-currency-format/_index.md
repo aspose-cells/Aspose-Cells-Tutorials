@@ -58,10 +58,6 @@ title: C#로 엑셀 파일 만들기 – 셀 스타일 지정 및 통화 형식 
 url: /ko/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 Excel 파일 만들기 – 셀 스타일 지정 및 통화 형식 설정
 
 If you need to **create excel file c#** that looks professional, this guide shows you exactly how to style excel cells and format a column as currency. You’ll see a complete, end‑to‑end example that imports a `DataTable`, applies a bold header, and sets a `$#,##0.00` number format for the price column.
@@ -300,8 +296,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells .NET를 사용한 Excel 자동화&#58; 워크북 효율적으로 만들기, 포맷 지정 및 저장](/cells/english/net/formatting/excel-automation-aspose-cells-create-format-save/)
 - [Aspose.Cells를 사용한 Excel 97-2003 형식 워크북 만들기 및 저장](/cells/english/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET를 사용한 Excel에서 3D 차트 만들기 및 포맷 지정](/cells/english/net/charts/applying-3d-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: Aspose.Cells를 사용한 Excel을 PowerPoint로 내보내기 – 완전�
 url: /ko/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-aspose-cells-complete-progra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용한 Excel을 PowerPoint로 내보내기 – 완전한 프로그래밍 가이드
 
 프로그래밍 방식으로 **Excel을 PowerPoint로 내보내야** 하는 경우, 이 가이드는 Aspose.Cells for .NET을 사용하여 정확히 어떻게 수행하는지 보여줍니다. 또한 **코드에서 Excel 수식을 계산하는 방법**, 피벗 테이블을 정의를 잃지 않고 복사하는 방법, 그리고 동적 배열을 위한 새로운 Office‑365 EXPAND 함수 사용법을 배울 수 있습니다.
@@ -217,7 +213,6 @@ workbook.Save("YOUR_DIRECTORY/result.xlsx");
 
 ---
 
-
 ## 다음에 배워야 할 내용은 무엇인가요?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하여 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 돕습니다.
@@ -225,8 +220,3 @@ workbook.Save("YOUR_DIRECTORY/result.xlsx");
 - [Aspose.Cells for .NET을 사용한 Excel 데이터 자동 내보내기: 단계별 가이드](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용한 Excel 차트를 PDF로 내보내는 방법: 단계별 가이드](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Aspose.Cells .NET을 사용한 Excel 셀을 이미지로 내보내기: 단계별 가이드](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

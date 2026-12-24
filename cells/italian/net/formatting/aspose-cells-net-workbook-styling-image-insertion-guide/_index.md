@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizza Excel con Aspose.Cells: stile delle cartelle di lavoro e inserimento di immagini
 
 ## Padroneggiare Aspose.Cells .NET: una guida completa per lo stile delle cartelle di lavoro e l'inserimento di immagini
@@ -198,11 +191,3 @@ questo punto, dovresti essere in grado di inizializzare cartelle di lavoro, form
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Ora vai avanti e implementa la tua soluzione utilizzando Aspose.Cells per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

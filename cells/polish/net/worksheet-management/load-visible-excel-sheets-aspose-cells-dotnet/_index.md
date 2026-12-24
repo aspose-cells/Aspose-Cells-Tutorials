@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ładować tylko widoczne arkusze w programie Excel przy użyciu Aspose.Cells dla .NET
 ## Wstęp
 Praca z dużymi skoroszytami programu Excel może być uciążliwa, gdy nie potrzebujesz wszystkich danych. Ładowanie tylko widocznych arkuszy znacznie zwiększa wydajność i efektywność. Ten samouczek przeprowadzi Cię przez korzystanie z **Aspose.Cells dla .NET** Aby to osiągnąć, potrzebna jest potężna biblioteka umożliwiająca bezproblemową interakcję z plikami Excel w środowiskach .NET.
@@ -130,11 +123,3 @@ Odwiedzać [Strona tymczasowej licencji Aspose](https://purchase.aspose.com/temp
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

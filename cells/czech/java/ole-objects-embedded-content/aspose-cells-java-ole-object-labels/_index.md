@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Úprava a ověření popisků objektů OLE v Excelu pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -239,11 +232,3 @@ Pro zajištění optimálního výkonu při používání Aspose.Cells pro Javu 
 ## Závěr
 
 Dodržováním tohoto průvodce jste se naučili, jak upravovat a ověřovat popisky objektů OLE pomocí Aspose.Cells pro Javu. Tyto dovednosti vám pomohou efektivněji spravovat soubory Excelu v různých profesionálních situacích. Pro další zkoumání zvažte ponoření se do dalších funkcí Aspose.Cells, které vám odemknou ještě větší potenciál při správě dat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

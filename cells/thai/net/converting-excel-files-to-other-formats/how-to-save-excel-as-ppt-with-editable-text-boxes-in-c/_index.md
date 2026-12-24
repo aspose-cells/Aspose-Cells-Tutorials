@@ -54,10 +54,6 @@ title: วิธีบันทึก Excel เป็น PPT พร้อมก�
 url: /th/net/converting-excel-files-to-other-formats/how-to-save-excel-as-ppt-with-editable-text-boxes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก Excel เป็น PPT พร้อมกล่องข้อความที่แก้ไขได้ใน C#
 
 หากคุณต้องการ **save Excel as PPT** และรักษากล่องข้อความและรูปร่างทั้งหมดให้สามารถแก้ไขได้ คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน โดยใช้ Aspose.Cells for .NET คุณสามารถ **convert Excel to PowerPoint** ได้ในไม่กี่บรรทัดของโค้ด โดยคงรูปแบบเดิมไว้เพื่อให้การนำเสนอที่ได้สามารถแก้ไขใน PowerPoint ได้โดยไม่สูญเสียวัตถุใด ๆ
@@ -210,8 +206,3 @@ catch (Exception ex)
 - [วิธีแปลง Excel เป็น PowerPoint ด้วย Aspose.Cells for .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [วิธีเพิ่มและเข้าถึงกล่องข้อความใน Excel ด้วย Aspose.Cells .NET | คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [วิธีแปลงแผ่นงาน Excel เป็นภาพด้วย Aspose.Cells .NET (คู่มือขั้นตอนต่อขั้นตอน)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

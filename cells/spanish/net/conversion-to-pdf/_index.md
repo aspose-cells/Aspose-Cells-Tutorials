@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversión a PDF
 
 ## Introducción
@@ -68,11 +62,3 @@ Aprende a guardar archivos XLSX como PDF en C# con soporte para PDF/A‑1b usand
 Aprende a convertir archivos Excel a PDF usando C# con Aspose.Cells en esta guía completa paso a paso.
 ### [Cómo guardar PDF con selectores de variación de fuente – guía completa](./how-to-save-pdf-with-font-variation-selectors-complete-guide/)
 Aprende a guardar PDFs manteniendo selectores de variación de fuente usando Aspose.PDF para .NET en esta guía paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

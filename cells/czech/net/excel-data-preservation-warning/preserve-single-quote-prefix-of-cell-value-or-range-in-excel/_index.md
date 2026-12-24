@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zachovat předponu jednoduché citace hodnoty nebo rozsahu buňky v Excelu
 
 ## Zavedení
@@ -205,11 +199,3 @@ Můžete navštívit [fórum podpory](https://forum.aspose.com/c/cells/9) za pom
 
 ### Mohu si vyzkoušet Aspose.Cells bez zakoupení?  
 Rozhodně! Můžete využít bezplatnou zkušební verzi [zde](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

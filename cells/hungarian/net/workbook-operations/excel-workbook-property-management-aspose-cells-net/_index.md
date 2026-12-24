@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel munkafüzet egyéni tulajdonságainak kezelése az Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -174,11 +167,3 @@ A5: Az Aspose.Cells zökkenőmentesen támogatja mind a régi (.xls), mind a mod
 - **Ingyenes próbaverzió**Próbálja ki az Aspose.Cells-t ingyenes próbaverzióval a következő címen: [ezt a linket](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély**Szerezzen be egy ideiglenes licencet a teljes hozzáféréshez a következőtől: [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Csatlakozz a közösséghez, és kérj segítséget a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

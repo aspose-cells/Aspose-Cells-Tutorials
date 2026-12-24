@@ -47,10 +47,6 @@ title: Как расширить массив в Excel с помощью Aspose.
 url: /ru/net/calculation-engine/how-to-expand-array-in-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как расширить массив в Excel с помощью Aspose.Cells
 
 Если вам нужно **how to expand array** в листе Excel из C#, этот учебник покажет точные шаги. Вы создадите рабочую книгу Excel, используете функции динамических массивов, такие как `EXPAND` и `REDUCE`, примените аккумулятор **lambda**, и в конце **write Excel file** на диск. Подход работает с Aspose.Cells 23.10 или новее и не требует ручной установки Excel.
@@ -193,8 +189,3 @@ Aspose.Cells не вычисляет формулы автоматически �
 - [Как создать рабочую книгу Excel C# с формулой динамического массива](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [Как расширить массив в Excel и заполнить шаблон](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
 - [Как расширить массив в C# с Aspose.Cells – пошаговое руководство](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

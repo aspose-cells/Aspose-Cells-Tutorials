@@ -58,10 +58,6 @@ title: Přepočítat všechny vzorce v Excelu pomocí Java Aspose.Cells
 url: /cs/java/calculation-engine/recalculate-all-formulas-excel-with-java-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přepočítat všechny vzorce v Excelu pomocí Java Aspose.Cells
 
 Pokud potřebujete **recalculate all formulas excel** po změně dat v sešitu, tento průvodce vám přesně ukáže, jak to provést v Javě. Načtením souboru Excel pomocí Aspose.Cells, zavoláním jedné metody a uložením výsledku můžete během několika sekund obnovit dynamické pole a všechny závislé výpočty.
@@ -260,8 +256,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vypočítat Excel vzorce v Javě: optimalizace s Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Automatizace Excel v Javě: načíst sešity a použít sdílené vzorce s Aspose.Cells](/cells/english/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
 - [Detekce a vyhledání vzorců v Excelu pomocí Aspose.Cells pro Java](/cells/english/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

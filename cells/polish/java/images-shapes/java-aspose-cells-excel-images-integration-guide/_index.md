@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak utworzyć skoroszyt programu Excel z Aspose.Cells i obrazami w języku Java
 
 ## Wstęp
@@ -207,12 +200,3 @@ Podczas pracy z Aspose.Cells i obsługi dużych zestawów danych lub licznych ob
 ## Wniosek
 
 Dzięki temu przewodnikowi nauczyłeś się, jak integrować obrazy w skoroszytach programu Excel przy użyciu języka Java i Aspose.Cells. Ta technika jest nieoceniona w ulepszaniu raportów i prezentacji za pomocą treści wizualnych.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET で列を削除する
 
 ## 導入
@@ -91,11 +85,3 @@ fstream.Close();
 列を削除すると、残りの列が左に移動し、参照や数式に影響する可能性があります。
 ### 列ではなく行を削除することは可能ですか?  
 絶対に！ `DeleteRow()` 同様の方法で行を削除します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

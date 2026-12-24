@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # استيراد JSON إلى Excel بكفاءة باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -171,12 +164,3 @@ workbook.save(outDir + "/SampleJson_out.csv");
 
 **س: أين يمكنني العثور على المزيد من الأمثلة والدعم المجتمعي؟**
 أ: قم بزيارة [منتدى Aspose](https://forum.aspose.com/c/cells/9) للمناقشة والدعم.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

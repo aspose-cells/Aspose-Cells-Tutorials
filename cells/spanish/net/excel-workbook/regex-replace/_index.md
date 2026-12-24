@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reemplazo de expresiones regulares
 
 ## Introducción
@@ -141,11 +135,3 @@ Sí, puedes crear patrones de expresiones regulares más complejos para que coin
 
 ### ¿Dónde puedo encontrar más ejemplos y documentación para Aspose.Cells?  
 Puede encontrar documentación completa [aquí](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

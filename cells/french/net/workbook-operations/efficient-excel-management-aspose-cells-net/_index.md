@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestion efficace d'Excel avec Aspose.Cells .NET
 ## Introduction
 Gérer des classeurs Excel par programmation peut s'avérer complexe, notamment face à des exigences complexes en matière de manipulation de données et d'automatisation. Avec Aspose.Cells pour .NET, vous pouvez simplifier la création, la modification et la gestion de fichiers Excel dans vos applications. Que vous développiez des modèles financiers ou automatisiez la génération de rapports, cette bibliothèque offre de puissantes fonctionnalités pour améliorer votre productivité.
@@ -123,11 +116,3 @@ Implémentez des blocs try-catch autour de votre code pour gérer les erreurs po
 - **Essai gratuit :** [Essayez la version gratuite](https://releases.aspose.com/cells/net/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

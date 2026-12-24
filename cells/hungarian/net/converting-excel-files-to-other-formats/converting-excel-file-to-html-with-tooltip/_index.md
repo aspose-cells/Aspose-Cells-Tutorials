@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel fájl HTML-lé konvertálása Tooltip segítségével .NET-ben
 
 ## Bevezetés
@@ -111,7 +105,6 @@ Igen, manuálisan beállíthatsz egyéni eszköztippeket az egyes cellákhoz az 
 ### Lehetséges egy több munkalapból álló Excel fájlt egyetlen HTML fájllá konvertálni?
 Igen! Az Aspose.Cells lehetővé teszi a több munkalap kezelésének szabályozását a konvertálás során. Az összes munkalapot külön HTML-oldalként exportálhatja, vagy egyetlen fájlba egyesítheti őket.
 
-
 ### Testreszabhatom az eszköztippek megjelenését HTML-ben?
 Bár az Aspose.Cells alapvető eszköztippeket ad hozzá, a konvertálás után CSS és JavaScript használatával tovább formázhatod őket a HTML-fájlodban.
 
@@ -120,11 +113,3 @@ Az Aspose.Cells számos Excel formátumot támogat, beleértve a következőket:
 
 ### Kipróbálhatom ingyen az Aspose.Cells-t?
 Igen, az Aspose kínál egy [Ingyenes próbaverzió](https://releases.aspose.com/) minden termékükre vonatkozóan, így a vásárlás előtt felfedezheted a teljes funkcionalitást.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

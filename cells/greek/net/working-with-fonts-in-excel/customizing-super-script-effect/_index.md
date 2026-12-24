@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμογή του εφέ Super Script σε κείμενο στο Excel
 
 ## Εισαγωγή
@@ -112,12 +106,3 @@ Console.WriteLine("SettingSuperscripteffect executed successfully.\r\n");
 Μπορείτε να συμμετάσχετε στο φόρουμ της κοινότητας για βοήθεια [εδώ](https://forum.aspose.com/c/cells/9).
 ### Πού μπορώ να κατεβάσω το Aspose.Cells;
 Μπορείτε εύκολα να το κατεβάσετε από την ιστοσελίδα [εδώ](https://releases.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

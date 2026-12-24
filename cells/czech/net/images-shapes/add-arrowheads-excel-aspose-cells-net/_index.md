@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat šipky v Excelu pomocí Aspose.Cells pro .NET: Podrobný návod
 
 ## Zavedení
@@ -192,11 +185,3 @@ Další kroky? Experimentujte s různými konfiguracemi čar a integrujte tyto t
 - **Zakoupit licenci**Získejte plnou licenci pro komerční použití [zde](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze**Stáhněte si dočasnou verzi pro testování funkcí na adrese [Bezplatná zkušební verze Aspose](https://releases.aspose.com/cells/net/).
 - **Podpora**V případě dotazů se připojte k fóru komunity Aspose na adrese [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

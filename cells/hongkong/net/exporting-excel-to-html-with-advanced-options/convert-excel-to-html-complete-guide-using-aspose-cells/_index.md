@@ -60,10 +60,6 @@ title: 將 Excel 轉換為 HTML – 使用 Aspose.Cells 的完整指南
 url: /zh-hant/net/exporting-excel-to-html-with-advanced-options/convert-excel-to-html-complete-guide-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Excel 轉換為 HTML – 使用 Aspose.Cells 的完整指南
 
 有沒有想過如何 **將 Excel 轉換為 HTML** 同時保留原始工作表的外觀與感受？你並不是唯一有此需求的人。許多開發者都需要一種可靠的方式，將試算表轉成可直接在網頁上顯示的頁面，尤其是想保留凍結窗格等功能時。
@@ -272,8 +268,3 @@ A: 設定 `ExportCssSeparately = true` 且 `ExportImagesAsBase64 = false`。如�
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Convert HTML to Excel Using Aspose.Cells .NET&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

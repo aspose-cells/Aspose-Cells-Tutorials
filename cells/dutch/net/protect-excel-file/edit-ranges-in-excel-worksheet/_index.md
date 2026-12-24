@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bereiken bewerken in Excel-werkblad
 
 ## Invoering
@@ -158,11 +152,3 @@ Hoewel deze tutorial zich richt op .NET, is Aspose.Cells beschikbaar voor versch
 
 ### Waar kan ik meer informatie vinden over Aspose.Cells?  
 U kunt de volledige documentatie bekijken [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

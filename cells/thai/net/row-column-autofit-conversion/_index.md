@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับแถวและคอลัมน์ให้พอดีโดยอัตโนมัติ
 
 ## การแนะนำ
@@ -50,11 +44,3 @@
 เรียนรู้วิธีการปรับแถวให้พอดีโดยอัตโนมัติสำหรับเซลล์ที่ผสานกันโดยใช้ Aspose.Cells สำหรับ .NET อย่างมีประสิทธิภาพ และปรับปรุงทักษะการทำงานอัตโนมัติของ Excel ของคุณ
 ### [แปลงข้อความเป็นคอลัมน์ใน Aspose.Cells .NET](./convert-text-to-columns/)
 เรียนรู้วิธีแปลงข้อความเป็นคอลัมน์ได้อย่างง่ายดายโดยใช้ Aspose.Cells สำหรับ .NET ในบทช่วยสอนทีละขั้นตอนโดยละเอียดนี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

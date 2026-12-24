@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontingenční tabulky v Excelu
 
 Kontingenční tabulky v Excelu jsou výkonné nástroje pro analýzu dat a reporting. S Aspose.Cells pro Javu můžete odemknout jejich plný potenciál a stát se expertem na kontingenční tabulky. V tomto tutoriálu vás provedeme základními koncepty a operacemi.
@@ -58,11 +52,3 @@ Naučte se, jak v Javě duplikovat list v Excelu a zachovat funkčnost kontingen
 Naučte se, jak pomocí Aspose.Cells v Javě zkopírovat kontingenční tabulku do nového sešitu.
 ### [Jak duplikovat kontingenční tabulky pomocí Aspose.Cells pro Javu](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
 Naučte se, jak v Javě duplikovat kontingenční tabulky pomocí Aspose.Cells a zachovat jejich funkčnost.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

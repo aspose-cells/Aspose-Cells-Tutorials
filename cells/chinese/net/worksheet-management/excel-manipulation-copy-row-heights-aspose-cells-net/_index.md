@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Excel 操作：使用 Aspose.Cells for .NET 复制行高
 
 Excel 是一款功能强大的工具，世界各地的专业人士都用它来高效管理数据。然而，在多个工作表之间保持一致的格式可能颇具挑战性。本教程将指导您如何使用 **Aspose.Cells for .NET** 在 Excel 中无缝地将行高从一个范围复制到另一个范围，确保一致性并增强您的工作流程。
@@ -198,11 +191,3 @@ workbook.Save(dataDir + "output_out.xlsx", SaveFormat.Xlsx);
 - **免费试用和临时许可证**：使用免费试用版或临时许可证评估产品 [这里](https://releases。aspose.com/cells/net/).
 
 立即踏上精通 Excel 的旅程，利用 Aspose.Cells for .NET 的强大功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

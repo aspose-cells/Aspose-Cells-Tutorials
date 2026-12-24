@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új munkalap hozzáadása Excelben C# bemutató
 
 ## Bevezetés
@@ -134,11 +128,3 @@ Természetesen! A könyvtár funkcióival stílusokat, formátumokat és akár k
 
 ### Hol találok további információt és támogatást?  
 Felfedezheted a [dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és a közösségi támogatásért csatlakozz [fórum](https://forum.aspose.com/c/cells/9). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

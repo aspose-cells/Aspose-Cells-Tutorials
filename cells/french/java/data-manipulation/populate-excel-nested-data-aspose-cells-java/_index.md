@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Remplir Excel avec des données imbriquées à l'aide d'Aspose.Cells pour Java
 
 ## Introduction
@@ -234,11 +227,3 @@ public class ProcessWorkbook {
 En suivant ce guide, vous avez appris à gérer et à remplir efficacement des classeurs Excel avec des données imbriquées grâce à Aspose.Cells pour Java. Cette approche simplifie non seulement la gestion d'ensembles de données complexes, mais améliore également la flexibilité de vos processus de gestion des données.
 
 Pour une exploration plus approfondie, envisagez de vous plonger dans des fonctionnalités plus avancées d'Aspose.Cells ou d'expérimenter différents types de structures de données.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

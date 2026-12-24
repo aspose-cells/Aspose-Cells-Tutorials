@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como bloquear células e proteger planilhas no Excel usando Aspose.Cells para .NET
 
 ## Introdução
@@ -147,11 +140,3 @@ Neste tutorial, exploramos como bloquear células individuais e proteger planilh
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Implemente esses recursos hoje mesmo e melhore a segurança de suas pastas de trabalho do Excel usando o Aspose.Cells para .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

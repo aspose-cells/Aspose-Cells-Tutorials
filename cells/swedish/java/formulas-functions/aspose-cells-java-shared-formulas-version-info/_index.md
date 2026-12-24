@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells för Java: Hantera delade formler och visa versionsinformation
 
 I dagens datadrivna värld är det en avgörande uppgift för många utvecklare att hantera komplexa Excel-arbetsböcker effektivt. Oavsett om du hanterar omfattande datamängder eller invecklade formler kan kraftfulla bibliotek som Aspose.Cells för Java avsevärt effektivisera ditt arbetsflöde. Den här omfattande guiden guidar dig genom hur du använder Aspose.Cells för att hantera delade formler och visa versionsinformation, vilket säkerställer att dina Excel-manipulationer är både effektiva och ändamålsenliga.
@@ -204,12 +197,3 @@ För att fortsätta utforska, överväg att fördjupa dig i de omfattande funkti
 - **Gratis provperiod**Testa funktioner med en gratis provperiod på [Aspose-utgåvor](https://releases.aspose.com/cells/java/)
 - **Tillfällig licens**Ansök om ett tillfälligt körkort på [Aspose tillfällig licenssida](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**Få hjälp från andra användare och Aspose-experter i supportforumet
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Excel-fájl generálása Java‑ban – Teljes lépésről‑lépésre ú
 url: /hu/java/workbook-operations/generate-excel-file-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel fájl generálása Java – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan **generate Excel file Java** anélkül, hogy alacsony szintű POI API‑kkal küzdenél? Nem vagy egyedül. Sok fejlesztő akad el, amikor Excel munkafüzetet kell létrehozni, új függvényeket alkalmazni, és egy *.xlsx* fájlként exportálni egyetlen, tiszta folyamatban.
@@ -256,8 +252,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozhatunk létre és menthetünk Excel munkafüzetet SVG‑ként az Aspose.Cells for Java segítségével](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Hogyan hozhatunk létre és exportálhatunk Excel-t HTML‑be az Aspose.Cells Java használatával | Munkafüzet műveletek útmutatója](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Excel fájl mentése Java‑ban az Aspose.Cells‑szel – A munkafüzet automatizálás mestersége](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

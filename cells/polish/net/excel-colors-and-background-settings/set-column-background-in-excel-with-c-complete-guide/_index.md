@@ -54,10 +54,6 @@ title: Ustaw tło kolumny w Excelu przy użyciu C# – Kompletny przewodnik
 url: /pl/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw tło kolumny w Excelu przy użyciu C# – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **set column background** w arkuszu Excel z C#, ale nie wiedziałeś od czego zacząć? Nie jesteś sam — wielu programistów napotyka ten problem, gdy po raz pierwszy próbują stylizować arkusze kalkulacyjne programowo. Dobra wiadomość? Dzięki kilku linijkom kodu możesz **style specific column**, zmienić **background color excel column**, a nawet **import datatable excel** w jednej płynnej operacji.
@@ -274,8 +270,3 @@ Następnie możesz rozważyć:
 - [Jak ustawić szerokość kolumny w Excelu w pikselach przy użyciu Aspose.Cells .NET | Przewodnik dla programistów](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
 - [Jak ustawić szerokość kolumny w Excelu przy użyciu Aspose.Cells dla .NET — Kompletny przewodnik](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
 - [Ustaw szerokości kolumn w Excelu w pikselach przy użyciu Aspose.Cells dla .NET | Przewodnik krok po kroku](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeilenhöhe im Arbeitsblatt mit Aspose.Cells für .NET festlegen
 
 ## Einführung
@@ -85,11 +79,3 @@ Ja, Aspose.Cells benötigt eine Lizenz für die kommerzielle Nutzung. Sie könne
 Absolut! Sie können die Höhe anhand des Zellinhalts berechnen und dann mithilfe einer Schleife festlegen, um jede Zeile nach Bedarf anzupassen.
 ### Wo finde ich weitere Dokumentation?
 Umfangreiche Dokumentation finden Sie [Hier](https://reference.aspose.com/cells/net/) um Ihnen bei weiteren Excel-Manipulationen zu helfen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

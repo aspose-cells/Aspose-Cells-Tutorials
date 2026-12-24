@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-táblázatok konvertálása képekké az Aspose.Cells segítségével Java-ban: Átfogó útmutató
 
 ## Bevezetés
@@ -219,12 +212,3 @@ Készen állsz kipróbálni? Kezdd el megvalósítani ezt a megoldást a projekt
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el használni az Aspose.Cells for Java-t még ma, hogy egyszerűsítse Excel-kép konverziós munkafolyamatait!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

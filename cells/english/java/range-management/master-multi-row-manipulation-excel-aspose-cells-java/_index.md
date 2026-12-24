@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Multi-Row Manipulation in Excel Using Aspose.Cells Java
 
 ## Introduction
@@ -202,11 +195,3 @@ A5: Save and open your workbook in Excel to visually inspect the changes, or pro
 - **Support**: For any issues, reach out via the [Aspose forum](https://forum.aspose.com/c/cells/9).
 
 Explore these resources to deepen your understanding and capabilities with Aspose.Cells for Java. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

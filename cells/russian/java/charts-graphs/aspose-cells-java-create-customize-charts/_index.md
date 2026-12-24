@@ -15,12 +15,6 @@ url: /ru/java/charts-graphs/aspose-cells-java-create-customize-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание столбчатой диаграммы с Aspose.Cells Java
 
 В современных приложениях, ориентированных на данные, **создание столбчатой диаграммы** быстро и программно может превратить сырые цифры в понятные визуальные инсайты. Независимо от того, создаёте ли вы панель отчётов, аналитический инструмент или простую функцию экспорта, Aspose.Cells for Java предоставляет вам удобный API для **создание chart java** проектов без работы с пользовательским интерфейсом Excel. В этом руководстве вы узнаете, как настроить библиотеку, **заполнить Excel ячейки**, добавить **chart sheet**, настроить **заголовок диаграммы** и, наконец, **экспортировать workbook excel** в файл.
@@ -244,11 +238,3 @@ A: Заполняйте ячейки с помощью `cells.importArray()` и 
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/java/)
 - [Запрос временной лицензии](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

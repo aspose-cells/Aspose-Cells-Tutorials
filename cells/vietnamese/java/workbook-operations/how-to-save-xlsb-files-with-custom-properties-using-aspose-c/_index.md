@@ -56,10 +56,6 @@ title: Cách lưu tệp xlsb với các thuộc tính tùy chỉnh bằng Aspose
 url: /vi/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu tệp xlsb với thuộc tính tùy chỉnh bằng Aspose.Cells cho Java
 
 Nếu bạn cần biết **cách lưu xlsb** trong khi giữ nguyên siêu dữ liệu bổ sung, hướng dẫn này cung cấp giải pháp hoàn chỉnh, sẵn sàng chạy. Bạn sẽ học cách tạo workbook, thêm thuộc tính tùy chỉnh, và ghi thuộc tính đó sao cho nó tồn tại sau khi chuyển đổi sang XLSB.  
@@ -264,17 +260,10 @@ Tiếp theo, bạn có thể khám phá:
 
 * **cách thêm thuộc tính** vào biểu đồ hoặc phạm vi có tên
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [How to Save XLSB with a Custom Property – Step‑by‑Step C# Guide](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Terapkan SmartMarker ke Worksheet di C# – Panduan Lengkap
 url: /id/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan SmartMarker ke Worksheet di C# – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana **menerapkan SmartMarker ke worksheet** tanpa harus berurusan dengan referensi sel tingkat rendah? Anda tidak sendirian. Dalam banyak skenario pelaporan, Anda memiliki model data master‑detail dan Anda memerlukan spreadsheet yang dapat memperluas secara otomatis—tepatnya apa yang menjadi keunggulan SmartMarker.
@@ -243,8 +239,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Automasi Excel di .NET: Menggunakan Aspose.Cells untuk Pembuatan FileStream dan Perlindungan Worksheet](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
 - [Cara Membagi Pane Worksheet di Excel Menggunakan Aspose.Cells .NET untuk Analisis Data yang Lebih Baik](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Menghasilkan Thumbnail Worksheet Excel Menggunakan Aspose.Cells untuk .NET | Panduan Langkah‑demi‑Langkah](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

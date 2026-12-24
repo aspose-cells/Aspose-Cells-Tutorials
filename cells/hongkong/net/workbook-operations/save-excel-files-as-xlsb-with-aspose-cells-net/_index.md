@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 將 Excel 檔案儲存為 XLSB 格式
 
 ## 介紹
@@ -144,12 +137,3 @@ XLSB 格式用途廣泛。以下是一些用例：
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 利用這些資源，您可以深入了解 Aspose.Cells 的功能並簡化您的 Excel 處理任務。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

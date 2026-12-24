@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel 행과 열을 그룹화하고 윤곽을 그리는 방법
 
 ## 소개
@@ -195,11 +188,3 @@ Aspose.Cells에서 대용량 데이터 세트로 작업할 때:
 
 ## 자원
 - **선적 서류 비치**: [Aspose.Cells Java 문서](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

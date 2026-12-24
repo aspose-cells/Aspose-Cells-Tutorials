@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ सशर्त स्वरूपण रंग कैसे निकालें
 
 ## परिचय
@@ -186,12 +179,3 @@ Aspose.Cells के प्रदर्शन को अनुकूलित क
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 आगे अन्वेषण करें और आज ही अपनी परियोजनाओं में Aspose.Cells को लागू करना शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

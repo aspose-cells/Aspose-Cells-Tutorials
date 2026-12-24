@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exporter des feuilles Excel vers des images avec Aspose.Cells pour Java
 ## Un guide complet
 ### Introduction
@@ -151,11 +144,3 @@ Prêt à implémenter ces solutions dans vos projets ? Essayez les extraits de 
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 Plongez plus profondément dans Aspose.Cells et commencez à exporter vos feuilles Excel sous forme d'images dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create and Style Excel Tables Using Aspose.Cells for .NET
 
 ## Introduction
@@ -207,12 +200,3 @@ Ready to try it out? Start implementing these solutions in your projects today!
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you've taken a significant step towards mastering Aspose.Cells for .NET. Explore further to unlock its full potential!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

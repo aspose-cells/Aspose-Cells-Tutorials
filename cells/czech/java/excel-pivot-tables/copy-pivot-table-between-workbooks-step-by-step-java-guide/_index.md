@@ -35,10 +35,6 @@ title: Kopírování kontingenční tabulky mezi sešity – krok za krokem prů
 url: /cs/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírování kontingenční tabulky mezi sešity – kompletní Java tutoriál
 
 Už jste někdy potřebovali **copy pivot table** z jednoho sešitu do druhého a divili se, proč běžné triky kopírování‑vkládání neustále rozbijí rozvržení? Nejste v tom sami. V mnoha reportingových řetězcích pivot žije v hlavním souboru, ale následné procesy vyžadují lehkou kopii.  
@@ -226,8 +222,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Manipulace s kontingenční tabulkou v Excelu pomocí Aspose.Cells Java: komplexní průvodce](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [Jak aktualizovat zdroj kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automatizace stylování a ukládání kontingenční tabulky v Excelu pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

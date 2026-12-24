@@ -50,10 +50,6 @@ title: C#에서 Aspose.Cells를 사용하여 Excel을 TXT로 저장하는 방법
 url: /ko/net/converting-excel-files-to-other-formats/how-to-save-excel-as-txt-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 C#에서 Excel을 TXT로 저장하는 방법
 
 빠르게 **Excel을 TXT로 저장**해야 한다면, 이 튜토리얼은 5분 이내에 전체 과정을 보여줍니다. Excel을 TXT로 내보내고, 셀에 값을 쓰며, 유효숫자를 설정하여 텍스트 파일에 정확히 원하는 데이터가 들어가도록 하는 방법을 확인할 수 있습니다.
@@ -217,8 +213,3 @@ A: `txtOptions.ExportFormattedValues = true` 로 설정하면 Aspose.Cells가 �
 - [Save Excel as Text – Complete C# Guide to Export Excel to TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [Create New Workbook and Export Excel to TXT with Precision](/cells/english/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/)
 - [Create new workbook – Export Excel to TXT with Full Precision](/cells/english/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

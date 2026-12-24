@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อ่านความคิดเห็นแบบเธรดในเวิร์กชีต
 
 ## การแนะนำ
@@ -92,12 +86,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 แน่นอน! คุณสามารถถามคำถามและขอความช่วยเหลือได้ใน [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
 ### ฉันสามารถซื้อ Aspose.Cells ได้ที่ไหน?
 หากคุณตัดสินใจซื้อ Aspose.Cells คุณสามารถทำได้ดังนี้ [ที่นี่](https://purchase-aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

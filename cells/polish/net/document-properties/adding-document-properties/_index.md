@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie właściwości dokumentu w .NET
 
 ## Wstęp
@@ -79,11 +73,3 @@ Aspose.Cells oferuje bezpłatny okres próbny. Aby uzyskać pełne funkcje, wyma
 Można znaleźć kompleksową dokumentację [Tutaj](https://reference.aspose.com/cells/net/).
 ### Co zrobić, jeśli będę potrzebował pomocy podczas korzystania z Aspose.Cells?
 Możesz odwiedzić [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) o pomoc ze strony społeczności i zespołu wsparcia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

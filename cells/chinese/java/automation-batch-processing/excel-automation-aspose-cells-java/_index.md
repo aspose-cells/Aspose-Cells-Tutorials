@@ -81,12 +81,6 @@ url: /zh/java/automation-batch-processing/excel-automation-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通 Excel 自动化：使用 Aspose.Cells Java 创建 Excel 工作簿并添加图表
 
 ## 介绍
@@ -333,12 +327,3 @@ Aspose.Cells for Java 在许多真实场景中表现出色：
 - [使用 Aspose.Cells for Java 创建工作簿并添加图表：综合指南](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Aspose.Cells Java：创建并保存 Excel 工作簿 - 步骤指南](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Aspose.Cells Java 的 Excel 自动化和批处理教程](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

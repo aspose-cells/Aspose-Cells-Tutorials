@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo copiar hojas dentro de un libro usando Aspose.Cells para .NET
 ## Introducción
 ¿Busca automatizar y optimizar las operaciones de Excel en C#? Ya sea que gestione grandes conjuntos de datos o automatice informes, la capacidad de copiar hojas dentro de un libro puede mejorar significativamente la productividad. Esta funcionalidad es crucial cuando se necesita replicar y organizar datos sin editar manualmente las hojas de cálculo. En esta guía, exploraremos cómo Aspose.Cells para .NET permite copiar hojas de forma eficiente mediante código.
@@ -127,11 +120,3 @@ En este tutorial, aprendiste a usar Aspose.Cells para .NET para copiar hojas den
 - **Compra y prueba gratuita**:Comience con una prueba o compre una licencia en [Compra de Aspose](https://purchase.aspose.com/buy) y [Pruebas gratuitas](https://releases.aspose.com/cells/net/).
 - **Apoyo**:Únete a la comunidad en [Foro de Aspose](https://forum.aspose.com/c/cells/9) Para cualquier duda.
 ¡Embárquese hoy mismo en su viaje para optimizar las operaciones de Excel con Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel에 타원형 모양 추가 및 사용자 지정
 
 ## 소개
@@ -179,11 +172,3 @@ A: 메모리 사용 패턴을 검토하고 대용량 데이터 세트를 효율�
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따라 하면 이제 Aspose.Cells for Java를 사용하여 사용자 정의 도형으로 Excel 스프레드시트를 더욱 멋지게 만들 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

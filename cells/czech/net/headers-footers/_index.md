@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Záhlaví a zápatí v Excelu v Aspose.Cells pro .NET
 
 Profesionální dokumenty aplikace Excel vyžadují pečlivou pozornost věnovanou rozvržení stránky a nastavení tisku. Aspose.Cells pro .NET nabízí výkonné funkce pro programovou konfiguraci záhlaví, zápatí, okrajů a dalších možností nastavení stránky, které vylepšují prezentaci dokumentu. Tyto tutoriály vás provedou implementací komplexních řešení rozvržení stránky, která zajistí, že vaše tabulky budou vypadat elegantně, ať už jsou zobrazeny na obrazovce nebo v tištěné podobě.
@@ -19,7 +12,6 @@ Profesionální dokumenty aplikace Excel vyžadují pečlivou pozornost věnovan
 Naučíte se techniky pro vytváření vlastních záhlaví a zápatí s textem, obrázky a dynamickými poli, úpravu okrajů stránky pro optimální zobrazení obsahu, nastavení oblastí tisku se zaměřením na relevantní data, konfiguraci velikostí papíru pro různé výstupní požadavky a řízení zalomení stránek pro logické oddělení obsahu. Tyto funkce pro nastavení stránky jsou nezbytné pro generování profesionálních zpráv, oficiálních dokumentů a tisknutelných tabulek, které si zachovávají konzistentní vzhled v různých prostředích zobrazení.
 
 Ať už potřebujete vytvářet firemní zprávy se záhlavími s vlastní značkou, připravovat finanční výkazy s konzistentním rozvržením stránek nebo generovat exporty dat se správným nastavením tisku, tyto tutoriály poskytují praktické rady potřebné k zvládnutí programového nastavení stránek v Excelu pomocí Aspose.Cells pro .NET.
-
 
 ## Návody na záhlaví a zápatí
 
@@ -109,13 +101,3 @@ Naučte se, jak zadat názvy úloh při tisku souborů aplikace Excel pomocí n�
 
 ### [Jak nastavit velikost papíru v .NET Excelu pomocí Aspose.Cells pro přesný tisk](./tutorial-set-paper-size-net-excel-aspose-cells)
 Naučte se, jak upravit nastavení velikosti papíru v dokumentech .NET Excel pomocí Aspose.Cells a zajistit tak přesné tiskové formáty, jako je A4 nebo Letter.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

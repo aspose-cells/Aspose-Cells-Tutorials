@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 프로그래밍 방식으로 피벗 필드 지우기
 
 ## 소개
@@ -156,11 +150,3 @@ XLS, XLSX, CSV 등 다양한 Excel 형식으로 작업할 수 있습니다.
 
 ### Aspose.Cells에 대한 도움을 줄 수 있는 커뮤니티가 있나요?
 물론입니다! Aspose 커뮤니티 지원을 받으실 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

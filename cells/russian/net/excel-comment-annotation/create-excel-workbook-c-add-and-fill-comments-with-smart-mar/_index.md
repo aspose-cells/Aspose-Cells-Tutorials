@@ -23,10 +23,6 @@ title: Создание рабочей книги Excel в C# – добавл
 url: /ru/net/excel-comment-annotation/create-excel-workbook-c-add-and-fill-comments-with-smart-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel Workbook C# – Добавление и заполнение комментариев с помощью Smart Markers
 
 Когда‑нибудь вам нужно было **create Excel workbook C#** и вы задавались вопросом, как встроить комментарий, который обновляется автоматически? Вы не одиноки. Во многих сценариях отчетности вам нужен комментарий ячейки, который говорит *«Created by Alice on 2024‑07‑15»* без жесткого кодирования имени или даты каждый раз.  
@@ -237,8 +233,3 @@ A: Получите целевой лист (`workbook.Worksheets["MySheet"]`) �
 Мы только что прошли весь процесс **create excel workbook c#**, **add comment to excel**, и **fill excel comment** с использованием Smart Markers. Решение компактное, переиспользуемое и готово к продакшну.  
 
 Попробуйте, измените заполнители, и позвольте библиотеке выполнить тяжелую работу. Если столкнетесь с проблемами, оставьте комментарий ниже — happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

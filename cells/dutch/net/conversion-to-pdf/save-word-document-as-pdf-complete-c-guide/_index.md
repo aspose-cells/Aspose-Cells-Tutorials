@@ -57,10 +57,6 @@ title: Word-document opslaan als PDF – Complete C#-gids
 url: /nl/net/conversion-to-pdf/save-word-document-as-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word-document opslaan als PDF – Complete C#-gids
 
 Heb je je ooit afgevraagd hoe je **Word-document als PDF** kunt opslaan zonder Microsoft Word te openen? Je bent niet de enige. In veel automatiseringspijplijnen heb je een betrouwbare, head‑less manier nodig om een `.docx`‑bestand om te zetten naar een PDF, en dit in C# is verrassend eenvoudig zodra je de juiste bibliotheek hebt.
@@ -320,8 +316,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

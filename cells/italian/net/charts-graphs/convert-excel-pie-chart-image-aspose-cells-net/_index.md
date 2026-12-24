@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertire un grafico a torta di Excel in un'immagine utilizzando Aspose.Cells .NET: una guida passo passo
 
 ## Introduzione
@@ -134,12 +127,3 @@ Ora hai imparato come convertire grafici a torta da file Excel in immagini utili
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Intraprendi il tuo viaggio con Aspose.Cells e migliora subito il modo in cui gestisci la visualizzazione dei dati nelle applicazioni .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

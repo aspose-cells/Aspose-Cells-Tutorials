@@ -50,10 +50,6 @@ title: Como repetir planilha no Excel com SmartMarkerProcessor
 url: /pt/net/smart-markers-dynamic-data/how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como repetir planilha no Excel com SmartMarkerProcessor
 
 Se você precisa **how to repeat worksheet** ao gerar relatórios Excel, este guia mostra uma solução completa e executável. Ao final do tutorial, você será capaz de **populate Excel with array** data, **generate multiple worksheets**, e **populate worksheet from list** usando a biblioteca SmartMarkerProcessor.
@@ -269,8 +265,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Como Repetir Planilhas – Guia Completo para Automação Excel](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
 - [Criar Planilha Por Item – Como Repetir Planilha em C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 - [Como expandir array no Excel e preencher um modelo](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

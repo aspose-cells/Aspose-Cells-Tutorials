@@ -7,10 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση και εξαγωγή αρχείων Excel με επιλογές
 
 ## Εισαγωγή
@@ -47,13 +43,6 @@
 ### [Πώς να χρησιμοποιήσετε το FlatOpcSaveOptions σε C# – Πλήρης Οδηγός](./how-to-use-flatopcsaveoptions-in-c-complete-guide/)
 Μάθετε πώς να εφαρμόζετε τις επιλογές FlatOpcSaveOptions για αποθήκευση αρχείων Excel με βέλτιστη απόδοση σε C#.
 
-
-
-
-
-
-
-
 ### [Πώς να αποθηκεύσετε το βιβλίο εργασίας σε C# – Πλήρης οδηγός για την εκκαθάριση φίλτρων και την εξαγωγή Excel](./how-to-save-workbook-in-c-complete-guide-to-clearing-filters/)
 Μάθετε πώς να αποθηκεύσετε ένα βιβλίο εργασίας σε C#, να καθαρίσετε τα φίλτρα και να εξάγετε το αρχείο Excel με το Aspose.Cells για .NET.
 ### [Αποθήκευση βιβλίου εργασίας Excel από JSON – Πλήρης οδηγός C#](./save-excel-workbook-from-json-complete-c-guide/)
@@ -68,10 +57,3 @@
 Μάθετε πώς να αποθηκεύσετε ένα βιβλίο εργασίας σε C# χρησιμοποιώντας το Aspose.Cells για .NET με πλήρη βήμα‑βήμα οδηγίες.
 ### [Πώς να δημιουργήσετε αρχείο xlsb με προσαρμοσμένες ιδιότητες φύλλου εργασίας σε C#](./how-to-create-xlsb-file-with-custom-worksheet-properties-in/)
 Μάθετε πώς να δημιουργήσετε αρχείο xlsb με προσαρμοσμένες ιδιότητες φύλλου εργασίας χρησιμοποιώντας Aspose.Cells για .NET σε C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

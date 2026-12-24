@@ -20,10 +20,6 @@ title: 使用 C# 删除 Excel 表格中的行 – 步骤指南
 url: /zh/net/row-and-column-management/delete-rows-excel-table-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 删除 Excel 表格中的行 – 完整编程教程
 
 是否曾需要从工作簿中 **delete rows excel table**，但不确定该使用哪个 API 调用？你并不是唯一遇到这种情况的人——大多数开发者在首次尝试以编程方式裁剪表格时都会碰到同样的难题。  
@@ -234,8 +230,3 @@ class Program
 * 使用 `foreach (var file in Directory.GetFiles(...))` 循环，实现对数十个工作簿的批量更新。
 
 对 C# 中的 Excel 自动化还有其他疑问吗？留下评论，让我们继续交流。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

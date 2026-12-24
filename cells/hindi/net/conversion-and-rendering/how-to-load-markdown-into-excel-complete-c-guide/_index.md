@@ -24,10 +24,6 @@ title: मार्कडाउन को एक्सेल में लोड
 url: /hi/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैसे Markdown को Excel में लोड करें – पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है **how to load markdown** और तुरंत इसे एक Excel शीट में बदलना? आप अकेले नहीं हैं। कई डेवलपर्स को रिपोर्टिंग या डेटा‑एनालिसिस कार्यों के लिए डॉक्यूमेंटेशन‑स्टाइल markdown टेबल्स को स्प्रेडशीट में बदलने की ज़रूरत पड़ने पर रुकावट आती है।  
@@ -246,8 +242,3 @@ class MarkdownToExcel
 - उसी `Workbook.Save` ओवरलोड का उपयोग करके **Export to other formats** (CSV, PDF) करना।
 
 बिना झिझक प्रयोग करें, और यदि कोई समस्या आए तो नीचे कमेंट छोड़ें। Happy coding, और उन साधारण‑टेक्स्ट टेबल्स को पॉलिश्ड Excel डैशबोर्ड में बदलने का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

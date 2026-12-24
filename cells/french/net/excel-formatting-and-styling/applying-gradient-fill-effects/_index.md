@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Application d'effets de remplissage dégradé dans Excel
 
 ## Introduction
@@ -137,11 +131,3 @@ Vous pouvez accéder au forum d'assistance [ici](https://forum.aspose.com/c/cell
 L'essai gratuit comporte certaines limitations, notamment un filigrane sur les fichiers de sortie. Envisagez l'achat d'une licence pour bénéficier de toutes les fonctionnalités.
 ### Où puis-je trouver la documentation d'Aspose.Cells ?
 Vous trouverez une documentation complète [ici](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

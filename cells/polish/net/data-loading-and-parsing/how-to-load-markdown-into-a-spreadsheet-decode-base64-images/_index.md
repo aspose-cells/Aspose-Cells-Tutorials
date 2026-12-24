@@ -22,10 +22,6 @@ title: Jak wczytać Markdown do arkusza kalkulacyjnego – dekodowanie obrazów 
 url: /pl/net/data-loading-and-parsing/how-to-load-markdown-into-a-spreadsheet-decode-base64-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak załadować Markdown do arkusza kalkulacyjnego – dekodowanie obrazów Base64
 
 **Jak załadować markdown do arkusza kalkulacyjnego** to częsta przeszkoda, gdy trzeba przekształcić dokumentację w dane, które można analizować, filtrować lub udostępniać osobom nietechnicznym. Jeśli Twój markdown zawiera osadzone obrazki zapisane jako ciągi Base64, będziesz chciał dekodować obrazy Base64 podczas importu, aby skoroszyt wyświetlał rzeczywiste obrazki zamiast nieczytelnego tekstu.
@@ -182,8 +178,3 @@ Teraz wiesz, **jak załadować markdown** do arkusza kalkulacyjnego, **dekodowa�
 Gotowy na kolejny krok? Spróbuj dodać własne style do wygenerowanych arkuszy, poeksperymentuj z różnymi poziomami nagłówków lub zbadaj eksport skoroszytu do CSV dla dalszych potoków danych. Koncepcje, które właśnie opanowałeś — ładowanie markdownu, obsługa obrazów Base64 i liczenie arkuszy — są budulcami wielu scenariuszy automatyzacji.
 
 Miłego kodowania i śmiało zostaw komentarz, jeśli napotkasz jakiekolwiek trudności!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

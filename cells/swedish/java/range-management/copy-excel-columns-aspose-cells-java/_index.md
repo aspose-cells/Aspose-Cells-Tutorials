@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man kopierar Excel-kolumner effektivt med Aspose.Cells för Java
 
 ## Introduktion
@@ -176,12 +169,3 @@ Den här handledningen har guidat dig genom att automatisera kolumnkopiering i E
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden bör du vara väl rustad för att implementera kolumnkopiering i Excel med hjälp av Aspose.Cells för Java. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

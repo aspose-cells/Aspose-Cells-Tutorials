@@ -58,12 +58,6 @@ url: /id/java/charts-graphs/aspose-cells-java-workbook-chart-customization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Pembuatan Workbook dan Kustomisasi Diagram dengan Aspose.Cells Java
 
 ## Pendahuluan
@@ -223,17 +217,8 @@ A: Tentu—objek diagram mengekspos properti untuk tipe, gaya, palet, dan pemfor
 **Diuji Dengan:** Aspose.Cells 25.3 untuk Java  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Buat Workbook Excel dengan Tombol menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Simpan File Excel Java dengan Aspose.Cells – Menguasai Otomasi Workbook](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Buat Workbook & Diagram Excel dengan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

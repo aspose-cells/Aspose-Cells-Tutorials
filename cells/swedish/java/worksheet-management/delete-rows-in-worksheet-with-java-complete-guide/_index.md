@@ -49,10 +49,6 @@ title: Ta bort rader i kalkylblad med Java – Komplett guide
 url: /sv/java/worksheet-management/delete-rows-in-worksheet-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort rader i kalkylblad – Komplett Java‑handledning
 
 Har du någonsin behövt **ta bort rader i kalkylblad** men stött på ett problem eftersom tabellrubriken vägrar att flyttas? Du är inte ensam. I många Excel‑automatiseringsscenarier tillhör den första raden en strukturerad tabell, och ett naivt anrop till `deleteRows` kastar ett undantag eller lämnar helt enkelt rubriken orörd.  
@@ -272,8 +268,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Effektiv radhantering i Excel med Aspose.Cells för Java&#58; Infoga och ta bort rader](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [Hur man tar bort tomma rader från Excel‑filer med Aspose.Cells för Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
 - [Hur man tar bort rader i Excel med Aspose.Cells för Java | Guide & handledning](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

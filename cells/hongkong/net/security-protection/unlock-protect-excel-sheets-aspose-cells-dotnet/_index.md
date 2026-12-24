@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 C# 中的 Aspose.Cells 解鎖和保護 Excel 工作表：完整指南
 
 ## 介紹
@@ -200,11 +193,3 @@ Worksheet sheet = wb.Worksheets[0];
 - [購買許可證](https://purchase.aspose.com/buy)
 - [免費試用優惠](https://releases.aspose.com/cells/net/)
 - [申請臨時許可證](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

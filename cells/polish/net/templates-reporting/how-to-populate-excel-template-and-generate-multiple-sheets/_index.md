@@ -49,10 +49,6 @@ title: Jak wypełnić szablon Excela i wygenerować wiele arkuszy przy użyciu A
 url: /pl/net/templates-reporting/how-to-populate-excel-template-and-generate-multiple-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wypełnić szablon Excela i wygenerować wiele arkuszy przy użyciu Aspose.Cells
 
 Jeśli potrzebujesz **wypełnić szablon Excela** dynamicznymi danymi, ten przewodnik pokazuje kompletną, gotową do uruchomienia rozwiązanie. Korzystając z silnika Smart Marker w Aspose.Cells możesz **generować wiele arkuszy**, zapisać **skoroszyt Aspose** i stworzyć pełny **raport master‑detail** bez ręcznego kopiowania czy makr VBA.
@@ -285,8 +281,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Create master detail report in C# – Populate Excel template with SmartMarker](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
 - [How to generate Excel from template with C# and Aspose.Cells](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
 - [Aspose Cells Smart Markers – Populate Excel Template](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

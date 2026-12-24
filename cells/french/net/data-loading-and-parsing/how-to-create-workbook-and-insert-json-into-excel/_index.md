@@ -24,10 +24,6 @@ title: Comment créer un classeur et insérer du JSON dans Excel
 url: /fr/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un classeur et insérer du JSON dans Excel
 
 Vous êtes-vous déjà demandé **comment créer un classeur** qui contient déjà les données dont vous avez besoin, sans copier‑coller manuellement des lignes ? Peut‑être avez‑vous une charge JSON provenant d’un service web et vous aimeriez la voir instantanément dans une feuille Excel. Dans ce tutoriel, nous allons parcourir exactement cela — **comment créer un classeur**, charger du JSON dans Excel, et même ajuster les options SmartMarker afin que les tableaux se comportent comme vous l’attendez.
@@ -210,8 +206,3 @@ Prêt pour le prochain défi ? Essayez de récupérer du JSON depuis un endpoi
 Des questions ou un cas d’utilisation intéressant à partager ? Laissez un commentaire ci‑dessous, et continuons la conversation. Bon codage !  
 
 ![how to create workbook illustration](workbook-json.png){alt="exemple de création de classeur"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

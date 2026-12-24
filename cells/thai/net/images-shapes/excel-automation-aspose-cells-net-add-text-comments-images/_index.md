@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells .NET: การเพิ่มข้อความ คำอธิบาย และรูปภาพลงในเซลล์ Excel
 
 ในโลกปัจจุบันที่ข้อมูลเป็นปัจจัยสำคัญ การทำให้การทำงานอัตโนมัติใน Microsoft Excel ช่วยประหยัดเวลาอันมีค่าและเพิ่มประสิทธิภาพการทำงานได้ ไม่ว่าคุณจะเป็นนักพัฒนาที่ต้องการปรับปรุงการประมวลผลข้อมูลหรือเป็นพนักงานออฟฟิศที่ต้องการประสิทธิภาพ การเรียนรู้การทำงานอัตโนมัติของ Excel ถือเป็นสิ่งสำคัญ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ .NET เพื่อเพิ่มข้อความ ความคิดเห็น และรูปภาพลงในเซลล์ Excel ได้อย่างง่ายดาย
@@ -199,11 +192,3 @@ workbook.Save(outputDir + "outputAddPictureToExcelComment.xlsx", Aspose.Cells.Sa
 - **สนับสนุน**:เข้าร่วมฟอรัมชุมชนเพื่อการสนับสนุนและการสนทนา [เยี่ยมชมฟอรั่มการสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 คู่มือนี้จะช่วยให้คุณปรับปรุงงานอัตโนมัติของ Excel ได้ดียิ่งขึ้นโดยใช้ Aspose.Cells สำหรับ .NET เริ่มใช้งานฟีเจอร์เหล่านี้ตั้งแต่วันนี้เพื่อดูประสิทธิภาพที่เพิ่มขึ้นอย่างมาก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

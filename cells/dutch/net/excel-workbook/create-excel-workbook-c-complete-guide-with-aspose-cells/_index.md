@@ -45,10 +45,6 @@ title: Excel-werkmap maken in C# – Complete gids met Aspose.Cells
 url: /nl/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook C# – Complete Guide with Aspose.Cells
 
 Heb je ooit moeten **create Excel workbook C#** vanaf nul en je afgevraagd hoe je live‑formules kunt injecteren zonder Excel zelf te openen? Je bent niet de enige. Of je nu een rapportage‑engine bouwt, een factuurgenerator, of gewoon data‑verwerking automatiseert, het beheersen van **write Excel formulas** programmatically bespaart uren handmatig werk.
@@ -254,8 +250,3 @@ Voel je vrij om te experimenteren, en aarzel niet om een commentaar achter te la
 - [Display Formulas in Excel Using Aspose.Cells .NET: A Comprehensive Guide for Efficient Workbook Management](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

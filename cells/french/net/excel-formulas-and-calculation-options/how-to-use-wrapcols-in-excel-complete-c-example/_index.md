@@ -52,10 +52,6 @@ title: Comment utiliser WRAPCOLS dans Excel – Exemple complet en C#
 url: /fr/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-excel-complete-c-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser WRAPCOLS dans Excel – Exemple complet en C#
 
 Vous vous êtes déjà demandé **comment utiliser WRAPCOLS** pour répartir un tableau unidimensionnel sur une grille de cellules ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent **générer des lignes à partir d'un tableau** sans écrire une boucle pour chaque cellule.  
@@ -186,8 +182,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Maîtriser Aspose.Cells Java : comment interrompre le calcul des formules dans les classeurs Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Comment exporter les lignes Excel visibles avec Aspose.Cells pour .NET : guide étape par étape](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Comment créer et utiliser des plages d’union dans Excel avec Aspose.Cells .NET (Guide C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

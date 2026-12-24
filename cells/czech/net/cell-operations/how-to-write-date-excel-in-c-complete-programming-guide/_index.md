@@ -31,10 +31,6 @@ title: Jak zapisovat datum do Excelu v C# – Kompletní programovací průvodce
 url: /cs/net/cell-operations/how-to-write-date-excel-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisovat datum v Excelu v C# – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli **jak zapisovat datum v Excelu** buňky z C# bez boje s řetězcovými formáty? Nejste sami. Mnoho vývojářů narazí na problém, když se do jejich tabulek vloudí japonský císařský kalendář nebo jiné lokálně specifické datumy. Dobrá zpráva? S několika řádky kódu můžete **nastavit hodnotu buňky datum** správně a celý sešit může být vytvořen, načten a uložen přímo z vašeho .NET projektu.
@@ -272,8 +268,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak načíst Excel sešit a nastavit velikosti tiskárny pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Mistrovství operací sešitu v Aspose.Cells .NET: Načíst Excel soubory a efektivně sledovat předchůdce buněk](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

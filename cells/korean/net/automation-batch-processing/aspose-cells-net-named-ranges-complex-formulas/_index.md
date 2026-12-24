@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 동적 Excel 통합 문서 만들기: 명명된 범위 및 복잡한 수식
 
 ## 소개
@@ -170,11 +163,3 @@ book.Save(@"YOUR_OUTPUT_DIRECTORY\outputSettingComplexFormulaOfRange.xlsx");
 - **지원 포럼:** [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 다음 리소스를 탐색하여 Aspose.Cells for .NET에 대한 이해를 높이고 프로젝트에서 이를 구현해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

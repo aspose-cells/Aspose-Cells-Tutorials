@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握自定义 PDF 页面转换
 
 欢迎阅读本指南，了解如何使用 Aspose.Cells for .NET 执行自定义 PDF 页面转换回调。本教程非常适合需要精确地将 Excel 文档转换为 PDF（尤其是在选择性地包含或排除页面的情况下）的用户，它将帮助您使用 Aspose.Cells 强大的功能将 Excel 工作簿中的特定页面转换为 PDF 文件。
@@ -157,12 +150,3 @@ workbook.Save("output-file-path.pdf", pdfSaveOptions);
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 准备好运用您的新技能了吗？从您的下一个项目开始实施本指南，探索 Aspose.Cells for .NET 的全部潜力。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

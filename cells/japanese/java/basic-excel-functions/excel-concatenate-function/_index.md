@@ -82,12 +82,6 @@ url: /ja/java/basic-excel-functions/excel-concatenate-function/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelでテキスト文字列を結合する（Aspose.Cells for Java）
 
 このチュートリアルでは、強力な **Aspose.Cells for Java** ライブラリを使用して **Excel でテキスト文字列を結合**する方法を学びます。Java で Excel ワークブックを作成し、`CONCATENATE` 式を書き込み、関数を適用し、数式を再計算し、最後にファイルを保存する手順を順を追って解説します。最後まで実行すれば、Excel のテキスト操作が必要な任意の Java プロジェクトに組み込める再利用可能なコードスニペットが手に入ります。
@@ -208,11 +202,3 @@ worksheet.getCells().get("D1").putValue(concatenatedText);
 - [Aspose.Cells Java 用 Excel の数式と関数チュートリアル](/cells/java/formulas-functions/)
 - [Java で Excel の数式を計算: Aspose.Cells で最適化](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Java で Aspose.Cells を使用して Excel ワークブックを作成する: ステップバイステップガイド](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

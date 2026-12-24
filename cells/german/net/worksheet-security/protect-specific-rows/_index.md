@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schützen Sie bestimmte Zeilen im Arbeitsblatt mit Aspose.Cells
 
 ## Einführung
@@ -119,11 +113,3 @@ Sie können bestimmte Zellen entsperren, indem Sie auf deren Stil zugreifen und 
 Ja, Sie können das gesamte Arbeitsblatt schützen, indem Sie den Schutz auf alle Zellen anwenden und keine Zelle entsperrt lassen.
 ### Wie kann ich den Schutz eines Arbeitsblatts aufheben?  
 Sie können den Schutz aufheben, indem Sie den `Unprotect` Methode auf dem Arbeitsblatt und Angabe des Schutzkennworts (sofern eines festgelegt wurde).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

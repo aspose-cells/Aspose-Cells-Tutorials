@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fusion de cellules et mise en forme dans Excel
 
 ## Introduction
@@ -95,11 +89,3 @@ Oui ! Vous pouvez obtenir un essai gratuit à partir de [ici](https://releases.
 Vous pouvez trouver du soutien sur Aspose [forum d'assistance](https://forum.aspose.com/c/cells/9).
 ### Existe-t-il une licence temporaire pour Aspose.Cells ?
 Oui, vous pouvez obtenir un permis temporaire [ici](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

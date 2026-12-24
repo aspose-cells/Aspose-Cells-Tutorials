@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 设置 Excel 中所有行的高度
 
 ## 介绍
@@ -95,11 +89,3 @@ Aspose.Cells 是一个功能强大的库，使开发人员能够在 .NET 应用�
 是的，Aspose.Cells 可以在任何 .NET 框架中使用，使其适用于各种应用场景。
 ### 我如何获得 Aspose.Cells 的支持？
 您可以在 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 致力于 Cells 用户。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 更新 Excel 切片器项目
 
 ## 介绍
@@ -204,12 +197,3 @@ wb.Save(outputDir + "outputUpdatingSlicer.xlsx", SaveFormat.Xlsx);
 - **免费试用**：从以下网址下载免费试用版，测试各项功能 [Aspose 下载](https://releases。aspose.com/cells/net/).
 - **临时执照**：申请临时许可证进行评估 [Aspose临时许可证](https://purchase。aspose.com/temporary-license/).
 - **支持**：通过 Aspose 论坛获取支持或联系他们的客户服务。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

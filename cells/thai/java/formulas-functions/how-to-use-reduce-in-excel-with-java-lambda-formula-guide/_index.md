@@ -48,10 +48,6 @@ title: วิธีใช้ Reduce ใน Excel ด้วย Java – คู่
 url: /th/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Reduce ใน Excel กับ Java – คู่มือ Lambda Formula Guide
 
 เคยสงสัย **how to use reduce** ใน Excel เมื่อคุณเขียนโค้ด Java ไหม? คุณไม่ได้เป็นคนเดียวที่มีความรู้สึกเช่นนั้น นักพัฒนาจำนวนมากเจออุปสรรคเมื่อพยายามผสานฟังก์ชันอาเรย์ไดนามิกใหม่ของ Excel กับการทำงานอัตโนมัติด้วย Java และคำตอบไม่ได้ซับซ้อนอย่างที่คิดในตอนแรก.
@@ -249,8 +245,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Mastering Aspose.Cells Java: How to Interrupt Formula Calculation in Excel Workbooks](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -26,10 +26,6 @@ title: Excel-werkmap maken – Stapsgewijze gids voor het toevoegen van tabellen
 url: /nl/net/excel-advanced-named-ranges/create-excel-workbook-step-by-step-guide-to-adding-tables-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel-werkboek – Complete C#-gids voor tabellen en naamgeving
 
 Heb je ooit **create excel workbook** programmatically moeten **maken** en je afgevraagd waarom je tabelnaam plotseling botst met een benoemd bereik? Je bent niet de enige. In veel automatiseringsprojecten, zodra je probeert een tabel een vriendelijke identifier te geven, gooit Excel een *named range error* die het hele proces stopt.
@@ -189,8 +185,3 @@ Voel je vrij om te experimenteren — wijzig het bereik, voeg meer tabellen toe,
 ---
 
 *Veel plezier met coderen, en moge je werkboeken nooit meer conflicteren!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Ορισμός ονόματος πίνακα στο Excel με Java – �
 url: /el/java/tables-structured-references/set-table-name-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Ονόματος Πίνακα στο Excel με Java – Πλήρης Οδηγός
 
 Θέλετε να **ορίσετε όνομα πίνακα** σε ένα βιβλίο εργασίας Excel με Java; Βρίσκεστε στο σωστό μέρος. Είτε δημιουργείτε μια μηχανή αναφορών είτε απλώς χρειάζεστε ένα τακτοποιημένο φύλλο εργασίας, η γνώση του *πώς να δημιουργήσετε πίνακα* και των αναφορών *προσθήκη ονομαστικής περιοχής* κάνει τον κώδικά σας πολύ πιο συντηρήσιμο.
@@ -212,8 +208,3 @@ implementation 'com.aspose:aspose-cells:23.12:jdk17'
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [How to Set Comments on Excel List Objects Using Aspose.Cells for Java | Step-by-Step Guide](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

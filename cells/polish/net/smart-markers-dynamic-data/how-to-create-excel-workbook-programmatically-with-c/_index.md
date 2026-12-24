@@ -34,10 +34,6 @@ title: Jak programowo utworzyć skoroszyt Excela w C#
 url: /pl/net/smart-markers-dynamic-data/how-to-create-excel-workbook-programmatically-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak programowo utworzyć skoroszyt Excel przy użyciu C#
 
 Jeśli potrzebujesz **utworzyć skoroszyt Excel programowo**, ten tutorial pokazuje kompletną rozwiązanie przy użyciu inteligentnych znaczników Aspose.Cells i obiektu danych w stylu JSON. Zobaczysz, jak wstawić znacznik, powiązać tablicę JSON, przetworzyć znaczniki i zapisać wynik — wszystko w jednej, uruchamialnej aplikacji konsolowej C#.
@@ -235,8 +231,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz skoroszyt Excel programowo przy użyciu inteligentnych znaczników](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Utwórz skoroszyt Excel z JSON – Kompletny przewodnik Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Jak utworzyć skoroszyt przy użyciu inteligentnych znaczników – Przewodnik Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

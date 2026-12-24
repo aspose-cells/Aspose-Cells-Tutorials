@@ -26,10 +26,6 @@ title: Aspose.Cells スマートマーカーでマスターディテイル ワ�
 url: /ja/net/smart-markers-dynamic-data/create-master-detail-workbook-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells スマートマーカーでマスタ‑ディテイル ワークブックを作成する
 
 マスタ‑ディテイル ワークブックを **作成したい** が、データ行ごとにシートを複製しなければならないところでつまずいたことはありませんか？ あなただけではありません。多くのレポートシナリオで、繰り返しの VBA や手動のコピーペーストを書かなければならず、エラーが起きやすく時間もかかります。  
@@ -268,8 +264,3 @@ namespace MasterDetailDemo
 - [Aspose.Cells を使用した Excel ワークブックの作成（Java）: ステップバイステップ ガイド](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java によるマスタ Excel ファイル操作 | ワークブック操作ガイド](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Aspose.Cells Java での Excel 自動化: マスタ ワークブック作成と列/行の表示/非表示](/cells/english/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

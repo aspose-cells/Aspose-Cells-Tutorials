@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uzyskaj unikalny identyfikator arkusza kalkulacyjnego
 
 ## Wstęp
@@ -85,11 +79,3 @@ Oczywiście! Aspose.Cells działa niezależnie i nie wymaga instalacji programu 
 Możesz pracować z różnymi formatami Excela, w tym XLSX, XLS, CSV i innymi.
 ### Czy jest dostępna bezpłatna wersja próbna Aspose.Cells?
 Tak! Możesz wypróbować za darmo przed zakupem licencji. Sprawdź bezpłatną wersję próbną [Tutaj](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

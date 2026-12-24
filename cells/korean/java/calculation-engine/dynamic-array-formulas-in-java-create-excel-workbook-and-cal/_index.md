@@ -30,10 +30,6 @@ title: 'Java에서 동적 배열 수식: Excel 워크북 생성 및 모든 수�
 url: /ko/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 동적 배열 수식: Excel 워크북 만들기 및 모든 수식 계산
 
 Java에서 Excel을 자동화할 때 **동적 배열 수식**이 어떻게 작동하는지 궁금하셨나요? 혼자가 아닙니다—많은 개발자들이 Excel을 직접 열지 않고 `EXPAND`나 `REDUCE`와 같은 복잡한 수식을 워크북에 넣어야 할 때 벽에 부딪히곤 합니다.  
@@ -230,8 +226,3 @@ public class DynamicArrayDemo {
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Calculate Excel Formulas Java: Optimize with Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

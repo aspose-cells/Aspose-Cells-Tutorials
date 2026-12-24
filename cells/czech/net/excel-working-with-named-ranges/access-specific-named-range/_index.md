@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup k specifickému pojmenovanému rozsahu v Excelu
 
 ## Zavedení
@@ -67,11 +61,3 @@ Ano, k více pojmenovaným rozsahům můžete přistupovat voláním `GetRangeBy
 Ano, Aspose.Cells podporuje různé formáty včetně .xls, .xlsx a dalších.
 ### Kde mohu získat podporu pro Aspose.Cells?  
 Podporu pro Aspose.Cells naleznete v [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอกแผ่นงานจากสมุดงานหนึ่งไปยังอีกสมุดงานหนึ่งโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -120,12 +114,3 @@ excelWorkbook1.Save(dataDir + "CopyWorksheetFromWorkbookToOther_out.xls");
 คุณสามารถใช้โค้ดที่กำหนดเองเพื่อคัดลอกค่าทีละเซลล์หากคุณต้องการไม่รวมการจัดรูปแบบ
 ### ฉันสามารถทดสอบฟีเจอร์นี้โดยไม่ต้องมีใบอนุญาตได้หรือไม่?  
 ใช่ Aspose เสนอ [ทดลองใช้งานฟรี](https://releases.aspose.com/) เพื่อสำรวจคุณสมบัติต่างๆ ของมันโดยไม่มีข้อจำกัด
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

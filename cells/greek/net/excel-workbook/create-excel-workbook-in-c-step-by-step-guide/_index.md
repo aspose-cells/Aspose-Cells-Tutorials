@@ -24,10 +24,6 @@ title: Δημιουργία βιβλίου εργασίας Excel σε C# – Ο
 url: /el/net/excel-workbook/create-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel Workbook σε C# – Οδηγός Βήμα‑βήμα
 
 Έχετε ποτέ χρειαστεί να **create Excel workbook** σε C# για ένα εργαλείο αναφορών, αλλά δεν ήσασταν σίγουροι από πού να ξεκινήσετε; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν προσπαθούν για πρώτη φορά να αυτοματοποιήσουν τα φύλλα εργασίας. Τα καλά νέα είναι ότι με λίγες γραμμές κώδικα μπορείτε να δημιουργήσετε ένα workbook, να ελέγξετε πώς εμφανίζονται οι αριθμοί, να γράψετε μια τιμή σε ένα κελί και να αποθηκεύσετε το αρχείο στο δίσκο.  
@@ -197,8 +193,3 @@ Open the file in Excel to see the rounded value in A1.
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να αντικαταστήσετε την εξάρτηση Aspose.Cells με EPPlus και δείτε πώς διαφέρει το API, ή πειραματιστείτε με το στυλ (γραμματοσειρές, χρώματα) για να κάνετε τα παραγόμενα φύλλα εργασίας να φαίνονται έτοιμα για παραγωγή. Ο κόσμος του **c# generate excel file** είναι τεράστιος, και μόλις κάνατε το πρώτο, πιο σημαντικό βήμα.
 
 Καλό προγραμματισμό, και να παραμένουν τα φύλλα εργασίας σας πάντα τέλεια ακριβή!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -12,12 +12,6 @@ url: /hu/java/cell-operations/aspose-cells-java-set-active-cell-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatok hozzáadása cellához Excelben az Aspose.Cells for Java használatával
 
 A mai adat‑központú alkalmazásokban a **cellához adat hozzáadása** műveletek alapvető részei az Excel munkafolyamatok automatizálásának. Legyen szó pénzügyi modellről, felmérési adatimportálóról vagy jelentéskészítő motorról, a programozott értékbeillesztés és az aktív cella beállítása jelentősen gördülékenyebbé teszi a felhasználói élményt. Ez az útmutató végigvezet az Aspose.Cells for Java telepítésén, a cellához adat hozzáadásán, valamint a könyvtár használatán az aktív cella beállításához, a munkafüzet mentéséhez és a kezdeti nézet vezérléséhez.
@@ -151,11 +145,3 @@ A: Yes, you can adjust the visible window using `setFirstVisibleRow` and `setFir
 **Legutóbb frissítve:** 2026-03-07  
 **Tesztelt verzióval:** Aspose.Cells 25.3 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Hogyan használjuk a WRAPCOLS függvényt Excelben – Teljes C# példa
 url: /hu/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-excel-complete-c-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a WRAPCOLS-t Excelben – Teljes C# példa
 
 Gondolkodtál már azon, **hogyan használjuk a WRAPCOLS-t**, hogy egy egy‑dimenziós tömböt eloszthassunk a cellák rácsában? Nem vagy egyedül. Sok fejlesztő akad el, amikor **sorokat kell generálni egy tömbből** anélkül, hogy minden cellához külön ciklust írna.
@@ -186,8 +182,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Az Aspose.Cells Java mesterfogása: Hogyan szakítsuk meg a képlet számítását Excel munkafüzetekben](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Hogyan exportáljunk látható Excel sorokat az Aspose.Cells for .NET használatával: Lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Hogyan hozzunk létre és használjunk egyesített tartományokat Excelben az Aspose.Cells .NET (C# útmutató) segítségével](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

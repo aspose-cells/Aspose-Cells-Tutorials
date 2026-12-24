@@ -25,10 +25,6 @@ title: Excel'e arka plan rengi ekle – C#'ta Alternatif Satır Stilleri
 url: /tr/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'e Arka Plan Rengi Ekle – C#'ta Alternatif Satır Stilleri
 
 Hiç **add background color excel** satırlarına arka plan rengi eklemeniz gerekti, ama binlerce satırlık karmaşık kod olmadan nasıl yapacağınızı bilmiyor muydunuz? Yalnız değilsiniz—çoğu geliştirici, elektronik tablolarını sadece ham veri yığını olmaktan öteye taşımaya çalıştıklarında bu duvara çarpar.  
@@ -273,8 +269,3 @@ class Program
 ```
 
 Programı çalıştırın, `Report.xlsx` dosyasını açın ve açıklanan şekilde alternatif arka planı göreceksiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

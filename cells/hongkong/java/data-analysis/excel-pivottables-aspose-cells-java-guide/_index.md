@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Java 中的 Aspose.Cells 掌握 Excel 資料透視表：資料分析綜合指南
 
 ## 介紹
@@ -188,11 +181,3 @@ A5：訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 尋求社區幫�
 - **購買**：獲得完整許可證以解鎖 [Aspose 購買頁面](https://purchase。aspose.com/buy).
 - **免費試用**：測試 Aspose.Cells [免費試用](https://releases。aspose.com/cells/java/).
 - **臨時執照**：確保臨時進入，進行全面測試 [Aspose臨時許可證](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

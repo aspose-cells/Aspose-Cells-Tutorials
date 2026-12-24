@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar configuraciones de protección avanzadas con código de ejemplo usando Aspose.Cells
 
 ## Introducción
@@ -137,12 +131,3 @@ Puede instalar Aspose.Cells a través de NuGet en Visual Studio o desde el [Enla
 Aspose.Cells admite una variedad de formatos, incluidos XLS, XLSX, CSV y otros.
 ### ¿Dónde puedo encontrar soporte para Aspose.Cells?
 Puede acceder al apoyo de la comunidad a través de [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

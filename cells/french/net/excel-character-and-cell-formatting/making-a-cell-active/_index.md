@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendre une cellule active par programmation dans Excel
 
 ## Introduction
@@ -115,12 +109,3 @@ Absolument ! Aspose.Cells est conçu pour gérer efficacement les fichiers Exce
 Non, Aspose.Cells fonctionne indépendamment de Microsoft Excel, vous permettant de créer et de manipuler des fichiers Excel sur n'importe quel serveur ou environnement.
 ### Comment puis-je obtenir de l'aide pour Aspose.Cells ?
 Vous pouvez accéder au support pour Aspose.Cells via le [Forum Aspose](https://forum.aspose.com/c/cells/9), où vous pouvez poser des questions et partager des expériences avec d'autres utilisateurs.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

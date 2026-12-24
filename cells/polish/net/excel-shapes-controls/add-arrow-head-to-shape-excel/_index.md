@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj grot strzałki do kształtu w programie Excel
 
 ## Wstęp
@@ -127,11 +121,3 @@ Nie, Aspose.Cells jest samodzielną biblioteką. Upewnij się, że odwołujesz s
 Oczywiście! Aspose.Cells obsługuje różne kształty, w tym prostokąty, elipsy i inne.
 ### Gdzie mogę znaleźć dodatkową dokumentację?
 Można znaleźć kompleksową dokumentację dotyczącą korzystania z Aspose.Cells dla .NET [Tutaj](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

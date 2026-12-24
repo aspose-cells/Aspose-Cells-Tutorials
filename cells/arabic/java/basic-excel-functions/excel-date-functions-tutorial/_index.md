@@ -72,12 +72,6 @@ url: /ar/java/basic-excel-functions/excel-date-functions-tutorial/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دروس وظائف التاريخ في Excel
 
 في هذا الدرس الشامل، **calculate date difference java** هو محور تركيزنا. سنستعرض كيفية استخدام Aspose.Cells for Java للعمل مع وظائف التاريخ في Excel، بدءًا من إنشاء التواريخ إلى استرجاع اليوم الحالي، حساب الفروقات، وإيجاد نهايات الأشهر. سواءً كنت تحسن محرك تقارير أو تقوم بأتمتة جداول البيانات، ستوفر لك هذه التقنيات الوقت وتقلل الأخطاء. هيا نبدأ!
@@ -269,19 +263,11 @@ A: جميع الدوال متاحة بدءًا من **Aspose.Cells 23.9**؛ ال
 **المؤلف:** Aspose  
 **الموارد ذات الصلة:** API Reference [here](https://reference.aspose.com/cells/java/) | Download Free Trial [here](https://releases.aspose.com/cells/java/)
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [إتقان نظام التاريخ 1904 في Excel باستخدام Aspose.Cells Java لعمليات الخلايا الفعّالة](/cells/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [إتقان عرض البيانات في Excel: تنسيق الأرقام والتواريخ المخصصة مع Aspose.Cells for Java](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [دروس صيغ ووظائف Excel لـ Aspose.Cells Java](/cells/java/formulas-functions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 // Create a date style

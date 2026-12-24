@@ -7,12 +7,6 @@ weight: 10
 url: /net/xml-map-operations/find-root-element-name/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Find Root Element Name of Xml Map using Aspose.Cells
 
 ## Introduction
@@ -79,11 +73,3 @@ While Aspose.Cells doesn’t validate XML against a schema, it supports importin
 No, the root element name is determined by the XML schema and can’t be modified directly through Aspose.Cells.
 ### Is there a free version of Aspose.Cells for testing?
 Yes, Aspose offers a [free trial](https://releases.aspose.com/) for you to try out Aspose.Cells before purchasing a license.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: C#에서 테이블을 CSV로 내보내기 – 완전 프로그래밍 가�
 url: /ko/net/csv-file-handling/export-table-to-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 테이블을 CSV로 내보내기 – 완전 프로그래밍 가이드
 
 표를 **CSV로 내보내야** 하는데 기본 출력이 마음에 들지 않으셨나요? 통화 기호를 앞에 붙이거나 구분자를 바꾸거나 특정 열을 제외하고 싶을 수도 있습니다. 이 튜토리얼에서는 강력한 `TableExportOptions` 클래스와 사용자 정의 *셀 내보내기 핸들러*를 사용해 **CSV로 테이블 내보내기**를 구현하는 방법을 단계별로 보여드립니다—외부 스크립트는 필요 없습니다.
@@ -305,8 +301,3 @@ class Program
 - [Load CSV & Export to JSON Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

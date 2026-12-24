@@ -37,10 +37,6 @@ title: Cara membuat workbook Excel C# dengan pemformatan khusus dan menyimpannya
 url: /id/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat workbook Excel C# dengan format khusus dan menyimpannya sebagai XLSX
 
 Jika Anda perlu **create Excel workbook C#** yang mengimpor data, menerapkan format angka khusus, dan mengubah warna font sel, tutorial ini menunjukkan cara melakukannya secara tepat. Anda akan mendapatkan contoh siap‑jalankan yang menghasilkan file `StyleArrayImport.xlsx` yang bergaya dalam hitungan detik.
@@ -281,8 +277,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Buat Excel Workbook di C# – Terapkan Custom Number Format](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Buat Excel Workbook dengan Custom Format – Panduan C#](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Buat Excel Workbook C# – Panduan Langkah‑per‑Langkah Menulis Tanggal & Menyimpan sebagai XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

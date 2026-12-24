@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportando CSS da planilha separadamente em HTML de saída
 
 ## Introdução
@@ -101,11 +95,3 @@ Sim, o Aspose.Cells oferece várias opções para personalizar a saída HTML de 
 Com certeza! O Aspose.Cells permite manipular gráficos, imagens e muitos outros elementos em uma planilha.
 ### Onde posso encontrar recursos adicionais?
 Confira o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) para guias detalhados e referências de API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

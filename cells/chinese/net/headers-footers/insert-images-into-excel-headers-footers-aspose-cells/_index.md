@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 将图像插入页眉和页脚
 
 ## 介绍
@@ -183,11 +176,3 @@ workbook.Save(dataDir + "InsertImageInHeaderFooter_out.xls");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 本指南将帮助您掌握在项目中自信地使用 Aspose.Cells for .NET 所需的知识。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

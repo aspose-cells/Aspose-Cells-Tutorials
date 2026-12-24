@@ -59,10 +59,6 @@ title: 使用 C# 為 Excel 加上註解 – 完整逐步指南
 url: /zh-hant/net/excel-comment-annotation/add-comment-to-excel-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 為 Excel 加上註解 – 完整步驟指南
 
 有沒有想過如何在 C# 應用程式中 **為 Excel 加上註解**，而不必手動開啟檔案？你並不孤單。許多開發者需要以程式方式 **寫入註解到儲存格**——無論是為了稽核紀錄、審閱者備註，或是動態報表。本教學將一步步示範使用 Aspose.Cells 的 Smart Marker 功能的完整解決方案，並說明每一步背後的「為什麼」，讓你能將此模式套用到自己的專案中。
@@ -325,8 +321,3 @@ A: 實務上 Excel 支援最多 32,767 個字元。Aspose.Cells 亦遵循此限�
 - [Add a Comment with Image in Excel](/cells/english/net/excel-comment-annotation/add-comment-with-image-excel/)
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Comment With Image Excel](/cells/german/net/excel-comment-annotation/add-comment-with-image-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

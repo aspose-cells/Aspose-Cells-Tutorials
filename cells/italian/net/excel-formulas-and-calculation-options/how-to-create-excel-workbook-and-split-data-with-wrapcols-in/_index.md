@@ -58,10 +58,6 @@ title: Come creare una cartella di lavoro Excel e suddividere i dati con WRAPCOL
 url: /it/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare una cartella di lavoro Excel e dividere i dati con WRAPCOLS in C#
 
 Se devi **creare una cartella di lavoro Excel** in modo programmatico, questa guida ti mostra esattamente come farlo e come **dividere i dati di un array** tra le colonne usando la funzione `WRAPCOLS`. Otterrai un esempio completo e funzionante che produce un file `.xlsx` con i dati distribuiti in tre colonne.
@@ -258,8 +254,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Create Excel Workbook – Convert Array to Matrix with WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
 - [Create Excel Workbook C# – Step‑by‑Step Guide](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

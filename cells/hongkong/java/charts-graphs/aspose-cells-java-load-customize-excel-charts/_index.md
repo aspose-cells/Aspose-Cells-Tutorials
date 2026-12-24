@@ -55,12 +55,6 @@ url: /zh-hant/java/charts-graphs/aspose-cells-java-load-customize-excel-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells Java 匯出圖表為 PNG
 
 ## 簡介
@@ -253,20 +247,11 @@ chart.toImage(outDir + "CustomTextforOtherLabelofPieChart_out.png", options);
 **測試環境：** Aspose.Cells 25.3 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.Cells Java 匯出 Excel 圖表為 SVG（可縮放向量圖形）](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 將 Excel 圖表匯出為 PDF：自訂頁面尺寸指南](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [如何使用 Aspose.Cells Java 以主題色彩自訂 Excel 圖表](/cells/java/charts-graphs/customize-excel-charts-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```text
 // Direct answer (no code block needed here as per preservation rules)

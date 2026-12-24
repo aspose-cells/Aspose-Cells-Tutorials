@@ -33,10 +33,6 @@ title: วิธีสร้างเวิร์กบุ๊ก Excel ด้ว
 url: /th/net/smart-markers-dynamic-data/how-to-create-excel-workbook-programmatically-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง Excel workbook อย่างอัตโนมัติด้วย C#
 
 หากคุณต้องการ **สร้าง Excel workbook อย่างอัตโนมัติ**, บทแนะนำนี้จะแสดงวิธีแก้ไขแบบครบถ้วนโดยใช้ Aspose.Cells smart markers และอ็อบเจ็กต์ข้อมูลแบบ JSON‑style คุณจะได้เห็นวิธีแทรก marker, ผูก JSON array, ประมวลผล marker, และบันทึกผลลัพธ์—ทั้งหมดในแอปคอนโซล C# ที่สามารถรันได้หนึ่งไฟล์เดียว.
@@ -232,8 +228,3 @@ namespace ExcelSmartMarkerDemo
 - [สร้าง Excel workbook อย่างอัตโนมัติโดยใช้ Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [สร้าง Excel Workbook จาก JSON – คู่มือ Aspose.Cells ฉบับสมบูรณ์](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [วิธีสร้าง Workbook ด้วย Smart Markers – คู่มือ Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

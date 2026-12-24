@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Ustalaşma: Sütun Genişliğini Piksel Olarak Ayarlama
 
 ## giriiş
@@ -177,12 +170,3 @@ Bu teknikleri uygulamaya hazır mısınız? Projelerinize güvenle dalın!
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Java için Aspose.Cells'in gücünü kucaklayın ve Excel belgelerinizin işlenmesini bugünden dönüştürün!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

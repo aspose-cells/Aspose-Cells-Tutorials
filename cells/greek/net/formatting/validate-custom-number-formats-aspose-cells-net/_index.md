@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε και να επικυρώσετε προσαρμοσμένες μορφές αριθμών χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -184,12 +177,3 @@ cell.SetStyle(style);
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/cells/9) 
 
 Η εφαρμογή του Aspose.Cells για .NET όχι μόνο βελτιώνει τις δυνατότητες χειρισμού αρχείων Excel, αλλά διασφαλίζει επίσης την ισχυρή επικύρωση προσαρμοσμένων μορφών αριθμών, οδηγώντας σε πιο αξιόπιστες εφαρμογές. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

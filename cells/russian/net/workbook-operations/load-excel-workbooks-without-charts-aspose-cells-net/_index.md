@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells .NET: загрузка рабочих книг без данных диаграммы
 
 В современном мире, управляемом данными, эффективное управление рабочими книгами Excel имеет решающее значение для компаний, стремящихся оптимизировать свои рабочие процессы обработки данных. Однако загрузка больших файлов Excel иногда может быть ресурсоемкой и ненужной, особенно когда вам не нужны все элементы рабочей книги, например, диаграммы. Это руководство проведет вас по использованию Aspose.Cells для .NET для загрузки рабочих книг Excel, исключая данные диаграмм — функция, которая значительно повышает производительность и эффективность.
@@ -165,11 +158,3 @@ workbook.Save(OutputDir + "outputLoadTemplateWithoutCharts.pdf", SaveFormat.Pdf)
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Реализуйте эти шаги, чтобы расширить возможности обработки данных вашего приложения с помощью Aspose.Cells для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

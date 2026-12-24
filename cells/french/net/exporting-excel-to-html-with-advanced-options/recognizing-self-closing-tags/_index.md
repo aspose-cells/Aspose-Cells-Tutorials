@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Reconnaissance programmatique des balises à fermeture automatique dans Excel
 
 ## Introduction
@@ -83,11 +77,3 @@ Pour obtenir de l'aide, visitez le [Forum Aspose](https://forum.aspose.com/c/cel
 Oui, Aspose.Cells est compatible avec plusieurs versions de .NET, y compris .NET Core.
 ### Comment puis-je acheter une licence pour Aspose.Cells ?  
 Tu peux [acheter une licence ici](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Como criar Excel a partir de um modelo e gerar planilhas repetidas
 url: /pt/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar Excel a partir de modelo e gerar planilhas repetidas
 
 Se você precisa **criar Excel a partir de modelo** e duplicar automaticamente uma planilha para cada linha em um `DataSet`, este tutorial mostra exatamente como fazer isso. Usando os smart markers do Aspose.Cells você pode **exportar dataset para planilhas**, repetir a planilha e obter uma pasta de trabalho que contém **várias planilhas** sem escrever nenhum código de loop.
@@ -230,8 +226,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java: Create and Save Excel Workbooks - A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Create and Customize Excel Workbooks Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

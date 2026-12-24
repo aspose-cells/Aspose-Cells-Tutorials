@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extracción de rutas XML de ListObjects de Excel con Aspose.Cells .NET
 
 ## Introducción
@@ -157,12 +150,3 @@ Ya domina la extracción de rutas XML de ListObjects de Excel con Aspose.Cells p
 - **Foro de soporte**: [Comunidad de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Embárquese en su viaje con Aspose.Cells y agilice sus tareas de gestión de datos de manera eficiente!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /java/charts-graphs/excel-automation-aspose-cells-java-workbook-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering Excel automation: creating workbooks and charts with Aspose.Cells Java
 
 ## Introduction
@@ -327,11 +323,3 @@ A: Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) for community‑
 - [Aspose.Cells Java&#58; Create and Save Excel Workbooks - A Step-by-Step Guide](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [How to Change Chart Data Labels and Modify Excel Charts Using Aspose.Cells for Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Excel Automation with Aspose.Cells Java&#58; Load & Find Data in Workbooks](/cells/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 用俄語或其他語言實現錯誤和布林值
 
 ## 介紹
@@ -110,12 +104,3 @@ public class ImplementErrorsAndBooleanValueInRussianOrAnyOtherLanguage
 是的， `GlobalizationSettings` 類別是各種 Aspose 產品的共同特徵，包括 Aspose.Cells for .NET、Aspose.Cells for .NET 和 Aspose.PDF for .NET。您可以建立類似的自訂全球化設定類，並將其與其他 Aspose 產品一起使用，以確保在您的應用程式中獲得一致的語言體驗。
 ### 在哪裡可以找到有關 Aspose.Cells for .NET 的更多資訊和資源？
 您可以在以下位置找到有關 Aspose.Cells for .NET 的更多資訊和資源 [Aspose 文件網站](https://reference.aspose.com/cells/net/)。在這裡，您可以找到詳細的 API 參考、使用者指南、範例和其他有用的資源，以協助您進行開發。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

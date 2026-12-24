@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xóa khoảng trắng và hiển thị bảng tính Excel dưới dạng hình ảnh với Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -191,11 +184,3 @@ A2: Mỗi trang tính được hiển thị dưới dạng một hình ảnh ri�
 
 **Câu hỏi 3: Aspose.Cells cho Java hỗ trợ những định dạng hình ảnh nào?**
 A3: Các định dạng được hỗ trợ bao gồm EMF, PNG, JPEG, BMP và GIF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

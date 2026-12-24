@@ -62,10 +62,6 @@ title: Comment enregistrer le classeur au format CSV et formater les cellules
 url: /fr/net/csv-file-handling/how-to-save-workbook-as-csv-and-format-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un classeur au format CSV et formater les cellules
 
 Si vous devez **enregistrer un classeur au format CSV** tout en préservant la précision numérique, ce guide vous montre exactement comment procéder. Nous démontrerons également comment **préfixer les valeurs des cellules d'une apostrophe** et **définir CultureInfo ja-JP** pour les dates de l'ère japonaise, le tout avec Aspose.Cells .NET.
@@ -268,8 +264,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 
 - [Comment enregistrer un classeur au format CSV avec un formatage précis à l'aide d'Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
 - [Comment exporter un classeur Excel au format CSV avec Aspose.Cells en C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

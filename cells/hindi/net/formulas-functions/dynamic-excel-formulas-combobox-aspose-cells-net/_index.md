@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ डायनामिक एक्सेल फ़ॉर्मूला और कॉम्बोबॉक्स को क्रियान्वित करना
 
 ## परिचय
@@ -173,12 +166,3 @@ chart.NSeries.CategoryData = "=$D$15:$I$15";
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 यह गाइड आपको आसानी से गतिशील और इंटरैक्टिव एक्सेल रिपोर्ट बनाने में सक्षम बनाती है। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

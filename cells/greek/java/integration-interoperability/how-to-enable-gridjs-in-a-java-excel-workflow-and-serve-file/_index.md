@@ -40,10 +40,6 @@ title: Πώς να ενεργοποιήσετε το GridJS σε μια ροή �
 url: /el/java/integration-interoperability/how-to-enable-gridjs-in-a-java-excel-workflow-and-serve-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενεργοποιήσετε το GridJS σε μια ροή εργασίας Java Excel και να σερβίρετε αρχεία για το web
 
 Αν χρειάζεστε **how to enable GridJS** για ένα υπολογιστικό φύλλο που θα εμφανίζεται σε πρόγραμμα περιήγησης, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα μάθετε να **load Excel workbook Java**, να ενεργοποιήσετε τη σημαία συνεργατικής λειτουργίας του GridJS, και να **save Excel for web** σε μορφή που το GridJS μπορεί να καταναλώσει άμεσα.
@@ -214,8 +210,3 @@ Workbook saved for web at: YOUR_DIRECTORY/GridJsReady.xlsx
 - [Πώς να δημιουργήσετε και να εξάγετε Excel σε HTML χρησιμοποιώντας Aspose.Cells Java | Οδηγός λειτουργιών Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Πώς να αποθηκεύσετε αρχεία Excel σε διάφορες μορφές χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Πώς να φορτώσετε και να αποθηκεύσετε Excel ως CSV χρησιμοποιώντας Aspose.Cells for Java&#58; Ένας ολοκληρωμένος οδηγός](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

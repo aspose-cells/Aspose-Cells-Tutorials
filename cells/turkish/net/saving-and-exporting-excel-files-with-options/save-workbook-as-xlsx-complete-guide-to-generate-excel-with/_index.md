@@ -30,10 +30,6 @@ title: Çalışma Kitabını XLSX Olarak Kaydet – Veriyle Excel Oluşturma Tam
 url: /tr/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx-complete-guide-to-generate-excel-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabını XLSX Olarak Kaydet – Veri ile Excel Oluşturma Tam Kılavuzu
 
 Hiç **save workbook as XLSX** yapmak zorunda kaldınız ama hangi API çağrılarının dosyayı gerçekte diske yazdığından emin değildiniz? Yalnız değilsiniz. Raporlama panosu oluşturuyor ya da tek‑tıkla dışa aktar düğmesi yapıyor olun, **generate Excel with data** konusunda uzmanlaşmak, herhangi bir .NET geliştiricisi için olmazsa olmaz bir beceridir.
@@ -194,8 +190,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen teknikler üzerine inşa edi
 - [Aspose.Cells .NET Akıllı İşaretçileri Kullanarak Dinamik Excel Raporları Oluşturma](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Aspose.Cells .NET ile Excel Çalışma Kitaplarını Otomatikleştirme: Verimli Veri İşleme İçin Akıllı İşaretçileri Kullanma](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [ASP.NET'te Aspose.Cells Kullanarak Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

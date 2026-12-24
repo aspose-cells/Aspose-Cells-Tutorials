@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C# dilinde Aspose.Cells .NET kullanarak bir sütunu nasıl silersiniz
 
 Veri yönetiminde, Excel dosyalarını programatik olarak güncellemek ve düzenlemek genellikle önemlidir. Değişen gereksinimlere veya hatalı girdilere dayalı olarak çalışma sayfalarından sütunları silmek yaygın bir görevdir. Bu kılavuz, C# uygulamalarınızda Aspose.Cells for .NET kullanarak sütunları sorunsuz bir şekilde silmenize yardımcı olacaktır.
@@ -173,12 +166,3 @@ C# dilinde Aspose.Cells kullanarak bir Excel çalışma sayfasından bir sütunu
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET'i kullanarak, Excel dosyalarını C# uygulamalarınızda kolaylıkla ve hassasiyetle yönetebilirsiniz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

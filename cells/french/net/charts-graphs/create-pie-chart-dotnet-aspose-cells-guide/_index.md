@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer un graphique à secteurs dans .NET avec Aspose.Cells : guide étape par étape
 
 ## Introduction
@@ -264,11 +257,3 @@ Prêt à améliorer vos compétences en visualisation de données ? Explorez le
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous serez désormais équipé pour créer des graphiques à secteurs attrayants dans vos applications .NET avec Aspose.Cells. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

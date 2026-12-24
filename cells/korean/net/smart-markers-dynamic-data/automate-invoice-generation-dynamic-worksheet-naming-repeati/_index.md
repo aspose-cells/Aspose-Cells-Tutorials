@@ -21,10 +21,6 @@ title: 인보이스 자동 생성 – C#에서 동적 워크시트 명명 및 �
 url: /ko/net/smart-markers-dynamic-data/automate-invoice-generation-dynamic-worksheet-naming-repeati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 자동 인보이스 생성 – 동적 워크시트 명명 및 반복 in C#
 
 각 주문마다 시트를 수동으로 복사하지 않고 **자동 인보이스 생성**을 할 수 있는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 인보이스당 별도의 워크시트가 필요하면서 동시에 시트 이름에 주문 번호를 반영하고 싶을 때 난관에 부딪힙니다. 이 튜토리얼에서는 SmartMarker의 `SmartMarkerProcessor`를 사용해 이 문제를 해결하고 **워크시트 명명**을 동적으로 수행하는 방법과 **워크시트를 반복**하는 방법을 다룹니다. 최종적으로 각 인보이스가 자체적으로 깔끔하게 이름이 지정된 탭에 배치되는 실행 가능한 C# 샘플을 얻을 수 있습니다.
@@ -291,8 +287,3 @@ A: 처리 후 `wb.Worksheets`를 순회하면서 `ws.Protect(Password, Protectio
 데이터 추출, 템플릿 설정, `SmartMarkerOptions` 구성, 엣지 케이스 처리까지 전체 과정을 통해 완전한 실행 가능한 솔루션을 얻었습니다. 이제 라인 아이템 테이블을 추가하거나 조건부 서식을 적용하고, 동일 데이터를 PDF로 내보내는 등 완전 자동 청구 파이프라인을 구축해 보세요.
 
 다음 단계로는 “Aspose.Cells를 활용한 대량 Excel 내보내기”, “워크시트 PDF 변환”, “C#에서 직접 생성된 인보이스 이메일 전송” 등 관련 주제를 탐색해 보세요. 가능성은 무한합니다—행복한 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

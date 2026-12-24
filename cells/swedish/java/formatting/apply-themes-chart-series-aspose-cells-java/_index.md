@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man tillämpar teman på diagramserier i Excel med hjälp av Aspose.Cells Java
 
 ## Introduktion
@@ -185,11 +178,3 @@ Du har lärt dig hur du tillämpar teman på en diagramserie med Aspose.Cells f�
 - **Gratis provperiod:** [Aspose Gratis Testperioder](https://releases.aspose.com/cells/java/)
 - **Tillfällig licens:** [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

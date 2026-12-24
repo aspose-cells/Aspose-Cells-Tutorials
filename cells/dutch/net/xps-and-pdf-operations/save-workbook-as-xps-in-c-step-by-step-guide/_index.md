@@ -45,10 +45,6 @@ title: Werkmap opslaan als XPS in C# – Stapsgewijze handleiding
 url: /nl/net/xps-and-pdf-operations/save-workbook-as-xps-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkboek opslaan als XPS in C# – Complete programmeergids
 
 Heb je ooit geprobeerd om **save workbook as XPS** op te slaan en liep je tegen een muur omdat de documentatie vaag was? Je bent niet de enige. Of je nu een afdrukbare XPS‑versie van een financieel rapport nodig hebt of gewoon experimenteert met vector‑gebaseerde formaten, het omzetten van een Excel‑werkboek naar een XPS‑document is verrassend eenvoudig—zodra je de juiste API‑aanroepen kent.
@@ -256,8 +252,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Export Excel to XPS met Aspose.Cells voor Java: Een stapsgewijze gids](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-xps/)
 - [Export Excel Xps Aspose Cells .NET](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Export Excel Xps Aspose Cells .NET](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

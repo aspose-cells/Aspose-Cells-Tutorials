@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng định dạng 3D cho biểu đồ
 
 ## Giới thiệu
@@ -220,11 +214,3 @@ Có, bạn có thể áp dụng nhiều hiệu ứng khác nhau như đổ bóng
 
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?
 Để được hỗ trợ, bạn có thể truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ và giúp đỡ từ cộng đồng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: 将 Excel 转换为 PowerPoint 并设置打印区域
 url: /zh/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Excel 转换为 PowerPoint 并设置打印区域
 
 如果您需要 **convert Excel to PowerPoint**，本指南将向您展示在 C# 中如何准确完成此操作。通过先定义打印区域，您可以控制每张幻灯片显示的单元格，最终的 PPTX 文件将符合您的布局预期。该方案同样解答了 “how to export Excel” 与 “how to set print area” 的实现方式，使用相同的代码基础。
@@ -245,8 +241,3 @@ namespace ExcelToPowerPointDemo
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area in Excel and Export to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

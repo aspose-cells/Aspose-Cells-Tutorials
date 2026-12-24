@@ -35,10 +35,6 @@ title: C# में पूर्ण फ़ॉर्मेटिंग के स
 url: /hi/net/exporting-excel-to-html-with-advanced-options/how-to-convert-excel-to-html-with-full-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में पूर्ण फ़ॉर्मेटिंग के साथ Excel को HTML में कैसे बदलें
 
 यदि आपको **Excel को HTML में बदलने** की आवश्यकता है जबकि सेल शैलियों, फ्रीज़्ड पेन और फ़ॉर्मूले को अपरिवर्तित रखते हुए, यह गाइड आपको एक पूर्ण समाधान दिखाता है। आप सीखेंगे कि Aspose.Cells का उपयोग करके **वर्कबुक को HTML के रूप में सहेजें** कैसे करें, जो Excel ऑटोमेशन के लिए एक विश्वसनीय लाइब्रेरी है।
@@ -199,8 +195,3 @@ namespace ExcelToHtmlDemo
 - [C# में Excel को HTML में एक्सपोर्ट कैसे करें – फ्रीज़्ड पेन को संरक्षित करें](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Excel को HTML के रूप में सहेजें – फ़ॉर्मेटिंग के साथ Excel एक्सपोर्ट करने के लिए पूर्ण गाइड](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/)
 - [Aspose.Cells for .NET का उपयोग करके Excel वर्कबुक और वर्कशीट प्रॉपर्टीज़ को HTML में एक्सपोर्ट करें](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

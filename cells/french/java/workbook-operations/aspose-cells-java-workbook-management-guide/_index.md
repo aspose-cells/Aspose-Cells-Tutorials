@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la gestion des classeurs dans Aspose.Cells pour Java
 ## Introduction
 Vous souhaitez gérer efficacement les versions et les formats de classeurs Excel dans vos applications Java ? Ce guide vous permettra de récupérer les informations de version, de configurer une conformité Open XML stricte et d'ajouter des données en toute simplicité grâce à la puissante bibliothèque Aspose.Cells. Que vous soyez un développeur expérimenté ou novice en manipulation d'Excel en Java, ce tutoriel vous permettra d'acquérir les compétences essentielles pour une gestion efficace de vos documents.
@@ -172,12 +165,3 @@ A5 : Consultez la documentation officielle à l'adresse [Documentation Aspose](h
 ## Ressources
 - **Documentation**: Explorez des guides complets et des références API sur [Documentation Aspose](https://reference.aspose.com/cells/java/).
 - **Télécharger**: Accédez à la dernière version d'Aspose.Cells pour Java depuis [Page de téléchargements](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

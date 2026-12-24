@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Styling Cells & Adding ComboBox Controls
 ## Introduktion
 Kämpar du med att automatisera Excel-uppgifter eller förbättra kalkylbladsfunktionerna med Java? **Aspose.Cells för Java** låter dig skapa, formatera och hantera Excel-kalkylblad programmatiskt. Den här handledningen guidar dig genom viktiga funktioner som att formatera celler och lägga till kombinationsrutekontroller i ett Excel-kalkylblad med Aspose.Cells för Java.
@@ -136,11 +129,3 @@ Försök att implementera dessa lösningar i dina projekt för att se hur de kan
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa med Aspose.Cells för Java och lås upp den fulla potentialen hos Excel-automation!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

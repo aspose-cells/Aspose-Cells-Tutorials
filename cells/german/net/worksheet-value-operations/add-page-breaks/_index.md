@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie mit Aspose.Cells Seitenumbrüche im Arbeitsblatt hinzu
 
 ## Einführung
@@ -80,12 +74,3 @@ Einen Seitenumbruch können Sie mit dem `HoderizontalPageBreaks.RemoveAt()` or `
 Aspose.Cells bietet keine automatische Funktion zum Hinzufügen von Seitenumbrüchen basierend auf der Inhaltsgröße, Sie können jedoch programmgesteuert berechnen, wo Umbrüche basierend auf der Zeilen-/Spaltenanzahl erfolgen sollen.
 ### Kann ich Seitenumbrüche basierend auf einem bestimmten Zellbereich festlegen?
 Ja, Sie können Seitenumbrüche für jede Zelle oder jeden Bereich festlegen, indem Sie den entsprechenden Zellbezug angeben, beispielsweise „A1“ oder „B15“.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

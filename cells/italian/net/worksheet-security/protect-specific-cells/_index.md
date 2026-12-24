@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteggi celle specifiche nel foglio di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -106,11 +100,3 @@ Sì, Aspose.Cells consente di bloccare intere righe o colonne modificando `IsLoc
 Per rimuovere la protezione da un foglio di lavoro, utilizzare `Unprotect()` metodo, fornendo facoltativamente la password se ne è stata impostata una durante la protezione.
 ### Posso utilizzare Aspose.Cells per altre manipolazioni di Excel, come l'aggiunta di formule o grafici?
 Assolutamente sì! Aspose.Cells è una libreria completa che consente di eseguire un'ampia gamma di operazioni di Excel, tra cui l'aggiunta di formule, la creazione di grafici e molto altro.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

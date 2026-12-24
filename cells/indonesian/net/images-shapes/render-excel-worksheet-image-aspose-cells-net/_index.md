@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengubah Lembar Kerja Excel menjadi Gambar Menggunakan Aspose.Cells untuk .NET
 
 Excel adalah alat yang hebat, tetapi terkadang Anda memerlukan lembar kerja dalam bentuk gambar untuk presentasi atau laporan. Dalam panduan lengkap ini, kami akan menunjukkan cara mengonversi lembar kerja Excel menjadi gambar menggunakan Aspose.Cells untuk .NET. Di akhir tutorial ini, Anda akan mengetahui cara menggunakan Aspose.Cells untuk meningkatkan kemampuan visualisasi data Anda.
@@ -167,11 +160,3 @@ Dalam tutorial ini, Anda telah mempelajari cara menggunakan Aspose.Cells for .NE
 - **Ingyenes próbaverzió**: [Cobalah versi gratisnya](https://releases.aspose.com/cells/net/)
 
 Kami harap tutorial ini membantu Anda memanfaatkan Aspose.Cells for .NET secara efektif untuk meningkatkan kemampuan penanganan data Excel Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lees ODS-achtergrondafbeelding
 
 ## Invoering
@@ -98,11 +92,3 @@ Ja, u kunt door meerdere werkbladen en hun bijbehorende achtergronden bladeren o
 Absoluut! Aspose.Cells ondersteunt talloze formaten zoals XLS, XLSX, CSV en meer.
 ### Waar kan ik hulp vinden als ik ergens niet uitkom?
 U kunt de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp van de community en de ontwikkelaars.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

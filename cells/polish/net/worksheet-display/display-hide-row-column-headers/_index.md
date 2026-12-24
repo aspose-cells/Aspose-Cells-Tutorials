@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyświetlanie lub ukrywanie nagłówków wierszy i kolumn w arkuszu kalkulacyjnym
 
 ## Wstęp
@@ -140,11 +134,3 @@ Więcej szczegółów i metod związanych z Aspose.Cells można znaleźć na str
 
 ### Co zrobić, jeśli napotkam problemy lub błędy?
 Jeśli napotkasz jakiekolwiek problemy podczas korzystania z Aspose.Cells, możesz zwrócić się o pomoc do ich dedykowanego zespołu [Forum wsparcia](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

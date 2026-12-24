@@ -7,12 +7,6 @@ weight: 10
 url: /net/number-and-display-formats-in-excel/using-built-in-number-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Using Built-In Number Formats in Excel Programmatically
 
 ## Introduction
@@ -124,12 +118,3 @@ Absolutely! You can apply styles to entire rows or columns using the `Rows` or `
 You can use the `Range` object to select multiple cells and apply styles to them all at once.
 ### Do I need Microsoft Excel installed to use Aspose.Cells?
 No, Aspose.Cells works independently of Microsoft Excel, so you don't need Excel installed on your machine.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

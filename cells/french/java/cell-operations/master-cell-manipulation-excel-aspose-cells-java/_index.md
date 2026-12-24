@@ -11,12 +11,6 @@ url: /fr/java/cell-operations/master-cell-manipulation-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment couper des cellules dans Excel avec Aspose.Cells pour Java
 
 Gérer efficacement de grands classeurs est une tâche cruciale pour les développeurs qui travaillent quotidiennement avec des données. Dans ce guide, vous découvrirez **comment couper des cellules** rapidement et de manière fiable en utilisant Aspose.Cells pour Java, vous aidant à **optimiser de grands fichiers Excel** sans effort de copier‑coller manuel.
@@ -155,11 +149,3 @@ R : Absolument. Il offre des opérations thread‑safe, une prise en charge é
 **Dernière mise à jour :** 2026-03-20  
 **Testé avec :** Aspose.Cells 25.3 pour Java  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

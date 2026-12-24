@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un contrôle d'arc avec des points de connexion
 
 ## Introduction
@@ -115,11 +109,3 @@ Vous pouvez utiliser différentes classes disponibles dans l'espace de noms Aspo
 Vous pouvez créer et manipuler divers formats Excel, notamment XLS, XLSX, CSV, etc.
 ### Un support technique est-il disponible pour Aspose.Cells ?
 Absolument ! Vous pouvez accéder au [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

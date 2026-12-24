@@ -24,10 +24,6 @@ title: Cara Menyematkan Font dalam Ekspor Excel C# – Panduan Lengkap
 url: /id/net/working-with-fonts-in-excel/how-to-embed-fonts-in-c-excel-exports-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyematkan Font dalam Ekspor Excel C# – Panduan Lengkap
 
 Pernah bertanya‑tanya **cara menyematkan font** dalam ekspor Excel agar hasilnya terlihat persis sama di setiap mesin? Anda tidak sendirian. Ketika Anda mengirim lembar kerja ke klien yang tidak memiliki jenis huruf yang sama terpasang, dokumen dapat menjadi berantakan, terutama bila berisi simbol Unicode khusus. Dalam tutorial ini kami akan membahas solusi praktis yang tidak hanya menunjukkan **cara menyematkan font**, tetapi juga mencakup **export excel to svg**, **cara menulis unicode**, dan **cara mengekspor xps** menggunakan Aspose.Cells.  
@@ -173,8 +169,3 @@ Kami telah membahas **cara menyematkan font** dalam ekspor XPS dan SVG, mendemon
 Siap untuk tantangan berikutnya? Coba sematkan font TrueType kustom yang tidak terpasang di server, atau bereksperimen dengan mengekspor ke PDF sambil mempertahankan font yang disematkan. Kedua jalur tersebut dibangun di atas prinsip yang sama yang telah kami jelajahi di sini.
 
 Selamat coding, semoga dokumen yang Anda ekspor selalu tampak pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

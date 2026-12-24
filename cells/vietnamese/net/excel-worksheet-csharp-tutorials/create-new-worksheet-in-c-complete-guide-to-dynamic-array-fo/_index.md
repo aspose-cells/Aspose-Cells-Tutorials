@@ -44,10 +44,6 @@ title: Tạo Bảng Tính Mới trong C# – Hướng Dẫn Toàn Diện về C�
 url: /vi/net/excel-worksheet-csharp-tutorials/create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Worksheet Mới trong C# – Hướng Dẫn Toàn Diện về Công Thức Mảng Động
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo worksheet mới** trong C# mà không cần mở Excel thủ công chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần tạo báo cáo, sắp xếp dữ liệu ngay lập tức, và xuất kết quả dưới dạng file .xlsx — tất cả từ mã.
@@ -246,8 +242,3 @@ Chúc lập trình vui vẻ, và hy vọng các bảng tính của bạn luôn �
 - [Cách Tạo và Lưu Workbook Excel dưới dạng ODS bằng Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Tạo và Lưu Workbook Excel dưới dạng PDF trong ASP.NET bằng Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Cách Tạo và Định Dạng Bảng Excel bằng Aspose.Cells for .NET | Hướng Dẫn Từng Bước](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

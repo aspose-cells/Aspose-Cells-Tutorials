@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างแผนภูมิวงกลมใน Excel โดยใช้ Aspose.Cells สำหรับ Java
 ## การแนะนำ
 การสร้างแผนภูมิวงกลมที่น่าสนใจและให้ข้อมูลใน Excel สามารถเปลี่ยนข้อมูลดิบให้กลายเป็นข้อมูลเชิงลึกที่มีประสิทธิภาพ ช่วยให้คุณสามารถตัดสินใจทางธุรกิจอย่างรอบรู้ได้อย่างรวดเร็ว คุณกำลังประสบปัญหาในการใช้ฟีเจอร์ในตัวของ Microsoft Excel หรือกำลังมองหาโซลูชันที่ปรับขนาดได้ซึ่งรวมเข้ากับแอปพลิเคชัน Java ของคุณได้อย่างราบรื่นหรือไม่ Aspose.Cells สำหรับ Java อยู่ที่นี่เพื่อช่วยเหลือคุณ
@@ -178,11 +171,3 @@ workbook.save(outDir + "/HTCPChart_out.xls", SaveFormat.EXCEL_97_TO_2003);
    - แน่นอน! คุณสามารถสร้างแผนภูมิแท่ง กราฟเส้น และอื่น ๆ ได้โดยการปรับ `ChartType`-
 3. **ฉันจะจัดการชุดข้อมูลขนาดใหญ่ใน Excel ด้วย Java ได้อย่างไร**
    - ใช้เทคนิคการโหลดข้อมูลที่มีประสิทธิภาพและพิจารณาการสตรีมสำหรับไฟล์ขนาดใหญ่
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

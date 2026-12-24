@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دليل إنشاء ملفات Excel وحفظها باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -165,11 +158,3 @@ workbook.Save(Path.Combine(outputDir, "output.out.xls"));
 - **شراء:** هل ترغب في الحصول على ترخيص كامل؟ تفضل بزيارة [صفحة شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية:** ابدأ بفترة تجريبية مجانية في [تجارب مجانية لـ Aspose](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة:** طلب ترخيص مؤقت للتقييم الموسع في [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

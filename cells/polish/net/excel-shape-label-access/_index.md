@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp do kształtów i etykiet w programie Excel
 
 ## Wstęp
@@ -36,11 +30,3 @@ Mechanizm jest prosty. Dzięki odpowiednim fragmentom kodu nauczysz się, jak do
 Dowiedz się, jak uzyskać dostęp i modyfikować etykiety obiektów OLE w programie Excel przy użyciu Aspose.Cells dla .NET. Prosty przewodnik z dołączonymi przykładami kodu.
 ### [Określ, czy kształt jest obiektem Smart Art w programie Excel](./determine-smart-art-shape-excel/)
 Naucz się łatwo sprawdzać, czy kształt w programie Excel jest Smart Art, używając Aspose.Cells dla .NET, korzystając z tego przewodnika krok po kroku. Idealny do automatyzacji zadań w programie Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Kontrol Label ke Bagan
 
 ## Bevezetés
@@ -167,11 +161,3 @@ Jika Anda menyetel jenis penempatan ke tetap, maka akan bergerak mengikuti data 
 
 ### Di mana saya dapat menemukan dokumentasi Aspose.Cells yang lebih rinci?
 Nézd meg a [dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

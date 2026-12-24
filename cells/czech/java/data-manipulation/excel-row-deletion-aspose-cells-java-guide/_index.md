@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí mazání řádků v Excelu pomocí Aspose.Cells v Javě: Komplexní průvodce
 
 ## Zavedení
@@ -180,11 +173,3 @@ Tento tutoriál vám ukázal, jak efektivně odstranit více řádků z listu ap
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Tato příručka poskytuje důkladné pochopení mazání řádků v Excelu pomocí Aspose.Cells pro Javu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

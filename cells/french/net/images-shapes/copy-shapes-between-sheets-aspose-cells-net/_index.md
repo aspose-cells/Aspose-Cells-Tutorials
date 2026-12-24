@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment copier des formes entre des feuilles de calcul avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -226,11 +219,3 @@ Pour une exploration plus approfondie, visitez la documentation sur leur [site o
 4. **Aspose.Cells peut-il gérer des formes complexes comme des images et des graphiques ?**
    
    Oui, il prend en charge la copie d’une large gamme de formes, y compris des images, des graphiques et des zones de texte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

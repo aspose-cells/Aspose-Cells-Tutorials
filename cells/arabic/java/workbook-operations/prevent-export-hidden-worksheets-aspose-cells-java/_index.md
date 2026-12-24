@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية منع تصدير أوراق العمل المخفية باستخدام Aspose.Cells Java
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ إدارة ملفات Excel بكفاءة برمجيًا أمرًا بالغ الأهمية للشركات والمطورين. يرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لـ Java لمنع تصدير أوراق العمل المخفية من ملف Excel، مما يضمن نتائج واضحة.
@@ -177,11 +170,3 @@ public class PreventExportingHiddenWorksheetContent {
 - **التوثيق**:استكشف الأدلة التفصيلية في [وثائق Aspose](https://reference.aspose.com/cells/java/).
 - **تحميل**:احصل على أحدث إصدار من Aspose.Cells من [الإصدارات](https://releases.aspose.com/cells/java/).
 - **شراء**:للحصول على الوصول الكامل، فكر في شراء ترخيص عبر [شراء Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

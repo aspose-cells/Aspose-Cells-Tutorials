@@ -40,10 +40,6 @@ title: 填充 Excel 模板 – 通过 SmartMarker 填写 Excel 数据
 url: /zh/net/smart-markers-dynamic-data/populate-excel-template-fill-excel-data-via-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 填充 Excel 模板 – 使用 SmartMarker 填充 Excel 数据
 
 是否曾经需要 **填充 Excel 模板**，却不确定如何实现自动化？在本教程中，我们将展示如何使用 Aspose.Cells SmartMarker **填充 Excel 数据**——这是一款将静态工作簿转换为动态报表生成器的工具。
@@ -216,15 +212,8 @@ processor.Process(ws, data, new SmartMarkerOptions {
 
 下面是一个完整的、可直接复制粘贴到控制台应用的程序示例。它包含所有 using 指令、数据准备、处理以及保存步骤。
 
-
-
 ## 接下来你可以学习什么？
 
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [How to Populate Excel Cells with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [Automate Excel Data Export Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

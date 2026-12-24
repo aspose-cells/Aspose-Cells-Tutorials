@@ -51,10 +51,6 @@ title: Cách tạo nhiều trang tính trong tệp Excel bằng C#
 url: /vi/net/worksheet-management/how-to-create-multiple-sheets-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo nhiều sheet trong tệp Excel bằng C#
 
 Nếu bạn cần **tạo nhiều sheet** trong một workbook Excel từ C#, hướng dẫn này cung cấp cho bạn một giải pháp sẵn sàng chạy. Khi kết thúc hướng dẫn, bạn sẽ có một chương trình tạo ra một sheet master, tạo các sheet chi tiết thông qua smart markers, và lưu kết quả dưới dạng tệp **XLSX** — đồng thời xử lý an toàn **tên sheet trùng lặp**.
@@ -245,8 +241,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo Excel Workbook C# – Hướng dẫn từng bước để ghi ngày & lưu dưới dạng XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
 - [Tạo Workbook mới trong C# – Thêm công thức và lưu tệp Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Tạo excel workbook và lưu nó vào tệp trong C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

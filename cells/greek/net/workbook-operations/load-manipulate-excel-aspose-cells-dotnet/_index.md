@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη διαχείριση αρχείων Excel με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -236,11 +229,3 @@ class SaveWorkbookFeature
 
 1. **Πώς μπορώ να χειριστώ μεγάλα αρχεία Excel;**
    - Χρησιμοποιήστε μαζική επεξεργασία και ασύγχρονες μεθόδους για την αποτελεσματική διαχείριση μεγάλων συνόλων δεδομένων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

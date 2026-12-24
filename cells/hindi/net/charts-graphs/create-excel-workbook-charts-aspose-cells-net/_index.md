@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET में महारत हासिल करना: चार्ट और डेटा के साथ एक Excel वर्कबुक बनाना
 
 ## परिचय
@@ -214,11 +207,3 @@ A5: उपयोग करें `PlotArea.Area.FillFormat.ImageData` प्र�
 ## संसाधन
 - **प्रलेखन**: [Aspose.Cells .NET संदर्भ](https://reference.aspose.com/cells/net/)
 - **डाउनलोड करना**: [नवीनतम रिलीज़ प्राप्त करें](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

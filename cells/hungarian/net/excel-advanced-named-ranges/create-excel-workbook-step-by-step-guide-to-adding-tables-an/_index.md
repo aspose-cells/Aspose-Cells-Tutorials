@@ -26,10 +26,6 @@ title: Excel munkafüzet létrehozása – Lépésről lépésre útmutató a t�
 url: /hu/net/excel-advanced-named-ranges/create-excel-workbook-step-by-step-guide-to-adding-tables-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása – Teljes C# útmutató táblákhoz és elnevezéshez
 
 Valaha is szükséged volt arra, hogy **create excel workbook** programozottan, és azon tűnődtél, miért ütközik hirtelen a táblaneved egy névvel ellátott tartománnyal? Nem vagy egyedül. Sok automatizálási projektben, amikor megpróbálsz egy táblának barátságos azonosítót adni, az Excel egy *named range error*-t dob, ami leállítja a teljes folyamatot.
@@ -188,8 +184,3 @@ Nyugodtan kísérletezz—változtasd a tartományt, adj hozzá több táblát, 
 ---
 
 *Boldog kódolást, és legyenek a munkafüzetek soha többé ütközés nélkül!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

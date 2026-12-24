@@ -24,10 +24,6 @@ title: Munkafüzet létrehozása – Világoskék háttér, adatimport
 url: /hu/net/excel-data-import-export/how-to-create-workbook-light-blue-background-data-import/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre munkafüzetet – Világoskék háttér, adatimportálás
 
 Gondoltad már, **hogyan hozzunk létre munkafüzetet** C#‑ban, ami egy kicsit szebben néz ki már a dobozból? Talán egy `DataTable`‑t húztál ki egy adatbázisból, és eleged van a unalmas, alap‑fehér cellákból. Ebben az útmutatóban végigvezetünk egy új munkafüzet létrehozásán, egy világoskék háttér hozzáadásán egy oszlophoz, és az adatok importálásán fejlécekkel – mindezt az Excel alapértelmezett stílusának használatával.
@@ -193,8 +189,3 @@ sheet.Cells.ImportDataTable(dataTable, false, 1, 0); // start at row 2 (index 1)
 ```
 
 ## Teljes működő példa (All
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

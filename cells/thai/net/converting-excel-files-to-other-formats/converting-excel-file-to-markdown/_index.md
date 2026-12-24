@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงไฟล์ Excel เป็น Markdown ด้วยโปรแกรมใน .NET
 
 ## การแนะนำ
@@ -96,11 +90,3 @@ Aspose.Cells เสนอให้ทดลองใช้งานฟรี แ
 แน่นอน คุณสามารถวนซ้ำไฟล์ Excel หลายไฟล์ในไดเร็กทอรีและแปลงเป็น Markdown หรือรูปแบบอื่นได้
 ### ห้องสมุดสนับสนุนรูปแบบ Excel รุ่นเก่าหรือไม่?  
 ใช่ มันรองรับรูปแบบเก่ากว่าเช่น `.xls` รวมถึงรุ่นใหม่ๆ เช่น `-xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

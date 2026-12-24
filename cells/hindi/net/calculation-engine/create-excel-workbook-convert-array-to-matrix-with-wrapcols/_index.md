@@ -23,10 +23,6 @@ title: एक्सेल वर्कबुक बनाएं – WRAPCOLS क
 url: /hi/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel वर्कबुक बनाएं – एरे को मैट्रिक्स में बदलें WRAPCOLS के साथ
 
 क्या आपको कभी **Excel वर्कबुक** शुरू से बनानी पड़ी और डेटा को रीशेप करने की कोशिश में अचानक अटक गया? आप अकेले नहीं हैं। कई डेवलपर्स एक साधारण एरे का उपयोग करते हैं, लेकिन फिर पता चलता है कि Excel को एक सही 2‑D रेंज चाहिए।  
@@ -191,8 +187,3 @@ class Program
 ---
 
 **निष्कर्ष:** अब आपके पास एक संक्षिप्त, पूरी‑तरह कार्यशील तरीका है Excel फ़ाइल बनाने का, `WRAPCOLS` से फ्लैट डेटा को रीशेप करने का, सुनिश्चित करने का कि मान गणना किए गए हैं, और परिणाम को डिस्क पर लिखने का। कोड को लें, एरे को बदलें, और अपनी अगली डेटा‑एक्सपोर्ट टास्क को आसान बनाएं। कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

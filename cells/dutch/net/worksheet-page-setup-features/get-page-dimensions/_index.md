@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pagina-afmetingen van werkblad ophalen
 
 ## Invoering
@@ -85,11 +79,3 @@ Het standaard papierformaat is doorgaans A4. Dit kan echter afhankelijk zijn van
 Hoewel Aspose.Cells geen grafische voorvertoning biedt, kunt u in Excel wel programmatisch lay-outs instellen en afdrukvoorbeelden gebruiken.
 ### Hoe installeer ik Aspose.Cells voor .NET?  
 U kunt Aspose.Cells installeren met NuGet Package Manager in Visual Studio of de DLL downloaden van de [Aspose.Cells downloadpagina](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

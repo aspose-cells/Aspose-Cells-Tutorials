@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLS および XLSX 形式でサポートされる最大行数と最大列数を確認する
 
 ## 導入
@@ -86,12 +80,3 @@ XLSX (Excel 2007 以降) 形式でサポートされる行の最大数は 1,048,
 XLSX (Excel 2007 以降) 形式でサポートされる列の最大数は 16,384 です。
 ### Aspose.Cells for .NET ライブラリを使用して他の Excel ファイル形式で作業できますか?
 はい、Aspose.Cells for .NETライブラリは、XLS、XLSX、ODSなど、幅広いExcelファイル形式をサポートしています。 [ドキュメント](https://reference.aspose.com/cells/net/) 利用可能な機能について学習します。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

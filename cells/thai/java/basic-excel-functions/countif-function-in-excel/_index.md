@@ -49,12 +49,6 @@ url: /th/java/basic-excel-functions/countif-function-in-excel/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ Excel ด้วย Java – ใช้ฟังก์ชัน COUNTIF ใน Excel
 
 ## แนะนำฟังก์ชัน COUNTIF ใน Excel ด้วย Aspose.Cells สำหรับ Java
@@ -219,12 +213,3 @@ A: คุณสามารถหา tutorial ขั้นสูงและเ�
 - [Aspose.Cells for Java: วิธีสร้างและจัดรูปแบบ Excel Workbook อย่างมีประสิทธิภาพ](/cells/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [วิธีสร้าง Hyperlinks ใน Excel ด้วย Aspose.Cells for Java - คู่มือขั้นตอนต่อขั้นตอน](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [เชี่ยวชาญ Aspose.Cells for Java: สร้าง Excel Workbook & PivotTables อย่างมีประสิทธิภาพ](/cells/java/data-analysis/aspose-cells-java-excel-pivottables/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

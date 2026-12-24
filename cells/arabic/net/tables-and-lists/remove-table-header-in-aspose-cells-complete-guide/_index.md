@@ -23,10 +23,6 @@ title: إزالة رأس الجدول في Aspose.Cells – دليل كامل
 url: /ar/net/tables-and-lists/remove-table-header-in-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة رأس الجدول في Aspose.Cells – دليل شامل
 
 هل تحتاج إلى **إزالة رأس الجدول** في ورقة عمل Excel باستخدام Aspose.Cells؟ لست وحدك. يواجه العديد من المطورين صعوبات عندما يحاولون **كيفية حذف الصفوف** من ListObject وينتهي بهم الأمر بـ `InvalidOperationException`.  
@@ -184,8 +180,3 @@ wb.Save("sample_cleared.xlsx");
 ما التالي؟ جرّب دمج هذه التقنيات مع سكريبتات أتمتة **delete rows excel table** التي تعالج عدة أوراق، أو استكشف `ListObject.Clear()` لعملية مسح سطرية واحدة. يمكنك أيضًا البحث عن **كيفية حذف الصفوف** بناءً على شرط (مثلاً، حذف الصفوف التي تكون قيمة عمودها فارغة) — نفس المبادئ تنطبق.
 
 هل لديك تعديل على هذه المشكلة؟ اترك تعليقًا، ولنستمر في النقاش. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otomatiskan Pembaruan Grafik SmartArt di Excel dengan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -175,11 +168,3 @@ A5: Kunjungi [Az Aspose dokumentációja](https://reference.aspose.com/cells/jav
 - **Licenc vásárlása**Pertimbangkan untuk membeli lisensi untuk akses penuh ke fitur-fitur.
 - **Ingyenes próbaverzió**: Uji coba Aspose.Cells dengan uji coba gratis yang tersedia di situs web mereka.
 - **Támogatási fórumok**: Bergabunglah dalam diskusi dan cari bantuan di [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

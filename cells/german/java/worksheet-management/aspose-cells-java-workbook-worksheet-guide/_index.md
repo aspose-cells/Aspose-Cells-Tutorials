@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java meistern: Ein umfassender Leitfaden zur Arbeitsmappen- und Arbeitsblattverwaltung
 
 ## Einführung
@@ -213,12 +206,3 @@ Entdecken Sie mehr, indem Sie in die umfangreichen [Dokumentation](https://refer
    - Finanzberichte, Datenexport und dynamische Vorlagengenerierung sind beliebte Anwendungen.
 5. **Wie kann ich Probleme mit Aspose.Cells beheben?**
    - Konsultieren Sie die [offizielle Dokumentation](https://reference.aspose.com/cells/java/) oder suchen Sie Unterstützung in den Community-Foren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel資料分析
-
 
 ## 使用 Aspose.Cells for Java 進行 Excel 資料分析簡介
 
@@ -39,11 +32,3 @@
 使用 Aspose.Cells for Java 實現卓越的資料分析。建立令人驚嘆的 Excel 圖表和報告。
 ### [資料分析Excel公式](./data-analysis-excel-formulas/)
 使用 Aspose.Cells for Java 釋放 Excel 中的資料分析能力。學習基本公式和技巧。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

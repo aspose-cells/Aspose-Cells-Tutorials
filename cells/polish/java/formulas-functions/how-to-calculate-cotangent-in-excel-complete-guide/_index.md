@@ -67,10 +67,6 @@ title: Jak obliczyć cotangens w Excelu – kompletny przewodnik
 url: /pl/java/formulas-functions/how-to-calculate-cotangent-in-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obliczyć cotangens w Excelu – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak obliczyć cotangens w Excelu** bez sięgania po kalkulator naukowy? Nie jesteś jedyny. Niezależnie od tego, czy tworzysz model finansowy, arkusz fizyczny, czy po prostu uwielbiasz bawić się trygonometrią, opanowanie funkcji cotangens w Excelu może zaoszczędzić Ci mnóstwo czasu.
@@ -227,8 +223,6 @@ Funkcja `MAP` (dostępna w nowszych wersjach Excela) stosuje `COT` do każdego e
 
 Poniżej znajduje się **cały plik źródłowy**, który możesz skopiować i wkleić do swojego IDE. Brak ukrytych zależności, wszystko, czego potrzebujesz, jest tutaj.
 
-
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -236,8 +230,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak używać funkcji Excel IF](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Jak ustawić wersję dokumentu Excel przy użyciu Aspose.Cells dla Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [Jak ustawić język w plikach Excel przy użyciu Aspose.Cells .NET dla wsparcia wielojęzycznego](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

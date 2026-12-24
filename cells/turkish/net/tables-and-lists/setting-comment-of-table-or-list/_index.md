@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Tablo veya Listenin Yorumunu Ayarlama
 
 ## giriiş
@@ -86,12 +80,3 @@ Aspose.Cells'i deneme sınırlamalarının ötesinde kullanmak istiyorsanız, bi
 Kesinlikle! Destek forumunda yardım arayabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells özellikleri hakkında daha fazla ayrıntıyı nerede bulabilirim?  
 Kapsamlı belgeler için şuraya gidin: [Aspose.Cells dokümantasyon sayfası](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

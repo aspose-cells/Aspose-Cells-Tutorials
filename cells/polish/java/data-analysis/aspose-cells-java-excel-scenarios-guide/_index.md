@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie scenariuszy programu Excel przy użyciu Aspose.Cells dla języka Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -183,11 +176,3 @@ Upewnij się, że modyfikujesz właściwy arkusz kalkulacyjny i sprawdź, czy ko
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki na [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Pobierać**:Pobierz najnowszą wersję z [Pobieranie Aspose](https://releases.aspose.com/cells/java/)
 - **Zakup**:Kup licencję bezpośrednio na [Zakup Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

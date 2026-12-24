@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как преобразовать градиентную заливку Excel в HTML с помощью Aspose.Cells Java
 
 ## Введение
@@ -143,11 +136,3 @@ A5: Да, пройдитесь по каталогу файлов Excel и пр�
 - **Поддерживать**: [Форумы Aspose](https://forum.aspose.com/c/cells/9)
 
 Сделайте следующий шаг в освоении Aspose.Cells для Java и используйте весь его потенциал для улучшения ваших проектов по представлению данных!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een rij invoegen in Excel met Aspose.Cells .NET: een uitgebreide handleiding voor C#-ontwikkelaars
 ## Invoering
 Wilt u Excel-bestandsbeheer automatiseren met C#? Aspose.Cells voor .NET is de krachtige bibliotheek die deze taken vereenvoudigt met uitgebreide functies. Deze handleiding begeleidt u bij het invoegen van rijen in een Excel-werkblad met Aspose.Cells voor .NET.
@@ -119,11 +112,3 @@ Je hebt nu geleerd hoe je efficiënt rijen in een Excel-werkblad kunt invoegen m
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog aan uw reis om Excel-manipulatie onder de knie te krijgen met Aspose.Cells voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

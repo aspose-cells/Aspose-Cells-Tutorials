@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tentukan Penulis Saat Melindungi Buku Kerja Excel
 
 ## Bevezetés
@@ -119,11 +113,3 @@ Tentu saja! Aspose.Cells bekerja dengan lancar di aplikasi desktop dan web mengg
 
 ### Apa yang harus saya lakukan jika saya memerlukan dukungan?  
 Untuk pertanyaan dan pemecahan masalah, komunitas Aspose sangat membantu. Anda dapat mengunjungi [támogató fórum](https://forum.aspose.com/c/cells/9) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

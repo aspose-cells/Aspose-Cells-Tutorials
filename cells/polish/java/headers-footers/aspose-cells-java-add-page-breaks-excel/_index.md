@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dodawanie podziałów stron w programie Excel przy użyciu Aspose.Cells dla języka Java: kompleksowy przewodnik
 
 W dziedzinie zarządzania danymi i raportowania kluczowe jest jasne przedstawianie informacji. Często długie arkusze kalkulacyjne mogą stać się nieporęczne, jeśli nie zostaną odpowiednio sformatowane. Ten samouczek rozwiązuje ten problem, pokazując, jak używać Aspose.Cells for Java, aby skutecznie dodawać poziome i pionowe podziały stron w plikach Excel.
@@ -181,12 +174,3 @@ Opanowując funkcje podziału stron Aspose.Cells for Java, możesz znacznie ulep
 - [Wsparcie](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś na dobrej drodze do wykorzystania mocy Aspose.Cells for Java w swoich projektach związanych z Excelem. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

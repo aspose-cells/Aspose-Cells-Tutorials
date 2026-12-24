@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přečtěte si obrázek na pozadí ODS
 
 ## Zavedení
@@ -98,11 +92,3 @@ Ano, můžete procházet více pracovních listů a jejich příslušných pozad
 Rozhodně! Aspose.Cells podporuje řadu formátů, jako XLS, XLSX, CSV a další.
 ### Kde můžu najít pomoc, když se dostanu do úzkých?
 Můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) za pomoc od komunity a vývojářů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

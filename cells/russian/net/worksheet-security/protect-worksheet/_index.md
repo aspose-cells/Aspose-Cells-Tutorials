@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Защитите весь рабочий лист с помощью Aspose.Cells
 
 ## Введение
@@ -90,11 +84,3 @@ fstream.Close();
 Вы можете просмотреть все рабочие листы в своей рабочей книге и применить защиту к каждому из них по отдельности.
 ### Как проверить, защищен ли рабочий лист?  
 Вы можете проверить, защищен ли рабочий лист, с помощью `IsProtected` собственность `Worksheet` сорт.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

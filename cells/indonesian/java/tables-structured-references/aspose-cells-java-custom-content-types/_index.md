@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Properti Tipe Konten Kustom ke Buku Kerja Excel Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -192,11 +185,3 @@ Kunjungi mereka [dokumentáció](https://reference.aspose.com/cells/java/) untuk
 - **Ingyenes próbaverzió**: https://releases.aspose.com/sel/java/
 - **Ideiglenes engedély**: https://purchase.aspose.com/lisensi-sementara/
 - **Támogatás**: https://forum.aspose.com/c/sel/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

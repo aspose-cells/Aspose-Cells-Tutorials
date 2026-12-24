@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ Excel में सूची ऑब्जेक्ट को फ़ॉर्मेट करें
 
 ## परिचय
@@ -113,11 +107,3 @@ Aspose.Cells विभिन्न प्रकार की सुविधा�
 बिल्कुल! आप इसका उपयोग करके कस्टम फ़ॉर्मूला सेट कर सकते हैं `ListColumn.TotalsCalculation` योग, औसत या कस्टम फ़ार्मुलों जैसी विशिष्ट गणनाएँ लागू करने के लिए संपत्ति।
 ### क्या एक्सेल स्थापित किए बिना एक्सेल फाइलों को स्वचालित करना संभव है?
 हां, Aspose.Cells एक स्टैंडअलोन API है जिसके लिए कोड चलाने वाले सर्वर या मशीन पर Microsoft Excel को स्थापित करने की आवश्यकता नहीं होती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

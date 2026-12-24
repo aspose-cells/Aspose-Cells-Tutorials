@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells Java 偵測加密檔案的檔案格式
 
 ## 介紹
@@ -201,11 +194,3 @@ public class Main {
 - **臨時執照：** [取得臨時許可證](https://purchase.aspose.com/temporary-license/)
 
 透過遵循本指南，您現在可以使用 Java 中的 Aspose.Cells 實現加密檔案的檔案格式偵測。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

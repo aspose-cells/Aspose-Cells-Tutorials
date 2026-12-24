@@ -41,10 +41,6 @@ title: 如何添加 Excel 元数据 – 完整的 C# 工作簿指南
 url: /zh/net/document-properties/how-to-add-excel-metadata-complete-c-workbook-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何添加 Excel 元数据 – 完整 C# 工作簿指南
 
 是否曾想过 **如何在不手动打开电子表格的情况下向文件添加 Excel 元数据**？你并不是唯一为此抓头的人。在许多业务应用中，你需要为工作簿标记项目 ID、所有者姓名或版本号等信息，而以编程方式完成此操作可以节省数小时的重复工作。
@@ -214,8 +210,3 @@ namespace ExcelMetadataDemo
 - [将 Excel 工作表添加到现有工作簿的 C# 教程](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [使用 Aspose.Cells for .NET 创建并保存 Excel 工作簿为 ODS 的方法](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [使用 Aspose.Cells for Java 创建并保存 Excel 工作簿为 SVG 的方法](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

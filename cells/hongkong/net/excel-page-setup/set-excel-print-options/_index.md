@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定 Excel 列印選項
 
 ## 介紹
@@ -164,11 +158,3 @@ Aspose.Cells 是一個功能強大的 .NET 程式庫，可用於操作和管理 
 
 ### Aspose.Cells 適合大型 Excel 檔案嗎？  
 絕對地！ Aspose.Cells 旨在高效處理大型 Excel 檔案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

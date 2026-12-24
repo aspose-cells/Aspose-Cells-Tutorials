@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Afbeelding toevoegen aan grafiek
 
 ## Invoering
@@ -166,11 +160,3 @@ Aspose.Cells biedt een gratis proefperiode aan, maar voor alle functies is een l
 
 ### Waar kan ik meer voorbeelden vinden?
 Bekijk de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor meer gedetailleerde voorbeelden en functionaliteiten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

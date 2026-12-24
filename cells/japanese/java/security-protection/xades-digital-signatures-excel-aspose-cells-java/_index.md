@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel に XAdES デジタル署名を実装する
 
 今日のデジタル時代において、文書の真正性と整合性を確保することは極めて重要です。開発者であっても、機密データを扱う組織であっても、デジタル署名を追加することでセキュリティをさらに強化できます。この包括的なガイドでは、Aspose.Cells for Javaを使用してExcelファイルにXAdES（XML Advanced Electronic Signatures）デジタル署名を実装する方法を詳しく説明します。
@@ -179,12 +172,3 @@ XAdES 署名を追加すると、さまざまなシナリオでメリットが�
 - 一時ライセンス: [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 
 この包括的なガイドに従うことで、Excelファイルのデジタル署名を使用してJavaアプリケーションのセキュリティと信頼性を強化するための知識を身に付けることができます。コーディングを楽しんでください！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

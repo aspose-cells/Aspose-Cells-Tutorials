@@ -37,10 +37,6 @@ title: กำหนดค่า ExportTableOptions เองเมื่อใ�
 url: /th/net/excel-data-export-retrieval/custom-exporttableoptions-when-exportasstrin-for-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom ExportTableOptions when ExportAsStrin – ส่งออก Excel เป็นสตริงใน C#
 
 หากคุณต้องการ **Custom ExportTableOptions when ExportAsStrin** เพื่อให้ได้ค่าของแต่ละเซลล์เป็นสตริงธรรมดา คู่มือฉบับนี้จะแสดงวิธีทำอย่างละเอียด ไม่ว่าคุณจะกำลังสร้าง pipeline การนำเข้าข้อมูลหรือจำเป็นต้องได้ไฟล์ CSV ที่สะอาด คุณจะเห็นว่าการกำหนดค่าตัวเลือกแบบนี้ช่วยหลีกเลี่ยงความประหลาดใจจากการแปลงประเภทได้อย่างไร
@@ -137,8 +133,6 @@ foreach (DataRow row in dataTable.Rows)
 
 หากเป้าหมายสุดท้ายของคุณคือไฟล์ข้อความธรรมดา คุณสามารถทำการ serialize `DataTable` ไปเป็น CSV ได้อย่างง่ายดาย:
 
-
-
 ## สิ่งที่คุณควรเรียนต่อไป
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดซึ่งต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลรวมตัวอย่างโค้ดที่ทำงานได้สมบูรณ์พร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญคุณลักษณะ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้แบบอื่นในโครงการของคุณ
@@ -146,8 +140,3 @@ foreach (DataRow row in dataTable.Rows)
 - [ส่งออก HTML Strings จาก Excel ไปยัง DataTable ด้วย Aspose.Cells for .NET: คู่มือแบบขั้นตอน](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [ส่งออก Custom Properties จาก Excel เป็น PDF ด้วย Aspose Cells Net](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java Custom Load Filters การส่งออก Excel](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

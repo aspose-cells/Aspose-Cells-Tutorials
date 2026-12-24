@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # برنامج تعليمي باستخدام Aspose.Cells في Java: إضافة مربعات نصية وتصميمها في Excel
 
 في مجال إدارة البيانات، يُعد عرض المعلومات بفعالية أمرًا بالغ الأهمية. سواء كنت تُنشئ تقارير مُفصّلة أو لوحات معلومات تفاعلية، يُمكن لملف Excel مُهيكل جيدًا أن يُحدث فرقًا كبيرًا. سيُرشدك هذا الدليل إلى كيفية إضافة مربعات النص وتصميمها باستخدام Aspose.Cells for Java، وهي مكتبة فعّالة تربط تطبيقاتك بسلاسة مع ملفات Microsoft Excel.
@@ -189,11 +182,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/AddingTextBoxControl_out3.xls");
 ## موارد
 - [توثيق Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [تنزيل Aspose.Cells لـ Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

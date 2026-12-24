@@ -66,10 +66,6 @@ title: AutoFilter eltávolítása Excelben C#‑val – lépésről lépésre ú
 url: /hu/net/excel-autofilter-validation/remove-autofilter-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # AutoFilter eltávolítása Excelben C#‑vel – lépésről‑lépésre útmutató
 
 Ha **el kell távolítania AutoFilter-t Excelben**, ez az útmutató megmutatja, hogyan törölheted a szűrőt C#‑ben. Emellett megtanulod, hogyan töröld az Excel táblázat szűrőjét, hogyan mentsd el az Excelt a szűrés után, és hogyan tölts be egy Excel munkafüzetet C#‑ben adatvesztés nélkül. A megoldás az Aspose.Cells for .NET könyvtárral működik, amely gazdag API‑t biztosít az Excel manipulációhoz.
@@ -264,8 +260,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Clear filter UI in Excel with C# – Remove AutoFilter Button](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [Remove AutoFilter from Excel – Complete C# Guide](/cells/english/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
 - [Add Table to Excel with C# – Clear Autofilter and Save File](/cells/english/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

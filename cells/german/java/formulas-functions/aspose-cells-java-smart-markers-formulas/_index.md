@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java meistern: Implementieren Sie intelligente Markierungen und Formeln für die Excel-Automatisierung
 
 ## Einführung
@@ -205,11 +198,3 @@ Durch die Implementierung der in diesem Tutorial behandelten Funktionen haben Si
 - **Herunterladen:** Holen Sie sich die neueste Version von [Aspose-Veröffentlichungen](https://releases.aspose.com/cells/java/).
 - **Kaufen:** Zugriff auf verschiedene Lizenzierungsoptionen über [Aspose Kauf](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion und temporäre Lizenz:** Beginnen Sie mit einer kostenlosen Testversion oder erwerben Sie eine temporäre Lizenz unter [Kostenlose Aspose-Testversion](https://releases.aspose.com/cells/java/) Und [Temporäre Lizenz](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

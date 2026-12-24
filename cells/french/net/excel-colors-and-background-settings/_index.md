@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paramètres de couleurs et d'arrière-plan Excel
 
 ## Introduction
@@ -44,11 +38,3 @@ Apprenez à appliquer des couleurs de colonnes alternées dans une feuille Excel
 Apprenez à appliquer des couleurs alternées aux lignes des feuilles de calcul C# avec Aspose.Cells pour .NET, améliorant la lisibilité.
 ### [Appliquer des couleurs de lignes alternées dans Excel avec C# – Guide complet](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 Apprenez à appliquer des couleurs alternées aux lignes d'une feuille Excel en C# pour améliorer la lisibilité des données.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

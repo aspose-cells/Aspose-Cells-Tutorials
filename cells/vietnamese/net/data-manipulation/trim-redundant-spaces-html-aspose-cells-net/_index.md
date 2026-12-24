@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cắt khoảng trắng thừa từ HTML bằng Aspose.Cells cho .NET
 
 ## Cách làm sạch dữ liệu HTML nhập vào Excel bằng Aspose.Cells cho .NET
@@ -173,12 +166,3 @@ A: Hoàn toàn đúng! Aspose.Cells hỗ trợ nhiều định dạng khác nhau
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Với các tài nguyên này, bạn sẽ được trang bị đầy đủ để thành thạo việc nhập và xử lý dữ liệu bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

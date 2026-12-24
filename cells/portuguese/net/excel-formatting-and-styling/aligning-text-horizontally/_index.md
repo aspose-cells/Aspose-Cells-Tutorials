@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alinhando texto horizontalmente em células do Excel
 
 ## Introdução
@@ -96,11 +90,3 @@ Com certeza! O Aspose.Cells oferece diversas opções de formatação de célula
 O Aspose.Cells suporta uma ampla variedade de formatos do Excel, incluindo XLS, XLSX e muito mais.
 ### Onde posso obter suporte para o Aspose.Cells?
 Você pode encontrar ajuda em [Fórum de suporte do Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

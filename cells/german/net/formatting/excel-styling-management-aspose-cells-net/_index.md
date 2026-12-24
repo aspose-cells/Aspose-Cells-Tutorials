@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Styling und -Verwaltung mit Aspose.Cells für .NET meistern: Ein umfassender Leitfaden
 
 **Einführung**
@@ -166,11 +159,3 @@ Entdecken Sie erweiterte Funktionen von Aspose.Cells, indem Sie in die [Dokument
 - **Download-Bibliothek:** Greifen Sie auf die neueste Version von Aspose.Cells zu [Hier](https://releases.aspose.com/cells/net/).
 - **Kauflizenz:** Erwerben Sie eine Volllizenz für die fortlaufende Nutzung [Hier](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion:** Testen Sie die Funktionen mit einer kostenlosen Testversion, indem Sie sie herunterladen [Hier](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

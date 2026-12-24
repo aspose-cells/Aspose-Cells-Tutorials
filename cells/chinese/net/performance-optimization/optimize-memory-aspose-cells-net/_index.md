@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 优化 .NET Excel 工作簿中的内存使用情况
 
 ## 介绍
@@ -160,11 +153,3 @@ Workbook wb = new Workbook();
 - **免费试用：** 下载免费试用版 [Aspose 版本](https://releases。aspose.com/cells/net/).
 - **临时执照：** 通过以下方式申请临时许可证 [Aspose 购买](https://purchase。aspose.com/temporary-license/).
 - **支持：** 加入社区并寻求帮助 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

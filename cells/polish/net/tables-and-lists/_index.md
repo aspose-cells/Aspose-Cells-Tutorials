@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabele i listy
 
 ## Wstęp
@@ -58,13 +54,6 @@ Dowiedz się, jak zmienić nazwę tabeli w programie Excel przy użyciu Aspose.C
 ### [Usuwanie wierszy w tabeli Word – kompletny przewodnik C#](./delete-rows-word-table-complete-c-guide/)
 Naucz się usuwać wiersze w tabeli Word przy użyciu Aspose.Words dla .NET w języku C#.
 
-
-
-
-
-
-
-
 ### [Usuwanie nagłówka tabeli w Aspose.Cells – kompletny przewodnik](./remove-table-header-in-aspose-cells-complete-guide/)
 Dowiedz się, jak usunąć nagłówek tabeli w Excelu przy użyciu Aspose.Cells w kilku prostych krokach.
 ### [Jak zmienić nazwę tabeli w Excelu przy użyciu C# – przewodnik krok po kroku](./how-to-rename-table-in-excel-with-c-step-by-step-guide/)
@@ -75,10 +64,3 @@ Dowiedz się, jak usunąć wiele wierszy z tabeli w dokumencie Word przy użyciu
 Dowiedz się, jak usuwać wiersze i zmieniać nazwę tabeli w Excelu przy użyciu Aspose.Cells dla .NET w C#.
 ### [Jak usunąć tabelę z Excela przy użyciu C# – przewodnik krok po kroku](./how-to-delete-table-from-excel-using-c-step-by-step-guide/)
 Dowiedz się, jak usunąć tabelę w Excelu przy użyciu Aspose.Cells dla .NET w C# w prostym przewodniku krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

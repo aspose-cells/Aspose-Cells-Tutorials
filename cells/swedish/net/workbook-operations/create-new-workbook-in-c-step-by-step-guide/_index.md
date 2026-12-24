@@ -22,10 +22,6 @@ title: Skapa ny arbetsbok i C# – Steg‑för‑steg guide
 url: /sv/net/workbook-operations/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ny arbetsbok i C# – Steg‑för‑steg‑guide
 
 Vill du **skapa ny arbetsbok i C#** utan att rycka ur dig håret? I den här handledningen går vi igenom hela processen, från **att lägga till en rubrikrad** till **att logga ett felmeddelande** när något går fel. Oavsett om du automatiserar en rapporteringspipeline eller bara behöver ett snabbt kalkylblad för en engångsuppgift, så får dig stegen nedan dit snabbt.
@@ -186,8 +182,3 @@ Vi har just visat dig hur man **skapar ny arbetsbok** i C#, **lägger till en ru
 Kör koden, justera rubriknamnen eller lägg till fler blad—vad som helst som passar ditt scenario. Nästa steg kan vara att utforska formatering av celler, infoga formler eller exportera till CSV. Dessa ämnen bygger naturligt på det vi täckte här, så känn dig fri att gå djupare.
 
 Har du frågor om ett specifikt bibliotek eller behöver hjälp att anpassa detta till .NET 6? Lämna en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

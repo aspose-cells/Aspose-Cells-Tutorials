@@ -37,10 +37,6 @@ title: Δημιουργία βιβλίου εργασίας Excel και απο�
 url: /el/net/conversion-to-pdf/create-excel-workbook-and-save-as-pdf-with-dynamic-arrays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία βιβλίου εργασίας Excel και αποθήκευση ως PDF με δυναμικούς πίνακες
 
 Αν χρειάζεται να **δημιουργήσετε βιβλίο εργασίας Excel** προγραμματιστικά και στη συνέχεια **αποθηκεύσετε το βιβλίο εργασίας ως PDF**, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, end‑to‑end λύση σε C#. Θα δείτε επίσης πώς να **αναπτύξετε δυναμικούς πίνακες** χρησιμοποιώντας τη **συνάρτηση EXPAND**, που είναι ο σύγχρονος τρόπος δημιουργίας πινάκων χωρίς VBA.  
@@ -216,8 +212,3 @@ class Program
 - [Δημιουργία και αποθήκευση βιβλίου εργασίας Excel ως PDF σε ASP.NET χρησιμοποιώντας Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως ODS χρησιμοποιώντας Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως SVG χρησιμοποιώντας Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

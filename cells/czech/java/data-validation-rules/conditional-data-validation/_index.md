@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podmíněné ověření dat
-
 
 ## Úvod do Aspose.Cells pro Javu
 
@@ -114,11 +107,3 @@ Rozhodně! Chybovou zprávu, název a vzhled chybových upozornění si můžete
 ### Existují nějaká omezení pro podmíněné ověřování dat v Aspose.Cells pro Javu?
 
 Přestože Aspose.Cells pro Javu poskytuje robustní funkce pro ověřování dat, je nezbytné si při implementaci složitých ověřovacích pravidel prostudovat dokumentaci, zda neobsahuje specifická omezení nebo aspekty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

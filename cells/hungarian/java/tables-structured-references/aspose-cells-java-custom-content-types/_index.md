@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Egyéni tartalomtípus-tulajdonságok hozzáadása Excel-munkafüzetekhez az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -192,11 +185,3 @@ Látogassa meg a [dokumentáció](https://reference.aspose.com/cells/java/) átf
 - **Ingyenes próbaverzió**https://releases.aspose.com/cells/java/
 - **Ideiglenes engedély**https://purchase.aspose.com/temporary-license/
 - **Támogatás**https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

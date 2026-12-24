@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatok automatikus kitöltése a munkalapok között az Aspose.Cells-ben
 
 ## Bevezetés
@@ -125,11 +119,3 @@ Igen, az Aspose.Cells olyan funkciókat kínál, mint a lusta betöltés és a d
 Abszolút! Az Aspose.Cells számos adatforrással, beleértve az adatbázisokat is, képes együttműködni. Használhatod a `DataTableReader` vagy a `DataReader` osztályt az adatbázishoz való csatlakozáshoz és az adatok automatikus feltöltés céljából történő használatához.
 ### Van mód arra, hogy automatizáljam az adatok automatikus kitöltésének teljes folyamatát a munkalapok között?
 Igen, létrehozhatsz egy újrafelhasználható komponenst vagy metódust, amely magában foglalja az ebben az oktatóanyagban tárgyalt lépéseket. Így könnyedén integrálhatod az automatikus kitöltés logikáját az alkalmazásodba vagy szkriptedbe, így zökkenőmentes és automatizált folyamattá válhat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

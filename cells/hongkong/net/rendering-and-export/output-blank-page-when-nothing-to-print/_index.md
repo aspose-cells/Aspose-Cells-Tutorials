@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如果在 Aspose.Cells 中沒有要列印的內容，則輸出空白頁
 
 ## 介紹
@@ -87,11 +81,3 @@ Aspose.Cells 是一個功能強大的 .NET 程式庫，用於操作 Excel 文件
 是的，您可以獲得 Aspose.Cells 的臨時許可證 [這裡](https://purchase。aspose.com/temporary-license/).
 ### 如果遇到問題該怎麼辦？  
 檢查 [支援論壇](https://forum.aspose.com/c/cells/9) 尋求社區協助或聯絡 Aspose 支援。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

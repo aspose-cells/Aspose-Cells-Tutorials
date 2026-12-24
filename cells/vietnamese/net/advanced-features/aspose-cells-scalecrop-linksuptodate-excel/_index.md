@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ ScaleCrop & LinksUpToDate trong Excel với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -161,12 +154,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách sử dụng A
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình làm chủ Aspose.Cells .NET ngay hôm nay và cách mạng hóa cách bạn xử lý các tệp Excel theo phương pháp lập trình!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

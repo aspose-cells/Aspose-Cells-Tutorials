@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # نقل جداول بيانات Excel بسهولة في Java باستخدام Aspose.Cells: دليل شامل
 ## مقدمة
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ إدارة مصنفات Excel بكفاءة أمرًا بالغ الأهمية للمطورين الذين يعملون على أتمتة التقارير أو دمج ملفات Excel في التطبيقات. يوضح لك هذا البرنامج التعليمي كيفية استخدام Aspose.Cells لـ Java لتحميل أوراق عمل Excel والوصول إليها ونقلها وحفظها بفعالية.
@@ -129,11 +122,3 @@ A4: قم بتنزيل ملف JAR من [موقع Aspose](https://releases.aspose.
 - **شراء:** شراء ترخيص [الآن](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية:** ابدأ بفترة تجريبية مجانية لاستكشاف الميزات [هنا](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة:** احصل على ترخيص مؤقت للوظائف الكاملة [هنا](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

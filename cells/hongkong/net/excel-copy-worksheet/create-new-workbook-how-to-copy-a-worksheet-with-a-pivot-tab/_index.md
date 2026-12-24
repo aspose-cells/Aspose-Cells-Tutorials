@@ -20,10 +20,6 @@ title: 建立新工作簿 – 如何複製含樞紐分析表的工作表
 url: /zh-hant/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立新工作簿 – 複製工作表與樞紐分析表於 C#
 
 是否曾需要 **create new workbook**（建立新工作簿），其中已包含現成的樞紐分析表，而不必從頭重建？您並非唯一有此需求的人。在許多報告情境中，您會有一個包含複雜樞紐分析表的主檔案（`src.xlsx`），而希望將一個乾淨的副本（`dest.xlsx`）傳送給客戶或其他系統。好消息是？只需兩行 C# 程式碼即可完成——本指南將一步步示範如何操作。
@@ -249,8 +245,3 @@ namespace CopyPivotDemo
 - 深入了解 Aspose.Cells 的 `WorkbookDesigner`，以模板方式產生報表。
 
 試試看，調整路徑後，您會發現傳送乾淨、可直接使用樞紐分析表的工作簿是多麼簡單。對於邊緣情況或授權有任何疑問，歡迎在下方留言，祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

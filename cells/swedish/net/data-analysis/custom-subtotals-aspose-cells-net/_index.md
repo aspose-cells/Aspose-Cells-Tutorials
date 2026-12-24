@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar anpassade delsummor i Excel med Aspose.Cells för .NET
 
 ## Introduktion
@@ -166,12 +159,3 @@ Den här handledningen utforskade hur man implementerar anpassade delsummor med 
 - [Forum för samhällsstöd](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden är du nu rustad att utnyttja kraften i Aspose.Cells för .NET för att skapa anpassade delsummor och mer därtill. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

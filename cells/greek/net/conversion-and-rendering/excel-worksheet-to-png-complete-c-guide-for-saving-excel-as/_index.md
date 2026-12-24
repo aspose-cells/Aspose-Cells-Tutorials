@@ -33,10 +33,6 @@ title: Φύλλο εργασίας Excel σε PNG – Πλήρης οδηγός 
 url: /el/net/conversion-and-rendering/excel-worksheet-to-png-complete-c-guide-for-saving-excel-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φύλλο Excel σε PNG – Πλήρης Οδηγός C# για την Αποθήκευση του Excel ως Εικόνα
 
 Σας έχει τύχει ποτέ να αναρωτιέστε πώς να μετατρέψετε ένα **excel worksheet to png** χωρίς να πάρετε στιγμιότυπο οθόνης; Δεν είστε ο μόνος. Πολλοί προγραμματιστές χρειάζονται να **save excel as image** για αναφορές, συνημμένα email ή απαντήσεις API, και η προγραμματιστική υλοποίηση σε C# είναι πολύ πιο καθαρή από το να παίζετε με το πρόχειρο.
@@ -222,8 +218,3 @@ for (int i = 0; i < pageCount; i++)
 - [Πώς να Εξάγετε ένα Φύλλο Excel σε PNG Χρησιμοποιώντας το Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Απόδοση Εικόνας Φύλλου Excel Aspose Cells Net](/cells/german/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
 - [Απόδοση Εικόνας Φύλλου Excel Aspose Cells Net](/cells/french/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

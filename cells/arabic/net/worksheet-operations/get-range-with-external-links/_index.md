@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على النطاق باستخدام الروابط الخارجية في ورقة العمل
 
 ## مقدمة
@@ -103,12 +97,3 @@ Aspose.Cells عبارة عن مكتبة قوية لإنشاء جداول بيا�
 نعم يمكنك استخدام `GetReferredAreas` طريقة للوصول إلى المراجع الخارجية المرتبطة بنطاق مسمى.
 ### هل هناك نسخة تجريبية مجانية لـ Aspose.Cells؟
 نعم يمكنك البدء بـ [تجربة مجانية هنا](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

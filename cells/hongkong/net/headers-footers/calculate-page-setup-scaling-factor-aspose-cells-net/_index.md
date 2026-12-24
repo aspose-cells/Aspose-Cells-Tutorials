@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 計算頁面設定縮放因子
 
 ## 介紹
@@ -163,11 +156,3 @@ Console.WriteLine($"Scaling Factor: {strPageScale}");
 - **免費試用**：立即開始免費試用 [Aspose 版本](https://releases。aspose.com/cells/net/).
 - **臨時執照**：從以下機構取得延長測試的臨時許可證 [Aspose臨時許可證](https://purchase。aspose.com/temporary-license/).
 - **支援**：加入社區並獲得支持 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,12 +75,6 @@ url: /ar/java/calculation-engine/aspose-cells-java-custom-engine-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان Aspose.Cells for Java: تنفيذ محرك حساب مخصص
 
 ## مقدمة
@@ -293,17 +287,8 @@ public void run() {
 **تم الاختبار مع:** Aspose.Cells for Java 25.3  
 **المؤلف:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [دالة SUM مخصصة في Excel باستخدام Aspose.Cells Java: تحسين حساباتك](/cells/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [كيفية إنشاء وتنسيق خلايا Excel باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [تنفيذ خطوط مخصصة في Aspose.Cells for Java: دليل شامل لتوحيد عرض المصنف](/cells/java/formatting/custom-fonts-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

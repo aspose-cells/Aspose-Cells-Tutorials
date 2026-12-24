@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση αρχείου σε μορφή ODS
 
 ## Εισαγωγή
@@ -77,11 +71,3 @@ workbook.Save(dataDir + "output.ods");
 Ναι, μπορείτε να λάβετε μια δωρεάν δοκιμή του Aspose.Cells από το [τοποθεσία](https://releases.aspose.com/).
 ### Πώς μπορώ να λάβω μια προσωρινή άδεια χρήσης για το Aspose.Cells;  
 Μπορείτε να αποκτήσετε προσωρινή άδεια από το [Σελίδα αγοράς Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

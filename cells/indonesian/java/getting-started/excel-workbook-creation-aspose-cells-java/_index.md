@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pembuatan dan Penataan Buku Kerja Excel dengan Aspose.Cells untuk Java
 Dalam dunia yang digerakkan oleh data saat ini, mengelola spreadsheet secara efisien sangatlah penting. Jika Anda ingin mengotomatiskan atau menyempurnakan tugas Excel Anda menggunakan Java, "Aspose.Cells for Java" menyediakan perangkat yang canggih. Tutorial ini akan memandu Anda dalam membuat dan menata buku kerja Excel dengan menambahkan dan mengonfigurasi kotak teks dengan gaya WordArt yang telah ditetapkan sebelumnya.
 
@@ -168,11 +161,3 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mengintegrasikan teknik ini k
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose.Cells-t ingyen](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

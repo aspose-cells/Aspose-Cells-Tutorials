@@ -44,10 +44,6 @@ title: Aspose.Cells로 JSON을 Excel에 가져오기 – 완전한 프로그래�
 url: /ko/net/excel-data-import-export/import-json-to-excel-with-aspose-cells-complete-programming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON을 Excel로 가져오기 – 완전 프로그래밍 가이드
 
 JSON 페이로드를 직접 파서를 작성하지 않고 **Excel로 가져오는 방법**이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 보고서나 데이터‑분석 작업을 위해 JSON 데이터를 깔끔한 스프레드시트로 변환해야 할 때 난관에 부딪히곤 합니다. 좋은 소식은? Aspose.Cells를 사용하면 **JSON을 XLSX로 변환**하는 작업을 몇 줄의 코드만으로 빠르고 타입‑안전하게 수행할 수 있다는 것입니다.
@@ -296,8 +292,3 @@ Aspose.Cells를 이용해 **JSON을 Excel로 가져오는** 전체 과정을 살
 - [Efficiently Import JSON to Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Effortlessly Import JSON into Excel using Aspose.Cells for .NET](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

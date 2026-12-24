@@ -52,10 +52,6 @@ title: Как использовать WRAPCOLS — Полное руковод�
 url: /ru/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать WRAPCOLS – Полное руководство по автоматизации Excel на C#
 
 Когда‑нибудь задумывались **как использовать WRAPCOLS**, когда нужно превратить плоский список в аккуратную таблицу внутри Excel‑файла, созданного из C#? Вы не одиноки. Будь то построение движка отчётности, экспорт результатов опросов или просто игра с данными, функция WRAPCOLS мгновенно преобразует массив в указанное количество столбцов.  
@@ -343,8 +339,3 @@ namespace WrapColsDemo
 - [Aspose.Cells .NET&#58; How to Create & Style Excel Workbooks Programmatically](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

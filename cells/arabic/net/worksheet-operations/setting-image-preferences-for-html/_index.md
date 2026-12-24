@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط تفضيلات الصورة لـ HTML في .NET
 
 ## مقدمة
@@ -159,11 +153,3 @@ Aspose.Cells for .NET هي مكتبة قوية مصممة لإنشاء ملفا�
 ### كيف أحصل على الدعم لـ Aspose.Cells؟
 
 للحصول على الدعم، يمكنك زيارة [منتدى Aspose](https://forum.aspose.com/c/cells/9) حيث يمكن لفرق المجتمع والدعم مساعدتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

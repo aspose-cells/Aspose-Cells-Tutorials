@@ -34,10 +34,6 @@ title: 조건부 서식을 사용하여 Python으로 Excel 워크북 만들기
 url: /ko/python/formatting/create-excel-workbook-in-python-using-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 조건부 서식을 사용하여 Excel 워크북 만들기
 
 날짜를 자동으로 강조 표시하는 **create Excel workbook python** 스크립트가 필요하다면, 이 가이드는 정확히 어떻게 하는지 보여줍니다. **set cell background color** 방법, “Yesterday” 규칙 추가, 파일 저장까지 모두 Aspose.Cells for Python으로 수행합니다.
@@ -251,8 +247,3 @@ print(f"Workbook saved to: {output_path}")
 - [Aspose.Cells for .NET로 Excel 셀 서식 및 워크북 관리 마스터](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Aspose.Cells .NET로 Excel 자동화: 워크북 생성 및 외부 링크 설정](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Aspose.Cells .NET를 사용하여 Excel에서 워크북 범위 지정된 명명된 범위 만들기](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

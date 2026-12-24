@@ -70,10 +70,6 @@ title: วิธีคัดลอก Pivot Table พร้อมคงไว้
 url: /th/net/pivot-tables/how-to-copy-pivot-table-while-preserving-worksheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคัดลอก Pivot Table พร้อมคง Worksheets ไว้
 
 หากคุณต้องการ **วิธีคัดลอก Pivot Table** จากเวิร์กบุ๊กหนึ่งไปยังอีกเวิร์กบุ๊กหนึ่งโดยไม่สูญเสีย Pivot Cache ที่อยู่เบื้องหลัง คำแนะนำนี้มีโซลูชันพร้อมใช้งาน คุณจะได้เห็นวิธี **คัดลอก Worksheet พร้อม Pivot** และวิธี **บันทึกเวิร์กบุ๊กเป็น PPTX** พร้อมกับกล่องข้อความที่แก้ไขได้ทั้งหมด ตัวอย่างทั้งหมดใช้ Aspose.Cells for .NET เวอร์ชันล่าสุด ดังนั้นคุณสามารถนำโค้ดไปวางในโปรเจกต์ C# ใดก็ได้และเห็นผลลัพธ์ทันที
@@ -326,8 +322,3 @@ class Program
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step‑By‑Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

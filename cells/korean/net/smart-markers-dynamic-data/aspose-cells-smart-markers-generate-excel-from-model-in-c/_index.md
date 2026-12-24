@@ -49,10 +49,6 @@ title: 'Aspose Cells 스마트 마커: C#에서 모델을 사용해 Excel 생성
 url: /ko/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Smart Markers: C# 모델에서 Excel 생성
 
 평범한 C# 객체를 완전한 Excel 워크북으로 변환할 수 있는 **aspose cells smart markers**가 궁금했던 적이 있나요? 당신만 그런 것이 아닙니다. 월간 보고서나 직원 명단과 같이 *c# generate excel file*을 빠르게 만들어야 할 때, 스마트 마커는 무한 루프와 셀 단위 할당을 피하게 해주는 비밀 소스입니다.
@@ -292,8 +288,3 @@ Aspose.Cells는 스트리밍 방식으로 스마트 마커를 처리하므로 �
 - [Aspose.Cells .NET으로 Excel 워크북 자동화: 효율적인 데이터 처리를 위한 스마트 마커 활용](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Aspose.Cells .NET 스마트 마커 및 DataTable 통합 마스터: Excel에서 효율적인 데이터 관리](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
 - [Aspose.Cells .NET 스마트 마커를 활용한 Excel 데이터 통합 마스터](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

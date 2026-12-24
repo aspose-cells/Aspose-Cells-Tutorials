@@ -6,12 +6,6 @@ url: /zh/java/advanced-features/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 冻结窗格 Excel Java – 高级 Aspose.Cells 教程
 
 如果您正在使用 **Aspose.Cells for Java** 构建复杂的电子表格解决方案，掌握 **冻结窗格** 等功能——以及 **如何冻结窗格**——可以显著提升终端用户的使用体验。此页面汇集了所有您需要的高级 Excel 教程，帮助您创建交互式、数据驱动的工作簿——从切片器、超链接到外部数据连接，当然还有使用 Java 在 Excel 中冻结窗格。
@@ -141,11 +135,3 @@ A code tutorial for Aspose.Words Java
 **最后更新：** 2026-02-14  
 **测试环境：** Aspose.Cells for Java（最新）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में सेल मर्ज करना और फ़ॉर्मेटिंग करना
 
 ## परिचय
@@ -95,11 +89,3 @@ Aspose.Cells एक्सेल फाइलों को आसानी से
 आप Aspose पर सहायता पा सकते हैं [सहयता मंच](https://forum.aspose.com/c/cells/9).
 ### क्या Aspose.Cells के लिए कोई अस्थायी लाइसेंस है?
 हां, आप अस्थायी लाइसेंस प्राप्त कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

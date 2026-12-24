@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So teilen Sie Arbeitsblattbereiche in Excel mit Aspose.Cells .NET
 
 **Verbessern Sie Ihre Datenanalyse durch Aufteilen von Arbeitsblattbereichen mit Aspose.Cells für .NET**
@@ -181,11 +174,3 @@ Optimieren Sie die Leistung, indem Sie die Anzahl der Splits begrenzen und effiz
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich mit Aspose.Cells für .NET auf Ihre Reise und revolutionieren Sie die Art und Weise, wie Sie mit Excel-Daten umgehen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

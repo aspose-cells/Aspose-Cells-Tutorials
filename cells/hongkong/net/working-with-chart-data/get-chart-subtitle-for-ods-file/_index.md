@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得 ODS 檔案的圖表副標題
 
 ## 介紹
@@ -143,11 +137,3 @@ Aspose.Cells 是一個功能強大的 .NET 程式庫，可讓使用者以程式�
 
 ### 在哪裡可以找到對 Aspose.Cells 的支援？
 您可以透過 Aspose 論壇獲得支持，在那裡您可以提出問題並找到現有的解決方案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

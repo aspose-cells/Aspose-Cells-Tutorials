@@ -58,10 +58,6 @@ title: Hoe een draaitabel te kopiëren in Aspose.Cells – bereik naar werkmap k
 url: /nl/java/excel-pivot-tables/how-to-copy-pivot-in-aspose-cells-copy-range-to-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een draaitabel te kopiëren in Aspose.Cells – bereik naar werkmap kopiëren
 
 Als je **hoe je een draaitabel moet kopiëren** in een Excel‑bestand met Aspose.Cells, laat deze gids je het exacte proces zien. Aan het einde van de tutorial kun je **bereik naar werkmap kopiëren** terwijl je de definitie van de draaitabel behoudt.
@@ -207,8 +203,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe draaitabellen te maken in Excel met Aspose.Cells voor Java&#58; Een uitgebreide gids](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Hoe de bron van een Excel‑draaientabel bij te werken met Aspose.Cells voor Java&#58; Een uitgebreide gids](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Hoe slicers te implementeren in draaitabellen met Aspose.Cells voor Java&#58; Een uitgebreide gids](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

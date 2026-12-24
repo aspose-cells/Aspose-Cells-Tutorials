@@ -36,10 +36,6 @@ title: ワークブック作成スマートマーカー – Excel ワークブ�
 url: /ja/java/templates-reporting/create-workbook-smartmarker-populate-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークブック SmartMarker の作成 – Excel ワークブックへのデータ入力
 
 **create workbook smartmarker** のロジックを作成したいと思ったことはありますか、しかしどこから始めればよいか分からなかったことはありませんか？ あなただけではありません—多くの開発者が、オンザフライで Excel ファイルを生成しようとするときにこの壁にぶつかります。 良いニュースは？ 二つの核心的な考え方さえ掴めば、実はかなりシンプルです：SmartMarker 対応のワークブックを初期化し、データを供給して *populate Excel workbook* のセルを自動的に埋め込むことです。
@@ -172,8 +168,3 @@ SmartMarker は *templates*（`${Name}` のようなプレースホルダーを�
 - [Aspose.Cells を使用した Java での Excel ワークブック作成: ステップバイステップガイド](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java を使用した Excel の作成と HTML へのエクスポート方法 | ワークブック操作ガイド](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells for Java を使用したボタン付き Excel ワークブック作成: 包括的ガイド](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

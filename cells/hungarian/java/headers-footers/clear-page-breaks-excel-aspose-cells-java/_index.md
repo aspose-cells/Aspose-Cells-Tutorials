@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Oldaltörések törlése Excelben az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -194,11 +187,3 @@ Ebben az útmutatóban azt vizsgáltuk meg, hogyan törölhetők a vízszintes �
 **Következő lépések:**
 - Kísérletezz különböző munkafüzetekkel és feladatlapokkal, hogy gyakorold ezeket a technikákat.
 - Fedezze fel az Aspose.Cells for Java további funkcióit, hogy tovább javítsa Excel dokumentumkezelési képességeit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

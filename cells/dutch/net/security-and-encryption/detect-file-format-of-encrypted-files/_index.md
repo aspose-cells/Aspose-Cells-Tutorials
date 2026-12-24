@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestandsindeling van gecodeerde bestanden in .NET detecteren
 
 ## Invoering
@@ -84,11 +78,3 @@ Zonder het wachtwoord hebt u helaas geen toegang tot het bestandsformaat.
 Ja, u kunt een gratis proefversie downloaden [hier](https://releases.aspose.com/).
 ### Waar kan ik meer gedetailleerde documentatie vinden?
 kunt uitgebreide documentatie op Aspose.Cells bekijken [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

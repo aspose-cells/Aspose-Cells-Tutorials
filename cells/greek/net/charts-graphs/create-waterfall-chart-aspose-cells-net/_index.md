@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε ένα διάγραμμα καταρράκτη σε .NET χρησιμοποιώντας το Aspose.Cells: Ένας οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -174,11 +167,3 @@ workbook.Save("output_out.xlsx");
 
 **Ε: Μπορώ να χρησιμοποιήσω το Aspose.Cells για .NET σε μια εφαρμογή web;**
 Α: Ναι, το Aspose.Cells για .NET μπορεί να ενσωματωθεί σε διάφορους τύπους εφαρμογών, συμπεριλαμβανομένων των εφαρμογών ιστού. Βεβαιωθείτε ότι έχετε ρυθμίσει τα απαραίτητα δικαιώματα και ρυθμίσεις παραμέτρων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: 'Ví dụ hàm REDUCE trong Excel: Tính giai thừa bằng Python'
 url: /vi/python/formulas-and-functions/excel-reduce-function-example-compute-factorial-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ví dụ hàm Excel REDUCE: Tính giai thừa bằng Python
 
 Bạn đã bao giờ tự hỏi làm sao có được một **ví dụ hàm Excel REDUCE** sạch sẽ mà không phải vật lộn với macro VBA? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng ta sẽ cùng nhau sử dụng hàm REDUCE kết hợp với hàm SEQUENCE để tính giai thừa—tất cả từ một script Python giao tiếp với workbook Excel.
@@ -158,8 +154,3 @@ Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật �
 - [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

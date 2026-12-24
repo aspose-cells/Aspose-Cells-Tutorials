@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nastavit zarovnání textu v Excelu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -165,11 +158,3 @@ A: Prozkoumejte [Dokumentace Aspose](https://reference.aspose.com/cells/net/) pr
 - **Fórum podpory:** [Fórum Aspose Cells](https://forum.aspose.com/c/cells/9)
 
 Nyní, když máte znalosti o zarovnávání textu v Excelu pomocí Aspose.Cells pro .NET, můžete tyto dovednosti uplatnit ve svých projektech!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

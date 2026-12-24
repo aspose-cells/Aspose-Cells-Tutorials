@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte cestu XML z tabulky objektů seznamu pomocí Aspose.Cells
 
 ## Zavedení
@@ -84,11 +78,3 @@ Ano, Aspose.Cells umožňuje spravovat a upravovat XML data v souborech aplikace
 Ano, Aspose.Cells je plně kompatibilní s .NET Core, .NET Framework a různými dalšími platformami, takže je všestranný pro různé projekty.
 ### Potřebuji licenci k používání Aspose.Cells pro .NET?
 Ano, Aspose.Cells vyžaduje licenci pro produkční použití. Můžete získat [dočasná licence](https://purchase.aspose.com/temporary-license/) nebo si zakoupit plnou licenci od [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

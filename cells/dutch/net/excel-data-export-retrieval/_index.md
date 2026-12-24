@@ -7,10 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-gegevens exporteren en ophalen
 
 ## Invoering
@@ -37,13 +33,6 @@ Leer in deze stap‑voor‑stap C#‑handleiding hoe u Excel‑gegevens kunt exp
 ### [Werkbladbereik exporteren in C# – Complete programmeergids](./export-worksheet-range-in-c-complete-programming-guide/)
 Leer in deze uitgebreide gids hoe u een bereik van een werkblad kunt exporteren met Aspose.Cells voor .NET in C#.
 
-
-
-
-
-
-
-
 ### [Werkmap maken C# – DataTable exporteren naar Excel met opmaak](./create-workbook-c-export-datatable-to-excel-with-formatting/)
 Leer hoe u met Aspose.Cells een Excel-werkmap maakt en een DataTable exporteert met opmaak in C#.
 
@@ -58,10 +47,3 @@ Leer stap voor stap hoe u een Excel-tabel exporteert met Aspose.Cells voor .NET,
 
 ### [Aangepaste ExportTableOptions bij ExportAsStrin voor Excel](./custom-exporttableoptions-when-exportasstrin-for-excel/)
 Leer hoe u aangepaste ExportTableOptions gebruikt bij ExportAsStrin voor Excel met Aspose.Cells voor .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

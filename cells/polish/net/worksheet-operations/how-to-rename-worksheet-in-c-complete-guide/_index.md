@@ -31,10 +31,6 @@ title: Jak zmienić nazwę arkusza w C# – Kompletny przewodnik
 url: /pl/net/worksheet-operations/how-to-rename-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zmienić nazwę arkusza w C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak zmienić nazwę arkusza** programowo, bez otwierania Excela? Nie jesteś sam. Wielu programistów musi generować raporty „w locie”, a pierwsze pytanie brzmi, jak zmienić nazwę arkusza na coś sensownego, np. „Report”. W tym przewodniku przeprowadzimy Cię przez pełny, gotowy do uruchomienia przykład, który pokazuje, jak zmienić nazwę arkusza, a także kilka dodatkowych sztuczek, takich jak tworzenie skoroszytu Excel, ustawianie nazwy arkusza i nawet tworzenie arkusza raportu, który można później ponownie wykorzystać.
@@ -228,8 +224,3 @@ Jeśli napotkasz jakiekolwiek problemy — np. błąd „invalid sheet name” l
 - [How to Split Worksheet Panes in Excel Using Aspose.Cells .NET for Enhanced Data Analysis](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Set Worksheet Tab Colors in Excel Using Aspose.Cells .NET - A Comprehensive Guide](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
 - [How to Check Worksheet Password Protection in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

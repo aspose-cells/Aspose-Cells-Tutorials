@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel कार्यपुस्तिकाओं को स्टाइल्ड PDF में बदलें
 
 ## परिचय
@@ -180,12 +173,3 @@ Aspose.Cells के साथ प्रदर्शन को अनुकूल
 
 ## संसाधन
 - **प्रलेखन**: विस्तृत उपयोग मार्गदर्शिका यहां देखें [Aspose दस्तावेज़ीकरण](https://docs.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Dinamik Excel raporu için akıllı işaretçilerle Excel çalışma kita
 url: /tr/net/smart-markers-dynamic-data/how-to-create-excel-workbook-with-smart-markers-for-a-dynami/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akıllı işaretçilerle dinamik bir excel raporu için excel çalışma kitabı oluşturma
 
 Programlı olarak **excel çalışma kitabı oluştur**manız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Akıllı işaretçiler kullanarak **excel'e veri ekleyebilir** ve hücre‑hücre kod yazmadan, **dinamik bir excel raporu** oluşturmayı hızlı ve sürdürülebilir hâle getirebilirsiniz.
@@ -212,8 +208,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen teknikler üzerine inşa e
 - [Akıllı İşaretçiler Kullanarak Programlı Olarak Excel Çalışma Kitabı Oluşturma](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Excel Çalışma Kitabı C# – Hücrelere Dizi Ekleme İçin Tam Kılavuz](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
 - [Excel Çalışma Kitabı Oluşturma ve C#'ta Veri Yazma – Tam Adım‑Adım Kılavuz](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

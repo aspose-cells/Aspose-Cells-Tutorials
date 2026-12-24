@@ -5,13 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Operaciones de celdas con Aspose.Cells para .NET
 
 ## Introducción
@@ -106,11 +99,3 @@ Domine el proceso de actualización de registros del historial de revisiones en 
 Aprenda paso a paso a leer y escribir datos en celdas de Excel usando Aspose.Cells para .NET con ejemplos en C#.
 ### [Cómo escribir fechas en Excel con C# – Guía completa de programación](./how-to-write-date-excel-in-c-complete-programming-guide/)
 Aprenda a escribir y formatear fechas en hojas de Excel con C# usando Aspose.Cells, con ejemplos de código y mejores prácticas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET 中的图表到图像的转换
 
 ## 介绍
@@ -127,11 +121,3 @@ System.Console.WriteLine("Image generated successfully.");
 是的，您可以循环遍历工作簿中的多个图表，并仅用几行代码将它们全部转换为图像。
 ### 我可以转换的图表数量有限制吗？
 Aspose.Cells 没有施加固有的限制，但处理大量数据可能取决于系统的内存和性能能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

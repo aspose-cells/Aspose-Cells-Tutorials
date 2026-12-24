@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение управления рабочими книгами и листами Excel с помощью Aspose.Cells для Java
 ## Введение
 Управление сложными рабочими книгами Excel может быть сложной задачей, особенно при применении сложных визуальных эффектов, таких как свечение фигур в электронных таблицах. **Aspose.Cells для Java** упрощает эти задачи с помощью своего надежного API. Будь то улучшение представления файлов Excel или автоматизация манипуляций с рабочими книгами в приложениях Java, Aspose.Cells предлагает бесшовное решение.
@@ -127,11 +120,3 @@ A3: Да, Aspose.Cells поддерживает различные формат�
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Начните свой путь к освоению работы с файлами Excel с помощью Aspose.Cells для Java и выведите свои приложения, работающие с данными, на новый уровень.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

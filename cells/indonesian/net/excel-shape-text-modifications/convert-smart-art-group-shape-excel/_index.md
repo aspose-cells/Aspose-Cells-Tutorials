@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Seni Cerdas menjadi Bentuk Grup di Excel
 
 ## Bevezetés
@@ -103,11 +97,3 @@ Aspose.Cells menawarkan uji coba gratis, tetapi untuk penggunaan berkelanjutan, 
 Ya, Anda dapat menemukan sumber daya dan dukungan yang bermanfaat [itt](https://forum.aspose.com/c/cells/9).
 ### Bisakah saya mengunduh Aspose.Cells sebagai paket NuGet?
 Ya, Anda dapat dengan mudah menambahkannya ke proyek Anda melalui NuGet Package Manager.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้โปรแกรมคัดลอกใน Excel
 
 ## การแนะนำ
@@ -114,11 +108,3 @@ Aspose.Cells เสนอให้ทดลองใช้งานฟรี แ
 คุณสามารถขอความช่วยเหลือได้ผ่านฟอรัมสนับสนุน Aspose ที่พบ [ที่นี่](https://forum-aspose.com/c/cells/9).
 ### ฉันสามารถดาวน์โหลดไลบรารี Aspose.Cells ได้ที่ไหน
 คุณสามารถดาวน์โหลดไลบรารีได้จากหน้าเผยแพร่ [ที่นี่](https://releases-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

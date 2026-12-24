@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Triển khai Tiêu đề in trong Bảng tính
 
 ## Giới thiệu
@@ -79,11 +73,3 @@ Bạn có thể kiểm tra tài liệu [đây](https://reference.aspose.com/cell
 Bạn có thể tải xuống từ [liên kết này](https://releases.aspose.com/cells/net/).
 ### Có cách nào để nhận được hỗ trợ cho Aspose.Cells không?
 Vâng, để được hỗ trợ, bạn có thể truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

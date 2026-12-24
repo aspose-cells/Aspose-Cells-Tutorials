@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تجاهل الأخطاء في تحويل Excel إلى PDF باستخدام Aspose.Cells
 
 ## مقدمة
@@ -84,11 +78,3 @@ Aspose.Cells هي مكتبة لـ .NET تسمح للمطورين بإنشاء م
 إذا حدثت سلوكيات غير متوقعة، استشر [منتديات دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على التوجيه أو المساعدة.
 ### هل هناك نسخة تجريبية مجانية من Aspose.Cells متاحة؟
 نعم! يمكنك تجربة Aspose.Cells مجانًا عن طريق تنزيله. [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

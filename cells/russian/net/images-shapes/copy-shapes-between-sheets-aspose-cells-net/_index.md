@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать копирование фигур между рабочими листами с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -226,11 +219,3 @@ Workbook workbook = new Workbook("sampleCopyShapesBetweenWorksheets.xlsx");
 4. **Может ли Aspose.Cells обрабатывать сложные формы, такие как изображения и диаграммы?**
    
    Да, он поддерживает копирование широкого спектра фигур, включая изображения, диаграммы и текстовые поля.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

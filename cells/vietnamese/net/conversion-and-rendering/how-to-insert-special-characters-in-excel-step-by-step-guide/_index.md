@@ -40,10 +40,6 @@ title: Cách chèn ký tự đặc biệt trong Excel – Hướng dẫn từng 
 url: /vi/net/conversion-and-rendering/how-to-insert-special-characters-in-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Chèn Ký Tự Đặc Biệt trong Excel – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách chèn ký tự đặc biệt trong Excel** mà không cần sao chép‑dán từ trang web chưa? Bạn không phải là người duy nhất. Trong nhiều tình huống báo cáo, bạn cần một nốt nhạc, một ký hiệu thương hiệu, hoặc thậm chí một bộ chọn biến thể ngay trong ô, và sau đó có thể muốn chia sẻ bảng tính đó dưới dạng đồ họa vector.  
@@ -254,17 +250,10 @@ Có thêm câu hỏi về **sử dụng ký tự Unicode trong các ô Excel** h
 
 ![how to insert special characters in excel example](https://example.com/images/unicode-excel.png "how to insert special characters in excel example")
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây liên quan chặt chẽ đến các kỹ thuật đã trình bày trong bài viết này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

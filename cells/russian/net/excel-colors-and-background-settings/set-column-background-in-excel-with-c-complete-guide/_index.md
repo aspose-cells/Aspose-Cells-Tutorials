@@ -54,10 +54,6 @@ title: Установка фона столбца в Excel с помощью C#�
 url: /ru/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка фона столбца в Excel с помощью C# – Полное руководство
 
 Когда‑нибудь вам нужно было **set column background** в листе Excel из C#, но вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда впервые пытаются программно стилизовать таблицы. Хорошая новость? Всего несколькими строками кода вы можете **style specific column**, изменить **background color excel column** и даже **import datatable excel** в одной плавной операции.
@@ -274,8 +270,3 @@ columnStyles[2].Pattern = BackgroundType.Solid;
 - [Как установить ширину столбца Excel в пикселях с помощью Aspose.Cells .NET | Руководство для разработчиков](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
 - [Как установить ширину столбца в Excel с помощью Aspose.Cells для .NET — Полное руководство](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
 - [Установка ширины столбцов Excel в пикселях с помощью Aspose.Cells для .NET | Пошаговое руководство](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

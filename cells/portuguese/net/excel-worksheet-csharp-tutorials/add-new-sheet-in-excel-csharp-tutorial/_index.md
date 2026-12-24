@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial para adicionar uma nova planilha no Excel C#
 
 ## Introdução
@@ -134,11 +128,3 @@ Com certeza! Você pode aplicar estilos, formatos e até fórmulas às suas plan
 
 ### Onde posso encontrar mais informações e suporte?  
 Você pode explorar o [documentação](https://reference.aspose.com/cells/net/) para guias detalhados e junte-se ao suporte da comunidade [fórum](https://forum.aspose.com/c/cells/9). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

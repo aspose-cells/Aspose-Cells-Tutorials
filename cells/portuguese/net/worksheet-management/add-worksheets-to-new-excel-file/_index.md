@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar planilhas a um novo arquivo do Excel usando Aspose.Cells
 
 ## Introdução
@@ -109,11 +103,3 @@ Sim, mas a versão de teste tem limitações. Para funcionalidade completa, soli
 Usar `worksheet.Name = "New Name";` para dar a cada planilha um nome personalizado.
 ### 5. Onde posso obter suporte se tiver problemas?
 Para qualquer problema, consulte o [Fórum de suporte do Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

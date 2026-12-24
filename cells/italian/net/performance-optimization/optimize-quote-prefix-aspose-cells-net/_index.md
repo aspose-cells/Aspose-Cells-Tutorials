@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ottimizzare il prefisso delle virgolette nei fogli di calcolo .NET utilizzando Aspose.Cells
 
 ## Introduzione
@@ -174,11 +167,3 @@ Si consiglia di sperimentare altre proprietà di stile ed esplorare le possibili
 - [Ottieni una licenza di prova gratuita](https://releases.aspose.com/cells/net/)
 - [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

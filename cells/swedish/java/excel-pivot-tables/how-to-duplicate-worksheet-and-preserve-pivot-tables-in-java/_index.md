@@ -50,10 +50,6 @@ title: Hur man duplicerar kalkylblad och bevarar pivottabeller i Java
 url: /sv/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man duplicerar kalkylblad och bevarar pivottabeller i Java
 
 Att duplicera ett kalkylblad samtidigt som pivottabellen förblir intakt är ett vanligt behov när du automatiserar Excel‑rapportering. Denna guide visar hur du kopierar en pivottabell till en ny arbetsbok med Aspose.Cells för Java, och täcker också hur du bevarar pivottabellen när du skapar en arbetsbok från ett blad.
@@ -178,8 +174,6 @@ Genom att lägga till kalkylbladet i en ny `Workbook` efter att pivottabellen ä
 
 Nedan är det fullständiga programmet som inkluderar alla steg som diskuterats. Spara det som `CopyPivotTable.java`, justera filsökvägarna och kör det med din föredragna IDE eller via `javac`/`java`.
 
-
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig behärska ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
@@ -187,8 +181,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man skapar pivottabeller i Excel med Aspose.Cells för Java: En omfattande guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Hur man uppdaterar Excel-pivottabellens källa med Aspose.Cells för Java: En omfattande guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Hur man implementerar skivare i pivottabeller med Aspose.Cells för Java: En omfattande guide](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

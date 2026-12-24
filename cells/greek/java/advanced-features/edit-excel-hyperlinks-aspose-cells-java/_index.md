@@ -54,12 +54,6 @@ url: /el/java/advanced-features/edit-excel-hyperlinks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία υπερσυνδέσμων Excel Java – Επεξεργασία πολλαπλών αρχείων
 
 Όταν χρειάζεται να **edit Excel hyperlinks Java** σε μια δέσμη βιβλίων εργασίας, η χειροκίνητη εκτέλεση είναι επιρρεπής σε σφάλματα και χρονοβόρα. Είτε μεταφέρετε μια εταιρική ιστοσελίδα, διορθώνετε παλιές διευθύνσεις URL, είτε καθαρίζετε σπασμένους συνδέσμους μετά από μια μεταφορά δεδομένων, το Aspose.Cells for Java σας επιτρέπει να φορτώνετε προγραμματιστικά αντικείμενα Excel workbook Java, να τροποποιείτε τις διευθύνσεις των υπερσυνδέσμων και να αφαιρείτε με ασφάλεια σπασμένους συνδέσμους Excel — όλα σε μια ενιαία αυτοματοποιημένη εκτέλεση. Αυτός ο οδηγός σας καθοδηγεί μέσα από όλη τη ροή εργασίας, από τη ρύθμιση του έργου έως την αποθήκευση των ενημερωμένων αρχείων.
@@ -272,16 +266,8 @@ A: Ελέγχετε τακτικά την κατάσταση της συνδρο
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Κατακτήστε το Aspose.Cells for Java&#58; Φόρτωση και Τροποποίηση Βιβλίων Εργασίας Excel Αποτελεσματικά](/cells/java/workbook-operations/aspose-cells-java-load-modify-excel/)
 - [Κατακτώντας το Aspose.Cells for Java&#58; Φόρτωση και Αποθήκευση Αρχείων Excel Αποτελεσματικά](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-files/)
 - [Εξαγωγή URL από Excel με Aspose.Cells για Java – Φόρτωση Συνδέσεων Δεδομένων](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

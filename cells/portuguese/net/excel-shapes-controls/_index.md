@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formas e controles do Excel
 
 ## Introdução
@@ -50,7 +44,6 @@ Imagine uma planilha típica do Excel. É funcional, mas provavelmente um pouco 
 Com o Aspose.Cells, você pode fazer muito mais do que apenas inserir dados. Deseja adicionar um [Caixa de grupo](./add-group-box-to-worksheet-excel/) para manter os controles relacionados juntos ou um [Caixa de seleção](./add-checkbox-to-worksheet-excel/) marcar tarefas como concluídas? É só escrever algumas linhas de código. E se você precisar criar formulários interativos, o [Botão de rádio](./add-radio-button-to-worksheet-excel/) O tutorial mostrará como adicionar opções de escolha única facilmente.
 
 ## Simplificando a interação de dados complexos
-
 
 O [Barra de rolagem](./add-scroll-bar-to-worksheet-excel/) O recurso é perfeito para grandes conjuntos de dados, onde os usuários precisam navegar rapidamente sem perder o controle de sua posição. E com tutoriais detalhados sobre cada controle, desde formas básicas como [Flechas](./add-arrow-head-to-shape-excel/) para objetos complexos como [Controles retangulares](./add-rectangle-control-to-worksheet-excel/), você aprenderá como aprimorar todos os aspectos dos seus arquivos do Excel.
 
@@ -97,11 +90,3 @@ Aprenda como adicionar um controle de retângulo a uma planilha do Excel usando 
 Aprenda a adicionar e personalizar controles de linha em planilhas do Excel usando o Aspose.Cells para .NET neste tutorial abrangente.
 ### [Adicionar controle de arco com pontos de conexão](./add-arc-control-with-connection-points/)
 Descubra como adicionar controles de arco com pontos de conexão usando o Aspose.Cells para .NET neste guia detalhado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

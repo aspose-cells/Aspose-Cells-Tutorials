@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างสถานการณ์ Excel โดยใช้ Aspose.Cells สำหรับ Java: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -183,11 +176,3 @@ Aspose.Cells สำหรับ Java สามารถปรับปรุง�
 - **เอกสารประกอบ**:สำรวจคำแนะนำโดยละเอียดได้ที่ [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **ดาวน์โหลด**: รับเวอร์ชันล่าสุดได้จาก [ดาวน์โหลด Aspose](https://releases.aspose.com/cells/java/)
 - **ซื้อ**:ซื้อลิขสิทธิ์ได้โดยตรงที่ [การซื้อ Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

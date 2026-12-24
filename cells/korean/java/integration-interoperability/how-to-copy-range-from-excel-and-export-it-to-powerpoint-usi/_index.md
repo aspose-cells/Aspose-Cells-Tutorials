@@ -35,10 +35,6 @@ title: Java를 사용하여 Excel에서 범위를 복사하고 PowerPoint로 내
 url: /ko/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 Excel에서 범위를 복사하고 PowerPoint로 내보내는 방법
 
 Excel 워크북에서 **범위를 복사하는 방법**을 배우고 **Excel을 PowerPoint로 내보내는 방법**을 찾고 있다면, 이 가이드는 완전하고 바로 실행 가능한 솔루션을 제공합니다. 피벗 테이블이 포함된 범위를 복사하고, 복사본을 위한 새 워크시트를 만든 다음, 단일 메서드 호출로 **Excel을 PPTX로 변환**하는 과정을 정확히 확인할 수 있습니다.
@@ -227,8 +223,3 @@ mvn compile exec:java -Dexec.mainClass=ExcelToPowerPoint
 - [How to Export Excel to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [How to Copy Multiple Columns in Excel Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

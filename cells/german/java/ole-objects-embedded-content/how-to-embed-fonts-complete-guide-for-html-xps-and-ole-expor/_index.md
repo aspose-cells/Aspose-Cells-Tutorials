@@ -25,10 +25,6 @@ title: Schriftarten einbetten – Vollständiger Leitfaden für HTML-, XPS- und 
 url: /de/java/ole-objects-embedded-content/how-to-embed-fonts-complete-guide-for-html-xps-and-ole-expor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten einbettet – Vollständiger Leitfaden für HTML, XPS und OLE‑Export
 
 Haben Sie sich jemals gefragt, **wie man Schriftarten einbettet**, wenn Sie eine Excel‑Arbeitsmappe in eine Webseite oder ein druckbares Dokument umwandeln? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn die Ausgabe auf ihrem Rechner gut aussieht, aber auf einem anderen wegen fehlender Schriftarten fehlschlägt.  
@@ -228,8 +224,3 @@ Eine neue Arbeitsmappe (`smartMarkerResult.xlsx`), in der die Platzhalter der Vo
 1. Öffnen Sie `embeddedFonts.html` in Chrome/Firefox. Die Tabelle sollte die eingebettete Schriftart (z. B. Arial) verwenden, selbst wenn diese Schriftart nicht auf dem Rechner installiert ist.  
 2. Öffnen Sie `withVariations.xps` im Windows XPS Viewer. Emojis wie 👍 sollten korrekt dargestellt werden.  
 3. Öffnen Sie `oleEditable.pptx` in PowerPoint. Doppelklicken Sie auf die OLE‑Form;
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

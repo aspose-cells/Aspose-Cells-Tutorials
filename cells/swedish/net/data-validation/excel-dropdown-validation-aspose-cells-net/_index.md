@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-validering med Aspose.Cells .NET
 
 I en värld av datadrivet beslutsfattande är det avgörande att säkerställa dataintegritet. En vanlig utmaning för utvecklare är att hantera och validera användarinmatning i Excel-kalkylblad. Den här handledningen guidar dig genom att använda Aspose.Cells för .NET för att effektivt kontrollera validering i Excel-rullgardinsmenyer, vilket förbättrar dina applikationers tillförlitlighet.
@@ -182,11 +175,3 @@ Redo att implementera dessa lösningar? Börja med att ladda ner de nödvändiga
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att använda Aspose.Cells för .NET kan du säkerställa robust validering av Excel-rullgardinsmenyer, samtidigt som du bibehåller hög datakvalitet och applikationsprestanda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

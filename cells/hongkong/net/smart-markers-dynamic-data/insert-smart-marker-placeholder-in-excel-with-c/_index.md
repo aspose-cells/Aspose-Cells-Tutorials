@@ -34,10 +34,6 @@ title: 使用 C# 在 Excel 中插入智慧標記佔位符
 url: /zh-hant/net/smart-markers-dynamic-data/insert-smart-marker-placeholder-in-excel-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 在 Excel 中插入智慧標記占位符
 
 如果您需要 **在 Excel 工作表中插入智慧標記占位符**，本教學將示範使用 C# 的完整步驟。無論是產生發票、報表或個人化試算表，智慧標記都能讓您在不撰寫手動公式的情況下將資料綁定至儲存格。我們將使用 **Aspose.Cells** 與 **SmartMarkerProcessor** 來展示一個簡潔、可重複使用的解決方案。
@@ -233,8 +229,3 @@ class Program
 - [如何使用 Aspose.Cells 智慧標記插入 Excel 註解](/cells/english/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
 - [如何使用 Aspose.Cells for .NET 在 Excel 中插入圖片：一步一步指南](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [使用 Aspose.Cells 智慧標記從 JSON 建立 Excel](/cells/english/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

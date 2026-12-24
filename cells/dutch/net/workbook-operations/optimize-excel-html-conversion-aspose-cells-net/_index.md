@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe Aspose.Cells .NET te implementeren voor het optimaliseren van Excel naar HTML met schaalbare kolommen
 
 ## Invoering
@@ -178,11 +171,3 @@ Klaar om het uit te proberen? Door deze stappen te implementeren, kunt u de pres
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met Aspose.Cells voor .NET en ontgrendel krachtige mogelijkheden in Excel-bestandsbeheer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rimuovere i controlli ActiveX da Excel con Aspose.Cells .NET
 
 ## Come rimuovere i controlli ActiveX utilizzando Aspose.Cells per .NET
@@ -157,11 +150,3 @@ Seguendo questa guida, hai imparato come rimuovere efficacemente i controlli Act
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Esplora queste risorse per informazioni più dettagliate e supporto. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabbladen van spreadsheet verbergen
 
 ## Invoering
@@ -123,11 +117,3 @@ Nee, het verbergen van tabbladen is specifiek voor Excel-bestandsindelingen zoal
 
 ### Is Aspose.Cells de beste tool voor het programmatisch bewerken van Excel-bestanden?  
 Aspose.Cells is een van de krachtigste bibliotheken voor het bewerken van Excel-bestanden in .NET. Het biedt een breed scala aan functies en werkt zonder dat Microsoft Excel op de computer geïnstalleerd hoeft te zijn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

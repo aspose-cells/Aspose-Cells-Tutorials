@@ -5,13 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bereikbeheer met Aspose.Cells voor .NET
 
 ## Invoering
@@ -168,11 +161,3 @@ Beheer wat gebruikers kunnen zien:
 - **Bereiken bewerken toestaan**: Definieer specifieke bewerkbare gebieden in beveiligde werkbladen
 
 Wanneer u deze geavanceerde technieken voor bereikbeheer onder de knie krijgt, kunt u efficiëntere Excel-automatiseringsoplossingen maken die werken met logische groepen gegevens in plaats van met afzonderlijke cellen. Hierdoor wordt de complexiteit van de code verminderd en de prestaties verbeterd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách áp dụng định dạng hình dạng 3D trong Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -170,12 +163,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng bổ sung do A
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) 
 
 Tận dụng sức mạnh của Aspose.Cells Java để chuyển đổi bài thuyết trình dữ liệu Excel của bạn ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

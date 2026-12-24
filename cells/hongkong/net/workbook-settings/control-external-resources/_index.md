@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用工作簿設定控制外部資源
 
 ## 介紹
@@ -118,12 +112,3 @@ Aspose.Cells 是一個功能強大的程式庫，專為 C# 和 .NET 開發人員
 Aspose.Cells 支援各種 Excel 格式，包括 XLS、XLSX、CSV 等。
 ### 在哪裡可以找到對 Aspose.Cells 的支援？
 您可以造訪 Aspose 支援論壇 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 尋求幫助。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

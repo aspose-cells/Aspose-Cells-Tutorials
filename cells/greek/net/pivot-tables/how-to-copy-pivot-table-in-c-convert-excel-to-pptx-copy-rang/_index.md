@@ -27,10 +27,6 @@ title: Πώς να αντιγράψετε έναν Πίνακα Pivot σε C# �
 url: /el/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αντιγράψετε Πίνακα Pivot σε C# – Πλήρης Οδηγός Excel σε PPTX
 
 Το πώς να αντιγράψετε έναν πίνακα pivot από ένα βιβλίο εργασίας σε άλλο είναι συχνή ερώτηση όταν αυτοματοποιείτε αναφορές που βασίζονται στο Excel. Σε αυτό το tutorial θα περάσουμε από τρία πραγματικά σενάρια χρησιμοποιώντας **Aspose.Cells for .NET**: αντιγραφή περιοχής πίνακα pivot, εξαγωγή φύλλου εργασίας σε αρχείο PPTX με επεξεργάσιμο πλαίσιο κειμένου, και γέμισμα ενός μοναδικού κελιού με έναν πίνακα JSON μέσω Smart Markers.  
@@ -232,8 +228,3 @@ class SmartMarkerDemo
 
 **Ε: Τι γίνεται αν ο πίνακας JSON περιέχει ένθετα αντικείμενα;**  
 Α: Ορίστε `ArrayAsSingle = false` και χρησιμοποιήστε ένα προσαρμοσμένο πρότυπο που επαναλαμβάνεται πάνω σε
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

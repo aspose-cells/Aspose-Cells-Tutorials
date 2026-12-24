@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-page-setup/copy-page-setup-settings-from-other-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copy Page Setup Settings From Other Worksheet
 
 ## Introduction
@@ -158,11 +152,3 @@ You can access support through the [Aspose forum](https://forum.aspose.com/c/cel
 
 ### Can I get a temporary license for Aspose.Cells?  
 Absolutely! You can request a [temporary license](https://purchase.aspose.com/temporary-license/) to evaluate the product.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

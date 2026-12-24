@@ -67,10 +67,6 @@ title: Excel-gegevens samenvoegen in C# – Complete Smart Marker-gids
 url: /nl/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-gegevenssamenvoeging in C# – Complete Smart Marker-gids
 
 Heb je ooit **excel-gegevenssamenvoeging** in C# moeten uitvoeren zonder saaie lussen te schrijven? Je bent niet de enige—ontwikkelaars vragen voortdurend: *“Hoe kan ik geneste collecties samenvoegen tot één werkmap en toch een nette detailblad behouden?”* Het goede nieuws is dat de **Smart Marker**-engine van Aspose.Cells dat allemaal voor je afhandelt, en deze gids je stap voor stap door de exacte stappen leidt.
@@ -269,7 +265,6 @@ Heb je vragen of een lastig datastructuur waar je mee worstelt? Laat een reactie
 
 ---
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -277,8 +272,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel vullen met geneste gegevens met Aspose.Cells voor Java: een uitgebreide gids](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Aspose.Cells Java: Excel‑werkmapverbindingen beheersen voor gegevensintegratie en analyse](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
 - [Hoe een benoemd bereik met werkmap‑scope te implementeren in Aspose.Cells Java voor verbeterd Excel‑gegevensbeheer](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αναλυτή για Συγκεντρωτικό Πίνακα στο Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -107,11 +101,3 @@ Console.WriteLine("CreateSlicerToPivotTable executed successfully.");
 Μπορείτε να ελέγξετε το [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/) για περισσότερες λεπτομέρειες.
 ### Υπάρχει τρόπος να λάβω υποστήριξη για το Aspose.Cells;
 Απολύτως! Μπορείτε να επικοινωνήσετε για υποστήριξη στο [Φόρουμ του Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

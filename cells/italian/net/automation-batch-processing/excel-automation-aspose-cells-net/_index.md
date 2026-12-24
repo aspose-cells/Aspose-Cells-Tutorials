@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automazione di Excel con Aspose.Cells .NET: creazione di una cartella di lavoro e impostazione di collegamenti esterni
 
 ## Introduzione
@@ -232,12 +225,3 @@ Assicurati che tutti i percorsi e i nomi dei fogli siano corretti e ricontrolla 
 Esplora queste risorse per approfondire la tua comprensione delle funzionalità di Aspose.Cells. Per ulteriore assistenza, unisciti a [Forum Aspose](https://forum.aspose.com/c/cells/9) e connettiti con altri utenti ed esperti.
 
 Grazie a questa guida completa, sarai pronto a sfruttare Aspose.Cells per .NET nei tuoi progetti di automazione Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تنسيق وإدارة Excel باستخدام Aspose.Cells لـ .NET: دليل شامل
 
 **مقدمة**
@@ -166,11 +159,3 @@ workbook.save(outputDir + "/book1.out.xlsx");
 - **تنزيل المكتبة:** قم بالوصول إلى أحدث إصدار من Aspose.Cells [هنا](https://releases.aspose.com/cells/net/).
 - **رخصة الشراء:** احصل على ترخيص كامل للاستخدام المستمر [هنا](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية:** قم بتقييم الميزات باستخدام نسخة تجريبية مجانية عن طريق التنزيل [هنا](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

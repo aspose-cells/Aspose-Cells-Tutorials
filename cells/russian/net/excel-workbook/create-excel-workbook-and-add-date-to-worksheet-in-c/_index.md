@@ -35,10 +35,6 @@ title: Создать книгу Excel и добавить дату в лист 
 url: /ru/net/excel-workbook/create-excel-workbook-and-add-date-to-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать книгу Excel и добавить дату в лист в C#
 
 Если вам нужно **create excel workbook** программно, это руководство покажет, как **write date to excel** и **save excel file** в виде книги *.xlsx*. Вы увидите полный, исполняемый пример, который разбирает строку японской императорской эры и сохраняет полученный `DateTime` в ячейку A1.
@@ -228,8 +224,3 @@ class Program
 - [Создать книгу Excel C# – Добавить комментарий и сохранить как XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Создать новую книгу в C# – Добавить формулу и сохранить файл Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Создать книгу Excel – Перенос столбцов и сохранить как XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

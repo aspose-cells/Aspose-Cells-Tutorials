@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Image Rendering in Excel Using Aspose.Cells for .NET
 
 ## How to Set Pixel Format and Render Images Using Aspose.Cells for .NET
@@ -166,12 +159,3 @@ You've now mastered setting up Aspose.Cells for .NET to control image rendering 
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Feel free to experiment with the code and configurations to suit your specific needs, and don’t hesitate to reach out on the Aspose forums if you encounter any issues. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

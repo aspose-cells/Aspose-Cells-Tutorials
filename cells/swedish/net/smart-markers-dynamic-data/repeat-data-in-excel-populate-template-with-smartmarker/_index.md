@@ -23,10 +23,6 @@ title: Upprepa data i Excel – Fyll i mall med SmartMarker
 url: /sv/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # upprepa data i excel – Fyll i mall med SmartMarker
 
 Har du någonsin behövt **upprepa data i Excel** men var osäker på hur du undviker manuellt copy‑pasting? Du är inte ensam. I många rapporteringsscenario har du en lista med objekt som måste expandera till rader automatiskt, och att göra det för hand är en recept på fel.
@@ -209,8 +205,3 @@ class Program
 ## Slutsats
 
 Du vet nu hur du **repeat data in excel** effektivt genom att utnyttja SmartMarkerProcessor. Genom att definiera ett enkelt dataobjekt, ladda en mallarbok och anropa `Process` kan du **populate excel template**, **repeat rows in excel**, och generellt **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

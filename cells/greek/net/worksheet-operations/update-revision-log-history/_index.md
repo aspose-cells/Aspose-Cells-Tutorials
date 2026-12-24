@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενημέρωση ιστορικού καταγραφής αναθεωρήσεων σε κοινόχρηστο βιβλίο εργασίας
 
 ## Εισαγωγή
@@ -95,12 +89,3 @@ Console.WriteLine("UpdateDaysPreservingHistoryOfRevisionLogsInSharedWorkbook exe
 Αν χρειάζεστε βοήθεια, επισκεφθείτε το [Φόρουμ Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Πώς μπορώ να αγοράσω το Aspose.Cells;
 Μπορείτε να το αγοράσετε με ασφάλεια [εδώ](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

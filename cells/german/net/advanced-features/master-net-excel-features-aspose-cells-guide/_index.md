@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der .NET Excel-Funktionen mit Aspose.Cells für .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -188,11 +181,3 @@ In diesem Leitfaden haben Sie Einblicke in das Einrichten von Verzeichnissen, Er
 - **Kostenlose Testversion**: [Testen Sie Aspose.Cells für .NET](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Erhalten Sie eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose-Foren](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

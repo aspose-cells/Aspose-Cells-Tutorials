@@ -48,10 +48,6 @@ title: Excel'den PowerPoint'e Grafikleri Dışa Aktarma – Tam Java Rehberi
 url: /tr/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den PowerPoint'e Grafikleri Dışa Aktarma – Tam Java Rehberi
 
 Hiç **grafikleri dışa aktarmanın** bir Excel çalışma kitabından doğrudan bir PowerPoint slaytına nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sık sık veri‑odaklı elektronik tabloları, manuel kopyala‑yapıştır kabusuna girmeden sunuma hazır slaytlara dönüştürmek zorunda kalıyor. Bu öğreticide, **çalışma sayfasını PowerPoint'e dönüştürmenizi**, sonucu bir PPTX olarak kaydetmenizi ve hatta grafik işleme ayarlarını anlık olarak ince ayar yapmanızı sağlayan temiz, programatik bir çözümü adım adım inceleyeceğiz.
@@ -255,17 +251,10 @@ Sonraki adımlar? Bu dönüşümü **Apache POI** ile birleştirerek slaytları 
 
 Sorularınız varsa,
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı olarak yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Java’da Aspose.Cells ile Grafik Oluşturma ve Dışa Aktarma: Tam Kılavuz](/cells/english/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [Aspose.Cells Java ile Excel Grafiklerini SVG Olarak Dışa Aktarma: Ölçeklenebilir Vektör Grafikleri](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Aspose.Cells for Java ile Excel Grafiklerini PDF’ye Dışa Aktarma: Özel Sayfa Boyutları Kılavuzu](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

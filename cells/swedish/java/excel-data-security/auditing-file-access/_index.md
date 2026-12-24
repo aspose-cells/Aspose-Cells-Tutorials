@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Granskning av filåtkomst
-
 
 ## Introduktion till granskning av filåtkomst
 
@@ -135,11 +128,3 @@ Du kan implementera filtreringslogik i `FileAccessLogger` klass. Lägg till vill
 ### Vilka andra åtgärder kan jag logga förutom att öppna och spara filer?
 
 Du kan förlänga `ExcelFileManager` klassen för att logga andra åtgärder som att redigera, ta bort eller dela filer, beroende på programmets krav.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

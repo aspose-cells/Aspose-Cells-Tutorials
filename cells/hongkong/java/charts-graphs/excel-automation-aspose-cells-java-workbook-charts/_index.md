@@ -60,10 +60,6 @@ url: /zh-hant/java/charts-graphs/excel-automation-aspose-cells-java-workbook-cha
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通 Excel 自動化：使用 Aspose.Cells Java 建立工作簿與圖表
 
 ## 介紹
@@ -321,10 +317,3 @@ A: 前往 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 取得社群驅動
 - [Aspose.Cells Java&#58; 建立與儲存 Excel 工作簿 - 步驟指南](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [如何變更圖表資料標籤與使用 Aspose.Cells for Java 修改 Excel 圖表](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Excel 自動化與 Aspose.Cells Java&#58; 載入與搜尋工作簿中的資料](/cells/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

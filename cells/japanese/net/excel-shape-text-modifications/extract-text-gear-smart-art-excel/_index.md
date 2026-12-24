@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelでギア型スマートアートからテキストを抽出する
 
 ## 導入
@@ -121,11 +115,3 @@ Aspose.Cellsは無料トライアルを提供していますが、継続して�
 もちろんです！コミュニティサポートは [Aspose.Cells フォーラム](https://forum。aspose.com/c/cells/9).
 ### この方法を使用して他の種類の SmartArt を抽出できますか?
 はい、コード内の条件を少し変更するだけで、さまざまな SmartArt 図形からテキストを抽出できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

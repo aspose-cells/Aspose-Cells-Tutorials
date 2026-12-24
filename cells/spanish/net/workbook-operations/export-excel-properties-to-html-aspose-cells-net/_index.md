@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo exportar propiedades de libros y hojas de cálculo de Excel a HTML mediante Aspose.Cells para .NET
 
 ## Introducción
@@ -176,12 +169,3 @@ Siguiendo esta guía, ha aprendido a exportar eficazmente las propiedades de lib
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 Al usar Aspose.Cells para .NET, podrá gestionar exportaciones de Excel a HTML con precisión y eficiencia. ¡Que disfrute programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

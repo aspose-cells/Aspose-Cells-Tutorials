@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kullanıcının Excel Çalışma Sayfasındaki Aralıkları Düzenlemesine İzin Ver
 
 ## giriiş
@@ -150,11 +144,3 @@ Evet, Aspose satın almadan önce özelliklerini keşfetmeniz için kullanabilec
 
 ### Aspose.Cells hakkında daha fazla bilgiyi nerede bulabilirim?
 Kontrol edebilirsiniz [belgeleme](https://reference.aspose.com/cells/net/) Ayrıntılı rehberler ve referanslar için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 셀 이름을 행 및 열 인덱스로 변환
 
 ## 소개
@@ -158,12 +151,3 @@ A5: 체험판에는 모든 기능이 포함되어 있지만 출력물에 워터�
 - [커뮤니티 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells로 여정을 시작하고 오늘부터 .NET 애플리케이션을 강화하세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

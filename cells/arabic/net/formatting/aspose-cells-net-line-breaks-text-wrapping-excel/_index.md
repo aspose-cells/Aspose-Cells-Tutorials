@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تنفيذ فواصل الأسطر والتفاف النص في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -163,11 +156,3 @@ Console.WriteLine("Workbook saved successfully.");
 - **رخصة الشراء:** استكشف خيارات الترخيص الخاصة بهم [صفحة الشراء](https://purchase.aspose.com/buy).
 - **النسخة التجريبية المجانية والترخيص المؤقت:** جرب الميزات دون التزام في [قسم الترخيص المؤقت لـ Aspose](https://purchase.aspose.com/temporary-license/).
 - **يدعم:** انضم إلى منتدى المجتمع للحصول على الدعم والمناقشات المتعلقة بـ Aspose.Cells على [صفحة المنتدى](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

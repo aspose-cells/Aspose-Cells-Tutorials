@@ -76,10 +76,6 @@ title: Come copiare una tabella pivot in una nuova cartella di lavoro in C#
 url: /it/net/pivot-tables/how-to-copy-a-pivot-table-to-a-new-workbook-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come copiare una tabella pivot in una nuova cartella di lavoro in C#
 
 Se hai bisogno di **come copiare tabella pivot** da un file Excel a una nuova cartella di lavoro, questa guida mostra i passaggi esatti. Imparerai come **load excel workbook c#**, definire l’intervallo di origine e **copy range to new workbook** mantenendo intatta la pivot.
@@ -287,8 +283,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Create New Workbook in C# – Copy Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
 - [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Copy pivot table to new workbook, export shape to PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

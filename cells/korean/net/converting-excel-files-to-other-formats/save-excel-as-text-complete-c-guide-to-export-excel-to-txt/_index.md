@@ -22,10 +22,6 @@ title: Excel을 텍스트로 저장 – Excel을 TXT로 내보내는 완전 C# �
 url: /ko/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 텍스트로 저장 – 완전 C# 가이드
 
 Excel을 텍스트로 **save Excel as text** 해야 할 때가 있었지만 어떤 API 호출을 사용해야 할지 몰랐나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 기본 interop 라이브러리가 투박하고 느려서 **export Excel to txt**를 시도할 때 벽에 부딪칩니다.  
@@ -213,8 +209,3 @@ CI 파이프라인에서 파일이 비어 있지 않은지 단순히 확인하�
 구분자를 바꾸거나, 자릿수 정밀도를 조정하거나, 출력 스트림을 네트워크 소켓으로 직접 전송하는 등 자유롭게 실험해 보세요. API는 유연하며 기본을 마스터하면 확장은 식은 죽 먹기입니다.
 
 *행복한 코딩 되세요! 문제가 발생하면 아래 댓글을 남기거나 Aspose 커뮤니티 포럼에 문의하세요. 모두 함께 성장합니다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

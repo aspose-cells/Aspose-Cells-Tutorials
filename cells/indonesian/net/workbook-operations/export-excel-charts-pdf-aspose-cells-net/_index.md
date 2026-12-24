@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan exportálhatunk Excel-diagramokat PDF-be az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -153,12 +146,3 @@ Fedezze fel az Aspose.Cells további funkcióit, például új diagramok létreh
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Böngészd át ezeket az erőforrásokat, hogy elmélyítsd a tudásodat és egyszerűsítsd a megvalósítási folyamatot. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

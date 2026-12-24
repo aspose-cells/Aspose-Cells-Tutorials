@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java Excel betöltésének optimalizálása az Aspose.Cells segítségével: Egyéni munkalapszűrők megvalósítása a jobb teljesítmény érdekében
 
 ## Bevezetés
@@ -190,11 +183,3 @@ Készen állsz arra, hogy Java és Excel feldolgozási készségeidet a követke
 - **Ingyenes próbaverzió:** Kezdje ingyenes próbaverzióval innen: [Aspose kiadási oldala](https://releases.aspose.com/cells/java/).
 - **Ideiglenes engedély:** Szerezzen be ideiglenes engedélyt tesztelésre a következő címen: [Az Aspose ideiglenes engedélyportálja](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Kérjen segítséget és beszélje meg a problémákat a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

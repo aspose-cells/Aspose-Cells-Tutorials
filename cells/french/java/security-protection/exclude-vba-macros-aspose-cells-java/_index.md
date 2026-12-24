@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment exclure les macros VBA des classeurs Excel avec Aspose.Cells pour Java : Guide de sécurité
 
 ## Introduction
@@ -198,11 +191,3 @@ Prêt à mettre en œuvre cette solution ? Commencez votre essai gratuit dès a
 
 3. **Que se passe-t-il si mon classeur inclut toujours VBA après le filtrage ?**
    - Assurez-vous que le chemin du fichier est correct et vérifiez que `LoadOptions` sont correctement configurés.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

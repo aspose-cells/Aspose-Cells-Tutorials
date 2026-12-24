@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงขั้นสูงเป็น PDF ใน .NET
 
 ## การแนะนำ
@@ -138,11 +132,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังใ�
 
 ### มี Aspose.Cells เวอร์ชันฟรีหรือไม่
 ใช่ คุณสามารถเริ่มต้นด้วยเวอร์ชันทดลองใช้งานฟรีเพื่อสำรวจฟีเจอร์ต่างๆ [ที่นี่](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

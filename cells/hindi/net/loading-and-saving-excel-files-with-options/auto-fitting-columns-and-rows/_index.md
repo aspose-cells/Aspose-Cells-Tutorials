@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कार्यपुस्तिका में HTML लोड करते समय कॉलम और पंक्तियों को स्वचालित रूप से फ़िट करें
 
 ## परिचय
@@ -88,11 +82,3 @@ wb.Save(dataDir + "outputWith_AutoFitColsAndRows.xlsx");
 हां, Aspose.Cells for .NET .NET Framework 4.0 और बाद के संस्करणों का समर्थन करता है।
 ### क्या मैं Aspose.Cells का उपयोग करके Excel में HTML के अलावा अन्य प्रकार की सामग्री लोड कर सकता हूँ?
 हां, Aspose.Cells एक्सेल में CSV, JSON और XML जैसे विभिन्न प्रारूपों को लोड करने का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells pro Javu: Kontrola verze a limitů Excelu
 
 ## Zavedení
@@ -185,12 +178,3 @@ Navštivte úředníka [Dokumentace Aspose](https://reference.aspose.com/cells/j
 ## Zdroje
 - **Dokumentace**: [Referenční příručka k Aspose Cells pro Javu](https://reference.aspose.com/cells/java/)
 - **Stáhnout**: [Vydání Aspose Cells](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

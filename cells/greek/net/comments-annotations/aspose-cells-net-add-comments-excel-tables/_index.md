@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Προσθήκη σχολίων σε πίνακες Excel χρησιμοποιώντας το Aspose.Cells .NET: Οδηγός βήμα προς βήμα
 
 Η βελτίωση της σαφήνειας στα υπολογιστικά φύλλα του Excel είναι ζωτικής σημασίας για την αποτελεσματική διαχείριση και αναφορά δεδομένων. Αυτό το σεμινάριο σας καθοδηγεί στην προσθήκη σχολίων σε πίνακες ή αντικείμενα λίστας σε αρχεία Excel χρησιμοποιώντας το Aspose.Cells .NET, διασφαλίζοντας ότι η παρουσίαση των δεδομένων σας είναι σαφής και ενημερωτική.
@@ -135,11 +128,3 @@ workbook.Save(dataDir + "SetCommentOfTableOrListObject_out.xlsx", SaveFormat.Xls
 - [Δωρεάν δοκιμαστική έκδοση](https://releases.aspose.com/cells/net/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

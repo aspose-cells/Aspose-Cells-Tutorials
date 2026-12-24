@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 원형 차트가 있는 Excel 통합 문서 만들기
 
 ## 소개
@@ -234,11 +227,3 @@ Aspose.Cells for .NET을 사용하여 원형 차트가 포함된 Excel 통합 �
 - ".NET용 Aspose.Cells"
 - "Excel 통합 문서 만들기"
 - "엑셀 파이 차트"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

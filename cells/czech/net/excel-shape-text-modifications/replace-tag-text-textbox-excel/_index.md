@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nahradit štítek textem v textovém poli v Excelu
 
 ## Zavedení
@@ -128,11 +122,3 @@ Aspose.Cells pracuje primárně s textem. V případě potřeby však můžete s
 Můžete jej uložit v různých formátech, včetně XLSX, PDF, CSV atd.
 ### Kde najdu podporu pro Aspose.Cells?
 Podporu a dotazy můžete najít na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

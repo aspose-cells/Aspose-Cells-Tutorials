@@ -31,10 +31,6 @@ title: Hoe Excel‑kolommen te formatteren in C# – Complete gids
 url: /nl/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel‑kolommen opmaken in C# – Complete gids
 
 Heb je je ooit afgevraagd **hoe je Excel‑kolommen kunt opmaken** in C# zonder je haar uit te trekken? Je bent niet de enige. Of je nu een verkooprapport genereert of een database‑dump in een spreadsheet stopt, die kolommen er netjes uit laten zien kan het verschil maken tussen “meh” en “wow”.
@@ -223,8 +219,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe DataTable importeren in Excel met Aspose.Cells voor .NET (Stap‑voor‑stap gids)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Hoe Excel‑werkboeken maken en configureren met Aspose.Cells .NET: Een stap‑voor‑stap gids](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Hoe Excel‑tabellen maken en stijlen met Aspose.Cells voor .NET | Stap‑voor‑stap gids](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

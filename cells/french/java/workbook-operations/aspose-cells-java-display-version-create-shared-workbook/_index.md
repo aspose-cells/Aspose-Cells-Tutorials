@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells Java : afficher la version et créer un classeur partagé
 
 Vous souhaitez exploiter pleinement la puissance des fichiers Excel dans vos applications Java ? Vous avez des difficultés à suivre les versions des bibliothèques ou à gérer efficacement les classeurs partagés ? Ce tutoriel vous guidera dans l'utilisation d'Aspose.Cells pour Java pour afficher sa version et créer un classeur partagé, vous permettant ainsi de tirer pleinement parti de cet outil performant.
@@ -175,11 +168,3 @@ A : Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour obtenir d
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 
 En suivant ce guide, vous serez désormais équipé pour intégrer et utiliser efficacement Aspose.Cells pour Java dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

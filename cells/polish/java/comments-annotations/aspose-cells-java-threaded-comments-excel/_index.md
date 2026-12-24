@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektywne zarządzanie komentarzami wątkowymi w programie Excel za pomocą interfejsu API Aspose.Cells Java
 
 ## Wstęp
@@ -165,11 +158,3 @@ A1: Jest to biblioteka umożliwiająca programistom tworzenie, modyfikowanie i z
 A2: Użyj zależności Maven lub Gradle, jak pokazano wcześniej, i upewnij się, że masz odpowiednią konfigurację JDK.
 **P3: Czy mogę dodać wielu autorów komentarzy?**
 A3: Tak, możesz dodać wielu autorów, aby obsługiwać różnych komentujących w skoroszycie programu Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

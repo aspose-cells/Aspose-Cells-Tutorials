@@ -44,10 +44,6 @@ title: Cách sử dụng WRAPCOLS trong Java – Hướng dẫn toàn diện v�
 url: /vi/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng WRAPCOLS trong Java – Hướng Dẫn Đầy Đủ về Công Thức Mảng Excel
 
 Bạn đã bao giờ tự hỏi **cách sử dụng WRAPCOLS** khi tự động hoá bảng tính từ Java chưa? Bạn không phải là người duy nhất. Cho dù bạn đang chuyển một danh sách phẳng các giá trị thành một bảng 3 cột gọn gàng hay chỉ cần một cách nhanh chóng để thay đổi hình dạng dữ liệu, hàm WRAPCOLS là một cứu cánh.  
@@ -227,8 +223,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Aspose.Cells cho Java: Cách Tạo và Định Dạng Workbook Excel Hiệu Quả](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [Cách Tạo Danh Sách Xác Thực Dữ Liệu Excel với Aspose.Cells cho Java: Hướng Dẫn Từng Bước](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Cách Áp Dụng Kiểu Dáng cho Các Ô Excel Sử Dụng Aspose.Cells cho Java - Hướng Dẫn Đầy Đủ](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

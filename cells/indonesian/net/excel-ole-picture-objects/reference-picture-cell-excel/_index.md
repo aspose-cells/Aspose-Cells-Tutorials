@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Referensi Gambar Sel di Excel
 
 ## Bevezetés
@@ -112,11 +106,3 @@ Tentu saja! Anda bisa mendapatkan uji coba gratis dari [Halaman Uji Coba Gratis 
 Aspose.Cells mendukung berbagai format, termasuk XLSX, XLS, CSV, PDF, dan banyak lagi.
 ### Bagaimana saya bisa mencari dukungan jika saya mengalami masalah?
 Anda bisa mendapatkan dukungan melalui [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9), di mana komunitas dan staf Aspose dapat membantu Anda menjawab pertanyaan Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

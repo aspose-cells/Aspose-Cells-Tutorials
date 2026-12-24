@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективное управление цепочками комментариев в Excel с помощью API Java Aspose.Cells
 
 ## Введение
@@ -165,11 +158,3 @@ A1: Это библиотека, которая позволяет разраб�
 A2: Используйте зависимости Maven или Gradle, как показано ранее, и убедитесь, что у вас установлена соответствующая версия JDK.
 **В3: Могу ли я добавить нескольких авторов для комментариев?**
 A3: Да, вы можете добавить нескольких авторов для обработки различных комментаторов в своей книге Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ส่งออกเซลล์ Excel ไปยังรูปภาพด้วย Aspose.Cells .NET
 
 ## วิธีการส่งออกช่วงเซลล์จากเวิร์กชีต Excel ไปยังรูปภาพโดยใช้ Aspose.Cells .NET
@@ -194,12 +187,3 @@ Aspose.Cells รองรับหลายรูปแบบ รวมถึง
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 เมื่อคุณเชี่ยวชาญเทคนิคนี้แล้ว คุณจะพร้อมที่จะจัดการกับงานส่งออกข้อมูล Excel เฉพาะทางได้อย่างง่ายดายและแม่นยำ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

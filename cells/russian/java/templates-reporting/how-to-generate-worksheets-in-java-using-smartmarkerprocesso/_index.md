@@ -56,10 +56,6 @@ title: Как генерировать рабочие листы в Java с по
 url: /ru/java/templates-reporting/how-to-generate-worksheets-in-java-using-smartmarkerprocesso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как генерировать листы в Java с помощью SmartMarkerProcessor
 
 Если вам нужно **how to generate worksheets** в файле Excel, это руководство покажет вам полное, готовое к запуску решение. К концу первых двух предложений вы поймёте, как генерировать листы и динамические листы Excel из коллекции объектов, и у вас будет рабочий пример кода, который автоматизирует создание Excel одним вызовом метода.
@@ -244,8 +240,3 @@ processor.setDetailSheetNewNameIsPattern(true); // enables pattern replacement
 - [Как генерировать динамические имена листов в Excel с помощью Java](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
 - [Как создать Excel из шаблона и генерировать повторяющиеся листы](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
 - [Как генерировать отчёт с помощью Excel Smart Markers – Полное руководство Java](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

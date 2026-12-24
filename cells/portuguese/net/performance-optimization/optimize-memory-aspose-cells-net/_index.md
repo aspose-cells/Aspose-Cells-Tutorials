@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otimize o uso de memória em pastas de trabalho do Excel .NET com Aspose.Cells
 
 ## Introdução
@@ -160,11 +153,3 @@ Este tutorial explorou a otimização do uso de memória em pastas de trabalho e
 - **Teste gratuito:** Baixe uma versão de teste gratuita em [Lançamentos Aspose](https://releases.aspose.com/cells/net/).
 - **Licença temporária:** Solicite uma licença temporária através de [Aspose Compra](https://purchase.aspose.com/temporary-license/).
 - **Apoiar:** Junte-se à comunidade e procure ajuda em [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

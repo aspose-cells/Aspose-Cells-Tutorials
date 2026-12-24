@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Reflectie-effecten toevoegen aan Excel-vormen met Aspose.Cells voor Java
 
 ## Invoering
@@ -184,11 +177,3 @@ Probeer deze oplossing eens uit in uw volgende project en zie hoe het uw Excel-b
 - **Gratis proefperiode:** [Start een gratis proefperiode](https://releases.aspose.com/cells/java/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

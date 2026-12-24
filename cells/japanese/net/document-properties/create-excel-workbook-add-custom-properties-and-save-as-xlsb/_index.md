@@ -20,10 +20,6 @@ title: Excelブックを作成 – カスタムプロパティを追加し、XLS
 url: /ja/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブックの作成 – カスタム プロパティの追加と XLSB 形式での保存
 
 プログラムから **Excel ワークブックを作成** しつつ、メタデータを添付したいことはありませんか？たとえば、レポート ID、作成者名、バージョン番号などを各ファイルにタグ付けするレポートエンジンを構築している場合です。そのようなとき、**カスタム プロパティを追加** しながら **ワークシート名を設定** し、最終的に **XLSB 形式で保存** する方法を学んでおくと、手作業の後処理が大幅に削減できます。
@@ -236,8 +232,3 @@ namespace ExcelDemo
 ---  
 
 ![Create Excel workbook screenshot](image.png){alt="Create Excel workbook with custom properties"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

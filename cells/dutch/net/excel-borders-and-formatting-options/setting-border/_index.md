@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Randen programmatisch instellen in Excel
 
 ## Invoering
@@ -157,11 +151,3 @@ Absoluut! Je kunt de uitgebreide documentatie raadplegen [hier](https://referenc
 
 ### Waar kan ik ondersteuning krijgen als ik problemen ondervind?  
 Voor vragen of problemen kunt u terecht op het Aspose-ondersteuningsforum: [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

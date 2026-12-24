@@ -24,10 +24,6 @@ title: Как встраивать шрифты — Полное руковод�
 url: /ru/java/ole-objects-embedded-content/how-to-embed-fonts-complete-guide-for-html-xps-and-ole-expor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как встраивать шрифты – Полное руководство для HTML, XPS и OLE‑экспорта
 
 Когда‑нибудь задумывались **как встраивать шрифты**, преобразуя книгу Excel в веб‑страницу или печатный документ? Вы не одиноки. Многие разработчики сталкиваются с тем, что вывод выглядит правильно на их машине, но ломается на другой, потому что требуемые шрифты отсутствуют.  
@@ -227,8 +223,3 @@ Smart Markers позволяют привязывать источник дан�
 1. Откройте `embeddedFonts.html` в Chrome/Firefox. Таблица должна отображаться с встраиваемым шрифтом (например, Arial), даже если этот шрифт не установлен на компьютере.  
 2. Откройте `withVariations.xps` в Windows XPS Viewer. Эмодзи, такие как 👍, должны отображаться корректно.  
 3. Откройте `oleEditable.pptx` в PowerPoint. Дважды щёлкните по OLE‑форме;
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

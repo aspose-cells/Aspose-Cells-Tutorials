@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Преобразование Excel в HTML с помощью Aspose.Cells для .NET
 
 В сегодняшнем ландшафте, управляемом данными, эффективное преобразование сложных таблиц Excel в легко распространяемые форматы HTML имеет решающее значение для разработчиков и предприятий. Независимо от того, хотите ли вы публиковать данные в Интернете или создавать веб-отчеты, используйте мощную библиотеку, например **Aspose.Cells для .NET** может упростить этот процесс. Это руководство проведет вас через плавное преобразование ваших файлов Excel в HTML с помощью Aspose.Cells, гарантируя как эффективность, так и точность.
@@ -131,11 +124,3 @@ wb.Save(outputPath, SaveFormat.Html);
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии на [Испытания Aspose](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: Получите временную лицензию для расширенной оценки от [Временные лицензии Aspose](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: Присоединяйтесь к обсуждению и ищите помощь по [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

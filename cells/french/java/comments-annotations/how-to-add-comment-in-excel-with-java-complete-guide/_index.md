@@ -53,10 +53,6 @@ title: Comment ajouter un commentaire dans Excel avec Java – Guide complet
 url: /fr/java/comments-annotations/how-to-add-comment-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter un commentaire dans Excel avec Java – Guide complet
 
 Vous êtes-vous déjà demandé **comment ajouter un commentaire** à une feuille Excel de façon programmatique ? Peut‑être devez‑vous apposer une note sur chaque ligne, ou vous automatisez un rapport qui doit inclure les remarques du relecteur. Quoi qu’il en soit, vous êtes au bon endroit. Dans ce tutoriel, nous parcourrons les étapes exactes pour **utiliser les marqueurs**, générer un commentaire Excel, et enfin **enregistrer le classeur Excel avec des commentaires** — le tout avec du code Java clair et exécutable.
@@ -248,17 +244,10 @@ Et après ? Essayez d’ajouter du **formatage riche**, d’attacher des image
 
 Des questions ou un cas d’usage intéressant à partager ? Laissez un commentaire ci‑dessous, et continuons la conversation. Bon codage !
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Ajouter une image à un commentaire Excel avec Aspose.Cells for Java : Guide complet](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Comment ajouter une ligne de signature à une image dans Excel en Java avec Aspose.Cells](/cells/english/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
 - [Comment ajouter du texte riche HTML dans Excel avec Aspose.Cells for Java : Guide complet](/cells/english/java/formatting/add-html-rich-text-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj przycisk radiowy do arkusza kalkulacyjnego w programie Excel
 
 ## Wstęp
@@ -141,11 +135,3 @@ Połączona komórka (np. A1) pokaże indeks wybranego przycisku radiowego. Moż
 Nie, nie ma sztywnego limitu liczby przycisków radiowych, które możesz dodać. Jednak dobrze jest zachować przyjazny dla użytkownika interfejs.
 ### Czy mogę używać Aspose.Cells z innymi językami programowania?  
 Tak, Aspose.Cells obsługuje wiele języków programowania, w tym Java. Jednak ten samouczek koncentruje się konkretnie na .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

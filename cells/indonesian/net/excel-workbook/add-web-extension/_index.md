@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Ekstensi Web
 
 ## Bevezetés
@@ -152,11 +146,3 @@ Aspose.Cells terutama untuk aplikasi .NET tetapi juga memiliki versi untuk Java 
 
 ### Hol találok támogatást az Aspose.Cells-hez?
 Jika Anda mengalami masalah atau memiliki pertanyaan, kunjungi [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

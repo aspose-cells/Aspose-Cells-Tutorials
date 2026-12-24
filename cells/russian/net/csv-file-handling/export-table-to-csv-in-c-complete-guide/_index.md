@@ -24,10 +24,6 @@ title: Экспорт таблицы в CSV в C# — Полное руково�
 url: /ru/net/csv-file-handling/export-table-to-csv-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт таблицы в CSV – Полное руководство по программированию
 
 Когда‑нибудь вам нужно было **export table to CSV** из листа Excel, но вы не знали, какие параметры установить? Вы не одиноки. Во многих реальных приложениях вам придётся извлекать данные из структурированной таблицы и передавать их в другую систему, которая понимает только обычные CSV‑файлы.
@@ -209,8 +205,3 @@ csvWorkbook.Save(@"C:\Exports\converted.xlsx");
 | **Путь к файлу недоступен для записи** | Выбрасывается `UnauthorizedAccessException`. | Проверьте, что целевая папка существует и процесс имеет права на запись. |
 
 > **Remember:** Операция **export table to csv** ограничена вводом‑выводом, а не процессором.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

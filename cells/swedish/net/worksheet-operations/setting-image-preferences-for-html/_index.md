@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in bildinställningar för HTML i .NET
 
 ## Introduktion
@@ -159,11 +153,3 @@ Aspose.Cells stöder flera bildformat för export, inklusive PNG, JPEG och BMP.
 ### Hur får jag support för Aspose.Cells?
 
 För stöd kan du besöka [Aspose-forumet](https://forum.aspose.com/c/cells/9) där samhället och stödteam kan hjälpa dig.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

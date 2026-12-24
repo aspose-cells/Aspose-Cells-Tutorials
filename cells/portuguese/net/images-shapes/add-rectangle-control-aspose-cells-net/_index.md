@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar um controle retângulo usando Aspose.Cells para .NET
 
 No mundo acelerado de hoje, automatizar tarefas no Excel pode economizar tempo e reduzir significativamente os erros. Adicionar elementos interativos, como controles retangulares, aprimora a interação do usuário e a funcionalidade. Este tutorial guiará você pela integração de um controle retangular em seus aplicativos .NET usando Aspose.Cells.
@@ -149,11 +142,3 @@ R5: Certifique-se de ter definido um arquivo de licença válido em seu projeto 
 - **Fórum de Suporte**: [Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia completo, você estará bem equipado para integrar a funcionalidade de controle retangular do Aspose.Cells aos seus aplicativos .NET com eficiência. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

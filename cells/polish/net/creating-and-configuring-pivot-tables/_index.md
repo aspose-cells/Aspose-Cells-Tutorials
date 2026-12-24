@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie i konfigurowanie tabel przestawnych
 
 ## Wstęp
@@ -92,11 +86,3 @@ Dowiedz się, jak programowo sortować tabele przestawne w .NET przy użyciu Asp
 ### [Ranking formatów wyświetlania danych w tabeli przestawnej w .NET](./pivot-table-data-display-format-ranking/)
 Dowiedz się, jak tworzyć i zarządzać rankingami formatów wyświetlania danych w tabeli przestawnej w środowisku .NET przy użyciu Aspose.Cells, korzystając z tego przewodnika krok po kroku.
 ### [Jak utworzyć tabelę przestawną w C# – Pełny przewodnik z Aspose.Cells](./how-to-create-pivot-in-c-full-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

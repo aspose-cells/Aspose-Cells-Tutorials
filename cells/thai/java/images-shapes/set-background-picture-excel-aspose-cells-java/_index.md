@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ตั้งค่ารูปภาพพื้นหลังใน Excel โดยใช้ Aspose.Cells Java
 
 ## การแนะนำ
@@ -163,12 +156,3 @@ workbook.save(outDir + "SBPforWorksheet.xlsx");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) 
 
 เจาะลึก Aspose.Cells Java และปลดล็อกความสามารถในการจัดการสเปรดชีตอันทรงพลังวันนี้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

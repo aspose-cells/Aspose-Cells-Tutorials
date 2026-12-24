@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat dan Mengonfigurasi Tabel Pivot
 
 ## Bevezetés
@@ -93,11 +87,3 @@ Pelajari cara mengurai catatan pivot yang di-cache di .NET menggunakan Aspose.Ce
 Pelajari cara mengurutkan Tabel Pivot secara terprogram di .NET menggunakan Aspose.Cells. Panduan langkah demi langkah yang mencakup penyiapan, konfigurasi, pengurutan, dan penyimpanan hasil sebagai file Excel dan PDF.
 ### [Format Tampilan Data Tabel Pivot Peringkat di .NET](./pivot-table-data-display-format-ranking/)
 Pelajari cara membuat dan mengelola peringkat format tampilan data Tabel Pivot di .NET menggunakan Aspose.Cells dengan panduan langkah demi langkah ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

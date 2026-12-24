@@ -54,10 +54,6 @@ title: 조건부 서식 및 셀 배경색을 적용한 파이썬 Excel 워크북
 url: /ko/python/formulas-and-functions/create-excel-workbook-python-with-conditional-formatting-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북을 Python으로 만들기와 conditional formatting 및 cell background color
 
 If you need to **create Excel workbook python** quickly, this guide shows you exactly how. You’ll see a complete, runnable example that adds **excel conditional formatting python**, changes the **cell background color python**, and **format cells date python** for a “Yesterday” highlight.  
@@ -287,8 +283,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create Excel Workbook Python – Complete Guide with Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

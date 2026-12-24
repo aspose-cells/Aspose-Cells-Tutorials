@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkafüzet nyomtatási előnézete az Aspose.Cells használatával
 
 ## Bevezetés
@@ -93,11 +87,3 @@ Igen, ingyenes próbaverzióval kezdheti, [itt](https://releases.aspose.com/).
 Nem, az Aspose.Cells függetlenül működik, és nem igényel Excelt.
 ### Hol találok támogatást az Aspose.Cells-hez?
 A támogatás elérhető a weboldalukon. [fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

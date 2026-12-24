@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel 文件安全：使用 Aspose.Cells for .NET 加载和验证密码
 ## 介绍
 在当今数据驱动的环境中，保护敏感信息至关重要。无论是管理财务报告还是机密项目文档，保护您的 Excel 文件免受未经授权的访问都至关重要。本教程将指导您如何使用 Aspose.Cells for .NET 加载加密的 Excel 工作簿并验证密码，从而无缝增强安全性。
@@ -122,11 +115,3 @@ bool isCorrectPassword2 = workbook.Settings.WriteProtection.ValidatePassword("56
 - **免费试用**： [免费试用 Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **临时执照**： [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

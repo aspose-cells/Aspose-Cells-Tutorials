@@ -69,10 +69,6 @@ title: Cómo crear marcadores inteligentes en hojas de cálculo con Aspose.Cells
 url: /es/java/templates-reporting/how-to-create-worksheets-smart-markers-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear marcadores inteligentes en hojas de cálculo con Aspose.Cells
 
 Si necesita **crear marcadores inteligentes en hojas de cálculo** en un libro de Java, esta guía le muestra los pasos exactos para hacerlo con Aspose.Cells. Verá cómo configurar `SmartMarkerOptions` para que cada hoja de detalle reciba un nombre único y predecible.
@@ -255,8 +251,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Dominar Aspose.Cells Java: Utilizar Smart Markers para datos dinámicos en hojas de cálculo](/cells/english/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
 - [Crear gráficos dinámicos con Smart Markers en Aspose.Cells para Java | Guía paso a paso](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Hojas de cálculo con Smart Markers de Aspose Cells Java](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

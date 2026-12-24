@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में तालिका या सूची की टिप्पणी सेट करें
 
 ## परिचय
@@ -86,12 +80,3 @@ Aspose.Cells for .NET .NET अनुप्रयोगों से Excel फ़
 बिल्कुल! आप उनके सहायता फ़ोरम पर सहायता ले सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
 ### मैं Aspose.Cells सुविधाओं पर अधिक जानकारी कहां पा सकता हूं?  
 विस्तृत दस्तावेज़ीकरण के लिए, यहां जाएं [Aspose.Cells दस्तावेज़ीकरण पृष्ठ](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

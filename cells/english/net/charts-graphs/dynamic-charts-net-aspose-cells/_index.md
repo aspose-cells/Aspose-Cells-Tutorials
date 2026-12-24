@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creating Dynamic Charts in .NET Using Aspose.Cells
 
 ## Introduction
@@ -188,11 +181,3 @@ Ensure you have write permissions for your output directory. Check file paths an
 - [Download Aspose.Cells for .NET](https://releases.aspose.com/cells/net/)
 - [Purchase a License](https://purchase.aspose.com/buy)
 - [Start with a Free Trial](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

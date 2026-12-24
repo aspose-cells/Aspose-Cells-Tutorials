@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε τύπους ονομασμένης περιοχής σε .NET χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -174,12 +167,3 @@ Console.WriteLine("SupportNamedRangeFormulasInGermanLocale executed successfully
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Ανεβάστε τον αυτοματισμό του Excel στο επόμενο επίπεδο εφαρμόζοντας τύπους ονομασμένης περιοχής με το Aspose.Cells για .NET σήμερα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트 시리즈의 값 형식 코드 설정
 
 ## 소개
@@ -157,11 +151,3 @@ Aspose.Cells for .NET은 개발자가 .NET 애플리케이션을 사용하여 Ex
 
 ### Excel 파일을 저장할 때 어떤 형식이 지원됩니까?
 Aspose.Cells는 XLSX, XLS, CSV, PDF 등 다양한 형식을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

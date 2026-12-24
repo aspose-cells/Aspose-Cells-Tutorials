@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Feuille de travail sur la sécurité
 
 ## Introduction
@@ -79,11 +73,3 @@ Apprenez à protéger entièrement une feuille Excel avec un mot de passe en uti
 
 ### [Comment verrouiller la ligne d’en-tête Excel avec Aspose.Cells en C#](./how-to-lock-excel-header-row-with-aspose-cells-in-c/)
 Apprenez à verrouiller la ligne d’en-tête d’une feuille Excel en C# à l’aide d’Aspose.Cells, étape par étape.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

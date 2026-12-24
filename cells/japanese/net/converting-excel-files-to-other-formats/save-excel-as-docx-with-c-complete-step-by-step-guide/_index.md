@@ -20,10 +20,6 @@ title: C#でExcelをDocxに保存する – 完全ステップバイステップ
 url: /ja/net/converting-excel-files-to-other-formats/save-excel-as-docx-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel を Docx に保存する – 完全ステップバイステップガイド
 
 Excel を **Docx に保存** したいけど、どこから始めればいいか分からないことはありませんか？同じ壁にぶつかる開発者は多いです。*Excel を Word に変換* し、チャートをそのまま保持したいときに役立ちます。このチュートリアルでは、必要なコードを一行ずつ解説し、各行がなぜ重要なのかを説明し、品質を落とさずに Excel のチャートを埋め込む方法を示します。
@@ -240,8 +236,3 @@ wordDoc.Save(@"C:\Docs\EmbeddedWorkbook.docx");
 質問や変換できない難解なブックがあればコメントで教えてください。一緒にトラブルシュートします。ハッピーコーディング！
 
 ![Diagram showing the flow from Excel workbook to Word DOCX file – save excel as docx process illustration](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

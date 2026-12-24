@@ -26,10 +26,6 @@ title: Cara Menyimpan Workbook di C# – Panduan Lengkap untuk Menghapus Filter 
 url: /id/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-guide-to-clearing-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan Workbook di C# – Panduan Lengkap Menghapus Filter dan Mengekspor Excel
 
 Pernah bertanya-tanya **cara menyimpan workbook** setelah Anda membersihkan panah filter yang mengganggu? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika mereka harus secara programatis menghapus filter, membaca file Excel di C#, dan kemudian menyimpan perubahan tanpa kehilangan data. Kabar baiknya? Ini cukup sederhana setelah Anda mengetahui langkah yang tepat.
@@ -226,8 +222,3 @@ Cobalah, sesuaikan jalur, dan bereksperimen dengan tabel atau lembar kerja tamba
 Punya pertanyaan atau skenario Excel yang rumit? Tinggalkan komentar di bawah, dan mari kita selesaikan bersama. Selamat coding!  
 
 ![Diagram yang menunjukkan proses memuat workbook, menghapus filter, dan menyimpan – cara menyimpan workbook](/images/save-workbook-flow.png "cara menyimpan workbook")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

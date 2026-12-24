@@ -53,10 +53,6 @@ title: Jak vytvořit PowerPoint z Excelu pomocí Aspose.Cells
 url: /cs/net/converting-excel-files-to-other-formats/how-to-create-powerpoint-from-excel-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit PowerPoint z Excelu pomocí Aspose.Cells
 
 Pokud potřebujete vytvořit PowerPoint z Excelu, tento průvodce vám ukáže stručné, komplexní řešení. Uvidíte, jak zkopírovat kontingenční tabulku, exportovat vybraný rozsah a uložit výsledek jako soubor PPTX pomocí několika řádků C#.
@@ -204,8 +200,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak zkopírovat kontingenční tabulku v C# – převod Excelu do PPTX, kopírování rozsahu a vytvoření textového pole](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Vytvořit nový sešit – Jak zkopírovat list s kontingenční tabulkou](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Jak vytvářet a ukládat Excel soubory pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

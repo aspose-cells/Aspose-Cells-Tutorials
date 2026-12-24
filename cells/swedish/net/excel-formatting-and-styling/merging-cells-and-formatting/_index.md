@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sammanfoga celler och formatera i Excel
 
 ## Introduktion
@@ -95,11 +89,3 @@ Ja! Du kan få en gratis provperiod från [här](https://releases.aspose.com/).
 Du kan hitta stöd på Aspose [supportforum](https://forum.aspose.com/c/cells/9).
 ### Finns det en tillfällig licens för Aspose.Cells?
 Ja, du kan få ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

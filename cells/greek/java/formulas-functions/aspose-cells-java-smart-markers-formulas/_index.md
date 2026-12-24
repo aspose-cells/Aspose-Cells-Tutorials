@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells Java: Υλοποίηση Έξυπνων Δεικτών και Τύπων για Αυτοματοποίηση Excel
 
 ## Εισαγωγή
@@ -205,11 +198,3 @@ wb.save(outDir + "outputUsingFormulaParameterInSmartMarkerField.xlsx");
 - **Λήψη:** Αποκτήστε την τελευταία έκδοση από [Aspose Releases](https://releases.aspose.com/cells/java/).
 - **Αγορά:** Αποκτήστε πρόσβαση σε διαφορετικές επιλογές αδειοδότησης μέσω [Αγορά Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης:** Ξεκινήστε με μια δωρεάν δοκιμή ή αποκτήστε μια προσωρινή άδεια χρήσης στο [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/cells/java/) και [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

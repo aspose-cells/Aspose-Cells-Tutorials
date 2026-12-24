@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على التحقق من صحة الخلية في ملف ODS
 
 ## مقدمة
@@ -85,12 +79,3 @@ Aspose.Cells هي مكتبة قوية مصممة لإنشاء مستندات Exc
 يمكنك العثور على المساعدة في منتدى المجتمع [هنا](https://forum.aspose.com/c/cells/9).
 ### كيف يمكنني تطبيق التحقق من صحة الخلية في ملف ODS؟
 يمكنك تطبيق التحقق باستخدام `Validation` ممتلكات `Cell` الفئة الموجودة في مكتبة Aspose.Cells.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

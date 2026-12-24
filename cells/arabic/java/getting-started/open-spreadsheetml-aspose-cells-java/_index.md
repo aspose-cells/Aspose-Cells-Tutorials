@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية فتح ملفات SpreadsheetML باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -146,12 +139,3 @@ A1: SpreadsheetML هو تنسيق ملفات XML يُستخدم لتمثيل ج�
 - **نسخة تجريبية مجانية**: [ابدأ تجربتك المجانية اليوم](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة**: [احصل على رخصتك المؤقتة هنا](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [اطرح الأسئلة وشارك المعرفة](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengubah Tata Letak Tabel Pivot Excel Secara Efisien Menggunakan Aspose.Cells untuk .NET
 
 Dalam dunia yang digerakkan oleh data saat ini, mengelola dan menyajikan kumpulan data yang kompleks secara efektif sangatlah penting. Baik Anda seorang analis bisnis atau pengembang perangkat lunak, menguasai manipulasi terprogram file Excel dapat menjadi pengubah permainan. Tutorial ini akan memandu Anda mengubah tata letak PivotTable menggunakan Aspose.Cells untuk .NET dalam C#. Dengan memanfaatkan pustaka yang canggih ini, Anda akan menyederhanakan alur kerja analisis data Anda.
@@ -177,11 +170,3 @@ Untuk bacaan dan sumber daya lebih lanjut:
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9)
 
 Dengan panduan ini, Anda siap untuk menyempurnakan presentasi PivotTable Anda menggunakan Aspose.Cells .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulace s typy grafů
 
 ## Zavedení
@@ -55,11 +49,3 @@ Naučte se používat barvy motivů Microsoft v sériích grafů pomocí Aspose.
 Naučte se, jak upravovat spojnicové grafy v Excelu pomocí Aspose.Cells pro .NET s tímto podrobným návodem krok za krokem.
 ### [Upravit koláčový graf](./modify-pie-chart/)
 Využijte sílu Aspose.Cells pro .NET a snadno upravujte koláčové grafy v Excelu. Postupujte podle tohoto návodu, který vás krok za krokem povede.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

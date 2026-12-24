@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alterar o alinhamento das células do Excel sem perder a formatação
 
 ## Introdução
@@ -184,11 +178,3 @@ Para quaisquer dúvidas ou problemas relacionados ao suporte, visite o [fórum d
 
 ### Posso aplicar vários estilos de uma só vez?
 Sim, você pode criar vários objetos de estilo e aplicá-los sequencialmente ou condicionalmente, conforme necessário.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

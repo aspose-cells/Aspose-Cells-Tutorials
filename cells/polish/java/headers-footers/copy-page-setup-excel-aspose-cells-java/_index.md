@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kopiowanie ustawień strony między arkuszami kalkulacyjnymi w programie Excel przy użyciu Aspose.Cells Java
 
 ## Wstęp
@@ -179,11 +172,3 @@ W kolejnym kroku rozważ zapoznanie się z innymi funkcjami pakietu Aspose.Cells
 - **Bezpłatna wersja próbna:** [Rozpocznij bezpłatny okres próbny](https://releases.aspose.com/cells/java/)
 - **Licencja tymczasowa:** [Prośba tymczasowa](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Wsparcie społeczności Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

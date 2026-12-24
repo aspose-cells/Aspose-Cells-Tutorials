@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specifieke kolom in Excel-werkblad beveiligen
 
 ## Invoering
@@ -163,11 +157,3 @@ Aspose.Cells ondersteunt verschillende formaten, waaronder XLSX, XLS, CSV en mee
 
 ### Hoe krijg ik ondersteuning voor Aspose.Cells?
 U kunt hulp en ondersteuning van de gemeenschap vinden op de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

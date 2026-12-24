@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить овал на рабочий лист в Excel
 
 ## Введение
@@ -118,11 +112,3 @@ Aspose.Cells поддерживает множество форматов, ср�
 Да, вы можете изменить цвет линии овала с помощью `Line.Color` свойство.
 ### Необходимо ли иметь лицензию для Aspose.Cells?
 Хотя вы можете попробовать Aspose.Cells с бесплатной пробной версией, вам понадобится [лицензия](https://purchase.aspose.com/buy) для долгосрочного использования или для доступа к расширенным функциям.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

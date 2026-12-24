@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteção de senha do Excel
-
 
 ## Introdução à proteção por senha do Excel
 
@@ -131,11 +124,3 @@ Sim, você pode alterar a senha de um arquivo do Excel já protegido carregando 
 ### Existem limitações na proteção por senha em arquivos do Excel?
 
 A proteção por senha em arquivos do Excel é uma medida de segurança forte, mas é essencial escolher senhas fortes e mantê-las confidenciais para maximizar a segurança.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

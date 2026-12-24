@@ -36,10 +36,6 @@ title: วิธีตั้งพื้นที่พิมพ์ใน Excel 
 url: /th/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งพื้นที่พิมพ์ใน Excel และส่งออกเป็น PowerPoint
 
 หากคุณต้องการ **set print area excel** ก่อนแชร์ข้อมูลในสไลด์เด็ค, บทเรียนนี้จะแสดงให้คุณเห็นขั้นตอนอย่างละเอียด คุณจะได้เรียนรู้วิธีกำหนดพื้นที่พิมพ์, แล้ว **export excel to pptx** พร้อมคงกล่องข้อความให้แก้ไขได้, ทำให้ PowerPoint ที่ได้พร้อมสำหรับการแก้ไขต่อไป
@@ -161,7 +157,6 @@ public class ExportEditableShapesToPptx {
 
 ---
 
-
 ## What Should You Learn Next?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
@@ -169,8 +164,3 @@ public class ExportEditableShapesToPptx {
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

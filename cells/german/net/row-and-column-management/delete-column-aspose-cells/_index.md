@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Löschen einer Spalte in Aspose.Cells .NET
 
 ## Einführung
@@ -91,11 +85,3 @@ Es gibt keine integrierte Rückgängig-Funktion, Sie können jedoch eine Sicheru
 Durch das Löschen einer Spalte werden die verbleibenden Spalten nach links verschoben, was sich auf Referenzen oder Formeln auswirken kann.
 ### Ist es möglich, Zeilen statt Spalten zu löschen?  
 Absolut! Verwenden `DeleteRow()` um Zeilen auf ähnliche Weise zu entfernen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

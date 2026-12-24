@@ -23,10 +23,6 @@ title: C# में कस्टम प्रॉपर्टीज़ के स
 url: /hi/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में कस्टम प्रॉपर्टीज़ के साथ XLSB कैसे सेव करें – चरण‑दर‑चरण गाइड
 
 क्या आपने कभी **how to save XLSB** जबकि वर्कशीट से जुड़ी अतिरिक्त मेटाडेटा को बनाए रखें? आप अकेले नहीं हैं। कई एंटरप्राइज़ परिदृश्यों में आपको एक बाइनरी Excel फ़ाइल चाहिए जो आपके अपने key/value जोड़े भी रखे—जैसे कि एक कॉन्ट्रैक्ट ID, एक प्रोसेसिंग फ्लैग, या एक वर्ज़न टैग।  
@@ -230,8 +226,3 @@ foreach (Worksheet ws in workbook.Worksheets)
 इन विचारों को आज़माएँ, और आप जल्दी ही अपनी टीम में Excel ऑटोमेशन के लिए go‑to व्यक्ति बन जाएंगे। कोई प्रश्न या जटिल स्थिति है? नीचे टिप्पणी छोड़ें, और हैप्पी कोडिंग!  
 
 ![How to save XLSB with custom property](/images/how-to-save-xlsb.png)   <!-- Image alt includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

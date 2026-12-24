@@ -62,10 +62,6 @@ title: Mengurutkan Nilai Unik di Excel – Panduan Lengkap Java untuk Menetapkan
 url: /id/java/formulas-functions/sort-unique-values-excel-complete-java-guide-to-set-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengurutkan Nilai Unik di Excel – Panduan Java Lengkap untuk Menetapkan Formula Array
 
 Pernah bertanya-tanya bagaimana cara **sort unique values Excel** tanpa menyeret formula? Anda bukan satu-satunya. Dalam banyak skenario pelaporan Anda memerlukan daftar bersih yang diurutkan secara alfabetik dari entri yang unik, dan melakukannya secara manual sangat merepotkan.  
@@ -324,8 +320,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Sort Excel Files by Cell Color Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-file-sorting-aspose-cells-java/)
 - [Mastering Aspose.Cells Java&#58; How to Interrupt Formula Calculation in Excel Workbooks](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

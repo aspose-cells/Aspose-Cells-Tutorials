@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversão para PDF
 
 ## Introdução
@@ -73,11 +67,3 @@ Aprenda a salvar PDFs preservando seletores de variação de fonte usando Aspose
 Aprenda a criar uma pasta de trabalho do Excel e salvá‑la como PDF usando arrays dinâmicos com Aspose.Cells.
 ### [Como salvar pasta de trabalho como PDF com Aspose.Cells em C#](./how-to-save-workbook-as-pdf-with-aspose-cells-in-c/)
 Aprenda a salvar sua pasta de trabalho Excel como PDF usando Aspose.Cells em C#, com instruções passo a passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

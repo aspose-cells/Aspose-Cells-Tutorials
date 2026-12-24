@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Printing in .NET with Aspose.Cells: From Loading to Rendering
 
 In today's data-driven world, managing and printing Excel workbooks efficiently is a common challenge faced by developers. With Aspose.Cells for .NET, automate these tasks effortlessly, ensuring high-quality print outputs. This comprehensive guide will take you through loading an Excel workbook, configuring sheet rendering options, and sending it to a printer—all using Aspose.Cells in .NET.
@@ -172,12 +165,3 @@ Try implementing these techniques in your projects and explore additional functi
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Start experimenting with Aspose.Cells for .NET today to enhance your Excel handling capabilities!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

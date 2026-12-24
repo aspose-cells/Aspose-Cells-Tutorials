@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beheer de zichtbaarheid van Excel-tabbladen met Aspose.Cells in Java
 
 ## Invoering
@@ -145,12 +138,3 @@ Je hebt geleerd hoe je de zichtbaarheid van Excel-tabbladen kunt aanpassen met A
 - [Steun](https://forum.aspose.com/c/cells/9)
 
 Ga aan de slag met het beheersen van Excel-tabbladen met Aspose.Cells voor Java en krijg volledige controle over de manier waarop u uw gegevens beheert en presenteert!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

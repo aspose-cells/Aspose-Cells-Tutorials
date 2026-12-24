@@ -23,10 +23,6 @@ title: إنشاء مصنف إكسل C# – دليل خطوة بخطوة
 url: /ar/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل Excel C# – دليل خطوة بخطوة
 
 هل احتجت يوماً إلى **create Excel workbook C#** كود يكتب الصيغ ويحفظ الملف، لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك. في هذا الدرس سنستعرض مثالًا كاملاً وقابلاً للتنفيذ يوضح **how to use expand**، **how to calculate cotangent**، وبالضبط **how to write formula to cell** باستخدام مكتبة Aspose.Cells الشهيرة. في النهاية ستحصل على ملف .xlsx يمكنك فتحه في Excel ورؤية النتائج فورًا.
@@ -215,8 +211,3 @@ public class ExcelDemo
 * تصدير دفتر العمل إلى PDF أو CSV لسلاسل تقاريرك.
 
 جرّب هذه الأفكار، جرب دوال Excel أخرى، ودع الأتمتة تقوم بالعمل الشاق. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

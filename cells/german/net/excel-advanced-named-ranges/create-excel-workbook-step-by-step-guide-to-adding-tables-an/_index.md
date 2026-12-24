@@ -26,10 +26,6 @@ title: Excel‑Arbeitsmappe erstellen – Schritt‑für‑Schritt‑Anleitung z
 url: /de/net/excel-advanced-named-ranges/create-excel-workbook-step-by-step-guide-to-adding-tables-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe erstellen – Vollständiger C#‑Leitfaden zu Tabellen und Benennung
 
 Haben Sie schon einmal **eine Excel‑Arbeitsmappe** programmgesteuert erstellen müssen und sich gefragt, warum Ihr Tabellenname plötzlich mit einem benannten Bereich kollidiert? Sie sind nicht allein. In vielen Automatisierungsprojekten wirft Excel, sobald Sie einer Tabelle einen freundlichen Bezeichner geben, einen *named range error*, der den gesamten Prozess stoppt.
@@ -189,8 +185,3 @@ Experimentieren Sie gern – ändern Sie den Bereich, fügen Sie weitere Tabelle
 ---
 
 *Viel Spaß beim Coden und möge Ihre Arbeitsmappe nie wieder kollidieren!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

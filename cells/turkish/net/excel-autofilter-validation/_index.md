@@ -7,10 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Otomatik Filtreleme ve Doğrulama
 
 ## giriiş
@@ -41,13 +37,6 @@ Aspose.Cells for .NET kullanarak C# ile bir Excel dosyasındaki ilk tabloyu nas�
 ### [C# Excel Otomasyonunda AutoFilter Kullanımı – Tam Adım Adım Kılavuz](./how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
 Aspose.Cells ile C# içinde AutoFilter özelliğini adım adım nasıl uygulayacağınızı öğrenin.
 
-
-
-
-
-
-
-
 ### [C# ile Excel Otomatik Filtreyi Kaldırma – Tam Adım Adım Kılavuz](./remove-autofilter-excel-in-c-complete-step-by-step-guide/)
 Aspose.Cells for .NET kullanarak Excel'deki otomatik filtreyi nasıl kaldıracağınızı adım adım öğrenin.
 ### [C# kullanarak Excel tablolarından otomatik filtreyi kaldırma](./how-to-remove-autofilter-from-excel-tables-using-c/)
@@ -64,10 +53,3 @@ Aspose.Cells for .NET kullanarak C# ile Excel dosyasına tablo ekleyin, otomatik
 Aspose.Cells for .NET kullanarak Excel'deki otomatik filtreyi kaldırmayı adım adım öğrenin.
 ### [C# ile Excel'de Otomatik Filtreyi Devre Dışı Bırakma – Tam Kılavuz](./how-to-disable-autofilter-in-excel-with-c-complete-guide/)
 Aspose.Cells for .NET kullanarak C# ile Excel'de otomatik filtreyi devre dışı bırakmayı adım adım öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

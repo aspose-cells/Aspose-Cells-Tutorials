@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hapus Whitespace & Render Lembar Excel sebagai Gambar dengan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -191,11 +184,3 @@ A2: Setiap lembar dirender sebagai gambar individual secara default. Gabungkan g
 
 **Q3: Apa saja format gambar yang didukung dalam Aspose.Cells untuk Java?**
 A3: Format yang didukung meliputi EMF, PNG, JPEG, BMP, dan GIF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

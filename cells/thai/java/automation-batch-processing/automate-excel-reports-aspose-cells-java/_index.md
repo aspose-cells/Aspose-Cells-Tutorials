@@ -12,12 +12,6 @@ url: /th/java/automation-batch-processing/automate-excel-reports-aspose-cells-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/pf/main-container >}}  
-
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # สร้างแดชบอร์ด KPI ใน Excel – ไอคอนไฟจราจรด้วย Aspose.Cells Java  
 
 Excel ยังคงเป็นเครื่องมือหลักสำหรับแดชบอร์ด KPI แต่การเพิ่มไอคอนไฟจราจรด้วยตนเอง การปรับความกว้างของคอลัมน์ และการทำให้ไฟล์ทำงานได้อย่างมีประสิทธิภาพเป็นเรื่องยุ่งยาก ในบทแนะนำนี้คุณจะ **สร้างแดชบอร์ด KPI ใน Excel** ตั้งแต่เริ่มต้นด้วย Aspose.Cells for Java เรียนรู้วิธีกำหนดความกว้างของคอลัมน์แบบไดนามิก การใช้ไอคอนการจัดรูปแบบตามเงื่อนไข และการจัดการไฟล์ Excel ขนาดใหญ่อย่างมีประสิทธิภาพ เมื่อเสร็จสิ้นคุณจะได้เวิร์กบุ๊กพร้อมใช้งานที่สามารถบันทึกได้ด้วยบรรทัดโค้ด Java เพียงบรรทัดเดียว.  
@@ -224,11 +218,3 @@ A5: Iterate through each column’s cells, calculate the maximum character lengt
 **Last Updated:** 2026-04-21  
 **Tested With:** Aspose.Cells Java 25.3  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-
-{{< /blocks/products/pf/main-container >}}  
-
-{{< /blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/products-backtop-button >}}

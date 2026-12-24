@@ -12,12 +12,6 @@ url: /es/java/charts-graphs/aspose-cells-java-create-bubble-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un gráfico: Gráfico de burbujas de Excel con Aspose.Cells Java
 
 Mejore sus informes de Excel con gráficos de burbujas dinámicos usando Aspose.Cells para Java. En este tutorial, aprenderá **cómo crear un gráfico** objetos que visualizan datos como gráficos de burbujas, haciendo sus presentaciones más perspicaces e interactivas. Lo guiaremos paso a paso—desde la configuración del entorno de desarrollo hasta la configuración de los datos del gráfico y, finalmente, guardar el libro de trabajo.
@@ -203,11 +197,3 @@ A: Visite la [página de licencia temporal de Aspose](https://purchase.aspose.co
 **Última actualización:** 2026-04-02  
 **Probado con:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: जावा के साथ एक्सेल में टिप्�
 url: /hi/java/comments-annotations/how-to-add-comment-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में Java के साथ टिप्पणी कैसे जोड़ें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **कैसे टिप्पणी जोड़ें** Excel शीट में प्रोग्रामेटिक रूप से? शायद आपको प्रत्येक पंक्ति पर एक नोट चिपकाना है, या आप एक रिपोर्ट को ऑटोमेट कर रहे हैं जिसमें समीक्षक की टिप्पणी शामिल होनी चाहिए। चाहे जो भी कारण हो, आप सही जगह पर हैं। इस ट्यूटोरियल में हम **मार्कर कैसे उपयोग करें**, Excel टिप्पणी उत्पन्न करें, और अंत में **टिप्पणियों के साथ Excel सहेजें**—सभी साफ़, चलाने योग्य Java कोड के साथ—के सटीक चरणों को देखेंगे।
@@ -255,8 +251,3 @@ try (Connection conn = DriverManager.getConnection(url, user, pass);
 - [Java के लिए Aspose.Cells के साथ Excel टिप्पणी में इमेज जोड़ें: पूर्ण गाइड](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Java और Aspose.Cells का उपयोग करके Excel में इमेज में सिग्नेचर लाइन कैसे जोड़ें](/cells/english/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
 - [Java के लिए Aspose.Cells के साथ Excel में HTML‑रिच टेक्स्ट कैसे जोड़ें: पूर्ण गाइड](/cells/english/java/formatting/add-html-rich-text-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

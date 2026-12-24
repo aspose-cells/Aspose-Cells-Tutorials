@@ -24,10 +24,6 @@ title: Skapa PowerPoint från Excel – Komplett C#‑handledning
 url: /sv/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PowerPoint från Excel – Komplett C#-handledning
 
 Har du någonsin behövt **skapa PowerPoint från Excel** men varit osäker på vilket API du ska använda? Du är inte ensam. Många utvecklare stöter på problem när de vill omvandla ett data‑rikt kalkylblad till en polerad bildspel, särskilt när de behöver att textrutorna förblir redigerbara efter konverteringen.  
@@ -216,8 +212,3 @@ Du vet nu hur du **skapar PowerPoint från Excel** med Aspose.Cells, med full ko
 Redo för nästa utmaning? Prova att kombinera detta tillvägagångssätt med **Aspose.Slides** för att programmässigt lägga till övergångar, talarnoter eller till och med bädda in de genererade bilderna i en större presentation. Eller experimentera med att konvertera en hel arbetsbok till ett multi‑bildspel—perfekt för automatiserade rapporteringspipelines.
 
 Har du frågor eller har du upptäckt ett smart knep? Lämna en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

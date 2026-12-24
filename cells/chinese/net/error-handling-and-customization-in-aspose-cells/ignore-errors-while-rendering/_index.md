@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 忽略 Excel 到 PDF 渲染中的错误
 
 ## 介绍
@@ -84,11 +78,3 @@ Aspose.Cells 是一个 .NET 库，允许开发人员以编程方式创建、操�
 如果出现意外行为，请咨询 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求指导或帮助。
 ### 是否有 Aspose.Cells 的免费试用版？
 是的！您可以免费下载试用 Aspose.Cells [这里](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

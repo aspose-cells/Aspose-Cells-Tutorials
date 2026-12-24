@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके ActiveX कॉम्बोबॉक्स नियंत्रण को कैसे अपडेट करें
 क्या आप Excel फ़ाइलों में ActiveX नियंत्रणों को प्रोग्रामेटिक रूप से अपडेट करने में संघर्ष कर रहे हैं? यह चरण-दर-चरण मार्गदर्शिका आपको बताएगी कि .NET के लिए Aspose.Cells का उपयोग करके कॉम्बोबॉक्स नियंत्रण को कैसे अपडेट किया जाए, जिससे यह सुनिश्चित हो सके कि आपका एप्लिकेशन गतिशील डेटा को कुशलतापूर्वक संभाल सकता है।
 
@@ -172,11 +165,3 @@ A5: यद्यपि यह अत्यधिक बहुमुखी है
 - **निःशुल्क परीक्षण संस्करण**: [एस्पोज फ्री रिलीज](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस अनुरोध**: [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose समर्थन समुदाय](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

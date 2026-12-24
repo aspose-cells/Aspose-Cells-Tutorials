@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить строку подписи к изображению в Excel с помощью Java и Aspose.Cells
 
 ## Введение
@@ -175,12 +168,3 @@ workbook.save(dataDir + "CSignatureLine_out.xlsx");
 - **Документация:** Изучите подробные руководства на сайте [Ссылка Aspose](https://reference.aspose.com/cells/java/).
 - **Скачать библиотеку:** Доступ к последним версиям от [Страница релизов](https://releases.aspose.com/cells/java/).
 - **Лицензия на покупку:** Посещать [Купить клетки Aspose](https://purchase.aspose.com/buy) чтобы получить постоянную лицензию.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

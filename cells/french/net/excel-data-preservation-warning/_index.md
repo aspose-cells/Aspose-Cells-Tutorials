@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conservation des données Excel et avertissement
 
 ## Introduction
@@ -40,11 +34,3 @@ Ce tutoriel vous guide dans la définition des avertissements de tri avec Aspose
 Apprenez à conserver les préfixes de guillemets simples dans les cellules Excel à l'aide d'Aspose.Cells pour .NET avec ce didacticiel simple étape par étape.
 ### [Spécifier un avertissement de tri lors du tri des données dans Excel](./specify-sort-warning-while-sorting-data-in-excel/)
 Triez facilement vos données Excel avec Aspose.Cells pour .NET. Découvrez des stratégies étape par étape pour gérer efficacement vos données Excel dans ce tutoriel complet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

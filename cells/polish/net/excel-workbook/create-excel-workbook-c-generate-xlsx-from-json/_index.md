@@ -23,10 +23,6 @@ title: Utwórz skoroszyt Excel w C# – Generuj XLSX z JSON
 url: /pl/net/excel-workbook/create-excel-workbook-c-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie skoroszytu Excel w C# – Generowanie XLSX z JSON
 
 Czy kiedykolwiek musiałeś **create excel workbook c#** z ładunku JSON i zastanawiałeś się, dlaczego proces wydaje się nieporęczny? Nie jesteś sam. W tym samouczku przeprowadzimy Cię przez czyste, kompleksowe rozwiązanie, które **generates excel from json** i pozwala **save workbook as xlsx** za pomocą kilku linijek kodu.
@@ -207,8 +203,3 @@ Teraz wiesz, jak **create excel workbook c#**, zasilić go danymi JSON i **save 
 Następnie spróbuj dodać wiersz nagłówka, zastosować style komórek lub wczytać wcześniej przygotowany szablon, aby uzyskać bardziej dopracowany wygląd. Możesz także eksperymentować z wieloma arkuszami, podając obiekt JSON zawierający tablice dla każdego arkusza — idealne dla zadań **convert json to spreadsheet** obejmujących relacje master‑detail.
 
 Śmiało modyfikuj kod, testuj większe zestawy danych i dziel się wynikami. Miłego kodowania i przyjemności z przekształcania JSON w piękne skoroszyty Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

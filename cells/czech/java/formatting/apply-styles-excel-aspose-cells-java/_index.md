@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak aplikovat styly na buňky v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -204,12 +197,3 @@ Chcete-li si i nadále zlepšovat dovednosti, prozkoumejte další funkce v [Dok
 - **Fórum podpory:** [Podpora Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Doufáme, že byl tento tutoriál informativní a užitečný. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

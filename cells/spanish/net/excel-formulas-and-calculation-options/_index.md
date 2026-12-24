@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fórmulas y opciones de cálculo de Excel
 
 ## Introducción
@@ -114,11 +108,3 @@ Aprenda a utilizar la función WRAPCOLS en Aspose.Cells para .NET y automatice l
 Aprenda a crear un libro de Excel con fórmulas usando Aspose.Cells para .NET en esta guía detallada paso a paso.
 ### [Cómo usar WRAPCOLS en C# para matrices de Excel y guardado del libro de trabajo](./how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
 Aprenda a utilizar la función WRAPCOLS en C# para transformar arreglos en matrices y guardar el libro de Excel con Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

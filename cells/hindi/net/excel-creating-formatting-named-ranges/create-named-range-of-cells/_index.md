@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में कक्षों की नामित श्रेणी बनाएँ
 
 ## परिचय
@@ -153,11 +147,3 @@ Aspose.Cells मुख्य रूप से .NET भाषाओं जैस�
 
 ### मैं Aspose.Cells के लिए अतिरिक्त दस्तावेज़ कहां पा सकता हूं?
 आप यहाँ पर विस्तृत दस्तावेज और उदाहरण पा सकते हैं। [Aspose.Cells दस्तावेज़ीकरण पृष्ठ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

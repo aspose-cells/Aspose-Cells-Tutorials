@@ -54,10 +54,6 @@ title: كيفية مسح الفلتر التلقائي في إكسل باستخ�
 url: /ar/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية مسح AutoFilter في Excel باستخدام Java – دليل كامل
 
 هل تساءلت يومًا **كيف تقوم بمسح autofilter** في جدول بيانات عندما تقوم بمعالجته برمجيًا؟ ربما قمت بإنشاء روتين لاستيراد البيانات، لكن الفلتر المتبقي يخفي الصفوف ويؤثر على حساباتك. في هذا الدرس سنستعرض حلًا مختصرًا وجاهزًا للإنتاج **يمسح auto‑filter** في ملف Excel باستخدام Java.  
@@ -286,8 +282,3 @@ if (autoFilter != null) {
 - [كيفية تنفيذ Autofilter في Aspose.Cells لـ Java: دليل كامل](/cells/english/java/data-analysis/autofilter-aspose-cells-java-guide/)
 - [كيفية تصفية البيانات بفعالية أثناء تحميل مصنفات Excel باستخدام Aspose.Cells في Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [كيفية تصفية الخلايا الفارغة في Excel باستخدام Aspose.Cells لـ Java: دليل كامل](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

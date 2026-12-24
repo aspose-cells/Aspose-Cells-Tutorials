@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manajemen Tabel Pivot Excel dengan Aspose.Cells Java
 
 ## Bevezetés
@@ -210,11 +203,3 @@ Dengan mengikuti panduan ini, Anda kini memiliki alat yang dibutuhkan untuk meng
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah menjelajahi kemampuan Aspose.Cells untuk Java hari ini dan tingkatkan proses manajemen data Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

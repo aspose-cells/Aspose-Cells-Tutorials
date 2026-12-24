@@ -22,10 +22,6 @@ title: สร้างสมุดงานใหม่ – ส่งออก E
 url: /th/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง workbook ใหม่ – ส่งออก Excel เป็น TXT ด้วยความแม่นยำเต็มรูปแบบ
 
 เคยต้อง **create new workbook** ใน C# เพียงเพื่อบันทึกข้อมูลลงไฟล์ข้อความธรรมดาไหม? บางทีคุณอาจดึงรายงานจากระบบเก่าและเครื่องมือด้านล่างรับเฉพาะฟีด `.txt` ข่าวดีคือ? คุณไม่จำเป็นต้องเสียความแม่นยำของตัวเลขและแน่นอนว่าไม่ต้องสร้างสตริง CSV ด้วยตนเอง.
@@ -199,8 +195,3 @@ txtSaveOptions.EnableCache = true; // writes data in chunks to reduce memory foo
 หากคุณทำตามจนจบ คุณจะรู้วิธี **create new workbook** อย่างแม่นยำ เติมข้อมูล และ **save worksheet as txt** พร้อมรักษาทศนิยมทุกตำแหน่งที่คุณต้องการ มันเป็นโค้ดสั้นๆ แต่แก้ปัญหาที่พบบ่อยเมื่อระบบเก่าต้องการข้อมูลแบบข้อความธรรมดา.
 
 ลองใช้ปรับแต่งตัวเลือกต่างๆ แล้วให้ข้อมูลไหลตามที่คุณต้องการ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

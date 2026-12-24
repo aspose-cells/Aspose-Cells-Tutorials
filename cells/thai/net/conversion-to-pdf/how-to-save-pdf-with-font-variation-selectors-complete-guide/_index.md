@@ -42,10 +42,6 @@ title: วิธีบันทึก PDF ด้วยตัวเลือก�
 url: /th/net/conversion-to-pdf/how-to-save-pdf-with-font-variation-selectors-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก PDF พร้อมตัวเลือกการเปลี่ยนแปลงฟอนต์ – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีบันทึก pdf** พร้อมคงรายละเอียดเชิงพิมพ์ทุกอย่างหรือไม่? ในบทแนะนำนี้เราจะพาคุณผ่านขั้นตอนที่แม่นยำเพื่อ **บันทึก pdf** ด้วย Aspose.Words โดยเปิด *font variation selectors* เพื่อให้เอกสารที่ส่งออกเป็น pdf มีความคมชัดพิกเซล‑เพอร์เฟ็คท์  
@@ -228,8 +224,3 @@ foreach (var file in files)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

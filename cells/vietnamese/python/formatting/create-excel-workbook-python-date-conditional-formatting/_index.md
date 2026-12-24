@@ -35,10 +35,6 @@ title: Tạo workbook Excel với định dạng có điều kiện ngày bằng
 url: /vi/python/formatting/create-excel-workbook-python-date-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo workbook Excel bằng Python với định dạng có điều kiện dựa trên ngày
 
 Nếu bạn cần **create Excel workbook Python** và tự động làm nổi bật các ô khớp với một ngày cụ thể, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ học cách áp dụng **conditional formatting based on date** để các ngày hôm qua hiển thị màu hồng, sử dụng thư viện Aspose.Cells.
@@ -254,8 +250,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Tạo Workbook Excel bằng Aspose.Cells trong Java: Hướng dẫn từng bước](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Tạo Workbook Excel với Biểu đồ bằng Aspose.Cells .NET | Hướng dẫn từng bước](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Tự động hoá Excel: Tạo Workbook và Thêm ListBox bằng Aspose.Cells cho .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

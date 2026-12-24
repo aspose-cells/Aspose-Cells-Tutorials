@@ -45,10 +45,6 @@ title: Vytvořte více listů pomocí SmartMarker – kompletní průvodce C#
 url: /cs/net/smart-markers-dynamic-data/generate-multiple-sheets-with-smartmarker-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování více listů pomocí SmartMarker – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **vytvořit více listů** z jedné šablony, ale nebyli jste si jisti, jak učinit proces skutečně dynamickým? Nejste v tom sami – mnoho vývojářů narazí na tuto překážku při práci s automatizací Excelu. Naštěstí motor **SmartMarker** od Aspose.Cells vám umožní **vytvářet dynamické listy** během běhu, aniž byste museli psát nízkoúrovňový smyčkový kód.
@@ -249,7 +245,6 @@ Pokud narazíte na problém, zanechte komentář níže nebo se podívejte do of
 
 ![Diagram ukazující tok od datového pole → zpracování SmartMarker → více pracovních listů](/images/generate-multiple-sheets-diagram.png "generování více listů pomocí SmartMarker")
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další API funkce a prozkoumat alternativní přístupy ve vlastních projektech.
@@ -257,8 +252,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak sloučit a přejmenovat Excel listy pomocí Aspose.Cells pro .NET : Krok za krokem](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Jak spojit Excel listy do jediného textového souboru pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
 - [Převod Excel listů do PDF pomocí Aspose.Cells pro .NET : Krok za krokem](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

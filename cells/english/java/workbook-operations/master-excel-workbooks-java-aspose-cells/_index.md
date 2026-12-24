@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells Java: Load, Save Excel Workbooks and Access Worksheet Shapes
 
 ## Introduction
@@ -203,11 +196,3 @@ As next steps, consider diving deeper into more advanced functionalities or expl
 - **Support**: Join the community and ask questions on the [Aspose Forum](https://forum.aspose.com/c/cells/9).
 
 Ready to implement your solution? Follow these steps, explore the resources provided, and start enhancing your Java applications with Aspose.Cells today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

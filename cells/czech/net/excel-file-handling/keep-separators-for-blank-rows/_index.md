@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ponechte oddělovače pro prázdné řádky v Excelu
 
 ## Zavedení
@@ -83,11 +77,3 @@ Aspose.Cells podporuje různé formáty včetně CSV, XLSX, PDF a dalších.
 Můžete se odvolat na komplexní [dokumentace](https://reference.aspose.com/cells/net/) fórum podpory komunity [zde](https://forum.aspose.com/c/cells/9).
 ### Jak získám dočasnou licenci pro Aspose.Cells?
 Můžete získat dočasnou licenci pro účely hodnocení [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

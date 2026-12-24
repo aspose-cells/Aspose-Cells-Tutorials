@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells Java: Αποτελεσματική φόρτωση και πρόσβαση σε συγκεντρωτικούς πίνακες στο Excel
 
 ## Εισαγωγή
@@ -199,11 +192,3 @@ A1: Για μεγάλα αρχεία, εξετάστε το ενδεχόμενο
 
 **Ε2: Μπορώ να χρησιμοποιήσω το Aspose.Cells για Java με υπηρεσίες cloud;**
 A2: Ναι, το Aspose.Cells μπορεί να ενσωματωθεί σε εφαρμογές που φιλοξενούνται σε διάφορες πλατφόρμες cloud.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

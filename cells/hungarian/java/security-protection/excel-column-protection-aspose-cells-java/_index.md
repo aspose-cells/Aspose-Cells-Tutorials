@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel oszlopvédelem elsajátítása Aspose.Cells for Java segítségével
 
 Engedd szabadjára Excel-munkafüzeteidben rejlő összes lehetőséget az Aspose.Cells for Java oszlopvédelmi funkcióinak elsajátításával. Ez az átfogó útmutató végigvezet az oszlopok feloldásán és zárolásán, valamint a teljes munkalapok védelmén.
@@ -223,11 +216,3 @@ Az Aspose.Cells Java-beli elsajátításával megtanultad, hogyan oldhatod fel �
 - [Legújabb verzió letöltése](https://releases.aspose.com/cells/java/)
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Ingyenes próbacsomag](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

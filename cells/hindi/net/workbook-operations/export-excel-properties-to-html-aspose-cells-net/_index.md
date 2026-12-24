@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel कार्यपुस्तिका और कार्यपत्रक गुणों को HTML में कैसे निर्यात करें
 
 ## परिचय
@@ -176,12 +169,3 @@ Console.WriteLine("ExportDocumentWorkbookAndWorksheetPropertiesInHTML executed s
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 .NET के लिए Aspose.Cells का उपयोग करके, आप Excel-से-HTML निर्यात को सटीकता और दक्षता के साथ संभालने में सक्षम हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

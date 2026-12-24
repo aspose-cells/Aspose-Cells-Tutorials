@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Több sor törlése Excelben az Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -139,11 +132,3 @@ További olvasmányokért és kutatásért:
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Implementálja ezt a megoldást még ma, és nézze meg, hogyan javíthatja az Aspose.Cells for .NET az Excel adatkezelési képességeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

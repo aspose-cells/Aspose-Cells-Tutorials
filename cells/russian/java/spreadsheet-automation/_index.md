@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматизация электронных таблиц
-
 
 Откройте для себя мощь Aspose.Cells для Java в наших руководствах по автоматизации электронных таблиц. Научитесь оптимизировать задачи по работе с данными, манипулировать электронными таблицами и создавать отчеты без усилий.
 
@@ -90,11 +83,3 @@
 
 ### [Как создать листы из списка в Java с помощью Smart Markers](./how-to-create-sheets-from-list-in-java-using-smart-markers/)
 Узнайте, как создавать листы из списка в Java с помощью Smart Markers в Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

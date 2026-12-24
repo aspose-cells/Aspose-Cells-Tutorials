@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 워크시트의 확대/축소 비율을 설정하는 방법
 
 ## 소개
@@ -146,12 +139,3 @@ Aspose.Cells for Java를 사용하여 워크시트의 확대/축소 비율을 �
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 오늘부터 Aspose.Cells for Java의 강력한 기능을 활용하여 Excel 파일 처리를 향상시켜 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

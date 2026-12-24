@@ -24,10 +24,6 @@ title: كيفية تحميل ماركداون إلى إكسل – دليل C# ا
 url: /ar/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل Markdown إلى Excel – دليل C# كامل
 
 هل تساءلت يومًا **كيفية تحميل markdown** وتحويله فورًا إلى ورقة Excel؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى تحويل جداول markdown على نمط الوثائق إلى جدول بيانات للتقارير أو مهام تحليل البيانات.
@@ -246,8 +242,3 @@ class MarkdownToExcel
 - **Export to other formats** (CSV, PDF) باستخدام نفس الدالات المتعددة `Workbook.Save`.
 
 لا تتردد في التجربة، وإذا واجهت مشكلة، اترك تعليقًا أدناه. برمجة سعيدة، واستمتع بتحويل تلك الجداول النصية البسيطة إلى لوحات تحكم Excel مصقولة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

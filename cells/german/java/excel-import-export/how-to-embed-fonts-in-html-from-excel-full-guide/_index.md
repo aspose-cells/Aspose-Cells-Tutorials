@@ -47,10 +47,6 @@ title: Wie man Schriftarten aus Excel in HTML einbettet – Vollständige Anleit
 url: /de/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten in HTML aus Excel einbettet – Vollständige Anleitung
 
 Haben Sie sich schon einmal gefragt, **wie man Schriftarten einbettet**, wenn Sie eine Kalkulationstabelle als Webseite teilen möchten? Sie sind nicht allein. Beim Export einer Excel‑Arbeitsmappe nach HTML lässt das Standardverhalten häufig die ursprünglichen Schriftarten weg, sodass nur generische Systemschriftarten verwendet werden, die überhaupt nicht wie das Original aussehen.  
@@ -211,17 +207,10 @@ Ab hier können Sie verwandte Themen wie **convert xlsx to html** für die Masse
 
 Haben Sie weitere Fragen zum Einbetten von Schriftarten oder zum Exportieren von Excel‑Dateien? Hinterlassen Sie einen Kommentar, und wir setzen die Unterhaltung fort. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Export Excel to HTML using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [How to Disable Frame Scripts and Document Properties in HTML Export Using Aspose.Cells for Java](/cells/english/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

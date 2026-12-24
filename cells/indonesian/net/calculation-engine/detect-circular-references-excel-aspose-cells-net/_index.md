@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mendeteksi Referensi Sirkular di Excel dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -196,11 +189,3 @@ A `CircularMonitor` kelas dapat melacak referensi melingkar di berbagai lembar k
 
 **Q4: Apa itu perhitungan iteratif di Aspose.Cells?**
 Perhitungan berulang memungkinkan rumus yang bergantung pada sel terhitung lainnya untuk dievaluasi berulang kali hingga hasilnya stabil atau jumlah iterasi maksimum tercapai.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Wie man Schriftarten in HTML einbettet, wenn man eine XLSX-Datei mit Aspo
 url: /de/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-html-when-you-convert-an-xlsx-to-html-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten in HTML einbettet, wenn man ein XLSX mit Aspose.Cells in HTML konvertiert
 
 Wenn Sie **Schriftarten in HTML einbetten** während einer **Excel‑zu‑HTML‑Konvertierung** benötigen, zeigt Ihnen diese Anleitung die genauen Schritte. Sie sehen, wie Sie **XLSX nach HTML konvertieren** und jede benutzerdefinierte Schriftart im Browser sichtbar halten, ohne zusätzliche CSS‑Tricks.
@@ -253,8 +249,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Embed Fonts in HTML from Excel – Complete Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
 - [How to Embed Fonts in HTML from Excel – Full Guide](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
 - [Convert Excel to HTML Using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

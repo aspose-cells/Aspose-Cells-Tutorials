@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les propriétés des documents Excel avec Aspose.Cells pour .NET
 
 Dans un monde où les données sont omniprésentes, la gestion des propriétés des documents dans Excel peut grandement améliorer l'organisation et l'accessibilité. Ce tutoriel vous apprendra à ajouter et récupérer des propriétés de document personnalisées à l'aide de **Aspose.Cells pour .NET**—une bibliothèque puissante conçue pour améliorer vos capacités de gestion de fichiers Excel.
@@ -176,11 +169,3 @@ A5 : Bien que ce guide se concentre sur les propriétés personnalisées, utili
 - **Soutien**:Rejoignez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le soutien et l’orientation de la communauté.
 
 En maîtrisant ces fonctionnalités, vous serez bien équipé pour gérer les tâches avancées de gestion de fichiers Excel à l'aide d'Aspose.Cells avec .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

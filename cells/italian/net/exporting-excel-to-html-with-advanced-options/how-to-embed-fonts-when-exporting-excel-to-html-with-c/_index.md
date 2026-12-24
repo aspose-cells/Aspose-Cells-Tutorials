@@ -39,10 +39,6 @@ title: Come incorporare i font durante l'esportazione di Excel in HTML con C#
 url: /it/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come incorporare i font quando si esporta Excel in HTML con C#
 
 Se hai bisogno di **come incorporare i font** in un file HTML generato da una cartella di lavoro Excel, questo tutorial mostra i passaggi esatti. L'esportazione di Excel in HTML spesso rimuove i font personalizzati, compromettendo la fedeltà visiva del foglio originale. Configurando le opzioni corrette è possibile preservare ogni tipo di carattere direttamente nell'output HTML.
@@ -226,8 +222,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Export Excel to HTML – Complete Programming Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
 - [How to Export Excel to HTML – Step‑by‑Step Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [How to Embed Fonts When Converting Excel to PDF – Complete Guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

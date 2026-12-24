@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 在 Excel 中進行資料驗證
 
 ## 介紹
@@ -239,11 +232,3 @@ workbook.Save(outputDir + "/output.out.xlsx");
 
 2. **是否可以根據資料變化動態應用驗證？**
    是的，使用事件處理程序來處理動態資料變化。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

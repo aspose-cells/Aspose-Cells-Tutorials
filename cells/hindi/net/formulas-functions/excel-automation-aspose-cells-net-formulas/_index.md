@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # एक्सेल ऑटोमेशन में महारत हासिल करना: Aspose.Cells .NET के साथ फ़ॉर्मूले बनाना और प्रबंधित करना
 
 ## परिचय
@@ -203,11 +196,3 @@ wb.Save(outputDir + "SetAndAddFormulasToWatchWindow.xlsx", SaveFormat.Xlsx);
 - **सहायता:** मदद चाहिए? [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9). 
 
 Aspose.Cells के साथ आज ही अपने Excel स्वचालन सफर की शुरुआत करें, और डेटा को कुशलतापूर्वक संभालने के तरीके में बदलाव लाएं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

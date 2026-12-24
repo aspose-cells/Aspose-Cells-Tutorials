@@ -40,10 +40,6 @@ title: 如何使用字形變體選擇器儲存 PDF – 完整指南
 url: /zh-hant/net/conversion-to-pdf/how-to-save-pdf-with-font-variation-selectors-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用字體變體選擇器儲存 PDF – 完整指南
 
 有沒有想過 **如何儲存 PDF** 同時保留每一個細微的排版細節？在本教學中，我們將逐步說明如何使用 Aspose.Words **儲存 PDF**，並開啟 *字體變體選擇器*，讓匯出的 PDF 文件看起來像素完美。
@@ -226,8 +222,3 @@ foreach (var file in files)
 - [如何使用 Aspose.Cells for .NET 將 Excel 檔案的特定頁面儲存為 PDF](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 以自訂字體將 Excel 活頁簿儲存為 PDF](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [在 ASP.NET 中使用 Aspose.Cells 建立並儲存 Excel 活頁簿為 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

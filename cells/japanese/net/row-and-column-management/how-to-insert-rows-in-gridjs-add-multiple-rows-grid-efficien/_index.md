@@ -20,10 +20,6 @@ title: GridJsで行を挿入する方法 – 複数行を効率的に追加す�
 url: /ja/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJsで行を挿入する方法 – 複数行を効率的に追加
 
 UI がフリーズせずに大規模な GridJs テーブルに **行を挿入する方法** を考えたことはありませんか？ **行を追加** するのを一つずつ試みて、パフォーマンスが崩壊した経験があるかもしれません。良いニュースは、GridJs がバッチ API を提供しており、**add multiple rows grid** を一度の呼び出しで実行でき、何百万件のエントリを扱う場合でも快適に保てます。
@@ -250,8 +246,3 @@ namespace GridJsDemo
 次のステップとして、**行を削除する方法** を探求したり、バッチ編集の **undo/redo** を実装したり、オンデマンドでデータをストリーム配信するバックエンドサービスと GridJs を統合したりすると良いでしょう。これらのトピックは、今回学んだ概念を直接応用できます。
 
 ぜひ実験してみてください。バッチサイズを変えてみたり、グリッドの先頭に挿入してみたり、複数バッチを単一トランザクションで組み合わせてみたり。試すほど大規模データ操作に慣れ親しめます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

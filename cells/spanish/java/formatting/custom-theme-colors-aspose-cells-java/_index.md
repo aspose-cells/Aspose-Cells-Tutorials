@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar los colores de tema personalizados en Aspose.Cells Java: un tutorial completo
 ## Introducción
 ¿Quieres mejorar el aspecto visual de tus informes de Excel implementando colores de tema personalizados? Con Aspose.Cells para Java, crear un esquema de color personalizado es sencillo y eficaz. Este tutorial te guiará en la configuración y aplicación de colores de tema personalizados mediante programación con Java. Siguiendo este proceso paso a paso, aprenderás a mejorar la estética de tus hojas de cálculo sin esfuerzo.
@@ -133,11 +126,3 @@ En este tutorial, aprendió a implementar colores de tema personalizados en Aspo
 - Comprar una licencia: [Página de compra](https://purchase.aspose.com/buy)
 - Prueba gratuita: [Pruebe Aspose gratis](https://releases.aspose.com/cells/java/)
 - Licencia temporal: [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

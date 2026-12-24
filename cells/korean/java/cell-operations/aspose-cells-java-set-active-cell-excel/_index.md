@@ -11,12 +11,6 @@ url: /ko/java/cell-operations/aspose-cells-java-set-active-cell-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 Aspose.Cells for Java를 사용하여 셀에 데이터 추가하기
 
 오늘날 데이터 중심 애플리케이션에서 **셀에 데이터 추가** 작업은 Excel 워크플로를 자동화하는 핵심 요소입니다. 재무 모델, 설문 데이터 가져오기, 보고 엔진 등을 구축하든, 프로그래밍 방식으로 값을 입력하고 활성 셀을 설정할 수 있으면 사용자 경험이 훨씬 매끄러워집니다. 이 가이드는 Aspose.Cells for Java 설치, 셀에 데이터 추가, 라이브러리를 사용해 활성 셀 설정, 워크북 저장 및 초기 뷰 제어 방법을 단계별로 안내합니다.
@@ -150,11 +144,3 @@ A: 네, `setFirstVisibleRow`와 `setFirstVisibleColumn`을 사용해 표시 창�
 **마지막 업데이트:** 2026-03-07  
 **테스트 환경:** Aspose.Cells 25.3 for Java  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

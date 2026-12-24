@@ -49,10 +49,6 @@ title: Excel munkafüzet létrehozása C#‑val – Teljes útmutató az EXPAND 
 url: /hu/net/excel-workbook/create-excel-workbook-with-c-complete-guide-to-using-expand/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása C#-ban – Teljes útmutató az EXPAND használatához
 
 Gondoltad már, hogyan **create excel workbook**-t lehet nulláról létrehozni C#-ban? Ebben az útmutatóban pontosan ezt mutatjuk be, valamint **how to use expand**-t egy **dynamic array formula** felépítéséhez. Emellett bemutatjuk a **write excel file** lépéseit és a **add sample data**-t, hogy az eredményt azonnal láthasd.  
@@ -196,8 +192,3 @@ Van kérdésed vagy szeretnél megosztani egy izgalmas felhasználási esetet? H
 - [Excel automatizálás: Munkafüzet létrehozása és ListBox hozzáadása Aspose.Cells for .NET használatával](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Hogyan hozzunk létre jelölőnégyzeteket Excelben az Aspose.Cells for .NET használatával | Adatellenőrzési oktatóanyag](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Hogyan hozzunk létre munkafüzet‑szintű névvel jelölt tartományokat Excelben az Aspose.Cells .NET használatával](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

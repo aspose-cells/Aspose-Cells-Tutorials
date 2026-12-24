@@ -62,10 +62,6 @@ title: Java'da Excel çalışma kitapları arasında hücreleri nasıl kopyalar�
 url: /tr/java/workbook-operations/how-to-copy-cells-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Excel çalışma kitapları arasında hücreleri nasıl kopyalarsınız
 
 Bir Excel çalışma kitabından diğerine **hücreleri kopyalamanız** gerektiğinde, bu kılavuz güvenilir bir yöntemi gösterir. **Excel çalışma kitabını Java ile yükleme**, bir pivot tablo içerebilecek bir aralığı kopyalama ve sonunda **kopyalanan verilerle çalışma kitabı dosyasını kaydetme** konularını öğreneceksiniz.
@@ -275,14 +271,8 @@ Artık **Java ile Excel çalışma kitapları arasında hücreleri nasıl kopyal
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Save New Workbook in Java – Copy Range Between Workbooks Tutorial](/cells/english/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
 - [How to copy pivot tables between Excel workbooks in Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
 - [How to copy range in Java – Copy Pivot Table with Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

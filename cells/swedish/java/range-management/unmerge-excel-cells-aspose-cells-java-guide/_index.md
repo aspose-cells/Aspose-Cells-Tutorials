@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dela upp Excel-celler i Java med hjälp av Aspose.Cells: En steg-för-steg-guide
 
 ## Introduktion
@@ -172,11 +165,3 @@ Redo att utveckla dina kunskaper ytterligare? Försök att implementera den här
 - **Gratis provperiod:** Börja experimentera med en testversion från [Aspose Gratis Provperiod](https://releases.aspose.com/cells/java/).
 - **Tillfällig licens:** Ansök om förlängd testning via [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd:** Engagera dig i samhället och få hjälp på [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel을 단일 페이지 PDF로 변환: 단계별 가이드
 
 ## 소개
@@ -160,11 +153,3 @@ Aspose.Cells를 사용할 때 성능을 최적화하려면:
 - **무료 체험**무료 체험판을 통해 기능을 테스트하세요 [Aspose 다운로드](https://releases.aspose.com/cells/net/).
 - **임시 면허**: 전체 액세스를 위해 하나를 받으세요 [임시 라이센스를 Aspose합니다](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 커뮤니티에 가입하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

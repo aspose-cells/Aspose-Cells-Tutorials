@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Skalierungsfaktor festlegen
 
 ## Einführung
@@ -134,11 +128,3 @@ Die Dokumentation finden Sie [Hier](https://reference.aspose.com/cells/net/).
 
 ### Wie erhalte ich technischen Support für Aspose.Cells?  
 Sie erreichen uns über die [Aspose-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

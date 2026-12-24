@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # บูรณาการฐานข้อมูล Access กับ Excel โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -199,12 +192,3 @@ wd.Workbook.Save(outputDir + "output.xlsx");
 
 - **เอกสารประกอบ**- [เอกสารประกอบ Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **ดาวน์โหลด**- [การเปิดตัว Aspose.Cells](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

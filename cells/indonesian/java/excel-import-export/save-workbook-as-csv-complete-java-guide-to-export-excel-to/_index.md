@@ -54,10 +54,6 @@ title: Simpan Workbook sebagai CSV – Panduan Java Lengkap untuk Mengekspor Exc
 url: /id/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Workbook sebagai CSV – Panduan Java Lengkap untuk Mengekspor Excel ke CSV
 
 Pernah perlu **save workbook as csv** tetapi terus terhambat oleh masalah pembulatan? Anda bukan satu-satunya. Saat Anda mengekspor Excel ke CSV, desimal ekstra yang mengganggu dapat mengubah laporan bersih menjadi kekacauan angka.  
@@ -274,8 +270,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Memuat dan Menyimpan Excel sebagai CSV Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Simpan Workbook ke Format Teks Csv](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: 导出图表为图片 – Excel 转 Word 完整指南
 url: /zh/java/excel-import-export/export-chart-as-image-complete-guide-to-convert-excel-to-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将图表导出为图片 – 完整的 Excel 转 Word 指南
 
 是否曾想过如何将 Excel 工作簿中的图表导出为图片并直接插入 Word 文档？你并不是唯一有此需求的人——开发者们经常问：“如何从 XLSX 导出图表并嵌入 DOCX，且不失真？”  
@@ -233,7 +229,6 @@ saveOptions.setImageOrPrintOptions(imgOptions);
 
 对 Excel 转换、图片嵌入或性能优化还有疑问？在下方留言吧，祝编码愉快！
 
-
 ## 接下来你可以学习什么？
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索在项目中的不同实现方式，每篇都提供完整可运行的代码示例和逐步解释。
@@ -241,8 +236,3 @@ saveOptions.setImageOrPrintOptions(imgOptions);
 - [Convert Excel Chart to Image with Aspose.Cells .NET](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Convert Excel Pie Chart to Image Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

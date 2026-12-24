@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatok lekérése cellákból Excelben
 
 ## Bevezetés
@@ -46,7 +40,6 @@ Miután importáltad ezeket a névtereket, elkezdheted a kódolást. Bontsuk le 
 
 Az első lépés a dokumentumok könyvtárának elérési útjának meghatározása, ahol az Excel-fájl található. Ez azért kulcsfontosságú, mert ez jelzi az alkalmazásnak, hogy hol találja a dolgozni kívánt fájlt.
 
-
 ```csharp
 // A dokumentumok könyvtárának elérési útja.
 string dataDir = "Your Document Directory";
@@ -57,7 +50,6 @@ Csere `"Your Document Directory"` a tényleges útvonallal, ahol a `book1.xls` a
 ## 2. lépés: Nyissa meg a meglévő munkafüzetet
 
 Most, hogy beállította a dokumentumkönyvtárat, a következő lépés a dolgozni kívánt munkafüzet (Excel-fájl) megnyitása.
-
 
 ```csharp
 // Meglévő munkafüzet megnyitása
@@ -70,7 +62,6 @@ Itt létrehozunk egy `Workbook` objektum az Excel-fájl teljes elérési útján
 
 A munkafüzet megnyitása után meg kell nyitnia azt a munkalapot, amelyről adatokat szeretne kiolvasni. Ebben az esetben az első munkalapot fogjuk megnyitni.
 
-
 ```csharp
 // Első munkalap elérése
 Worksheet worksheet = workbook.Worksheets[0];
@@ -81,7 +72,6 @@ A `Worksheets` A gyűjtemény lehetővé teszi a munkafüzet különböző lapja
 ## 4. lépés: Cellákon keresztüli ciklus
 
 Most, hogy megvan a munkalap, itt az ideje, hogy végigmenjünk az egyes cellákon az adatok kinyeréséhez. Itt történik a varázslat!
-
 
 ```csharp
 foreach (Cell cell1 in worksheet.Cells)
@@ -161,11 +151,3 @@ Támogatást kaphatsz, ha ellátogatsz a következő oldalra: [Aspose fórum](ht
 
 ### Van ideiglenes jogosítvány?  
 Igen, az Aspose ideiglenes licencet kínál értékelési célokra. További információkat itt talál. [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

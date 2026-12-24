@@ -66,10 +66,6 @@ title: Как вычислить котангенс в C# с помощью фу
 url: /ru/net/formulas-functions/how-to-calculate-cotangent-in-c-using-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вычислить котангенс в C# с помощью функции EXPAND
 
 Если вам нужно **как вычислить котангенс** в файле .xlsx из C#, это руководство предоставляет полное, готовое к запуску решение. Вы увидите, как **добавить формулу в ячейку**, использовать функцию **EXPAND** для генерации динамических массивов и, наконец, **выполнить вычисление всех формул**, чтобы рабочая книга содержала рассчитанные результаты.
@@ -235,7 +231,6 @@ Workbook saved to CotangentAndExpandDemo.xlsx
 
 Не стесняйтесь экспериментировать с другими математическими функциями (`SIN`, `COS`, `TAN`, `COT`) и комбинировать их с `EXPAND`, чтобы создавать мощные калькуляторы, управляемые электронными таблицами, напрямую из C#. Happy
 
-
 ## Что изучить дальше?
 
 Следующие учебные материалы охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
@@ -243,8 +238,3 @@ Workbook saved to CotangentAndExpandDemo.xlsx
 - [Как вычислить котангенс в Excel с C# – пошаговое руководство](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
 - [Как выполнять вычисление формул в C# – полное руководство Aspose.Cells](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
 - [Как расширять массив в C# с Aspose.Cells – пошаговое руководство](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

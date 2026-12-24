@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bảo mật sổ làm việc Excel với Aspose.Cells cho Java: Bảo vệ bằng mật khẩu và mã hóa
 
 ## Giới thiệu
@@ -157,11 +150,3 @@ Trong hướng dẫn này, bạn đã học cách bảo mật sổ làm việc E
    - Đảm bảo rằng tất cả đường dẫn được chỉ định chính xác và bạn có quyền ghi vào thư mục đầu ra.
 5. **Aspose.Cells có tương thích với các phiên bản tệp Excel khác nhau không?**
    - Có, Aspose.Cells hỗ trợ nhiều định dạng tệp Excel, bao gồm các phiên bản cũ hơn như `.xls` và những cái mới hơn như `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

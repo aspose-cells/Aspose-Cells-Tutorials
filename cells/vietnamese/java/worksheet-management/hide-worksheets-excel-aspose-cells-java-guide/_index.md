@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ẩn trang tính Excel bằng Aspose.Cells Java: Hướng dẫn từng bước
 
 Quản lý bảng tính là điều cần thiết trong môi trường dữ liệu ngày nay, cho dù bạn là quản lý văn phòng hay nhà phát triển phần mềm. Có những lúc một số thông tin nhất định trong tệp Excel cần được ẩn vì lý do bảo mật hoặc đơn giản. Hướng dẫn này sẽ hướng dẫn bạn cách ẩn bảng tính trong tệp Excel bằng Aspose.Cells Java, trang bị cho bạn các công cụ và kỹ thuật mạnh mẽ.
@@ -145,11 +138,3 @@ Bây giờ bạn đã biết cách ẩn bảng tính trong tệp Excel bằng As
 - [Dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel import export
-
 
 ## Bevezetés az Excel importálásába és exportálásába az Aspose.Cells segítségével Java-ban:
 
@@ -30,7 +23,6 @@ Az Excel importálásának és exportálásának elsajátításával az Aspose.C
 
 ## Excel import export oktatóanyagok
 ### [How to embed fonts when saving Excel as HTML – complete guide](./how-to-embed-fonts-when-saving-excel-as-html-complete-guide/)
-
 
 ### [Tömeges adatimportálás Excelből](./bulk-data-import-excel/)
 Ismerd meg, hogyan importálhatsz tömeges adatokat Excelből az Aspose.Cells for Java API használatával. Egyszerűsítsd az adatfeldolgozást ezzel a lépésről lépésre szóló útmutatóval.
@@ -173,11 +165,3 @@ Tanuld meg, hogyan mentheted el a munkafüzetet CSV-be pontos numerikus formáz�
 
 ### [Hogyan exportáljunk Excel-t HTML-be Grid.js-sel Java-ban](./how-to-export-excel-to-html-with-grid-js-in-java/)
 Ismerd meg, hogyan konvertálj Excel fájlokat HTML-be Grid.js használatával Java-ban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

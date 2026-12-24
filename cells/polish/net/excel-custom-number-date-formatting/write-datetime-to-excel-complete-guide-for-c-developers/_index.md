@@ -23,10 +23,6 @@ title: Zapis daty i godziny do Excela – Kompletny przewodnik dla programistów
 url: /pl/net/excel-custom-number-date-formatting/write-datetime-to-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapis daty i czasu do Excela – Kompletny przewodnik dla programistów C#
 
 Czy kiedykolwiek potrzebowałeś **zapis daty i czasu do Excela**, ale nie byłeś pewien, które wywołanie API faktycznie zapisuje prawidłową datę Excela? Nie jesteś jedyny. W wielu narzędziach korporacyjnych musimy wstawić obiekt C# `DateTime` do arkusza kalkulacyjnego, a wynik powinien zachowywać się jak prawdziwa data Excela — dająca się sortować, filtrować i gotowa do tabel przestawnych.  
@@ -181,8 +177,3 @@ Dzięki tym czterem krokom możesz bezpiecznie **wstawiać datę do arkusza** ni
 Śmiało eksperymentuj — zamień japońską erę na kalendarz gregoriański, zmień docelową komórkę lub wyeksportuj do innego formatu pliku (CSV, ODS). Główna idea pozostaje ta sama: parsuj, konwertuj i **zapisuj datę i czas do Excela** z pewnością.
 
 Miłego kodowania i niech Twoje arkusze kalkulacyjne zawsze sortują się poprawnie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

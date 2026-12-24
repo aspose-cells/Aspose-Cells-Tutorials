@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java でのワークブック作成とテキスト折り返しの習得
 
 Aspose.Cells for Java のパワーを活用して、動的な Excel ワークブックを作成したいとお考えですか？このチュートリアルでは、ワークブックの作成、ワークシートの設定、セルサイズの調整、明示的な改行を含むテキストの追加、テキストの折り返しのためのセルのスタイル設定、そして作業内容の保存まで、Aspose.Cells を使って手順を説明します。このガイドを読み終える頃には、これらの機能を Java アプリケーションで効果的に活用できるようになります。
@@ -218,11 +211,3 @@ Aspose.Cells for Java は汎用性が高く、次の用途に適用できます�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 このガイドに従うことで、Aspose.Cells for Java を使って強力な Excel 機能をプロジェクトに実装する準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

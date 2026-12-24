@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية ضبط محاذاة النص الأفقية في Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -190,11 +183,3 @@ workbook.save("TAHorizontal_out.xls");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 ابدأ باستكشاف هذه الموارد لتحسين قدراتك على استخدام Excel في تطبيقات Java. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

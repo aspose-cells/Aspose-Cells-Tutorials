@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 掌握 Excel 儲存格驗證
 
 ## 介紹
@@ -211,11 +204,3 @@ public class ValidateCellD1 {
 - 透過限制一次處理的儲存格數量來優化工作簿的載入和操作。
 - 使用高效的資料結構來管理驗證規則。
 - 分析您的應用程式以識別瓶頸並進行相應的最佳化。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

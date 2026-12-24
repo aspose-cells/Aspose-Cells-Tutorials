@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des parties XML personnalisées avec ID au classeur
 
 ## Introduction
@@ -113,12 +107,3 @@ Absolument ! Vous pouvez ajouter autant de parties XML personnalisées que néc
 Si vous ne connaissez pas les identifiants, vous pouvez parcourir les `CustomXmlParts` collection pour voir les pièces disponibles et leurs identifiants, ce qui facilite leur identification et leur accès.
 ### Où puis-je trouver plus de ressources ou d'assistance pour Aspose.Cells ?  
 Vous pouvez consulter le [documentation](https://reference.aspose.com/cells/net/) pour des conseils détaillés, ou visitez le [forum d'assistance](https://forum.aspose.com/c/cells/9) pour l'aide communautaire.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

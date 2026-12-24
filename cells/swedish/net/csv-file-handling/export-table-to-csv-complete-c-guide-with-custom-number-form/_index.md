@@ -23,10 +23,6 @@ title: Exportera tabell till CSV – Komplett C#‑guide med anpassade talformat
 url: /sv/net/csv-file-handling/export-table-to-csv-complete-c-guide-with-custom-number-form/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera tabell till CSV – Komplett C#‑guide med anpassade talformat
 
 Har du någonsin behövt **exportera tabell till CSV** men varit osäker på hur du får siffrorna att se prydliga ut? Du är inte ensam. I många data‑export‑scenarier vill du ha siffrorna formaterade snyggt, CSV‑filen skriven till disk och arbetsboken hålls i synk med eventuella formler. Den här handledningen visar exakt **hur du exporterar tabell till CSV**, hur du **ställer in ett anpassat talformat**, hur du **skriver CSV till fil** och hur du **aktiverar automatisk beräkning** så att allt förblir uppdaterat.
@@ -268,8 +264,3 @@ A: Nej. Aspose.Cells 23.9+ riktar sig mot .NET Standard 2.0+, så det funger
 ## Sammanfattning
 
 Vi har gått igenom hur du **exporterar tabell till CSV** samtidigt som du bevarar ett **anpassat talformat**, hur du **skriver CSV till fil**, och hur du **aktiverar automatisk beräkning** så att din arbetsbok hålls i synk. Vi har dessutom snabbt demonstrerat hur du tolkar ett japanskt era‑datum.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

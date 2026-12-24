@@ -35,10 +35,6 @@ title: 使用 Python 创建 Excel 工作簿 – Aspose.Cells 完整指南
 url: /zh/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 完整指南创建 Excel 工作簿（Python）
 
 是否曾想过如何编写 **create Excel workbook python** 脚本，使其在不手动打开 Excel 的情况下也能生成精美的工作簿？你并不是唯一有此需求的人。无论是构建报表仪表盘，还是自动化每日数据导出，能够从 Python 生成 Excel 文件都是改变游戏规则的关键。
@@ -195,7 +191,6 @@ print(f"Workbook saved to {output_file}")
 
 *祝编码愉快！如果遇到问题，欢迎在下方留言，或查阅 Aspose.Cells for Python 文档获取更深入的内容。*
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南紧密相关，帮助你在项目中进一步运用所学技术。每篇资源都提供完整可运行的代码示例，并配有逐步解释，帮助你掌握更多 API 功能并探索替代实现方案。
@@ -203,8 +198,3 @@ print(f"Workbook saved to {output_file}")
 - [Auto-Fit Rows & Columns in Excel using Aspose.Cells Java for Seamless Workbook Management](/cells/english/java/range-management/aspose-cells-java-auto-fit-rows-columns/)
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Automate Excel Column Widths&#58; Auto-Fit Columns using Aspose.Cells for .NET](/cells/english/net/range-management/excel-automation-auto-fit-columns-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

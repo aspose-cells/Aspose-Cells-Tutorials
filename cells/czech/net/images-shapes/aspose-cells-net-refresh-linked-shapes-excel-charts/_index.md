@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells .NET: Efektivní aktualizace grafů v Excelu, propojené tvary pomocí C#
 
 ## Zavedení
@@ -183,11 +176,3 @@ Jste připraveni posunout své znalosti Excelu na další úroveň? Využijte ty
 - [Stáhnout Aspose.Cells pro .NET](https://releases.aspose.com/cells/net/)
 - [Zakoupení licence Aspose.Cells](https://purchase.aspose.com/buy)
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

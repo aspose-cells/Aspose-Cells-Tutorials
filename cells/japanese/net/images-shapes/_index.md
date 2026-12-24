@@ -5,17 +5,9 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excelの画像と図形
 ビジュアル要素は、Excelドキュメントを単なるデータリポジトリから、魅力的で情報豊富なプレゼンテーションへと変貌させます。Aspose.Cells for .NETは、画像、グラフ、SmartArt、その他のグラフィカルコンポーネントをプログラムで作成、変更、管理するための強力で柔軟なAPIを開発者に提供します。レポートの作成、インタラクティブなダッシュボードの作成、データの視覚化の強化など、これらのチュートリアルでは、高度な画像および図形操作テクニックを習得できます。カスタムイラストの追加から、洗練されたスタイルやレンダリング効果の適用まで、Aspose.Cellsを活用して、最小限のコーディング作業で、プロフェッショナルで視覚的に魅力的なスプレッドシートを作成する方法を習得できます。
     
-
 ## 画像と図形のチュートリアル
 
 ### [Aspose.Cells for .NET を使用して Excel に円弧図形を追加する方法: ステップバイステップガイド](./add-arc-shapes-excel-aspose-cells)
@@ -176,13 +168,3 @@ Aspose.Cells for .NET を使って、図形内に画像をテクスチャとし�
 
 ### [Aspose.Cells .NET を使用して Excel の SmartArt テキストの更新を自動化する方法](./update-smartart-text-aspose-cells-net)
 Aspose.Cells for .NET を使用して Excel ブック内の SmartArt テキストの更新を自動化し、時間を節約してエラーを減らす方法を学習します。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

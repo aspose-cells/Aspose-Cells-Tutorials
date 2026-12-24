@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementace ovládacích prvků skupinového rámečku a přepínače v Excelu pomocí Aspose.Cells pro .NET
 
 Vytváření interaktivních formulářů v Excelu může výrazně zvýšit efektivitu zadávání dat tím, že uživatelům umožní strukturovaný vstup. S Aspose.Cells pro .NET můžete bez problémů přidávat ovládací prvky skupinových polí a přepínače do listů Excelu. Tato komplexní příručka vás provede celým procesem pomocí jazyka C#.
@@ -146,11 +139,3 @@ Dodržováním tohoto návodu jste se naučili, jak vylepšit své excelové lis
 - [Stáhnout zkušební verzi zdarma](https://releases.aspose.com/cells/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

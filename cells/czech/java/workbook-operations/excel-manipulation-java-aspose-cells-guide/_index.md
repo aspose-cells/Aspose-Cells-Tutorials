@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí manipulace s Excelem v Javě s Aspose.Cells
 
 ## Zavedení
@@ -235,11 +228,3 @@ Při práci s velkými datovými sadami nebo složitými sešity zvažte násled
 - **Paralelní zpracování**Využijte funkce souběžnosti Javy pro efektivnější zpracování velkých datových sad.
 
 Zvládnutím těchto technik můžete zvýšit výkon a spolehlivost automatizovaných úloh v Excelu pomocí Aspose.Cells v Javě.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

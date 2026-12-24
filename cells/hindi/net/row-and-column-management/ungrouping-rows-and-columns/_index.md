@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ Excel में पंक्तियों और स्तंभों को असमूहीकृत करें
 
 ## परिचय
@@ -102,11 +96,3 @@ Aspose.Cells .NET अनुप्रयोगों में Excel फ़ाइ
 आप यहां जाकर सहायता पा सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)जहां आप प्रश्न पूछ सकते हैं और समाधान पा सकते हैं।
 ### क्या मैं लाइसेंस के बिना Aspose.Cells का उपयोग कर सकता हूँ?
 हां, आप कुछ सीमाओं के साथ Aspose.Cells का मुफ्त में उपयोग कर सकते हैं, और आप एक से शुरू कर सकते हैं [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) पूर्ण कार्यक्षमता के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

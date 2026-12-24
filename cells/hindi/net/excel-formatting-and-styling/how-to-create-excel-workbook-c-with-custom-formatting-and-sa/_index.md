@@ -37,10 +37,6 @@ title: C# में कस्टम फ़ॉर्मेटिंग के स
 url: /hi/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कैसे बनाएं Excel workbook C# कस्टम फ़ॉर्मेटिंग के साथ और सहेजें XLSX
 
 यदि आपको **Excel workbook C#** बनाना है जो डेटा इम्पोर्ट करता है, कस्टम नंबर फ़ॉर्मेट लागू करता है, और सेल फ़ॉन्ट रंग बदलता है, तो यह ट्यूटोरियल आपको ठीक‑ठीक दिखाएगा। आप एक तैयार‑चलाने‑योग्य उदाहरण प्राप्त करेंगे जो कुछ ही सेकंड में एक स्टाइल्ड `StyleArrayImport.xlsx` फ़ाइल बनाता है।
@@ -301,8 +297,3 @@ Workbook saved successfully to: C:\Users\<YourUser>\Desktop\StyleArrayImport.xls
 - [Create Excel Workbook in C# – Apply Custom Number Format](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Create Excel Workbook with Custom Format – C# Guide](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

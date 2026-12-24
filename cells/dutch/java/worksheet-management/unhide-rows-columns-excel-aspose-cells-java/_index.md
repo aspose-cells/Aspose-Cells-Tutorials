@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rijen en kolommen zichtbaar maken in Excel met Aspose.Cells Java: een stapsgewijze handleiding
 
 ## Invoering
@@ -230,12 +223,3 @@ De volgende stappen zijn het verkennen van meer functies van Aspose.Cells en het
 
 **V5: Hoe kan ik veelvoorkomende problemen bij het werken met Aspose.Cells oplossen?**
 - Raadpleeg hun [documentatie](https://reference.aspose.com/cells/java) en communityforums voor ondersteuning.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

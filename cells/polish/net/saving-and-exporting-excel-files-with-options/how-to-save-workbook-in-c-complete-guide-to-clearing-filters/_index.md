@@ -26,10 +26,6 @@ title: Jak zapisać skoroszyt w C# – Kompletny przewodnik po czyszczeniu filtr
 url: /pl/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-guide-to-clearing-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać skoroszyt w C# – Kompletny przewodnik po czyszczeniu filtrów i eksportowaniu Excela
 
 Zastanawiałeś się kiedyś **how to save workbook** po tym, jak usunąłeś te irytujące strzałki filtrów? Nie jesteś sam. Wielu programistów napotyka problem, gdy muszą programowo usunąć filtr, odczytać plik Excel w C# i następnie zachować zmiany bez utraty danych. Dobra wiadomość? To dość proste, gdy znasz właściwe kroki.
@@ -226,8 +222,3 @@ Wypróbuj go, zmodyfikuj ścieżki i eksperymentuj z dodatkowymi tabelami lub ar
 Masz pytania lub trudny scenariusz w Excelu? zostaw komentarz poniżej, a wspólnie rozwiążemy problem. Szczęśliwego kodowania!  
 
 ![Diagram showing workbook loading, filter clearing, and saving process – how to save workbook](/images/save-workbook-flow.png "how to save workbook")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

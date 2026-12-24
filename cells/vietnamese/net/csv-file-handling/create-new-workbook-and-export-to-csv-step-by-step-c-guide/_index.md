@@ -25,10 +25,6 @@ title: Tạo sổ làm việc mới và xuất ra CSV – Hướng dẫn C# từ
 url: /vi/net/csv-file-handling/create-new-workbook-and-export-to-csv-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Mới và Xuất ra CSV – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ cần **create new workbook** trong C# chỉ để tự hỏi *how to export CSV* mà không mất độ chính xác? Bạn không phải là người duy nhất. Trong nhiều dự án pipeline dữ liệu, bước cuối cùng là một tệp CSV sạch sẽ, và việc định dạng đúng có thể là một cơn đau đầu.  
@@ -213,8 +209,3 @@ Chúng ta đã bao phủ mọi thứ bạn cần để **create new workbook**, 
 Hãy thoải mái thử nghiệm các ý tưởng này, và để lại bình luận nếu bạn gặp bất kỳ khó khăn nào. Chúc lập trình vui vẻ, và hy vọng các xuất CSV của bạn luôn giữ đúng số chữ số có ý nghĩa!
 
 ![Illustration of a C# workbook being saved as a CSV file – create new workbook](/images/create-new-workbook-csv.png "minh hoạ tạo workbook mới")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

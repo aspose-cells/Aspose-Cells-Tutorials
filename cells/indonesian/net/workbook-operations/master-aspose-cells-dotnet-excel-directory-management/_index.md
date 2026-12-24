@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Aspose.Cells .NET elsajátítása Excel munkafüzetekhez és könyvtárkezeléshez
 
 ## Bevezetés
@@ -194,12 +187,3 @@ A4: Bár az Aspose.Cells lehetővé teszi több megjegyzés hozzáadását cell�
 További információkért lásd a [Aspose.Cells erőforrások](https://reference.aspose.com/cells/net/). 
 
 Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

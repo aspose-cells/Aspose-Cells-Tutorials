@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Configurare la spaziatura delle righe delle caselle di testo con Aspose.Cells .NET: una guida passo passo
 
 ## Introduzione
@@ -157,11 +150,3 @@ I prossimi passi potrebbero includere l'integrazione di queste tecniche in fluss
 
 5. **Come formatto il testo all'interno di una forma?**
    - Accedi al `TextBody` proprietà della forma per modificare le proprietà del testo, come l'interlinea, come illustrato in questo tutorial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

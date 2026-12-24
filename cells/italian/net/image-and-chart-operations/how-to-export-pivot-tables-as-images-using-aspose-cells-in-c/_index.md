@@ -61,10 +61,6 @@ title: Come esportare le tabelle pivot come immagini usando Aspose.Cells in C#
 url: /it/net/image-and-chart-operations/how-to-export-pivot-tables-as-images-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come esportare tabelle pivot come immagini usando Aspose.Cells in C#
 
 Se hai bisogno di **come esportare pivot** i dati in un'immagine portatile, Aspose.Cells rende il processo semplice. Questo tutorial ti mostra esattamente come esportare le tabelle pivot come file PNG, così da poterle incorporare in report, email o documentazione senza richiedere Excel sulla macchina di destinazione.
@@ -213,8 +209,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [come esportare pivot in png in C# – Guida passo‑passo](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
 - [Esporta tabella pivot come immagine con C# – Guida completa](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
 - [Aggiorna tabella pivot Excel in C# – Esporta come immagine PNG](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

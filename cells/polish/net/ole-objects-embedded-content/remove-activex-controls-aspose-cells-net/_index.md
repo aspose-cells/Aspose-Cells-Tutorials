@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Usuwanie kontrolek ActiveX z programu Excel za pomocą Aspose.Cells .NET
 
 ## Jak usunąć kontrolki ActiveX za pomocą Aspose.Cells dla .NET
@@ -157,11 +150,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie usuwać kontrolki Ac
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Przeglądaj te zasoby, aby uzyskać bardziej szczegółowe informacje i wsparcie. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

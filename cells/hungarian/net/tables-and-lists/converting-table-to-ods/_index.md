@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat konvertálása ODS-sé az Aspose.Cells használatával
 
 ## Bevezetés
@@ -124,11 +118,3 @@ Természetesen! Támogatást kaphatsz a következőn keresztül: [Aspose fórum]
 
 ### Milyen típusú fájlformátumokat konvertálhatok az Aspose.Cells segítségével?
 Az Aspose.Cells segítségével különféle formátumok között konvertálhatsz, beleértve az XLSX-et, XLS-t, ODS-t, CSV-t és még sok mást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

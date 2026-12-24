@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Memangkas & Menyimpan File Excel sebagai CSV Menggunakan Aspose.Cells di Java
 
 Dalam lingkungan yang digerakkan oleh data saat ini, mengelola dan mengubah file Excel ke dalam format CSV secara efektif sangatlah penting untuk pemrosesan dan integrasi data yang lancar. Tutorial ini akan memandu Anda menggunakan pustaka Aspose.Cells di Java untuk memuat buku kerja Excel, memangkas baris dan kolom kosong yang tidak diperlukan, dan menyimpannya sebagai file CSV, semuanya tanpa mengorbankan kinerja atau akurasi.
@@ -154,11 +147,3 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mendalami fungsionalitas lebi
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/cells/java/)
 - [Akuisisi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Создание рабочей книги Excel со стилизова�
 url: /ru/net/excel-workbook/create-excel-workbook-with-styled-table-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel workbook – Полный учебник по программированию
 
 Когда‑то вам нужно **create excel workbook**, который выглядит отточенно сразу из кода? Возможно, вы вытягиваете данные из базы, и хотите, чтобы даты отображались в правильном формате без доработок в Excel позже. Это распространённая боль — особенно когда результат попадает в почтовый ящик клиента, а он ожидает готовый к использованию файл.
@@ -261,8 +257,3 @@ workbook.CalculateFormula();
 Теперь у вас есть полный, сквозной рецепт для **create excel workbook**, **import datatable to excel**, **set column style**, **export data to excel** и **format excel cells date** — всего в паре десятков строк C#. Подход быстрый, надёжный и держит все вопросы форматирования в коде, так что готовая таблица сразу пригодна для бизнес‑пользователей.
 
 Готовы к следующему вызову? Попробуйте добавить условное форматирование, вставить диаграммы или конвертировать файл в другой формат.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

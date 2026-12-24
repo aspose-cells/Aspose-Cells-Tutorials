@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับรายละเอียด Odata
 
 ## การแนะนำ
@@ -135,11 +129,3 @@ Aspose.Cells คือไลบรารี .NET ที่ช่วยให้�
 
 ### ฉันสามารถซื้อ Aspose.Cells ได้ที่ไหน?
 คุณสามารถซื้อ Aspose.Cells ได้จาก [หน้าการซื้อ](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

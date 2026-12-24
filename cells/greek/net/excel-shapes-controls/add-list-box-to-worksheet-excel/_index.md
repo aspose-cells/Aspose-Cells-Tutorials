@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη πλαισίου λίστας σε φύλλο εργασίας στο Excel
 
 ## Εισαγωγή
@@ -115,11 +109,3 @@ workbook.Save(dataDir + "book1.out.xls");
 Ναι, απλώς αλλάξτε το `LinkedCell` ιδιότητα σε οποιοδήποτε άλλο κελί όπου θέλετε να εμφανίσετε την επιλεγμένη τιμή.
 ### Πώς μπορώ να προσθέσω περισσότερα στοιχεία στο πλαίσιο λίστας;  
 Απλώς ενημερώστε το εύρος εισόδου εισάγοντας περισσότερες τιμές στα καθορισμένα κελιά και το πλαίσιο λίστας θα ενημερωθεί αυτόματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

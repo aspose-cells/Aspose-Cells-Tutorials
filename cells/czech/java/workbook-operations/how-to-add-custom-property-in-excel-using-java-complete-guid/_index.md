@@ -63,10 +63,6 @@ title: Jak přidat vlastní vlastnost v Excelu pomocí Javy – kompletní prův
 url: /cs/java/workbook-operations/how-to-add-custom-property-in-excel-using-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat vlastní vlastnost v Excelu pomocí Javy – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak přidat vlastní vlastnost** do sešitu Excelu z Javy? Možná vytváříte reportingový engine a potřebujete označit každý soubor identifikátorem projektu, číslem verze nebo jakýmkoli metadata, která váš následný proces může později přečíst. Dobrá zpráva? Je to poměrně jednoduché, jakmile máte správnou knihovnu.
@@ -240,7 +236,6 @@ Pokud se vám tento průvodce líbil, zvažte přidání hvězdičky do repozit�
 
 ![Diagram ukazující, jak přidat vlastní vlastnost do sešitu Excel pomocí Javy](/images/add-custom-property-diagram.png "Diagram příkladu, jak přidat vlastní vlastnost")
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
@@ -248,8 +243,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak exportovat vlastní Excel vlastnosti do PDF pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Přidání vlastních vlastností typu obsahu do Excel sešitů pomocí Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Efektivní převod Excelu do PDF s vlastními formáty data pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

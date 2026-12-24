@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Bir Excel Dosyasının Belirli Sayfalarını PDF Olarak Nasıl Kaydedebilirsiniz
 
 ## giriiş
@@ -183,11 +176,3 @@ Bu becerileri eyleme geçirmeye hazır mısınız? Çözümü uygulamaya çalı�
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı kılavuz, Aspose.Cells for .NET kullanarak belirli sayfaları bir Excel belgesinden PDF'ye dönüştürme sürecinde size yol gösterdi. Şimdi devam edin ve bu becerileri projelerinizde uygulayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Como criar uma pasta de trabalho e inserir JSON no Excel
 url: /pt/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar uma Pasta de Trabalho e Inserir JSON no Excel
 
 Já se perguntou **como criar workbook** que já contenha os dados que você precisa, sem copiar‑colar linhas manualmente? Talvez você tenha um payload JSON vindo de um serviço web e queira vê‑lo dentro de uma planilha Excel instantaneamente. Neste tutorial vamos percorrer exatamente isso—**como criar workbook**, **load json into excel**, **insert json into excel**, e até ajustar as opções do SmartMarker para que arrays se comportem como esperado.
@@ -208,8 +204,3 @@ Pronto para o próximo desafio? Tente obter JSON de um endpoint REST ao vivo, de
 Tem perguntas ou um caso de uso interessante que gostaria de compartilhar? Deixe um comentário abaixo, e vamos continuar a conversa. Feliz codificação!  
 
 ![ilustração de como criar workbook](workbook-json.png){alt="exemplo de como criar workbook"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

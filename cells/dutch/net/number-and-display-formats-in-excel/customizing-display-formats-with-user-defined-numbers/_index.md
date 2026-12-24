@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Weergaveformaten aanpassen met door de gebruiker gedefinieerde getallen
 
 ## Invoering
@@ -126,12 +120,3 @@ Aspose.Cells ondersteunt vele formaten, waaronder XLSX, CSV en PDF. Verander een
 Absoluut! Je kunt aangepaste getalnotaties gebruiken om negatieve getallen met verschillende kleuren of symbolen weer te geven.
 ### Is Aspose.Cells voor .NET gratis?
 Aspose.Cells biedt een gratis proefperiode aan, maar voor volledige functionaliteit heb je een geldige licentie nodig. Je kunt een [tijdelijke licentie hier](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

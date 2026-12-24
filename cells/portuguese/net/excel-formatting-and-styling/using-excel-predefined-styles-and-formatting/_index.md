@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usando estilos e formatação predefinidos do Excel
 
 ## Introdução
@@ -106,11 +100,3 @@ A versão de teste pode limitar certos recursos, mas é uma ótima maneira de co
 Você pode estilizar fontes, cores, bordas e muito mais, permitindo ampla personalização de suas planilhas.
 ### Onde posso encontrar documentação mais detalhada?
 Verifique o abrangente [documentação](https://reference.aspose.com/cells/net/) para mais exemplos e recursos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

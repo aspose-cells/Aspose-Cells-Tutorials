@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smarta markörer i Aspose.Cells för dynamisk data
 
 ## Introduktion
@@ -119,9 +115,6 @@ Lär dig steg för steg hur du exporterar data till Excel med Smart Marker i C#.
 ### [Hur du länkar blad i Excel med SmartMarker – Steg‑för‑steg‑guide](./how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
 ### [Konvertera JSON till Excel med C# – Steg‑för‑steg‑guide](./convert-json-to-excel-c-step-by-step-guide/)
 
-
-
-
 ### [Skapa Excel-arbetsbok programatiskt med Smart Markers i Aspose.Cells](./create-excel-workbook-programmatically-using-smart-markers/)
 ### [Skapa Excel från JSON med Aspose.Cells Smart Marker](./create-excel-from-json-with-smart-marker/)
 ### [Skapa Excel från JSON med SmartMarker i C#](./create-excel-from-json-with-smartmarker-in-c/)
@@ -216,10 +209,3 @@ Lär dig hur du använder SmartMarkerProcessor för att duplicera kalkylblad i e
 ### [Hur man upprepar kalkylblad – Komplett guide för Excel-automatisering](./how-to-repeat-worksheets-complete-guide-for-excel-automation/)
 
 Lär dig hur du duplicerar kalkylblad automatiskt med Aspose.Cells för .NET för att effektivisera dina Excel-rapporter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

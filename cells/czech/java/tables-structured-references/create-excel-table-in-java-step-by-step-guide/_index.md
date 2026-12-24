@@ -52,10 +52,6 @@ title: Vytvořte Excel tabulku v Javě – průvodce krok za krokem
 url: /cs/java/tables-structured-references/create-excel-table-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření excel tabulky v Javě – krok za krokem
 
 Pokud potřebujete **vytvořit excel tabulku** v Javě, tento tutoriál vám přesně ukáže, jak na to. Naučíte se **definovat oblast buněk**, **vypnout autofilter** a **uložit sešit jako xlsx** pomocí jediného spustitelného programu.
@@ -212,8 +208,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit a uložit Excel sešit jako SVG pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Vytvořit a uložit Excel sešit pomocí Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Vytvořit a uložit Excel sešit pomocí Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

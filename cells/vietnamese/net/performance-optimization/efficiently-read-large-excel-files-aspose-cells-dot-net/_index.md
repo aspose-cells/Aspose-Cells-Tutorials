@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách đọc các tệp Excel lớn hiệu quả bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -150,12 +143,3 @@ Hãy thoải mái triển khai giải pháp này vào dự án của bạn và k
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để hỏi đáp và thảo luận
 
 Hướng dẫn này cung cấp hiểu biết toàn diện về cách đọc các tệp Excel lớn bằng Aspose.Cells, đảm bảo các giải pháp hiệu quả trong các ứng dụng .NET của bạn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

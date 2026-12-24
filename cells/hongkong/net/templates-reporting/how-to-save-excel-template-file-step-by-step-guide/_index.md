@@ -48,10 +48,6 @@ title: 如何儲存 Excel 範本檔案 – 步驟指南
 url: /zh-hant/net/templates-reporting/how-to-save-excel-template-file-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何儲存 Excel 範本檔案 – 完整 C# 教學
 
 在想過 **如何儲存 Excel 範本檔案** 以便一次又一次重複使用相同版面嗎？你並不孤單。許多開發人員需要一種乾淨的方式來傳送試算表，之後再填入真實資料，而技巧就在於直接在活頁簿內嵌入佔位符。
@@ -256,8 +252,3 @@ class ExcelTemplateDemo
 - [如何使用 Aspose.Cells for .NET 建立與儲存 Excel 檔案：完整指南](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [如何使用 Aspose.Cells .NET 以多種格式儲存 Excel 檔案（2023 指南）](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [如何使用 Aspose.Cells 在 Java 中儲存 Excel 活頁簿](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

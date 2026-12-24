@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java ile Çalışma Kitabı ve Pivot Tablo Manipülasyonunda Ustalaşma
 
 ## giriiş
@@ -208,12 +201,3 @@ Daha derinlere dalmaya hazır mısınız? Ziyaret edin [Aspose belgeleri](https:
    - Kesinlikle! Çeşitli Java ortamları ve çerçeveleriyle iyi bir şekilde bütünleşir.
 
 Daha fazlasını keşfedin [Aspose'nin resmi kaynakları](https://releases.aspose.com/cells/java/) ve yardıma ihtiyacınız varsa, topluluğa sormaktan çekinmeyin [destek forumu](https://forum.aspose.com/c/cells/9). Keyifli kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

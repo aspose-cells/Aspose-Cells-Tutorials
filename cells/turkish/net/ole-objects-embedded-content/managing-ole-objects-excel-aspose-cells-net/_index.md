@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells ile Excel'de OLE Nesnelerini Yönetme Kılavuzu
 
 ## .NET için Aspose.Cells Kullanılarak Gömülü OLE Nesnelerinin Sınıf Tanımlayıcısı Nasıl Alınır ve Ayarlanır
@@ -158,11 +151,3 @@ Bu kılavuzu izleyerek, Aspose.Cells for .NET kullanarak Excel dosyalarındaki g
 - **Ücretsiz Deneme**: Aspose.Cells özelliklerini test etmek için deneme sürümlerini indirin [Burada](https://releases.aspose.com/cells/net/).
 - **Geçici Lisans**: Değerlendirme amaçlı geçici lisans talebinde bulunun [Burada](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Daha fazla yardım için şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

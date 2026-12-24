@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zjistěte, zda je tvar Smart Art v Excelu
 
 ## Zavedení
@@ -96,11 +90,3 @@ I když je k dispozici zkušební verze, Aspose.Cells je placená knihovna. Plno
 Můžete se obrátit o pomoc na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
 ### Kde najdu další dokumentaci k Aspose.Cells?
 K dispozici je komplexní dokumentace [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

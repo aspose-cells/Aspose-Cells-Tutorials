@@ -82,10 +82,6 @@ url: /nl/java/charts-graphs/excel-chart-axis-checks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programma's controle van Excel-assen met Aspose.Cells voor Java
 
 ### Inleiding
@@ -271,11 +267,3 @@ A: Gebruik `WorkbookSettings` om geheugen‑geoptimaliseerd laden in te schakele
 - [Hoe grafiekgegevenslabels wijzigen en Excel‑grafieken aanpassen met Aspose.Cells voor Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Excel‑werkmap maken in Java met Aspose.Cells – Werkmapcreatie en grafiekaanpassing](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Excel‑grafiekanalyse met Aspose.Cells Java](/cells/java/charts-graphs/excel-chart-analysis-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

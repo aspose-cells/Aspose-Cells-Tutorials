@@ -48,10 +48,6 @@ title: Convert Excel to PowerPoint with Aspose.Cells in Java
 url: /java/integration-interoperability/convert-excel-to-powerpoint-with-aspose-cells-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Excel to PowerPoint with Aspose.Cells in Java
 
 If you need to **convert Excel to PowerPoint**, this guide shows you a concise, production‑ready way to do it. You’ll see how to export a chart to PPTX, keep text boxes editable, and **save workbook as PPTX** in just three lines of Java code.
@@ -213,17 +209,10 @@ These extensions let you build fully automated reporting pipelines that generate
 
 **Summary:** This tutorial demonstrated a reliable way to **convert Excel to PowerPoint** using Aspose.Cells for Java. By loading the workbook, configuring `PdfSaveOptions` to keep text boxes editable, and saving with `SaveFormat.PPTX`, you obtain a PowerPoint file that contains live charts and editable shapes—perfect for dynamic business presentations. Feel free to adapt the code for batch processing or integrate it into larger reporting solutions.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

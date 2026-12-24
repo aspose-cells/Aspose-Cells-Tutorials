@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में DataTables कैसे आयात करें
 
 ## परिचय
@@ -204,11 +197,3 @@ Aspose.Cells के साथ काम करते समय, प्रदर�
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 अब जब आपके पास सभी आवश्यक उपकरण और ज्ञान है, तो क्यों न इसे आज़माया जाए? डेटा हैंडलिंग दक्षता में सुधार के लिए अपनी परियोजनाओं में इस समाधान को लागू करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

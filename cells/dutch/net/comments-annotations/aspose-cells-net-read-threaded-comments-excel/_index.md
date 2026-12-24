@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe Aspose.Cells .NET te implementeren om geneste opmerkingen in Excel-werkbladen te lezen
 
 ## Invoering
@@ -131,11 +124,3 @@ Volgende stappen kunnen bestaan uit het verkennen van andere functies van Aspose
 - **Aankoop**: Voor licentieopties, bezoek [Aspose Aankooppagina](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**Begin met een proefversie op [Aspose gratis proefperiode](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: Vraag een tijdelijke vergunning aan op de [Licentiepagina](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Cara Menggunakan Lambda di C# dengan Rumus Excel – Panduan Lengkap
 url: /id/net/formulas-functions/how-to-use-lambda-in-c-with-excel-formulas-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Lambda di C# dengan Rumus Excel – Panduan Lengkap
 
 Pernah bertanya‑tanya **bagaimana cara menggunakan lambda** saat mengotomatisasi Excel dari C#? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika harus menggabungkan kekuatan fungsi array dinamis baru Excel dengan kemampuan `LAMBDA` di C#. Kabar baiknya? Ini sebenarnya cukup sederhana setelah Anda melihat bagaimana bagian‑bagian tersebut cocok satu sama lain.
@@ -250,8 +246,3 @@ Silakan isi `B1:C2` dengan angka pilihan Anda sebelum menjalankan – matriks ak
 - **Kasus tepi:** Ketika workbook berisi rumus yang bergantung pada fungsi volatil (misalnya `NOW()`), panggil `workbook.Calculate()` setelah menetapkan semua rumus untuk memastikan semuanya up‑to‑date.  
 - **Catatan kinerja:** Untuk spill yang sangat besar, pertimbangkan membatasi ukuran dalam pemanggilan `EXPAND`; jika tidak, Anda mungkin mengalokasikan memori lebih banyak dari yang diperlukan.  
 - **Kompatibilitas:** The `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

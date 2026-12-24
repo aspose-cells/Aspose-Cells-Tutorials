@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động hóa sổ làm việc Excel hiệu quả với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -200,11 +193,3 @@ A5: Khám phá [Tài liệu của Aspose](https://reference.aspose.com/cells/net
 - **Diễn đàn hỗ trợ**: [Tham gia Diễn đàn Cộng đồng Aspose](https://forum.aspose.com/c/cells/9)
 
 Bắt đầu hành trình của bạn với Aspose.Cells cho .NET và nâng cao khả năng tự động hóa Excel của bạn ngay hôm nay.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

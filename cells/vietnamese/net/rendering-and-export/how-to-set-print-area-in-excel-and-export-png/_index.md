@@ -34,10 +34,6 @@ title: Cách thiết lập vùng in trong Excel và xuất ra PNG
 url: /vi/net/rendering-and-export/how-to-set-print-area-in-excel-and-export-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách đặt vùng in trong Excel và xuất PNG
 
 Nếu bạn cần **set print area excel** trước khi tạo hình ảnh, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Bạn cũng sẽ học cách **how to export png** các tệp từ một phạm vi cụ thể, **save range as image**, và **add picture to worksheet** trong một quy trình lặp lại duy nhất.
@@ -191,8 +187,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Set Print Area in Excel and Export to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Export Excel Print Area to HTML with Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

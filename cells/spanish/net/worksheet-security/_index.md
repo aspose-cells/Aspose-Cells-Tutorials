@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoja de trabajo de seguridad
 
 ## Introducción
@@ -77,11 +71,3 @@ Aprenda a bloquear celdas en Excel con Aspose.Cells para .NET con esta guía pas
 Aprenda a especificar un autor mientras protege contra escritura un libro de Excel usando Aspose.Cells para .NET en este tutorial paso a paso.
 ### [Cómo bloquear la fila de encabezado de Excel con Aspose.Cells en C#](./how-to-lock-excel-header-row-with-aspose-cells-in-c/)
 Aprenda a bloquear la fila de encabezado en una hoja de cálculo de Excel usando Aspose.Cells para .NET con C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

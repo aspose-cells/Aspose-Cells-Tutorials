@@ -62,10 +62,6 @@ title: Aspose.Cells ile Excel'i metin olarak kaydetme – adım adım rehber
 url: /tr/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile Excel'i Metin Olarak Kaydetme – adım adım kılavuz
 
 Eğer **Excel'i metin olarak kaydetmek** istiyorsanız, bu öğretici C# ve Aspose.Cells kullanarak bunu nasıl yapacağınızı tam olarak gösterir. **Excel'i txt'ye dönüştürme**, sayısal hassasiyeti kontrol etme ve yaygın kenar durumlarını ele alma konularını tek bir çalıştırılabilir örnek içinde göreceksiniz.
@@ -271,8 +267,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel as txt – Complete C# Guide to Export Numbers with Significant Digits](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

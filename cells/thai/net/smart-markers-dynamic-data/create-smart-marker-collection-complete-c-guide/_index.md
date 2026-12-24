@@ -22,10 +22,6 @@ title: สร้างคอลเลกชันมาร์คเกอร์�
 url: /th/net/smart-markers-dynamic-data/create-smart-marker-collection-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง smart marker collection – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **สร้าง smart marker collection** ในสเปรดชีตแต่ไม่แน่ใจว่าจะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้อยู่คนเดียว; นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อต้องทำงานกับฟีเจอร์ SmartMarkers ของ Aspose.Cells ครั้งแรก ข่าวดีคือ? มันค่อนข้างตรงไปตรงมาทันทีที่คุณเห็นรูปแบบ และฉันจะพาคุณผ่านขั้นตอนทั้งหมดทีละขั้นตอน.
@@ -234,8 +230,3 @@ Workbook saved as Result.xlsx
 ---
 
 ![แผนภาพแสดงวิธีสร้าง smart marker collection ใน Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "แผนภาพสร้าง smart marker collection") 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

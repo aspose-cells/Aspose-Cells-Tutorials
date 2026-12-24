@@ -35,10 +35,6 @@ title: Как удалить строки из таблицы Excel и изме�
 url: /ru/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как удалить строки из таблицы Excel и изменить её имя в C#
 
 Если вам нужно **удалить строки из таблицы Excel** при работе с C#, это руководство покажет точные необходимые шаги. Вы увидите, как **загрузить книгу Excel в C#**, удалить определённые строки из таблицы и затем **обновить имя таблицы Excel**, чтобы файл оставался согласованным.
@@ -244,17 +240,10 @@ using (Workbook wb = new Workbook(inputPath))
 
 Далее изучайте связанные темы, такие как **обновление значений ячеек в таблице Excel**, **добавление новых строк программно** и **экспорт данных таблицы в CSV**. Освоив эти операции, вы получите полный контроль над файлами Excel из ваших C# приложений.
 
-
 ## Что изучать дальше?
-
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Create Excel Table in C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
 - [Get First Table from Excel Workbook in C# – Complete Guide](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

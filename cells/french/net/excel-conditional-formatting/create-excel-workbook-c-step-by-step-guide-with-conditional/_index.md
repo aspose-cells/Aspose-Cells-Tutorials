@@ -24,10 +24,6 @@ title: Créer un classeur Excel en C# – Guide étape par étape avec mise en f
 url: /fr/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel C# – Tutoriel complet de programmation
 
 Vous avez déjà eu besoin de **créer un classeur Excel C#** à la volée sans savoir par où commencer ? Vous n'êtes pas seul — de nombreux développeurs rencontrent ce problème lorsqu'ils automatisent leurs rapports pour la première fois. Dans ce guide, nous vous montrons exactement comment créer un classeur Excel C# avec Aspose.Cells, appliquer une mise en forme conditionnelle, importer un DataTable dans Excel et enfin enregistrer le classeur au format xlsx.  
@@ -218,8 +214,3 @@ N’hésitez pas à expérimenter avec différentes règles conditionnelles, cou
 ---
 
 *Prêt à essayer ? Récupérez le code, exécutez‑le et ouvrez le `SmartMarkersConditional.xlsx` généré. Si vous rencontrez le moindre problème, laissez un commentaire ci‑dessous—bon codage !*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Muat Lembar Terlihat Hanya dari File Excel
 
 ## Bevezetés
@@ -111,12 +105,3 @@ Ya kamu bisa [unduh uji coba gratis](https://releases.aspose.com/) untuk menguji
 A [dokumentáció](https://reference.aspose.com/cells/net/) menyediakan informasi lengkap tentang semua fitur.
 ### Hogyan vásárolhatom meg az Aspose.Cells-t?
 Anda dapat dengan mudah [beli Aspose.Cells](https://purchase.aspose.com/buy) dari halaman pembelian mereka.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

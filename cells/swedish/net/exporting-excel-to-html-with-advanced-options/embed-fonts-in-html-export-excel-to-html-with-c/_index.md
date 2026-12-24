@@ -59,10 +59,6 @@ title: Bädda in typsnitt i HTML – Exportera Excel till HTML med C#
 url: /sv/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bädda in typsnitt i HTML – Exportera Excel till HTML med C#
 
 Har du någonsin undrat hur man **embed fonts in HTML** när du exporterar en Excel-arbetsbok? Du är inte ensam. När du delar ett kalkylblad som en webbsida kan saknade typsnitt förvandla en polerad rapport till ett rörigt mess—särskilt om betraktaren inte har den ursprungliga teckensnittet installerat.  
@@ -246,8 +242,3 @@ Lycka till med kodandet, och må dina kalkylblad alltid se exakt ut som du tänk
 - [Konvertera Excel till HTML i Java med Aspose.Cells: En steg‑för‑steg‑guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Exportera Excel till HTML med Aspose.Cells Java: En steg‑för‑steg‑guide](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [Konvertera Excel till HTML med verktygstips med Aspose.Cells Java: En omfattande guide](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

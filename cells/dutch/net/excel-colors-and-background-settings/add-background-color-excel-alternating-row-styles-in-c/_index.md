@@ -25,10 +25,6 @@ title: Achtergrondkleur toevoegen in Excel – Afwisselende rijstijlen in C#
 url: /nl/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Achtergrondkleur toevoegen aan Excel – Afwisselende rijstijlen in C#
 
 Heb je ooit **add background color excel** rijen moeten toevoegen, maar wist je niet hoe je dat kon doen zonder duizenden regels ingewikkelde code? Je bent niet de enige—de meeste ontwikkelaars lopen tegen die muur aan wanneer ze voor het eerst hun spreadsheets meer willen laten lijken dan alleen een ruwe gegevensstroom.  
@@ -287,8 +283,3 @@ class Program
 ```
 
 Voer het programma uit, open `Report.xlsx`, en je zult de afwisselende achtergrond precies zoals beschreven zien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

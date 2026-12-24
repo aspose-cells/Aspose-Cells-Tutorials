@@ -25,10 +25,6 @@ title: Enregistrer Excel en HTML – Guide complet C#
 url: /fr/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer Excel au format HTML – Guide complet C#
 
 Vous avez déjà eu besoin **d’enregistrer Excel au format HTML** sans savoir quelle API choisir ? Vous n’êtes pas seul. De nombreux développeurs regardent un fichier `.xlsx`, se demandent comment le rendre disponible sur le web, puis découvrent que la boîte de dialogue « Enregistrer sous » n’est pas une option dans un service sans interface.  
@@ -245,8 +241,3 @@ Vous disposez maintenant d’une méthode fiable **d’enregistrer Excel au form
 N’hésitez pas à jouer avec les options — peut‑être désactiver les images intégrées et les servir séparément, ou ajuster le CSS pour qu’il corresponde au thème de votre site. En cas de problème, la documentation d’Aspose.Cells et les forums communautaires sont d’excellentes ressources.
 
 Bon codage, et profitez de la transformation de vos feuilles de calcul en pages web élégantes !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

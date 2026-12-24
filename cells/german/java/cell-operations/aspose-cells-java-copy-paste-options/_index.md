@@ -51,10 +51,6 @@ url: /de/java/cell-operations/aspose-cells-java-copy-paste-options/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Werte mit Aspose.Cells Kopier‑ und Einfügeoptionen einfügt
 
 Automatisieren von Excel‑Berichten in Java bedeutet, dass Sie Arbeitsmappen erzeugen, konsolidieren und formatieren können, ohne Excel manuell zu öffnen. Mit **Aspose.Cells** erhalten Sie die volle Kontrolle über Formeln, ausgeblendete Zeilen und Zellwerte, sodass Ihre Berichte genau und leichtgewichtig bleiben. In diesem Tutorial lernen Sie, wie Sie **CopyOptions.ReferToDestinationSheet** verwenden, um Formeln korrekt zu halten, und **PasteOptions**, um nur die benötigten sichtbaren Werte einzufügen.
@@ -223,11 +219,3 @@ A: Ja, Sie können sie verketten, indem Sie zuerst mit `CopyOptions` kopieren un
 - [Excel‑Datei in Java lesen – Arbeitsmappen‑Zellmanipulation mit Aspose.Cells](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Daten in Zelle in Excel mit Aspose.Cells für Java hinzufügen](/cells/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Excel‑Zellen‑Zeilen‑Spalten‑Indizes mit Aspose.Cells Java konvertieren](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

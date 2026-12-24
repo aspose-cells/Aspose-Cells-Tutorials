@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Laden und ändern Sie Excel-Dateien effizient mit Aspose.Cells für .NET
 
 ## Einführung
@@ -236,11 +229,3 @@ A4: Aspose.Cells unterstützt verschiedene Excel-Dateiformate, einschließlich �
 
 **F5: Kann ich mit Aspose.Cells für .NET Diagramme erstellen?**
 A5: Ja, Aspose.Cells bietet umfassende Diagrammfunktionen zur effektiven Visualisierung von Daten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

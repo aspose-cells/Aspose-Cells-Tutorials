@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra skapande och hantering av Excel-arbetsböcker med Aspose.Cells .NET
 
 ## Introduktion
@@ -191,11 +184,3 @@ Nästa steg kan innefatta att utforska avancerade funktioner som att formatera c
 - **Gratis provperiod**Testa funktioner med en gratis provperiod på [Testnedladdning](https://releases.aspose.com/cells/net/).
 - **Tillfällig licens**: Erhåll en tillfällig licens från [här](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Delta i diskussioner och sök hjälp med [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

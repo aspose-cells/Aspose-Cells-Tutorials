@@ -7,12 +7,6 @@
 "weight": 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 데이터 정렬 및 내보내기
 
 ## 소개
@@ -36,11 +30,3 @@ Excel 실력을 한 단계 업그레이드할 준비가 되셨나요? Aspose.Cel
 이 포괄적인 튜토리얼에서는 Aspose.Cells for .NET의 사용자 지정 정렬 목록을 사용하여 Excel에서 데이터를 정렬하는 방법을 알아봅니다.
 ### [Excel에서 셀의 HTML 문자열 값을 DataTable로 내보내기](./export-html-string-value-of-cells-to-datatable-in-excel/)
 간단한 단계별 튜토리얼을 통해 Aspose.Cells for .NET을 사용하여 Excel 셀의 HTML 문자열 값을 DataTable로 내보내는 방법을 알아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

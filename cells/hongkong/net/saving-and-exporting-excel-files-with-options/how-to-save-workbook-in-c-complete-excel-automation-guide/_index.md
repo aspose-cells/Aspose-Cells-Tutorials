@@ -21,10 +21,6 @@ title: 如何在 C# 中儲存工作簿 – 完整的 Excel 自動化指南
 url: /zh-hant/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中儲存工作簿 – 完整 Excel 自動化指南
 
 有沒有想過 **如何在 C# 中儲存工作簿**，在處理完資料後把檔案寫回磁碟？你並不孤單。大多數開發者都會遇到報表在螢幕上看起來完美，卻無法寫入檔案的窘境。在本教學中，我們將示範一個完整的範例，不僅說明 **如何儲存工作簿**，還涵蓋 **如何載入 Excel**、**如何建立工作表**、**如何重複使用工作表**，以及 **如何產生報表**——全部使用 Aspose.Cells。
@@ -187,8 +183,3 @@ namespace ExcelReportDemo
 準備好接受下一個挑戰了嗎？試著加入一個圖表來視覺化訂單數量，或將輸出格式改成 CSV 以供後續處理。載入、處理、儲存的原則始終如一，你會發現自己在許多報表任務中反覆使用這個模式。
 
 如果遇到問題或有想法想分享，歡迎留下評論。祝程式開發愉快，盡情體驗**儲存工作簿**的順暢體驗吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

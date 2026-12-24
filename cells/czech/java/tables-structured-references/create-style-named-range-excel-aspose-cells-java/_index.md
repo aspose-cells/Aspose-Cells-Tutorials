@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvoření a úprava pojmenovaných oblastí v Excelu pomocí Aspose.Cells pro Javu: Kompletní průvodce
 
 ## Zavedení
@@ -192,11 +185,3 @@ A5: Využívejte efektivní postupy správy paměti a v případě problémů s 
 - **Fórum podpory a komunity:** [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Využitím Aspose.Cells pro Javu můžete povýšit automatizaci úkolů v Excelu na novou úroveň efektivity a přehlednosti. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

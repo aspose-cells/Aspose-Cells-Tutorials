@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells Java: Cách chèn hàng vào sổ làm việc Excel
 
 ## Giới thiệu
@@ -199,11 +192,3 @@ Xin chúc mừng! Bạn đã học được cách chèn hàng hiệu quả vào 
 - **Ủng hộ:** Tham gia thảo luận và tìm kiếm sự giúp đỡ trong [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
 
 Hãy bắt đầu hành trình của bạn với Aspose.Cells for Java ngay hôm nay và cách mạng hóa cách bạn xử lý dữ liệu Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

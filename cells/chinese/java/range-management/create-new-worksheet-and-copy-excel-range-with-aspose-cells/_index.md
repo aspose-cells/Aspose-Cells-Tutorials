@@ -48,10 +48,6 @@ title: 使用 Aspose.Cells 创建新工作表并复制 Excel 区域
 url: /zh/java/range-management/create-new-worksheet-and-copy-excel-range-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 创建新工作表并复制 Excel 区域
 
 如果您需要 **创建新工作表** 并在 Excel 文件中移动数据，Aspose.Cells 能让操作变得简单直观。本指南将展示如何将一个工作表中的 Excel 区域复制到另一个工作表，同时保留区域内的任何数据透视表。
@@ -219,8 +215,3 @@ public class ExcelRangeCopy {
 - [复制形状于 Excel 工作表之间（适用于 Aspose.Cells for .NET：完整指南）](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
 - [在 Excel 工作表之间复制图像（适用于 Aspose.Cells for Java：全面指南）](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET 复制范围数据](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

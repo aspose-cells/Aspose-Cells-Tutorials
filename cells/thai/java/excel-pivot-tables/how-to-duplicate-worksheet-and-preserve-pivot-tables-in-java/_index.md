@@ -49,10 +49,6 @@ title: วิธีทำสำเนาแผ่นงานและคงต�
 url: /th/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำสำเนา worksheet และคงไว้ pivot tables ใน Java
 
 การทำสำเนา worksheet พร้อมคง pivot table ไว้เป็นสิ่งที่ต้องการบ่อยครั้งเมื่อคุณทำอัตโนมัติการรายงานด้วย Excel คู่มือฉบับนี้จะแสดงวิธีคัดลอก pivot ไปยัง workbook ใหม่โดยใช้ Aspose.Cells for Java และยังอธิบายวิธีคง pivot ไว้เมื่อคุณสร้าง workbook จาก sheet
@@ -212,7 +208,6 @@ public class CopyPivotTable {
         Workbook createdFromSheet =
 ```
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดที่ทำงานครบถ้วนพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการนำไปใช้ทางเลือกในโครงการของคุณ
@@ -220,8 +215,3 @@ public class CopyPivotTable {
 - [วิธีสร้าง Pivot Tables ใน Excel ด้วย Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [วิธีอัปเดตแหล่งข้อมูล Pivot Table ใน Excel ด้วย Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [วิธีนำ Slicers ไปใช้ใน Pivot Tables ด้วย Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

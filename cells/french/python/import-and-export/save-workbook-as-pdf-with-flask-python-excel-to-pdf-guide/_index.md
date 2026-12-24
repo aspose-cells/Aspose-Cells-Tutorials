@@ -51,10 +51,6 @@ title: Enregistrer le classeur au format PDF avec Flask – Guide Python Excel v
 url: /fr/python/import-and-export/save-workbook-as-pdf-with-flask-python-excel-to-pdf-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un classeur au format PDF avec Flask – Guide Python Excel vers PDF
 
 Besoin d'**enregistrer un classeur au format PDF** depuis un service web ? Vous n'êtes pas le seul à vous demander comment transformer un fichier Excel téléchargé en un PDF élégant à la volée. Dans ce guide, nous parcourrons l'enregistrement d'un classeur au format PDF en utilisant Flask et Aspose.Cells, tout en couvrant comment **convertir XLSX en PDF**, ajuster automatiquement les colonnes Excel, et enfin livrer le résultat avec `flask send_file pdf`.
@@ -231,8 +227,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Convert Excel to PDF with Fit Columns in Java using Aspose.Cells](/cells/english/java/workbook-operations/convert-excel-to-pdf-fit-columns-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

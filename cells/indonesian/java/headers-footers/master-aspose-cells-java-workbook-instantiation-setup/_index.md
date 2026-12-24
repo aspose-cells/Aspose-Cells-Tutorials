@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells Java: Membuat Instansiasi dan Mengonfigurasi Buku Kerja Excel untuk Pengaturan Halaman
 
 ## Bevezetés
@@ -203,11 +196,3 @@ Untuk lebih meningkatkan keterampilan Anda, pertimbangkan untuk menjelajahi fitu
 - **Letöltés:** Dapatkan versi terbaru dari [Az Aspose letöltési oldala](https://releases.aspose.com/cells/java/).
 - **Vásárlás:** Dapatkan lisensi langsung melalui [Az Aspose vásárlási portálja](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió:** Uji coba fitur dengan uji coba gratis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

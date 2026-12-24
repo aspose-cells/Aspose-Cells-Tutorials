@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datenanalyse Excel Pivot
-
 
 ## Einführung in Aspose.Cells für Java
 
@@ -118,11 +111,3 @@ Absolut! Mit Aspose.Cells für Java können Sie Datenanalyseaufgaben automatisie
 ### Gibt es Lizenzanforderungen für Aspose.Cells für Java?
 
 Ja, Aspose.Cells für Java ist eine kommerzielle Bibliothek. Sie benötigen eine gültige Lizenz, um sie in Ihren Projekten zu verwenden. Besuchen Sie die Aspose-Website für Lizenzdetails und Preisinformationen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อ่านและเขียนการเชื่อมต่อภายนอกของไฟล์ XLSB
 
 ## การแนะนำ
@@ -131,11 +125,3 @@ Console.WriteLine("ReadAndWriteExternalConnectionOfXLSBFile executed successfull
 
 ### ฉันสามารถรับใบอนุญาตชั่วคราวสำหรับ Aspose.Cells ได้หรือไม่  
 ใช่ Aspose ให้บริการ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) สำหรับผู้ใช้ที่ต้องการประเมินซอฟต์แวร์ก่อนการซื้อ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

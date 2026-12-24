@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memutar Teks dengan Bentuk di Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -138,11 +131,3 @@ V: Látogatás [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/
 - **Támogatás**:Untuk pertanyaan apa pun, kunjungi forum dukungan di [Aspose Fórum](https://forum.aspose.com/c/cells/9).
 
 Mulailah meningkatkan dokumen Excel Anda hari ini dengan memanfaatkan Aspose.Cells untuk .NET dan temukan kemungkinan baru dalam presentasi data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

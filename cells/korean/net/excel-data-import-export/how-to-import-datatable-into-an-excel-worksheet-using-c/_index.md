@@ -36,10 +36,6 @@ title: C#를 사용하여 DataTable을 Excel 워크시트에 가져오는 방법
 url: /ko/net/excel-data-import-export/how-to-import-datatable-into-an-excel-worksheet-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 DataTable을 Excel 워크시트에 가져오는 방법
 
 Excel 워크시트에 **DataTable을 가져오는 방법**이 필요하다면, 이 가이드는 C#에서 정확한 단계들을 보여줍니다. 보고서 엔진을 구축하거나 그리드 데이터를 내보낼 때, Aspose.Cells를 사용해 열 헤더와 셀 스타일을 그대로 유지하는 방법을 확인할 수 있습니다. 이 솔루션은 .NET 6+에서 동작하며 몇 줄의 코드만 필요합니다.
@@ -241,8 +237,3 @@ namespace DataTableImportDemo
 - [How to Import Arrays into Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
 - [How to Import XML Data into Excel with Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
 - [How to Import HTML-Formatted DataTables into Excel Using Aspose.Cells for .NET](/cells/english/net/import-export/aspose-cells-net-data-table-import-html-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

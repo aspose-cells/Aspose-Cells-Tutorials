@@ -24,10 +24,6 @@ title: Tạo báo cáo master‑detail trong C# – Điền mẫu Excel bằng S
 url: /vi/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo báo cáo master‑detail trong C# – Điền mẫu Excel bằng SmartMarker
 
 Bạn đã bao giờ cần **tạo báo cáo master‑detail** trong C# nhưng không chắc làm thế nào đưa dữ liệu vào tệp Excel? Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng tôi sẽ trình bày các bước chính xác để **điền mẫu Excel**, **gộp dữ liệu vào Excel**, và **tải workbook Excel C#**‑style để bạn có được một báo cáo master‑detail hoàn chỉnh, sẵn sàng phân phối.
@@ -270,8 +266,3 @@ Chạy chương trình, mở `output.xlsx`, và bạn sẽ thấy dữ liệu ma
 ## Kết luận
 
 Bạn giờ đã biết **cách tạo báo cáo master‑detail** trong C# bằng Aspose.Cells SmartMarker, từ việc xây dựng nguồn dữ liệu đến **tải workbook Excel C#**, **điền mẫu Excel**, và cuối cùng
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

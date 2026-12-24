@@ -32,10 +32,6 @@ title: Cara membuat workbook Excel dengan smart markers untuk laporan Excel yang
 url: /id/net/smart-markers-dynamic-data/how-to-create-excel-workbook-with-smart-markers-for-a-dynami/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat excel workbook dengan smart markers untuk laporan Excel dinamis
 
 Jika Anda perlu **create excel workbook** secara programatis, panduan ini menunjukkan cara melakukannya secara tepat. Dengan menggunakan smart markers Anda dapat **insert data into excel** tanpa menulis kode sel per sel, yang membuat pembuatan **dynamic excel report** menjadi cepat dan mudah dipelihara.
@@ -212,8 +208,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Buat workbook Excel secara programatis menggunakan Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Buat Excel Workbook C# – Panduan Lengkap Menyisipkan Array ke Sel](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
 - [Buat Excel Workbook dan Tulis Data di C# – Panduan Lengkap Langkah‑per‑Langkah](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,12 +53,6 @@ url: /zh-hant/java/advanced-features/edit-excel-hyperlinks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 編輯 Excel 超連結 Java – 處理多個檔案
 
 當您需要在一批工作簿中 **edit Excel hyperlinks Java** 時，手動操作容易出錯且耗時。無論您是遷移企業網站、修復過時的 URL，或在資料遷移後清理失效連結，Aspose.Cells for Java 都能讓您以程式方式載入 Excel 工作簿 Java 物件、修改超連結 URL，並安全地移除損壞的 Excel 超連結——全部在一次自動化執行中完成。本指南將帶您完整了解工作流程，從專案設定到儲存已更新的檔案。
@@ -269,17 +263,8 @@ dataDir + "EHOfWorksheet_out.xlsx";
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [精通 Aspose.Cells for Java：高效載入與修改 Excel 工作簿](/cells/java/workbook-operations/aspose-cells-java-load-modify-excel/)
 - [精通 Aspose.Cells for Java：高效載入與儲存 Excel 檔案](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-files/)
 - [使用 Aspose.Cells for Java 從 Excel 抽取 URL – 載入資料連接](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

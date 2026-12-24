@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # นับจำนวนเซลล์ในเวิร์กชีต
 
 ## การแนะนำ
@@ -83,12 +77,3 @@ Aspose.Cells เป็นไลบรารีที่แข็งแกร่�
 คุณสามารถสำรวจเพิ่มเติมได้ใน [หน้าเอกสารประกอบ Aspose](https://reference-aspose.com/cells/net/).
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้อย่างไร
 คุณสามารถหาความช่วยเหลือได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

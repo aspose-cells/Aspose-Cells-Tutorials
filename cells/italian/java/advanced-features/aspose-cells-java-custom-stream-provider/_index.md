@@ -73,10 +73,6 @@ url: /it/java/advanced-features/aspose-cells-java-custom-stream-provider/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti Excel in PNG in Java con un provider di stream personalizzato
 
 Nelle moderne applicazioni guidate dai dati, la conversione **excel to png java** è una necessità comune per generare snapshot web‑friendly dei fogli di calcolo. Che tu debba incorporare un'immagine di un foglio di lavoro in una dashboard, inviare via email un report statico o archiviare un record visivo, Aspose.Cells per Java rende il processo semplice. Questo tutorial ti mostra come implementare un provider di stream personalizzato in modo che le immagini collegate vengano risolte da qualsiasi origine — file system, database o storage cloud — mentre esporti la cartella di lavoro come PNG ad alta qualità.
@@ -210,14 +206,6 @@ Se hai bisogno di ulteriore assistenza, visita il [forum di supporto Aspose](htt
 **Tested With:** Aspose.Cells 25.3 (Java)  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import java.io.File;
 import java.io.FileInputStream;
@@ -281,11 +269,3 @@ public class ControlExternalResourcesUsingWorkbookSetting {
 - [Aspose.Cells Java: Come inizializzare un provider di stream personalizzato per una gestione efficiente dei file](/cells/java/import-export/aspose-cells-java-stream-provider-initialization/)
 - [Aspose.Cells Java: Implementare filtri di caricamento personalizzati ed esportare fogli Excel come immagini](/cells/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
 - [Ottimizzare il caricamento di Excel Java con Aspose.Cells: Implementare filtri di foglio di lavoro personalizzati per prestazioni migliorate](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

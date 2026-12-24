@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Optionsfeld zum Arbeitsblatt in Excel hinzufügen
 
 ## Einführung
@@ -141,11 +135,3 @@ Die verknüpfte Zelle (z. B. A1) zeigt den Index des ausgewählten Optionsfelds 
 Nein, es gibt keine feste Begrenzung für die Anzahl der Optionsfelder, die Sie hinzufügen können. Es ist jedoch ratsam, die Benutzeroberfläche benutzerfreundlich zu gestalten.
 ### Kann ich Aspose.Cells mit anderen Programmiersprachen verwenden?  
 Ja, Aspose.Cells unterstützt mehrere Programmiersprachen, darunter auch Java. Dieses Tutorial konzentriert sich jedoch speziell auf .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

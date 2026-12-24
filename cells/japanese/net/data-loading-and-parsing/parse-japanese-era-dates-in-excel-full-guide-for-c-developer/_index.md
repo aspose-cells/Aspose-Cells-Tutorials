@@ -19,10 +19,6 @@ title: Excelで和暦日付を解析する – C#開発者向け完全ガイド
 url: /ja/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 日本の元号日付の解析 – 完全な C# チュートリアル
 
 Excel シートから **日本の元号日付を解析** したいときに、値が変な数字に変換されてしまうことはありませんか？ あなたは一人ではありません。デフォルトの `DateTime` パーサーが日本のカレンダーで使用される “Reiwa 1/04/01” 形式を認識しないため、多くの開発者がこの問題に直面します。
@@ -235,8 +231,3 @@ Workbook saved as japan_dates_converted.xlsx
 ぜひ試してオプションを調整し、ライブラリに重い処理を任せましょう。Happy coding!  
 
 ![日本の元号日付がコンソールウィンドウに表示されたスクリーンショット – parse japanese era dates example](/images/parse-japanese-era-dates.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

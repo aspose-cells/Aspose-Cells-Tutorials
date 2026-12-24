@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiser l'ajustement de la hauteur des lignes Excel avec Aspose.Cells .NET : guide étape par étape
 
 ## Introduction
@@ -172,12 +165,3 @@ Vous savez maintenant comment utiliser Aspose.Cells .NET pour définir la hauteu
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dès aujourd'hui dans votre voyage vers la maîtrise des manipulations Excel avec Aspose.Cells .NET !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

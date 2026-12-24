@@ -31,10 +31,6 @@ title: 如何在 Java 中將工作簿另存為 PDF 並保留數值精度
 url: /zh-hant/java/excel-import-export/how-to-save-workbook-as-pdf-with-numeric-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中將活頁簿另存為 PDF 並保留數值精度
 
 如果您需要 **將活頁簿另存為 PDF** 同時保留精確的數字格式，本指南將一步步教您完成。您將學會 **將 Excel 匯出為 PDF**、控制有效位數，並確保產生的 PDF 與試算表的精度相符。
@@ -158,8 +154,3 @@ import com.aspose.cells.PdfSaveOptions;
 - [如何從 Excel 匯出 PDF – 完整指南：Save Workbook as PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
 - [如何在 C# 中設定 PDF 選項 – 完全掌控 Export Excel to PDF](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
 - [在 C# 中 Save Workbook as PDF – Export Excel to PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

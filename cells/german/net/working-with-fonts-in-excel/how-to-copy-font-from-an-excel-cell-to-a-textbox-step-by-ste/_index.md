@@ -25,10 +25,6 @@ title: Wie man die Schriftart aus einer Excel‑Zelle in ein Textfeld kopiert �
 url: /de/net/working-with-fonts-in-excel/how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftart aus einer Excel‑Zelle in ein TextBox‑Steuerelement kopieren – Vollständiges C#‑Tutorial
 
 Haben Sie jemals die **Schriftart** aus einer Tabellenzelle kopieren müssen, damit ein UI‑Textfeld exakt gleich aussieht? Sie sind nicht allein. In vielen Reporting‑Tools oder benutzerdefinierten Dashboards ziehen Sie Daten aus Excel und versuchen dann, die visuelle Treue – Schriftfamilie, Größe und Farbe – beizubehalten.  
@@ -278,8 +274,3 @@ Noch Fragen? Hinterlassen Sie einen Kommentar oder schauen Sie sich verwandte Th
 ---
 
 ![how to copy font example](placeholder-image.jpg "how to copy font from Excel cell to TextBox")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

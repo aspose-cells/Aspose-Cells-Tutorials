@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получение предупреждений при загрузке файла Excel в .NET
 
 ## Введение
@@ -92,11 +86,3 @@ Aspose.Cells — это мощная библиотека .NET для созда
 Вы можете обрабатывать различные предупреждения, такие как дублирующиеся определенные имена, предупреждения о формулах и предупреждения о стиле, используя `WarningCallback`.
 ### Где я могу найти документацию по Aspose.Cells?
 Вы можете ознакомиться с подробным [документация здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

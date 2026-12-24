@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meerdere rijen verwijderen in Aspose.Cells .NET
 
 ## Invoering
@@ -98,11 +92,3 @@ Ja, maar u moet ze afzonderlijk of in meerdere oproepen verwijderen om `DeleteRo
 Ja, je hebt een geldige licentie nodig voor commercieel gebruik. Je kunt er een kopen of een proberen. [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) als u de bibliotheek evalueert.
 ### Hoe kan ik een verwijdering ongedaan maken als ik per ongeluk de verkeerde rijen heb verwijderd?  
 Aspose.Cells heeft geen ingebouwde functie om ongedaan te maken. Het is raadzaam om een back-up van het originele bestand te maken voordat u wijzigingen aanbrengt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

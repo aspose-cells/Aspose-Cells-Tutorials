@@ -14,12 +14,6 @@ url: /hu/java/charts-graphs/aspose-cells-java-excel-charts-creation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel diagramok létrehozása és formázása Aspose.Cells Java-val
 
 ## Bevezetés
@@ -268,11 +262,3 @@ V: Igen, az Aspose.Cells natív Excel diagramobjektumokat ír, így minden stíl
 **Utoljára frissítve:** 2026-04-08  
 **Tesztelve ezzel:** Aspose.Cells 25.3 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

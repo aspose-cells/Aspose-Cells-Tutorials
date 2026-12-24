@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ HTML को Excel में बदलें: एक व्यापक गाइड
 
 ## परिचय
@@ -200,12 +193,3 @@ workbook.Save(outputDir + "/outputAvoidExponentialNotationWhileImportingFromHtml
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 इस गाइड के साथ, अब आप .NET के लिए Aspose.Cells का उपयोग करके सटीकता और आसानी से HTML-से-Excel रूपांतरण करने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

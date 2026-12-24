@@ -34,10 +34,6 @@ title: Cách lưu sổ làm việc dưới dạng CSV với định dạng chín
 url: /vi/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu workbook dưới dạng CSV với định dạng chính xác bằng Aspose.Cells
 
 Nếu bạn cần **save workbook as CSV** trong khi chỉ giữ một số chữ số có ý nghĩa cụ thể, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ học cách cấu hình **CSV export options**, đặt số **significant digits**, và tạo một tệp CSV số sạch chỉ trong vài dòng C#.
@@ -219,8 +215,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Save Workbook to Text CSV Format](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

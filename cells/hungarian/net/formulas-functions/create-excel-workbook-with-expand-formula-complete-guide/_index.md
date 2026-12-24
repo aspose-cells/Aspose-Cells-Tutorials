@@ -35,10 +35,6 @@ title: Excel munkafüzet létrehozása EXPAND képlettel – Teljes útmutató
 url: /hu/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása EXPAND képlettel – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **create excel workbook** programozottan, és hagyhatod, hogy egyetlen képlet kitöltse az egész táblázatot? Nem vagy egyedül. Sok jelentéskészítési vagy adat‑export szituációban egy munkafüzetet kell a felhasználó Letöltések mappájába helyezni, képletet szórni a cellákra, és automatikusan kiértékelni.
@@ -232,8 +228,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozzunk létre munkafüzet‑szintű névvel ellátott tartományokat Excelben az Aspose.Cells .NET használatával](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel automatizálás Aspose.Cells .NET&#58; munkafüzet létrehozása és külső hivatkozások beállítása](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Hogyan töltsünk be egy Excel munkafüzetet és állítsuk be a nyomtató méreteket az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

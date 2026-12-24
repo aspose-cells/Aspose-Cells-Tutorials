@@ -35,10 +35,6 @@ title: Create Styled Excel Workbook in Java – Complete Guide
 url: /java/formatting/create-styled-excel-workbook-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Styled Excel Workbook in Java – Complete Guide
 
 Ever needed to **create styled excel workbook** from Java but felt bogged down by formatting details? You're not alone. Whether you're pulling data from a database or exporting a report, getting the right look—currency symbols, date masks, bold headers—can feel like a chore.  
@@ -250,17 +246,10 @@ Yes. Instead of a string format, you can build a `Style` object, assign it to a 
 **What about large data sets?**  
 Aspose.Cells handles millions of rows efficiently, but you might want to increase the JVM heap (`-Xmx2
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to create excel workbook with Aspose.Cells for Java - Adding a Label Shape](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
 - [Create an Excel Workbook with a Button using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

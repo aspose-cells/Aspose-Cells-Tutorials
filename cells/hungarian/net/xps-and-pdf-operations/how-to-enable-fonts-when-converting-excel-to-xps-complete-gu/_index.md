@@ -53,10 +53,6 @@ title: Hogyan engedélyezzük a betűtípusokat az Excel XPS formátumba konvert
 url: /hu/net/xps-and-pdf-operations/how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan engedélyezzük a betűtípusokat Excel XPS-re konvertálásakor – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan engedélyezzük a betűtípusokat**, hogy az Excel‑XPS konverzió pontosan úgy nézzen ki, mint az eredeti munkafüzet? Nem vagy egyedül. Sok fejlesztő akadályba ütközik, amikor a létrejött XPS fájl elhagyja az egyedi betűtípus‑variációkat, és a dokumentum laposnak tűnik.  
@@ -198,8 +194,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan állíts be betűtípus‑stílusokat Excelben az Aspose.Cells for .NET használatával (Lépésről‑lépésre útmutató)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [Hogyan nyerj ki betűtípusokat Excel fájlokból az Aspose.Cells for .NET használatával](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Hogyan konvertálj Excel lapokat képekké az Aspose.Cells .NET használatával (Lépésről‑lépésre útmutató)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

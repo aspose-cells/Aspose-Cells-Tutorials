@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 中的條件格式
 ## 介紹
 您是否希望使用 C# 直觀地突出顯示 Excel 電子表格中的關鍵數據點？本綜合指南將向您展示如何使用 Aspose.Cells for .NET 輕鬆套用動態條件格式。透過利用其強大的功能，您可以實現可自訂的格式，以增強資料分析和呈現。
@@ -156,11 +149,3 @@ Aspose.Cells for .NET 是一個函式庫，讓開發人員可以使用 C# 以程
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 透過遵循本指南，您可以在 Excel 專案中充分發揮 Aspose.Cells for .NET 的潛力。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

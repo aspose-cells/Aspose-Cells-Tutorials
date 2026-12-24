@@ -49,10 +49,6 @@ title: สร้าง Excel Workbook และเขียนข้อมูล
 url: /th/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook และเขียนข้อมูลใน C# – คู่มือเต็มขั้นตอน
 
 เคยสงสัยไหมว่า **สร้าง excel workbook และเขียนข้อมูล** อย่างไรโดยไม่ต้องเปิด Excel เอง? คุณไม่ได้เป็นคนเดียว—นักพัฒนาต้องการดัมพ์ JSON, log, หรือผลลัพธ์ที่คำนวณแล้วลงในสเปรดชีตบ่อย ๆ ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# คุณก็สามารถสร้างไฟล์ Excel, ใส่ JSON array ลงในเซลล์เดียว, แล้วบันทึกไฟล์ไปที่ใดก็ได้ที่คุณต้องการ
@@ -254,7 +250,6 @@ using (MemoryStream ms = new MemoryStream())
 
 *ขอให้สนุกกับการเขียนโค้ด! หากเจออุปสรรคหรือมีไอเดียเพิ่มเติม คอมเมนต์ด้านล่างได้เลย—เราจะคุยต่อกัน*
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
@@ -262,8 +257,3 @@ using (MemoryStream ms = new MemoryStream())
 - [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [สร้างและบันทึก Excel Workbook เป็น PDF ด้วย Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [สร้างและบันทึก Excel Workbook ด้วย Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ title: Nhúng Phông chữ trong HTML – Hướng dẫn toàn diện chuyển D
 url: /vi/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-to-converting-docx-to-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhúng Phông chữ trong HTML – Hướng dẫn Toàn diện chuyển DOCX sang HTML với Hỗ trợ Phông chữ Đầy đủ
 
 Bạn đã bao giờ thắc mắc cách nhúng phông chữ trong HTML khi chuyển đổi tài liệu Word chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi HTML xuất ra trông ổn trên máy của họ nhưng lại bị lỗi trên máy khác vì thiếu phông chữ. Tin tốt? Nhúng phông chữ trong HTML trở nên dễ dàng khi bạn biết các tùy chọn phù hợp.
@@ -301,14 +297,8 @@ Chúc lập trình vui vẻ, và hy vọng HTML của bạn luôn hiển thị v
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial dưới đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Configure HTML Cross-Type Settings in Aspose.Cells .NET for Excel-to-HTML Conversion](/cells/english/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
 - [How to Control Comments in .NET HTML Export Using Aspose.Cells](/cells/english/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
 - [How to Implement a Custom Stream Provider for HTML Export in Aspose.Cells .NET](/cells/english/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

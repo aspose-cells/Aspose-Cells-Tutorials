@@ -55,10 +55,6 @@ title: Java에서 리스트를 Excel로 가져오고 열 스타일 적용하는 
 url: /ko/java/excel-import-export/how-to-import-list-to-excel-and-style-columns-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 리스트를 Excel로 가져오고 열에 스타일 적용하기
 
 Java 애플리케이션에서 **리스트를 Excel로 가져와야** 할 때, 이 가이드는 완전하고 바로 실행 가능한 솔루션을 제공합니다. Excel 워크북을 생성하고, 맵 리스트를 데이터 테이블로 가져오며, 특정 열에 굵은 스타일을 적용하고, 결과를 **xlsx** 파일로 저장하는 과정을 확인할 수 있습니다.
@@ -226,17 +222,10 @@ public class ImportListToExcelFull {
 
 행복한 코딩 되세요!
 
-
 ## 다음에 배워야 할 내용은?
-
 
 아래 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하며, 관련 주제를 심도 있게 다룹니다. 각각의 리소스에는 완전한 코드 예제와 단계별 설명이 포함되어 있어 추가 API 기능을 마스터하고 다양한 구현 방식을 프로젝트에 적용하는 데 도움이 됩니다.
 
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Create & Import XML Data into Excel Using Aspose.Cells for Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
 - [Excel Data Import and Export Tutorials for Aspose.Cells Java](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Menghapus Baris Tabel Excel dengan C# – Panduan Langkah demi Langkah
 url: /id/net/row-and-column-management/delete-rows-excel-table-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Baris Tabel Excel dengan C# – Tutorial Pemrograman Lengkap
 
 Pernah perlu **delete rows excel table** dari sebuah workbook tetapi tidak yakin panggilan API mana yang harus digunakan? Anda bukan satu-satunya—banyak pengembang mengalami hal yang sama saat pertama kali mencoba memangkas tabel secara programatis.  
@@ -238,8 +234,3 @@ Solusi lengkap berada di potongan kode di atas—salin, tempel, dan jalankan ter
 * Otomatiskan pembaruan massal pada puluhan workbook menggunakan loop sederhana `foreach (var file in Directory.GetFiles(...))`.
 
 Punya pertanyaan lebih lanjut tentang otomatisasi Excel di C#? Tinggalkan komentar, dan mari teruskan diskusi. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Xuất XLSX thành CSV – Hướng dẫn Java toàn diện
 url: /vi/java/excel-import-export/export-xlsx-as-csv-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất XLSX thành CSV – Hướng dẫn Java toàn diện
 
 Bạn đã bao giờ tự hỏi làm thế nào **xuất XLSX thành CSV** mà không phải sao chép‑dán thủ công? Bạn không phải là người duy nhất. Dù bạn cần đưa dữ liệu vào hệ thống cũ, cung cấp cho một pipeline kho dữ liệu, hay chỉ đơn giản là đưa cho đồng nghiệp không chuyên môn một tệp văn bản, việc chuyển đổi Excel sang CSV là công việc hằng ngày của nhiều nhà phát triển.
@@ -250,8 +246,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

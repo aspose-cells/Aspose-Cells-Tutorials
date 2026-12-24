@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανίχνευση εξαρτώμενων κελιών στο Excel
 
 ## Εισαγωγή
@@ -148,11 +142,3 @@ Console.ReadKey();
 
 ### Μπορώ να αγοράσω το Aspose.Cells;
 Ναι! Μπορείτε να αγοράσετε το Aspose.Cells μέσω των [σελίδα αγοράς](https://purchase.aspose.com/buy) για ευέλικτες επιλογές αδειοδότησης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

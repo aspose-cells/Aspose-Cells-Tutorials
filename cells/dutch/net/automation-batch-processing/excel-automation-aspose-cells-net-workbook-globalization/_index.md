@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-automatisering met Aspose.Cells .NET: hoofdwerkmapbewerkingen en globalisatie
 
 ## Invoering
@@ -186,12 +179,3 @@ Volgende stappen kunnen zijn dat deze automatiseringstaken worden geïntegreerd 
 - Steun: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Voel je vrij om deze bronnen te verkennen en neem contact op voor ondersteuning indien nodig. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć i dostosowywać skoroszyty programu Excel za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -199,11 +192,3 @@ A5: Aspose.Cells dla .NET jest aplikacją wieloplatformową, co oznacza, że mo�
 - **Forum wsparcia:** [Wsparcie Aspose](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym kompleksowym przewodnikiem, możesz skutecznie wdrożyć funkcje zarządzania skoroszytami programu Excel w swoich aplikacjach .NET przy użyciu Aspose.Cells. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

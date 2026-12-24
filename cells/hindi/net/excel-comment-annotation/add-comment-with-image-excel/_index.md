@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में छवि के साथ टिप्पणी जोड़ें
 
 ## परिचय
@@ -118,11 +112,3 @@ Aspose.Cells निःशुल्क परीक्षण प्रदान �
 हां, आप टिप्पणी पाठ के फ़ॉन्ट, आकार और रंग को अनुकूलित कर सकते हैं, और आप टिप्पणी का आकार और आकृति भी बदल सकते हैं।
 ### मैं Aspose.Cells पर अधिक दस्तावेज़ कहां पा सकता हूं?
 आप Aspose.Cells पर विस्तृत दस्तावेज़ पा सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

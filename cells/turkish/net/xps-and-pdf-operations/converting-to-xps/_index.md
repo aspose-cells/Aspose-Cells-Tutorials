@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te XPS'e dönüştürme
 
 ## giriiş
@@ -91,11 +85,3 @@ Evet, kodu dizindeki birden fazla dosya arasında döngü oluşturacak ve her do
 İstediğiniz sayfanın dizinini belirtebilirsiniz. `SheetRender` Adımlarımızda gösterildiği gibi nesne.
 ### Aspose.Cells hakkında daha fazla bilgiyi nerede bulabilirim?
 Keşfedebilirsiniz [belgeleme](https://reference.aspose.com/cells/net/) Kütüphanede bulunan daha gelişmiş özellikler ve seçenekler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

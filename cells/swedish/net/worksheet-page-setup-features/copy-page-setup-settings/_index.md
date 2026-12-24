@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera sidinställningar från käll- till målarbetsblad
 
 ## Introduktion
@@ -92,11 +86,3 @@ Du kan få tillgång till teknisk support via [Aspose supportforum](https://foru
 Ja, om du vill testa Aspose.Cells fulla kapacitet kan du ansöka om en [tillfällig licens](https://purchase.aspose.com/temporary-license/) att använda biblioteket under en begränsad tid.
 ### Kan jag anpassa mina sidinställningar?
 Absolut! Aspose.Cells erbjuder ett brett utbud av alternativ för att anpassa sidinställningar – inklusive marginaler, sidhuvuden, sidfot och mer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

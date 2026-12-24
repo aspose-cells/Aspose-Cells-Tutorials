@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Entsperren und Sperren von Excel-Zellen mit Aspose.Cells für Java
 
 ## Einführung
@@ -195,11 +188,3 @@ Entdecken Sie weitere Funktionen der Aspose.Cells-Bibliothek, um Ihre Datenverar
 - **Kostenlose Testversion**: [Jetzt kostenlos testen](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz**: [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose Support Forum](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

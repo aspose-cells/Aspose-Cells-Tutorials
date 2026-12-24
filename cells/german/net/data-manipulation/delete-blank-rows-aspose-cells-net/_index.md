@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So löschen Sie leere Zeilen in Excel mit Aspose.Cells .NET zur Datenbereinigung
 
 ## Einführung
@@ -171,11 +164,3 @@ A5: Besuchen Sie die [Aspose.Cells-Dokumentation](https://reference.aspose.com/c
 - **Kostenlose Testversion**: Testen Sie die Funktionen mit einer kostenlosen Testversion, die auf ihrer Website verfügbar ist.
 - **Temporäre Lizenz**: Beantragen Sie eine temporäre Lizenz, um die volle Funktionalität zu testen.
 - **Unterstützung**: Weitere Unterstützung erhalten Sie im Aspose-Supportforum.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

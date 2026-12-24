@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Validação de dados no Excel com Aspose.Cells para .NET
 
 ## Introdução
@@ -239,11 +232,3 @@ Nós encorajamos você a experimentar essas técnicas em seus projetos!
 
 2. **As validações podem ser aplicadas dinamicamente com base em alterações de dados?**
    Sim, use manipuladores de eventos para tratamento dinâmico de alterações de dados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

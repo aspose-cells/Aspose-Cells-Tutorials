@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbetsbladssäkerhet
 
 ## Introduktion
@@ -77,11 +71,3 @@ Lär dig hur du låser celler i Excel med Aspose.Cells för .NET med den här st
 Lär dig hur du låser rubrikraden i ett Excel-ark med Aspose.Cells för .NET i C# för att skydda dina kolumnrubriker.
 ### [Ange författare vid skrivskydd av arbetsbok med Aspose.Cells](./specify-author-write-protect-workbook/)
 Lär dig hur du anger en författare när du skrivskyddar en Excel-arbetsbok med Aspose.Cells för .NET i den här steg-för-steg-handledningen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 ODS 檔案中設定彩色背景
 
 ## 介紹
@@ -105,11 +99,3 @@ Aspose.Cells 是一個 .NET 函式庫，旨在輕鬆建立、操作和轉換 Exc
 絕對地！您可以從 [Aspose.Cells試用頁面](https://releases。aspose.com/).
 ### 我可以使用 Aspose.Cells 建立哪些類型的檔案？
 您可以建立各種電子表格格式，包括 XLSX、XLS、ODS 等等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

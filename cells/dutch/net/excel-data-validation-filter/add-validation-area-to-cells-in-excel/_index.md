@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validatiegebied toevoegen aan cellen in Excel
 
 ## Invoering
@@ -134,11 +128,3 @@ Aspose biedt bibliotheken voor verschillende programmeertalen, waaronder C#, Jav
 
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells?
 U kunt via hun hulp zoeken [ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

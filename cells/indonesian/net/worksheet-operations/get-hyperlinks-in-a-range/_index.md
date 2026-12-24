@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiperhivatkozások beolvasása egy tartományban .NET-ben
 
 ## Bevezetés
@@ -113,11 +107,3 @@ A próbaverziónak lehetnek bizonyos funkcionális korlátozásai, például ví
 A könyvtár hatékony használatához C# vagy .NET alapvető programozási ismeretek ajánlottak.
 ### Hogyan kaphatok támogatást, ha problémáim vannak az Aspose.Cells-szel?
 Hozzáférhetsz a támogatási fórumhoz [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

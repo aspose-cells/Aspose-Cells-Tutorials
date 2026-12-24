@@ -26,10 +26,6 @@ title: πώς να μορφοποιήσετε το νόμισμα σε μια σ
 url: /el/net/number-and-display-formats-in-excel/how-to-format-currency-in-a-grid-column-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να μορφοποιήσετε νόμισμα σε στήλη Grid – Πλήρες Πρόγραμμα Εκμάθησης
 
 Έχετε αναρωτηθεί ποτέ **πώς να μορφοποιήσετε νόμισμα** σε μια στήλη πλέγματος χωρίς να τρελαίνεστε; Δεν είστε ο μόνος. Όταν κοιτάζετε έναν απλό αριθμό όπως `1234.5` και θα θέλατε να εμφανίζεται μαγικά ως `$1,234.50`, η απάντηση είναι συνήθως μόνο μερικές γραμμές ρύθμισης.  
@@ -230,8 +226,3 @@ Formatted Currency Grid:
 
 - **Δυναμικοί πολιτισμοί** – αλλάξτε τη συμβολοσειρά μορφής βάσει της τοπικής ρύθμισης του χρήστη.  
 - **Υπό Συνθήκη**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

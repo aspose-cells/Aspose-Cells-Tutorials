@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматическая подгонка строк и столбцов в Aspose.Cells .NET
 
 ## Введение
@@ -87,11 +81,3 @@ Aspose.Cells для .NET — это мощная библиотека, пред�
 Вы можете подробно изучить все функциональные возможности Aspose.Cells на их [страница документации](https://reference.aspose.com/cells/net/).
 ### Что делать, если у меня возникнут проблемы при использовании Aspose.Cells?
 По любым вопросам или проблемам вы можете получить поддержку на форуме Aspose. [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

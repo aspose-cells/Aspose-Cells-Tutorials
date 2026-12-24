@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: ładowanie i eksportowanie obszaru drukowania programu Excel do formatu HTML
 
 ## Wstęp
@@ -228,11 +221,3 @@ Gotowy do wdrożenia tych rozwiązań? Zanurz się w dokumentacji dostarczonej p
 - **Bezpłatna wersja próbna:** Uzyskaj dostęp do licencji próbnych, aby przetestować funkcje na stronie [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/cells/java/)
 - **Licencja tymczasowa:** Złóż wniosek o tymczasową licencję na rozszerzoną ocenę pod adresem [Strona licencji](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie:** Uzyskaj pomoc od społeczności lub zespołu wsparcia Aspose na ich stronie [Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

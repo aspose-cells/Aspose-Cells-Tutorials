@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ कार्यपुस्तिका हेरफेर में महारत हासिल करना: एक्सेल टैग प्रतिस्थापन और पीडीएफ निर्यात
 
 ## परिचय
@@ -203,12 +196,3 @@ Aspose.Cells के आगे अन्वेषण के लिए:
 - **सहयता मंच:** [Aspose समर्थन](https://forum.aspose.com/c/cells/9) 
 
 आज .NET के लिए Aspose.Cells के साथ अपनी यात्रा शुरू करें, और अपने अनुप्रयोगों में शक्तिशाली एक्सेल हेरफेर क्षमताओं को अनलॉक करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

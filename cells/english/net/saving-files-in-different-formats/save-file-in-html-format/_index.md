@@ -7,12 +7,6 @@ weight: 13
 url: /net/saving-files-in-different-formats/save-file-in-html-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save File in HTML Format
 
 ## Introduction
@@ -85,11 +79,3 @@ With Aspose.Cells, you can save files in various formats, including PDF, HTML, C
 Absolutely! You can find assistance in the [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
 ### How do I obtain a temporary license?
 You can request a temporary license through this link: [Temporary License](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

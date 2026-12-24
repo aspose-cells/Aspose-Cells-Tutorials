@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Реализовать закрепление областей на рабочем листе
 
 ## Введение
@@ -102,11 +96,3 @@ Aspose.Cells выдаст исключение, поэтому убедитес�
 Да, закрепленные области будут сохранены в большинстве форматов Excel (например, XLS, XLSX), поддерживаемых Aspose.Cells.
 ### Можно ли разморозить стекла?
 Чтобы удалить замороженные панели, просто позвоните `UnfreezePanes()` на рабочем листе.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

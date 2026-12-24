@@ -7,12 +7,6 @@
 "weight": 39
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Import i eksport danych z programu Excel
 
 ## Wstęp
@@ -65,11 +59,3 @@ Dowiedz się, jak przekształcić arkusz Excel w obiekt DataTable w C# przy uży
 Dowiedz się, jak zaimportować pliki JSON do Excela przy użyciu Aspose.Cells w pełnym przewodniku programistycznym.
 ### [Konwertuj JSON do XLSX w C# – kompletny przewodnik krok po kroku](./convert-json-to-xlsx-in-c-complete-step-by-step-guide/)
 Dowiedz się, jak przekształcić plik JSON w arkusz XLSX w C# przy użyciu Aspose.Cells, krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

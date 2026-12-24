@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel Grafik Veri Kaynağını Değiştirme
 
 ## giriiş
@@ -175,11 +168,3 @@ Artık Aspose.Cells for .NET kullanarak bir Excel grafiğinin veri kaynağını 
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Projelerinizde Aspose.Cells'i anlamanızı ve uygulamanızı geliştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

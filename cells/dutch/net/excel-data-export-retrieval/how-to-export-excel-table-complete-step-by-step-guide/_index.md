@@ -32,10 +32,6 @@ title: Hoe een Excel‑tabel te exporteren – Complete stapsgewijze handleiding
 url: /nl/net/excel-data-export-retrieval/how-to-export-excel-table-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel‑tabel exporteren – Complete stapsgewijze gids
 
 Heb je je ooit afgevraagd **hoe je een Excel‑tabel kunt exporteren** zonder de hele werkmap in het geheugen te laden? Je bent niet de enige. In veel automatiseringstaken accepteert het downstream‑systeem alleen een eenvoudig `.txt`‑bestand, dus moet je **Excel‑tabel opslaan naar .txt‑bestand** snel en betrouwbaar.  
@@ -237,8 +233,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel‑bestanden exporteren in .NET met Aspose.Cells: Een uitgebreide gids](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [Hoe zichtbare Excel‑rijen exporteren met Aspose.Cells voor .NET: Een stapsgewijze handleiding](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Hoe Excel‑bladen combineren tot één tekstbestand met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

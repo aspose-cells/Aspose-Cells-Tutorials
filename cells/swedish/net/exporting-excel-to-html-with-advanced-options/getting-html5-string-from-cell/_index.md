@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta HTML5-sträng från cell i Excel programmatiskt
 
 ## Introduktion
@@ -92,11 +86,3 @@ Aspose.Cells stöder flera programmeringsspråk, inklusive C#, Java och Python.
 Aspose.Cells är optimerat för prestanda och kan hantera stora kalkylblad effektivt, vilket gör det lämpligt för applikationer på företagsnivå.
 ### Var kan jag hitta fler exempel på hur man använder Aspose.Cells?  
 Du kan hänvisa till den fullständiga [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för fler exempel och djupgående handledningar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

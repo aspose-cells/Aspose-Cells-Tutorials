@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dosyayı SpreadsheetML Formatında Kaydet
 
 ## giriiş
@@ -75,11 +69,3 @@ Evet, Aspose.Cells ücretsiz deneme sunuyor, ancak uzun süreli kullanım için 
 Aspose.Cells öncelikle C# ve VB.NET de dahil olmak üzere .NET dillerini destekler.
 ### Daha fazla kaynak ve desteği nerede bulabilirim?
 Tam metne erişebilirsiniz [belgeleme](https://reference.aspose.com/cells/net/)veya yardım isteyin [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

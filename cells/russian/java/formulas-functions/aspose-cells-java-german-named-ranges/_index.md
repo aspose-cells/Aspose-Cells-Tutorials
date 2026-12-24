@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Управление именованными формулами диапазонов в немецкой локали с помощью Aspose.Cells Java
 
 ## Введение
@@ -163,11 +156,3 @@ wbSource.save("sampleOutputNamedRangeTest.xlsm");
 - **Покупка**: Рассмотрите возможность приобретения полной лицензии для широкого использования в [Покупка Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия и временная лицензия**: Тестовые функции с [бесплатная пробная версия](https://releases.aspose.com/cells/java/) или получить [временная лицензия](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к сообществу и получите поддержку на [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: JavaでワークブックをXLSXとして保存 – 完全プログラミ
 url: /ja/java/workbook-operations/save-workbook-as-xlsx-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでワークブックをXLSXとして保存 – 完全プログラミングガイド
 
 Javaアプリケーションから **save workbook as XLSX** したいと思ったことはありませんか？最初にExcelレポートの自動化に取り組むとき、多くの開発者が同じ壁にぶつかります。  
@@ -253,8 +249,3 @@ public class ExcelSmartMarkerDemo {
 - [Aspose.Cells を使用して Java で Excel ワークブックを保存する方法](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [Aspose.Cells for Java を使用して Excel ワークブックを SVG として作成・保存する方法](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose Cells Java で Excel ワークブックを作成・保存する方法](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

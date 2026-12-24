@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opérations de la feuille de calcul
 
 ## Introduction
@@ -78,11 +72,3 @@ Exploitez toute la puissance d'Excel avec Aspose.Cells pour .NET. Apprenez à ma
 Apprenez à créer dynamiquement des feuilles de calcul Excel avec Aspose.Cells pour .NET grâce à ce guide complet.
 ### [Comment renommer une feuille de calcul en C# – Guide complet](./how-to-rename-worksheet-in-c-complete-guide/)
 Apprenez à renommer une feuille de calcul Excel en C# avec Aspose.Cells via ce guide complet étape par étape.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

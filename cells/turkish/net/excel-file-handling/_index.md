@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Dosya İşleme
 
 ## giriiş
@@ -40,11 +34,3 @@ Aspose.Cells for .NET kullanarak Excel'de boş satırlar için ayırıcıların 
 Bu adım adım kılavuzda, Aspose.Cells for .NET kullanarak Excel dosyalarından yalnızca görünür sayfaların nasıl yükleneceğini öğrenin.
 ### [C# ile programatik olarak Excel dosyası oluşturma – eğitim](./create-excel-file-programmatically-in-c-tutorial/)
 Aspose.Cells for .NET ile C# kullanarak programatik olarak Excel dosyası oluşturmayı adım adım öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

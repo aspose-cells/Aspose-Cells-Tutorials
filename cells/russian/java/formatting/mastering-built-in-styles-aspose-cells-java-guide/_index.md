@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освойте встроенные стили в Aspose.Cells для Java: подробное руководство
 
 ## Введение
@@ -164,12 +157,3 @@ A5: Используйте пакетную обработку и эффекти
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Готовы улучшить свои файлы Excel с помощью встроенных стилей? Реализуйте эти методы и изучите весь потенциал Aspose.Cells для Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

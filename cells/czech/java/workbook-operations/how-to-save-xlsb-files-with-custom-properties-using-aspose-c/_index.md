@@ -57,10 +57,6 @@ title: Jak uložit soubory xlsb s vlastními vlastnostmi pomocí Aspose.Cells pr
 url: /cs/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit soubory xlsb s vlastními vlastnostmi pomocí Aspose.Cells pro Java
 
 Pokud potřebujete vědět **jak uložit xlsb** při zachování dalších metadat, tento tutoriál vám poskytne kompletní, připravené řešení. Naučíte se vytvořit sešit, přidat vlastní vlastnost a zapsat tuto vlastnost tak, aby přežila konverzi do XLSB.  
@@ -263,7 +259,6 @@ Dále můžete prozkoumat:
 
 * **jak přidat vlastnost** do grafů nebo pojmenovaných oblastí
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -271,8 +266,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit soubory Excel v různých formátech pomocí Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Jak uložit sešit Excel v Javě pomocí Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [Jak uložit XLSB s vlastní vlastností – krok za krokem průvodce pro C#](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

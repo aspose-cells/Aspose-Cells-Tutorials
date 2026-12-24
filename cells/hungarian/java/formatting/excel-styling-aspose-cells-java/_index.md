@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel stílusok elsajátítása Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -216,11 +209,3 @@ A: Az Aspose átfogó képet nyújt [támogató fórum](https://forum.aspose.com
 ## Erőforrás
 
 - **Dokumentáció:** Fedezze fel a teljes [Aspose.Cells dokumentáció](https://docs.aspose.com/cells/java/) a fejlettebb funkciókért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

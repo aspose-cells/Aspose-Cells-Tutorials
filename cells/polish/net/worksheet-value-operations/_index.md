@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arkusz kalkulacyjny Operacje wartości
 
 ## Wstęp
@@ -48,11 +42,3 @@ Dowiedz się, jak kopiować arkusze kalkulacyjne między skoroszytami programu E
 Naucz się przenosić arkusze kalkulacyjne w skoroszytach programu Excel za pomocą Aspose.Cells dla .NET dzięki temu samouczkowi krok po kroku. Ulepsz zarządzanie plikami programu Excel.
 ### [Usuwanie określonego podziału strony z arkusza kalkulacyjnego za pomocą Aspose.Cells](./remove-specific-page-break/)
 Dowiedz się, jak usuwać określone podziały stron w arkuszach kalkulacyjnych programu Excel za pomocą Aspose.Cells dla platformy .NET, korzystając z tego szczegółowego przewodnika krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

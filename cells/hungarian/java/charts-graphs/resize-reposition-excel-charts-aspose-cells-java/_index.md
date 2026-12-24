@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-diagramok átméretezése és áthelyezése az Aspose.Cells segítségével Java-ban
 ## Excel-diagramok betöltése, átméretezése és áthelyezése az Aspose.Cells for Java használatával
 ### Bevezetés
@@ -148,11 +141,3 @@ A következő lépések magukban foglalhatják a diagramok létrehozását a sem
 - **Vásárlás**Licenc vásárlásához látogassa meg a következőt: [Vásárlási oldal](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**Próbáld ki az Aspose.Cells-t ingyenes próbaverzió letöltésével vagy ideiglenes licenc beszerzésével a megfelelő linkeken.
 Merülj el ezekben az anyagokban, hogy elsajátítsd a diagramok manipulálását Excel fájlokban az Aspose.Cells for Java segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

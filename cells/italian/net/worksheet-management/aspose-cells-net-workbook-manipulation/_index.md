@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la manipolazione di cartelle di lavoro e fogli di lavoro con Aspose.Cells per .NET
 
 Gestisci in modo efficiente le cartelle di lavoro di Excel nelle tue applicazioni .NET utilizzando la potente libreria Aspose.Cells. Questa guida completa ti guiderà nella creazione di nuove cartelle di lavoro, nell'accesso ai fogli di lavoro, nella gestione di intervalli di celle, nell'inserimento di valori, nell'applicazione del ritorno a capo automatico, nell'adattamento automatico delle righe e nel salvataggio delle cartelle di lavoro.
@@ -192,11 +185,3 @@ Aspose.Cells supporta vari formati di fogli di calcolo come CSV, ODS, ecc.
 - **Prova gratuita:** [Ottieni una prova gratuita](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea:** [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Forum della comunità Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

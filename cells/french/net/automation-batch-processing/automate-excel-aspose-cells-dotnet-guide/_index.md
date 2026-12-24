@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer et personnaliser des classeurs Excel avec Aspose.Cells .NET
 
 ## Introduction
@@ -199,11 +192,3 @@ A5 : Aspose.Cells pour .NET est multiplateforme, vous pouvez donc l’exécuter
 - **Forum d'assistance :** [Assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide complet, vous pourrez implémenter efficacement les fonctionnalités de gestion de classeurs Excel dans vos applications .NET grâce à Aspose.Cells. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

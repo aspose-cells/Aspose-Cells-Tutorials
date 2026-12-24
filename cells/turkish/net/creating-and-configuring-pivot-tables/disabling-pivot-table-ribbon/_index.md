@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Pivot Tablo Şeridini Programatik Olarak Devre Dışı Bırakma
 
 ## giriiş
@@ -93,11 +87,3 @@ Kesinlikle! Aspose hakkında soru sorabilir ve tavsiye alabilirsiniz [forum](htt
 Aspose.Cells XLS, XLSX, ODS ve daha birçok formatı destekler.
 ### Aspose.Cells için geçici lisansı nasıl alabilirim?
 Geçici lisans almak için şu adresi ziyaret edebilirsiniz: [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

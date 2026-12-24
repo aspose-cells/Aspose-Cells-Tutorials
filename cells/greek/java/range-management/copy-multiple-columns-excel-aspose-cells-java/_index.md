@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να αντιγράψετε πολλές στήλες σε ένα φύλλο εργασίας του Excel χρησιμοποιώντας το Aspose.Cells Java
 ## Εισαγωγή
 Αναδιατάξτε αποτελεσματικά τα δεδομένα στο Excel με το Aspose.Cells για Java. Αυτός ο ολοκληρωμένος οδηγός σάς δείχνει πώς να αυτοματοποιήσετε την αντιγραφή πολλαπλών στηλών μέσα σε ένα φύλλο εργασίας, εξοικονομώντας χρόνο και μειώνοντας τα σφάλματα.
@@ -126,11 +119,3 @@ workbook.save(outDir + "CMultipleColumns_out.xlsx");
 - [Δωρεάν δοκιμαστικές λήψεις](https://releases.aspose.com/cells/java/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

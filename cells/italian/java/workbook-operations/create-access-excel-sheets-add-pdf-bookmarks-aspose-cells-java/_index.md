@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare e accedere a fogli Excel e aggiungere segnalibri PDF utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -198,11 +191,3 @@ Questo tutorial ha mostrato come utilizzare Aspose.Cells per Java per caricare f
 - Licenza temporanea: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/) 
 
 Inizia oggi stesso il tuo viaggio con Aspose.Cells e trasforma il modo in cui interagisci con i dati Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

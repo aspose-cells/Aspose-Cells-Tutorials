@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # गतिशील पिवट तालिकाएँ
-
 
 पिवट टेबल डेटा विश्लेषण में एक शक्तिशाली उपकरण है, जो आपको स्प्रेडशीट में डेटा को सारांशित करने और उसमें हेरफेर करने की अनुमति देता है। इस ट्यूटोरियल में, हम जावा एपीआई के लिए Aspose.Cells का उपयोग करके गतिशील पिवट टेबल बनाने का तरीका जानेंगे।
 
@@ -109,11 +102,3 @@ pivotTable.calculateData();
 ### प्रश्न 5: क्या Aspose.Cells एक्सेल की उन्नत पिवट टेबल सुविधाओं का समर्थन करता है?
 
 हां, Aspose.Cells एक्सेल की उन्नत पिवट टेबल सुविधाओं के लिए व्यापक समर्थन प्रदान करता है, जिससे आप जटिल पिवट टेबल बना सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

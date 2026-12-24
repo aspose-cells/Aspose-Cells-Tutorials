@@ -39,10 +39,6 @@ title: Salva cartella di lavoro come CSV – Guida completa per esportare Excel 
 url: /it/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva cartella di lavoro come CSV – Guida completa per esportare Excel in CSV con cifre controllate
 
 Ti sei mai chiesto **come limitare l'output CSV** quando esporti una cartella di lavoro Excel? Forse hai provato a **scrivere un numero in una cella** e il CSV risultante appare confuso, con una serie infinita di decimali che non ti servono. La buona notizia è che con Aspose.Cells puoi **salvare la cartella di lavoro come CSV** controllando con precisione il numero di cifre significative. In questo tutorial percorreremo ogni passaggio, dalla creazione della cartella di lavoro alla configurazione di `CsvSaveOptions` in modo che il file contenga esattamente i dati desiderati.
@@ -206,8 +202,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

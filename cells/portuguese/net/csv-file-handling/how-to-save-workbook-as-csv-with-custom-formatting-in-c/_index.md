@@ -35,10 +35,6 @@ title: Como salvar a pasta de trabalho como CSV com formatação personalizada e
 url: /pt/net/csv-file-handling/how-to-save-workbook-as-csv-with-custom-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como salvar uma pasta de trabalho como CSV com formatação personalizada em C#
 
 Se você precisa **salvar uma pasta de trabalho como CSV** controlando a precisão decimal, citando valores e lidando com datas do calendário japonês, este tutorial mostra como fazer isso com Aspose.Cells para .NET. Você aprenderá a **exportar Excel para CSV**, **definir o formato numérico do Excel** e **citar valores CSV** para que a saída atenda aos requisitos típicos de troca de dados.
@@ -189,14 +185,8 @@ Happy coding!
 
 ## O que você deve aprender a seguir?
 
-
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
 - [Save Workbook as CSV – Complete Guide to Export Excel to CSV with Controlled](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
 - [Save workbook as CSV in C# – Export Excel to CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

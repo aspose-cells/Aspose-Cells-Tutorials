@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć Slicers w tabelach przestawnych przy użyciu Aspose.Cells dla Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -210,11 +203,3 @@ Uzyskanie dostępu do slicera umożliwia dalszą personalizację lub kontrolę.
 **Wyjaśnienie:**
 - **Parametry i wartości zwracane:** Zajmuje `Worksheet` I `PivotTable` jako dane wejściowe i nie zwraca żadnej wartości, ale modyfikuje arkusz kalkulacyjny poprzez dodanie fragmentatora.
 - **Zamiar:** Dodaje narzędzie do podziału danych w celu zwiększenia interaktywności danych w tabeli przestawnej.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

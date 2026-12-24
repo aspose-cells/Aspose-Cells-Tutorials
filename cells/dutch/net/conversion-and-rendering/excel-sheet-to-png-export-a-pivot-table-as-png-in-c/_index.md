@@ -24,10 +24,6 @@ title: Excel-werkblad naar PNG – Exporteer een draaitabel als PNG in C#
 url: /nl/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel sheet to png – Exporteer een draaitabel als PNG in C#
 
 Heb je ooit een **excel sheet to png** moeten maken maar wist je niet hoe je alleen de draaitabel kunt vastleggen? Je bent niet de enige. In veel rapportage‑pipelines is de visualisatie van een draaitabel de ster, en door deze als PNG te exporteren kun je deze in e‑mails, dashboards of documentatie insluiten zonder de hele werkmap mee te nemen.
@@ -224,8 +220,3 @@ Wat is het volgende? Probeer de PNG te vervangen door een hoge‑resolutie PDF (
 Heb je een eigen twist die je wilt delen? Laat een reactie achter, of start de volgende tutorial waarin we **export worksheet to image** verkennen voor volledige blad‑snapshots, inclusief grafieken en voorwaardelijke opmaak. Veel plezier met coderen!  
 
 <img src="pivot.png" alt="excel sheet to png example of pivot table export">
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

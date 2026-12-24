@@ -7,14 +7,7 @@ weight: 14
 url: /java/data-validation-rules/date-validation-in-spreadsheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Date Validation in Spreadsheets
-
 
 ## Introduction
 
@@ -115,11 +108,3 @@ Yes, Aspose.Cells for Java offers a wide range of features for working with Exce
 ### Where can I find more resources and examples for Aspose.Cells for Java?
 
 You can refer to the [Aspose.Cells for Java API Reference](https://reference.aspose.com/cells/java/) for comprehensive documentation and examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

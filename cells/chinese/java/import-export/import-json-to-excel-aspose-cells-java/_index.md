@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 高效地将 JSON 导入 Excel
 
 ## 介绍
@@ -171,12 +164,3 @@ workbook.save(outDir + "/SampleJson_out.csv");
 
 **问：在哪里可以找到更多示例和社区支持？**
 答：访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 进行讨论和支持。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

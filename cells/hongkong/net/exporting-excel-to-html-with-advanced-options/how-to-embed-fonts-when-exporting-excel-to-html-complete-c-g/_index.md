@@ -48,10 +48,6 @@ title: 將 Excel 匯出為 HTML 時如何嵌入字型 – 完整 C# 指南
 url: /zh-hant/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在匯出 Excel 為 HTML 時嵌入字型 – 完整 C# 教學
 
 有沒有想過 **如何在從 Excel 工作簿產生的 HTML 中嵌入字型**？也許你正在建置報表入口網站，需要匯出的表格外觀與原始試算表完全相同——包括自訂字型。本文將一步步說明完整流程，從載入 `.xlsx` 檔案到將其儲存為內嵌所有字型的 HTML 頁面。無需外部 CSS 小技巧，也不會出現缺字情況。
@@ -220,8 +216,3 @@ public class ExcelExportController : ControllerBase
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

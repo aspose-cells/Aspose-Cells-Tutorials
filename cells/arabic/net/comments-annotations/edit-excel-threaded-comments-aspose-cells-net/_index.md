@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحرير التعليقات المترابطة في Excel باستخدام Aspose.Cells .NET
 
 في بيئة الأعمال سريعة الوتيرة اليوم، يُعدّ التعاون الفعال أمرًا بالغ الأهمية. غالبًا ما يترك أعضاء الفريق تعليقات داخل ملفات Excel المشتركة لتوضيح نقاط البيانات أو اقتراح تغييرات، مما يؤدي إلى تراكم التعليقات المترابطة في الخلايا المهمة. إذا كنت تبحث عن طريقة فعّالة لإدارة هذه التعليقات المترابطة وتحريرها برمجيًا، فإن Aspose.Cells .NET يُقدّم حلاً فعّالًا. سيرشدك هذا البرنامج التعليمي خلال عملية تحرير التعليقات المترابطة في Excel باستخدام Aspose.Cells for .NET.
@@ -192,11 +185,3 @@ workbook.Save(OutputDir + "SavedWorkbook.xlsx");
 - **يدعم:** تواصل مع مطورين آخرين واحصل على الدعم [منتدى Aspose](https://forum.aspose.com/c/cells/9).
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا للاستفادة من Aspose.Cells .NET لتحسين تطبيقاتك المستندة إلى Excel. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

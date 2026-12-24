@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके उपयोगकर्ताओं को वर्कशीट में रेंज संपादित करने की अनुमति दें
 
 ## परिचय
@@ -106,11 +100,3 @@ Aspose.Cells for .NET आपकी Excel फ़ाइलों में सु�
 यदि आप संपादन योग्य श्रेणियाँ परिभाषित नहीं करते हैं, तो संरक्षित होने के बाद संपूर्ण कार्यपत्रक संपादन योग्य नहीं रहेगा।
 ### क्या संरक्षित रेंज अन्य उपयोगकर्ताओं को दिखाई देती है?
 नहीं, सुरक्षा आंतरिक है। उपयोगकर्ताओं को पासवर्ड दर्ज करने के लिए केवल तभी कहा जाएगा जब वे संरक्षित क्षेत्र को संपादित करने का प्रयास करेंगे।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

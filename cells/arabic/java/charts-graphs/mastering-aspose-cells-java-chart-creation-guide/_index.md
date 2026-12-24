@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells لـ Java: دليل شامل لإنشاء المخططات وتنسيقها
 
 ## مقدمة
@@ -243,12 +236,3 @@ public class SavingTheWorkbook {
 
 ## خاتمة
 لقد تعلمتَ الآن كيفية إعداد Aspose.Cells لجافا، وإنشاء مصنفات Excel ومعالجتها، وإدخال البيانات في الخلايا، وإضافة المخططات البيانية، وتكوين سلاسل المخططات البيانية، وتنسيق مساحات الرسم البياني والرموز التوضيحية، وحفظ مصنفك. ستساعدك هذه المهارات على إنشاء تصورات ديناميكية وغنية بالمعلومات بكفاءة في تطبيقات جافا.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

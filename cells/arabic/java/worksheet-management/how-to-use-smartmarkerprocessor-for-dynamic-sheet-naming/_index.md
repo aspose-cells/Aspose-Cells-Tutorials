@@ -47,10 +47,6 @@ title: كيفية استخدام SmartMarkerProcessor لتسمية الأورا�
 url: /ar/java/worksheet-management/how-to-use-smartmarkerprocessor-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام SmartMarkerProcessor لتسمية الأوراق ديناميكياً
 
 هل تساءلت يوماً **عن كيفية استخدام SmartMarkerProcessor** عندما تحتاج إلى استخراج مجموعة من أوراق التفاصيل من قالب؟ لست وحدك—المطورون يواجهون صعوبة مستمرة في الحفاظ على أسماء الأوراق مرتبة بينما البيانات تنتج عشرات الصفوف. الخبر السار؟ ببضع أسطر من Java يمكنك السماح لـ SmartMarkerProcessor بالقيام بالعمل الشاق وإعطاء كل ورقة عمل تم إنشاؤها اسمًا ذا معنى تلقائيًا.
@@ -230,8 +226,3 @@ processor.setDetailSheetNewName("Report_{0}_{1}");
 - [كيفية استخدام Aspose.Cells لأتمتة مقاطع Excel Slicer في Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
 - [كيفية استخدام Aspose لإدارة روابط Excel في Java](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [كيفية تحويل Excel إلى PDF في Java باستخدام Aspose.Cells: دليل خطوة بخطوة](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

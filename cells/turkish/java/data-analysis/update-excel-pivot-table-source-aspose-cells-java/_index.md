@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells ile Excel Pivot Tablo Kaynağı Nasıl Güncellenir: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -201,11 +194,3 @@ Bu kılavuzda, bir pivot tablonun kaynak verilerinin nasıl değiştirileceğini
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kaynaklar ve bu kapsamlı kılavuzla, artık Java'da Aspose.Cells kullanarak pivot tablo kaynak veri değişikliklerini etkili bir şekilde ele almaya hazırsınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

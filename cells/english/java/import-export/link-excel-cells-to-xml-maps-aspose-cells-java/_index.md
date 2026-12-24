@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Link Excel Cells to XML Maps Using Aspose.Cells Java
 
 ## Introduction
@@ -161,11 +154,3 @@ A5: Yes, after purchasing a license. The free trial allows evaluation with limit
 - **Free Trial:** [Download the Free Version](https://releases.aspose.com/cells/java/)
 - **Temporary License:** [Get Your Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support:** [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

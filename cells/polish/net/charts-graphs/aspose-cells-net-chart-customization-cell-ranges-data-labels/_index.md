@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie dostosowywania wykresów za pomocą Aspose.Cells: wyświetlanie zakresów komórek jako etykiet danych
 
 ## Wstęp
@@ -164,11 +157,3 @@ Wypróbuj te techniki i zobacz, jak mogą usprawnić działanie Twoich aplikacji
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Zanurz się w dokumentacji i zasobach, aby jeszcze bardziej rozwinąć swoje umiejętności w zakresie Aspose.Cells dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wdrażanie orientacji strony w arkuszu kalkulacyjnym
 
 ## Wstęp
@@ -83,12 +77,3 @@ Aspose.Cells obsługuje wiele wersji platformy .NET, w tym .NET Framework, .NET 
 Aby uzyskać pomoc, możesz odwiedzić stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) gdzie społeczność i zespół mogą Ci pomóc.
 ### Gdzie mogę znaleźć pełną dokumentację?
 Można znaleźć pełną dokumentację dla Aspose.Cells [Tutaj](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

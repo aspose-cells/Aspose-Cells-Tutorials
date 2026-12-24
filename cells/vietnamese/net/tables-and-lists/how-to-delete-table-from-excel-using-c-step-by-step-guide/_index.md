@@ -33,10 +33,6 @@ title: Cách xóa bảng trong Excel bằng C# – hướng dẫn từng bước
 url: /vi/net/tables-and-lists/how-to-delete-table-from-excel-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xóa bảng khỏi Excel bằng C# – hướng dẫn từng bước
 
 Nếu bạn cần **delete table from Excel** một cách lập trình, hướng dẫn này sẽ cho bạn thấy cách thực hiện chính xác bằng C#. Bạn sẽ thấy một ví dụ hoàn chỉnh, có thể chạy được, tải một workbook Excel, xóa bảng đầu tiên và lưu kết quả. Mẫu tương tự cũng bao gồm **read excel file c#** và **load excel workbook c#**, vì vậy bạn có thể áp dụng nó cho bất kỳ kịch bản tự động nào.
@@ -239,8 +235,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Read Excel File C# – How to Load Excel Workbook C# Efficiently](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 - [How to delete rows from an Excel table and change its name in C#](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

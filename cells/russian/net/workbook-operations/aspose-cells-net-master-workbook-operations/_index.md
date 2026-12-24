@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Основные операции с рабочими книгами в Aspose.Cells .NET: полное руководство по загрузке рабочих книг и отслеживанию прецедентов ячеек
 
 ## Введение
@@ -148,11 +141,3 @@ ReferredArea area = precedents[0];
 - [Бесплатная пробная лицензия](https://releases.aspose.com/cells/net/)
 - [Информация о временной лицензии](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

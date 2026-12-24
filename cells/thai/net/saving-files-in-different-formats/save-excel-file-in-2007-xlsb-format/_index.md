@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกไฟล์ Excel ในรูปแบบ xlsb 2007
 
 ## การแนะนำ
@@ -75,11 +69,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 คุณสามารถซื้อใบอนุญาตโดยตรงจาก [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).
 ### ฉันสามารถขอรับการสนับสนุนสำหรับปัญหา Aspose.Cells ได้อย่างไร
 หากคุณพบปัญหาหรือมีคำถามใด ๆ โปรดเยี่ยมชม [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

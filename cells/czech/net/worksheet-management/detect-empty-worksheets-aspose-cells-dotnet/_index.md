@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak detekovat prázdné listy v .NET pomocí Aspose.Cells
 
 Vítejte v našem komplexním průvodci detekcí prázdných listů pomocí Aspose.Cells pro .NET. Tato funkce je nezbytná při práci s velkými sešity, protože identifikace neobsazených listů může ušetřit čas a zdroje. V tomto tutoriálu se naučíte, jak efektivně identifikovat prázdné listy v sešitu pomocí C#.
@@ -173,11 +166,3 @@ Jste připraveni pustit se do dalšího? Zkuste tyto techniky implementovat ve s
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

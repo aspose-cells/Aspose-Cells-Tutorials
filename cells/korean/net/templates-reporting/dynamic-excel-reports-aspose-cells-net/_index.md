@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 스마트 마커와 차트를 활용한 동적 Excel 보고서 마스터하기
 
 ## 소개
@@ -183,11 +176,3 @@ A3: 메모리 소모와 느린 성능 문제가 있습니다. 데이터를 청�
 - **지원하다**: 문의사항은 다음 사이트를 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
 
 이제 이러한 지식을 갖추었으니 프로젝트에 이러한 기능을 구현하여 데이터 보고를 간소화해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

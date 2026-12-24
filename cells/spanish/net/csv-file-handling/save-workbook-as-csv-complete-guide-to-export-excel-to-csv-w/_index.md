@@ -38,10 +38,6 @@ title: Guardar libro como CSV – Guía completa para exportar Excel a CSV con d
 url: /es/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar Libro de Trabajo como CSV – Guía Completa para Exportar Excel a CSV con Dígitos Controlados
 
 ¿Alguna vez te has preguntado **how to limit CSV** al exportar un libro de Excel? Tal vez hayas intentado **write number to cell** y el CSV resultante se vea desordenado, con una pared de decimales que no necesitas. La buena noticia es que con Aspose.Cells puedes **save workbook as CSV** controlando precisamente el número de dígitos significativos. En este tutorial recorreremos cada paso, desde crear un libro de trabajo hasta configurar `CsvSaveOptions` para que el archivo contenga exactamente los datos que deseas.
@@ -205,8 +201,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: HTML में फ़ॉन्ट एम्बेड करें – .NE
 url: /hi/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-for-net-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts in html – Complete Guide for .NET Developers
 
 क्या आपने कभी सोचा है कि **HTML में फ़ॉन्ट एम्बेड** कैसे किया जाए ताकि आपके वेब पेज मूल Word दस्तावेज़ की तरह दिखें? आप अकेले नहीं हैं। जब आपको **docx को html में बदलना** पड़ता है किसी क्लाइंट पोर्टल या ई‑लर्निंग प्लेटफ़ॉर्म के लिए, तो गायब फ़ॉन्ट डिज़ाइन की सटीकता को चुपचाप नष्ट कर देते हैं।
@@ -238,8 +234,3 @@ Aspose.Words फ़ॉन्ट फ़ाइल के अंदर मौजू
 - [Efficiently Convert Excel to HTML Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
 - [Convert Excel to HTML with Enhanced Presentation Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
 - [Convert Excel to HTML Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

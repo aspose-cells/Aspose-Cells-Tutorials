@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrakce obrázku na pozadí ODS pomocí Aspose.Cells pro .NET: Podrobný návod
 
 ## Zavedení
@@ -151,12 +144,3 @@ Jste připraveni to vyzkoušet? Ponořte se do dokumentace a začněte s impleme
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/cells/net/)
 
 Pro další podporu navštivte [Fórum Aspose](https://forum.aspose.com/c/cells/9)Šťastné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

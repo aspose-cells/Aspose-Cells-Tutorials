@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvářet a upravovat styly sešitů aplikace Excel pomocí Aspose.Cells pro .NET (Průvodce 2023)
 
 ## Zavedení
@@ -215,11 +208,3 @@ A5: Ten/Ta/To [Repozitář Aspose.Cells na GitHubu](https://github.com/aspose-ce
 - **Stáhnout**Získejte nejnovější verzi z [Aspose Releases](https://releases.aspose.com/cells/net/)
 - **Nákup**Kupte si licenci nebo si získejte zkušební verzi na [Nákup Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí na [Soubory ke stažení Aspose](https://downloads.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

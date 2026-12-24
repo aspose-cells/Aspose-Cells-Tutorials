@@ -50,10 +50,6 @@ title: Hogyan ismételjük meg a munkalapot az Excelben a SmartMarkerProcessor s
 url: /hu/net/smart-markers-dynamic-data/how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ismételjünk meg munkalapot Excelben a SmartMarkerProcessor segítségével
 
 Ha **how to repeat worksheet**-re van szükséged Excel jelentések generálásakor, ez az útmutató egy teljes, futtatható megoldást mutat be. A tutorial végére képes leszel **populate Excel with array** adatokat feltölteni, **generate multiple worksheets** létrehozni, és **populate worksheet from list** használni a SmartMarkerProcessor könyvtárral.
@@ -267,8 +263,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Repeat Worksheets – Complete Guide for Excel Automation](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
 - [Create Worksheet Per Item – How to Repeat Worksheet in C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 - [How to expand array in Excel and populate a template](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

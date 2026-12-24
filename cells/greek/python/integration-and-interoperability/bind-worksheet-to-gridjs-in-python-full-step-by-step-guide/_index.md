@@ -30,10 +30,6 @@ title: Σύνδεση φύλλου εργασίας με το GridJS στην Py
 url: /el/python/integration-and-interoperability/bind-worksheet-to-gridjs-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Σύνδεση Φύλλου Εργασίας με GridJS σε Python – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να **συνδέσετε ένα φύλλο εργασίας με GridJS** χωρίς να παλεύετε με την JavaScript; Δεν είστε μόνοι. Πολλοί προγραμματιστές Python χρειάζονται έναν γρήγορο τρόπο να μετατρέψουν ένα φύλλο Excel σε έναν κομψό πίνακα στην πλευρά του πελάτη, και ο συνδυασμός ενός βιβλίου εργασίας `cells` και του περιτυλίγματος Python `gridjs` το κάνει παιχνιδάκι.
@@ -223,8 +219,3 @@ print(config_json)   # In a real app, you’d send this to your template or API
 - [Πώς να Φορτώσετε ένα Βιβλίο Εργασίας Excel Χωρίς Ορισμένα Ονόματα Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Πώς να Φορτώσετε ένα Βιβλίο Εργασίας Excel & Να Ορίσετε Μεγέθη Εκτυπωτή Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Εξαγωγή Ιδιοτήτων Βιβλίου Εργασίας και Φύλλου Εργασίας Excel σε HTML Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

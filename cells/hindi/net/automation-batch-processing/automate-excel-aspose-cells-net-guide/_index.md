@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel कार्यपुस्तिकाओं को स्वचालित करें
 ## परिचय
 क्या आप अपने .NET अनुप्रयोगों में Excel कार्यपुस्तिकाएँ बनाने और स्टाइल करने की प्रक्रिया को सरल बनाना चाहते हैं? सेल मानों और शैलियों को प्रोग्रामेटिक रूप से प्रबंधित करने की जटिलताओं से जूझ रहे हैं? आगे न देखें! यह व्यापक मार्गदर्शिका आपको .NET के लिए Aspose.Cells का उपयोग करने में मार्गदर्शन करेगी, एक शक्तिशाली लाइब्रेरी जो इन कार्यों को सरल बनाती है। .NET के लिए Aspose.Cells का लाभ उठाकर, आप कुशलतापूर्वक कार्यपुस्तिकाएँ बना सकते हैं, विशिष्ट कक्षों तक पहुँच सकते हैं, उनके मान सेट कर सकते हैं, फिट करने के लिए टेक्स्ट सिकोड़ना लागू कर सकते हैं, और अपनी फ़ाइलों को आसानी से सहेज सकते हैं।
@@ -149,11 +142,3 @@ A5: विजिट करें [एस्पोज सेल्स दस्�
 - **डाउनलोड करना:** नवीनतम संस्करण प्राप्त करें [विज्ञप्ति पृष्ठ](https://releases.aspose.com/cells/net/).
 - **खरीदें और निःशुल्क परीक्षण करें:** लाइसेंसिंग विकल्पों के बारे में अधिक जानें [खरीद पृष्ठ](https://purchase.aspose.com/buy) और [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/cells/net/).
 - **सहायता:** चर्चा में शामिल हों या सहायता लें [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

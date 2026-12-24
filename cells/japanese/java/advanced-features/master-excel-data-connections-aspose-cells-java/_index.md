@@ -64,10 +64,6 @@ url: /ja/java/advanced-features/master-excel-data-connections-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java を使用した Excel データの自動更新
 
 ## はじめに
@@ -277,11 +273,3 @@ A: 評価版は生成されたファイルに透かしを追加し、処理サ�
 - [Aspose.Cells Java: データ統合と分析のための Excel ワークブック接続のマスタリング](/cells/java/import-export/aspose-cells-java-excel-connections/)
 - [Aspose.Cells Java を使用した Excel ピボットテーブルの自動化によるデータ分析](/cells/java/data-analysis/automate-excel-pivot-tables-aspose-cells-java/)
 - [Aspose.Cells for Java で Excel ピボットテーブルのデータ ソースを更新する方法: 包括的ガイド](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

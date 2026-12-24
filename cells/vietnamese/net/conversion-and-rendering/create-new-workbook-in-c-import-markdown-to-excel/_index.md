@@ -22,10 +22,6 @@ title: Tạo workbook mới trong C# – Nhập Markdown vào Excel
 url: /vi/net/conversion-and-rendering/create-new-workbook-in-c-import-markdown-to-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo workbook mới trong C# – Nhập Markdown vào Excel
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create new workbook** từ một nguồn Markdown mà không phải đau đầu không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cần chuyển tài liệu dạng văn bản thuần thành một bảng Excel được định dạng đẹp mắt, đặc biệt khi dữ liệu nằm trong tệp `.md`.  
@@ -261,8 +257,3 @@ Tiếp theo, bạn có thể khám phá:
 Hãy thử, điều chỉnh định dạng, và để tự động hoá bảng tính thực hiện công việc nặng cho bạn. Có câu hỏi hoặc tệp Markdown lạ không nhập được? Để lại bình luận bên dưới—chúc lập trình vui!  
 
 ![Diagram illustrating the flow from Markdown file to Excel workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

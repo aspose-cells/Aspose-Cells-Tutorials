@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Náhled sešitu pomocí Aspose.Cells
 
 ## Zavedení
@@ -93,11 +87,3 @@ Ano, můžete začít s bezplatnou zkušební verzí [zde](https://releases.aspo
 Ne, Aspose.Cells funguje samostatně a nevyžaduje Excel.
 ### Kde najdu podporu pro Aspose.Cells?
 Podpora je k dispozici na jejich [forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

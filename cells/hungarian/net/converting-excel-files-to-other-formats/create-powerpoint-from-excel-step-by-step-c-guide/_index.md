@@ -24,10 +24,6 @@ title: PowerPoint létrehozása Excelből – Lépésről lépésre C# útmutat�
 url: /hu/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint létrehozása Excelből – Teljes C# útmutató
 
 Valaha szükséged volt **PowerPoint létrehozására Excelből**, de nem tudtad, melyik könyvtár tudja szerkeszthetővé tenni a diagramjaidat? Nem vagy egyedül. Sok jelentési helyzetben egy táblázatot szeretnél diavetítésévé alakítani anélkül, hogy elveszítenéd a szövegdobozok későbbi módosításának lehetőségét. Ez az útmutató pontosan megmutatja, hogyan **konvertálhatod az Excelt PowerPointba** az Aspose.Cells és az Aspose.Slides segítségével, miközben bemutatja, hogyan **exportálhatod a munkalapot képként**, és végül **mentheted a prezentációt PPTX formátumban**.
@@ -231,8 +227,3 @@ Most már tudod, hogyan **hozhatsz létre PowerPointot Excelből** az Aspose er�
 - **Haladó stílus:** Alkalmazz egyedi dia háttérképeket, áttűnéseket vagy animációkat az Aspose.Slides segítségével.  
 
 Nyugodtan kísérletezz – változtasd meg a DPI-t, cseréld le a `ShapeType.Ellipse`-t egy kör alakú képkeretre, vagy akár több képet ágyazz be egy diára. A lehetőségek határtalanok, ha programozottan irányítod a folyamatot
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

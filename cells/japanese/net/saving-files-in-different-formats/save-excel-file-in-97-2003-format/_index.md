@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelファイルを97-2003形式で保存する
 
 ## 導入
@@ -81,11 +75,3 @@ Aspose.Cells は、Microsoft Excel をインストールしなくても開発者
 Excel ファイルは、XLS、XLSX、CSV、PDF などさまざまな形式で保存できます。
 ### Aspose.Cells のサポートはどこで受けられますか?
 訪問 [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9) 助けを求めて。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nastavit komentáře k objektům seznamu v Excelu pomocí Aspose.Cells pro Javu
 
 oblasti správy dat je efektivní anotace tabulek nezbytná pro přehlednost a spolupráci. Pokud jste se setkali s problémy s přidáváním komentářů přímo ke konkrétním objektům v sešitu aplikace Excel pomocí jazyka Java, tento průvodce vám pomůže. Prozkoumáme, jak nastavit komentáře k objektům tabulky nebo seznamu v listu aplikace Excel pomocí nástroje Aspose.Cells pro Javu – vašeho komplexního řešení pro pokročilé manipulace s Excelem.
@@ -171,11 +164,3 @@ Gratulujeme! Naučili jste se, jak vkládat komentáře k objektům seznamu v Ex
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Prozkoumejte tyto zdroje a pokračujte ve své cestě s Aspose.Cells pro Javu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

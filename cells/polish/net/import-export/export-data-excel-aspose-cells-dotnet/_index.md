@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak eksportować dane z programu Excel za pomocą Aspose.Cells dla .NET: kompletny przewodnik
 
 ## Wstęp
@@ -160,12 +153,3 @@ W tym przewodniku pokazano, jak eksportować dane z programu Excel za pomocą As
 - **Bezpłatna wersja próbna**: [Rozpoczęcie pracy z Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Społeczność Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

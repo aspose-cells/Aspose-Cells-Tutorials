@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tính năng thiết lập trang tính
 
 ## Giới thiệu
@@ -82,11 +76,3 @@ Tìm hiểu cách thiết lập vùng in trong bảng tính Excel bằng Aspose.
 Tìm hiểu cách triển khai chất lượng in cho các trang tính trong Aspose.Cells cho .NET trong hướng dẫn dễ làm theo này. Hoàn hảo để quản lý tài liệu Excel hiệu quả.
 ### [Triển khai Tiêu đề in trong Bảng tính](./implement-print-title/)
 Tìm hiểu cách triển khai tiêu đề in trong bảng tính Excel bằng Aspose.Cells cho .NET bằng hướng dẫn từng bước đơn giản này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

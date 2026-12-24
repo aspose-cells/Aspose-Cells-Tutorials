@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建自定义数据验证
-
 
 ## 介绍
 
@@ -114,11 +107,3 @@ workbook.save("CustomDataValidation.xlsx");
 ### Aspose.Cells for Java 可以处理不同格式的 Excel 文件吗？
 
 是的，Aspose.Cells for Java 支持多种 Excel 文件格式，包括 XLS、XLSX、XLSM 等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

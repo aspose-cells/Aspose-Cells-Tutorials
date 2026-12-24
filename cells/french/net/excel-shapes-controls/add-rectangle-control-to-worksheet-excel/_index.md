@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un contrôle rectangulaire à une feuille de calcul dans Excel
 
 ## Introduction
@@ -108,11 +102,3 @@ Oui, Aspose.Cells prend en charge .NET Core, ainsi que .NET Framework et d’aut
 Oui, vous pouvez placer le rectangle dans des lignes et des colonnes spécifiques, ou utiliser le `PlacementType` pour contrôler la façon dont il est ancré.
 ### Existe-t-il un essai gratuit disponible pour Aspose.Cells ?  
 Oui, vous pouvez obtenir un [essai gratuit](https://releases.aspose.com/) depuis le site pour tester les fonctionnalités de la bibliothèque avant d'acheter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

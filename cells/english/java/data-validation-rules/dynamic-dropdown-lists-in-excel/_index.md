@@ -7,14 +7,7 @@ weight: 11
 url: /java/data-validation-rules/dynamic-dropdown-lists-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamic Dropdown Lists in Excel
-
 
 ## Introduction to Dynamic Dropdown Lists in Excel
 
@@ -113,11 +106,3 @@ Yes, you can protect the worksheet while still allowing users to interact with d
 ### Are there any limitations to the number of items in the dropdown list?
 
 The number of items in the dropdown list is limited by Excel's maximum worksheet size. However, it's a good practice to keep the list concise and relevant to the context to enhance user experience.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

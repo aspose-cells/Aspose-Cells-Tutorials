@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan rangsoroljuk az adatokat .NET pivottáblákban az Aspose.Cells használatával
 
 ## Bevezetés
@@ -194,11 +187,3 @@ Igen, az Aspose.Cells integrálható C#-ban vagy más kompatibilis, .NET keretre
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Alkalmazza ezeket a gyakorlatokat az Aspose.Cells teljes kihasználásához .NET alkalmazásaiban, és fejlessze Excel adatkezelési képességeit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

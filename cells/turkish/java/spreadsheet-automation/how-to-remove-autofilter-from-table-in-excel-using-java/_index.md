@@ -36,10 +36,6 @@ title: Java kullanarak Excel'de tablodan otomatik filtreyi nasıl kaldırılır
 url: /tr/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak Excel'de tablodan otomatik filtreyi kaldırma
 
 Eğer bir Excel çalışma kitabındaki **tablodan otomatik filtreyi kaldırmanız** gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. **Excel'de otomatik filtreyi devre dışı bırakma**, çalışma kitabını Java ile yükleme ve isteğe bağlı olarak filtre oklarını gizleyerek daha temiz bir görünüm elde etme konularını öğreneceksiniz.
@@ -148,14 +144,8 @@ Bu öğreticide, Java ile bir Excel dosyasındaki **tablodan otomatik filtreyi k
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, adım adım açıklamalar ve tam çalışan kod örnekleri içerir; böylece ek API özelliklerini ustalaşabilir ve projelerinizde alternatif uygulama yaklaşımlarını keşfedebilirsiniz.
 
 - [Java ile Excel'den Otomatik Filtreyi Kaldırma – Tam Kılavuz](/cells/english/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
 - [Java Kullanarak Excel'de Otomatik Filtreyi Temizleme – Tam Kılavuz](/cells/english/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
 - [Java ile Excel'de Otomatik Filtreyi Kapatma – Tam Kılavuz](/cells/english/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

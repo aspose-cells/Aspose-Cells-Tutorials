@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เข้ารหัสและถอดรหัสไฟล์ ODS โดยใช้ Aspose.Cells สำหรับ Java
 
 ในโลกปัจจุบันที่ข้อมูลเป็นปัจจัยสำคัญที่สุดในการรักษาความปลอดภัยของข้อมูลที่ละเอียดอ่อน ไม่ว่าคุณจะกำลังจัดการกับรายงานทางการเงินหรือข้อมูลส่วนบุคคล การปกป้องไฟล์ของคุณให้ปลอดภัยถือเป็นสิ่งสำคัญ คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับขั้นตอนการเข้ารหัสและถอดรหัสไฟล์ ODS โดยใช้ Aspose.Cells สำหรับ Java ซึ่งเป็นไลบรารีที่มีประสิทธิภาพที่ช่วยลดความซับซ้อนของงานเหล่านี้
@@ -172,11 +165,3 @@ encrypted.save(outDir + "/outputDecryptedODSFile.ods");
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 หากทำตามคำแนะนำนี้ คุณก็พร้อมที่จะใช้การเข้ารหัสและถอดรหัสไฟล์ในแอปพลิเคชัน Java โดยใช้ Aspose.Cells แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

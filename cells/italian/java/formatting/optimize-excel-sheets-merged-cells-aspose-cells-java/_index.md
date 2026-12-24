@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'ottimizzazione dei fogli Excel con celle unite utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -210,12 +203,3 @@ Esplora ulteriori funzionalità di Aspose.Cells immergendoti nella sua ampia doc
 - **Prova gratuita**: Prova Aspose.Cells con una prova gratuita disponibile su [questo collegamento](https://releases.aspose.com/cells/java/)
 - **Licenza temporanea**Richiedi una licenza temporanea per esplorare le funzionalità avanzate [Qui](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: Per qualsiasi domanda, visita il [Forum Aspose](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

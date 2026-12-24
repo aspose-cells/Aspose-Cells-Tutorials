@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Запрос областей ячеек, сопоставленных с путем карты XML с помощью Aspose.Cells
 
 ## Введение
@@ -104,11 +98,3 @@ for (int i = 0; i < ret.Count; i++)
 Конечно! Вы можете извлечь запрошенные данные и записать их в другой файл Excel или любой другой формат, поддерживаемый Aspose.Cells.
 ### Можно ли запрашивать XML-карты в форматах, отличных от Excel (.xlsx)?  
 XML-отображение поддерживается в файлах .xlsx. Для других форматов функциональность может быть ограничена или не поддерживаться.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

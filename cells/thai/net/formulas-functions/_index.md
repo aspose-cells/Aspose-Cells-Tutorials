@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สูตรและฟังก์ชัน Excel พร้อม Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -167,11 +160,3 @@
 4. **เอกสารประกอบ**:รักษาเอกสารที่ชัดเจนของโครงสร้างสูตรที่ซับซ้อน
 
 การเชี่ยวชาญความสามารถของสูตรเหล่านี้ด้วย Aspose.Cells .NET ช่วยให้คุณสามารถสร้างเครื่องคำนวณอันซับซ้อนในสเปรดชีตของคุณ ซึ่งให้ผลลัพธ์ที่แม่นยำและไดนามิกโดยไม่ต้องติดตั้ง Excel
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

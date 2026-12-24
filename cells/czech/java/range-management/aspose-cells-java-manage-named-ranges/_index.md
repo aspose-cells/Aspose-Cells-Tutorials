@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě: Vytváření a správa pojmenovaných oblastí v souborech Excelu
 
 ## Zavedení
@@ -214,12 +207,3 @@ Nyní jste zvládli vytváření, kopírování a odstraňování pojmenovaných
 
 5. **Kde mohu najít další zdroje nebo pomoc komunity?**
    - Navštivte [Dokumentace k Aspose.Cells](https://docs.aspose.com/cells/java/) a připojit se k nim [komunitní fóra](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawienia skoroszytu
 
 ## Wstęp
@@ -54,11 +48,3 @@ Dowiedz się, jak obsługiwać formuły nazwanych zakresów w ustawieniach regio
 Dowiedz się, jak stworzyć skoroszyt w języku japońskim w C# przy użyciu Aspose.Cells, krok po kroku.
 ### [Włączanie parsowania japońskich er w C# przy użyciu Aspose.Cells](./enable-japanese-era-parsing-in-c-with-aspose-cells/)
 Dowiedz się, jak włączyć obsługę japońskich er w C# przy użyciu Aspose.Cells, aby prawidłowo parsować daty w formacie era.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

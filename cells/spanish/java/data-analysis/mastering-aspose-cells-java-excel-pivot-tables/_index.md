@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells para Java: Mejore sus libros de Excel con tablas dinámicas
 
 ## Introducción
@@ -212,11 +205,3 @@ A5: Visita el [Documentación de Aspose.Cells](https://reference.aspose.com/cell
 - **Apoyo**: [Foro de la comunidad](https://forum.aspose.com/c/cells/9)
 
 ¡Feliz codificación y siéntete libre de explorar más con Aspose.Cells para Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

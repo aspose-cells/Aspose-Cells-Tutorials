@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके समय डेटा सत्यापन कैसे लागू करें
 
 ## परिचय
@@ -181,11 +174,3 @@ A5: बिल्कुल। प्रत्येक वर्कशीट प�
 - **सहायता**: [सामुदायिक मंच](https://forum.aspose.com/c/cells/9)
 
 यह व्यापक गाइड आपको .NET के लिए Aspose.Cells का उपयोग करके Excel में समय डेटा सत्यापन को लागू करने के लिए ज्ञान और उपकरणों से लैस करता है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

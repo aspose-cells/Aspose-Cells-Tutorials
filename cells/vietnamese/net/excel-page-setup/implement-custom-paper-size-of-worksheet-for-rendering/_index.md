@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Triển khai tùy chỉnh kích thước giấy của bảng tính để kết xuất
 
 ## Giới thiệu
@@ -145,11 +139,3 @@ Bạn có thể liên hệ qua diễn đàn hỗ trợ Aspose [đây](https://fo
 
 ### Tôi có thể tùy chỉnh các khía cạnh khác của bảng tính bằng Aspose.Cells không?
 Chắc chắn rồi! Aspose.Cells cung cấp một bộ tính năng mạnh mẽ để tùy chỉnh bảng tính, bao gồm kiểu, công thức và nhiều tính năng khác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

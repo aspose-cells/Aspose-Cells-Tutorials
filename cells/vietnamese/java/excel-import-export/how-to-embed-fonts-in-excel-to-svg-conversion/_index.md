@@ -56,10 +56,6 @@ title: Cách nhúng phông chữ trong chuyển đổi Excel sang SVG
 url: /vi/java/excel-import-export/how-to-embed-fonts-in-excel-to-svg-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng phông chữ trong chuyển đổi Excel sang SVG
 
 Bạn đã bao giờ tự hỏi **how to embed fonts** khi chuyển một workbook Excel thành hình ảnh SVG chưa? Bạn không phải là người duy nhất—các nhà phát triển thường gặp khó khăn khi SVG tạo ra mất kiểu chữ gốc hoặc bỏ qua các selector biến thể. Tin tốt là chỉ với vài dòng code, bạn có thể giữ nguyên mọi glyph như trong bảng tính.
@@ -174,8 +170,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Convert Excel to SVG Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till nytt ark i Excel C# handledning
 
 ## Introduktion
@@ -134,11 +128,3 @@ Absolut! Du kan använda stilar, format och till och med formler på dina kalkyl
 
 ### Var kan jag hitta mer information och stöd?  
 Du kan utforska [dokumentation](https://reference.aspose.com/cells/net/) för detaljerade guider och gå med i communitysupporten [forum](https://forum.aspose.com/c/cells/9). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

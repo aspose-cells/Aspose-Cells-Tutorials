@@ -52,10 +52,6 @@ title: Как создать Gridjs — Полное руководство по
 url: /ru/python/integration-and-interoperability/how-to-create-gridjs-complete-javascript-grid-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать Gridjs – Полное руководство по JavaScript‑гридам
 
 Когда‑нибудь задавались вопросом **как создать gridjs** и мгновенно увидеть стильную таблицу данных на своей странице? Вы не одиноки. Многие разработчики сталкиваются с трудностями, когда впервые пытаются настроить Gridjs, особенно с объектом конфигурации и вызовом рендера. Хорошая новость? Это на самом деле проще простого, как только вы знаете правильные шаги.
@@ -269,8 +265,6 @@ Gridjs покажет индикатор загрузки, пока промис
 
 Ниже представлен полный HTML‑файл, который вы можете сохранить как `gridjs-demo.html` и открыть напрямую в браузере.
 
-
-
 ## Что изучать дальше?
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гиде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
@@ -278,8 +272,3 @@ Gridjs покажет индикатор загрузки, пока промис
 - [Aspose.Cells for Java&#58; Как эффективно создавать и форматировать Excel‑книги](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с книгой](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Как создать и объединить Excel‑книги с помощью Aspose.Cells for Java | Полное руководство](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

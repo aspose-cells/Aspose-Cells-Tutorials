@@ -7,12 +7,6 @@ weight: 10
 url: /net/working-with-fonts-in-spreadsheets/get-list-of-fonts-used-in-spreadsheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get List of Fonts Used in Spreadsheet
 
 ## Introduction
@@ -75,12 +69,3 @@ Yes, you can grab a free trial from the [download link](https://releases.aspose.
 If you need help, the [Aspose support forum](https://forum.aspose.com/c/cells/9) is a great resource.
 ### Is Aspose.Cells compatible with .NET Core?
 Yes, Aspose.Cells is compatible with .NET Core projects as well.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

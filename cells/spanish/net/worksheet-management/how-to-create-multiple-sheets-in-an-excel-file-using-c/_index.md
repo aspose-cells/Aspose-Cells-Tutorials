@@ -53,10 +53,6 @@ title: Cómo crear varias hojas en un archivo de Excel usando C#
 url: /es/net/worksheet-management/how-to-create-multiple-sheets-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear varias hojas en un archivo Excel usando C#
 
 Si necesitas **crear varias hojas** en un libro de Excel desde C#, este tutorial te brinda una solución lista para ejecutar. Al final de la guía tendrás un programa que genera una hoja maestra, crea hojas de detalle mediante smart markers, y guarda el resultado como un archivo **XLSX**—mientras maneja de forma segura **nombres de hoja duplicados**.
@@ -249,8 +245,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Create excel workbook and save it to file in C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

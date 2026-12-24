@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как скрыть строки и столбцы в Excel с помощью Aspose.Cells .NET
 
 Добро пожаловать в это всеобъемлющее руководство по использованию Aspose.Cells для .NET для управления видимостью строк и столбцов в таблице Excel. Если вам нужен точный контроль над отображением вашей электронной таблицы, это руководство идеально вам подойдет. Мы покажем, как эффективно управлять файлами Excel с помощью Aspose.Cells.
@@ -172,11 +165,3 @@ using (FileStream fstream = new FileStream(SourceDir + "/book1.xls", FileMode.Op
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

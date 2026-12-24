@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 데이터를 DataTable로 내보내기
 
 Aspose.Cells for .NET을 사용하여 Excel 데이터를 더욱 유연한 DataTable 형식으로 내보내 효율적으로 관리하세요. 재무 보고서, 재고 목록 또는 Excel 파일에 저장된 데이터 세트를 작업하는 경우, 이 가이드는 추가 분석 및 통합을 위해 Excel 데이터를 원활하게 변환하는 방법을 보여줍니다.
@@ -169,11 +162,3 @@ Aspose.Cells for .NET은 개발자가 애플리케이션 내에서 Excel 스프�
 - **무료 체험**: [Aspose Cells를 무료로 사용해 보세요](https://releases.aspose.com/cells/net/)
 - **임시 면허**: [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 포럼에서 질문하세요](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

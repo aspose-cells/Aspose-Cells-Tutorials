@@ -7,12 +7,6 @@ weight: 16
 url: /net/excel-formatting-and-styling/configuring-indentation-settings/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuring Indentation Settings in Excel
 
 ## Introduction
@@ -109,11 +103,3 @@ You can download the free trial version from the [Aspose site](https://releases.
 Aspose.Cells supports a variety of Excel formats, including older versions like Excel 97-2003.
 ### Where can I find more documentation?
 You can find comprehensive documentation on [Aspose’s reference page](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

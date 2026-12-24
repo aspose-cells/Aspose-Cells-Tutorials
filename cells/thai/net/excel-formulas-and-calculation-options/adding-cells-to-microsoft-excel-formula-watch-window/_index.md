@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มเซลล์ลงในหน้าต่างเฝ้าดูสูตรของ Microsoft Excel
 
 ## การแนะนำ
@@ -156,12 +150,3 @@ Aspose.Cells มีไลบรารีสำหรับแพลตฟอร�
 
 ### ฉันจะรายงานปัญหาหรือขอความช่วยเหลือสำหรับ Aspose.Cells ได้อย่างไร  
 คุณสามารถรับความช่วยเหลือจากชุมชน Aspose ได้ใน [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

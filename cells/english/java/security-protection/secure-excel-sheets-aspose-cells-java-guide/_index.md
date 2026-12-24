@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Secure Excel Sheets Using Aspose.Cells for Java
 
 ## Introduction
@@ -178,12 +171,3 @@ Ready to protect your Excel sheets? Start by trying out the code snippets provid
 For additional support, join the [Aspose Community Forum](https://forum.aspose.com/c/cells/9) to connect with other users and experts.
 
 Embark on your journey to secure your Excel workbooks today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

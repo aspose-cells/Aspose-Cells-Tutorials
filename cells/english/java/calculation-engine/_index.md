@@ -6,12 +6,6 @@ url: "/java/calculation-engine/"
 date: 2026-01-27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use Aspose Cells – Excel Engine Tutorials for Java
 
 If you’re building Java applications that need to read, write, or process Excel workbooks, **how to use Aspose Cells** is a question you’ll encounter early on. Aspose.Cells for Java provides a powerful calculation engine that can evaluate complex formulas, handle custom functions, and give you fine‑grained control over recalculation behavior. In this guide we’ll walk through the most popular scenarios, show you where to find ready‑made examples, and explain why the calculation engine is a cornerstone for reliable Excel automation.
@@ -104,11 +98,3 @@ A: By default it uses the workbook’s locale; you can override it with `Workboo
 **Last Updated:** 2026-01-27  
 **Tested With:** Aspose.Cells for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

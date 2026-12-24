@@ -59,10 +59,6 @@ title: تضمين الخطوط في HTML – تحويل Excel إلى HTML مع �
 url: /ar/java/excel-import-export/embed-fonts-html-excel-to-html-with-full-font-embedding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تضمين الخطوط في HTML – دليل كامل لتحويل دفاتر Excel إلى HTML
 
 هل تساءلت يوماً كيف **تضمين الخطوط في HTML** بحيث يبدو جدول Excel الخاص بك بنفس الشكل في المتصفح؟ لست وحدك. عندما تقوم بإنشاء HTML من Excel دون تضمين الخطوط، النتيجة غالباً ما تكون متعرجة، خاصة إذا كان دفتر العمل الأصلي يستخدم خطوطاً مخصصة أو غير نظامية.  
@@ -263,8 +259,3 @@ public class ExcelToHtmlWithEmbeddedFonts {
 - [Convert Excel to HTML Using Aspose.Cells Java : A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java : How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells Java : A Comprehensive Guide](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

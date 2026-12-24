@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Läs in Excel-arbetsböcker med kulturspecifika datum med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -184,11 +177,3 @@ Nästa steg inkluderar att utforska fler funktioner i Aspose.Cells eller integre
 
 5. **Var hittar jag fler resurser om Aspose.Cells?**
    - Besök [officiell dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och API-referenser.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

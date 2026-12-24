@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # माइक्रोसॉफ्ट एक्सेल की तरह चार्ट अक्ष की स्वचालित इकाइयों को संभालें
 
 ## परिचय
@@ -160,11 +154,3 @@ Aspose.Cells Excel फ़ाइलों को बनाने, हेरफे
 
 ### यदि मुझे कोई समस्या आती है तो मैं सहायता कहां से प्राप्त कर सकता हूं?
 आप Aspose समुदाय से सहायता ले सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

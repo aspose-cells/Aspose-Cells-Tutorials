@@ -33,10 +33,6 @@ title: C# के साथ प्रोग्रामेटिकली Excel �
 url: /hi/net/smart-markers-dynamic-data/how-to-create-excel-workbook-programmatically-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ प्रोग्रामेटिकली Excel वर्कबुक कैसे बनाएं
 
 यदि आपको **प्रोग्रामेटिकली Excel वर्कबुक बनानी** है, तो यह ट्यूटोरियल Aspose.Cells स्मार्ट मार्कर्स और एक JSON‑स्टाइल डेटा ऑब्जेक्ट का उपयोग करके एक पूर्ण समाधान दिखाता है। आप देखेंगे कि कैसे एक मार्कर डालें, JSON एरे को बाइंड करें, मार्कर्स को प्रोसेस करें, और परिणाम को सेव करें—सभी एक ही चलाने योग्य C# कंसोल एप्लिकेशन में।
@@ -236,8 +232,3 @@ namespace ExcelSmartMarkerDemo
 - [स्मार्ट मार्कर्स का उपयोग करके प्रोग्रामेटिकली Excel वर्कबुक बनाएं](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [JSON से Excel वर्कबुक बनाएं – पूर्ण Aspose.Cells गाइड](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [स्मार्ट मार्कर्स के साथ वर्कबुक कैसे बनाएं – Aspose.Cells गाइड](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Üres oldal kimenete, ha nincs mit nyomtatni az Aspose.Cells-ben
 
 ## Bevezetés
@@ -87,11 +81,3 @@ Az Aspose.Cells-t a következő helyről vásárolhatod meg: [vásárlási oldal
 Igen, szerezhet ideiglenes licencet az Aspose.Cells-hez. [itt](https://purchase.aspose.com/temporary-license/).
 ### Mit tegyek, ha problémákba ütközöm?  
 Ellenőrizze a [támogató fórum](https://forum.aspose.com/c/cells/9) közösségi segítségért vagy az Aspose ügyfélszolgálatához forduljon.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

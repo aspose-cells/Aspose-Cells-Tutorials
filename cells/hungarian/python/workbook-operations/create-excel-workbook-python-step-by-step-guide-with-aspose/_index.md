@@ -33,10 +33,6 @@ title: Excel munkafüzet létrehozása Pythonban – Lépésről‑lépésre út
 url: /hu/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Munkafüzet Létrehozása Pythonban – Teljes Aspose.Cells Bemutató
 
 Gondolkodtál már azon, hogyan lehet **create Excel workbook python** kódot írni, ami olyan természetesnek érződik, mint egy szöveges fájl scriptjének írása? Nem vagy egyedül. Akár havi jelentéseket kell generálnod, adat‑vezérelt irányítópultokat kell előállítanod, vagy egyszerűen csak a táblázatképletekkel szeretnél kísérletezni, ennek a feladatnak az elsajátítása órákat takarít meg a kézi másolás‑beillesztés helyett.
@@ -192,7 +188,6 @@ Próbáld ki – módosítsd a képleteket, cseréld ki a saját adataidra, és 
 
 ![create excel workbook python screenshot](image.png)
 
-
 ## Mit Tanulj Meg Következőként?
 
 Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -200,8 +195,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

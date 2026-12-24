@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come esportare un foglio di lavoro Excel in PNG utilizzando Aspose.Cells Java
 
 ## Introduzione
@@ -168,12 +161,3 @@ Esplora le funzionalità aggiuntive di Aspose.Cells, come la conversione in PDF 
 - **Prova gratuita:** [Inizia la prova gratuita](https://releases.aspose.com/cells/java/)
 - **Licenza temporanea:** [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum di Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

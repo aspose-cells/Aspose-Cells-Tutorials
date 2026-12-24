@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Реализовать область печати рабочего листа
 
 ## Введение
@@ -82,11 +76,3 @@ workbook.Save(dataDir + "SetPrintArea_out.xls");
 Конечно. У каждого рабочего листа есть свой собственный `PageSetup` свойства, позволяющие задать уникальные области печати для каждого из них.
 ### Как получить бесплатную пробную версию Aspose.Cells?  
 Вы можете получить бесплатную пробную версию [здесь](https://releases.aspose.com/) или запросить [временная лицензия](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

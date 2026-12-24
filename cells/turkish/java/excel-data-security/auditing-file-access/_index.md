@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dosya Erişimini Denetleme
-
 
 ## Dosya Erişimini Denetlemeye Giriş
 
@@ -135,11 +128,3 @@ Filtreleme mantığını şurada uygulayabilirsiniz: `FileAccessLogger` sınıf.
 ### Dosyaları açıp kaydetmenin dışında hangi eylemleri günlüğe kaydedebilirim?
 
 Uzatabilirsiniz `ExcelFileManager` Uygulamanızın gereksinimlerine bağlı olarak dosyaları düzenleme, silme veya paylaşma gibi diğer eylemleri günlüğe kaydetmek için kullanılan sınıf.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

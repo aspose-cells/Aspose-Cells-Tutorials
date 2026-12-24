@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells ile Excel Aralık Yönetiminde Ustalaşma
 
 ## giriiş
@@ -164,12 +157,3 @@ Daha fazla okuma ve kaynak için:
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzun aydınlatıcı olduğunu ve sizi Aspose.Cells for Java'nın yeteneklerini daha derinlemesine incelemeye teşvik ettiğini umuyoruz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Excel‑Arbeitsmappe mit Python erstellen – Leitfaden zur bedingten For
 url: /de/python/formatting/create-excel-workbook-python-conditional-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe mit Python erstellen – Leitfaden für bedingte Formatierung
 
 Haben Sie sich jemals gefragt, wie man **Excel-Arbeitsmappe mit Python** von Grund auf erstellt und sie ohne Öffnen der Benutzeroberfläche professionell aussehen lässt? Sie sind nicht allein. Viele Entwickler stoßen an ihre Grenzen, wenn sie **Zellhintergrundfarbe setzen** oder datumsbasierte Stile programmgesteuert anwenden müssen.  
@@ -266,8 +262,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Meistern Sie die Excel-Zellformatierung und das Arbeitsbuch-Management mit Aspose.Cells für .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Wie man ein Excel-Arbeitsbuch als ODS erstellt und speichert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Wie man arbeitsbuchbezogene benannte Bereiche in Excel mit Aspose.Cells .NET erstellt](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementera utskriftsområde för arbetsblad
 
 ## Introduktion
@@ -82,11 +76,3 @@ Ja, Aspose.Cells för .NET är kompatibelt med både .NET Framework- och .NET Co
 Absolut. Varje arbetsblad har sitt eget `PageSetup` egenskaper, vilket gör att du kan ange unika utskriftsområden för varje.
 ### Hur får jag en gratis provperiod för Aspose.Cells?  
 Du kan få en gratis provperiod [här](https://releases.aspose.com/) eller begära en [tillfällig licens](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

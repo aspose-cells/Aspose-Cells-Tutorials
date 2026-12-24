@@ -24,10 +24,6 @@ title: Δημιουργία νέου βιβλίου εργασίας Excel σε 
 url: /el/net/excel-workbook/create-new-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία νέου βιβλίου εργασίας Excel σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε χρειαστεί ποτέ να **create new Excel workbook** από κώδικα και δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι· πολλοί προγραμματιστές συναντούν αυτό το εμπόδιο όταν αυτοματοποιούν αναφορές ή δημιουργούν pipelines δεδομένων. Σε αυτό το tutorial θα σας δείξουμε ακριβώς πώς να δημιουργήσετε νέο βιβλίο εργασίας Excel, να γράψετε μερικούς ενδιαφέροντες τύπους και στη συνέχεια **save workbook to file** για μετέπειτα επιθεώρηση.  
@@ -200,8 +196,3 @@ worksheet.Cells["F1"].Formula = "=EXPAND(D1:D10,4,4)";
 ---
 
 *Καλό προγραμματισμό! Αν αντιμετωπίσατε κάποιο πρόβλημα, αφήστε ένα σχόλιο παρακάτω ή στείλτε μου μήνυμα στο Twitter @YourHandle. Θα χαρώ να βοηθήσω.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

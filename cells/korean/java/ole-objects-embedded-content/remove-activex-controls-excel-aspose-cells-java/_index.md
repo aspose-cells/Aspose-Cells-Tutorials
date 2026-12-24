@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel 통합 문서에서 ActiveX 컨트롤을 제거하는 방법
 
 ## 소개
@@ -190,11 +183,3 @@ Aspose.Cells를 사용할 때 성능을 최적화하려면 다음 팁을 고려�
 - **지원 포럼:** [Aspose 지원 커뮤니티](https://forum.aspose.com/c/cells/9)
 
 지금 Aspose.Cells Java로 여정을 시작하고 Excel 파일 조작의 모든 잠재력을 활용해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

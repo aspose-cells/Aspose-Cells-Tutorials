@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使用してロシア語の .NET Excel ブックをグローバル化する
 
 ## 導入
@@ -205,11 +198,3 @@ Aspose.Cells for .NET を使用する際に最適なパフォーマンスを確�
 
 5. **Aspose.Cells で問題が発生した場合、どこでサポートを受けることができますか?**
    訪問 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) 共通の課題に対するコミュニティと専門家のサポート。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

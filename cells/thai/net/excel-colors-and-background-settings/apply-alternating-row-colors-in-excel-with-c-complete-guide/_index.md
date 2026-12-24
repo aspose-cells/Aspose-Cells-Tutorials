@@ -54,10 +54,6 @@ title: การใช้สีแถวสลับใน Excel ด้วย C#
 url: /th/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การใช้สีแถวสลับใน Excel ด้วย C# – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **ใช้สีแถวสลับ** เมื่อคุณส่งออก `DataTable` ของ C# ไปยัง Excel หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถามวิธีทำให้สเปรดชีตดูเรียบร้อยโดยไม่ต้องแก้ไข Excel ด้วยตนเองหลังจากนั้น ข่าวดีคือคุณสามารถทำได้โดยโปรแกรมเมติกในไม่กี่บรรทัดของโค้ด
@@ -299,8 +295,3 @@ class Program
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Apply Colors & Backgrounds in Excel using Aspose.Cells for .NET](/cells/english/net/formatting/colors-and-background/)
 - [Automate Excel Theme Colors Using Aspose.Cells .NET for Efficient Formatting](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

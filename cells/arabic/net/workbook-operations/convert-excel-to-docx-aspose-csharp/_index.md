@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحويل ملف Excel إلى DOCX باستخدام Aspose.Cells لـ .NET
 
 هل سئمت من تحويل جداول بيانات Excel يدويًا إلى مستندات Word؟ قد يكون تحويل ملفات Excel إلى Word عملية تستغرق وقتًا طويلاً وعرضة للأخطاء، خاصةً مع مجموعات البيانات الضخمة أو التنسيقات المعقدة. يوضح هذا البرنامج التعليمي كيفية أتمتة هذه العملية باستخدام Aspose.Cells لـ .NET بلغة C#. بالاستفادة من ميزات Aspose.Cells القوية، يمكنك تحويل جداول بياناتك بكفاءة إلى مستندات Word قابلة للتعديل بسهولة.
@@ -149,11 +142,3 @@ A3: فكر في تقسيم الملف إلى أجزاء أصغر أو تحسين
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 استكشف هذه الموارد لتعميق فهمك وتوسيع قدرات Aspose.Cells في تطبيقاتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

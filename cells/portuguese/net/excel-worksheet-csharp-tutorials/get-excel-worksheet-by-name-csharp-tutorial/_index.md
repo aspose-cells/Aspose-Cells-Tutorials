@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial para obter planilha do Excel por nome em C#
 
 ## Introdução
@@ -127,11 +121,3 @@ Embora haja uma [teste gratuito](https://releases.aspose.com/) disponível, even
 
 ### Onde posso encontrar suporte para o Aspose.Cells?
 Você pode obter suporte através deles [fórum de suporte](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

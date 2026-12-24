@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Umbrechen von langem Text innerhalb von Zellen in Excel
 
 ## Einführung
@@ -109,11 +103,3 @@ Absolut! Sie können den gewünschten Zellbereich durchlaufen und den Textumbruc
 Aspose.Cells unterstützt verschiedene Formate, darunter unter anderem XLSX, CSV und PDF.
 ### Wo finde ich eine ausführliche Dokumentation zu Aspose.Cells?  
 Schauen Sie sich die [Dokumentation](https://reference.aspose.com/cells/net/) für weitere Informationen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

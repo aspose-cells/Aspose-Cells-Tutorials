@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengoptimalkan Ukuran File Excel dengan Tingkat Kompresi Aspose.Cells .NET
 
 ## Bevezetés
@@ -184,12 +177,3 @@ A5: Tentu saja, gunakan skrip atau integrasikan ke alur kerja otomasi Anda yang 
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Tingkatkan pengelolaan berkas Excel Anda ke tingkat berikutnya dengan Aspose.Cells .NET dan nikmati kinerja yang lancar dan optimal. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

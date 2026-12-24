@@ -23,10 +23,6 @@ title: Ẩn mũi tên lọc trong Excel bằng C# – Hướng dẫn đầy đ�
 url: /vi/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hide filter arrows excel – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi làm sao **ẩn mũi tên lọc trong Excel** mà không phải nhấp chuột vào từng cột? Bạn không phải là người duy nhất—những mũi tên thả xuống nhỏ bé đó có thể gây rối khi bạn nhúng một bảng tính vào báo cáo hoặc chia sẻ tệp cho người dùng không chuyên. Tin tốt là bạn có thể tắt chúng một cách lập trình chỉ với vài dòng C#.
@@ -260,8 +256,3 @@ Từ đây, bạn có thể khám phá các chủ đề liên quan như **load e
 Chúc lập trình vui vẻ, và mong các bảng tính của bạn luôn gọn gàng! 
 
 ![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

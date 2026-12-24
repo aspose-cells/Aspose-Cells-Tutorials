@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyegarkan Objek OLE di Excel
 
 ## Bevezetés
@@ -76,11 +70,3 @@ Ya, IDE apa pun yang mendukung kerangka kerja C# dan .NET akan berfungsi dengan 
 Aspose.Cells tidak gratis, tetapi tersedia uji coba gratis. Anda dapat mengunduhnya [itt](https://releases.aspose.com/).
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Forum dukungan Aspose adalah sumber yang sangat baik untuk pertanyaan atau pemecahan masalah apa pun yang mungkin Anda perlukan bantuannya ([Támogatási fórum](https://forum.aspose.com/c/cells/9)).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

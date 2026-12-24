@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 在 Excel 中设置背景图片
 
 ## 介绍
@@ -163,12 +156,3 @@ workbook.save(outDir + "SBPforWorksheet.xlsx");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 
 
 深入研究 Aspose.Cells Java 并立即解锁强大的电子表格处理功能！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

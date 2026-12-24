@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트에 레이블 컨트롤 추가
 
 ## 소개
@@ -167,11 +161,3 @@ Aspose.Cells는 유료 제품이지만 다음과 같이 시작할 수 있습니�
 
 ### Aspose.Cells에 대한 더 자세한 설명서는 어디에서 찾을 수 있나요?
 확인해 보세요 [선적 서류 비치](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 API 참조를 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: Tworzenie skoroszytu Excel z dynamicznym formatowaniem w Javie – pełny
 url: /pl/java/formatting/create-excel-workbook-with-dynamic-formatting-in-java-full-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel z dynamicznym formatowaniem w Javie – Pełny przewodnik
 
 Zastanawiałeś się kiedyś, jak **create excel workbook** programowo, jednocześnie stosując *warunkowe* formaty liczb? Być może budujesz silnik raportowy, który musi podświetlać ceny powyżej określonego progu, albo po prostu potrzebujesz generować faktury bez ręcznej edycji. Dobra wiadomość? Kilka linijek Javy i Aspose.Cells pozwoli Ci zrobić dokładnie to — bez potrzeby interfejsu Excel.
@@ -243,8 +239,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Utwórz i zapisz skoroszyt Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Utwórz i zapisz skoroszyt Excel Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

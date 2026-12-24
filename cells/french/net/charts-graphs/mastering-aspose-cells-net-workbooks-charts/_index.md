@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells .NET : création et personnalisation de classeurs et de graphiques en courbes
 
 Vous souhaitez améliorer vos compétences en automatisation Excel avec C# ? Que vous développiez des applications métier, automatisiez des rapports ou exploriez les fonctionnalités de visualisation de données, maîtriser Aspose.Cells pour .NET peut considérablement simplifier votre flux de travail. Ce tutoriel vous guidera dans la création d'un classeur et l'ajout de graphiques en courbes personnalisables dans vos feuilles de calcul avec Aspose.Cells pour .NET.
@@ -220,12 +213,3 @@ En suivant ce tutoriel, vous avez appris à créer un classeur Excel, à le remp
 
 5. **Où puis-je trouver des ressources supplémentaires pour apprendre Aspose.Cells ?**
    - Visitez le [documentation officielle](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

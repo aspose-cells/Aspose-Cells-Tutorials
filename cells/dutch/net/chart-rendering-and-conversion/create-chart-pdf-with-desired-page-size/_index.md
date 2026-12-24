@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een PDF-grafiek met de gewenste paginagrootte
 
 ## Invoering
@@ -147,11 +141,3 @@ U kunt hulp zoeken bij de Aspose-community op hun [ondersteuningsforum](https://
 
 ### Hoe kan ik Aspose.Cells kopen?  
 U kunt Aspose.Cells kopen bij de [aankooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

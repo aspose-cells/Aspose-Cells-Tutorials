@@ -7,12 +7,6 @@ weight: 18
 url: /net/excel-security/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Security
 
 ## Introduction
@@ -35,18 +29,9 @@ Your workbook might contain sensitive information, and it’s perfectly reasonab
 
 In conclusion, my fellow Excel enthusiasts, the world of Aspose.Cells for .NET is filled with potentials waiting to be unlocked. Our carefully crafted tutorials are your key to mastering these tools. Happy learning, and don't forget to check out the links for more detailed instructions!
 
-
 ## Tutorials 
 | Title | Description |
 | --- | --- |
 | [Advanced Protection Settings For Excel Worksheet](./advanced-protection-settings-for-excel-worksheet/) | Secure your Excel data with advanced protection settings using Aspose.Cells for .NET! Learn to implement controls step by step in this comprehensive tutorial. |  
 | [Lock Cell In Excel Worksheet](./lock-cell-in-excel-worksheet/) | Learn to lock cells in Excel worksheets using Aspose.Cells for .NET. Easy step-by-step tutorial for secure data management. |  
 | [Specify Author While Write Protecting Excel Workbook](./specify-author-while-write-protecting-excel-workbook/) | Learn how to write protect your Excel workbook while specifying an author using Aspose.Cells for .NET in this step-by-step guide. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

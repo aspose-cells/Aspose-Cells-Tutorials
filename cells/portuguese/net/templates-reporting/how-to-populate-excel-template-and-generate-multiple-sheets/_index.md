@@ -50,10 +50,6 @@ title: Como preencher um modelo Excel e gerar várias planilhas com Aspose.Cells
 url: /pt/net/templates-reporting/how-to-populate-excel-template-and-generate-multiple-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como preencher um modelo Excel e gerar várias planilhas com Aspose.Cells
 
 Se você precisa **preencher um modelo Excel** com dados dinâmicos, este guia mostra uma solução completa, pronta‑para‑executar. Usando o mecanismo Smart Marker do Aspose.Cells você pode **gerar várias planilhas**, salvar a **pasta de trabalho Aspose** e produzir um **relatório mestre‑detalhe** completo sem cópias manuais ou macros VBA.
@@ -279,17 +275,10 @@ Agora você sabe como **preencher um modelo Excel** com Aspose.Cells, **gerar v�
 
 Sinta‑se à vontade para experimentar diferentes layouts de modelo, padrões de nomeação de planilhas personalizados ou coleções de detalhe adicionais. Boa codificação!
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
 - [Create master detail report in C# – Populate Excel template with SmartMarker](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
 - [How to generate Excel from template with C# and Aspose.Cells](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
 - [Aspose Cells Smart Markers – Populate Excel Template](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

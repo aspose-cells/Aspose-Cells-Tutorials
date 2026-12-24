@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить порядок страниц Excel
 
 ## Введение
@@ -59,7 +53,6 @@ string dataDir = @"C:\Users\YourUsername\Desktop\ExcelFiles\";
 
 ## Шаг 2: Создайте новую рабочую книгу
 
-
 Далее нам нужно создать новый объект рабочей книги. Этот объект будет служить холстом для работы.
 
 Вот как можно создать рабочую книгу:
@@ -71,7 +64,6 @@ Workbook workbook = new Workbook();
 Эта строка инициализирует новый экземпляр `Workbook` класс, который является основным элементом для обработки файлов Excel в Aspose.Cells.
 
 ## Шаг 3: Доступ к настройкам страницы
-
 
 Теперь нам нужно получить доступ к `PageSetup` свойство рабочего листа. Это позволит вам настроить способ печати страниц.
 
@@ -85,7 +77,6 @@ PageSetup pageSetup = workbook.Worksheets[0].PageSetup;
 
 ## Шаг 4: Установите порядок печати
 
-
 С `PageSetup` объект, пришло время указать Excel, как вы хотите, чтобы страницы были напечатаны. У вас есть возможность установить порядок как «Поверх, затем вниз» или «Вниз, затем вверх».
 
 Вот код для установки порядка печати:
@@ -97,7 +88,6 @@ pageSetup.Order = PrintOrderType.OverThenDown;
 В этом примере выбор `PrintOrderType.OverThenDown` означает, что Excel будет печатать страницы, начиная сверху вниз для каждого столбца, прежде чем перейти к следующему столбцу. Вы также можете выбрать `PrintOrderType.DownThenOver` если вы предпочитаете другую расстановку.
 
 ## Шаг 5: Сохраните рабочую книгу
-
 
 Наконец, пришло время сохранить вашу работу! Этот шаг гарантирует, что все ваши настройки будут сохранены для будущего использования.
 
@@ -129,11 +119,3 @@ Aspose.Cells — это библиотека .NET, которая предост
 
 ### Где я могу найти больше примеров использования Aspose.Cells?
 Вы можете изучить больше примеров и функций в [Документация Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

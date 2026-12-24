@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 更新 ActiveX ComboBox 控件
 您是否正在为以编程方式更新 Excel 文件中的 ActiveX 控件而苦恼？本分步指南将向您展示如何使用 Aspose.Cells for .NET 更新 ComboBox 控件，确保您的应用程序能够高效地处理动态数据。
 
@@ -172,11 +165,3 @@ A5：虽然功能多样，但请确保您的版本支持您计划使用的所有
 - **免费试用版**： [Aspose 免费版](https://releases.aspose.com/cells/net/)
 - **临时许可证申请**： [临时执照](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose 支持社区](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

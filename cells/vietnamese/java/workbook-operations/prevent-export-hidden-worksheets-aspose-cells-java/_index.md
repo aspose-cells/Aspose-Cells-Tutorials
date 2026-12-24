@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách ngăn chặn việc xuất các bảng tính ẩn bằng cách sử dụng Aspose.Cells Java
 
 Trong thế giới dữ liệu ngày nay, việc quản lý hiệu quả các tệp Excel theo chương trình là rất quan trọng đối với các doanh nghiệp và nhà phát triển. Hướng dẫn này hướng dẫn bạn cách sử dụng Aspose.Cells cho Java để ngăn xuất các bảng tính ẩn từ tệp Excel, đảm bảo đầu ra sạch.
@@ -177,11 +170,3 @@ A5: Hoàn toàn đúng. Aspose.Cells quản lý và xuất các bảng tính v�
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Aspose](https://reference.aspose.com/cells/java/).
 - **Tải về**: Tải phiên bản mới nhất của Aspose.Cells từ [Phát hành](https://releases.aspose.com/cells/java/).
 - **Mua**: Để có quyền truy cập đầy đủ, hãy cân nhắc mua giấy phép qua [Mua Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

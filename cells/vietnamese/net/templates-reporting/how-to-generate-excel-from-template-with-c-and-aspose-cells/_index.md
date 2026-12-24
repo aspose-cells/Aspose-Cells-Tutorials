@@ -33,10 +33,6 @@ title: Cách tạo Excel từ mẫu bằng C# và Aspose.Cells
 url: /vi/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Excel từ mẫu trong C# – hướng dẫn chi tiết từng bước
 
 Nếu bạn cần **tạo Excel từ mẫu** trong dự án .NET, bài hướng dẫn này sẽ cho bạn một giải pháp sẵn sàng chạy. Sử dụng Aspose.Cells Smart Markers, bạn có thể điền một workbook đã được thiết kế sẵn với dữ liệu master‑detail và tạo ra một báo cáo hoàn chỉnh mà không cần tự viết bất kỳ công thức Excel nào.
@@ -295,8 +291,3 @@ Các bài hướng dẫn sau đây bao gồm các chủ đề liên quan chặt 
 - [Cách tạo báo cáo Excel bằng cách hợp nhất mẫu Excel với Smart Markers](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
 - [Cách tạo báo cáo Excel trong C# – Hướng dẫn đầy đủ sử dụng SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
 - [Aspose Cells Smart Markers: Tạo Excel từ Model trong C#](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Déprotéger une feuille de calcul protégée par mot de passe à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -93,11 +87,3 @@ Absolument, déprotéger votre feuille de calcul à l’aide de votre propre mot
 Vous pouvez explorer l'intégralité [Documentation ici](https://reference.aspose.com/cells/net/).
 ### Comment puis-je acheter Aspose.Cells ?
 Vous pouvez acheter Aspose.Cells directement sur [ce lien d'achat](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

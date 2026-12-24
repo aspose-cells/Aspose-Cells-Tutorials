@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل جداول Excel إلى نطاقات باستخدام Aspose.Cells لـ .NET: دليل شامل
 
 **إطلاق العنان لقوة معالجة البيانات: إتقان تحويل جداول Excel باستخدام Aspose.Cells لـ .NET**
@@ -192,12 +185,3 @@ Console.WriteLine("Output Directory: " + outputDir);
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 سيزودك هذا الدليل الشامل بالمعرفة اللازمة لتنفيذ تحويلات جداول Excel بفعالية. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

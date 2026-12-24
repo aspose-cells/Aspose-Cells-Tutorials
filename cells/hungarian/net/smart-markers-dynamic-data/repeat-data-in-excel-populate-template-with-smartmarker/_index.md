@@ -24,10 +24,6 @@ title: Adatok ismétlése Excelben – Sablon kitöltése SmartMarkerrel
 url: /hu/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatok ismétlése Excelben – Sablon feltöltése SmartMarkerrel
 
 Valaha szükséged volt **adatok ismétlésére Excelben**, de nem tudtad, hogyan kerüld el a kézi másolás‑beillesztést? Nem vagy egyedül. Sok jelentéskészítési helyzetben van egy elemekből álló lista, amelyet automatikusan sorokká kell bővíteni, és a kézi megoldás hibák forrása.
@@ -210,8 +206,3 @@ class Program
 ## Összegzés
 
 Most már tudod, hogyan **ismételd meg az adatokat Excelben** hatékonyan a SmartMarkerProcessor használatával. Egy egyszerű adatobjektum definiálásával, egy sablonmunkafüzet betöltésével és a `Process` meghívásával **excel sablont tölthetsz fel**, **sorokat ismételhetsz Excelben**, és általában **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

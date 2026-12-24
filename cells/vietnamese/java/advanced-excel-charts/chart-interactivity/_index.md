@@ -49,12 +49,6 @@ url: /vi/java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm nhãn dữ liệu vào biểu đồ Excel và thay đổi loại biểu đồ – Aspose.Cells Java
 
 Biểu đồ tương tác mang lại cho báo cáo Excel của bạn mức độ hiểu sâu mới, và **cách thêm tooltip** giúp thông tin ngay lập tức có thể đọc được. Trong hướng dẫn này, bạn sẽ học cách **thêm nhãn dữ liệu vào biểu đồ Excel**, **thay đổi loại biểu đồ**, và tạo các giải pháp Java tương tác với Aspose.Cells. Chúng tôi cũng sẽ chỉ cho bạn cách thêm tooltip và một siêu liên kết drill‑down đơn giản để khán giả của bạn có thể khám phá dữ liệu một cách chi tiết.
@@ -211,11 +205,3 @@ Bây giờ bạn đã biết cách **thêm nhãn dữ liệu vào biểu đồ E
 - [Cách sửa đổi biểu đồ Excel và nhãn dữ liệu bằng Aspose.Cells cho Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Trích xuất nhãn trục biểu đồ Excel bằng Aspose.Cells Java: Hướng dẫn toàn diện](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
 - [Tạo biểu đồ bong bóng trong Excel bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

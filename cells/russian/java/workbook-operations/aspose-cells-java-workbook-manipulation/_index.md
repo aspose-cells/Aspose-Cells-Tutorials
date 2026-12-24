@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение работы с книгами Excel на Java с помощью Aspose.Cells
 
 В современном мире, где все основано на данных, эффективное управление файлами Excel жизненно важно для разработчиков, работающих с финансовыми отчетами или электронными таблицами. Пытаетесь автоматизировать задачи Excel в Java? Это руководство поможет вам легко создавать, загружать, копировать и сохранять книги Excel с помощью Aspose.Cells.
@@ -180,11 +173,3 @@ excelWorkbook1.save(outDir + "/CWBetweenWorkbooks_out.xls");
 - **Документация**: Изучите подробные руководства на [Документация Java Aspose.Cells](https://reference.aspose.com/cells/java/).
 - **Скачать**: Получите доступ к последним версиям библиотеки на их [сайт релиза](https://releases.aspose.com/cells/java/).
 - **Покупка и бесплатная пробная версия**: Узнайте больше о приобретении лицензии или о запуске бесплатной пробной версии на сайте [Покупка Aspose](https://purchase.aspose.com/buy) и [Бесплатная пробная версия](https://releases.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

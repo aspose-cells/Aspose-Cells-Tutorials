@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके जावा में छाया प्रभाव कैसे लागू करें
 
 Aspose.Cells for Java का उपयोग करके पेशेवर छाया प्रभाव लागू करके अपने Excel चार्ट और आकृतियों को बेहतर बनाएँ। यह व्यापक मार्गदर्शिका आपको अपने डेटा को आकर्षक दृश्य कहानियों में बदलने के लिए आवश्यक चरणों के माध्यम से मार्गदर्शन करती है।
@@ -163,12 +156,3 @@ workbook.save(dataDir + "WorkingWithShadowEffect_out.xlsx");
 - **सहयता मंच**: समुदाय के साथ जुड़ें [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 यह गाइड आपको Aspose.Cells for Java का उपयोग करके अपने Excel दस्तावेज़ों को रचनात्मक और प्रभावी ढंग से बढ़ाने में सक्षम बनाती है। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

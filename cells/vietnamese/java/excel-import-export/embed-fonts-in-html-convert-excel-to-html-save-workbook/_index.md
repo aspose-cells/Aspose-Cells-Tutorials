@@ -47,10 +47,6 @@ title: Nhúng phông chữ trong HTML – Chuyển đổi Excel sang HTML & Lưu
 url: /vi/java/excel-import-export/embed-fonts-in-html-convert-excel-to-html-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhúng Phông chữ trong HTML – Chuyển đổi Excel sang HTML & Lưu Workbook
 
 Bạn đã bao giờ cần **nhúng phông chữ trong HTML** khi bạn *chuyển đổi Excel sang HTML* chưa? Có thể bạn đang xây dựng một cổng báo cáo và các phông chữ web mặc định không đáp ứng được. Tin tốt là bạn không phải chấp nhận giao diện nhàm chán, chung chung—Aspose.Cells cho phép bạn đóng gói chính xác các kiểu chữ bạn đã dùng trong bảng tính ngay vào tệp HTML được tạo.
@@ -223,8 +219,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Chuyển đổi Excel sang HTML trong Java bằng Aspose.Cells: Hướng dẫn từng bước](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Xuất Excel sang HTML bằng Aspose.Cells cho Java: Hướng dẫn đầy đủ](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
 - [Xuất Excel sang HTML bằng IStreamProvider & Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

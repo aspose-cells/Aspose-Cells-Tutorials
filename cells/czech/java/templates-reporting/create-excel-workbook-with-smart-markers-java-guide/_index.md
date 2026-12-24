@@ -63,10 +63,6 @@ title: Vytvořte Excel sešit s inteligentními značkami – Java průvodce
 url: /cs/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu se Smart Markery – Průvodce pro Java
 
 Už jste někdy potřebovali **vytvořit Excel sešit** od nuly, ale nebyli jste si jisti, jak vložit dynamická data, aniž byste museli psát nekonečný kód buňka‑po‑buňce? Nejste v tom sami. V mnoha podnikových projektech se opakuje stejný vzor: šablona je uložena na sdíleném disku, seznam objektů přichází ze služby a finální Excel soubor musí být připraven ke stažení během několika sekund.  
@@ -255,8 +251,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření Excel sešitu pomocí Aspose.Cells v Java: Průvodce krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Jak vytvořit a uložit Excel sešit jako SVG pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Jak vytvořit a exportovat Excel do HTML pomocí Aspose.Cells Java | Průvodce operacemi sešitu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

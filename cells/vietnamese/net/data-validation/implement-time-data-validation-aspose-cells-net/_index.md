@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai xác thực dữ liệu thời gian bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -181,11 +174,3 @@ A5: Hoàn toàn đúng. Lặp lại trên mỗi bảng tính `Validations` bộ 
 - **Ủng hộ**: [Diễn đàn cộng đồng](https://forum.aspose.com/c/cells/9)
 
 Hướng dẫn toàn diện này cung cấp cho bạn kiến thức và công cụ để triển khai xác thực dữ liệu thời gian trong Excel bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

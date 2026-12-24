@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo verificar la contraseña de un archivo de Excel cifrado usando Aspose.Cells .NET
 
 ## Introducción
@@ -201,11 +194,3 @@ En este tutorial, exploramos cómo verificar la contraseña de archivos de Excel
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía, ya estarás bien preparado para manejar archivos Excel cifrados en tus aplicaciones .NET con Aspose.Cells. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

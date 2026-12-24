@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة ملفات CSV
 
 ## مقدمة
@@ -27,10 +23,8 @@
 
 لمزيد من المعلومات، لا تتردد في مراجعة دروسنا التفصيلية على [فتح ملفات CSV](./csv-file-opening-csv-files/) و [استخدام المحللات المفضلة](./csv-file-opening-csv-files-with-preferred-parser/). برمجة سعيدة، ونتمنى أن يكون التعامل مع ملفات CSV الخاص بك فعالاً دائمًا!
 
-
 ## دروس تعليمية حول التعامل مع ملفات CSV
 ### [How to save workbook as CSV in C# – step‑by‑step guide](./how-to-save-workbook-as-csv-in-c-step-by-step-guide/)
-
 
 ### [كيفية حفظ المصنف كملف CSV وتنسيق الخلايا](./how-to-save-workbook-as-csv-and-format-cells/)
 تعلم كيفية حفظ المصنف كملف CSV مع تنسيق الخلايا باستخدام Aspose.Cells لـ .NET.
@@ -48,15 +42,9 @@
 ### [كيفية إنشاء ملف CSV من Excel باستخدام Aspose.Cells في C#](./how-to-create-csv-from-excel-using-aspose-cells-in-c/)
 تعلم كيفية إنشاء ملف CSV من مصنف Excel باستخدام Aspose.Cells في C# بسهولة.
 
-
-
-
 ### [كيفية تصدير مصنف Excel إلى CSV باستخدام Aspose.Cells في C#](./how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
 تعلم كيفية تصدير مصنف Excel إلى ملف CSV باستخدام Aspose.Cells في C# بسهولة وفعالية.
 ### [كيفية تصدير Excel إلى CSV في C# باستخدام Aspose.Cells](./how-to-export-excel-to-csv-in-c-with-aspose-cells/)
-
-
-
 
 ### [تصدير جدول إلى CSV – دليل C# كامل مع تنسيقات أرقام مخصصة](./export-table-to-csv-complete-c-guide-with-custom-number-form/)
 تعلم كيفية تصدير الجداول إلى ملفات CSV باستخدام C# مع تنسيقات أرقام مخصصة بسهولة وفعالية.
@@ -79,10 +67,3 @@
 ### [كيفية حفظ المصنف كملف CSV مع تنسيقات مخصصة في C#](./how-to-save-workbook-as-csv-with-custom-formatting-in-c/)
 تعلم كيفية حفظ المصنف كملف CSV مع تنسيقات مخصصة باستخدام Aspose.Cells في C# بسهولة ودقة.
 ### [حفظ المصنف كملف CSV في C# – دليل برمجة كامل](./save-workbook-as-csv-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Sayfa Düzeni
 
 ## giriiş
@@ -60,7 +54,6 @@ Excel belgelerinizi doğru bir şekilde biçimlendirmek, genellikle profesyonel 
 
 Parmaklarınızın ucunda bu kadar çok öğretici varken, Aspose.Cells for .NET'te ustalaşmak göz korkutucu bir görev olmak zorunda değil. Her kılavuz, elektronik tablo yönetimi becerilerinizi geliştiren netlik ve uygulamalı çözümler sunmak için tasarlanmıştır. Yazdırma ayarlarından sayfa boyutlarına kadar, her öğretici sizi bir Excel uzmanı olmaya yaklaştırır. Peki, elektronik tablolarınıza hak ettikleri yükseltmeyi yapmaya hazır mısınız? Bugün öğreticilerimizi keşfetmeye başlayın ve veri yönetiminizin potansiyelini ortaya çıkarın! 
 
-
 ## Eğitimler 
 | Başlık | Açıklama |
 | --- | --- |
@@ -82,11 +75,3 @@ Parmaklarınızın ucunda bu kadar çok öğretici varken, Aspose.Cells for .NET
 | [Excel Baskı Kalitesini Ayarla](./set-excel-print-quality/) Aspose.Cells for .NET'i kullanarak Excel baskı kalitesinin nasıl ayarlanacağını adım adım kılavuzumuzla öğrenin. Daha iyi baskı sonuçları için basit kodlama teknikleri. |  
 | [Excel Yazdırma Başlığını Ayarla](./set-excel-print-title/) | Aspose.Cells for .NET kullanarak Excel yazdırma başlıklarını verimli bir şekilde ayarlamayı öğrenin. Adım adım kılavuzumuzla yazdırma sürecinizi kolaylaştırın. |  
 | [Excel Ölçekleme Faktörünü Ayarla](./set-excel-scaling-factor/) | Aspose.Cells for .NET kullanarak Excel dosyalarını kolayca düzenlemeyi ve ölçekleme faktörünü özelleştirmeyi öğrenin. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

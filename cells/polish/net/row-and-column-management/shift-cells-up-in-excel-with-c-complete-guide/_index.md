@@ -51,10 +51,6 @@ title: Przesuwanie komórek w górę w Excelu przy użyciu C# – Kompletny prze
 url: /pl/net/row-and-column-management/shift-cells-up-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przesuwanie komórek w górę w Excelu przy użyciu C# – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **przesunąć komórki w górę** po usunięciu wierszy w pliku Excel? Nie jesteś jedyny. Niezależnie od tego, czy czyszczysz zaimportowane dane, czy przycinasz ogromny raport, umiejętność usuwania pierwszych wierszy bez psucia tabeli jest niezbędna dla każdego programisty C#.
@@ -244,8 +240,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Delete Multiple Rows in Excel with Aspose.Cells .NET&#58; A Comprehensive Guide for Data Manipulation](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

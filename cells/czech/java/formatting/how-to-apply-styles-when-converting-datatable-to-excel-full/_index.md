@@ -54,10 +54,6 @@ title: Jak použít styly při převodu DataTable do Excelu – Kompletní Java 
 url: /cs/java/formatting/how-to-apply-styles-when-converting-datatable-to-excel-full/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít styly při převodu DataTable do Excelu – Kompletní průvodce pro Javu
 
 Už jste se někdy zamysleli **jak použít styly**, když potřebujete **převést DataTable do Excelu**? Nejste jediní. V mnoha interních nástrojích načítáme data z databází, vložíme je do `DataTable` a pak očekáváme hezky vypadající tabulku bez dalšího úsilí. Spoiler: musíte knihovně *přesně* říct, co “hezké” znamená.
@@ -258,8 +254,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak použít styly na buňky v Excelu pomocí Aspose.Cells pro Java – Kompletní průvodce](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
 - [Sloučit buňky a použít styly v Excelu pomocí Aspose.Cells pro Java – Kompletní průvodce](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
 - [Jak importovat DataTable do Excelu pomocí Aspose.Cells pro .NET (Krok za krokem průvodce)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

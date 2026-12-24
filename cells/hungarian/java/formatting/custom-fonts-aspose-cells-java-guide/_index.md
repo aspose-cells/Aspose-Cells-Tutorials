@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Egyéni betűtípusok implementálása az Aspose.Cells-ben Java-ban: A munkafüzetek egységes megjelenítésének biztosítása
 
 ## Bevezetés
@@ -200,11 +193,3 @@ Javasoljuk, hogy próbálja meg megvalósítani ezeket a megoldásokat a projekt
 
 4. **Hogyan frissíthetem az Aspose.Cells fájlt Mavenben?**
    - Változtassa meg a verziószámot a `pom.xml` fájlt a legújabb kiadásra és a függőségek frissítésére.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

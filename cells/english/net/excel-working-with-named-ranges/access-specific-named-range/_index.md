@@ -7,12 +7,6 @@ weight: 11
 url: /net/excel-working-with-named-ranges/access-specific-named-range/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Access Specific Named Range in Excel
 
 ## Introduction
@@ -67,11 +61,3 @@ Yes, you can access multiple named ranges by calling `GetRangeByName` multiple t
 Yes, Aspose.Cells supports different formats including .xls, .xlsx, and more.
 ### Where can I get support for Aspose.Cells?  
 You can find support for Aspose.Cells in the [Aspose forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

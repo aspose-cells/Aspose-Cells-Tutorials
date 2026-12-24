@@ -20,10 +20,6 @@ title: 创建新工作簿——如何复制带有数据透视表的工作表
 url: /zh/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建新工作簿 – 复制工作表和数据透视表（C#）
 
 是否曾需要 **create new workbook**，其中包含一个现成的数据透视表，而无需从头重新构建？你并非唯一遇到这种情况的人。在许多报表场景中，你会有一个主文件（`src.xlsx`），其中包含复杂的数据透视表，并且希望将一个干净的副本（`dest.xlsx`）发送给客户或其他系统。好消息是？只需两行 C# 代码即可实现——本指南将一步步展示具体做法。
@@ -251,8 +247,3 @@ namespace CopyPivotDemo
 - 深入了解 Aspose.Cells 的 `WorkbookDesigner`，实现基于模板的报表生成。
 
 尝试一下，修改路径，感受一下将干净、可直接使用的数据透视表工作簿交付的便捷。如果有关于边缘情况或授权的问题，欢迎在下方留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

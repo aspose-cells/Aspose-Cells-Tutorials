@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mecanismo de cálculo do Excel para aplicativos .NET
 
 ## Visão geral
@@ -76,13 +71,3 @@ Aprenda a expandir uma matriz no Excel usando Aspose.Cells, com exemplos de cód
 - Soluções de inteligência de negócios que exigem implementações de fórmulas personalizadas
 
 Explore nossos tutoriais para dominar os recursos do mecanismo de cálculo no Aspose.Cells para .NET e leve sua automação do Excel para o próximo nível.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

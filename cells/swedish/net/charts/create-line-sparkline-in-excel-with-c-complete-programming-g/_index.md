@@ -31,10 +31,6 @@ title: Skapa linjesparkline i Excel med C# – Komplett programmeringsguide
 url: /sv/net/charts/create-line-sparkline-in-excel-with-c-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa linjesparkline i Excel med C# – Komplett programmeringsguide
 
 Har du någonsin undrat hur man **skapar linjesparkline** i en Excel‑fil med C#? Du är inte ensam—utvecklare frågar ständigt, “hur lägger jag till en sparkline i en rapport utan att öppna Excel manuellt?” Det goda nyheten är att med några rader kod kan du generera en elegant linjesparkline direkt i arbetsboken, utan UI.
@@ -237,17 +233,10 @@ Vi har visat hur man **skapar linjesparkline** i en Excel‑arbetsbok med C#. St
 
 Har du ett eget twist du vill dela? Lämna en kommentar nedan, och lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna demonstrerade i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/french/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

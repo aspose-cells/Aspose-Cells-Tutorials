@@ -67,10 +67,6 @@ title: Python'da Aspose.Cells GridJs ile Satırı Nasıl Toplarsınız
 url: /tr/python/workbook-operations/how-to-sum-row-with-aspose-cells-gridjs-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells GridJs ile Python'da Satır Toplamı Nasıl Alınır
 
 Büyük bir Excel sayfasında **satırı nasıl toplarsınız** diye hiç merak ettiniz mi, tarayıcıyı yavaşlatmadan? Yalnız değilsiniz—büyük veri ızgaraları bir anda yavaşlayabilir. İyi haber? Aspose.Cells GridJs ile satırları tembel (lazy) yükleyebilir, özel bir GridJs bağlam menüsü ekleyebilir ve tarayıcıda anında bir satır toplamını hesaplayabilirsiniz.  
@@ -278,14 +274,8 @@ Denemek istediğiniz bir varyasyon var mı? Belki filtre sonrası yalnızca gör
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to Delete an Excel Row Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [How to Hide Row and Column Headers in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
 - [How to Ungroup Rows & Columns in Excel using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

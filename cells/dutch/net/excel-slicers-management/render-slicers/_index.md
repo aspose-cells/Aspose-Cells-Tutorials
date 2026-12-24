@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slicers renderen in Aspose.Cells .NET
 
 ## Invoering
@@ -104,11 +98,3 @@ Ja! U kunt beginnen met een gratis proefperiode die beschikbaar is [hier](https:
 Ja, u kunt het afdrukgebied instellen op een bereik dat meerdere slicers omvat en deze samen renderen.
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?  
 U kunt gemeenschapsondersteuning krijgen bij de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

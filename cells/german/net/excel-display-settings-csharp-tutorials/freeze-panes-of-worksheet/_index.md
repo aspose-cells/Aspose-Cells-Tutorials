@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsblattbereiche fixieren
 
 ## Einführung
@@ -146,11 +140,3 @@ Unterstützung erhalten Sie durch die [Aspose-Forum](https://forum.aspose.com/c/
 
 ### Kann ich Aspose.Cells auf verschiedenen Plattformen verwenden?
 Aspose.Cells für .NET ist für die Zusammenarbeit mit .NET Framework, .NET Core und .NET Standard konzipiert und somit vielseitig für verschiedene Anwendungen einsetzbar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

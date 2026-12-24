@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abrindo arquivos criptografados do Excel
 
 ## Introdução
@@ -87,11 +81,3 @@ O Aspose.Cells suporta vários formatos, incluindo .xls, .xlsx, .xlsm e mais.
 Sim, o Aspose.Cells é compatível com .NET Core e .NET Framework.
 ### Onde posso obter suporte se tiver problemas?
 Você pode pedir ajuda no [Fórum de suporte Aspose](https://forum.aspose.com/c/cells/9), onde usuários e desenvolvedores discutem problemas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

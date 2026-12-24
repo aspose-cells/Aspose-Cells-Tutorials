@@ -66,10 +66,6 @@ title: วิธีฝังฟอนต์เมื่อแปลง Excel เ
 url: /th/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์เมื่อแปลง Excel เป็น PDF – คำแนะนำเต็มรูปแบบ
 
 เคยสงสัย **วิธีฝังฟอนต์เมื่อแปลง Excel เป็น PDF** เพื่อให้ผลลัพธ์ดูเหมือนสเปรดชีตต้นฉบับหรือไม่? คุณไม่ได้เป็นคนเดียว—ฟอนต์ที่หายไปหรือถูกแทนที่เป็นปัญหาที่พบบ่อย โดยเฉพาะเมื่อคุณแชร์ PDF ให้กับเพื่อนร่วมงานที่ไม่ได้ติดตั้งฟอนต์เดียวกัน ในคู่มือนี้เราจะพาคุณผ่านโซลูชันสั้น ๆ ที่ทำงานเต็มรูปแบบ ซึ่งไม่เพียงแต่ **convert Excel to PDF** แต่ยังรับประกันว่าฟอนต์จะเดินทางไปกับไฟล์ด้วย
@@ -254,8 +250,3 @@ catch (Exception ex)
 - [บันทึก Excel Workbook เป็น PDF ด้วยฟอนต์กำหนดเองโดยใช้ Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [บันทึก Excel Workbook Pdf ฟอนต์กำหนดเอง Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [บันทึก Excel Workbook Pdf ฟอนต์กำหนดเอง Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

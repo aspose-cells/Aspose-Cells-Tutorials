@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java API के साथ Excel में थ्रेडेड टिप्पणियों का कुशलतापूर्वक प्रबंधन करें
 
 ## परिचय
@@ -165,11 +158,3 @@ A1: यह एक लाइब्रेरी है जो डेवलपर�
 A2: पहले दिखाए अनुसार Maven या Gradle निर्भरता का उपयोग करें, और सुनिश्चित करें कि आपके पास उपयुक्त JDK सेटअप है।
 **प्रश्न 3: क्या मैं टिप्पणियों के लिए एकाधिक लेखकों को जोड़ सकता हूँ?**
 A3: हां, आप अपनी एक्सेल कार्यपुस्तिका में विभिन्न टिप्पणीकारों को संभालने के लिए एकाधिक लेखकों को जोड़ सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la gestion des répertoires .NET et des classeurs Excel avec Aspose.Cells
 
 La gestion de répertoires et la création de classeurs Excel complexes sont des tâches courantes en développement logiciel, notamment pour les applications gourmandes en données. Ce tutoriel vous guidera dans la vérification de l'existence de répertoires, leur création si nécessaire et la gestion de classeurs Excel avec Aspose.Cells pour .NET.
@@ -202,11 +195,3 @@ Pour une exploration plus approfondie :
 - [Forum de soutien communautaire](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dès aujourd'hui dans votre voyage vers la maîtrise de la gestion des répertoires et des classeurs Excel avec Aspose.Cells pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

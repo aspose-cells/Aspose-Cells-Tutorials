@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET：載入和修改 Excel 工作簿教學
 
 ## 介紹
@@ -173,12 +166,3 @@ Aspose.Cells for .NET 功能多樣，可整合到各種應用程式中。以下�
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/cells/9)
 
 立即開始使用 Aspose.Cells for .NET 自動執行您的 Excel 任務！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

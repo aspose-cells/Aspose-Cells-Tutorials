@@ -48,10 +48,6 @@ url: /pl/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak scalić pliki Excel przy użyciu Aspose.Cells dla Javy
 
 Aspose.Cells for Java pozwala **jak scalić pliki Excel** skoroszyty szybko i niezawodnie, bez potrzeby instalacji Microsoft Excel. W tym przewodniku dowiesz się, jak skonfigurować bibliotekę, tworzyć nowe skoroszyty, dodawać dane, stosować formatowanie oraz używać wbudowanego API `Workbook.merge`, aby połączyć wiele plików w jeden, gotowy do publikacji arkusz.
@@ -211,10 +207,3 @@ Samouczki krok po kroku dotyczące automatyzacji zadań Excel, przetwarzania wsa
 - [Utwórz i uzyskaj dostęp do arkuszy Excel, dodaj zakładki PDF przy użyciu Aspose.Cells dla Javy](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Mistrzowska manipulacja komórkami skoroszytu z Aspose.Cells w Javie: Kompletny przewodnik po automatyzacji Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Mistrz Aspose.Cells Java: Tworzenie instancji skoroszytów i wykorzystanie Smart Markers do manipulacji danymi](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

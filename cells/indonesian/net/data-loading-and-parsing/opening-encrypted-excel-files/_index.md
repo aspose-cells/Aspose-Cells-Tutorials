@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Titkosított Excel fájlok megnyitása
 
 ## Bevezetés
@@ -87,11 +81,3 @@ Aspose.Cells mendukung berbagai format, termasuk .xls, .xlsx, .xlsm, dan banyak 
 Ya, Aspose.Cells kompatibel dengan .NET Core dan .NET Framework.
 ### Hol kaphatok támogatást, ha problémákba ütközöm?
 Anda dapat meminta bantuan di [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9), tempat pengguna dan pengembang mendiskusikan berbagai isu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

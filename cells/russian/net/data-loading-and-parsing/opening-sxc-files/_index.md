@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Открытие файлов SXC
 
 ## Введение
@@ -95,11 +89,3 @@ Aspose.Cells — это премиум-продукт, и хотя есть бе
 Да! После загрузки файла SXC в объект Workbook вы сможете легко манипулировать данными в его ячейках.
 ### Где я могу найти более подробную информацию об Aspose.Cells?
 Для получения более подробной информации и дополнительных функций см. [документация](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

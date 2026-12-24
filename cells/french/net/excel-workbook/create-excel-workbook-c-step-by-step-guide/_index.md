@@ -24,10 +24,6 @@ title: Créer un classeur Excel en C# – Guide étape par étape
 url: /fr/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel C# – Guide étape par étape
 
 Vous avez déjà eu besoin de **créer un classeur Excel C#** code qui écrit des formules et enregistre le fichier, mais vous n’étiez pas sûr par où commencer ? Vous n’êtes pas seul. Dans ce tutoriel, nous parcourrons un exemple complet et exécutable qui montre **comment utiliser expand**, **comment calculer la cotangente**, et exactement **comment écrire une formule dans une cellule** en utilisant la populaire bibliothèque Aspose.Cells. À la fin, vous aurez un .xlsx que vous pourrez ouvrir dans Excel et voir les résultats instantanément.
@@ -214,8 +210,3 @@ Ensuite, vous pourriez explorer :
 * Exporter le classeur en PDF ou CSV pour les pipelines de reporting.
 
 Essayez ces idées, expérimentez d’autres fonctions Excel, et laissez l’automatisation faire le gros du travail. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

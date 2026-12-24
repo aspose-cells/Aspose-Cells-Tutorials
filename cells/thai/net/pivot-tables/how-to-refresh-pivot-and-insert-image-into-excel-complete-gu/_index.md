@@ -22,10 +22,6 @@ title: วิธีรีเฟรชพีโวท์และแทรกร�
 url: /th/net/pivot-tables/how-to-refresh-pivot-and-insert-image-into-excel-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีรีเฟรชพีโวตและแทรกรูปภาพลงใน Excel – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีรีเฟรชพีโวต** เมื่อข้อมูลต้นทางเปลี่ยนแปลง แล้วใส่แผนภูมิหรือรูปตารางใหม่ลงในแผ่นเดียวกันหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ กระบวนการรายงาน ข้อมูลอยู่ในฐานข้อมูล พีโวตเทเบิลดึงข้อมูลเข้ามา และไฟล์ Excel สุดท้ายต้องแสดงตัวเลขล่าสุดเป็นรูปภาพ—เพื่อให้ผู้ใช้ต่อไปไม่สามารถแก้ไขแหล่งข้อมูลโดยบังเอิญได้  
@@ -234,8 +230,3 @@ namespace ExcelPivotImageDemo
 ลองทดลองเปลี่ยน PNG เป็น JPEG, ปรับ DPI, หรือเพิ่มหลายรูป ภาพรวมหลักยังคงเหมือนเดิม: ทำให้ข้อมูลสด, แคปเจอร์เป็นภาพ, แล้วฝังลงที่ต้องการ
 
 ขอให้สนุกกับการเขียนโค้ด! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

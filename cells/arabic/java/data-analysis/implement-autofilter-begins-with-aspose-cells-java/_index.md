@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ التصفية التلقائية "يبدأ بـ" باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -187,11 +180,3 @@ workbook.save(outDir + "outSourceSampleCountryNames.xlsx");
 - **يدعم:** [منتدى Aspose للدعم](https://forum.aspose.com/c/cells/9)
 
 مع هذا الدليل، أنت جاهز تمامًا لبدء استخدام Aspose.Cells في تطبيقات Java. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

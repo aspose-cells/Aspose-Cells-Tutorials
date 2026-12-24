@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट श्रृंखला में Microsoft थीम रंग लागू करें
 
 ## परिचय
@@ -176,11 +170,3 @@ Aspose.Cells एक शक्तिशाली लाइब्रेरी ह�
 
 ### यदि मुझे कोई समस्या आती है तो क्या सहायता उपलब्ध है?
 हाँ! आप Aspose फ़ोरम पर जा सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9) समुदाय के समर्थन के लिए और अपने प्रश्नों में सहायता पाने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

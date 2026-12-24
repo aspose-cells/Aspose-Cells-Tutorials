@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Veri Analizi
-
 
 ## Java için Aspose.Cells ile Excel Veri Analizine Giriş
 
@@ -39,11 +32,3 @@ Aspose.Cells for Java ile Excel'de Veri Analizini Öğrenin: Pivot tabloların e
 Java için Aspose.Cells ile Veri Analizinde Mükemmelliğin Kilidini Açın. Çarpıcı Excel Grafikleri ve Raporları Oluşturun.
 ### [Veri Analizi Excel Formülleri](./data-analysis-excel-formulas/)
 Aspose.Cells for Java ile Excel'de Veri Analizinin Gücünü Açın. Temel Formülleri ve Teknikleri Öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

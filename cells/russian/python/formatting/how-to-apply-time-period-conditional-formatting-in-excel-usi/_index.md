@@ -79,10 +79,6 @@ title: Как применить условное форматирование �
 url: /ru/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как применить условное форматирование по периоду времени в Excel с помощью Python
 
 Если вам требуется **условное форматирование по периоду времени** в файле Excel, этот учебник покажет, как сделать это с помощью Python. Вы увидите полностью готовый, исполняемый пример, который создаёт рабочую книгу, выделяет даты «вчера», и **сохраняет рабочую книгу как XLSX** всего в несколько строк кода.
@@ -255,8 +251,3 @@ def apply_yesterday_highlight(worksheet, address):
 - [Мастерство условного форматирования в Excel с использованием Aspose.Cells .NET : Полное руководство](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [Мастер Aspose.Cells .NET : Применение условного форматирования к чередующимся строкам в Excel](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
 - [Мастерство условного форматирования с пользовательскими шрифтами в Excel с использованием Aspose.Cells для .NET и C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

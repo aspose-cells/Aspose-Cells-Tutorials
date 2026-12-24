@@ -24,10 +24,6 @@ title: Nieuw werkboek maken in C# – Stapsgewijze handleiding met Spilled Formu
 url: /nl/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spilled-formul/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak nieuw werkboek C# – Complete programmeerhandleiding
 
 Heb je je ooit afgevraagd hoe je **create new workbook C#** kunt maken zonder te worstelen met COM interop? Je bent niet de enige. In veel projecten moet je een Excel‑bestand on‑the‑fly aanmaken, een dynamische array‑formule plaatsen, en alles automatisch laten vernieuwen.  
@@ -190,8 +186,3 @@ Klaar voor de volgende stap? Probeer de statische `5` te vervangen door een celv
 ---  
 
 *Als je deze tutorial nuttig vond, overweeg dan om de repository te sterretjes, te delen met teamgenoten, of een reactie hieronder achter te laten. Jouw feedback voedt toekomstige handleidingen!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

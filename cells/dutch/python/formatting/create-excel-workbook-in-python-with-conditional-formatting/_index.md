@@ -37,10 +37,6 @@ title: Maak Excel-werkmap in Python met voorwaardelijke opmaak
 url: /nl/python/formatting/create-excel-workbook-in-python-with-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkmap maken in Python met voorwaardelijke opmaak
 
 Als je een **Excel-werkmap in Python maken** moet voor een rapportagetaken, laat deze gids je zien hoe je een werkmap genereert en een voorwaardelijke opmaakregel toepast die de datums van gisteren markeert. Je ziet de exacte code, waarom elke regel bestaat, en hoe je de oplossing kunt aanpassen voor andere datumbereiken.
@@ -229,8 +225,6 @@ Wanneer je `TimePeriodExample.xlsx` opent:
 
 Wil je de opmaak bevestigen zonder Excel te openen, dan kun je de stijl van een cel inspecteren na het opslaan:
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -238,8 +232,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel Automation&#58; Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

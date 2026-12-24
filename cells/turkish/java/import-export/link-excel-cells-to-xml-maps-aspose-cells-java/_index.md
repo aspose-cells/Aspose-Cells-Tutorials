@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel Hücrelerini XML Haritalarına Nasıl Bağlarsınız
 
 ## giriiş
@@ -156,11 +149,3 @@ A5: Evet, bir lisans satın aldıktan sonra. Ücretsiz deneme, sınırlamalarla 
 - **Ücretsiz Deneme:** [Ücretsiz Sürümü İndirin](https://releases.aspose.com/cells/java/)
 - **Geçici Lisans:** [Geçici Lisansınızı Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

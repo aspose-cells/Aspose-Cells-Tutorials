@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट की ग्रिडलाइनें प्रदर्शित करें और छिपाएँ
 
 ## परिचय
@@ -142,11 +136,3 @@ fstream.Close();
 
 ### Aspose.Cells किस फ़ाइल स्वरूपों का समर्थन करता है?  
 Aspose.Cells कई प्रकार के प्रारूपों का समर्थन करता है, जिनमें शामिल हैं `.xls`, `.xlsx`, `.csv`, `.pdf`, और अधिक।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

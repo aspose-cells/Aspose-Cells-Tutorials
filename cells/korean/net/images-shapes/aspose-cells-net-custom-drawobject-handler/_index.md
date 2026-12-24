@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET에서 사용자 정의 DrawObject 이벤트 핸들러 마스터하기
 
 Aspose.Cells for .NET에서 사용자 지정 DrawObject 이벤트 핸들러를 구현하여 Excel 문서 렌더링을 향상시켜 보세요. 이 튜토리얼에서는 셀과 이미지에 초점을 맞춰 그리기 작업을 처리하고 사용자 지정하는 사용자 지정 핸들러를 만드는 방법을 안내합니다.
@@ -170,11 +163,3 @@ A: 수정하다 `Draw` 파일이나 다른 로깅 메커니즘을 사용하는 �
 - [무료 체험판을 받아보세요](https://releases.aspose.com/cells/net/)
 - [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

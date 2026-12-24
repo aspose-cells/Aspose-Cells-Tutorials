@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak uzyskać dostęp do informacji o odświeżaniu tabeli przestawnej za pomocą Aspose.Cells .NET do analizy danych
 
 ## Wstęp
@@ -149,12 +142,3 @@ Gotowy, aby to wypróbować? Wdróż te rozwiązania w swoich projektach już dz
 - [Bezpłatny dostęp próbny](https://releases.aspose.com/cells/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

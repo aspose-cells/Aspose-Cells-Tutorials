@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Rapor Filtre Sayfaları Seçeneğini Göster
 
 ## giriiş
@@ -110,11 +104,3 @@ Evet, Aspose.Cells'i ücretsiz denemeyle deneyebilirsiniz. Bulun [Burada](https:
 Destek almak için: [Aspose destek forumu](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells'i nereden satın alabilirim?
 Lisansı doğrudan kendilerinden satın alabilirsiniz [web sitesi](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Manipulation in .NET with Aspose.Cells: A Comprehensive Guide
 
 ## Introduction
@@ -185,11 +178,3 @@ Explore advanced features such as data manipulation, cell formatting, or databas
 For further exploration and support:
 - [Aspose.Cells .NET Documentation](https://reference.aspose.com/cells/net/)
 - [Download Aspose.Cells for .NET](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

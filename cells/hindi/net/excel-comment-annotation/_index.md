@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल टिप्पणी और एनोटेशन
 
 ## परिचय
@@ -64,10 +60,3 @@ C# में स्मार्ट मार्कर्स का उपयो�
 .NET के लिए Aspose.Cells स्मार्ट मार्कर्स का उपयोग करके Excel में टिप्पणी डालना सीखें। अपनी स्प्रेडशीट को आसानी से एनोटेट करें।
 ### [Aspose.Cells का उपयोग करके Excel में टिप्पणी कैसे डालें](./how-to-insert-comment-in-excel-using-aspose-cells/)
 .NET के लिए Aspose.Cells का उपयोग करके Excel में टिप्पणी जोड़ना सीखें। अपनी स्प्रेडशीट को सरलता से एनोटेट करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में प्रोग्रामेटिक रूप से फ़ंक्शनों का समेकन
 
 ## परिचय
@@ -99,11 +93,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जो डेवल�
 बिल्कुल! आप उनकी वेबसाइट पर सहायता ले सकते हैं [सहयता मंच](https://forum.aspose.com/c/cells/9).
 ### मैं Aspose.Cells के लिए लाइसेंस कहां से खरीद सकता हूं?
 आप लाइसेंस खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

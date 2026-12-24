@@ -24,10 +24,6 @@ title: Sao chép bảng pivot trong C# – Hướng dẫn từng bước
 url: /vi/net/pivot-tables/copy-pivot-table-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép bảng pivot trong C# – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ cần **sao chép bảng pivot** từ một phần của workbook sang phần khác, nhưng không chắc làm sao mà không mất các kết nối dữ liệu bên dưới? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn này khi tự động hoá báo cáo Excel, đặc biệt khi pivot nằm trong một khối dữ liệu lớn hơn. Tin tốt? Với Aspose.Cells bạn có thể sao chép bảng pivot **đúng như nó xuất hiện**, và bạn sẽ còn học cách **sao chép phạm vi excel**, **nhân bản pivot excel**, và thậm chí **sao chép pivot sang sheet** chỉ với vài dòng C#.
@@ -236,8 +232,3 @@ Chúng ta vừa tìm hiểu cách **sao chép bảng pivot** trong C# bằng Asp
 Hãy thử nghiệm: thay đổi tọa độ đích, sao chép sang một workbook mới, hoặc lặp qua nhiều worksheet để tạo báo cáo tổng hợp. Khả năng là vô hạn, và với nền tảng bạn vừa có, bạn sẽ dễ dàng điều chỉnh mã cho hầu hết mọi tác vụ tự động hoá Excel.
 
 Chúc lập trình vui vẻ, và hy vọng các pivot của bạn luôn đồng bộ hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

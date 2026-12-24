@@ -7,12 +7,6 @@ weight: 14
 url: /net/row-column-autofit-conversion/autofit-rows-merged-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Auto-fit Rows for Merged Cells Aspose.Cells .NET
 
 ## Introduction
@@ -146,11 +140,3 @@ You can easily install it using NuGet in Visual Studio with the command: `Instal
 Mainly designed for .NET, Aspose.Cells can also be used with other .NET compatible languages like C# and VB.NET.
 ### Where can I find support for Aspose.Cells?
 You can find help and resources on the Aspose forum [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

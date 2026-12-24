@@ -52,10 +52,6 @@ title: Python으로 엑셀 워크북 만들기 – 스타일링 및 조건부 �
 url: /ko/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 Excel 워크북 만들기 – 스타일링 및 조건부 서식 전체 가이드
 
 Excel을 직접 열지 않고 **Python으로 Excel 워크북 만들기**가 궁금하셨나요? 혼자가 아닙니다. 많은 개발자들이 보고서, 대시보드, 혹은 간단한 데이터 로그를 실시간으로 생성해야 하는데, 이를 프로그래밍으로 처리하면 수작업 시간을 크게 절감할 수 있습니다.
@@ -340,7 +336,6 @@ class ConditionalFormatting:
     def get_cell_area_by_name(name:
 ```
 
-
 ## 다음에 배울 내용은?
 
 아래 튜토리얼들은 이번 가이드에서 다룬 기술을 기반으로 하여 추가적인 API 기능을 마스터하고, 프로젝트에 다양한 구현 방식을 적용할 수 있도록 도와줍니다. 각각 완전한 코드 예제와 단계별 설명을 포함하고 있습니다.
@@ -348,8 +343,3 @@ class ConditionalFormatting:
 - [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

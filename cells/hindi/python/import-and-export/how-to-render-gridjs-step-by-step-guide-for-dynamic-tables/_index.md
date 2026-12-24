@@ -62,10 +62,6 @@ title: Gridjs को कैसे रेंडर करें – डायन�
 url: /hi/python/import-and-export/how-to-render-gridjs-step-by-step-guide-for-dynamic-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ग्रिडजएस को रेंडर करने की स्टेप‑बाय‑स्टेप गाइड फॉर डायनामिक टेबल्स
 
 क्या आप कभी सोचे हैं **कैसे ग्रिडजएस को** एक साधारण HTML पेज पर बिना भारी फ्रेमवर्क के रेंडर किया जाए? आप अकेले नहीं हैं। कई डेवलपर्स को एक हल्की, सॉर्टेबल टेबल चाहिए होती है जिसे JSON फ़ाइल से डेटा मिल सके, और ग्रिडजएस इसे आसान बनाता है। इस ट्यूटोरियल में हम हर लाइन को समझेंगे, ग्रिडजएस लाइब्रेरी CDN लोड करने से लेकर कॉन्फ़िगरेशन JSON को लेज़ी फ़ेच करने और अंत में रेंडर मेथड कॉल करने तक।
@@ -293,17 +289,10 @@ Mermaid थीम रंगों के लिए CSS वेरिएबल्�
 
 इसे एक्सपेरिमेंट करें, और अगर कोई दिक्कत आए तो नीचे कमेंट करें। हैप्पी कोडिंग!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Render Excel Sheets as Images Using Aspose.Cells .NET for Seamless Data Visualization](/cells/english/net/import-export/render-excel-sheets-images-aspose-cells-dotnet/)
 - [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

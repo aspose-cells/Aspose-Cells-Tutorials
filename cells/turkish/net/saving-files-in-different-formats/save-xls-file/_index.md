@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLS Dosyasını Kaydet
 
 ## giriiş
@@ -104,11 +98,3 @@ Aspose.Cells'i ücretsiz deneme sürümüyle kullanabilirsiniz ancak deneme sür
 Evet, Aspose.Cells performans için optimize edilmiştir ve büyük veri kümelerini verimli bir şekilde işleyebilir.
 ### Daha detaylı dokümanları nerede bulabilirim?
 Belgelere başvurabilirsiniz [Burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 Java 中创建和定制主工作簿
 
 ## 介绍
@@ -166,12 +159,3 @@ Aspose.Cells 支持多种 Excel 格式，包括旧版 XLS 和新版 XLSX。
 - **支持论坛：** [Aspose.Cells社区](https://forum.aspose.com/c/cells/9)
 
 有了这份全面的指南，您将能够使用 Aspose.Cells for Java 创建和自定义 Excel 工作簿。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

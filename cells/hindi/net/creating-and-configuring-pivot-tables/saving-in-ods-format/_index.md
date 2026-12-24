@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में प्रोग्रामेटिक रूप से ODS प्रारूप में पिवट तालिका सहेजना
 
 ## परिचय
@@ -133,11 +127,3 @@ Aspose.Cells एक परिष्कृत लाइब्रेरी है 
 आप यहाँ सहायता पा सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
 ### क्या कोई अस्थायी लाइसेंस उपलब्ध है?
 हां, आप Aspose साइट के माध्यम से अस्थायी लाइसेंस के लिए आवेदन कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

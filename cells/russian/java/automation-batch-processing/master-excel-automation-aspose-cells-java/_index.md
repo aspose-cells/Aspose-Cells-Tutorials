@@ -68,12 +68,6 @@ url: /ru/java/automation-batch-processing/master-excel-automation-aspose-cells-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel Workbook на Java — большие файлы с Aspose.Cells
 
 В этом руководстве вы узнаете, как **создать Excel workbook на Java**, эффективно обрабатывая массивные электронные таблицы. Программное управление файлами Excel может быть сложной задачей, особенно когда необходимо **обрабатывать большие файлы Excel**. С правильным инструментом — **Aspose.Cells for Java** — вы сможете автоматизировать создание, модификацию и защиту рабочих книг с уверенностью. Мы пройдём процесс создания Excel workbook, генерации пустого файла и защиты его паролем, учитывая производительность при работе с большими наборами данных.
@@ -245,17 +239,8 @@ A: Изучите официальную [Aspose.Cells documentation](https://re
 **Тестировано с:** Aspose.Cells for Java 25.3  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Эффективная работа с большими файлами Excel в Java с Aspose.Cells](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
 - [Управление рабочими книгами в Aspose.Cells для Java&#58; Эффективное управление версиями и форматами Excel](/cells/java/workbook-operations/aspose-cells-java-workbook-management-guide/)
 - [Автоматизация Excel с Aspose.Cells Java&#58; Управление свойствами рабочей книги и эффективное сохранение файлов](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

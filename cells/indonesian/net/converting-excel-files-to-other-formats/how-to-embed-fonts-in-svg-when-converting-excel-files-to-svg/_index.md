@@ -50,10 +50,6 @@ title: Cara menyematkan font dalam SVG saat mengonversi file Excel ke SVG dan Po
 url: /id/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyematkan font dalam SVG saat mengonversi file Excel ke SVG dan PowerPoint  
 
 Jika Anda perlu **menyematkan font dalam SVG** saat mengonversi workbook Excel, panduan ini menunjukkan cara melakukannya secara tepat. Anda juga akan belajar cara **mengekspor diagram Excel ke PowerPoint**, serta cara **mengonversi XLSX ke SVG** dan **mengonversi XLSX ke PPTX** dengan diagram yang dapat diedit.  
@@ -278,17 +274,10 @@ Dari sini Anda dapat menjelajahi topik lebih lanjut seperti:
 
 Cobalah opsi‑opsi tersebut, sesuaikan potongan kode dengan proyek Anda, dan nikmati konversi Excel‑to‑SVG/PPTX yang andal tanpa perlu pemrosesan manual. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang berhubungan erat dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Convert Excel Chart To Svg Aspose Cells Net](/cells/german/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Convert Excel Chart To Svg Aspose Cells Net](/cells/french/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

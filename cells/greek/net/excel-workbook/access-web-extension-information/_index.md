@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πληροφορίες επέκτασης ιστού πρόσβασης
 
 ## Εισαγωγή
@@ -131,11 +125,3 @@ Console.WriteLine("AccessWebExtensionInformation executed successfully.");
 
 ### Μπορώ να δοκιμάσω το Aspose.Cells δωρεάν;
 Απολύτως! Μπορείτε να κάνετε μια δωρεάν δοκιμή μεταβαίνοντας [αυτός ο σύνδεσμος](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

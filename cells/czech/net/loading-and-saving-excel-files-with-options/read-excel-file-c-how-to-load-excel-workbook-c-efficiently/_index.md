@@ -47,10 +47,6 @@ title: Čtení Excel souboru v C# – Jak efektivně načíst Excel sešit v C#
 url: /cs/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Čtení souboru Excel C# – Kompletní průvodce načítáním sešitu Excel
 
 Už jste se někdy zamýšleli, jak **read Excel file C#** provést bez boje s COM interop nebo nešikovnými CSV triky? Nejste v tom sami. V mnoha projektech – ať už jde o generátor finančních reportů nebo nástroj pro migraci dat – budete potřebovat **load Excel workbook C#** rychle, bezpečně a s plnou věrností.
@@ -282,8 +278,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Efficient Excel File Handling: Load Files Without Charts Using Aspose.Cells .NET](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

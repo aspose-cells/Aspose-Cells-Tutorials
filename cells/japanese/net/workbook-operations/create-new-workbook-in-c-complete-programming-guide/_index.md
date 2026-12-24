@@ -20,10 +20,6 @@ title: C#で新しいワークブックを作成する – 完全プログラミ
 url: /ja/net/workbook-operations/create-new-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で新しいワークブックを作成 – 完全プログラミングガイド
 
 C# で **new workbook を作成** したいが、どこから始めればよいかわからないことはありませんか？ あなただけではありません。レポート パイプラインを自動化する場合でも、コード内で Excel の数式をいじるだけの場合でも、ワークブックを作成し、`EXPAND` や `COT` といった数式を投入し、最後に **save workbook to file** する能力は、すべての .NET 開発者にとって必須のスキルです。
@@ -173,8 +169,3 @@ Excel で `output.xlsx` を開くと、次のようになります。
 自由に試してみてください：配列の値を変えたり、角度を調整したり、結果を別のシートに書き込んだり。C# と Excel の最新数式エンジンを組み合わせれば、可能性は無限です。
 
 コーディングを楽しんで、スプレッドシートが常に正しく計算されますように！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

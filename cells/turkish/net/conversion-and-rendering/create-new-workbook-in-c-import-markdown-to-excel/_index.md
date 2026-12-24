@@ -23,10 +23,6 @@ title: C#'ta yeni çalışma kitabı oluştur – Markdown'ı Excel'e aktar
 url: /tr/net/conversion-and-rendering/create-new-workbook-in-c-import-markdown-to-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta yeni çalışma kitabı oluşturma – Markdown'ı Excel'e Aktarma
 
 Ever wondered how to **yeni çalışma kitabı oluştur** from a Markdown source without pulling your hair out? You're not alone. Many developers hit a wall when they need to turn plain‑text documentation into a nicely formatted Excel sheet, especially when the data lives in a `.md` file.  
@@ -278,8 +274,3 @@ Next, you might explore:
 Deneyin, biçimlendirmeyi ayarlayın ve elektronik tablo otomasyonu sizin için ağır işi yapsın. Sorularınız veya içe aktarmayı reddeden tuhaf bir Markdown dosyanız varsa, aşağıya yorum bırakın—iyi kodlamalar!  
 
 ![Markdown dosyasından Excel çalışma kitabına akışı gösteren diyagram
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

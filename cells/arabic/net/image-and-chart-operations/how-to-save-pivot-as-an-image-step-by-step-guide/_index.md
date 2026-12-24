@@ -21,10 +21,6 @@ title: كيفية حفظ Pivot كصورة – دليل خطوة بخطوة
 url: /ar/net/image-and-chart-operations/how-to-save-pivot-as-an-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ Pivot كصورة – دليل C# كامل
 
 هل تساءلت يومًا **how to save pivot** مباشرةً من ورقة عمل Excel دون فتح الملف يدويًا؟ أنت لست الوحيد. في العديد من خطوط تقارير البيانات تكون جدول Pivot هو العنصر البصري النهائي، والخطوة التالية—دمجه في PDF، إرساله بالبريد الإلكتروني، أو وضعه على لوحة تحكم—تحتاج إلى صورة ثابتة. الأخبار السارة؟ بعدد قليل من استدعاءات API يمكنك **how to save pivot** دون أي تفاعل مع واجهة المستخدم.
@@ -249,8 +245,3 @@ namespace PivotExportDemo
 هل لديك أسئلة حول الحالات الخاصة، الترخيص، أو الأداء؟ اترك تعليقًا أدناه، وتمنياتنا لك بالبرمجة السعيدة! 
 
 ![how to save pivot](/images/pivot-save-example.png "how to save pivot")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

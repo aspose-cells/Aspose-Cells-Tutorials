@@ -25,10 +25,6 @@ title: Buat Buku Kerja Baru – Konversi Markdown ke Excel dengan C#
 url: /id/net/excel-workbook/create-new-workbook-convert-markdown-to-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Baru – Konversi Markdown ke Excel dengan C#
 
 Pernahkah Anda perlu **create new workbook** dari sumber teks biasa dan bertanya‑tanya bagaimana cara memasukkan data itu ke Excel tanpa menyalin‑tempel? Anda bukan satu‑satunya. Dalam banyak proyek—generator laporan, skrip migrasi data, atau alat pencatatan sederhana—kami memiliki file Markdown yang menganggur dan kami menginginkan file `.xlsx` yang rapi sebagai hasil akhir.  
@@ -200,8 +196,3 @@ Siap untuk langkah selanjutnya? Coba rangkaian rutin ini dengan file‑watcher s
 Ada trik yang ingin Anda bagikan, atau mengalami kendala? Tinggalkan komentar di bawah, dan mari teruskan diskusi. Selamat coding!  
 
 ![Contoh screenshot buat workbook baru](https://example.com/assets/create-new-workbook.png "Contoh screenshot buat workbook baru")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

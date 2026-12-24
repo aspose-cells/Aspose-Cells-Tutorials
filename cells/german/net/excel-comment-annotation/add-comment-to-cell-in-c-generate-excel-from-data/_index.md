@@ -31,10 +31,6 @@ title: Kommentar zu Zelle in C# hinzufügen – Excel aus Daten generieren
 url: /de/net/excel-comment-annotation/add-comment-to-cell-in-c-generate-excel-from-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kommentar zu einer Zelle in C# hinzufügen – Excel aus Daten generieren
 
 Haben Sie jemals einen **Kommentar zu einer Zelle** hinzufügen müssen, während Sie automatisch eine Excel-Datei in C# erstellen? Sie sind nicht der Einzige, der datengetriebene Berichte jongliert und diese kleinen Notizen genau dort erscheinen lassen möchte, wo sie hingehören. Die gute Nachricht ist, dass Sie mit ein paar Codezeilen sowohl **Excel aus Daten generieren** als auch **Arbeitsmappe als xlsx speichern** können, ohne ins Schwitzen zu geraten.
@@ -181,8 +177,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel-Arbeitsblatt zu vorhandener Arbeitsmappe hinzufügen C#‑Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Excel-Arbeitsmappe mit Diagrammen erstellen mit Aspose.Cells .NET \| Schritt‑für‑Schritt‑Anleitung](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Excel-Arbeitsmappe erstellen und als PDF speichern in ASP.NET mit Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

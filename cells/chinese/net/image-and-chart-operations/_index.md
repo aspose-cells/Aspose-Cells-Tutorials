@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 图像和图表操作
 
 ## 介绍
@@ -48,11 +42,3 @@
 本指南详细演示如何使用 Aspose.Cells 将 Excel 工作表导出为 PNG 图像，步骤清晰易懂。
 ### [如何使用 C# 和 Aspose.Cells 将 Excel 区域导出为图像](./how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 本教程演示如何使用 Aspose.Cells 在 C# 中将指定的 Excel 区域导出为高质量图像。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

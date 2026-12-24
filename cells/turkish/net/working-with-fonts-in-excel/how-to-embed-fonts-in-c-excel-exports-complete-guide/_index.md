@@ -25,10 +25,6 @@ title: C# Excel Dışa Aktarımlarında Yazı Tiplerini Gömme – Tam Rehber
 url: /tr/net/working-with-fonts-in-excel/how-to-embed-fonts-in-c-excel-exports-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# Excel Dışa Aktarımlarında Yazı Tipi Gömme – Tam Kılavuz
 
 Hiç **yazı tiplerini nasıl gömeceğinizi** bir Excel dışa aktarımında merak ettiniz mi, böylece çıktı her makinede aynı görünsün? Tek başınıza değilsiniz. Aynı yazı tiplerine sahip olmayan bir müşteriye çalışma sayfası gönderdiğinizde, özellikle özel Unicode sembolleri içeriyorsa, belge bozuk görünebilir. Bu öğreticide, sadece **yazı tiplerini nasıl gömeceğinizi** göstermekle kalmayıp, aynı zamanda **export excel to svg**, **how to write unicode**, ve **how to export xps** konularını Aspose.Cells kullanarak ele alacağız.  
@@ -174,8 +170,3 @@ namespace FontEmbeddingDemo
 Bir sonraki meydan okumaya hazır mısınız? Sunucuda yüklü olmayan özel bir TrueType fontunu gömmeyi deneyin ya da PDF’ye dışa aktarırken gömülü fontları korumayı keşfedin. Her iki yol da burada incelediğimiz aynı prensiplere dayanıyor.
 
 Keyifli kodlamalar, ve dışa aktardığınız belgeler her zaman piksel‑kusursuz görünsün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

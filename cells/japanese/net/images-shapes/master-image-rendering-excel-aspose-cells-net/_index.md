@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel で画像レンダリングをマスターする
 
 ## Aspose.Cells for .NET を使用してピクセル形式を設定し、画像をレンダリングする方法
@@ -161,12 +154,3 @@ Aspose.Cells for .NET を使って Excel ファイルからの画像レンダリ
 - [サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 ご自身のニーズに合わせて、コードや設定を自由に試してみてください。問題が発生した場合は、Aspose フォーラムまでお気軽にお問い合わせください。楽しいコーディングを！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

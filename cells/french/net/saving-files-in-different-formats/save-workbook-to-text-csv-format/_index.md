@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le classeur au format texte CSV
 
 ## Introduction
@@ -111,11 +105,3 @@ Aspose.Cells permet d'enregistrer dans plusieurs formats, notamment XLSX, PDF, e
 Oui, Aspose.Cells est conçu pour gérer efficacement les fichiers volumineux, mais les performances peuvent dépendre des ressources système.
 ### Où puis-je trouver une documentation plus détaillée ?
 Vous pouvez trouver une documentation complète et des exemples sur leur [site de référence](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

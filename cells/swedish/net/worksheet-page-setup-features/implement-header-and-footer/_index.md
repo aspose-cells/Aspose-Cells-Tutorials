@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementera sidhuvud och sidfot i kalkylblad
 
 ## Introduktion
@@ -57,7 +51,6 @@ Workbook excel = new Workbook();
 
 Här har vi skapat en `Workbook` objektet, vilket representerar vår Excel-fil. `PageSetup` i kalkylbladet är där vi kan ändra alternativ för sidhuvud och sidfot.
 
-
 ## Steg 2: Åtkomst till egenskaperna för kalkylblad och sidinställningar
 
 I Aspose.Cells har varje kalkylblad en `PageSetup` egenskap som styr layoutfunktioner, inklusive sidhuvuden och sidfot. Låt oss ta reda på `PageSetup` objekt för vårt arbetsblad.
@@ -69,7 +62,6 @@ PageSetup pageSetup = excel.Worksheets[0].PageSetup;
 
 Med detta, `pageSetup` innehåller nu alla inställningar som behövs för att anpassa sidhuvuden och sidfot.
 
-
 ## Steg 3: Ställ in den vänstra delen av rubriken
 
 Rubriker i Excel är indelade i tre sektioner: vänster, centrerad och höger. Låt oss börja med att ställa in den vänstra sektionen för att visa kalkylbladets namn.
@@ -80,7 +72,6 @@ pageSetup.SetHeader(0, "&A");
 ```
 
 Användning `&A` låter dig visa kalkylbladets namn dynamiskt. Detta är särskilt användbart om du har flera blad i en arbetsbok och vill att varje rubrik ska återspegla dess bladtitel.
-
 
 ## Steg 4: Lägg till datum och tid i mitten av rubriken
 
@@ -96,7 +87,6 @@ I den här koden:
 - `&T` infogar aktuell tid.
 - `"Times New Roman,Bold"` tillämpar Times New Roman i fetstil på dessa element.
 
-
 ## Steg 5: Visa filnamnet i den högra delen av rubriken
 
 För att komplettera rubriken visar vi filnamnet på höger sida, tillsammans med en justering av teckensnittet.
@@ -109,7 +99,6 @@ pageSetup.SetHeader(2, "&\"Times New Roman,Bold\"&12&F");
 - `&F` representerar filnamnet, vilket tydligt visar vilken fil de utskrivna sidorna tillhör.
 - `&12` ändrar teckenstorleken till 12 för det här avsnittet.
 
-
 ## Steg 6: Lägg till text med anpassat teckensnitt i vänster sidfot
 
 Vi går vidare till sidfot! Vi börjar med att konfigurera den vänstra sidfotssektionen med anpassad text och ett specificerat teckensnitt.
@@ -120,7 +109,6 @@ pageSetup.SetFooter(0, "Hello World! &\"Courier New\"&14 123");
 ```
 
 De `&\"Courier New\"&14` Inställningen i koden ovan tillämpar teckensnittet "Courier New" med storlek 14 på den angivna texten (`123`Resten av texten bibehålls med standardteckensnittet för sidfoten.
-
 
 ## Steg 7: Infoga sidnummer i mitten av sidfoten
 
@@ -133,7 +121,6 @@ pageSetup.SetFooter(1, "&P");
 
 Här, `&P` lägger till det aktuella sidnumret i sidfotens mittsektion. Det är en liten detalj, men avgörande för professionellt utseende dokument.
 
-
 ## Steg 8: Visa totalt antal sidor i högersidfoten
 
 Slutligen, låt oss komplettera sidfoten genom att visa det totala antalet sidor i den högra sektionen.
@@ -145,7 +132,6 @@ pageSetup.SetFooter(2, "&N");
 
 - `&N` anger det totala sidantalet och låter läsarna veta hur långt dokumentet är.
 
-
 ## Steg 9: Spara arbetsboken
 
 När du har konfigurerat dina sidhuvuden och sidfot är det dags att spara arbetsboken. Detta är det sista steget för att generera en Excel-fil med helt anpassade sidhuvuden och sidfot.
@@ -156,7 +142,6 @@ excel.Save(dataDir + "SetHeadersAndFooters_out.xls");
 ```
 
 Den här raden sparar filen i din angivna katalog med de anpassade sidhuvuden och sidfoten på plats.
-
 
 ## Slutsats
 
@@ -178,11 +163,3 @@ Ja, du kan använda olika dynamiska koder (som `&D` för datum eller `&P` för s
 
 ### Hur kan jag justera höjden på sidhuvudet eller sidfoten?  
 Aspose.Cells erbjuder alternativ inom `PageSetup` klass för att justera marginalerna för sidhuvud och sidfot, vilket ger dig kontroll över avståndet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

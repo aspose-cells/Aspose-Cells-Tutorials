@@ -32,10 +32,6 @@ title: 'Excel REDUCE-Funktionsbeispiel: Fakultät mit Python berechnen'
 url: /de/python/formulas-and-functions/excel-reduce-function-example-compute-factorial-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel REDUCE Funktionsbeispiel: Fakultät mit Python berechnen
 
 Haben Sie sich jemals gefragt, wie man ein sauberes **Excel REDUCE function example** bekommt, ohne sich mit VBA‑Makros herumzuschlagen? Sie sind nicht allein. In diesem Leitfaden zeigen wir, wie man die REDUCE‑Funktion zusammen mit der SEQUENCE‑Funktion verwendet, um eine Fakultät zu berechnen – alles aus einem Python‑Skript, das mit einer Excel‑Arbeitsmappe kommuniziert.
@@ -157,8 +153,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man die Excel‑IF‑Funktion verwendet](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Wie man die Excel‑IF‑Funktion verwendet](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Wie man die Excel‑IF‑Funktion verwendet](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

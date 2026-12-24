@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # จัดการการมองเห็นแท็บ Excel ด้วย Aspose.Cells ใน Java
 
 ## การแนะนำ
@@ -145,12 +138,3 @@ System.out.println("Tabs are now displayed, please check the output file.");
 - [สนับสนุน](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางสู่การเชี่ยวชาญการจัดการแท็บ Excel ด้วย Aspose.Cells สำหรับ Java และควบคุมวิธีการจัดการและนำเสนอข้อมูลของคุณอย่างเต็มที่!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

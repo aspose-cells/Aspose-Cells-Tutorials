@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominio de la creación de instancias de libros de trabajo y la gestión de hipervínculos con Aspose.Cells .NET
 
 En el mundo actual, impulsado por los datos, la gestión y manipulación eficiente de archivos de Excel mediante programación es un punto de inflexión tanto para empresas como para desarrolladores. Con la potencia de Aspose.Cells para .NET, puede agilizar estas tareas sin esfuerzo. Esta guía completa le guiará en la creación de libros, la obtención de referencias de hojas de cálculo, la adición de hipervínculos y el guardado de su trabajo con Aspose.Cells. Al finalizar este tutorial, dominará las funciones esenciales que mejoran sus capacidades de gestión de archivos de Excel.
@@ -167,11 +160,3 @@ Explora funcionalidades más avanzadas en el [Documentación de Aspose.Cells](ht
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 
 ¡Embárquese hoy mismo en su viaje con Aspose.Cells para .NET y desbloquee todo el potencial de la automatización de archivos de Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

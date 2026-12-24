@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manajemen Data Excel dengan Aspose.Cells .NET: Panduan Lengkap untuk Pengembang dan Analis
 
 ## Bevezetés
@@ -156,11 +149,3 @@ A5: Jelajahi API-nya untuk integrasi yang mulus dengan basis data, layanan cloud
 - **Támogatás**Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/cells/9) közösségi támogatásért.
 
 Mulailah perjalanan Anda dengan Aspose.Cells hari ini dan ubah cara Anda menangani data Excel dalam aplikasi .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Kopiera kalkylblad med pivottabell i C# med Aspose.Cells
 url: /sv/net/excel-copy-worksheet/copy-worksheet-with-pivot-in-c-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera kalkylblad med pivottabell i C# med Aspose.Cells
 
 Om du behöver **kopiera kalkylblad med pivottabell** från en Excel‑fil till en annan, ger den här guiden en komplett lösning. Du kommer att se hur du **kopierar pivottabell till ny arbetsbok**, laddar källfilen och bevarar all pivottabellsdata utan manuell återuppbyggnad.
@@ -237,17 +233,10 @@ Dessa utökningar låter dig bygga robusta Excel‑automatiseringspipeline som h
 
 *Du vet nu hur du kopierar ett kalkylblad som innehåller en pivottabell, hur du **load excel file aspose.cells**, och varför `Copy`‑metoden bevarar pivottabellscachen. Applicera mönstret i dina egna projekt och anpassa det för flerval eller molnbaserade arbetsflöden.*
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementeringsmetoder i dina egna projekt.
 
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

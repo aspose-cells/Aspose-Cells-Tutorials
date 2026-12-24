@@ -38,10 +38,6 @@ title: Hogyan lehet oszlopokat felosztani Java-ban az Aspose.Cells használatáv
 url: /hu/java/data-manipulation/how-to-split-columns-in-java-with-aspose-cells-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan oszthatunk szét oszlopokat Java-val az Aspose.Cells segítségével – lépésről‑lépésre útmutató
 
 Ha programozott módon **hogyan oszthatunk szét oszlopokat** egy Excel munkalapon, ez az útmutató bemutatja a teljes folyamatot az Aspose.Cells for Java segítségével. Megtanulod, hogyan **szétbontjuk a karakterláncot oszlopokra**, **automatizáljuk az Excel képlet** kiértékelését, és **képletet írunk egy cellába** tömör, termelés‑kész kóddal.
@@ -224,8 +220,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [aspose cells java – Nevek oszlopokra bontása](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
 - [Excel oszlopok automatikus méretezése Java-ban az Aspose.Cells használatával](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
 - [Hogyan töröljünk üres oszlopokat Excelben az Aspose.Cells Java&#58; Átfogó útmutató](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

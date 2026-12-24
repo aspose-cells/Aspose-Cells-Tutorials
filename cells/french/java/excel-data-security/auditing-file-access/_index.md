@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Audit de l'accès aux fichiers
-
 
 ## Introduction à l'audit de l'accès aux fichiers
 
@@ -135,11 +128,3 @@ Vous pouvez implémenter une logique de filtrage dans le `FileAccessLogger` clas
 ### Quelles autres actions puis-je enregistrer en plus de l’ouverture et de l’enregistrement de fichiers ?
 
 Vous pouvez prolonger le `ExcelFileManager` classe pour enregistrer d'autres actions telles que la modification, la suppression ou le partage de fichiers, en fonction des exigences de votre application.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

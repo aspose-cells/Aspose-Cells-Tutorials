@@ -5,13 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Fonctionnalités Excel avancées dans Aspose.Cells pour .NET
 
 Lorsque la manipulation de base des feuilles de calcul ne suffit pas, Aspose.Cells pour .NET offre une prise en charge complète des fonctionnalités les plus sophistiquées d'Excel. Ces tutoriels explorent des fonctionnalités avancées qui transforment les classeurs standards en puissants outils professionnels, avec une interactivité, une connectivité des données et des capacités d'automatisation améliorées. Apprenez à mettre en œuvre des solutions Excel de qualité professionnelle qui exploitent tout le potentiel de la plateforme de tableur de Microsoft.
@@ -19,7 +12,6 @@ Lorsque la manipulation de base des feuilles de calcul ne suffit pas, Aspose.Cel
 Vous découvrirez des techniques pour utiliser les slicers afin de créer des tableaux de bord interactifs, gérer les hyperliens pour une navigation optimisée, gérer les connexions externes pour gérer les flux de données en temps réel, manipuler les macros VBA pour l'automatisation et implémenter des fonctions personnalisées pour étendre les capacités de calcul. Ces fonctionnalités avancées vous permettent de créer des solutions Excel plus sophistiquées, mieux adaptées aux exigences métier complexes et aux attentes des utilisateurs.
 
 Que vous ayez besoin d'améliorer le filtrage des données avec des segments, de maintenir les relations entre les documents avec des hyperliens, d'automatiser des tâches avec du code VBA ou d'étendre les fonctionnalités d'Excel avec des implémentations personnalisées, ces didacticiels fournissent les conseils nécessaires pour maîtriser ces fonctionnalités avancées par programmation avec Aspose.Cells pour .NET.
-
 
 ## Tutoriels sur les fonctionnalités avancées
 
@@ -112,11 +104,3 @@ Découvrez comment mettre à jour par programmation les éléments du segment Ex
 
 ### [Comment supprimer le filtre automatique d'un tableau et gérer les tâches avancées du classeur en C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
 Apprenez à retirer le filtre automatique d'un tableau Excel et à exécuter des opérations avancées sur le classeur avec Aspose.Cells en C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

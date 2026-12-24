@@ -36,10 +36,6 @@ title: Comment créer un classeur XLSB en Java – guide étape par étape
 url: /fr/java/workbook-operations/how-to-create-xlsb-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un classeur XLSB en Java – guide étape par étape
 
 Si vous devez **créer un classeur XLSB en Java**, ce tutoriel vous montre les étapes exactes à suivre avec Aspose.Cells. Vous apprendrez également comment **enregistrer le classeur au format XLSB** tout en ajoutant des propriétés personnalisées à la feuille de calcul, afin que le fichier soit prêt pour le traitement en aval ou la génération de rapports.
@@ -190,8 +186,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [How to save xlsb files with custom properties using Aspose.Cells for Java](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 - [Create new workbook Aspose – add custom property Excel and save as XLSB](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
 - [Create Excel workbook Java using Aspose.Cells – Complete Guide](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

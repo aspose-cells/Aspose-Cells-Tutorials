@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Informes dinámicos de Excel
-
 
 Los informes dinámicos de Excel son una forma eficaz de presentar datos que se adaptan y actualizan a medida que cambian. En esta guía, exploraremos cómo crear informes dinámicos de Excel con la API Aspose.Cells para Java. 
 
@@ -88,7 +81,6 @@ Los informes dinámicos de Excel son un recurso valioso para las empresas que de
 
 Ahora tienes la base para crear informes dinámicos adaptados a tus necesidades específicas. Experimenta con diferentes funciones y estarás en el camino correcto para crear informes de Excel potentes y basados en datos.
 
-
 ## Preguntas frecuentes
 
 ### 1. ¿Cuál es la ventaja de utilizar Aspose.Cells para Java?
@@ -110,12 +102,3 @@ El tamaño de sus informes dinámicos puede estar limitado por la memoria dispon
 ### 5. ¿Puedo exportar informes dinámicos a otros formatos?
 
 Sí, Aspose.Cells para Java le permite exportar sus informes dinámicos de Excel a varios formatos, incluidos PDF, HTML y más, para compartirlos y distribuirlos fácilmente.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

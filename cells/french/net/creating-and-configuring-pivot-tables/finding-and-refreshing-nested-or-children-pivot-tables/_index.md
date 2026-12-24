@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recherche et actualisation de tableaux croisés dynamiques imbriqués ou enfants dans .NET
 
 ## Introduction
@@ -94,11 +88,3 @@ Absolument ! Outre les tableaux croisés dynamiques, vous pouvez manipuler des 
 Une connaissance de base de C# ou .NET est bénéfique pour utiliser efficacement Aspose.Cells.
 ### Comment puis-je obtenir de l’aide si je rencontre des problèmes ?
 Vous pouvez vérifier le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide de la communauté ou du soutien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

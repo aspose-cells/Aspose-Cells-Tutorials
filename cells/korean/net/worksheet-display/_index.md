@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트 표시
 
 ## 소개
@@ -80,11 +74,3 @@ Aspose.Cells for .NET을 사용하여 Excel에서 페이지 나누기 미리보�
 Aspose.Cells for .NET을 사용하여 워크시트 창을 분할하는 방법을 단계별 가이드로 알아보세요. 향상된 데이터 분석 및 뷰 사용자 지정에 적합합니다.
 ### [워크시트에 확대/축소 요소 적용](./apply-zoom-factor/)
 Aspose.Cells for .NET을 사용하여 Excel 워크시트의 확대/축소 비율을 조정하는 방법을 알아보세요. 가독성과 데이터 표현을 개선하기 위한 단계별 가이드입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

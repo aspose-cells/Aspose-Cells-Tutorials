@@ -56,10 +56,6 @@ title: Jak utworzyć skoroszyt Excel i podzielić dane przy użyciu WRAPCOLS w C
 url: /pl/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć skoroszyt Excel i podzielić dane przy użyciu WRAPCOLS w C#
 
 Jeśli potrzebujesz **utworzyć skoroszyt Excel** programowo, ten przewodnik pokaże Ci dokładnie, jak to zrobić oraz jak **podzielić dane tablicy** na kolumny przy użyciu funkcji `WRAPCOLS`. Otrzymasz kompletny, gotowy do uruchomienia przykład, który generuje plik `.xlsx` z danymi rozmieszczonymi w trzech kolumnach.
@@ -256,8 +252,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Create Excel Workbook – Convert Array to Matrix with WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
 - [Create Excel Workbook C# – Step‑by‑Step Guide](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

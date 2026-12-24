@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص أنماط الجدول المحوري
-
 
 الجداول المحورية أدوات فعّالة لتلخيص البيانات وتحليلها في جداول البيانات. باستخدام Aspose.Cells لواجهة برمجة تطبيقات Java، لا يمكنك إنشاء جداول محورية فحسب، بل يمكنك أيضًا تخصيص أنماطها لجعل عرض بياناتك جذابًا بصريًا. في هذا الدليل التفصيلي، سنوضح لك كيفية تحقيق ذلك من خلال أمثلة من شيفرة المصدر.
 
@@ -89,11 +82,3 @@ workbook.save("output.xlsx");
    يمكنك الرجوع إلى وثائق API على [مراجع واجهة برمجة تطبيقات Aspose.Cells لـ Java](https://reference.aspose.com/cells/java/) لمزيد من المعلومات التفصيلية.
 
 الآن لديك المعرفة اللازمة لإنشاء وتخصيص أنماط جداول البيانات المحورية في Aspose.Cells لجافا. استكشف أكثر واجعل عروض بياناتك التقديمية استثنائية حقًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

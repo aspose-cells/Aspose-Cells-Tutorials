@@ -38,10 +38,6 @@ title: Utwórz SmartMarker skoroszytu – Wypełnij skoroszyt Excel
 url: /pl/java/templates-reporting/create-workbook-smartmarker-populate-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz Workbook SmartMarker – Wypełnij skoroszyt Excel
 
 Czy kiedykolwiek potrzebowałeś **create workbook smartmarker** i nie wiedziałeś, od czego zacząć? Nie jesteś sam — wielu programistów napotyka ten problem, próbując generować pliki Excel w locie. Dobra wiadomość? To wcale nie jest skomplikowane, gdy zrozumiesz dwa podstawowe pomysły: zainicjowanie skoroszytu obsługiwanego przez SmartMarker oraz przekazanie mu danych, aby *populate excel workbook* komórek automatycznie.
@@ -174,8 +170,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

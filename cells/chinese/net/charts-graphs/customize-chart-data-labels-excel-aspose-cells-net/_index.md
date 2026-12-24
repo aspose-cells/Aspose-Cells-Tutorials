@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 设置图表中数据标签的形状类型
 
 ## 介绍
@@ -151,11 +144,3 @@ wb.Save(outputDir + "/outputSetShapeTypeOfDataLabelsOfChart.xlsx");
 - **免费试用**：立即开始免费试用 [Aspose 免费试用](https://releases。aspose.com/cells/net/).
 - **临时执照**：通过获取临时许可证来全面评估 Aspose.Cells [Aspose临时许可证](https://purchase。aspose.com/temporary-license/).
 - **支持**：加入讨论或寻求帮助 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

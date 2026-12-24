@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementera Excel Smart Markers med Aspose.Cells för .NET
 
 Upptäck hur du enkelt initierar en ny Excel-arbetsbok och bearbetar smarta markörer med Aspose.Cells för .NET. Den här handledningen guidar dig genom att konfigurera, tillhandahålla data och spara bearbetade Excel-filer.
@@ -182,11 +175,3 @@ Redo att automatisera dina Excel-uppgifter? Implementera Aspose.Cells i dina pro
 - [Gratis provversion nedladdning](https://releases.aspose.com/cells/net/)
 - [Information om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Forum för samhällsstöd](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

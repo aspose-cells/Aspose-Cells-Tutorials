@@ -53,10 +53,6 @@ title: วิธีส่งออกช่วง Excel เป็นภาพใ
 url: /th/java/images-shapes/how-to-export-excel-range-as-image-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการส่งออกช่วงของ Excel เป็นรูปภาพใน Java ด้วย Aspose.Cells
 
 หากคุณต้องการ **ส่งออกช่วงของ Excel เป็นรูปภาพ** บทเรียนนี้จะพาคุณผ่านโซลูชัน Java แบบครบวงจรโดยใช้ไลบรารี Aspose.Cells คุณจะได้เรียนรู้วิธี **ส่งออกเซลล์ที่เลือกเป็นรูปภาพ** และวิธี **บันทึกแผ่นงาน Excel เป็นรูปภาพ** เพื่อใช้ในการรายงานหรือเอกสารต่าง ๆ
@@ -254,8 +250,3 @@ System.out.println("Image height: " + img.getHeight() + " px");
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Export Excel Cells to Image Using Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

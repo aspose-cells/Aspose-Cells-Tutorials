@@ -25,10 +25,6 @@ title: Πώς να εξάγετε το Excel σε PowerPoint με C# – Πλή�
 url: /el/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε το Excel σε PowerPoint με C# – Πλήρης Οδηγός
 
 **Πώς να εξάγετε το Excel** σε μια παρουσίαση PowerPoint είναι συχνό αίτημα όταν οι ομάδες χρειάζονται οπτικούς πίνακες ελέγχου αντί για ακατέργαστα φύλλα. Έχετε κολλήσει ποτέ μπροστά σε ένα τεράστιο φύλλο και σκεφτείτε, «Εύχομαι αυτό να ήταν απλώς μια διαφάνεια;» Δεν είστε μόνοι. Σε αυτό το tutorial θα περάσουμε βήμα-βήμα από μια καθαρή λύση C# που **μετατρέπει το Excel σε PPTX**, σας επιτρέπει να **ορίσετε την περιοχή εκτύπωσης στο Excel**, και δείχνει πώς να **δημιουργήσετε PowerPoint από το Excel** χωρίς να βγείτε από το IDE σας.
@@ -212,8 +208,3 @@ public class ExcelToPowerPoint
 ## Συμπέρασμα
 
 Τώρα διαθέτετε ένα αξιόπιστο, έτοιμο για παραγωγή πρότυπο για **πώς να εξάγετε το Excel** δεδομένα σε μια διαφάνεια PowerPoint χρησιμοποιώντας C#. Με την εξοικείωση στο workflow **convert excel to pptx**, **set print area excel**, και **create powerpoint from excel** μπορείτε να αυτοματοποιήσετε τη δημιουργία επαγγελματικών παρουσιάσεων απευθείας από τα φύλλα σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

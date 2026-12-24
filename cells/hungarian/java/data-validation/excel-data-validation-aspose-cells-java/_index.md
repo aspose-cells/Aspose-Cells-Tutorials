@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan hozhatunk létre Excel adatellenőrzési listát az Aspose.Cells for Java használatával?
 
 ## Bevezetés
@@ -203,11 +196,3 @@ Ez az útmutató segít létrehozni egy adatellenőrzési listát egy Excel-táb
 - **Vásárlás:** Szerezzen be engedélyt a következőn keresztül: [Aspose Vásárlási Portál](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió:** Tesztelje a funkciókat ingyenes próbaverzióval az Aspose weboldalán.
 - **Ideiglenes engedély:** Kérjen ideiglenes engedélyt meghosszabbított értékelésre a következő címen: [Licencoldal](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

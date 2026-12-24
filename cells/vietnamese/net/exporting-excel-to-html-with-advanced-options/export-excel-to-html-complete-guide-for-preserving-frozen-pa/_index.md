@@ -72,10 +72,6 @@ title: Xuất Excel sang HTML – Hướng dẫn toàn diện để bảo tồn 
 url: /vi/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-complete-guide-for-preserving-frozen-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Excel sang HTML – Hướng Dẫn Đầy Đủ Để Giữ Các Ô Đóng Băng
 
 Bạn đã bao giờ cần **xuất Excel sang HTML** nhưng lo lắng rằng các hàng đã đóng băng sẽ biến mất trong trình duyệt? Bạn không phải là người duy nhất. Trong nhiều bảng điều khiển báo cáo, các hàng tiêu đề ở trên cùng luôn hiển thị khi cuộn, và việc mất tính năng này làm giao diện cảm thấy bị hỏng. Tin tốt? Chỉ với vài dòng C# bạn có thể **chuyển đổi xlsx sang HTML**, giữ các ô đóng băng, và có được một tệp sạch, sẵn sàng cho trình duyệt.
@@ -316,14 +312,8 @@ Sẵn sàng bước tiếp? Hãy thử chuyển đổi một workbook có biểu
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ, kèm giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Export Excel to HTML in .NET with Aspose.Cells: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

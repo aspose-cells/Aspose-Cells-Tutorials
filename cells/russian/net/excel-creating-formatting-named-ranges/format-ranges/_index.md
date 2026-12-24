@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Форматирование диапазонов в Excel
 
 ## Введение
@@ -200,11 +194,3 @@ Aspose.Cells совместим с .NET Framework 4.0 и выше, включа�
 
 ### Что делать, если у меня возникли проблемы при использовании Aspose.Cells?
 Если у вас возникнут какие-либо проблемы, не стесняйтесь посетить [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) за помощь от сообщества и экспертов Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

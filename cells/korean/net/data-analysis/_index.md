@@ -5,12 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 데이터 분석
 
 데이터 분석은 정보에 기반한 의사 결정의 초석이며, Excel은 원시 데이터를 의미 있는 통찰력으로 변환하는 강력한 도구를 제공합니다. Aspose.Cells for .NET은 개발자에게 데이터 분석 워크플로를 자동화하고 향상시키는 포괄적인 API 제품군을 제공합니다. 이 튜토리얼에서는 피벗 테이블, 정교한 필터링, 사용자 지정 정렬, 시나리오 관리, 복잡한 데이터 그룹화 기법과 같은 고급 기능을 활용하는 방법을 알려드립니다. 재무 보고, 비즈니스 인텔리전스, 과학 연구 등 어떤 분야에서든 전례 없는 효율성과 정밀성을 바탕으로 데이터를 프로그래밍 방식으로 추출, 조작 및 시각화하는 방법을 배우게 될 것입니다.    
@@ -145,13 +139,3 @@ Aspose.Cells Net에 대한 코드 튜토리얼
 
 ### [Aspose.Cells for .NET을 사용하여 피벗 테이블 스타일링](./styling-pivot-tables-aspose-cells-dotnet)
 Aspose.Cells Net에 대한 코드 튜토리얼
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

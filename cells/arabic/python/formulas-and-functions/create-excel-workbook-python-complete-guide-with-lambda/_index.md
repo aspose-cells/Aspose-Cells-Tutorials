@@ -28,10 +28,6 @@ title: إنشاء مصنف إكسل بايثون – دليل كامل مع لا
 url: /ar/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل Excel باستخدام بايثون – دليل شامل مع Lambda
 
 هل تساءلت يومًا كيف تُنشئ سكريبتات **create Excel workbook Python** التي تُ automatis العمليات المملة للرقم؟ لست وحدك—العديد من المطورين يواجهون صعوبة عندما يحتاجون إلى توليد ورقة، وإدراج صيغة، ثم سحب النتائج مرة أخرى إلى الكود الخاص بهم.  
@@ -200,8 +196,6 @@ print(results)   # -> [6, 15, 24]
 
 ## مثال كامل يعمل (جاهز للنسخ واللصق)
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف نهج تنفيذ بديلة في مشاريعك.
@@ -209,8 +203,3 @@ print(results)   # -> [6, 15, 24]
 - [Create Excel Workbook with Aspose.Cells Java - Complete Guide](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [Create Excel Workbook & Automate Reports with Aspose.Cells](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

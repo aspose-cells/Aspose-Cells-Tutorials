@@ -46,10 +46,6 @@ title: Supprimer des lignes d'un tableau Excel – guide complet C#
 url: /fr/net/row-and-column-management/delete-rows-from-excel-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer des lignes d'un tableau Excel – guide complet C# 
 
 Si vous devez **delete rows from Excel table** dans un projet .NET, ce tutoriel vous montre une méthode fiable pour le faire. Que vous nettoyiez des données importées ou que vous réduisiez un rapport, vous verrez comment supprimer des lignes de données Excel tandis que l'API protège automatiquement **protect header row excel** contre la suppression accidentelle.
@@ -213,8 +209,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Supprimer plusieurs lignes dans Excel avec Aspose.Cells .NET : guide complet pour la manipulation de données](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Comment insérer et supprimer des lignes dans Excel avec Aspose.Cells pour .NET : guide complet](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Comment supprimer les lignes vides dans Excel en utilisant Aspose.Cells .NET pour le nettoyage de données](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

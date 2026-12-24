@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Penghapusan Lembar Excel secara Efisien berdasarkan Indeks dengan Aspose.Cells untuk Java
 ## Bevezetés
 Mengelola buku kerja Excel secara terprogram bisa menjadi tantangan, terutama saat Anda perlu menghapus lembar yang tidak diperlukan secara efisien. Tutorial ini menunjukkan cara menggunakan **Aspose.Cells untuk Java** untuk menghapus lembar kerja berdasarkan indeksnya dengan cepat dan efektif.
@@ -135,11 +128,3 @@ Untuk panduan dan dokumentasi yang lebih lengkap:
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9)
 Kami harap tutorial ini memberdayakan Anda untuk memanfaatkan potensi penuh Aspose.Cells untuk Java dalam tugas pengelolaan data Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

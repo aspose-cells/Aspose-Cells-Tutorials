@@ -24,10 +24,6 @@ title: Skapa Excel-arbetsbok i C# – Lägg till kommentar och spara som XLSX
 url: /sv/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel Workbook C# – Lägg till kommentar & spara som XLSX
 
 Har du någonsin behövt **create Excel workbook C#** och fästa en anteckning i en cell, men var osäker på var du skulle börja? Du är inte ensam—utvecklare frågar ständigt *how to add comment* utan att öppna Excel manuellt.  
@@ -179,8 +175,3 @@ Om du är nyfiken på **add excel comment** programatiskt i andra sammanhang—s
 Att lägga till en kommentar i en Excel‑fil från C# behöver inte vara ett krångel. Genom att utnyttja Aspose.Cells Smart Marker‑motor får du ett koncist, datadrivet sätt att **add excel comment**, **generate excel comment**, och **save workbook as xlsx** med minimal boilerplate.  
 
 Prova det, justera JSON‑data, och se hur snabbt du kan förvandla rådata till ett polerat, kommentarrikt kalkylblad. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

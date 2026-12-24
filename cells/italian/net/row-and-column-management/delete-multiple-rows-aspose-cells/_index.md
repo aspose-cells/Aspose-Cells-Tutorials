@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elimina più righe in Aspose.Cells .NET
 
 ## Introduzione
@@ -98,11 +92,3 @@ Sì, ma dovrai eliminarli singolarmente o in più chiamate per `DeleteRows`, poi
 Sì, è necessaria una licenza valida per l'uso commerciale. Puoi acquistarne una o provarne una [licenza temporanea](https://purchase.aspose.com/temporary-license/) se stai valutando la biblioteca.
 ### Come posso annullare un'eliminazione se rimuovo accidentalmente le righe sbagliate?  
 Aspose.Cells non dispone di una funzione di annullamento integrata. È consigliabile conservare un backup del file originale prima di apportare modifiche.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

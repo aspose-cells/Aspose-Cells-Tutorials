@@ -33,10 +33,6 @@ title: Obtenir le premier tableau d’un classeur Excel en C# – Guide complet
 url: /fr/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir la première table d'un classeur Excel en C# – Guide complet
 
 Vous avez déjà eu besoin d'**obtenir la première table** d'un classeur Excel en C# mais vous ne saviez pas comment supprimer cette ligne AutoFilter gênante ? Vous n'êtes pas seul. De nombreux développeurs rencontrent le même obstacle lorsqu'ils importent des feuilles de calcul pour des rapports ou des tâches de migration de données.  
@@ -299,8 +295,3 @@ Si vous avez trouvé ce guide utile, donnez‑lui une étoile, partagez‑le ave
 - [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [How to Implement Excel Autofilter 'EndsWith' Using Aspose.Cells for .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
 - [How to Use Autofilter Not Contains in Aspose.Cells .NET for Excel Data Analysis](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

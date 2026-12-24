@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Selectievakje in grafiekblad invoegen
 
 ## Invoering
@@ -149,11 +143,3 @@ U kunt Aspose.Cells kopen bij hun [aankooplink](https://purchase.aspose.com/buy)
 
 ### Hoe kan ik ondersteuning krijgen als ik problemen ondervind?  
 Aspose biedt een ondersteuningsforum waar u vragen kunt stellen en oplossingen kunt vinden. Bekijk hun [ondersteuningspagina](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

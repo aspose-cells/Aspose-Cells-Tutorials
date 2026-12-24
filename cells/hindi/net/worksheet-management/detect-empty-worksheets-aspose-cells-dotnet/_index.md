@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके .NET में खाली वर्कशीट का पता कैसे लगाएं
 
 .NET के लिए Aspose.Cells का उपयोग करके खाली वर्कशीट का पता लगाने पर हमारी विस्तृत मार्गदर्शिका में आपका स्वागत है। बड़ी वर्कबुक से निपटने के दौरान यह कार्यक्षमता आवश्यक है, क्योंकि खाली शीट की पहचान करने से समय और संसाधन बच सकते हैं। इस ट्यूटोरियल में, आप सीखेंगे कि C# का उपयोग करके वर्कबुक में खाली वर्कशीट को कुशलतापूर्वक कैसे पहचाना जाए।
@@ -173,11 +166,3 @@ else
 - [मुफ्त परीक्षण](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

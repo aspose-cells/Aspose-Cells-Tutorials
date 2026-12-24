@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Deelvensters uit werkblad verwijderen met Aspose.Cells
 
 ## Invoering
@@ -79,11 +73,3 @@ Ja, door meerdere werkbladen te doorlopen en de `RemoveSplit()` Met deze methode
 U kunt de [Aspose.Cells ondersteuningsforum](https://forum.aspose.com/c/cells/9) om vragen te stellen en hulp te krijgen van experts.
 ### Werkt Aspose.Cells met .NET Core?  
 Ja, Aspose.Cells is compatibel met .NET Core en .NET Framework, waardoor het veelzijdig is voor verschillende projectconfiguraties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

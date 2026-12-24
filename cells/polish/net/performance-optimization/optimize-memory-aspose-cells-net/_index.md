@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optymalizacja wykorzystania pamięci w skoroszytach programu Excel .NET za pomocą Aspose.Cells
 
 ## Wstęp
@@ -160,11 +153,3 @@ W tym samouczku zbadano optymalizację wykorzystania pamięci w skoroszytach i a
 - **Bezpłatna wersja próbna:** Pobierz bezpłatną wersję próbną z [Wydania Aspose](https://releases.aspose.com/cells/net/).
 - **Licencja tymczasowa:** Złóż wniosek o tymczasową licencję za pośrednictwem [Zakup Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie:** Dołącz do społeczności i poszukaj pomocy pod adresem [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

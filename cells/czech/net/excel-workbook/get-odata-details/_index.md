@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získat podrobnosti o OData
 
 ## Zavedení
@@ -135,11 +129,3 @@ Můžete navštívit [Fórum Aspose](https://forum.aspose.com/c/cells/9) za podp
 
 ### Kde si mohu koupit Aspose.Cells?
 Aspose.Cells si můžete zakoupit od jejich [stránka nákupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

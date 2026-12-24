@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí vykreslování obrázků v Excelu pomocí Aspose.Cells pro .NET
 
 ## Jak nastavit formát pixelů a vykreslit obrázky pomocí Aspose.Cells pro .NET
@@ -161,12 +154,3 @@ Nyní jste zvládli nastavení Aspose.Cells pro .NET pro ovládání vykreslová
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Nebojte se experimentovat s kódem a konfiguracemi tak, aby vyhovovaly vašim specifickým potřebám, a pokud narazíte na nějaké problémy, neváhejte se obrátit na fóra Aspose. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

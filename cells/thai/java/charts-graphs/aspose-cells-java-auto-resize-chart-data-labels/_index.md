@@ -11,12 +11,6 @@ url: /th/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปรับขนาดป้ายกำกับในแผนภูมิ Excel ด้วย Aspose.Cells สำหรับ Java
 
 ## บทนำ
@@ -225,11 +219,3 @@ A: แน่นอน. ใช้การเรียก `setResizeShapeToFitTex
 **Last Updated:** 2026-03-31  
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Vytvořit obrázek z Excelu – Exportovat kontingenční tabulku do PNG 
 url: /cs/net/conversion-and-rendering/create-image-from-excel-export-pivot-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit obrázek z Excelu – Exportovat kontingenční tabulku do PNG v C#
 
 Už jste někdy potřebovali **vytvořit obrázek z Excelu**, ale nebyli jste si jisti, kterou API použít? Nejste v tom sami — mnoho vývojářů narazí na tento problém, když se snaží převést živou kontingenční tabulku na sdílený PNG.
@@ -249,8 +245,3 @@ Nyní máte solidní, end‑to‑end recept na **vytvoření obrázku z Excelu**
 Další kroky? Zkuste propojit tento exportér s e‑mailovou službou a automaticky posílat PNG, nebo experimentujte s `ImageOrPrintOptions` pro generování PDF místo PNG. Stejný vzor funguje pro **convert excel to image** úkoly v mnoha formátech.
 
 Máte další otázky? Zanechte komentář a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

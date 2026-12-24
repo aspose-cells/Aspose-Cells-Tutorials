@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Удаляйте пробелы и визуализируйте таблицы Excel как изображения с помощью Aspose.Cells для Java
 
 ## Введение
@@ -191,11 +184,3 @@ A2: Каждый лист по умолчанию визуализируется
 
 **В3: Какие форматы изображений поддерживаются в Aspose.Cells для Java?**
 A3: Поддерживаемые форматы включают EMF, PNG, JPEG, BMP и GIF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用して Excel に背景画像を設定する
 
 ## 導入
@@ -163,12 +156,3 @@ workbook.save(outDir + "SBPforWorksheet.xlsx");
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9) 
 
 Aspose.Cells Java を使いこなして、強力なスプレッドシート操作機能を今すぐ体験しましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

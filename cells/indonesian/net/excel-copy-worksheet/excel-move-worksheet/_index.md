@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lembar Kerja Pemindahan Excel
 
 ## Bevezetés
@@ -136,11 +130,3 @@ Meglátogathatod a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/
 
 ### Bisakah saya membuat laporan Excel dengan Aspose.Cells?
 Ya! Aspose.Cells menyediakan fungsionalitas yang hebat untuk membuat dan menghasilkan laporan Excel yang kompleks dengan mudah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Ekspor Buku Kerja ke PDF – Panduan Lengkap C#
 url: /id/net/conversion-to-pdf/export-workbook-to-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Workbook ke PDF – Panduan Lengkap C#
 
 Ekspor workbook ke PDF adalah kebutuhan umum ketika Anda perlu berbagi laporan dengan pemangku kepentingan yang mungkin tidak memiliki Excel terpasang. Dalam tutorial ini kami juga akan menunjukkan cara **mengekspor diagram ke PowerPoint**, menyalin **lembar kerja pivot table**, dan menyematkan font sehingga PDF terlihat persis seperti desain di layar Anda.  
@@ -223,8 +219,3 @@ Operasi penyalinan mencakup cache, bukan koneksi eksternal. Pivot akan tetap ber
 
 - **Sumber Data Dinamis** – Pelajari cara memberi JSON atau DataTable ke Smart Markers untuk pelaporan waktu‑nyata.  
 - **Pemformatan PDF Lanjutan** – Jelajahi `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

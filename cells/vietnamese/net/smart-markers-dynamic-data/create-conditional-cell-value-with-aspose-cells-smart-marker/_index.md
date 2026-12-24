@@ -54,10 +54,6 @@ title: Tạo giá trị ô có điều kiện bằng Smart Marker của Aspose.C
 url: /vi/net/smart-markers-dynamic-data/create-conditional-cell-value-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Giá Trị Ô Có Điều Kiện với Aspose.Cells Smart Marker
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tạo giá trị ô có điều kiện** trong một tệp Excel mà không cần viết hàng triệu dòng VBA? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần điền vào các mẫu dựa trên các quy tắc kinh doanh—ví dụ “Premium” so với “Standard” về giá—trong khi vẫn giữ sổ làm việc Excel sạch sẽ và dễ bảo trì.
@@ -254,8 +250,3 @@ Chạy
 - [Tạo Báo Cáo Excel Động Sử Dụng Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Điền Dữ Liệu Vào Excel Sử Dụng Aspose.Cells và Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Cách Truy Cập Ô Excel Bằng Tên Sử Dụng Aspose.Cells cho .NET&#58; Hướng Dẫn Từng Bước](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wyświetlanie tabel przestawnych za pomocą Aspose.Cells Java: formy kompaktowe, konturowe i tabelaryczne
 
 ## Wstęp
@@ -185,12 +178,3 @@ Poznaj bardziej zaawansowane funkcje Aspose.Cells, zagłębiając się w jego ko
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/) 
 
 Spróbuj wdrożyć te rozwiązania w swoich projektach i odkryj potężne możliwości Aspose.Cells Java. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

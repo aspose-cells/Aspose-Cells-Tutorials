@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra villkorsstyrd formatering med anpassade teckensnitt med Aspose.Cells för .NET
 
 ## Introduktion
@@ -182,12 +175,3 @@ Redo att förbättra dina kunskaper i kalkylbladshantering? Börja implementera 
 - **Gratis provperiod:** [Prova Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens:** [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

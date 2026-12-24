@@ -62,10 +62,6 @@ title: Comment incorporer les polices lors de l'exportation d'Excel en PDF avec 
 url: /fr/net/conversion-to-pdf/how-to-embed-fonts-when-exporting-excel-to-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer des polices lors de l'exportation d'Excel vers PDF avec C#
 
 Si vous devez **intégrer des polices** lors de l'exportation d'un classeur Excel vers PDF, ce guide montre le processus complet. Vous apprendrez à **exporter Excel vers PDF** avec les polices intégrées afin que le fichier résultant s'affiche correctement sur n'importe quel appareil.
@@ -188,8 +184,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment intégrer des polices lors de la conversion d'Excel en PDF – Guide complet](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
 - [Comment intégrer des polices lors de la conversion d'Excel en PDF – Guide étape par étape](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
 - [Comment exporter un PDF depuis Excel – Guide complet pour enregistrer le classeur en PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

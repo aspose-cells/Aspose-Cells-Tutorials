@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल वर्कशीट में कॉलम सुरक्षित करें
 
 ## परिचय
@@ -181,11 +175,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 
 ### मैं Aspose.Cells पर अधिक दस्तावेज़ कहां पा सकता हूं?
 आप .NET के लिए Aspose.Cells पर व्यापक दस्तावेज़ पा सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

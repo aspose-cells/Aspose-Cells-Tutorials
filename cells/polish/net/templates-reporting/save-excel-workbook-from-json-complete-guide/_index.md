@@ -24,10 +24,6 @@ title: Zapisz skoroszyt Excel z JSON – kompletny przewodnik
 url: /pl/net/templates-reporting/save-excel-workbook-from-json-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz skoroszyt Excel z JSON – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **zapisania skoroszytu Excel**, który jest zasilany dynamicznymi danymi JSON? Nie jesteś jedyny. W wielu scenariuszach raportowania dane znajdują się w usłudze sieciowej, jednak użytkownicy biznesowi wciąż chcą elegancki plik Excel — z układem szablonu i oddzielnym arkuszem szczegółowym dla każdego rekordu.
@@ -213,8 +209,3 @@ Masz pytania lub chcesz podzielić się własnymi wariacjami? zostaw komentarz p
 ![Diagram przepływu SmartMarker pokazujący JSON → Procesor → Numerowane arkusze (zapisz skoroszyt Excel)](image-placeholder.png){alt="przykład zapisu skoroszytu Excel"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

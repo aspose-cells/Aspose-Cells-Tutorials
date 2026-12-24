@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ tối ưu hóa bảng tính Excel với các ô được hợp nhất bằng cách sử dụng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -210,12 +203,3 @@ Khám phá thêm các chức năng của Aspose.Cells bằng cách tìm hiểu t
 - **Dùng thử miễn phí**: Hãy thử Aspose.Cells với bản dùng thử miễn phí có sẵn tại [liên kết này](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời**Nộp đơn xin giấy phép tạm thời để khám phá các tính năng nâng cao [đây](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: Nếu có bất kỳ câu hỏi nào, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

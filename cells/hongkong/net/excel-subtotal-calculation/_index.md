@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 小計與計算
 
 ## 介紹
@@ -34,11 +28,3 @@
 透過這個簡單的逐步教學學習如何使用 Aspose.Cells for .NET 在 Excel 中建立小計。
 ### [在 Excel 中追蹤先例](./tracing-precedents-in-excel/)
 了解如何使用 Aspose.Cells for .NET 在 Excel 中追蹤先例！探索逐步的程式碼教程，增強您的電子表格技能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

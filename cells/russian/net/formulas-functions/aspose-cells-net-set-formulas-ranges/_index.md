@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизация Excel с помощью Aspose.Cells .NET: установка формул в диапазонах
 
 ## Введение
@@ -181,12 +174,3 @@ A5: Да, посетите [Форум Aspose](https://forum.aspose.com/c/cells/
 - **Поддерживать**: Получите помощь на форуме Aspose
 
 Внедрите это решение и узнайте, как Aspose.Cells может преобразовать ваши задачи по обработке данных!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

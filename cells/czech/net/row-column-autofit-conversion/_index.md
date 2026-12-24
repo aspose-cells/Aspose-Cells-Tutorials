@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatické přizpůsobení řádků a sloupců
 
 ## Zavedení
@@ -50,11 +44,3 @@ Naučte se, jak automaticky přizpůsobit řádky a sloupce v Excelu pomocí Asp
 Naučte se, jak efektivně automaticky přizpůsobit řádky sloučených buněk pomocí Aspose.Cells for .NET a vylepšete si své dovednosti v automatizaci práce s Excelem.
 ### [Převod textu do sloupců v Aspose.Cells .NET](./convert-text-to-columns/)
 Naučte se, jak snadno převést text do sloupců pomocí Aspose.Cells pro .NET v tomto podrobném návodu krok za krokem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

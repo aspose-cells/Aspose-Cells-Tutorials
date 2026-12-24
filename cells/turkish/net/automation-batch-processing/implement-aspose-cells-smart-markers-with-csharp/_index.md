@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dinamik Excel Raporlaması için C# ile Aspose.Cells Akıllı İşaretleyicileri Nasıl Uygulanır
 
 ## giriiş
@@ -160,11 +153,3 @@ A5: Kesinlikle. Çeşitli Aspose.Cells özelliklerini kullanarak nihai Excel rap
 - **Destek**: [Aspose Forum - Hücreler Bölümü](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells .NET'e dalın ve Excel belgelerinizi yönetme şeklinizi bugünden itibaren değiştirmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

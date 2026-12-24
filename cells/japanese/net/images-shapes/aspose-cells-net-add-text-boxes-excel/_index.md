@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel にテキスト ボックスを追加してアクセスする方法
 
 ## 導入
@@ -193,11 +186,3 @@ Aspose.Cells を使用して Excel ブックを作成し、テキストボック
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 この包括的なガイドを読めば、Aspose.Cells for .NET を使用して Excel ブックにテキストボックスを追加および管理する準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

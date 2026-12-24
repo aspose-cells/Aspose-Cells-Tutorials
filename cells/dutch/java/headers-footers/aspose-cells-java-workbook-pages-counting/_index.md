@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkmap- en werkbladpagina's berekenen met Aspose.Cells Java
 
 In de snelle digitale wereld van vandaag is efficiënt documentbeheer cruciaal. Of u nu ontwikkelaar of data-analist bent, weten hoeveel pagina's uw werkmap of werkblad beslaat, kan van onschatbare waarde zijn. Dankzij de kracht van Aspose.Cells voor Java wordt het berekenen van paginaaantallen naadloos, waardoor u de verwerking en presentatie van uw documenten kunt optimaliseren. Deze tutorial begeleidt u bij het implementeren van een functie die het totale aantal pagina's in een werkmap en de bijbehorende werkbladen berekent en afdrukt met behulp van Aspose.Cells Java.
@@ -195,11 +188,3 @@ A5: Ja, Aspose.Cells kan eenvoudig worden geïntegreerd in projecten met behulp 
 - **Gratis proefperiode**: [Begin met een gratis proefperiode](https://releases.aspose.com/cells/java/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Community Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

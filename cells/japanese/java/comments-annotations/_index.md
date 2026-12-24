@@ -5,13 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 向け Excel コメントと注釈チュートリアル
 
 コメントと注釈のチュートリアルでは、Aspose.Cells for Java を使用して Excel ドキュメントに共同作業機能を実装する方法を解説します。これらのステップバイステップガイドでは、セルコメントの作成と書式設定、スレッド化されたディスカッションの管理、コメントの表示/非表示の制御、レビューツールのプログラムによる操作について解説します。各チュートリアルには、説明文やフィードバック機能を追加してスプレッドシートを強化し、チームの共同作業を支援する実用的な Java コード例が含まれています。
@@ -22,7 +15,6 @@
 - 完全なコード例によるステップバイステップの実装
 - ベストプラクティスと最適化手法
 - コメントと注釈に関する一般的な課題の解決策
-
 
 ## 利用可能なチュートリアル
 
@@ -67,12 +59,3 @@ Aspose.Cells for Java を使用して、Excel ファイルにコメントをプ�
 - [Aspose.Cells for Javaをダウンロード](https://releases.aspose.com/cells/java/)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

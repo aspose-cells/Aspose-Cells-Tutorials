@@ -7,12 +7,6 @@
 "weight": 42
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση Κρυφών Γραμμών και Αντιγράφων Δεδομένων στο Excel
 
 ## Εισαγωγή
@@ -36,11 +30,3 @@
 Ανακαλύψτε πώς να ανακτήσετε κρυφούς δείκτες γραμμών μετά την ανανέωση του Αυτόματου Φιλτραρίσματος στο Excel χρησιμοποιώντας το Aspose.Cells για .NET. Απλοποιήστε τη διαχείριση δεδομένων.
 ### [Αυτόματη μετονομασία διπλότυπων στηλών κατά την εξαγωγή δεδομένων Excel](./rename-duplicate-columns-automatically-while-exporting-worksheet-data-in-excel/)
 Μετονομάστε αυτόματα διπλότυπες στήλες στο Excel με το Aspose.Cells για .NET! Ακολουθήστε τον αναλυτικό οδηγό μας για να βελτιστοποιήσετε τις εξαγωγές δεδομένων σας χωρίς κόπο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

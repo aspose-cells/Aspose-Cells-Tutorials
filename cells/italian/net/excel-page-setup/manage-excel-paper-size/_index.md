@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestisci le dimensioni della carta Excel
 
 ## Introduzione
@@ -128,11 +122,3 @@ Aspose.Cells è una libreria commerciale; tuttavia, offre una prova gratuita. È
 
 ### Dove posso trovare risorse aggiuntive e supporto per Aspose.Cells?
 Puoi trovare maggiori informazioni nel [documentazione](https://reference.aspose.com/cells/net/) o visitare il [forum di supporto](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Java'da Aspose.Cells ile sütunları bölme – adım adım rehber
 url: /tr/java/data-manipulation/how-to-split-columns-in-java-with-aspose-cells-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.Cells ile sütunları bölme – adım adım rehber
 
 Excel çalışma sayfasında programlı olarak **sütunları bölme** ihtiyacınız varsa, bu rehber Aspose.Cells for Java ile tam süreci gösterir. Ayrıca **string'i sütunlara bölme**, **Excel formülünü otomatikleştirme** ve **formülü bir hücreye yazma** konularını kısa, üretim‑hazır kodla öğreneceksiniz.
@@ -222,8 +218,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [aspose cells java – İsimleri Sütunlara Böl](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
 - [Aspose.Cells Kullanarak Java'da Excel Sütunlarını Otomatik Sığdırma](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
 - [Aspose.Cells Java ile Excel'de Boş Sütunları Silme&#58; Kapsamlı Bir Rehber](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

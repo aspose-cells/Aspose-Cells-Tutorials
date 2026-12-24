@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Récupération automatique de classeurs Java : gestion des fichiers Excel avec Aspose.Cells
 
 **Introduction**
@@ -180,11 +173,3 @@ Prêt à prendre le contrôle de vos fichiers Excel ? Essayez cette solution po
 - **Essai gratuit**: Commencez par un essai complet de 30 jours via [Essai gratuit d'Aspose](https://releases.aspose.com/cells/java/).
 - **Permis temporaire**:Obtenez-en un pour évaluation [ici](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Rejoignez la discussion et demandez de l'aide dans le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

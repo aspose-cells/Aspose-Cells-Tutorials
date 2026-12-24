@@ -53,10 +53,6 @@ title: كيفية تضمين الخطوط عند حفظ إكسل كملف HTML �
 url: /ar/java/excel-import-export/how-to-embed-fonts-when-saving-excel-as-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط عند حفظ Excel كـ HTML – دليل كامل
 
 إذا كنت بحاجة إلى **كيفية تضمين الخطوط** أثناء تصدير مصنف Excel إلى HTML، يوضح لك هذا الدليل الخطوات الدقيقة. يضمن تضمين الخطوط أن ملف HTML المُنشأ يعرض نفس الخطوط كما في المصنف الأصلي، حتى على الأنظمة التي لا تتوفر فيها الخطوط المطلوبة. ستتعلم أيضًا كيفية **تمكين تضمين الخطوط** باستخدام Aspose.Cells for Java، وهي طريقة موثوقة لـ **حفظ Excel كـ HTML** مع الحفاظ الكامل على المظهر البصري.
@@ -209,8 +205,3 @@ public class ExcelHtmlFontEmbedding {
 - [كيفية تضمين الخطوط عند حفظ Excel إلى HTML باستخدام Aspose.Cells لـ C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 - [كيفية استخدام wrapcols وتضمين الخطوط عند حفظ Excel إلى HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 - [كيفية تضمين الخطوط في HTML عند حفظ مصنف](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

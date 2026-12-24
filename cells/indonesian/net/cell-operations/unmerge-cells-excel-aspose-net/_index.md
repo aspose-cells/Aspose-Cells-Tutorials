@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Memisahkan Sel yang Digabung di Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -156,11 +149,3 @@ Dalam panduan ini, Anda telah mempelajari cara menggunakan Aspose.Cells for .NET
 - **Ingyenes próbaverzió**: [Kezdés](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Jelentkezzen itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

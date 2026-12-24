@@ -46,10 +46,6 @@ title: دمج الخطوط في SVG وتصدير Excel إلى PowerPoint باس�
 url: /ar/net/converting-excel-files-to-other-formats/embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج الخطوط في SVG وتصدير Excel إلى PowerPoint باستخدام C#
 
 إذا كنت بحاجة إلى **إدراج الخطوط في SVG** أثناء العمل مع ملفات Excel في C#، فإن هذا الدليل يوضح لك حلاً كاملاً من البداية إلى النهاية. ستتعلم أيضًا كيفية **تصدير Excel إلى PowerPoint**، **حفظ المصنف كـ SVG**، و**ملء Excel من JSON** باستخدام Aspose.Cells for .NET.
@@ -227,8 +223,6 @@ sm.Workbook.Save(@"C:\Output\MasterDetailResult.xlsx");
 
 فيما يلي تطبيق console بسيط يوضح جميع السيناريوهات الأربعة في ملف تنفيذي واحد. يمكنك تشغيله بعد تعديل مسارات الملفات.
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -236,8 +230,3 @@ sm.Workbook.Save(@"C:\Output\MasterDetailResult.xlsx");
 - [How to embed fonts in SVG when converting Excel files to SVG and PowerPoint](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Embed Fonts in HTML – Export Excel Workbook to HTML with Aspose.Cells](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

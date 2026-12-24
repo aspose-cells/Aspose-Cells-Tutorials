@@ -23,10 +23,6 @@ title: مسح واجهة الفلتر في إكسل باستخدام C# – إز
 url: /ar/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # واجهة تصفية واضحة في Excel باستخدام C# – إزالة زر AutoFilter
 
 هل احتجت يومًا إلى **مسح واجهة التصفية** في ورقة Excel لكنك لم تكن متأكدًا أي سطر من الشيفرة يخفى ذلك السهم الصغير المنسدل؟ لست وحدك. يمكن أن يكون زر التصفية مزعجًا عندما تُرسل تقريرًا إلى المستخدمين النهائيين الذين لا يحتاجون أبدًا لتغيير العرض.  
@@ -226,8 +222,3 @@ namespace ExcelFilterCleaner
 ## الخلاصة
 
 لقد أظهرنا لك **كيفية إزالة AutoFilter** و**مسح واجهة التصفية** في مصنف Excel باستخدام C#. النواة المكوّنة من ثلاث أسطر (`AutoFilter = null;`، `ShowHeader = true;`) تقوم بالعمل الأساسي، بينما يضيف الكود المحيط القليل من الإعدادات لتكملة الحل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

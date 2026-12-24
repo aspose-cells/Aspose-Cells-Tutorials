@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Doppelte Spalten beim Exportieren von Excel-Daten automatisch umbenennen
 
 ## Einführung
@@ -105,11 +99,3 @@ Sie können die `RenameStrategy` um Ihren Anforderungen besser gerecht zu werden
 Das Aspose-Community-Forum ist eine großartige Ressource zur Fehlerbehebung und Beratung: [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9).
 ### Gibt es eine temporäre Lizenz für Aspose.Cells?
 Ja! Sie können eine vorübergehende Lizenz beantragen [Hier](https://purchase.aspose.com/temporary-license/) um alle Funktionen ohne Einschränkungen auszuprobieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

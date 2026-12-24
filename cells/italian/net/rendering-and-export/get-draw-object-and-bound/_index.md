@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni i confini degli oggetti disegnati con Aspose.Cells
-
 
 ## Introduzione
 
@@ -162,11 +155,3 @@ Puoi esplorare altri esempi e documentazione dettagliata sul loro sito all'indir
 
 ### Come posso ottenere supporto per Aspose.Cells?
 Per supporto, visita il [Forum Aspose](https://forum.aspose.com/c/cells/9) dove puoi porre domande e ricevere assistenza dalla community.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

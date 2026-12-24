@@ -33,10 +33,6 @@ title: Crear libro de Excel en C# – Aplicar formato numérico personalizado
 url: /es/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de Excel en C# – Aplicar formato numérico personalizado
 
 Crear un libro de Excel en C# es más fácil de lo que podrías pensar. En esta guía te acompañaremos paso a paso para aplicar un formato numérico personalizado, formatear una celda en notación científica, establecer el estilo de la celda mediante código y, finalmente, guardar el libro en un archivo xlsx.
@@ -232,8 +228,3 @@ Acabamos de **crear un libro de Excel** desde cero, **aplicar un formato numéri
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

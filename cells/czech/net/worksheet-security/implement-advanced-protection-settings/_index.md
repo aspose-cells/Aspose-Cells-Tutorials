@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementace nastavení pokročilé ochrany v pracovním listu pomocí Aspose.Cells
 
 ## Zavedení
@@ -105,12 +99,3 @@ Aspose.Cells podporuje širokou škálu formátů včetně XLS, XLSX, CSV a mnoh
 Ano, Aspose.Cells umožňuje selektivně zamykat a odemykat buňky podle potřeby.
 ### Kde najdu podporu pro Aspose.Cells?
 Můžete navštívit [Fórum Aspose](https://forum.aspose.com/c/cells/9) pro podporu a dotazy komunity.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

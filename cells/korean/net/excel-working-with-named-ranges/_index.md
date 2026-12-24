@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 명명된 범위 작업
 
 ## 소개
@@ -38,11 +32,3 @@ Aspose.Cells for .NET을 활용한 간편한 가이드를 통해 명명된 범�
 이 포괄적인 단계별 튜토리얼과 샘플 코드를 통해 Aspose.Cells for .NET을 사용하여 Excel에서 특정 명명된 범위에 액세스하는 방법을 알아보세요.
 ### [C#를 사용하여 Excel에서 명명된 범위 정의 – 워크북 만들기](./define-named-range-in-excel-with-c-create-workbook/)
 C# 코드로 워크북을 생성하고 명명된 범위를 정의하는 방법을 단계별로 안내합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

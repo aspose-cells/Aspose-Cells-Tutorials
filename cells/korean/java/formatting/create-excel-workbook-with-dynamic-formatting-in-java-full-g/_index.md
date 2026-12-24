@@ -29,10 +29,6 @@ title: Java에서 동적 서식을 적용한 Excel 워크북 만들기 – 완�
 url: /ko/java/formatting/create-excel-workbook-with-dynamic-formatting-in-java-full-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 동적 서식이 적용된 Excel 워크북 만들기 – 전체 가이드
 
 프로그램matically **Excel 워크북을 생성**하면서 *조건부* 숫자 서식을 적용하는 방법이 궁금하셨나요? 특정 임계값을 초과하는 가격을 강조해야 하는 보고 엔진을 구축 중이거나, 수동 조정 없이 청구서를 자동으로 생성해야 할 때가 있을 겁니다. 좋은 소식은, 몇 줄의 Java 코드와 Aspose.Cells만 있으면 Excel UI 없이도 바로 구현할 수 있다는 점입니다.
@@ -243,8 +239,3 @@ Java에서 **Excel 워크북을 생성**하고, **스마트‑마커**를 통해
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

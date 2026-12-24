@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelのワークシートに四角形コントロールを追加する
 
 ## 導入
@@ -108,11 +102,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 はい、特定の行と列内に長方形を配置したり、 `PlacementType` アンカーの固定方法を制御します。
 ### Aspose.Cells の無料トライアルはありますか?  
 はい、 [無料トライアル](https://releases.aspose.com/) 購入前にウェブサイトからライブラリの機能をテストしてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

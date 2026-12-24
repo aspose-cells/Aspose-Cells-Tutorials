@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pastas de trabalho dinâmicas do Excel com Aspose.Cells .NET
 
 ## Introdução
@@ -182,11 +175,3 @@ Este tutorial oferece um guia completo sobre como criar pastas de trabalho dinâ
    - Uma biblioteca poderosa que permite aos desenvolvedores trabalhar com planilhas do Excel em um ambiente .NET, oferecendo recursos como criação de pastas de trabalho, manipulação de dados e cálculos de fórmulas.
 2. **Como instalo o Aspose.Cells para .NET?**
    - Use os comandos do .NET CLI ou do Console do Gerenciador de Pacotes fornecidos acima.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

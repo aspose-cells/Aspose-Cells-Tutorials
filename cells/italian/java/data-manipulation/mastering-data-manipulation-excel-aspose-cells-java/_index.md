@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la manipolazione dei dati in Excel con Aspose.Cells Java
 
 ## Introduzione
@@ -211,12 +204,3 @@ Per approfondire le tue conoscenze, valuta l'opportunità di esplorare funzional
 - **Acquisto e licenza**: Esplora le opzioni di acquisto e ottieni una licenza temporanea su [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy).
 
 Sperimenta ciò che hai imparato oggi e non esitare a contattare il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) Per qualsiasi domanda o assistenza. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

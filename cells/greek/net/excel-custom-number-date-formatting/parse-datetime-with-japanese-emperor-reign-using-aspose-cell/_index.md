@@ -60,10 +60,6 @@ title: Ανάλυση DateTime με την περίοδο βασιλείας Ι�
 url: /el/net/excel-custom-number-date-formatting/parse-datetime-with-japanese-emperor-reign-using-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάλυση DateTime με Ιαπωνική Εποχή Αυτοκράτορα χρησιμοποιώντας το Aspose.Cells
 
 Αν χρειάζεστε να **αναλύσετε DateTime με Ιαπωνική Εποχή Αυτοκράτορα** σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με το Aspose.Cells. Ενεργοποιώντας το ημερολόγιο της Ιαπωνικής εποχής, γράφοντας μια συμβολοσειρά βασισμένη στην εποχή και διαβάζοντας την προκύπτουσα τιμή `DateTime`, λαμβάνετε αξιόπιστες, πολιτισμικά ενημερωμένες ημερομηνίες χωρίς χειροκίνητη επεξεργασία συμβολοσειρών.
@@ -257,8 +253,3 @@ Parsed Gregorian date: 2021-05-10
 - [Ανάλυση Ημερομηνιών Ιαπωνικής Εποχής σε Excel – Πλήρης Οδηγός για Προγραμματιστές C#](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
 - [Πώς να Αναλύσετε Ιαπωνικές Ημερομηνίες σε C# – Πλήρης Οδηγός](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
 - [Πώς να Εφαρμόσετε Επικύρωση Ημερομηνίας σε .NET Χρησιμοποιώντας το Aspose.Cells: Ένας Εκτενής Οδηγός](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Gevuld werkboek programmatig opslaan met Aspose.Cells
 url: /nl/net/templates-reporting/save-populated-workbook-programmatically-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # save populated workbook programmatically – Complete C#-gids
 
 Ever wondered how to **save populated workbook programmatically** without opening Excel manually? You’re not the only one—many developers need a reliable way to **generate Excel report from template** for invoices, dashboards, or audit logs.  
@@ -272,8 +268,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Hoe een Excel‑werkboek als ODS te maken en op te slaan met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel‑werkboek maken en opslaan als PDF in ASP.NET met Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel‑werkboek opslaan als PDF met aangepaste lettertypen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

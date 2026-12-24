@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera tabell till område i Excel
 
 ## Introduktion
@@ -75,12 +69,3 @@ Absolut! Du kan skapa nya tabeller i Excel-filen även efter att du har konverte
 Du hittar omfattande dokumentation och exempel på [Dokumentationssida för Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Vad händer om jag stöter på problem när jag använder Aspose.Cells?
 Du kan söka stöd genom att besöka Aspose-forumet för hjälp och insikter [här](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

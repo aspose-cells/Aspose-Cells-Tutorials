@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Memuat dan Menganalisis Bagan Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -169,11 +162,3 @@ Jelajahi lebih jauh dengan mengintegrasikan Aspose.Cells dengan sistem lain atau
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda untuk menguasai manipulasi data Excel dengan Aspose.Cells untuk .NET dan buka kemungkinan baru dalam analisis dan pelaporan data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

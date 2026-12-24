@@ -48,10 +48,6 @@ title: जावा में एक्सपैंड का उपयोग �
 url: /hi/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में EXPAND का उपयोग कैसे करें – पूर्ण Excel गाइड
 
 क्या आप कभी **expand का उपयोग कैसे करें** जब आप जावा के साथ Excel को ऑटोमेट कर रहे हैं? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते हैं कि कैसे array को rows में expand किया जाए बिना अनंत loops लिखे। अच्छी खबर यह है कि आप इसे एक ही फ़ॉर्मूला से कर सकते हैं, और वह जावा कोड जो इस फ़ॉर्मूले को वर्कबुक में डालता है, आश्चर्यजनक रूप से छोटा है।
@@ -267,8 +263,3 @@ public class ExpandDemoFull {
 - [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

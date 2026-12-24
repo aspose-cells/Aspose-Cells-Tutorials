@@ -58,10 +58,6 @@ title: Aspose.Cells के साथ XLSX को HTML में बदलते 
 url: /hi/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-html-when-you-convert-an-xlsx-to-html-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX को HTML में Aspose.Cells के साथ बदलते समय फ़ॉन्ट्स को एम्बेड कैसे करें
 
 यदि आपको **embed fonts html** की आवश्यकता है जब आप **excel to html conversion** कर रहे हैं, तो यह गाइड आपको सटीक चरण दिखाता है। आप देखेंगे कि कैसे **convert xlsx to html** किया जाए और प्रत्येक कस्टम टाइपफ़ेस को ब्राउज़र में अतिरिक्त CSS ट्रिक्स के बिना दिखाया जा सके।
@@ -250,8 +246,3 @@ namespace ExcelToHtmlWithEmbeddedFonts
 - [Excel से HTML में फ़ॉन्ट्स एम्बेड करने का पूर्ण गाइड](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
 - [Excel से HTML में फ़ॉन्ट्स एम्बेड करने का विस्तृत गाइड](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
 - [Aspose.Cells Java का उपयोग करके Excel को HTML में बदलें: चरण‑दर‑चरण गाइड](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

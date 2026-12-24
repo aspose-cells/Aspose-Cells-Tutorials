@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod názvů buněk v Excelu na indexy řádků a sloupců pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -158,12 +151,3 @@ A5: Zkušební verze obsahuje všechny funkce, ale přidává k výstupům vodoz
 - [Fórum podpory komunity](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells a vylepšete své .NET aplikace ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

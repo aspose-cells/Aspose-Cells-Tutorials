@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer comentario de tabla o lista en Excel
 
 ## Introducción
@@ -86,12 +80,3 @@ Si desea usar Aspose.Cells más allá de las limitaciones de la versión de prue
 ¡Por supuesto! Puedes buscar ayuda en su foro de soporte. [aquí](https://forum.aspose.com/c/cells/9).
 ### ¿Dónde puedo encontrar más detalles sobre las características de Aspose.Cells?  
 Para obtener documentación completa, diríjase a [Página de documentación de Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

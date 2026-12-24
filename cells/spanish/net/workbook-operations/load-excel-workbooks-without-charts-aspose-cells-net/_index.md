@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells .NET: Cargar libros de trabajo sin datos de gráficos
 
 En el mundo actual, impulsado por los datos, la gestión eficiente de libros de Excel es crucial para las empresas que buscan optimizar sus flujos de trabajo de procesamiento de datos. Sin embargo, cargar archivos grandes de Excel a veces puede consumir muchos recursos y resultar innecesario, especialmente cuando no se necesitan todos los elementos del libro, como los gráficos. Este tutorial le guiará en el uso de Aspose.Cells para .NET para cargar libros de Excel excluyendo los datos de los gráficos, una función que mejora significativamente el rendimiento y la eficiencia.
@@ -165,11 +158,3 @@ Ya domina la carga de libros de Excel y la exclusión de gráficos con Aspose.Ce
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 ¡Implemente estos pasos para mejorar las capacidades de manejo de datos de su aplicación usando Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

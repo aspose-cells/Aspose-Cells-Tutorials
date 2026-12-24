@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động điều chỉnh chiều cao hàng Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -189,11 +182,3 @@ Bạn đã sẵn sàng thử chưa? Hãy áp dụng những gì bạn đã học
 - **Tùy chọn mua hàng**: Tìm thông tin chi tiết về cấp phép tại [Mua Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí**: Hãy thử Aspose.Cells với bản dùng thử miễn phí của họ [đây](https://releases.aspose.com/cells/java/).
 - **Diễn đàn hỗ trợ**:Tham gia thảo luận và đặt câu hỏi trong [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

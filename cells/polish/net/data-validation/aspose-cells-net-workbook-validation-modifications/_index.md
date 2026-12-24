@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie modyfikacji walidacji skoroszytu w programie Excel z Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -164,12 +157,3 @@ Odkryj więcej dzięki tym cennym zasobom:
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Wykorzystując Aspose.Cells dla .NET, możesz osiągnąć bezproblemową manipulację plikami Excel i zarządzanie walidacją w swoich aplikacjach. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: كيفية نسخ جدول Pivot في C# – تحويل Excel إلى PPTX
 url: /ar/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية نسخ جدول محوري في C# – دليل كامل لتحويل Excel إلى PPTX
 
 كيفية نسخ جدول محوري من مصنف إلى آخر هو سؤال شائع عندما تقوم بأتمتة التقارير المستندة إلى Excel. في هذا الدرس سنستعرض ثلاث سيناريوهات واقعية باستخدام **Aspose.Cells for .NET**: نسخ نطاق جدول محوري، تصدير ورقة عمل إلى ملف PPTX مع مربع نص قابل للتحرير، وتعبئة خلية واحدة بمصفوفة JSON عبر Smart Markers.
@@ -243,8 +239,3 @@ class SmartMarkerDemo
 
 **س: ماذا لو احتوت مصفوفة JSON الخاصة بي على كائنات متداخلة؟**  
 ج: اضبط `ArrayAsSingle = false` واستخدم قالبًا مخصصًا يتكرر على
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

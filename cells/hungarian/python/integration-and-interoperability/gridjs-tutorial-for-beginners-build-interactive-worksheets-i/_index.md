@@ -33,10 +33,6 @@ title: gridjs kezdőknek szóló útmutató – Interaktív munkalapok létrehoz
 url: /hu/python/integration-and-interoperability/gridjs-tutorial-for-beginners-build-interactive-worksheets-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # gridjs kezdőknek szóló útmutató – Interaktív munkalapok építése Pythonban
 
 Valaha is elgondolkodtál azon, hogyan lehet egy egyszerű Excel‑stílusú munkalapot egy elegáns, web‑kész rácsá alakítani anélkül, hogy egyetlen JavaScript sort is írnál? **gridjs tutorial for beginners** segít. Ebben az útmutatóban elindítunk egy `GridJs` példányt, csatolunk egy munkalapot, bekapcsoljuk a kényelmes formula‑explanation funkciót, finomhangoljuk a tooltip késleltetést, és végül lekérjük a kliens‑oldali konfiguráció JSON‑t hibakereséshez vagy beágyazáshoz.
@@ -246,8 +242,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Formula megjelenítése Aspose Cells Java útmutató](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
 - [Hogyan töröljünk sorokat Excelben az Aspose.Cells for Java segítségével | Útmutató](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Hogyan hozzunk létre jelölőnégyzeteket Excelben az Aspose.Cells for .NET segítségével | Adatvalidációs útmutató](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

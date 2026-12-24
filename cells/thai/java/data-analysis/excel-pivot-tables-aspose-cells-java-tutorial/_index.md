@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างตารางสรุปข้อมูลใน Excel โดยใช้ Aspose.Cells สำหรับ Java: คู่มือที่ครอบคลุมสำหรับการวิเคราะห์ข้อมูล
 
 ## วิธีการโหลด บันทึก และแก้ไขตารางสรุปข้อมูลใน Excel โดยใช้ Aspose.Cells สำหรับ Java
@@ -175,12 +168,3 @@ Aspose.Cells สำหรับ Java สามารถเป็นพันธ�
 
 ## ทรัพยากร
 - [เอกสารประกอบ Aspose.Cells สำหรับ Java](https://reference.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

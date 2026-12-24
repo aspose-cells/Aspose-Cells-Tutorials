@@ -54,10 +54,6 @@ title: 'excel do pptx: Kompletní Java průvodce exportem editovatelných tvarů
 url: /cs/java/integration-interoperability/excel-to-pptx-complete-java-guide-to-export-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel to pptx: Kompletní Java průvodce exportem editovatelných tvarů
 
 Už jste se někdy zamýšleli, jak **excel to pptx** provést, aniž byste přišli o možnost později upravovat textová pole? Možná jste vytvořili výkazní sešit v Excelu, přidali několik grafů a nyní potřebujete tyto vizuály v PowerPoint prezentaci, kterou váš tým může během chodu upravovat. Dobrá zpráva? Můžete to provést programově pomocí Aspose Cells a Aspose Slides a zachováte editovatelná textová pole, převod grafu na tvar a dokonce vložíte obrázky pptx během procesu.
@@ -224,8 +220,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést Excel do PowerPointu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Jak přidat a přistupovat k textovým polím v Excelu pomocí Aspose.Cells .NET \| Krok za krokem průvodce](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [Jak převést listy Excelu na obrázky pomocí Aspose.Cells .NET (Krok za krokem průvodce)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

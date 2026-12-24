@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como selecionar intervalos de células no Excel usando Aspose.Cells para Java
 
 ## Introdução
@@ -148,11 +141,3 @@ Para explorar mais a fundo, tente manipular diferentes tipos de dados ou integra
 - **Fórum de suporte:** [Suporte Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Domine a manipulação do Excel com o Aspose.Cells para Java e libere todo o potencial dos seus aplicativos orientados a dados!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel वर्कबुक कैसे बनाएं और सेव करें
 
 ## परिचय
@@ -172,11 +165,3 @@ A5: उनके आधिकारिक दस्तावेज़ देख�
 - **सहायता**: इस पर चर्चा में शामिल हों [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) सामुदायिक समर्थन के लिए. 
 
 आज ही .NET के लिए Aspose.Cells का उपयोग करके गतिशील Excel समाधान बनाने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

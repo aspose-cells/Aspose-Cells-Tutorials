@@ -62,10 +62,6 @@ title: Java'da para birimi formatı ve kalın yazı tipiyle Excel çalışma kit
 url: /tr/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da para birimi biçimi ve kalın yazı tipiyle Excel çalışma kitabı nasıl oluşturulur
 
 Programlı olarak **excel çalışma kitabı** oluşturmanız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Bir çalışma kitabı oluşturmayı, para birimi biçimi uygulamayı, kalın yazı tipi eklemeyi ve Aspose.Cells’in **stil nasıl içe aktarılır** özelliğini kullanarak her içe aktarılan hücrenin tutarlı görünmesini adım adım anlatacağız.
@@ -257,8 +253,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgi
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

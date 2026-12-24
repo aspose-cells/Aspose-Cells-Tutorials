@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la création et le style de classeurs avec Aspose.Cells .NET
 
 ## Introduction
@@ -234,11 +227,3 @@ Prêt à passer à l'étape suivante ? Essayez ces solutions dès aujourd'hui 
 - **Télécharger**: Accédez à la dernière version depuis [Sorties d'Aspose](https://releases.aspose.com/cells/net/).
 - **Licences d'achat et d'essai**: Explorez les options d'achat et les licences d'essai sur [Achat Aspose](https://purchase.aspose.com/buy) et [Permis temporaire](https://purchase.aspose.com/temporary-license/) pages.
 - **Forum d'assistance**:Rejoignez les discussions ou posez des questions dans le [Communauté de soutien Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

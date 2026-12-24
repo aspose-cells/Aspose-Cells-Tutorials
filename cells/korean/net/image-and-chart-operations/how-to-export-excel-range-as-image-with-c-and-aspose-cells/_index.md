@@ -45,10 +45,6 @@ title: C#와 Aspose.Cells를 사용하여 Excel 범위를 이미지로 내보내
 url: /ko/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Aspose.Cells를 사용하여 Excel 범위를 이미지로 내보내는 방법
 
 .NET 애플리케이션에서 **Excel 범위를 이미지로 내보내야** 할 경우, 이 가이드는 완전하고 바로 실행 가능한 솔루션을 제공합니다. 대시보드를 게시하거나, 피벗 테이블을 웹 페이지에 삽입하거나, 보고서 썸네일을 생성하고자 할 때, 몇 줄의 C# 코드만으로 워크시트 영역을 PNG(또는 JPEG)로 변환할 수 있습니다.
@@ -268,8 +264,3 @@ class Program
 - [Export Excel Cells to Image Using Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 서식 주석 - 글꼴, 색상, 정렬
 
 ## 소개
@@ -137,11 +131,3 @@ Aspose.Cells의 무료 평가판을 다운로드할 수 있습니다. [여기](h
 네, 이 튜토리얼에서 설명한 것과 비슷한 방법을 사용하여 셀 범위를 반복하고 프로그래밍 방식으로 주석을 추가할 수 있습니다.
 ### Aspose.Cells에 대한 지원은 어디에서 받을 수 있나요?
 지원을 받으려면 Aspose 포럼을 방문하세요. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

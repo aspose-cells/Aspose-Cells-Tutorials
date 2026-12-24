@@ -65,10 +65,6 @@ title: Come esportare una forma con ShapeExportOptions in Java
 url: /it/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come esportare una forma con ShapeExportOptions in Java
 
 Se hai bisogno di **esportare una forma con ShapeExportOptions** da una cartella di lavoro Excel, questa guida ti mostra i passaggi esatti. Vedrai come mantenere la forma modificabile quando la converti in un file PPTX, il che è essenziale per la modifica successiva in PowerPoint.
@@ -253,8 +249,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come regolare i margini delle forme in Excel usando Aspose.Cells per Java](/cells/english/java/images-shapes/excel-aspose-cells-java-shape-margins/)
 - [Come applicare la formattazione 3D alle forme in Excel usando Aspose.Cells per Java](/cells/english/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
 - [Guida alla copia di forme del workbook Aspose Cells Java](/cells/hindi/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

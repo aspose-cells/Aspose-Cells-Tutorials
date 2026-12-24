@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενημέρωση στοιχείου τύπου Power Query
 
 ## Εισαγωγή
@@ -131,11 +125,3 @@ Console.WriteLine("UpdatePowerQueryFormulaItem executed successfully.");
 
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Μπορείτε να έχετε πρόσβαση στην υποστήριξη μέσω του [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9), όπου μπορείτε να κάνετε ερωτήσεις και να βρείτε απαντήσεις από την κοινότητα και την ομάδα Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

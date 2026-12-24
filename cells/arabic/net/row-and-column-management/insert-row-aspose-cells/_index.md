@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج صف في Aspose.Cells .NET
 
 ## مقدمة
@@ -94,11 +88,3 @@ Aspose.Cells for .NET هي مكتبة قوية تسمح للمطورين بإن�
 يقدم Aspose.Cells نسخة تجريبية مجانية، ولكن للاستخدام الإنتاجي، يلزم الحصول على ترخيص. يمكنك الحصول على ترخيص. [هنا](https://purchase.aspose.com/buy).
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟
 يمكنك الحصول على الدعم وطرح الأسئلة في [منتدى Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

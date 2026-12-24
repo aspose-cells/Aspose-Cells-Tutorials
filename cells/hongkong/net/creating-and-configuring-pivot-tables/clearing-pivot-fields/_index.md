@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中以程式設計方式清除資料透視表字段
 
 ## 介紹
@@ -156,11 +150,3 @@ Aspose.Cells 是一個付費庫，但你可以先免費試用 [這裡](https://r
 
 ### 是否有一個社區可以為 Aspose.Cells 提供幫助？
 絕對地！ Aspose 社區支持 [這裡](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come rimuovere i commenti concatenati dalle cartelle di lavoro di Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -181,11 +174,3 @@ Pronti a provarlo? Implementate la soluzione nei vostri progetti e scoprite come
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Intraprendi il tuo viaggio per padroneggiare la manipolazione dei file Excel con Aspose.Cells per .NET e aumenta la tua produttività oggi stesso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

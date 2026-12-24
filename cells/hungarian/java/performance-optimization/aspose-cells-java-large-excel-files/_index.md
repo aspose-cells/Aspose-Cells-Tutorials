@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nagy Excel fájlok hatékony kezelése az Aspose.Cells segítségével Java-ban
 
 ## Bevezetés
@@ -152,11 +145,3 @@ Készen állsz arra, hogy ezeket a készségeket a következő projektedben is a
 - Támogatás: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Ezzel az átfogó útmutatóval most már képes leszel nagy Excel fájlokat kezelni, mint egy profi az Aspose.Cells for Java segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

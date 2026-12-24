@@ -77,10 +77,6 @@ title: Cách Lặp Lại Các Bảng Tính – Hướng Dẫn Toàn Diện Cho T
 url: /vi/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lặp Lại Các Bảng Tính – Hướng Dẫn Toàn Diện cho Tự Động Hóa Excel
 
 Bạn đã bao giờ tự hỏi **cách lặp lại các bảng tính** trong một tệp Excel mà không cần sao chép thủ công từng cái một không? Bạn không phải là người duy nhất. Trong nhiều kịch bản báo cáo, bạn có một sheet mẫu mà cần sao chép cho mỗi tháng, phòng ban, hoặc bất kỳ phân đoạn dữ liệu nào khác. Tin tốt là gì? Chỉ với vài dòng C# bạn có thể **tạo các sheet Excel động** một cách tự động, cho phép workbook mở rộng cùng với dữ liệu của bạn.
@@ -246,8 +242,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Merge Worksheets in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

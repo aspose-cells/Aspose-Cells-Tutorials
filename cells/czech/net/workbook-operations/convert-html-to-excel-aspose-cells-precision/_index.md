@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod HTML do Excelu pomocí Aspose.Cells .NET: Komplexní průvodce
 
 ## Zavedení
@@ -200,12 +193,3 @@ V tomto tutoriálu jste se naučili, jak převést HTML obsah do sešitu aplikac
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 S tímto průvodcem jste nyní vybaveni k přesnému a snadnému zvládnutí převodů z HTML do Excelu pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

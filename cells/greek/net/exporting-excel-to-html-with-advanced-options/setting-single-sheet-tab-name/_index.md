@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός ονόματος καρτέλας μεμονωμένου φύλλου στην εξαγωγή HTML
 
 ## Εισαγωγή
@@ -115,11 +109,3 @@ Console.WriteLine("SetSingleSheetTabNameInHtml executed successfully.");
 Ο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) παρέχετε υποστήριξη στην κοινότητα όπου μπορείτε να κάνετε ερωτήσεις και να βρείτε λύσεις.
 ### Είναι δυνατή η διαχείριση κρυφών φύλλων στην εξαγωγή HTML;  
 Απολύτως! Ρυθμίζοντας `options.ExportHiddenWorksheet = true;`, τα κρυφά φύλλα περιλαμβάνονται στην εξαγωγή.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

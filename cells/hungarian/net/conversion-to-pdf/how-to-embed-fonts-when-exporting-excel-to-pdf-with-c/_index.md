@@ -62,10 +62,6 @@ title: Hogyan ágyazzuk be a betűtípusokat Excel PDF‑be exportáláskor C#�
 url: /hu/net/conversion-to-pdf/how-to-embed-fonts-when-exporting-excel-to-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazz be betűtípusokat Excel PDF-be exportálásakor C#-al
 
 Ha **betűtípusok beágyazására** van szükséged Excel munkafüzet PDF-be exportálásakor, ez az útmutató bemutatja a teljes folyamatot. Megtanulod, hogyan **exportálj Excel-t PDF-be** beágyazott betűtípusokkal, hogy a kapott fájl minden eszközön helyesen jelenjen meg.
@@ -190,8 +186,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan ágyazz be betűtípusokat Excel PDF-re konvertálásakor – Teljes útmutató](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
 - [Hogyan ágyazz be betűtípusokat Excel PDF-re konvertálásakor – Lépésről‑lépésre útmutató](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
 - [Hogyan exportálj PDF-et Excelből – Teljes útmutató a munkafüzet PDF-ként mentéséhez](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

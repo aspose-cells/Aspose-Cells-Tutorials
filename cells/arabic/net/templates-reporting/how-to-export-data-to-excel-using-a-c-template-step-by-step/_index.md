@@ -55,10 +55,6 @@ title: كيفية تصدير البيانات إلى إكسل باستخدام �
 url: /ar/net/templates-reporting/how-to-export-data-to-excel-using-a-c-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير البيانات إلى Excel باستخدام قالب C# – دليل خطوة‑بخطوة
 
 إذا كنت بحاجة إلى **تصدير البيانات إلى Excel** من تطبيق .NET، يوضح هذا الدليل حلاً كاملاً يعمل من البداية إلى النهاية. من خلال تحميل قالب Excel يحتوي مسبقًا على علامات Smart Marker، يمكنك **أتمتة إنشاء Excel** وإنتاج **تقرير موظفين بصيغة Excel** مصقول دون كتابة أي شفرة خلية‑ب‑خلية.
@@ -280,8 +276,3 @@ namespace ExcelExportDemo
 - [Export Data to Excel: Populate a Template from an Array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Export Data to Excel – Complete Guide to Populate Excel Template with Smart](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
 - [How to Load Template and Create Excel Report with SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

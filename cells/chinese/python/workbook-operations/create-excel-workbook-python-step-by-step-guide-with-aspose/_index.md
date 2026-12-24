@@ -30,10 +30,6 @@ title: 使用 Aspose.Cells 的 Python 创建 Excel 工作簿——一步一步�
 url: /zh/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Excel 工作簿 Python – 完整 Aspose.Cells 教程
 
 是否曾想过如何编写 **create Excel workbook python** 代码，像写文本文件脚本一样自然？你并不孤单。无论是生成月度报告、输出数据驱动的仪表盘，还是仅仅尝试电子表格公式，掌握这项任务都能为你节省大量手动复制粘贴的时间。
@@ -191,7 +187,6 @@ Aspose.Cells 支持完整的 Excel 函数库，你可以将任意公式字符串
 
 ![create excel workbook python screenshot](image.png)
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你在项目中进一步扩展 API 功能并探索替代实现方式，每篇都提供完整可运行的代码示例和逐步解释。
@@ -199,8 +194,3 @@ Aspose.Cells 支持完整的 Excel 函数库，你可以将任意公式字符串
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

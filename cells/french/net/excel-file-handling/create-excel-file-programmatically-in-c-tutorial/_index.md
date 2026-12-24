@@ -35,10 +35,6 @@ title: Créer un fichier Excel de manière programmatique en C# – tutoriel
 url: /fr/net/excel-file-handling/create-excel-file-programmatically-in-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un fichier Excel de manière programmatique en C# – tutoriel
 
 Si vous devez **créer un fichier Excel de manière programmatique**, vous pouvez le faire en quelques lignes de code C#. Ce guide vous montre comment générer un classeur Excel avec Aspose.Cells, analyser une date d'ère japonaise en utilisant un **format personnalisé DateTime.ParseExact**, écrire cette date dans une cellule de feuille de calcul, et enfin **enregistrer le fichier Excel en C#**. À la fin, vous disposerez d'un fichier *.xlsx* prêt à l'emploi contenant une date grégorienne correctement convertie.
@@ -202,8 +198,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Comment enregistrer des pages spécifiques d'un fichier Excel en PDF avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Comment créer et enregistrer un classeur Excel au format SVG avec Aspose.Cells pour Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

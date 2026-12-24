@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作表中實作頁首和頁尾
 
 ## 介紹
@@ -57,7 +51,6 @@ Workbook excel = new Workbook();
 
 在這裡，我們創建了一個 `Workbook` 對象，代表我們的 Excel 檔案。這 `PageSetup` 工作表是我們可以修改頁首和頁尾選項的地方。
 
-
 ## 步驟 2：存取工作表和頁面設定屬性
 
 在 Aspose.Cells 中，每個工作表都有一個 `PageSetup` 控制佈局功能（包括頁首和頁尾）的屬性。讓我們得到 `PageSetup` 我們工作表的物件。
@@ -69,7 +62,6 @@ PageSetup pageSetup = excel.Worksheets[0].PageSetup;
 
 這樣， `pageSetup` 現在擁有自訂頁首和頁尾所需的所有設定。
 
-
 ## 步驟 3：設定頁首左側部分
 
 Excel 中的標題分為三個部分：左、中、右。讓我們先設定左側部分來顯示工作表名稱。
@@ -80,7 +72,6 @@ pageSetup.SetHeader(0, "&A");
 ```
 
 使用 `&A` 允許您動態顯示工作表名稱。如果工作簿中有多個工作表並且希望每個標題反映其工作表標題，這將特別有用。
-
 
 ## 步驟 4：將日期和時間加入頁首的中心
 
@@ -96,7 +87,6 @@ pageSetup.SetHeader(1, "&\"Times New Roman,Bold\"&D-&T");
 - `&T` 插入當前時間。
 - `"Times New Roman,Bold"` 對這些元素應用 Times New Roman 粗體。
 
-
 ## 步驟5：在標題右側顯示檔案名
 
 為了完成標題，讓我們在右側顯示檔案名，並進行字體調整。
@@ -109,7 +99,6 @@ pageSetup.SetHeader(2, "&\"Times New Roman,Bold\"&12&F");
 - `&F` 代表文件名，可以清楚了解列印的頁面屬於哪個文件。
 - `&12` 將此部分的字體大小變更為 12。
 
-
 ## 步驟 6：將自訂字體的文字新增至左頁尾部分
 
 繼續頁尾！我們將首先設定左頁腳部分，其中包含自訂文字和指定的字體樣式。
@@ -120,7 +109,6 @@ pageSetup.SetFooter(0, "Hello World! &\"Courier New\"&14 123");
 ```
 
 這 `&\"Courier New\"&14` 上述程式碼中的設定將大小為 14 的「Courier New」字體套用於指定的文字（`123`）。其餘文字保留預設頁腳字體。
-
 
 ## 步驟 7：在頁尾中心插入頁碼
 
@@ -133,7 +121,6 @@ pageSetup.SetFooter(1, "&P");
 
 這裡， `&P` 將目前頁碼新增至頁尾的中心部分。這是一個很小的細節，但對於看起來專業的文件來說卻至關重要。
 
-
 ## 步驟 8：在右側頁尾部分顯示總頁數
 
 最後，讓我們透過在右側部分顯示總頁數來完成頁尾。
@@ -145,7 +132,6 @@ pageSetup.SetFooter(2, "&N");
 
 - `&N` 提供總頁數，讓讀者知道文件的長度。
 
-
 ## 步驟 9：儲存工作簿
 
 設定完頁首和頁尾後，就可以儲存工作簿了。這是產生具有完全自訂頁首和頁尾的 Excel 檔案的最後一步。
@@ -156,7 +142,6 @@ excel.Save(dataDir + "SetHeadersAndFooters_out.xls");
 ```
 
 此行將檔案儲存到您指定的目錄中，並帶有自訂的頁首和頁尾。
-
 
 ## 結論
 
@@ -178,11 +163,3 @@ excel.Save(dataDir + "SetHeadersAndFooters_out.xls");
 
 ### 如何調整頁首或頁尾的高度？  
 Aspose.Cells 提供了 `PageSetup` 類別來調整頁首和頁尾邊距，讓您控制間距。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

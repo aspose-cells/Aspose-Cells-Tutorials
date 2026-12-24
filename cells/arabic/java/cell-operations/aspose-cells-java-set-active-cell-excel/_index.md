@@ -11,12 +11,6 @@ url: /ar/java/cell-operations/aspose-cells-java-set-active-cell-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة بيانات إلى خلية في Excel باستخدام Aspose.Cells for Java
 
 في التطبيقات المعتمدة على البيانات اليوم، عمليات **add data to cell** هي جزء أساسي من أتمتة سير عمل Excel. سواءً كنت تبني نموذجًا ماليًا، أو مستورد بيانات استبيان، أو محرك تقارير، فإن القدرة على وضع القيم برمجيًا ثم تعيين الخلية النشطة تجعل تجربة المستخدم أكثر سلاسة. يوضح هذا الدليل كيفية تثبيت Aspose.Cells for Java، وإضافة بيانات إلى خلية، واستخدام المكتبة لتعيين الخلية النشطة، وحفظ المصنف، والتحكم في العرض الأولي.
@@ -150,11 +144,3 @@ workbook.save(dataDir + "MakeCellActive_out.xls");
 **آخر تحديث:** 2026-03-07  
 **تم الاختبار مع:** Aspose.Cells 25.3 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

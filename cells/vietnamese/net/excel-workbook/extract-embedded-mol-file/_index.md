@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất tệp Mol nhúng
 
 ## Giới thiệu
@@ -68,7 +62,6 @@ string outputDir = "Your Document Directory";
 ```
 
 Thao tác này sẽ khởi tạo sổ làm việc bằng tệp Excel có chứa các tệp MOL nhúng của bạn.
-
 
 Chúng ta hãy chia nhỏ quá trình trích xuất thành các bước dễ thực hiện.
 
@@ -147,11 +140,3 @@ Trong khi chúng tôi trình bày bằng Visual Studio, bạn có thể sử d�
 
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?  
 Bạn có thể truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hướng dẫn và khắc phục sự cố.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: 使用 C# 移除 Excel 的自動篩選 – 步驟教學
 url: /zh-hant/net/excel-autofilter-validation/remove-autofilter-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 C# 移除 AutoFilter – 步驟指南
 
 如果您需要 **在 Excel 中移除 AutoFilter**，本指南將示範如何使用 C# 刪除篩選。您還將學習如何清除 Excel 表格篩選、在篩選後儲存 Excel，以及在 C# 中載入 Excel 活頁簿而不遺失資料。此解決方案使用 Aspose.Cells for .NET 函式庫，提供豐富的 Excel 操作 API。
@@ -261,8 +257,3 @@ Filter successfully removed.
 - [在 Excel 中使用 C# 清除篩選 UI – 移除 AutoFilter 按鈕](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [從 Excel 移除 AutoFilter – 完整 C# 指南](/cells/english/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/)
 - [使用 C# 新增 Excel 表格 – 清除 AutoFilter 並儲存檔案](/cells/english/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

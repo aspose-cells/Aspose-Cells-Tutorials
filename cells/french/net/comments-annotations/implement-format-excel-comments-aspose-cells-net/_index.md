@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter et formater des commentaires Excel avec Aspose.Cells pour .NET : guide étape par étape
 
 Gérer des fichiers Excel par programmation peut s'avérer complexe, notamment pour ajouter des commentaires à la fois fonctionnels et esthétiques. Avec Aspose.Cells pour .NET, créez facilement des classeurs, ajoutez des feuilles de calcul et gérez les commentaires avec précision. Ce tutoriel vous guidera dans l'implémentation et la mise en forme des commentaires Excel avec Aspose.Cells pour .NET.
@@ -165,11 +158,3 @@ Pour une exploration plus approfondie, reportez-vous à :
 - **Télécharger**: [Dernières sorties](https://releases.aspose.com/cells/net/)
 - **Achat et essai**: Explorez les options sur [Page d'achat](https://purchase.aspose.com/buy) et [Téléchargement d'essai gratuit](https://releases.aspose.com/cells/net/).
 - **Gestion des licences**: Obtenez un permis temporaire auprès du [Page de licence temporaire](https://purchase.aspose.com/temporary-license/)..
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

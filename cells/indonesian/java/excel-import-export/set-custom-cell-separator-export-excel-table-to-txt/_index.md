@@ -36,10 +36,6 @@ title: Atur Pemisah Sel Kustom – Ekspor Tabel Excel ke TXT
 url: /id/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Atur Pemisah Sel Kustom – Ekspor Tabel Excel ke TXT
 
 Set custom cell separator adalah rahasia yang Anda butuhkan ketika ingin menghasilkan dump teks yang rapi dari lembar Excel. Pernah bertanya-tanya bagaimana cara **export excel table to txt** tanpa berakhir dengan kekacauan koma dan jeda baris? Dalam tutorial ini kita akan melewati seluruh proses menggunakan Aspose.Cells for Java, mulai dari memuat workbook hingga **save worksheet as txt file** dengan pemisah yang Anda pilih.
@@ -169,14 +165,8 @@ Jika Anda menemukan karakter tak terduga, periksa kembali pemisah yang Anda pili
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel Text Custom Separator Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel Text Custom Separator Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

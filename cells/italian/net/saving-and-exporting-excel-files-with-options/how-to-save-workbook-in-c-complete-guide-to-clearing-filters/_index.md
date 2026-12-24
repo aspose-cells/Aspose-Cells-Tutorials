@@ -27,10 +27,6 @@ title: Come salvare una cartella di lavoro in C# – Guida completa alla rimozio
 url: /it/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-guide-to-clearing-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare una cartella di lavoro in C# – Guida completa a rimuovere i filtri e esportare Excel
 
 Ti sei mai chiesto **come salvare una cartella di lavoro** dopo aver eliminato quelle fastidiose frecce dei filtri? Non sei solo. Molti sviluppatori si trovano in difficoltà quando devono rimuovere programmaticamente un filtro, leggere un file Excel in C# e poi persistere le modifiche senza perdere dati. La buona notizia? È piuttosto semplice una volta conosciuti i passaggi giusti.
@@ -227,8 +223,3 @@ Provalo, modifica i percorsi e sperimenta con tabelle o fogli aggiuntivi. Quando
 Hai domande o uno scenario Excel complesso? Lascia un commento qui sotto e risolviamo insieme. Buona programmazione!  
 
 ![Diagramma che mostra il caricamento della cartella di lavoro, la cancellazione del filtro e il processo di salvataggio – come salvare una cartella di lavoro](/images/save-workbook-flow.png "come salvare una cartella di lavoro")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

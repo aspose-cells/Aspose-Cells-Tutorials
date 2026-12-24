@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a validação de células do Excel com Aspose.Cells Java
 
 ## Introdução
@@ -211,11 +204,3 @@ Ao trabalhar com arquivos grandes do Excel ou regras de validação complexas, o
 - Otimize o carregamento e a manipulação da pasta de trabalho limitando o número de células processadas de uma só vez.
 - Use estruturas de dados eficientes para gerenciar regras de validação.
 - Crie um perfil do seu aplicativo para identificar gargalos e otimizá-lo adequadamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

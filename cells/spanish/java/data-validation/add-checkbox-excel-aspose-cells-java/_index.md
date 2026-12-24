@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar una casilla de verificación en Excel con Aspose.Cells para Java: una guía completa
 
 ## Introducción
@@ -223,11 +216,3 @@ Los animamos a implementar estas soluciones en sus proyectos. ¡Que disfruten pr
 
 **P4: ¿Cómo administro las casillas de verificación en libros compartidos?**
 - Asegúrese de tener los permisos adecuados y considere bloquear celdas específicas para evitar cambios no deseados al usar casillas de verificación en entornos compartidos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

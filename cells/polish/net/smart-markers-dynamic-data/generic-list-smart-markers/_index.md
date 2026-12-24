@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Użyj listy ogólnej w inteligentnych znacznikach Aspose.Cells
 
 ## Wstęp
@@ -170,12 +164,3 @@ Możesz rozpocząć bezpłatny okres próbny od [Tutaj](https://releases.aspose.
 Inteligentne znaczniki to symbole zastępcze w szablonach programu Excel, które podczas przetwarzania przez Aspose.Cells są zastępowane rzeczywistymi danymi.
 ### Czy Aspose.Cells nadaje się do dużych zbiorów danych?
 Oczywiście! Aspose.Cells jest zoptymalizowany pod kątem wydajności, co sprawia, że może wydajnie obsługiwać duże zestawy danych.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

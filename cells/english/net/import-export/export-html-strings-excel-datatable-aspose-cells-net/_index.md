@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Export HTML Strings from Excel to DataTable Using Aspose.Cells for .NET
 ## Introduction
 Are you looking to seamlessly convert data from an Excel spreadsheet into web-friendly formats? The `Aspose.Cells` library for .NET simplifies this process. This step-by-step guide will walk you through exporting HTML string values of cells in an Excel file into a DataTable using Aspose.Cells for .NET. By the end, you'll be proficient at transforming data between Excel and web-compatible formats.
@@ -135,11 +128,3 @@ Explore additional `ExportTableOptions` settings to tailor the output to specifi
 - **Free Trial**: [Trial Version](https://releases.aspose.com/cells/net/)
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

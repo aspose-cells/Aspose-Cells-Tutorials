@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить текстовое поле на рабочий лист в Excel
 
 ## Введение
@@ -158,11 +152,3 @@ Aspose.Cells для .NET — это мощная библиотека, кото�
 Конечно! Если вам нужна помощь, зайдите на [Форум Aspose](https://forum.aspose.com/c/cells/9) за помощь.
 ### Могу ли я использовать Aspose.Cells без лицензии?
 Хотя вы можете использовать бесплатную пробную версию, для доступа к полному функционалу вам необходимо приобрести лицензию. Ознакомьтесь с ценами [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

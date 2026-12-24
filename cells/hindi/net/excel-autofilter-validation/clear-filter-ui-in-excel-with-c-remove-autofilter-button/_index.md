@@ -24,10 +24,6 @@ title: C# के साथ Excel में फ़िल्टर UI साफ़
 url: /hi/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में C# के साथ फ़िल्टर UI साफ़ करें – AutoFilter बटन हटाएँ
 
 क्या आपको कभी **फ़िल्टर UI साफ़** करने की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन‑सी कोड लाइन वह छोटा ड्रॉप‑डाउन एरो छिपाती है? आप अकेले नहीं हैं। जब आप रिपोर्ट को अंतिम उपयोगकर्ताओं को भेजते हैं जिन्हें व्यू बदलने की ज़रूरत नहीं होती, तो फ़िल्टर बटन एक आँखों को चिढ़ाने वाला तत्व बन सकता है।  
@@ -227,8 +223,3 @@ namespace ExcelFilterCleaner
 ## निष्कर्ष
 
 हमने अभी आपको **AutoFilter कैसे हटाएँ** और **फ़िल्टर UI कैसे साफ़ करें** Excel वर्कबुक में C# का उपयोग करके दिखाया। तीन‑लाइन कोर (`AutoFilter = null;`, `ShowHeader = true;`) भारी काम करता है, जबकि आसपास का बायलरप्लेट समाधान को पूर्ण बनाता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

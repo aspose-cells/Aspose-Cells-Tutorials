@@ -69,10 +69,6 @@ title: Salin tabel pivot ke buku kerja baru, ekspor bentuk ke PowerPoint
 url: /id/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salin tabel pivot ke buku kerja baru, ekspor bentuk ke PowerPoint
 
 Jika Anda perlu **copy pivot table to new workbook** sambil mempertahankan fungsionalitasnya, panduan ini menunjukkan secara tepat cara melakukannya dengan Aspose.Cells. Anda juga akan melihat cara tercepat untuk **export an editable shape to PowerPoint**, sehingga textbox tetap dapat diedit setelah konversi.
@@ -235,8 +231,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang di
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Copy pivot table and export Excel to PPTX with Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
 - [Create New Workbook in C# – Copy Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel शीट को PDF में बदलें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -200,11 +193,3 @@ for (int j = 0; j < workbook.Worksheets.Count; j++) {
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 अब जब आप .NET के लिए Aspose.Cells का उपयोग करके एक्सेल शीट को पीडीएफ में बदलने के ज्ञान से लैस हैं, तो आज ही अपने वर्कफ़्लो को स्वचालित करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

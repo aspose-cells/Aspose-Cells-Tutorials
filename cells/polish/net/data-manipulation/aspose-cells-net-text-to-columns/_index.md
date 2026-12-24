@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak konwertować tekst na kolumny w .NET za pomocą Aspose.Cells
 
 ## Wstęp
@@ -161,12 +154,3 @@ Wypróbuj i zobacz, jak ta funkcjonalność może usprawnić zadania związane z
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Jeśli masz dalsze pytania lub potrzebujesz pomocy z Aspose.Cells, skontaktuj się z nami na forum pomocy technicznej. Udanego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

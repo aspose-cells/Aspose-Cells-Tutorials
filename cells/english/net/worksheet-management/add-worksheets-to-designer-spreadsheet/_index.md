@@ -7,12 +7,6 @@ weight: 11
 url: /net/worksheet-management/add-worksheets-to-designer-spreadsheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Worksheets to Designer Spreadsheet using Aspose.Cells
 
 ## Introduction
@@ -103,12 +97,3 @@ Yes, you can specify the position by using the `Insert` method rather than `Add(
 Absolutely! Just set the `Name` property of the `Worksheet` object to the new name.
 ### 5. Does Aspose.Cells require Microsoft Excel to be installed?
 No, Aspose.Cells is a standalone library, so there’s no need to have Excel installed on your machine.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

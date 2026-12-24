@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء جداول بيانات Excel والوصول إليها وإضافة إشارات مرجعية إلى PDF باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -198,11 +191,3 @@ workbook.save(outDir + "/outputCreatePdfBookmarkEntryForChartSheet.pdf", save_op
 - رخصة مؤقتة: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/) 
 
 ابدأ رحلتك مع Aspose.Cells اليوم وغيّر طريقة تفاعلك مع بيانات Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

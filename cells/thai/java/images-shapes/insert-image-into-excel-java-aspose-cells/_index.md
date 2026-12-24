@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการแทรกภาพลงใน Excel โดยใช้ Java และ Aspose.Cells
 
 ## การแนะนำ
@@ -235,11 +228,3 @@ A4: ตรวจสอบให้แน่ใจว่ามีเส้นท�
 
 **คำถามที่ 5: Aspose.Cells สามารถรองรับรูปแบบภาพที่แตกต่างกันได้หรือไม่**
 A5: ใช่ รองรับรูปแบบต่างๆ เช่น JPEG, PNG, BMP, GIF และอื่นๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

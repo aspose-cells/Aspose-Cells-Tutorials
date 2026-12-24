@@ -38,10 +38,6 @@ title: Как сохранить книгу в формате PDF и встро�
 url: /ru/java/templates-reporting/how-to-save-workbook-as-pdf-and-embed-fonts-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить рабочую книгу в PDF и внедрить шрифты с помощью Java
 
 Если вам нужно **save workbook as PDF** и гарантировать, что полученный файл отображает одинаковые шрифты на любом устройстве, этот учебник покажет вам, как это сделать. Внедрение шрифтов предотвращает проблемы с отсутствующими глифами, когда PDF открывается на системе, где оригинальные шрифты не установлены. В этом руководстве вы также узнаете **how to embed fonts in PDF**, пока **convert Excel workbook to PDF** всего тремя строками кода.
@@ -245,8 +241,3 @@ public class SaveWorkbookAsPdf {
 - [Как внедрить шрифты в PDF — сохранить рабочую книгу в PDF на C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
 - [как внедрять шрифты при конвертации Excel в PDF с помощью Java](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
 - [Как экспортировать PDF из Excel — Полное руководство по сохранению рабочей книги в PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

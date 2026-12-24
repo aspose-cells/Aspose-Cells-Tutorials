@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET Excel-automatisering onder de knie krijgen: hyperlinks toevoegen met Aspose.Cells
 
 ## Invoering
@@ -199,11 +192,3 @@ Ontdek de verdere functionaliteiten van Aspose.Cells of integreer deze oplossing
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Met deze hulpmiddelen bent u goed toegerust om dieper in Excel-automatisering te duiken met Aspose.Cells. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

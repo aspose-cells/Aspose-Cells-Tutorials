@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creating & Saving Excel Workbook with Aspose.Cells for .NET
 
 Creating and managing Excel workbooks programmatically is crucial for developers dealing with data management tasks. **Aspose.Cells for .NET** streamlines this process, allowing you to automate the creation and manipulation of workbooks with ease. This tutorial will guide you through using Aspose.Cells to create a new workbook, add label controls, configure properties, and save your document efficiently.
@@ -166,11 +159,3 @@ To further enhance your skills, explore additional features of Aspose.Cells such
 - [Get a Free Trial](https://releases.aspose.com/cells/net/)
 - [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

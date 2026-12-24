@@ -43,10 +43,6 @@ title: How to Export PDF from Excel – Complete Guide to Save Workbook as PDF
 url: /net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export PDF from Excel – Complete Guide to Save Workbook as PDF
 
 Ever wondered **how to export PDF** directly from an Excel workbook without juggling third‑party online tools? You're not alone. In many corporate apps you need to turn a spreadsheet into a professional‑looking PDF on the fly, and doing it programmatically saves a ton of manual effort.
@@ -228,17 +224,10 @@ Remember, the core idea behind **save excel as pdf** and **convert excel to pdf*
 
 *Happy coding! If you hit any snags or have ideas for extensions, feel free to drop a comment below.*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [How to Optimize Excel to PDF File Size Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

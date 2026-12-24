@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel Ayırıcı ile Metin Dosyasını Kaydetme
 
 ## giriiş
@@ -87,11 +81,3 @@ Evet! Aspose.Cells kütüphanesini kullanarak mevcut Excel dosyalarını oluştu
 Dosya yollarınızı kontrol edin ve Excel dosyalarınızın başka bir programda açık olmadığından emin olun. Sorunlar devam ederse, yardım alabilirsiniz [Aspose destek forumu](https://forum.aspose.com/c/cells/9).
 ### CSV dışındaki formatlarda kaydedebilir miyim?
 Kesinlikle! Aspose.Cells, XLSX, XLS ve hatta PDF dahil olmak üzere çeşitli formatları destekler. Kaydederken dosya uzantısını buna göre değiştirmeniz yeterlidir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

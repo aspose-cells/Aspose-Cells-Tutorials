@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meghatározott munkalapok hatékony betöltése az Aspose.Cells segítségével Java-ban
 
 ## Bevezetés
@@ -203,12 +196,3 @@ Készen állsz arra, hogy Java Excel-kezelési készségeidet a következő szin
 - **Ingyenes próbaverzió**: [Kezdje itt](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély**: [Jelentkezz most](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Közösségi fórum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

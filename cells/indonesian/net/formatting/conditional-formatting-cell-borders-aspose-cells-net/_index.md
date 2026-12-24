@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengatur Batas Sel Bersyarat di .NET Menggunakan Aspose.Cells
 
 Dalam bidang manajemen data, penyajian informasi yang jelas sangatlah penting. Pemformatan bersyarat memungkinkan Anda membedakan data tertentu secara visual dengan mudah menggunakan Aspose.Cells untuk .NET. Baik saat menyiapkan laporan atau menganalisis lembar kerja, pengaturan batas sel secara bersyarat akan meningkatkan efisiensi dan daya tarik visual.
@@ -152,11 +145,3 @@ Anda telah mempelajari cara menerapkan pemformatan bersyarat dengan batas putus-
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda dapat menggunakan Aspose.Cells secara efektif untuk menyempurnakan file Excel Anda dengan pemformatan bersyarat, meningkatkan visibilitas data dan proses pengambilan keputusan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

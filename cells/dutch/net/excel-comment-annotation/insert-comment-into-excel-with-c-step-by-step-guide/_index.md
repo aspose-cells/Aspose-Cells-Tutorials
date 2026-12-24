@@ -76,10 +76,6 @@ title: Commentaar invoegen in Excel met C# – stapsgewijze handleiding
 url: /nl/net/excel-comment-annotation/insert-comment-into-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Commentaar invoegen in Excel met C# – stapsgewijze handleiding
 
 Als je **commentaar in Excel wilt invoegen** vanuit een C#‑applicatie, laat deze gids je een complete, kant‑klaar oplossing zien. Door een herbruikbare werkmap‑sjabloon te gebruiken kun je **Excel‑sjabloon** cellen vullen, een commentaar toevoegen met een smart marker, en uiteindelijk **Excel‑bestand opslaan C#**‑stijl zonder handmatige bewerking.
@@ -301,8 +297,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Commentaar toevoegen Excel – Hoe een Excel‑sjabloon te vullen met Smart Markers](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Hoe afbeeldingen in Excel in te voegen met Aspose.Cells voor .NET: Een stapsgewijze gids](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Hoe een gekoppelde afbeelding in Excel in te voegen met Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

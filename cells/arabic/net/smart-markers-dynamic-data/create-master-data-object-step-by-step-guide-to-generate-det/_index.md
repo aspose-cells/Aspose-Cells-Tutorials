@@ -22,10 +22,6 @@ title: إنشاء كائن البيانات الرئيسي – دليل خطوة
 url: /ar/net/smart-markers-dynamic-data/create-master-data-object-step-by-step-guide-to-generate-det/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء كائن بيانات رئيسية – دليل كامل
 
 هل احتجت يوماً إلى **إنشاء كائن بيانات رئيسية** لورقة عمل Excel لكنك لم تكن متأكدًا من كيفية ربطه بصفحة تفاصيل SmartMarker؟ لست وحدك. في العديد من سيناريوهات التقارير، يقوم الكائن الرئيسي بتشغيل صفحة تفاصيل ديناميكية، وقد يشعر ضبط التوصيلات بشكل صحيح كأنك تُجمع لغزًا بدون صورة.  
@@ -209,8 +205,3 @@ SmartMarker يبث البيانات بكفاءة، لكن إذا تجاوزت ب
 - تصدير المصنف المُنتج إلى PDF باستخدام `workbook.SaveAsPdf(...)`
 
 لا تتردد في التجربة، وكسر الأشياء، ثم إعادتها معًا. هذه أسرع طريقة لإتقان أتمتة أوراق العمل. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

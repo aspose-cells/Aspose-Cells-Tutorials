@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells .NET cho Excel Định dạng có điều kiện
 
 ## Giới thiệu
@@ -180,12 +173,3 @@ Xin chúc mừng! Bạn đã học cách sử dụng Aspose.Cells cho .NET để
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu sử dụng Aspose.Cells ngay hôm nay để hợp lý hóa quy trình xử lý dữ liệu Excel của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

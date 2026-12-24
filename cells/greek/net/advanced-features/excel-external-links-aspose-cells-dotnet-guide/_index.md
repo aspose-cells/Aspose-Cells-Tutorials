@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τους εξωτερικούς συνδέσμους του Excel με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -168,12 +161,3 @@ for (int i = 0; i < links.Count; i++)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Αυτός ο περιεκτικός οδηγός θα σας βοηθήσει να κατακτήσετε την τέχνη της διαχείρισης βιβλίων εργασίας του Excel με το Aspose.Cells για .NET. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

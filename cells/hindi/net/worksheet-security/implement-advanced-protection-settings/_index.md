@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके वर्कशीट में उन्नत सुरक्षा सेटिंग्स लागू करें
 
 ## परिचय
@@ -105,12 +99,3 @@ Aspose.Cells XLS, XLSX, CSV, और कई अन्य सहित प्र�
 हां, Aspose.Cells आपको आवश्यकतानुसार चुनिंदा कोशिकाओं को लॉक और अनलॉक करने की अनुमति देता है।
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?
 आप यहां जा सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) सामुदायिक सहायता और पूछताछ के लिए।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

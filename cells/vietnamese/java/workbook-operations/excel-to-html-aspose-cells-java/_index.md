@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi Excel sang HTML bằng Aspose.Cells Java: Hướng dẫn từng bước
 
 Bảng tính Excel rất quan trọng đối với phân tích dữ liệu, nhưng việc chia sẻ thông tin chi tiết thường đòi hỏi phải chuyển đổi chúng sang định dạng dễ truy cập hơn như HTML. Hướng dẫn này sẽ chỉ cho bạn cách sử dụng Aspose.Cells for Java để chuyển đổi tệp Excel thành HTML trong khi vẫn giữ nguyên chất lượng trình bày của tệp.
@@ -137,11 +130,3 @@ Sẵn sàng chuyển đổi bảng tính của riêng bạn? Hãy bắt đầu b
 - **Tải về**: [Aspose.Cells phát hành](https://releases.aspose.com/cells/java/)
 - **Mua và cấp phép**: [Mua Aspose.Cells](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Aspose.Cells Phiên bản miễn phí](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

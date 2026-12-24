@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spécification du CrossType HTML dans la sortie HTML par programmation dans .NET
 
 ## Introduction
@@ -95,11 +89,3 @@ Vous pouvez installer Aspose.Cells via NuGet Package Manager dans Visual Studio 
 Vous pouvez trouver une documentation complète sur Aspose.Cells [ici](https://reference.aspose.com/cells/net/).
 ### Que dois-je faire si je rencontre une erreur lors de l’enregistrement du fichier HTML ?  
 Assurez-vous que les chemins d'accès aux répertoires sont corrects et que vous disposez des droits d'écriture sur le répertoire de sortie. Si le problème persiste, consultez le forum d'assistance Aspose pour obtenir de l'aide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

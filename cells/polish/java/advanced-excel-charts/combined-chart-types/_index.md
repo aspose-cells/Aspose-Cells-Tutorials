@@ -88,10 +88,6 @@ url: /pl/java/advanced-excel-charts/combined-chart-types/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksport wykresu do PNG i dodanie serii danych dla wykresu łączonego
 
 W tym samouczku **dodasz serię danych** do skoroszytu Excel, **połączysz elementy wykresu liniowego i słupkowego**, oraz nauczysz się **eksportować wykres do PNG** przy użyciu Aspose.Cells for Java. Przejdziemy przez każdy krok — od przygotowania skoroszytu, dodania wykresu do arkusza, dostosowania legendy, po **zapisanie skoroszytu jako XLSX** i wygenerowanie obrazu PNG wykresu. Po zakończeniu będziesz mieć gotowy wykres łączony, który możesz osadzić w raportach lub dashboardach.
@@ -239,11 +235,3 @@ A: Szczegółowa dokumentacja i dodatkowe przykłady są dostępne na stronie re
 - [Jak dodać etykiety do wykresów Excel przy użyciu Aspose.Cells for Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Jak utworzyć wykres Excel z linią trendu i wyeksportować do obrazu przy użyciu Aspose.Cells for Java](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [Eksport wykresów Excel do PDF przy użyciu Aspose.Cells for Java: Przewodnik po niestandardowych rozmiarach stron](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

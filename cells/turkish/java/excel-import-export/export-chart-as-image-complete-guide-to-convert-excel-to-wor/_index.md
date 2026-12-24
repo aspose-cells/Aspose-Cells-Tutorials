@@ -54,10 +54,6 @@ title: Grafiği Görüntü Olarak Dışa Aktarma – Excel'den Word'e Dönüşt�
 url: /tr/java/excel-import-export/export-chart-as-image-complete-guide-to-convert-excel-to-wor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiği Görüntü Olarak Dışa Aktarma – Excel'i Word'e Dönüştürme Tam Kılavuzu
 
 Bir Excel çalışma kitabındaki grafiği görüntü olarak dışa aktarıp doğrudan bir Word belgesine yerleştirmeyi hiç merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli olarak, “XLSX'ten grafiği nasıl dışa aktarırım ve kalite kaybı olmadan DOCX'e gömerim?” sorusunu soruyor.  
@@ -241,8 +237,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Aspose.Cells .NET ile Excel Grafiğini Görüntü Olarak Dönüştür](/cells/english/net/charts-graphs/convert-excel-chart-image-aspose-cells-dotnet/)
 - [Aspose.Cells for Java ile Trendline'lı Excel Grafiği Oluşturma ve Görüntü Olarak Dışa Aktarma](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Aspose.Cells .NET ile Excel Pasta Grafiğini Görüntü Olarak Dönüştürme: Adım Adım Kılavuz](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

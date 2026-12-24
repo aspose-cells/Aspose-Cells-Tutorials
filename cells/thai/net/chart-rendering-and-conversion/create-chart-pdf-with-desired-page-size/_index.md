@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแผนภูมิ PDF ด้วยขนาดหน้าตามต้องการ
 
 ## การแนะนำ
@@ -147,11 +141,3 @@ Aspose.Cells สำหรับ .NET ใช้ในการสร้าง แ
 
 ### ฉันสามารถซื้อ Aspose.Cells ได้อย่างไร?  
 คุณสามารถซื้อ Aspose.Cells ได้จาก [หน้าการซื้อ](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

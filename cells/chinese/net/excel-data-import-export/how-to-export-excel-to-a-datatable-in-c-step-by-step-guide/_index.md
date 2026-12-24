@@ -21,10 +21,6 @@ title: 如何在 C# 中将 Excel 导出为 DataTable – 步骤指南
 url: /zh/net/excel-data-import-export/how-to-export-excel-to-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中将 Excel 导出为 DataTable – 步骤指南
 
 是否曾经想过 **如何导出 Excel** 数据到 `DataTable` 而不丢失格式？你并不是唯一有此需求的人——开发者经常需要将电子表格的一部分加载到内存中，以便进行报表、校验或批量插入操作。好消息是，只需几行 C# 代码就可以导出精确的范围（例如 *A1:F11*），强制每个单元格都作为字符串处理，甚至还能应用自定义数字格式。
@@ -287,8 +283,3 @@ Aspose.Cells 不支持在一次调用中导出不相连的范围。可以分别�
 - **导出时的单元格格式化** – 深入探索 `ExportTableOptions`，包括日期格式、自定义文化设置等。
 
 有疑问或其他使用场景？欢迎留言讨论，让我们一起持续交流。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

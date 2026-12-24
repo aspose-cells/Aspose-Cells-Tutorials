@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel फ़िल्टरिंग को स्वचालित करें: ऑटोफ़िल्टर नॉन-ब्लैंक्स को लागू करना
 
 **मास्टर डेटा विश्लेषण स्वचालन**: .NET के लिए शक्तिशाली Aspose.Cells लाइब्रेरी का उपयोग करके Excel में गैर-रिक्त प्रविष्टियों को कुशलतापूर्वक फ़िल्टर करें।
@@ -133,11 +126,3 @@ workbook.Save(OutputDir + "/outSampleNonBlank.xlsx"); // फ़िल्टर �
 - [Aspose.Cells का निःशुल्क परीक्षण](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस जानकारी](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

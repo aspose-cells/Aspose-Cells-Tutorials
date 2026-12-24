@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kapsamlı Kılavuz: Aspose.Cells .NET Kullanarak Excel'i PDF'ye Dönüştürme
 
 ## giriiş
@@ -153,12 +146,3 @@ A5: Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Topl
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Cells ile yolculuğunuza bugün başlayın ve veri yönetimi yeteneklerinizi zahmetsizce geliştirin!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Valutare la formula Excel con un intervallo di somma dinamico usando vari
 url: /it/net/excel-formulas-and-calculation-options/evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Valutare la formula Excel con un intervallo di somma dinamico usando variabili
 
 Se hai bisogno di **evaluate Excel formula** che si adatta a dati in evoluzione, questa guida ti mostra come farlo con un **dynamic sum range**. Usando **variables in the formula** puoi **automate sum formula** senza codificare manualmente gli indirizzi delle celle, rendendo i tuoi fogli di calcolo più manutenibili e il tuo codice più riutilizzabile.
@@ -235,8 +231,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Genera file Excel Java – Guida alla formula SUM di Excel](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
 - [Come creare un workbook Excel C# con una formula array dinamica](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [Crea workbook Excel con formula EXPAND – Guida completa](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

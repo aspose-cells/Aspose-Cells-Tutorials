@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración de preferencias de imagen para HTML en .NET
 
 ## Introducción
@@ -159,11 +153,3 @@ Aspose.Cells admite múltiples formatos de imagen para exportar, incluidos PNG, 
 ### ¿Cómo puedo obtener soporte para Aspose.Cells?
 
 Para obtener ayuda, puede visitar el sitio [Foro de Aspose](https://forum.aspose.com/c/cells/9) Donde los equipos comunitarios y de apoyo pueden ayudarle.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

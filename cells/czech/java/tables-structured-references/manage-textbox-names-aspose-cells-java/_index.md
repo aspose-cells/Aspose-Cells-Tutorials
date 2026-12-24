@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Správa a pojmenování textových polí v Excelu pomocí Aspose.Cells pro Javu
 
 Efektivní správa textových polí v sešitech aplikace Excel může zefektivnit prezentaci dat a vylepšit interakci s uživatelem. Tento tutoriál vás provede používáním nástroje Aspose.Cells pro Javu ke správě a pojmenovávání textových polí, což je výkonný nástroj pro automatizaci manipulace se soubory aplikace Excel.
@@ -193,11 +186,3 @@ Jako další kroky zvažte prozkoumání dalších funkcí Aspose.Cells nebo jej
 
 **5. Jak vyřeším chyby za běhu související s chybějícími závislostmi?**
    - Zkontrolujte konfiguraci sestavení vašeho projektu (Maven/Gradle), abyste se ujistili, že jsou správně zahrnuty všechny potřebné závislosti Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

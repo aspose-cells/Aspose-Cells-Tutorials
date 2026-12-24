@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportando Estilo de Borda Semelhante Programaticamente no Excel
 
 ## Introdução
@@ -90,11 +84,3 @@ Sim! O Aspose.Cells suporta vários formatos, como XLSX, CSV, PDF e muito mais.
 suporte está disponível através do [Fórum Aspose](https://forum.aspose.com/c/cells/9) para assistência comunitária.
 ### Como faço para baixar o Aspose.Cells?
 Você pode baixá-lo diretamente do [Página de lançamentos do Aspose.Cells](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

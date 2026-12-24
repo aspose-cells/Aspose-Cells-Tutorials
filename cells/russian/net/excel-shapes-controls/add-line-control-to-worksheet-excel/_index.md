@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить элемент управления строкой на рабочий лист в Excel
 
 ## Введение
@@ -135,11 +129,3 @@ Aspose.Cells — платная библиотека, но вы можете н�
 Конечно! Вы можете задать цветовые свойства линий, используя свойство линии `LineColor` свойство.
 ### Где я могу обратиться за технической поддержкой?
 Вы можете получить поддержку от [Форум Aspose](https://forum.aspose.com/c/cells/9) где члены сообщества и члены команды Aspose помогают пользователям.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

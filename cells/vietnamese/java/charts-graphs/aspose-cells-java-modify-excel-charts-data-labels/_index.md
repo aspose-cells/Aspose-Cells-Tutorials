@@ -65,12 +65,6 @@ url: /vi/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thay đổi nhãn dữ liệu biểu đồ và chỉnh sửa biểu đồ Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -274,17 +268,8 @@ Khám phá các liên kết này để nâng cao kiến thức và khám phá c�
 **Kiểm tra với:** Aspose.Cells 24.12 cho Java  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các hướng dẫn liên quan
 
 - [Cách tự động thay đổi kích thước nhãn dữ liệu biểu đồ trong Excel bằng Aspose.Cells cho Java](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [Cách thêm nhãn vào biểu đồ Excel bằng Aspose.Cells cho Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Làm chủ Aspose.Cells Java cho việc tùy chỉnh biểu đồ Excel: Hướng dẫn toàn diện](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

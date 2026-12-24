@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel diagram testreszabása Java-ban az Aspose.Cells használatával
 Az Excel-diagramok elengedhetetlenek a hatékony adatvizualizációhoz. Ez az oktatóanyag végigvezet az Excel-diagramok testreszabásán. **Aspose.Cells Java-hoz**, a szövegkörnyezet tördelésének letiltására összpontosítva az adatcímkék olvashatóságának javítása érdekében.
 
@@ -152,11 +145,3 @@ Az ingyenes próbaverzió vízjeleket tartalmaz a kimeneti fájlokon, és korlá
 - **Támogatási fórumok**: [Aspose.Cells támogatás](https://forum.aspose.com/c/cells/9)
 
 Kezdj bele az Excel diagramok testreszabásának elsajátításába az Aspose.Cells for Java segítségével, és fejlesszd az adatprezentációd módját. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

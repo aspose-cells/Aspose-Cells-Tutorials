@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Kiểu Đường Viền Tương Tự Theo Chương Trình Trong Excel
 
 ## Giới thiệu
@@ -90,11 +84,3 @@ Có! Aspose.Cells hỗ trợ nhiều định dạng như XLSX, CSV, PDF, v.v.
 Hỗ trợ có sẵn thông qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để hỗ trợ cộng đồng.
 ### Làm thế nào để tải xuống Aspose.Cells?
 Bạn có thể tải xuống trực tiếp từ [Trang phát hành Aspose.Cells](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

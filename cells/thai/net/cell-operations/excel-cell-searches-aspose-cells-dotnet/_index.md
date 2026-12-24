@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การค้นหาเซลล์ Excel ใน .NET ด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -221,11 +214,3 @@ else
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 หากทำตามคู่มือนี้ คุณจะพร้อมอย่างเต็มที่ในการนำฟังก์ชันการค้นหา Excel ที่มีประสิทธิภาพไปใช้กับแอปพลิเคชัน .NET โดยใช้ Aspose.Cells ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

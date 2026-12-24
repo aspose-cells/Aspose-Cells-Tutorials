@@ -54,10 +54,6 @@ title: 将图表导出为 PNG – 使用 Aspose.Cells 将 Excel 转换为 HTML �
 url: /zh/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 导出图表为 PNG – 使用 Aspose.Cells 将 Excel 转换为 HTML 的完整指南
 
 有没有想过如何直接从 Excel 工作簿 **export chart as PNG** 并将整张工作表转换为干净、响应式的 HTML？你并不是唯一有此疑问的人。许多开发者在需要一个网页就绪的报告来显示图表而不必处理单独的图像文件时会遇到障碍。好消息是 Aspose.Cells 让这变得轻而易举。
@@ -308,8 +304,3 @@ public static void ConvertExcelToHtmlWithPngCharts(string excelPath, string html
 - [使用 Aspose.Cells for .NET 将 Excel 导出为 HTML：完整指南](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 将 Excel 导出为 HTML（无框架脚本）](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
 - [使用 Aspose.Cells Java 将 Excel 工作表导出为 PNG](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

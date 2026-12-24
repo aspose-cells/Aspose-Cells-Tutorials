@@ -35,10 +35,6 @@ title: वर्कबुक्स के बीच पिवट टेबल �
 url: /hi/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कबुक्स के बीच पिवट टेबल कॉपी करें – पूर्ण जावा ट्यूटोरियल
 
 क्या आपको कभी **पिवट टेबल कॉपी** करनी पड़ी है एक वर्कबुक से दूसरे में और आप हैरान हुए हैं कि सामान्य कॉपी‑पेस्ट ट्रिक्स लेआउट को क्यों तोड़ देती हैं? आप अकेले नहीं हैं। कई रिपोर्टिंग पाइपलाइन में पिवट एक मास्टर फ़ाइल में रहता है, लेकिन डाउनस्ट्रीम प्रक्रियाओं को हल्का कॉपी चाहिए।  
@@ -226,8 +222,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells Java के साथ Excel पिवट टेबल मैनिपुलेशन: एक व्यापक गाइड](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [Aspose.Cells for Java के साथ Excel पिवट टेबल स्रोत को अपडेट कैसे करें: एक व्यापक गाइड](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Aspose.Cells for Java के साथ Excel पिवट टेबल स्टाइलिंग और सहेजना स्वचालित करें: एक व्यापक गाइड](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

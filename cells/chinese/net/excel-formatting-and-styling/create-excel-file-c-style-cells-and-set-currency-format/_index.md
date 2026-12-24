@@ -56,10 +56,6 @@ title: 创建 Excel 文件 C# – 设置单元格样式并应用货币格式
 url: /zh/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 excel 文件 c# – 设置单元格样式和货币格式
 
 如果你需要 **创建 excel 文件 c#** 并且希望它看起来专业，本指南将一步步展示如何为 Excel 单元格设置样式以及将列格式化为货币。你将看到一个完整的端到端示例：导入 `DataTable`、为标题加粗，并为价格列设置 `$#,##0.00` 的数字格式。
@@ -288,8 +284,3 @@ Console.WriteLine(isCurrency ? "Currency format applied." : "Currency format mis
 - [Excel Automation with Aspose.Cells .NET&#58; Create, Format, and Save Workbooks Efficiently](/cells/english/net/formatting/excel-automation-aspose-cells-create-format-save/)
 - [Create & Save Workbooks in Excel 97-2003 Format Using Aspose.Cells](/cells/english/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
 - [Create and Format 3D Charts in Excel Using Aspose.Cells for .NET](/cells/english/net/charts/applying-3d-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

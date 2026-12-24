@@ -56,10 +56,6 @@ title: Come esportare txt da Excel usando Java e Aspose.Cells
 url: /it/java/excel-import-export/how-to-export-txt-from-excel-using-java-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come esportare txt da Excel usando Java e Aspose.Cells
 
 Se hai bisogno di **come esportare txt** da una cartella di lavoro Excel, questa guida fornisce una soluzione completa. Vedrai come impostare le cifre significative, mantenere le cifre significative e infine salvare la cartella di lavoro come txt con poche righe di codice Java.
@@ -241,8 +237,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Salvare Excel come txt – Guida completa C# per esportare numeri con cifre significative](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [Come esportare Excel in TXT con cifre significative limitate usando Java](/cells/english/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
 - [Impostare separatore di cella personalizzato – Esportare tabella Excel in TXT](/cells/english/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

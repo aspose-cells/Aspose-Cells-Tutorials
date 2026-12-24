@@ -23,10 +23,6 @@ title: Как сохранить сводную таблицу как изобр
 url: /ru/net/image-and-chart-operations/how-to-save-pivot-as-an-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить сводную таблицу как изображение – Полный учебник C#
 
 Когда‑нибудь задумывались **как сохранить сводную таблицу** прямо из листа Excel без ручного открытия файла? Вы не одиноки. Во многих конвейерах отчётности сводная таблица является конечным визуалом, а следующий шаг — вставить её в PDF, отправить по электронной почте или разместить на приборной панели — требует статического изображения. Хорошая новость? Всего несколькими вызовами API вы можете **как сохранить сводную таблицу** без какого‑либо взаимодействия с UI.
@@ -251,8 +247,3 @@ namespace PivotExportDemo
 Есть вопросы о граничных случаях, лицензировании или производительности? Оставляйте комментарий ниже, и happy coding!
 
 ![как сохранить сводную таблицу](/images/pivot-save-example.png "как сохранить сводную таблицу")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

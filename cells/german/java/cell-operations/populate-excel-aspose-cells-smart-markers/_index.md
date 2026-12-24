@@ -14,12 +14,6 @@ url: /de/java/cell-operations/populate-excel-aspose-cells-smart-markers/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java mit Access‑DB verbinden und Excel mit Aspose.Cells füllen
 
 **Einleitung**
@@ -203,11 +197,3 @@ Sie haben nun eine vollständige End‑zu‑End‑Lösung, um **Java mit einer A
 **Last Updated:** 2026-03-23  
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

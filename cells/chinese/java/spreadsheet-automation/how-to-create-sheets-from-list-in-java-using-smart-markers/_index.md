@@ -54,10 +54,6 @@ title: 如何在 Java 中使用 Smart Markers 从列表创建工作表
 url: /zh/java/spreadsheet-automation/how-to-create-sheets-from-list-in-java-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Smart Markers 从列表创建工作表
 
 如果你需要在 Java 应用程序中 **从列表创建工作表**，本指南提供了一个完整、可直接运行的解决方案。通过使用 Aspose.Cells Smart Markers，你可以 **为集合中的每个对象重复工作表模板**、**自动化工作表创建**，并 **填充 Excel 工作簿**，无需手动循环。
@@ -279,7 +275,6 @@ Smart Markers 支持嵌套重复。如果每个 `Employee` 包含一个 `Project
 
 祝编码愉快，尽情享受 Smart Markers 带来的 Excel 自动化力量！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并在项目中尝试其他实现方式，每篇资源都提供完整的可运行代码示例和逐步解释。
@@ -287,8 +282,3 @@ Smart Markers 支持嵌套重复。如果每个 `Employee` 包含一个 `Project
 - [Create detail sheets in Java with Aspose.Cells smart markers](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
 - [Create Multiple Sheets in Excel with Java – Complete Template‑Based Guide](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
 - [Create Excel Workbook with Smart Markers – Java Guide](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

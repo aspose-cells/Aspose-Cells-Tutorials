@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握工作簿元数据
 
 在当今数据驱动的世界中，管理和组织电子表格对于高效的数据分析和报告至关重要。电子表格管理中一个经常被忽视的方面是元数据（关于信息的信息）的使用，它可以显著增强数据跟踪、合规性和协作。本教程将指导您使用 Aspose.Cells .NET（一个强大的 C# Excel 文件操作库）设置工作簿元数据。无论您是经验丰富的开发人员还是 C# 新手，本分步指南都将帮助您充分利用 Aspose.Cells 的潜力，有效地管理文档属性。
@@ -177,11 +170,3 @@ Console.WriteLine("Metadata Custom Property MyTest: " + w.CustomDocumentProperti
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 遵循本指南，您将能够充分发挥 Aspose.Cells 的强大功能，管理 .NET 应用程序中的工作簿元数据。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

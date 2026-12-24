@@ -46,10 +46,6 @@ title: Excel Workbook से FlatOPC फ़ाइल बनाएं – चर�
 url: /hi/java/excel-import-export/create-flatopc-file-from-excel-workbook-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel वर्कबुक से FlatOPC फ़ाइल बनाएं – पूर्ण ट्यूटोरियल
 
 क्या आपने कभी सोचा है कि कैसे **FlatOPC फ़ाइल** को सीधे Excel वर्कबुक से बिना हाथ से XML के साथ छेड़छाड़ किए बनाएं? आप अकेले नहीं हैं। कई एंटरप्राइज़ परिदृश्यों में आपको संस्करण नियंत्रण या स्वचालित डिफ़िंग के लिए flat OPC प्रतिनिधित्व की आवश्यकता होती है, और इसे मैन्युअल रूप से करना कष्टदायक है।
@@ -306,8 +302,3 @@ File size: 1,254,876 bytes
 - [Aspose.Cells for Java का उपयोग करके Excel वर्कबुक को SVG के रूप में बनाना और सहेजना](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells for .NET का उपयोग करके Excel वर्कबुक को ODS के रूप में बनाना और सहेजना](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells का उपयोग करके ASP.NET में Excel वर्कबुक को PDF के रूप में बनाना और सहेजना](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

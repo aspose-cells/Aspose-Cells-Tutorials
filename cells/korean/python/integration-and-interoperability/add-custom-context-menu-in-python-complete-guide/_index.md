@@ -31,10 +31,6 @@ title: Python에서 사용자 정의 컨텍스트 메뉴 추가 – 완전 가�
 url: /ko/python/integration-and-interoperability/add-custom-context-menu-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 사용자 정의 컨텍스트 메뉴 추가 – 완전 가이드
 
 Python에서 제공하는 스프레드시트 그리드에 **사용자 정의 컨텍스트 메뉴** 항목을 추가하는 방법이 궁금하셨나요? 사용자가 셀을 오른쪽 클릭했을 때 나타나는 빠른 “Mark as Reviewed” 버튼이 필요할 수도 있습니다. 이 버튼은 셀에 값을 기록하고 업데이트된 워크북을 저장합니다—웹 UI를 떠나지 않고 모두 수행합니다.  
@@ -271,8 +267,3 @@ if __name__ == "__main__":
 - [Preserve Single Quote Prefix of Cell Value or Range in Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

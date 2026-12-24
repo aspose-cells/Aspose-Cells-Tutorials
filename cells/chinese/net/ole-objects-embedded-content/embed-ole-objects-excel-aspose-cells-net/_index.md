@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 插入 OLE 对象：综合指南
 
 ## 介绍
@@ -198,11 +191,3 @@ workbook.Save(dataDir + "output.out.xls");
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 本教程旨在指导您使用 Aspose.Cells for .NET 插入 OLE 对象的细节，提供技术深度和实践见解。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

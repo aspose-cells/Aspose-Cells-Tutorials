@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-beveiliging
 
 ## Invoering
@@ -35,18 +29,9 @@ Je werkmap kan gevoelige informatie bevatten, en het is volkomen logisch om deze
 
 Kortom, mijn mede-Excel-fanaten: de wereld van Aspose.Cells voor .NET zit boordevol mogelijkheden die wachten om ontsloten te worden. Onze zorgvuldig samengestelde tutorials zijn de sleutel tot het beheersen van deze tools. Veel leerplezier en vergeet niet de links te bekijken voor meer gedetailleerde instructies!
 
-
 ## Zelfstudies 
 | Titel | Beschrijving |
 | --- | --- |
 | [Geavanceerde beveiligingsinstellingen voor Excel-werkbladen](./advanced-protection-settings-for-excel-worksheet/) Beveilig uw Excel-gegevens met geavanceerde beveiligingsinstellingen met Aspose.Cells voor .NET! Leer stap voor stap hoe u besturingselementen implementeert in deze uitgebreide tutorial. |  
 | [Cel vergrendelen in Excel-werkblad](./lock-cell-in-excel-worksheet/) | Leer cellen in Excel-werkbladen vergrendelen met Aspose.Cells voor .NET. Eenvoudige stapsgewijze handleiding voor veilig gegevensbeheer. |  
 | [Auteur opgeven bij schrijfbeveiliging van Excel-werkmap](./specify-author-while-write-protecting-excel-workbook/) | Leer in deze stapsgewijze handleiding hoe u uw Excel-werkmap kunt beveiligen tegen schrijven terwijl u een auteur opgeeft met Aspose.Cells voor .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

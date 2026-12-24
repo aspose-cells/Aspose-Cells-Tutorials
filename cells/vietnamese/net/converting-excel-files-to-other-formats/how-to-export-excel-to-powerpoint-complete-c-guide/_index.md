@@ -66,10 +66,6 @@ title: Cách xuất Excel sang PowerPoint – Hướng dẫn C# đầy đủ
 url: /vi/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất Excel sang PowerPoint – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ tự hỏi **cách xuất Excel** dữ liệu trực tiếp vào một bộ slide PowerPoint mà không mất định dạng chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình báo cáo, nút thắt là việc chuyển biểu đồ và bảng từ một workbook Excel sang một bộ slide mượt mà. Tin tốt? Chỉ với vài dòng C# bạn có thể **chuyển đổi Excel sang PowerPoint**, tạo ra một tệp PPTX có thể chỉnh sửa hoàn toàn, và thậm chí giữ nguyên độ chính xác của biểu đồ.
@@ -275,8 +271,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

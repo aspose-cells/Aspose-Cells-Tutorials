@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabellen und strukturierte Referenzen in Excel
 
 Tabellen und strukturierte Referenzen sind leistungsstarke Excel-Funktionen, die Rohdaten in organisierte, dynamische und leicht verwaltbare Informationen umwandeln. Aspose.Cells für .NET ermöglicht Entwicklern die Automatisierung komplexer Tabellenoperationen, die Erstellung dynamischer benannter Bereiche und die Implementierung anspruchsvoller Datenmanagementstrategien. Diese Tutorials führen Sie durch die Nutzung strukturierter Referenzen zur Verbesserung von Datenanalyse, Berichterstellung und Business Intelligence-Workflows. Erfahren Sie, wie Sie Excel-Tabellen programmatisch erstellen, formatieren und bearbeiten, benutzerdefinierte Datenbereiche implementieren und das volle Potenzial der Datenorganisationsfunktionen von Excel mit minimalem Programmieraufwand ausschöpfen.    
@@ -40,13 +34,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET benutzerdefinierte Datentabelle
 
 ### [So rufen Sie Abfragetabellenergebnisse mit Aspose.Cells für .NET ab: Ein umfassender Leitfaden](./retrieve-query-table-results-aspose-cells-net)
 Erfahren Sie in diesem umfassenden Handbuch, wie Sie mit Aspose.Cells für .NET Abfragetabellenergebnisse effizient aus Excel-Dateien abrufen.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

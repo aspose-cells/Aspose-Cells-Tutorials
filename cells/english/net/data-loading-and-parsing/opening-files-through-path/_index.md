@@ -7,12 +7,6 @@ weight: 12
 url: /net/data-loading-and-parsing/opening-files-through-path/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opening Files Through Path
 
 ## Introduction
@@ -86,11 +80,3 @@ Absolutely! You can create multiple `Workbook` objects for different files simil
 Aspose.Cells can open .xls, .xlsx, .csv, and other Excel formats.
 ### Where can I find the Aspose.Cells documentation?
 You can find comprehensive documentation [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

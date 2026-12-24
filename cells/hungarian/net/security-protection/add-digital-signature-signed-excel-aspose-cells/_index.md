@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Digitális aláírás hozzáadása egy már aláírt Excel-fájlhoz az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -164,12 +157,3 @@ Készen állsz arra, hogy továbbfejleszd a képességeidet? Próbáld ki ezt a 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ezekkel a rendelkezésre álló forrásokkal minden készen állsz arra, hogy elkezdj digitális aláírásokat integrálni Excel-fájljaidba az Aspose.Cells for .NET használatával. Jó programozást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Képek másolása munkalapok között Excelben az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -203,11 +196,3 @@ A jobb megértés érdekében fedezd fel az Aspose.Cells további funkcióit, va
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Ezen források felfedezésével mélyebben belemerülhetsz az Aspose.Cells Java-beli használatába, és fejlesztheted Excel automatizálási képességeidet. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

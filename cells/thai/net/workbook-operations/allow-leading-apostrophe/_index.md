@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # อนุญาตให้ใช้เครื่องหมายอะพอสทรอฟีนำหน้าในเวิร์กบุ๊กโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -120,11 +114,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 เอ `WorkbookDesigner` เป็นคลาสใน Aspose.Cells ที่ใช้ในการทำงานกับไฟล์เทมเพลต Excel ที่มีสมาร์ทมาร์กเกอร์สำหรับการผูกข้อมูล
 ### ฉันสามารถรับการสนับสนุนได้ที่ไหนหากมีคำถาม?  
 คุณสามารถเยี่ยมชมฟอรั่มสนับสนุน Aspose ได้ [ที่นี่](https://forum.aspose.com/c/cells/9) เพื่อขอความช่วยเหลือหากมีคำถามหรือปัญหาใดๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

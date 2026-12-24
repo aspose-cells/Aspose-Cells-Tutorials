@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизация вставки и сохранения Excel с помощью Aspose.Cells .NET: пошаговое руководство
 ## Введение
 Управление файлами Excel вручную может быть утомительным и подверженным ошибкам. Автоматизируйте такие задачи, как вставка строк или обновление данных, с помощью Aspose.Cells для .NET, мощной библиотеки, которая упрощает эти процессы. Это руководство поможет вам автоматизировать манипуляции с книгами, эффективно открывая файлы, вставляя строки и сохраняя изменения.
@@ -131,11 +124,3 @@ Aspose.Cells для .NET можно использовать в различны
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Присоединяйтесь к форуму Aspose](https://forum.aspose.com/c/cells/9)
 Готовы взять под контроль автоматизацию Excel? Начните внедрять эти методы сегодня и оптимизируйте свои процессы управления данными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

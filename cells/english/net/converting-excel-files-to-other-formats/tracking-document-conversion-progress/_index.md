@@ -7,12 +7,6 @@ weight: 20
 url: /net/converting-excel-files-to-other-formats/tracking-document-conversion-progress/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tracking Document Conversion Progress Programmatically in .NET
 
 ## Introduction
@@ -112,11 +106,3 @@ Yes, using callbacks, you can customize how pages are processed during conversio
 Absolutely! You can specify any name for your output file when saving the workbook.
 ### Where can I find support for Aspose.Cells?
 You can get support by visiting the [Aspose forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

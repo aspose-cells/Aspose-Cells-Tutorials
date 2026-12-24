@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 사용자 정의 파서를 사용하여 CSV 파일을 로드하는 방법
 
 ## 소개
@@ -242,12 +235,3 @@ Aspose.Cells가 제공하는 기능을 계속 알아보려면 데이터 조작, 
 
 5. **문제가 발생하면 어디에서 지원을 받을 수 있나요?**
    - 방문하세요 [Aspose 포럼](https://forum.aspose.com/) 지역사회 전문가의 도움을 받으세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

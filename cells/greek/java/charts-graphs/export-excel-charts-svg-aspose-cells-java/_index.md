@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εξάγετε γραφήματα Excel ως SVG χρησιμοποιώντας το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -153,11 +146,3 @@ chart.toImage(outDir + "ECharttoSVG_out.svg", opts);
 - **Άδεια Αγοράς:** [Αγορά Aspose](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης:** [Δίκη Άσποζε](https://releases.aspose.com/cells/java/)
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Κοινότητας Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

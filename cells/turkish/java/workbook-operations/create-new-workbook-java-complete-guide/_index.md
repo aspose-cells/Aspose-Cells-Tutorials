@@ -59,10 +59,6 @@ title: Java ile Yeni Çalışma Kitabı Oluşturma – Tam Kılavuz
 url: /tr/java/workbook-operations/create-new-workbook-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yeni Çalışma Kitabı Java Oluşturma – Tam Kılavuz
 
 Raporlama modülü için **create new workbook java** oluşturmanız gerektiğinde nereden başlayacağınızı bilemediniz mi? Bu öğreticide, yeni bir çalışma kitabı java nasıl oluşturulur ve ardından güçlü Aspose.Cells kütüphanesini kullanarak **save workbook as xlsb** işlemini nasıl yapacağınızı adım adım göstereceğiz. Sonunda, **save Excel binary format** işlemini, özel çalışma sayfası özellikleri ekleseniz bile güvenilir bir şekilde nasıl kaydedeceğinizi anlayacaksınız.
@@ -272,17 +268,10 @@ Oluşturulan dosyayı Excel'de açarak şunları görün:
 - **Report** adlı sayfa  
 - İki satır meyve verisi
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam kod örnekleri içerir.
 
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

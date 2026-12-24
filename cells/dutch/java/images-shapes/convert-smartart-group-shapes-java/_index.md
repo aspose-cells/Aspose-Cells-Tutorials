@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells voor Java onder de knie krijgen: SmartArt converteren naar groepsvormen
 
 ## Invoering
@@ -222,11 +215,3 @@ Bij het werken met grote Excel-bestanden of meerdere conversies:
 - Test de prestaties in verschillende omgevingen om stabiliteit en snelheid te garanderen.
 
 Door deze handleiding te volgen, kunt u SmartArt-afbeeldingen in Excel effectief beheren en converteren met behulp van Java met Aspose.Cells. Deze vaardigheid zal uw vermogen om complexe taken in Excel-documenten te automatiseren aanzienlijk verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

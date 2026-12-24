@@ -35,10 +35,6 @@ title: Crear un rango con nombre y detectar nombre duplicado en Excel
 url: /es/java/range-management/create-a-named-range-and-detect-duplicate-name-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un rango con nombre y detectar nombre duplicado en Excel
 
 Si necesitas **crear un rango con nombre** en un libro de Excel y deseas evitar colisiones de nombres, esta guía te muestra exactamente cómo hacerlo con Aspose.Cells para Java. Aprenderás a **añadir rango con nombre**, **crear tabla de Excel**, **establecer nombre de tabla** y **detectar errores de nombre duplicado** en un único ejemplo autocontenido.
@@ -213,17 +209,10 @@ Ahora sabes cómo **crear un rango con nombre**, **añadir rango con nombre**, *
 
 ¡Feliz codificación!
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Create Style Named Range Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

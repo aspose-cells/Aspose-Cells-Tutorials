@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fájl betöltése és elemzése
 
 ## Bevezetés
@@ -75,11 +69,3 @@ Tanuld meg, hogyan hozhatsz létre Excel-fájlokat JSON adatokból C#‑ban az A
 Ismerd meg, hogyan hozhatsz létre Excel munkafüzetet C#-ban, és olvashatsz dátumokat a cellákból lépésről lépésre.
 ### [Japán korszak dátumának elemzése C#-ban – Teljes útmutató](./parse-japanese-era-date-in-c-complete-guide/)
 Tanulja meg, hogyan dolgozhat fel japán korszak dátumokat C#-ban az Aspose.Cells for .NET segítségével, lépésről lépésre útmutatóval.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

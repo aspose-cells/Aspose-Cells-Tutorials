@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells Java: Carregue e acesse tabelas dinâmicas no Excel com eficiência
 
 ## Introdução
@@ -199,11 +192,3 @@ R1: Para arquivos grandes, considere otimizar o uso de memória carregando apena
 
 **P2: Posso usar o Aspose.Cells para Java com serviços de nuvem?**
 R2: Sim, o Aspose.Cells pode ser integrado a aplicativos hospedados em diversas plataformas de nuvem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

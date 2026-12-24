@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่าหมวดหมู่ข้อมูล
 
 ## การแนะนำ
@@ -190,11 +184,3 @@ Aspose.Cells คือไลบรารี .NET สำหรับจัดก�
 
 ### ฉันสามารถหาตัวอย่างเพิ่มเติมเกี่ยวกับการใช้ Aspose.Cells ได้ที่ไหน
 คุณสามารถสำรวจตัวอย่างเพิ่มเติมและเอกสารรายละเอียดได้ที่ [หน้าเอกสาร Aspose.Cells](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

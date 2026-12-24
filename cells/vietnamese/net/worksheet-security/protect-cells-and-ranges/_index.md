@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ các ô và phạm vi trong trang tính bằng Aspose.Cells
 
 ## Giới thiệu
@@ -104,11 +98,3 @@ Có, bạn có thể bỏ bảo vệ một bảng tính bằng cách sử dụng
 Chắc chắn rồi! Bạn có thể thêm nhiều phạm vi có thể chỉnh sửa tùy theo nhu cầu bằng cách gọi `allowRanges.Add()` nhiều lần.
 ### Aspose.Cells còn cung cấp những tính năng bảo mật nào khác?
 Aspose.Cells hỗ trợ nhiều tính năng bảo mật như mã hóa sổ làm việc, đặt mật khẩu tệp và bảo vệ ô và trang tính.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

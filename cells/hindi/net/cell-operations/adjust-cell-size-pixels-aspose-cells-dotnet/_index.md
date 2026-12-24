@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके पिक्सेल में Excel सेल आकार को कैसे समायोजित करें
 
 .NET के लिए Aspose.Cells के साथ पिक्सेल में सेल आकार समायोजित करने पर इस व्यापक गाइड में आपका स्वागत है। गतिशील आकार बदलने में महारत हासिल करके प्रस्तुतियों या रिपोर्ट के लिए अपने स्प्रेडशीट लेआउट को परिपूर्ण बनाएँ।
@@ -147,11 +140,3 @@ workbook.Save(OutputDir + "output_out.xlsx");
 - [निःशुल्क परीक्षण पहुँच](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

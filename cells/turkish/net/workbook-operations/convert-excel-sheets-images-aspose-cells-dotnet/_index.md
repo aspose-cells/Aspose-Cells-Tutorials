@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel Sayfalarını Görüntülere Nasıl Dönüştürebilirsiniz
 
 ## giriiş
@@ -209,11 +202,3 @@ EMF (Gelişmiş Meta Dosyası) formatı yüksek kaliteyi korur ve vektör grafik
 
 ### 3. Render sırasında görüntü çözünürlüğünü ayarlayabilir miyim?
 Evet, ayarlayabilirsiniz `Resolution` mülk `ImageOrPrintOptions` çıktı çözünürlüğünü özelleştirmek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

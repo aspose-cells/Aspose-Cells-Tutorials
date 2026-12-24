@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szegélyek hozzáadása egy tartományhoz Excelben az Aspose.Cells használatával
   
 Az Aspose.Cells for .NET egy hatékony függvénykönyvtár, amely lehetővé teszi a fejlesztők számára Excel-fájlok programozott létrehozását, kezelését és formázását. Ebben a példában bemutatjuk, hogyan adhatunk szegélyeket egy Excel-munkafüzet adott cellatartományához C# használatával. Megtanulod, hogyan hozhatsz létre munkafüzetet, hogyan érhetsz el egy munkalapot, hogyan definiálhatsz egy tartományt, és hogyan alkalmazhatsz vastag szegélyeket különböző irányokban. Ez az oktatóanyag gyakorlati megközelítést kínál az Excel formázásához, megkönnyítve a táblázatok vizuális szerkezetének javítását.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/adding-borders-to-range" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások:  
 Az Aspose.Cells .NET-hez való használatához kövesse az alábbi telepítési lépéseket:  
 
@@ -49,11 +38,3 @@ Az Aspose.Cells .NET-hez való használatához kövesse az alábbi telepítési 
 Licenc vásárlásához látogasson el a következő oldalra: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).  
 A teljes dokumentációért látogasson el a következő oldalra: [Aspose.Cells .NET dokumentációhoz](https://docs.aspose.com/cells/net/).  
 A teljes API-referencia megtekintéséhez tekintse meg a következőt: [Aspose.Cells .NET API-referencia](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

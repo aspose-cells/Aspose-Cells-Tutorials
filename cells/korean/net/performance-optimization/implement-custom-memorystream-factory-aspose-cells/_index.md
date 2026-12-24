@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET에서 사용자 지정 MemoryStream 팩토리를 구현하는 방법
 
 ## 소개
@@ -199,11 +192,3 @@ public class UseCustomFactoryExample
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따르면 사용자 정의를 마스터하는 데 큰 도움이 될 것입니다. `MemoryStream` Aspose.Cells를 사용한 .NET 애플리케이션 구현.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

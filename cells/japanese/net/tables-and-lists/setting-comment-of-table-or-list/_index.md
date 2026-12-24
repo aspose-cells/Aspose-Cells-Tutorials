@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで表やリストにコメントを設定する
 
 ## 導入
@@ -86,12 +80,3 @@ Aspose.Cells for .NET は、.NET アプリケーションから Excel ファイ�
 もちろんです！サポートフォーラムで助けを求めることができます [ここ](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells の機能に関する詳細はどこで確認できますか?  
 詳細なドキュメントについては、 [Aspose.Cells ドキュメントページ](https://reference。aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

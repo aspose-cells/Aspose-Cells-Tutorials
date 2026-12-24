@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握 Excel 中的自訂資料表：綜合指南
 
 在當今數據驅動的世界中，有效地管理和呈現應用程式中的表格數據至關重要。無論您是從事商業智慧工具還是建立財務模型的開發人員，掌握如何以程式設計方式操作 Excel 檔案都可以顯著提高工作效率。本教學將指導您使用 Aspose.Cells for .NET 實作自訂資料表，使您能夠將此功能無縫整合到您的專案中。
@@ -229,12 +222,3 @@ Aspose.Cells 中的自訂資料表可用於各種實際應用：
 如需進一步探索與支援：
 
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

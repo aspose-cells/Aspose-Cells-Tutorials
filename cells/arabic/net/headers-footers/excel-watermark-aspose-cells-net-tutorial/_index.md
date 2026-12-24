@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة علامات مائية في Excel باستخدام Aspose.Cells .NET
 
 في عالمنا الرقمي اليوم، تُعدّ حماية بياناتك الحساسة أمرًا بالغ الأهمية عند مشاركة مستندات مثل جداول البيانات. إضافة العلامات المائية - وهي إشارة بصرية خفية لكنها قوية - قد تُشير إلى السرية أو الملكية. يُرشدك هذا الدليل الشامل إلى كيفية استخدام Aspose.Cells لـ .NET لإضافة تأثيرات نص العلامة المائية وتخصيصها في جداول بيانات Excel.
@@ -171,12 +164,3 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY\output_out.xlsx");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 الآن بعد أن أصبحت لديك المعرفة، فقد حان الوقت لتطبيق هذه التقنيات عمليًا وتأمين مستندات Excel الخاصة بك بشكل فعال!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

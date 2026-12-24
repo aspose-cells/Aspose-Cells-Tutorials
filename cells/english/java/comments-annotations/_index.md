@@ -5,13 +5,6 @@ weight: 14
 url: "/java/comments-annotations/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Comments and Annotations Tutorials for Aspose.Cells Java
 
 Our comments and annotations tutorials show you how to implement collaborative features in Excel documents using Aspose.Cells for Java. These step-by-step guides cover creating and formatting cell comments, managing threaded discussions, controlling comment visibility, and working with review tools programmatically. Each tutorial includes practical Java code examples that demonstrate how to enhance your spreadsheets with explanatory notes and feedback mechanisms to support team collaboration.
@@ -22,7 +15,6 @@ Our comments and annotations tutorials show you how to implement collaborative f
 - Step-by-step implementation with complete code examples
 - Best practices and optimization techniques
 - Solutions to common challenges in comments & annotations
-
 
 ## Available Tutorials
 
@@ -68,12 +60,3 @@ Learn how to add comments to Excel workbooks using Aspose.Cells for Java with a 
 - [Download Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ukryć wiersze i kolumny w programie Excel za pomocą Aspose.Cells .NET
 
 Witamy w tym kompleksowym przewodniku dotyczącym używania Aspose.Cells dla .NET do zarządzania widocznością wierszy i kolumn w arkuszu kalkulacyjnym programu Excel. Jeśli potrzebujesz precyzyjnej kontroli nad wyświetlaniem arkusza kalkulacyjnego, ten samouczek jest dla Ciebie idealny. Pokażemy, jak skutecznie manipulować plikami programu Excel za pomocą Aspose.Cells.
@@ -172,11 +165,3 @@ Gotowy na kolejny krok? Wdrażaj te rozwiązania w swoich projektach już dziś!
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

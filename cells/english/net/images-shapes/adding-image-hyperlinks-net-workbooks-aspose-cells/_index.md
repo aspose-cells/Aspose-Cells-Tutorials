@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Image Hyperlinks in .NET Workbooks Using Aspose.Cells for Enhanced Interactivity
 
 ## Introduction
@@ -221,12 +214,3 @@ For further exploration:
 - **Support Forums:** [Aspose Community Forum](https://forum.aspose.com/c/cells/9)
 
 This comprehensive guide provides you with the tools needed to effectively use Aspose.Cells for .NET in your applications. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

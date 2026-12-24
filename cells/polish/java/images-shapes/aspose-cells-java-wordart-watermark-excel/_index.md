@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać znak wodny WordArt do programu Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -235,11 +228,3 @@ Poznaj więcej funkcji pakietu Aspose.Cells, integrując go z innymi systemami l
 - **Bezpłatna wersja próbna**:Uzyskaj licencję próbną za pośrednictwem [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/cells/java/).
 - **Licencja tymczasowa**:Poproś o tymczasowy dostęp za pośrednictwem [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/).
 - **Forum wsparcia**:Współpracuj ze społecznością na [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

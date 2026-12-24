@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přidání vodoznaků WordArt do grafů Excelu pomocí Aspose.Cells .NET: Podrobný návod
 
 ## Zavedení
@@ -191,11 +184,3 @@ tomto tutoriálu jsme se podívali na to, jak přidat vodoznaky WordArt do graf�
 - [Informace o bezplatné zkušební verzi a dočasné licenci](https://releases.aspose.com/cells/net/)
 
 Dodržováním tohoto návodu byste nyní měli mít důkladné znalosti o tom, jak používat Aspose.Cells pro přidávání vodoznaků WordArt do grafů Excelu pomocí .NET. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

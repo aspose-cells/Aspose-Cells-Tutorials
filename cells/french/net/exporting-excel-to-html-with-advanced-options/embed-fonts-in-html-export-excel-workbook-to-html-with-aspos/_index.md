@@ -31,10 +31,6 @@ title: Intégrer des polices dans HTML – Exporter un classeur Excel vers HTML 
 url: /fr/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Intégrer les polices dans HTML – Exporter un classeur Excel vers HTML avec Aspose.Cells
 
 Vous vous êtes déjà demandé comment **intégrer des polices dans HTML** lors de l'exportation d'une feuille Excel ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsque le HTML généré affiche une police générique sans‑serif au lieu du style original d'Excel. La bonne nouvelle ? En quelques lignes de code, vous pouvez **enregistrer le classeur au format HTML** et conserver chaque police intacte.
@@ -182,8 +178,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer et exporter Excel en HTML avec Aspose.Cells Java | Guide des opérations sur les classeurs](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Définir la police par défaut dans la conversion Excel‑to‑HTML avec Aspose.Cells pour .NET | Guide des opérations sur les classeurs](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Comment exporter Excel en HTML avec les lignes de grille en utilisant Aspose.Cells pour .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Copy Rows in Excel Using Aspose.Cells for .NET: A Comprehensive C# Guide
 
 ## Introduction
@@ -189,12 +182,3 @@ We encourage you to try out this solution and see how it can fit within your app
 - [Purchase License](https://purchase.aspose.com/buy)
 - [Free Trial and Temporary License](https://releases.aspose.com/cells/net/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

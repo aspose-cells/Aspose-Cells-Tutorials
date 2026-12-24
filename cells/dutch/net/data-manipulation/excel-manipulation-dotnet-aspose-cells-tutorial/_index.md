@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-manipulatie in .NET onder de knie krijgen met Aspose.Cells: een uitgebreide handleiding
 
 ## Invoering
@@ -180,11 +173,3 @@ Ontdek geavanceerde functies zoals gegevensmanipulatie, celopmaak of database-in
 Voor verdere verkenning en ondersteuning:
 - [Aspose.Cells .NET-documentatie](https://reference.aspose.com/cells/net/)
 - [Download Aspose.Cells voor .NET](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

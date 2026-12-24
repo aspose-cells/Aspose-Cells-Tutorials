@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come rimuovere i fogli di lavoro Excel in base al nome utilizzando Aspose.Cells in .NET
 
 ## Introduzione
@@ -160,11 +153,3 @@ R5: Tra i problemi più comuni rientrano percorsi di file errati e nomi di fogli
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Sfruttando Aspose.Cells per .NET, puoi gestire in modo efficiente i file Excel e semplificare le operazioni sui dati. Buon lavoro di programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

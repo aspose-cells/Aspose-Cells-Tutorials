@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ανοίξετε και να χειριστείτε αρχεία XLSX του Microsoft Excel 2007 χρησιμοποιώντας το Aspose.Cells για .NET
 
 **Εισαγωγή**
@@ -170,11 +163,3 @@ Console.WriteLine("Microsoft Excel 2007 workbook opened successfully!");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells για .NET σήμερα και ξεκλειδώστε όλες τις δυνατότητες χειρισμού αρχείων Excel στις εφαρμογές σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف عمود في Aspose.Cells .NET
 
 ## مقدمة
@@ -91,11 +85,3 @@ fstream.Close();
 يؤدي حذف عمود إلى نقل الأعمدة المتبقية إلى اليسار، مما قد يؤثر على المراجع أو الصيغ.
 ### هل من الممكن حذف الصفوف بدلاً من الأعمدة؟  
 بالتأكيد! استخدم `DeleteRow()` لإزالة الصفوف بطريقة مماثلة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

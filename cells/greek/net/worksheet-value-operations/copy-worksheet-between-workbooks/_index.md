@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή φύλλου εργασίας από ένα βιβλίο εργασίας σε άλλο χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -120,12 +114,3 @@ excelWorkbook1.Save(dataDir + "CopyWorksheetFromWorkbookToOther_out.xls");
 Μπορείτε να χρησιμοποιήσετε προσαρμοσμένο κώδικα για να αντιγράψετε τιμές κελί προς κελί, εάν προτιμάτε να εξαιρέσετε τη μορφοποίηση.
 ### Μπορώ να δοκιμάσω αυτήν τη λειτουργία χωρίς άδεια χρήσης;  
 Ναι, η Aspose προσφέρει ένα [δωρεάν δοκιμή](https://releases.aspose.com/) να εξερευνήσετε τα χαρακτηριστικά του χωρίς περιορισμούς.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

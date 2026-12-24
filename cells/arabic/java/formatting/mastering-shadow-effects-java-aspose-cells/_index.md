@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تطبيق تأثيرات الظل في جافا باستخدام Aspose.Cells
 
 حسّن مخططات وأشكال Excel بتطبيق تأثيرات ظل احترافية باستخدام Aspose.Cells لـ Java. يرشدك هذا الدليل الشامل إلى الخطوات اللازمة لتحويل بياناتك إلى قصص بصرية جذابة.
@@ -163,12 +156,3 @@ workbook.save(dataDir + "WorkingWithShadowEffect_out.xlsx");
 - **منتدى الدعم**:التفاعل مع المجتمع على [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 يُمكّنك هذا الدليل من تحسين مستندات Excel الخاصة بك بشكل إبداعي وفعال باستخدام Aspose.Cells لـ Java. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

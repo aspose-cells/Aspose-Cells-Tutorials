@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.Cells .NET Bilder in Kopf- und Fußzeilen ein
 
 ## Einführung
@@ -183,11 +176,3 @@ Zu den nächsten Schritten gehören das Experimentieren mit verschiedenen Kopf-/
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Dieser umfassende Leitfaden vermittelt Ihnen das Wissen, Aspose.Cells für .NET sicher in Ihren Projekten einzusetzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Wie man den Kotangens in C# mit der EXPAND‑Funktion berechnet
 url: /de/net/formulas-functions/how-to-calculate-cotangent-in-c-using-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man den Kotangens in C# mit der EXPAND-Funktion berechnet
 
 Wenn Sie **how to calculate cotangent** in einer .xlsx-Datei aus C# benötigen, bietet Ihnen dieser Leitfaden eine vollständige, sofort einsatzbereite Lösung. Sie sehen, wie man **add formula to cell** nutzt, die **EXPAND**‑Funktion verwendet, um dynamische Arrays zu erzeugen, und schließlich **evaluate all formulas**, sodass die Arbeitsmappe die berechneten Ergebnisse enthält.
@@ -236,7 +232,6 @@ Nächste Schritte, die Sie erkunden könnten:
 
 Fühlen Sie sich frei, mit anderen mathematischen Funktionen (`SIN`, `COS`, `TAN`, `COT`) zu experimentieren und sie mit `EXPAND` zu kombinieren, um leistungsstarke, tabellenkalkulationsgesteuerte Rechner direkt aus C# zu bauen. Viel Spaß
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -244,8 +239,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Calculate Cotangent in Excel with C# – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
 - [How to Evaluate Formulas in C# – Complete Aspose.Cells Guide](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
 - [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

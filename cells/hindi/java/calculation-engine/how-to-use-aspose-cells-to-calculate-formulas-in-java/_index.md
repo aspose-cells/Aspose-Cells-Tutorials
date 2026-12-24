@@ -49,10 +49,6 @@ title: जावा में फ़ॉर्मूले की गणना �
 url: /hi/java/calculation-engine/how-to-use-aspose-cells-to-calculate-formulas-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells को Java में फ़ॉर्मूले की गणना करने के लिए कैसे उपयोग करें
 
 यदि आपको Java एप्लिकेशन बनाते समय **aspose cells calculate formulas** की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, चलाने योग्य समाधान दिखाता है। आप देखेंगे कि कैसे एक workbook बनाएं, `EXPAND` और `COT` फ़ंक्शन लागू करें, शीट को पुनः गणना करें, और **save workbook as xlsx** बिना अपने IDE से बाहर निकले।
@@ -215,7 +211,6 @@ A: जरूरी नहीं। Aspose.Cells `.xls`, `.xlsb`, या यह�
 
 ---
 
-
 ## अब आपको क्या सीखना चाहिए?
 
 निम्नलिखित ट्यूटोरियल्स निकट-संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
@@ -223,8 +218,3 @@ A: जरूरी नहीं। Aspose.Cells `.xls`, `.xlsb`, या यह�
 - [Aspose Cells Java के साथ Excel Workbook बनाएं और सहेजें](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Aspose Cells Java के साथ Excel Workbook बनाएं और सहेजें](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Aspose Cells Java के साथ Excel Workbook बनाएं और सहेजें](/cells/spanish/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

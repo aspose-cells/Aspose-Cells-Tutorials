@@ -54,10 +54,6 @@ title: 在 PDF 中嵌入字型 – 完整 C# 指南：將 Excel 匯出為 PDF
 url: /zh-hant/net/conversion-to-pdf/embed-fonts-in-pdf-complete-c-guide-to-export-excel-to-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 PDF 中嵌入字型 – 完整 C# 指南：將 Excel 匯出為 PDF
 
 有沒有想過在使用 C# 將 Excel 工作表轉換成 PDF 時，如何 **在 PDF 中嵌入字型**？你並不孤單。許多開發者在產生的 PDF 退回到預設字型，導致佈局被破壞，這種情況相當常見。  
@@ -243,8 +239,3 @@ Embedded fonts:
 - [使用 Aspose.Cells for .NET 以自訂字型將 Excel 工作簿儲存為 PDF](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 以自訂字型將 Excel 工作簿儲存為 PDF（德文）](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 以自訂字型將 Excel 工作簿儲存為 PDF（法文）](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

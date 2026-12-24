@@ -74,10 +74,6 @@ url: /vi/java/charts-graphs/customize-excel-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tùy chỉnh biểu đồ Excel với màu chủ đề bằng Aspose.Cells Java
 
 ## Giới thiệu
@@ -274,11 +270,3 @@ A7: Có—truy cập tiêu đề biểu đồ qua `chart.getTitle()` và đặt 
 - [Cách áp dụng chủ đề cho series biểu đồ trong Excel bằng Aspose.Cells Java](/cells/java/formatting/apply-themes-chart-series-aspose-cells-java/)
 - [Cách thay đổi màu chủ đề Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/java/formatting/change-excel-theme-colors-aspose-cells-java/)
 - [Thành thạo Excel với Aspose.Cells Java: Tạo workbook và tùy chỉnh biểu đồ](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

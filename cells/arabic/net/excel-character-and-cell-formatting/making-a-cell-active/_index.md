@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # جعل الخلية نشطة برمجيًا في Excel
 
 ## مقدمة
@@ -115,12 +109,3 @@ Aspose.Cells for .NET عبارة عن مكتبة قوية للتعامل مع م
 لا، يعمل Aspose.Cells بشكل مستقل عن Microsoft Excel، مما يسمح لك بإنشاء ملفات Excel ومعالجتها على أي خادم أو بيئة.
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Cells؟
 يمكنك الوصول إلى الدعم لـ Aspose.Cells من خلال [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)حيث يمكنك طرح الأسئلة ومشاركة الخبرات مع المستخدمين الآخرين.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gedeelde werkmap maken met Aspose.Cells
 
 ## Invoering
@@ -89,11 +83,3 @@ Aspose.Cells biedt een gratis proefperiode aan. Voor verder gebruik is echter ee
 Absoluut! Aspose.Cells is ontworpen om grote datasets efficiënt te verwerken.
 ### Waar kan ik ondersteuning krijgen voor Aspose.Cells?  
 U kunt toegang krijgen tot het ondersteuningsforum [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

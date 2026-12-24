@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Šifrování a dešifrování souborů ODS pomocí Aspose.Cells pro Javu
 
 dnešním světě plném dat je zabezpečení citlivých informací prvořadé. Ať už pracujete s finančními výkazy nebo osobními údaji, zajištění ochrany vašich souborů je klíčové. Tato komplexní příručka vás provede procesem šifrování a dešifrování souborů ODS pomocí Aspose.Cells pro Javu – robustní knihovny, která tyto úkoly zjednodušuje.
@@ -172,11 +165,3 @@ Nyní jste se naučili, jak šifrovat a dešifrovat soubory ODS pomocí Aspose.C
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu budete dobře vybaveni k implementaci šifrování a dešifrování souborů ve vašich Java aplikacích pomocí Aspose.Cells. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

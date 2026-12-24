@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operace v pracovním listu
 
 ## Zavedení
@@ -78,11 +72,3 @@ Naučte se vytvářet pracovní listy dynamicky v Excelu pomocí Aspose.Cells pr
 Naučte se, jak přejmenovat list v Excelu pomocí Aspose.Cells pro .NET v tomto kompletním průvodci.
 ### [Vytvořit list pro položku – Jak opakovat list v C#](./create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 Naučte se, jak pomocí Aspose.Cells pro .NET dynamicky vytvářet listy pro každou položku a opakovat šablonu listu v C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

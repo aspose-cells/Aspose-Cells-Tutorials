@@ -5,13 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-kommentarer och anteckningar i Aspose.Cells för .NET
 
 Kommentarer och anteckningar är viktiga för samarbete i Excel-dokument, eftersom de ger sammanhang, feedback och förklaringar i kalkylblad. Aspose.Cells för .NET erbjuder omfattande funktioner för att programmatiskt lägga till, redigera och hantera kommentarer, vilket gör det möjligt för utvecklare att implementera dokumentgranskning och anteckningsfunktioner i sina applikationer. Dessa handledningar guidar dig genom att arbeta med kommentarer och trådade diskussioner i Excel-filer.
@@ -19,7 +12,6 @@ Kommentarer och anteckningar är viktiga för samarbete i Excel-dokument, efters
 Du lär dig hur du skapar och formaterar cellkommentarer med anpassad text, författarinformation och synlighetsinställningar, arbetar med moderna trådade kommentarer för diskussioner med flera personer, redigerar befintliga kommentarer för att uppdatera feedback och extraherar kommentarinformation för granskningsspårning. Dessa anteckningsfunktioner gör det möjligt för applikationer att implementera arbetsflöden för dokumentgranskning, spåra ändringar, ge kontextuell hjälp och underlätta teamsamarbete i Excel-filer.
 
 Oavsett om du bygger samarbetssystem för dokument, implementerar granskningsprocesser eller lägger till kontextuell vägledning i kalkylblad, ger dessa handledningar praktiska exempel på hur du effektivt hanterar Excel-kommentarer och anteckningar i dina .NET-applikationer utan att behöva Microsoft Excel.
-
 
 ## Handledningar för kommentarer och annoteringar
 ### [Lägg till kommentarer till Excel-tabeller med Aspose.Cells .NET: En steg-för-steg-guide](./aspose-cells-net-add-comments-excel-tables)
@@ -54,13 +46,3 @@ Lär dig hur du effektivt läser trådade kommentarer från Excel-filer med Aspo
 
 ### [Ta bort trådade kommentarer från Excel-filer med hjälp av Aspose.Cells för .NET](./remove-threaded-comments-aspose-cells-net)
 Lär dig hur du effektivt tar bort trådade kommentarer från Excel-arbetsböcker med Aspose.Cells för .NET. Den här guiden behandlar tips om installation, implementering och prestanda.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

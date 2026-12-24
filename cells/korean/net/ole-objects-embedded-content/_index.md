@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET의 Excel OLE 개체 및 내장 콘텐츠
 
 OLE(개체 연결 및 포함) 개체 및 포함된 콘텐츠를 다루는 것은 풍부하고 인터랙티브한 Excel 문서를 만드는 데 필수적입니다. Aspose.Cells for .NET은 이러한 요소를 정밀하고 유연하게 프로그래밍 방식으로 관리할 수 있는 강력한 기능을 제공합니다. 이 자습서에서는 다양한 파일 형식을 포함하고, OLE 개체를 추출하고, 사용자 지정 XML 부분을 관리하고, Excel 통합 문서 내에서 ActiveX 컨트롤을 처리하는 방법을 안내합니다.
@@ -19,7 +12,6 @@ OLE(개체 연결 및 포함) 개체 및 포함된 콘텐츠를 다루는 것은
 OLE 기술을 사용하면 오디오 파일, 문서, 애플리케이션 등 다양한 콘텐츠 유형을 원래 기능을 그대로 유지하면서 스프레드시트에 직접 통합할 수 있습니다. 이러한 기술을 숙달하면 더욱 역동적이고 인터랙티브한 Excel 문서를 만들고, 데이터 표현을 개선하고, 문서 워크플로를 간소화할 수 있습니다. WAV 파일을 포함하거나, 포함된 개체를 추출하거나, 사용자 지정 XML 부분을 조작해야 하는 경우, Aspose.Cells for .NET은 Microsoft Excel을 설치하지 않고도 이러한 프로세스를 자동화하는 포괄적인 솔루션을 제공합니다.
 
 다음 단계별 자습서를 따라 .NET 애플리케이션에서 OLE 개체, 포함된 콘텐츠, 연결된 파일 및 첨부 파일을 원활하게 사용하는 방법을 알아보세요.
-
 
 ## OLE 개체 및 내장 콘텐츠 자습서
 
@@ -55,13 +47,3 @@ Aspose.Cells for .NET을 사용하여 Excel에서 ActiveX 컨트롤을 쉽게 �
 
 ### [Aspose.Cells for .NET을 사용하여 Excel에서 ActiveX ComboBox 업데이트 - 단계별 가이드](./update-active-x-combobox-aspose-cells-dotnet)
 이 포괄적인 가이드를 통해 Aspose.Cells for .NET을 사용하여 Excel에서 ActiveX ComboBox 컨트롤을 업데이트하는 방법을 알아보세요. 동적 데이터 솔루션이 필요한 개발자에게 이상적입니다.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

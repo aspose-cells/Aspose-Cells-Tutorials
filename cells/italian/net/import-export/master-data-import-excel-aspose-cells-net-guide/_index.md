@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'importazione di dati in Excel con Aspose.Cells .NET: una guida completa
 
 ## Introduzione
@@ -188,11 +181,3 @@ R5: Sì, Aspose.Cells supporta un'ampia gamma di formati Excel, comprese le vers
 - **Acquistare:** [Acquista Aspose.Cells](https://purchase.aspose.com/buy)
 - **Prova gratuita:** [Prove gratuite di Aspose](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

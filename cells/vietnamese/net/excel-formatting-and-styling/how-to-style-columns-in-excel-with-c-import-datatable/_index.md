@@ -23,10 +23,6 @@ title: Cách định dạng các cột trong Excel bằng C# – Nhập DataTabl
 url: /vi/net/excel-formatting-and-styling/how-to-style-columns-in-excel-with-c-import-datatable/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Định Dạng Các Cột trong Excel bằng C# – Nhập DataTable
 
 Bạn đã bao giờ tự hỏi **cách định dạng các cột** trong một worksheet Excel khi lấy dữ liệu trực tiếp từ `DataTable` chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cần một chút màu nhanh—có thể là màu đỏ cho cột đầu tiên, màu xanh cho cột thứ hai—mà không phải chỉnh sửa từng ô một sau khi nhập.  
@@ -261,8 +257,3 @@ Cách tiếp cận này có thể mở rộng: thêm nhiều đối tượng `St
 - Sử dụng **conditional formatting** để làm nổi bật giá trị một cách động (liên quan tới “color second column excel”).  
 - Xuất nhiều worksheet từ một tập hợp `DataTable` duy nhất (tuyệt vời cho bảng điều khiển hàng tháng).  
 - Kết hợp điều này với việc chuyển **CSV → DataTable** để xây dựng một quy trình đầu‑cuối‑
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

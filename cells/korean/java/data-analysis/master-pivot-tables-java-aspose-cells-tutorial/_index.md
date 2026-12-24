@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 피벗 테이블 마스터하기
 
 ## 소개
@@ -185,12 +178,3 @@ Aspose.Cells for Java를 마스터하면 피벗 테이블과 관련된 복잡한
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따라 하면 데이터 처리 작업에서 Aspose.Cells for Java를 효과적으로 사용하는 데 필요한 기술을 습득할 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Úpravy tvarů a textu v Excelu
 
 ## Zavedení
@@ -72,11 +66,3 @@ Naučte se přistupovat k ne-primitivním tvarům v Excelu pomocí Aspose.Cells 
 Naučte se, jak aktualizovat objekty OLE v Excelu pomocí Aspose.Cells pro .NET s podrobným návodem, který vám bez problémů vylepší vaše dovednosti v automatizaci práce s Excelem.
 ### [Změna velikosti písma textového pole v Excelu pomocí C# – kompletní průvodce](./change-textbox-font-size-in-excel-with-c-complete-guide/)
 Naučte se, jak změnit velikost písma v textových polích v Excelu pomocí Aspose.Cells pro .NET a C# s podrobným návodem a ukázkovým kódem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

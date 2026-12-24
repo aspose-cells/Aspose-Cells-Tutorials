@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحكم في الموارد الخارجية في Excel إلى PDF في Aspose.Cells
 
 ## مقدمة
@@ -115,11 +109,3 @@ Aspose.Cells هي مكتبة قوية لمطوري .NET تسمح لك بإنشا
 لأي استفسارات تتعلق بالدعم، يمكنك زيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Cells؟  
 يمكنك التقدم بطلب للحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

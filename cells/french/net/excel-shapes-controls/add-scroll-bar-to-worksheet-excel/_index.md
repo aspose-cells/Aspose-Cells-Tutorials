@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une barre de défilement à une feuille de calcul dans Excel
 
 ## Introduction
@@ -147,11 +141,3 @@ Vous pouvez utiliser des méthodes similaires à celles présentées pour la bar
 Aspose.Cells prend principalement en charge les langages .NET, notamment C# et VB.NET.
 ### Où puis-je trouver de l’aide si je rencontre des problèmes ?
 Vous pouvez demander de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour toute question ou préoccupation que vous pourriez avoir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

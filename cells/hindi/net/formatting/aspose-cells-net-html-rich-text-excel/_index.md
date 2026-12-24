@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel में HTML रिच टेक्स्ट जोड़ें
 
 ## परिचय
@@ -204,11 +197,3 @@ Aspose.Cells द्वारा दी जाने वाली सुविध
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 इस गाइड के साथ, अब आप .NET के लिए Aspose.Cells का उपयोग करके अपनी Excel फ़ाइलों को बेहतर बनाने के लिए सुसज्जित हैं। संभावनाओं का पता लगाएँ और आज ही अधिक गतिशील और आकर्षक दस्तावेज़ बनाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

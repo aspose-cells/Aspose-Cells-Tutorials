@@ -47,12 +47,6 @@ url: /ar/java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة تسميات البيانات إلى مخطط Excel وتغيير نوع المخطط – Aspose.Cells Java
 
 تمنح المخططات التفاعلية تقارير Excel مستوى جديدًا من الفهم، و**كيفية إضافة تلميحات** تجعل المعلومات قابلة للقراءة فورًا. في هذا الدرس ستتعلم كيفية **إضافة تسميات البيانات إلى مخطط Excel**، **تغيير نوع المخطط**، وإنشاء حلول Java تفاعلية باستخدام Aspose.Cells. سنظهر لك أيضًا كيفية إضافة تلميحات ورابط تنقيب بسيط حتى يتمكن جمهورك من استكشاف البيانات بعمق.
@@ -209,12 +203,3 @@ workbook.save("interactive_chart_output.xlsx");
 - [How to Modify Excel Charts and Data Labels Using Aspose.Cells for Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Extract Excel Chart Axis Labels Using Aspose.Cells Java: A Comprehensive Guide](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
 - [Create Bubble Charts in Excel Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

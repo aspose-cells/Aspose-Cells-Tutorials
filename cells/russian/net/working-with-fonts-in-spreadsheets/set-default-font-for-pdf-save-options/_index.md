@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить шрифт по умолчанию для параметров сохранения PDF
 
 ## Введение
@@ -110,11 +104,3 @@ Aspose.Cells — это мощная библиотека .NET, которая �
 Aspose.Cells — коммерческий продукт, но вы можете попробовать его бесплатно с ограниченной пробной версией. Для полной функциональности вам нужно будет приобрести лицензию.
 ### Где я могу найти поддержку Aspose.Cells?
 Поддержку Aspose.Cells можно найти, посетив [Форум Aspose](https://forum.aspose.com/c/cells/9), где вы можете задавать вопросы и делиться идеями с другими пользователями и разработчиками.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

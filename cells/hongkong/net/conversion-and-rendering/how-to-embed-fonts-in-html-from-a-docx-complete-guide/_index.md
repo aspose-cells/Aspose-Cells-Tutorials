@@ -55,10 +55,6 @@ title: 如何將 DOCX 中的字型嵌入 HTML – 完整指南
 url: /zh-hant/net/conversion-and-rendering/how-to-embed-fonts-in-html-from-a-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 HTML 中嵌入字型（由 DOCX 轉換）— 完整指南
 
 有沒有想過 **如何在將 DOCX 轉換成 HTML 時嵌入字型**？你並不是唯一有此疑問的人。許多開發者在轉換後的 HTML 在自己的機器上看起來正常，但在其他機器上卻因缺少字型而顯示錯誤。好消息是，只要幾行程式碼，就能將所有字型直接嵌入 HTML，讓它的呈現與原始 Word 文件完全一致——不需要外部字型檔案。
@@ -262,8 +258,3 @@ foreach (var file in docxFiles)
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

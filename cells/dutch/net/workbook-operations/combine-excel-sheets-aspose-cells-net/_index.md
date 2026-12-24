@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-bladen combineren tot één tekstbestand met Aspose.Cells voor .NET
 
 ## Invoering
@@ -188,12 +181,3 @@ Voor meer informatie en bronnen:
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Experimenteer met deze hulpmiddelen en technieken om Excel-gegevensbeheer in .NET-toepassingen onder de knie te krijgen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

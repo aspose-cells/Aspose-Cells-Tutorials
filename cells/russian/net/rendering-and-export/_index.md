@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рендеринг и экспорт
 
 ## Введение
@@ -72,11 +66,3 @@ Aspose.Cells for .NET — это мощный инструмент, которы
 Узнайте, как с помощью Aspose.Cells для .NET создать PNG‑изображение сводной таблицы в C# шаг за шагом.
 ### [Установить область печати и экспортировать лист Excel в PNG на C#](./set-print-area-and-export-excel-sheet-to-png-in-c/)
 Узнайте, как задать область печати и экспортировать лист Excel в PNG с помощью Aspose.Cells для .NET на C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

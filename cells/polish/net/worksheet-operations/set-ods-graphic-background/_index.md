@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw tło graficzne w pliku ODS
 
 ## Wstęp
@@ -162,12 +156,3 @@ Oczywiście! Możesz powtórzyć kroki dla każdego arkusza w skoroszycie.
 
 ### Czy jest dostępne jakieś wsparcie dla Aspose.Cells?
 Tak, możesz znaleźć wsparcie na [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

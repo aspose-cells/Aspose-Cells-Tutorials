@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين ملفات Excel باستخدام Aspose.Cells Java: إزالة الأنماط غير المستخدمة لتحسين الأداء
 
 ## مقدمة
@@ -192,11 +185,3 @@ A1: Aspose.Cells for Java هي مكتبة قوية تسمح لك بإنشاء م
 - **نسخة تجريبية مجانية**:اختبر الميزات من خلال نسخة تجريبية مجانية على [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/cells/java/).
 - **رخصة مؤقتة**:تقدم بطلب للحصول على ترخيص مؤقت على [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى منتدى المجتمع للحصول على الدعم على [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

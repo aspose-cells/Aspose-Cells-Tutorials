@@ -22,10 +22,6 @@ title: Save workbook as pdf with Aspose.Cells – Complete Step‑by‑Step Guid
 url: /net/conversion-to-pdf/save-workbook-as-pdf-with-aspose-cells-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save workbook as pdf – Complete Step‑by‑Step Guide
 
 Ever needed to **save workbook as pdf** but weren't sure which library would keep your numbers intact? You're not alone. In many projects we have to turn Excel data into a polished PDF, and doing it the right way saves hours of debugging.  
@@ -239,8 +235,3 @@ Got a twist you’d like to try? Maybe you need to password‑protect the PDF or
 ![save workbook as pdf screenshot](/images/save-workbook-as-pdf.png){alt="save workbook as pdf example showing the generated PDF file"}
 
 *Happy coding! If you ran into any snags, drop a comment below and we’ll troubleshoot together.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

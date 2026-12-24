@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作表中顯示或隱藏捲軸
 
 ## 介紹
@@ -95,11 +89,3 @@ Aspose.Cells 是一個 .NET 函式庫，可讓開發人員有效率地建立、�
 該庫支援多種功能，如讀取、寫入、格式化電子表格和執行複雜計算。
 ### 在哪裡可以找到更多文件？  
 您可以找到有關 Aspose.Cells 所有功能和功能的綜合文檔 [這裡](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

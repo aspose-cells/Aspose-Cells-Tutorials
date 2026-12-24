@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ochrana heslem v Excelu
-
 
 ## Úvod do ochrany Excelu heslem
 
@@ -131,11 +124,3 @@ Ano, heslo pro již chráněný soubor aplikace Excel můžete změnit načtení
 ### Existují nějaká omezení ochrany heslem v souborech Excelu?
 
 Ochrana heslem v souborech aplikace Excel je silným bezpečnostním opatřením, ale pro maximalizaci zabezpečení je nezbytné volit silná hesla a uchovávat je v tajnosti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

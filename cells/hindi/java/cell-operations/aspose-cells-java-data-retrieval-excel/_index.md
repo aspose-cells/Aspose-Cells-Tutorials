@@ -12,12 +12,6 @@ url: /hi/java/cell-operations/aspose-cells-java-data-retrieval-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose cells performance: जावा के साथ Excel सेल डेटा प्राप्त करें
 
 ## परिचय
@@ -231,11 +225,3 @@ Aspose.Cells को विभिन्न वास्तविक‑दुन�
 **अंतिम अपडेट:** 2026-03-07  
 **टेस्टेड विथ:** Aspose.Cells 25.3  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

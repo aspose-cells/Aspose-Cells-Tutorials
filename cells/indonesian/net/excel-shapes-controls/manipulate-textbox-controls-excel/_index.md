@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memanipulasi Kontrol Kotak Teks di Excel
 
 ## Bevezetés
@@ -100,11 +94,3 @@ Ya, Aspose.Cells memungkinkan Anda menambahkan kotak teks baru menggunakan `AddT
 Ya, Anda perlu membeli lisensi, tetapi Aspose juga menawarkan [ingyenes próba](https://releases.aspose.com/).
 ### Bisakah saya menggunakan Aspose.Cells dengan bahasa pemrograman lain selain C#?
 Ya, Aspose.Cells dapat digunakan dengan bahasa apa pun yang mendukung .NET, seperti VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

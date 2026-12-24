@@ -24,10 +24,6 @@ title: C#'ta master-detail raporu oluştur – SmartMarker ile Excel şablonunu 
 url: /tr/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta master‑detail raporu oluşturma – SmartMarker ile Excel şablonunu doldurma
 
 C#’ta **master detail raporu oluşturma** ihtiyacı hiç duydunuz mu, ancak verileri bir Excel dosyasına nasıl aktaracağınızdan emin değildiniz mi? Tek başınıza değilsiniz. Bu rehberde **Excel şablonunu doldurma**, **verileri Excel’e birleştirme** ve **C# tarzında Excel çalışma kitabını yükleme** adımlarını adım adım göstereceğiz, böylece dağıtıma hazır, cilalı bir master‑detail raporuna sahip olacaksınız.
@@ -270,8 +266,3 @@ Programı çalıştırın, `output.xlsx` dosyasını açın ve master‑detail v
 ## Sonuç
 
 Artık Aspose.Cells SmartMarker kullanarak C#’ta **master detail raporu nasıl oluşturulur** konusunu biliyorsunuz; veri kaynağını oluşturma, **C# tarzında Excel çalışma kitabını yükleme**, **Excel şablonunu doldurma** ve nihayetinde
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thao tác Workbook và Worksheet với Aspose.Cells cho .NET
 
 Xử lý hiệu quả sổ làm việc Excel trong các ứng dụng .NET của bạn bằng thư viện Aspose.Cells mạnh mẽ. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách tạo sổ làm việc mới, truy cập bảng tính, quản lý phạm vi ô, chèn giá trị, áp dụng ngắt dòng văn bản, tự động điều chỉnh hàng và lưu sổ làm việc.
@@ -192,11 +185,3 @@ Aspose.Cells hỗ trợ nhiều định dạng bảng tính như CSV, ODS, v.v.
 - **Dùng thử miễn phí:** [Nhận bản dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Diễn đàn cộng đồng Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: إنشاء مصنف جديد في C# – تحميل Excel بالتقوي�
 url: /ar/net/loading-and-saving-excel-files-with-options/create-new-workbook-in-c-load-excel-with-japanese-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف جديد في C# – تحميل Excel مع التقويم الياباني
 
 هل احتجت يومًا إلى **create new workbook** في C# لكنك لم تكن متأكدًا من كيفية جعل Excel يحترم التقويم الياباني؟ أنت لست وحدك. في العديد من سيناريوهات المؤسسات ستحصل على جداول بيانات تخزن التواريخ بنظام العصور اليابانية، واستخراج تلك التواريخ بشكل صحيح قد يبدو كفك شفرة لغة سرية.
@@ -230,8 +226,3 @@ Japanese date in A1 → 2021-05-12
 لا تتردد في التجربة—استبدل `CalendarType.Japanese` بـ `CalendarType.Hijri` أو `CalendarType.Gregorian` وشاهد الشيفرة نفسها تتكيف تلقائيًا. إذا واجهت أي مشاكل، اترك تعليقًا أدناه أو راجع توثيق Aspose.Cells للحصول على رؤى أعمق حول الـ API.
 
 برمجة سعيدة، واستمتع بتحويل تلك التواريخ اليابانية الغامضة إلى قيم .NET `DateTime` نظيفة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

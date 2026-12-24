@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o gerenciamento de diretórios .NET e pastas de trabalho do Excel com Aspose.Cells
 
 Gerenciar diretórios e criar pastas de trabalho complexas do Excel são tarefas comuns no desenvolvimento de software, especialmente ao lidar com aplicativos com muitos dados. Este tutorial o guiará pelo processo de verificação da existência de diretórios, criação de diretórios, se necessário, e gerenciamento de pastas de trabalho do Excel usando o Aspose.Cells para .NET.
@@ -202,11 +195,3 @@ Para mais exploração:
 - [Fórum de Suporte à Comunidade](https://forum.aspose.com/c/cells/9)
 
 Embarque hoje mesmo em sua jornada para dominar o gerenciamento de diretórios e pastas de trabalho do Excel com o Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

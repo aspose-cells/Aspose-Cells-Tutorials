@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで特定の名前付き範囲にアクセスする
 
 ## 導入
@@ -67,11 +61,3 @@ Aspose.Cellsの無料トライアルはウェブサイトからダウンロー�
 はい、Aspose.Cells は .xls、.xlsx などさまざまな形式をサポートしています。
 ### Aspose.Cells のサポートはどこで受けられますか?  
 Aspose.Cellsのサポートについては、 [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

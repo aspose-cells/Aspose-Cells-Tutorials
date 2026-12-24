@@ -69,10 +69,6 @@ title: Hur man skapar smarta markörer för kalkylblad med Aspose.Cells
 url: /sv/java/templates-reporting/how-to-create-worksheets-smart-markers-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar smarta markörer i kalkylblad med Aspose.Cells
 
 Om du behöver **skapa smarta markörer i kalkylblad** i en Java‑arbetsbok, visar den här guiden exakt hur du gör det med Aspose.Cells. Du får se hur du konfigurerar `SmartMarkerOptions` så att varje detaljark får ett unikt, förutsägbart namn.
@@ -250,17 +246,10 @@ public class DuplicateDetailSheetNames {
 
 * `MasterDetailDuplicatedNames.xlsx` innehåller:
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstreras i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
 - [Behärska Aspose.Cells Java: Använd smarta markörer för dynamisk data i kalkylblad](/cells/english/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
 - [Skapa dynamiska diagram med smarta markörer i Aspose.Cells för Java | Steg‑för‑steg‑guide](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Aspose Cells Java Smart Markers Worksheets](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 在 Excel 中启用分页预览
 
 ## 介绍
@@ -192,11 +185,3 @@ workbook.save(dataDir + "PageBreakPreview_out.xls");
 - **免费试用和临时许可证：** 使用免费试用版或临时许可证测试功能 [此链接](https://releases.aspose.com/cells/java/)
 
 有了这份全面的指南，您将能够有效地利用 Aspose.Cells for Java 实现分页预览。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

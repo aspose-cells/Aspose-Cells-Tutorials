@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ حجم ورق مخصص لورقة العمل للعرض
 
 ## مقدمة
@@ -145,11 +139,3 @@ wb.Save(outputDir + "outputCustomPaperSize.pdf");
 
 ### هل يمكنني تخصيص جوانب أخرى من ورقة العمل باستخدام Aspose.Cells؟
 بالتأكيد! يوفر Aspose.Cells مجموعة قوية من الميزات لتخصيص أوراق العمل، بما في ذلك الأنماط والصيغ والمزيد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

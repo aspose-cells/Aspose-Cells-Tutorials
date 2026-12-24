@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ các kiểu trong tệp Excel với Aspose.Cells Java
 ## Giới thiệu
 Bạn có muốn tăng cường tính hấp dẫn trực quan cho các tệp Excel của mình bằng Java không? Cho dù bạn là nhà phát triển hay quản trị viên, việc tạo và tùy chỉnh các kiểu theo chương trình có thể là một bước ngoặt. Hướng dẫn này sẽ hướng dẫn bạn cách tạo đối tượng kiểu bằng lớp CellsFactory trong Aspose.Cells for Java—một thư viện mạnh mẽ giúp đơn giản hóa việc làm việc với các tệp Excel.
@@ -133,11 +126,3 @@ Các bước tiếp theo bao gồm khám phá các tính năng khác của Aspos
 - [Dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

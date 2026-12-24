@@ -33,10 +33,6 @@ title: วิธีขยายอาร์เรย์ใน Excel และเ
 url: /th/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีขยายอาร์เรย์ใน Excel และเติมเทมเพลต
 
 หากคุณต้องการ **how to expand array** ใน Excel ขณะเติมเทมเพลตที่ออกแบบล่วงหน้า คู่มือนี้จะแสดงวิธีแก้ไขแบบครบวงจร ตั้งแต่ต้นจนจบ โดยใช้ฟังก์ชัน `EXPAND` ร่วมกับ Smart Markers ของ Aspose.Cells คุณสามารถแปลงการอ้างอิงเซลล์เดียวให้เป็นช่วง 5 × 5 และแทนที่มาร์คเกอร์เช่น `{IsActive}` ด้วยข้อมูลจริงโดยอัตโนมัติ
@@ -194,8 +190,3 @@ Workbook saved successfully.
 - [ส่งออกข้อมูลไปยัง Excel: เติมเทมเพลตจากอาร์เรย์ใน C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [วิธีสร้างอาร์เรย์ใน Excel ด้วย C# – คู่มือขั้นตอน](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
 - [การประมวลผลข้อมูลด้วยฟังก์ชันอาร์เรย์ใน Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här uppdaterar du Excel Slicer-objekt med Aspose.Cells för .NET
 
 ## Introduktion
@@ -204,12 +197,3 @@ För att utforska Aspose.Cells funktioner ytterligare eller fördjupa dig i dess
 - **Gratis provperiod**Testa funktionerna med en gratis provperiod genom att ladda ner från [Aspose-nedladdningar](https://releases.aspose.com/cells/net/).
 - **Tillfällig licens**Begär en tillfällig licens för utvärdering på [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Få support via Aspose-forumet eller kontakta deras kundtjänst.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

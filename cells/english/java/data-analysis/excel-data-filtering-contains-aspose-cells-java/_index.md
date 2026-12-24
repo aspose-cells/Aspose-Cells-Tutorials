@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Implement Excel Data Filtering with Contains Using Aspose.Cells Java
 
 ## Introduction
@@ -204,11 +197,3 @@ A5: Visit the [Aspose Temporary License Page](https://purchase.aspose.com/tempor
 - **Support**: Get help on the [Aspose Forum](https://forum.aspose.com/c/cells/9).
 
 With this comprehensive guide, you're equipped to implement Aspose.Cells for Java in your projects effectively. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

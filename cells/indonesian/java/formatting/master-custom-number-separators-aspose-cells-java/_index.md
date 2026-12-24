@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kuasai Pemisah Angka Kustom di Excel dengan Aspose.Cells untuk Java
 ## Bevezetés
 Saat bekerja dengan kumpulan data besar dalam file Excel, menjaga kejelasan sangatlah penting—terutama saat memformat angka. Pengaturan default sering kali menggunakan koma sebagai pemisah desimal dan titik untuk ribuan, yang dapat membingungkan pengguna internasional yang terbiasa dengan format yang berbeda. Dengan menguasai pemisah angka kustom menggunakan Aspose.Cells untuk Java, Anda dapat menyesuaikan file Excel Anda agar memenuhi berbagai standar regional dengan lancar.
@@ -125,12 +118,3 @@ Untuk informasi lebih lanjut, Anda dapat menjelajahi sumber daya berikut:
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9)
 Tutorial ini memberdayakan Anda untuk menyempurnakan aplikasi berbasis Excel dengan format angka khusus, memastikan data disajikan dengan cara yang paling jelas dan relevan untuk semua audiens. Mulailah bereksperimen hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

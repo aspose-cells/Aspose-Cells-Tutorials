@@ -23,10 +23,6 @@ title: Vytvořit Excel sešit v C# – vložit JSON a uložit jako XLSX
 url: /cs/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte Excel sešit C# – Vložte JSON a uložte jako XLSX
 
 Už jste někdy potřebovali **create Excel workbook C#** a přímo vložit nějaký JSON do buňky? Nejste jediní — vývojáři často čelí stejnému problému, když mají API payloady nebo konfigurační soubory, které musí skončit v tabulce pro reportování nebo sdílení.  
@@ -241,8 +237,3 @@ Nyní víte, jak **create excel workbook c#**, vložit JSON payload a **save wor
 Jste připraveni na další krok? Zkuste převést JSON pole na správnou tabulku (nastavte `ArrayAsSingle = false`) nebo prozkoumejte stylování listu po vložení. Stejný přístup funguje pro CSV, XML nebo i vlastní objekty — stačí upravit typ Smart Markeru.
 
 Šťastné kódování a nebojte se experimentovat! Pokud narazíte na problémy, zanechte komentář níže nebo si prohlédněte oficiální dokumentaci Aspose pro podrobnější informace o Smart Markerech.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie i formatowanie wykresów programu Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -243,11 +236,3 @@ Gotowy, aby przenieść swoje umiejętności Excela na wyższy poziom? Spróbuj 
 
 - **Dokumentacja**: [Aspose.Cells dla Java Reference](https://reference.aspose.com/cells/java/)
 - **Pobierać**: [Strona pobierania Aspose.Cells dla Java](https://downloads.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में कार्यपुस्तिका को सख्त ओपन XML स्प्रेडशीट प्रारूप में सहेजना
 
 ## परिचय
@@ -94,11 +88,3 @@ Console.WriteLine("SaveWorkbookToStrictOpenXMLSpreadsheetFormat executed success
 यदि आपके कोई प्रश्न हों या आपको सहायता की आवश्यकता हो, तो आप सहायता फ़ोरम पर जा सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
 ### क्या मैं कार्यपुस्तिका को विभिन्न प्रारूपों में सहेज सकता हूँ?
 बिल्कुल! Aspose.Cells आपको अपनी आवश्यकताओं के आधार पर पीडीएफ, सीएसवी, और अधिक जैसे विभिन्न प्रारूपों में अपनी कार्यपुस्तिका को सहेजने की अनुमति देता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

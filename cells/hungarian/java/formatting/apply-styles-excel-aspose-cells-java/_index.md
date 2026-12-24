@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Stílusok alkalmazása Excel cellákra az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -204,12 +197,3 @@ Készségeid további fejlesztéséhez fedezd fel a további funkciókat a [Aspo
 - **Támogatási fórum:** [Aspose.Cells támogatás](https://forum.aspose.com/c/cells/9)
 
 Reméljük, hogy ez az oktatóanyag informatív és hasznos volt. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

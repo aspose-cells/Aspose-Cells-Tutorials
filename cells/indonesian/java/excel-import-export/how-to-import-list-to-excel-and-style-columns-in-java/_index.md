@@ -55,10 +55,6 @@ title: Cara mengimpor daftar ke Excel dan menata kolom di Java
 url: /id/java/excel-import-export/how-to-import-list-to-excel-and-style-columns-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengimpor list ke Excel dan menata kolom di Java
 
 Jika Anda perlu **mengimpor list ke Excel** dari aplikasi Java, panduan ini menunjukkan solusi lengkap yang siap dijalankan. Anda akan melihat cara membuat workbook Excel, mengimpor list of maps sebagai tabel data, menerapkan gaya tebal pada kolom tertentu, dan menyimpan hasilnya sebagai file **xlsx**.
@@ -226,17 +222,10 @@ Dari sini Anda dapat menjelajahi penataan lanjutan (batas, format angka), menamb
 
 Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Create & Import XML Data into Excel Using Aspose.Cells for Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
 - [Excel Data Import and Export Tutorials for Aspose.Cells Java](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

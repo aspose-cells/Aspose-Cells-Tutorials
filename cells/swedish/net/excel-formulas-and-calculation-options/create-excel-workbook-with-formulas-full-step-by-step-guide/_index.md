@@ -47,10 +47,6 @@ title: Skapa Excel-arbetsbok med formler – Fullständig steg‑för‑steg‑g
 url: /sv/net/excel-formulas-and-calculation-options/create-excel-workbook-with-formulas-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok med formler – Komplett guide
 
 Har du någonsin funderat på hur du **skapar excel workbook** programatiskt och får formlerna att förbli aktiva när du öppnar filen? Du är inte ensam. Oavsett om du bygger en rapporteringsmotor, en fakturagenerator eller bara automatiserar en daglig dump, sparar det dig timmar av manuellt finjusterande att kunna sätta cellformel, beräkna pi‑formel och sedan **exportera excel med formler**.
@@ -230,17 +226,10 @@ Känn dig fri att experimentera, bryta saker och sedan återkomma med dina egna 
 
 ![Skapa Excel-arbetsbok exempel skärmbild](excel-workbook-example.png "Skapa Excel-arbetsbok exempel som visar formler i A1 och B1")
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
 - [Excel Automation with Aspose.Cells .NET&#58; Mastering Workbook & Formula Calculations](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में दस्तावेज़ गुणों के मान तक पहुँचना
 
 ## परिचय
@@ -91,11 +85,3 @@ Aspose.Cells Microsoft Excel स्थापित किए बिना Excel 
 दस्तावेज़ गुण विभिन्न प्रकार के हो सकते हैं, जिनमें स्ट्रिंग, संख्या, दिनांक और बूलियन शामिल हैं।
 ### क्या Aspose.Cells के लिए कोई निःशुल्क परीक्षण उपलब्ध है?
 बिल्कुल! आप नि:शुल्क परीक्षण विकल्प यहाँ पा सकते हैं [इस लिंक](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε οβάλ σχήματα σε φύλλα εργασίας Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -236,12 +229,3 @@ excelbook.Save(Path.Combine(dataDir, "OvalShapeExampleWithCircle.xls"));
 ## Πόροι
 - [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Λήψη Aspose.Cells για .NET](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

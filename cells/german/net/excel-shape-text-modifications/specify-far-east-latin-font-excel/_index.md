@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geben Sie die fernöstliche und lateinische Schriftart in Excel an
 
 ## Einführung
@@ -107,11 +101,3 @@ Ja, Aspose bietet eine kostenlose Testversion an. Sie können [Laden Sie es hier
 Sie können um Unterstützung bitten und wertvolle Ressourcen finden auf der [Aspose-Foren](https://forum.aspose.com/c/cells/9).
 ### Wo kann ich Aspose.Cells kaufen?
 Sie können Aspose.Cells direkt von der [Aspose-Website](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

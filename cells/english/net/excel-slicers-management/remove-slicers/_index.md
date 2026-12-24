@@ -7,12 +7,6 @@ weight: 15
 url: /net/excel-slicers-management/remove-slicers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Slicers in Aspose.Cells .NET
 
 ## Introduction
@@ -101,11 +95,3 @@ Absolutely! Aspose.Cells allows you to work with various Excel formats, includin
 Aspose.Cells offers a [free trial](https://releases.aspose.com/) version, but you'll need a paid license for full functionality.
 ### Can I use Aspose.Cells with .NET Core applications?
 Yes, Aspose.Cells supports .NET Core, so you can use it with your .NET Core projects.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

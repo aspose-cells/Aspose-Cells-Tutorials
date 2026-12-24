@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีตั้งค่าและปรับแต่งขนาดกระดาษใน Excel โดยใช้ Aspose.Cells .NET
 
 ในภูมิทัศน์ดิจิทัลของปัจจุบัน การปรับแต่งเค้าโครงของสิ่งพิมพ์ถือเป็นสิ่งสำคัญสำหรับเอกสารระดับมืออาชีพ เช่น รายงาน ใบแจ้งหนี้ หรืองานนำเสนอที่เน้นข้อมูลเป็นหลัก บทช่วยสอนนี้จะแสดงวิธีการตั้งค่าและปรับแต่งขนาดกระดาษใน Excel โดยใช้ Aspose.Cells สำหรับ .NET ซึ่งเป็นไลบรารีอันทรงพลังสำหรับการจัดการสเปรดชีต
@@ -202,11 +195,3 @@ Console.WriteLine("PaperLetter: " + ws.PageSetup.PaperWidth + "x" + ws.PageSetup
 - **ทดลองใช้งานฟรี**- [ลองใช้ Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استيراد المصفوفات إلى Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة
 
 هل سئمت من إدخال البيانات يدويًا في جداول بيانات Excel؟ أتمتة هذه المهمة توفر عليك الوقت وتقلل من الأخطاء. سيوضح لك هذا الدليل كيفية استخدام Aspose.Cells لـ .NET لاستيراد المصفوفات مباشرةً إلى ملفات Excel.
@@ -180,12 +173,3 @@ workbook.Save(dataDir + "DataImport.out.xls");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 مع هذا الدليل الشامل، أنت الآن جاهز للاستفادة من Aspose.Cells لـ .NET في مشاريعك. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

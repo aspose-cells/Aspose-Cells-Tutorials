@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här öppnar du krypterade Excel-filer med Aspose.Cells för .NET: En säker guide
 
 Att öppna krypterade Excel-filer är avgörande för utvecklare som hanterar känslig data. Med Aspose.Cells för .NET kan du hantera denna uppgift säkert och effektivt. Den här guiden guidar dig genom hur du använder Aspose.Cells för att öppna krypterade Excel-filer.
@@ -126,11 +119,3 @@ Utforska vidare på [Aspose-dokumentation](https://reference.aspose.com/cells/ne
 - **Gratis provperiod**Börja med en gratis provperiod för att testa dess funktioner [här](https://releases.aspose.com/cells/net/).
 - **Tillfällig licens**Ansök om ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Delta i diskussionen och få hjälp från communityn på [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

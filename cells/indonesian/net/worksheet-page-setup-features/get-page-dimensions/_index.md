@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap oldalméreteinek lekérése
 
 ## Bevezetés
@@ -85,11 +79,3 @@ Az alapértelmezett papírméret általában A4. Ez azonban a regionális beáll
 Bár az Aspose.Cells nem kínál grafikus előnézetet, programozottan beállíthat elrendezéseket és használhat nyomtatási előnézeteket az Excelben.
 ### Hogyan telepíthetem az Aspose.Cells for .NET-et?  
 Az Aspose.Cells programot telepítheted a Visual Studio NuGet csomagkezelőjével, vagy letöltheted a DLL-t a következő helyről: [Aspose.Cells letöltési oldal](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

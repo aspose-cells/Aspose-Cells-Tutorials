@@ -57,10 +57,6 @@ title: Java’da Listeyi Excel’e Aktarma ve Sütunları Stil Verme
 url: /tr/java/excel-import-export/how-to-import-list-to-excel-and-style-columns-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Listeyi Excel'e Aktarma ve Sütunları Stil Verme
 
 Java uygulamasından **import list to Excel** ihtiyacınız varsa, bu kılavuz size eksiksiz, doğrudan çalıştırılabilir bir çözüm gösterir. Bir Excel çalışma kitabı oluşturmayı, haritaların bir listesini veri tablosu olarak aktarmayı, belirli bir sütuna kalın stil uygulamayı ve sonucu **xlsx** dosyası olarak kaydetmeyi göreceksiniz.
@@ -235,8 +231,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [Aspose.Cells for Java ile Excel Veri Doğrulama Listesi Nasıl Oluşturulur: Adım Adım Kılavuz](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Aspose.Cells for Java Kullanarak Excel'e XML Veri Oluşturma ve İçe Aktarma](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
 - [Aspose.Cells Java için Excel Veri İçe/Dışa Aktarım Öğreticileri](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

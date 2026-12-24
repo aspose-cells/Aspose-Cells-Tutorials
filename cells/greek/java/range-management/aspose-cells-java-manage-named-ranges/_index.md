@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells Java: Δημιουργία και διαχείριση ονομασμένων περιοχών σε αρχεία Excel
 
 ## Εισαγωγή
@@ -214,12 +207,3 @@ workbook.save("RANRange_out.xls");
 
 5. **Πού μπορώ να βρω περισσότερους πόρους ή βοήθεια από την κοινότητα;**
    - Επισκεφθείτε το [Τεκμηρίωση Aspose.Cells](https://docs.aspose.com/cells/java/) και να ενταχθούν σε αυτούς [φόρουμ κοινότητας](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

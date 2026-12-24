@@ -24,10 +24,6 @@ title: บันทึกเวิร์กบุ๊กเป็น PDF ใน C
 url: /th/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Workbook เป็น PDF ใน C# – ส่งออก Excel เป็น PDF/A‑3b
 
 ต้องการ **บันทึก workbook เป็น PDF** จากแอปพลิเคชัน C# หรือไม่? คุณมาถูกที่แล้ว ไม่ว่าคุณจะสร้างเอนจินรายงาน ระบบออกใบแจ้งหนี้ หรือแค่ต้องการวิธีเร็ว ๆ เพื่อแปลงไฟล์ `.xlsx` ให้เป็น PDF ที่ดูเป็นมืออาชีพ บทแนะนำนี้จะพาคุณผ่านกระบวนการทั้งหมด
@@ -240,8 +236,3 @@ class PdfAExportDemo
 ## สรุป
 
 เราได้สาธิตวิธี **บันทึก workbook เป็น PDF** ด้วย C# ครอบคลุมตั้งแต่กระบวนการ **แปลง xlsx เป็น pdf** พื้นฐาน ไปจนถึงสถานการณ์ขั้นสูง **ฝังเมตาดาต้า XMP** สำหรับการปฏิบัติตาม PDF/A‑3b
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

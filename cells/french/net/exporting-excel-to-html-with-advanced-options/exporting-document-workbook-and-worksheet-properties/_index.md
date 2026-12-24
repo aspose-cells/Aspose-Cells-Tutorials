@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportation des propriétés du classeur et de la feuille de calcul au format HTML
 
 ## Introduction
@@ -144,11 +138,3 @@ Aspose.Cells prend en charge divers formats, notamment PDF, CSV, XML et autres.
 
 ### Existe-t-il une version d'essai disponible ?  
 Oui, vous pouvez obtenir une version d'essai gratuite d'Aspose.Cells à partir du [site web](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

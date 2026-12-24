@@ -35,10 +35,6 @@ title: Maak een Excel-werkmap en sla op als PDF met dynamische arrays
 url: /nl/net/conversion-to-pdf/create-excel-workbook-and-save-as-pdf-with-dynamic-arrays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel-werkmap en sla op als PDF met dynamische arrays
 
 Als je programmatically **Excel-werkmap moet maken** en vervolgens **werkmap als PDF moet opslaan**, laat deze gids je een complete, end‑to‑end oplossing zien in C#. Je ziet ook hoe je **dynamische array‑resultaten kunt laten uitvloeien** met behulp van de **EXPAND-functie**, de moderne manier om arrays te genereren zonder VBA.  
@@ -212,8 +208,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak en sla Excel-werkmap op als PDF in ASP.NET met Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Hoe maak en sla je een Excel-werkmap op als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Hoe maak en sla je een Excel-werkmap op als SVG met Aspose.Cells voor Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

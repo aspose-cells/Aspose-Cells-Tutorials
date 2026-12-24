@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 프로그래밍 방식으로 패턴 설정
 
 ## 소개
@@ -102,11 +96,3 @@ Aspose.Cells를 사용하면 XLS, XLSX, CSV 등 다양한 Excel 형식을 만들
 물론입니다! 문제가 발생하면 Aspose 커뮤니티에 도움을 요청하실 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
 ### 어떻게 하면 다양한 셀 범위에 다양한 패턴을 적용할 수 있나요?
 여러 개를 정의할 수 있습니다 `CellArea` 개체를 선택하고 필요에 따라 각 영역에 다른 조건부 서식 규칙과 스타일을 적용합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

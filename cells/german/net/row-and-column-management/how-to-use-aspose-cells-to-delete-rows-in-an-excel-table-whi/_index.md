@@ -37,10 +37,6 @@ title: Wie man Aspose.Cells verwendet, um Zeilen in einer Excel‑Tabelle zu lö
 url: /de/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Aspose.Cells verwendet, um Zeilen in einer Excel‑Tabelle zu löschen und dabei die Kopfzeile beizubehalten
 
 Wenn Sie **aspose cells delete rows** aus einer Tabelle entfernen, aber die Kopfzeile beibehalten müssen, zeigt Ihnen dieser Leitfaden eine vollständige, ausführbare Lösung. Sie werden sehen, warum ein direkter Aufruf von `ListObject.DeleteRows` fehlschlägt, wenn die Tabelle geschützt ist, und wie man diese Einschränkung umgeht, ohne die Datenintegrität zu gefährden.
@@ -273,8 +269,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Aspose Cells Zeilen löschen – Kopfzeile in Excel schützen](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Wie man Zeilen in Excel mit Aspose.Cells für .NET einfügt und löscht: Ein umfassender Leitfaden](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Wie man leere Zeilen in Excel mit Aspose.Cells .NET für Datenbereinigung löscht](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

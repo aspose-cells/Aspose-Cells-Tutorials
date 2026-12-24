@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een opmerking met afbeelding toevoegen in Excel
 
 ## Invoering
@@ -118,11 +112,3 @@ Aspose.Cells biedt een gratis proefversie aan, maar voor volledige functionalite
 Ja, u kunt het lettertype, de grootte en de kleur van de opmerkingtekst aanpassen. U kunt ook de vorm en de grootte van de opmerking zelf wijzigen.
 ### Waar kan ik meer documentatie over Aspose.Cells vinden?
 Uitgebreide documentatie vindt u op Aspose.Cells [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

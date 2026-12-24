@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Custom Decimal Number Formatting with Aspose.Cells in Java
 Unlock the power of Excel-style number formatting in your Java applications using Aspose.Cells. This comprehensive guide will walk you through implementing custom Decimal Number (DBNum) formatting, making your data presentation precise and professional.
 
@@ -184,11 +177,3 @@ Ready to take the next step? Try implementing these features in your projects an
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey with Aspose.Cells today and enhance the way you handle Excel data in Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

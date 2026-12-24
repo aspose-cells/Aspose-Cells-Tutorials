@@ -36,10 +36,6 @@ title: Κατάψυξη των πρώτων δύο γραμμών στο Excel �
 url: /el/java/worksheet-management/freeze-first-two-rows-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατάψυξη των Πρώτων Δύο Γραμμών σε Excel με Java – Πλήρης Οδηγός
 
 Έχετε χρειαστεί ποτέ να **καταψύξετε τις πρώτες δύο γραμμές** σε ένα φύλλο Excel ενώ δημιουργείτε αναφορές προγραμματιστικά; Δεν είστε μόνοι—τίποτα δεν είναι πιο εκνευριστικό από το να κυλάτε πέρα από μια γραμμή κεφαλίδας και να χάνετε το πλαίσιο. Τα καλά νέα είναι ότι με το Aspose.Cells for Java μπορείτε να κλειδώσετε αυτές τις πάνω γραμμές στη θέση τους και ακόμη και να **αποθηκεύσετε το βιβλίο εργασίας ως HTML** ώστε η κατάσταση κατάψυξης να παραμένει σε μια προβολή ιστού.
@@ -203,8 +199,3 @@ public class HtmlFreezeTopRows {
 - [How to Freeze Panes in Excel using Java – Aspose.Cells](/cells/english/java/advanced-features/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Convert Excel to HTML Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ HTML को Excel में बदलें: एक व्यापक गाइड
 
 आज की डेटा-संचालित दुनिया में, वेब-आधारित डेटा को एक्सेल जैसे संरचित प्रारूपों में परिवर्तित करना एक सामान्य आवश्यकता है। चाहे आप वेब पेजों से वित्तीय रिपोर्ट निकाल रहे हों या विश्लेषण के लिए HTML सामग्री को स्प्रेडशीट में बदल रहे हों, शक्तिशाली टूल का उपयोग करके प्रक्रिया को सुव्यवस्थित किया जा सकता है। इस ट्यूटोरियल में, हम Aspose.Cells Java के साथ HTML स्ट्रिंग को Excel वर्कबुक में बदलने का तरीका जानेंगे, जिससे परिचित प्रारूप में डेटा को हेरफेर करना और उसका विश्लेषण करना आसान हो जाएगा।
@@ -184,11 +177,3 @@ HTML को Excel में परिवर्तित करने के क�
 - **मुफ्त परीक्षण**: [Aspose निःशुल्क डाउनलोड](https://releases.aspose.com/cells/java/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

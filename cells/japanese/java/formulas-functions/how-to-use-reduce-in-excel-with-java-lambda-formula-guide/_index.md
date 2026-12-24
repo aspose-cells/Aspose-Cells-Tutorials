@@ -47,10 +47,6 @@ title: JavaでExcelのReduce関数を使用する方法 – ラムダ式ガイ�
 url: /ja/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでExcelのReduceを使用する方法 – Lambda Formula ガイド
 
 Ever wondered **how to use reduce** in Excel when you’re writing Java code? You’re not alone. Many developers hit a wall trying to combine Excel’s new dynamic array functions with Java‑based automation, and the answer isn’t as cryptic as it first appears.
@@ -320,8 +316,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells Java のマスタリング: Excel ワークブックでの数式計算の中断方法](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Aspose.Cells for Java を使用して Excel セル名をインデックスに変換する方法: ステップバイステップガイド](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Aspose.Cells for Java を使用して Excel セルを作成・書式設定する方法: ステップバイステップガイド](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

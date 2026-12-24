@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة بادئة لأنماط الجدول في HTML باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -180,12 +173,3 @@ wb.save(outDir + "outputTableCssId.html", opts);
 - **نسخة تجريبية مجانية:** [ابدأ بفترة تجريبية مجانية](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [انضم إلى منتدى Aspose للحصول على المساعدة](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

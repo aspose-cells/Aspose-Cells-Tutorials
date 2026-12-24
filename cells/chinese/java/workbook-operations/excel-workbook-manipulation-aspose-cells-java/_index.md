@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 实现 Aspose.Cells：用 Java 实现 Excel 工作簿操作
 
 ## 介绍
@@ -171,12 +164,3 @@ try {
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 本指南将帮助您掌握使用 Aspose.Cells for Java 高效操作 Excel 文件所需的知识。立即开始探索它的全部潜力！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

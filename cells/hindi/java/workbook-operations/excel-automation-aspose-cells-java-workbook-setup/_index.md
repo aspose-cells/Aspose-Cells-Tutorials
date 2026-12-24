@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ वर्कबुक और वर्कशीट पेज कॉन्फ़िगरेशन में महारत हासिल करना
 
 ## परिचय
@@ -176,12 +169,3 @@ A5: व्यापक अन्वेषण करें [प्रलेखन
 - **सहायता**: https://forum.aspose.com/c/cells/9
 
 अब, Aspose.Cells का उपयोग करके अपने जावा प्रोजेक्ट में इन शक्तिशाली सुविधाओं का प्रयोग और कार्यान्वयन करने की आपकी बारी है। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

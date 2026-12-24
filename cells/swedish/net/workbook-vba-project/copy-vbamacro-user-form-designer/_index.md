@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera VBAMacro User Form Designer Storage till arbetsbok med Aspose.Cells
 
 ## Introduktion
@@ -136,11 +130,3 @@ Ja! Du kan börja med en gratis provperiod, vilket gör att du kan utvärdera bi
 Du kan utforska [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för fler exempel och djupgående förklaringar.
 ### Hur löser jag problem när jag använder Aspose.Cells?
 Du borde besöka [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp från samhället och Asposes supportpersonal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

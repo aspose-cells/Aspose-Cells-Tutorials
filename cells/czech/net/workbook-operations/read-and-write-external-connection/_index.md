@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Čtení a zápis externího připojení souboru XLSB
 
 ## Zavedení
@@ -131,11 +125,3 @@ Ano! Můžete se připojit [Fórum podpory Aspose.Cells](https://forum.aspose.co
 
 ### Mohu získat dočasnou licenci pro Aspose.Cells?  
 Ano, Aspose poskytuje [dočasná licence](https://purchase.aspose.com/temporary-license/) pro uživatele, kteří si chtějí software před zakoupením otestovat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

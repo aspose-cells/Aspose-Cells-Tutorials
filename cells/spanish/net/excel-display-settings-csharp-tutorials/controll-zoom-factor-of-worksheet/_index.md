@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controlar el factor de zoom de la hoja de cálculo
 
 ## Introducción
@@ -160,11 +154,3 @@ Puedes descargarlo desde [este enlace](https://releases.aspose.com/cells/net/).
 
 ### ¿Cómo puedo obtener soporte para Aspose.Cells?
 El soporte está disponible en el foro de la comunidad. [aquí](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إضافة علامات مائية WordArt إلى مخططات Excel باستخدام Aspose.Cells .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -191,11 +184,3 @@ using Aspose.Cells.Drawing;
 - [معلومات عن النسخة التجريبية المجانية والترخيص المؤقت](https://releases.aspose.com/cells/net/)
 
 باتباع هذا الدليل، ستكتسب الآن فهمًا عميقًا لكيفية استخدام Aspose.Cells لإضافة علامات مائية WordArt في مخططات Excel باستخدام .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

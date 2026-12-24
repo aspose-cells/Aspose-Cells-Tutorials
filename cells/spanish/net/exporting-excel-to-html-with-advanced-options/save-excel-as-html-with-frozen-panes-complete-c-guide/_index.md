@@ -23,10 +23,6 @@ title: Guardar Excel como HTML con paneles congelados – Guía completa de C#
 url: /es/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar Excel como HTML – Guía Completa de C#
 
 ¿Alguna vez necesitaste **guardar Excel como HTML** pero temías que las filas o columnas congeladas desaparecieran? No estás solo. En esta guía recorreremos **cómo exportar Excel a HTML** mientras preservamos esos útiles paneles congelados, usando la popular biblioteca Aspose.Cells para .NET.
@@ -247,8 +243,3 @@ class FullExportDemo
 ```
 
 Ejecuta el programa (`dotnet run`) y obtendrás
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

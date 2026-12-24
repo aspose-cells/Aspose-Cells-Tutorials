@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sprawdź, czy Arkusz roboczy jest Arkuszem dialogowym
 
 ## Wstęp
@@ -133,12 +127,3 @@ Sprawdź dokładnie ścieżkę pliku określoną w kodzie i upewnij się, że pl
 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?  
 Możesz uzyskać pomoc na [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

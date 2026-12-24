@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Workbook Encryption and Protection Using Aspose.Cells Java: A Comprehensive Guide
 
 ## Introduction
@@ -184,11 +177,3 @@ Next, try implementing these techniques in your projects or delve deeper into As
    - Ensure they have the correct password and check if any additional permissions need to be set.
 3. **Can I use Aspose.Cells for batch processing of files?**
    - Yes, it supports batch operations which can significantly enhance productivity when handling multiple files.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen Sie Aspose.Cells .NET zur Diagrammerstellung: Ein umfassender Leitfaden zum Erstellen von Excel-Diagrammen in C#
 
 ## Einführung
@@ -198,12 +191,3 @@ Dieses Tutorial bietet eine Schritt-für-Schritt-Anleitung zum Erstellen und Ver
 
 ## Ressourcen
 - **Dokumentation:** Erfahren Sie mehr auf [Offizielle Dokumentation von Aspose](https://docs.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

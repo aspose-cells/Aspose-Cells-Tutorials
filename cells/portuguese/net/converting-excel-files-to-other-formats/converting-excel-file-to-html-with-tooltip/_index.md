@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertendo arquivo Excel para HTML com Tooltip no .NET
 
 ## Introdução
@@ -111,7 +105,6 @@ Sim, você pode definir manualmente dicas de ferramentas personalizadas para cé
 ### É possível converter um arquivo Excel com várias planilhas em um único arquivo HTML?
 Sim! O Aspose.Cells permite controlar como várias planilhas são tratadas durante a conversão. Você pode exportar todas as planilhas como páginas HTML separadas ou combiná-las em um único arquivo.
 
-
 ### Posso personalizar a aparência das dicas de ferramentas em HTML?
 Embora o Aspose.Cells adicione dicas de ferramentas básicas, você pode estilizá-las ainda mais usando CSS e JavaScript no seu arquivo HTML após a conversão.
 
@@ -120,11 +113,3 @@ Aspose.Cells oferece suporte a uma ampla variedade de formatos do Excel, incluin
 
 ### Posso testar o Aspose.Cells gratuitamente?
 Sim, a Aspose oferece uma [Teste grátis](https://releases.aspose.com/) para todos os seus produtos, para que você possa explorar todos os recursos antes de se comprometer com uma compra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-sidformat med Aspose.Cells för Java
 
 ## Introduktion
@@ -233,12 +226,3 @@ Redo att implementera den här lösningen? Försök att konfigurera en Excel-fil
 - Tillfällig licens: [Begär här](https://purchase.aspose.com/temporary-license/)
 
 Utforska dessa resurser för att fördjupa din förståelse och utöka dina förmågor med Aspose.Cells för Java. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

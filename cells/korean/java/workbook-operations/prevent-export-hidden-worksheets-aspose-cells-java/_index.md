@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 숨겨진 워크시트 내보내기를 방지하는 방법
 
 오늘날 데이터 중심 세상에서 Excel 파일을 프로그래밍 방식으로 효율적으로 관리하는 것은 기업과 개발자 모두에게 매우 중요합니다. 이 튜토리얼에서는 Aspose.Cells for Java를 사용하여 Excel 파일에서 숨겨진 워크시트를 내보내는 것을 방지하고 깔끔한 출력을 보장하는 방법을 안내합니다.
@@ -177,11 +170,3 @@ A5: 물론입니다. Aspose.Cells는 복잡한 수식 계산이 포함된 시트
 - **선적 서류 비치**: 자세한 가이드를 살펴보세요 [Aspose 문서](https://reference.aspose.com/cells/java/).
 - **다운로드**: Aspose.Cells의 최신 버전을 받으세요. [출시](https://releases.aspose.com/cells/java/).
 - **구입**: 전체 액세스를 위해서는 다음을 통해 라이센스 구매를 고려하세요. [Aspose 구매](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

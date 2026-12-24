@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Properti Kustom di Buku Kerja Aspose.Cells.NET
 
 Dalam dunia yang digerakkan oleh data saat ini, kemampuan untuk menyesuaikan dan mengelola buku kerja Excel secara efisien sangat penting bagi bisnis dan pengembang. Baik Anda ingin meningkatkan organisasi data atau menambahkan metadata tertentu ke lembar kerja Anda, menguasai properti kustom di buku kerja .NET menggunakan Aspose.Cells dapat menjadi pengubah permainan. Dalam tutorial ini, kami akan memandu Anda menambahkan properti kustom DateTime dan sederhana ke buku kerja Excel dengan Aspose.Cells untuk .NET.
@@ -186,11 +179,3 @@ Cobalah menerapkan solusi ini hari ini untuk menyederhanakan alur kerja Excel An
 - **Támogatás**: [Bergabunglah dengan Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Jangan ragu untuk menjelajahi sumber daya ini untuk topik yang lebih mendalam dan dukungan komunitas. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

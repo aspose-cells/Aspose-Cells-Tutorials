@@ -59,10 +59,6 @@ title: Hur man sparar en arbetsbok i C# – Komplett programmeringsguide
 url: /sv/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så sparar du arbetsbok i C# – Komplett programmeringsguide
 
 Har du någonsin undrat **how to save workbook** efter att ha gjort ändringar programatiskt? Kanske har du laddat ett Excel‑blad, justerat några celler, och nu behöver du filen tillbaka på disken—*utan* att förlora de senaste formelresultaten. Den goda nyheten? Det är ganska enkelt, särskilt med ett robust bibliotek som Aspose.Cells.
@@ -208,8 +204,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man sparar Excel‑filer i flera format med Aspose.Cells .NET (2023‑guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Hur man laddar en Excel‑arbetsbok utan definierade namn med Aspose.Cells för .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Hur man sparar specifika sidor i en Excel‑fil som PDF med Aspose.Cells för .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

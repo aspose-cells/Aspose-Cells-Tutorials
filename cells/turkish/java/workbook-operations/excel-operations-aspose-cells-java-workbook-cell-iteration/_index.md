@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java ile Excel Çalışma Kitabı ve Hücre Yinelemesinde Ustalaşma: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -191,11 +184,3 @@ Bu çözümleri kendi projelerinizde uygulamaya çalışmanızı öneririz!
 - [Ücretsiz Deneme İndir](https://releases.aspose.com/cells/java/)
 - [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

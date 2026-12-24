@@ -73,10 +73,6 @@ url: /ru/java/advanced-features/aspose-cells-java-custom-stream-provider/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование Excel в PNG в Java с пользовательским поставщиком потоков
 
 В современных приложениях, ориентированных на данные, преобразование **excel to png java** является распространённой задачей для создания веб‑дружелюбных снимков таблиц. Независимо от того, нужно ли вам встроить изображение листа в панель мониторинга, отправить статический отчёт по электронной почте или архивировать визуальную запись, Aspose.Cells for Java делает процесс простым. В этом руководстве показано, как реализовать пользовательский поставщик потоков, чтобы связанные изображения разрешались из любого источника — файловой системы, базы данных или облачного хранилища — при экспорте рабочей книги в PNG высокого качества.
@@ -208,14 +204,6 @@ A: Изучайте темы, такие как сводные таблицы, �
 **Тестировано с:** Aspose.Cells 25.3 (Java)  
 **Автор:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import java.io.File;
 import java.io.FileInputStream;
@@ -279,11 +267,3 @@ public class ControlExternalResourcesUsingWorkbookSetting {
 - [Aspose.Cells Java: Как инициализировать пользовательский поставщик потоков для эффективного управления файлами](/cells/java/import-export/aspose-cells-java-stream-provider-initialization/)
 - [Aspose.Cells Java: Реализация пользовательских фильтров загрузки и экспорт листов Excel в изображения](/cells/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
 - [Оптимизация загрузки Excel в Java с Aspose.Cells: Реализация пользовательских фильтров листов для повышения производительности](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

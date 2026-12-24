@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ottimizzazione delle cartelle di lavoro di Excel con Aspose.Cells Java
 
 ## Introduzione
@@ -190,12 +183,3 @@ Sperimenta le diverse funzionalità di Aspose.Cells, come la manipolazione di gr
 - **Acquista o prova gratuitamente:** Scopri di più sulle opzioni di acquisto e sulle prove gratuite su [Acquisto Aspose](https://purchase.aspose.com/buy) E [Prove gratuite](https://releases.aspose.com/cells/java/)
 
 Questa guida fornisce una solida base per ottimizzare le cartelle di lavoro di Excel con Aspose.Cells in Java. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

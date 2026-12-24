@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ανάγνωση σχολίων σε νήματα στο Excel με το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -141,12 +134,3 @@ foreach (ThreadedComment comment in threadedComments)
 - **Υποστήριξη:** Επισκεφθείτε το [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) για την υποστήριξη της κοινότητας.
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε πλέον εξοπλισμένοι για να βελτιώσετε τις δυνατότητες χειρισμού του Excel χρησιμοποιώντας το Aspose.Cells για .NET. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

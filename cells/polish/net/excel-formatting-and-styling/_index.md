@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatowanie i stylizowanie w programie Excel
 
 ## Wstęp
@@ -82,11 +76,3 @@ Dowiedz się, jak utworzyć styl komórki w Aspose.Cells dla .NET przy użyciu C
 Dowiedz się, jak w C# utworzyć skoroszyt Excel z własnym formatowaniem i zapisać go jako plik XLSX przy użyciu Aspose.Cells.
 ### [Utwórz plik Excel w C# – stylizuj komórki i ustaw format waluty](./create-excel-file-c-style-cells-and-set-currency-format/)
 Dowiedz się, jak w C# tworzyć plik Excel, stylować komórki i ustawiać format waluty przy użyciu Aspose.Cells dla .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

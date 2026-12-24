@@ -78,10 +78,6 @@ title: 스마트 마커와 Excel 템플릿을 병합하여 Excel 보고서를 �
 url: /ko/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 템플릿과 Smart Markers를 병합하여 Excel 보고서를 생성하는 방법
 
 재사용 가능한 워크북에서 **Excel 보고서 생성**이 필요하다면, Smart Markers를 사용하면 데이터를 빠르고 안정적으로 병합할 수 있습니다. **Excel 템플릿 병합** 방식을 사용하면 레이아웃을 비즈니스 로직과 분리할 수 있으며, 동일한 템플릿으로 수십 개의 보고서를 만들 수 있습니다.
@@ -257,8 +253,3 @@ Smart Markers는 단순한 자리표시자를 넘어섭니다. 다음을 지원�
 - [Aspose Cells Smart Markers: Excel 템플릿 로드 및 템플릿에서 Excel 생성](/cells/english/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/)
 - [Aspose.Cells .NET Smart Markers를 사용하여 동적 Excel 보고서 생성](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Aspose Cells Smart Markers: C# 모델에서 Excel 생성](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

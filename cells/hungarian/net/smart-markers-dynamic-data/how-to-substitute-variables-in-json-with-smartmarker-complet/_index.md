@@ -25,10 +25,6 @@ title: Hogyan cseréljünk változókat JSON-ban a SmartMarker segítségével �
 url: /hu/net/smart-markers-dynamic-data/how-to-substitute-variables-in-json-with-smartmarker-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan helyettesítsünk változókat JSON-ban a SmartMarker segítségével – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan helyettesítsünk változókat** egy JSON payloadben anélkül, hogy saját parsert írnál? Nem vagy egyedül. Sok integrációs szituációban – gondolj csak a számlákra, árazási motorokra vagy dinamikus konfigurációs fájlokra – szükség van futásidőben értékek befecskendezésére, egyszerű feltételek alkalmazására, sőt akár egy gyors szorzásra is. Ez a tutorial pontosan megmutatja, **hogyan helyettesítsünk változókat** a SmartMarker könyvtár segítségével, miközben a JSON tiszta és olvasható marad.
@@ -252,8 +248,3 @@ Próbáld ki – módosítsd a változókat, adj hozzá több feltételt, vagy c
 - Ismerkedj meg más sablonkönyvtárakkal (pl. Handlebars.NET) a összehasonlítás kedvéért, különösen, ha gazdagabb szintaxist igényelsz.
 
 Van kérdésed vagy egy konkrét use‑case, amivel küzdesz? Írj egy kommentet alább, és együtt megoldjuk. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar temas en el gráfico
 
 ## Introducción
@@ -170,11 +164,3 @@ Aspose.Cells admite varios colores de tema, incluidos estilos de acento y otros.
 
 ### ¿Dónde puedo obtener soporte para Aspose.Cells?
 Puede obtener soporte e interactuar con una comunidad de usuarios. [aquí](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

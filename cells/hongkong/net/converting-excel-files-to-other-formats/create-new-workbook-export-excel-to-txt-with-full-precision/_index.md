@@ -20,10 +20,6 @@ title: 建立新工作簿 – 匯出 Excel 為 TXT（完整精度）
 url: /zh-hant/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立新工作簿 – 以完整精度匯出 Excel 為 TXT
 
 有沒有曾經需要在 C# 中 **create new workbook**，只為了把資料匯出成純文字檔？也許你正從舊系統擷取報表，而下游工具只能接受 `.txt` 檔案。好消息是？你不必犧牲數值精度，也絕對不需要手動編寫 CSV 字串。
@@ -179,8 +175,3 @@ txtSaveOptions.EnableCache = true; // writes data in chunks to reduce memory foo
 如果你已跟隨操作，現在你已清楚知道如何 **create new workbook**、填入資料，並 **save worksheet as txt**，同時保留所有關鍵的小數位。這段程式碼雖小，卻能解決舊有流程要求純文字輸入時常見的頭痛問題。
 
 試試看，微調選項，讓資料以你想要的方式流動。祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

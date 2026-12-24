@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd ICellsDataTableDataSource för arbetsboksdesignern
 
 ## Introduktion
@@ -141,11 +135,3 @@ Aspose.Cells erbjuder en gratis provperiod, men fullständig åtkomst kräver en
 Absolut! Fyll bara i `CustomerList` med ytterligare poster innan programmet körs.
 ### Var kan jag få hjälp om jag har kört fast?  
 Aspose har en [supportforum](https://forum.aspose.com/c/cells/9) där användare kan ställa frågor och få hjälp från communityn och Aspose-teamet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

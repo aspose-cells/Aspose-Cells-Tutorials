@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отображение и скрытие линий сетки рабочего листа
 
 ## Введение
@@ -142,11 +136,3 @@ fstream.Close();
 
 ### Какие форматы файлов поддерживает Aspose.Cells?  
 Aspose.Cells поддерживает широкий спектр форматов, включая `.xls`, `.xlsx`, `.csv`, `.pdf`и многое другое.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

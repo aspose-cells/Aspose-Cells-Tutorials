@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка эффекта суперскрипта в тексте в Excel
 
 ## Введение
@@ -112,12 +106,3 @@ Aspose.Cells — мощная библиотека, позволяющая ра�
 Вы можете принять участие в форуме сообщества для получения помощи [здесь](https://forum.aspose.com/c/cells/9).
 ### Где я могу скачать Aspose.Cells?
 Вы можете легко скачать его с сайта [здесь](https://releases.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

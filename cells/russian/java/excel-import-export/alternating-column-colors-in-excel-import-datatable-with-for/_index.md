@@ -75,10 +75,6 @@ title: Чередующиеся цвета столбцов в Excel – имп�
 url: /ru/java/excel-import-export/alternating-column-colors-in-excel-import-datatable-with-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чередующиеся цвета столбцов в Excel – импорт DataTable с форматированием
 
 Задумывались ли вы когда‑нибудь, как придать вашему экспорту в Excel визуальный блеск, не выходя из кода? **Alternating column colors** — быстрый способ сделать большие таблицы более читаемыми, и вы можете сделать это, пока **import datatable to excel**. В этом руководстве мы пройдём полный Java‑решение, которое не только переносит ваши данные в лист, но и применяет шаблон шрифта синего‑зеленого цвета столбец за столбцом.
@@ -266,8 +262,3 @@ public class ExcelAlternatingColorsExport {
 - [How to Sort Excel Data by Column Color Using Aspose.Cells Java: A Complete Guide](/cells/english/java/formatting/sort-excel-data-by-column-color-aspose-cells-java/)
 - [Master Excel Column Protection Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/security-protection/excel-column-protection-aspose-cells-java/)
 - [How to Insert a Column in Excel Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

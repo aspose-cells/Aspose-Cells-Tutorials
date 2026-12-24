@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visa eller dölj rad- och kolumnrubriker i kalkylblad
 
 ## Introduktion
@@ -140,11 +134,3 @@ Du kan utforska fler detaljer och metoder relaterade till Aspose.Cells på [Doku
 
 ### Vad händer om jag stöter på problem eller buggar?
 Om du stöter på problem när du använder Aspose.Cells kan du be om hjälp i deras dedikerade program. [Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

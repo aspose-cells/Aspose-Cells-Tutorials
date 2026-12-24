@@ -24,10 +24,6 @@ title: hoe Excel exporteren – Tab‑gescheiden tekstgids
 url: /nl/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hoe excel te exporteren – Complete C# Tutorial
 
 Heb je je ooit afgevraagd **hoe je excel** gegevens kunt exporteren naar een platte‑tekstbestand zonder opmaak te verliezen? Misschien heb je snel een TSV (tab‑gescheiden waarden) nodig voor een datapijplijn, of voed je een legacy‑systeem dat alleen `.txt` leest. Hoe dan ook, je bent niet de enige—ontwikkelaars lopen voortdurend tegen deze muur aan bij het verplaatsen van gegevens uit spreadsheets.
@@ -223,8 +219,3 @@ Probeer het, pas het scheidingsteken aan, en laat de data stromen waar je maar w
 <img src="export-excel.png" alt="voorbeeld hoe excel te exporteren" style="max-width:100%; height:auto;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

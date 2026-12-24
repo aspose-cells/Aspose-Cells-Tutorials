@@ -49,10 +49,6 @@ title: Aspose.Cells'te hücre alanını tanımlayın ve C#'ta Excel aralığın�
 url: /tr/net/range-management/define-cell-area-in-aspose-cells-and-copy-excel-range-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'te hücre alanı tanımlama ve C#'ta Excel aralığını kopyalama
 
 Bir aralık için **define cell area** (hücre alanı) tanımlamanız ve ardından aynı çalışma sayfasında bu aralığı kopyalamanız gerekiyorsa, bu kılavuz Aspose.Cells for .NET ile bunu tam olarak nasıl yapacağınızı gösterir. Pivot‑tabanlı bir raporu taşıyor ya da bir veri bloğunu çoğaltıyor olun, sadece birkaç adımda tam süreci öğreneceksiniz.
@@ -215,8 +211,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Excel Aspose Cells .NET Aralık Kopyalama Verisi](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells .NET Aralık Kopyalama Verisi](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells .NET Aralık Kopyalama Verisi](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

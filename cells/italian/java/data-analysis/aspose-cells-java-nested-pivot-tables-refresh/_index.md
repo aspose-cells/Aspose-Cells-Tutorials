@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guida completa all'aggiornamento e al calcolo di tabelle pivot nidificate utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -201,11 +194,3 @@ In questa guida, hai imparato come gestire efficacemente le tabelle pivot nidifi
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida completa, sarai pronto ad affrontare complesse attività di gestione dei dati Excel utilizzando Aspose.Cells per Java. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter les paramètres de protection des feuilles de calcul dans .NET à l'aide d'Aspose.Cells
 ## Introduction
 La gestion des données sensibles dans les feuilles de calcul est essentielle pour éviter les modifications ou suppressions involontaires. Ce guide complet vous expliquera comment l'utiliser. **Aspose.Cells pour .NET** pour sécuriser efficacement vos feuilles Excel, en garantissant que seuls les utilisateurs autorisés peuvent apporter des modifications tout en autorisant des actions spécifiques.
@@ -137,11 +130,3 @@ A5 : Implémentez des blocs try-catch autour des opérations de fichiers pour g
 - [Accès d'essai gratuit](https://releases.aspose.com/cells/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

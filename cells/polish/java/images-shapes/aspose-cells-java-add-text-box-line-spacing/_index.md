@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dodaj pole tekstowe i ustaw odstępy między wierszami w programie Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -280,12 +273,3 @@ Udało Ci się nauczyć, jak dodać pole tekstowe i ustawić odstępy między wi
 - „Ustaw odstępy między wierszami w programie Excel”
 - „Skoroszyt programu Excel ze stylizowanym tekstem”
 - „Java i Aspose.Cells”
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

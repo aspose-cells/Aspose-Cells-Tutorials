@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rapports Excel dynamiques
-
 
 Les rapports Excel dynamiques constituent un moyen puissant de présenter des données qui s'adaptent et se mettent à jour en fonction de leur évolution. Dans ce guide, nous découvrirons comment créer des rapports Excel dynamiques à l'aide de l'API Aspose.Cells pour Java. 
 
@@ -88,7 +81,6 @@ Les rapports Excel dynamiques sont un atout précieux pour les entreprises qui o
 
 Vous disposez désormais des bases nécessaires pour créer des rapports dynamiques adaptés à vos besoins spécifiques. Testez différentes fonctionnalités et vous serez prêt à créer des rapports Excel performants et axés sur les données.
 
-
 ## FAQ
 
 ### 1. Quel est l’avantage d’utiliser Aspose.Cells pour Java ?
@@ -110,12 +102,3 @@ La taille de vos rapports dynamiques peut être limitée par la mémoire et les 
 ### 5. Puis-je exporter des rapports dynamiques vers d’autres formats ?
 
 Oui, Aspose.Cells pour Java vous permet d'exporter vos rapports Excel dynamiques vers différents formats, notamment PDF, HTML, etc., pour un partage et une distribution faciles.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

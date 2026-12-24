@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tối ưu hóa nén tệp XLSB trong Java với Aspose.Cells
 
 Trong môi trường dữ liệu ngày nay, việc quản lý các tệp Excel lớn một cách hiệu quả là rất quan trọng đối với cả doanh nghiệp và nhà phát triển. Cho dù bạn đang xử lý báo cáo tài chính hay tập dữ liệu mở rộng, việc tối ưu hóa kích thước tệp mà không ảnh hưởng đến hiệu suất có thể mang tính chuyển đổi. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách sử dụng **Aspose.Cells cho Java** để điều chỉnh mức độ nén của các tệp XLSB (Excel Binary Workbook), đảm bảo xử lý nhanh hơn và giảm nhu cầu lưu trữ.
@@ -193,11 +186,3 @@ Sẵn sàng để thử nó? Hãy đến [Tài liệu chính thức của Aspose
 - [Dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

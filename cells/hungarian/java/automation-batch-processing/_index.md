@@ -8,12 +8,6 @@ url: /hu/java/automation-batch-processing/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása Java‑ban – Feldolgozás az Aspose.Cells segítségével
 
 Ebben a gyűjteményben megtanulja, hogyan **hozzon létre Excel munkafüzet Java** alkalmazásokat az Aspose.Cells for Java segítségével, lehetővé téve, hogy **Excel jelentést generáljon Java‑ban** és nagyméretű kötegelt feldolgozást automatizáljon. Ezek a gyakorlati útmutatók valós példákon keresztül vezetik végig – kötegelt feldolgozás tucatnyi táblázaton, munkafolyamat‑automatizálás kiépítése és ismétlődő Excel műveletek ütemezése – így robusztus, alacsony karbantartási igényű megoldásokat építhet.
@@ -98,11 +92,3 @@ A: Igen – használja a `PdfSaveOptions options = new PdfSaveOptions(); workboo
 **Utolsó frissítés:** 2026-03-01  
 **Tesztelve:** Aspose.Cells for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

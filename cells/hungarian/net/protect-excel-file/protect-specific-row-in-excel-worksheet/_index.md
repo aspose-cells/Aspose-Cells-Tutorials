@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Védje az adott sort az Excel munkalapban
 
 ## Bevezetés
@@ -158,11 +152,3 @@ Nem, az Aspose.Cells egy .NET könyvtár, és telepítés után offline is műk�
 
 ### Hol kaphatok támogatást az Aspose.Cells-hez?  
 Bármilyen kérdés vagy támogatás esetén látogassa meg a következőt: [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

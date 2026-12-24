@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Creating and Customizing Workbooks and Line Charts
 
 Are you looking to enhance your Excel automation skills using C#? Whether you're developing business applications, automating reports, or exploring data visualization capabilities, mastering Aspose.Cells for .NET can significantly streamline your workflow. This tutorial will guide you through creating a workbook and adding customizable line charts in your worksheets using Aspose.Cells for .NET.
@@ -225,12 +218,3 @@ As the next step, consider exploring more advanced chart types, working with mul
 
 5. **Where can I find additional resources for learning Aspose.Cells?**
    - Visit the [official documentation](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

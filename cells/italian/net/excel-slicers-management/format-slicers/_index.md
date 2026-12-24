@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Affettatrici di formato in Aspose.Cells .NET
 
 ## Introduzione
@@ -114,11 +108,3 @@ Puoi acquistare una licenza [Qui](https://purchase.aspose.com/buy) o ottenere un
 Assolutamente! Gli slicer consentono agli utenti di filtrare ed esplorare interattivamente i dati all'interno dei file Excel.
 ### In quali formati posso salvare la mia cartella di lavoro?  
 Aspose.Cells supporta vari formati, tra cui XLSX, XLS e CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

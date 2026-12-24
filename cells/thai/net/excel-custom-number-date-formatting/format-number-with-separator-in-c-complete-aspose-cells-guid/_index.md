@@ -22,10 +22,6 @@ title: จัดรูปแบบตัวเลขด้วยตัวคั�
 url: /th/net/excel-custom-number-date-formatting/format-number-with-separator-in-c-complete-aspose-cells-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดรูปแบบตัวเลขด้วยตัวคั่นใน C# – คู่มือ Aspose.Cells ฉบับสมบูรณ์
 
 เคยต้อง **จัดรูปแบบตัวเลขด้วยตัวคั่น** ในสเปรดชีตแต่ไม่แน่ใจว่าจะใช้ API ใด? คุณไม่ได้เป็นคนเดียว—นักพัฒนาต้องต่อสู้กับตัวคั่นหลักพัน, จำนวนตำแหน่งทศนิยม, และรูปแบบกำหนดเองเมื่อต้องส่งออกข้อมูลบ่อยครั้ง  
@@ -244,8 +240,3 @@ A: แน่นอน. ใช้ `Workbook.Save("output.csv", SaveFormat.CSV);` 
 ลองทำตามดู แล้วคุณจะกลายเป็นผู้เชี่ยวชาญด้านการจัดรูปแบบสเปรดชีตในทีมของคุณได้อย่างรวดเร็ว Happy coding!  
 
 ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="ตัวเลขที่จัดรูปแบบด้วยตัวคั่นแสดงในผลลัพธ์ของ Aspose.Cells"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

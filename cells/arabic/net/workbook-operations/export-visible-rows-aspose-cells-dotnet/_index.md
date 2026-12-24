@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تصدير صفوف Excel المرئية باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -151,11 +144,3 @@ DataTable dataTable = worksheet.Cells.ExportDataTable(0, 0, 10, 4, exportOptions
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية [هنا](https://releases.aspose.com/cells/net/).
 - **رخصة مؤقتة**:تقدم بطلب للحصول على واحدة لاختبار القدرات المتقدمة دون قيود.
 - **يدعم**:لأي استفسارات، تواصل معنا عبر منتدى الدعم الرسمي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: जावा का उपयोग करके एक्सेल म�
 url: /hi/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में Java का उपयोग करके तालिका से ऑटोफ़िल्टर कैसे हटाएँ
 
 यदि आपको Excel वर्कबुक में **तालिका से ऑटोफ़िल्टर हटाना** है, तो यह गाइड आपको ठीक‑ठीक बताता है। आप **Excel में ऑटोफ़िल्टर निष्क्रिय करना**, Java के साथ वर्कबुक लोड करना, और वैकल्पिक रूप से फ़िल्टर एरो को छिपाकर एक साफ़ लुक प्राप्त करना सीखेंगे।
@@ -152,8 +148,3 @@ Excel तालिकाएँ प्रत्येक वर्कशीट �
 - [Remove Autofilter from Excel with Java – Complete Guide](/cells/english/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
 - [How to Clear AutoFilter in Excel Using Java – Complete Guide](/cells/english/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
 - [How to Turn Off AutoFilter in Excel with Java – Complete Guide](/cells/english/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

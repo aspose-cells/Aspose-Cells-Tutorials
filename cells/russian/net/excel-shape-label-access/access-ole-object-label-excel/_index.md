@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступ к метке объекта OLE в Excel
 
 ## Введение
@@ -131,11 +125,3 @@ Console.WriteLine("AccessAndModifyLabelOfOleObject executed successfully.");
 Конечно! Вы можете пройти по циклу `ws.OleObjects` для доступа ко всем встроенным объектам OLE на рабочем листе.
 ### Как приобрести лицензию на Aspose.Cells?  
 Вы можете купить лицензию напрямую у [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

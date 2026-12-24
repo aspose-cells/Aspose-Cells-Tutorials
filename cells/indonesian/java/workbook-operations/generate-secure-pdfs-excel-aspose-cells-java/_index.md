@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hasilkan PDF Aman dari Excel dengan Aspose.Cells untuk Java
 ## Bevezetés
 Di era digital saat ini, melindungi informasi sensitif sangatlah penting. Baik Anda seorang pemilik bisnis atau pengembang yang menangani data rahasia, memastikan bahwa dokumen Anda aman adalah yang terpenting. Tutorial ini membahas tantangan dalam menghasilkan PDF yang aman dari file Excel menggunakan Aspose.Cells untuk Java. Dengan mengintegrasikan pustaka yang canggih ini ke dalam proyek Anda, Anda dapat melindungi dokumen Anda dengan fitur keamanan yang tangguh seperti perlindungan kata sandi dan pembatasan izin.
@@ -160,11 +153,3 @@ A5: Tentu saja! Fungsionalitas ini dapat diintegrasikan dengan lancar ke dalam a
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

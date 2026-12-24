@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como aprimorar sua experiência no Excel: lendo XML e personalizando faixas de opções com Aspose.Cells .NET
 
 No mundo atual, orientado por dados, maximizar a produtividade muitas vezes significa personalizar suas ferramentas para se adequarem a fluxos de trabalho específicos. É aqui que entra o poder de automatizar a personalização da faixa de opções do Excel usando arquivos XML. Com o Aspose.Cells para .NET, você pode ler configurações XML sem esforço e aplicá-las às suas pastas de trabalho do Excel, transformando a forma como você interage com planilhas.
@@ -178,11 +171,3 @@ Seguindo este guia, você aprendeu a ler arquivos XML e personalizar as faixas d
 - [Fóruns de suporte](https://forum.aspose.com/c/cells/9)
 
 Seguindo este tutorial, você estará preparado para aprimorar seus aplicativos do Excel com o Aspose.Cells para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

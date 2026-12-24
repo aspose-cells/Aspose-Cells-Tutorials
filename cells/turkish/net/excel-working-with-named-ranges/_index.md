@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Adlandırılmış Aralıklarla Çalışma
 
 ## giriiş
@@ -38,11 +32,3 @@ Aspose.Cells for .NET'i kullanarak kolay kılavuzumuzla adlandırılmış aralı
 Bu kapsamlı, adım adım eğitim ve örnek kod ile Aspose.Cells for .NET'i kullanarak Excel'de belirli adlandırılmış aralıklara nasıl erişeceğinizi öğrenin.
 ### [C# ile Excel'de adlandırılmış aralık tanımlama – çalışma kitabı oluşturma](./define-named-range-in-excel-with-c-create-workbook/)
 Aspose.Cells for .NET kullanarak C# ile yeni bir çalışma kitabı oluşturup adlandırılmış aralık tanımlamayı öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में कुशल एक्सेल ऑपरेशन: Aspose.Cells के साथ वर्कबुक लोडिंग और सेल काउंटिंग
 
 ## परिचय
@@ -153,12 +146,3 @@ long largeCellCount = worksheet.getCells().getCountLarge();
 - **खरीद और लाइसेंसिंग**: के माध्यम से लाइसेंसिंग विकल्पों का पता लगाएं [खरीद पृष्ठ](https://purchase.aspose.com/buy).
 
 Aspose.Cells के साथ स्प्रेडशीट हेरफेर में महारत हासिल करने और अपने जावा अनुप्रयोगों को बढ़ाने के लिए अपनी यात्रा शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

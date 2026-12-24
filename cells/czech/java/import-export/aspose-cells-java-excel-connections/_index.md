@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě: Správa připojení k sešitům Excelu
 
 ## Zavedení
@@ -205,11 +198,3 @@ Při práci s velkými sešity nebo s mnoha propojeními zvažte tyto tipy:
 - Optimalizujte využití paměti okamžitým zavřením nepoužívaných objektů.
 - Pokud pracujete s rozsáhlými datovými sadami, zpracovávejte data po částech.
 - Pravidelně aktualizujte Aspose.Cells pro Javu, abyste mohli těžit z vylepšení výkonu a oprav chyb.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเปลี่ยนแปลงข้อมูลต้นฉบับของตารางสรุปข้อมูลในโปรแกรม .NET
 
 ## การแนะนำ
@@ -113,11 +107,3 @@ Aspose.Cells เป็นไลบรารี .NET อันทรงพลั�
 Aspose.Cells นำเสนอเวอร์ชันทดลองใช้งานฟรี แต่หากต้องการฟังก์ชันครบถ้วน คุณจะต้องซื้อใบอนุญาต คุณสามารถดูรายละเอียดเพิ่มเติมได้ [ที่นี่](https://purchase-aspose.com/buy).
 ### ฉันสามารถหาตัวอย่างและการสนับสนุนเพิ่มเติมได้ที่ไหน
 สำหรับตัวอย่างและการสนับสนุนเพิ่มเติม โปรดดูที่ [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/net/) และฟอรั่มชุมชนของพวกเขา [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

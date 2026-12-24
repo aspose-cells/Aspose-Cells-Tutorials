@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 数据导入：综合指南
 
 ## 介绍
@@ -188,11 +181,3 @@ A5：是的，Aspose.Cells 支持多种 Excel 格式，包括 XLS 等旧版本�
 - **购买：** [购买 Aspose.Cells](https://purchase.aspose.com/buy)
 - **免费试用：** [Aspose 免费试用](https://releases.aspose.com/cells/net/)
 - **临时执照：** [申请临时许可证](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

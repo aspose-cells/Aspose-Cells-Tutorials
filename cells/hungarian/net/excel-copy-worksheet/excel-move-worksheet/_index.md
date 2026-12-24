@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Áthelyezési Munkalap
 
 ## Bevezetés
@@ -136,11 +130,3 @@ Meglátogathatod a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/
 
 ### Tudok Excel-jelentéseket generálni az Aspose.Cells segítségével?
 Igen! Az Aspose.Cells hatékony funkciókat kínál összetett Excel-jelentések zökkenőmentes létrehozásához és generálásához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

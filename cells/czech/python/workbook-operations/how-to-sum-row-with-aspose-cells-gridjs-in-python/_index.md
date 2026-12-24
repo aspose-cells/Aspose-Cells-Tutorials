@@ -66,10 +66,6 @@ title: Jak sečíst řádek pomocí Aspose.Cells GridJs v Pythonu
 url: /cs/python/workbook-operations/how-to-sum-row-with-aspose-cells-gridjs-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak sečíst řádek pomocí Aspose.Cells GridJs v Pythonu
 
 Už jste se někdy zamýšleli **jak sečíst řádek** v obrovské Excel tabulce, aniž byste zahltili prohlížeč? Nejste sami — datové mřížky mohou během okamžiku zpomalit. Dobrá zpráva? S Aspose.Cells GridJs můžete líně načítat řádky, přidat vlastní kontextové menu GridJs a okamžitě vypočítat součet řádku přímo v prohlížeči.  
@@ -282,8 +278,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak smazat řádek v Excelu pomocí Aspose.Cells .NET: komplexní průvodce](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Jak skrýt záhlaví řádků a sloupců v Excelu pomocí Aspose.Cells pro .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
 - [Jak odskupovat řádky a sloupce v Excelu pomocí Aspose.Cells Java: krok za krokem](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

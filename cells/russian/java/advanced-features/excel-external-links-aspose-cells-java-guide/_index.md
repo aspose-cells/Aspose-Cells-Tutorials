@@ -63,10 +63,6 @@ url: /ru/java/advanced-features/excel-external-links-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как обновлять внешние ссылки Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -233,10 +229,3 @@ A: Вызовите `setAbsolutePath()` с правильным базовым �
 - [Как найти скрытые внешние ссылки в рабочих книгах Excel с помощью Aspose.Cells для Java](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
 - [Изменение соединений данных Excel с помощью Aspose.Cells для Java – пошаговое руководство](/cells/java/advanced-features/master-excel-data-connections-aspose-cells-java/)
 - [Как обновить источник сводной таблицы Excel с помощью Aspose.Cells для Java: полное руководство](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

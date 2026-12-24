@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel वर्कबुक कैसे बनाएं और कॉन्फ़िगर करें
 
 ## परिचय
@@ -158,12 +151,3 @@ Aspose.Cells के साथ काम करते समय, इन सुझ
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 अपनी परियोजनाओं में इन समाधानों को लागू करना शुरू करें, और अपने Excel फ़ाइल प्रबंधन कार्यों को कारगर बनाने के लिए .NET के लिए Aspose.Cells का लाभ उठाएं!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

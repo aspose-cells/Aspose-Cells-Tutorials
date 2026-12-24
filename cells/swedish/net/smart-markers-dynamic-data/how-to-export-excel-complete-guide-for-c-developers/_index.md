@@ -23,10 +23,6 @@ title: Hur man exporterar Excel – Komplett guide för C#‑utvecklare
 url: /sv/net/smart-markers-dynamic-data/how-to-export-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man exporterar Excel – Komplett guide för C#-utvecklare
 
 Har du någonsin undrat **hur man exporterar Excel** från en C#-applikation utan att kämpa med COM-interoperabilitet eller röriga CSV‑knep? Du är inte ensam. Många utvecklare stöter på problem när de behöver generera välformade kalkylblad i farten, särskilt när resultatet måste matcha en fördesignad mall.  
@@ -261,8 +257,3 @@ Lycka till med kodandet, och må dina rapporter alltid vara felfria!
 --- 
 
 ![exempel på hur man exporterar excel](excel-export.png){alt="exempel på hur man exporterar excel"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

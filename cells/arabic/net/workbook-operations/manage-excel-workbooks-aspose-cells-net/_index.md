@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إدارة مصنفات Excel باستخدام Aspose.Cells لـ .NET
 ## دليل خطوة بخطوة
 ### مقدمة
@@ -153,11 +146,3 @@ workBook.Save(outputDir + "Demo.svg");
 - **رخصة الشراء:** [شراء ترخيص](https://purchase.aspose.com/buy)
 - **النسخة التجريبية المجانية والترخيص المؤقت:** [ابدأ مع Aspose.Cells](https://releases.aspose.com/cells/net/)
 استكشف هذه الموارد لتعميق فهمك لـ Aspose.Cells لـ .NET وتعزيز مهاراتك في إدارة مصنفات Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

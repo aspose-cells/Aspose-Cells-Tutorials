@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisez Excel avec Aspose.Cells : style de classeur et insertion d'images
 
 ## Maîtriser Aspose.Cells .NET : Guide complet pour le style des classeurs et l'insertion d'images
@@ -198,11 +191,3 @@ Vous devriez maintenant être capable d'initialiser des classeurs, de styliser d
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Maintenant, allez-y et implémentez votre solution en utilisant Aspose.Cells pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

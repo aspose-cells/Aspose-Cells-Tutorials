@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 워크시트에서 모든 페이지 나누기 지우기
 
 ## 소개
@@ -75,12 +69,3 @@ workbook.Save(dataDir + "ClearAllPageBreaks_out.xls");
 물론입니다! Aspose.Cells를 사용하면 다음과 같은 메서드를 사용하여 필요할 때마다 페이지 나누기를 다시 추가할 수 있습니다. `AddHorizontalPageBreak` 그리고 `AddVerticalPageBreak`.
 ### Aspose.Cells는 다른 서식 변경을 지원합니까?  
 네, Aspose.Cells는 스타일 지정, 서식 지정, 복잡한 수식 작업 등 Excel 파일을 조작하기 위한 강력한 API를 제공합니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

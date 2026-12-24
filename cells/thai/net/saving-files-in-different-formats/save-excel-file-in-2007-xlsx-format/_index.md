@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกไฟล์ Excel ในรูปแบบ xlsx 2007
 
 ## การแนะนำ
@@ -67,11 +61,3 @@ Aspose.Cells เสนอให้ทดลองใช้งานฟรี แ
 ใช่ คุณสามารถใช้ Aspose.Cells ในสภาพแวดล้อมที่รองรับ .NET ไม่เพียงแค่ Visual Studio เท่านั้น
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้อย่างไร
 คุณสามารถเข้าถึงการสนับสนุนชุมชนได้ผ่านทาง [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

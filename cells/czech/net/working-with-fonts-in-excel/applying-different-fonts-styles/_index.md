@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití různých stylů písma v Excelu
 
 ## Zavedení
@@ -123,11 +117,3 @@ Aspose.Cells nabízí bezplatnou zkušební verzi. Pro delší používání si 
 Aspose.Cells podporuje různé formáty, včetně XLSX, XLS, CSV a dalších.
 ### Kde najdu podporu pro Aspose.Cells?  
 Pomoc můžete vyhledat na [Fórum Aspose](https://forum.aspose.com/c/cells/9) pro jakékoli dotazy týkající se knihovny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

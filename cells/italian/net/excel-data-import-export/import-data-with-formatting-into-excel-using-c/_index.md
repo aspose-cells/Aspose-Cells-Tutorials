@@ -21,10 +21,6 @@ title: Importa dati con formattazione in Excel usando C#
 url: /it/net/excel-data-import-export/import-data-with-formatting-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importa dati con formattazione in Excel usando C#
 
 Hai mai dovuto **importare dati con formattazione** in una cartella di lavoro Excel ma hai ottenuto solo un foglio piatto e noioso? Non sei solo. La maggior parte degli sviluppatori si imbatte in questo ostacolo quando scopre che l'importazione predefinita elimina tutti i colori e gli stili che hanno impostato con cura nei dati di origine.
@@ -289,8 +285,3 @@ Esegui il programma (`dotnet run`) e apri il file *Report.xlsx* generato per ved
 ## Conclusione
 
 Ora disponi di una soluzione solida, fine‑tuned per importare dati con formattazione in Excel usando C#. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn hình ảnh vào Header Footer của Worksheet
 
 ## Giới thiệu
@@ -106,11 +100,3 @@ Bạn có thể tìm hiểu sâu hơn về các tính năng và chức năng c�
 Có, miễn là bạn có môi trường chạy .NET, bạn có thể sử dụng Aspose.Cells trong bất kỳ môi trường phát triển nào tương thích với .NET.
 ### Tôi phải làm gì nếu gặp vấn đề?
 Nếu bạn gặp bất kỳ vấn đề nào hoặc cần hỗ trợ, hãy kiểm tra [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và nhà phát triển giúp đỡ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

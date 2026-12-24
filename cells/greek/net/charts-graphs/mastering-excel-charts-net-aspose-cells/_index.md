@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Excel Charts σε .NET: Ένας πλήρης οδηγός με το Aspose.Cells
 
 ## Εισαγωγή
@@ -187,12 +180,3 @@ Workbook workbook = new Workbook();
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας για να τελειοποιήσετε τον χειρισμό αρχείων Excel με το Aspose.Cells για .NET και βελτιώστε τις δυνατότητες επεξεργασίας δεδομένων της εφαρμογής σας σήμερα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

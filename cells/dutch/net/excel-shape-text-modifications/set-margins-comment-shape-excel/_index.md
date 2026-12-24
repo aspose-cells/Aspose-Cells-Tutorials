@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Marges instellen voor opmerkingen of vormen in Excel
 
 ## Invoering
@@ -114,11 +108,3 @@ U kunt een Aspose.Cells-licentie kopen door deze website te bezoeken [aankooplin
 Absoluut! Aspose.Cells integreert eenvoudig in .NET-projecten en de API is eenvoudig.
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 U kunt ondersteuning krijgen via de Aspose [forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

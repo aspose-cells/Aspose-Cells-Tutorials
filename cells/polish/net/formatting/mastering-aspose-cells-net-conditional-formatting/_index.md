@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanuj formatowanie warunkowe w programie Excel za pomocą Aspose.Cells .NET
 ## Wstęp
 Czy chcesz wizualnie wyróżnić krytyczne punkty danych w arkuszach kalkulacyjnych programu Excel za pomocą języka C#? Ten kompleksowy przewodnik pokaże Ci, jak bez wysiłku stosować dynamiczne formatowanie warunkowe za pomocą Aspose.Cells dla .NET. Wykorzystując jego potężne możliwości, możesz wdrożyć konfigurowalne formaty, które usprawnią zarówno analizę danych, jak i prezentację.
@@ -156,11 +149,3 @@ Odwiedź [Repozytorium Aspose.Cells GitHub](https://github.com/aspose-cells) aby
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 Dzięki temu przewodnikowi będziesz dobrze wyposażony, aby wykorzystać pełen potencjał Aspose.Cells dla .NET w swoich projektach Excel. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: إنشاء مصنف إكسل في C# – دليل خطوة بخطوة
 url: /ar/net/excel-workbook/create-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel في C# – دليل خطوة بخطوة
 
 هل احتجت يوماً إلى **إنشاء مصنف Excel** في C# لأداة تقارير، لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون نفس الصعوبة عندما يحاولون أول مرة أتمتة الجداول. الخبر السار هو أنه ببضع أسطر من الشيفرة يمكنك إنشاء مصنف، التحكم في طريقة ظهور الأرقام، كتابة قيمة في خلية، وحفظ الملف على القرص.  
@@ -197,8 +193,3 @@ Open the file in Excel to see the rounded value in A1.
 هل أنت مستعد للخطوة التالية؟ جرّب استبدال اعتماد Aspose.Cells بـ EPPlus وانظر كيف تختلف الواجهة، أو جرب إضافة تنسيقات (خطوط، ألوان) لجعل الجداول المولدة تبدو جاهزة للإنتاج. عالم **c# generate excel file** واسع، وقد قطعت الآن أهم خطوة فيه.
 
 برمجة سعيدة، ولتظل جداولك دائمًا دقيقة تمامًا!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

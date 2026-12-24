@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ .NET Excel में कस्टम दशमलव और समूह विभाजकों में महारत हासिल करना
 
 ## परिचय
@@ -148,11 +141,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/cells/net/)
 
 यह व्यापक मार्गदर्शिका आपको .NET के लिए Aspose.Cells का उपयोग करके Excel फ़ाइलों में दशमलव और समूह विभाजकों को प्रभावी ढंग से अनुकूलित करने में सक्षम बनाएगी, जिससे आपकी डेटा प्रबंधन क्षमताएं बढ़ेंगी।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

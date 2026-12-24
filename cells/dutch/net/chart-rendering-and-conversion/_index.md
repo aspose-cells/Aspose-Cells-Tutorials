@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiekweergave en conversie
 
 ## Invoering
@@ -54,11 +48,3 @@ Leer hoe je een Excel-grafiek exporteert naar PowerPoint met C# met behulp van A
 Leer hoe je een Excel‑grafiek in een Word‑document insluit met Aspose.Words en Aspose.Cells in C#.
 ### [Hoe Excel-grafieken exporteren naar PowerPoint met C#](./how-to-export-excel-charts-to-powerpoint-using-c/)
 Leer hoe je Excel‑grafieken exporteert naar PowerPoint met C# in een stap‑voor‑stap‑handleiding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

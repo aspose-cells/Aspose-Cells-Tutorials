@@ -32,10 +32,6 @@ title: Crea una nuova cartella di lavoro in C# – Guida completa per esportare 
 url: /it/net/csv-file-handling/create-new-workbook-in-c-full-guide-to-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un nuovo workbook in C# – Guida completa per esportare Excel in CSV
 
 Ti è mai capitato di dover **create new workbook** in C# ma non eri sicuro di come inserire un piccolo numero in una cella e poi esportarlo come un CSV pulito? Non sei solo—molti sviluppatori incontrano questo ostacolo quando si avvicinano per la prima volta all'automazione di Excel e ai formati di scambio dati.
@@ -192,8 +188,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Crea un workbook Excel con grafici usando Aspose.Cells .NET | Guida passo‑passo](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Come creare e salvare un workbook Excel come ODS usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Crea e salva un workbook Excel Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

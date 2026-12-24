@@ -23,10 +23,6 @@ title: Copy Pivot Table in C# – Complete Step‑by‑Step Guide
 url: /net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copy Pivot Table in C# – Complete Step‑by‑Step Guide
 
 Ever needed to **copy pivot table** from one workbook to another and wondered whether the pivot logic survives the move? You're not the only one. In many reporting pipelines we generate a master workbook, then ship a lightweight copy that still lets end‑users slice the data. The good news? With a few lines of C# and Aspose.Cells you can do exactly that—no manual fiddling required.
@@ -230,8 +226,3 @@ We’ve covered everything you need to **copy pivot table** using C# and Aspose.
 Now that you know *how to copy pivot* programmatically, you can automate report distribution, build template generators, or integrate Excel analytics into larger .NET services. Next up you might explore **export pivot table file** to other formats (PDF, CSV) or embed the workbook into a web API for on‑the‑fly analytics.
 
 Got a twist you’d like to share—perhaps copying pivots across different Excel versions or handling PowerPivot models? Drop a comment, and let’s keep the conversation going. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

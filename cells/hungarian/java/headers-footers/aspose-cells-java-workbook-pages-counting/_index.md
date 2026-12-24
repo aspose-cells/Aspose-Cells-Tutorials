@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Munkafüzet és munkalap oldalak kiszámítása Aspose.Cells Java segítségével
 
 A mai gyors tempójú digitális világban a dokumentumok hatékony kezelése kulcsfontosságú. Akár fejlesztő, akár adatelemző vagy, felbecsülhetetlen értékű lehet tudni, hogy hány oldalt fog átfogni a munkafüzeted vagy a munkalapod. Az Aspose.Cells for Java erejével az oldalszám kiszámítása zökkenőmentessé válik, lehetővé téve a dokumentumok kezelésének és megjelenítésének optimalizálását. Ez az oktatóanyag végigvezet egy olyan funkció megvalósításán, amely kiszámítja és kinyomtatja a munkafüzet és a munkalapjai teljes oldalszámát az Aspose.Cells Java használatával.
@@ -195,11 +188,3 @@ V5: Igen, az Aspose.Cells könnyen integrálható Maven vagy Gradle használatá
 - **Ingyenes próbaverzió**: [Kezdje ingyenes próbaverzióval](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Közösségi Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

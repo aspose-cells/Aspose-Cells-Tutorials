@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS および PDF 操作
 
 ## 導入
@@ -54,11 +48,3 @@ Aspose.Cells for .NET を使用し、C# で Excel を XPS に変換する手順�
 Aspose.Cells for .NET を使用し、C# で Excel を XPS 形式に変換する手順を詳しく解説します。
 ### [Excel を XPS に変換する際のフォント有効化 – 完全ガイド](./how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/)
 Aspose.Cells for .NET を使用し、Excel から XPS へ変換する際にフォントを正しく埋め込む手順をステップバイステップで解説します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -67,10 +67,6 @@ title: Comment arrondir les nombres lors de la conversion d’Excel en PDF – G
 url: /fr/net/conversion-to-pdf/how-to-round-numbers-when-converting-excel-to-pdf-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment arrondir les nombres lors de la conversion d'Excel en PDF – Guide complet C#
 
 Vous êtes-vous déjà demandé **comment arrondir les nombres** lorsque vous convertissez un classeur Excel en PDF ? Vous n'êtes pas le seul — les développeurs doivent souvent garder les chiffres financiers propres ou les données scientifiques lisibles, et la conversion par défaut peut vous laisser avec une muraille de décimales encombrantes.  
@@ -249,17 +245,10 @@ N’hésitez pas à expérimenter avec l’énumération `SignificantDigits`, à
 
 Bon codage, et que vos PDF affichent toujours les nombres exactement comme vous le souhaitez !
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Comment convertir Excel en PDF/A avec Aspose.Cells pour .NET (Guide complet)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Comment exporter les graphiques Excel en PDF avec Aspose.Cells pour .NET : Guide étape par étape](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Comment enregistrer des pages spécifiques d’un fichier Excel en PDF avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

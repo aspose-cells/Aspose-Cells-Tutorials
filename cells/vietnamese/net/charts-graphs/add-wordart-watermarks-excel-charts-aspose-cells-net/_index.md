@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thêm hình mờ WordArt vào biểu đồ Excel bằng Aspose.Cells .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -191,11 +184,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách thêm hình mờ Wo
 - [Thông tin về bản dùng thử miễn phí và giấy phép tạm thời](https://releases.aspose.com/cells/net/)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã hiểu rõ cách sử dụng Aspose.Cells để thêm hình mờ WordArt vào biểu đồ Excel bằng .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

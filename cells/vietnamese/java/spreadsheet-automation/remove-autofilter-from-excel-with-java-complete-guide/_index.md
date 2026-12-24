@@ -30,10 +30,6 @@ title: Xóa Autofilter khỏi Excel bằng Java – Hướng dẫn đầy đủ
 url: /vi/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa Autofilter khỏi Excel bằng Java – Hướng dẫn toàn diện
 
 Bạn đã bao giờ tự hỏi làm thế nào để **remove autofilter from Excel** mà không cần nhấp chuột thủ công qua giao diện? Bạn không phải là người duy nhất. Dù bạn đang dọn dẹp mẫu báo cáo hay chuẩn bị một workbook để phân phối, khả năng **disable Excel table filter** một cách lập trình giúp tiết kiệm thời gian và tránh lỗi người dùng.
@@ -179,8 +175,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Triển khai AutoFilter 'Bắt đầu bằng' trong Excel bằng Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
 - [Triển khai AutoFilter 'Kết thúc bằng' trong Excel bằng Aspose.Cells for Java: Hướng dẫn toàn diện](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
 - [Cách lọc dữ liệu hiệu quả khi tải Workbook Excel bằng Aspose.Cells trong Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Query Table Management with Aspose.Cells in Java
 
 Efficiently managing query tables within Excel files is crucial for developers working with dynamic data sources or automating report generation. This tutorial guides you through the process of reading and writing Excel Query Tables using Aspose.Cells for Java, enhancing your data management skills.
@@ -204,11 +197,3 @@ You've now explored how to read, modify, and write Excel Query Tables using Aspo
 - **Temporary License:** Obtain it via [Aspose Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Happy coding, and enjoy managing Excel data like a pro with Aspose.Cells for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

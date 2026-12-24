@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ve Progress Geri Aramaları ile Excel'den TIFF Dönüşümünü Optimize Edin
 ## giriiş
 Excel dosyalarını dönüştürme sürecini izlerken yüksek kaliteli TIFF görüntülerine verimli bir şekilde dönüştürmeyi mi düşünüyorsunuz? Bu kılavuz tam size göre! Günümüzün veri odaklı dünyasında, belge dönüştürmelerini yönetmek zor olabilir. Ancak doğru araçlar ve tekniklerle sorunsuz ve verimli hale gelir.
@@ -136,11 +129,3 @@ Yeni becerilerinizi eyleme geçirmeye hazır mısınız? Farklı yapılandırmal
 - **İndirmek**: En son sürümü şu adresten edinin: [Sürümler](https://releases.aspose.com/cells/net/)
 - **Satın almak**: Satın alma seçenekleri hakkında bilgi edinin [Burada](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme ve Lisans**: Aspose.Cells'i ücretsiz deneme sürümüyle deneyin veya geçici bir lisans talep edin [Aspose Satın Alma](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

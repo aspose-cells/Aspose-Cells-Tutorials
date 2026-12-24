@@ -48,10 +48,6 @@ url: /hu/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre interaktív Excel diagramot jelölőnégyzetekkel
 
 ## Bevezetés
@@ -345,11 +341,3 @@ A: Gyakorlatilag tucatokat adhat hozzá; a teljesítmény stabil marad akár 200
 - [Hogyan adjon hozzá jelölőnégyzetet Excelhez az Aspose.Cells for Java használatával: lépésről‑lépésre útmutató](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
 - [Dinamikus Excel diagramok létrehozása Aspose.Cells Java-val: átfogó útmutató fejlesztőknek](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Adatcímkék hozzáadása Excel diagramhoz Aspose.Cells Java-val](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

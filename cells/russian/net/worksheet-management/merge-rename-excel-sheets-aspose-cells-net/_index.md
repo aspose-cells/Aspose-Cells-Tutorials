@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как объединить и переименовать листы Excel с помощью Aspose.Cells для .NET: пошаговое руководство
 
 ## Введение
@@ -176,11 +169,3 @@ workbook.Save(YOUR_OUTPUT_DIRECTORY + "/outputMergeFiles.xls");
 - **Бесплатная пробная версия и временная лицензия**: Получите доступ к бесплатным пробным версиям и запросите временные лицензии для тестирования на соответствующих страницах.
 
 Следуя этому руководству, вы теперь будете готовы с легкостью обрабатывать сложные операции с файлами Excel, используя Aspose.Cells для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

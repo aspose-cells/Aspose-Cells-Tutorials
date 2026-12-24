@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel डेटा प्रबंधन के लिए Aspose.Cells के साथ .NET में पंक्ति और स्तंभ चिपकाने में महारत हासिल करें
 
 अपने .NET एप्लीकेशन में कुशल Excel डेटा प्रबंधन के साथ संघर्ष कर रहे हैं? जानें कि .NET के लिए Aspose.Cells का उपयोग करके पंक्तियों और स्तंभों को सहजता से कैसे चिपकाया जाए। यह ट्यूटोरियल उन्नत विकल्पों को कवर करता है जैसे `PasteOptions` इष्टतम डेटा हैंडलिंग के लिए.
@@ -169,11 +162,3 @@ destination.Cells.CopyRows(source.Cells, 0, 0, source.Cells.MaxDisplayRange.RowC
 - **खरीदना**: के माध्यम से लाइसेंस खरीदें [Aspose खरीद](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: यहां से सुविधाएं डाउनलोड करें और परीक्षण करें [मुफ्त परीक्षण](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस**: विस्तारित परीक्षण के लिए प्राप्त करें [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

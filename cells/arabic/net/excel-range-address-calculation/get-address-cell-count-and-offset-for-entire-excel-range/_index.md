@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على العنوان وعدد الخلايا والإزاحة لنطاق Excel بأكمله
 
 ## مقدمة
@@ -130,11 +124,3 @@ Aspose.Cells for .NET هي مكتبة فعّالة لإدارة ملفات Excel
 يمكنك التحقق من [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/) للحصول على إرشادات مفصلة ومراجع API.
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Cells؟  
 للحصول على الدعم والاستفسارات، قم بزيارة [منتدى Aspose](https://forum.aspose.com/c/cells/9) حيث يمكنك العثور على المساعدة من المجتمع وفريق الدعم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

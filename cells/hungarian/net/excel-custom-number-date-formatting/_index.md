@@ -7,10 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni szám- és dátumformázás Excelben
 
 ## Bevezetés
@@ -56,24 +52,11 @@ Tanuld meg, hogyan konvertálhatod a japán korszak dátumát gregoriánra C#-ba
 ### [Hogyan hozzunk létre Excel munkafüzetet és dolgozzunk fel japán dátumokat C#-ban](./how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)
 Tanulja meg, hogyan hozhat létre Excel munkafüzetet és dolgozhat fel japán dátumokat C#-ban az Aspose.Cells segítségével.
 
-
-
-
 ### [Excel munkafüzet létrehozása C#-ban egyéni számformátummal](./how-to-create-excel-workbook-c-with-custom-number-formatting/)
 Tanuld meg, hogyan hozhatsz létre Excel munkafüzetet C#-ban egyéni számformátumok alkalmazásával az Aspose.Cells segítségével.
 
-
-
-
 ### [Cellák egyéni formátumának beállítása C#-ban – Teljes útmutató dátumok írásához és olvasásához Excelben](./set-cell-custom-format-in-c-complete-guide-to-writing-readin/)
 Tanulja meg, hogyan állíthat be egyéni cellaformátumot és kezelheti a dátumokat Excelben az Aspose.Cells for .NET segítségével ebben a részletes útmutatóban.
-
-
-
-
-
-
-
 
 ### [String konvertálása DateTime-re C#-ban – Dátumok írása és olvasása Excelben](./convert-string-to-datetime-in-c-write-read-dates-in-excel/)
 Tanulja meg, hogyan konvertálja a karakterláncokat DateTime objektummá C#-ban, és írja/olvassa a dátumokat Excel fájlokban az Aspose.Cells segítségével.
@@ -108,10 +91,3 @@ Tanuld meg, hogyan állíthat be pénznemformátumot az Excel-be importált adat
 
 ### [Cellaszám formátum beállítása és japán dátumok konvertálása C#-ban](./set-cell-number-format-and-convert-japanese-dates-in-c/)
 Tanuld meg, hogyan állíthatsz be számformátumot a cellákban, és konvertálhatod a japán dátumokat C#-ban az Aspose.Cells segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

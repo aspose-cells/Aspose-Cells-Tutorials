@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener dirección, recuento de celdas y desplazamiento para todo el rango de Excel
 
 ## Introducción
@@ -130,11 +124,3 @@ Sí, existen bibliotecas alternativas, como EPPlus y ClosedXML, pero Aspose.Cell
 Puedes comprobarlo [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) para guías detalladas y referencias API.
 ### ¿Cómo puedo obtener soporte para Aspose.Cells?  
 Para soporte y consultas, visite el [Foro de Aspose](https://forum.aspose.com/c/cells/9) donde podrá encontrar ayuda de la comunidad y del equipo de soporte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

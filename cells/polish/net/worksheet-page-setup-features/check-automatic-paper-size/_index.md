@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sprawdź, czy rozmiar papieru arkusza kalkulacyjnego jest automatyczny
 
 ## Wstęp
@@ -94,11 +88,3 @@ Możesz kupić licencję za pośrednictwem strony zakupu, którą znajdziesz [Tu
 Możesz pracować z różnymi formatami Excela, w tym XLS, XLSX, CSV i wieloma innymi.
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?
 Możesz znaleźć fora wsparcia i zasoby [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

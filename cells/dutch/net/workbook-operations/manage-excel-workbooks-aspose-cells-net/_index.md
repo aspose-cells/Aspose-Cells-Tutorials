@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-werkmapbeheer onder de knie krijgen met Aspose.Cells voor .NET
 ## Een stapsgewijze handleiding
 ### Invoering
@@ -153,11 +146,3 @@ Klaar om je Excel-vaardigheden naar een hoger niveau te tillen? Experimenteer va
 - **Licentie kopen:** [Koop een licentie](https://purchase.aspose.com/buy)
 - **Gratis proefversie en tijdelijke licentie:** [Aan de slag met Aspose.Cells](https://releases.aspose.com/cells/net/)
 Verken deze bronnen om uw begrip van Aspose.Cells voor .NET te verdiepen en uw vaardigheden in het beheren van Excel-werkmappen te verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

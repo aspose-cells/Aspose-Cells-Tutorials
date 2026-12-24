@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här inaktiverar du pivottabellmenyfliken i Excel med Aspose.Cells för Java
 
 I dagens datadrivna miljö är det viktigt att hantera och analysera stora datamängder. Ofta innebär detta att arbeta med Excel-filer som innehåller pivottabeller – ett kraftfullt verktyg för att sammanfatta komplex information. Det finns dock tillfällen då du kanske vill effektivisera ditt Excel-gränssnitt genom att inaktivera menyfliksområdet för pivottabeller med Aspose.Cells för Java. Den här handledningen guidar dig genom processen för att uppnå just detta.
@@ -163,12 +156,3 @@ A5: Besök [Asposes officiella dokumentation](https://reference.aspose.com/cells
 - **Gratis provperiod:** [Aspose Cells Gratis provperiod](https://releases.aspose.com/cells/java/)
 - **Tillfällig licens:** [Skaffa tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Ställ frågor på Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

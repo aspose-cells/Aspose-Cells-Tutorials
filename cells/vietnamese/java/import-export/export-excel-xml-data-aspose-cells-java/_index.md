@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xuất dữ liệu XML từ Excel bằng Aspose.Cells trong Java
 
 ## Giới thiệu
@@ -153,11 +146,3 @@ Hãy cân nhắc khám phá các chức năng bổ sung như đọc, sửa đổ
 - **Mua**: Có được giấy phép thương mại thông qua [Mua Aspose](https://purchase.aspose.com/buy) để có quyền truy cập đầy đủ vào sản phẩm.
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí để đánh giá các tính năng tại [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/cells/java/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời từ [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

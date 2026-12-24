@@ -51,10 +51,6 @@ title: Excel を HTML として保存する際にフォントを埋め込む方�
 url: /ja/java/excel-import-export/how-to-embed-fonts-when-saving-excel-as-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を HTML として保存する際のフォント埋め込み方法 – 完全ガイド
 
 Excel ワークブックを HTML にエクスポートする際に **フォントを埋め込む方法** が必要な場合、このガイドで正確な手順を示します。フォントを埋め込むことで、生成された HTML ファイルは元のワークブックと同じタイポグラフィを、必要なフォントがインストールされていないシステムでも表示できます。また、Aspose.Cells for Java を使用して **フォント埋め込みを有効にする** 方法や、**Excel HTML を保存** する信頼性の高い手段についても学べます。
@@ -219,8 +215,3 @@ Aspose.Cells for Java を使用して **Excel HTML を保存** する際の **�
 - [Aspose.Cells for C# を使用して Excel を HTML に保存する際のフォント埋め込み方法](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 - [wrapcols を使用し、フォントを埋め込んで Excel を HTML に保存する方法](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 - [ワークブックを保存する際に HTML にフォントを埋め込む方法](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: บันทึก Excel เป็น Docx ด้วย C# – คู่�
 url: /th/net/converting-excel-files-to-other-formats/save-excel-as-docx-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Excel เป็น Docx ด้วย C# – คู่มือขั้นตอนเต็ม
 
 เคยต้อง **บันทึก Excel เป็น Docx** แต่ไม่รู้จะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคเดียวกันเมื่อต้องการ *แปลง Excel เป็น Word* พร้อมคงกราฟไว้ครบถ้วน ในบทเรียนนี้เราจะพาคุณผ่านโค้ดที่ต้องใช้อย่างละเอียด อธิบายว่าทำไมแต่ละบรรทัดถึงสำคัญ และสาธิตวิธีฝังกราฟจาก Excel โดยไม่เสียคุณภาพ
@@ -242,8 +238,3 @@ wordDoc.Save(@"C:\Docs\EmbeddedWorkbook.docx");
 มีคำถามหรือเวิร์กบุ๊กที่แปลงไม่สำเร็จ? แสดงความคิดเห็นได้เลย เราจะช่วยกันแก้ไข Happy coding!  
 
 ![แผนภาพแสดงการไหลจากเวิร์กบุ๊ก Excel ไปยังไฟล์ Word DOCX – ภาพอธิบายกระบวนการบันทึก Excel เป็น Docx](https://example.com/images/save-excel-as-docx.png "Workflow การบันทึก Excel เป็น Docx")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

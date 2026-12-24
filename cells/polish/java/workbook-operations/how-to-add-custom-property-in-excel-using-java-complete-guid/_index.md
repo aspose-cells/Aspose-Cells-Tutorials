@@ -66,10 +66,6 @@ title: Jak dodać niestandardową właściwość w Excelu przy użyciu Javy – 
 url: /pl/java/workbook-operations/how-to-add-custom-property-in-excel-using-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak dodać własną właściwość w Excelu przy użyciu Javy – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **how to add custom property** do skoroszytu Excel z poziomu Javy? Być może tworzysz silnik raportowania i potrzebujesz oznaczyć każdy plik identyfikatorem projektu, numerem wersji lub dowolnymi metadanymi, które później może odczytać Twój proces downstream. Dobra wiadomość? To całkiem proste, gdy masz odpowiednią bibliotekę.
@@ -248,8 +244,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak wyeksportować własne właściwości Excela do PDF przy użyciu Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Dodaj własne właściwości typu zawartości do skoroszytów Excel przy użyciu Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Efektywne konwertowanie Excela do PDF z własnymi formatami dat przy użyciu Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

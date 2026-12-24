@@ -23,10 +23,6 @@ title: Mesteradat-objektum létrehozása – Lépésről lépésre útmutató a 
 url: /hu/net/smart-markers-dynamic-data/create-master-data-object-step-by-step-guide-to-generate-det/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesteradat-objektum létrehozása – Teljes útmutató
 
 Szükséged volt már **mesteradat-objektum** létrehozására egy Excel munkalaphoz, de nem tudtad, hogyan kössük össze egy SmartMarker részletlapra? Nem vagy egyedül. Sok jelentéskészítési helyzetben a mesterobjektum hajt egy dinamikus részletlapot, és a helyes összekötés olyan, mintha egy képet nélküli kirakós darabjait próbálnád összeilleszteni.  
@@ -210,8 +206,3 @@ Innen tovább felfedezheted:
 - A generált munkafüzet PDF‑ként való exportálása a `workbook.SaveAsPdf(...)`‑val
 
 Kísérletezz, törj el dolgokat, majd hozd vissza őket a helyükre. Ez a leggyorsabb út a munkalap‑automatizálás elsajátításához. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

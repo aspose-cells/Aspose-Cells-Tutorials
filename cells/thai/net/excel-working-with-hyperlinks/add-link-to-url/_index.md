@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มลิงก์ไปยัง URL ใน Excel
 
 ## การแนะนำ
@@ -107,11 +101,3 @@ Aspose.Cells นำเสนอชุดคุณลักษณะที่แ�
 แน่นอน! คุณสามารถตั้งค่าคุณสมบัติการจัดรูปแบบเซลล์เพื่อเปลี่ยนแบบอักษร สี หรือรูปแบบได้โดยใช้ไลบรารี Aspose.Cells
 ### มีการสนับสนุนชุมชนสำหรับ Aspose.Cells หรือไม่  
 ใช่แล้ว! ลองดูสิ [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9) เพื่อขอความช่วยเหลือและคำแนะนำจากชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

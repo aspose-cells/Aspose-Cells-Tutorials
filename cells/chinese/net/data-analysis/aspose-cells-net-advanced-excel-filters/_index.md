@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何实现 Aspose.Cells .NET 来应用高级 Excel 过滤器
 
 ## 介绍
@@ -173,11 +166,3 @@ Aspose.Cells 针对性能进行了优化，但在处理非常大的文件时始�
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 探索这些资源，增强您对 Aspose.Cells 在 .NET 项目中的理解和应用。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Munkalapok létrehozása listából az Aspose.Cells Java‑val – Teljes
 url: /hu/java/worksheet-management/create-worksheets-from-list-with-aspose-cells-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalapok létrehozása listából az Aspose.Cells Java segítségével – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **hozz létre munkalapokat listából** anélkül, hogy száz sor kódról kellene írni? Nem vagy egyedül. Amikor minden rendeléshez, számlához vagy adat sorhoz új lapra van szükség, a manuális megoldás rémálom. A jó hír? Az Aspose.Cells for Java ezt gyerekjátékként teszi, s még azt is beállíthatod, hogy a motor **engedje meg a duplikált munkalapneveket**, ha ez a szituációdhoz illik.
@@ -276,8 +272,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel munkafüzet létrehozása Aspose.Cells Java‑val: lépésről‑lépésre útmutató](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Excel munkafüzetek létrehozása és testreszabása Aspose.Cells Java‑val: lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
 - [Excel munkalapok elrejtése Aspose.Cells Java‑val: lépésről‑lépésre útmutató](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

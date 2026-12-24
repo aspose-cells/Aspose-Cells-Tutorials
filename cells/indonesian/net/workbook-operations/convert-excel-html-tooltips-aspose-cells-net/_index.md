@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-fájlok interaktív HTML-lé konvertálása eszköztippekkel az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -149,11 +142,3 @@ Próbáld meg megvalósítani ezt a megoldást a projektjeidben, és nézd meg, 
 - **Ingyenes próbaverzió**: Korlátozott képességekkel rendelkező funkciók tesztelése itt: [Aspose próbák](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedélykérelem**: Ideiglenes hozzáférést igényelhet a teljes funkciókhoz.
 - **Támogatási fórum**: Csatlakozz a beszélgetésekhez és kérj segítséget a közösségtől a következő oldalon: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

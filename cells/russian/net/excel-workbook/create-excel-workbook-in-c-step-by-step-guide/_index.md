@@ -23,10 +23,6 @@ title: Создание Excel‑книги в C# — пошаговое руко
 url: /ru/net/excel-workbook/create-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel workbook в C# – Пошаговое руководство
 
 Когда‑то вам нужно было **create Excel workbook** в C# для инструмента отчётности, но вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с тем же самым, когда впервые пытаются автоматизировать электронные таблицы. Хорошая новость в том, что всего несколькими строками кода можно создать рабочую книгу, управлять отображением чисел, записать значение в ячейку и сохранить файл на диск.  
@@ -198,8 +194,3 @@ Open the file in Excel to see the rounded value in A1.
 Готовы к следующему шагу? Попробуйте заменить зависимость Aspose.Cells на EPPlus и сравнить API, либо поэкспериментируйте со стилизацией (шрифты, цвета), чтобы сгенерированные таблицы выглядели готовыми к продакшену. Мир **c# generate excel file** огромен, и вы только сделали первый, самый важный шаг.
 
 Happy coding, and may your spreadsheets always stay perfectly precise!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

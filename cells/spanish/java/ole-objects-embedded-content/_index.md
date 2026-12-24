@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutoriales de objetos OLE y contenido incrustado de Excel para Aspose.Cells Java
 
 Domine los componentes complejos de documentos con nuestros tutoriales de Aspose.Cells para objetos OLE y contenido incrustado en Java. Estas guías detalladas muestran cómo insertar, extraer y manipular objetos incrustados, administrar archivos vinculados y trabajar con documentos compuestos mediante programación. Cada tutorial incluye ejemplos de código Java que muestran cómo implementar documentos Excel enriquecidos con contenido incrustado de diversas fuentes, optimizando sus hojas de cálculo con elementos multimedia e interactivos.
@@ -22,7 +15,6 @@ Domine los componentes complejos de documentos con nuestros tutoriales de Aspose
 - Implementación paso a paso con ejemplos de código completos
 - Mejores prácticas y técnicas de optimización
 - Soluciones a desafíos comunes en objetos ole y contenido incrustado
-
 
 ## Tutoriales disponibles
 
@@ -57,12 +49,3 @@ Aprenda a incrustar fuentes en documentos al exportar a HTML, XPS y OLE con Aspo
 - [Descargar Aspose.Cells para Java](https://releases.aspose.com/cells/java/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

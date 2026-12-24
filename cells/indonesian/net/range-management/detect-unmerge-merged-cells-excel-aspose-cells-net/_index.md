@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mendeteksi dan Memisahkan Sel yang Digabung di Excel dengan Aspose.Cells untuk .NET
 ## Panduan Pengelolaan Jangkauan
 
@@ -149,11 +142,3 @@ Sebelum mengekspor, gunakan logika di atas untuk memastikan semua sel yang diper
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
 
 Tingkatkan manajemen berkas Excel Anda dengan Aspose.Cells untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

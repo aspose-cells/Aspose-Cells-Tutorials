@@ -67,10 +67,6 @@ title: Populate Excel Template with Data – Create Excel Report from Template
 url: /java/templates-reporting/populate-excel-template-with-data-create-excel-report-from-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Populate Excel Template with Data – Create Excel Report from Template
 
 Ever needed to **populate Excel template with data** but weren’t sure which library could handle the heavy lifting? You’re not the only one. When you’re building monthly dashboards, invoices, or any kind of data‑driven spreadsheet, doing it by hand quickly becomes a nightmare.  
@@ -296,17 +292,10 @@ From here you can:
 
 Give it a spin, tweak the markers, and watch your reporting workflow shrink dramatically. Got questions or a tricky marker scenario? Drop a comment below—happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Export XML Data from Excel using Aspose.Cells in Java: Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

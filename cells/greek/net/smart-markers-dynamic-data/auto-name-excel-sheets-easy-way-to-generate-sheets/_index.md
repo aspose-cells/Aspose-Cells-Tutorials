@@ -22,10 +22,6 @@ title: Αυτόματη ονομασία φύλλων Excel – Εύκολος �
 url: /el/net/smart-markers-dynamic-data/auto-name-excel-sheets-easy-way-to-generate-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αυτόματη Ονομασία Φύλλων Excel – Πλήρες Tutorial C#
 
 Έχετε αναρωτηθεί ποτέ πώς να **αυτόματα ονομάζετε φύλλα excel** χωρίς να γράψετε έναν βρόχο που μετονομάζει χειροκίνητα κάθε καρτέλα; Δεν είστε οι μόνοι. Σε πολλά έργα αναφορών ο αριθμός των φύλλων αυξάνεται κατά το χρόνο εκτέλεσης, και η διατήρηση των ονομάτων σε τάξη γίνεται πρόβλημα. Τα καλά νέα; Με το **SmartMarkers** του Aspose.Cells μπορείτε να αφήσετε τη βιβλιοθήκη να διαχειριστεί την ονομασία για εσάς, και ακόμη σας επιτρέπει **πώς να δημιουργείτε φύλλα** δυναμικά.
@@ -254,8 +250,3 @@ class AutoNameExcelSheetsDemo
 Τώρα ξέρετε **πώς να αυτόματα ονομάζετε φύλλα excel** χρησιμοποιώντας τα SmartMarkers του Aspose.Cells, και έχετε δει ένα στιβαρό μοτίβο για **πώς να δημιουργείτε φύλλα** δυναμικά σε C#. Η βασική ιδέα είναι απλή: ρυθμίστε το `SmartMarkerOptions.DetailSheetNewName`, δώστε μια συλλογή, και αφήστε τη βιβλιοθήκη να κάνει το υπόλοιπο. Αυτή η προσέγγιση εξαλείφει τους επαναλαμβανόμενους βρόχους, εγγυάται μοναδικά ονόματα και κλιμακώνεται άψογα.
 
 Έτοιμοι για το επόμενο βήμα; Δοκιμάστε να αντικαταστήσετε την πηγή δεδομένων με ένα `Data
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

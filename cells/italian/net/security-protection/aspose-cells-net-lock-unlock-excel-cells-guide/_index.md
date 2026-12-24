@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sfrutta la potenza di Aspose.Cells .NET: una guida per bloccare e sbloccare le celle nelle cartelle di lavoro di Excel
 
 ## Introduzione
@@ -229,11 +222,3 @@ Pronti a implementare queste soluzioni? Provatele e scoprite come Aspose.Cells p
 - [Versione di prova gratuita](https://releases.aspose.com/cells/net/)
 - [Domanda di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

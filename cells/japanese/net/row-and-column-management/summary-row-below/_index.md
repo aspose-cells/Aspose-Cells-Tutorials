@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for .NET で集計行を下に作成する
 
 ## 導入
@@ -80,12 +74,3 @@ Aspose.Cells for .NET は、Microsoft Excel をインストールしなくても
 XLSX、XLS、CSV などさまざまな形式をサポートしています。
 ### Aspose.Cells の詳細情報はどこで入手できますか?  
 訪問することができます [ドキュメント](https://reference.aspose.com/cells/net/) 詳細なガイドと API リファレンスについては、こちらをご覧ください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

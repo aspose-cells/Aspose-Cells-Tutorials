@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET에서 PDF 렌더링을 위한 사용자 지정 용지 크기를 설정하는 방법
 ## 소개
 .NET 라이브러리를 사용하여 워크시트를 PDF로 렌더링할 때 기본 용지 크기에 어려움을 겪고 계신가요? Aspose.Cells for .NET을 사용하면 특정 비즈니스 또는 인쇄 요구 사항에 맞게 용지 크기를 사용자 지정할 수 있습니다. 이 튜토리얼에서는 워크시트 렌더링을 위한 사용자 지정 용지 크기를 설정하는 방법을 안내합니다.
@@ -144,11 +137,3 @@ Aspose.Cells를 사용하면 사용자 정의 용지 크기를 설정하는 것�
 - **임시 면허**: [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 Aspose.Cells를 사용하여 문서 렌더링을 제어하고 오늘부터 워크플로우를 최적화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

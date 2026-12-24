@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cellák szétválasztása Excelben az Aspose.Cells for Java használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -151,11 +144,3 @@ Készen állsz arra, hogy a táblázatkezelési készségeidet a következő szi
 - **Ideiglenes engedély**: Szerezzen be ideiglenes engedélyt meghosszabbított tesztelésre a következőtől: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 
 Ezzel az útmutatóval felkészülhetsz az Excel-műveletek Java nyelven történő kezelésére az Aspose.Cells használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

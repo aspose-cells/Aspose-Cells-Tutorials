@@ -56,10 +56,6 @@ title: Como exportar planilha para CSV com precisão em Java
 url: /pt/java/excel-import-export/how-to-export-worksheet-to-csv-with-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar planilha para CSV com precisão em Java
 
 Se você precisar **exportar planilha para CSV** controlando o número de dígitos significativos, este guia mostra exatamente como fazer isso com Aspose.Cells for Java. Você aprenderá como carregar um arquivo Excel, definir a precisão desejada e **salvar a pasta de trabalho como CSV** em alguns passos simples.
@@ -223,8 +219,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Como Carregar e Salvar Excel como CSV Usando Aspose.Cells para Java: Um Guia Abrangente](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Como Exportar CSV com Java – Definir Dígitos Significativos e Exportar Intervalo para CSV](/cells/english/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/)
 - [Aparar e Salvar Arquivos Excel como CSV Usando Aspose.Cells em Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

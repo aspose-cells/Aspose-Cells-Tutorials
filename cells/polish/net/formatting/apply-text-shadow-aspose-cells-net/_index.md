@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zastosować cień tekstu w programie Excel za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -142,11 +135,3 @@ A: Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby u
 - **Bezpłatna wersja próbna**: Rozpocznij od bezpłatnego okresu próbnego, aby ocenić Aspose.Cells.
 - **Licencja tymczasowa**: Poproś o niego, jeśli potrzebujesz rozszerzonego dostępu.
 - **Wsparcie**:Skontaktuj się z nami [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) po pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

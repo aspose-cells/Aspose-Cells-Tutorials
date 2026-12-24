@@ -23,10 +23,6 @@ title: Export rozsahu listu v C# – kompletní programovací průvodce
 url: /cs/net/excel-data-export-retrieval/export-worksheet-range-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export rozsahu listu v C# – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **exportovat rozsah listu**, ale výchozí výstup nebyl tím, co jste chtěli? Nejste v tom sami — mnoho vývojářů narazí na tuto překážku, když se snaží převést blok buněk do CSV nebo JSON souboru. Dobrá zpráva? Několika řádky C# můžete nejen **exportovat excel rozsah**, ale také **přizpůsobit export buněk** tak, aby odpovídal libovolnému následnému formátu.
@@ -179,8 +175,3 @@ Probrali jsme **jak exportovat rozsah listu** s plnou kontrolou nad vzhledem ka�
 Další kroky? Vyzkoušejte nahradit obalování závorkami formátem vhodným pro JSON, nebo experimentujte s podmíněnou logikou, která přeskočí skryté řádky. Můžete také prozkoumat export přímo do `MemoryStream` pro odpovědi web‑API — žádné dočasné soubory nejsou potřeba.
 
 Pokud jste šli krok po kroku, nyní máte solidní, znovupoužitelný vzor pro export libovolného rozsahu listu přesně tak, jak potřebujete. Šťastné kódování a klidně zanechte komentář, pokud narazíte na problém!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

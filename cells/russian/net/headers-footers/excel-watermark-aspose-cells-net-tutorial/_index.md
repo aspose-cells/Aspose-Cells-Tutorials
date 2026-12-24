@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как добавить водяные знаки в Excel с помощью Aspose.Cells .NET
 
 В современном цифровом мире защита конфиденциальных данных имеет решающее значение при обмене документами, такими как электронные таблицы. Добавление водяных знаков — едва уловимого, но мощного визуального сигнала — может указывать на конфиденциальность или право собственности. Это всеобъемлющее руководство проведет вас через использование Aspose.Cells для .NET для добавления и настройки текстовых эффектов водяных знаков в листах Excel.
@@ -171,12 +164,3 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY\output_out.xlsx");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Теперь, когда у вас есть знания, пришло время применить эти методы на практике и эффективно защитить ваши документы Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

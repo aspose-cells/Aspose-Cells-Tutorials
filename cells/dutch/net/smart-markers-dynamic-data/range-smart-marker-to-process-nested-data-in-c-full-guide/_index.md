@@ -71,10 +71,6 @@ title: Range smart marker om geneste gegevens in C# te verwerken – Volledige g
 url: /nl/net/smart-markers-dynamic-data/range-smart-marker-to-process-nested-data-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Range smart marker om geneste gegevens te verwerken in C# – Volledige tutorial  
 
 Heb je je ooit afgevraagd hoe je **range smart marker to process nested data** kunt gebruiken zonder eindeloze lussen te schrijven? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer hun Excel‑templates hiërarchische objecten moeten weergeven, zoals bestellingen met regelitems.  
@@ -290,17 +286,10 @@ Als je nieuwsgierig bent naar gerelateerde onderwerpen, bekijk dan onze tutorial
 
 Veel plezier met coderen, en moge je Excel‑automatiseringen netjes en krachtig blijven!  
 
-
 ## Wat moet je hierna leren?  
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Automatiseer Excel‑workbooks met Aspose.Cells .NET: Gebruik Smart Markers voor efficiënte gegevensverwerking](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Geneste objecten verwerken met Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Beheers Aspose.Cells .NET Smart Markers & DataTable‑integratie voor efficiënt gegevensbeheer in Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트에 확대/축소 요소 적용
 
 ## 소개
@@ -137,13 +131,3 @@ Aspose.Cells는 XLS, XLSX, CSV 등 다양한 형식을 지원합니다.
 
 ### 추가 지원은 어디에서 받을 수 있나요?  
 Aspose 포럼에서 지원을 받을 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

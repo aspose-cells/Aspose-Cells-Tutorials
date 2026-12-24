@@ -53,10 +53,6 @@ title: Osadź czcionki w SVG podczas eksportowania Excela do SVG
 url: /pl/java/excel-import-export/embed-fonts-in-svg-while-exporting-excel-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Osadzanie czcionek w SVG podczas eksportowania Excela do SVG
 
 Jeśli potrzebujesz **osadzić czcionki w SVG podczas eksportowania Excela do SVG**, ten samouczek pokaże Ci dokładnie, jak to zrobić przy użyciu Aspose.Cells for Java. Omówimy także, jak **ustawić obszar wydruku**, **ustawić opcje wydruku** oraz **użyć funkcji WRAPCOLS**, aby sformatować dane bez utraty układu.
@@ -225,8 +221,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak ustawić obszar wydruku w Excelu przy użyciu Aspose.Cells dla .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Ustaw obszar wydruku Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Ustaw obszar wydruku Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stöd för formler för namngivna intervall i tyska språkinställningar
 
 ## Introduktion
@@ -81,11 +75,3 @@ Ja, Aspose.Cells för .NET tillhandahåller metoder för att konvertera formler 
 Ja, Aspose.Cells för .NET är ett kraftfullt bibliotek som låter dig skapa, läsa och modifiera Excel-filer programmatiskt. Du kan utföra en mängd olika operationer, som att skapa kalkylblad, formatera celler och tillämpa formler och funktioner.
 ### Var kan jag hitta fler resurser och support för Aspose.Cells för .NET?
 Du hittar dokumentationen för Aspose.Cells för .NET på [Aspose dokumentationswebbplats](https://reference.aspose.com/cells/net/)Dessutom kan du ladda ner den senaste versionen av biblioteket från [Nedladdningssida för Aspose.Cells för .NET](https://releases.aspose.com/cells/net/)Om du behöver ytterligare hjälp eller har några frågor kan du kontakta Asposes supportteam via [Aspose.Cells-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

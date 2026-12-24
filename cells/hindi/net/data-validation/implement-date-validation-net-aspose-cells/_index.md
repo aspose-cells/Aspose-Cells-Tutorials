@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ .NET में दिनांक सत्यापन कैसे लागू करें
 ## Aspose.Cells का उपयोग करके .NET अनुप्रयोगों में डेटा सत्यापन
 
@@ -172,11 +165,3 @@ A5: हां, गतिशील उपयोगकर्ता इनपुट
 - **मुफ्त परीक्षण:** निःशुल्क परीक्षण के साथ प्रयोग शुरू करें [यहाँ](https://releases.aspose.com/cells/net/).
 - **अस्थायी लाइसेंस:** संपूर्ण सुविधाओं का लाभ उठाने के लिए अस्थायी लाइसेंस के लिए आवेदन करें [यहाँ](https://purchase.aspose.com/temporary-license/).
 - **सहयता मंच:** आगे के प्रश्नों के लिए, सामुदायिक चर्चा में शामिल हों [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

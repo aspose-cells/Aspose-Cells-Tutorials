@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج صف مع التنسيق في Aspose.Cells .NET
 
 ## مقدمة
@@ -105,12 +99,3 @@ Aspose.Cells for .NET هي مكتبة قوية تسمح للمطورين بإن�
 يدعم Aspose.Cells تنسيقات مختلفة، بما في ذلك XLSX، وCSV، وPDF، وغيرها.
 ### كيف يمكنني معرفة المزيد عن ميزات Aspose.Cells؟
 يمكنك استكشاف المزيد من الميزات والوظائف من خلال زيارة [التوثيق](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

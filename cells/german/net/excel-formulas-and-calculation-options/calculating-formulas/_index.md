@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formeln in Excel programmgesteuert berechnen
 
 ## Einführung
@@ -118,11 +112,3 @@ Absolut! Sie können eine kostenlose Testversion erhalten [Hier](https://release
 Ja, mit Aspose.Cells können Sie vorhandene Excel-Dateien laden und nach Bedarf ändern.
 ### Wo finde ich weitere Dokumentation zu Aspose.Cells für .NET?
 Eine umfassende Dokumentation finden Sie [Hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

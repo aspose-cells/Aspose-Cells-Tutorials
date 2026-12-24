@@ -54,10 +54,6 @@ title: วิธีส่งออกแผนภูมิ – คู่มื�
 url: /th/net/chart-rendering-and-conversion/how-to-export-charts-complete-powerpoint-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออกแผนภูมิ – คู่มือ PowerPoint C# ฉบับสมบูรณ์
 
 เคยสงสัย **how to export charts** จากไฟล์ PowerPoint โดยไม่สูญเสียความสามารถในการแก้ไขภายหลังหรือไม่? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น ในหลายกระบวนการรายงานข้อมูลของแผนภูมิจะอยู่ภายในไฟล์ PPTX และเมื่อคุณส่งไฟล์ให้ผู้รับ ผู้รับมักต้องปรับค่าหรือเปลี่ยนป้ายชื่อบ้าง ข่าวดีคือด้วยไม่กี่บรรทัดของ C# คุณสามารถรักษาความสามารถในการแก้ไขได้ และยังสามารถส่งออกวัตถุ OLE ที่ฝังอยู่พร้อมกันได้
@@ -228,8 +224,3 @@ foreach (ISlide slide in presentation.Slides)
 - [วิธีส่งออกแผนภูมิ Excel เป็น PDF ด้วย Aspose.Cells for .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [วิธีแปลงแผนภูมิ Excel เป็น SVG ด้วย Aspose.Cells for .NET (คู่มือขั้นตอนโดยละเอียด)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [วิธีใช้ธีมกับแผนภูมิ Excel ด้วย Aspose.Cells .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

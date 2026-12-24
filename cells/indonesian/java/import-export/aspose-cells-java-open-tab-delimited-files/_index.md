@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Java Aspose.Cells untuk File yang Dibatasi Tab
 
 ## Bevezetés
@@ -134,11 +127,3 @@ Langkah selanjutnya termasuk mengeksplorasi fitur Aspose.Cells yang lebih canggi
 - **Ingyenes próbaverzió:** Cobalah fitur-fitur dengan uji coba gratis yang tersedia di [kiadási oldal](https://releases.aspose.com/cells/java/).
 - **Ideiglenes engedély:** Ajukan permohonan lisensi sementara melalui [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Untuk pertanyaan, kunjungi [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

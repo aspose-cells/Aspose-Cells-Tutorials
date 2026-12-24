@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Larghezza della barra delle schede di controllo del foglio di calcolo
 
 ## Introduzione
@@ -115,11 +109,3 @@ Semplicemente resetta `workbook.Settings.SheetTabBarWidth` al suo valore predefi
 
 ### Aspose.Cells supporta altre opzioni di personalizzazione per le schede?
 Sì, puoi anche controllare il colore della scheda, la visibilità e altre opzioni di visualizzazione utilizzando Aspose.Cells per .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Δημιουργία βιβλίου εργασίας Excel με Python �
 url: /el/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel Workbook με Python – Πλήρης Οδηγός για Στυλ & Μορφοποίηση υπό Όρους
 
 Έχετε αναρωτηθεί ποτέ πώς να **create Excel workbook Python** από το μηδέν χωρίς να ανοίξετε το Excel; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να δημιουργούν αναφορές, πίνακες ελέγχου ή ακόμη και απλούς καταγραφείς δεδομένων σε πραγματικό χρόνο, και η προγραμματιστική προσέγγιση εξοικονομεί ώρες χειροκίνητης εργασίας.
@@ -331,7 +327,6 @@ class ConditionalFormatting:
     def get_cell_area_by_name(name:
 ```
 
-
 ## Τι Θα Μάθετε Στη Συνέχεια;
 
 Οι παρακάτω οδηγίες καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσουν να κυριαρχήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -339,8 +334,3 @@ class ConditionalFormatting:
 - [Αυτοματοποίηση Excel με Aspose.Cells .NET: Δημιουργία Workbook & Ορισμός Εξωτερικών Συνδέσμων](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Κατακτήστε τη Μορφοποίηση Κελιών Excel και τη Διαχείριση Workbook με Aspose.Cells για .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Αυτοματοποίηση Excel: Δημιουργία Workbook και Προσθήκη ListBox Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

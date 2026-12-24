@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Odblokowywanie i blokowanie komórek programu Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -195,11 +188,3 @@ Poznaj więcej funkcji biblioteki Aspose.Cells, aby zwiększyć możliwości obs
 - **Bezpłatna wersja próbna**: [Rozpocznij z bezpłatną wersją próbną](https://releases.aspose.com/cells/java/)
 - **Licencja tymczasowa**: [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Forum wsparcia Aspose](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

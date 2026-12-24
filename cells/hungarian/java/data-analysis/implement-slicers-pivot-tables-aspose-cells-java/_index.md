@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szeletelők implementálása pivot táblákban Aspose.Cells for Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -210,11 +203,3 @@ A szeletelő elérése további testreszabást vagy ellenőrzéseket tesz lehet�
 **Magyarázat:**
 - **Paraméterek és visszatérési értékek:** Beletelik egy `Worksheet` és `PivotTable` bemenetként szolgál, és nem ad vissza értéket, de szeletelő hozzáadásával módosítja a munkalapot.
 - **Cél:** Szeletelőt ad hozzá a kimutatástáblázaton belüli adatinteraktivitás javítása érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

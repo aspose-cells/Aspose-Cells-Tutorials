@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java-guide: Bemästra manipulation av Excel-arbetsböcker
 
 ## Introduktion
@@ -225,11 +218,3 @@ För att säkerställa optimal prestanda när du använder Aspose.Cells:
 Genom att följa den här guiden har du lärt dig viktiga tekniker för hantering av Excel-filer med Aspose.Cells i Java. Dessa färdigheter ger dig möjlighet att automatisera och effektivisera dina datahanteringsprocesser.
 
 För att fortsätta utforska Aspose.Cells funktioner, överväg att utforska avancerade funktioner som att skapa diagram, datavalidering med mera.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

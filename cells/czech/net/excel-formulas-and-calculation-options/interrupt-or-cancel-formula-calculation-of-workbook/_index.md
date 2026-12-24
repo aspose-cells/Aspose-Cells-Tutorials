@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přerušení nebo zrušení výpočtu vzorce v sešitu
 
 ## Zavedení
@@ -89,12 +83,3 @@ Vůbec ne! Aspose.Cells poskytuje vynikající dokumentaci a příklady, které 
 Ano! Můžete použít různé logiky a výpočty na základě potřeb vaší aplikace, včetně podmínek pro přerušení výpočtů, jak je znázorněno v tomto tutoriálu.
 ### Kde najdu podporu pro Aspose.Cells?
 Podporu můžete získat prostřednictvím fóra Aspose [zde](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

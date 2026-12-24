@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Festlegen von Schriftarten für die Arbeitsmappendarstellung
 
 ## Einführung
@@ -99,11 +93,3 @@ Grundsätzlich ja! Sie können jede Schriftart verwenden, die auf Ihrem System i
 Wenn Sie den Schriftartenordner nicht angeben oder der Ordner falsch ist, werden die gewünschten Schriftarten im Ausgabe-PDF möglicherweise nicht richtig gerendert.
 ### Wie erhalte ich Support für Aspose.Cells?  
 Sie können auf den Support zugreifen oder Fragen stellen auf der [Aspose-Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

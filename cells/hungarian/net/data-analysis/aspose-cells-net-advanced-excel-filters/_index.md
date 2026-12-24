@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Aspose.Cells .NET implementálása speciális Excel-szűrők alkalmazásához
 
 ## Bevezetés
@@ -173,11 +166,3 @@ Az Aspose.Cells teljesítményre van optimalizálva, de nagyon nagy fájlok keze
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Böngészd át ezeket az anyagokat, hogy jobban megértsd és alkalmazd az Aspose.Cells-t .NET projektekben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

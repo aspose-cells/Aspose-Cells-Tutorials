@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Anzeigeeinstellungen
 
 ## Einführung
@@ -69,11 +63,3 @@ Den richtigen Ansatz zu finden, ist entscheidend. Tauchen Sie ein in die Tutoria
 | [Seitenumbruchvorschau des Arbeitsblatts](./page-break-preview-of-worksheet/) | Lernen Sie in einem einfachen Schritt-für-Schritt-Tutorial, wie Sie mit Aspose.Cells für .NET Seitenumbruchvorschauen in Excel-Arbeitsblättern aktivieren. |  
 | [Bereiche des Arbeitsblatts entfernen](./remove-panes-of-worksheet/) Entdecken Sie mit unserer Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.Cells für .NET mühelos Bereiche aus einem Excel-Arbeitsblatt entfernen. |  
 | [Geteilte Bereiche des Arbeitsblatts](./split-panes-of-worksheet/) | Erfahren Sie in unserer Schritt-für-Schritt-Anleitung, wie Sie Arbeitsblattbereiche in Aspose.Cells für .NET aufteilen. Verbessern Sie die Navigation in Excel-Dateien mit diesem einfachen Tutorial. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

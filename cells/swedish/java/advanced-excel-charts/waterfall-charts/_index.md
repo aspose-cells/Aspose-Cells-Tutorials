@@ -74,10 +74,6 @@ url: /sv/java/advanced-excel-charts/waterfall-charts/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vattenfallsdiagram
 
 ## Introduktion till vattenfallsdiagram med Aspose.Cells för Java
@@ -170,14 +166,6 @@ A: Ja. Efter att du har ändrat cellvärden, spara bara arbetsboken igen – dia
 **Testat med:** Aspose.Cells för Java (senaste)  
 **Författare:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 ```
@@ -222,11 +210,3 @@ workbook.save("WaterfallChart.xlsx");
 - [Anpassa Excel-diagrammets datamärkningar med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Lägg till datamärkningar i Excel-diagram med Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Hur man skapar och exporterar diagram i Java med Aspose.Cells: En komplett guide](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

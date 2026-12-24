@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET संपीड़न स्तरों के साथ Excel फ़ाइल आकार को अनुकूलित करें
 
 ## परिचय
@@ -184,12 +177,3 @@ A5: बिल्कुल, स्क्रिप्ट का उपयोग �
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells .NET के साथ अपने Excel फ़ाइल प्रबंधन को अगले स्तर पर ले जाएं और सहज, अनुकूलित प्रदर्शन का आनंद लें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

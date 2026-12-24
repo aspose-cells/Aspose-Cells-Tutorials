@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare e personalizzare cartelle di lavoro di Excel utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -199,11 +192,3 @@ A5: Aspose.Cells per .NET è multipiattaforma, quindi puoi eseguirlo su qualsias
 - **Forum di supporto:** [Supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida completa, puoi implementare efficacemente le funzionalità di gestione delle cartelle di lavoro di Excel nelle tue applicazioni .NET utilizzando Aspose.Cells. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

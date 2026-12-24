@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 调整 Excel 图表的大小和位置
 ## 如何使用 Aspose.Cells for Java 加载、调整大小和重新定位 Excel 图表
 ### 介绍
@@ -148,11 +141,3 @@ Aspose.Cells for Java 功能多样。以下是一些实际应用：
 - **购买**：要购买许可证，请访问 [购买页面](https://purchase。aspose.com/buy).
 - **免费试用和临时许可证**：通过下载免费试用版或在各自的链接处获取临时许可证来试用 Aspose.Cells。
 深入研究这些资源，掌握使用 Aspose.Cells for Java 在 Excel 文件中进行图表操作的技巧。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

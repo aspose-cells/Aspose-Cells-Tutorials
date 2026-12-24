@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Śledzenie komórek zależnych w programie Excel
 
 ## Wstęp
@@ -148,11 +142,3 @@ Oczywiście! Aspose.Cells jest zaprojektowany do wydajnej pracy z dużymi plikam
 
 ### Czy mogę kupić Aspose.Cells?
 Tak! Możesz kupić Aspose.Cells przez ich [kup stronę](https://purchase.aspose.com/buy) aby uzyskać elastyczne opcje licencjonowania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

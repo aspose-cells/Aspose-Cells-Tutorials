@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man konverterar text till kolumner i .NET med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -161,12 +154,3 @@ Testa det och se hur den här funktionen kan effektivisera dina databehandlingsu
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Kontakta gärna supportforumet om du har ytterligare frågor eller behöver hjälp med Aspose.Cells. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

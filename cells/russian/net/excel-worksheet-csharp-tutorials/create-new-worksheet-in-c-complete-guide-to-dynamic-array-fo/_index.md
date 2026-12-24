@@ -46,10 +46,6 @@ title: Создание нового листа в C# – Полное руко
 url: /ru/net/excel-worksheet-csharp-tutorials/create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание нового листа в C# – Полное руководство по динамическим массивным формулам
 
 Когда‑то задавались вопросом, как **создать новый лист** в C# без ручного открытия Excel? Вы не одиноки. Многие разработчики должны генерировать отчёты, сортировать данные «на лету» и отправлять результат в виде файла .xlsx — все из кода.  
@@ -270,8 +266,3 @@ namespace WorksheetDemo
 - [Как создать и сохранить рабочую книгу Excel в формате ODS с помощью Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Создание и сохранение рабочей книги Excel в PDF в ASP.NET с использованием Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Как создать и оформить таблицы Excel с помощью Aspose.Cells for .NET | Пошаговое руководство](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

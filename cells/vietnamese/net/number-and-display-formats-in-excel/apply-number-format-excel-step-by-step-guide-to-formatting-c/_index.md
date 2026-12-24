@@ -26,10 +26,6 @@ title: Áp dụng định dạng số trong Excel – Hướng dẫn từng bư�
 url: /vi/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # apply number format excel – Cách Định Dạng Cột Excel trong C#
 
 Bạn đã bao giờ tự hỏi làm thế nào để **apply number format excel** khi bạn đang lặp qua một `DataTable`? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp khó khăn khi họ cần tiêu đề màu xanh *và* một cột định dạng tiền tệ trong cùng một thao tác nhập. Tin tốt là gì? Với vài dòng C# và các đối tượng style phù hợp, bạn có thể thực hiện mà không cần xử lý sau trên bảng tính.
@@ -272,8 +268,3 @@ Hãy tự do mở rộng mẫu: thêm định dạng có điều kiện, hợp n
 - Thử **setting column number format** cho ngày tháng, phần trăm, hoặc ký hiệu khoa học tùy chỉnh.
 
 Bạn đã thử một biến thể nào? Hãy chia sẻ trong phần bình luận—let’s keep the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

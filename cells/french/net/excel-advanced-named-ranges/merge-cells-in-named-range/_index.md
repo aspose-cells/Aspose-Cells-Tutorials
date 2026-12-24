@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fusionner les cellules d'une plage nommée dans Excel
 
 ## Introduction
@@ -185,11 +179,3 @@ Non, une plage fusionnée agit comme une seule cellule, vous ne pouvez donc pas 
 
 ### Comment accéder à une cellule fusionnée après la fusion ?  
 Après la fusion, vous pouvez toujours accéder à la cellule fusionnée en utilisant les coordonnées de son coin supérieur gauche.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

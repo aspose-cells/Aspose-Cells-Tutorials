@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเปรียบเทียบประสิทธิภาพการโหลดไฟล์ Excel ขนาดใหญ่โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -192,12 +185,3 @@ Aspose.Cells สามารถบูรณาการเข้ากับฐ�
 - **ฟอรั่มการสนับสนุน:** [เยี่ยมชมฝ่ายสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ตอนนี้ คุณได้รับความรู้เกี่ยวกับการประเมินประสิทธิภาพไฟล์ Excel ขนาดใหญ่โดยใช้ Aspose.Cells สำหรับ .NET แล้ว ลองใช้ดูว่าจะช่วยเพิ่มประสิทธิภาพงานประมวลผลข้อมูลของคุณได้อย่างไร!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Betűk beágyazása SVG-be Excel SVG exportálásakor
 url: /hu/java/excel-import-export/embed-fonts-in-svg-while-exporting-excel-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Betűkészletek beágyazása SVG-be Excel SVG exportálásakor
 
 Ha **betűkészleteket kell beágyazni SVG-be Excel SVG exportálásakor**, ez a bemutató pontosan megmutatja, hogyan teheted ezt meg az Aspose.Cells for Java segítségével. Emellett bemutatjuk, hogyan **állíts be nyomtatási területet**, **állíts be nyomtatási beállításokat**, és **használd a WRAPCOLS függvényt** az adatok formázásához anélkül, hogy elveszítenéd az elrendezést.
@@ -225,8 +221,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan állíts be nyomtatási területet Excelben az Aspose.Cells for .NET használatával](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Nyomtatási terület beállítása Excelben Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Nyomtatási terület beállítása Excelben Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

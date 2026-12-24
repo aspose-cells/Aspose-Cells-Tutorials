@@ -35,10 +35,6 @@ title: Crea file Excel programmaticamente in C# – tutorial
 url: /it/net/excel-file-handling/create-excel-file-programmatically-in-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un file Excel programmaticamente in C# – tutorial
 
 Se hai bisogno di **creare un file Excel programmaticamente** puoi farlo in poche righe di codice C#. Questa guida ti mostra come generare una cartella di lavoro Excel con Aspose.Cells, analizzare una data di era giapponese usando un **formato personalizzato DateTime.ParseExact**, scrivere quella data in una cella del foglio di lavoro e, infine, **salvare il file Excel in stile C#**. Alla fine avrai un file *.xlsx* pronto all'uso che contiene una data gregoriana correttamente convertita.
@@ -204,8 +200,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come creare e salvare una cartella di lavoro Excel come ODS usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Come salvare pagine specifiche di un file Excel come PDF usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

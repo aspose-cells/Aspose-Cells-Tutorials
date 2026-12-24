@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İmzalanmış Excel Dosyasına Dijital İmza Ekle
 
 ## giriiş
@@ -111,12 +105,3 @@ Kesinlikle! Geliştirme ve test amaçları için kendi kendine imzalanmış bir 
 Zaten imzalanmamış bir belgeye dijital imza eklemeyi denerseniz, sorunsuz çalışacaktır, ancak orijinal imza mevcut olmayacaktır.
 ### Aspose.Cells hakkında daha fazla bilgiyi nerede bulabilirim?
 Kontrol edebilirsiniz [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve API referansları için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

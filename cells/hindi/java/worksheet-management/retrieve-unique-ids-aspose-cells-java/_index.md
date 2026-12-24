@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java के लिए Aspose.Cells का उपयोग करके वर्कशीट की विशिष्ट ID प्राप्त करें
 
 ## परिचय
@@ -185,12 +178,3 @@ A5: यह क्रॉस-प्लेटफॉर्म समर्थन औ
 - **सहयता मंच**: [एस्पोज सेल्स फोरम](https://forum.aspose.com/c/cells/9)
 
 अपनी Excel डेटा हेरफेर क्षमताओं को बढ़ाने के लिए आज ही Java के लिए Aspose.Cells का लाभ उठाना शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

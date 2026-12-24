@@ -51,10 +51,6 @@ title: How to generate dynamic sheet names in Excel with Java
 url: /java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to generate dynamic sheet names in Excel with Java
 
 If you need **dynamic sheet names** when you populate an Excel template in Java, this guide walks you through the complete process. You’ll see how to *generate multiple sheets* from a collection of data, and how each sheet receives a unique name automatically. By the end you’ll have a runnable example that creates sheets from data and saves the result with the desired naming convention.
@@ -209,17 +205,10 @@ You now know how to **generate dynamic sheet names** in Excel using Java, how to
 
 Ready to extend this solution? Try adding charts to each generated sheet, or export the workbook to PDF using `Workbook.save("result.pdf", SaveFormat.PDF)`. Both techniques build on the same dynamic‑sheet foundation you’ve just mastered. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Master Dynamic Excel Sheets in Java with Aspose.Cells: A Comprehensive Guide](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

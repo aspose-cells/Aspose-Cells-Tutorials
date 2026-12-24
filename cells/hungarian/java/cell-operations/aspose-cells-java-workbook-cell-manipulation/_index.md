@@ -64,12 +64,6 @@ url: /hu/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-fájl olvasása Java‑ban – Mesterkönyv cella manipuláció Aspose.Cells-szel
 
 ## Bevezetés
@@ -264,17 +258,8 @@ Ebben az útmutatóban mindent áttekintettünk, ami a **read Excel file Java** 
 **Tested With:** Aspose.Cells for Java 25.3  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Az Excel munkafüzet műveletek mestersége Aspose.Cells Java‑val: Átfogó útmutató fejlesztőknek](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-creation/)
 - [Aspose.Cells Java mestersége a munkafüzet-kezeléshez: Átfogó útmutató](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-manipulation/)
 - [Excel cella formázás mestersége Aspose.Cells for Java‑val: Átfogó útmutató](/cells/java/formatting/aspose-cells-java-cell-styling-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

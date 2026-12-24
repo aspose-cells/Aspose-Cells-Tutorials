@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε και να μορφοποιήσετε Συγκεντρωτικούς Πίνακες χρησιμοποιώντας το Aspose.Cells για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -214,12 +207,3 @@ workbook.Save(outputDir + "outputCreatePivotTableWithFormatting.xlsx");
 - "Δημιουργία Συγκεντρωτικών Πινάκων με το Aspose.Cells"
 - "Μορφοποίηση δεδομένων Excel χρησιμοποιώντας το Aspose.Cells"
 - "Ανάλυση δεδομένων σε εφαρμογές .NET με το Aspose.Cells"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Crear un nuevo libro de trabajo y exportar a CSV – Guía paso a paso en
 url: /es/net/csv-file-handling/create-new-workbook-and-export-to-csv-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un nuevo libro de trabajo y exportar a CSV – Tutorial completo en C#
 
 ¿Alguna vez necesitaste **create new workbook** en C# solo para preguntarte *how to export CSV* sin perder precisión? No eres el único. En muchos proyectos de canalización de datos, el paso final es un archivo CSV limpio, y conseguir el formato correcto puede ser un dolor de cabeza.  
@@ -213,8 +209,3 @@ Hemos cubierto todo lo que necesitas para **create new workbook**, poblarlo, aju
 Siéntete libre de experimentar con esas ideas y deja un comentario si encuentras algún problema. ¡Feliz codificación, y que tus exportaciones CSV siempre mantengan el número correcto de dígitos significativos! 
 
 ![Ilustración de un libro de trabajo C# guardado como archivo CSV – crear nuevo libro de trabajo](/images/create-new-workbook-csv.png "ilustración de crear nuevo libro de trabajo")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

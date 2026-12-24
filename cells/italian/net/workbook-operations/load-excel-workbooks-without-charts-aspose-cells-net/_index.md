@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells .NET: caricare cartelle di lavoro senza dati di grafici
 
 Nell'attuale mondo basato sui dati, gestire in modo efficiente le cartelle di lavoro di Excel è fondamentale per le aziende che desiderano semplificare i flussi di lavoro di elaborazione dati. Tuttavia, caricare file Excel di grandi dimensioni a volte può richiedere molte risorse ed essere superfluo, soprattutto quando non sono necessari tutti gli elementi della cartella di lavoro, come i grafici. Questo tutorial vi guiderà nell'utilizzo di Aspose.Cells per .NET per caricare le cartelle di lavoro di Excel escludendo i dati dei grafici, una funzionalità che migliora significativamente prestazioni ed efficienza.
@@ -165,11 +158,3 @@ Pronti a provarlo? Implementate questa soluzione e scoprite come ottimizza i vos
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Esegui questi passaggi per migliorare le capacità di gestione dei dati della tua applicazione utilizzando Aspose.Cells per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

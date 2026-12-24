@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak kopírovat nastavení stránky ze zdrojového do cílového listu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -201,12 +194,3 @@ Doporučujeme vám vyzkoušet si implementaci tohoto řešení ve vašich vlastn
 - **Zakoupení licence:** [Koupit nyní](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze:** [Začít](https://releases.aspose.com/cells/net/)
 - **Dočasná licence:** [Přihlaste se zde](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

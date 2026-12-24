@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 操作圖表類型
 
 ## 介紹
@@ -55,11 +49,3 @@
 透過本詳細的逐步指南了解如何使用 Aspose.Cells for .NET 修改 Excel 中的折線圖。
 ### [修改圓餅圖](./modify-pie-chart/)
 釋放 Aspose.Cells for .NET 的強大功能，輕鬆修改您的 Excel 圓餅圖。請按照本教程獲取逐步指導。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de URL'ye Bağlantı Ekle
 
 ## giriiş
@@ -107,11 +101,3 @@ Aspose.Cells, Excel dosyalarını oluşturmak, düzenlemek ve dönüştürmek i�
 Kesinlikle! Aspose.Cells kütüphanesini kullanarak yazı tipini, rengini veya stillerini değiştirmek için hücre biçimlendirme özelliklerini ayarlayabilirsiniz.
 ### Aspose.Cells için topluluk desteği var mı?  
 Evet! Onlarınkine göz atın [destek forumu](https://forum.aspose.com/c/cells/9) yardım ve topluluk tavsiyesi için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

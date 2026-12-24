@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة عمليات البحث عن البيانات والصيغ في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -168,11 +161,3 @@ else
 - **نسخة تجريبية مجانية:** جرب Aspose.Cells مع النسخة التجريبية المجانية المتوفرة على [إصدارات Aspose](https://releases.aspose.com/cells/net/).
 - **رخصة مؤقتة:** الحصول على وصول مؤقت للتقييم عبر [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/).
 - **يدعم:** انضم إلى المناقشة حول القضايا والحلول المشتركة في [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

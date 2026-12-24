@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manage Named Range Formulas in German Locale with Aspose.Cells Java
 
 ## Introduction
@@ -168,11 +161,3 @@ To take your skills further, explore more advanced features of Aspose.Cells and 
 - **Purchase**: Consider acquiring a full license for extensive usage at [Aspose Purchase](https://purchase.aspose.com/buy).
 - **Free Trial & Temporary License**: Test features with a [free trial](https://releases.aspose.com/cells/java/) or obtain a [temporary license](https://purchase.aspose.com/temporary-license/).
 - **Support**: Join the community and get support at [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

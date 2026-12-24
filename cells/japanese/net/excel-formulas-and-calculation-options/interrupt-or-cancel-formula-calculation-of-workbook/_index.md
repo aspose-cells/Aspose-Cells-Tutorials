@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークブックの数式計算を中断またはキャンセルする
 
 ## 導入
@@ -89,12 +83,3 @@ wb.CalculateFormula(opts);
 はい！このチュートリアルで示されているように、計算を中断する条件など、アプリケーションのニーズに基づいてさまざまなロジックと計算を適用できます。
 ### Aspose.Cells のサポートはどこで見つかりますか?
 Asposeフォーラムを通じてサポートを受けることができます [ここ](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

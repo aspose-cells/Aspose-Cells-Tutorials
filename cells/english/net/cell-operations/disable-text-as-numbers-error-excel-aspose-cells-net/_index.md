@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Disable 'Text as Numbers' Error Checking in Excel Using Aspose.Cells for .NET
 
 ## Introduction
@@ -180,12 +173,3 @@ A5: Visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for ass
 - **Free Trial**: Try it out with a [Free Trial License](https://releases.aspose.com/cells/net/)
 
 Start implementing Aspose.Cells for .NET today to streamline your Excel automation tasks!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

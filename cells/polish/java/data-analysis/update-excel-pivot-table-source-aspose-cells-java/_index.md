@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zaktualizować źródło tabeli przestawnej programu Excel za pomocą Aspose.Cells dla języka Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -201,11 +194,3 @@ W tym przewodniku dowiesz się, jak zmienić dane źródłowe tabeli przestawnej
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki tym zasobom i temu kompleksowemu przewodnikowi jesteś teraz wyposażony, aby skutecznie obsługiwać zmiany danych źródłowych tabeli przestawnej przy użyciu Aspose.Cells w Javie. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

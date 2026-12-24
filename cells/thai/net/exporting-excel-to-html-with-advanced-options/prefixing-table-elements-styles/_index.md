@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเติมคำนำหน้าสไตล์องค์ประกอบตารางด้วยตัวเลือกการบันทึก HTML
 
 ## การแนะนำ
@@ -105,11 +99,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 แน่นอน! คุณสามารถคว้าได้ [ทดลองใช้ฟรีที่นี่](https://releases.aspose.com/) เพื่อทดลองใช้ห้องสมุด
 ### ฉันสามารถโพสต์คำถามเกี่ยวกับ Aspose.Cells ได้หรือไม่?  
 ใช่ คุณสามารถรับการสนับสนุนจากชุมชนได้โดยการโพสต์คำถามของคุณบน [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

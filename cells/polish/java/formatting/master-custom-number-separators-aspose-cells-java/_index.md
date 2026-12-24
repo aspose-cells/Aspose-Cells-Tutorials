@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanuj niestandardowe separatory liczbowe w programie Excel za pomocą Aspose.Cells dla języka Java
 ## Wstęp
 Podczas pracy z dużymi zestawami danych w plikach Excela zachowanie przejrzystości jest kluczowe — szczególnie podczas formatowania liczb. Domyślne ustawienia często używają przecinków jako separatorów dziesiętnych i kropek dla tysięcy, co może dezorientować użytkowników międzynarodowych przyzwyczajonych do różnych formatów. Opanowując niestandardowe separatory liczb za pomocą Aspose.Cells for Java, możesz dostosować pliki Excela tak, aby bezproblemowo spełniały różne standardy regionalne.
@@ -125,12 +118,3 @@ Więcej informacji znajdziesz w następujących zasobach:
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Wsparcie społeczności Aspose](https://forum.aspose.com/c/cells/9)
 Ten samouczek pozwala Ci udoskonalić aplikacje oparte na Excelu za pomocą niestandardowego formatowania liczb, zapewniając, że dane są prezentowane w najbardziej przejrzysty i najbardziej odpowiedni sposób dla każdej grupy odbiorców. Zacznij eksperymentować już dziś!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: ตั้งค่ารูปแบบตัวเลขแบบกำ�
 url: /th/java/formatting/set-custom-number-format-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่ารูปแบบตัวเลขแบบกำหนดเองใน Excel ด้วย Java – คู่มือเต็ม
 
 เคยต้องการ **set custom number format** ในแผ่น Excel ขณะทำงานด้วย Java หรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้างเครื่องมือรายงานหรือเพียงแค่ต้องการแสดงวันที่ตามสมัยญี่ปุ่นอย่างถูกต้อง การเชี่ยวชาญเทคนิคนี้จะช่วยคุณประหยัดเวลาการประมวลผลหลังจากนั้นเป็นจำนวนมาก ในบทเรียนนี้เราจะเดินผ่านตัวอย่างจากโลกจริงที่ **creates Excel workbook Java**, ใช้รูปแบบตามโลคัล, คำนวณสูตรใหม่, และสุดท้าย **gets DateTime from cell** เพื่อ **output datetime value**.
@@ -241,8 +237,6 @@ Converted DateTime: Tue Apr 01 00:00:00 UTC 2020
 
 หากคุณต้องการไฟล์เดียวโดยไม่มีคอมเมนต์เพิ่มเติม นี่คือเวอร์ชันที่เหลือน้อยที่สุด:
 
-
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอน‑ขั้นตอน เพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจคของคุณ
@@ -250,8 +244,3 @@ Converted DateTime: Tue Apr 01 00:00:00 UTC 2020
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

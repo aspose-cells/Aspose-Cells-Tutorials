@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odblokuj chroniony arkusz Excela
 
 ## Wstęp
@@ -134,11 +128,3 @@ Oczywiście! Po odblokowaniu możesz zapisać skoroszyt w różnych formatach, z
 
 ### Gdzie mogę znaleźć więcej samouczków dotyczących Aspose.Cells?
 Możesz sprawdzić [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) aby uzyskać szczegółowe wskazówki i przykłady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

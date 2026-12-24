@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การทำงานอัตโนมัติของ Excel: การสร้างและการจัดการสูตรด้วย Aspose.Cells .NET
 
 ## การแนะนำ
@@ -203,11 +196,3 @@ Aspose.Cells สำหรับ .NET นำเสนอแอปพลิเค�
 - **สนับสนุน:** ต้องการความช่วยเหลือหรือไม่? ลองดู [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9). 
 
 เริ่มต้นการเดินทางสู่การทำงานอัตโนมัติของ Excel วันนี้ด้วย Aspose.Cells และเปลี่ยนแปลงวิธีการจัดการข้อมูลของคุณอย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

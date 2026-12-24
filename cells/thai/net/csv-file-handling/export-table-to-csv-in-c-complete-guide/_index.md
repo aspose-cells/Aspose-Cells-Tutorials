@@ -22,10 +22,6 @@ title: ส่งออกตารางเป็น CSV ใน C# – คู่
 url: /th/net/csv-file-handling/export-table-to-csv-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกตารางเป็น CSV – คู่มือการเขียนโปรแกรมแบบครบถ้วน
 
 เคยต้องการ **export table to CSV** จากแผ่นงาน Excel แต่ไม่แน่ใจว่าจะต้องตั้งค่าอะไรบ้างหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายแอปพลิเคชันจริง ๆ คุณจะต้องดึงข้อมูลจากตารางที่มีโครงสร้างและส่งต่อให้ระบบอื่นที่เข้าใจไฟล์ CSV แบบข้อความธรรมดาเท่านั้น  
@@ -207,8 +203,3 @@ csvWorkbook.Save(@"C:\Exports\converted.xlsx");
 | **File path not writable** | เกิด `UnauthorizedAccessException` | ตรวจสอบว่าโฟลเดอร์เป้าหมายมีอยู่และกระบวนการมีสิทธิ์เขียน |
 
 > **จำไว้:** การทำ **export table to csv** เป็นการทำงานที่ผูกกับ I/O ไม่ใช่ CPU
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

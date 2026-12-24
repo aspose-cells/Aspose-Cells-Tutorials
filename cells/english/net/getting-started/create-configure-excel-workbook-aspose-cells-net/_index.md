@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create and Configure an Excel Workbook with Aspose.Cells .NET
 
 ## Introduction
@@ -163,12 +156,3 @@ You've learned how to create and configure an Excel workbook using Aspose.Cells 
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Start implementing these solutions in your projects, and leverage Aspose.Cells for .NET to streamline your Excel file management tasks!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

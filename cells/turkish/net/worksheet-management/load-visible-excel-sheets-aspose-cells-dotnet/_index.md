@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Excel'de Yalnızca Görünür Sayfalar Nasıl Yüklenir
 ## giriiş
 Tüm verilere ihtiyacınız olmadığında büyük Excel çalışma kitaplarıyla uğraşmak zahmetli olabilir. Yalnızca görünür sayfaları yüklemek performansı ve verimliliği önemli ölçüde artırır. Bu eğitim, kullanımınızda size rehberlik eder **.NET için Aspose.Cells** Bunu başarmak için, .NET ortamlarında Excel dosyalarıyla sorunsuz etkileşime izin veren güçlü bir kütüphane.
@@ -130,11 +123,3 @@ Ziyaret etmek [Aspose'nin geçici lisans sayfası](https://purchase.aspose.com/t
 - [Ücretsiz Deneme](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

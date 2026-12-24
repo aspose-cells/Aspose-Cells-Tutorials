@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การแปลง Excel เป็น TIFF อย่างมีประสิทธิภาพด้วย Aspose.Cells สำหรับ .NET
 ในภูมิทัศน์ดิจิทัลของปัจจุบัน การแปลงแผ่นงาน Excel เป็นรูปภาพสามารถปรับปรุงการแชร์ข้อมูลและความสอดคล้องของการนำเสนอได้อย่างมาก บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการแปลงแผ่นงาน Excel เป็นรูปภาพ TIFF คุณภาพสูงโดยใช้ **Aspose.Cells สำหรับ .NET**-
 
@@ -136,11 +129,3 @@ for (int j = 0; j < sr.PageCount; j++)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 ตอนนี้คุณได้เข้าใจพื้นฐานแล้ว ทำไมไม่ลองใช้การแปลงนี้ในโครงการของคุณล่ะ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

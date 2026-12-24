@@ -7,12 +7,6 @@ weight: 12
 url: /net/worksheet-value-operations/copy-data-within-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copy Data Within Workbook using Aspose.Cells
 
 ## Introduction
@@ -80,11 +74,3 @@ Absolutely! Aspose.Cells supports both .NET Framework and .NET Core environments
 The `AddCopy` method preserves all content and formatting, so your copied sheet will look just like the original.
 ### What if I want to copy a sheet to a different workbook?
 You can use the `Copy` method with a reference to another workbook, like `sheets.Add().Copy(wb.Worksheets["Sheet1"]);`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

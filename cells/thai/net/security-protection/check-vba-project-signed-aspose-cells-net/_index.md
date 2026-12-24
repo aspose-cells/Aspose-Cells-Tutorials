@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการตรวจสอบลายเซ็นโครงการ VBA ในไฟล์ Excel โดยใช้ Aspose.Cells .NET เพื่อความปลอดภัยขั้นสูง
 
 ## การแนะนำ
@@ -170,12 +163,3 @@ Aspose.Cells มีคุณสมบัติมากมาย แต่คว
 - **ฟอรั่มการสนับสนุน:** [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เราหวังว่าบทช่วยสอนนี้จะช่วยให้คุณปรับปรุงความสามารถในการจัดการไฟล์ Excel ของคุณด้วย Aspose.Cells สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

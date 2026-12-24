@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 在 Excel 中禁用“文本作为数字”错误检查
 
 ## 介绍
@@ -175,12 +168,3 @@ A5：访问 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求社�
 - **免费试用**：尝试一下 [免费试用许可证](https://releases.aspose.com/cells/net/)
 
 立即开始实施 Aspose.Cells for .NET 来简化您的 Excel 自动化任务！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

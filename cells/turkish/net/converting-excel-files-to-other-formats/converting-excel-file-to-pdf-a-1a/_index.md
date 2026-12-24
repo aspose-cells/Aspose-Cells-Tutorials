@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Dosyasını .NET'te Programatik Olarak PDF'ye Dönüştürme (A-1a)
 
 ## giriiş
@@ -85,11 +79,3 @@ Aspose.Cells ücretli bir kütüphanedir, ancak bunu bir [ücretsiz deneme sür�
 Aspose.Cells, PDF/A-1a'ya ek olarak, A-1a kadar katı olmasa da belge arşivleme için başka bir standart olan PDF/A-1b'yi de destekler.
 ### Aspose.Cells'i kullanmak için Microsoft Excel'in yüklü olması gerekir mi?
 Hayır, Excel'in yüklü olmasına ihtiyacınız yok. Aspose.Cells, Excel dosyalarını düzenlemek veya dönüştürmek için Excel'e dayanmayan bağımsız bir .NET kütüphanesidir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

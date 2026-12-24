@@ -22,10 +22,6 @@ title: C#에서 테이블을 CSV로 내보내기 – 완전 가이드
 url: /ko/net/csv-file-handling/export-table-to-csv-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 테이블을 CSV로 내보내기 – 완전 프로그래밍 가이드
 
 Excel 워크시트에서 **export table to CSV**가 필요했지만 어떤 플래그를 설정해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 실제 애플리케이션에서는 구조화된 테이블에서 데이터를 추출해 순수 텍스트 CSV 파일만 이해하는 다른 시스템에 전달해야 하는 경우가 많습니다.
@@ -207,8 +203,3 @@ csvWorkbook.Save(@"C:\Exports\converted.xlsx");
 | **파일 경로에 쓰기 권한 없음** | `UnauthorizedAccessException` 발생. | 대상 폴더가 존재하고 프로세스에 쓰기 권한이 있는지 확인합니다. |
 
 > **Remember:** **export table to csv** 작업은 CPU가 아닌 I/O에 의해 제한됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

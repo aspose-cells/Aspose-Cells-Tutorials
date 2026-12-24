@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 試算表自動化
-
 
 在我們的電子表格自動化教程中探索 Aspose.Cells for Java 的強大功能。學習簡化資料任務、操作電子表格和輕鬆產生報告。
 
@@ -88,11 +81,3 @@
 
 ### [使用 Java 透過 Smart Markers 從清單建立工作表](./how-to-create-sheets-from-list-in-java-using-smart-markers/)
 了解如何使用 Aspose.Cells for Java 的 Smart Markers 功能，從清單資料自動建立多個工作表。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

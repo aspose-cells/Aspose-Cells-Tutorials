@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉnh sửa các bình luận có chủ đề trong bảng tính
 
 ## Giới thiệu
@@ -103,12 +97,3 @@ Bạn có thể bắt đầu với bản dùng thử miễn phí có sẵn [đâ
 Bạn có thể truy cập vào tài liệu đầy đủ [đây](https://reference.aspose.com/cells/net/).
 ### Tôi phải làm sao nếu gặp sự cố khi sử dụng Aspose.Cells?
 Nếu có bất kỳ thắc mắc hoặc hỗ trợ nào, vui lòng truy cập diễn đàn hỗ trợ [đây](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

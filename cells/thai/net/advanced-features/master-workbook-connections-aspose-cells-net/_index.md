@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเชื่อมต่อเวิร์กบุ๊กหลักด้วย Aspose.Cells สำหรับ .NET: การจัดการข้อมูลขั้นสูงใน Excel
 
 ## การแนะนำ
@@ -230,11 +223,3 @@ for (int j = 0; j < workbook.Worksheets.Count; j++)
 - **ทดลองใช้งานฟรี**- [คุณสมบัติการทดสอบ](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

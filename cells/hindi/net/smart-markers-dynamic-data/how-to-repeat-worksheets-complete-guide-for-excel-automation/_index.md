@@ -77,10 +77,6 @@ title: वर्कशीट्स को दोहराने का तरी
 url: /hi/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट्स को दोहराने का तरीका – एक्सेल ऑटोमेशन के लिए पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि Excel फ़ाइल में **वर्कशीट्स को कैसे दोहराया जाए** बिना उन्हें एक‑एक करके मैन्युअली कॉपी किए? आप अकेले नहीं हैं। कई रिपोर्टिंग परिदृश्यों में आपके पास एक टेम्पलेट शीट होती है जिसे आपको प्रत्येक महीने, विभाग, या किसी अन्य डेटा स्लाइस के लिए डुप्लिकेट करना पड़ता है। अच्छी खबर? कुछ ही C# लाइनों के साथ आप **डायनामिक Excel शीट्स** स्वचालित रूप से **जेनरेट** कर सकते हैं, जिससे वर्कबुक आपके डेटा के साथ बढ़ता रहता है।
@@ -246,8 +242,3 @@ namespace ExcelWorksheetRepeater
 - [Aspose.Cells .NET स्मार्ट मार्कर्स का उपयोग करके डायनामिक Excel रिपोर्ट जेनरेट करें](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Aspose.Cells for .NET के साथ Excel शीट्स को मर्ज और रीनेम करने का स्टेप‑बाय‑स्टेप गाइड](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Aspose.Cells for .NET के साथ Excel में वर्कशीट्स को मर्ज करने का व्यापक गाइड](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

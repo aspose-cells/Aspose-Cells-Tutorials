@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap konvertálása SVG-vé .NET-ben
 
 ## Bevezetés
@@ -133,11 +127,3 @@ Igen, az Aspose.Cells éles használatához licenc szükséges. Ideiglenes licen
 
 ### Testreszabhatom az SVG kimenetet?
 Igen, beállíthatod a `ImageOrPrintOptions` az SVG kimenet különböző aspektusainak, például a felbontásnak és a méretezésnek a testreszabásához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

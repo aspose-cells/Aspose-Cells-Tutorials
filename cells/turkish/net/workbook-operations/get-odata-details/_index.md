@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Çalışma Kitabından OData Ayrıntılarını Alın
 
 ## giriiş
@@ -86,11 +80,3 @@ Evet! Aspose.Cells'i ücretsiz deneyebilirsiniz. Sadece şuraya gidin: [ücretsi
 Yardıma ihtiyacınız varsa, ziyaret edebileceğiniz en iyi yer [Aspose destek forumu](https://forum.aspose.com/c/cells/9)Sorularınızı sorabileceğiniz ve diğer kullanıcılarla bağlantı kurabileceğiniz bir yer.
 ### Aspose.Cells'i ticari amaçlarla kullanabilir miyim?  
 Evet, yapabilirsiniz! Sadece bir lisans satın almanız gerektiğini unutmayın. Fiyatlandırma seçeneklerini şu adresten kontrol edebilirsiniz: [satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

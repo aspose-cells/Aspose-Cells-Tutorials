@@ -50,10 +50,6 @@ title: 如何建立 Gridjs – 完整的 JavaScript 網格指南
 url: /zh-hant/python/integration-and-interoperability/how-to-create-gridjs-complete-javascript-grid-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何建立 Gridjs – 完整的 JavaScript Grid 指南
 
 有沒有想過 **how to create gridjs**，並立即在頁面上看到一個流暢的資料表格？你並不是唯一有此疑問的人。許多開發者在首次嘗試設定 Gridjs 時，尤其是在 configuration 物件和 render 呼叫上卡住了。好消息是？只要掌握正確步驟，這其實非常簡單。
@@ -267,8 +263,6 @@ Gridjs 會在 Promise 解決前顯示載入中旋轉圖示，之後自動渲染�
 
 以下是完整的 HTML 檔案，你可以將其儲存為 `gridjs-demo.html`，直接在瀏覽器開啟。
 
-
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，並以此為基礎延伸技術。每個資源皆提供完整可運作的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -276,8 +270,3 @@ Gridjs 會在 Promise 解決前顯示載入中旋轉圖示，之後自動渲染�
 - [Aspose.Cells for Java：高效建立與格式化 Excel 活頁簿](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [使用 Aspose.Cells Java 建立並匯出 Excel 為 HTML | 活頁簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [使用 Aspose.Cells for Java 建立與合併 Excel 活頁簿 | 完整指南](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

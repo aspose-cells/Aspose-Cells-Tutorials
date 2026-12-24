@@ -30,10 +30,6 @@ title: Buat Instance GridJs – Panduan Python Lengkap
 url: /id/python/integration-and-interoperability/create-gridjs-instance-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Instance GridJs – Panduan Python Lengkap
 
 Pernah bertanya-tanya bagaimana cara **create gridjs instance** dari Python tanpa membuat frustasi? Anda bukan satu-satunya. Baik Anda sedang membangun dashboard admin, katalog produk, atau spreadsheet cepat, menyiapkan GridJs adalah tantangan pertama.  
@@ -250,8 +246,3 @@ Tutorial berikut mencakup topik terkait erat yang dibangun di atas teknik yang d
 - [Cara Membuat dan Mengonfigurasi Workbook Excel dengan Aspose.Cells .NET: Panduan Langkah‑per‑Langkah](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Buat PDF Diagram Ukuran Kustom dengan Aspose.Cells .NET: Panduan Langkah‑per‑Langkah](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
 - [Cara Membuat Fungsi Nilai Statis Kustom di Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

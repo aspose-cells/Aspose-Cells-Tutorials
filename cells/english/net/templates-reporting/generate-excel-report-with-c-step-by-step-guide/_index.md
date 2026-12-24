@@ -53,10 +53,6 @@ title: Generate Excel Report with C# – Step‑by‑Step Guide
 url: /net/templates-reporting/generate-excel-report-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generate Excel Report – Complete C# Tutorial
 
 Ever needed to **generate Excel report** from a list of orders but weren’t sure where to start? You’re not alone. In many line‑of‑business apps the biggest pain point is turning raw objects into a nicely formatted spreadsheet that non‑technical users can open with a click.  
@@ -320,17 +316,10 @@ Because the processor runs before you add extra rows, you can safely insert form
 
 Yes. Use a **grouping** Smart Marker like `&=Orders[Customer].OrderId`. The processor will create a new sheet for each distinct `Customer` value automatically. That’s a neat way to **populate excel template** for multi
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells Dotnet Populate Excel Data](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

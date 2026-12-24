@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Laden und Speichern von Excel-Dateien mit Optionen
 
 ## Einführung
@@ -36,11 +30,3 @@ Erfahren Sie in dieser ausführlichen Schritt-für-Schritt-Anleitung, wie Sie be
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET ein neues Arbeitsbuch erstellen und eine Excel-Datei mit japanischem Kalender laden.
 ### [Excel-Datei lesen C# – Wie man Excel-Arbeitsmappe C# effizient lädt](./read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET Excel-Arbeitsmappen in C# schnell und effizient laden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

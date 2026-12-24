@@ -38,10 +38,6 @@ title: Πώς να διαγράψετε γραμμές από έναν πίνα�
 url: /el/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαγράψετε γραμμές από έναν πίνακα Excel και να αλλάξετε το όνομά του σε C#
 
 Αν χρειάζεται να **διαγράψετε γραμμές από έναν πίνακα Excel** ενώ εργάζεστε με C#, αυτός ο οδηγός δείχνει τα ακριβή βήματα που απαιτούνται. Θα δείτε πώς να **φορτώσετε ένα βιβλίο εργασίας Excel σε C#**, να αφαιρέσετε συγκεκριμένες γραμμές από έναν πίνακα και, στη συνέχεια, να **ενημερώσετε το όνομα του πίνακα Excel** ώστε το αρχείο να παραμένει συνεπές.
@@ -254,8 +250,3 @@ using (Workbook wb = new Workbook(inputPath))
 - [Πώς να μετονομάσετε πίνακα στο Excel με C# – Οδηγός βήμα‑βήμα](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Δημιουργία πίνακα Excel σε C# – Οδηγός βήμα‑βήμα](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
 - [Λήψη πρώτου πίνακα από βιβλίο εργασίας Excel σε C# – Πλήρης οδηγός](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

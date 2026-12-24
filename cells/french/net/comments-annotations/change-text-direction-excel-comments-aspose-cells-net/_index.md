@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Modifier l'orientation du texte dans les commentaires Excel à l'aide d'Aspose.Cells .NET
 
 ## Introduction
@@ -170,12 +163,3 @@ Prêt à approfondir vos compétences en personnalisation d'Excel ? Essayez cet
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Plongez dans Aspose.Cells pour .NET et transformez votre façon de travailler avec les fichiers Excel dès aujourd'hui !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

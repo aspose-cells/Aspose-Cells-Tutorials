@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen Sie die bedingte Formatierung in Excel mit Aspose.Cells .NET
 ## Einführung
 Möchten Sie wichtige Datenpunkte in Ihren Excel-Tabellen mit C# optisch hervorheben? Diese umfassende Anleitung zeigt Ihnen, wie Sie mit Aspose.Cells für .NET mühelos dynamische bedingte Formatierung anwenden. Dank der leistungsstarken Funktionen können Sie anpassbare Formate implementieren, die sowohl die Datenanalyse als auch die Präsentation verbessern.
@@ -156,11 +149,3 @@ Besuchen Sie die [Aspose.Cells GitHub-Repository](https://github.com/aspose-cell
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 Mit dieser Anleitung sind Sie bestens gerüstet, um das volle Potenzial von Aspose.Cells für .NET in Ihren Excel-Projekten auszuschöpfen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

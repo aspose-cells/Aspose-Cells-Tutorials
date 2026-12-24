@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Oldaltörés előnézetének engedélyezése Excelben az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -192,11 +185,3 @@ Ezzel az oktatóanyaggal megtanultad, hogyan engedélyezheted az oldaltörés el
 - **Ingyenes próbaverzió és ideiglenes licenc:** Próbálja ki a funkciókat ingyenes próbaverzióval vagy ideiglenes licenccel a következő címen: [ezt a linket](https://releases.aspose.com/cells/java/)
 
 Ezzel az átfogó útmutatóval felkészülhetsz arra, hogy az Aspose.Cells for Java segítségével hatékonyan engedélyezd az oldaltörések előnézetét. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

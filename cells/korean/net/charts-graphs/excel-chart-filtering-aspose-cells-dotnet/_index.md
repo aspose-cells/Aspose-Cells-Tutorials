@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 통합 문서에서 차트를 필터링하여 데이터 처리 향상
 
 ## 소개
@@ -165,11 +158,3 @@ Aspose.Cells를 사용하여 작업을 수행하기 전에 라이선스 파일�
 - **선적 서류 비치:** 가이드를 탐색하세요 [Aspose 문서](https://reference.aspose.com/cells/net/).
 - **다운로드:** 최신 Aspose.Cells 버전을 받으세요. [Aspose 릴리스](https://releases.aspose.com/cells/net/).
 - **구매 및 체험:** 구매 또는 무료 체험을 고려하세요 [Aspose 구매](https://purchase.aspose.com/buy) 그리고 [무료 체험](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

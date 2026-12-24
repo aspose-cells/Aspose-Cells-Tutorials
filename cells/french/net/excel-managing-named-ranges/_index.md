@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des plages nommées dans Excel
 
 ## Introduction
@@ -32,11 +26,3 @@ Il arrive que des plages nommées deviennent obsolètes ou encombrent votre clas
 Apprenez à copier des plages nommées dans Excel avec Aspose.Cells pour .NET grâce à notre guide détaillé étape par étape. Idéal pour les débutants.
 ### [Supprimer la plage nommée dans Excel](./remove-named-range/)
 Découvrez comment supprimer des plages nommées dans Excel à l’aide d’Aspose.Cells pour .NET avec des instructions détaillées étape par étape.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

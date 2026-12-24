@@ -58,10 +58,6 @@ title: Wie man einen Bereich mit CopyOptions in Aspose.Cells kopiert
 url: /de/net/range-management/how-to-copy-range-using-copyoptions-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Bereich mit CopyOptions in Aspose.Cells kopiert
 
 Wenn Sie **einen Bereich mit CopyOptions kopieren** möchten, zeigt Ihnen diese Anleitung genau, wie Sie einen Zellblock duplizieren, wobei alle Formatierungen und eingebetteten Pivot‑Tabellen erhalten bleiben. Viele Entwickler haben Schwierigkeiten, den Stil beim Verschieben von Daten zwischen Arbeitsblättern zu bewahren – die Klasse `CopyOptions` löst dieses Problem ohne zusätzliche manuelle Schritte.
@@ -267,8 +263,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel Aspose Cells .NET Bereichsdaten kopieren](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells .NET Bereichsdaten kopieren](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells .NET Bereichsdaten kopieren](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

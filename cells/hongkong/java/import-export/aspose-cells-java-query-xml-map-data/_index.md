@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：在 Excel 中查詢和操作 XML 地圖數據
 
 ## 介紹
@@ -149,11 +142,3 @@ Aspose.Cells for Java的XML地圖查詢功能可以應用在各種場景：
 - **支援論壇**： [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過學習本教學課程，您將能夠充分利用 Aspose.Cells for Java 的強大功能來查詢 Excel 檔案中的 XML 地圖資料。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

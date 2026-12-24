@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuwanie zakresu nazwanego w programie Excel
 
 ## Wstęp
@@ -222,11 +216,3 @@ Obsługuje przede wszystkim języki .NET, takie jak C#, VB.NET i inne.
 
 ### Gdzie mogę szukać pomocy, jeśli napotkam problemy?
 Możesz odwiedzić [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) aby uzyskać pomoc w razie jakichkolwiek pytań.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

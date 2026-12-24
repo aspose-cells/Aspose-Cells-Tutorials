@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man säkrar specifika kolumner i ett Excel-arbetsblad med hjälp av Aspose.Cells .NET
 
 Lås upp kraften i säker datahantering i dina Excel-filer genom att lära dig hur du skyddar specifika kalkylbladskolumner med Aspose.Cells för .NET. Detta robusta bibliotek är perfekt för kalkylbladshantering.
@@ -156,11 +149,3 @@ Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) fö
 - **Gratis provperiod**: [Prova gratis](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

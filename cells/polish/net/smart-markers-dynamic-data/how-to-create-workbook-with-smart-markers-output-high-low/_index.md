@@ -24,10 +24,6 @@ title: Jak utworzyć skoroszyt z inteligentnymi znacznikami – wyjście wysokie
 url: /pl/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-output-high-low/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć skoroszyt z inteligentnymi znacznikami – Output High Low
 
 Zastanawiałeś się kiedyś, **jak utworzyć skoroszyt**, który automatycznie decyduje, czy wartość jest „High”, czy „Low”? Być może tworzysz pulpit finansowy i potrzebujesz takiej logiki wbudowanej bezpośrednio w plik Excel. W tym samouczku przejdziemy krok po kroku przez to właśnie – używając inteligentnych znaczników Aspose.Cells do **output high low**, **create Excel programmatically**, a na końcu **save workbook xlsx** do dystrybucji.
@@ -183,8 +179,3 @@ Masz teraz solidny, wielokrotnego użytku wzorzec generowania dynamicznych plik�
 - **Dodaj stylizację** – użyj obiektów `Style`, aby pokolorować komórki „High” na czerwono, a „Low” na zielono.  
 
 Eksperymentuj, łam rzeczy, a potem wróć z pytaniami. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

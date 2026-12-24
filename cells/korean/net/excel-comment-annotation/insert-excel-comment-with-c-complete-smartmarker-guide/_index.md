@@ -47,10 +47,6 @@ title: C#로 Excel 주석 삽입 – 완전한 SmartMarker 가이드
 url: /ko/net/excel-comment-annotation/insert-excel-comment-with-c-complete-smartmarker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 Excel 주석 삽입 – 완전한 SmartMarker 가이드
 
 파일을 직접 열지 않고도 **insert excel comment**(Excel 주석 삽입)를 할 수 있을까 궁금하지 않으셨나요? 혼자가 아닙니다. 스프레드시트에 자동으로 메모를 추가해야 할 때 많은 개발자들이 이 문제에 부딪힙니다. 좋은 소식은 Aspose.Cells SmartMarker를 사용하면 **add comment to excel**(Excel 파일에 주석 추가)를 몇 줄의 코드만으로 할 수 있다는 것입니다.
@@ -262,8 +258,3 @@ c.Author = "AutomationBot";
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

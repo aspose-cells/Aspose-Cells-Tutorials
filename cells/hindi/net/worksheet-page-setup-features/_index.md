@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट पेज सेटअप सुविधाएँ
 
 ## परिचय
@@ -82,11 +76,3 @@ Aspose.Cells में एक आवश्यक विशेषता एक �
 इस आसान-से-अनुसरण गाइड में जानें कि Aspose.Cells for .NET में वर्कशीट के लिए प्रिंट गुणवत्ता कैसे लागू करें। Excel दस्तावेज़ों को कुशलतापूर्वक प्रबंधित करने के लिए बिल्कुल सही।
 ### [वर्कशीट में प्रिंट शीर्षक लागू करें](./implement-print-title/)
 इस सरल चरण-दर-चरण ट्यूटोरियल का उपयोग करके .NET के लिए Aspose.Cells के साथ Excel वर्कशीट में प्रिंट शीर्षक को लागू करना सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

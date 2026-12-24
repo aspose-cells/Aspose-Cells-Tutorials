@@ -61,10 +61,6 @@ url: /pl/java/advanced-excel-charts/3d-charts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać wykres Excel jako obraz i tworzyć wykresy kołowe 3D w Javie
 
 ## Wprowadzenie do wykresów 3D
@@ -189,13 +185,6 @@ A: Yes. Use `chart.toImage("chart.pdf", ImageFormat.getPdf())` or save the entir
 - [aspose cells java – Tworzenie wykresu Excel z adnotacjami](/cells/java/advanced-excel-charts/chart-annotations/)
 - [Dodaj etykiety danych do wykresu Excel z Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 
-
-
-
-
-
-
-
 ```java
 // Initialize Aspose.Cells license
 License license = new License();
@@ -240,10 +229,3 @@ chart.getChartTitle().setText("3D Bar Chart");
 ```java
 workbook.save("3D_Chart.xlsx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

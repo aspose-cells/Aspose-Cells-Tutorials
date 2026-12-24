@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kód formátu nastavených hodnot řady grafů
 
 ## Zavedení
@@ -157,11 +151,3 @@ Můžete přistupovat k [Dokumentace k Aspose.Cells](https://reference.aspose.co
 
 ### Jaké formáty jsou podporovány při ukládání souborů aplikace Excel?
 Aspose.Cells podporuje širokou škálu formátů, včetně XLSX, XLS, CSV, PDF a dalších.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

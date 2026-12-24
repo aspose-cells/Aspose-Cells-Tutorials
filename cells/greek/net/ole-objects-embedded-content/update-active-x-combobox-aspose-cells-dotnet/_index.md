@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ενημερώσετε ένα στοιχείο ελέγχου ActiveX ComboBox χρησιμοποιώντας το Aspose.Cells για .NET
 Δυσκολεύεστε να ενημερώσετε τα στοιχεία ελέγχου ActiveX μέσα σε αρχεία Excel μέσω προγραμματισμού; Αυτός ο οδηγός βήμα προς βήμα θα σας δείξει πώς να ενημερώσετε ένα στοιχείο ελέγχου ComboBox χρησιμοποιώντας το Aspose.Cells για .NET, διασφαλίζοντας ότι η εφαρμογή σας μπορεί να χειριστεί δυναμικά δεδομένα αποτελεσματικά.
 
@@ -172,11 +165,3 @@ A5: Παρόλο που είναι εξαιρετικά ευέλικτο, βεβ
 - **Δωρεάν δοκιμαστική έκδοση**: [Δωρεάν έκδοση Aspose](https://releases.aspose.com/cells/net/)
 - **Αίτηση Προσωρινής Άδειας**: [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

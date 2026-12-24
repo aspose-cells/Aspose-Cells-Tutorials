@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 셀 값이 특정 사용자 지정 숫자 형식인지 확인
 
 ## 소개
@@ -147,11 +141,3 @@ Aspose.Cells는 주로 C#, VB.NET과 같은 .NET 언어를 지원합니다.
 
 ### 문제를 보고하거나 지원을 받으려면 어떻게 해야 하나요?
 질문을 하거나 문제점을 보고할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

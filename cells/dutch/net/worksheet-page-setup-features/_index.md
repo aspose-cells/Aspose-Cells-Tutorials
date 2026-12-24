@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Functies voor werkbladpagina-instelling
 
 ## Invoering
@@ -82,11 +76,3 @@ Leer hoe u het afdrukbereik in een Excel-werkblad instelt met Aspose.Cells voor 
 Leer hoe u de afdrukkwaliteit voor werkbladen in Aspose.Cells voor .NET implementeert in deze gebruiksvriendelijke handleiding. Perfect voor het efficiënt beheren van Excel-documenten.
 ### [Implementeer afdruktitel in werkblad](./implement-print-title/)
 Leer hoe u afdruktitels implementeert in Excel-werkbladen met Aspose.Cells voor .NET met behulp van deze eenvoudige stapsgewijze zelfstudie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

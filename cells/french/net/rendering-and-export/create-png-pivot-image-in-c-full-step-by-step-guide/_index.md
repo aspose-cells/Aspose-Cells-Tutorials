@@ -56,10 +56,6 @@ title: Créer une image pivot PNG en C# – Guide complet étape par étape
 url: /fr/net/rendering-and-export/create-png-pivot-image-in-c-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une image PNG de tableau croisé dynamique en C# – Guide complet étape par étape
 
 Vous souhaitez **créer une image PNG de tableau croisé dynamique** directement à partir d’un classeur Excel avec C# ? Dans ce tutoriel, nous vous montrerons comment **exporter l’image du tableau croisé dynamique**, rendre un **tableau croisé dynamique en PNG**, et **enregistrer l’image du tableau croisé dynamique** en seulement trois lignes de code.  
@@ -248,17 +244,10 @@ N’hésitez pas à expérimenter, à casser des choses, puis à les réparer 
 
 Bon codage, et profitez de la transformation de ces pivots lourds en PNG légers !
 
-
 ## Que devriez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches alternatives dans vos propres projets.
 
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Create Slicer for Pivot Table in Aspose.Cells .NET](/cells/english/net/excel-slicers-management/create-slicer-pivot-table/)
 - [Create a New Pivot Table Programmatically in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

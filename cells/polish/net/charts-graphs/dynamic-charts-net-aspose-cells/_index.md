@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie dynamicznych wykresów w .NET przy użyciu Aspose.Cells
 
 ## Wstęp
@@ -183,11 +176,3 @@ Upewnij się, że masz uprawnienia do zapisu dla swojego katalogu wyjściowego. 
 - [Pobierz Aspose.Cells dla .NET](https://releases.aspose.com/cells/net/)
 - [Kup licencję](https://purchase.aspose.com/buy)
 - [Zacznij od bezpłatnego okresu próbnego](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

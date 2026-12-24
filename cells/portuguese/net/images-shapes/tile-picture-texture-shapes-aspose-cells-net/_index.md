@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como aplicar textura a uma imagem dentro de formas usando Aspose.Cells .NET
 
 ## Introdução
@@ -150,11 +143,3 @@ Neste tutorial, exploramos como usar o Aspose.Cells para .NET para aplicar textu
 - **Licença de compra:** [Compre Aspose.Cells](https://purchase.aspose.com/buy)
 - **Teste gratuito e licença temporária:** [Experimente gratuitamente ou obtenha uma licença temporária](https://releases.aspose.com/cells/net/)
 - **Fórum de suporte:** [Suporte da Comunidade Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

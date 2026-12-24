@@ -7,12 +7,6 @@ weight: 27
 url: /net/creating-and-configuring-pivot-tables/finding-and-refreshing-nested-or-children-pivot-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Finding and Refreshing Nested or Children Pivot Tables in .NET
 
 ## Introduction
@@ -94,11 +88,3 @@ Absolutely! Beyond pivot tables, you can manipulate charts, formulas, and format
 Basic knowledge of C# or .NET is beneficial for effectively utilizing Aspose.Cells.
 ### How do I get help if I run into issues?
 You can check the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for assistance from the community or support.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

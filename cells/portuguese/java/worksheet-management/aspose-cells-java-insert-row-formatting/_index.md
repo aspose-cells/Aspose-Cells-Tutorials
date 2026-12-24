@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Inserir linha com formatação usando Aspose.Cells Java
 
 ## Introdução
@@ -158,11 +151,3 @@ Neste tutorial, exploramos como inserir uma linha com formatação em um arquivo
 - **Apoiar**: [Fóruns Aspose](https://forum.aspose.com/c/cells/9)
 
 Pronto para implementar esta solução em seu aplicativo Java? Experimente e veja como o Aspose.Cells pode otimizar suas manipulações de arquivos do Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

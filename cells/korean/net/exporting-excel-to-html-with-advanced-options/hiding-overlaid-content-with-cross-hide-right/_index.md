@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML로 저장하는 동안 Cross Hide Right로 오버레이된 콘텐츠 숨기기
 
 ## 소개
@@ -88,11 +82,3 @@ Aspose.Cells는 Excel 파일 작업을 위해 설계된 강력한 .NET 라이브
 지원은 다음에서 찾을 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9) 질문을 하고 경험을 공유할 수 있는 곳입니다.
 ### Aspose.Cells를 어떻게 구매하나요?
 Aspose.Cells는 다음 웹사이트를 방문하여 구매할 수 있습니다. [구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

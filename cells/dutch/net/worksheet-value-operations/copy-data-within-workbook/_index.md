@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegevens kopiëren binnen werkmap met Aspose.Cells
 
 ## Invoering
@@ -80,11 +74,3 @@ Absoluut! Aspose.Cells ondersteunt zowel .NET Framework- als .NET Core-omgevinge
 De `AddCopy` Met deze methode blijven alle inhoud en opmaak behouden, zodat uw gekopieerde werkblad er precies zo uitziet als het origineel.
 ### Wat als ik een werkblad naar een andere werkmap wil kopiëren?
 Je kunt de `Copy` methode met een verwijzing naar een andere werkmap, zoals `sheets.Add().Copy(wb.Worksheets["Sheet1"]);`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

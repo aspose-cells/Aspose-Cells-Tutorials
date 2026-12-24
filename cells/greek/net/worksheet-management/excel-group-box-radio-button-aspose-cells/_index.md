@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Υλοποίηση στοιχείων ελέγχου πλαισίου ομάδας και κουμπιών ραδιοφώνου στο Excel χρησιμοποιώντας το Aspose.Cells για .NET
 
 Η δημιουργία διαδραστικών φορμών στο Excel μπορεί να ενισχύσει σημαντικά την αποτελεσματικότητα της εισαγωγής δεδομένων, επιτρέποντας τη δομημένη εισαγωγή δεδομένων από τους χρήστες. Με το Aspose.Cells για .NET, μπορείτε να προσθέσετε απρόσκοπτα στοιχεία ελέγχου πλαισίου ομάδας και κουμπιά επιλογής στα φύλλα εργασίας του Excel. Αυτός ο περιεκτικός οδηγός θα σας καθοδηγήσει στη διαδικασία χρησιμοποιώντας C#.
@@ -146,11 +139,3 @@ excelbook.Save(outputDir + "/GroupedShapes.xls");
 - [Δωρεάν Δοκιμαστική Λήψη](https://releases.aspose.com/cells/net/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

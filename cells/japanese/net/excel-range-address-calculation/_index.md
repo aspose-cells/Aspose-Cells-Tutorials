@@ -7,12 +7,6 @@
 "weight": 41
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel の範囲とアドレスの計算
 
 ## 導入
@@ -27,17 +21,8 @@ Excelをプログラムで操作する場合、範囲やアドレスの操作方
 
 次は、範囲操作の基本についてお話しましょう。データの海に迷い込み、どこに何があるのか追跡するのに苦労したことはありませんか？ [Excel 範囲全体のアドレス、セル数、オフセットを取得する](./get-address-cell-count-and-offset-for-entire-excel-range/) Excelを使いこなせるよう、基礎を固めるためのガイドです。範囲のアドレスを取得し、その範囲に含まれるセルの数を数え、オフセットを迅速かつ正確に計算する方法を詳しく説明します。まるでデータ用のGPSのようなもので、もうどこに何があるのか推測する必要はありません。このガイドを読み終える頃には、理論を理解するだけでなく、実際の応用例を通して実際に操作を体験できるようになります。
 
-
 ## Excel の範囲とアドレスの計算チュートリアル
 ### [Excelでセルの結合範囲を作成する](./create-union-range-of-cells-in-excel/)
 Aspose.Cells for .NET を使って、Excel でセルの結合範囲を作成する方法を簡単な手順で学びましょう。プログラムで Excel スキルを向上させましょう。
 ### [Excel 範囲全体のアドレス、セル数、オフセットを取得する](./get-address-cell-count-and-offset-for-entire-excel-range/)
 Aspose.Cells for .NET を使用して Excel の範囲を操作する方法を学びましょう。簡単なチュートリアルで、アドレス、オフセットなどについて詳しく理解できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

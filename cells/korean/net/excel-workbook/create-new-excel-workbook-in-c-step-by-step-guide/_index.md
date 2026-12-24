@@ -22,10 +22,6 @@ title: C#에서 새로운 Excel 워크북 만들기 – 단계별 가이드
 url: /ko/net/excel-workbook/create-new-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 새 Excel 워크북 만들기 – 완전 프로그래밍 가이드
 
 코드에서 **create new Excel workbook**을 만들어야 하는데 어디서 시작해야 할지 몰라 고민한 적 있나요? 혼자가 아닙니다. 많은 개발자들이 보고서를 자동화하거나 데이터 파이프라인을 구축할 때 이 문제에 부딪힙니다. 이 튜토리얼에서는 새 Excel 워크북을 만드는 방법, 멋진 수식을 몇 개 작성하는 방법, 그리고 **save workbook to file**을 통해 나중에 확인할 수 있도록 저장하는 방법을 정확히 보여드립니다.  
@@ -198,8 +194,3 @@ worksheet.Cells["F1"].Formula = "=EXPAND(D1:D10,4,4)";
 ---
 
 *코딩 즐겁게! 문제가 생기면 아래 댓글을 남기거나 Twitter @YourHandle 로 알려 주세요. 기꺼이 도와드리겠습니다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

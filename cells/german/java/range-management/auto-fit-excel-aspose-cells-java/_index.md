@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zeilen und Spalten in Excel automatisch anpassen mit Aspose.Cells für Java
 
 ## So implementieren Sie Auto-Fit-Funktionen für Excel-Dateien mit Aspose.Cells für Java
@@ -180,12 +173,3 @@ Weitere Informationen finden Sie unter:
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/cells/java/)
 
 Für Unterstützung besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/cells/9). Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

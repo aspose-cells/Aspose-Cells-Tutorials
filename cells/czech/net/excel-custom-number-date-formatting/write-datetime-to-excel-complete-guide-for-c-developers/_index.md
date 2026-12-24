@@ -23,10 +23,6 @@ title: Zapsat datum a čas do Excelu – Kompletní průvodce pro vývojáře C#
 url: /cs/net/excel-custom-number-date-formatting/write-datetime-to-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisování data a času do Excelu – Kompletní průvodce pro vývojáře C#
 
 Už jste někdy potřebovali **zapsat datum a čas do Excelu**, ale nebyli jste si jisti, která volání API skutečně uloží správné datum v Excelu? Nejste v tom sami. V mnoha firemních nástrojích musíme vložit C# `DateTime` do tabulky a výsledek by se měl chovat jako skutečné datum v Excelu – řaditelný, filtrovatelný a připravený pro kontingenční tabulky.  
@@ -180,8 +176,3 @@ S těmito čtyřmi kroky můžete bezpečně **vložit datum do listu** bez ohle
 Klidně experimentujte – zaměňte japonskou éru za gregoriánský kalendář, změňte cílovou buňku nebo výstup do jiného formátu souboru (CSV, ODS). Hlavní myšlenka zůstává stejná: parsovat, převést a **zapsat datum a čas do Excelu** s jistotou.
 
 Šťastné programování a ať se vaše tabulky vždy řadí správně!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

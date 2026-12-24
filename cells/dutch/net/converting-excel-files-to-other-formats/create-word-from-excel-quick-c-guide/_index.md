@@ -22,10 +22,6 @@ title: Word maken vanuit Excel – Snelle C#‑gids
 url: /nl/net/converting-excel-files-to-other-formats/create-word-from-excel-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word maken vanuit Excel – Complete Programmeertutorial
 
 Heb je ooit **create word from excel** moeten doen, maar wist je niet welke API je moest gebruiken? Je bent niet de enige—veel ontwikkelaars lopen tegen dezelfde muur aan wanneer ze een spreadsheet willen omzetten in een gepolijste Word‑rapport.
@@ -171,8 +167,3 @@ Wat nu? Overweeg deze vervolg‑ideeën:
 - **Export to PDF** na de DOCX‑stap voor een alleen‑lezen versie (`doc.Save(pdfPath, SaveFormat.Pdf)`).
 
 Voel je vrij om te experimenteren, en aarzel niet om een reactie achter te laten als je een scenario tegenkomt dat we niet hebben behandeld. Veel plezier met coderen, en geniet van het omzetten van die spreadsheets naar gepolijste Word‑rapporten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

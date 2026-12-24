@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Çıktı HTML'de HTML CrossType'ı Programatik Olarak Belirleme
 
 ## giriiş
@@ -95,11 +89,3 @@ Visual Studio'da NuGet Paket Yöneticisi aracılığıyla Aspose.Cells'i şu kom
 Aspose.Cells'te kapsamlı belgeler bulabilirsiniz [Burada](https://reference.aspose.com/cells/net/).
 ### HTML dosyasını kaydederken bir hatayla karşılaşırsam ne yapmalıyım?  
 Dizin yollarının doğru olduğundan ve çıktı dizini için yazma izinlerinizin olduğundan emin olun. Sorun devam ederse, yardım için Aspose destek forumunu kontrol edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

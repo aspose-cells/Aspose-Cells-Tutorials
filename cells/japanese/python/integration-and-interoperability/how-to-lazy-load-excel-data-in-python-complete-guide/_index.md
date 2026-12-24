@@ -48,10 +48,6 @@ title: PythonでExcelデータを遅延読み込みする方法 – 完全ガイ
 url: /ja/python/integration-and-interoperability/how-to-lazy-load-excel-data-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PythonでExcelデータを遅延ロードする方法 – 完全ガイド
 
 Pythonで大規模なExcelブックを遅延ロードすることは、数ギガバイトの行を扱う人にとって共通の課題です。スプレッドシートを開いてスクリプトが止まってしまったことはありませんか？このチュートリアルでは、データを効率的に **how to lazy load** する方法、**how to bind worksheet** オブジェクトのバインド方法、**how to limit columns** の制限方法、そしてクライアント側GridJsコンポーネント用の **how to get config** の取得方法を、シンプルな `load excel workbook python` ワークフローを使いながら学びます。
@@ -234,8 +230,3 @@ if __name__ == "__main__":
 - [Aspose.Cells を使用した .NET での Excel ファイルの効率的なロード方法](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [Aspose.Cells for Java を使用したチャートなしの Excel ファイルのロード方法：包括的ガイド](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [Aspose.Cells for .NET を使用した Excel ファイルのロードと変更方法：包括的ガイド](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

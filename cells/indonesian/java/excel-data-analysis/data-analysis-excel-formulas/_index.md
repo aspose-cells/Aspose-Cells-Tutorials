@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rumus Excel Analisis Data
-
 
 ## Pengantar Aspose.Cells untuk Java
 
@@ -117,11 +110,3 @@ Ya, Aspose.Cells mendukung rumus Excel dalam berbagai bahasa, membuatnya serbagu
 ### Di mana saya dapat menemukan lebih banyak tutorial dan sumber daya untuk Aspose.Cells untuk Java?
 
 Anda dapat menjelajahi tutorial dan dokumentasi tambahan tentang Aspose.Cells untuk Java di [Referensi API Java Aspose.Cells](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

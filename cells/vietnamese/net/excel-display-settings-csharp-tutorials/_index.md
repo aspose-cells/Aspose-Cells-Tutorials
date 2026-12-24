@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cài đặt hiển thị Excel
 
 ## Giới thiệu
@@ -69,11 +63,3 @@ Tìm ra cách tiếp cận phù hợp nhất với bạn là chìa khóa. Hãy t
 | [Xem trước ngắt trang của bảng tính](./page-break-preview-of-worksheet/) | Học cách sử dụng Aspose.Cells cho .NET để bật chế độ xem trước ngắt trang trong bảng tính Excel thông qua hướng dẫn từng bước đơn giản. |  
 | [Xóa các ô của bảng tính](./remove-panes-of-worksheet/) Khám phá cách xóa ngăn khỏi bảng tính Excel một cách dễ dàng bằng Aspose.Cells cho .NET với hướng dẫn từng bước của chúng tôi. |  
 | [Chia ô của bảng tính](./split-panes-of-worksheet/) | Tìm hiểu cách chia ngăn bảng tính trong Aspose.Cells cho .NET với hướng dẫn từng bước của chúng tôi. Cải thiện khả năng điều hướng tệp Excel với hướng dẫn dễ dàng này. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

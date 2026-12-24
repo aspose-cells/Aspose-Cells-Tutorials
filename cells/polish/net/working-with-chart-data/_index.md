@@ -7,18 +7,11 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Praca z danymi wykresu
 
 ## Wstęp
 
 Poznaj kompleksową kolekcję samouczków poświęconych pracy z danymi wykresów w Aspose.Cells dla .NET. Ten artykuł zawiera łatwy w użyciu przewodnik po tworzeniu, dostosowywaniu i wyodrębnianiu danych wykresów w programie Excel. Niezależnie od tego, czy jesteś nowicjuszem, czy doświadczonym programistą, nasze samouczki dzielą złożone procesy na łatwe do opanowania kroki. Zagłębiając się w te samouczki, odblokujesz potencjał Aspose.Cells, dzięki czemu zadania związane z wykresami staną się prostsze i bardziej wydajne. Dołącz do nas, gdy zagłębimy się w tworzenie wykresu liniowego ze znacznikami danych, znajdowanie typów wartości X i Y w seriach wykresów i wyodrębnianie podtytułów wykresów z plików ODS. Każda sekcja oferuje szczegółowe wyjaśnienia, wskazówki i triki, dzięki czemu możesz bezproblemowo stosować te techniki w swoich projektach.
-
 
 ## Utwórz wykres liniowy z znacznikami danych
 Tworzenie wykresów w programie Excel może czasami przypominać próbę rozwiązania zagadki bez wiedzy, jak wygląda obraz. Jednak dzięki Aspose.Cells dla .NET możesz łatwo utworzyć wykres liniowy ze znacznikami danych, który nie tylko wyświetla dane, ale robi to w wizualnie atrakcyjny sposób. Wyobraź sobie, że możesz prezentować trendy w czasie z przejrzystością! Ten samouczek przeprowadzi Cię krok po kroku przez proces, zapewniając zrozumienie każdej części, od inicjalizacji wykresu po dostosowywanie jego wyglądu. To jak posiadanie osobistego przewodnika po labiryncie, dzięki czemu podróż staje się o wiele przyjemniejsza. [Przeczytaj więcej](./create-line-with-data-marker-chart/).
@@ -36,11 +29,3 @@ Dowiedz się, jak utworzyć wykres liniowy ze znacznikami danych w programie Exc
 Naucz się znajdować typy wartości X i Y w seriach wykresów za pomocą Aspose.Cells dla platformy .NET dzięki temu szczegółowemu, łatwemu w użyciu przewodnikowi.
 ### [Pobierz podtytuł wykresu dla pliku ODS](./get-chart-subtitle-for-ods-file/)
 Dowiedz się, jak wyodrębnić napisy wykresów z plików ODS za pomocą Aspose.Cells dla .NET dzięki temu szczegółowemu przewodnikowi krok po kroku. Idealne dla programistów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

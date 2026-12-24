@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ التحقق من صحة بيانات الوقت باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -181,11 +174,3 @@ A3: يمكنك تطبيق عمليات التحقق بعد تحميل المصن
 - **يدعم**: [منتدى المجتمع](https://forum.aspose.com/c/cells/9)
 
 يُزوِّدك هذا الدليل الشامل بالمعرفة والأدوات اللازمة للتحقق من صحة بيانات الوقت في Excel باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

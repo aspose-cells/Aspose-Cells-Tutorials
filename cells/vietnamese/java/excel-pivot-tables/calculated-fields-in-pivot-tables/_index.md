@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Các trường được tính toán trong bảng Pivot
 
 ## Giới thiệu
@@ -85,11 +79,3 @@ Xin chúc mừng! Bạn đã học cách tạo các trường tính toán trong 
 
 ### Tôi có thể tìm thêm tài nguyên về Aspose.Cells cho Java ở đâu?
    Bạn có thể khám phá tài liệu API tại [Tài liệu Aspose.Cells cho Java](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

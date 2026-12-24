@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta XML-sökväg från listobjekttabell med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -84,11 +78,3 @@ Ja, Aspose.Cells låter dig hantera och ändra XML-data i Excel-filer, inklusive
 Ja, Aspose.Cells är helt kompatibel med .NET Core, .NET Framework och diverse andra plattformar, vilket gör det mångsidigt för olika projekt.
 ### Behöver jag en licens för att använda Aspose.Cells för .NET?
 Ja, Aspose.Cells kräver en licens för produktionsanvändning. Du kan få en [tillfällig licens](https://purchase.aspose.com/temporary-license/) eller köp en fullständig licens från [Aspose köpsida](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

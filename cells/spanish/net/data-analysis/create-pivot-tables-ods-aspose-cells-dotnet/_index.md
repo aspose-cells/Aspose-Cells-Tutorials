@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crear tablas dinámicas en archivos ODS con Aspose.Cells .NET: guía paso a paso
 
 ## Introducción
@@ -175,12 +168,3 @@ Ya aprendió a crear y guardar una tabla dinámica en un archivo ODS con Aspose.
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Ahora que tiene las herramientas y el conocimiento, ¡comience a crear tablas dinámicas dinámicas en archivos ODS con Aspose.Cells para .NET hoy mismo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

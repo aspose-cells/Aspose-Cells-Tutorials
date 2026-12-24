@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Monitoraggio programmatico dell'avanzamento della conversione dei documenti in .NET
 
 ## Introduzione
@@ -112,11 +106,3 @@ Sì, utilizzando i callback puoi personalizzare il modo in cui le pagine vengono
 Assolutamente! Puoi specificare qualsiasi nome per il file di output quando salvi la cartella di lavoro.
 ### Dove posso trovare supporto per Aspose.Cells?
 Puoi ottenere supporto visitando il [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

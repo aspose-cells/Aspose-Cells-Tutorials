@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar celdas a la ventana de inspección de fórmulas de Microsoft Excel
 
 ## Introducción
@@ -156,12 +150,3 @@ Puede encontrar documentación detallada en Aspose.Cells [aquí](https://referen
 
 ### ¿Cómo puedo informar problemas o buscar ayuda para Aspose.Cells?  
 Puede obtener ayuda de la comunidad Aspose en su [Foro de soporte](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

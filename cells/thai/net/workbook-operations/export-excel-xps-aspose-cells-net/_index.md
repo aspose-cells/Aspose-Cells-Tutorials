@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Aspose.Cells .NET: การส่งออก Excel ไปยัง XPS ทำได้ง่าย
 
 ในโลกยุคใหม่ ข้อมูลคือสิ่งสำคัญ ไม่ว่าคุณจะเป็นนักพัฒนาที่ต้องการปรับปรุงกระบวนการทางธุรกิจให้มีประสิทธิภาพ หรือเป็นองค์กรที่ต้องการสร้างรายงานอัตโนมัติ การแปลงไฟล์ Excel เป็นรูปแบบ XPS อาจมีความสำคัญต่อความสอดคล้องและความปลอดภัยของเอกสาร คู่มือนี้จะช่วยให้คุณใช้ประโยชน์จาก Aspose.Cells สำหรับ .NET เพื่อส่งออกไฟล์ Excel ของคุณเป็นเอกสาร XPS ได้อย่างง่ายดาย
@@ -208,11 +201,3 @@ wr.ToImage(outputDir + "out_whole_printingxps.out.xps");
 - **ฟอรั่มสนับสนุน**:มีส่วนร่วมกับชุมชนและผู้เชี่ยวชาญใน [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 การเชี่ยวชาญ Aspose.Cells สำหรับ .NET จะช่วยให้คุณยกระดับงานประมวลผลเอกสารของคุณไปสู่ระดับใหม่ เพลิดเพลินไปกับการสำรวจความเป็นไปได้มากมายที่ไลบรารีอันทรงพลังนี้มอบให้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

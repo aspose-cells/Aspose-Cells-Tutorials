@@ -24,10 +24,6 @@ title: Jak osadzić czcionki w eksportach Excel w C# – Kompletny przewodnik
 url: /pl/net/working-with-fonts-in-excel/how-to-embed-fonts-in-c-excel-exports-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzać czcionki w eksportach Excel w C# – Kompletny przewodnik
 
 Czy kiedykolwiek zastanawiałeś się **jak osadzać czcionki** w eksporcie Excel, aby wynik wyglądał dokładnie tak samo na każdym komputerze? Nie jesteś jedyny. Gdy wysyłasz arkusz kalkulacyjny do klienta, który nie ma zainstalowanych tych samych krojów pisma, dokument może wyglądać zniekształcony, szczególnie jeśli zawiera specjalne symbole Unicode. W tym samouczku przeprowadzimy praktyczne rozwiązanie, które nie tylko pokazuje **jak osadzać czcionki**, ale także obejmuje **export excel to svg**, **how to write unicode** oraz **how to export xps** przy użyciu Aspose.Cells.  
@@ -173,8 +169,3 @@ Omówiliśmy **jak osadzać czcionki** w eksportach XPS i SVG, zademonstrowaliś
 Gotowy na kolejne wyzwanie? Spróbuj osadzić własną czcionkę TrueType, która nie jest zainstalowana na serwerze, lub poeksperymentuj z eksportem do PDF przy zachowaniu osadzonych czcionek. Obie ścieżki opierają się na tych samych zasadach, które tutaj omówiliśmy.
 
 Miłego kodowania i niech Twoje eksportowane dokumenty zawsze wyglądają perfekcyjnie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

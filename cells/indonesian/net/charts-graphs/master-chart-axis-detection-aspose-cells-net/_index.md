@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Deteksi Sumbu Grafik dengan Aspose.Cells .NET
 
 ## Bevezetés
@@ -152,11 +145,3 @@ A: Pertimbangkan untuk mengajukan lisensi sementara atau memperbarui lisensi yan
 - **Támogatás:** [Aspose Fórumok](https://forum.aspose.com/c/cells/9)
 
 Selamat membuat kode dan mengelola bagan dengan Aspose.Cells untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

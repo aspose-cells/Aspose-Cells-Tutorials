@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatización de Excel en Java: Cargar libros y aplicar fórmulas compartidas con Aspose.Cells
 
 ## Introducción
@@ -171,12 +164,3 @@ Siguiendo este tutorial, ha aprendido a cargar un libro de Excel, aplicar fórmu
 - **Foro de soporte:** [Comunidad de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Embárquese en su viaje para dominar la automatización de Excel con Aspose.Cells Java y transforme la forma en que maneja los datos!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

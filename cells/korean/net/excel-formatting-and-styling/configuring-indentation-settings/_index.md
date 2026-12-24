@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 들여쓰기 설정 구성
 
 ## 소개
@@ -109,11 +103,3 @@ Aspose.Cells는 Microsoft Excel을 설치하지 않고도 Excel 파일을 프로
 Aspose.Cells는 Excel 97-2003 등 이전 버전을 포함하여 다양한 Excel 형식을 지원합니다.
 ### 더 많은 문서는 어디에서 찾을 수 있나요?
 포괄적인 문서는 다음에서 찾을 수 있습니다. [Aspose의 참조 페이지](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Wie man XLSB speichert – benutzerdefinierte Eigenschaft in C# hinzufüg
 url: /de/net/document-properties/how-to-save-xlsb-add-custom-property-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man XLSB speichert – Benutzerdefinierte Eigenschaft in C# hinzufügen
 
 Haben Sie sich jemals gefragt, **wie man xlsb**‑Dateien speichert und gleichzeitig ein Stück Metadaten darin versteckt? Vielleicht bauen Sie eine Reporting‑Engine, die eine versteckte ProjectId benötigt, oder Sie möchten Arbeitsblätter für die nachgelagerte Verarbeitung markieren. **Wie man xlsb speichert** ist keine Raketenwissenschaft, aber die Kombination mit einer benutzerdefinierten Eigenschaft fügt eine kleine Wendung hinzu, die vielen Entwicklern entgeht.
@@ -269,8 +265,3 @@ Als Nächstes könnten Sie erkunden:
 Experimentieren Sie gern, passen Sie die Eigenschaftsnamen an oder wechseln Sie das Binärformat zu XLSX, wenn Sie breitere Kompatibilität benötigen. Haben Sie ein kniffliges Szenario? Hinterlassen Sie einen Kommentar, und wir lösen es gemeinsam. Viel Spaß beim Coden!  
 
 ![how to save xlsb example](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

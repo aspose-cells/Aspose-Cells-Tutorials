@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cellastílusok alkalmazása Excelben az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -187,11 +180,3 @@ A következő lépések magukban foglalhatják a feltételes formázási lehető
 - **Támogatás**: [Közösségi fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével jó úton haladsz afelé, hogy elsajátítsd a cellastílusok alkalmazását az Excelben az Aspose.Cells for .NET használatával. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

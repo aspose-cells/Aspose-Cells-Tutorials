@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel'de Veri İçe Aktarmada Ustalaşma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -188,11 +181,3 @@ C5: Evet, Aspose.Cells, XLS gibi eski sürümler ve XLSX gibi yeni sürümler de
 - **Satın almak:** [Aspose.Cells'i satın alın](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme:** [Aspose Ücretsiz Denemeler](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans:** [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

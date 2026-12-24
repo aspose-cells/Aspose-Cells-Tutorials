@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir o número da primeira página da planilha
 
 ## Introdução
@@ -79,12 +73,3 @@ Sim, para funcionalidade completa em um ambiente de produção, você precisa de
 Sim, o Aspose.Cells permite que você controle várias propriedades da planilha, como cabeçalhos, rodapés e margens.
 ### Onde posso encontrar mais documentação sobre o Aspose.Cells?  
 Para guias detalhados e referências de API, visite o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

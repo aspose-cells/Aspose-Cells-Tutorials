@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel Verilerini DataTable'a Aktarma
 
 Aspose.Cells for .NET kullanarak Excel verilerinizi daha esnek bir DataTable biçimine aktararak verimli bir şekilde yönetin. Finansal raporlar, envanter listeleri veya Excel dosyasında depolanan herhangi bir veri kümesi üzerinde çalışıyor olun, bu kılavuz Excel verilerinizi daha fazla analiz ve entegrasyon için sorunsuz bir şekilde nasıl dönüştüreceğinizi gösterecektir.
@@ -169,11 +162,3 @@ Dosya yollarınızın doğru olduğundan, çalışma sayfası dizinlerinin mevcu
 - **Ücretsiz Deneme**: [Aspose Cells'i Ücretsiz Deneyin](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Forum'da Soru Sorun](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guía completa para actualizar y calcular tablas dinámicas anidadas con Aspose.Cells para Java
 
 ## Introducción
@@ -201,11 +194,3 @@ En esta guía, aprendió a administrar eficazmente tablas dinámicas anidadas co
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía completa, estará bien preparado para abordar tareas complejas de gestión de datos de Excel con Aspose.Cells para Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

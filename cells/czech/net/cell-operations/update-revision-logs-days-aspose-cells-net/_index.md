@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak aktualizovat dny s uchováním historie protokolů revizí ve sdílených sešitech pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -173,11 +166,3 @@ Dodržováním tohoto průvodce jste se naučili, jak efektivně spravovat proto
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto komplexního průvodce budete dobře vybaveni k efektivní správě protokolů revizí ve sdílených sešitech pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

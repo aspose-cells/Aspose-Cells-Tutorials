@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pracovní list Excelu pro přesun
 
 ## Zavedení
@@ -136,11 +130,3 @@ Můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 ### Mohu generovat excelovské sestavy pomocí Aspose.Cells?
 Ano! Aspose.Cells poskytuje výkonné funkce pro bezproblémové vytváření a generování složitých excelových reportů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

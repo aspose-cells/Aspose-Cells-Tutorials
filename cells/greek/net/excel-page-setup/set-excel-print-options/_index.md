@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός επιλογών εκτύπωσης Excel
 
 ## Εισαγωγή
@@ -164,11 +158,3 @@ workbook.Save(dataDir + "OtherPrintOptions_out.xls");
 
 ### Είναι το Aspose.Cells κατάλληλο για μεγάλα αρχεία Excel;  
 Απολύτως! Το Aspose.Cells έχει σχεδιαστεί για να χειρίζεται αποτελεσματικά μεγάλα αρχεία Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

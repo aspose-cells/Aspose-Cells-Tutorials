@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد المؤلف أثناء حماية مصنف Excel من الكتابة
 
 ## مقدمة
@@ -119,11 +113,3 @@ Aspose.Cells مكتبة مدفوعة، ولكن يمكنك تجربتها مجا
 
 ### ماذا يجب أن أفعل إذا كنت بحاجة إلى الدعم؟  
 للاستفسارات واستكشاف الأخطاء وإصلاحها، مجتمع Aspose مفيد جدًا. يمكنك زيارة [منتدى الدعم](https://forum.aspose.com/c/cells/9) للحصول على المساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Hogyan exportáljuk az Excelt HTML-be – Fagyasztott panelek megőrzése
 url: /hu/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk Excel-t HTML-be – Fagyasztott panelek megőrzése C#-ban
 
 Gondolkodtál már azon, **hogyan exportáljunk Excel-t** egy web‑barát formátumba anélkül, hogy elveszítenénk azokat a hasznos fagyasztott sorokat vagy oszlopokat? Nem vagy egyedül. Amikor egy táblázatot kell megosztani egy weboldalon, az utolsó dolog, amit szeretnél, egy törött nézet, ahol a fejléc eltűnik a görgetés során.  
@@ -256,8 +252,3 @@ Most már beágyazhatod a táblázatokat az intranet portálodba, megoszthatod a
 **Következő lépések:** kísérletezz egyéni CSS‑szel, próbáld ki csak bizonyos munkalapok exportálását, vagy integráld ezt a logikát egy ASP.NET Core API‑ba, hogy a felhasználók feltölthessenek egy XLSX‑et, és azonnal megkapják a kifinomult HTML előnézetet.  
 
 Van kérdésed a *freeze panes export* vagy más Excel‑to‑HTML sajátosságok kapcsán? Hagyj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

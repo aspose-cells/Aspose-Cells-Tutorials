@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## Definir cor da fonte em células do Excel usando Aspose.Cells
   
 Este tutorial demonstra como definir a cor da fonte em uma célula do Excel usando o Aspose.Cells para .NET. Você aprenderá a criar uma pasta de trabalho do Excel, adicionar uma planilha, modificar o valor e o estilo de uma célula e aplicar uma cor de fonte personalizada. Seguindo esses passos, você poderá controlar programaticamente a formatação de células em arquivos do Excel usando C#. Isso é especialmente útil para gerar relatórios, destacar dados importantes e melhorar a legibilidade da planilha.  
  
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-color" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação  
 Para usar o Aspose.Cells para .NET, siga estas etapas:  
 
@@ -50,11 +39,3 @@ Para usar o Aspose.Cells para .NET, siga estas etapas:
 Para adquirir uma licença, acesse [Página de compra da Aspose](https://purchase.aspose.com/buy).  
 Para documentação completa, visite [Documentação do Aspose.Cells para .NET](https://docs.aspose.com/cells/net/).  
 Para explorar a referência completa da API, confira [Referência da API Aspose.Cells para .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

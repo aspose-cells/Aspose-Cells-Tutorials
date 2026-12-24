@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Több sor és oszlop elrejtése az Aspose.Cells .NET-ben
 
 ## Bevezetés
@@ -109,11 +103,3 @@ Nem, a sorok vagy oszlopok elrejtése nem befolyásolja a fájlméretet, mivel a
 Az Aspose.Cells számos fájlformátumot támogat, beleértve az XLS, XLSX, CSV és egyebeket. Ellenőrizze a [dokumentáció](https://reference.aspose.com/cells/net/) a teljes listáért.
 ### Hogyan próbálhatom ki ingyen az Aspose.Cells-t?  
 Letölthet egy [ingyenes próba](https://releases.aspose.com/) vagy jelentkezzen egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) az Aspose.Cells számára.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan exportálhatunk Excel munkafüzet és munkalap tulajdonságait HTML-be az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -176,12 +169,3 @@ Készen állsz kipróbálni? Alkalmazd a megoldást a projektjeidben még ma!
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Az Aspose.Cells for .NET használatával pontosan és hatékonyan kezelheted az Excelből HTML-be exportált fájlokat. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

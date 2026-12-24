@@ -7,12 +7,6 @@ weight: 23
 url: /net/smart-markers-dynamic-data/variable-array-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implement Variable Array with Smart Markers Aspose.Cells
 
 ## Introduction
@@ -94,12 +88,3 @@ Absolutely! Smart Markers can be used for any data type you can manage in datase
 You can find support on the [Aspose forum](https://forum.aspose.com/c/cells/9), where the community and staff can assist you with your query.
 ### Is there a free trial available for Aspose.Cells?  
 Yes, you can try Aspose.Cells for free by downloading their trial version! [Download it here](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

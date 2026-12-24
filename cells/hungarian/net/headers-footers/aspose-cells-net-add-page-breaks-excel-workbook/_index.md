@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Oldaltörések hozzáadása Excelben az Aspose.Cells for .NET használatával
 
 modern, adatvezérelt világban kulcsfontosságú a nagyméretű táblázatok hatékony kezelése. A jelentések és dokumentumok gyakran összetetté válnak, így az oldaltörések elengedhetetlenek az olvashatóság és a rendszerezés javítása érdekében. Ez az útmutató bemutatja, hogyan használhatja az Aspose.Cells for .NET programot vízszintes és függőleges oldaltörések beszúrására Excel-munkafüzeteibe, egyszerűsítve a munkafolyamatot és javítva az adatok megjelenítését.
@@ -177,11 +170,3 @@ Fedezze fel a lehetőségeket az Aspose.Cells által kínált egyéb funkciókka
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

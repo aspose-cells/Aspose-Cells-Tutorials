@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Aspose.Cells ใน Java: ซ่อนและบันทึกแท็บ Excel ได้อย่างง่ายดาย
 
 ## การแนะนำ
@@ -165,12 +158,3 @@ workbook.save(outDir + "HideTabs_out.xls");
 - [สนับสนุน](https://forum.aspose.com/c/cells/9)
 
 หากทำตามคู่มือนี้ คุณจะสามารถจัดการและปรับแต่งไฟล์ Excel ของคุณได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ Java ลองนำโซลูชันเหล่านี้ไปใช้ในโครงการของคุณวันนี้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

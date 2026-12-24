@@ -24,10 +24,6 @@ title: Enregistrer un classeur Excel à partir de JSON – Guide complet
 url: /fr/net/templates-reporting/save-excel-workbook-from-json-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un classeur Excel à partir de JSON – Guide complet
 
 Vous avez déjà eu besoin de **enregistrer le classeur Excel** qui est alimenté par des données JSON dynamiques ? Vous n’êtes pas le seul. Dans de nombreux scénarios de reporting, les données résident dans un service web, mais les utilisateurs métier souhaitent toujours un fichier Excel soigné — avec une mise en page de modèle et une feuille de détail séparée pour chaque enregistrement.
@@ -229,8 +225,3 @@ Des questions ou envie de partager vos propres variantes ? Laissez un commenta
 ![Diagramme du flux de travail SmartMarker montrant JSON → Processeur → Feuilles numérotées (enregistrer le classeur Excel)](image-placeholder.png){alt="exemple d’enregistrement du classeur Excel"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

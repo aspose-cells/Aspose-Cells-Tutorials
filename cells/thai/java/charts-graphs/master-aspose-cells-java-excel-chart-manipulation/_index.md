@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.Cells ใน Java: ลดความซับซ้อนในการจัดการแผนภูมิ Excel สำหรับนักพัฒนาและนักวิเคราะห์
 
 ## การแนะนำ
@@ -193,11 +186,3 @@ Aspose.Cells สำหรับ Java นำเสนอแอปพลิเค�
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 หากทำตามบทช่วยสอนนี้ คุณจะสามารถใช้งาน Aspose.Cells สำหรับ Java ได้อย่างคล่องแคล่ว และทำให้การจัดการแผนภูมิ Excel ในโครงการของคุณเป็นเรื่องง่ายดาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

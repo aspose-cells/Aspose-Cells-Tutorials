@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Liste Veri Doğrulaması
-
 
 ## Excel'de Liste Veri Doğrulamasına Giriş
 
@@ -136,11 +129,3 @@ Evet, Aspose.Cells for Java çok yönlüdür ve hem basit hem de karmaşık veri
 ### Excel'de hata mesajlarının görünümünü özelleştirebilir miyim?
 
 Evet, kullanıcılar geçersiz veri girdiğinde görüntülenen hata mesajlarını özelleştirebilirsiniz. Java için Aspose.Cells, kullanıcılara net talimatlar sağlamak için özel hata mesajları ayarlamanıza olanak tanır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

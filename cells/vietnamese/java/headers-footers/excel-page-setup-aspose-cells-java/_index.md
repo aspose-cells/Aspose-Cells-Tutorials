@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thiết lập trang Excel với Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -233,12 +226,3 @@ Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy thử cấu h�
 - Giấy phép tạm thời: [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và mở rộng khả năng của bạn với Aspose.Cells for Java. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Como excluir linhas de uma tabela do Excel com C#
 url: /pt/net/row-and-column-management/how-to-delete-rows-from-excel-table-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como excluir linhas de uma tabela do Excel com C#
 
 Se você precisa excluir linhas de uma tabela do Excel usando C#, este guia mostra exatamente como fazer isso. Você também verá como excluir várias linhas de uma planilha do Excel sem afetar outros dados.
@@ -225,8 +221,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [como excluir linhas no Excel com C# – proteger cabeçalho da tabela](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [Como usar Aspose.Cells para excluir linhas em uma tabela do Excel mantendo o](/cells/english/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
 - [Carregar arquivo Excel C# – Como excluir linhas e remover linhas específicas](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

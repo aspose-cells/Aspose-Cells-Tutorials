@@ -37,10 +37,6 @@ title: Pivot tábla másolása és Excel exportálása PPTX-be az Aspose.Cells h
 url: /hu/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot tábla másolása és Excel exportálása PPTX-be az Aspose.Cells segítségével
 
 Ha egy pivot táblát kell átmásolni egy munkalapról egy másikra, majd az Excel fájlt PowerPoint prezentációba exportálni, ez az útmutató megmutatja, hogyan teheted. Az Aspose.Cells segítségével néhány C# sorral generálhatsz szerkeszthető PPTX-et, és mentheted a munkafüzetet PPTX formátumban.
@@ -196,8 +192,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan másolj pivot táblát C#-ban – Excel konvertálása PPTX-be, tartomány másolása és szövegdoboz készítése](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Új Excel munkafüzet létrehozása – Pivot tábla másolása és duplikálása](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Pivot tábla létrehozása Excelben az Aspose.Cells for .NET használatával](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

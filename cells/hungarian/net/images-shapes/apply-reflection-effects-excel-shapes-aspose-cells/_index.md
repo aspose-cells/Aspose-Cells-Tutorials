@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel vizualizációk fejlesztése: Tükröződési effektusok alkalmazása alakzatokra az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -189,12 +182,3 @@ A2: Győződjön meg arról, hogy az alakzatai támogatják a tükröződési ef
 - **Ingyenes próbaverzió:** [Próbálja ki az Aspose-t ingyen](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

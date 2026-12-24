@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel'de Adlandırılmış Aralıklar Nasıl Oluşturulur ve Biçimlendirilir
 
 ## giriiş
@@ -177,12 +170,3 @@ Artık Aspose.Cells .NET kullanarak Excel'de adlandırılmış aralıklar oluşt
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzun, Aspose.Cells .NET kullanarak Excel verilerinizi etkili bir şekilde yönetmenize ve biçimlendirmenize yardımcı olmasını umuyoruz. Herhangi bir sorunuz varsa, destek forumunda iletişime geçmekten veya Aspose tarafından sağlanan diğer belgeleri incelemekten çekinmeyin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

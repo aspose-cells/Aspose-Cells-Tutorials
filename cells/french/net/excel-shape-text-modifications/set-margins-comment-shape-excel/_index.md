@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir les marges pour un commentaire ou une forme dans Excel
 
 ## Introduction
@@ -114,11 +108,3 @@ Vous pouvez acheter une licence Aspose.Cells en visitant ceci [lien d'achat](htt
 Absolument ! Aspose.Cells s'intègre facilement aux projets .NET et son API est simple.
 ### Où puis-je trouver du support pour Aspose.Cells ?
 Vous pouvez obtenir de l'aide via Aspose [forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

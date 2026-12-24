@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách cải thiện sổ làm việc Excel của bạn bằng Aspose.Cells Java: Thêm tiện ích mở rộng web và ngăn tác vụ
 
 ## Giới thiệu
@@ -206,12 +199,3 @@ Kiểm tra Aspose [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) 
 - **Dùng thử miễn phí & Giấy phép tạm thời**: Đánh giá và thử nghiệm với các giấy phép có sẵn trên [Tải xuống Aspose](https://releases.aspose.com/cells/java/) Và [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 
 Hướng dẫn này giúp bạn tích hợp các tiện ích mở rộng web và khung tác vụ mạnh mẽ vào bảng tính Excel, nâng cao chức năng và hiệu quả quy trình làm việc bằng Aspose.Cells for Java.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

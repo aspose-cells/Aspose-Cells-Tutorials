@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल सेल में टेक्स्ट को लंबवत संरेखित करना
 
 ## परिचय
@@ -120,11 +114,3 @@ Aspose.Cells .NET में Excel फ़ाइलों में हेरफ�
 बिल्कुल! Aspose.Cells का उपयोग विभिन्न .NET अनुप्रयोगों में किया जा सकता है, जिसमें वेब अनुप्रयोग, डेस्कटॉप अनुप्रयोग और सेवाएँ शामिल हैं।
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त करूं?  
 यदि आपके कोई प्रश्न हैं या आपको सहायता की आवश्यकता है, तो आप Aspose सहायता फ़ोरम से संपर्क कर सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

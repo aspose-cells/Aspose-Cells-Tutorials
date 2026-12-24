@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geavanceerde gegevensvalidatietechnieken
-
 
 ## Invoering
 
@@ -111,11 +104,3 @@ Ja, u kunt vervolgkeuzelijsten definiëren met vooraf gedefinieerde opties voor 
 ### Waar kan ik meer documentatie vinden over Aspose.Cells voor Java?
 
 Gedetailleerde documentatie en referenties vindt u op [Aspose.Cells voor Java API-referenties](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Wie man Zeilen in GridJs einfügt – Mehrere Zeilen schnell hinzufügen
 url: /de/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Zeilen in GridJs einfügt – Mehrere Zeilen schnell hinzufügen
 
 Haben Sie sich jemals gefragt, **wie man Zeilen** in ein GridJs‑Daten‑Grid einfügt, ohne eine endlose Schleife zu schreiben? Sie sind nicht allein. In vielen Unternehmens‑Apps kommt ein Punkt, an dem Sie Platz für einen Masseneintrag, eine Vorlage oder einfach einen Platzhalter für zukünftige Daten schaffen müssen. Die gute Nachricht? GridJs bietet Ihnen eine einzige Methode, die die schwere Arbeit übernimmt.
@@ -205,8 +201,3 @@ Wir haben eine klare, durchgängige Lösung für **wie man Zeilen einfügt** in 
 Nächste Schritte? Kombinieren Sie diese Technik mit Massendaten‑Importen aus CSV‑Dateien oder experimentieren Sie mit bedingter Zeilenerstellung basierend auf Benutzereingaben. Wenn Sie neugierig auf das Löschen von Zeilen, Sortieren oder bedingte Formatierung sind, sind das natürliche Erweiterungen derselben API.
 
 Viel Spaß beim Coden und mögen Ihre Grids immer die perfekte Größe behalten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

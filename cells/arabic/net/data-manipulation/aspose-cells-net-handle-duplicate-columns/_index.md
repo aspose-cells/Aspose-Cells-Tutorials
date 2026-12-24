@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إدارة الأعمدة المكررة في Excel باستخدام Aspose.Cells .NET
 ## مقدمة
 إدارة البيانات بكفاءة في جداول البيانات أمرٌ أساسي، خاصةً عند التعامل مع الأعمدة المكررة في ملفات Excel. قد يكون أتمتة عملية إنشاء المصنفات، وكتابة أسماء الأعمدة، وإدراج البيانات، والتصدير أثناء التعامل مع البيانات المكررة أمرًا صعبًا. لحسن الحظ، يُقدم Aspose.Cells for .NET حلاً فعالاً لتبسيط هذه المهام. في هذا البرنامج التعليمي، سنستكشف كيفية استخدام Aspose.Cells لإنشاء المصنفات، وإدارة البيانات بسلاسة، والتعامل مع الأعمدة المكررة بفعالية.
@@ -137,11 +130,3 @@ DataTable dataTable = ws.Cells.ExportDataTable(0, 0, 4, 3, opts);
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

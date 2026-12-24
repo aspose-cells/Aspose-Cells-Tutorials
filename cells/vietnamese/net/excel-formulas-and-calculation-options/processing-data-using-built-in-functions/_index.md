@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý dữ liệu bằng các hàm tích hợp trong Excel
 
 ## Giới thiệu
@@ -115,11 +109,3 @@ Tài liệu đầy đủ có thể được tìm thấy [đây](https://referenc
 Không, Aspose.Cells hoạt động độc lập với Microsoft Excel.
 ### Tôi có thể hỗ trợ truy vấn liên quan đến Aspose.Cells như thế nào?
 Bạn có thể đăng câu hỏi của bạn trong [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

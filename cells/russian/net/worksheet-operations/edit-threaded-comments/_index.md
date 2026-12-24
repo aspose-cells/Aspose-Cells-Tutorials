@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Редактировать связанные комментарии на рабочем листе
 
 ## Введение
@@ -103,12 +97,3 @@ Console.WriteLine("EditThreadedComments executed successfully.");
 Вы можете получить доступ к полной документации [здесь](https://reference.aspose.com/cells/net/).
 ### Что делать, если у меня возникнут проблемы при использовании Aspose.Cells?
 Если у вас есть вопросы или вам нужна помощь, посетите форум поддержки. [здесь](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

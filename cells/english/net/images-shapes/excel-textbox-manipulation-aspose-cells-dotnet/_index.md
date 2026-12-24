@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel TextBox Manipulation with Aspose.Cells for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -156,11 +149,3 @@ Explore further functionalities offered by Aspose.Cells, such as chart manipulat
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embrace the power of Aspose.Cells for .NET and revolutionize your Excel file manipulation tasks today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

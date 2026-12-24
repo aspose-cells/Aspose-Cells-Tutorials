@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 驗證 Excel 檔案中的 VBA 專案簽章以增強安全性
 
 ## 介紹
@@ -170,12 +163,3 @@ Aspose.Cells 功能豐富，但請查看特定用例的授權條款，特別是�
 - **支援論壇：** [Aspose 支持社區](https://forum.aspose.com/c/cells/9)
 
 我們希望本教學能幫助您使用 Aspose.Cells for .NET 來增強您的 Excel 檔案處理能力。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

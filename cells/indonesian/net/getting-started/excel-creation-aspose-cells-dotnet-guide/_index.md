@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat dan Menata File Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -201,11 +194,3 @@ Siap untuk memulai? Terjunlah ke dunia file Excel yang dikelola secara terprogra
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Panduan ini menyediakan dasar yang kuat untuk membuat dan menata file Excel menggunakan Aspose.Cells di .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

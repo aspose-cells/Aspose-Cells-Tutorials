@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-cellstilering i Java med Aspose.Cells
 
 ## Introduktion
@@ -170,12 +163,3 @@ För ytterligare läsning och resurser, se:
 - **Supportforum:** https://forum.aspose.com/c/cells/9
 
 Den här handledningen bör hjälpa dig att komma igång med cellformatering i Excel i Java med Aspose.Cells. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

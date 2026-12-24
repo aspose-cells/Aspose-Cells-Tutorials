@@ -46,10 +46,6 @@ title: Como Avaliar Fórmulas em C# – Guia Completo do Aspose.Cells
 url: /pt/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Avaliar Fórmulas em C# – Guia Completo do Aspose.Cells
 
 Já se perguntou **como avaliar fórmulas** em uma planilha sem abrir o Excel? Talvez você precise gerar um relatório em um servidor, ou esteja construindo um pipeline de dados que produz arquivos Excel em tempo real. Em resumo, você precisa de uma maneira confiável de calcular células programaticamente.  
@@ -304,7 +300,6 @@ Agora você tem uma demonstração **completa, de ponta a ponta** de **how to ev
 
 Percorremos **how to evaluate formulas** em C# usando Aspose.Cells, exploramos
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
@@ -312,8 +307,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Implement Named Range Formulas in .NET using Aspose.Cells for Excel Automation](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

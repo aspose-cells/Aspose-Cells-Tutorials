@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamické pivotní tabulky
-
 
 Kontingenční tabulky jsou mocným nástrojem pro analýzu dat, který umožňuje shrnout a manipulovat s daty v tabulce. V tomto tutoriálu se podíváme na to, jak vytvářet dynamické kontingenční tabulky pomocí rozhraní Aspose.Cells for Java API.
 
@@ -109,11 +102,3 @@ Ano, na kontingenční tabulky můžete použít filtry pro zobrazení konkrétn
 ### Q5: Podporuje Aspose.Cells pokročilé funkce kontingenčních tabulek v Excelu?
 
 Ano, Aspose.Cells poskytuje rozsáhlou podporu pro pokročilé funkce kontingenčních tabulek v Excelu, což vám umožňuje vytvářet složité kontingenční tabulky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

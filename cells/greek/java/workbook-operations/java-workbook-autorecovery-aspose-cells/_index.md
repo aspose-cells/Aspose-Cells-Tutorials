@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αυτόματη Ανάκτηση Βιβλίου Εργασίας Java: Διαχείριση Αρχείων Excel με το Aspose.Cells
 
 **Εισαγωγή**
@@ -180,11 +173,3 @@ license.setLicense("path_to_your_license.lic");
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια πλήρη δοκιμαστική περίοδο 30 ημερών μέσω [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/cells/java/).
 - **Προσωρινή Άδεια**: Αποκτήστε ένα για αξιολόγηση [εδώ](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**: Συμμετέχετε στη συζήτηση και ζητήστε βοήθεια στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

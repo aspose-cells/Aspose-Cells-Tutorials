@@ -22,10 +22,6 @@ title: Cách tạo Workbook trong C# – Ghi giá trị và định dạng số
 url: /vi/net/excel-workbook/how-to-create-workbook-in-c-write-value-format-number/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo Workbook trong C# – Ghi giá trị & Định dạng số
 
 Tạo workbook trong C# là một nhiệm vụ phổ biến khi bạn cần tạo các tệp Excel một cách nhanh chóng. Trong hướng dẫn này, chúng tôi sẽ chỉ cho bạn cách ghi giá trị vào ô và định dạng số ô để bảng tính cuối cùng trông chuyên nghiệp.
@@ -222,8 +218,3 @@ Bạn giờ đã biết **cách tạo workbook** trong C#, **ghi giá trị vào
 Tiếp theo, bạn có thể khám phá **định dạng số ô** cho ngày tháng, phần trăm hoặc định dạng có điều kiện—mỗi mục đều dựa trên các nguyên tắc đã đề cập. Hãy tìm hiểu tài liệu Aspose.Cells để biết thêm các tùy chọn styling sâu hơn, hoặc thử kết hợp nhiều worksheet vào một workbook duy nhất để có báo cáo phong phú hơn.
 
 Chúc lập trình vui vẻ, và nhớ: một bảng tính được định dạng tốt chỉ là
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

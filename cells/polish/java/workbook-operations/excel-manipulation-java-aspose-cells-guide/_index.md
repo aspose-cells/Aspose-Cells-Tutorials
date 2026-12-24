@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie manipulacji Excelem w Javie z Aspose.Cells
 
 ## Wstęp
@@ -235,11 +228,3 @@ Pracując z dużymi zbiorami danych lub złożonymi arkuszami kalkulacyjnymi, na
 - **Przetwarzanie równoległe**:Wykorzystaj funkcje współbieżności języka Java w celu wydajniejszego przetwarzania dużych zbiorów danych.
 
 Dzięki opanowaniu tych technik możesz zwiększyć wydajność i niezawodność zadań automatyzacji w programie Excel, korzystając z biblioteki Aspose.Cells w języku Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

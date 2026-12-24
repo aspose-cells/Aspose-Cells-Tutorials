@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel oldalsorrend beállítása
 
 ## Bevezetés
@@ -59,7 +53,6 @@ string dataDir = @"C:\Users\YourUsername\Desktop\ExcelFiles\";
 
 ## 2. lépés: Új munkafüzet létrehozása
 
-
 Ezután létre kell hoznunk egy új munkafüzet-objektumot. Ez az objektum fog szolgálni a vászonként, amellyel dolgozhatunk.
 
 Így hozhatsz létre egy munkafüzetet:
@@ -71,7 +64,6 @@ Workbook workbook = new Workbook();
 Ez a sor inicializálja a(z) egy új példányát. `Workbook` osztály, amely az Excel fájlok Aspose.Cells-ben történő kezelésének központi eleme.
 
 ## 3. lépés: Az Oldalbeállítás elérése
-
 
 Most hozzá kell férnünk a `PageSetup` a munkalap tulajdonsága. Ez lehetővé teszi az oldalak nyomtatásának módjának beállítását.
 
@@ -85,7 +77,6 @@ Itt, `workbook.Worksheets[0]` a munkafüzet első munkalapjára utal. A `PageSet
 
 ## 4. lépés: A nyomtatási sorrend beállítása
 
-
 A `PageSetup` objektum, itt az ideje, hogy megmondd az Excelnek, hogyan szeretnéd kinyomtatni az oldalakat. Lehetőséged van a sorrendet „Felülről lefelé” vagy „Lefelé, majd fölé” lehetőségre állítani.
 
 Itt a kód a nyomtatási sorrend beállításához:
@@ -97,7 +88,6 @@ pageSetup.Order = PrintOrderType.OverThenDown;
 Ebben a példában a kiválasztás `PrintOrderType.OverThenDown` azt jelenti, hogy az Excel minden oszlophoz felülről lefelé nyomtatja ki az oldalakat, mielőtt a következő oszlopra lépne. Választhatja azt is, hogy `PrintOrderType.DownThenOver` ha más elrendezést szeretnél.
 
 ## 5. lépés: A munkafüzet mentése
-
 
 Végre itt az ideje menteni a munkáját! Ez a lépés biztosítja, hogy minden testreszabása mentésre kerüljön későbbi felhasználás céljából.
 
@@ -129,11 +119,3 @@ Az oldalak nyomtatási sorrendjének meghatározásához választhat a „Felül
 
 ### Hol találok további példákat az Aspose.Cells használatára?
 További példákat és funkciókat a következőben találhat: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

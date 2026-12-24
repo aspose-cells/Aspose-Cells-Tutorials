@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать Aspose.Cells .NET для чтения связанных комментариев в рабочих листах Excel
 
 ## Введение
@@ -131,11 +124,3 @@ foreach (ThreadedComment comment in threadedComments)
 - **Покупка**: Для вариантов лицензирования посетите [Страница покупки Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**Начните с пробной версии на [Бесплатная пробная версия Aspose](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: Подать заявку на временную лицензию на [Страница лицензии](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

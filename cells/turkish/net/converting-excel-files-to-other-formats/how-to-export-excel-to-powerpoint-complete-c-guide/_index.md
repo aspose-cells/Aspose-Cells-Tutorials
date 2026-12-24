@@ -67,10 +67,6 @@ title: Excel'i PowerPoint'e Nasıl Dışa Aktarılır – Tam C# Rehberi
 url: /tr/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i PowerPoint'e Aktarma – Tam C# Kılavuzu
 
 Excel verilerini biçimlendirmeyi kaybetmeden doğrudan bir PowerPoint sunumuna aktarmanın **nasıl yapılacağını** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok raporlama sürecinde, darboğaz Excel çalışma kitabındaki grafik ve tabloları şık bir slayt destesine taşımaktır. İyi haber? Sadece birkaç C# satırıyla **Excel'i PowerPoint'e dönüştürebilir**, tamamen düzenlenebilir bir PPTX oluşturabilir ve hatta grafiklerin doğruluğunu koruyabilirsiniz.
@@ -276,8 +272,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Cells for .NET Kullanarak Excel'i PowerPoint'e Dönüştürme: Tam Kılavuz](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET Kullanarak Excel Grafiklerini PDF'e Aktarma: Adım Adım Kılavuz](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET Kullanarak Excel'i Izgara Çizgileriyle HTML'e Aktarma](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

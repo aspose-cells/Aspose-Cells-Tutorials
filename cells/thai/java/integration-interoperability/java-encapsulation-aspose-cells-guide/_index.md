@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การนำ Encapsulated Data Objects ไปใช้ใน Java ด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -219,11 +212,3 @@ class DataObject {
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 โปรดอย่าลังเลที่จะสำรวจทรัพยากรเหล่านี้เพื่อดูข้อมูลเพิ่มเติมและการสนับสนุน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

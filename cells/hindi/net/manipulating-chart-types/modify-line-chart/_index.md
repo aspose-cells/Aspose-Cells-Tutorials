@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # लाइन चार्ट संशोधित करें
 
 ## परिचय
@@ -166,11 +160,3 @@ Console.WriteLine("ModifyLineChart executed successfully.");
 
 ### यदि Aspose.Cells का उपयोग करते समय मुझे कोई समस्या आती है तो क्या होगा?
 Aspose सहायता फ़ोरम से सहायता लेना सुनिश्चित करें [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

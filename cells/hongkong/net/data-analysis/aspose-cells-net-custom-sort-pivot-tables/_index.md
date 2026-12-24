@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 在資料透視表中進行自訂排序
 
 ## 介紹
@@ -165,11 +158,3 @@ pivotTable.CalculateData();
 - **臨時執照**：取得臨時許可證以解鎖完整功能以供評估 [Aspose 臨時許可證頁面](https://purchase.aspose.com/temporary-license/)
 
 深入研究 Aspose.Cells .NET 並徹底改變您的 Excel 資料處理技能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

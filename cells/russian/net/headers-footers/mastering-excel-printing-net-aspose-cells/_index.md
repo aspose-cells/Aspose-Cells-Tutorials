@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение печати Excel в .NET с помощью Aspose.Cells: от загрузки до рендеринга
 
 В современном мире, где все основано на данных, эффективное управление и печать книг Excel — это обычная проблема, с которой сталкиваются разработчики. С Aspose.Cells для .NET автоматизируйте эти задачи без усилий, гарантируя высокое качество печати. Это всеобъемлющее руководство проведет вас через загрузку книги Excel, настройку параметров рендеринга листа и отправку ее на принтер — все с использованием Aspose.Cells в .NET.
@@ -167,12 +160,3 @@ sheetRender.ToPrinter(printerSettings); // Распечатать рабочий
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Начните экспериментировать с Aspose.Cells для .NET уже сегодня, чтобы расширить возможности обработки данных Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

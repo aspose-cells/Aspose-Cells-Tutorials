@@ -58,10 +58,6 @@ title: Rijen uit Word‑tabel verwijderen – Complete C#‑gids
 url: /nl/net/tables-and-lists/delete-rows-word-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwijder rijen Word‑tabel – Complete C#‑gids
 
 Ever needed to **delete rows word table** but weren’t sure where to start? You’re not alone; many developers hit this snag when cleaning up generated reports or trimming data‑driven tables. The good news? With a few lines of C# and Aspose.Words you can easily remove unwanted rows, whether it’s a single line or a batch of them. In this guide we’ll walk through *how to delete rows* and even cover the trickier case of **delete multiple rows word** in one go.
@@ -235,8 +231,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Hoe rijen te verwijderen in Excel met Aspose.Cells voor Java | Gids & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Hoe lege rijen te verwijderen in Excel met Aspose.Cells .NET voor data‑opschoning](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [Hoe rijen in te voegen en te verwijderen in Excel met Aspose.Cells voor .NET&#58; Een uitgebreide gids](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

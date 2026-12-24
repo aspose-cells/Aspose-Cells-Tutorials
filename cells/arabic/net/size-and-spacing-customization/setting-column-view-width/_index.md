@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين عرض العمود بالبكسل باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -85,11 +79,3 @@ Aspose.Cells هي مكتبة .NET تسمح للمطورين بإنشاء جدا�
 بالتأكيد! يمكنك الحصول على نسخة تجريبية مجانية من Aspose.Cells [هنا](https://releases.aspose.com/).
 ### أين يمكنني العثور على المساعدة أو الدعم؟
 للحصول على الدعم، راجع منتدى Aspose [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

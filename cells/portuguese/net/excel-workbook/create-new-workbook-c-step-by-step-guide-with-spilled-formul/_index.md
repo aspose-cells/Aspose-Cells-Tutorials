@@ -24,10 +24,6 @@ title: Criar nova pasta de trabalho C# – Guia passo a passo com fórmulas derr
 url: /pt/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spilled-formul/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar nova pasta de trabalho C# – Guia Completo de Programação
 
 Já se perguntou como **criar nova pasta de trabalho C#** sem lidar com COM interop? Você não está sozinho. Em muitos projetos é preciso gerar um arquivo Excel na hora, inserir uma fórmula de matriz dinâmica e fazer com que tudo seja atualizado automaticamente.  
@@ -190,8 +186,3 @@ Pronto para o próximo passo? Experimente substituir o `5` estático por uma ref
 ---  
 
 *Se este tutorial foi útil, considere dar uma estrela ao repositório, compartilhar com colegas ou deixar um comentário abaixo. Seu feedback alimenta futuros guias!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sor beszúrása Excelben az Aspose.Cells .NET használatával: Átfogó útmutató C# fejlesztőknek
 ## Bevezetés
 Szeretnéd automatizálni az Excel fájlkezelést C#-ban? Az Aspose.Cells for .NET egy hatékony könyvtár, amely átfogó funkciókkal leegyszerűsíti ezeket a feladatokat. Ez az útmutató végigvezet a sorok Excel munkalapba való beszúrásán az Aspose.Cells for .NET használatával.
@@ -119,11 +112,3 @@ Most már megtanultad, hogyan szúrhatsz be hatékonyan sorokat egy Excel-munkal
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el az Excel-manipuláció elsajátításának útját még ma az Aspose.Cells for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

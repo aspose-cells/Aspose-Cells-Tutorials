@@ -22,10 +22,6 @@ title: كيفية ربط البيانات في C# – إنشاء مصنف إكس
 url: /ar/net/excel-data-import-export/how-to-bind-data-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ربط البيانات في C# – إنشاء دفتر عمل Excel
 
 هل تساءلت يومًا **كيف تربط البيانات** بمخطط في C# دون أن تشعر بالإحباط؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى إنشاء ملفات Excel برمجيًا تبدو فعليًا *مثل* تلك التي كانوا يبنونها يدويًا.  
@@ -188,8 +184,3 @@ class WaterfallDemo
 هل أنت مستعد للخطوة التالية؟ جرّب إضافة سلاسل متعددة، أو تجربة المخططات المتكدسة، أو أتمتة إنشاء التقارير الشهرية التي تُرسل بالبريد الإلكتروني إلى أصحاب المصلحة. السماء هي الحد عندما تتقن أساسيات أتمتة Excel باستخدام Aspose.Cells.
 
 برمجة سعيدة، ولتظهر جداولك دائمًا بشكل مثالي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: วิธีส่งออกตาราง Excel – คู่มื�
 url: /th/net/excel-data-export-retrieval/how-to-export-excel-table-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการส่งออกตาราง Excel – คู่มือขั้นตอนเต็ม
 
 เคยสงสัย **how to export Excel table** โดยไม่ต้องโหลดเวิร์กบุ๊กทั้งหมดเข้าสู่หน่วยความจำหรือไม่? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ ในงานอัตโนมัติมากมาย ระบบปลายทางรับไฟล์ `.txt` เพียงไฟล์เดียวเท่านั้น ดังนั้นคุณจึงต้อง **save Excel table to .txt file** อย่างรวดเร็วและเชื่อถือได้  
@@ -235,8 +231,3 @@ namespace ExcelTableExport
 - [วิธีการส่งออกไฟล์ Excel ใน .NET ด้วย Aspose.Cells: คู่มือฉบับสมบูรณ์](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [วิธีการส่งออกแถว Excel ที่มองเห็นได้ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอน](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [วิธีการรวมแผ่น Excel เป็นไฟล์ข้อความเดียวด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java w celu optymalizacji tabel przestawnych
 
 nowoczesnym krajobrazie opartym na danych skuteczne zarządzanie danymi jest niezbędne. Niezależnie od tego, czy jesteś analitykiem danych, czy programistą, opanowanie tabel przestawnych może szybko przekształcić surowe dane w praktyczne spostrzeżenia. Ten samouczek przeprowadzi Cię przez optymalizację tabel przestawnych przy użyciu biblioteki Aspose.Cells w Javie, skupiając się na funkcjach odświeżania i sortowania.
@@ -194,11 +187,3 @@ Gotowy, aby to wypróbować? Wdróż te rozwiązania i przejmij kontrolę nad za
 - **Zakup:** Aby uzyskać pełny dostęp, należy zakupić licencję na stronie [Strona zakupu Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna:** Przetestuj funkcje za pomocą bezpłatnej wersji próbnej dostępnej pod adresem [Próby Aspose’a](https://releases.aspose.com/cells/java/).
 - **Licencja tymczasowa:** Poznaj wszystkie możliwości, uzyskując tymczasową licencję od [Postawić](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cómo insertar filas en GridJs – Añadir varias filas rápidamente
 url: /es/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo Insertar Filas en GridJs – Añadir Múltiples Filas Rápidamente
 
 ¿Alguna vez te has preguntado **cómo insertar filas** en una cuadrícula de datos de GridJs sin escribir un bucle que se alarga indefinidamente? No eres el único. En muchas aplicaciones empresariales llegarás a un punto en el que necesitarás hacer espacio para una importación masiva, una plantilla o simplemente un marcador de posición para datos futuros. ¿La buena noticia? GridJs te ofrece un único método que hace el trabajo pesado por ti.
@@ -205,8 +201,3 @@ Hemos recorrido una solución clara, de extremo a extremo, para **cómo insertar
 ¿Próximos pasos? Prueba combinar esta técnica con importaciones masivas de datos desde archivos CSV, o experimenta con la creación condicional de filas según la entrada del usuario. Si te interesa eliminar filas, ordenar o aplicar formato condicional, esos son extensiones naturales de la misma superficie de API.
 
 ¡Feliz codificación, y que tus cuadrículas siempre tengan el tamaño perfecto!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

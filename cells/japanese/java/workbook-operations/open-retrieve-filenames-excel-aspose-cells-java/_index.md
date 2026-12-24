@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # JavaでAspose.Cellsを使用してXLSXファイルを開き、ファイル名を取得する方法
 ## 導入
 Javaアプリケーション内でMicrosoft Excelファイルを扱うのは、特にXLSXのような複雑な形式を扱う場合は困難です。このチュートリアルでは、Java用の強力なAspose.Cellsライブラリを紹介し、Excel 2007（XLSX）ファイルを開いてファイル名を取得する方法を解説します。
@@ -133,11 +126,3 @@ Aspose.Cells for Javaを使ってExcel 2007 XLSXファイルを開き、ファ�
 - [無料試用版](https://releases.aspose.com/cells/java/)
 - [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

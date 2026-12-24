@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap ablaktábláinak rögzítése
 
 ## Bevezetés
@@ -146,11 +140,3 @@ Támogatást kaphatsz a következőn keresztül: [Aspose fórum](https://forum.a
 
 ### Használhatom az Aspose.Cells-t különböző platformokon?
 Az Aspose.Cells for .NET-et úgy tervezték, hogy működjön a .NET Framework, a .NET Core és a .NET Standard rendszerekkel, így sokoldalúan használható különböző alkalmazásokhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

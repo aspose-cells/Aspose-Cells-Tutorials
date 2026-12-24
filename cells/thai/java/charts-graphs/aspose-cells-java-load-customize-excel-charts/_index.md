@@ -56,12 +56,6 @@ url: /th/java/charts-graphs/aspose-cells-java-load-customize-excel-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกแผนภูมิเป็น PNG ด้วย Aspose.Cells Java
 
 ## บทนำ
@@ -254,20 +248,11 @@ chart.toImage(outDir + "CustomTextforOtherLabelofPieChart_out.png", options);
 **ทดสอบกับ:** Aspose.Cells 25.3 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีส่งออกแผนภูมิ Excel เป็น SVG ด้วย Aspose.Cells Java สำหรับกราฟิกเวกเตอร์ที่ปรับขนาดได้](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [ส่งออกแผนภูมิ Excel ไปยัง PDF ด้วย Aspose.Cells for Java: คู่มือขนาดหน้ากำหนดเอง](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [วิธีปรับแต่งแผนภูมิ Excel ด้วยสีธีมโดยใช้ Aspose.Cells Java](/cells/java/charts-graphs/customize-excel-charts-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```text
 // Direct answer (no code block needed here as per preservation rules)

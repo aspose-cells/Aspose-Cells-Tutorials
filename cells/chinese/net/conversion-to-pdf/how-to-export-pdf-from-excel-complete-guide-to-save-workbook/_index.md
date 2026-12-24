@@ -43,10 +43,6 @@ title: 如何从 Excel 导出 PDF – 完整指南：将工作簿保存为 PDF
 url: /zh/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何从 Excel 导出 PDF – 完整指南：将工作簿保存为 PDF
 
 是否曾想过 **如何导出 PDF** 直接从 Excel 工作簿，而无需使用第三方在线工具？你并不孤单。在许多企业应用中，你需要即时将电子表格转换为专业外观的 PDF，而以编程方式完成此操作可以节省大量手动工作。
@@ -235,8 +231,3 @@ PDF successfully created at output/compatible.pdf
 - [如何使用 Aspose.Cells for .NET 将 Excel 转换为 PDF/A（完整指南）](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [如何使用 Aspose.Cells for .NET 将 Excel 文件的特定页面保存为 PDF](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 优化 Excel 转 PDF 的文件大小](/cells/english/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

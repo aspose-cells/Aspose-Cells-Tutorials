@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：设置单元格样式和添加组合框控件
 ## 介绍
 难以使用 Java 自动执行 Excel 任务或增强电子表格功能？ **Aspose.Cells for Java** 让您以编程方式创建、设置样式和管理 Excel 工作表。本教程将指导您使用 Aspose.Cells for Java 在 Excel 工作表中完成一些基本功能，例如设置单元格样式以及添加组合框控件。
@@ -136,11 +129,3 @@ comboBox.setShadow(true);
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 踏上 Aspose.Cells for Java 之旅，释放 Excel 自动化的全部潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

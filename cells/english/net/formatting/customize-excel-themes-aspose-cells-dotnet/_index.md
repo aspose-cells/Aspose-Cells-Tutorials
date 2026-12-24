@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Customize Excel Themes Using Aspose.Cells .NET: A Comprehensive Guide for Programmers
 
 ## Introduction
@@ -161,11 +154,3 @@ By following this tutorial, you've learned how to customize Excel themes using A
 - **Free Trial:** Start with a trial to evaluate features at [Aspose Free Trial](https://releases.aspose.com/cells/net/)
 
 Implementing custom themes in Excel using Aspose.Cells for .NET can transform your data presentation. Try it out and see the difference in your projects!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

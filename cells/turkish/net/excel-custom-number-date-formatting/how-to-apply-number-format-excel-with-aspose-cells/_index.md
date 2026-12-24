@@ -36,10 +36,6 @@ title: Aspose.Cells ile Excel’de sayı formatı nasıl uygulanır
 url: /tr/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile Excel'de sayı formatı nasıl uygulanır
 
 Bir `DataTable`'dan veri yüklerken **apply number format excel** uygulamanız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. Ayrıca **set date format excel**, **set currency format excel** ve **preserve header row excel** nasıl yapılacağını öğrenecek ve içe aktarma sırasında sonuç çalışma sayfasının ekstra bir işlem yapmadan profesyonel görünmesini sağlayacaksınız.
@@ -224,8 +220,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve yak�
 - [apply number format excel – Step‑by‑Step Guide to Formatting Columns](/cells/english/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
 - [Create Excel Workbook C# – Apply Currency Format and Import DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Set date format in Excel with C# – Full Import Formatting Guide](/cells/english/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

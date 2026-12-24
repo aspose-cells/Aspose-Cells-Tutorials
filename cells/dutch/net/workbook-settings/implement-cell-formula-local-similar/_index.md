@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementeer de celformule lokaal, vergelijkbaar met de bereikformule lokaal
 
 ## Invoering
@@ -89,12 +83,3 @@ Ja, u kunt de functienamen opnieuw instellen door de aangepaste `GlobalizationSe
 Nee, de `GlobalizationSettings` De klasse is ontworpen om het gedrag van ingebouwde Excel-functies te overschrijven, niet om aangepaste functies te maken. Als u aangepaste functies wilt maken, kunt u de `UserDefinedFunction` klasse in Aspose.Cells.
 ### Is deze functie beschikbaar in alle versies van Aspose.Cells voor .NET?
 Ja, de `GlobalizationSettings` klasse en de mogelijkheid om functienamen aan te passen is beschikbaar in alle versies van Aspose.Cells voor .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

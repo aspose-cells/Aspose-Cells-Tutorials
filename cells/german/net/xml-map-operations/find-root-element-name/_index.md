@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Suchen Sie mit Aspose.Cells den Stammelementnamen der XML-Karte
 
 ## Einführung
@@ -79,11 +73,3 @@ Obwohl Aspose.Cells XML nicht anhand eines Schemas validiert, unterstützt es da
 Nein, der Name des Stammelements wird durch das XML-Schema bestimmt und kann nicht direkt über Aspose.Cells geändert werden.
 ### Gibt es eine kostenlose Version von Aspose.Cells zum Testen?
 Ja, Aspose bietet eine [kostenlose Testversion](https://releases.aspose.com/) damit Sie Aspose.Cells ausprobieren können, bevor Sie eine Lizenz erwerben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # साझा कार्यपुस्तिका को पासवर्ड से सुरक्षित करें या असुरक्षित करें
 
 ## परिचय
@@ -87,11 +81,3 @@ Aspose.Cells एक निःशुल्क परीक्षण प्रद�
 आप अधिक उदाहरण और विस्तृत दस्तावेज़ यहाँ पा सकते हैं [Aspose.Cells दस्तावेज़ीकरण पृष्ठ](https://reference.aspose.com/cells/net/).
 ### यदि मुझे समर्थन संबंधी समस्याएं आती हैं तो मुझे क्या करना चाहिए?
 यदि आपको किसी भी चुनौती का सामना करना पड़े, तो कृपया हमसे संपर्क करें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) सामुदायिक समर्थन के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

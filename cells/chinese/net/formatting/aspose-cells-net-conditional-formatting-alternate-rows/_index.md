@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET：将条件格式应用于交替行
 
 ## 介绍
@@ -191,12 +184,3 @@ book.Save(outputDir + "/output_out.xlsx");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 通过本指南，您就能顺利掌握使用 Aspose.Cells 进行条件格式设置的方法。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

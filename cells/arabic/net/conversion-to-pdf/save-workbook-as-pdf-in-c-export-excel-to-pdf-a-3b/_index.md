@@ -24,10 +24,6 @@ title: حفظ المصنف كملف PDF في C# – تصدير Excel إلى PDF/
 url: /ar/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ دفتر العمل كملف PDF في C# – تصدير Excel إلى PDF/A‑3b
 
 هل تحتاج إلى **حفظ دفتر العمل كملف PDF** من تطبيق C#؟ أنت في المكان الصحيح. سواء كنت تبني محرك تقارير، نظام فواتير، أو فقط تحتاج إلى طريقة سريعة لتحويل ملف `.xlsx` إلى PDF مصقول، فإن هذا الدرس يشرح لك العملية بالكامل.
@@ -238,8 +234,3 @@ class PdfAExportDemo
 ## الخلاصة
 
 لقد عرضنا للتو كيفية **save workbook as PDF** باستخدام C#، مع تغطية كل شيء من تدفق **convert xlsx to pdf** الأساسي إلى سيناريو **embed XMP metadata pdf** المتقدم للامتثال لـ PDF/A‑3b.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

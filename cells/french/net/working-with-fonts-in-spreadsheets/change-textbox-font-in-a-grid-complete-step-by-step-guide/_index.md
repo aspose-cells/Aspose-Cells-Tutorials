@@ -57,10 +57,6 @@ title: Modifier la police du champ texte dans une grille – Guide complet étap
 url: /fr/net/working-with-fonts-in-spreadsheets/change-textbox-font-in-a-grid-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifier la police du champ texte dans une grille – Guide complet étape par étape
 
 Vous avez déjà eu besoin de **changer la police du champ texte** dans une grille de données mais vous ne saviez pas quelle propriété ajuster ? Vous n'êtes pas seul—la plupart des développeurs rencontrent ce problème lorsqu'ils construisent des tables éditables ou des tableaux de bord. Dans ce tutoriel, nous allons vous montrer exactement comment changer la police du champ texte, définir sa couleur de façon programmatique, et même ajuster la taille de la police cellule par cellule.
@@ -298,8 +294,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [How to Change Font Color in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

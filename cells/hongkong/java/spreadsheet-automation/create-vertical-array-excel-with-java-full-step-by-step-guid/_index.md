@@ -27,10 +27,6 @@ title: 使用 Java 建立 Excel 垂直陣列 – 完整逐步指南
 url: /zh-hant/java/spreadsheet-automation/create-vertical-array-excel-with-java-full-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 建立垂直陣列 Excel – 完整步驟指南
 
 有沒有想過如何直接從 Java 程式碼 **create vertical array Excel**？你並不是唯一的——許多開發者在需要動態數字列表而不想手動在儲存格中輸入時，常會卡住。好消息是？只要幾行 Java 程式碼加上正確的公式，就能瞬間產生該陣列。
@@ -231,8 +227,3 @@ public class VerticalArrayDemo {
 - [使用 Aspose.Cells 在 Java 中建立 Excel 工作簿：逐步指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [如何使用 Aspose.Cells Java 建立並匯出 Excel 為 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [如何使用 Aspose.Cells for Java 建立並儲存 Excel 工作簿為 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

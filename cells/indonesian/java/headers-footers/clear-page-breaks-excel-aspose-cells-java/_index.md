@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hapus Hentian Halaman di Excel Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -194,11 +187,3 @@ Sepanjang panduan ini, kami telah membahas cara menghapus pemisah halaman horizo
 **Következő lépések:**
 - Bereksperimenlah dengan lembar kerja dan buku kerja yang berbeda untuk melatih teknik-teknik ini.
 - Jelajahi fitur tambahan Aspose.Cells untuk Java untuk lebih meningkatkan kemampuan penanganan dokumen Excel Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

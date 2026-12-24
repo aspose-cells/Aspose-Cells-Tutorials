@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-arbetsbokshantering med Aspose.Cells för .NET
 
 ## Introduktion
@@ -153,12 +146,3 @@ den här handledningen har du lärt dig hur du hanterar kataloger och skapar, ma
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Utforska gärna dessa resurser för att fördjupa din förståelse av Aspose.Cells för .NET, och lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

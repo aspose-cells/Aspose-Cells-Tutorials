@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel ピボット テーブルのレイアウトを効率的に変更する
 
 今日のデータドリブンな世界では、複雑なデータセットを効果的に管理し、提示することが不可欠です。ビジネスアナリストでもソフトウェア開発者でも、Excelファイルのプログラム操作を習得すれば、状況は大きく変わります。このチュートリアルでは、C#でAspose.Cells for .NETを使用してピボットテーブルのレイアウトを変更する方法を説明します。この強力なライブラリを活用することで、データ分析ワークフローを効率化できます。
@@ -177,11 +170,3 @@ A5: 訪問 [Aspose ウェブサイト](https://purchase.aspose.com/temporary-lic
 - **サポートフォーラム**： [Aspose コミュニティ サポート](https://forum.aspose.com/c/cells/9)
 
 このガイドを読めば、Aspose.Cells .NET を使ってピボットテーブルプレゼンテーションを強化できるようになります。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

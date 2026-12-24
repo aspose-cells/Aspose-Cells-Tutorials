@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisera Excel med Aspose.Cells: Arbetsboksformatering och bildinsättning
 
 ## Mastering Aspose.Cells .NET: En omfattande guide för arbetsboksformatering och bildinsättning
@@ -198,11 +191,3 @@ Vid det här laget bör du vara väl rustad för att initiera arbetsböcker, for
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/cells/9)
 
 Nu kan du implementera din lösning med Aspose.Cells för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

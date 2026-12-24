@@ -63,10 +63,6 @@ title: วิธีปัดเศษตัวเลขเมื่อแปล�
 url: /th/net/conversion-to-pdf/how-to-round-numbers-when-converting-excel-to-pdf-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปัดเศษตัวเลขเมื่อแปลง Excel เป็น PDF – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีปัดเศษตัวเลข** เมื่อคุณแปลงเวิร์กบุ๊ก Excel เป็น PDF หรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักต้องการให้ตัวเลขทางการเงินเรียบร้อยหรือข้อมูลวิทยาศาสตร์อ่านง่าย และการแปลงค่าเริ่มต้นอาจทำให้คุณได้ทศนิยมที่ยาวเกินไป  
@@ -252,8 +248,3 @@ priceRange.ApplyStyle(priceRange.Style, new StyleFlag { NumberFormat = true });
 - [วิธีแปลง Excel เป็น PDF/A ด้วย Aspose.Cells for .NET (คู่มือฉบับเต็ม)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [วิธีส่งออกแผนภูมิ Excel เป็น PDF ด้วย Aspose.Cells for .NET: คู่มือทีละขั้นตอน](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [วิธีบันทึกหน้าเฉพาะของไฟล์ Excel เป็น PDF ด้วย Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

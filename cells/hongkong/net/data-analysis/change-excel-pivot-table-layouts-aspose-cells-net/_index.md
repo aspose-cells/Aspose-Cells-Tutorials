@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 有效率地變更 Excel 資料透視表佈局
 
 在當今數據驅動的世界中，有效管理和呈現複雜的數據集至關重要。無論您是業務分析師還是軟體開發人員，掌握 Excel 檔案的程式設計操作都可能改變遊戲規則。本教學將指導您使用 C# 中的 Aspose.Cells for .NET 變更資料透視表佈局。透過利用這個強大的函式庫，您可以簡化資料分析工作流程。
@@ -177,11 +170,3 @@ A5：訪問 [Aspose 網站](https://purchase.aspose.com/temporary-license/) 請�
 - **支援論壇**： [Aspose 社區支持](https://forum.aspose.com/c/cells/9)
 
 透過本指南，您可以使用 Aspose.Cells .NET 增強資料透視表簡報。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

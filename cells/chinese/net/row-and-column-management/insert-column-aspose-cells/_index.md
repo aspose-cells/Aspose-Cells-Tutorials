@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells .NET 中插入列
 
 ## 介绍
@@ -99,11 +93,3 @@ fstream.Close();
 右侧列中的数据将移动一列，保留所有现有数据。
 ### Aspose.Cells 与 .NET Core 兼容吗？  
 是的，Aspose.Cells 支持 .NET Core，使其适用于不同的 .NET 应用程序。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

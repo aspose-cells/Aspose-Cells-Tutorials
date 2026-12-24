@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Główne tabele przestawne w .NET przy użyciu Aspose.Cells: kompleksowy przewodnik
 
 ## Wstęp
@@ -193,12 +186,3 @@ A: Stosuj efektywne praktyki zarządzania pamięcią, takie jak usuwanie obiekt�
 ## Zasoby
 - **Dokumentacja:** [Aspose.Cells .NET Dokumentacja](https://reference.aspose.com/cells/net/)
 - **Pobierać:** [Aspose.Cells dla .NET](https://www.nuget.org/packages/Aspose.Cells/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

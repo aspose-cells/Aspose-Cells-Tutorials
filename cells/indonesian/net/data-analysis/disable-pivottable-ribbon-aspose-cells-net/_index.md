@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menonaktifkan Pita Tabel Pivot dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -182,11 +175,3 @@ A: Menonaktifkan elemen UI dapat sedikit meningkatkan kinerja dengan mengurangi 
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/cells/9)
 
 Kami harap tutorial ini bermanfaat. Cobalah menerapkan solusi ini dalam proyek Anda dan pelajari lebih lanjut dengan Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-bestanden maken en vormgeven met Aspose.Cells voor .NET
 
 ## Invoering
@@ -201,11 +194,3 @@ Klaar om aan de slag te gaan? Duik vol vertrouwen in de wereld van programmatisc
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Deze handleiding biedt een solide basis voor het maken en stylen van Excel-bestanden met Aspose.Cells in .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: ตรึงสองแถวแรกใน Excel ด้วย Java –
 url: /th/java/worksheet-management/freeze-first-two-rows-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Freeze First Two Rows in Excel with Java – Complete Guide
 
 เคยต้องการ **freeze first two rows** ในแผ่นงาน Excel ขณะสร้างรายงานโดยอัตโนมัติหรือไม่? คุณไม่ได้เป็นคนเดียว—ไม่มีอะไรที่ทำให้หงุดหงิดมากกว่าการเลื่อนผ่านแถวหัวเรื่องและสูญเสียบริบท ข่าวดีคือด้วย Aspose.Cells for Java คุณสามารถล็อกแถวบนเหล่านั้นไว้ได้และแม้กระทั่ง **save workbook as HTML** เพื่อให้สถานะการแช่แข็งคงอยู่ในมุมมองเว็บ
@@ -203,8 +199,3 @@ public class HtmlFreezeTopRows {
 - [วิธีแช่แข็ง Panes ใน Excel ด้วย Java – Aspose.Cells](/cells/english/java/advanced-features/)
 - [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับ Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [แปลง Excel เป็น HTML ด้วย Aspose.Cells Java&#58; คู่มือขั้นตอนต่อขั้นตอน](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

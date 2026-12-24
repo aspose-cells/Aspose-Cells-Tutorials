@@ -58,10 +58,6 @@ title: Jak získat vlastní vlastnost Java pomocí Aspose.Cells
 url: /cs/java/workbook-operations/how-to-get-custom-property-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak získat vlastní vlastnost java pomocí Aspose.Cells
 
 Pokud potřebujete **get custom property java** pro sešit XLSB, tento tutoriál vám ukáže kompletní řešení. Provedeme vás tím, jak **retrieve custom property value** z listu pomocí Aspose.Cells pro Java.
@@ -231,8 +227,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak exportovat vlastní Excel vlastnosti do PDF pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Správa vlastních vlastností Excel sešitu pomocí Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Jak vytvořit vlastní statickou hodnotovou funkci v Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

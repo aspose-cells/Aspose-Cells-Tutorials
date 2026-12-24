@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Registrera och anropa funktion från tillägg i Excel
 
 ## Introduktion
@@ -113,11 +107,3 @@ Du kan besöka deras [sida för tillfällig licens](https://purchase.aspose.com/
 Ja! Du kan registrera flera funktioner från samma tilläggsfil med hjälp av `RegisterAddInFunction` metod.
 ### Var kan jag hitta mer dokumentation om Aspose.Cells?  
 Du kan utforska deras omfattande dokumentation på webbplatsen [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

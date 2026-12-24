@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να διαγράψετε κενές γραμμές στο Excel χρησιμοποιώντας το Aspose.Cells .NET για καθαρισμό δεδομένων
 
 ## Εισαγωγή
@@ -171,11 +164,3 @@ A5: Επισκεφθείτε το [Τεκμηρίωση Aspose.Cells](https://re
 - **Δωρεάν δοκιμή**Δοκιμάστε τις λειτουργίες με μια δωρεάν δοκιμαστική έκδοση που διατίθεται στον ιστότοπό τους.
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για προσωρινή άδεια χρήσης για να αξιολογήσετε την πλήρη λειτουργικότητα.
 - **Υποστήριξη**Για περαιτέρω βοήθεια, επισκεφθείτε το φόρουμ υποστήριξης του Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

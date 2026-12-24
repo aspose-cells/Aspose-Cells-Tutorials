@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้วิธีการดึงข้อมูลใน Excel อย่างเชี่ยวชาญ: คู่มือฉบับสมบูรณ์เกี่ยวกับการใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -189,11 +182,3 @@ Aspose.Cells สำหรับ .NET สามารถใช้ได้ใน�
 
 **2. ฉันสามารถส่งออกข้อมูลที่ไม่ใช่ตัวเลขโดยใช้ Aspose.Cells ได้หรือไม่**
 ใช่ ใช้ชนิดข้อมูลที่เหมาะสมหรือแปลงเป็นสตริงเพื่อความเข้ากันได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

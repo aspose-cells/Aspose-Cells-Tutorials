@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Abfragen von Zellbereichen, die mit Aspose.Cells dem XML-Map-Pfad zugeordnet sind
 
 ## Einführung
@@ -104,11 +98,3 @@ Ja, für die volle Funktionalität ist eine Lizenz erforderlich. Sie können ein
 Absolut! Sie können abgefragte Daten extrahieren und in eine andere Excel-Datei oder ein anderes von Aspose.Cells unterstütztes Format schreiben.
 ### Ist es möglich, XML-Karten in anderen Formaten als Excel (.xlsx) abzufragen?  
 XML-Mapping wird in XLSX-Dateien unterstützt. Bei anderen Formaten ist die Funktionalität möglicherweise eingeschränkt oder wird nicht unterstützt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

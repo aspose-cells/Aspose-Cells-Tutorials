@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-draaitabellen onder de knie krijgen met Aspose.Cells in Java: een uitgebreide handleiding voor gegevensanalyse
 
 ## Invoering
@@ -188,11 +181,3 @@ A5: Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor hulp vanui
 - **Aankoop**: Verkrijg een volledige licentie om alle functies op de [Aspose Aankooppagina](https://purchase.aspose.com/buy).
 - **Gratis proefperiode**: Test Aspose.Cells met hun [Gratis proefperiode](https://releases.aspose.com/cells/java/).
 - **Tijdelijke licentie**: Veilige tijdelijke toegang voor uitgebreide tests op [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

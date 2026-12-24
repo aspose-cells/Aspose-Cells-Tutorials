@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otomatisasi Excel dengan Aspose.Cells Java: Menguasai Pembuatan Buku Kerja dan Visibilitas Kolom/Baris
 
 ## Bevezetés
@@ -225,12 +218,3 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara membua
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 
 Sekarang setelah Anda memiliki semua sumber daya dan pengetahuan, lanjutkan dan mulai mengoptimalkan alur kerja Excel Anda dengan Aspose.Cells untuk Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

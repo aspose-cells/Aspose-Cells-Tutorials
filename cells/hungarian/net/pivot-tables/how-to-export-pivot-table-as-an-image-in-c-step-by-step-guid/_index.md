@@ -25,10 +25,6 @@ title: Hogyan exportáljunk pivot táblát képként C#‑ban – Lépésről l�
 url: /hu/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk pivot táblát képként C#‑ban – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan exportáljunk pivot táblát képként C#‑ban** anélkül, hogy harmadik fél képernyőképkészítő eszközeit kellene használni? Nem vagy egyedül – a fejlesztők gyakran igényelnek egy tiszta képet egy pivot diagramról, hogy azt PDF‑ekbe, weboldalakra vagy e‑mail jelentésekbe ágyazzák. A jó hír? Néhány kódsorral közvetlenül ki tudod nyerni a pivotot egy Excel‑fájlból, és PNG‑ként elmenteni.
@@ -277,8 +273,3 @@ Mindezek a kiterjesztések az itt bemutatott alapelveken alapulnak, így bátran
 Áttekintettük mindazt, amit a **hogyan exportáljunk pivot táblát képként C#‑ban** témakörben tudnod kell: a munkafüzet betöltése, a pivot tartomány kinyerése és a kép fájlba mentése. A fenti, futtatható példa pontosan bemutatja a lépéseket, magyarázza a hívások mögötti „miért” kérdést, és rámutat a gyakori buktatókra.
 
 Próbáld ki a saját Excel fájljaiddal, állítsd be a felbontást, vagy iterálj több pivoton – rengeteg lehetőség áll rendelkezésedre.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή προσαρμοσμένων ιδιοτήτων σε PDF από το Excel
 
 ## Εισαγωγή
@@ -100,11 +94,3 @@ Console.WriteLine("ExportCustomPropertiesToPDF executed successfully.");
 Μπορείτε να βρείτε υποστήριξη από την κοινότητα και να κάνετε ερωτήσεις στο φόρουμ Aspose [εδώ](https://forum.aspose.com/c/cells/9).
 ### Μπορώ να προσαρμόσω το αποθηκευμένο αποτέλεσμα PDF;
 Απολύτως! Το `PdfSaveOptions` Η κλάση παρέχει διάφορες ιδιότητες που επιτρέπουν λεπτομερή προσαρμογή της εξόδου PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET でスライサーをレンダリングする
 
 ## 導入
@@ -104,11 +98,3 @@ Aspose.Cells は、Excel ファイルをプログラムで作成、操作、レ�
 はい、複数のスライサーを含む範囲を印刷領域に設定し、それらを一緒にレンダリングすることができます。
 ### Aspose.Cells のサポートはどこで見つかりますか?  
 コミュニティサポートは、 [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

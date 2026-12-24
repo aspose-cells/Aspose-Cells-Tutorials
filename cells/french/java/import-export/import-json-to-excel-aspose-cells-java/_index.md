@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Importez efficacement du JSON vers Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -171,12 +164,3 @@ R : Oui, mais vous devrez peut-être ajuster les paramètres JVM ou envisager d
 
 **Q : Où puis-je trouver plus d’exemples et de soutien communautaire ?**
 A : Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour des discussions et du soutien.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

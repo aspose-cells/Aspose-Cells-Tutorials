@@ -63,10 +63,6 @@ title: Excel konvertálása Wordbe – Teljes Java útmutató (2026)
 url: /hu/java/excel-import-export/convert-excel-to-word-complete-java-guide-2026/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel konvertálása Word‑be – Teljes Java útmutató (2026)
 
 Gondolkodtál már azon, hogyan **konvertálhatod az Excelt Word‑be** anélkül, hogy mindkét alkalmazást manuálisan megnyitnád? Nem vagy egyedül – a fejlesztőknek gyakran kell táblázatokat kifinomult Word‑jelentésekké alakítaniuk, különösen üzleti folyamatok automatizálásakor.
@@ -323,8 +319,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódnak ehhez a témához, és a bemuta
 - [Hogyan konvertáljunk Excelt PDF‑be Java‑ban az Aspose.Cells használatával: Lépés‑ről‑lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Excel munkalap konvertálása JPEG‑re Java‑ban az Aspose.Cells segítségével: Lépés‑ről‑lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-worksheet-jpeg-aspose-cells-java/)
 - [Excel konvertálása HTML‑re az Aspose.Cells Java‑val: Lépés‑ről‑lépésre útmutató](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

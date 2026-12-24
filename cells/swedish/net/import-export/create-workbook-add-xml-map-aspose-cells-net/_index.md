@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar en arbetsbok och lägger till en XML-mapp i den med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -185,11 +178,3 @@ Genom att följa den här handledningen har du lärt dig hur du skapar en ny Exc
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att använda dessa resurser kan du utforska funktionerna i Aspose.Cells ytterligare och förbättra dina datahanteringsmöjligheter i .NET-applikationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

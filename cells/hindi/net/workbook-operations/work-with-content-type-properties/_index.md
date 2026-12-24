@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कार्यपुस्तिका के सामग्री प्रकार गुणों के साथ कार्य करें
 
 ## परिचय
@@ -85,11 +79,3 @@ Aspose.Cells .NET अनुप्रयोगों में विभिन्
 बिल्कुल! आप यहाँ से निःशुल्क परीक्षण देख सकते हैं [इस लिंक](https://releases.aspose.com/).
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?
 किसी भी सहायता संबंधी प्रश्न के लिए, आप संपर्क कर सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

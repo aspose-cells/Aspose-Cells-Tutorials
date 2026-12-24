@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tải tệp Excel hiệu quả bằng Aspose.Cells trong .NET
 
 Các tệp Excel có thể rất lớn, chứa nhiều loại dữ liệu và tùy chọn định dạng làm chậm thời gian tải. Với **Aspose.Cells cho .NET**, bạn có thể khắc phục điều này bằng cách chỉ tải có chọn lọc các phần cần thiết của tệp, chẳng hạn như các trang tính hoặc dữ liệu ô cụ thể. Hướng dẫn này hướng dẫn bạn cách sử dụng các tùy chọn LoadFilter để tối ưu hóa việc xử lý tệp Excel của bạn trong các ứng dụng .NET.
@@ -153,11 +146,3 @@ Ghé thăm [trang giấy phép tạm thời](https://purchase.aspose.com/tempora
 - **Mua giấy phép**: Khám phá các tùy chọn mua hàng trên [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí**: Hãy thử các tính năng của Aspose.Cells bằng cách sử dụng bản dùng thử miễn phí của họ tại [Aspose phát hành](https://releases.aspose.com/cells/net/).
 - **Ủng hộ**: Nếu có bất kỳ câu hỏi nào, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

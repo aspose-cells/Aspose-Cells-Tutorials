@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come esportare le proprietà di cartelle di lavoro e fogli di lavoro di Excel in HTML utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -176,12 +169,3 @@ Pronti a provarlo? Implementate la soluzione nei vostri progetti oggi stesso!
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Utilizzando Aspose.Cells per .NET, puoi gestire le esportazioni da Excel a HTML con precisione ed efficienza. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

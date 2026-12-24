@@ -73,10 +73,6 @@ title: Как экспортировать Excel в PPTX с редактируе
 url: /ru/java/excel-import-export/how-to-export-excel-to-pptx-with-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать Excel в PPTX с редактируемыми фигурами
 
 Если вам нужно **how to export Excel** файлы в PowerPoint, сохраняя редактируемые текстовые поля и фигуры, это руководство проведёт вас через весь процесс. Вы также узнаете, как **set print area** для сфокусированного слайда и как **convert Excel chart** объекты, чтобы они оставались полностью редактируемыми после экспорта.
@@ -237,8 +233,3 @@ workbook.save("Converted.pdf", SaveFormat.PDF);
 - [Как установить область печати в Excel и экспортировать в PowerPoint](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
 - [Конвертировать Excel в PowerPoint и установить область печати](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
 - [Установить область печати в Excel и экспортировать в PowerPoint – пошаговое руководство](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

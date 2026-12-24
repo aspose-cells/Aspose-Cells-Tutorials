@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere bordi a un intervallo in Excel utilizzando Aspose.Cells
   
 Aspose.Cells per .NET è una potente libreria che consente agli sviluppatori di creare, manipolare e formattare file Excel a livello di codice. In questo esempio, illustriamo come aggiungere bordi a un intervallo specifico di celle all'interno di una cartella di lavoro di Excel utilizzando C#. Imparerai a creare una cartella di lavoro, accedere a un foglio di lavoro, definire un intervallo e applicare bordi spessi in diverse direzioni. Questo tutorial offre un approccio pratico alla formattazione di Excel, semplificando il miglioramento della struttura visiva dei fogli di calcolo.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/adding-borders-to-range" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione:  
 Per utilizzare Aspose.Cells per .NET, seguire questi passaggi di installazione:  
 
@@ -49,11 +38,3 @@ Per utilizzare Aspose.Cells per .NET, seguire questi passaggi di installazione:
 Per acquistare una licenza, vai a [Pagina di acquisto Aspose](https://purchase.aspose.com/buy).  
 Per la documentazione completa, visitare [Documentazione di Aspose.Cells per .NET](https://docs.aspose.com/cells/net/).  
 Per esplorare il riferimento API completo, consulta [Riferimento API Aspose.Cells per .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

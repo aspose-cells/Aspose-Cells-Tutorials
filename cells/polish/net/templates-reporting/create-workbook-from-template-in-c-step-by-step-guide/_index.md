@@ -23,10 +23,6 @@ title: Utwórz skoroszyt z szablonu w C# – Przewodnik krok po kroku
 url: /pl/net/templates-reporting/create-workbook-from-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt z szablonu w C# – Kompletny przewodnik programistyczny
 
 Czy kiedykolwiek potrzebowałeś **create workbook from template**, ale nie wiedziałeś, od czego zacząć? Być może masz pusty arkusz kalkulacyjny, wstępnie sformatowaną fakturę lub zrzut danych, który chcesz wykorzystywać wielokrotnie. W tym samouczku przeprowadzimy Cię krok po kroku przez to—jak utworzyć nowy plik Excel z istniejącego szablonu, skopiować zakres w stylu Excel, zapisać wynik jako plik XLSX i nawet wyeksportować go do PDF—wszystko przy użyciu Aspose.Cells w C#.
@@ -194,8 +190,3 @@ Następnie możesz zbadać:
 - **Streaming large workbooks** aby uniknąć wysokiego zużycia pamięci (`Workbook.LoadOptions` z `MemoryOptimization`)
 
 Śmiało eksperymentuj z tymi pomysłami i podziel się z społecznością, jak to u Ciebie działa. Szczęśliwego kodowania i niech Twoje arkusze zawsze pozostają uporządkowane!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

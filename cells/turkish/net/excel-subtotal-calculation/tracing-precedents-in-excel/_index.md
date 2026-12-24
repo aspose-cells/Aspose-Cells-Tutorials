@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Önceki Örnekleri İzleme
 
 ## giriiş
@@ -94,12 +88,3 @@ Evet yapabilirsiniz; sadece döngüye girin `ReferredAreaCollection` sayfalara e
 Evet, Aspose.Cells .NET Core'u destekler, dolayısıyla onu çeşitli .NET çerçevelerinde kullanabilirsiniz.
 ### Aspose.Cells için desteği nereden bulabilirim?  
 Yardım alabilirsiniz [Aspose destek forumu](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

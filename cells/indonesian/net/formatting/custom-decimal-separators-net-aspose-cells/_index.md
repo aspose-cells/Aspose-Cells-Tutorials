@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pemisah Desimal dan Grup Kustom di .NET Excel dengan Aspose.Cells
 
 ## Bevezetés
@@ -148,11 +141,3 @@ Menyesuaikan pemisah desimal dan grup menggunakan Aspose.Cells for .NET merupaka
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/cells/net/)
 
 Panduan komprehensif ini akan memberdayakan Anda untuk secara efektif menyesuaikan pemisah desimal dan grup dalam file Excel menggunakan Aspose.Cells untuk .NET, sehingga meningkatkan kemampuan manajemen data Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

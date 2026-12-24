@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat Buku Kerja Excel menggunakan Aspose.Cells di Java
 ## Lépésről lépésre útmutató
 
@@ -197,12 +190,3 @@ Dengan mengikuti panduan ini, Anda kini memiliki solusi yang kuat untuk membuat 
 - "Aspose.Cells untuk Java"
 - "Otomatisasi Buku Kerja Excel"
 - "Integrasi Java Excel"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

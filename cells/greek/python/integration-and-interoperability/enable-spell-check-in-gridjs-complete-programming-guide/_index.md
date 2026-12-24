@@ -62,10 +62,6 @@ title: Ενεργοποίηση ορθογραφικού ελέγχου στο G
 url: /el/python/integration-and-interoperability/enable-spell-check-in-gridjs-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενεργοποίηση ορθογραφικού ελέγχου στο GridJs – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενεργοποιήσετε τον ορθογραφικό έλεγχο** για ένα φύλλο εργασίας GridJs χωρίς να σκάβετε μέσα σε ατελείωτη τεκμηρίωση; Δεν είστε μόνοι. Σε αυτό το tutorial θα περάσουμε βήμα-βήμα τις ακριβείς ενέργειες για να ενεργοποιήσετε τον ορθογραφικό έλεγχο, να ενεργοποιήσετε τον συντακτικό έλεγχο, να ορίσετε τη γλώσσα του ορθογραφικού ελέγχου και, τέλος, να εξάγετε το JSON διαμόρφωσης του πελάτη ώστε να μπορείτε να το ελέγξετε ή να το αποθηκεύσετε.
@@ -292,8 +288,3 @@ python gridjs_helpers.py
 - [Πώς να Ορίσετε τη Γλώσσα σε Αρχεία Excel Χρησιμοποιώντας Aspose.Cells .NET για Πολυγλωσσική Υποστήριξη](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Πώς να Ελέγξετε την Προστασία Κωδικού Φύλλου Εργασίας σε Excel χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
 - [Πώς να Ελέγξετε τα Κλειδώματα Έργου VBA σε Αρχεία Excel Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

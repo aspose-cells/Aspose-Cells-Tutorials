@@ -46,10 +46,6 @@ title: Skapa FlatOPC‑fil från Excel‑arbetsbok – Steg‑för‑steg‑guid
 url: /sv/java/excel-import-export/create-flatopc-file-from-excel-workbook-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa FlatOPC‑fil från Excel‑arbetsbok – Komplett handledning
 
 Har du någonsin funderat på hur du **skapar FlatOPC‑fil** direkt från en Excel‑arbetsbok utan att manuellt pilla med XML? Du är inte ensam. I många företagsmiljöer behöver du en flat OPC‑representation för versionskontroll eller automatiserad diffning, och att göra det för hand är besvärligt.
@@ -306,8 +302,3 @@ De följande handledningarna täcker närliggande ämnen som bygger vidare på t
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

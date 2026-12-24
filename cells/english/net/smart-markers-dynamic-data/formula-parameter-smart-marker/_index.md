@@ -7,12 +7,6 @@ weight: 19
 url: /net/smart-markers-dynamic-data/formula-parameter-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Use Formula Parameter in Smart Marker Field Aspose.Cells
 
 ## Introduction
@@ -114,12 +108,3 @@ Yes, you can use Aspose.Cells for free by accessing a trial version [here](https
 You can create, manipulate, and save various Excel file formats including XLSX, XLS, CSV, and more.
 ### Where can I get support for Aspose.Cells?  
 For support, visit the [support forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní zpracování velkých souborů Excelu pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -152,11 +145,3 @@ Jste připraveni tyto dovednosti uplatnit ve svém dalším projektu? Zkuste je 
 - Podpora: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 S tímto komplexním průvodcem jste nyní vybaveni pro práci s velkými soubory Excelu jako profesionál s využitím Aspose.Cells pro Javu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

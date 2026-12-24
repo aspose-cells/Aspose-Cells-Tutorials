@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्वरूपण खोए बिना एक्सेल सेल संरेखण बदलें
 
 ## परिचय
@@ -184,11 +178,3 @@ Aspose.Cells मुख्य रूप से संबंधित लाइब
 
 ### क्या मैं एक साथ कई शैलियाँ लागू कर सकता हूँ?
 हां, आप एकाधिक स्टाइल ऑब्जेक्ट बना सकते हैं और आवश्यकतानुसार उन्हें क्रमिक रूप से या सशर्त रूप से लागू कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

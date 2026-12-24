@@ -54,10 +54,6 @@ title: Cara Menyematkan Font dalam PDF dengan C# – Panduan Lengkap
 url: /id/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyematkan Font dalam PDF dengan C# – Panduan Lengkap
 
 Pernah bertanya-tanya **cara menyematkan font dalam PDF** saat mengekspor workbook Excel dari C#? Anda tidak sendirian. Glyph yang hilang, fallback yang tak terduga, dan peringatan “font tidak ditemukan” yang menakutkan dapat mengubah laporan yang rapi menjadi berantakan.  
@@ -282,8 +278,3 @@ Jika Anda menemui kendala, tinggalkan komentar di bawah atau periksa dokumentasi
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

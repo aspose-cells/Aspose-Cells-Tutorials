@@ -39,10 +39,6 @@ title: Hoe lettertypen inbedden bij het exporteren van Excel naar HTML met C#
 url: /nl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen inbedden bij het exporteren van Excel naar HTML met C#
 
 Als je **hoe lettertypen inbedden** in een HTML‑bestand dat is gegenereerd vanuit een Excel‑werkmap, moet, laat deze tutorial de exacte stappen zien. Het exporteren van Excel naar HTML verwijdert vaak aangepaste lettertypen, waardoor de visuele getrouwheid van de oorspronkelijke spreadsheet verloren gaat. Door de juiste opties te configureren kun je elk lettertype direct in de HTML‑output behouden.
@@ -222,8 +218,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Export Excel to HTML – Complete Programming Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
 - [How to Export Excel to HTML – Step‑by‑Step Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [How to Embed Fonts When Converting Excel to PDF – Complete Guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

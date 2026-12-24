@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dialoogbladen in Excel identificeren met Aspose.Cells .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -162,11 +155,3 @@ Volgende stappen kunnen zijn: het verkennen van datamanipulatietechnieken of het
 - **Gratis proefversie en tijdelijke licentie**: Begin met een gratis proefperiode of vraag een tijdelijke licentie aan via de betreffende links.
 
 Met deze uitgebreide handleiding bent u goed toegerust om Aspose.Cells .NET effectief in uw projecten te integreren en te benutten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

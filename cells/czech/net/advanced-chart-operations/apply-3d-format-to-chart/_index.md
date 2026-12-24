@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití 3D formátu na graf
 
 ## Zavedení
@@ -220,11 +214,3 @@ Ano, můžete použít různé efekty, jako jsou stíny, přechody a různé sty
 
 ### Kde najdu podporu pro Aspose.Cells?
 Pro podporu můžete navštívit [Fórum Aspose](https://forum.aspose.com/c/cells/9) za pomoc a podporu komunity.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

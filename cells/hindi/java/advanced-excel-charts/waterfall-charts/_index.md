@@ -74,10 +74,6 @@ url: /hi/java/advanced-excel-charts/waterfall-charts/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वॉटरफ़ॉल चार्ट
 
 ## Aspose.Cells for Java का उपयोग करके वॉटरफ़ॉल चार्ट का परिचय
@@ -169,14 +165,6 @@ A: हाँ। सेल मानों को संशोधित करन
 **परीक्षण किया गया:** Aspose.Cells for Java (latest)  
 **लेखक:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 ```
@@ -221,11 +209,3 @@ workbook.save("WaterfallChart.xlsx");
 - [Aspose.Cells for Java का उपयोग करके Excel चार्ट डेटा लेबल को कस्टमाइज़ करें: चरण-दर-चरण गाइड](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Aspose.Cells Java के साथ Excel चार्ट में डेटा लेबल जोड़ें](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Aspose.Cells का उपयोग करके Java में चार्ट बनाना और निर्यात करना: एक पूर्ण गाइड](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

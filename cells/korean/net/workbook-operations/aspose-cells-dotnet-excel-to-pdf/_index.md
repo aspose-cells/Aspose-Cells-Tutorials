@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.Cells 마스터하기: Excel 파일을 PDF로 변환
 
 ## 소개
@@ -169,11 +162,3 @@ A: 그 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 지역 사회와 Aspo
 - **다운로드**: Aspose.Cells의 최신 버전을 받으세요. [그들의 출시 페이지](https://releases.aspose.com/cells/net/).
 - **구입**: 다음을 통해 전체 기능을 잠금 해제하는 라이센스를 획득하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy).
 - **무료 체험**: 테스트를 시작하세요 [무료 체험판 다운로드](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

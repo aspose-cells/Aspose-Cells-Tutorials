@@ -24,10 +24,6 @@ title: Εισαγωγή γραμμών στο Excel με C# – Οδηγός β�
 url: /el/net/row-and-column-management/insert-rows-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή γραμμών στο Excel με C# – Οδηγός βήμα‑βήμα
 
 Κάποτε χρειάστηκε να **εισάγετε γραμμές στο Excel** αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι μόνος σου—οι περισσότεροι προγραμματιστές συναντούν αυτό το εμπόδιο όταν αυτοματοποιούν τα φύλλα εργασίας για πρώτη φορά. Το καλό νέο είναι ότι με λίγες γραμμές C# μπορείς να εισάγεις γραμμές σε οποιαδήποτε θέση, να κάνεις μαζική εισαγωγή γραμμών, και ακόμη να προσθέσεις 500 γραμμές με μία εντολή χωρίς να επηρεάσει η απόδοση.
@@ -199,8 +195,3 @@ namespace ExcelRowInserter
 Αν σε ενδιαφέρουν συναφή θέματα, ρίξε μια ματιά σε tutorials για **πώς να εισάγεις στήλες**, **πώς να εφαρμόσεις conditional formatting μέσω κώδικα**, ή **πώς να εξάγεις δεδομένα Excel σε JSON**. Κάθε ένα βασίζεται στις ίδιες αρχές που μόλις έμαθες.
 
 Καλή προγραμματιστική, και εύχομαι τα φύλλα εργασίας σου να παραμένουν τακτοποιημένα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

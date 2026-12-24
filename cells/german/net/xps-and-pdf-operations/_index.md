@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS- und PDF-Operationen
 
 ## Einführung
@@ -54,11 +48,3 @@ Erfahren Sie, wie Sie Excel-Dateien mit C# und Aspose.Cells in das XPS-Format ko
 Erfahren Sie, wie Sie Schriftarten aktivieren, wenn Sie Excel-Dateien mit Aspose.Cells in XPS konvertieren, Schritt für Schritt.
 ### [Excel in XPS mit C# und Aspose.Cells konvertieren](./how-to-convert-excel-to-xps-in-c-using-aspose-cells/)
 Erfahren Sie, wie Sie Excel-Dateien mit C# und Aspose.Cells in das XPS-Format konvertieren – Schritt‑für‑Schritt‑Anleitung mit Beispielcode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

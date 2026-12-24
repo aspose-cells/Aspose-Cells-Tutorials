@@ -33,10 +33,6 @@ title: Créer une mise en forme conditionnelle dans Excel avec Aspose.Cells – 
 url: /fr/net/excel-conditional-formatting/create-conditional-formatting-in-excel-with-aspose-cells-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une mise en forme conditionnelle dans Excel avec Aspose.Cells – Guide étape par étape
 
 Vous vous êtes déjà demandé comment **créer une mise en forme conditionnelle** dans un fichier Excel sans ouvrir l'interface utilisateur ? Vous n'êtes pas seul. De nombreux développeurs doivent **créer des classeurs Excel** à la volée, et le faire de façon programmatique fait gagner des heures de travail manuel. Dans ce tutoriel, nous vous montrerons exactement comment **créer une mise en forme conditionnelle**, styliser les cellules, et même classer les meilleures valeurs—tout cela avec la puissante bibliothèque Aspose.Cells pour .NET.
@@ -251,8 +247,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Automatiser la mise en forme conditionnelle Excel avec Aspose.Cells pour Java : Guide complet](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
 - [Comment créer et formater des cellules Excel avec Aspose.Cells pour Java : Guide étape par étape](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Créer un classeur Excel avec Aspose.Cells en Java : Guide étape par étape](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

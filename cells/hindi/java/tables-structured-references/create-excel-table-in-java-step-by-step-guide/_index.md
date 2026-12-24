@@ -53,10 +53,6 @@ title: जावा में एक्सेल टेबल बनाएं �
 url: /hi/java/tables-structured-references/create-excel-table-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में एक्सेल टेबल बनाएं – चरण‑दर‑चरण गाइड
 
 यदि आपको **create excel table** जावा में बनानी है, तो यह ट्यूटोरियल आपको ठीक‑ठीक बताता है कि कैसे करना है। आप सीखेंगे **define cell range**, **turn off autofilter**, और **save workbook as xlsx** एक ही चलाने योग्य प्रोग्राम से।
@@ -219,8 +215,3 @@ public class CreateExcelTable {
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

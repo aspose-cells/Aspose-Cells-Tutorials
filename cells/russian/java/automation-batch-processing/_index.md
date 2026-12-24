@@ -8,12 +8,6 @@ url: /ru/java/automation-batch-processing/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel Workbook Java – Обработка с Aspose.Cells
 
 В этой коллекции вы узнаете, как **create Excel workbook Java** приложения с Aspose.Cells for Java, позволяя вам **generate Excel report Java** и автоматизировать пакетную обработку в масштабе. Эти практические руководства проведут вас через реальные сценарии — пакетную обработку десятков электронных таблиц, настройку автоматизации рабочих процессов и планирование повторяющихся операций Excel — чтобы вы могли создавать надёжные, требующие минимального обслуживания решения.
@@ -97,11 +91,3 @@ A: Yes—use `PdfSaveOptions options = new PdfSaveOptions(); workbook.save("outp
 **Последнее обновление:** 2026-03-01  
 **Тестировано с:** Aspose.Cells for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

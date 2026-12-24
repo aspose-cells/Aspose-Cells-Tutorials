@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 按名称删除 Excel 工作表 C# 教程
 
 ## 介绍
@@ -117,11 +111,3 @@ Aspose.Cells 提供免费试用，但您需要购买许可证才能继续使用�
 
 ### 在哪里可以找到有关 Aspose.Cells 的更多资源？
 您可以查看综合 [文档](https://reference.aspose.com/cells/net/) 可供探索更多特性和功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

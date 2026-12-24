@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här tar du bort sidbrytningar i Excel med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -144,11 +137,3 @@ I den här handledningen har du lärt dig hur du effektivt hanterar och tar bort
 - **Gratis provperiod**: [Skaffa en gratis provperiod av Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Tillfällig licens**: [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose Support Community](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

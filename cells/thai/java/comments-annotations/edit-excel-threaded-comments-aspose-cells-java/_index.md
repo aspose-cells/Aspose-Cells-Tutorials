@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แก้ไขความคิดเห็นแบบเธรดของ Excel โดยใช้ Aspose.Cells ใน Java
 
 Excel เป็นสิ่งสำคัญสำหรับการทำงานร่วมกันและการจัดการข้อมูล แต่การแก้ไขความคิดเห็นแบบเธรดด้วยโปรแกรมอาจเป็นเรื่องท้าทาย บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ไลบรารี Aspose.Cells เพื่อแก้ไขความคิดเห็นแบบเธรดอย่างมีประสิทธิภาพในไฟล์ Excel ด้วย Java
@@ -161,12 +154,3 @@ workbook.save(filePath); // บันทึกการเปลี่ยนแ�
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose.Cells ฟรี](https://releases.aspose.com/cells/java/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

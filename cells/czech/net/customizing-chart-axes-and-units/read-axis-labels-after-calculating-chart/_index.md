@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přečíst popisky os po výpočtu grafu
 
 ## Zavedení
@@ -153,11 +147,3 @@ Pro podporu můžete navštívit fórum Aspose [zde](https://forum.aspose.com/c/
 
 ### Mohu získat dočasnou licenci?
 Ano! Aspose nabízí dočasnou licenci, o kterou si můžete požádat. [tento odkaz](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

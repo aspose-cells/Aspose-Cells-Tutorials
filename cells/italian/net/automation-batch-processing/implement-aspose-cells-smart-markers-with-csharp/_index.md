@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come implementare i marcatori intelligenti di Aspose.Cells con C# per la creazione di report dinamici in Excel
 
 ## Introduzione
@@ -160,11 +153,3 @@ A5: Assolutamente sì. Puoi utilizzare diverse funzionalità di Aspose.Cells per
 - **Supporto**: [Forum Aspose - Sezione Cellule](https://forum.aspose.com/c/cells/9)
 
 Scopri Aspose.Cells .NET e inizia subito a trasformare il modo in cui gestisci i documenti Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

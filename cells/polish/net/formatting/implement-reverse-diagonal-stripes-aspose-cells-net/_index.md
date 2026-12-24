@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak stosować odwrócone paski ukośne w programie Excel przy użyciu Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -164,11 +157,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak wykorzystać Aspose.Cells do st
 - **Bezpłatna wersja próbna**: [Pobierz bezpłatną wersję próbną](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**Dołącz do [Fora Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy i dyskusji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

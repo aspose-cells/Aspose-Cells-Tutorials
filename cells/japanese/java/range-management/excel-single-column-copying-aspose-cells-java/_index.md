@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用して Excel の単一列を効率的にコピーする
 
 ## 導入
@@ -144,12 +137,3 @@ Aspose.Cells for Javaを使用して、Excelブック内の単一の列を複数
 - 一時ライセンス: [リクエストはこちら](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Cells Java を使用したプログラムによる Excel 自動化の世界に飛び込み、これまでにないほどデータ処理タスクを効率化しましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

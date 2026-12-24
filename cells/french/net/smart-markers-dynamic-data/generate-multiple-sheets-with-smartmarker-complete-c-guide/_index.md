@@ -46,10 +46,6 @@ title: Générer plusieurs feuilles avec SmartMarker – Guide complet C#
 url: /fr/net/smart-markers-dynamic-data/generate-multiple-sheets-with-smartmarker-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Générer plusieurs feuilles avec SmartMarker – Guide complet C#
 
 Vous avez déjà eu besoin de **générer plusieurs feuilles** à partir d'un seul modèle mais vous n'étiez pas sûr de la façon de rendre le processus réellement dynamique ? Vous n'êtes pas seul—de nombreux développeurs rencontrent ce problème lorsqu'ils travaillent avec l'automatisation Excel. Heureusement, le moteur **SmartMarker** d’Aspose.Cells rend la **création de feuilles dynamiques** très simple, sans écrire de code de boucle bas‑niveau.
@@ -257,8 +253,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment fusionner et renommer des feuilles Excel avec Aspose.Cells pour .NET : Guide étape par étape](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Comment combiner des feuilles Excel en un seul fichier texte avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
 - [Convertir des feuilles Excel en PDF avec Aspose.Cells pour .NET : Guide étape par étape](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Excel 통합 문서 만들기 – WRAPCOLS를 사용하여 배열을 행�
 url: /ko/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 만들기 – WRAPCOLS 로 배열을 행렬로 변환
 
 처음부터 **Excel 워크북을 만들**어야 할 때, 데이터를 재구성하려다 막히신 적 있나요? 혼자가 아닙니다. 많은 개발자가 간단한 배열을 사용하려다 Excel이 올바른 2‑D 범위를 기대한다는 것을 알게 됩니다.  
@@ -190,8 +186,3 @@ class Program
 ---
 
 **요약:** 이제 간결하고 완전한 방법으로 Excel 파일을 생성하고, `WRAPCOLS` 로 평면 데이터를 재구성하며, 값이 계산되도록 보장하고, 결과를 디스크에 기록할 수 있습니다. 코드를 가져가 배열을 수정하고, 다음 데이터 내보내기 작업을 손쉽게 처리하세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

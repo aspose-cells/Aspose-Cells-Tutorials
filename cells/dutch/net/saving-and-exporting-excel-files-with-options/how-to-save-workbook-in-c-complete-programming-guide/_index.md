@@ -59,10 +59,6 @@ title: Hoe een werkmap op te slaan in C# – Complete programmeergids
 url: /nl/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Werkmap op te slaan in C# – Complete Programmeergids
 
 Heb je je ooit afgevraagd **hoe je een werkmap** kunt opslaan nadat je programmatisch wijzigingen hebt aangebracht? Misschien heb je een Excel‑blad geladen, een paar cellen aangepast, en nu moet je het bestand terug op schijf — *zonder* de nieuwste formule‑resultaten te verliezen. Het goede nieuws? Het is best eenvoudig, vooral met een solide bibliotheek zoals Aspose.Cells.
@@ -208,8 +204,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel‑bestanden op te slaan in meerdere formaten met Aspose.Cells .NET (2023‑gids)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Hoe een Excel‑werkmap te laden zonder gedefinieerde namen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Hoe specifieke pagina's van een Excel‑bestand op te slaan als PDF met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

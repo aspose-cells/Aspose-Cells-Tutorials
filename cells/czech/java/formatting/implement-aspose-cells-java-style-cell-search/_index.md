@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementace Aspose.Cells pro Javu: Zvládnutí vyhledávání buněk na základě stylů v Excelu
 
 ## Zavedení
@@ -191,12 +184,3 @@ A4: Ujistěte se, že styly buněk přesně odpovídají a že je list správně
 A5: Použijte `save()` metoda na `Workbook` objekt, určující výstupní cestu.
 
 Další zdroje naleznete na [Oficiální dokumentace Aspose](https://reference.aspose.com/cells/java/), nebo pokud máte konkrétní otázky, obraťte se na ně [fórum podpory](https://forum.aspose.com/c/cells/9)Šťastné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

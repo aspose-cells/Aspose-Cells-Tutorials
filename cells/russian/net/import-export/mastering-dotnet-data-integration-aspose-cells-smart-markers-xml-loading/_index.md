@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение интеграции данных .NET с Aspose.Cells: интеллектуальные маркеры и методы загрузки XML
 
 ## Введение
@@ -209,11 +202,3 @@ Aspose.Cells для .NET — это надежная библиотека, по�
 - [Документация Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Загрузить Aspose.Cells для .NET](https://releases.aspose.com/cells/net/)
 - [Варианты покупки лицензии](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

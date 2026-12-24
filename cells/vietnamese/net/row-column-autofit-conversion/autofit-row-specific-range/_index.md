@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tự động điều chỉnh hàng trong phạm vi cụ thể Aspose.Cells .NET
 
 ## Giới thiệu
@@ -95,12 +89,3 @@ Bạn có thể kiểm tra [Tài liệu Aspose.Cells](https://reference.aspose.c
 Chắc chắn rồi! Bạn có thể có được một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) để khám phá đầy đủ khả năng của thư viện mà không có giới hạn.
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Cells như thế nào?  
 Để được hỗ trợ, bạn có thể truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) nơi bạn có thể đặt câu hỏi và chia sẻ hiểu biết với người dùng khác.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

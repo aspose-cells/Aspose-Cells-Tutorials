@@ -7,12 +7,6 @@ weight: 15
 url: /net/smart-markers-dynamic-data/group-data-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Group Data with Smart Markers in Aspose.Cells .NET
 
 ## Introduction
@@ -132,11 +126,3 @@ You can access the documentation [here](https://reference.aspose.com/cells/net/)
 Absolutely! You can download the free trial version [here](https://releases.aspose.com/).
 ### How can I get support for Aspose.Cells?
 For any questions or issues, you can visit the support forum [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

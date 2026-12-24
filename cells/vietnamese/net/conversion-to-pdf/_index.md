@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi sang PDF
 
 ## Giới thiệu
@@ -80,11 +74,3 @@ Hướng dẫn chi tiết cách chuyển đổi tệp Excel sang PDF bằng C# v
 Hướng dẫn chi tiết cách lưu tệp PDF giữ nguyên các bộ chọn biến thể phông chữ, đảm bảo hiển thị chính xác trên mọi thiết bị.
 ### [Tạo workbook Excel và lưu dưới dạng PDF với mảng động](./create-excel-workbook-and-save-as-pdf-with-dynamic-arrays/)
 Hướng dẫn tạo workbook Excel, sử dụng mảng động và lưu thành PDF bằng Aspose.Cells cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

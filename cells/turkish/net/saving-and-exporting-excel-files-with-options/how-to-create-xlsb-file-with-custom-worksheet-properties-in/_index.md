@@ -55,10 +55,6 @@ title: C# ile özel çalışma sayfası özelliklerine sahip xlsb dosyası nası
 url: /tr/net/saving-and-exporting-excel-files-with-options/how-to-create-xlsb-file-with-custom-worksheet-properties-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile Özel Çalışma Sayfası Özelliklerine Sahip xlsb Dosyası Nasıl Oluşturulur
 
 Programlı olarak **xlsb dosyası oluşturmanız** gerekiyorsa, bu kılavuz eksiksiz bir çözüm sunar. **Excel çalışma sayfasına özellik eklemenin** tam olarak nasıl yapılacağını ve ardından **Aspose.Cells ile çalışma kitabını xlsb olarak kaydetmenin** adımlarını göreceksiniz. Adımlar .NET 6 ve üzeri sürümlerle çalışır ve manuel bir Excel kurulumu gerektirmez.
@@ -179,14 +175,8 @@ Bu genişletmeler, ikili formatın hızını ve özel meta verilerin esnekliğin
 
 ## Bir Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakın konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [How to Save XLSB and Add Custom Document Properties in C#](/cells/english/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
 - [How to Save XLSB with Custom Properties in C# – Step‑by‑Step Guide](/cells/english/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

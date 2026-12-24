@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Implementera smarta markörer och anpassade etiketter för dynamiska Excel-rapporter
 
 ## Introduktion
@@ -188,12 +181,3 @@ För att fortsätta utforska Aspose.Cells funktioner, överväg att fördjupa di
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Redo att ta nästa steg? Dyk ner i Aspose.Cells för .NET och börja transformera din Excel-rapportgenerering idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

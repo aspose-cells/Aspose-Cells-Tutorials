@@ -67,10 +67,6 @@ title: Cách nhúng phông chữ khi chuyển đổi Excel sang PDF – Hướng
 url: /vi/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng phông chữ khi chuyển đổi Excel sang PDF – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách nhúng phông chữ khi chuyển đổi Excel sang PDF** để kết quả trông giống hệt bảng tính gốc chưa? Bạn không phải là người duy nhất—việc thiếu hoặc thay thế phông chữ là một vấn đề phổ biến, đặc biệt khi bạn chia sẻ PDF với đồng nghiệp không có cùng các kiểu chữ được cài đặt. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp ngắn gọn, hoạt động đầy đủ, không chỉ **chuyển đổi Excel sang PDF** mà còn đảm bảo phông chữ được gắn kèm trong tệp.
@@ -255,8 +251,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Lưu Workbook Excel dưới dạng PDF với phông chữ tùy chỉnh bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Lưu Workbook Excel PDF Phông chữ tùy chỉnh Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Lưu Workbook Excel PDF Phông chữ tùy chỉnh Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

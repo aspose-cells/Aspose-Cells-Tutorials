@@ -71,10 +71,6 @@ title: Cara Membuat Workbook dan Menampilkan Data Excel sebagai HTML – Panduan
 url: /id/python/formulas-and-functions/how-to-create-workbook-and-render-excel-data-as-html-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Workbook dan Menampilkan Data Excel sebagai HTML – Panduan Lengkap
 
 Pernah bertanya‑tanya **cara membuat workbook** secara programatis dan kemudian menampilkan spreadsheet itu di browser tanpa add‑in Excel yang berat? Anda tidak sendirian. Banyak pengembang perlu *mengonversi Excel ke HTML* secara langsung, terutama saat membangun dasbor atau portal pelaporan. Dalam tutorial ini kita akan membahas cara membangun workbook, **mengisi worksheet dengan data**, dan akhirnya **menampilkan data Excel** secara web‑friendly menggunakan renderer GridJs yang lazy‑loading.
@@ -254,17 +250,10 @@ Cobalah, pecahkan, lalu perbaiki. Itu cara terbaik menguasai pipeline Excel‑to
 
 ![contoh grid HTML cara membuat workbook](excel_grid_example.png "Tangkapan layar yang menunjukkan grid HTML yang dirender setelah langkah cara membuat workbook")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang erat dengan teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

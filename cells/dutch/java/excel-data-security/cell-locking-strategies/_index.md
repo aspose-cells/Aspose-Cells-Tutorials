@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Celvergrendelingsstrategieën
-
 
 ## Invoering
 
@@ -140,11 +133,3 @@ Ja, u kunt cellen voorwaardelijk vergrendelen op basis van specifieke criteria m
 ### Hoe kan ik mijn celvergrendelingsstrategieën testen?
 
 Om de effectiviteit van uw celvergrendelingsstrategieën te garanderen, test u ze grondig met verschillende scenario's en gebruikersrollen. Controleer of uw vergrendelingsregels aansluiten bij uw doelstellingen voor gegevensbeveiliging.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

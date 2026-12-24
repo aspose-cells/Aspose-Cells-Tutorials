@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memperbarui Sumber Tabel Pivot Excel dengan Aspose.Cells untuk Java: Panduan Lengkap
 
 ## Bevezetés
@@ -201,11 +194,3 @@ Dalam panduan ini, Anda telah mempelajari cara mengubah data sumber tabel pivot 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan sumber daya ini dan panduan lengkap ini, Anda kini siap menangani perubahan data sumber tabel pivot secara efektif menggunakan Aspose.Cells di Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

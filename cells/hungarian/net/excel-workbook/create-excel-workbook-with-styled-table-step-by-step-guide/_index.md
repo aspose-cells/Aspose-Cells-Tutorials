@@ -24,10 +24,6 @@ title: Excel munkafüzet létrehozása stílusos táblázattal – Lépésről l
 url: /hu/net/excel-workbook/create-excel-workbook-with-styled-table-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása – Teljes programozási útmutató
 
 Valaha is szükséged volt **create excel workbook**-ra, ami kifogástalanul néz ki közvetlenül a kódból? Lehet, hogy adatokat húzol ki egy adatbázisból, és szeretnéd, hogy a dátumok megfelelő formátumban jelenjenek meg anélkül, hogy később az Excelben kellene módosítani. Ez egy gyakori fájdalomforrás – különösen, amikor a kimenet egy ügyfél postafiókjába kerül, és elvárják, hogy minden használatra kész legyen.
@@ -267,8 +263,3 @@ workbook.CalculateFormula();
 Most már egy teljes, vég‑től‑végig recepttel rendelkezel a **create excel workbook**, **import datatable to excel**, **set column style**, **export data to excel**, és **format excel cells date** feladatok elvégzéséhez – mindezt egy tucat C# sor alatt. A megközelítés gyors, megbízható, és a formázási kérdéseket a kódban tartja, így a végső táblázat már a felhasználók számára készen áll, amint megnyitják.
 
 Ready for the next challenge? Try adding conditional formatting, inserting charts, or converting the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

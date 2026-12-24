@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحميل وطباعة مصنفات Excel بتنسيق TIFF باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -180,12 +173,3 @@ catch (Exception ex)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 لا تتردد في التواصل معنا عبر المنتدى إذا كان لديك المزيد من الأسئلة أو تحتاج إلى مساعدة مع Aspose.Cells لـ .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

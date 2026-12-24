@@ -25,10 +25,6 @@ title: C# ile Excel'i PowerPoint'e Aktarma – Tam Rehber
 url: /tr/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i C# ile PowerPoint'e Aktarma – Tam Kılavuz
 
 **Excel'i dışa aktarma** bir PowerPoint sunumuna sıkça sorulan bir konudur; ekipler ham elektronik tablolardan ziyade görsel panolar gerektiğinde bu ihtiyacı duyar. Büyük bir sayfaya bakıp “Keşke bu sadece bir slayt olabilseydi?” diye düşündünüz mü? Yalnız değilsiniz. Bu öğreticide, **Excel'i PPTX'e dönüştürme**, **Excel'de yazdırma alanını ayarlama** ve **Excel'den PowerPoint oluşturma** işlemlerini IDE'nizden çıkmadan yapmanızı sağlayan temiz bir C# çözümünü adım adım göstereceğiz.
@@ -212,8 +208,3 @@ public class ExcelToPowerPoint
 ## Sonuç
 
 Artık C# kullanarak Excel verilerini bir PowerPoint slaytına **Excel'i dışa aktarma** için güvenilir, üretim‑hazır bir deseniniz var. **excel'i pptx'e dönüştürme** iş akışını, **excel'de yazdırma alanını ayarlama** ve **excel'den powerpoint oluşturma** konularında uzmanlaşarak...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

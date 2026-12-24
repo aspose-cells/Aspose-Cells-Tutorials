@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tải và sửa đổi tệp Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -170,12 +163,3 @@ Làm chủ Aspose.Cells cho .NET mở ra một thế giới khả năng trong vi
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bây giờ bạn đã được trang bị kiến thức và công cụ, hãy tiếp tục và thử triển khai các giải pháp này vào dự án của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

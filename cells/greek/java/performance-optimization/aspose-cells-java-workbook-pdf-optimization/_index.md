@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Βελτιστοποιήστε τα βιβλία εργασίας και τα PDF του Excel χρησιμοποιώντας το Aspose.Cells Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -184,11 +177,3 @@ class FeatureConfigurePdfSaveOptions {
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells για Java και ξεκλειδώστε όλες τις δυνατότητες της διαχείρισης αρχείων Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

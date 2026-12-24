@@ -22,10 +22,6 @@ title: excel sheet to png – Xuất Pivot Table dưới dạng PNG trong C#
 url: /vi/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel sheet to png – Xuất Pivot Table dưới dạng PNG trong C#
 
 Bạn đã bao giờ cần chuyển một **excel sheet to png** nhưng không chắc cách chỉ chụp bảng pivot? Bạn không phải là người duy nhất. Trong nhiều quy trình báo cáo, hình ảnh của pivot là điểm nhấn, và việc xuất nó dưới dạng PNG cho phép bạn nhúng vào email, bảng điều khiển, hoặc tài liệu mà không cần kéo toàn bộ workbook.
@@ -222,8 +218,3 @@ Tiếp theo? Hãy thử thay PNG bằng PDF độ phân giải cao (`ImageFormat
 Bạn có một cách tiếp cận muốn chia sẻ? Để lại bình luận, hoặc chờ tutorial tiếp theo nơi chúng tôi sẽ khám phá **xuất worksheet sang hình ảnh** cho các ảnh chụp toàn sheet, bao gồm biểu đồ và định dạng có điều kiện. Chúc lập trình vui vẻ!  
 
 <img src="pivot.png" alt="ví dụ excel sheet to png xuất pivot table">
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

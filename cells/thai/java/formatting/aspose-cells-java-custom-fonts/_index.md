@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้การตั้งค่าฟอนต์แบบกำหนดเองใน Aspose.Cells Java สำหรับการจัดรูปแบบ Excel
 
 ค้นพบวิธีการผสานรวมแบบอักษรที่กำหนดเองลงในเอกสาร Excel ของคุณอย่างราบรื่นโดยใช้ Aspose.Cells สำหรับ Java คู่มือนี้จะช่วยให้คุณตั้งค่าและกำหนดค่าแหล่งที่มาของแบบอักษรได้อย่างมีประสิทธิภาพ เพื่อให้แน่ใจว่าแอปพลิเคชันของคุณใช้แบบอักษรที่แม่นยำตามที่ต้องการ
@@ -195,12 +188,3 @@ Aspose.Cells สามารถรวมเข้ากับระบบต่�
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ด้วยคู่มือที่ครอบคลุมนี้ คุณจะพร้อมแล้วที่จะใช้งานการตั้งค่าแบบอักษรที่กำหนดเองใน Aspose.Cells สำหรับ Java ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

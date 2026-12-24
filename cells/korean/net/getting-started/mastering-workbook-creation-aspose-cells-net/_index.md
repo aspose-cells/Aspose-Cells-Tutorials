@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 활용한 워크북 제작 및 스타일링 마스터링
 
 ## 소개
@@ -234,11 +227,3 @@ Aspose.Cells for .NET은 다양한 사용 사례를 제공합니다.
 - **다운로드**: 최신 버전에 액세스하세요 [Aspose 릴리스](https://releases.aspose.com/cells/net/).
 - **구매 및 평가판 라이센스**: 구매 옵션과 평가판 라이선스를 살펴보세요. [Aspose 구매](https://purchase.aspose.com/buy) 그리고 [임시 면허](https://purchase.aspose.com/temporary-license/) 페이지.
 - **지원 포럼**: 토론에 참여하거나 질문을 하세요. [Aspose 지원 커뮤니티](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutoriales de gestión de hojas de cálculo de Excel para Aspose.Cells Java
 
 Domine la manipulación de hojas de cálculo con nuestros detallados tutoriales de Java para Aspose.Cells. Estas guías paso a paso le muestran cómo crear nuevas hojas de cálculo, renombrar hojas existentes, copiar contenido entre ellas, gestionar la visibilidad y organizar sus libros de Excel mediante programación. Cada tutorial incluye ejemplos de código Java funcionales, notas de implementación y prácticas recomendadas para ayudarle a crear aplicaciones que gestionen eficientemente libros de varias hojas con código limpio y fácil de mantener.
@@ -22,7 +15,6 @@ Domine la manipulación de hojas de cálculo con nuestros detallados tutoriales 
 - Implementación paso a paso con ejemplos de código completos
 - Mejores prácticas y técnicas de optimización
 - Soluciones a desafíos comunes en la gestión de hojas de trabajo
-
 
 ## Tutoriales disponibles
 
@@ -115,8 +107,6 @@ Aprenda a utilizar SmartMarkerProcessor para asignar nombres dinámicos a hojas 
 ### [Congelar las dos primeras filas en Excel con Java: guía completa](./freeze-first-two-rows-in-excel-with-java-complete-guide/)
 Aprenda a congelar las dos primeras filas de una hoja de Excel usando Aspose.Cells para Java, mejorando la navegación y la presentación de datos.
 
-
-
 ### [Cómo crear hojas de detalle duplicadas en Aspose.Cells para Java](./how-to-create-duplicate-detail-sheets-in-aspose-cells-for-ja/)
 Aprenda a generar copias de hojas de detalle en archivos de Excel usando Aspose.Cells para Java.
 
@@ -127,12 +117,3 @@ Aprenda a generar copias de hojas de detalle en archivos de Excel usando Aspose.
 - [Descargar Aspose.Cells para Java](https://releases.aspose.com/cells/java/)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

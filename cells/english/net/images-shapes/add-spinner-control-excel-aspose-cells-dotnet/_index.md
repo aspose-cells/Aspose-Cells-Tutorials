@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Add Spinner Control to Excel with Aspose.Cells for .NET
 
 ## Introduction
@@ -162,12 +155,3 @@ A5: Ensure proper error handling in your code to catch exceptions related to sha
 - **Support Forum**: [Aspose.Cells Community](https://forum.aspose.com/c/cells/9)
 
 By following this tutorial, you're well on your way to creating dynamic and interactive Excel applications using Aspose.Cells for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

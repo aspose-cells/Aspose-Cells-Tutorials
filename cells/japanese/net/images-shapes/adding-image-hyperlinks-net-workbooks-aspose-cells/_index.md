@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使用して .NET ワークブックに画像ハイパーリンクを追加し、インタラクティブ性を高める方法
 
 ## 導入
@@ -216,12 +209,3 @@ Aspose.Cells を CRM システム、データ分析プラットフォーム、�
 - **サポートフォーラム:** [Aspose コミュニティフォーラム](https://forum.aspose.com/c/cells/9)
 
 この包括的なガイドでは、アプリケーションでAspose.Cells for .NETを効果的に使用するために必要なツールを紹介します。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

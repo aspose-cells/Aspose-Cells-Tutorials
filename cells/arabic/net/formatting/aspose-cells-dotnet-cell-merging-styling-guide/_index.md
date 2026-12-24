@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان دمج الخلايا وتنسيقها في Aspose.Cells لـ .NET: دليل المطور
 
 ## مقدمة
@@ -224,11 +217,3 @@ A4: على الرغم من عدم توفر المعاينات المباشرة،
 
 **س5: كيف يمكنني التعامل مع مجموعات البيانات الكبيرة بكفاءة باستخدام Aspose.Cells؟**
 ج5: للحصول على الأداء الأمثل مع مجموعات البيانات الكبيرة، فكر في استخدام تقنيات فعالة في استخدام الذاكرة مثل معالجة البيانات المتدفقة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells för Java: Omfattande guide till manipulation av Excel-arbetsböcker
 
 ## Introduktion
@@ -194,12 +187,3 @@ För att utforska Aspose.Cells funktioner ytterligare, läs mer i dess omfattand
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa med Aspose.Cells för Java idag och lås upp den fulla potentialen av Excel-filmanipulation i dina applikationer!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

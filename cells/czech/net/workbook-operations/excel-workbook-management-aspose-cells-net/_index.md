@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte správu sešitů v Excelu s Aspose.Cells pro .NET
 
 ## Zavedení
@@ -153,12 +146,3 @@ tomto tutoriálu jste se naučili, jak spravovat adresáře a vytvářet, manipu
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Neváhejte a prozkoumejte tyto zdroje, abyste si prohloubili znalosti o Aspose.Cells pro .NET, a přeji vám šťastné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

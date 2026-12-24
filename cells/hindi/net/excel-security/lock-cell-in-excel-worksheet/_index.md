@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल वर्कशीट में सेल लॉक करें
 
 ## परिचय
@@ -121,11 +115,3 @@ workbook.Save(dataDir + "output.xlsx");
 
 ### क्या Aspose.Cells का उपयोग निःशुल्क है?
 Aspose.Cells उपयोगकर्ताओं के लिए निःशुल्क परीक्षण प्रदान करता है। हालाँकि, निरंतर उपयोग के लिए, आपको लाइसेंस खरीदना होगा। [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy) अधिक जानकारी के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

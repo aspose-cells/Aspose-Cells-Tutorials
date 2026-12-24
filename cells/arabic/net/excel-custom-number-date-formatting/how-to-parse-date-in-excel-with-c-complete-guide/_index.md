@@ -52,10 +52,6 @@ title: كيفية تحليل التاريخ في إكسل باستخدام C# �
 url: /ar/net/excel-custom-number-date-formatting/how-to-parse-date-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحليل التاريخ في Excel باستخدام C# – دليل شامل
 
 هل تساءلت يومًا **كيف يتم تحليل التاريخ** المخزن في ورقة عمل Excel دون العبث يدويًا بتحويل السلاسل؟ لست الوحيد. سواء كنت تستخرج تواريخ مالية يابانية، أو تركيبات شهر‑يوم أوروبية، أو أي سلسلة خاصة بالمنطقة، فإن الحصول على `DateTime` موثوق به في C# قد يشعر وكأنه مطاردة هدف متحرك.  
@@ -259,8 +255,3 @@ class Program
 - [تنسيق رقم وتاريخ مخصص في Excel](/cells/english/net/excel-custom-number-date-formatting/)
 - [إتقان عرض البيانات في Excel: تنسيق الأرقام والتواريخ المخصصة باستخدام Aspose.Cells للـ Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [تنسيق رقم وتاريخ مخصص في Excel](/cells/german/net/excel-custom-number-date-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเข้ารหัสไฟล์ใน .NET
 
 ## การแนะนำ
@@ -90,11 +84,3 @@ Aspose.Cells เป็นไลบรารี .NET อันทรงพลั�
 สามารถเข้าถึงการสนับสนุนได้ผ่านฟอรั่ม Aspose ที่ [การสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
 ### ฉันจะซื้อ Aspose.Cells ได้อย่างไร?
 คุณสามารถซื้อใบอนุญาตได้จาก [หน้าการซื้อ](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

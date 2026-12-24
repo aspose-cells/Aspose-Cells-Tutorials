@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中新增外部文件鏈接
 
 ## 介紹
@@ -94,11 +88,3 @@ Aspose.Cells 是一個 .NET 函式庫，用於以程式設計方式建立和操�
 您可以參考文件以獲取全面的指南和範例 [這裡](https://reference。aspose.com/cells/net/).
 ### Aspose.Cells 用戶可以獲得技術支援嗎？
 是的，您可以在 Aspose 支援論壇上尋求協助 [這裡](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

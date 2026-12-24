@@ -21,10 +21,6 @@ title: 新しいブックを作成 – 完全精度でExcelをTXTにエクスポ
 url: /ja/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 新しいワークブックの作成 – Excel を TXT にエクスポート（完全精度）
 
 C# で **新しいワークブックを作成** し、データをプレーンテキストファイルにダンプしたことはありませんか？レガシーシステムからレポートを取得し、下流ツールが `.txt` フィードしか受け付けない場合などです。朗報です！数値の精度を犠牲にする必要はなく、CSV 文字列を手作業で作成する必要もありません。
@@ -200,8 +196,3 @@ txtSaveOptions.EnableCache = true; // writes data in chunks to reduce memory foo
 この手順を踏めば、**新しいワークブックを作成**し、データを入力し、**ワークシートを txt として保存** する際に、必要なすべての小数点以下を保持できるようになります。コードは小さくても、レガシーパイプラインがプレーンテキスト入力を要求するという意外に多い課題を解決します。
 
 ぜひ試してみて、オプションを調整しながらデータを思い通りに流してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

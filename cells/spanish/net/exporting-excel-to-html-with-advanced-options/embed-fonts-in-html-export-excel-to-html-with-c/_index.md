@@ -58,10 +58,6 @@ title: Incrustar fuentes en HTML – Exportar Excel a HTML con C#
 url: /es/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar fuentes en HTML – Exportar Excel a HTML con C#
 
 ¿Alguna vez te has preguntado cómo **insertar fuentes en HTML** mientras exportas un libro de Excel? No eres el único. Cuando compartes una hoja de cálculo como página web, la falta de fuentes puede convertir un informe pulido en un desastre confuso, sobre todo si el visor no tiene la tipografía original instalada.  
@@ -243,8 +239,3 @@ Ahora dispones de una solución completa, lista para copiar y pegar, para **inse
 - [Convertir Excel a HTML en Java usando Aspose.Cells: Guía paso a paso](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Exportar Excel a HTML usando Aspose.Cells Java: Guía paso a paso](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [Convertir Excel a HTML con tooltips usando Aspose.Cells Java: Guía completa](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

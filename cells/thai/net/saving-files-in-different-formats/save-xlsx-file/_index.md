@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึกไฟล์ XLSX
 
 ## การแนะนำ
@@ -89,11 +83,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 หากคุณไม่ได้อยู่ในสภาพแวดล้อมเว็บ คุณสามารถบันทึกเวิร์กบุ๊กไปยังเส้นทางไฟล์ได้โดยไม่ต้องใช้ `HttpResponse`-
 ### ฉันสามารถหาการสนับสนุนเพิ่มเติมได้ที่ไหน
 คุณสามารถเข้าถึง [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) หากมีคำถามหรือปัญหาใดๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

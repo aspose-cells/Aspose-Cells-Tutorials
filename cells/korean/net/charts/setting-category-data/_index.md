@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for .NET을 사용하여 Excel 차트 만들기
 이 예제에서는 Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 만들고, 샘플 데이터를 채우고, 세로 막대형 차트를 생성하는 방법을 보여줍니다. 단계별 가이드에서는 통합 문서 생성, 데이터 추가, 범주 레이블 설정 및 차트 구성 방법을 다룹니다. Aspose.Cells는 .NET 애플리케이션에서 Excel 파일 생성 및 조작을 자동화하는 강력한 API를 제공하여 프로그래밍 방식으로 동적 차트를 쉽게 생성할 수 있도록 합니다.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/setting-category-data" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침  
 
 .NET에서 Aspose.Cells를 사용하려면 다음 단계를 따르세요.  
@@ -46,11 +35,3 @@
      Aspose.Cells.License license = new Aspose.Cells.License();
      license.SetLicense("Aspose.Cells.lic");
      ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

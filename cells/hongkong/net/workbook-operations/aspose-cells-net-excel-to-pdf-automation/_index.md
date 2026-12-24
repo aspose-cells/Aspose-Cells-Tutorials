@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 自動將 Excel 轉換為 PDF
 
 ## 介紹
@@ -176,12 +169,3 @@ workbook.Save(outputDir + "/outputMINIFSAndMAXIFS.pdf", options);
 - **支持：** 加入社群並尋求協助 [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 擁抱 Aspose.Cells for .NET 的強大功能並改變您處理 Excel 資料的方式！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

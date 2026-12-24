@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creazione e definizione dello stile delle celle della tabella pivot con Aspose.Cells per .NET
 
 ## Introduzione
@@ -186,11 +179,3 @@ Prova a implementare questa soluzione nel tuo prossimo progetto e scopri come mi
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, potrai utilizzare efficacemente Aspose.Cells per .NET per migliorare la presentazione e la funzionalità delle tue tabelle pivot. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

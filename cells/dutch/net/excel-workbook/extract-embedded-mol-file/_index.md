@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ingesloten Mol-bestand extraheren
 
 ## Invoering
@@ -68,7 +62,6 @@ string outputDir = "Your Document Directory";
 ```
 
 Hiermee wordt de werkmap geïnitialiseerd met behulp van het Excel-bestand dat uw ingesloten MOL-bestanden bevat.
-
 
 Laten we het extractieproces opsplitsen in eenvoudig te volgen stappen.
 
@@ -147,11 +140,3 @@ Hoewel we dit hebben gedemonstreerd aan de hand van Visual Studio, kunt u elke C
 
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?  
 U kunt toegang krijgen tot [Aspose-ondersteuningsforums](https://forum.aspose.com/c/cells/9) voor begeleiding en probleemoplossing.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

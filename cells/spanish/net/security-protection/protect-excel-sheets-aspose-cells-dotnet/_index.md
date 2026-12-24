@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo implementar la configuración de protección de hojas de cálculo en .NET mediante Aspose.Cells
 ## Introducción
 Gestionar datos confidenciales en hojas de cálculo es crucial para evitar modificaciones o eliminaciones involuntarias. Esta guía completa le mostrará cómo usar... **Aspose.Cells para .NET** para proteger sus hojas de Excel de manera efectiva, garantizando que solo los usuarios autorizados puedan realizar cambios y permitiendo acciones específicas.
@@ -137,11 +130,3 @@ A5: Implemente bloques try-catch alrededor de las operaciones de archivos para a
 - [Acceso de prueba gratuito](https://releases.aspose.com/cells/net/)
 - [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

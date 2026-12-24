@@ -10,12 +10,6 @@ keywords:
 - Excel manipulation with Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Data to Cell in Excel Using Aspose.Cells for Java
 
 In today’s data‑driven applications, **add data to cell** operations are a core part of automating Excel workflows. Whether you’re building a financial model, a survey data importer, or a reporting engine, being able to programmatically place values and then set the active cell makes the user experience far smoother. This guide walks you through installing Aspose.Cells for Java, adding data to a cell, and using the library to set the active cell, save the workbook, and control the initial view.
@@ -149,11 +143,3 @@ A: Yes, you can adjust the visible window using `setFirstVisibleRow` and `setFir
 **Last Updated:** 2026-03-07  
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET Excel에서 용지 크기를 설정하는 방법
 
 ## 소개
@@ -160,12 +153,3 @@ Aspose.Cells를 사용할 때 성능을 최적화하려면 다음 사항을 고�
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 더 자세한 정보와 지원을 원하시면 다음 리소스를 살펴보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

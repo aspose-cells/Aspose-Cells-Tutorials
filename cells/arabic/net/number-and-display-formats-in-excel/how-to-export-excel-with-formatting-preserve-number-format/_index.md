@@ -22,10 +22,6 @@ title: كيفية تصدير Excel مع التنسيق – الحفاظ على �
 url: /ar/net/number-and-display-formats-in-excel/how-to-export-excel-with-formatting-preserve-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير Excel مع التنسيق – الحفاظ على تنسيق الأرقام
 
 هل تساءلت يوماً **كيف تصدر Excel** مع الحفاظ على مظهر كل خلية تماماً كما تراه في المصنف؟ ربما تحتاج إلى إرسال تقرير إلى عميل، أو تغذية عنصر شبكة، أو مجرد تخزين القيم في قاعدة بيانات. المشكلة الشائعة هي فقدان تنسيق الأرقام أو تحول الصيغ إلى سلاسل نصية عادية.  
@@ -245,8 +241,3 @@ Press any key to exit...
 لا تتردد في تجربة تنسيقات مختلفة (عملة، نسب مئوية) ومجموعات بيانات أكبر. إذا صادفت أي شذوذ، ارجع إلى جدول **المشكلات الشائعة** – فهو يغطي أكثر العقبات التي قد تواجهك عند **تصدير Excel مع التنسيق**.
 
 برمجة سعيدة، ولتظل جداولك المصدرة دائماً متقنة كما الأصلية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

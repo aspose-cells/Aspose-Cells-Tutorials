@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF로 변환
 
 ## 소개
@@ -79,11 +73,3 @@ Aspose.Cells를 활용해 동적 배열이 포함된 Excel 워크북을 생성�
 Aspose.Cells를 이용해 C#에서 워크북을 PDF 파일로 저장하는 방법을 단계별로 안내합니다.
 ### [Aspose.Cells를 사용하여 Excel 워크북에서 PDF 저장하는 방법](./how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/)
 Aspose.Cells를 이용해 Excel 워크북을 PDF 파일로 저장하는 단계별 가이드입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

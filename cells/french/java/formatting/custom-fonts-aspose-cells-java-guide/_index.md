@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implémentation de polices personnalisées dans Aspose.Cells pour Java : garantir un rendu cohérent du classeur
 
 ## Introduction
@@ -200,11 +193,3 @@ Nous vous encourageons à essayer d'implémenter ces solutions dans vos projets.
 
 4. **Comment mettre à jour Aspose.Cells dans Maven ?**
    - Modifiez le numéro de version dans votre `pom.xml` fichier vers la dernière version et actualiser les dépendances.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

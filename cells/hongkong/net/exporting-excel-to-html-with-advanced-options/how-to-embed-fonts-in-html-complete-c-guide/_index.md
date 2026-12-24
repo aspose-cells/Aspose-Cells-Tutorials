@@ -20,10 +20,6 @@ title: 如何在 HTML 中嵌入字型 – 完整 C# 指南
 url: /zh-hant/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 HTML 中嵌入字體 – 完整 C# 指南
 
 是否曾好奇在匯出 Excel 活頁簿時 **如何在 HTML 中嵌入字體**？你並非唯一有此疑問的人。許多開發者會遇到這樣的情況：產生的 HTML 在自己的機器上顯示正常，但在其他裝置上卻失去排版。好消息是？使用 Aspose.Cells for .NET，你可以直接將字體檔案嵌入到 HTML 輸出中——再也不會出現缺字的問題。
@@ -210,8 +206,3 @@ Aspose.Cells 只會嵌入執行環境中 *可取得* 的字體。若缺少特定
 準備好進一步嘗試了嗎？可以將嵌入的字體換成自訂品牌字型，或測試 `Subset` 嵌入模式以保持 HTML 輕量。相同的模式同樣適用於 PDF、影像，甚至 CSV 匯出——只要改變 `SaveOptions` 類別即可。
 
 對於字體嵌入、公式處理或列印區域的技巧有更多疑問嗎？歡迎在下方留言，或到 Aspose 社群論壇找我討論。祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

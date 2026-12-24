@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Sayfasını Adına Göre Sil C# Eğitimi
 
 ## giriiş
@@ -117,11 +111,3 @@ Bir çalışma sayfası silindiğinde ve değişiklikler kaydedildiğinde, oriji
 
 ### Aspose.Cells hakkında daha fazla kaynağı nerede bulabilirim?
 Kapsamlı bir şekilde inceleyebilirsiniz [belgeleme](https://reference.aspose.com/cells/net/) Daha fazla özellik ve işlevselliği keşfetmek için kullanılabilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

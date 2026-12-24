@@ -36,10 +36,6 @@ title: Membekukan Dua Baris Pertama di Excel dengan Java – Panduan Lengkap
 url: /id/java/worksheet-management/freeze-first-two-rows-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membekukan Dua Baris Pertama di Excel dengan Java – Panduan Lengkap
 
 Pernah membutuhkan untuk **membekukan dua baris pertama** di lembar Excel saat Anda menghasilkan laporan secara programatis? Anda tidak sendirian—tidak ada yang lebih membuat frustrasi daripada menggulir melewati baris header dan kehilangan konteks. Kabar baiknya, dengan Aspose.Cells for Java Anda dapat mengunci baris atas tersebut di tempatnya dan bahkan **menyimpan workbook sebagai HTML** sehingga keadaan beku tetap terjaga dalam tampilan web.
@@ -207,8 +203,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 - [Cara Membekukan Pane di Excel menggunakan Java – Aspose.Cells](/cells/english/java/advanced-features/)
 - [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java \| Panduan Operasi Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Mengonversi Excel ke HTML Menggunakan Aspose.Cells Java: Panduan Langkah demi Langkah](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

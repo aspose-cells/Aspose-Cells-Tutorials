@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 掌握 Excel 列保护
 
 掌握 Aspose.Cells for Java 的列保护功能，释放 Excel 工作簿的全部潜力。本指南将指导您解锁和锁定列，以及如何保护整个工作表。
@@ -223,11 +216,3 @@ wb.save(dataDir + "PColumnWorksheet_out.xls");
 - [下载最新版本](https://releases.aspose.com/cells/java/)
 - [购买许可证](https://purchase.aspose.com/buy)
 - [免费试用包](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Comment enregistrer un PDF avec des sélecteurs de variation de police �
 url: /fr/net/conversion-to-pdf/how-to-save-pdf-with-font-variation-selectors-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment enregistrer pdf avec des sélecteurs de variation de police – guide complet
 
 Vous vous êtes déjà demandé **comment enregistrer un pdf** tout en préservant chaque détail typographique ? Dans ce tutoriel, nous vous guiderons à travers les étapes exactes pour **enregistrer un pdf** en utilisant Aspose.Words, avec les *sélecteurs de variation de police* activés afin que le document exporté en pdf soit pixel‑perfect.  
@@ -232,8 +228,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment enregistrer des pages spécifiques d'un fichier Excel en PDF en utilisant Aspose.Cells pour .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Enregistrer un classeur Excel en PDF avec des polices personnalisées en utilisant Aspose.Cells pour .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Créer et enregistrer un classeur Excel en PDF dans ASP.NET en utilisant Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

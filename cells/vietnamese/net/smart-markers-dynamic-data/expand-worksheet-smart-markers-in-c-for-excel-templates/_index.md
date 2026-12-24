@@ -47,10 +47,6 @@ title: Mở rộng các smart marker trong bảng tính bằng C# cho mẫu Exce
 url: /vi/net/smart-markers-dynamic-data/expand-worksheet-smart-markers-in-c-for-excel-templates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở rộng smart markers cho worksheet trong C# cho mẫu Excel
 
 Nếu bạn cần **mở rộng smart markers cho worksheet** trong một ứng dụng C#, hướng dẫn này sẽ cho bạn thấy cách thực hiện chính xác. Bạn sẽ học cách **lặp qua các collection sheet Excel** và **điền mẫu Excel bằng C#** mà không cần viết vòng lặp thủ công hay mã từng ô.
@@ -248,8 +244,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Automate Excel Workbooks with Aspose.Cells .NET&#58; Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Create Excel Template with Smart Markers in C# – Complete Guide](/cells/english/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/)
 - [How to create smart marker data and fill Excel template data](/cells/english/net/smart-markers-dynamic-data/how-to-create-smart-marker-data-and-fill-excel-template-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

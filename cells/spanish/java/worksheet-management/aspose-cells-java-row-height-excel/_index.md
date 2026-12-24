@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizar el ajuste de altura de filas de Excel con Aspose.Cells para Java
 
 ## Introducción
@@ -189,11 +182,3 @@ Ya aprendió a establecer la altura de las filas en archivos de Excel con Aspose
 - **Opciones de compra**:Encuentre detalles de la licencia en [Compra de Aspose](https://purchase.aspose.com/buy).
 - **Prueba gratuita**Pruebe Aspose.Cells con su versión de prueba gratuita disponible [aquí](https://releases.aspose.com/cells/java/).
 - **Foros de soporte**:Únase a las discusiones y haga preguntas en el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

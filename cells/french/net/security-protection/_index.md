@@ -5,13 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sécurité et protection Excel dans Aspose.Cells pour .NET
 
 La sécurisation des données sensibles des feuilles de calcul est essentielle pour de nombreuses applications métier. Aspose.Cells pour .NET offre des fonctionnalités robustes pour mettre en œuvre diverses mesures de sécurité protégeant les documents Excel contre les accès et modifications non autorisés. Ces tutoriels expliquent comment appliquer par programmation des solutions de sécurité complètes pour protéger le contenu de vos feuilles de calcul tout en préservant l'accès des utilisateurs autorisés.
@@ -19,7 +12,6 @@ La sécurisation des données sensibles des feuilles de calcul est essentielle p
 Vous apprendrez des techniques pour chiffrer des classeurs avec des mots de passe forts, appliquer des signatures numériques pour l'authentification et la vérification de l'intégrité, mettre en œuvre la protection des feuilles de calcul pour empêcher les modifications structurelles, verrouiller des cellules spécifiques tout en autorisant la modification d'autres cellules, sécuriser les projets VBA contre toute altération et gérer les autorisations des documents. Ces fonctionnalités de sécurité permettent aux applications de respecter les exigences de conformité, de protéger la propriété intellectuelle et de préserver la confidentialité des données lors du partage de documents Excel.
 
 Que vous ayez besoin de sécuriser des feuilles de calcul financières, de protéger des modèles de rapport, d'implémenter des contrôles d'accès basés sur les rôles ou de garantir l'authenticité des documents, ces didacticiels fournissent des conseils pratiques pour mettre en œuvre efficacement des mesures de sécurité Excel dans vos applications .NET.
-
 
 ## Tutoriels sur la sécurité et la protection
 
@@ -130,13 +122,3 @@ Un tutoriel de code pour Aspose.Cells Net
 
 ### [Vérifier et protéger les mots de passe des feuilles de calcul à l'aide d'Aspose.Cells pour .NET](./verify-password-protection-aspose-cells-net)
 Découvrez comment vérifier la protection par mot de passe des feuilles de calcul Excel avec Aspose.Cells pour .NET. Ce guide couvre la configuration, la mise en œuvre et le dépannage.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Связывание ячеек Excel с данными XML с помощью Aspose.Cells .NET
 ## Введение
 Интеграция динамических данных из источника XML в ваши таблицы Excel может быть сложной задачей, особенно когда требуются обновления в реальном времени. С Aspose.Cells для .NET вы можете легко связать ячейки Excel с элементами карты XML, улучшая автоматизацию в ваших рабочих процессах с данными. Это руководство проведет вас через использование Aspose.Cells для эффективной связи ячеек Excel с данными XML.
@@ -127,11 +120,3 @@ A: Используйте эффективные методы управлени
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose - Поддержка Cells](https://forum.aspose.com/c/cells/9)
 Следуя этому всеобъемлющему руководству, вы будете хорошо подготовлены к интеграции Aspose.Cells в ваши приложения .NET для улучшенной автоматизации Excel. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

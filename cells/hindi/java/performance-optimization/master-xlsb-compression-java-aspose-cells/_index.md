@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ जावा में XLSB फ़ाइल संपीड़न को अनुकूलित करें
 
 आज के डेटा-संचालित वातावरण में, बड़ी एक्सेल फ़ाइलों को कुशलतापूर्वक प्रबंधित करना व्यवसायों और डेवलपर्स दोनों के लिए महत्वपूर्ण है। चाहे आप वित्तीय रिपोर्ट या व्यापक डेटासेट संभाल रहे हों, प्रदर्शन से समझौता किए बिना फ़ाइल आकार को अनुकूलित करना परिवर्तनकारी हो सकता है। यह व्यापक मार्गदर्शिका आपको उपयोग करने के बारे में बताएगी **जावा के लिए Aspose.Cells** XLSB (एक्सेल बाइनरी वर्कबुक) फ़ाइलों के संपीड़न स्तर को समायोजित करने के लिए, जिससे तेजी से प्रसंस्करण और कम भंडारण की आवश्यकता सुनिश्चित होती है।
@@ -193,11 +186,3 @@ workbook.save(outDir + "/LargeSampleFile_level_9_out.xlsb", options);
 - [मुफ्त परीक्षण](https://releases.aspose.com/cells/java/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

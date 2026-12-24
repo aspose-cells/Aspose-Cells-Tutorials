@@ -31,10 +31,6 @@ title: Dodaj komentarz do komórki w C# – Generowanie Excela z danych
 url: /pl/net/excel-comment-annotation/add-comment-to-cell-in-c-generate-excel-from-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj komentarz do komórki w C# – Generowanie Excela z danych
 
 Czy kiedykolwiek potrzebowałeś **dodać komentarz do komórki** podczas automatycznego tworzenia pliku Excel w C#? Nie jesteś jedynym, który żongluje raportami opartymi na danych i chce, aby te małe notatki pojawiały się dokładnie tam, gdzie powinny. Dobra wiadomość jest taka, że kilkoma liniami kodu możesz zarówno **generować Excel z danych**, jak i **zapisać skoroszyt jako xlsx** bez większego wysiłku.
@@ -181,8 +177,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Dodaj arkusz Excel do istniejącego skoroszytu C# – Samouczek](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Utwórz skoroszyt Excel z wykresami przy użyciu Aspose.Cells .NET | Przewodnik krok po kroku](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

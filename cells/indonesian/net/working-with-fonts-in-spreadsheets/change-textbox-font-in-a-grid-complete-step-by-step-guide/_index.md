@@ -55,10 +55,6 @@ title: Ubah Font Kotak Teks di Grid – Panduan Lengkap Langkah demi Langkah
 url: /id/net/working-with-fonts-in-spreadsheets/change-textbox-font-in-a-grid-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Font Kotak Teks dalam Grid – Panduan Lengkap Langkah‑per‑Langkah
 
 Pernahkah Anda perlu **mengubah font kotak teks** di dalam data grid tetapi tidak yakin properti mana yang harus diubah? Anda tidak sendirian—banyak pengembang mengalami kendala ini saat membangun tabel yang dapat diedit atau dasbor. Dalam tutorial ini kami akan menjelaskan secara tepat cara mengubah font kotak teks, mengatur warnanya secara programatik, dan bahkan menyesuaikan ukuran font sel‑per‑sel.
@@ -292,8 +288,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Mengubah Warna Font di Excel Menggunakan Aspose.Cells untuk Java: Panduan Lengkap](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Ubah Warna Font Aspose Cells Java Tutorial](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Ubah Warna Font Aspose Cells Java Tutorial](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

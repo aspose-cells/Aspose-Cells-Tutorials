@@ -46,10 +46,6 @@ title: Lapos OPC fájl létrehozása C#-val – Teljes útmutató
 url: /hu/net/saving-and-exporting-excel-files-with-options/create-flat-opc-file-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flat OPC fájl létrehozása C#‑val – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **hozz létre flat OPC fájlt** anélkül, hogy kézzel küzdenél az XML‑lel? Nem vagy egyedül. Akár egy könnyűsúlyú Excel munkafüzet-reprezentációra van szükséged verziókezeléshez, automatizált teszteléshez, vagy egyszerűen csak kíváncsiságból, a Flat OPC formátum egy praktikus eszköz.  
@@ -245,8 +241,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel fájl mentése Aspose Cells .NET használatával](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Excel fájl mentése Aspose Cells .NET használatával](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Excel fájl mentése Aspose Cells .NET használatával](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Membuat Workbook Excel C# – Panduan Lengkap dengan Aspose.Cells
 url: /id/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Workbook Excel C# – Panduan Lengkap dengan Aspose.Cells
 
 Pernahkah Anda perlu **create Excel workbook C#** dari awal dan bertanya-tanya bagaimana menyisipkan formula langsung tanpa membuka Excel sendiri? Anda bukan satu-satunya. Baik Anda sedang membangun mesin pelaporan, generator faktur, atau sekadar mengotomatisasi pengolahan data, menguasai cara **write Excel formulas** secara programatik menghemat jam kerja manual.
@@ -254,8 +250,3 @@ Silakan bereksperimen, dan jangan ragu meninggalkan komentar jika Anda mengalami
 - [Tampilkan Formula di Excel Menggunakan Aspose.Cells .NET: Panduan Komprehensif untuk Manajemen Workbook Efisien](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
 - [Cara Membuat Named Ranges Berjangka Workbook di Excel Menggunakan Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Otomasi Excel dengan Aspose.Cells .NET: Buat Workbook & Atur Tautan Eksternal](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

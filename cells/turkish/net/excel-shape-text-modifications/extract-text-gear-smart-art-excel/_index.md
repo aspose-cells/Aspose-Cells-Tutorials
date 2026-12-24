@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Dişli Türü Akıllı Sanatından Metin Çıkarma
 
 ## giriiş
@@ -121,11 +115,3 @@ Aspose.Cells ücretsiz deneme sunuyor ancak uzun süreli kullanım için satın 
 Kesinlikle! Topluluk desteğini şu adreste bulabilirsiniz: [Aspose.Cells forumu](https://forum.aspose.com/c/cells/9).
 ### Bu yöntemi kullanarak başka SmartArt türleri de çıkarabilir miyim?
 Evet, kodunuzdaki koşulları değiştirerek çeşitli SmartArt şekillerinden küçük değişikliklerle metin çıkarabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

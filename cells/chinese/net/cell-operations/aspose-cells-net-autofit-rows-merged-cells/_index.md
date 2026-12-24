@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握合并单元格中的自动调整行
 
 ## 介绍
@@ -209,11 +202,3 @@ Aspose.Cells通过优化内存使用和处理速度来高效处理大型数据�
 - **免费试用**：通过免费试用版下载来测试功能。
 - **临时执照**：申请扩展测试能力。
 - **支持**：加入讨论或寻求帮助 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

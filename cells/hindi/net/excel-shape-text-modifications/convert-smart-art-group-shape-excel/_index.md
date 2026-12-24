@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में स्मार्ट आर्ट को ग्रुप शेप में बदलें
 
 ## परिचय
@@ -103,11 +97,3 @@ Aspose.Cells निःशुल्क परीक्षण प्रदान �
 हां, आप उपयोगी संसाधन और सहायता पा सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
 ### क्या मैं Aspose.Cells को NuGet पैकेज के रूप में डाउनलोड कर सकता हूँ?
 हां, आप इसे NuGet पैकेज मैनेजर के माध्यम से आसानी से अपने प्रोजेक्ट में जोड़ सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

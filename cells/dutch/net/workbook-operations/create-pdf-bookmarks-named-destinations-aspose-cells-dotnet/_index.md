@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF-bladwijzers met benoemde bestemmingen maken met Aspose.Cells .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -183,11 +176,3 @@ A5: Absoluut! Je kunt door mappen heen loopen en elk bestand verwerken met behul
 - **Aankoop & gratis proefperiode:** Begin met een gratis proefperiode of koop licenties op [Aspose Aankoop](https://purchase.aspose.com/buy) En [Gratis proefperiodes](https://releases.aspose.com/cells/net/).
 - **Aanvraag tijdelijke licentie:** Krijg tijdelijk toegang tot alle functies door een licentie aan te vragen [hier](https://purchase.aspose.com/temporary-license/).
 - **Ondersteuningsforum:** Neem contact op met de community of zoek hulp op [Aspose Forums](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

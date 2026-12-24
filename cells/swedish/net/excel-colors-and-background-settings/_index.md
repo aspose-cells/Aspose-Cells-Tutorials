@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-färger och bakgrundsinställningar
 
 ## Introduktion
@@ -44,11 +38,3 @@ Lär dig hur du programatiskt applicerar alternerande färger på kolumner i Exc
 Lär dig hur du automatiskt tilldelar växlande färger till rader i Excel-ark med Aspose.Cells för .NET för bättre läsbarhet.
 ### [Applicera alternerande radfärger i Excel med C# – Komplett guide](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 Lär dig hur du automatiskt tillämpar alternerande radfärger i Excel med Aspose.Cells för .NET och förbättra läsbarheten av dina kalkylblad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

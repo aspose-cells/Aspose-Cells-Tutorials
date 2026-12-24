@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การลบแถวใน Excel ด้วย Aspose.Cells Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -180,11 +173,3 @@ Aspose.Cells สำหรับ Java ช่วยให้สามารถใ�
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 คู่มือนี้ให้ความเข้าใจโดยละเอียดเกี่ยวกับการลบแถวใน Excel โดยใช้ Aspose.Cells สำหรับ Java
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

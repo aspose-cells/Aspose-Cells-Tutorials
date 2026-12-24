@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать пирамидальную диаграмму
 
 ## Введение
@@ -178,11 +172,3 @@ Aspose.Cells — это мощный API для управления файла�
 
 ### Как я могу получить поддержку по Aspose.Cells?
 Для получения поддержки вы можете посетить [Форум поддержки Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

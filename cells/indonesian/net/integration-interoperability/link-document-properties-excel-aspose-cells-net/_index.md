@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells .NET: Properti Tautan Dokumen di Excel
 
 **Bevezetés**
@@ -197,11 +190,3 @@ Untuk lebih mengeksplorasi kemampuan Aspose.Cells, pertimbangkan untuk bereksper
 - **Támogatási fórumok**:Berinteraksi dengan pengguna dan pakar lain di [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Jelajahi lebih jauh, terapkan secara kreatif, dan terus tingkatkan aplikasi berbasis Excel Anda dengan Aspose.Cells untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

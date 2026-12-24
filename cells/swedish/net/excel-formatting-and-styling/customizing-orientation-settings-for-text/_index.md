@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa orienteringsinställningar för text i Excel
 
 ## Introduktion
@@ -159,11 +153,3 @@ Absolut! Du kan få support från Aspose-forumet som är specifikt dedikerat til
 
 ### Hur får man en tillfällig licens för Aspose.Cells?
 Du kan begära en tillfällig licens på Asposes köpsida [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

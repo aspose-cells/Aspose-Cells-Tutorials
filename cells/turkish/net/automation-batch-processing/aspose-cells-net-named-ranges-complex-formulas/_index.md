@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Dinamik Excel Çalışma Kitapları Oluşturun: Adlandırılmış Aralıklar ve Karmaşık Formüller
 
 ## giriiş
@@ -170,11 +163,3 @@ Bir sonraki adım, bu güçlü kütüphanenin potansiyelinden tam olarak yararla
 - **Destek Forumu:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Projelerinizde Aspose.Cells for .NET anlayışınızı ve uygulamanızı derinleştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

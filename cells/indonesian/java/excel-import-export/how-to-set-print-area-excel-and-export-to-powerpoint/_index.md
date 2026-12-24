@@ -36,10 +36,6 @@ title: Cara mengatur area cetak di Excel dan mengekspor ke PowerPoint
 url: /id/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengatur area cetak Excel dan mengekspor ke PowerPoint
 
 Jika Anda perlu **set print area excel** sebelum membagikan data dalam sebuah deck slide, tutorial ini menunjukkan secara tepat cara melakukannya. Anda akan melihat cara mengkonfigurasi area cetak, kemudian **export excel to pptx** sambil menjaga kotak teks tetap dapat diedit, sehingga PowerPoint yang dihasilkan siap untuk penyuntingan lebih lanjut.
@@ -168,8 +164,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara Mengatur Area Cetak di Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Atur Area Cetak Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Atur Area Cetak Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

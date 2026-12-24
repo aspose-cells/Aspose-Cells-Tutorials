@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel OLE 및 그림 개체
 
 ## 소개
@@ -46,11 +40,3 @@ Aspose.Cells for .NET을 사용하여 Excel 워크시트에 그림을 쉽게 추
 Aspose.Cells for .NET을 사용하여 Excel에서 이미지를 비례적으로 배치하는 방법을 알아보세요. 스프레드시트를 더욱 시각적으로 멋지게 만들어 보세요.
 ### [Excel의 참조 그림 셀](./reference-picture-cell-excel/)
 이 단계별 튜토리얼을 통해 Aspose.Cells for .NET을 사용하여 Excel에서 그림 셀을 참조하는 방법을 알아보세요. 스프레드시트를 더욱 풍성하게 만들어 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

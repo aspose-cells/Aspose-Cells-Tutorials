@@ -47,10 +47,6 @@ title: วิธีใช้ Aspose.Cells เพื่อคำนวณสู�
 url: /th/java/calculation-engine/how-to-use-aspose-cells-to-calculate-formulas-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Aspose.Cells เพื่อคำนวณสูตรใน Java
 
 หากคุณต้องการ **aspose cells calculate formulas** ขณะพัฒนาแอปพลิเคชัน Java คู่มือนี้จะแสดงวิธีแก้ปัญหาแบบครบถ้วนและสามารถรันได้ คุณจะได้เห็นวิธีสร้าง workbook, ใช้ฟังก์ชัน `EXPAND` และ `COT`, คำนวณใหม่ในชีต, และ **save workbook as xlsx** โดยไม่ต้องออกจาก IDE
@@ -215,7 +211,6 @@ A: Not necessarily. Aspose.Cells can also write `.xls`, `.xlsb`, or even `.csv`.
 
 ---
 
-
 ## What Should You Learn Next?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
@@ -223,8 +218,3 @@ A: Not necessarily. Aspose.Cells can also write `.xls`, `.xlsb`, or even `.csv`.
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/french/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/spanish/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

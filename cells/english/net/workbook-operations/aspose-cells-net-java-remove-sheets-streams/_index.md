@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Managing and Streaming Excel Files in Java
 
 In today's data-driven world, efficiently managing and manipulating Excel files is a crucial skill for developers. This tutorial will guide you through using Aspose.Cells .NET to manage Excel sheets with Java, focusing on removing worksheets by index and handling file streams effectively.
@@ -175,11 +168,3 @@ By mastering these features of Aspose.Cells .NET with Java, you can enhance your
 - **Purchase & Free Trial**: Explore licensing options and start with a free trial at [Aspose Purchase](https://purchase.aspose.com/buy)
 
 Take your Excel file management to the next level by leveraging Aspose.Cells for .NET in your Java applications today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

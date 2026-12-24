@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีตั้งค่าการจัดตำแหน่งข้อความใน Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -165,11 +158,3 @@ A: ใช่ เข้ากันได้กับทั้ง .NET Framework 
 - **ฟอรั่มการสนับสนุน:** [ฟอรั่มเซลล์ Aspose](https://forum.aspose.com/c/cells/9)
 
 ตอนนี้คุณได้รับความรู้เรื่องการจัดตำแหน่งข้อความใน Excel โดยใช้ Aspose.Cells สำหรับ .NET แล้ว มานำทักษะเหล่านี้ไปใช้กับโปรเจ็กต์ของคุณกันเถอะ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Utwórz nowy skoroszyt w C# – Załaduj Excel z japońskim kalendarzem
 url: /pl/net/loading-and-saving-excel-files-with-options/create-new-workbook-in-c-load-excel-with-japanese-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz nowy skoroszyt w C# – Ładowanie Excela z japońskim kalendarzem
 
 Czy kiedykolwiek potrzebowałeś **create new workbook** w C#, ale nie byłeś pewien, jak sprawić, by Excel respektował japoński kalendarz? Nie jesteś sam. W wielu scenariuszach korporacyjnych otrzymujesz arkusze kalkulacyjne, które przechowują daty w systemie japońskich er, a wyciągnięcie tych dat poprawnie może przypominać dekodowanie tajnego języka.
@@ -230,8 +226,3 @@ Teraz wiesz, jak **create new workbook**, poprawnie **how to load excel**, ustaw
 Śmiało eksperymentuj — zamień `CalendarType.Japanese` na `CalendarType.Hijri` lub `CalendarType.Gregorian` i zobacz, jak ten sam kod automatycznie się dostosowuje. Jeśli napotkasz problemy, zostaw komentarz poniżej lub sprawdź dokumentację Aspose.Cells, aby uzyskać głębsze informacje o API.
 
 Szczęśliwego kodowania i ciesz się przekształcaniem tych tajemniczych japońskich dat er w czyste wartości .NET `DateTime`!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

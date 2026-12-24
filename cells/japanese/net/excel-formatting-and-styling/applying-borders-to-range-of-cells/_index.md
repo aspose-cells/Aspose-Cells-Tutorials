@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelのセル範囲に罫線を適用する
 
 ## 導入
@@ -96,11 +90,3 @@ Aspose.Cells は、.NET アプリケーションで Excel ファイルを作成�
 Aspose.Cells は、XLS、XLSX、ODS など、さまざまな Excel 形式で動作します。
 ### Aspose.Cells の問題に関するサポートを受けるにはどうすればよいですか?
 サポートを受けるには、 [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

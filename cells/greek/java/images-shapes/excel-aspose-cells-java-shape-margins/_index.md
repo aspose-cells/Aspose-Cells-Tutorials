@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσαρμόσετε τα περιθώρια σχήματος στο Excel χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -209,12 +202,3 @@ public class SaveExcelFile {
 - **Απόδειξη με έγγραφα**Εξερευνήστε λεπτομερείς οδηγούς στο [Τεκμηρίωση Java για το Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Λήψη**: Αποκτήστε τις πιο πρόσφατες εκδόσεις από [Aspose Releases](https://releases.aspose.com/cells/java/)
 - **Αγορά**Για να αγοράσετε μια άδεια χρήσης, επισκεφθείτε την επίσημη ιστοσελίδα της Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

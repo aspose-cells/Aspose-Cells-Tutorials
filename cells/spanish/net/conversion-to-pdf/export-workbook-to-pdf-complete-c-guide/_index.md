@@ -25,10 +25,6 @@ title: Exportar libro de trabajo a PDF – Guía completa de C#
 url: /es/net/conversion-to-pdf/export-workbook-to-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar libro de trabajo a PDF – Guía completa de C#
 
 Exportar libro de trabajo a PDF es un requisito común cuando necesitas compartir informes con las partes interesadas que pueden no tener Excel instalado. En este tutorial también te mostraremos cómo **exportar gráficos a PowerPoint**, copiar una **hoja de tabla dinámica**, e incrustar fuentes para que el PDF se vea exactamente como tu diseño en pantalla.  
@@ -223,8 +219,3 @@ La operación de copia incluye la caché, no la conexión externa. La tabla din�
 
 - **Dynamic Data Sources** – Aprende a alimentar JSON o un DataTable en Smart Markers para informes en tiempo real.  
 - **Advanced PDF Styling** – Explore `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

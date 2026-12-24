@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตรวจสอบการเข้าถึงไฟล์
-
 
 ## บทนำสู่การตรวจสอบการเข้าถึงไฟล์
 
@@ -135,11 +128,3 @@ public class Main {
 ### ฉันสามารถบันทึกการกระทำอื่น ๆ อะไรได้บ้าง นอกจากการเปิดและบันทึกไฟล์?
 
 คุณสามารถขยายเวลาได้ `ExcelFileManager` คลาสที่จะบันทึกการดำเนินการอื่นๆ เช่น การแก้ไข การลบ หรือการแชร์ไฟล์ ขึ้นอยู่กับข้อกำหนดของแอปพลิเคชันของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

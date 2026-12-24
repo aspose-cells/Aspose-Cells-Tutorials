@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel OLE-objekt och inbäddat innehåll i Aspose.Cells .NET
 
 Att arbeta med OLE-objekt (Object Linking and Embedding) och inbäddat innehåll är avgörande för att skapa rika, interaktiva Excel-dokument. Aspose.Cells för .NET erbjuder kraftfulla funktioner för att programmatiskt hantera dessa element med precision och flexibilitet. Dessa handledningar guidar dig genom att bädda in olika filtyper, extrahera OLE-objekt, hantera anpassade XML-delar och hantera ActiveX-kontroller i dina Excel-arbetsböcker.
@@ -19,7 +12,6 @@ Att arbeta med OLE-objekt (Object Linking and Embedding) och inbäddat innehåll
 OLE-tekniken gör att du kan integrera olika innehållstyper – som ljudfiler, dokument eller applikationer – direkt i dina kalkylblad samtidigt som du behåller deras ursprungliga funktionalitet. Genom att behärska dessa tekniker skapar du mer dynamiska och interaktiva Excel-dokument, förbättrar datapresentationen och effektiviserar dokumentarbetsflöden. Oavsett om du behöver bädda in WAV-filer, extrahera inbäddade objekt eller manipulera anpassade XML-delar, erbjuder Aspose.Cells för .NET omfattande lösningar för att automatisera dessa processer utan att kräva installation av Microsoft Excel.
 
 Följ dessa steg-för-steg-handledningar för att lära dig hur du smidigt arbetar med OLE-objekt, inbäddat innehåll, länkade filer och bilagor i dina .NET-applikationer.
-
 
 ## Handledningar om OLE-objekt och inbäddat innehåll
 
@@ -55,13 +47,3 @@ Lär dig hur du enkelt tar bort ActiveX-kontroller från Excel med Aspose.Cells 
 
 ### [Uppdatera ActiveX-kombinationsboxen i Excel med Aspose.Cells för .NET - en steg-för-steg-guide](./update-active-x-combobox-aspose-cells-dotnet)
 Lär dig hur du uppdaterar en ActiveX ComboBox-kontroll i Excel med hjälp av Aspose.Cells för .NET med den här omfattande guiden. Perfekt för utvecklare som behöver dynamiska datalösningar.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Περιγράμματα και επιλογές μορφοποίησης του Excel
 
 ## Εισαγωγή
@@ -38,11 +32,3 @@
 Μάθετε πώς να ορίζετε γραμματοσειρά μέσω προγραμματισμού στο Excel χρησιμοποιώντας το Aspose.Cells για .NET. Βελτιώστε τα υπολογιστικά σας φύλλα με κομψές γραμματοσειρές.
 ### [Ορισμός μοτίβου μέσω προγραμματισμού στο Excel](./setting-pattern/)
 Μάθετε πώς να ορίζετε μοτίβα μέσω προγραμματισμού στο Excel χρησιμοποιώντας το Aspose.Cells για .NET με αυτό το βήμα προς βήμα σεμινάριο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

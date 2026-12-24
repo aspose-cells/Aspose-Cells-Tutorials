@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come implementare contenuto HTML e adattare automaticamente le colonne in Excel con Aspose.Cells .NET
 
 ## Introduzione
@@ -139,11 +132,3 @@ Integrando Aspose.Cells per .NET nei tuoi progetti, puoi migliorare senza sforzo
 - **Prova gratuita:** https://releases.aspose.com/cells/net/
 - **Licenza temporanea:** https://purchase.aspose.com/licenza-temporanea/
 - **Supporto:** https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

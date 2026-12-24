@@ -32,10 +32,6 @@ title: डॉकर से नवीनतम इमेज को पुल क�
 url: /hi/python/formulas-and-functions/docker-pull-latest-image-and-run-container-with-port-mapping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docker Pull Latest Image और पोर्ट मैपिंग के साथ कंटेनर चलाएँ
 
 क्या आप कभी सोचते थे कि **docker pull latest image** कैसे करें और तुरंत अपनी मशीन पर एक सर्विस सुनवाई शुरू हो? आप अकेले नहीं हैं—कई डेवलपर्स को पहली बार कंटेनर शुरू करते समय यही समस्या आती है। अच्छी बात यह है कि सही कमांड्स पता होने पर यह बहुत आसान है।
@@ -190,8 +186,3 @@ fi
 - [Aspose.Cells for .NET के साथ चार्ट में इमेज कैसे जोड़ें: चरण‑दर‑चरण गाइड](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [Java में Excel को इमेज में कन्वर्ज़न: Aspose.Cells का उपयोग करके चरण‑दर‑चरण गाइड](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
 - [Aspose.Cells for Java का उपयोग करके Excel वर्कबुक को इमेज के रूप में एक्सपोर्ट करें: चरण‑दर‑चरण गाइड](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

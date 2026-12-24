@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create Excel Workbook with a Pie Chart Using Aspose.Cells .NET
 
 ## Introduction
@@ -239,11 +232,3 @@ Creating Excel workbooks with pie charts using Aspose.Cells for .NET is a powerf
 - "Aspose.Cells for .NET"
 - "Create Excel Workbook"
 - "Excel Pie Chart"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

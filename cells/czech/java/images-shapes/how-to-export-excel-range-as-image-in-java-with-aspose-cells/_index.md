@@ -54,10 +54,6 @@ title: Jak exportovat oblast Excelu jako obrázek v Javě pomocí Aspose.Cells
 url: /cs/java/images-shapes/how-to-export-excel-range-as-image-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat oblast Excelu jako obrázek v Javě s Aspose.Cells
 
 Pokud potřebujete **exportovat oblast Excelu jako obrázek**, tento tutoriál vás provede kompletním řešením v Javě pomocí knihovny Aspose.Cells. Také se naučíte, jak **exportovat vybrané buňky jako obrázek** a jak **uložit list Excelu jako obrázek** pro účely reportování nebo dokumentace.
@@ -255,8 +251,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Exportovat sešit Excel jako obrázek pomocí Aspose.Cells pro Java: krok za krokem](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Jak vytvořit graf Excel s trendovou čarou a exportovat jej jako obrázek pomocí Aspose.Cells pro Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Exportovat buňky Excelu do obrázku pomocí Aspose.Cells .NET: krok za krokem](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

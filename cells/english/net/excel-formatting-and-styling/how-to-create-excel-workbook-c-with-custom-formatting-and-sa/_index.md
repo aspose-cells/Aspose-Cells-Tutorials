@@ -36,10 +36,6 @@ title: How to create Excel workbook C# with custom formatting and save as XLSX
 url: /net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create Excel workbook C# with custom formatting and save as XLSX
 
 If you need to **create Excel workbook C#** that imports data, applies a custom number format, and changes the cell font color, this tutorial shows you exactly how. You’ll get a ready‑to‑run example that produces a styled `StyleArrayImport.xlsx` file in seconds.
@@ -293,17 +289,10 @@ Now that you can **create Excel workbook C#**, consider extending the solution:
 
 Each of these topics builds on the core concepts covered here—importing data, applying a **custom number format**, changing **cell font color**, and **saving the workbook
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Excel Workbook in C# – Apply Custom Number Format](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Create Excel Workbook with Custom Format – C# Guide](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

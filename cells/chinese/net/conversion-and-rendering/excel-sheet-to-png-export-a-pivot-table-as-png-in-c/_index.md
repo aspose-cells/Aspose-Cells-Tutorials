@@ -20,10 +20,6 @@ title: Excel 工作表转 PNG – 在 C# 中将数据透视表导出为 PNG
 url: /zh/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel sheet to png – 在 C# 中将数据透视表导出为 PNG
 
 是否曾需要将 **excel sheet to png**，但不确定如何仅捕获数据透视表？你并不孤单。在许多报告流程中，数据透视表的可视化是核心，将其导出为 PNG 可以让你在电子邮件、仪表板或文档中嵌入，而无需携带整个工作簿。
@@ -220,8 +216,3 @@ namespace PivotToPngDemo
 有想法想分享吗？留下评论，或关注下一篇教程，我们将探讨 **export worksheet to image**，用于整张工作表的快照，包括图表和条件格式。祝编码愉快！  
 
 <img src="pivot.png" alt="excel sheet to png 示例：数据透视表导出">
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

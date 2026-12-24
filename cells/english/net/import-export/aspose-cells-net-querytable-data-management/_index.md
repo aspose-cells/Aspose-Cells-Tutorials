@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Reading and Writing Table Data with QueryTable DataSource
 
 ## Introduction
@@ -180,11 +173,3 @@ For further exploration and troubleshooting:
 - [Community Support](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you'll be well on your way to leveraging the full power of Aspose.Cells for .NET in managing Excel files with query data sources. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

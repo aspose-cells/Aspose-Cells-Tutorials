@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Správa duplicitních sloupců v Excelu pomocí Aspose.Cells .NET
 ## Zavedení
 Efektivní správa dat v tabulkách je nezbytná, zejména při práci s duplicitními sloupci v souborech Excelu. Automatizace procesu vytváření sešitů, zápisu názvů sloupců, vkládání dat a exportu při práci s duplicitami může být náročná. Naštěstí Aspose.Cells pro .NET nabízí výkonné řešení pro zefektivnění těchto úkolů. V tomto tutoriálu se podíváme na to, jak pomocí Aspose.Cells vytvářet sešity, bezproblémově spravovat data a efektivně zpracovávat duplicitní sloupce.
@@ -137,11 +130,3 @@ tomto tutoriálu jsme prozkoumali, jak Aspose.Cells pro .NET může zjednodušit
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tema dan Pemformatan Excel
 
 ## Bevezetés
@@ -38,11 +32,3 @@ Pelajari cara menyesuaikan tema Excel secara terprogram menggunakan Aspose.Cells
 Pelajari cara mendapatkan dan mengatur warna tema di Excel menggunakan Aspose.Cells for .NET dengan tutorial yang mudah diikuti ini. Panduan langkah demi langkah lengkap dan contoh kode disertakan.
 ### [Memanfaatkan Warna Tema di Excel Secara Terprogram](./utilizing-theme-colors/)
 Pelajari cara menerapkan warna tema di Excel secara terprogram menggunakan Aspose.Cells for .NET. Ikuti panduan terperinci kami dengan contoh kode dan petunjuk langkah demi langkah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

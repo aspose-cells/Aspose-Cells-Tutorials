@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přizpůsobit velikost písma v buňkách aplikace Excel pomocí Aspose.Cells .NET | Kompletní průvodce
 ## Zavedení
 Chcete vylepšit čitelnost a vizuální atraktivitu svých excelových souborů programovou úpravou velikosti písma? Ať už jste vývojář nebo kancelářský profesionál, naučení se, jak nastavit konkrétní velikosti písma v buňkách Excelu pomocí Aspose.Cells pro .NET, může zefektivnit váš pracovní postup. Tento tutoriál se zabývá běžným problémem správy estetiky dokumentů přímo prostřednictvím kódu. 
@@ -131,11 +124,3 @@ Jste připraveni ponořit se hlouběji? Zkuste tato řešení implementovat ve s
 - [Informace o dočasné licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 Dodržováním tohoto návodu budete moci efektivně a účinně vylepšit své excelovské soubory pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

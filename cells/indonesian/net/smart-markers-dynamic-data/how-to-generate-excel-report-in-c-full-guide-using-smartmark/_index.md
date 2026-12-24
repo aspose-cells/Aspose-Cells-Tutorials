@@ -25,10 +25,6 @@ title: Cara Membuat Laporan Excel di C# – Panduan Lengkap Menggunakan SmartMar
 url: /id/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Laporan Excel di C# – Panduan Lengkap Menggunakan SmartMarker
 
 Pernah bertanya‑tanya **bagaimana cara membuat laporan Excel** di C# tanpa menulis kode sel‑per‑sel yang tak berujung? Anda bukan satu‑satunya. Kebanyakan pengembang menemui kebuntuan ketika mereka membutuhkan laporan multi‑sheet yang rapi dan mencerminkan hubungan master‑detail—misalnya pesanan dan item baris—tetapi mereka tidak ingin menciptakan kembali roda setiap kali.
@@ -277,8 +273,3 @@ Selanjutnya, Anda dapat menjelajahi:
 - Mengotomatisasi pipeline **c# excel automation** yang menarik data dari API atau basis data.
 
 Cobalah, sesuaikan templatnya, dan saksikan betapa cepatnya Anda dapat mengubah data mentah menjadi laporan Excel yang profesional. Ada pertanyaan atau contoh penggunaan menarik? Tinggalkan komentar di bawah—selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

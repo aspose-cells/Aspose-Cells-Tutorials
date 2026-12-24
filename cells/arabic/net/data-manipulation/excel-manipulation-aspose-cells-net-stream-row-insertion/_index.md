@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع ملفات Excel باستخدام Aspose.Cells .NET: إنشاء التدفق وإدراج الصفوف
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ معالجة ملفات Excel برمجيًا مهمة شائعة يواجهها العديد من المطورين. سواء كنت تُؤتمت التقارير أو تُدمج الأنظمة، قد تُشكّل إدارة مستندات Excel بكفاءة تحديًا بدون الأدوات المناسبة. سيُرشدك هذا البرنامج التعليمي إلى كيفية الاستفادة من مكتبة Aspose.Cells for .NET الفعّالة لإنشاء تدفقات ملفات وإدراج صفوف مع خيارات التنسيق في ملفات Excel.
@@ -208,12 +201,3 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY/InsertingARowWithFormatting.out.xls");
 - **الشراء والتجربة**:الوصول إلى خيارات الترخيص المختلفة عبر [شراء Aspose](https://purchase.aspose.com/buy) و [التجارب المجانية](https://releases.aspose.com/cells/net/).
 
 لمزيد من الدعم، قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).برمجة سعيدة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

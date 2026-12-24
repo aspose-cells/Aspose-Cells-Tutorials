@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้ Aspose.Cells .NET เพื่อเพิ่มประสิทธิภาพ Excel ให้เป็น HTML ด้วยคอลัมน์ที่ปรับขนาดได้
 
 ## การแนะนำ
@@ -178,11 +171,3 @@ Aspose.Cells สำหรับ .NET สามารถใช้ได้ใน�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 ร่วมออกเดินทางกับ Aspose.Cells สำหรับ .NET วันนี้ และปลดล็อคความสามารถอันทรงพลังในการจัดการไฟล์ Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

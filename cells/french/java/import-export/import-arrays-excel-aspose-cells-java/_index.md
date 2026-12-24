@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment importer efficacement des tableaux dans un classeur Excel à l'aide d'Aspose.Cells pour Java
 
 ## Introduction
@@ -191,11 +184,3 @@ R : Familiarisez-vous avec les concepts de base de Java et configurez un enviro
 - [Télécharger Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [Acheter une licence](https://purchase.aspose.com/buy)
 - [Informations sur l'essai gratuit et la licence temporaire](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

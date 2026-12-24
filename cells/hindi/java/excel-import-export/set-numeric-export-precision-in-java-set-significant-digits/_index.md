@@ -45,10 +45,6 @@ title: 'जावा में संख्यात्मक निर्या
 url: /hi/java/excel-import-export/set-numeric-export-precision-in-java-set-significant-digits/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में संख्यात्मक निर्यात सटीकता सेट करें: महत्वपूर्ण अंकों को निर्धारित करें
 
 क्या आपने कभी सोचा है कि जावा से स्प्रेडशीट बनाते समय संख्यात्मक निर्यात सटीकता कैसे सेट की जाए? आप अकेले नहीं हैं—डेवलपर्स अक्सर इस समस्या का सामना करते हैं जब संख्याएँ अनपेक्षित रूप से गोल हो जाती हैं। अच्छी खबर? एक बार जब आप जान लें कि कौन सी सेटिंग बदलनी है, तो सटीकता को समायोजित करना बहुत आसान है।
@@ -207,8 +203,3 @@ public class ExportPrecisionDemo {
 - [जावा के लिए Aspose.Cells का उपयोग करके Excel दस्तावेज़ संस्करण कैसे सेट करें](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [Aspose.Cells Java&#58; Excel फ़ाइलों के HTML रूपांतरण के लिए इमेज प्रेफ़रेंसेज़ कैसे सेट करें](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
 - [जावा में Aspose.Cells का उपयोग करके Excel पेज मार्जिन कैसे सेट करें&#58; एक व्यापक गाइड](/cells/english/java/headers-footers/master-excel-page-margins-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

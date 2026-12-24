@@ -7,12 +7,6 @@
 "weight": 39
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การนำเข้าและส่งออกข้อมูล Excel
 
 ## การแนะนำ
@@ -64,11 +58,3 @@
 เรียนรู้วิธีแปลงไฟล์ JSON เป็นไฟล์ Excel (XLSX) ด้วย C# อย่างละเอียดโดยใช้ Aspose.Cells สำหรับ .NET
 ### [วิธีนำเข้า DataTable ไปยัง Worksheet ของ Excel ด้วย C#](./how-to-import-datatable-into-an-excel-worksheet-using-c/)
 เรียนรู้วิธีนำเข้า DataTable ไปยัง Worksheet ของ Excel ด้วย C# โดยใช้ Aspose.Cells สำหรับ .NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

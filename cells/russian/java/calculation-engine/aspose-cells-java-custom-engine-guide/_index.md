@@ -78,12 +78,6 @@ url: /ru/java/calculation-engine/aspose-cells-java-custom-engine-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение Aspose.Cells для Java: реализация пользовательского движка вычислений
 
 ## Введение
@@ -296,17 +290,8 @@ A: Вставьте операторы логирования (например,
 **Тестировано с:** Aspose.Cells for Java 25.3  
 **Автор:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Пользовательская функция SUM в Excel с использованием Aspose.Cells Java&#58; Улучшите ваши вычисления](/cells/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [Как создавать & форматировать ячейки Excel с помощью Aspose.Cells for Java&#58; Пошаговое руководство](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Внедрение пользовательских шрифтов в Aspose.Cells for Java&#58; Полное руководство по согласованному отображению книг](/cells/java/formatting/custom-fonts-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

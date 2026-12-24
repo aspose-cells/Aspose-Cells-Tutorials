@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Grafieken maken in .NET met Aspose.Cells: een stapsgewijze handleiding
 
 In de huidige datagedreven wereld is effectieve informatievisualisatie essentieel voor het nemen van weloverwogen beslissingen. Of u nu een ontwikkelaar bent die applicaties wil verbeteren of een businessanalist die data-inzichten overtuigend wil presenteren, het programmatisch maken van diagrammen kan een ware transformatie teweegbrengen. Deze tutorial begeleidt u bij het gebruik van Aspose.Cells voor .NET om efficiënt diagrammen in Excel-werkmappen te maken en aan te passen.
@@ -226,11 +219,3 @@ A2: U kunt het installeren via NuGet Package Manager of de .NET CLI zoals eerder
 
 **V3: Kan ik Aspose.Cells gebruiken zonder licentie?**
 A3: Ja, maar met beperkingen. Je kunt beginnen met een gratis proefperiode om de mogelijkheden te evalueren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

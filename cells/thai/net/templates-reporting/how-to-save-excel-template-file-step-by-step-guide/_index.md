@@ -50,10 +50,6 @@ title: วิธีบันทึกไฟล์เทมเพลต Excel –
 url: /th/net/templates-reporting/how-to-save-excel-template-file-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึกไฟล์เทมเพลต Excel – คำแนะนำ C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีบันทึกไฟล์เทมเพลต Excel** เพื่อให้คุณสามารถใช้เค้าโครงเดียวกันซ้ำได้หลายครั้งหรือไม่? คุณไม่ได้เป็นคนเดียวที่คิดเช่นนั้น นักพัฒนาจำนวนมากต้องการวิธีที่สะอาดในการส่งมอบสเปรดชีตที่ต่อมาจะถูกเติมข้อมูลจริง และเคล็ดลับคือการฝังตัวแปรแทนที่ (placeholder) ไว้ภายในเวิร์กบุ๊กโดยตรง
@@ -258,8 +254,3 @@ class ExcelTemplateDemo
 - [วิธีสร้างและบันทึกไฟล์ Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [วิธีบันทึกไฟล์ Excel ในหลายรูปแบบโดยใช้ Aspose.Cells .NET (คู่มือ 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [วิธีบันทึกเวิร์กบุ๊ก Excel ใน Java ด้วย Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: 스마트 마커를 사용한 템플릿 작성 방법 – 단계별 가�
 url: /ko/net/smart-markers-dynamic-data/how-to-write-template-with-smart-markers-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Markers 로 템플릿 작성 방법 – 전체 튜토리얼  
 
 데이터에 따라 자동으로 확장되는 **템플릿 작성 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다—동적 Excel 보고서가 필요하지만 어떤 API 기능을 사용해야 할지 모르는 개발자들이 많습니다. 좋은 소식은? Aspose.Cells Smart Markers를 사용하면 단일 셀 템플릿을 만들고, 계층형 데이터를 바인딩하며, 라이브러리가 행을 자동으로 반복하도록 할 수 있습니다. 이 가이드에서는 **행 반복 방법**, **데이터 바인딩 방법**, 그리고 워크시트를 수동으로 반복하지 않고 **보고서 생성 방법**까지 다룹니다.
@@ -287,8 +283,3 @@ ${/Detail}";
 자유롭게 실험해 보세요—데이터 소스를 교체하고, 더 많은 중첩 레벨을 추가하거나, 수식과 결합할 수 있습니다. Smart Markers의 유연성 덕분에 루프 코딩에 드는 시간을 줄이고 가치 제공에 더 많은 시간을 할애할 수 있습니다.
 
 *코딩 즐겁게! 문제가 발생하면 아래에 댓글을 남기거나 `aspose-cells` 태그와 함께 Stack Overflow에 알려 주세요. 대화를 이어갑시다.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir Excel en HTML avec des info-bulles à l'aide d'Aspose.Cells Java
 
 ## Introduction
@@ -159,12 +152,3 @@ A5 : Optimisez les paramètres de mémoire Java et traitez les fichiers de mani
 - **Essai gratuit**: Commencez par un essai gratuit sur [Essais gratuits d'Aspose](https://releases.aspose.com/cells/java/).
 - **Permis temporaire**:Obtenir un permis temporaire auprès de [Licences temporaires Aspose](https://purchase.aspose.com/temporary-license/).
 - **Soutien**: Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

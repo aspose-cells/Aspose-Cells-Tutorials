@@ -53,10 +53,6 @@ title: Como criar Gridjs – Guia completo de grid JavaScript
 url: /pt/python/integration-and-interoperability/how-to-create-gridjs-complete-javascript-grid-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar Gridjs – Guia Completo de Grid em JavaScript
 
 Já se perguntou **como criar gridjs** e ver instantaneamente uma tabela de dados elegante na sua página? Você não está sozinho. Muitos desenvolvedores encontram dificuldades na primeira vez que tentam configurar o Gridjs, especialmente em relação ao objeto de configuração e à chamada de renderização. A boa notícia? É realmente muito fácil uma vez que você conhece os passos corretos.
@@ -270,8 +266,6 @@ Cada grade opera independentemente, permitindo combinar limites de paginação, 
 
 Abaixo está o arquivo HTML completo que você pode salvar como `gridjs-demo.html` e abrir diretamente no navegador.
 
-
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que expandem as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -279,8 +273,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que expandem as t
 - [Aspose.Cells for Java: Como Criar e FormatAR Pastas de Trabalho Excel de Forma Eficiente](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java | Guia de Operações de Pastas de Trabalho](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Como Criar e Mesclar Pastas de Trabalho Excel Usando Aspose.Cells for Java | Guia Completo](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

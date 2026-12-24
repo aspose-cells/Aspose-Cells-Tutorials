@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit soubor ve formátu HTML
 
 ## Zavedení
@@ -85,11 +79,3 @@ S Aspose.Cells můžete ukládat soubory v různých formátech, včetně PDF, H
 Rozhodně! Pomoc najdete v [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
 ### Jak získám dočasnou licenci?
 Dočasnou licenci si můžete vyžádat prostřednictvím tohoto odkazu: [Dočasná licence](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

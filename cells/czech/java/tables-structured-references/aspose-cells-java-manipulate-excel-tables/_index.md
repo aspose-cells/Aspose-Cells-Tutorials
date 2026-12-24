@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Zvládnutí manipulace s tabulkami v Excelu
 
 ## Zavedení
@@ -173,12 +166,3 @@ Pro další zkoumání zvažte hlubší ponoření se do dokumentace k Aspose.Ce
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu jste na dobré cestě k využití plného potenciálu Aspose.Cells pro Javu ve vašich projektech. Přeji vám šťastné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

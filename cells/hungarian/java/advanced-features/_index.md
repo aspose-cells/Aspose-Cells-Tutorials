@@ -10,12 +10,6 @@ weight: 18
 
 .
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Freeze Panes Excel Java – Haladó Aspose.Cells oktatóanyagok
 
 Ha kifinomult táblázatkezelő megoldásokat építesz **Aspose.Cells for Java**‑val, a **freeze panes** funkciók elsajátítása—és a **how to freeze panes** ismerete—drámaian javíthatja a végfelhasználói élményt. Ez a központ összegyűjti az összes haladó Excel oktatóanyagot, amelyre szükséged van interaktív, adat‑vezérelt munkafüzetek létrehozásához—az olyan témáktól, mint a szeletelők és hiperhivatkozások, egészen a külső adatkapcsolatokig, és természetesen az Excelben Java‑val történő ablaktábla rögzítésig.
@@ -145,11 +139,3 @@ A: Hívd meg a `worksheet.freezePanes(0, 0)` metódust a meglévő rögzítési 
 **Last Updated:** 2026-02-14  
 **Tested With:** Aspose.Cells for Java (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

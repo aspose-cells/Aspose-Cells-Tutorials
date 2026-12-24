@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat vodoznak WordArt do listu aplikace Excel pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -187,11 +180,3 @@ A: Neexistují žádná explicitní omezení, ale výkon se může snížit s na
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Udělejte další krok na cestě automatizace Excelu s Aspose.Cells pro .NET a prozkoumejte jeho komplexní možnosti. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

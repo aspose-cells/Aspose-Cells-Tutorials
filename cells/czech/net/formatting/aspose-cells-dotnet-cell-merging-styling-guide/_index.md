@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí slučování a stylování buněk v Aspose.Cells pro .NET: Průvodce pro vývojáře
 
 ## Zavedení
@@ -224,11 +217,3 @@ A4: I když přímé náhledy nejsou k dispozici, můžete během vývoje uklád
 
 **Q5: Jak mohu efektivně zpracovávat velké datové sady pomocí Aspose.Cells?**
 A5: Pro optimální výkon s velkými datovými sadami zvažte použití paměťově efektivních technik, jako je streamování dat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

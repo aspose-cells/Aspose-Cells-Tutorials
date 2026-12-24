@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserimento di controlli nei grafici
 
 ## Introduzione
@@ -48,11 +42,3 @@ Scopri come aggiungere facilmente immagini ai grafici di Excel utilizzando Aspos
 Scopri come aggiungere una casella di testo ai grafici in Excel utilizzando Aspose.Cells per .NET. Migliora la visualizzazione dei tuoi dati senza sforzo.
 ### [Inserisci casella di controllo nel foglio grafico](./insert-checkbox-in-chart-sheet/)
 Scopri come inserire facilmente una casella di controllo in un foglio grafico di Excel utilizzando Aspose.Cells per .NET con questo tutorial passo dopo passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

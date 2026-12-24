@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Panel Lembar Kerja
 
 ## Bevezetés
@@ -128,11 +122,3 @@ Hozzáférhet a dokumentációhoz [itt](https://reference.aspose.com/cells/net/)
 
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Untuk dukungan, Anda dapat mengunjungi forum Aspose di sini [link](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

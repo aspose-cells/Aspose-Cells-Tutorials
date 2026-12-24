@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excluir várias linhas no Excel com Aspose.Cells .NET
 
 ## Introdução
@@ -139,11 +132,3 @@ Para leitura e exploração adicionais:
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Implemente esta solução hoje mesmo e veja como o Aspose.Cells para .NET pode aprimorar seus recursos de manipulação de dados do Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Uložte Word dokument jako PDF – Kompletní průvodce C#
 url: /cs/net/conversion-to-pdf/save-word-document-as-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení dokumentu Word jako PDF – Kompletní průvodce v C#
 
 Už jste se někdy zamysleli, jak **uložit dokument Word jako PDF** bez otevření Microsoft Word? Nejste v tom sami. V mnoha automatizačních pipelinech potřebujete spolehlivý, head‑less způsob, jak převést soubor `.docx` na PDF, a v C# je to překvapivě jednoduché, jakmile máte správnou knihovnu.
@@ -322,8 +318,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit konkrétní stránky souboru Excel jako PDF pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Uložit sešit Excel jako PDF s vlastními fonty pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Vytvořit a uložit sešit Excel jako PDF v ASP.NET pomocí Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

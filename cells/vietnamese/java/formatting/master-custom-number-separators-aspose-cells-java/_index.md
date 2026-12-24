@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ bộ phân cách số tùy chỉnh trong Excel với Aspose.Cells cho Java
 ## Giới thiệu
 Khi làm việc với các tập dữ liệu lớn trong các tệp Excel, việc duy trì sự rõ ràng là điều cần thiết—đặc biệt là khi định dạng số. Các thiết lập mặc định thường sử dụng dấu phẩy làm dấu phân cách thập phân và dấu chấm cho hàng nghìn, điều này có thể gây nhầm lẫn cho người dùng quốc tế đã quen với các định dạng khác nhau. Bằng cách thành thạo các dấu phân cách số tùy chỉnh bằng Aspose.Cells for Java, bạn có thể tùy chỉnh các tệp Excel của mình để đáp ứng các tiêu chuẩn khu vực khác nhau một cách liền mạch.
@@ -125,12 +118,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng định dạng
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/cells/9)
 Hướng dẫn này giúp bạn nâng cao các ứng dụng dựa trên Excel của mình bằng cách định dạng số tùy chỉnh, đảm bảo dữ liệu được trình bày theo cách rõ ràng nhất và phù hợp nhất với mọi đối tượng. Hãy bắt đầu thử nghiệm ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

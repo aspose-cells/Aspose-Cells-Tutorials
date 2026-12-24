@@ -22,10 +22,6 @@ title: كيفية كتابة قالب باستخدام العلامات الذك
 url: /ar/net/smart-markers-dynamic-data/how-to-write-template-with-smart-markers-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية كتابة القالب باستخدام العلامات الذكية – البرنامج التعليمي الكامل  
 
 هل تساءلت يومًا **how to write template** التي تتوسع تلقائيًا بناءً على بياناتك؟ لست وحدك—العديد من المطورين يواجهون صعوبة عندما يحتاجون إلى تقرير Excel ديناميكي لكن لا يعرفون أي ميزة في API يستخدمونها. الخبر السار؟ باستخدام Aspose.Cells Smart Markers يمكنك إنشاء قالب خلية واحدة، ربط بيانات هرمية، والسماح للمكتبة بتكرار الصفوف لك. في هذا الدليل سنغطي أيضًا **how to repeat rows**، **how to bind data**، وحتى **how to generate report** دون الحاجة إلى تكرار يدوي عبر أوراق العمل.
@@ -288,8 +284,3 @@ ${/Detail}";
 لا تتردد في التجربة—بدّل مصدر البيانات، أضف مستويات متداخلة أكثر، أو دمج مع الصيغ. مرونة Smart Markers تعني أنك تقضي وقتًا أقل في كتابة حلقات برمجية ووقتًا أكثر في تقديم القيمة.
 
 *برمجة سعيدة! إذا واجهت أي مشاكل، اترك تعليقًا أدناه أو تواصل معي على Stack Overflow باستخدام الوسم `aspose-cells`. دعونا نستمر في الحوار.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

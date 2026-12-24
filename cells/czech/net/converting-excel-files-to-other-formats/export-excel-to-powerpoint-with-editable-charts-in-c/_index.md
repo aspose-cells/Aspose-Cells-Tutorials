@@ -68,10 +68,6 @@ title: Exportovat Excel do PowerPointu s editovatelnými grafy v C#
 url: /cs/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-editable-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel do PowerPointu s editovatelnými grafy v C#
 
 Export Excel do PowerPointu s editovatelnými grafy je běžná požadavek, když potřebujete znovu použít vizuály z tabulek v prezentacích. Tento průvodce vám ukáže, jak **exportovat Excel do PowerPointu**, přičemž zachová editovatelnost grafů, pomocí Aspose.Cells pro .NET.
@@ -230,8 +226,3 @@ Klidně experimentujte s různými typy grafů, přidávejte popisky dat nebo in
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s krok‑za‑krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
 
 - [Jak převést Excel do PowerPointu pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

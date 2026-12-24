@@ -50,10 +50,6 @@ title: Criar Pasta de Trabalho do Excel em C# – Guia Completo de Programação
 url: /pt/net/excel-workbook/create-excel-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel em C# – Guia Completo de Programação
 
 Já se perguntou como **criar pasta de trabalho Excel** em C# sem lutar com COM interop ou truques bagunçados de CSV? Você não está sozinho. Muitos desenvolvedores precisam de uma maneira limpa, nativa do .NET, para gerar um arquivo .xlsx, inserir um número em uma célula e, em seguida, exportar esse valor como uma string formatada adequadamente.  
@@ -278,8 +274,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Master Workbook Operations in Aspose.Cells .NET&#58; Load Excel Files and Trace Cell Precedents Effectively](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
 - [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Master Aspose.Cells for .NET&#58; Advanced Excel Workbook and Cell Management](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

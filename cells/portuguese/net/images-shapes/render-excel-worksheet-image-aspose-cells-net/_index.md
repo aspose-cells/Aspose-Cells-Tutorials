@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converter planilha do Excel em imagem usando Aspose.Cells para .NET
 
 O Excel é uma ferramenta poderosa, mas às vezes você precisa de planilhas em formato de imagem para apresentações ou relatórios. Neste guia completo, mostraremos como converter uma planilha do Excel em uma imagem usando o Aspose.Cells para .NET. Ao final deste tutorial, você saberá como usar o Aspose.Cells para aprimorar seus recursos de visualização de dados.
@@ -167,11 +160,3 @@ Neste tutorial, você aprendeu a usar o Aspose.Cells para .NET para converter um
 - **Teste grátis**: [Experimente a versão gratuita](https://releases.aspose.com/cells/net/)
 
 Esperamos que este tutorial ajude você a utilizar o Aspose.Cells para .NET de forma eficaz para aprimorar suas capacidades de processamento de dados do Excel. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

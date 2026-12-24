@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat vodoznaky v Excelu pomocí Aspose.Cells .NET
 
 dnešním digitálním světě je ochrana citlivých dat klíčová při sdílení dokumentů, jako jsou tabulky. Přidání vodoznaků – nenápadného, ale účinného vizuálního signálu – může naznačovat důvěrnost nebo vlastnictví. Tato komplexní příručka vás provede používáním Aspose.Cells pro .NET k přidávání a úpravě textových efektů vodoznaků v excelových listech.
@@ -171,12 +164,3 @@ Prozkoumejte další možnosti přizpůsobení v [Dokumentace k Aspose.Cells](ht
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Nyní, když máte potřebné znalosti, je čas tyto techniky uvést do praxe a efektivně zabezpečit své dokumenty Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

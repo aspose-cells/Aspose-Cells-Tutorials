@@ -35,10 +35,6 @@ title: كيفية استخدام دالة Expand في إكسل مع جافا
 url: /ar/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام دالة EXPAND في Excel باستخدام Java و Aspose.Cells
 
 إذا كنت بحاجة إلى **استخدام دالة EXPAND في Excel** أثناء إنشاء جداول البيانات من Java، فإن هذا الدليل يوضح لك الخطوات الدقيقة. ستتعرف على كيفية إنشاء مصنف، وإدراج صيغة `EXPAND` من نوع المصفوفة الديناميكية، وإجبار الحساب، وقراءة النتيجة—كل ذلك باستخدام Aspose.Cells for Java.
@@ -198,8 +194,3 @@ A1 = 42
 - [توسيع المصفوفة في Excel باستخدام Java – دليل خطوة بخطوة](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
 - [صيغ المصفوفة الديناميكية في Java: إنشاء مصنف Excel وحساب جميع الصيغ](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
 - [كيفية استخدام SEQUENCE في مصنف Excel باستخدام Java – دليل خطوة بخطوة](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

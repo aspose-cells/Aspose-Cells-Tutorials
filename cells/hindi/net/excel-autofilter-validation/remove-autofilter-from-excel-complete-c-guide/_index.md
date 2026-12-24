@@ -24,10 +24,6 @@ title: Excel से AutoFilter हटाएँ – पूर्ण C# गाइ�
 url: /hi/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel से AutoFilter हटाएँ – पूर्ण C# गाइड
 
 क्या आपको **Excel से AutoFilter हटाने** की ज़रूरत पड़ी है लेकिन यह नहीं पता था कि कौन‑सा API कॉल वास्तव में इसे निष्क्रिय करता है? आप अकेले नहीं हैं। कई रिपोर्टिंग पाइपलाइन में फ़िल्टर UI डाउनस्ट्रीम प्रोसेसिंग में बाधा बन जाता है, इसलिए इसे साफ़ करना एक सामान्य आवश्यकता है। इस ट्यूटोरियल में हम एक संक्षिप्त, प्रोडक्शन‑रेडी समाधान के माध्यम से चलेंगे जो न केवल **AutoFilter को कैसे हटाएँ** दिखाता है, बल्कि **AutoFilter Excel** शैली के फ़िल्टर को बंद करने और **Excel टेबल फ़िल्टर को पूरी तरह से साफ़** करने को भी समझाता है।
@@ -224,8 +220,3 @@ class RemoveAutoFilterDemo
 ---
 
 ![Screenshot showing an Excel sheet without any filter dropdowns – remove autofilter from excel](/images/remove-autofilter-excel.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

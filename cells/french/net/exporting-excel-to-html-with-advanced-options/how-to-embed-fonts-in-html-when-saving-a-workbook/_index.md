@@ -49,10 +49,6 @@ title: Comment intégrer des polices dans le HTML lors de l’enregistrement d�
 url: /fr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer des polices dans le HTML lors de l’enregistrement d’un classeur
 
 Si vous devez **comment intégrer des polices dans le HTML** lors de l’exportation d’une feuille de calcul, ce tutoriel vous propose une solution complète, prête à l’emploi. Que vous construisiez un portail de reporting ou une vue analytique côté client, l’intégration des polices garantit que le HTML rendu ressemble exactement au classeur original, quel que soit les polices installées chez le lecteur.
@@ -293,8 +289,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment intégrer des polices dans le HTML – Guide complet C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [Comment exporter Excel en HTML – Guide étape par étape](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [Comment intégrer des polices dans le PDF – Enregistrer le classeur au format PDF en C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение управления таблицами запросов Excel с помощью Aspose.Cells на Java
 
 Эффективное управление таблицами запросов в файлах Excel имеет решающее значение для разработчиков, работающих с динамическими источниками данных или автоматизирующих создание отчетов. Это руководство проведет вас через процесс чтения и написания таблиц запросов Excel с использованием Aspose.Cells для Java, улучшая ваши навыки управления данными.
@@ -199,11 +192,3 @@ System.out.println("Preserve Formatting: " + preserveFormatting);
 - **Временная лицензия:** Получить его через [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/)
 
 Удачного вам программирования и получайте удовольствие от управления данными Excel как профессионал с помощью Aspose.Cells для Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

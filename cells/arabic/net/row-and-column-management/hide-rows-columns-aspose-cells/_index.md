@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إخفاء الصفوف والأعمدة في Aspose.Cells .NET
 
 ## مقدمة
@@ -102,11 +96,3 @@ fstream.Close();
 نعم، من خلال التكرار `Worksheets` من خلال المجموعة الموجودة في المصنف، يمكنك تطبيق إجراءات الإخفاء وإظهار الأوراق المتعددة.
 ### هل أحتاج إلى ترخيص لاستخدام Aspose.Cells لـ .NET؟  
 يوفر Aspose خيار ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/) إذا كنت ترغب بتجربته. للحصول على ترخيص كامل، راجع [تفاصيل التسعير](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

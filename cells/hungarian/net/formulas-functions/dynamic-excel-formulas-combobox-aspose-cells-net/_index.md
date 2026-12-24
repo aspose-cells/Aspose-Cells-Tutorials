@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dinamikus Excel-képletek és kombinált listák megvalósítása Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -173,12 +166,3 @@ Megtanultad, hogyan hozhatsz létre elnevezett tartományokat, hogyan adhatsz ho
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ez az útmutató lehetővé teszi, hogy könnyedén készíts dinamikus és interaktív Excel-jelentéseket. Jó programozást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

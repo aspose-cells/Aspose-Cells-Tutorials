@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Méret és térköz testreszabása
 
 ## Bevezetés
@@ -62,11 +56,3 @@ Engedd szabadjára az Aspose.Cells for .NET erejét, és tanuld meg, hogyan áll
 Tanuld meg, hogyan állíthatod be egy oszlop szélességét egy Excel fájlban az Aspose.Cells for .NET könyvtár segítségével. Kövesd lépésről lépésre szóló útmutatónkat, hogy ezt a funkciót könnyedén beépíthesd az alkalmazásaidba.
 ### [Az összes oszlop szélességének beállítása az Aspose.Cells for .NET segítségével](./setting-width-of-all-columns/)
 Tanuld meg, hogyan állíthatod be az összes oszlop szélességét egy Excel-táblázatban az Aspose.Cells for .NET használatával lépésről lépésre bemutató oktatóanyagunk segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

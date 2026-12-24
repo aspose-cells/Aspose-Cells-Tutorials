@@ -34,10 +34,6 @@ title: كيفية حفظ المصنف كملف CSV وتصدير Excel إلى TXT
 url: /ar/net/converting-excel-files-to-other-formats/how-to-save-workbook-as-csv-and-export-excel-to-txt-with-cus/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ المصنف كملف CSV وتصدير Excel إلى TXT مع تنسيق مخصص في C#
 
 إذا كنت بحاجة إلى **حفظ المصنف كملف CSV** مع تصدير ورقة عمل كنص عادي وتطبيق تنسيق رقم مخصص، فإن هذا الدليل يوضح لك حلاً كاملاً جاهزًا للتنفيذ. ستتعرف على كيفية الحفاظ على دقة الأرقام، تحويل كل قيمة خلية إلى أحرف كبيرة، ومعالجة تواريخ العصر الياباني—كل ذلك باستخدام Aspose.Cells for .NET.
@@ -249,7 +245,6 @@ Japanese era date formatted: 4/1/2021
 
 ---
 
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف طرق تنفيذ بديلة في مشاريعك.
@@ -257,8 +252,3 @@ Japanese era date formatted: 4/1/2021
 - [Save Workbook To Text Csv Format](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

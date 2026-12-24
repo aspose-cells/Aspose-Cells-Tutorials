@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Disabilitazione dei commenti rivelati di livello inferiore durante il salvataggio in HTML
 
 ## Introduzione
@@ -87,11 +81,3 @@ Puoi facilmente richiedere una licenza temporanea visitando il [Sito web di Aspo
 No, disabilitare i commenti rivelati di livello inferiore non influisce sull'aspetto visivo dell'output HTML. Impedisce solo la visualizzazione di informazioni aggiuntive destinate ai browser più vecchi.
 ### Posso salvare la cartella di lavoro in formati diversi dall'HTML?
 Sì, Aspose.Cells supporta una varietà di formati di output come PDF, CSV e TXT. Puoi esplorare ulteriori opzioni nella sezione [documentazione](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

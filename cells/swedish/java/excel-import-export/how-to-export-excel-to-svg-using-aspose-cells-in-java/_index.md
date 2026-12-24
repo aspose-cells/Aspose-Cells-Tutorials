@@ -50,10 +50,6 @@ title: Hur man exporterar Excel till SVG med Aspose.Cells i Java
 url: /sv/java/excel-import-export/how-to-export-excel-to-svg-using-aspose-cells-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man exporterar Excel till SVG med Aspose.Cells i Java
 
 Om du behöver **exportera Excel till SVG**, visar den här guiden hur du gör det med Aspose.Cells för Java. Du lär dig hur du **sparar Excel som SVG** och genererar en högkvalitativ **vektorbild** med bara några rader kod.
@@ -212,17 +208,10 @@ Denna handledning visade hur du **exporterar Excel till SVG** med Aspose.Cells f
 
 Känn dig fri att experimentera med alternativen, och låt Aspose.Cells flexibilitet förvandla dina Excel‑data till vilket visuellt format du än behöver. Lycka till med kodningen!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Export Excel to SVG – Step‑by‑Step Java Guide](/cells/english/java/excel-import-export/how-to-export-excel-to-svg-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

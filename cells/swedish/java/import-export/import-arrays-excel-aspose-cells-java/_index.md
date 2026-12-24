@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man effektivt importerar arrayer till en Excel-arbetsbok med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -191,11 +184,3 @@ A: Bekanta dig med grundläggande Java-koncept och konfigurera en utvecklingsmil
 - [Ladda ner Aspose.Cells](https://releases.aspose.com/cells/java/)
 - [Köp en licens](https://purchase.aspose.com/buy)
 - [Information om gratis provperiod och tillfällig licens](https://releases.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

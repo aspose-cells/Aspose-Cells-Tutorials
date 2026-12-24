@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestione degli avvisi di sostituzione dei font in Aspose.Cells per Java: una guida completa
 
 ## Introduzione
@@ -171,11 +164,3 @@ I prossimi passi potrebbero includere l'esplorazione di altri tipi di avviso o l
 - **Documentazione:** Esplora i riferimenti API dettagliati su [Documentazione di Aspose Cells](https://reference.aspose.com/cells/java/).
 - **Scarica la libreria:** Accedi alle ultime versioni di Aspose.Cells da [Rilasci di Aspose](https://releases.aspose.com/cells/java/).
 - **Acquisto e licenza:** Ottieni la tua licenza o prova la prova gratuita tramite [Acquisto Aspose](https://purchase.aspose.com/buy) O [Prova gratuita di Aspose](https://releases.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel fájlok HTML-be konvertálása az Aspose.Cells for .NET használatával: Átfedésben lévő tartalom elrejtése
 
 A mai adatvezérelt világban elengedhetetlen az összetett Excel-fájlok webbarát formátumokba, például HTML-be konvertálása. Ez az oktatóanyag az Aspose.Cells for .NET használatára összpontosít, amellyel Excel-fájlokat tölthet be és menthet HTML-ként, miközben bizonyos elemek elrejtésével kezelheti az átfedésben lévő tartalmat. Megtanulod, hogyan konfigurálhatod a következőket: `HtmlSaveOptions` ennek a funkciónak az eléréséhez gondoskodni kell arról, hogy a konvertált fájlok vizuálisan vonzóak és funkcionálisak legyenek.
@@ -140,11 +133,3 @@ V: Kövesse a vásárláshoz mellékelt utasításokat az Aspose.Cells licenc be
 - **Ingyenes próbaverzió:** [Aspose Cells ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

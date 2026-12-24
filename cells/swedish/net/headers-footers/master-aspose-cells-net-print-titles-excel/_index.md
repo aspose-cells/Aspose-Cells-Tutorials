@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Automatisera utskrift av titlar i Excel-kalkylblad
 
 ## Introduktion
@@ -168,12 +161,3 @@ Nu har du bemästrat hur du anger tryckta titlar i Excel-kalkylblad med Aspose.C
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Nu när du har kunskapen, varför inte implementera den här funktionen och se hur den kan förändra din Excel-dokumenthantering? Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

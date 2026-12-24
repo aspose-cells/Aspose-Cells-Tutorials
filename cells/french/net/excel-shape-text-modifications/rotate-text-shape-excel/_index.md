@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Faire pivoter le texte avec une forme dans Excel
 
 ## Introduction
@@ -116,11 +110,3 @@ Oui, la fonctionnalité peut être appliquée aux anciens formats pris en charge
 Vous pouvez explorer le programme complet [documentation](https://reference.aspose.com/cells/net/) pour plus d'informations.
 ### Comment obtenir de l'aide pour Aspose.Cells ?
 Vous pouvez demander de l'aide en visitant le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

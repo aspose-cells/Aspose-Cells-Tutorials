@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa tất cả các ngắt trang khỏi trang tính bằng Aspose.Cells
 
 ## Giới thiệu
@@ -75,12 +69,3 @@ Có, bạn có thể lặp qua từng trang tính trong sổ làm việc và xó
 Chắc chắn rồi! Aspose.Cells cho phép bạn thêm ngắt trang trở lại bất cứ khi nào cần bằng các phương pháp như `AddHorizontalPageBreak` Và `AddVerticalPageBreak`.
 ### Aspose.Cells có hỗ trợ những thay đổi định dạng khác không?  
 Có, Aspose.Cells cung cấp API mạnh mẽ để thao tác với các tệp Excel, bao gồm tạo kiểu, định dạng và làm việc với các công thức phức tạp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

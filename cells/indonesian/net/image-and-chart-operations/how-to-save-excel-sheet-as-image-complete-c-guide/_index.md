@@ -76,10 +76,6 @@ title: Cara Menyimpan Lembar Excel sebagai Gambar – Panduan Lengkap C#
 url: /id/net/image-and-chart-operations/how-to-save-excel-sheet-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan Lembar Excel sebagai Gambar – Panduan Lengkap C#
 
 Jika Anda pernah bertanya-tanya **bagaimana cara menyimpan lembar excel sebagai gambar**, Anda berada di tempat yang tepat. Baik Anda membutuhkan snapshot cepat untuk laporan atau ingin menyematkan diagram di halaman web, mengubah lembar Excel menjadi PNG ternyata sangat mudah dengan pustaka yang tepat. Dalam tutorial ini kami juga akan membahas cara **mengekspor tabel pivot sebagai gambar**, cara **menyimpan workbook sebagai png**, dan bahkan cara **mengonversi rentang excel menjadi gambar** untuk skenario kasus tepi.
@@ -291,8 +287,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Membuat Diagram Excel dengan Garis Tren dan Mengekspor ke Gambar menggunakan Aspose.Cells untuk Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Ekspor Workbook Excel sebagai Gambar Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑per‑Langkah](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Ekspor Workbook Excel sebagai Gambar Menggunakan Aspose Cells untuk Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

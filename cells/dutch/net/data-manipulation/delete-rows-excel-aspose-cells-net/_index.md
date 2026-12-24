@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meerdere rijen in Excel verwijderen met Aspose.Cells .NET
 
 ## Invoering
@@ -139,11 +132,3 @@ Voor meer informatie en onderzoek:
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Implementeer deze oplossing vandaag nog en ontdek hoe Aspose.Cells voor .NET uw Excel-gegevensverwerkingsmogelijkheden kan verbeteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

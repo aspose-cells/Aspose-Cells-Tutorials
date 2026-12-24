@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 解鎖加密的 Excel 檔案：綜合指南
 
 ## 介紹
@@ -169,11 +162,3 @@ System.out.println("Encrypted workbook has been opened successfully.");
 - **購買：** 如需完全存取權限，請購買許可證 [Aspose 購買](https://purchase。aspose.com/buy).
 - **免費試用：** 從免費試用開始探索功能，無需做出任何承諾。
 - **支持：** 加入 Aspose 社群的支援論壇以獲取協助和討論。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

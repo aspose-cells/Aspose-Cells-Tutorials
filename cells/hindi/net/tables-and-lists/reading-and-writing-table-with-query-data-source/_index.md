@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # क्वेरी डेटा स्रोत के साथ तालिका पढ़ें और लिखें
 
 ## परिचय
@@ -97,11 +91,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 आप संपूर्ण दस्तावेज़ यहां पा सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त कर सकता हूँ?  
 किसी भी प्रश्न या समस्या के लिए, आप Aspose सहायता फ़ोरम पर जा सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

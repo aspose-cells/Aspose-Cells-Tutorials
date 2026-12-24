@@ -21,10 +21,6 @@ title: สร้างแผ่นงานหลักใน C# – คู่�
 url: /th/net/excel-workbook/create-master-sheet-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแผ่นงานหลักใน C# – คู่มือ Aspose.Cells ฉบับสมบูรณ์
 
 เคยต้องการ **สร้างแผ่นงานหลัก** ในไฟล์ Excel แต่ไม่แน่ใจว่าจะจัดการกับแผ่นงานรายละเอียดหลายแผ่นที่ใช้ชื่อฐานเดียวกันอย่างไรหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์การรายงานคุณอาจมีแท็บรายละเอียดหลายสิบแท็บ และพฤติกรรมเริ่มต้นของไลบรารีส่วนใหญ่คือจะโยนข้อยกเว้นเมื่อสองแผ่นงานมีชื่อเดียวกัน  
@@ -234,8 +230,3 @@ namespace MasterSheetDemo
 | เคล็ดลับ | เหตุผลที่สำคัญ |
 |-----|----------------|
 | **Dispose `Workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

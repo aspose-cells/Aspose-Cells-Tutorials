@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan File Excel dalam Format xlsb 2007
 
 ## Bevezetés
@@ -75,11 +69,3 @@ Format xls lebih lama dan berdasarkan pada struktur file biner, sedangkan xlsb a
 Licenc vásárlása közvetlenül a következő címen lehetséges: [Aspose vásárlási oldal](https://purchase.aspose.com/buy).
 ### Bagaimana saya bisa mencari dukungan untuk masalah Aspose.Cells?
 Jika Anda mengalami masalah atau memiliki pertanyaan, jangan ragu untuk mengunjungi [támogató fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Incorporar fontes em HTML – Exportar pasta de trabalho do Excel para HT
 url: /pt/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incorporar fontes em HTML – Exportar pasta de trabalho Excel para HTML com Aspose.Cells
 
 Já se perguntou como **incorporar fontes em HTML** ao exportar uma planilha Excel? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando o HTML gerado mostra uma fonte genérica sem serifa em vez do estilo original do Excel. A boa notícia? Com algumas linhas de código você pode **salvar a pasta de trabalho como HTML** e manter todas as fontes intactas.
@@ -182,8 +178,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como criar e exportar Excel para HTML usando Aspose.Cells Java | Guia de Operações de Pasta de Trabalho](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Definir fonte padrão na conversão de Excel para HTML com Aspose.Cells para .NET | Guia de Operações de Pasta de Trabalho](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Como exportar Excel para HTML com linhas de grade usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

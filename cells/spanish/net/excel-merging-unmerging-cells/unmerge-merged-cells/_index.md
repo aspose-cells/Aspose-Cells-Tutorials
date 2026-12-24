@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Descomprimir celdas fusionadas en Excel
 
 ## Introducción
@@ -151,11 +145,3 @@ Sí, Aspose.Cells es compatible con .NET Core, lo que lo hace versátil para div
 
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.Cells?  
 Puede explorar la documentación completa en el [Página de referencia de Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

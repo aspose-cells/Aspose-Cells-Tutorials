@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: Jak wstawiać wiersze do skoroszytów programu Excel
 
 ## Wstęp
@@ -199,11 +192,3 @@ Gratulacje! Nauczyłeś się, jak skutecznie wstawiać wiersze do skoroszytów p
 - **Wsparcie:** Dołącz do dyskusji i poszukaj pomocy w [Forum Aspose](https://forum.aspose.com/c/cells/9).
 
 Rozpocznij przygodę z Aspose.Cells for Java już dziś i zrewolucjonizuj sposób obsługi danych w programie Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

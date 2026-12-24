@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握 Excel 檔案操作：開啟、存取、排序和儲存
 
 ## 介紹
@@ -243,11 +236,3 @@ Workbook workbook = new Workbook();
 - **支援論壇：** [Aspose.Cells 支持](https://forum.aspose.com/c/cells/9)
 
 透過將 Aspose.Cells 整合到您的 .NET 專案中，您將獲得一套強大的 Excel 檔案管理工具集，可顯著提高生產力和資料處理能力。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutorial Header dan Footer Excel untuk Aspose.Cells Java
 
 Kuasai tata letak halaman dan pengaturan cetak dengan tutorial Aspose.Cells terperinci kami untuk header dan footer di Java. Panduan praktis ini menunjukkan cara membuat dokumen Excel siap cetak profesional dengan mengonfigurasi orientasi halaman, margin, opsi penskalaan, serta header dan footer kustom. Setiap tutorial menyertakan contoh kode Java yang berfungsi yang menunjukkan cara menerapkan penomoran halaman dan tata letak yang konsisten di beberapa lembar kerja, memastikan spreadsheet Anda terlihat sempurna baik di layar maupun saat dicetak.
@@ -22,7 +15,6 @@ Kuasai tata letak halaman dan pengaturan cetak dengan tutorial Aspose.Cells terp
 - Implementasi langkah demi langkah dengan contoh kode lengkap
 - Praktik terbaik dan teknik pengoptimalan
 - Solusi untuk tantangan umum di header & footer
-
 
 ## Tutorial yang Tersedia
 
@@ -92,8 +84,6 @@ Pelajari cara mengonfigurasi file Excel untuk ukuran kertas A4 menggunakan Aspos
 ### [Pengaturan Ukuran Kertas Utama di Aspose.Cells Java: Konfigurasikan Header & Footer dengan Mudah](./set-paper-size-aspose-cells-java-guide/)
 Pelajari cara mengatur dan mengambil ukuran kertas seperti A4, A3, A2, dan Letter menggunakan Aspose.Cells untuk Java. Panduan ini mencakup semuanya mulai dari pengaturan hingga konfigurasi lanjutan.
 
-
-
 ## Sumber Daya Tambahan
 
 - [Dokumentasi Aspose.Cells untuk Java](https://docs.aspose.com/cells/java/)
@@ -101,12 +91,3 @@ Pelajari cara mengatur dan mengambil ukuran kertas seperti A4, A3, A2, dan Lette
 - [Unduh Aspose.Cells untuk Java](https://releases.aspose.com/cells/java/)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

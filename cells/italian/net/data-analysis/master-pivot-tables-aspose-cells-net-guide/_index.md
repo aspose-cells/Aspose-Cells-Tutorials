@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare le tabelle pivot in .NET utilizzando Aspose.Cells: una guida completa
 
 ## Introduzione
@@ -193,12 +186,3 @@ R: Utilizzare pratiche efficienti di gestione della memoria, ad esempio eliminan
 ## Risorse
 - **Documentazione:** [Riferimento Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Scaricamento:** [Aspose.Cells per .NET](https://www.nuget.org/packages/Aspose.Cells/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

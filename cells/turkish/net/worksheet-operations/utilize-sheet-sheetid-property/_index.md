@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasında OpenXml'in Sheet_SheetId Özelliğini Kullanın
 
 ## giriiş
@@ -97,12 +91,3 @@ Hayır, ancak OpenXml hakkında bilgi sahibi olmak, Excel dosyalarıyla çalış
 Destek alabilirsiniz [Aspose destek forumu](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells kullanarak sıfırdan Excel dosyaları oluşturabilir miyim?
 Kesinlikle! Aspose.Cells, Excel dosyalarını program aracılığıyla oluşturmanıza, değiştirmenize ve dönüştürmenize olanak tanır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

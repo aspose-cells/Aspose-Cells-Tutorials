@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Benchmarking Pemuatan File Excel Besar Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -192,12 +185,3 @@ Jelajahi fitur tambahan Aspose.Cells untuk lebih meningkatkan kemampuan pemroses
 - **Támogatási fórum:** [Kunjungi Dukungan Aspose](https://forum.aspose.com/c/cells/9)
 
 Sekarang Anda telah dibekali dengan pengetahuan untuk melakukan benchmark file Excel berukuran besar menggunakan Aspose.Cells for .NET, cobalah dan lihat bagaimana ia dapat menyederhanakan tugas pemrosesan data Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

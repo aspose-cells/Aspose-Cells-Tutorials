@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Quản lý khả năng hiển thị của các tab Excel bằng Aspose.Cells trong Java
 
 ## Giới thiệu
@@ -145,12 +138,3 @@ Bạn đã học cách thao tác khả năng hiển thị tab Excel bằng Aspos
 - [Ủng hộ](https://forum.aspose.com/c/cells/9)
 
 Bắt đầu hành trình làm chủ thao tác tab trong Excel với Aspose.Cells for Java và kiểm soát hoàn toàn cách bạn quản lý và trình bày dữ liệu của mình!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

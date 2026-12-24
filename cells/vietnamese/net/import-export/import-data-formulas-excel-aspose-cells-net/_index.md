@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nhập dữ liệu có công thức vào Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -206,12 +199,3 @@ Bây giờ bạn đã học cách nhập dữ liệu có công thức vào bản
 - **Ủng hộ**: Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Hướng dẫn này trang bị cho bạn cách thực hiện nhập dữ liệu bằng công thức sử dụng Aspose.Cells .NET một cách hiệu quả. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

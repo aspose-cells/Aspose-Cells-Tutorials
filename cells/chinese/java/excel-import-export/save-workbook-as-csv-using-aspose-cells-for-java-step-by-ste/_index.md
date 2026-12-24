@@ -32,10 +32,6 @@ title: 使用 Aspose.Cells for Java 将工作簿保存为 CSV – 步骤指南
 url: /zh/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for Java 将工作簿保存为 CSV – 步骤指南
 
 如果您需要快速且可靠地 **save workbook as CSV**，本教程将带您使用 Aspose.Cells for Java 完整地完成整个过程。无论您是在构建数据管道、为下游系统生成报告，还是仅仅需要 Excel 文件的可移植文本表示，您都将学习如何 **export Excel to CSV**、强制每个单元格被视为字符串，甚至应用自定义转换，例如将值转为大写。
@@ -231,8 +227,3 @@ ID,NAME,DATE,AMOUNT
 - [如何使用 Aspose.Cells for Java 加载和保存 Excel 为 CSV：综合指南](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [在 Java 中使用 Aspose.Cells 修剪并保存 Excel 文件为 CSV](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [如何在 Java 中使用 Aspose.Cells 保存 Excel 工作簿](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

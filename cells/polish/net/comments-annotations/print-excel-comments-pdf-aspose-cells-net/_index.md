@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Drukowanie komentarzy programu Excel w formacie PDF przy użyciu Aspose.Cells dla platformy .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -145,12 +138,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak drukować komentarze z arkusza 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Integrując Aspose.Cells z projektami .NET, możesz odblokować potężne możliwości przetwarzania Excela i generowania PDF. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

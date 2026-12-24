@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将页面设置从源工作表复制到目标工作表
 
 ## 介绍
@@ -92,11 +86,3 @@ Aspose.Cells 是一个功能强大的 .NET 库，用于管理 Excel 文件，使
 是的，如果您想测试 Aspose.Cells 的全部功能，您可以申请 [临时执照](https://purchase.aspose.com/temporary-license/) 在限定时间内使用图书馆。
 ### 我可以自定义我的页面设置选项吗？
 当然！Aspose.Cells 提供了丰富的页面设置自定义选项，包括边距、页眉、页脚等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

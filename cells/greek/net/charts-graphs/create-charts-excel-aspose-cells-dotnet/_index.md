@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε γραφήματα στο Excel χρησιμοποιώντας το Aspose.Cells για .NET: Οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -236,11 +229,3 @@ workbook.Save(outputDir + "outputSettingCategoryData.xlsx");
    - Ναι, υποστηρίζει ένα ευρύ φάσμα τύπων γραφημάτων, όπως στήλες, γραμμικά, πίτας και άλλα.
 4. **Ποιες γλώσσες προγραμματισμού μπορούν να χρησιμοποιηθούν με το Aspose.Cells;**
    - Υποστηρίζει κυρίως C# και VB.NET, αλλά προσφέρει επίσης API για Java, Python και άλλες γλώσσες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

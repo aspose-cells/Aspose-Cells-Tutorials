@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga flera rader i Aspose.Cells .NET
 
 ## Introduktion
@@ -86,11 +80,3 @@ Aspose.Cells är en kommersiell produkt, men du kan prova den gratis med en till
 Du kan köpa en licens från [Köpsida](https://purchase.aspose.com/buy) eller ansök om en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
 ### Var kan jag hitta mer information och stöd?
 Du kan hitta detaljerad dokumentation [här](https://reference.aspose.com/cells/net/) och ställ frågor i supportforumet [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

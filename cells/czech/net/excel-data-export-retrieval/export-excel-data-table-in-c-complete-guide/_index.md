@@ -23,10 +23,6 @@ title: Export datové tabulky Excelu v C# – Kompletní průvodce
 url: /cs/net/excel-data-export-retrieval/export-excel-data-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export tabulky dat z Excelu – Kompletní průvodce v C#
 
 Potřebujete **export excel data table** z sešitu do .NET `DataTable`? Jste na správném místě—tento průvodce vám přesně ukáže, jak to provést, zachovat záhlaví sloupců, omezit desetinná místa a načíst pouze prvních 100 řádků.  
@@ -206,8 +202,3 @@ Spusťte program a uvidíte prvních 100 řádků vašeho listu, pěkně zaokrou
 |----------|--------|
 | **Co když má můj list sloučené buňky?** | `ExportDataTable` rozplývá sloučené buňky tak, že vezme hodnotu z levé horní buňky. Pokud potřebujete vlastní zpracování, nejprve buňky rozlučte nebo čtěte surové objekty `Cell`. |
 | **Mohu exportovat místo toho do `DataSet`?** | Ano — použijte `ExportDataTable` |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

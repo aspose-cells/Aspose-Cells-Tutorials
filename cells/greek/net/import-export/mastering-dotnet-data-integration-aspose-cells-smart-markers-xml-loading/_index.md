@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με την ενσωμάτωση δεδομένων .NET με το Aspose.Cells: Έξυπνοι δείκτες και τεχνικές φόρτωσης XML
 
 ## Εισαγωγή
@@ -209,11 +202,3 @@ Console.WriteLine("Processed workbook is saved successfully.");
 - [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/)
 - [Λήψη Aspose.Cells για .NET](https://releases.aspose.com/cells/net/)
 - [Επιλογές Άδειας Αγοράς](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

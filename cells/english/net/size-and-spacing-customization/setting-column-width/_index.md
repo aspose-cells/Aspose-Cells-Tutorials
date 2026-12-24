@@ -7,12 +7,6 @@ weight: 11
 url: /net/size-and-spacing-customization/setting-column-width/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Column Width in Pixels with Aspose.Cells for .NET
 
 ## Introduction
@@ -90,12 +84,3 @@ No, changing the column width will only affect the specific worksheet you are wo
 Aspose.Cells is primarily designed for .NET languages, but it also has versions for Java, Android, and other platforms.
 ### Is there a way to revert changes I've made?
 If you save changes to a new file, the original will remain unchanged. Always keep backups when performing modifications.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

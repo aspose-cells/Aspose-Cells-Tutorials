@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークブックの圧縮レベルを調整する
 
 ## 導入
@@ -104,11 +98,3 @@ Aspose.Cells は、レベル 1 (最低圧縮) からレベル 9 (最高圧縮) �
 はい！Aspose.Cellsの無料トライアルをご利用いただけます [ここ](https://releases。aspose.com/).
 ### Aspose.Cells のサポートはどこで見つかりますか?  
 ご質問やサポートについては、Aspose サポートフォーラムをご覧ください。 [ここ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

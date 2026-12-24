@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficiënte Excel-bewerkingen in Java: werkmap laden en cellen tellen met Aspose.Cells
 
 ## Invoering
@@ -153,12 +146,3 @@ Om dit verder te verkennen, kunt u zich verdiepen in geavanceerde functies zoals
 - **Aankoop en licenties**: Ontdek licentieopties via de [aankooppagina](https://purchase.aspose.com/buy).
 
 Ga vandaag nog aan de slag om spreadsheetmanipulatie onder de knie te krijgen met Aspose.Cells en verbeter uw Java-toepassingen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment exporter des données de plage nommée avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -164,11 +157,3 @@ Prêt à aller plus loin ? Implémentez cette solution dans votre projet dès a
 - [Acheter une licence](https://purchase.aspose.com/buy)
 - [Essai gratuit et licences temporaires](https://releases.aspose.com/cells/net/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

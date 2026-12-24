@@ -34,10 +34,6 @@ title: สร้างไฟล์ Excel ด้วยโค้ดใน C# – �
 url: /th/net/excel-file-handling/create-excel-file-programmatically-in-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ Excel อย่างโปรแกรมด้วย C# – บทแนะนำ
 
 หากคุณต้องการ **สร้างไฟล์ Excel อย่างโปรแกรม** คุณสามารถทำได้ด้วยเพียงไม่กี่บรรทัดของโค้ด C# คู่มือนี้จะแสดงวิธีสร้าง Excel workbook ด้วย Aspose.Cells, แยกวันที่ตามสมัยญี่ปุ่นโดยใช้ **DateTime.ParseExact แบบกำหนดเอง**, เขียนค่าวันที่นั้นลงในเซลล์ของ worksheet, และสุดท้าย **บันทึกไฟล์ Excel แบบ C#** เมื่อเสร็จคุณจะได้ไฟล์ *.xlsx* ที่พร้อมใช้งานซึ่งมีวันที่ Gregorian ที่แปลงอย่างถูกต้อง
@@ -196,7 +192,6 @@ class Program
 
 ---
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
@@ -204,8 +199,3 @@ class Program
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

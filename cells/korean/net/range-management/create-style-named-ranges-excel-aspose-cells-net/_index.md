@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 명명된 범위를 만들고 스타일을 지정하는 방법
 
 ## 소개
@@ -177,12 +170,3 @@ workbook.Save("outputCreateNamedRangeofCells.xlsx");
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드가 Aspose.Cells .NET을 사용하여 Excel 데이터를 효율적으로 관리하고 스타일을 지정하는 데 도움이 되기를 바랍니다. 궁금한 점이 있으면 지원 포럼에 문의하거나 Aspose에서 제공하는 추가 문서를 살펴보세요. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

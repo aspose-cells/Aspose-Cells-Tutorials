@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come verificare se un progetto VBA è protetto in Excel utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -150,11 +143,3 @@ A5: Monitorare attentamente l'utilizzo delle risorse e ottimizzare il codice per
 - **Prova gratuita**: Prova le funzionalità con una prova gratuita disponibile [Qui](https://releases.aspose.com/cells/java/).
 - **Licenza temporanea**: Richiedi una licenza temporanea tramite [questo collegamento](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Hai bisogno di aiuto? Contattaci tramite [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

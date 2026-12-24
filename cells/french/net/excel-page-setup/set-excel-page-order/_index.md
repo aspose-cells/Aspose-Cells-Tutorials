@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir l'ordre des pages Excel
 
 ## Introduction
@@ -59,7 +53,6 @@ string dataDir = @"C:\Users\YourUsername\Desktop\ExcelFiles\";
 
 ## Étape 2 : Créer un nouveau classeur
 
-
 Ensuite, nous devons créer un nouvel objet classeur. Cet objet servira de canevas de travail.
 
 Voici comment vous pouvez créer un classeur :
@@ -71,7 +64,6 @@ Workbook workbook = new Workbook();
 Cette ligne initialise une nouvelle instance du `Workbook` classe, qui est l'élément principal pour la gestion des fichiers Excel dans Aspose.Cells.
 
 ## Étape 3 : Accéder à la configuration de la page
-
 
 Maintenant, nous devons accéder au `PageSetup` Propriété de la feuille de calcul. Cela vous permettra d'ajuster l'impression des pages.
 
@@ -85,7 +77,6 @@ Ici, `workbook.Worksheets[0]` fait référence à la première feuille de calcul
 
 ## Étape 4 : Définir l’ordre d’impression
 
-
 Avec le `PageSetup` Objet, il est temps d'indiquer à Excel comment imprimer les pages. Vous pouvez définir l'ordre d'impression : « Dessus puis en bas » ou « Dessous puis en haut ».
 
 Voici le code pour définir l'ordre d'impression :
@@ -97,7 +88,6 @@ pageSetup.Order = PrintOrderType.OverThenDown;
 Dans cet exemple, la sélection `PrintOrderType.OverThenDown` Cela signifie qu'Excel imprimera les pages de haut en bas pour chaque colonne avant de passer à la colonne suivante. Vous pouvez également choisir `PrintOrderType.DownThenOver` si vous préférez un arrangement différent.
 
 ## Étape 5 : Enregistrer le classeur
-
 
 Enfin, il est temps d'enregistrer votre travail ! Cette étape garantit que toutes vos personnalisations sont conservées pour une utilisation ultérieure.
 
@@ -129,11 +119,3 @@ Vous pouvez choisir entre « Plus puis plus » et « Descendre puis plus » 
 
 ### Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells ?
 Vous pouvez explorer plus d'exemples et de fonctionnalités dans le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

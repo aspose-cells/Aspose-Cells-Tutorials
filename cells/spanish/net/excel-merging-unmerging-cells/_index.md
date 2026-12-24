@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fusionar y separar celdas en Excel
 
 ## Introducción
@@ -28,11 +22,3 @@ En nuestro tutorial sobre [Descomprimir celdas fusionadas en Excel](./unmerge-me
 ## Tutoriales sobre cómo combinar y separar celdas en Excel
 ### [Descomprimir celdas fusionadas en Excel](./unmerge-merged-cells/)
 Descomponga fácilmente celdas combinadas en Excel con Aspose.Cells para .NET. Siga nuestra guía paso a paso para crear mejores hojas de cálculo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

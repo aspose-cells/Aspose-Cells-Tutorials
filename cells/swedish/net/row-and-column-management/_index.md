@@ -7,10 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rad- och kolumnhantering
 
 ## Introduktion
@@ -114,10 +110,3 @@ Lär dig hur du tar bort rader från en Excel-tabell med en komplett C#-guide i 
 Lär dig hur du använder wrapcols i C# och sparar arbetsboken i XLSX-format med Aspose.Cells.
 ### [Hur man använder WRAPCOLS för att dela en rad i kolumner i C#](./how-to-use-wrapcols-to-split-a-row-into-columns-in-c/)
 Lär dig hur du med WRAPCOLS delar en rad i flera kolumner i Excel med C# – steg‑för‑steg‑instruktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

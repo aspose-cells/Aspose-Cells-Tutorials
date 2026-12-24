@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트의 기존 프린터 설정 제거
 
 ## 소개
@@ -167,11 +161,3 @@ Aspose.Cells는 개발자가 .NET 애플리케이션에서 Excel 파일을 만�
 
 ### 임시면허가 있나요?  
 물론입니다! 신청하실 수 있습니다. [임시 면허](https://purchase.aspose.com/temporary-license/) 제한된 시간 동안 모든 기능에 제한 없이 액세스할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

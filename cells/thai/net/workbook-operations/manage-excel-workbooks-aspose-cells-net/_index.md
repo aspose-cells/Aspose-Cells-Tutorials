@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการเวิร์กบุ๊ก Excel ด้วย Aspose.Cells สำหรับ .NET
 ## คู่มือทีละขั้นตอน
 ### การแนะนำ
@@ -153,11 +146,3 @@ Aspose.Cells สำหรับ .NET สามารถใช้งานได�
 - **ซื้อใบอนุญาต:** [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว:** [เริ่มต้นใช้งาน Aspose.Cells](https://releases.aspose.com/cells/net/)
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจของคุณเกี่ยวกับ Aspose.Cells สำหรับ .NET และปรับปรุงทักษะการจัดการเวิร์กบุ๊ก Excel ของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

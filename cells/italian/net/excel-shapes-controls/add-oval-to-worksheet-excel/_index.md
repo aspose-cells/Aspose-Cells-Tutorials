@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi ovale al foglio di lavoro in Excel
 
 ## Introduzione
@@ -118,11 +112,3 @@ Aspose.Cells supporta numerosi formati, tra cui XLSX, CSV e PDF.
 Sì, puoi cambiare il colore della linea dell'ovale usando `Line.Color` proprietà.
 ### È necessaria una licenza per Aspose.Cells?
 Sebbene tu possa provare Aspose.Cells con una prova gratuita, avrai bisogno di un [licenza](https://purchase.aspose.com/buy) per un utilizzo a lungo termine o per accedere a funzionalità avanzate.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

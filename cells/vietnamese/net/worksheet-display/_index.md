@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị bảng tính
 
 ## Giới thiệu
@@ -80,11 +74,3 @@ Tìm hiểu cách xóa khung khỏi bảng tính bằng Aspose.Cells cho .NET tr
 Tìm hiểu cách chia ngăn bảng tính bằng Aspose.Cells cho .NET theo hướng dẫn từng bước. Hoàn hảo để cải thiện phân tích dữ liệu và tùy chỉnh chế độ xem.
 ### [Áp dụng Hệ số thu phóng cho Bảng tính](./apply-zoom-factor/)
 Học cách điều chỉnh hệ số thu phóng của bảng tính Excel bằng Aspose.Cells cho .NET. Hướng dẫn từng bước để cải thiện khả năng đọc và trình bày dữ liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

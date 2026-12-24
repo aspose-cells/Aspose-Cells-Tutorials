@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen einer Beschriftung zum Arbeitsblatt in Excel
 
 ## Einführung
@@ -104,11 +98,3 @@ Ja, Sie können Aspose.Cells zwar mit Einschränkungen kostenlos testen, für di
 Ja, Sie können Schriftart, Größe und Farbe des Etikettentextes sowie dessen Hintergrund- und Rahmenstile anpassen.
 ### Wie gehe ich mit Fehlern beim Speichern der Arbeitsmappe um?
 Stellen Sie sicher, dass das Verzeichnis, in dem Sie speichern, vorhanden ist und Sie über Schreibberechtigungen verfügen. Sie können auch Ausnahmen in Ihrem Code behandeln, um Probleme zu erkennen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

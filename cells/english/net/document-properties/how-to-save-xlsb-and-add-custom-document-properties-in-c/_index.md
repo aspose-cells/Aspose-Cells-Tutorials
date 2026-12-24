@@ -30,10 +30,6 @@ title: How to Save XLSB and Add Custom Document Properties in C#
 url: /net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save XLSB and Add Custom Document Properties in C#
 
 Ever wondered **how to save XLSB** without losing the metadata you’ve painstakingly added? You’re not the only one. In many reporting pipelines the binary XLSB format is a must‑have because it’s lightning‑fast and compact, yet developers often stumble when they need to attach extra information—think project IDs, review flags, or version stamps.  
@@ -200,17 +196,10 @@ Next steps? Try attaching richer data types (dates, GUIDs), explore workbook‑l
 
 Got a twist you’d like to share? Drop a comment, experiment, and let the spreadsheet automation adventure continue. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

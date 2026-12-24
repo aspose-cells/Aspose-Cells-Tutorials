@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Autofit-Zeilen in zusammengeführten Zellen mit Aspose.Cells für .NET
 
 ## Einführung
@@ -209,11 +202,3 @@ Folgen Sie unserer Einrichtungsanleitung und erkunden Sie [Aspose-Dokumentation]
 - **Kostenlose Testversion**: Testen Sie die Funktionen mit dem kostenlosen Testdownload.
 - **Temporäre Lizenz**: Beantragen Sie erweiterte Testfunktionen.
 - **Unterstützung**: Nehmen Sie an Diskussionen teil oder suchen Sie Hilfe auf der [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

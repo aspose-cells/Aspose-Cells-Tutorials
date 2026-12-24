@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiornamento dei dati della tabella pivot
-
 
 Le tabelle pivot sono strumenti potenti per l'analisi dei dati, che consentono di riassumere e visualizzare set di dati complessi. Tuttavia, per sfruttarle al meglio, è fondamentale mantenere i dati aggiornati. In questa guida passo passo, vi mostreremo come aggiornare i dati di una tabella pivot utilizzando Aspose.Cells per Java.
 
@@ -92,11 +85,3 @@ Aggiornare i dati delle tabelle pivot in Aspose.Cells per Java è un processo se
    - Sì, è possibile pianificare l'aggiornamento automatico dei dati utilizzando Aspose.Cells e le librerie di pianificazione Java. Questo consente di mantenere aggiornate le tabelle pivot senza interventi manuali.
 
 Ora hai le conoscenze necessarie per aggiornare i dati delle tabelle pivot in Aspose.Cells per Java. Mantieni le tue analisi accurate e prendi decisioni basate sui dati con la massima efficacia.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

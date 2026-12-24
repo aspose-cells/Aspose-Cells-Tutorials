@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'automazione di Excel: creare grafici e forme nelle cartelle di lavoro di Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -171,12 +164,3 @@ In questo tutorial, hai imparato come automatizzare la creazione di cartelle di 
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, sarai ora in grado di creare sofisticate cartelle di lavoro Excel utilizzando Aspose.Cells per .NET. Inizia subito a esplorare e ad ampliare le tue capacità di automazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Cara Menambahkan Komentar di Excel dengan Java – Panduan Lengkap
 url: /id/java/comments-annotations/how-to-add-comment-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Komentar di Excel dengan Java – Panduan Lengkap
 
 Pernah bertanya‑tanya **bagaimana cara menambahkan komentar** ke lembar Excel secara programatis? Mungkin Anda perlu menempelkan catatan pada setiap baris, atau Anda sedang mengotomatisasi laporan yang harus menyertakan catatan peninjau. Apapun kasusnya, Anda berada di tempat yang tepat. Dalam tutorial ini kami akan membahas langkah‑langkah **cara menggunakan marker**, menghasilkan komentar Excel, dan akhirnya **menyimpan Excel dengan komentar**—semua dengan kode Java yang bersih dan dapat dijalankan.
@@ -248,17 +244,10 @@ Apa selanjutnya? Cobalah menambahkan **pemformatan teks kaya**, melampirkan gamb
 
 Punya pertanyaan atau contoh penggunaan menarik yang ingin dibagikan? Tinggalkan komentar di bawah, dan mari teruskan diskusi. Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Menambahkan Gambar ke Komentar Excel dengan Aspose.Cells for Java: Panduan Lengkap](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Cara Menambahkan Garis Tanda Tangan ke Gambar di Excel Menggunakan Java dan Aspose.Cells](/cells/english/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
 - [Cara Menambahkan Teks Rich HTML di Excel Menggunakan Aspose.Cells for Java: Panduan Lengkap](/cells/english/java/formatting/add-html-rich-text-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

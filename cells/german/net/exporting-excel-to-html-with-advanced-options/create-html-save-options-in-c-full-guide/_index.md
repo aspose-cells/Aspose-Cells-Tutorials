@@ -56,10 +56,6 @@ title: HTML‑Speicheroptionen in C# erstellen – Vollständiger Leitfaden
 url: /de/net/exporting-excel-to-html-with-advanced-options/create-html-save-options-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-Speicheroptionen in C# erstellen – Komplettes Tutorial
 
 Haben Sie sich jemals gefragt, wie man **HTML-Speicheroptionen** erstellt, die jede Schriftart exakt so aussehen lassen wie in Excel? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn das exportierte HTML benutzerdefinierte Schriftarten verliert und die Seite langweilig wirkt. Die gute Nachricht? Mit ein paar Zeilen C# können Sie **alle Schriftarten in HTML einbetten** und **Arbeitsmappe als HTML speichern** ohne Schwierigkeiten.
@@ -230,8 +226,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Tabellenelemente‑Stile mit HTML‑Speicheroptionen voranstellen](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
 - [Standard‑Schriftart in Excel‑zu‑HTML‑Konvertierung mit Aspose.Cells für .NET festlegen | Workbook‑Operations‑Leitfaden](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Excel‑Arbeitsmappe‑ und Arbeitsblatt‑Eigenschaften nach HTML exportieren mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

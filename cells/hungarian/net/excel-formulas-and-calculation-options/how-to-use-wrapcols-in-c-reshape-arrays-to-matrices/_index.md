@@ -47,10 +47,6 @@ title: Hogyan használjuk a WRAPCOLS-t C#-ban – Tömbök átalakítása mátri
 url: /hu/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-reshape-arrays-to-matrices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a WRAPCOLS-t C#-ban – Tömbök átalakítása mátrixokká
 
 Valaha is elgondolkodtál **hogyan használjuk a WRAPCOLS-t**, amikor egy lapos számlistát szeretnél egy rendezett táblázattá alakítani? Nem vagy egyedül – sok fejlesztő akad el, amikor megpróbál egy 1‑dimenziós listát 2‑dimenziós rácsba konvertálni anélkül, hogy sok cikluskódot írna. A jó hír? A WRAPCOLS függvény (néha wrap columns function‑nek is hívják) egyetlen sorban elvégzi a nehéz munkát, és közvetlenül beilleszthető egy Excel munkafüzetbe C#‑ból.
@@ -205,15 +201,8 @@ Most már **converted 1d to 2d** bármilyen hosszra, és ugyanazt a tiszta mátr
 
 ## Teljes működő példa (másolás‑beillesztés készen)
 
-
-
 ## Kapcsolódó útmutatók
 
 - [Hogyan használjuk az Aspose.Cells for .NET-et, hogy a cellatartományokat adatcímkeként jelenítsük meg diagramokban](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
 - [Hogyan használjuk az Aspose.Cells for .NET-et sorok és oszlopok csoportosításához Excelben](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [Hogyan használjuk az Excel IF függvényt](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

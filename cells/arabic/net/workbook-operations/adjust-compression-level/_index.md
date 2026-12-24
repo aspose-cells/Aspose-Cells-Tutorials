@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ضبط مستوى الضغط في المصنف
 
 ## مقدمة
@@ -104,11 +98,3 @@ Aspose.Cells هي مكتبة قوية لـ .NET تسمح للمطورين بإن
 نعم! يمكنك الحصول على نسخة تجريبية مجانية من Aspose.Cells [هنا](https://releases.aspose.com/).
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟  
 لأي استفسارات أو دعم، يمكنك زيارة منتدى دعم Aspose [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

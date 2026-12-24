@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des feuilles de calcul dans Excel avec Aspose.Cells pour Java : guide complet
 
 Dans un monde où les données sont omniprésentes, la gestion programmatique des feuilles de calcul Excel peut s'avérer cruciale pour les développeurs. Que vous automatisiez des rapports ou intégriez des fonctionnalités de tableur à vos applications, gérer efficacement les fichiers Excel est essentiel. Ce tutoriel vous guidera dans l'utilisation d'Aspose.Cells pour Java pour ajouter facilement des feuilles de calcul à une feuille de calcul existante.
@@ -191,11 +184,3 @@ A5 : Consultez le [Documentation Aspose](https://reference.aspose.com/cells/java
 - **Essai gratuit**: Commencez par un essai gratuit disponible sur [Sorties d'Aspose](https://releases.aspose.com/cells/java/).
 - **Permis temporaire**: Obtenir un accès temporaire à partir de [ici](https://purchase.aspose.com/temporary-license/).
 - **Forum d'assistance**:Rejoignez les discussions et obtenez de l'aide sur le [forum d'assistance](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

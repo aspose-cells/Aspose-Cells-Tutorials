@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa plików
 
 ## Wstęp
@@ -36,11 +30,3 @@ Odblokuj moc zapisywania plików w .NET za pomocą Aspose.Cells. Naucz się bez 
 Dowiedz się, jak zapisać plik programu Excel do strumienia za pomocą Aspose.Cells dla platformy .NET, korzystając z tego przewodnika krok po kroku wypełnionego przykładami.
 ### [Zapisywanie pliku tekstowego z niestandardowym separatorem](./file-saving-text-file-with-custom-separator/)
 Dowiedz się, jak zapisać plik tekstowy z niestandardowym separatorem za pomocą Aspose.Cells dla .NET. Zawiera przewodnik krok po kroku i wskazówki.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

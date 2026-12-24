@@ -46,10 +46,6 @@ title: كيفية تضمين الخطوط في HTML عند حفظ دفتر ال�
 url: /ar/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط في HTML عند حفظ دفتر العمل
 
 إذا كنت بحاجة إلى **how to embed fonts in HTML** أثناء تصدير جدول بيانات، فإن هذا الدليل يوضح لك حلاً كاملاً وجاهزًا للتنفيذ. سواءً كنت تبني بوابة تقارير أو عرض تحليلات على جانب العميل، فإن تضمين الخطوط يضمن أن HTML المُولَّد يبدو تمامًا مثل دفتر العمل الأصلي، بغض النظر عن الخطوط المثبتة لدى المشاهد.
@@ -290,8 +286,3 @@ class Program
 - [كيفية تضمين الخطوط في HTML – دليل C# كامل](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [كيفية تصدير Excel إلى HTML – دليل خطوة بخطوة](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [كيفية تضمين الخطوط في PDF – حفظ دفتر العمل كـ PDF في C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

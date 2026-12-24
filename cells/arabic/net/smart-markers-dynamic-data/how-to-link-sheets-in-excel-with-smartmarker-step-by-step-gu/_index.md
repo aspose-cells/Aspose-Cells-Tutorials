@@ -49,10 +49,6 @@ title: كيفية ربط الأوراق في إكسل باستخدام SmartMark
 url: /ar/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية ربط الأوراق في Excel باستخدام SmartMarker – دليل خطوة بخطوة
 
 هل تساءلت يومًا **كيف تربط الأوراق** في Excel دون نسخ الصفوف يدويًا أو كتابة حلقات VBA لا نهائية؟ لست وحدك. يواجه معظم المطورين صعوبة عندما يحتاجون إلى تقرير master‑detail نظيف يبقى متزامنًا مع تغير البيانات. الخبر السار؟ يقوم SmartMarkerProcessor بالعمل الشاق نيابةً عنك، محولًا بضع أسطر من C# إلى مصنف master‑detail كامل.
@@ -216,8 +212,6 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 
 بجمع كل شيء معًا، إليك برنامجًا كاملًا جاهزًا للنسخ واللصق يمكنك تشغيله فورًا.
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -225,8 +219,3 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 - [معادلات الروابط الخارجية للماستر في Excel باستخدام Aspose.Cells للـ Java](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
 - [أوراق Excel ديناميكية للماستر في Java باستخدام Aspose.Cells: دليل شامل](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [تقارير Excel ديناميكية للماستر باستخدام Aspose.Cells Java: نطاقات مسماة وصيغ معقدة](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

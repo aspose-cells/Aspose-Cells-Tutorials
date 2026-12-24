@@ -38,10 +38,6 @@ title: Come salvare una cartella di lavoro come CSV con formattazione numerica p
 url: /it/java/excel-import-export/how-to-save-workbook-as-csv-with-precise-numeric-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare una cartella di lavoro come CSV con formattazione numerica precisa in Java
 
 Se hai bisogno di **save workbook as CSV** e mantenere i valori numerici sotto controllo, questa guida ti mostra esattamente come farlo. Che tu stia esportando Excel in CSV per pipeline di dati a valle o convertendo una cartella di lavoro in CSV per la reportistica, i passaggi seguenti ti offrono una soluzione completa, pronta all'uso.
@@ -217,8 +213,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Salva Cartella di lavoro come CSV – Guida Java completa per esportare Excel in CSV](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
 - [Salva cartella di lavoro come CSV usando Aspose.Cells per Java – guida passo‑passo](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
 - [Come caricare e salvare Excel come CSV usando Aspose.Cells per Java: Guida completa](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: كيفية استخدام WRAPCOLS في C# – إنشاء مصنف Excel 
 url: /ar/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام WRAPCOLS في C# – إنشاء دفتر عمل Excel باستخدام وظائف الالتفاف
 
 هل تساءلت يومًا **كيف تستخدم WRAPCOLS** عندما تقوم بأتمتة Excel باستخدام C#؟ لست وحدك—العديد من المطورين يواجهون صعوبة عندما يحتاجون إلى تحويل نطاق أفقي إلى مصفوفة عمودية دون كتابة الكثير من الشيفرة. الخبر السار هو أن Aspose.Cells يجعل ذلك سهلًا للغاية.
@@ -205,8 +201,3 @@ sheet["D1"].Formula = "WRAPROWS(A1:B1, 3)";
 * **نصيحة احترافية:** ضع إنشاء دفتر العمل داخل كتلة `using` إذا كنت تستهدف .NET Core 3.1+ لضمان تحرير جميع الموارد بسرعة.
 * **احذر من:** تعيين الصيغة نفسها على نطاق كبير دون استدعاء `CalculateFormula()` قد يسبب اختناقات أداء. عالج الصيغ على دفعات عندما يكون ذلك ممكنًا.
 * **نصيحة:** إذا كنت بحاجة لقراءة القيم المحسوبة مرة أخرى في الشيفرة، استدعِ `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

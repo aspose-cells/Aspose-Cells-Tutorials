@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegevens verwerken met behulp van een invoegtoepassing in Excel
 
 ## Invoering
@@ -115,11 +109,3 @@ Absoluut! Je kunt Aspose.Cells gratis uitproberen. [hier](https://releases.aspos
 Ondersteuning voor Aspose.Cells vindt u via hun [ondersteuningsforum](https://forum.aspose.com/c/cells/9).
 ### Waar kan ik Aspose.Cells kopen?
 U kunt Aspose.Cells rechtstreeks via de website kopen [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

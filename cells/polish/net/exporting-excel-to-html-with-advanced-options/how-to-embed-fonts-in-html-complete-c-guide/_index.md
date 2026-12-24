@@ -22,10 +22,6 @@ title: Jak osadzić czcionki w HTML – Kompletny przewodnik C#
 url: /pl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić czcionki w HTML – Kompletny przewodnik C#  
 
 Zastanawiałeś się kiedyś **jak osadzić czcionki w HTML** podczas eksportowania skoroszytu Excel? Nie jesteś jedyny. Wielu programistów napotyka problem, gdy wygenerowany HTML wygląda dobrze na ich komputerze, ale traci typografię na innym urządzeniu. Dobre wieści? Dzięki Aspose.Cells for .NET możesz osadzić dokładne pliki czcionek bezpośrednio w wyjściowym HTML — koniec z brakującymi glifami.  
@@ -212,8 +208,3 @@ Omówiliśmy **jak osadzić czcionki w HTML** przy użyciu Aspose.Cells, pokazal
 Gotowy na kolejny krok? Spróbuj zamienić osadzoną czcionkę na własną, specyficzną dla marki, lub poeksperymentuj z trybem osadzania `Subset`, aby utrzymać HTML lekki. Ten sam wzorzec działa dla PDF‑ów, obrazów i nawet eksportów CSV — wystarczy zmienić klasę `SaveOptions`.  
 
 Masz więcej pytań o osadzanie czcionek, obsługę formuł lub triki z obszarem wydruku? zostaw komentarz poniżej lub napisz do mnie na forum społeczności Aspose. Szczęśliwego kodowania!  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

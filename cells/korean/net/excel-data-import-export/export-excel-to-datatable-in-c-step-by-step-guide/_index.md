@@ -22,10 +22,6 @@ title: C#에서 Excel을 DataTable로 내보내기 – 단계별 가이드
 url: /ko/net/excel-data-import-export/export-excel-to-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel을 DataTable로 내보내기 – 단계별 가이드
 
 Excel을 DataTable로 **내보내**야 할 때 어떤 플래그를 설정해야 할지 몰라 고민한 적 있나요? 혼자가 아닙니다—많은 개발자들이 스프레드시트 데이터를 `DataTable`로 가져오려고 할 때 같은 장벽에 부딪힙니다.  
@@ -233,8 +229,3 @@ class Program
 자유롭게 실험해 보세요—더 큰 시트를 내보내거나 네트워크 공유에서 **excel을 datatable로 내보내는 방법**과 결합해 볼 수 있습니다. 패턴은 동일하며 코드는 프로덕션에 바로 사용할 수 있습니다.
 
 ![Excel → DataTable 변환 흐름 다이어그램 – export excel to datatable](https://example.com/placeholder.png "excel을 datatable로 내보내기 다이어그램")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

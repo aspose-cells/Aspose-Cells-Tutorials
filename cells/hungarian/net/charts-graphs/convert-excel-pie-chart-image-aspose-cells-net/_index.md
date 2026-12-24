@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel kördiagram képpé konvertálása az Aspose.Cells .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -134,12 +127,3 @@ Most már megtanultad, hogyan konvertálhatsz kördiagramokat Excel fájlokból 
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Indulj el az Aspose.Cells segítségével, és emeld a .NET alkalmazásokban történő adatvizualizáció kezelésének színvonalát még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

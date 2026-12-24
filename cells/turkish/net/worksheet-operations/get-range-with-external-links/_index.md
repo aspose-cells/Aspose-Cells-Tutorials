@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasında Harici Bağlantılarla Aralığı Alın
 
 ## giriiş
@@ -103,12 +97,3 @@ XLS, XLSX, CSV ve diğerleri de dahil olmak üzere çok çeşitli dosya biçimle
 Evet, kullanabilirsiniz `GetReferredAreas` adlandırılmış bir aralığa bağlı harici referanslara erişim yöntemi.
 ### Aspose.Cells için ücretsiz deneme sürümü var mı?
 Evet, bir ile başlayabilirsiniz [ücretsiz deneme burada](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

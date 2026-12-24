@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells cho Java: Quản lý công thức chia sẻ và hiển thị thông tin phiên bản
 
 Trong thế giới dữ liệu ngày nay, việc quản lý sổ làm việc Excel phức tạp một cách hiệu quả là nhiệm vụ quan trọng đối với nhiều nhà phát triển. Cho dù bạn đang xử lý các tập dữ liệu mở rộng hay các công thức phức tạp, việc tận dụng các thư viện mạnh mẽ như Aspose.Cells for Java có thể hợp lý hóa đáng kể quy trình làm việc của bạn. Hướng dẫn toàn diện này hướng dẫn bạn cách sử dụng Aspose.Cells để quản lý các công thức được chia sẻ và hiển thị thông tin phiên bản, đảm bảo rằng các thao tác Excel của bạn vừa hiệu quả vừa hiệu suất.
@@ -204,12 +197,3 @@ Bây giờ bạn đã biết cách quản lý hiệu quả các công thức đ�
 - **Dùng thử miễn phí**Kiểm tra các tính năng với bản dùng thử miễn phí tại [Aspose phát hành](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời**: Nộp đơn xin cấp giấy phép tạm thời trên [Trang giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: Nhận trợ giúp từ những người dùng khác và các chuyên gia Aspose trong diễn đàn hỗ trợ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

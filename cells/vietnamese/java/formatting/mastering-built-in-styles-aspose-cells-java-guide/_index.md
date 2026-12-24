@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ các kiểu tích hợp sẵn trong Aspose.Cells cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -164,12 +157,3 @@ A5: Sử dụng kỹ thuật xử lý hàng loạt và ứng dụng kiểu hiệ
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Sẵn sàng cải thiện tệp Excel của bạn bằng các kiểu tích hợp sẵn? Hãy triển khai các kỹ thuật này và khám phá toàn bộ tiềm năng của Aspose.Cells for Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

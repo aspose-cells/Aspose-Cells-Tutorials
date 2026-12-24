@@ -76,10 +76,6 @@ title: Cara menyalin tabel pivot ke buku kerja baru di C#
 url: /id/net/pivot-tables/how-to-copy-a-pivot-table-to-a-new-workbook-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyalin tabel pivot ke workbook baru dalam C#
 
 Jika Anda perlu **cara menyalin tabel pivot** dari satu file Excel ke workbook baru, panduan ini menunjukkan langkah‑langkah tepatnya. Anda akan belajar cara **memuat workbook excel c#**, menentukan rentang sumber, dan **menyalin rentang ke workbook baru** sambil menjaga pivot tetap utuh.
@@ -287,8 +283,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Buat Workbook Baru dalam C# – Salin Tabel Pivot](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
 - [Cara menyalin tabel pivot di Excel dengan C# dan Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Salin tabel pivot ke workbook baru, ekspor shape ke PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

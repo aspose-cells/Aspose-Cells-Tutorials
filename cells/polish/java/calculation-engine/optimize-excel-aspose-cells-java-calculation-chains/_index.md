@@ -63,10 +63,6 @@ url: /pl/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-ch
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj zależność Maven Aspose.Cells dla formuł Excel w Javie
 
 Obliczanie formuł Excel w Javie może być wąskim gardłem wydajności, szczególnie przy dużych skoroszytach zawierających tysiące wzajemnie zależnych komórek. Dodając **aspose cells maven dependency**, uzyskujesz dostęp do potężnego silnika obliczeniowego Aspose.Cells, który pozwala włączyć łańcuchy obliczeń, wykonać jednorazową ocenę formuł i automatycznie odświeżać zależne komórki. Ten samouczek przeprowadzi Cię przez pełną konfigurację, pokaże cztery kluczowe funkcje i pokaże, jak utrzymać skoroszyt szybki i dokładny. Po więcej szczegółów zobacz [oficjalną dokumentację](https://reference.aspose.com/cells/java/).
@@ -261,10 +257,3 @@ A: Włącz łańcuchy obliczeń, przetwarzaj arkusze indywidualnie i zwiększ ro
 - [Jak używać Aspose Cells – samouczki silnika Excel dla Javy](/cells/java/calculation-engine/)
 - [Mistrzostwo Aspose.Cells Java: Jak przerwać obliczanie formuł w skoroszytach Excel](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Aspose.Cells Java: Przewodnik po własnym silniku obliczeniowym](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

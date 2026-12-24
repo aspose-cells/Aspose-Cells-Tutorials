@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET 기본 제공 스타일을 사용하여 Word Art 텍스트를 추가하는 방법
 
 ## 소개
@@ -145,11 +138,3 @@ Excel 문서를 더욱 멋지게 만들 준비가 되셨나요? [Aspose.Cells �
 - **지원 포럼**: 커뮤니티와 교류하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 오늘부터 멋진 Excel 문서를 만드는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

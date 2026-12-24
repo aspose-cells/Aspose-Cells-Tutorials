@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में महारत हासिल करना: Excel में आकृतियों के साथ टेक्स्ट को घुमाना
 
 ## परिचय
@@ -199,11 +192,3 @@ wb.save(outDir + "/outputRotateTextWithShapeInsideWorksheet.xlsx");
 - अस्थायी लाइसेंस: [Aspose लाइसेंस](https://purchase.aspose.com/temporary-license/)
 
 इन तकनीकों के साथ प्रयोग करें, और Aspose.Cells for Java का उपयोग करके अपने Excel दस्तावेज़ हेरफेर को अगले स्तर तक ले जाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

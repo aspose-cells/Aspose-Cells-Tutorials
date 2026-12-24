@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σελιδοδεικτών PDF με επώνυμους προορισμούς στο Aspose.Cells
 
 ## Εισαγωγή
@@ -117,11 +111,3 @@ wb.Save(outputDir + "outputPdfBookmarkEntry_DestinationName.pdf", opts);
 Μπορεί να λειτουργήσει με διάφορες μορφές, όπως XLSX, XLS, CSV, PDF και πολλές άλλες.
 ### Πού μπορώ να βρω βοήθεια αν αντιμετωπίσω προβλήματα;
 Μπορείτε να βρείτε υποστήριξη στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

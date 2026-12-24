@@ -33,10 +33,6 @@ title: Создание динамического массива в Excel с п
 url: /ru/python/import-and-export/create-dynamic-array-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание динамического массива в Excel с помощью Python — Полное руководство
 
 Когда‑то задумывались, как **создать динамический массив** формул в Excel, не выходя из вашего Python‑скрипта? Вы не одиноки. Будь то автоматизация ежемесячного отчёта или построение лёгкого движка данных, возможность вставить формулу `SEQUENCE` в книгу, пересчитать её и получить диапазон‑разлив обратно в Python меняет правила игры.
@@ -215,8 +211,3 @@ Matrix values:
 - [Processing Data Using Array Function in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
 - [Create Dynamic Line Charts in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [Create Dynamic Excel Charts with Aspose.Cells Java&#58; A Comprehensive Guide for Developers](/cells/english/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

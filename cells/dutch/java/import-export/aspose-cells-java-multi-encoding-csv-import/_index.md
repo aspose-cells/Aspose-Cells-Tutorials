@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # CSV's met meerdere codering laden met Aspose.Cells Java
 ## Importeren en exporteren
 ### Gegevensimport onder de knie krijgen: naadloze verwerking van multi-gecodeerde CSV-bestanden met Aspose.Cells voor Java
@@ -150,11 +143,3 @@ Probeer deze oplossing vandaag nog uit en stroomlijn uw gegevensimportprocessen!
 - **Steun**: [Aspose Forum Ondersteuning](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met Aspose.Cells en word meester in het efficiënt verwerken van complexe data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

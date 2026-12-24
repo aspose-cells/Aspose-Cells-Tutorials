@@ -68,10 +68,6 @@ title: Cómo copiar una tabla dinámica en C# – Guía completa de programació
 url: /es/net/pivot-tables/how-to-copy-pivot-table-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo copiar una tabla dinámica en C# – Guía completa de programación
 
 ¿Alguna vez te has preguntado **cómo copiar una tabla dinámica** de un archivo Excel a otro sin perder el modelo de datos subyacente? No eres el único. En muchos flujos de informes necesitas duplicar una tabla dinámica, enviarla a un cliente o archivarla—básicamente cualquier escenario donde el mismo análisis vive en un libro de trabajo diferente.  
@@ -260,8 +256,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo cambiar los datos de origen de una tabla dinámica usando Aspose.Cells para .NET | Guía de análisis de datos](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Cómo gestionar la compatibilidad de tablas dinámicas de Excel con Aspose.Cells para .NET | Guía de análisis de datos](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [Crear una tabla dinámica en Excel usando Aspose.Cells para .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 12
 url: /net/excel-working-with-hyperlinks/add-link-to-url/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Link to URL in Excel
 
 ## Introduction
@@ -107,11 +101,3 @@ Aspose.Cells offers a robust set of features for creating, manipulating, and con
 Absolutely! You can set cell formatting properties to change font, color, or styles using the Aspose.Cells library.
 ### Is there community support for Aspose.Cells?  
 Yes! Check out their [support forum](https://forum.aspose.com/c/cells/9) for help and community advice.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

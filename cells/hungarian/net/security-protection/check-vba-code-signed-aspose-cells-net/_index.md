@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan ellenőrizhető, hogy a VBA-kód alá van-e írva az Aspose.Cells for .NET használatával?
 
 ## Bevezetés
@@ -158,11 +151,3 @@ Próbáld meg ezeket a lépéseket megvalósítani a saját .NET alkalmazásodba
 - **Ideiglenes engedély**: Ideiglenes jogosítvány beszerzése a következőn keresztül: [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/)
 
 Kezdje el útját, hogy hatékonyan biztonságossá és kezelhesse a VBA-projekteket Excel-fájlokban az Aspose.Cells for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

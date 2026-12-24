@@ -80,10 +80,6 @@ title: Πώς να εφαρμόσετε μορφοποίηση υπό όρους
 url: /el/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εφαρμόσετε μορφοποίηση υπό όρους με βάση την χρονική περίοδο στο Excel χρησιμοποιώντας Python
 
 Αν χρειάζεστε **μορφοποίηση υπό όρους με βάση την χρονική περίοδο** σε ένα αρχείο Excel, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε με Python. Θα δείτε ένα πλήρες, εκτελέσιμο παράδειγμα που δημιουργεί ένα βιβλίο εργασίας, επισημαίνει τις ημερομηνίες του χθες και **αποθηκεύει το βιβλίο εργασίας ως XLSX** με λίγες μόνο γραμμές κώδικα.
@@ -256,8 +252,3 @@ def apply_yesterday_highlight(worksheet, address):
 - [Κατακτήστε τη μορφοποίηση υπό όρους στο Excel χρησιμοποιώντας Aspose.Cells .NET : Ένας ολοκληρωμένος οδηγός](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [Κατακτήστε το Aspose.Cells .NET : Εφαρμογή μορφοποίησης υπό όρους σε εναλλασσόμενες γραμμές στο Excel](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
 - [Κατακτήστε τη μορφοποίηση υπό όρους με προσαρμοσμένες γραμματοσειρές στο Excel χρησιμοποιώντας Aspose.Cells για .NET και C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用“获取样式”或“设置样式”进行格式化
 
 ## 介绍
@@ -136,11 +130,3 @@ Aspose.Cells 主要支持.NET、Java 和其他几种用于文件操作的编程�
 您可以循环遍历单元格集合以同时将样式应用于多个单元格。
 ### 在哪里可以找到有关 Aspose.Cells 的更多文档？
 可以找到其他资源和文档 [这里](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

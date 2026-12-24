@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Change Excel Chart Data Source Using Aspose.Cells .NET
 
 ## Introduction
@@ -180,11 +173,3 @@ Ready to apply what you've learned? Implement these solutions in your projects t
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Explore these resources to enhance your understanding and application of Aspose.Cells in your projects. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

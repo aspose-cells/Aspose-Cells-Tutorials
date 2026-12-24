@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man validerar Excel-lösenord med Aspose.Cells i Java
 
 **Lås upp kraften i Excel-säkerhet: Bemästra Aspose.Cells Java**
@@ -183,11 +176,3 @@ A5: Besök [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/java/
 - **Stöd**: https://forum.aspose.com/c/cells/9
 
 Utforska dessa resurser för att fördjupa din förståelse och förbättra din implementering av Aspose.Cells i Java-projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

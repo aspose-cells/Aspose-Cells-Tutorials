@@ -70,10 +70,6 @@ title: 主從 Excel 指南 – 使用智慧標記填充範本
 url: /zh-hant/net/smart-markers-dynamic-data/master-detail-excel-guide-populate-templates-with-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # master detail excel – 使用 Smart Markers 填充 Excel 範本
 
 有沒有想過如何在不被手動複製貼上淹沒的情況下進行 **master detail excel** 報表？你並不是唯一有此困擾的人。在許多企業中，日常都需要產出 master‑detail 報表——例如帶有明細項目的發票或帶有規格的產品目錄。好消息是，只需幾行 C# 程式碼，你就可以自動 **populate excel template** 檔案，讓 Smart Markers 承擔繁重的工作。
@@ -242,8 +238,3 @@ class Program
 - [使用 Aspose.Cells .NET Smart Markers 產生動態 Excel 報表](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [動態 Excel 報表：使用 Aspose.Cells for .NET 的 Smart Markers 與圖表](/cells/english/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
 - [精通 Aspose.Cells .NET Smart Markers 在 Excel 中的資料整合](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

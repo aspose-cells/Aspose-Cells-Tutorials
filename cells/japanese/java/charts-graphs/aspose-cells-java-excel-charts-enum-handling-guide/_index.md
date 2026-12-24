@@ -11,12 +11,6 @@ url: /ja/java/charts-graphs/aspose-cells-java-excel-charts-enum-handling-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells のバージョン表示とチャート列挙型の取り扱い（Java）
 
 ## はじめに
@@ -245,11 +239,3 @@ A: はい、`chart.getNSeries().get(i).getValues()` で系列値を取得し、�
 **Last Updated:** 2026-04-11  
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

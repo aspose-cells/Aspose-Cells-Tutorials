@@ -38,10 +38,6 @@ title: Crea SmartMarker per cartella di lavoro – Popola cartella di lavoro Exc
 url: /it/java/templates-reporting/create-workbook-smartmarker-populate-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Workbook SmartMarker – Popola Cartella di Lavoro Excel
 
 Hai mai dovuto **creare workbook smartmarker** ma non sapevi da dove cominciare? Non sei l'unico: molti sviluppatori incontrano questo ostacolo quando cercano di generare file Excel al volo. La buona notizia? È in realtà piuttosto semplice una volta compresi i due concetti fondamentali: inizializzare un workbook abilitato a SmartMarker e poi alimentarlo con i dati così da *popolare le celle della cartella di lavoro Excel* automaticamente.
@@ -174,8 +170,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Crea una Cartella di Lavoro Excel usando Aspose.Cells in Java: Guida Passo‑per‑Passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Come Creare ed Esportare Excel in HTML Usando Aspose.Cells Java | Guida alle Operazioni sul Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Crea una Cartella di Lavoro Excel con un Pulsante usando Aspose.Cells per Java: Guida Completa](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

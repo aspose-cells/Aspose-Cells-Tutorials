@@ -32,10 +32,6 @@ title: ワークブック間でピボットテーブルをコピーする – �
 url: /ja/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークブック間でピボットテーブルをコピー – 完全な Java チュートリアル
 
 ワークブック間で **copy pivot table** をコピーしたことがありますか？通常のコピー＆ペーストの手法がレイアウトを壊す理由が気になったことはありませんか？ あなたは一人ではありません。多くのレポートパイプラインでは、ピボットはマスターファイルに存在しますが、下流のプロセスでは軽量なコピーが求められます。  
@@ -223,8 +219,3 @@ public class CopyPivotTableExample {
 - [Excel Pivot Table Manipulation with Aspose.Cells Java: 包括的ガイド](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [Aspose.Cells for Java を使用した Excel ピボットテーブル ソースの更新方法: 包括的ガイド](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Aspose.Cells for Java を使用した Excel ピボットテーブルのスタイリングと保存の自動化: 包括的ガイド](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

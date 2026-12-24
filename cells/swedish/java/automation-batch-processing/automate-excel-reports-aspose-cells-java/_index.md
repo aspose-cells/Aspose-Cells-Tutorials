@@ -12,12 +12,6 @@ url: /sv/java/automation-batch-processing/automate-excel-reports-aspose-cells-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/pf/main-container >}}  
-
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Bygg KPI‑instrumentpanel i Excel – Trafikljusikoner med Aspose.Cells Java  
 
 Excel är fortfarande det föredragna verktyget för KPI‑instrumentpaneler, men att manuellt lägga till trafikljusikoner, justera kolumnbredder och hålla filen presterande är en huvudvärk. I den här handledningen kommer du att **bygga KPI‑instrumentpanel i Excel** från grunden med Aspose.Cells för Java, lära dig hur du konfigurerar kolumnbredder dynamiskt, tillämpar ikoner för villkorsstyrd formatering och hanterar stora Excel‑filer effektivt. I slutet har du en produktionsklar arbetsbok som kan sparas med en enda rad Java‑kod.  
@@ -224,11 +218,3 @@ A5: Iterera genom varje kolumns celler, beräkna den maximala teckenlängden och
 **Senast uppdaterad:** 2026-04-21  
 **Testad med:** Aspose.Cells Java 25.3  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-
-{{< /blocks/products/pf/main-container >}}  
-
-{{< /blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/products-backtop-button >}}

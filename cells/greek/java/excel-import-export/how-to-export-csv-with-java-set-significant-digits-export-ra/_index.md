@@ -23,10 +23,6 @@ title: Πώς να εξάγετε CSV με Java – Ορίστε σημαντι�
 url: /el/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε CSV με Java – Ορίστε Σημαντικά Ψηφία & Εξάγετε Περιοχή σε CSV
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε csv** από ένα βιβλίο εργασίας Java χωρίς να χάσετε την αριθμητική ακρίβεια; Ίσως να έχετε δοκιμάσει ένα γρήγορο `toString()` και να καταλήξατε με ένα χάος σφαλμάτων στρογγυλοποίησης. Αυτό είναι ένα κοινό πρόβλημα, ειδικά όταν χρειάζεται να **ορίσετε σημαντικά ψηφία** για οικονομικά δεδομένα ή επιστημονικά αποτελέσματα.  
@@ -260,8 +256,3 @@ Parsed Japanese date: 2021-04-01T00:00:00
 
 - **Τι γίνεται αν το φύλλο μου χρησιμοποιεί διαφορετική τοπική ρύθμιση για τους αριθμούς;**  
   Ορίστε `exportOptions.setCultureInfo(new CultureInfo("fr-FR"))` πριν την εξαγωγή· αυτό θα αλλάξει
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

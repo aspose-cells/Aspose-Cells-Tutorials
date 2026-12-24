@@ -58,10 +58,6 @@ title: Aspose.Cells के साथ सेल स्टाइल लागू �
 url: /hi/net/excel-formatting-and-styling/apply-cell-styles-with-aspose-cells-import-datatable-with-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ सेल स्टाइल लागू करें – फ़ॉर्मेटिंग के साथ DataTable इम्पोर्ट करें
 
 क्या आपने कभी सोचा है कि **सेल स्टाइल** कैसे लागू करें जब आप एक `DataTable` को Excel शीट में लाते हैं? आप अकेले नहीं हैं। कई रिपोर्टिंग परिदृश्यों में आपको डेटा को बॉक्स से ही अच्छा दिखना चाहिए—बाद में मैन्युअल फ़ॉर्मेटिंग नहीं। अच्छी खबर यह है कि Aspose.Cells के साथ **फ़ॉर्मेटिंग के साथ इम्पोर्ट** करना बहुत आसान है, जिससे आपकी पंक्तियाँ लाल या नीली, बोल्ड, या जैसा आप चाहें वैसी हो सकती हैं।
@@ -277,8 +273,3 @@ for (int i = 1; i <= dataTable.Rows.Count; i++) // start at 1 to skip header
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step‑By‑Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [How to Apply Text Shadow in Excel Using Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

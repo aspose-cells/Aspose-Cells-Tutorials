@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Párbeszédpanelek azonosítása Excelben az Aspose.Cells .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -162,11 +155,3 @@ következő lépések magukban foglalhatják az adatkezelési technikák feltár
 - **Ingyenes próbaverzió és ideiglenes licenc**Kezdje ingyenes próbaverzióval, vagy igényeljen ideiglenes licencet a megadott linkeken.
 
 Ezzel az átfogó útmutatóval felkészülhetsz arra, hogy hatékonyan integráld és kihasználd az Aspose.Cells .NET-et a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

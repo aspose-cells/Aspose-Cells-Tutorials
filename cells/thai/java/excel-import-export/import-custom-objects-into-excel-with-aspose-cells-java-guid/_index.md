@@ -34,10 +34,6 @@ title: นำเข้าอ็อบเจ็กต์ที่กำหนด�
 url: /th/java/excel-import-export/import-custom-objects-into-excel-with-aspose-cells-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # นำเข้าอ็อบเจ็กต์แบบกำหนดเองเข้าสู่ Excel ด้วย Aspose.Cells – คู่มือ Java
 
 หากคุณต้องการ **นำเข้าอ็อบเจ็กต์แบบกำหนดเอง** ไปยังแผ่นงาน Excel คู่มือนี้จะพาคุณผ่านกระบวนการทั้งหมดโดยใช้ Aspose.Cells for Java คุณจะได้เห็นวิธี **นำเข้าข้อมูลไปยัง Excel** การใช้สไตล์หัวข้อแบบหนา และการสร้างไฟล์ `.xlsx` ที่พร้อมแชร์
@@ -191,8 +187,3 @@ System.out.println("Workbook saved to: " + outputPath);
 - [Import Custom Objects into Merged Excel Cells Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
 - [Import ArrayList Data into Excel with Aspose.Cells for Java](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
 - [Excel Data Import and Export Tutorials for Aspose.Cells Java](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

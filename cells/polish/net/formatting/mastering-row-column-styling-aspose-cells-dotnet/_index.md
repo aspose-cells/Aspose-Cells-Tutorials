@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie stylów wierszy i kolumn w programie Excel z Aspose.Cells .NET: kompleksowy przewodnik dla programistów
 ## Wstęp
 Czy chcesz zmienić sposób formatowania wierszy i kolumn w plikach Excela za pomocą języka C#? Masz dość powtarzalnych zadań ręcznego formatowania, które pochłaniają Twoją produktywność? Ten kompleksowy przewodnik rozwiązuje dokładnie ten problem, wykorzystując moc Aspose.Cells dla .NET. Opanowując to narzędzie, możesz bez wysiłku zautomatyzować operacje stylizowania.
@@ -161,11 +154,3 @@ A5: Wykorzystaj możliwości przetwarzania danych Aspose, takie jak operacje zbi
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose.Cells za darmo](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Aspose.Cells ile Excel Filtrelemesini Otomatikleştirin: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -154,11 +147,3 @@ Aspose.Cells for Java kullanarak Excel filtreleme görevlerini otomatikleştirme
 - **İndirmek**: En son sürümü şu adresten edinin: [Aspose Sürümleri](https://releases.aspose.com/cells/java/).
 - **Satın Alma ve Deneme**: Ziyaret etmek [Aspose Satın Alma](https://purchase.aspose.com/buy) lisanslar ve [Ücretsiz Denemeler](https://releases.aspose.com/cells/java/) Başlamak için.
 - **Destek**: Topluluk forumuna katılın [Aspose Desteği](https://forum.aspose.com/c/cells/9) yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

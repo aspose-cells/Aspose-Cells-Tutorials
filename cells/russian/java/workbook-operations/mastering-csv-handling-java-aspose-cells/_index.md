@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Эффективная обработка CSV-файлов в Java с помощью Aspose.Cells: руководство разработчика
 
 ## Введение
@@ -183,12 +176,3 @@ A4: Да, но убедитесь, что версия JDK 8 или выше д�
 
 **В5: Можно ли автоматизировать импорт CSV по расписанию?**
 A5: Безусловно. Интегрируйте этот процесс в запланированную задачу или сервис для автоматизации обновления данных.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: C# में नया वर्कबुक बनाएं – पि�
 url: /hi/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में नया वर्कबुक बनाएं – पिवट टेबल कॉपी करें
 
 क्या आपको कभी **create new workbook** C# में बनाना पड़ा है सिर्फ डेटा का एक हिस्सा ले जाने के लिए जिसमें पिवट टेबल भी शामिल हो? आप अकेले नहीं हैं। कई रिपोर्टिंग पाइपलाइन में आप कुछ पंक्तियाँ, शायद कुछ कॉलम ले लेते हैं, और उम्मीद करते हैं कि पिवट बिल्कुल वैसा ही रहे—कोई टूटे हुए रेफ़रेंस नहीं, कोई गायब गणना नहीं।  
@@ -261,8 +257,3 @@ A: `CopyRows`/`CopyColumns` के ऐसे ओवरलोड उपयोग 
 - [Create a New Pivot Table Programmatically in .NET](/cells/english/net/creating-and-configuring-pivot-tables/creating-new-pivot-table/)
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

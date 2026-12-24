@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel PowerQuery फ़ार्मुलों तक पहुँचें और प्रक्रिया करें
 
 डेटा प्रबंधन और विश्लेषण के क्षेत्र में, Excel कार्यपुस्तिकाओं से जानकारी निकालना महत्वपूर्ण है। डेटा स्रोतों में बढ़ती जटिलता के साथ, पेशेवर अक्सर Excel फ़ाइलों में एम्बेडेड PowerQuery फ़ार्मुलों के साथ संघर्ष करते हैं। यह ट्यूटोरियल आपको जावा के लिए Aspose.Cells का उपयोग करके इन फ़ार्मुलों तक पहुँचने और उन्हें संसाधित करने के बारे में मार्गदर्शन करेगा, जो ऐसे कार्यों को सरल बनाने के लिए डिज़ाइन की गई एक शक्तिशाली लाइब्रेरी है।
@@ -170,11 +163,3 @@ Aspose.Cells बड़ी फ़ाइलों के लिए मेमोर
 - **प्रलेखन**: Aspose.Cells सुविधाओं के बारे में अधिक जानें [संदर्भ.aspose.com](https://reference.aspose.com/cells/java/).
 - **डाउनलोड करना**: Aspose.Cells का नवीनतम संस्करण यहाँ से प्राप्त करें [रिलीज़.aspose.com](https://releases.aspose.com/cells/java/).
 - **खरीदना**: लाइसेंस खरीदें या ट्रायल का अनुरोध करें [खरीद.aspose.com](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

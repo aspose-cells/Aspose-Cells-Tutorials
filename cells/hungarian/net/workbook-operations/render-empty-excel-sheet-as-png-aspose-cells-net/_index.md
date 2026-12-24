@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan jelenítsünk meg egy üres munkalapot PNG képként az Aspose.Cells for .NET használatával?
 
 ## Bevezetés
@@ -160,12 +153,3 @@ Készen állsz a megoldás megvalósítására? Merülj el mélyebben az Aspose.
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Használd ki ezeket az anyagokat az Aspose.Cells for .NET megértésének és alkalmazásának elmélyítéséhez. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

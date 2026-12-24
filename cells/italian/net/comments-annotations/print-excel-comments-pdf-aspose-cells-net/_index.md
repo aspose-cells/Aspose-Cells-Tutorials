@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Stampare commenti Excel in PDF utilizzando Aspose.Cells per .NET: una guida completa
 
 ## Introduzione
@@ -145,12 +138,3 @@ Seguendo questa guida, hai imparato a stampare i commenti da un foglio di lavoro
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Integrando Aspose.Cells nei tuoi progetti .NET, puoi sbloccare potenti funzionalità per l'elaborazione Excel e la generazione di PDF. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

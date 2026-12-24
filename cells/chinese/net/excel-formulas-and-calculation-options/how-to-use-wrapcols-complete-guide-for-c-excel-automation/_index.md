@@ -49,10 +49,6 @@ title: 如何使用 WRAPCOLS – C# Excel 自动化完整指南
 url: /zh/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 WRAPCOLS – C# Excel 自动化完整指南
 
 是否曾想过 **如何使用 WRAPCOLS**，当你需要将一个平面列表转换为在 C# 生成的 Excel 文件中的整齐表格时？你并不是唯一的遇到这种情况的人。无论是构建报表引擎、导出调查结果，还是仅仅玩转数据，WRAPCOLS 函数都能瞬间将数组重新排列为你指定的列数。  
@@ -316,8 +312,3 @@ namespace WrapColsDemo
 - [Aspose.Cells .NET：如何以编程方式创建和样式化 Excel 工作簿](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
 - [如何使用 Aspose.Cells for .NET 创建并保存 Excel 工作簿为 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [如何在 Excel 中使用 Aspose.Cells .NET 创建工作簿范围的命名范围](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

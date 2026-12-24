@@ -47,10 +47,6 @@ title: Изменение размера шрифта текстового по�
 url: /ru/net/excel-shape-text-modifications/change-textbox-font-size-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение размера шрифта текстового поля в Excel с помощью C# – Полное руководство
 
 Нужно **изменить размер шрифта текстового поля** в листе Excel с помощью C#? Вы попали по адресу. Независимо от того, генерируете ли вы отчёты, создаёте панель мониторинга или просто подправляете шаблон, настройка внешнего вида текстового поля может сделать вашу таблицу гораздо более профессиональной.
@@ -249,8 +245,3 @@ namedBox.TextFrame2.TextRange.Font.Size = newSize;
 - [Изменение размера шрифта в Excel](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
 - [Как настроить размер шрифта в ячейках Excel с помощью Aspose.Cells .NET | Полное руководство](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
 - [Как задать стили шрифта в Excel с помощью Aspose.Cells для .NET (Пошаговое руководство)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

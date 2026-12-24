@@ -5,13 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel képek és alakzatok oktatóanyagai Aspose.Cells Java-hoz
 
 Kép- és alakzat-oktatóanyagaink bemutatják, hogyan egészítheti ki vizuális elemekkel az Excel-táblázatokat az Aspose.Cells segítségével Java nyelven. Ezek a gyakorlati útmutatók végigvezetik a képek beszúrását és formázását, egyéni alakzatok létrehozását, diagramok megvalósítását és a rajzobjektumok munkalapokon belüli kezelését. Minden oktatóanyag részletes Java-kódpéldákat tartalmaz a gyakori vizuális javítási forgatókönyvekhez, segítve Önt abban, hogy lebilincselőbb táblázatkezelő alkalmazásokat hozzon létre, amelyek hatékonyan kombinálják az adatokat grafikus elemekkel.
@@ -22,7 +15,6 @@ Kép- és alakzat-oktatóanyagaink bemutatják, hogyan egészítheti ki vizuáli
 - Lépésről lépésre történő megvalósítás teljes kódpéldákkal
 - Bevált gyakorlatok és optimalizálási technikák
 - Megoldások a képek és formák gyakori kihívásaira
-
 
 ## Elérhető oktatóanyagok
 
@@ -150,12 +142,3 @@ Ismerje meg, hogyan exportálhat alakzatokat ShapeExportOptions osztállyal Java
 - [Aspose.Cells letöltése Java-hoz](https://releases.aspose.com/cells/java/)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

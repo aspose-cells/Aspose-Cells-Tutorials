@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Aspose.Cells .NET för Excel webbtillägg
 
 ## Introduktion
@@ -179,11 +172,3 @@ Redo att förbättra dina Excel-program? Testa att implementera den här lösnin
 - **Gratis provperiod**Börja med en gratis provperiod på [Aspose Gratis Testperioder](https://releases.aspose.com/cells/net/).
 - **Tillfällig licens**Ansök om en tillfällig licens på [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Delta i diskussioner och få stöd om [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

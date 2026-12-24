@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-teken- en celopmaak
 
 ## Invoering
@@ -36,11 +30,3 @@ Stel je voor dat je aan een verkooprapport werkt en je wilt dat de focus op de c
 Leer hoe u geselecteerde tekens in Excel kunt opmaken met Aspose.Cells voor .NET met onze stapsgewijze zelfstudie.
 ### [Een cel programmatisch actief maken in Excel](./making-a-cell-active/)
 Leer hoe u programmatisch een actieve cel in Excel kunt instellen met Aspose.Cells voor .NET met deze uitgebreide handleiding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

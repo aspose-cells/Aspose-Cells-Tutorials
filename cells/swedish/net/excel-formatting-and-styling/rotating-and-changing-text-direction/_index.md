@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotera och ändra textriktning i Excel
 
 ## Introduktion
@@ -127,11 +121,3 @@ Aspose.Cells stöder olika format som XLSX, CSV och PDF.
 Endast Aspose.Cells-biblioteket behöver läggas till i ditt projekt.
 ### Var kan jag hitta mer information om Aspose.Cells?  
 Du kan kontrollera [dokumentation](https://reference.aspose.com/cells/net/) för omfattande guider och API-referenser.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

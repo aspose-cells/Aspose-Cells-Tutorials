@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ कुशल आकार लोडिंग
 
 ## परिचय
@@ -135,11 +128,3 @@ document.Save(outputDir + "sampleFilterChars_out.pdf", SaveFormat.Pdf);
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 इन तकनीकों में निपुणता प्राप्त करके, आप .NET अनुप्रयोगों में अपनी Excel फ़ाइल प्रबंधन क्षमताओं को महत्वपूर्ण रूप से बढ़ा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

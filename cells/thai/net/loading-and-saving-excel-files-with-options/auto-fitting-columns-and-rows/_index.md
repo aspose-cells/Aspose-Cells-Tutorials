@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับคอลัมน์และแถวให้พอดีอัตโนมัติขณะโหลด HTML ในเวิร์กบุ๊ก
 
 ## การแนะนำ
@@ -88,11 +82,3 @@ wb.Save(dataDir + "outputWith_AutoFitColsAndRows.xlsx");
 ใช่ Aspose.Cells สำหรับ .NET รองรับ .NET Framework 4.0 และรุ่นใหม่กว่า
 ### ฉันสามารถโหลดเนื้อหาประเภทอื่นนอกเหนือจาก HTML ลงใน Excel โดยใช้ Aspose.Cells ได้หรือไม่
 ใช่ Aspose.Cells รองรับการโหลดรูปแบบต่างๆ เช่น CSV, JSON และ XML ลงใน Excel
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Format Chart Series Values in Excel Using Aspose.Cells .NET
 
 ## Introduction
@@ -188,11 +181,3 @@ A5: Explore detailed guides and code samples at [Aspose Documentation](https://r
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 With these resources, you're well-equipped to start leveraging Aspose.Cells for .NET in your projects. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

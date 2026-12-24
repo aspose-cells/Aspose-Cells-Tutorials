@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان أتمتة Excel باستخدام Aspose.Cells .NET: إضافة النصوص والتعليقات والصور إلى خلايا Excel
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُمكّن أتمتة المهام في Microsoft Excel من توفير وقت ثمين وزيادة الإنتاجية. سواء كنت مطورًا يسعى لتبسيط معالجة البيانات أو موظفًا مكتبيًا يسعى إلى الكفاءة، فإن إتقان أتمتة Excel أمر بالغ الأهمية. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لـ .NET لإضافة نصوص وتعليقات وصور إلى خلايا Excel بسهولة.
@@ -199,11 +192,3 @@ workbook.Save(outputDir + "outputAddPictureToExcelComment.xlsx", Aspose.Cells.Sa
 - **يدعم**:انضم إلى منتدى المجتمع للحصول على الدعم والمناقشات. [قم بزيارة منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 مع هذا الدليل، أنت جاهز تمامًا لتحسين مهام أتمتة Excel باستخدام Aspose.Cells لـ .NET. ابدأ بتطبيق هذه الميزات اليوم لتشهد زيادة ملحوظة في الإنتاجية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

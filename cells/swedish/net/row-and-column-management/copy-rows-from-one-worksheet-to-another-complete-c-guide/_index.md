@@ -51,10 +51,6 @@ title: Kopiera rader från ett kalkylblad till ett annat – komplett C#-guide
 url: /sv/net/row-and-column-management/copy-rows-from-one-worksheet-to-another-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera rader från ett kalkylblad till ett annat – Komplett C#-guide
 
 Har du någonsin behövt **kopiera rader från ett kalkylblad till ett annat** men varit osäker på hur du behåller formler och pivottabeller intakta? Du är inte ensam. I många rapporteringspipeline måste vi hämta ett urval av data från ett huvudark och lägga det i en ny arbetsbok för vidare bearbetning. De goda nyheterna? Med Aspose.Cells kan du göra det programatiskt, och hela operationen tar bara några få rader.
@@ -225,8 +221,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Hur man kopierar rader i Excel med Aspose.Cells för .NET: En C#-guide](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
 - [Kopiera kalkylblad från en arbetsbok till en annan med Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Hur man exporterar synliga Excel-rader med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

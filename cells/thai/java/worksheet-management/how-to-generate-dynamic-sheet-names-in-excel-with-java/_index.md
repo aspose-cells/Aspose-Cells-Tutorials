@@ -51,10 +51,6 @@ title: วิธีสร้างชื่อแผ่นงานแบบไ�
 url: /th/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างชื่อแผ่นงานแบบไดนามิกใน Excel ด้วย Java
 
 หากคุณต้องการ **ชื่อแผ่นงานแบบไดนามิก** เมื่อคุณ เติมข้อมูลลงในเทมเพลต Excel ด้วย Java คำแนะนำนี้จะพาคุณผ่านกระบวนการทั้งหมด คุณจะได้เห็นวิธี *สร้างหลายแผ่นงาน* จากชุดข้อมูล และวิธีที่แต่ละแผ่นงานจะได้รับชื่อที่ไม่ซ้ำกันโดยอัตโนมัติ เมื่อเสร็จสิ้นคุณจะมีตัวอย่างที่สามารถรันได้ซึ่งสร้างแผ่นงานจากข้อมูลและบันทึกผลลัพธ์ด้วยรูปแบบการตั้งชื่อที่ต้องการ
@@ -216,8 +212,3 @@ public class DynamicSheetNamesExample {
 - [ทำความเข้าใจแผ่นงาน Excel แบบไดนามิกใน Java ด้วย Aspose.Cells: คู่มือครบวงจร](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [แผ่นงาน Excel แบบไดนามิก Aspose Cells Java Guide](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [แผ่นงาน Excel แบบไดนามิก Aspose Cells Java Guide](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

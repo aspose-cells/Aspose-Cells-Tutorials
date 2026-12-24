@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать Aspose.Cells .NET для применения расширенных фильтров Excel
 
 ## Введение
@@ -173,11 +166,3 @@ Aspose.Cells оптимизирован для производительнос�
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Изучите эти ресурсы, чтобы улучшить свое понимание и применение Aspose.Cells в проектах .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

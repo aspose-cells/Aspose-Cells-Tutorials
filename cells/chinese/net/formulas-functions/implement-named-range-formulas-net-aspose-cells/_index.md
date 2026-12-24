@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells 在 .NET 中实现命名范围公式
 
 ## 介绍
@@ -174,12 +167,3 @@ Console.WriteLine("SupportNamedRangeFormulasInGermanLocale executed successfully
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 立即使用 Aspose.Cells for .NET 实现命名范围公式，将您的 Excel 自动化提升到新的水平！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

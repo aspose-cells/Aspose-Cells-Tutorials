@@ -7,12 +7,6 @@ weight: 14
 url: /net/excel-formatting-and-styling/adding-borders-to-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adding Borders to Cells in Excel
 
 ## Introduction
@@ -118,11 +112,3 @@ For support, you can visit the Aspose.Cells [support forum](https://forum.aspose
 Yes, you can request a temporary license [here](https://purchase.aspose.com/temporary-license/).
 ### Can I customize more than just borders using Aspose.Cells?
 Absolutely! You can change cell colors, fonts, formulas, and much more. The possibilities are endless.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

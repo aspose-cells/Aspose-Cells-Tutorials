@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diviser les volets dans une feuille de calcul à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -81,12 +75,3 @@ Absolument ! En définissant différentes cellules actives, vous pouvez créer 
 Oui, utilisez le `RemoveSplit()` méthode pour supprimer les volets divisés de votre feuille de calcul.
 ### Ai-je besoin d'une licence pour utiliser Aspose.Cells ?  
 Oui, vous pouvez essayer Aspose.Cells gratuitement, mais une licence est requise pour un accès illimité. Vous pouvez obtenir une licence temporaire. [ici](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konfigurace možností kontingenční tabulky pomocí Aspose.Cells pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -167,11 +160,3 @@ Dalšími kroky by mohlo být prozkoumání dalších funkcí, jako je integrace
 - **Bezplatná zkušební verze**Otestujte funkce s [bezplatná zkušební verze](https://releases.aspose.com/cells/java/)
 
 Tato příručka by vám měla pomoci efektivně využít potenciál Aspose.Cells pro Javu při konfiguraci kontingenčních tabulek. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

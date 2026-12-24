@@ -24,10 +24,6 @@ title: Создать лицензированную рабочую книгу �
 url: /ru/java/getting-started/create-licensed-workbook-full-aspose-cells-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание лицензированной книги – Полное руководство Aspose.Cells для Java
 
 Когда‑нибудь задумывались, как **создать лицензированную книгу** без ошибок лицензирования? Вы не одиноки — многие разработчики сталкиваются с этой проблемой, когда впервые работают с Aspose.Cells. Хорошая новость? Решение простое, и это руководство проведёт вас шаг за шагом.
@@ -216,8 +212,3 @@ public class LicenseChecker {
 - Работа с большими наборами данных — используйте `WorkbookDesigner` для шаблонизации.
 
 Экспериментируйте, а если возникнут трудности, оставляйте комментарий ниже. Приятного кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

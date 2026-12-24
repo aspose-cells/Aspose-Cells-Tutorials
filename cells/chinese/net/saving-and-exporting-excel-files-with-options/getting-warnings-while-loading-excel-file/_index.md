@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中加载 Excel 文件时收到警告
 
 ## 介绍
@@ -92,11 +86,3 @@ Aspose.Cells 是一个功能强大的 .NET 库，无需 Microsoft Excel 即可�
 您可以使用以下方式处理各种警告，例如重复定义的名称、公式警告和样式警告 `WarningCallback`。
 ### 在哪里可以找到有关 Aspose.Cells 的文档？
 您可以查看综合 [文档在这里](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

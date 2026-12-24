@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in färgad bakgrund i ODS-fil
 
 ## Introduktion
@@ -105,11 +99,3 @@ Du kan ladda ner den från [Aspose.Cells nedladdningssida](https://releases.aspo
 Absolut! Du kan få en gratis provperiod av Aspose.Cells från [Aspose.Cells testsida](https://releases.aspose.com/).
 ### Vilka typer av filer kan jag skapa med Aspose.Cells?
 Du kan skapa olika kalkylbladsformat, inklusive XLSX, XLS, ODS och många fler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

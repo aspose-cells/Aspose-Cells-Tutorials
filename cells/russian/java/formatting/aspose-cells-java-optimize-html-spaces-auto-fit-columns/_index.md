@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Оптимизируйте HTML-пространства и автоматически подгоняйте столбцы в Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -203,11 +196,3 @@ workbook.save(outDir + "/AutoFitSample_out.xlsx", SaveFormat.XLSX);
 ## Ресурсы
 - [Документация Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Загрузить Aspose.Cells для Java](https://downloads.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

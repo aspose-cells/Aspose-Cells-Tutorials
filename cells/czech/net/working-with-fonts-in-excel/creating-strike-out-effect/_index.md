@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření efektu přeškrtnutí textu v Excelu
 
 ## Zavedení
@@ -125,11 +119,3 @@ Licenci pro Aspose.Cells si můžete zakoupit prostřednictvím jejich webových
 Ano, v tomto odkazu najdete spoustu příkladů a úryvků kódu. [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Kde mohu získat podporu pro Aspose.Cells?
 Podporu a pomoc komunity můžete získat od [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تنفيذ علامات Excel الذكية باستخدام Aspose.Cells لـ .NET
 
 اكتشف كيفية تهيئة مصنف Excel جديد ومعالجة العلامات الذكية بسهولة باستخدام Aspose.Cells لـ .NET. سيرشدك هذا البرنامج التعليمي خلال عملية الإعداد، وتوفير البيانات، وحفظ ملفات Excel المعالجة.
@@ -182,11 +175,3 @@ workbook.Save(Path.Combine(outputDir, "output.xls"));
 - [تنزيل النسخة التجريبية المجانية](https://releases.aspose.com/cells/net/)
 - [معلومات الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم المجتمع](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

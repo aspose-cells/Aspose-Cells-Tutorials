@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 提取形状连接点
 ## 介绍
 在 Excel 自动化领域，提取形状连接点对于处理复杂图表和流程图的开发人员来说是一项至关重要的任务。本教程利用强大的 Aspose.Cells for .NET 库，使用 C# 高效地检索这些点。无论您是要自动化报告还是构建数据可视化工具，了解如何访问形状连接点都可以显著增强应用程序的功能。
@@ -118,11 +111,3 @@ foreach (var pt in connectionPoints)
 - [免费试用版](https://releases.aspose.com/cells/net/)
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Handledningar för sidhuvuden och sidfot i Excel för Aspose.Cells Java
 
 Master sidlayout och utskriftsinställningar med våra detaljerade Aspose.Cells-handledningar för sidhuvuden och sidfötter i Java. Dessa praktiska guider visar hur man skapar professionella utskriftsklara Excel-dokument genom att konfigurera sidorientering, marginaler, skalningsalternativ och anpassade sidhuvuden och sidfötter. Varje handledning innehåller fungerande Java-kodexempel som visar hur man implementerar konsekvent paginering och layout i flera kalkylblad, vilket säkerställer att dina kalkylblad ser perfekta ut både på skärmen och i tryck.
@@ -22,7 +15,6 @@ Master sidlayout och utskriftsinställningar med våra detaljerade Aspose.Cells-
 - Steg-för-steg-implementering med kompletta kodexempel
 - Bästa praxis och optimeringstekniker
 - Lösningar på vanliga problem med sidhuvuden och sidfot
-
 
 ## Tillgängliga handledningar
 
@@ -92,8 +84,6 @@ Lär dig hur du konfigurerar din Excel-fil för A4-pappersstorlek med Aspose.Cel
 ### [Inställning av huvudpappersstorlek i Aspose.Cells Java: Konfigurera sidhuvuden och sidfot enkelt](./set-paper-size-aspose-cells-java-guide/)
 Lär dig hur du ställer in och hämtar pappersstorlekar som A4, A3, A2 och Letter med Aspose.Cells för Java. Den här guiden täcker allt från installation till avancerade konfigurationer.
 
-
-
 ## Ytterligare resurser
 
 - [Aspose.Cells för Java-dokumentation](https://docs.aspose.com/cells/java/)
@@ -101,12 +91,3 @@ Lär dig hur du ställer in och hämtar pappersstorlekar som A4, A3, A2 och Lett
 - [Ladda ner Aspose.Cells för Java](https://releases.aspose.com/cells/java/)
 - [Gratis support](https://forum.aspose.com/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

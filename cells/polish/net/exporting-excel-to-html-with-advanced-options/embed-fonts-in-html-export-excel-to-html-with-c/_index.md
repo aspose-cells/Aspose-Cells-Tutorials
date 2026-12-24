@@ -60,10 +60,6 @@ title: Osadzanie czcionek w HTML – Eksportuj Excel do HTML w C#
 url: /pl/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Osadzanie czcionek w HTML – Eksportowanie Excela do HTML w C#
 
 Zastanawiałeś się kiedyś, jak **osadzić czcionki w HTML**, eksportując skoroszyt Excela? Nie jesteś jedyny. Gdy udostępniasz arkusz kalkulacyjny jako stronę internetową, brakujące czcionki mogą zamienić elegancki raport w nieczytelny bałagan — szczególnie jeśli odbiorca nie ma zainstalowanej oryginalnej czcionki.
@@ -245,8 +241,3 @@ Szczęśliwego kodowania i niech Twoje arkusze kalkulacyjne zawsze wyglądają d
 - [Konwertowanie Excela do HTML w Javie przy użyciu Aspose.Cells: Przewodnik krok po kroku](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Eksportowanie Excela do HTML przy użyciu Aspose.Cells Java: Przewodnik krok po kroku](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [Konwertowanie Excela do HTML z podpowiedziami przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

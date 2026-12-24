@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvořte sešit aplikace Excel s koláčovým grafem pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -234,11 +227,3 @@ Vytváření excelových sešitů s koláčovými grafy pomocí Aspose.Cells pro
 - „Aspose.Cells pro .NET“
 - "Vytvořit sešit aplikace Excel"
 - "Excelovský koláčový graf"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

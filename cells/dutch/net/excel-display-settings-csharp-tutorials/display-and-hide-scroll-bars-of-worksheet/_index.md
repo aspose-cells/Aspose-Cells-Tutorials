@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schuifbalken van werkblad weergeven en verbergen
 
 ## Invoering
@@ -48,7 +42,6 @@ Laten we de taak nu opdelen in behapbare stappen.
 
 Hier geeft u het pad op naar het Excel-bestand waarmee u wilt werken.
 
-
 ```csharp
 string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
@@ -58,7 +51,6 @@ Vervangen `YOUR DOCUMENT DIRECTORY` met het daadwerkelijke pad waar uw Excel-bes
 ## Stap 2: Een bestandsstroom maken
 
 Hier maakt u een bestandsstroom om het Excel-bestand te lezen.
-
 
 ```csharp
 FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
@@ -70,7 +62,6 @@ De `FileStream` Met de klasse kunt u bestanden lezen en ernaar schrijven. In dit
 
 Vervolgens moet u een `Workbook` object dat uw Excel-bestand in de code vertegenwoordigt.
 
-
 ```csharp
 Workbook workbook = new Workbook(fstream);
 ```
@@ -80,7 +71,6 @@ Dit `Workbook` Het object bevat nu alle gegevens en instellingen van uw Excel-be
 ## Stap 4: Verberg de verticale schuifbalk
 
 Nu komt het leuke gedeelte! Je kunt de verticale schuifbalk verbergen voor een overzichtelijkere interface.
-
 
 ```csharp
 workbook.Settings.IsVScrollBarVisible = false;
@@ -92,7 +82,6 @@ Door het instellen `IsVScrollBarVisible` naar `false`De verticale schuifbalk is 
 
 Net als bij verticaal scrollen, kunt u de horizontale schuifbalk ook verbergen.
 
-
 ```csharp
 workbook.Settings.IsHScrollBarVisible = false;
 ```
@@ -103,7 +92,6 @@ Ook hier maken we de horizontale schuifbalk onzichtbaar. Zo heb je meer controle
 
 Nadat u de zichtbaarheidsinstellingen hebt gewijzigd, moet u uw wijzigingen opslaan. 
 
-
 ```csharp
 workbook.Save(dataDir + "output.xls");
 ```
@@ -113,7 +101,6 @@ Deze code slaat de gewijzigde werkmap op onder een nieuwe naam (`output.xls`). H
 ## Stap 7: Sluit de bestandsstroom
 
 Denk er ten slotte aan om altijd uw bestandsstromen te sluiten om systeembronnen vrij te maken.
-
 
 ```csharp
 fstream.Close();
@@ -141,11 +128,3 @@ Controleer de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net
 
 ### Wat moet ik doen als ik problemen ondervind bij het gebruik van Aspose.Cells?  
 U kunt hulp zoeken of problemen melden in het Aspose-ondersteuningsforum [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

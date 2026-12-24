@@ -24,10 +24,6 @@ title: Cara membuat workbook dan mengonversi string menjadi tanggal di C#
 url: /id/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara membuat workbook dan mengonversi string menjadi tanggal di C#
 
 Pernah bertanya-tanya **cara membuat workbook** yang mengubah teks biasa seperti `"R3-04-01"` menjadi nilai `DateTime` yang sebenarnya? Anda bukan satu-satunya—banyak pengembang mengalami masalah ini saat mengambil data dari sistem warisan atau input pengguna. Kabar baik? Dengan beberapa baris C# dan Aspose.Cells Anda dapat melakukannya dengan cepat, tanpa perlu parsing manual.
@@ -187,8 +183,3 @@ Dari sini Anda dapat memperluas logika ke seluruh kolom, mengimpor data CSV, ata
 Siap untuk naik level? Coba terapkan format angka khusus (`Number = 22`) untuk menampilkan tanggal sebagai `yyyy-mm-dd`, atau jelajahi utilitas `DateTimeConversion` Aspose.Cells untuk skenario yang lebih kompleks.
 
 Selamat coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

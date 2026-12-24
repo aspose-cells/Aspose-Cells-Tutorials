@@ -61,10 +61,6 @@ url: /ja/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-ch
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでExcel数式を計算するためのAspose.Cells Maven依存関係の追加
 
 Calculating Excel formulas in Java can be a performance bottleneck, especially with large workbooks that contain thousands of inter‑dependent cells. By adding the **aspose cells maven dependency**, you gain access to Aspose.Cells’ powerful calculation engine, which lets you enable calculation chains, run a single‑call formula evaluation, and automatically refresh dependent cells. This tutorial walks you through the complete setup, demonstrates four key features, and shows how to keep your workbook fast and accurate. For more details, see the [official documentation](https://reference.aspose.com/cells/java/).
@@ -261,11 +257,3 @@ A: 計算チェーンを有効にし、シートを個別に処理し、必要�
 - [Aspose Cells の使い方 – Java 用 Excel エンジンチュートリアル](/cells/java/calculation-engine/)
 - [Aspose.Cells Java マスタリング: Excel ブックの数式計算を中断する方法](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Aspose.Cells Java: カスタム計算エンジンガイド](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αποσυγχώνευση κελιών Excel σε Java χρησιμοποιώντας το Aspose.Cells: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -172,11 +165,3 @@ workbook.save("path/to/your/output/file.xlsx");
 - **Δωρεάν δοκιμή:** Ξεκινήστε να πειραματίζεστε με μια δοκιμαστική έκδοση από [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/cells/java/).
 - **Προσωρινή Άδεια:** Υποβάλετε αίτηση για εκτεταμένες δοκιμές μέσω του [Σελίδα Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη:** Αλληλεπιδράστε με την κοινότητα και λάβετε βοήθεια στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

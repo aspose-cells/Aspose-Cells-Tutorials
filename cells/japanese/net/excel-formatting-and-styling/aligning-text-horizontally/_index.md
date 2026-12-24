@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelセル内のテキストを水平に揃える
 
 ## 導入
@@ -96,11 +90,3 @@ Aspose.Cells は、開発者がプログラムによって Excel ファイルを
 Aspose.Cells は、XLS、XLSX など、幅広い Excel 形式をサポートしています。
 ### Aspose.Cells のサポートはどこで受けられますか?
 ヘルプは以下からご覧いただけます。 [Aspose.Cells サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

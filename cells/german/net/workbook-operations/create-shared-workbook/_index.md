@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie eine freigegebene Arbeitsmappe mit Aspose.Cells
 
 ## Einführung
@@ -89,11 +83,3 @@ Aspose.Cells bietet eine kostenlose Testversion an. Für die weitere Nutzung ist
 Absolut! Aspose.Cells ist für die effiziente Verarbeitung großer Datensätze konzipiert.
 ### Wo erhalte ich Support für Aspose.Cells?  
 Sie können auf das Support-Forum zugreifen [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

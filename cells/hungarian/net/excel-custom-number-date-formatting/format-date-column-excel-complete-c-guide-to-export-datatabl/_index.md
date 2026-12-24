@@ -54,10 +54,6 @@ title: Dátum oszlop formázása Excelben – Teljes C# útmutató a DataTable e
 url: /hu/net/excel-custom-number-date-formatting/format-date-column-excel-complete-c-guide-to-export-datatabl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dátum oszlop formázása Excelben – Teljes C# útmutató a DataTable exportálásához
 
 Ever needed to **format date column Excel** when pulling data from a database, but the cells kept showing raw timestamps? You're not the only one. In many business apps the default export dumps a `DateTime` value like `2024‑03‑15 00:00:00` and nobody wants that clutter.  
@@ -295,8 +291,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan importáljunk DataTable-t Excelbe Aspose.Cells for .NET használatával (lépésről‑lépésre útmutató)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Excel adatok exportálása DataTable-be Aspose.Cells for .NET‑vel: Teljes útmutató](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [HTML karakterláncok exportálása Excelből DataTable-be Aspose.Cells for .NET‑vel: Lépésről‑lépésre útmutató](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

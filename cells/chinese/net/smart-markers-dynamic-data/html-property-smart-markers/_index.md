@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在智能标记中使用 HTML 属性 Aspose.Cells .NET
 
 ## 介绍
@@ -91,11 +85,3 @@ Aspose.Cells 是一个用于管理 Excel 文件的 .NET 库，允许用户创建
 它主要适用于 XLS、XLSX 和 CSV 等 Excel 格式。
 ### Aspose.Cells 有客户支持吗？
 是的，您可以从 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

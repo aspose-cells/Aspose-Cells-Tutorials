@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'deki Hücrelerden Veri Alma
 
 ## giriiş
@@ -46,7 +40,6 @@ Bu ad alanları içe aktarıldığında, kodlamaya başlamaya hazırsınız. Sü
 
 İlk adım, Excel dosyanızın bulunduğu belgeler dizininize giden yolu tanımlamaktır. Bu önemlidir çünkü uygulamaya çalışmak istediğiniz dosyayı nerede bulacağını söyler.
 
-
 ```csharp
 // Belgeler dizinine giden yol.
 string dataDir = "Your Document Directory";
@@ -57,7 +50,6 @@ Yer değiştirmek `"Your Document Directory"` gerçek yolunuzla `book1.xls` dosy
 ## Adım 2: Mevcut Çalışma Kitabını Açın
 
 Artık belge dizinini ayarladığınıza göre, bir sonraki adım çalışmak istediğiniz çalışma kitabını (Excel dosyasını) açmaktır.
-
 
 ```csharp
 // Mevcut bir çalışma kitabını açma
@@ -70,7 +62,6 @@ Burada bir tane yaratıyoruz `Workbook` Excel dosyasının tam yolunu geçirerek
 
 Çalışma kitabını açtıktan sonra, veri almak istediğiniz belirli çalışma sayfasına erişmek isteyeceksiniz. Bu durumda, ilk çalışma sayfasına erişeceğiz.
 
-
 ```csharp
 // İlk çalışma sayfasına erişim
 Worksheet worksheet = workbook.Worksheets[0];
@@ -81,7 +72,6 @@ The `Worksheets` koleksiyon, çalışma kitabındaki farklı sayfalara erişmeni
 ## Adım 4: Hücreler Arasında Döngü
 
 Artık çalışma sayfanız olduğuna göre, verileri almak için her hücrede döngü oluşturmanın zamanı geldi. İşte sihir burada gerçekleşiyor!
-
 
 ```csharp
 foreach (Cell cell1 in worksheet.Cells)
@@ -161,11 +151,3 @@ Destek almak için şu adresi ziyaret edebilirsiniz: [Aspose forumu](https://for
 
 ### Geçici lisans var mı?  
 Evet, Aspose değerlendirme amaçları için geçici bir lisans sunar. Daha fazla bilgi bulabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

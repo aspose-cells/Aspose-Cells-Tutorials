@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Javu
 ## Zavedení
 Převod datových sad Excelu do textových formátů, jako je CSV, se zachováním specifických detailů, jako jsou oddělovače, může být náročný. Tato komplexní příručka ukazuje, jak používat Aspose.Cells pro Javu k efektivnímu načítání, konfiguraci a ukládání sešitů Excelu jako souborů CSV. Po absolvování tohoto tutoriálu zvládnete tyto procesy ve svých aplikacích Java.
@@ -124,11 +117,3 @@ Prozkoumejte další funkce Aspose.Cells, jako je manipulace s daty a pokročil�
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/java/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

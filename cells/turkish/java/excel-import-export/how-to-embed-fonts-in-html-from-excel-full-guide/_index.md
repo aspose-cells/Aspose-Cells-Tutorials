@@ -47,10 +47,6 @@ title: Excel'den HTML'ye Yazı Tipi Gömme – Tam Rehber
 url: /tr/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den HTML'ye Fontları Gömme – Tam Kılavuz
 
 Hiç **fontları nasıl gömeceğinizi** bir elektronik tabloyu web sayfası olarak paylaşmanız gerektiğinde merak ettiniz mi? Tek başınıza değilsiniz. Bir Excel çalışma kitabını HTML'ye dışa aktardığınızda, varsayılan davranış genellikle orijinal yazı tiplerini atar ve size kaynağa hiç benzemeyen genel sistem fontları bırakır.  
@@ -216,8 +212,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Aspose.Cells Java Kullanarak Excel Dosyalarından Fontları Yükleme ve Çıkarma: Tam Kılavuz](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Aspose.Cells Java ile Excel'i HTML'ye Dışa Aktarma: Adım Adım Kılavuz](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [Aspose.Cells for Java Kullanarak HTML Dışa Aktarımında Çerçeve Scriptlerini ve Belge Özelliklerini Devre Dışı Bırakma](/cells/english/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

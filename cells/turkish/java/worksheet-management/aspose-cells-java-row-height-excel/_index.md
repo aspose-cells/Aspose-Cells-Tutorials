@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java Kullanarak Excel Satır Yüksekliği Ayarlamasını Otomatikleştirin
 
 ## giriiş
@@ -189,11 +182,3 @@ Denemeye hazır mısınız? Bugün öğrendiklerinizi bir sonraki projenizde uyg
 - **Satın Alma Seçenekleri**: Lisanslama ayrıntılarını şu adreste bulabilirsiniz: [Aspose Satın Alma](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme**: Ücretsiz deneme sürümüyle Aspose.Cells'i deneyin [Burada](https://releases.aspose.com/cells/java/).
 - **Destek Forumları**: Tartışmalara katılın ve sorular sorun [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

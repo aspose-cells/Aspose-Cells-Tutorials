@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera cellområde till bild med Aspose.Cells
 
 ## Introduktion
@@ -114,11 +108,3 @@ Du måste upprepa renderingsstegen för varje område du vill exportera.
 Absolut! Du kan integrera den här koden i större applikationer eller skript för att automatisera dina Excel-uppgifter.
 ### Var kan jag få ytterligare stöd?
 För ytterligare hjälp, besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

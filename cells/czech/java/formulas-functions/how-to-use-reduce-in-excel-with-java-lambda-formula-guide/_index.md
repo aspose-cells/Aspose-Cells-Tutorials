@@ -49,10 +49,6 @@ title: Jak použít Reduce v Excelu s Javou – Průvodce lambda vzorci
 url: /cs/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak použít Reduce v Excelu s Javou – Průvodce lambda vzorci
 
 Už jste se někdy zamýšleli **jak použít reduce** v Excelu při psaní kódu v Javě? Nejste sami. Mnoho vývojářů narazilo na problém při kombinaci nových dynamických pole funkcí Excelu s automatizací založenou na Javě a odpověď není tak kryptická, jak se na první pohled zdá.
@@ -234,8 +230,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Mistrovství v Aspose.Cells Java: Jak přerušit výpočet vzorců v sešitech Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Jak převést názvy buněk Excel na indexy pomocí Aspose.Cells pro Java: krok za krokem](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Jak vytvořit a formátovat buňky Excel pomocí Aspose.Cells pro Java: krok za krokem](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

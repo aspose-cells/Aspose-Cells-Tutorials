@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit soubor ve formátu PDF
 
 ## Zavedení
@@ -90,11 +84,3 @@ Kromě PDF můžete soubory ukládat v různých formátech, jako jsou XLSX, CSV
 Můžete se s nimi spojit [fórum podpory](https://forum.aspose.com/c/cells/9) o pomoc.
 ### Kde najdu další příklady použití Aspose.Cells?
 Ten/Ta/To [Dokumentace Aspose](https://reference.aspose.com/cells/net/) je vynikajícím zdrojem různých příkladů kódu a tutoriálů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

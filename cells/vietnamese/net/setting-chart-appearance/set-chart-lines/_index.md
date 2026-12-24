@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập biểu đồ dòng
 
 ## Giới thiệu
@@ -203,11 +197,3 @@ Có, Aspose hỗ trợ nhiều loại biểu đồ khác nhau, bao gồm biểu 
 
 ### Làm thế nào để tôi có được giấy phép tạm thời cho Aspose.Cells?  
 Bạn có thể nộp đơn xin một [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) thông qua trang web Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

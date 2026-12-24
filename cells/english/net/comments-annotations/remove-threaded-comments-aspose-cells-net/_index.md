@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Remove Threaded Comments from Excel Workbooks Using Aspose.Cells for .NET
 
 ## Introduction
@@ -186,11 +179,3 @@ Ready to try it out? Implement the solution in your projects and see how it simp
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey to mastering Excel file manipulation with Aspose.Cells for .NET and elevate your productivity today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

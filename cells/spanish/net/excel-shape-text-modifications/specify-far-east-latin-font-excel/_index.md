@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especificar fuentes del Lejano Oriente y latín en Excel
 
 ## Introducción
@@ -107,11 +101,3 @@ Sí, Aspose ofrece una prueba gratuita. Puedes... [Descárgalo aquí](https://re
 Puede solicitar apoyo y encontrar recursos valiosos en el [Foros de Aspose](https://forum.aspose.com/c/cells/9).
 ### ¿Dónde puedo comprar Aspose.Cells?
 Puedes comprar Aspose.Cells directamente desde [Sitio web de Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

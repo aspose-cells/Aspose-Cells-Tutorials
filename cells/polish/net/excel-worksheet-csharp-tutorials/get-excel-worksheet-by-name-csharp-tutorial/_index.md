@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz arkusz kalkulacyjny Excel według nazwy Samouczek C#
 
 ## Wstęp
@@ -127,11 +121,3 @@ Chociaż jest [bezpłatny okres próbny](https://releases.aspose.com/) Jeśli je
 
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?
 Możesz uzyskać wsparcie za ich pośrednictwem [forum wsparcia](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

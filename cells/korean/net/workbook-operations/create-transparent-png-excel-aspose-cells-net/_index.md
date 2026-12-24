@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 투명 PNG 만들기
 
 오늘날 데이터 중심 사회에서 효과적인 소통을 위해서는 정보를 시각적으로 표현하는 것이 매우 중요합니다. Excel 시트를 웹 페이지나 프레젠테이션에 자연스럽게 통합되는 이미지로 변환해야 하는 경우가 많습니다. 이 튜토리얼에서는 Aspose.Cells for .NET을 사용하여 Excel 스프레드시트를 투명한 PNG 이미지로 변환하는 방법을 안내합니다.
@@ -144,11 +137,3 @@ Aspose.Cells를 사용할 때 애플리케이션의 성능을 최적화하려면
 - **무료 체험**: [Aspose.Cells 무료 체험판](https://releases.aspose.com/cells/net/)
 - **임시 면허**: [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

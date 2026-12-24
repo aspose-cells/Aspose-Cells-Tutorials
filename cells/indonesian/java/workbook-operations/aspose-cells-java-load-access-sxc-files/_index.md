@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memuat dan Mengakses File SXC dengan Aspose.Cells di Java: Panduan Lengkap
 ## Bevezetés
 Menangani format spreadsheet lama seperti SXC, yang merupakan bawaan OpenOffice Calc, bisa jadi sulit. Dengan Aspose.Cells untuk Java, Anda dapat memuat dan memanipulasi file-file ini secara efisien menggunakan kekuatan Java. Tutorial ini menyediakan panduan langkah demi langkah tentang cara memuat dan mengakses data dari file SXC dengan Aspose.Cells.
@@ -138,11 +131,3 @@ Aspose.Cells dapat membaca berkas yang mendukung makro, namun menjalankan makro 
 - **Ideiglenes engedély:** [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 Dengan mengikuti panduan lengkap ini, Anda kini siap bekerja secara efisien dengan file SXC menggunakan Aspose.Cells untuk Java. Baik Anda seorang pengembang yang ingin menyempurnakan aplikasi atau organisasi yang ingin menyederhanakan tugas pemrosesan data, Aspose.Cells menawarkan berbagai alat yang diperlukan untuk mencapai tujuan ini dengan lancar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

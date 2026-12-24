@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Instanciák létrehozása, munkafüzetek konfigurálása és intelligens jelölők használata
 Használja ki az Excel adatfeldolgozásának teljes potenciálját az Aspose.Cells for Java segítségével. Ez az átfogó útmutató végigvezeti Önt egy Workbook objektum konfigurálásán az idézőjelek előtagjainak kezelésére és az intelligens jelölők dinamikus adatbeszúráshoz való kihasználásán. Tökéletes azoknak a fejlesztőknek, akik egyszerűsíteni szeretnék adatkezelési feladataikat Java-ban.
 
@@ -162,11 +155,3 @@ Készen állsz arra, hogy Excel-kezelési képességeidet a következő szintre 
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd a tudásodat és fejleszd az Excel feldolgozási feladataidat az Aspose.Cells for Java használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

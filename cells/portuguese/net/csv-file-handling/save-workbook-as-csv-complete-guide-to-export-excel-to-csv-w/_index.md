@@ -39,10 +39,6 @@ title: Salvar Pasta de Trabalho como CSV – Guia Completo para Exportar Excel p
 url: /pt/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Pasta de Trabalho como CSV – Guia Completo para Exportar Excel para CSV com Dígitos Controlados
 
 Já se perguntou **como limitar a saída CSV** ao exportar uma pasta de trabalho do Excel? Talvez você já tenha tentado **escrever número em célula** e o CSV resultante ficou bagunçado, com uma parede de casas decimais que você não precisa. A boa notícia é que, com Aspose.Cells, você pode **salvar pasta de trabalho como CSV** controlando precisamente o número de dígitos significativos. Neste tutorial, percorreremos cada passo, desde a criação da pasta de trabalho até a configuração de `CsvSaveOptions` para que o arquivo contenha exatamente os dados desejados.
@@ -206,8 +202,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

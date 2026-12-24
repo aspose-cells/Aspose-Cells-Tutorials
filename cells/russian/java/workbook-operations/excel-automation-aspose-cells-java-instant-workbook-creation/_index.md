@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение автоматизации Excel с помощью Aspose.Cells Java: мгновенное создание рабочей книги
 
 ## Введение
@@ -194,12 +187,3 @@ Aspose.Cells для Java открывает многочисленные воз�
 - **Поддерживать:** Есть вопросы? Посетите [Форум Aspose](https://forum.aspose.com/c/cells/9)
 
 Начните свое путешествие по автоматизации Excel сегодня и откройте для себя мир эффективности с Aspose.Cells для Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

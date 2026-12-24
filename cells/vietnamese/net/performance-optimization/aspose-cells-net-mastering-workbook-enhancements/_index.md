@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Workbook và cải tiến hình dạng với Aspose.Cells cho .NET
 
 Bạn có muốn cải thiện sổ làm việc Excel của mình theo chương trình không? Cho dù bạn đang tự động tạo báo cáo hay tạo bảng tính tương tác, việc thành thạo nghệ thuật tự động hóa Excel là điều quan trọng. Hướng dẫn toàn diện này sẽ hướng dẫn bạn sử dụng Aspose.Cells cho .NET để tạo và cấu hình sổ làm việc, thêm hình dạng như hộp văn bản và áp dụng các kiểu như WordArt.
@@ -193,11 +186,3 @@ Bây giờ bạn đã khám phá cách tạo, cấu hình và cải thiện sổ
 - **Diễn đàn hỗ trợ**: [Đặt câu hỏi](https://forum.aspose.com/c/cells/9)
 
 Bây giờ bạn đã có kiến thức và công cụ để tạo sổ làm việc Excel tinh vi, tại sao không thử? Khám phá khả năng của Aspose.Cells cho .NET và xem cách nó có thể hợp lý hóa quy trình làm việc của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

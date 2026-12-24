@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A táblázat vezérlőfülének szélessége
 
 ## Bevezetés
@@ -115,11 +109,3 @@ Egyszerűen állítsa vissza `workbook.Settings.SheetTabBarWidth` az alapértelm
 
 ### Az Aspose.Cells támogat más testreszabási lehetőségeket a fülekhez?
 Igen, a fülek színét, láthatóságát és egyéb megjelenítési beállításokat az Aspose.Cells for .NET segítségével is szabályozhatod.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Wie man ein Array in Excel mit C# erstellt – Schritt‑für‑Schritt�
 url: /de/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Array in Excel mit C# erstellt – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich jemals gefragt, **wie man ein Array erstellt** in Excel mit C#, ohne Stunden damit zu verbringen, in der Dokumentation zu wühlen? Sie sind nicht allein. Viele Entwickler stoßen an ihre Grenzen, wenn sie einen dynamischen Spill‑Bereich, einen schnellen trigonometrischen Wert oder einfach eine saubere XLSX‑Datei benötigen, die auf die Festplatte geschrieben wird. In diesem Tutorial lösen wir das Problem sofort – indem wir ein kleines Workbook bauen, das eine expandierende Array‑Formel schreibt, eine Kotangens‑Berechnung einsetzt und alles als XLSX‑Datei speichert.
@@ -209,8 +205,3 @@ Damit haben Sie **wie man ein Array in Excel mit C#** von Grund auf erstellt, Se
 4. Persistieren Sie das Ergebnis mit `SaveFormat.Xlsx`, um eine universell lesbare Datei zu erhalten.
 
 Bereit für den nächsten Schritt? Versuchen Sie, `COT(PI()/4)` zu ersetzen durch ...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

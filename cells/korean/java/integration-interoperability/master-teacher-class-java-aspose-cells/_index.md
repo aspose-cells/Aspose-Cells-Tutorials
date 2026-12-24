@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells 통합을 통한 Java Teacher 클래스 구현 마스터하기
 
 ## 소개
@@ -148,12 +141,3 @@ public void exportStudentData() {
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이러한 개념을 숙지하고 Aspose.Cells를 활용하면 Java 애플리케이션에서 복잡한 데이터 관리 작업을 처리할 수 있는 역량을 갖추게 됩니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: How to Repeat Items in Excel – Dynamic Row Generation with C#
 url: /net/row-and-column-management/how-to-repeat-items-in-excel-dynamic-row-generation-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Repeat Items in Excel – Dynamic Row Generation with C#
 
 Ever wondered **how to repeat items in Excel** without manually copying rows? Maybe you’ve got a list of orders, each with several line items, and you need a neat worksheet that expands automatically. In this tutorial you’ll see exactly that: we’ll generate Excel rows dynamically and **populate an Excel template C#** using the powerful Smart Marker feature of Aspose.Cells.
@@ -229,8 +225,3 @@ What’s next? Try adding totals, conditional formatting, or exporting the same 
 If you found this guide helpful, give it a star on GitHub, share it with teammates, or drop a comment below. Happy coding, and enjoy the power of automated Excel generation! 
 
 ![Screenshot of generated Excel rows showing how to repeat items in Excel](/images/repeat-items-excel.png "how to repeat items in Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

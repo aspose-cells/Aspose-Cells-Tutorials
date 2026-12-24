@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa một hàng trong Aspose.Cells .NET
 
 ## Giới thiệu
@@ -87,12 +81,3 @@ Sử dụng `worksheet.Cells.DeleteColumn(columnIndex)` Ở đâu `columnIndex` 
 Hoàn toàn có thể. Bạn có thể sử dụng câu lệnh có điều kiện để xác định và xóa các hàng dựa trên dữ liệu hoặc giá trị trong các ô cụ thể.
 ### Làm thế nào tôi có thể nhận Aspose.Cells miễn phí?  
 Bạn có thể dùng thử Aspose.Cells miễn phí bằng cách nhận [giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) hoặc tải xuống [phiên bản dùng thử miễn phí](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

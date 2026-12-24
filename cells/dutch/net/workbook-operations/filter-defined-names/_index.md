@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gedefinieerde namen filteren tijdens het laden van de werkmap
 
 ## Invoering
@@ -89,12 +83,3 @@ Absoluut! Aspose.Cells is uitstekend geschikt voor het programmatisch maken, wij
 Ja! U kunt Aspose.Cells gratis uitproberen met hun proefversie beschikbaar [hier](https://releases.aspose.com/).
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?  
 Je kunt ondersteuning vinden en contact leggen met de community op het Aspose-forum [hier](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

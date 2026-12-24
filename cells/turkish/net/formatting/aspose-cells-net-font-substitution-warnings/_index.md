@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Yazı Tipi Değiştirme Uyarıları Nasıl Uygulanır
 
 ## giriiş
@@ -159,12 +152,3 @@ Başlamaya hazır mısınız? Bu çözümü bir sonraki projenizde uygulamaya ç
 - **Ücretsiz Deneme:** Özellikleri keşfedin [ücretsiz deneme](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans:** Bir tane edinin [geçici lisans](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** Yardım alın [Aspose forumu](https://forum.aspose.com/c/cells/) ek yardım ve tartışmalar için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: werkmappen instantiëren, configureren en slimme markeringen gebruiken
 Benut het volledige potentieel van Excel-gegevensverwerking met Aspose.Cells voor Java. Deze uitgebreide handleiding begeleidt u bij het configureren van een werkmapobject voor het verwerken van aanhalingstekens en het gebruik van slimme markeringen voor dynamische gegevensinvoeging. Perfect voor ontwikkelaars die hun gegevensmanipulatie in Java willen stroomlijnen.
 
@@ -162,11 +155,3 @@ Klaar om je Excel-vaardigheden naar een hoger niveau te tillen? Probeer deze tec
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ontdek deze bronnen om je begrip te verdiepen en je Excel-verwerkingstaken te verbeteren met Aspose.Cells voor Java. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ochrana souboru Excelu
 
 ## Zavedení
@@ -45,8 +39,6 @@ Jedním z nejlepších způsobů, jak porozumět jakékoli technologii, je pono�
 
 Stručně řečeno, svět Aspose.Cells pro .NET je bohatý a rozmanitý a hemží se možnostmi pro vylepšení vašich úkolů souvisejících s Excelem. V našich komplexních tutoriálech najdete vše, co potřebujete ke zlepšení svých dovedností, automatizaci procesů a zajištění bezpečnosti dat. Tak na co čekáte? Ponořte se do našich zdrojů, prozkoumejte každý tutoriál a transformujte způsob, jakým pracujete s Excelem, ještě dnes! Pokud vás zaujme zvědavost, nezapomeňte [číst dále](./protect-excel-worksheet/) o konkrétních funkcích pro další rozšíření vašich znalostí.
 
-
-
 ## Návody 
 | Název | Popis |
 | --- | --- |
@@ -59,11 +51,3 @@ Stručně řečeno, svět Aspose.Cells pro .NET je bohatý a rozmanitý a hemž�
 | [Ochrana konkrétních buněk v listu aplikace Excel](./protect-specific-cells-in-a-excel-worksheet/) | Naučte se, jak chránit konkrétní buňky v listu aplikace Excel pomocí Aspose.Cells pro .NET v tomto podrobném tutoriálu. |  
 | [Ochrana konkrétního sloupce v listu aplikace Excel](./protect-specific-column-in-excel-worksheet/) | Naučte se, jak efektivně chránit konkrétní sloupce v Excelu pomocí Aspose.Cells pro .NET a zajistit tak, aby vaše data zůstala v bezpečí a neměnná. |  
 | [Ochrana konkrétního řádku v listu aplikace Excel](./protect-specific-row-in-excel-worksheet/) | Naučte se, jak chránit konkrétní řádky v listech aplikace Excel pomocí Aspose.Cells pro .NET. Podrobný návod přizpůsobený vývojářům. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

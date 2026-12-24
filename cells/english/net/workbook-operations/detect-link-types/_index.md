@@ -7,12 +7,6 @@ weight: 17
 url: /net/workbook-operations/detect-link-types/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detect Link Types in Workbook
 
 ## Introduction
@@ -90,11 +84,3 @@ Yes, you can create ranges that encompass entire worksheets, specific rows, or s
 Ensure your Excel file has hyperlinks and that you are pointing to the correct range in the worksheet.
 ### Where can I find more information about Aspose.Cells?
 The [documentation](https://reference.aspose.com/cells/net/) is a fantastic resource for learning more about its features.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Πώς να δημιουργήσετε βιβλίο εργασίας Exce
 url: /el/python/formatting/how-to-create-excel-workbook-in-python-and-format-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε βιβλίο εργασίας Excel σε Python και να μορφοποιήσετε ημερομηνίες
 
 Αν χρειάζεστε **create Excel workbook Python** και να εφαρμόσετε οπτικές ενδείξεις βάσει ημερομηνιών, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα δείτε πώς να εισάγετε ημερομηνίες σε κελιά Excel, να μορφοποιήσετε αυτά τα κελιά με `mm/dd/yyyy`, να χρωματίσετε κελιά βάσει ημερομηνίας, και τελικά **save workbook as XLSX**.
@@ -228,8 +224,3 @@ def apply_yesterday_highlight(worksheet, address_range):
 - [Δημιουργία βιβλίου εργασίας Excel Python με Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
 - [Δημιουργία βιβλίου εργασίας Excel Python – Οδηγός βήμα‑βήμα με Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
 - [Δημιουργία βιβλίου εργασίας Excel Python – Πλήρης οδηγός με Aspose.Cells](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

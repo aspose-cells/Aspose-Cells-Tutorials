@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Limpar todas as quebras de página
 
 ## Introdução
@@ -113,11 +107,3 @@ Você pode solicitar uma licença temporária para desbloquear todos os recursos
 
 ### Quais formatos o Aspose.Cells suporta?
 O Aspose.Cells suporta vários formatos de planilha, incluindo XLS, XLSX, CSV e muito mais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

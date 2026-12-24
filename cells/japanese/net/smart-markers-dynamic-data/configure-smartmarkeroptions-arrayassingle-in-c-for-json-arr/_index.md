@@ -32,10 +32,6 @@ title: C#でJSON配列用にSmartMarkerOptionsのArrayAsSingleを設定する
 url: /ja/net/smart-markers-dynamic-data/configure-smartmarkeroptions-arrayassingle-in-c-for-json-arr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で SmartMarkerOptions の ArrayAsSingle を設定して JSON 配列を扱う方法
 
 Excel ファイルを Aspose.Cells で生成する際に **SmartMarkerOptions の ArrayAsSingle を設定** したい場合は、このガイドで手順を確認できます。JSON 配列を複数行に分割せず、1 つのセルにそのまま保持する方法を紹介します。
@@ -228,8 +224,3 @@ C# で Aspose.Cells の Smart Marker を使用する際に、JSON 配列を単�
 - [JSON から Excel ワークブックを作成 – 完全 Aspose.Cells ガイド](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Aspose Cells Net で Excel ワークブックを作成・構成](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Aspose Cells Net で Excel ワークブックを作成・構成](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

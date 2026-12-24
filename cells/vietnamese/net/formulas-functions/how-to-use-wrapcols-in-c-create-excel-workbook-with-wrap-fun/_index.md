@@ -22,10 +22,6 @@ title: Cách sử dụng WRAPCOLS trong C# – Tạo sổ làm việc Excel vớ
 url: /vi/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng WRAPCOLS trong C# – Tạo Excel Workbook với các hàm Wrap
 
 Bạn đã bao giờ tự hỏi **cách sử dụng WRAPCOLS** khi tự động hoá Excel bằng C# chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi cần chuyển một dải ngang thành một mảng dọc mà không phải viết quá nhiều mã. Tin tốt là Aspose.Cells làm cho việc này trở nên dễ dàng.
@@ -203,8 +199,3 @@ Vì vậy bạn sẽ thấy một cột giá trị bắt đầu từ **C1** và 
 * **Pro tip:** Đặt việc tạo workbook trong một khối `using` nếu bạn đang nhắm tới .NET Core 3.1+ để đảm bảo tất cả tài nguyên được giải phóng kịp thời.
 * **Watch out for:** Đặt cùng một công thức trên một dải lớn mà không gọi `CalculateFormula()` có thể gây tắc nghẽn hiệu năng. Hãy batch‑process các công thức khi có thể.
 * **Tip:** Nếu bạn cần đọc lại các giá trị đã tính trong code, gọi `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Uzyskaj maksymalny zakres wyświetlania w programie Excel za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -175,12 +168,3 @@ A5: Użyj rozbudowanego interfejsu API Aspose.Cells do eksportowania, importowan
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Zacznij już dziś odkrywać możliwości Aspose.Cells dla .NET i przenieś automatyzację zadań w programie Excel na wyższy poziom!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

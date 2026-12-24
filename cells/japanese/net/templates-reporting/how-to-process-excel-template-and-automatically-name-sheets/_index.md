@@ -52,10 +52,6 @@ title: C#でExcelテンプレートを処理し、シート名を自動的に付
 url: /ja/net/templates-reporting/how-to-process-excel-template-and-automatically-name-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel テンプレートを処理しシートを自動的に名前付けする方法
 
 .NET アプリケーションで **Excel テンプレートを処理** する必要がある場合、本ガイドではワークブックを生成し **シートを自動的に名前付け** する信頼できる方法を示します。GroupDocs.Parser の `SmartMarkerProcessor` を使用すると、テンプレートにデータをバインドし、詳細シートを動的に作成し、手動で名前を変更することなくブックを整頓できます。
@@ -297,8 +293,3 @@ class ExcelTemplateProcessor
 - [Create Excel from Template – Step‑by‑Step Guide for .NET Developers](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Link Sheets in Excel with SmartMarker – Step‑by‑Step Guide](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

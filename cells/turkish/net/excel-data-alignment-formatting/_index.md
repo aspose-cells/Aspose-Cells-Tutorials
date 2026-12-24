@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Veri Hizalama ve Biçimlendirme
 
 ## giriiş
@@ -40,11 +34,3 @@ Aspose.Cells for .NET kullanarak biçimlendirmeyi kaybetmeden Excel hücrelerini
 
 ### [Excel'de Metni Kaydırma: Hücrede Metni Kaydır, Otomatik Sığdır ve Kaydet](./how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/)
 Aspose.Cells for .NET kullanarak Excel'de metni hücre içinde kaydırmayı, otomatik sığdırmayı ve kaydetmeyi öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení názvu písma v Excelu
 
 ## Zavedení
@@ -124,11 +118,3 @@ Aspose.Cells je komerční produkt, ale můžete začít s [bezplatná zkušebn�
 Rozhodně! Můžete to iterovat. `workbook.Worksheets` pro přístup k více listům v rámci stejného sešitu a jejich úpravu.
 ### Kde mohu najít pomoc, pokud narazím na problémy?  
 Můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) pro pomoc s jakýmikoli dotazy nebo problémy, se kterými se setkáte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

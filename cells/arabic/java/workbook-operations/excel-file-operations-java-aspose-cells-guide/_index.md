@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان عمليات ملفات Excel في Java باستخدام Aspose.Cells
 
 في بيئة اليوم المعتمدة على البيانات، تُعدّ إدارة ملفات Excel وتحليلها بكفاءة أمرًا بالغ الأهمية للشركات في مختلف القطاعات. سواء كنت محللًا ماليًا، أو متخصصًا في استخبارات الأعمال، أو شخصًا يُحب تنظيم البيانات بدقة، فإن التعامل مع ملفات Excel المعقدة قد يكون أمرًا صعبًا. يستكشف هذا الدليل الشامل كيفية تحميل مصنف Excel والوصول إلى المناطق المرجعية ضمن النطاقات المُسمّاة بسهولة باستخدام Aspose.Cells في Java.
@@ -193,11 +186,3 @@ Aspose.Cells مكتبة قوية توفر إمكانيات واسعة للتعا
 
 ## موارد
 - [توثيق Aspose.Cells](https://reference.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

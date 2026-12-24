@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कार्यपुस्तिका सेटिंग का उपयोग करके बाह्य संसाधनों को नियंत्रित करें
 
 ## परिचय
@@ -118,12 +112,3 @@ Aspose.Cells एक शक्तिशाली लाइब्रेरी ह�
 Aspose.Cells विभिन्न एक्सेल प्रारूपों का समर्थन करता है, जिसमें XLS, XLSX, CSV, आदि शामिल हैं।
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?
 आप Aspose सहायता फोरम पर जा सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) सहायता के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

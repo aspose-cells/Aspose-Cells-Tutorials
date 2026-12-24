@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد الخطوط لعرض المصنف
 
 ## مقدمة
@@ -99,11 +93,3 @@ Aspose.Cells for .NET هي مكتبة قوية تمكن المطورين من ا
 إذا لم تحدد مجلد الخطوط أو إذا كان المجلد غير صحيح، فقد لا يعرض ملف PDF الناتج الخطوط المطلوبة بشكل صحيح.
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Cells؟  
 يمكنك الوصول إلى الدعم أو طرح الأسئلة على [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

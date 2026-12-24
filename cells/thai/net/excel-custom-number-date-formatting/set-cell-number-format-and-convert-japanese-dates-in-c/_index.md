@@ -59,10 +59,6 @@ title: กำหนดรูปแบบตัวเลขของเซลล�
 url: /th/net/excel-custom-number-date-formatting/set-cell-number-format-and-convert-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่ารูปแบบตัวเลขของเซลล์และแปลงวันที่ญี่ปุ่นใน C#
 
 หากคุณต้องการ **set cell number format** ในโครงการอัตโนมัติ Excel ด้วย C# คู่มือนี้จะแสดงวิธี **apply Excel date format** และทำ **C# Excel date conversion** สำหรับวันที่ตามยุคญี่ปุ่น คุณจะได้ตัวอย่างที่สมบูรณ์และสามารถรันได้ซึ่งแปลงสตริงยุค Reiwa (เช่น `R3/04/01`) ให้เป็นวันที่ตามปฏิทินเกรกอเรียน `2021‑04‑01`.
@@ -234,7 +230,6 @@ wb.CalculateFormula();
 
 * สำรวจ ID รูปแบบที่มีอยู่ในตัวอื่น ๆ
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งข้อมูลมีตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ.
@@ -242,8 +237,3 @@ wb.CalculateFormula();
 - [ตั้งค่ารูปแบบวันที่ Excel ใน C# – คู่มือขั้นตอนเต็ม](/cells/english/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/)
 - [วิธีใช้รูปแบบตัวเลขใน Excel ด้วย Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
 - [วิธีใช้รูปแบบตัวเลขกำหนดเองใน Excel ด้วย C#](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

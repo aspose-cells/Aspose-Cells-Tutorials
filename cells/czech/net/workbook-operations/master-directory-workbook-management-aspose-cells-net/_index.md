@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Správa hlavních adresářů a sešitů v .NET pomocí Aspose.Cells pro automatizaci Excelu
 
 ## Zavedení
@@ -196,11 +189,3 @@ Podívejte se na [Dokumentace Aspose](https://reference.aspose.com/cells/net/) a
 - **Fórum podpory:** [Komunita podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 touto příručkou jste nyní vybaveni k vytváření a správě adresářů a úpravě sešitů aplikace Excel pomocí Aspose.Cells v .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

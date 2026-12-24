@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động hóa vùng in Excel với Aspose.Cells cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -186,11 +179,3 @@ Sẵn sàng đưa kỹ năng tự động hóa của bạn lên một tầm cao 
 - **Diễn đàn hỗ trợ**: [Cộng đồng hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bắt đầu hành trình tự động hóa xử lý Excel với Aspose.Cells và thay đổi cách bạn xử lý dữ liệu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

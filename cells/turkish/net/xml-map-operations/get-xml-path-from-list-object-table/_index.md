@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Liste Nesnesi Tablosundan XML Yolunu Alın
 
 ## giriiş
@@ -84,11 +78,3 @@ Evet, Aspose.Cells, Excel dosyalarındaki XML verilerini yönetmenize ve değiş
 Evet, Aspose.Cells .NET Core, .NET Framework ve diğer çeşitli platformlarla tam uyumludur ve bu da onu farklı projeler için çok yönlü hale getirir.
 ### Aspose.Cells for .NET'i kullanmak için lisansa ihtiyacım var mı?
 Evet, Aspose.Cells üretim kullanımı için bir lisans gerektirir. Bir lisans edinebilirsiniz [geçici lisans](https://purchase.aspose.com/temporary-license/) veya tam lisansı satın alın [Aspose satın alma sayfası](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

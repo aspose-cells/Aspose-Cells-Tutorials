@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تجميد أجزاء من ورقة العمل
 
 ## مقدمة
@@ -146,11 +140,3 @@ fstream.Close();
 
 ### هل يمكنني استخدام Aspose.Cells على منصات مختلفة؟
 تم تصميم Aspose.Cells for .NET للعمل مع .NET Framework، و.NET Core، و.NET Standard، مما يجعله متعدد الاستخدامات لتطبيقات مختلفة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้รูปแบบตัวเลขในตัวใน Aspose.Cells สำหรับ .NET
 
 ในโลกปัจจุบันที่ข้อมูลเป็นปัจจัยสำคัญ การสร้างและจัดการไฟล์ Excel ด้วยโปรแกรมถือเป็นทักษะที่สำคัญสำหรับนักพัฒนา หากคุณได้รับมอบหมายให้จัดรูปแบบตัวเลขในไฟล์ Excel โดยใช้ C# คู่มือที่ครอบคลุมนี้เกี่ยวกับการนำรูปแบบตัวเลขในตัวมาใช้กับ Aspose.Cells สำหรับ .NET ถือเป็นโซลูชันที่สมบูรณ์แบบสำหรับคุณ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการตั้งค่าและการใช้ Aspose.Cells เพื่อปรับแต่งการแสดงตัวเลข เพื่อให้แน่ใจว่าการนำเสนอข้อมูลของคุณถูกต้องและดึงดูดสายตา
@@ -175,11 +168,3 @@ A: ใช่ รองรับไฟล์ Excel หลายรูปแบบ
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีจาก [ดาวน์โหลด Aspose](https://releases-aspose.com/cells/net/).
 - **ใบอนุญาตชั่วคราว**:รับใบอนุญาตชั่วคราวเพื่อการประเมินคุณสมบัติเต็มรูปแบบได้ที่ [ใบอนุญาตชั่วคราว Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:รับความช่วยเหลือเกี่ยวกับ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

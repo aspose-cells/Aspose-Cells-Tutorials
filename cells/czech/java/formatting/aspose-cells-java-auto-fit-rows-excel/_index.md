@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatické přizpůsobení řádků v Excelu s Aspose.Cells pro Javu
 
 V oblasti správy dat je úhledná prezentace informací klíčová. Tato příručka ukazuje, jak automaticky přizpůsobit řádky v souborech Excelu pomocí **Aspose.Cells pro Javu**, díky čemuž budou vaše datové sady čitelnější.
@@ -162,12 +155,3 @@ Pro další zkoumání Aspose.Cells:
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/cells/9)
 
 S těmito zdroji se můžete hlouběji ponořit do možností Aspose.Cells pro Javu a aplikovat je na vaše specifické potřeby. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

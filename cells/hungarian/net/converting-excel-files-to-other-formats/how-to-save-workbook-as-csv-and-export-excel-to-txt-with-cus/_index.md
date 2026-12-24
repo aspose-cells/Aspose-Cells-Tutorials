@@ -38,10 +38,6 @@ title: Hogyan mentse el a munkafüzetet CSV-ként, és exportálja az Excelt TXT
 url: /hu/net/converting-excel-files-to-other-formats/how-to-save-workbook-as-csv-and-export-excel-to-txt-with-cus/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthetünk munkafüzetet CSV‑ként, és exportálhatunk Excel‑t TXT‑be egyedi formázással C#‑ban
 
 Ha **munkafüzetet CSV‑ként kell menteni**, miközben egy munkalapot egyszerű szövegként exportálunk és egyedi számformátumot alkalmazunk, ez az útmutató egy teljes, azonnal futtatható megoldást mutat be. Megmutatjuk, hogyan őrizhetjük meg a numerikus pontosságot, konvertálhatjuk minden cella értékét nagybetűssé, és kezelhetjük a japán era dátumokat – mindezt az Aspose.Cells for .NET segítségével.
@@ -253,7 +249,6 @@ Nyugodtan igazítsa a kódot saját adatcsővezetékéhez, és hagyja, hogy az A
 
 ---
 
-
 ## Mit érdemes még megtanulni?
 
 A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljes, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsen elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
@@ -261,8 +256,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Save Workbook To Text Csv Format](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -57,10 +57,6 @@ title: Wie man Excel nach PowerPoint exportiert – Schritt‑für‑Schritt‑A
 url: /de/java/excel-import-export/how-to-export-excel-to-powerpoint-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Excel nach PowerPoint exportiert – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **wie man Excel exportiert** in eine bearbeitbare PowerPoint‑Präsentation benötigen, bietet dieser Leitfaden die komplette Lösung. Sie sehen, wie Sie Excel nach PPTX konvertieren, den Druckbereich festlegen und ein Folienset erzeugen, das Sie direkt in PowerPoint bearbeiten können.
@@ -198,17 +194,10 @@ Sie wissen jetzt, **wie man Excel exportiert** in ein vollständig bearbeitbares
 
 Experimentieren Sie gern mit verschiedenen Druckbereichen, Seitenausrichtungen und Exportoptionen, um die Ausgabe exakt an Ihre Reporting‑Bedürfnisse anzupassen. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

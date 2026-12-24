@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acceder a un rango con nombre específico en Excel
 
 ## Introducción
@@ -67,11 +61,3 @@ Sí, puedes acceder a múltiples rangos con nombre llamando `GetRangeByName` var
 Sí, Aspose.Cells admite diferentes formatos, incluidos .xls, .xlsx y más.
 ### ¿Dónde puedo obtener soporte para Aspose.Cells?  
 Puede encontrar soporte para Aspose.Cells en el [Foro de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

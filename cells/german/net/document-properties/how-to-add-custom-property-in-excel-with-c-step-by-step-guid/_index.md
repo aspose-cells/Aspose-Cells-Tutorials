@@ -26,10 +26,6 @@ title: Wie man benutzerdefinierte Eigenschaften in Excel mit C# hinzufügt – S
 url: /de/net/document-properties/how-to-add-custom-property-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So fügen Sie benutzerdefinierte Eigenschaften in Excel mit C# hinzu – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie sich jemals gefragt, **wie man benutzerdefinierte Eigenschaften** zu einer Excel-Datei mit C# hinzufügt? In diesem Tutorial führen wir Sie durch das Laden einer Excel-Arbeitsmappe, den Zugriff auf benutzerdefinierte Eigenschaften und das Ausgeben des Ergebnisses in der Konsole. Es ist ein ziemlich häufiges Szenario, wenn Sie ein Blatt mit Metadaten wie „Abteilung“ oder „Budget“ versehen möchten, ohne die sichtbaren Daten zu ändern.
@@ -229,8 +225,3 @@ Wir haben gerade **wie man benutzerdefinierte Eigenschaft** zu einem Excel‑Arb
 Als Nächstes könnten Sie **access custom properties c#** auf Workbooks‑Ebene erkunden oder mit komplexeren Datentypen wie Datumsangaben und Booleans experimentieren. Wenn Sie an der Automatisierung von Berichtserstellung interessiert sind, schauen Sie sich unseren Leitfaden zu **write console output c#** für das Protokollieren großer Datensätze an oder tauchen Sie in die **load excel workbook c#**‑Serie für fortgeschrittene Blattmanipulationen ein.  
 
 Passen Sie die Eigenschaftsnamen gerne an, fügen Sie eigene Metadaten hinzu und integrieren Sie dieses Muster in größere Datenverarbeitungs‑Pipelines. Viel Spaß beim Coden, und mögen Ihre Tabellen stets reich annotiert bleiben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -79,10 +79,6 @@ url: /cs/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte dynamické grafy v Javě pomocí knihovny Aspose.Cells
 
 ## Úvod
@@ -316,11 +312,3 @@ A: Ano, Aspose.Cells for Java podporuje Java 8 a novější verze, včetně Ja
 - [Vytvořte dynamické Excel grafy s Aspose.Cells Java: Komplexní průvodce pro vývojáře](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Mistrovství Pivot grafů v Javě: Vytvořte dynamické Excel vizualizace s Aspose.Cells](/cells/java/charts-graphs/aspose-cells-java-pivot-charts-excel-tutorial/)
 - [Tvorba dynamických Excel reportů pomocí Aspose.Cells Java a smart markerů](/cells/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: C#でピボットテーブルを作成する方法 – Aspose.Cellsによ
 url: /ja/net/creating-and-configuring-pivot-tables/how-to-create-pivot-in-c-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でピボットテーブルを作成する方法 – 完全な Aspose.Cells チュートリアル
 
 COM相互運用に苦労せずに C#で **ピボットテーブルを作成する方法** を考えたことはありますか？ あなただけではありません。データ駆動型アプリケーションでは、生の売上データをすばやく整ったサマリーに変換する必要があり、Aspose.Cells がそれを簡単に実現します。  
@@ -242,8 +238,3 @@ class PivotRefreshTutorial
 ## まとめ
 
 プログラムで **ピボットテーブルを作成する方法**、**データの追加**、**リフレッシュの有効化**、そして Aspose.Cells を使用した **Workbook の xlsx 保存方法** をカバーしました。コード
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

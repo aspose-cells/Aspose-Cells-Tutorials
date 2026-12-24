@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка файлов
 
 ## Введение
@@ -36,11 +30,3 @@
 Узнайте, как сохранить файл Excel в поток с помощью Aspose.Cells для .NET, с помощью этого пошагового руководства, полного примеров.
 ### [Сохранение текстового файла с пользовательским разделителем](./file-saving-text-file-with-custom-separator/)
 Узнайте, как сохранить текстовый файл с пользовательским разделителем с помощью Aspose.Cells для .NET. Пошаговое руководство и советы включены.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

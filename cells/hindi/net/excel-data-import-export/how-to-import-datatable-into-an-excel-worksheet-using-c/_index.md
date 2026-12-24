@@ -37,10 +37,6 @@ title: C# का उपयोग करके DataTable को Excel वर्�
 url: /hi/net/excel-data-import-export/how-to-import-datatable-into-an-excel-worksheet-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# का उपयोग करके Excel वर्कशीट में DataTable कैसे इम्पोर्ट करें
 
 यदि आपको **how to import datatable** को Excel वर्कशीट में इम्पोर्ट करने की आवश्यकता है, तो यह गाइड C# में सटीक चरण दिखाता है। चाहे आप रिपोर्टिंग इंजन बना रहे हों या ग्रिड डेटा एक्सपोर्ट कर रहे हों, आप देखेंगे कि Aspose.Cells के साथ कॉलम हेडर और सेल स्टाइल को कैसे बरकरार रखा जाए। यह समाधान .NET 6+ के साथ काम करता है और केवल कुछ लाइनों के कोड की आवश्यकता होती है।
@@ -242,8 +238,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Import Arrays into Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
 - [How to Import XML Data into Excel with Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
 - [How to Import HTML-Formatted DataTables into Excel Using Aspose.Cells for .NET](/cells/english/net/import-export/aspose-cells-net-data-table-import-html-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

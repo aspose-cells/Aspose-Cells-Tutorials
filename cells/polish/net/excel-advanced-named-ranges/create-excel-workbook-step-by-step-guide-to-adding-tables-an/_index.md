@@ -26,10 +26,6 @@ title: Utwórz skoroszyt Excel – Przewodnik krok po kroku po dodawaniu tabel i
 url: /pl/net/excel-advanced-named-ranges/create-excel-workbook-step-by-step-guide-to-adding-tables-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel – Kompletny przewodnik C# po tabelach i nazewnictwie
 
 Czy kiedykolwiek potrzebowałeś **create excel workbook** programowo i zastanawiałeś się, dlaczego nazwa twojej tabeli nagle koliduje z nazwanym zakresem? Nie jesteś sam. W wielu projektach automatyzacji w momencie, gdy próbujesz nadać tabeli przyjazny identyfikator, Excel wyrzuca *named range error*, który zatrzymuje cały proces.
@@ -189,8 +185,3 @@ Teraz, gdy opanowałeś podstawy, rozważ dalsze eksplorowanie:
 ---
 
 *​Szczęśliwego kodowania i niech Twoje skoroszyty nigdy nie kolidują!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

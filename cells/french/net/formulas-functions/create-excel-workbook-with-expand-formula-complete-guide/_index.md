@@ -35,10 +35,6 @@ title: Créer un classeur Excel avec la formule EXPAND – Guide complet
 url: /fr/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel avec la formule EXPAND – Guide complet
 
 Vous vous êtes déjà demandé comment **créer un classeur Excel** de manière programmatique et laisser une seule formule remplir tout un tableau pour vous ? Vous n'êtes pas le seul. Dans de nombreux scénarios de reporting ou d'exportation de données, vous devez déposer un classeur dans le dossier Téléchargements d'un utilisateur, saupoudrer une formule sur les cellules, et la faire évaluer automatiquement.  
@@ -232,8 +228,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer des plages nommées au niveau du classeur dans Excel en utilisant Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Automatisation Excel avec Aspose.Cells .NET : créer un classeur et définir des liens externes](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Comment charger un classeur Excel et définir les tailles d’imprimante en utilisant Aspose.Cells pour .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

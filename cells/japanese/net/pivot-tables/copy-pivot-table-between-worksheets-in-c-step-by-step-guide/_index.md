@@ -30,10 +30,6 @@ title: C#でワークシート間のピボットテーブルをコピーする �
 url: /ja/net/pivot-tables/copy-pivot-table-between-worksheets-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でワークシート間のピボットテーブルをコピーする – ステップバイステップガイド
 
 もし .xlsx ファイルでシート間に **copy pivot table** が必要な場合、このガイドでは C# を使用して正確に行う方法を示します。**load Excel workbook C#** の方法や、対応する範囲の定義、**copy range to worksheet** をピボットをそのまま保持しながら行う方法を学べます。ソリューションは Aspose.Cells .NET を使用し、コピー操作中にピボット定義を保持します。
@@ -166,8 +162,3 @@ Sheet1 (original)          Sheet2 (copy)
 - [新しいワークブックの作成 – ピボットテーブル付きワークシートのコピー方法](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [新しい Excel ワークブックの作成 – ピボットテーブルのコピーと複製](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [C# でピボットテーブル付き範囲をコピーする方法 – 完全ガイド](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

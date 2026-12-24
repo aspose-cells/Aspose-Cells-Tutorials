@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seiteneinrichtungseinstellungen aus einem anderen Arbeitsblatt kopieren
 
 ## Einführung
@@ -158,11 +152,3 @@ Sie erhalten Support über die [Aspose-Forum](https://forum.aspose.com/c/cells/9
 
 ### Kann ich eine temporäre Lizenz für Aspose.Cells erhalten?  
 Absolut! Sie können eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) um das Produkt zu bewerten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

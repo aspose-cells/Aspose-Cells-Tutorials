@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة التحكم بالقوس مع نقاط الاتصال
 
 ## مقدمة
@@ -115,11 +109,3 @@ Aspose.Cells هي مكتبة .NET قوية تسمح للمطورين بإنشا�
 يمكنك إنشاء ومعالجة تنسيقات Excel المختلفة بما في ذلك XLS وXLSX وCSV والمزيد.
 ### هل يتوفر الدعم الفني لـ Aspose.Cells؟
 بالتأكيد! يمكنك الوصول إلى [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

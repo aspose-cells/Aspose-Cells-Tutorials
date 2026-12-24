@@ -55,10 +55,6 @@ title: Hogyan exportáljuk az Excelt szövegként, tabulátorral elválasztott k
 url: /hu/java/excel-import-export/how-to-export-excel-as-text-with-tab-delimited-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljuk az Excelt szövegként, tabulátorral elválasztott kimenettel
 
 Ha **Excel‑t szövegként szeretnél exportálni**, ez a bemutató végigvezet a teljes folyamaton, amely egy munkafüzetből tabulátorral elválasztott fájlt hoz létre. Akár adat‑migrációs csővezeték építésén dolgozol, akár gyors CSV‑szerű kiírást igényelsz a további feldolgozáshoz, az alábbi lépések lehetővé teszik a **táblázat szövegének mentését** a delimite‑rök és idézőjelek teljes kontrolljával.
@@ -206,8 +202,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [hogyan exportáljunk excel‑t – Tab‑Delimited Text útmutató](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
 - [Excel mentése szövegfájlként egyedi elválasztóval az Aspose.Cells használatával](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Hogyan mentse el az Excelt szövegként az Aspose.Cells‑szel – lépésről‑lépésre útmutató](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

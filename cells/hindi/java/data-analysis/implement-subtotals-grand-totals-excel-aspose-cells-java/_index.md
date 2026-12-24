@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में उप-योग और कुल योग को कैसे लागू करें
 
 ## परिचय
@@ -203,11 +196,3 @@ Aspose.Cells सुविधाओं का और अधिक पता ल�
 - [सहयता मंच](https://forum.aspose.com/c/cells/9) 
 
 Java के लिए Aspose.Cells की शक्ति को अपनाएं और अपने Excel स्वचालन को अगले स्तर तक ले जाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

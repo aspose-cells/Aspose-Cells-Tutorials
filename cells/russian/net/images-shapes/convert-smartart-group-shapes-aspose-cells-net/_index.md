@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Преобразование SmartArt в групповые фигуры в Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -154,11 +147,3 @@ Console.WriteLine("Is Group Shape After Conversion: " + sh.GetResultOfSmartArt()
 - Покупка: [Купить Aspose.Cells](https://purchase.aspose.com/buy)
 - Бесплатная пробная версия: [Загрузить пробную версию](https://releases.aspose.com/cells/net/)
 - Временная лицензия: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

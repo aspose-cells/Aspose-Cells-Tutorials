@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj komentarz z obrazem w programie Excel
 
 ## Wstęp
@@ -118,11 +112,3 @@ Aspose.Cells oferuje bezpłatną wersję próbną, jednak aby korzystać z pełn
 Tak, możesz dostosować czcionkę, rozmiar i kolor tekstu komentarza, a także możesz zmienić kształt i rozmiar samego komentarza.
 ### Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Cells?
 Pełną dokumentację Aspose.Cells można znaleźć [Tutaj](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

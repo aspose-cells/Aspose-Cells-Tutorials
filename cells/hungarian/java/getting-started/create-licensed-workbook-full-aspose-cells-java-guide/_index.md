@@ -23,10 +23,6 @@ title: Licencelt munkafüzet létrehozása – Teljes Aspose.Cells Java útmutat
 url: /hu/java/getting-started/create-licensed-workbook-full-aspose-cells-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Licencelt munkafüzet létrehozása – Teljes Aspose.Cells Java útmutató
 
 Gondolkodtál már azon, hogyan **create licensed workbook** anélkül, hogy licencelési hibákkal ütköznél? Nem vagy egyedül – sok fejlesztő találkozik ezzel a problémával, amikor először érintkezik az Aspose.Cells‑szel. A jó hír? A megoldás egyszerű, és ez az útmutató lépésről‑lépésre végigvezet.
@@ -215,8 +211,3 @@ A következő lépések lehetnek:
 - Nagy adathalmazok kezelése – használj `WorkbookDesigner`‑t sablonkészítéshez.
 
 Kísérletezz nyugodtan, és ha elakadsz, írj egy megjegyzést alul. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

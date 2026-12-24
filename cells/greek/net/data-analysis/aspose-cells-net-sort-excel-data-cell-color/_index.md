@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε την ταξινόμηση κατά χρώμα κελιού χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -165,11 +158,3 @@ workbook.Save(outputDir + "outputsampleBackGroundFile.xlsx");
 - **Προσωρινή Άδεια:** Εξασφαλίστε μια προσωρινή άδεια για εκτεταμένες δοκιμές και ανάπτυξη.
 
 Χρησιμοποιώντας αυτούς τους πόρους, θα έχετε όλα όσα χρειάζεστε για να ξεκινήσετε με το Aspose.Cells για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

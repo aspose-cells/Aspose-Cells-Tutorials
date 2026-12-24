@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Các hàm hợp nhất theo chương trình trong .NET
 
 ## Giới thiệu
@@ -99,11 +93,3 @@ Bạn có thể truy cập tài liệu toàn diện [đây](https://reference.as
 Chắc chắn rồi! Bạn có thể tìm kiếm sự hỗ trợ trên [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9).
 ### Tôi có thể mua giấy phép Aspose.Cells ở đâu?
 Bạn có thể mua giấy phép [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

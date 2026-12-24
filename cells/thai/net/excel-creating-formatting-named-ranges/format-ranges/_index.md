@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดรูปแบบช่วงใน Excel
 
 ## การแนะนำ
@@ -200,11 +194,3 @@ Aspose.Cells เข้ากันได้กับ .NET Framework 4.0 ขึ�
 
 ### ฉันควรทำอย่างไรหากพบปัญหาขณะใช้ Aspose.Cells?
 หากคุณเผชิญกับความท้าทายใดๆ อย่าลังเลที่จะเยี่ยมชม [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) เพื่อขอความช่วยเหลือจากชุมชนและผู้เชี่ยวชาญ Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

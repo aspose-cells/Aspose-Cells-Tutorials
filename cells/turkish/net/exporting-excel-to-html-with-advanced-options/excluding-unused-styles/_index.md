@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i HTML'e Aktarırken Kullanılmayan Stilleri Hariç Tutma
 
 ## giriiş
@@ -109,11 +103,3 @@ Evet! Aspose.Cells, Excel dosyalarını PDF, CSV ve daha fazlası dahil olmak ü
 Aspose.Cells topluluğundan ve destek forumundan yardım alabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
 ### İhtiyaç duymam halinde kullanılmayan stilleri eklemem mümkün mü?  
 Kesinlikle! Basitçe ayarlayın `opts.ExcludeUnusedStyles` ile `false` kullanılmış veya kullanılmamış tüm stilleri kapsayacak şekilde.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

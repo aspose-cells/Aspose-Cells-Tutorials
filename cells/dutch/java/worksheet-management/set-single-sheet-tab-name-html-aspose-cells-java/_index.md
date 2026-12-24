@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u een tabbladnaam voor één werkblad in HTML instelt met Aspose.Cells Java
 
 ## Invoering
@@ -176,11 +169,3 @@ Probeer deze oplossing eens uit en ontdek hoe u hiermee uw Excel-naar-HTML-workf
 - **Licentie kopen:** Verkrijg een volledige licentie van [Aspose Aankoop](https://purchase.aspose.com/buy)
 - **Gratis proefversie en tijdelijke licentie:** Begin met een gratis proefperiode of vraag een tijdelijke licentie aan op [Aspose-licenties](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** Neem deel aan discussies en krijg hulp op de [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

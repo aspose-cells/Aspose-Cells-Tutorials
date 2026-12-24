@@ -80,10 +80,6 @@ url: /es/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personaliza rápidamente gráficos de Excel con Aspose.Cells para Java
 
 ## Introducción
@@ -281,12 +277,3 @@ Comience a usar Aspose.Cells para Java hoy para **customize Excel chart** y ofre
 - [Personalizar etiquetas de datos de gráficos de Excel usando Aspose.Cells para Java: Guía paso a paso](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Dominar Excel con Aspose.Cells Java: Creación de libros de trabajo y personalización de gráficos](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Crear gráficos de Excel dinámicos con Aspose.Cells Java: Guía completa para desarrolladores](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

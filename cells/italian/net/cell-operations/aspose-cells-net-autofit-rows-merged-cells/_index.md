@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adattamento automatico delle righe nelle celle unite tramite Aspose.Cells per .NET
 
 ## Introduzione
@@ -209,11 +202,3 @@ Segui la nostra guida all'installazione ed esplora [Documentazione di Aspose](ht
 - **Prova gratuita**: Prova le funzionalità con il download della versione di prova gratuita.
 - **Licenza temporanea**: Richiedi capacità di test estese.
 - **Supporto**: Partecipa alle discussioni o chiedi aiuto su [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

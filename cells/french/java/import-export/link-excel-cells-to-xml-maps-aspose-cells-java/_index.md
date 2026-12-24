@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment lier des cellules Excel à des cartes XML avec Aspose.Cells Java
 
 ## Introduction
@@ -156,11 +149,3 @@ A5 : Oui, après l'achat d'une licence. L'essai gratuit permet une évaluation 
 - **Essai gratuit :** [Téléchargez la version gratuite](https://releases.aspose.com/cells/java/)
 - **Licence temporaire :** [Obtenez votre permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

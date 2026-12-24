@@ -50,10 +50,6 @@ title: Jak používat WRAPCOLS v Excelu – Kompletní příklad v C#
 url: /cs/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-excel-complete-c-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat WRAPCOLS v Excelu – kompletní příklad v C#
 
 Už jste se někdy zamýšleli **jak používat WRAPCOLS** k rozložení jednorozměrného pole do mřížky buněk? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují **generovat řádky z pole** bez psaní smyčky pro každou buňku.  
@@ -184,8 +180,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Ovládání Aspose.Cells Java: Jak přerušit výpočet vzorců v Excel sešitech](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Jak exportovat viditelné řádky Excelu pomocí Aspose.Cells pro .NET: krok za krokem průvodce](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Jak vytvořit a použít union rozsahy v Excelu s Aspose.Cells .NET (průvodce C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie i stylizowanie zakresów nazwanych w programie Excel przy użyciu Aspose.Cells dla języka Java: kompletny przewodnik
 
 ## Wstęp
@@ -192,11 +185,3 @@ A5: Stosuj efektywne praktyki zarządzania pamięcią i rozważ podzielenie dany
 - **Forum wsparcia i społeczności:** [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Wykorzystując Aspose.Cells dla Java, możesz podnieść zadania automatyzacji Excela na nowy poziom wydajności i przejrzystości. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

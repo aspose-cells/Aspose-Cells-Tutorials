@@ -36,10 +36,6 @@ title: Định nghĩa phạm vi có tên trong Excel bằng C# – tạo sổ l�
 url: /vi/net/excel-working-with-named-ranges/define-named-range-in-excel-with-c-create-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định nghĩa phạm vi có tên trong Excel bằng C# – tạo workbook
 
 Nếu bạn cần **định nghĩa phạm vi có tên trong Excel** từ mã C#, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn cũng sẽ thấy cách **thêm bảng vào một worksheet**, tạo **workbook một cách lập trình**, và cuối cùng **lưu workbook vào file** mà không rời khỏi IDE.
@@ -224,8 +220,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Create Named Range of Cells in Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
 - [How to Implement Named Range Formulas in .NET using Aspose.Cells for Excel Automation](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

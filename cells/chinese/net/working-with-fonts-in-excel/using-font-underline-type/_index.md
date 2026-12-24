@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用字体下划线类型
 
 ## 介绍
@@ -124,11 +118,3 @@ Aspose.Cells for .NET 是一个强大的库，用于在 .NET 应用程序中以�
 Aspose.Cells 支持各种格式，包括 XLS、XLSX、CSV 等。
 ### 在哪里可以找到有关 Aspose.Cells 的帮助或支持？
 您可以访问 Aspose 网站上的社区支持和论坛。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

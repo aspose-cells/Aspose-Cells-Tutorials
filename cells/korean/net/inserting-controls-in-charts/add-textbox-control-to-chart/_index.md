@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트에 TextBox 컨트롤 추가
 
 ## 소개
@@ -166,11 +160,3 @@ Aspose.Cells는 유료 라이브러리이지만 무료 평가판 버전을 다�
 
 ### 문제가 발생하면 어떻게 지원을 받을 수 있나요?
 Aspose 지원 포럼을 통해 도움을 요청할 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

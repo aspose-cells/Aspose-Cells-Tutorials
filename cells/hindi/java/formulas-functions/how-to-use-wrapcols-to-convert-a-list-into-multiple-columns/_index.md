@@ -59,10 +59,6 @@ title: Java में wrapcols का उपयोग करके सूची 
 url: /hi/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में wrapcols का उपयोग करके सूची को कई कॉलम में बदलें
 
 यदि आपको Java प्रोजेक्ट में **how to use wrapcols** की आवश्यकता है, तो यह गाइड आपको सटीक चरण दिखाता है। आप सीखेंगे कि फ़ॉर्मूला कैसे सेट करें, सूची को कॉलम में कैसे बदलें, और मैन्युअल कॉपी‑पेस्ट के बिना मल्टी‑कॉलम लेआउट कैसे बनाएं।
@@ -222,8 +218,3 @@ Item 3    Item 36    Item 69    Item 102
 - [Java में WRAPCOLS का उपयोग कैसे करें – Excel एरे फ़ॉर्मूलों के लिए पूर्ण गाइड](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [Java में WRAPCOLS का उपयोग कैसे करें – पूर्ण Excel WRAPCOLS उदाहरण](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
 - [Java के साथ Excel में Reduce का उपयोग – लैम्ब्डा फ़ॉर्मूला गाइड](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

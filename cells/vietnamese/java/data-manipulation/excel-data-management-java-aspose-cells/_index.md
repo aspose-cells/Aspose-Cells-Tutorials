@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ quản lý dữ liệu Excel trong Java với Aspose.Cells: Hướng dẫn toàn diện
 
 **Mở khóa toàn bộ tiềm năng của dữ liệu Excel của bạn bằng Aspose.Cells for Java. Tìm hiểu cách tải và lặp lại qua sổ làm việc Excel một cách dễ dàng.**
@@ -174,11 +167,3 @@ Sẵn sàng kiểm soát dữ liệu Excel của bạn? Hãy khám phá sâu hơ
 - **Dùng thử miễn phí:** [Hãy thử Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời:** [Nộp đơn tại đây](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

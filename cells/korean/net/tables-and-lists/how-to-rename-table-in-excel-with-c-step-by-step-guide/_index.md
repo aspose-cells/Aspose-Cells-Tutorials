@@ -23,10 +23,6 @@ title: C#를 사용하여 Excel에서 테이블 이름 바꾸는 방법 – 단�
 url: /ko/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel에서 테이블 이름 바꾸기 – 단계별 가이드
 
 프로그래밍 방식으로 Excel 워크북에서 **테이블 이름을 바꾸는 방법**이 궁금하셨나요? 월간 보고서를 자동화하면서 기본 “Table1”이라는 이름이 마음에 들지 않을 때가 있죠. 좋은 소식은? C#와 Aspose.Cells 라이브러리를 사용하면 테이블 이름 바꾸기가 아주 쉽습니다.  
@@ -250,8 +246,3 @@ C#와 Aspose.Cells를 활용해 **Excel에서 테이블 이름을 바꾸는 방�
 직접 시도해 보세요—예를 들어 “RawData” 테이블을 비즈니스에 맞는 이름으로 바꾸거나, 현재 월을 기준으로 이름을 자동 생성하는 식으로 말이죠. 이 패턴은 단일 시트든 전체 워크북 컬렉션이든 모두 확장 가능합니다.
 
 이 가이드가 도움이 되었다면 **새 테이블 추가**, **테이블 삭제**, **프로그램matically 테이블 스타일 적용** 등 관련 주제도 살펴보세요. 계속 실험하면서 즐거운 코딩 되시길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

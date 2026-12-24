@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κατανόηση των σχημάτων του Excel σε Java με το Aspose.Cells: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -192,11 +185,3 @@ for (Object obj : segmentPoints) {
 - **Δωρεάν δοκιμή**Ξεκινήστε να πειραματίζεστε με μια δωρεάν δοκιμαστική περίοδο σήμερα.
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για προσωρινή πλήρη πρόσβαση σε λειτουργίες.
 - **Φόρουμ Υποστήριξης**: Συμμετέχετε σε συζητήσεις και ζητήστε βοήθεια σχετικά με [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

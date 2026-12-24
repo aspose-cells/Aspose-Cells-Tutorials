@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Destacar intervalos de intersecção no Excel usando Aspose.Cells .NET
 
 ## Introdução
@@ -166,11 +159,3 @@ Agora você domina como detectar e destacar intervalos que se cruzam usando o As
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Agora é a sua vez de implementar esta solução e elevar o gerenciamento de planilhas do Excel com o Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

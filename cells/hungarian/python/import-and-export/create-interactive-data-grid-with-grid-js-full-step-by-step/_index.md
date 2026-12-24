@@ -43,10 +43,6 @@ title: Interaktív adatgrid létrehozása a Grid.js-szel – Teljes lépésről�
 url: /hu/python/import-and-export/create-interactive-data-grid-with-grid-js-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Interaktív adatgrid létrehozása Grid.js‑sel – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, hogyan **hozhatsz létre interaktív adatgridet**, amely lehetővé teszi a felhasználók számára a sorok rendezését, keresését és lapozását anélkül, hogy backendet írnának? Nem vagy egyedül. Sok műszerfalnál a legnagyobb fájdalom pontja egy statikus JSON dump átalakítása egy elegáns, kereshető táblázattá – valami, ami olyan sima, mint egy táblázatkezelő, de teljesen a böngészőben fut.
@@ -272,7 +268,6 @@ Az alábbiakban a teljes HTML fájl látható, amelyet elmenthetsz `index.html` 
 </html
 ```
 
-
 ## Mit érdemes még megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -280,8 +275,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Create & Import XML Data into Excel Using Aspose.Cells for Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

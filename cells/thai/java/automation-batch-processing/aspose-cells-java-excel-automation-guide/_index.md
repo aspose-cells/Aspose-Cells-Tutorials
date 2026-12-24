@@ -11,12 +11,6 @@ url: /th/java/automation-batch-processing/aspose-cells-java-excel-automation-gui
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Named Range Excel ด้วย Aspose Cells Java
 
 ## บทนำ
@@ -237,11 +231,3 @@ A: Yes, it is pure Java and runs on Windows, Linux, and macOS with any JDK 8+.
 **อัปเดตล่าสุด:** 2026-03-04  
 **ทดสอบด้วย:** Aspose.Cells 25.3 for Java  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

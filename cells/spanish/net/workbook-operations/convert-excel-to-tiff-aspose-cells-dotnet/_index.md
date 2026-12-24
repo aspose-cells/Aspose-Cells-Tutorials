@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir Excel a TIFF con Aspose.Cells para .NET: una guía completa
 
 ## Introducción
@@ -145,11 +138,3 @@ Ya aprendió a convertir un libro de Excel en una imagen TIFF con Aspose.Cells p
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 La implementación de esta solución puede mejorar enormemente las capacidades de sus aplicaciones .NET, garantizando que disponga de una herramienta sólida para convertir libros de Excel en imágenes TIFF con facilidad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

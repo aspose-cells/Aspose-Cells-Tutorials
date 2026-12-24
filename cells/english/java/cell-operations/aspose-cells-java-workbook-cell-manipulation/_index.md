@@ -61,12 +61,6 @@ schemas:
       will handle layout conversion automatically.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read Excel File Java – Master Workbook Cell Manipulation with Aspose.Cells
 
 ## Introduction
@@ -263,17 +257,8 @@ In this guide we covered everything you need to **read Excel file Java** and **w
 **Tested With:** Aspose.Cells for Java 25.3  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Mastering Excel Workbook Operations with Aspose.Cells Java&#58; A Comprehensive Guide for Developers](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-creation/)
 - [Master Aspose.Cells Java for Excel Workbook Management&#58; Comprehensive Guide](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-manipulation/)
 - [Master Excel Cell Styling with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/java/formatting/aspose-cells-java-cell-styling-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -24,10 +24,6 @@ title: Hur man bäddar in typsnitt – Komplett guide för HTML-, XPS- och OLE-e
 url: /sv/java/ole-objects-embedded-content/how-to-embed-fonts-complete-guide-for-html-xps-and-ole-expor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in typsnitt – Komplett guide för HTML, XPS och OLE‑export
 
 Har du någonsin undrat **how to embed fonts** när du omvandlar en Excel‑arbetsbok till en webbsida eller ett utskriftsbart dokument? Du är inte ensam. Många utvecklare stöter på problem när resultatet ser bra ut på deras maskin men går sönder på en annan eftersom de nödvändiga typsnitten saknas.  
@@ -215,8 +211,3 @@ En ny arbetsbok (`smartMarkerResult.xlsx`) där mallens platshållare har ersatt
 1. Öppna `embeddedFonts.html` i Chrome/Firefox. Tabellen bör visas med det inbäddade typsnittet (t.ex. Arial) även om det typsnittet inte är installerat på maskinen.  
 2. Öppna `withVariations.xps` i Windows XPS Viewer. Emoji såsom 👍 bör renderas korrekt.  
 3. Öppna `oleEditable.pptx` i PowerPoint. Dubbelklicka på OLE‑formen;
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

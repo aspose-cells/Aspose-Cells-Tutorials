@@ -49,12 +49,6 @@ url: /ru/java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить подписи данных к диаграмме Excel и изменить тип диаграммы – Aspose.Cells Java
 
 Интерактивные диаграммы придают вашим отчетам Excel новый уровень аналитики, а **как добавить всплывающие подсказки** делает информацию мгновенно читаемой. В этом руководстве вы узнаете, как **добавить подписи данных к диаграмме Excel**, **изменить тип диаграммы** и создать интерактивные решения на Java с Aspose.Cells. Мы также покажем, как добавить всплывающие подсказки и простой гиперссылка‑drill‑down, чтобы ваша аудитория могла глубже исследовать данные.
@@ -211,12 +205,3 @@ workbook.save("interactive_chart_output.xlsx");
 - [How to Modify Excel Charts and Data Labels Using Aspose.Cells for Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Extract Excel Chart Axis Labels Using Aspose.Cells Java: A Comprehensive Guide](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
 - [Create Bubble Charts in Excel Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

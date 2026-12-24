@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Akıllı İşaretleyiciler Aspose.Cells ile İç İçe Nesneleri Yönetin
 
 ## giriiş
@@ -103,11 +97,3 @@ Bir tane deneyebilirsin [ücretsiz deneme burada](https://releases.aspose.com/) 
 Erişim sağlamaktan çekinmeyin [Aspose destek forumu](https://forum.aspose.com/c/cells/9) Herhangi bir sorunuz varsa.
 ### Karmaşık iç içe geçmiş veri yapılarını yönetebilir miyim?  
 Kesinlikle! Aspose.Cells karmaşık iç içe geçmiş nesneleri verimli bir şekilde işlemek için tasarlanmıştır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

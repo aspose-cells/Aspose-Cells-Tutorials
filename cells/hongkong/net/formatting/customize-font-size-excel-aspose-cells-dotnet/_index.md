@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 自訂 Excel 儲存格中的字體大小 |完整指南
 ## 介紹
 您是否希望透過以程式設計方式自訂字體大小來增強 Excel 檔案的可讀性和視覺吸引力？無論您是開發人員還是辦公室專業人員，學習如何使用 Aspose.Cells for .NET 在 Excel 儲存格中設定特定字體大小都可以簡化您的工作流程。本教學解決了直接透過程式碼管理文件美觀性的常見挑戰。 
@@ -131,11 +124,3 @@ if (!IsExists)
 - [臨時許可證資訊](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 透過遵循本指南，您可以有效地使用 Aspose.Cells for .NET 來增強您的 Excel 檔案。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

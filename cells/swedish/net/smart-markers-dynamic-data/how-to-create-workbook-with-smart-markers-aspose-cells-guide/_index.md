@@ -22,10 +22,6 @@ title: Hur man skapar arbetsbok med smarta markörer – Aspose.Cells guide
 url: /sv/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar arbetsbok med smarta markörer – Aspose.Cells-guide
 
 Har du någonsin undrat **hur man skapar arbetsbok** som automatiskt fyller data från en JSON‑källa? Du är inte ensam—utvecklare frågar ständigt hur man lägger till markörer som hämtar värden från arrayer, särskilt när man arbetar med Aspose.Cells. Den goda nyheten? Det är ganska enkelt när du förstår konceptet med smarta markörer. I den här handledningen går vi igenom att skapa en arbetsbok, lägga till markörer, använda en JSON‑array och konfigurera smarta markörer i Aspose.Cells så att du kan generera Excel‑filer i farten.
@@ -202,8 +198,3 @@ Vi har gått igenom **hur man skapar arbetsbok** från grunden, **hur man lägge
 Kör koden, justera JSON‑en och experimentera med ytterligare markörer. När du behärskar dessa byggstenar blir det en barnlek att generera avancerade Excel‑rapporter. Har du frågor eller vill dela ett häftigt användningsfall? Lämna en kommentar nedan—lycklig kodning!
 
 ![Diagram som visar hur man skapar arbetsbok med smarta markörer i Aspose.Cells](https://example.com/images/create-workbook-smart-markers.png "hur man skapar arbetsbok med Aspose.Cells smarta markörer")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

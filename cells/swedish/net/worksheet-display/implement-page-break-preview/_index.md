@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementera förhandsgranskning av sidbrytningar i kalkylblad
 
 ## Introduktion
@@ -97,11 +91,3 @@ Ja, det kan du! Ändra bara kalkylbladets index eller använd kalkylbladets namn
 Ja, Aspose.Cells är kompatibel med .NET Framework och .NET Core, vilket gör det mångsidigt för olika .NET-applikationer.
 ### Hur kan jag få support om jag stöter på problem?  
 Aspose tillhandahåller [supportforum](https://forum.aspose.com/c/cells/9) där du kan få hjälp med eventuella problem eller frågor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

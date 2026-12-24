@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 形狀和控件
 
 ## 介紹
@@ -50,7 +44,6 @@
 使用 Aspose.Cells，您可以做更多的事情，而不僅僅是基本的資料輸入。想要添加 [組框](./add-group-box-to-worksheet-excel/) 將相關控制項放在一起或 [複選框](./add-checkbox-to-worksheet-excel/) 將任務標記為已完成？這一切僅需幾行程式碼即可實現。如果你需要建立互動式表單， [單選按鈕](./add-radio-button-to-worksheet-excel/) 本教學將向您展示如何無縫新增單選選項。
 
 ## 簡化複雜的數據交互
-
 
 這 [捲軸](./add-scroll-bar-to-worksheet-excel/) 此功能非常適合大型資料集，使用者需要快速導航而不會遺失其位置。並且對每個控制項都有詳細的教程，從基本形狀到 [箭](./add-arrow-head-to-shape-excel/) 複雜對像如 [矩形控制項](./add-rectangle-control-to-worksheet-excel/)，您將學習如何增強 Excel 文件的各個方面。
 
@@ -97,11 +90,3 @@
 在本綜合教學中學習使用 Aspose.Cells for .NET 在 Excel 工作表中新增和自訂線條控制項。
 ### [增加帶連接點的圓弧控制](./add-arc-control-with-connection-points/)
 在本詳細指南中了解如何使用 Aspose.Cells for .NET 新增帶有連接點的弧形控制項。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

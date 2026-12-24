@@ -67,10 +67,6 @@ title: Tạo tệp Excel bằng Java – Hướng dẫn chi tiết từng bướ
 url: /vi/java/workbook-operations/generate-excel-file-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng Dẫn Toàn Diện Tạo File Excel Bằng Java – Bước‑đến‑Bước
 
 Bạn đã bao giờ tự hỏi làm sao **generate Excel file Java** mà không phải vật lộn với các API POI cấp thấp? Bạn không phải là người duy nhất. Nhiều lập trình viên gặp khó khăn khi cần tạo một workbook Excel, áp dụng các hàm mới, và xuất ra file *.xlsx* trong một quy trình sạch sẽ.  
@@ -251,14 +247,8 @@ Hãy thử nghiệm, tùy chỉnh công thức, và xem bạn có thể tự đ�
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách Tạo và Lưu Workbook Excel dưới dạng SVG bằng Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Cách Tạo và Xuất Excel ra HTML Sử dụng Aspose.Cells Java | Hướng Dẫn Workbook Operations](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Lưu File Excel Java với Aspose.Cells – Làm Chủ Tự Động Hóa Workbook](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

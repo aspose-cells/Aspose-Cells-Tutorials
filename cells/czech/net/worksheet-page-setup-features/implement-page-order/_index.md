@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementace pořadí stránek v pracovním listu
 
 ## Zavedení
@@ -75,12 +69,3 @@ Některé funkce mohou být bez licence omezené. Můžete to zkusit [Aspose.Cel
 I když Aspose.Cells umožňuje nastavení tisku, pro zobrazení náhledu budete muset uložený soubor otevřít v Excelu, protože v Aspose není přímý náhled k dispozici.
 ### Je toto nastavení pořadí stránek kompatibilní s jinými formáty, jako je PDF?
 Ano, po nastavení se pořadí stránek použije na exporty PDF nebo jiné podporované formáty, čímž se zajistí konzistentní tok stránek.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

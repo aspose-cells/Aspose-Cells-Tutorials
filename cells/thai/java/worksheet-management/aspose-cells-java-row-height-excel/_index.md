@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ปรับความสูงของแถวใน Excel โดยอัตโนมัติโดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -189,11 +182,3 @@ workbook.save(outDir + "SettingHeightOfRow_out.xls");
 - **ตัวเลือกการซื้อ**:ดูรายละเอียดใบอนุญาตได้ที่ [การซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรี**:ทดลองใช้ Aspose.Cells พร้อมทดลองใช้งานฟรี [ที่นี่](https://releases-aspose.com/cells/java/).
 - **ฟอรั่มสนับสนุน**:เข้าร่วมการสนทนาและถามคำถามใน [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ตัวคั่นตัวเลขแบบกำหนดเองใน Excel ด้วย Aspose.Cells สำหรับ Java
 ## การแนะนำ
 เมื่อทำงานกับชุดข้อมูลขนาดใหญ่ในไฟล์ Excel การรักษาความชัดเจนถือเป็นสิ่งสำคัญ โดยเฉพาะอย่างยิ่งเมื่อจัดรูปแบบตัวเลข การตั้งค่าเริ่มต้นมักใช้เครื่องหมายจุลภาคเป็นตัวคั่นทศนิยมและจุดแทนหลักพัน ซึ่งอาจทำให้ผู้ใช้ทั่วโลกที่คุ้นเคยกับรูปแบบต่างๆ สับสนได้ ด้วยการเชี่ยวชาญตัวคั่นตัวเลขแบบกำหนดเองโดยใช้ Aspose.Cells สำหรับ Java คุณสามารถปรับแต่งไฟล์ Excel ของคุณให้ตรงตามมาตรฐานระดับภูมิภาคต่างๆ ได้อย่างราบรื่น
@@ -125,12 +118,3 @@ workbook.save("SpecifyingCustomSeparators_out.pdf");
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/cells/9)
 บทช่วยสอนนี้จะช่วยให้คุณปรับปรุงแอปพลิเคชันที่ใช้ Excel ของคุณให้ดีขึ้นด้วยการจัดรูปแบบตัวเลขแบบกำหนดเอง เพื่อให้แน่ใจว่าข้อมูลจะถูกนำเสนอในรูปแบบที่ชัดเจนและเกี่ยวข้องที่สุดสำหรับผู้ชมทุกคน เริ่มทดลองใช้ได้แล้ววันนี้!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

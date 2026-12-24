@@ -37,10 +37,6 @@ title: Cách sử dụng CultureInfo lịch Nhật trong C# để ghi ngày vào
 url: /vi/net/excel-custom-number-date-formatting/how-to-use-japanese-calendar-cultureinfo-in-c-to-write-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng Japanese calendar CultureInfo trong C# để ghi ngày vào Excel
 
 Nếu bạn cần **sử dụng Japanese calendar CultureInfo** khi làm việc với ngày tháng trong C#, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ học cách phân tích một chuỗi ngày có chứa tên niên hiệu Nhật Bản (ví dụ, *Reiwa 2/5/1*) và sau đó ghi `DateTime` kết quả vào ô đầu tiên của một worksheet Excel bằng thư viện NPOI.
@@ -277,8 +273,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Tạo Workbook Excel với ngày theo Japanese Calendar – Hướng dẫn đầy đủ](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
 - [Phân tích ngày theo Japanese Era trong Excel – Hướng dẫn đầy đủ cho nhà phát triển C#](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
 - [Cách tạo workbook Excel và phân tích ngày Nhật trong C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

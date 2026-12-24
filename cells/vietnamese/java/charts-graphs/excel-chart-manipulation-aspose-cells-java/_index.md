@@ -65,10 +65,6 @@ url: /vi/java/charts-graphs/excel-chart-manipulation-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tự động thao tác biểu đồ Excel trong Java với Aspose.Cells
 
 ## Giới thiệu
@@ -261,11 +257,3 @@ A: Truy cập [official documentation](https://reference.aspose.com/cells/java/)
 - [Tự động truy cập biểu đồ Excel bằng Aspose.Cells Java: Hướng dẫn từng bước](/cells/java/charts-graphs/excel-charts-access-aspose-cells-java/)
 - [Cách tạo biểu đồ Excel với Trendline và xuất ra hình ảnh bằng Aspose.Cells cho Java](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [Tạo biểu đồ Excel động với Aspose.Cells Java: Hướng dẫn toàn diện cho nhà phát triển](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

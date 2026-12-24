@@ -47,10 +47,6 @@ title: Japanse kalenderconversie in C# – volledige gids
 url: /nl/net/excel-custom-number-date-formatting/japanese-calendar-conversion-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Japanse kalenderconversie in C# – Volledige gids
 
 Heb je ooit **japanese calendar conversion** nodig gehad bij het ophalen van gegevens uit een Excel‑blad? Je bent niet de enige die zich afvraagt hoe je “Reiwa 3‑04‑01” kunt omzetten naar een juiste .NET `DateTime`. In deze tutorial lopen we een schone, end‑to‑end oplossing door die niet alleen Japanse era‑datums converteert, maar je ook laat zien hoe je **extract datetime from excel** cellen kunt gebruiken met Aspose.Cells. Aan het einde heb je een kant‑klaar console‑applicatie en een goed begrip van waarom cultuurinstellingen belangrijk zijn.
@@ -269,8 +265,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Beheers het 1904-datumsysteem in Excel met Aspose.Cells Java voor effectieve celbewerkingen](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [Excel-celreferentieconversie met Aspose.Cells .NET: Een uitgebreide gids](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
 - [Beheers HTML‑naar‑Excel-conversie met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/aspose-cells-net-html-layout-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

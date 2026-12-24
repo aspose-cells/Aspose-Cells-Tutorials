@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET kullanarak Excel'i CSV'ye dönüştürün
 ## giriiş
 Excel'de büyük veri kümelerini yönetmekte zorluk mu çekiyorsunuz? Bunları CSV'ye dönüştürmek veri işleme ve entegrasyonunu basitleştirebilir. **.NET için Aspose.Cells** Excel çalışma kitaplarını yüklemenize, bunları CSV biçimine dönüştürmenize ve gereksiz boş satır veya sütunları kırpmanıza olanak vererek bu görevi daha verimli hale getirir.
@@ -131,11 +124,3 @@ Tarafından sunulan farklı tasarruf seçeneklerini deneyin `TxtSaveOptions` ç�
 - [Ücretsiz Deneme](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

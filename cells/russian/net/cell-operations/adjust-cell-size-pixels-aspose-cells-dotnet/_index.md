@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как настроить размер ячейки Excel в пикселях с помощью Aspose.Cells для .NET
 
 Добро пожаловать в это полное руководство по настройке размера ячейки в пикселях с помощью Aspose.Cells для .NET. Улучшите макет своей электронной таблицы для презентаций или отчетов, освоив динамическое изменение размера.
@@ -147,11 +140,3 @@ A: Хотя Aspose.Cells эффективно обрабатывает боль�
 - [Бесплатный пробный доступ](https://releases.aspose.com/cells/net/)
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

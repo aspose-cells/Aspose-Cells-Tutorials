@@ -54,10 +54,6 @@ title: Hur man tvingar formelberäkning och använder lambda i Excel med C#
 url: /sv/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här tvingar du formelberäkning och använder lambda i Excel med C#
 
 Om du behöver **force formula calculation** i en Excel-arbetsbok från C#, visar den här guiden en komplett, körbar lösning. I slutet av handledningen kommer du också att veta hur du **generate spill range Excel**, **use lambda in Excel**, och arbetar med **dynamic array functions C#** med hjälp av Aspose.Cells-biblioteket.
@@ -217,8 +213,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Force Formula Calculation i C# – Komplett guide till Excel‑automatisering](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Implementera en anpassad beräkningsmotor med Aspose.Cells för .NET \| Excel‑formelförbättring](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
 - [Optimera Excel‑arbetsböcker genom att ställa in manuell formelberäkning i Aspose.Cells för .NET](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

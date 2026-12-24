@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pertahankan Awalan Kutipan Tunggal dari Nilai Sel atau Rentang di Excel
 
 ## Bevezetés
@@ -205,11 +199,3 @@ Meglátogathatod a [támogató fórum](https://forum.aspose.com/c/cells/9) untuk
 
 ### Bisakah saya mencoba Aspose.Cells tanpa membeli?  
 Tentu saja! Anda dapat mengakses uji coba gratis [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

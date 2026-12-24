@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format Rentang di Excel
 
 ## Bevezetés
@@ -200,11 +194,3 @@ Aspose.Cells kompatibel dengan .NET Framework 4.0 dan yang lebih tinggi, termasu
 
 ### Mit tegyek, ha problémákba ütközöm az Aspose.Cells használata során?
 Ha bármilyen kihívással szembesülsz, nyugodtan látogass el a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dari komunitas dan pakar Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

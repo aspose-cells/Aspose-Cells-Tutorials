@@ -35,10 +35,6 @@ title: Cara mengekspor grafik Excel sebagai gambar PNG dengan C#
 url: /id/net/chart-rendering-and-conversion/how-to-export-excel-chart-as-a-png-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekspor chart Excel sebagai gambar PNG dengan C#
 
 Jika Anda perlu **how to export Excel chart** ke dalam gambar portabel, panduan ini menunjukkan solusi lengkap yang siap dijalankan. Menggunakan Aspose.Cells Anda dapat **save Excel chart image** dalam format PNG dengan hanya tiga baris kode, dan tutorial ini juga menjelaskan cara **set image format png** dan **save Excel picture file** dengan aman.
@@ -211,8 +207,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Konversi Chart Pie Excel ke Gambar Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
 - [Ekspor Chart sebagai PNG – Panduan Lengkap Mengonversi Excel ke HTML dengan Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
 - [Ekspor Sel Excel ke Gambar Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

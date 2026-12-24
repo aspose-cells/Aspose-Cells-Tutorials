@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση ιδιότητας HTML σε έξυπνους δείκτες Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -91,11 +85,3 @@ workbook.Save(dataDir + "output.xls");
 Λειτουργεί κυρίως με μορφές Excel όπως XLS, XLSX και CSV.
 ### Υπάρχει διαθέσιμη υποστήριξη πελατών για το Aspose.Cells;
 Ναι, μπορείτε να έχετε πρόσβαση σε υποστήριξη από το [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

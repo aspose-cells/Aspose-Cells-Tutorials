@@ -24,10 +24,6 @@ title: Guardar libro de trabajo como PDF con Aspose.Cells – Guía completa pas
 url: /es/net/conversion-to-pdf/save-workbook-as-pdf-with-aspose-cells-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar libro de trabajo como pdf – Guía completa paso a paso
 
 ¿Alguna vez necesitaste **save workbook as pdf** pero no estabas seguro de qué biblioteca mantendría tus números intactos? No estás solo. En muchos proyectos tenemos que convertir datos de Excel en un PDF pulido, y hacerlo de la manera correcta ahorra horas de depuración.  
@@ -239,8 +235,3 @@ El enfoque es sencillo, requiere solo unas pocas líneas de C#, y funciona en to
 *¡Feliz codificación! Si te encontraste con algún problema, deja un comentario abajo y lo solucionaremos juntos.*
 
 ![captura de pantalla de guardar libro de trabajo como pdf](/images/save-workbook-as-pdf.png){alt="ejemplo de guardar libro de trabajo como pdf mostrando el archivo PDF generado"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

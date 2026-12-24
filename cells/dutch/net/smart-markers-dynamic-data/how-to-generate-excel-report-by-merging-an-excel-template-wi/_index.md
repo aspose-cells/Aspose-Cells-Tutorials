@@ -80,10 +80,6 @@ title: Hoe een Excel‑rapport te genereren door een Excel‑sjabloon te combine
 url: /nl/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Excel‑rapport te genereren door een Excel‑sjabloon te combineren met Smart Markers
 
 Als je een **Excel‑rapport wilt genereren** vanuit een herbruikbaar werkboek, laten Smart Markers je data snel en betrouwbaar samenvoegen. Door een **merge Excel template**‑aanpak te gebruiken, houd je de lay-out gescheiden van de businesslogica, en kan hetzelfde sjabloon tientallen rapporten bedienen.
@@ -259,8 +255,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Aspose Cells Smart Markers: Excel‑sjabloon laden & Excel genereren vanuit sjabloon](/cells/english/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/)
 - [Dynamische Excel‑rapporten genereren met Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Aspose Cells Smart Markers: Excel genereren vanuit model in C#](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

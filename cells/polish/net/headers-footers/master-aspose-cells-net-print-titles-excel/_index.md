@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells .NET: automatyzacja tytułów wydruków w arkuszach kalkulacyjnych programu Excel
 
 ## Wstęp
@@ -168,12 +161,3 @@ Opanowałeś już ustawianie tytułów wydruku w arkuszach kalkulacyjnych progra
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Teraz, gdy jesteś wyposażony w wiedzę, dlaczego nie wdrożyć tej funkcji i nie zobaczyć, jak może ona przekształcić zarządzanie dokumentami w programie Excel? Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

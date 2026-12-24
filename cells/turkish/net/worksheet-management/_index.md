@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET için Aspose.Cells ile Excel Çalışma Sayfası Yönetimi
 
 ## giriiş
@@ -157,11 +151,3 @@ Excel'de çalışma sayfası bölmelerini bölmek, büyük veri kümelerinin dah
 
 ### [SmartMarkerProcessor Kullanarak Excel'de Mevcut Sayfayı Yeniden Adlandırma](./how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/)
 SmartMarkerProcessor ile Excel dosyasında mevcut bir çalışma sayfasının adını programatik olarak değiştirmeyi öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

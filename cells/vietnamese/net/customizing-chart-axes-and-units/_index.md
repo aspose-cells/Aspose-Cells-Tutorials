@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh trục và đơn vị biểu đồ
 
 ## Giới thiệu
@@ -33,11 +27,3 @@ Bây giờ bạn đã thành thạo xử lý các đơn vị tự động, đã 
 Tìm hiểu cách xử lý các đơn vị trục biểu đồ tự động trong Excel như một chuyên gia bằng cách sử dụng Aspose.Cells cho .NET! Có kèm hướng dẫn từng bước.
 ### [Đọc nhãn trục sau khi tính toán biểu đồ](./read-axis-labels-after-calculating-chart/)
 Mở khóa tiềm năng của bạn với Aspose.Cells cho .NET. Tìm hiểu cách đọc nhãn trục biểu đồ dễ dàng trong hướng dẫn từng bước chi tiết của chúng tôi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

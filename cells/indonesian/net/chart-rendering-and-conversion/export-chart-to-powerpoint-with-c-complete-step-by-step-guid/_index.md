@@ -24,10 +24,6 @@ title: Ekspor Grafik ke PowerPoint dengan C# – Panduan Lengkap Langkah demi La
 url: /id/net/chart-rendering-and-conversion/export-chart-to-powerpoint-with-c-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Chart to PowerPoint – Tutorial Pemrograman Lengkap
 
 Pernah bertanya-tanya bagaimana cara **mengekspor chart ke PowerPoint** tanpa kehilangan kemampuan edit? Dalam banyak skenario pelaporan Anda memerlukan chart hidup di dalam slide deck, namun menyalin‑tempel secara manual sangat merepotkan. Kabar baiknya, Anda dapat melakukannya secara programatis dengan beberapa baris C#.
@@ -233,8 +229,3 @@ Kami telah membahas cara **mengekspor chart ke PowerPoint** menggunakan C#, memp
 Jika Anda mengalami kendala, tinggalkan komentar di bawah atau periksa dokumentasi resmi Aspose.Cells untuk perubahan API terbaru. Selamat coding, dan nikmati mengubah chart Excel menjadi presentasi PowerPoint yang elegan hanya dengan beberapa baris C#!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

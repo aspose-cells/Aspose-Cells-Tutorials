@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการตั้งค่าประเภทรูปร่างของป้ายข้อมูลในแผนภูมิโดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -151,11 +144,3 @@ wb.Save(outputDir + "/outputSetShapeTypeOfDataLabelsOfChart.xlsx");
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีวันนี้ที่ [ทดลองใช้ Aspose ฟรี](https://releases-aspose.com/cells/net/).
 - **ใบอนุญาตชั่วคราว**:ประเมิน Aspose.Cells อย่างสมบูรณ์โดยรับใบอนุญาตชั่วคราวจาก [ใบอนุญาตชั่วคราว Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**: เข้าร่วมการสนทนาหรือขอความช่วยเหลือใน [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

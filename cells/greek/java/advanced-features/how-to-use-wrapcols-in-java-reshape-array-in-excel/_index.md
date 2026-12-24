@@ -36,10 +36,6 @@ title: πώς να χρησιμοποιήσετε το wrapcols στη Java – 
 url: /el/java/advanced-features/how-to-use-wrapcols-in-java-reshape-array-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να χρησιμοποιήσετε το wrapcols σε Java – επανασχηματισμός πίνακα στο Excel
 
 Αν χρειάζεστε **how to use wrapcols** για να μετατρέψετε μια επίπεδη λίστα τιμών σε μια περιοχή πολλαπλών γραμμών, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα δείτε ένα **excel wrapcols example** που επανασχηματίζει έναν 1‑Δ πίνακα σε μπλοκ 3‑γραμμών × 2‑στηλών, και θα μάθετε πώς να **save workbook to file** με το Aspose.Cells.
@@ -243,8 +239,3 @@ public class WrapColsDemo {
 - [How to Open an Excel File Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [How to Render Excel Sheets as Images Using Aspose.Cells for Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

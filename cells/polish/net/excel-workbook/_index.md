@@ -7,10 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # skoroszyt programu Excel
 
 ## Wstęp
@@ -63,7 +59,6 @@ Podsumowując, Aspose.Cells for .NET otwiera świat możliwości dla każdego, k
 
 Więc dlaczego nie skorzystać z tej szansy na rozwinięcie swoich umiejętności w zakresie programu Excel? Każdy samouczek nie tylko zapewnia instrukcje, ale także angażuje Cię w proces nauki. Mając te narzędzia na wyciągnięcie ręki, będziesz dobrze wyposażony, aby stawić czoła wszelkim wyzwaniom, które staną Ci na drodze. 
 
-
 ## Samouczki 
 | Tytuł | Opis |
 | --- | --- |
@@ -91,17 +86,7 @@ Więc dlaczego nie skorzystać z tej szansy na rozwinięcie swoich umiejętnośc
 | [Utwórz skoroszyt programu Excel w C# – Kompletny przewodnik programistyczny](./create-excel-workbook-in-c-complete-programming-guide/) | Kompletny przewodnik krok po kroku, jak utworzyć skoroszyt Excel w C# przy użyciu Aspose.Cells dla .NET. |  
 | [Utwórz skoroszyt programu Excel w C# – pełny przewodnik z funkcją Expand](./create-excel-workbook-c-full-guide-with-expand-function/) | Krok po kroku pokażemy, jak stworzyć skoroszyt Excel w C# i użyć funkcji Expand do dynamicznego rozwijania danych. |  
 
-
-
-
-
-
-
-
 | [Utwórz skoroszyt programu Excel ze stylowaną tabelą – przewodnik krok po kroku](./create-excel-workbook-with-styled-table-step-by-step-guide/) | Dowiedz się, jak utworzyć skoroszyt programu Excel ze stylowaną tabelą przy użyciu Aspose.Cells dla .NET w przewodniku krok po kroku. |  
-
-
-
 
 | [Utwórz skoroszyt programu Excel w C# – przewodnik krok po kroku](./create-excel-workbook-c-step-by-step-guide/) | Dowiedz się, jak programowo utworzyć nowy skoroszyt Excel w C# przy użyciu Aspose.Cells dla .NET, krok po kroku. |  
 | [Utwórz nowy skoroszyt – konwertuj Markdown do Excela w C#](./create-new-workbook-convert-markdown-to-excel-in-c/) | Dowiedz się, jak utworzyć nowy skoroszyt i przekonwertować plik Markdown do formatu Excel przy użyciu Aspose.Cells w C#. |  
@@ -118,10 +103,3 @@ Więc dlaczego nie skorzystać z tej szansy na rozwinięcie swoich umiejętnośc
 | [Utwórz skoroszyt programu Excel i zapisz dane w C# – Pełny przewodnik krok po kroku](./create-excel-workbook-and-write-data-in-c-full-step-by-step/) | Dowiedz się, jak w C# utworzyć nowy skoroszyt Excel i zapisać w nim dane, korzystając z Aspose.Cells dla .NET w pełnym przewodniku krok po kroku. |  
 | [Utwórz skoroszyt programu Excel i dodaj datę do arkusza w C#](./create-excel-workbook-and-add-date-to-worksheet-in-c/) | Dowiedz się, jak w C# utworzyć skoroszyt Excel i dodać do niego bieżącą datę przy użyciu Aspose.Cells. |
 | [Utwórz skoroszyt programu Excel i zapisz go do pliku w C#](./create-excel-workbook-and-save-it-to-file-in-c/) | Dowiedz się, jak w C# utworzyć skoroszyt programu Excel i zapisać go do pliku przy użyciu Aspose.Cells dla .NET, krok po kroku. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

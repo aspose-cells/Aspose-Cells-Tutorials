@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zkontrolujte, zda je pracovní list dialogovým listem
 
 ## Zavedení
@@ -133,12 +127,3 @@ Zkontrolujte cestu k souboru uvedenou v kódu a ujistěte se, že soubor existuj
 
 ### Kde mohu získat podporu pro Aspose.Cells?  
 Pomoc můžete získat na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

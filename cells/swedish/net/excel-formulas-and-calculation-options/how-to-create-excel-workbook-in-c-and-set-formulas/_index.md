@@ -34,10 +34,6 @@ title: Hur man skapar en Excel-arbetsbok i C# och sätter formler
 url: /sv/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-and-set-formulas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så skapar du en Excel‑arbetsbok i C# och anger formler
 
 Om du behöver **skapa Excel‑arbetsbok C#**‑kod som skriver en formel i en cell, visar den här guiden exakt hur du gör. Du får se hur du sätter en formel i ett kalkylblad, använder den inbyggda PI‑funktionen och beräknar cotangenten för en vinkel – allt med Aspose.Cells.
@@ -170,17 +166,10 @@ Nästa steg du kan utforska:
 
 Känn dig fri att experimentera med olika vinklar, funktioner och kalkylblads‑layouter. Att behärska formelhantering i C# öppnar dörren till helt automatiserade Excel‑rapporteringspipeline. Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
 - [How to Calculate Cotangent in Excel with C# – Create Workbook, Use EXPAND](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

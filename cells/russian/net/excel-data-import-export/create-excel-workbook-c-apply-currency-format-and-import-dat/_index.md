@@ -24,10 +24,6 @@ title: Создание книги Excel на C# – применение ва
 url: /ru/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel‑книги C# – Применение формата валюты и импорт DataTable
 
 Когда‑нибудь нужно **создать Excel‑книгу C#**, которая сразу выглядит как готовый отчёт? Может быть, вы вытягиваете данные о продажах из базы и хотите, чтобы столбец цены отображался в долларах без ручных правок в Excel. Знакомо? Вы не одиноки — большинство разработчиков сталкиваются с этой проблемой, когда впервые автоматизируют экспорт в Excel.
@@ -278,8 +274,3 @@ class Program
 Попробуйте, и вы быстро станете «гуру» по Excel‑отчётности в своей команде. Есть свои находки? Оставляйте комментарий ниже — happy coding!  
 
 ![create excel workbook c# screenshot](image.png "create excel workbook c#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

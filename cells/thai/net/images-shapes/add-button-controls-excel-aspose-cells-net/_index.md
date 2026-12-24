@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มปุ่มควบคุมใน Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 ในโลกปัจจุบันที่ข้อมูลเป็นปัจจัยสำคัญ การทำให้การทำงานอัตโนมัติภายในสเปรดชีต Excel สามารถเพิ่มประสิทธิภาพการทำงานได้อย่างมาก บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการผสานการควบคุมปุ่มแบบไดนามิกเข้ากับแผ่นงาน Excel โดยใช้ Aspose.Cells สำหรับ .NET กับ C# เมื่อทำตามขั้นตอนเหล่านี้แล้ว คุณจะสามารถปรับกระบวนการทำงานให้มีประสิทธิภาพภายในไฟล์ Excel ได้โดยตรง
@@ -165,11 +158,3 @@ Workbook workbook = new Workbook();
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

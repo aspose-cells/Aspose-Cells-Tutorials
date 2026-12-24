@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí zpracování událostí objektů Draw v Excelu s Aspose.Cells v Javě
 
 ## Zavedení
@@ -190,12 +183,3 @@ A: Dočasná licence umožňuje plný přístup k funkcím Aspose.Cells bez omez
 - **Fórum podpory:** [Ptejte se](https://forum.aspose.com/c/cells/9)
 
 Začněte implementovat tyto funkce ještě dnes a uvidíte, jak se vaše schopnosti v Excelu promění!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

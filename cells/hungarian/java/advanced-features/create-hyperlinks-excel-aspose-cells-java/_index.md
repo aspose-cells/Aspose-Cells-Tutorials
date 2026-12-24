@@ -66,10 +66,6 @@ url: /hu/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá hiperhivatkozást Excelhez az Aspose.Cells for Java használatával – lépésről‑lépésre útmutató
 
 ## Bevezetés
@@ -240,10 +236,3 @@ A5: Ellenőrizd, hogy a cellahivatkozás és az URL helyes-e. Ha a problémák t
 - [Excel munkafüzet létrehozása Aspose.Cells használatával Java-ban: Lépésről‑lépésre útmutató](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Hogyan hozzunk létre és formázzunk Excel cellákat az Aspose.Cells for Java használatával: Lépésről‑lépésre útmutató](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Hogyan adjunk hozzá hiperhivatkozást képekhez Excelben az Aspose.Cells for Java használatával](/cells/java/advanced-features/add-image-hyperlinks-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

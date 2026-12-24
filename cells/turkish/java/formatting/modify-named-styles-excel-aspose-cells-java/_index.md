@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java'yı Kullanarak Excel'de Adlandırılmış Stilleri Verimli Şekilde Değiştirin
 
 ## giriiş
@@ -171,12 +164,3 @@ Bu kaynaklarla daha fazlasını keşfedin:
 - **Ücretsiz Deneme**: [Deneme Lisansı İndir](https://releases.aspose.com/cells/java/)
 - **Geçici Lisans**: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Topluluk Forumu](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

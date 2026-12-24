@@ -23,10 +23,6 @@ title: วิธีโหลด Markdown และแปลงเป็น Excel
 url: /th/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลด Markdown และแปลงเป็น Excel – คู่มือขั้นตอนโดยละเอียด
 
 เคยสงสัย **วิธีโหลด markdown** แล้วได้ไฟล์ Excel ทันทีหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องแปลงเอกสาร, รายงาน, หรือแม้แต่บันทึกง่าย ๆ ที่เขียนด้วย Markdown ให้เป็นสเปรดชีตที่ผู้ใช้ธุรกิจสามารถแก้ไขได้  
@@ -239,8 +235,3 @@ foreach (Cell cell in wb.Worksheets[0].Cells)
 อย่าลังเลทดลอง, แบ่งปันผลลัพธ์, หรือถามคำถามในคอมเมนต์ ขอให้สนุกกับการเขียนโค้ดและการแปลง markdown ให้เป็นสเปรดชีตที่ทรงพลัง!  
 
 ![Diagram showing how a markdown file flows through MarkdownLoadOptions into a Workbook and finally an Excel file – illustrating how to load markdown and convert it to Excel]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kategóriaadatok beállítása
 
 ## Bevezetés
@@ -190,11 +184,3 @@ Diagramokat úgy adhatsz hozzá, hogy létrehozol egy új diagramobjektumot, és
 
 ### Hol találok további példákat az Aspose.Cells használatára?
 További példákat és részletes dokumentációt a következő címen találhat: [Aspose.Cells dokumentációs oldal](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

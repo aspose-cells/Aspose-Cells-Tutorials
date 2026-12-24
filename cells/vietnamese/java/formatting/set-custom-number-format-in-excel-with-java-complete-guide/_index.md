@@ -51,10 +51,6 @@ title: Đặt Định Dạng Số Tùy Chỉnh trong Excel bằng Java – Hư�
 url: /vi/java/formatting/set-custom-number-format-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt Định Dạng Số Tùy Chỉnh trong Excel bằng Java – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **set custom number format** trong một bảng tính Excel khi làm việc với Java chưa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một engine báo cáo hay chỉ muốn hiển thị ngày theo thời kỳ Nhật Bản một cách chính xác, việc thành thạo thủ thuật này sẽ tiết kiệm cho bạn vô số giờ xử lý sau. Trong hướng dẫn này, chúng tôi sẽ đi qua một ví dụ thực tế mà **creates Excel workbook Java**, áp dụng định dạng theo vùng miền, tính lại công thức, và cuối cùng **gets DateTime from cell** để **output datetime value**.
@@ -228,8 +224,6 @@ Nếu bạn mở workbook bằng một chương trình bảng tính, bạn sẽ 
 
 Nếu bạn muốn một file duy nhất không có bình luận thừa, đây là phiên bản tối thiểu:
 
-
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -237,8 +231,3 @@ Các hướng dẫn sau đây bao quát các chủ đề liên quan chặt chẽ
 - [Tạo một Excel Workbook bằng Aspose.Cells trong Java: Hướng Dẫn Từng Bước](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Thành Thạo Trình Bày Dữ Liệu trong Excel: Định Dạng Số và Ngày Tùy Chỉnh với Aspose.Cells cho Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Cách Tạo & Định Dạng Các Ô Excel bằng Aspose.Cells cho Java: Hướng Dẫn Từng Bước](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

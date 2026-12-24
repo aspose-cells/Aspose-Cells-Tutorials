@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití podmíněného formátování za běhu v Excelu
 
 ## Zavedení
@@ -159,12 +153,3 @@ Podporu můžete získat návštěvou [Fórum podpory Aspose](https://forum.aspo
 
 ### Potřebuji licenci k používání Aspose.Cells?
 Ano, pro komerční použití je vyžadována licence, ale můžete požádat o dočasnou licenci. [zde](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

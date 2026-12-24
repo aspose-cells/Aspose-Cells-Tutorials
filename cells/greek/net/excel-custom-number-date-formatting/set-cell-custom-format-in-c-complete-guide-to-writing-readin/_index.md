@@ -26,10 +26,6 @@ title: Ορισμός προσαρμοσμένης μορφής κελιού σ�
 url: /el/net/excel-custom-number-date-formatting/set-cell-custom-format-in-c-complete-guide-to-writing-readin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Προσαρμοσμένης Μορφής Κελιού – Εγγραφή & Ανάγνωση Ημερομηνιών στο Excel με C#
 
 Κάποτε χρειάστηκε να **ορίσετε προσαρμοσμένη μορφή κελιού** σε ένα αρχείο Excel από C# αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι μόνος/η. Σε πολλά εργαλεία αναφοράς ή βοηθητικά προγράμματα εξαγωγής δεδομένων η ημερομηνία πρέπει να εμφανίζεται σε συγκεκριμένη τοπική ρύθμιση — σκεφτείτε ημερομηνίες εποχής Ιαπωνίας, φορολογικά ημερολόγια ή συμβολοσειρές ISO‑8601.
@@ -202,8 +198,3 @@ foreach (var culture in cultures)
 - Δοκιμάστε **ανάγνωση μεγάλων αρχείων CSV** και μετατροπή τους σε Excel με την ίδια λογική διαχείρισης ημερομηνιών.  
 
 Μη διστάσετε να πειραματιστείτε με διαφορετικές τοπικές ρυθμίσεις, προσαρμοσμένα μοτίβα ή ακόμη και ζώνες ώρας. Αν αντιμετωπίσετε προβλήματα, αφήστε ένα σχόλιο παρακάτω — καλή προγραμματιστική δουλειά!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε και να διαμορφώσετε βιβλία εργασίας Excel χρησιμοποιώντας το Aspose.Cells για .NET (Οδηγός 2023)
 
 ## Εισαγωγή
@@ -215,11 +208,3 @@ A5: Το [Αποθετήριο Aspose.Cells στο GitHub](https://github.com/as
 - **Λήψη**: Αποκτήστε την τελευταία έκδοση από [Aspose Releases](https://releases.aspose.com/cells/net/)
 - **Αγορά**Αγοράστε μια άδεια χρήσης ή αποκτήστε μια δοκιμαστική έκδοση στο [Αγορά Aspose](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: Ξεκινήστε με μια δωρεάν δοκιμή στο [Λήψεις Aspose](https://downloads.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

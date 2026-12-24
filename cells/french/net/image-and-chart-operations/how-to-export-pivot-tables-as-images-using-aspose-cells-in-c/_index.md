@@ -62,10 +62,6 @@ title: Comment exporter des tableaux croisés dynamiques en images avec Aspose.C
 url: /fr/net/image-and-chart-operations/how-to-export-pivot-tables-as-images-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter des tableaux croisés dynamiques en images avec Aspose.Cells en C#
 
 Si vous devez **exporter des pivots** data into a portable picture, Aspose.Cells makes the process straightforward. This tutorial shows you exactly how to export pivot tables as PNG files, so you can embed them in reports, emails, or documentation without requiring Excel on the target machine.
@@ -213,8 +209,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [comment exporter un pivot en png en C# – Guide étape par étape](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
 - [Exporter le tableau croisé dynamique en image avec C# – Guide complet](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
 - [Rafraîchir le tableau croisé dynamique Excel en C# – Exporter en image PNG](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

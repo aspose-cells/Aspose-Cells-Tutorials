@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasının Sayfa Boyutlarını Alın
 
 ## giriiş
@@ -85,11 +79,3 @@ Varsayılan kağıt boyutu genellikle A4'tür. Ancak bu, bölgesel ayarlara bağ
 Aspose.Cells grafiksel önizleme sunmasa da, Excel'de düzenleri programlı olarak ayarlayabilir ve baskı önizlemelerini kullanabilirsiniz.
 ### Aspose.Cells for .NET'i nasıl kurarım?  
 Aspose.Cells'i Visual Studio'daki NuGet Paket Yöneticisi'ni kullanarak yükleyebilir veya DLL'yi şu adresten indirebilirsiniz: [Aspose.Cells indirme sayfası](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

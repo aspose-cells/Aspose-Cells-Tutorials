@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí tvorby sešitů a zalamování textu v Aspose.Cells pro Javu
 
 Chcete využít sílu Aspose.Cells pro Javu k vytváření dynamických sešitů Excelu? Tento tutoriál vás provede vytvořením sešitu, konfigurací listů, úpravou rozměrů buněk, přidáním textu s explicitními zalomeními řádků, stylováním buněk pro zalamování textu a uložením vaší práce – to vše s využitím Aspose.Cells. Po prostudování tohoto průvodce budete vybaveni k efektivnímu využití těchto funkcí ve vašich aplikacích Java.
@@ -218,11 +211,3 @@ Pro další zkoumání:
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu byste měli být dobře připraveni implementovat výkonné funkce Excelu pomocí Aspose.Cells pro Javu ve svých projektech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

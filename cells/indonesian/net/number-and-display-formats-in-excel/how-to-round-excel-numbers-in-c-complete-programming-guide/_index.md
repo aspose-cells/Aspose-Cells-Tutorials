@@ -69,10 +69,6 @@ title: Cara membulatkan angka Excel di C# – panduan pemrograman lengkap
 url: /id/net/number-and-display-formats-in-excel/how-to-round-excel-numbers-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membulatkan Angka Excel di C# – panduan pemrograman lengkap
 
 Jika Anda membutuhkan **cara membulatkan angka Excel** dalam alur kerja otomatis, panduan ini menunjukkan langkah-langkah tepatnya. Menggunakan Aspose.Cells untuk .NET Anda dapat **memuat workbook Excel C#**, menentukan jumlah **digit signifikan Excel** yang harus dipertahankan, dan kemudian **mengekspor Excel dengan presisi** ke file baru.  
@@ -260,8 +256,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Memuat HTML ke Excel dengan Aspose.Cells untuk .NET: Panduan Presisi](/cells/english/net/workbook-operations/implement-net-load-html-aspose-cells-precision-guide/)
 - [Cara Memuat Workbook Excel & Mengatur Ukuran Printer Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Cara Memuat Workbook Excel Tanpa Nama yang Didefinisikan Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

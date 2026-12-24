@@ -48,10 +48,6 @@ title: نسخ ورقة العمل مع جدول محوري في C# باستخد�
 url: /ar/net/excel-copy-worksheet/copy-worksheet-with-pivot-in-c-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ ورقة العمل مع Pivot في C# باستخدام Aspose.Cells
 
 إذا كنت بحاجة إلى **copy worksheet with pivot** من ملف Excel إلى آخر، فإن هذا الدليل يوفر حلاً كاملاً. سترى كيفية **copy pivot to new workbook**، تحميل ملف المصدر، والحفاظ على جميع بيانات الـ pivot دون الحاجة إلى إعادة إنشائها يدويًا.
@@ -244,8 +240,3 @@ Copy completed. Open the file to verify the pivot table.
 - [إنشاء مصنف Excel جديد – نسخ وتكرار جدول Pivot](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [نسخ ورقة عمل من مصنف إلى آخر باستخدام Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [كيفية نسخ جدول Pivot في C# – تحويل Excel إلى PPTX، نسخ نطاق وإنشاء صندوق نص](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

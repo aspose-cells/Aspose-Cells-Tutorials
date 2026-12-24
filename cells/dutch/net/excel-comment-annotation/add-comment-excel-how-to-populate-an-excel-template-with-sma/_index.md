@@ -27,10 +27,6 @@ title: Commentaar toevoegen in Excel – Hoe een Excel‑sjabloon te vullen met 
 url: /nl/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Comment Excel – Complete gids om een Excel‑sjabloon te vullen met C#
 
 Heb je ooit **add comment Excel** bestanden on‑the‑fly nodig gehad, maar wist je niet hoe je aangepaste tekst in een vooraf ontworpen werkblad kon injecteren? Je bent niet de enige. In veel rapportage‑ of QA‑workflows is de eenvoudigste oplossing om een commentaar in een cel te plaatsen zonder Excel handmatig te openen.  
@@ -221,8 +217,3 @@ We hebben zojuist een concrete manier doorlopen om **add comment Excel**‑besta
 Wat is het volgende? Probeer meerdere markers — commentaren, celwaarden, afbeeldingen — te combineren in één sjabloon, of integreer deze routine in een achtergrondservice die dagelijkse QA‑rapporten produceert. Het patroon schaalt, en dezelfde principes gelden ongeacht hoe complex je werkboek wordt.
 
 Heb je een scenario dat hier niet wordt behandeld? Laat een commentaar achter, en we bekijken het samen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية فتح ملفات Excel المشفرة باستخدام Aspose.Cells لـ .NET: دليل آمن
 
 يُعد فتح ملفات Excel المشفرة أمرًا بالغ الأهمية للمطورين الذين يتعاملون مع بيانات حساسة. مع Aspose.Cells لـ .NET، يمكنك إدارة هذه المهمة بكفاءة وأمان. يرشدك هذا الدليل إلى كيفية استخدام Aspose.Cells لفتح ملفات Excel المشفرة.
@@ -126,11 +119,3 @@ Console.WriteLine("Encrypted excel file opened successfully!");
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية لاختبار ميزاته [هنا](https://releases.aspose.com/cells/net/).
 - **رخصة مؤقتة**:تقدم بطلب للحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى المناقشة واحصل على المساعدة من المجتمع على [منتديات دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

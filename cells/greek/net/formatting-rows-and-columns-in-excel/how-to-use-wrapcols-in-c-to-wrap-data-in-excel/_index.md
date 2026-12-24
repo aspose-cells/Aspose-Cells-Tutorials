@@ -36,10 +36,6 @@ title: Πώς να χρησιμοποιήσετε το wrapcols σε C# για �
 url: /el/net/formatting-rows-and-columns-in-excel/how-to-use-wrapcols-in-c-to-wrap-data-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το wrapcols σε C# για να αναδιπλώσετε δεδομένα στο Excel
 
 Αν χρειάζεστε **how to use wrapcols** για να αναδιοργανώσετε μια κάθετη λίστα σε πολλές στήλες, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα μάθετε επίσης πώς να **calculate Excel formulas** ώστε το αποτέλεσμα να αποθηκεύεται στο αρχείο που θα αποθηκεύσετε.
@@ -199,8 +195,3 @@ for (int row = 0; row < 3; row++)
 
 - [Πώς να χρησιμοποιήσετε το WRAPCOLS σε C# για πίνακες Excel και αποθήκευση βιβλίου εργασίας](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/)
 - [Πώς να δημιουργήσετε βιβλίο εργασίας Excel και να χωρίσετε δεδομένα με το WRAPCOLS σε C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

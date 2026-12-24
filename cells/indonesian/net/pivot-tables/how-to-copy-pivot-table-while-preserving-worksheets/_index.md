@@ -73,10 +73,6 @@ title: Cara menyalin tabel pivot sambil mempertahankan lembar kerja
 url: /id/net/pivot-tables/how-to-copy-pivot-table-while-preserving-worksheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyalin tabel pivot sambil mempertahankan lembar kerja
 
 Jika Anda perlu **how to copy pivot table** dari satu workbook ke workbook lain tanpa kehilangan pivot cache yang mendasarinya, panduan ini menyediakan solusi siap‑jalankan. Anda juga akan melihat cara **copy worksheet with pivot** dan cara **save workbook as pptx** sambil mempertahankan kotak teks yang dapat diedit. Semua contoh menggunakan Aspose.Cells terbaru untuk .NET, sehingga Anda dapat menyalin kode ke proyek C# mana pun dan melihat hasilnya secara langsung.
@@ -329,8 +325,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat Workbook Baru – Cara Menyalin Lembar Kerja dengan Tabel Pivot](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Cara Menyalin Tabel Pivot di C# – Mengonversi Excel ke PPTX, Menyalin Rentang & Membuat Kotak Teks](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Salin Lembar dalam Workbook Menggunakan Aspose.Cells untuk .NET - Panduan Langkah‑per‑Langkah](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

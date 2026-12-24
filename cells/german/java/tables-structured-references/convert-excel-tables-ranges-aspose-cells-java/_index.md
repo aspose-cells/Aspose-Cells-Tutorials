@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertieren Sie Excel-Tabellen in Bereiche mit Aspose.Cells Java: Ein umfassender Leitfaden
 
 ## Einführung
@@ -174,12 +167,3 @@ Erkunden Sie die Umgebung mit diesen Ressourcen noch weiter:
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Nutzen Sie Aspose.Cells für Ihre Java-Projekte und optimieren Sie noch heute die Verwaltung Ihrer Excel-Dateien!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

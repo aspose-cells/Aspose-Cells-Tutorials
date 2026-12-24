@@ -23,10 +23,6 @@ title: Excel을 HTML로 내보내기 – C#에서 고정된 행 유지
 url: /ko/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 HTML로 내보내기 – C#에서 고정 행 유지
 
 Excel을 HTML로 **export Excel to HTML**하고, 수시간 동안 설정한 고정 행이 변환 후에도 유지되는지 궁금해 본 적이 있나요? 당신만 그런 것이 아닙니다. 많은 보고 대시보드에서 가장 위의 행은 사용자가 스크롤할 때 고정되어 있는데, HTML 보기에서 그 레이아웃이 사라지는 것은 큰 문제점입니다.  
@@ -201,8 +197,3 @@ namespace ExcelToHtmlExport
 여기서부터는 폴더 전체를 일괄 처리하거나, 자체 CSS를 삽입하거나, HTML을 더 큰 보고 포털에 삽입하는 등 다양한 확장이 가능합니다. 동일한 패턴은 데스크톱 유틸리티든 클라우드 서비스든 .NET 프로젝트에서 **save workbook as html**에 그대로 적용됩니다.
 
 차트, 이미지 처리 또는 내보내기 중 민감한 데이터 보호에 대한 질문이 있나요? 댓글을 남기거나 **convert xlsx to html**와 사용자 정의 스타일링, 다중 시트 워크북을 위한 **export excel with freeze**에 관한 관련 튜토리얼을 확인해 보세요. 즐거운 코딩 되시고, Excel에서 웹으로의 부드러운 전환을 즐기세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

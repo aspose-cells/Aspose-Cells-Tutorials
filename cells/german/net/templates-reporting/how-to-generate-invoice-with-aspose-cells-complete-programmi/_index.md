@@ -45,10 +45,6 @@ title: Wie man eine Rechnung mit Aspose.Cells generiert – Vollständiger Progr
 url: /de/net/templates-reporting/how-to-generate-invoice-with-aspose-cells-complete-programmi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Rechnungen mit Aspose.Cells erstellt – Vollständiger Programmierleitfaden
 
 Haben Sie sich jemals gefragt, **wie man Rechnungen** erstellt, ohne Zahlen manuell in Excel einzugeben? Sie sind nicht der Einzige. In vielen Kleinunternehmens‑Apps besteht das Problem darin, eine fertige Rechnungsvorlage zu nehmen, Kundendaten einzufügen und eine saubere XLSX‑Datei zu erzeugen, die sofort per E‑Mail verschickt werden kann.  
@@ -290,8 +286,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Create and Save Excel Files with Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

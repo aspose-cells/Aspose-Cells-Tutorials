@@ -34,10 +34,6 @@ title: 使用 Java Lambda 函数创建 Excel 工作簿示例
 url: /zh/java/workbook-operations/use-lambda-function-java-to-create-excel-workbook-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Lambda Function Java 创建 Excel 工作簿示例
 
 想要 **use lambda function java** 来创建 Excel 工作簿吗？在本教程中，我们将通过使用 Aspose.Cells 的完整示例，展示如何在一个易于跟随的脚本中 **use expand function excel**、**use reduce function excel** 和 **calculate array functions excel**，以及构建文件。
@@ -179,8 +175,3 @@ public class Office365FunctionsDemo {
 - [如何使用 Aspose Cells – Java Excel 引擎教程](/cells/english/java/calculation-engine/)
 - [使用 Aspose.Cells Java 的自定义 SUM 函数：提升你的计算](/cells/english/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [如何在 Java 中使用 Aspose.Cells 实现 Excel 切片器自动化](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pembuatan Direktori dan Penataan Bentuk di Excel dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -222,11 +215,3 @@ Sepanjang tutorial ini, kami telah menjajaki cara Java dapat diintegrasikan seca
 
 3. **Dapatkah saya menyesuaikan gaya tanda hubung di luar opsi yang telah ditetapkan di Aspose.Cells?**
    - Meskipun ada gaya standar seperti padat atau putus-putus, penyesuaian mungkin memerlukan logika tambahan di luar metode bawaan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

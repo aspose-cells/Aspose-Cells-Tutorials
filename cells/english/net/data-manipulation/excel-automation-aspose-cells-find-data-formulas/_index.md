@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automate Excel Data and Formula Searches Using Aspose.Cells for .NET
 
 ## Introduction
@@ -173,11 +166,3 @@ Try implementing these techniques today and experience the power of automated Ex
 - **Free Trial:** Try out Aspose.Cells with a free trial available at [Aspose Releases](https://releases.aspose.com/cells/net/).
 - **Temporary License:** Obtain temporary access for evaluation via [Temporary License](https://purchase.aspose.com/temporary-license/).
 - **Support:** Join the discussion on common issues and solutions in the [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

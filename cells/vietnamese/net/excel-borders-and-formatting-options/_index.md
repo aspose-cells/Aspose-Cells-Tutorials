@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đường viền Excel và Tùy chọn định dạng
 
 ## Giới thiệu
@@ -38,11 +32,3 @@ Tìm hiểu cách thiết lập đường viền theo chương trình trong Exce
 Tìm hiểu cách thiết lập phông chữ theo chương trình trong Excel bằng Aspose.Cells cho .NET. Nâng cao bảng tính của bạn bằng phông chữ thời trang.
 ### [Thiết lập mẫu theo chương trình trong Excel](./setting-pattern/)
 Tìm hiểu cách thiết lập mẫu theo chương trình trong Excel bằng Aspose.Cells cho .NET với hướng dẫn từng bước này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

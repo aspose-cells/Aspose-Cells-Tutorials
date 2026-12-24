@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erkennen Sie Dateiformate verschlüsselter Excel-Dateien mit Aspose.Cells für .NET
 ## Einführung
 In der heutigen datengetriebenen Welt ist der sichere Umgang mit verschlüsselten Dateien eine häufige Herausforderung für Entwickler und IT-Experten. Ob es darum geht, vertrauliche Informationen zu gewährleisten oder das Format eines verschlüsselten Dokuments auf Kompatibilität mit anderer Software zu überprüfen – diese Aufgaben können komplex sein. Aspose.Cells für .NET vereinfacht diese Prozesse.
@@ -146,11 +139,3 @@ Wir haben untersucht, wie sich das Format verschlüsselter Excel-Dateien mit Asp
 - [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

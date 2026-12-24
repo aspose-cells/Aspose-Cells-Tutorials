@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ξεκλείδωμα προστατευμένου φύλλου Excel
 
 ## Εισαγωγή
@@ -134,11 +128,3 @@ catch(Exception ex)
 
 ### Πού μπορώ να βρω περισσότερα εκπαιδευτικά βίντεο για το Aspose.Cells;
 Μπορείτε να ελέγξετε το [Τεκμηρίωση Aspose](https://reference.aspose.com/cells/net/) για λεπτομερείς οδηγούς και παραδείγματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

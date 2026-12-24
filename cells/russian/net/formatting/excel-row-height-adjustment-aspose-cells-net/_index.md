@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Настройка высоты строк Excel с помощью Aspose.Cells для .NET
 
 Четкое представление информации в Excel необходимо для эффективного управления данными. Для разработчиков, работающих с .NET, программная настройка высоты строк Excel может улучшить как читаемость, так и единообразие форматирования. Это руководство содержит пошаговое руководство по использованию Aspose.Cells для .NET для эффективной установки высоты строк Excel.
@@ -162,12 +155,3 @@ A5: Да, он полностью совместим с приложениями
 - **Бесплатная пробная версия**: [Начните работу с Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come impostare il fattore di zoom di un foglio di lavoro utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -146,12 +139,3 @@ I passaggi successivi potrebbero includere l'esplorazione di manipolazioni Excel
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Inizia subito a migliorare la gestione dei tuoi file Excel sfruttando le potenti funzionalità di Aspose.Cells per Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

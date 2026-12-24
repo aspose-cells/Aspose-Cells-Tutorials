@@ -5,17 +5,9 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel'de Resimler ve Şekiller
 Görsel öğeler Excel belgelerini basit veri depolarından ilgi çekici, bilgilendirici sunumlara dönüştürür. .NET için Aspose.Cells, geliştiricilere programatik olarak resim, grafik, SmartArt ve diğer grafik bileşenleri oluşturmaları, değiştirmeleri ve yönetmeleri için güçlü, esnek API'ler sağlar. İster raporlar üretiyor, ister etkileşimli panolar oluşturuyor veya veri görselleştirmeyi geliştiriyor olun, bu eğitimler sizi gelişmiş resim ve şekil düzenleme tekniklerinde yönlendirecektir. Özel çizimler eklemekten karmaşık stil ve işleme efektleri uygulamaya kadar, Aspose.Cells'i kullanarak minimum kodlama çabasıyla profesyonel, görsel olarak ilgi çekici elektronik tablolar oluşturmayı öğreneceksiniz.
     
-
 ## Resimler ve Şekiller Eğitimleri
 
 ### [Aspose.Cells for .NET kullanarak Excel'de Yay Şekilleri Nasıl Eklenir: Adım Adım Kılavuz](./add-arc-shapes-excel-aspose-cells)
@@ -176,13 +168,3 @@ Aspose.Cells for .NET kullanarak şekillerin içine dokular olarak resimleri dö
 
 ### [Aspose.Cells .NET Kullanarak Excel'de SmartArt Metnini Otomatik Olarak Güncelleme](./update-smartart-text-aspose-cells-net)
 Aspose.Cells for .NET ile Excel çalışma kitaplarındaki SmartArt metinlerini otomatik olarak nasıl güncelleyeceğinizi öğrenin, böylece zamandan tasarruf edin ve hataları azaltın.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

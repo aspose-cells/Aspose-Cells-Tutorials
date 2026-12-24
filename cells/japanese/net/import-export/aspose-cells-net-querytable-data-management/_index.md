@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET をマスターする: QueryTable データソースを使用したテーブルデータの読み取りと書き込み
 
 ## 導入
@@ -173,11 +166,3 @@ Aspose.Cells for .NET を使って、QueryTable データソースで Excel テ�
 - [コミュニティサポート](https://forum.aspose.com/c/cells/9)
 
 このガイドに従うことで、クエリデータソースを含むExcelファイルを管理する際に、Aspose.Cells for .NETのパワーを最大限に活用できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

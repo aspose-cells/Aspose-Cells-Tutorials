@@ -61,10 +61,6 @@ url: /id/java/advanced-features/add-image-hyperlinks-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat gambar Excel yang dapat diklik menggunakan Aspose.Cells untuk Java
 
 ## Pendahuluan
@@ -251,11 +247,3 @@ Anda kini tahu cara menambahkan hyperlink ke gambar di Excel menggunakan Aspose.
 - [Cara Membuat Hyperlink di Excel Menggunakan Aspose.Cells untuk Java - Panduan Langkah‑per‑Langkah](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [Cara Menata Sel Excel dan Menambahkan Hyperlink Menggunakan Aspose.Cells untuk Java](/cells/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Menambahkan Gambar ke Komentar Excel dengan Aspose.Cells untuk Java: Panduan Lengkap](/cells/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

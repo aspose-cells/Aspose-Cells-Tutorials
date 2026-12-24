@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titkosított Excel fájlok formátumainak felismerése az Aspose.Cells for .NET használatával
 ## Bevezetés
 mai adatvezérelt világban a titkosított fájlok biztonságos kezelése gyakori kihívást jelent a fejlesztők és az informatikai szakemberek számára. Akár az érzékeny információk bizalmasságának megőrzéséről, akár egy titkosított dokumentum formátumának más szoftverekkel való kompatibilitásának ellenőrzéséről van szó, ezek a feladatok összetettek lehetnek. Az Aspose.Cells for .NET leegyszerűsíti ezeket a folyamatokat.
@@ -146,11 +139,3 @@ Megvizsgáltuk, hogyan lehet felismerni a titkosított Excel-fájlok formátumá
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

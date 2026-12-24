@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment accéder aux plages nommées dans Excel avec Aspose.Cells pour .NET
 ## Introduction
 Accéder efficacement à des plages de données spécifiques est crucial pour gérer des feuilles de calcul complexes. Que vous automatisiez des rapports ou extrayiez des informations, identifier précisément les plages nommées est essentiel. Ce guide vous explique comment utiliser Aspose.Cells pour .NET pour accéder à une plage nommée spécifique dans un fichier Excel et la manipuler en C#. À la fin de ce tutoriel, vous saurez simplifier vos tâches de feuille de calcul.
@@ -133,11 +126,3 @@ Prêt à explorer davantage ? Essayez dès aujourd'hui d'implémenter cette sol
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Plongez dans le monde de l'automatisation Excel avec Aspose.Cells et accédez à un nouveau niveau de productivité !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

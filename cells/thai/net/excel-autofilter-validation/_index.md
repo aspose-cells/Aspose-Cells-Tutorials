@@ -7,10 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การกรองอัตโนมัติและการตรวจสอบของ Excel
 
 ## การแนะนำ
@@ -60,10 +56,3 @@
 
 ### [วิธีปิด AutoFilter ใน Excel ด้วย C# – คู่มือฉบับสมบูรณ์](./how-to-disable-autofilter-in-excel-with-c-complete-guide/)
 เรียนรู้วิธีปิดการทำงานของ AutoFilter ในไฟล์ Excel ด้วย Aspose.Cells และ C# อย่างละเอียดและง่ายดาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

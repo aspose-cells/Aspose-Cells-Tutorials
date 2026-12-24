@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.Cells를 사용한 효율적인 형상 로딩
 
 ## 소개
@@ -135,11 +128,3 @@ A: 예, 조정하여 어떤 시트를 로드할지 지정하세요. `LoadOptions
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이러한 기술을 익히면 .NET 애플리케이션에서 Excel 파일 처리 능력을 크게 향상시킬 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

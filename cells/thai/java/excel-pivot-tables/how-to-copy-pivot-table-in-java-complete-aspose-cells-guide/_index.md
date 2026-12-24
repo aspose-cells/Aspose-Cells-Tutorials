@@ -66,10 +66,6 @@ title: วิธีคัดลอก Pivot Table ใน Java – คู่ม�
 url: /th/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคัดลอก Pivot Table ใน Java – คู่มือ Aspose.Cells ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีคัดลอก Pivot Table** จากเวิร์กบุ๊ก Excel หนึ่งไปยังอีกเวิร์กบุ๊กหนึ่งด้วย Java หรือไม่? ข่าวดีคือ Aspose.Cells ทำให้การ **คัดลอกช่วงระหว่างเวิร์กบุ๊ก** เป็นเรื่องง่ายโดยคงรายละเอียดทั้งหมดของ Pivot ไว้ครบถ้วน  
@@ -290,8 +286,3 @@ A: ทำโดยตรงไม่ได้ เพราะแคชของ 
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [How to Implement Slicers in Pivot Tables Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

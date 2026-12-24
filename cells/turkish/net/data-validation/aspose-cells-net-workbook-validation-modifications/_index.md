@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel'de Çalışma Kitabı Doğrulama Değişikliklerinde Ustalaşma
 
 ## giriiş
@@ -164,12 +157,3 @@ Bu değerli kaynaklarla daha fazlasını keşfedin:
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET'i kullanarak, uygulamalarınız içinde sorunsuz Excel dosyası manipülasyonu ve doğrulama yönetimi elde edebilirsiniz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

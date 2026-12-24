@@ -7,10 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση γραμμών και στηλών
 
 ## Εισαγωγή
@@ -96,24 +92,11 @@
 ### [Πώς να εισαγάγετε γραμμές στο GridJs – Προσθήκη πολλαπλών γραμμών στο πλέγμα αποδοτικά](./how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/)
 Μάθετε πώς να προσθέσετε πολλές γραμμές στο GridJs με αποδοτικό τρόπο, βήμα προς βήμα οδηγίες.
 
-
-
-
 ### [Δημιουργία βιβλίου εργασίας Excel C# και αντιστροφή στήλης σε γραμμή](./create-excel-workbook-c-and-transpose-column-to-row/)
 Μάθετε πώς να δημιουργήσετε ένα βιβλίο εργασίας Excel με C# και να μετατρέψετε δεδομένα από στήλη σε γραμμή.
 
-
-
-
 ### [Φόρτωση αρχείου Excel C# – Πώς να διαγράψετε γραμμές και να αφαιρέσετε συγκεκριμένες γραμμές](./load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
 Μάθετε πώς να φορτώσετε ένα αρχείο Excel σε C# και να διαγράψετε ή να αφαιρέσετε συγκεκριμένες γραμμές με Aspose.Cells.
-
-
-
-
-
-
-
 
 ### [Διαγραφή γραμμών πίνακα Excel με C# – Οδηγός βήμα προς βήμα](./delete-rows-excel-table-with-c-step-by-step-guide/)
 Μάθετε πώς να διαγράψετε γραμμές από πίνακα Excel χρησιμοποιώντας C# με αναλυτικές οδηγίες βήμα προς βήμα.
@@ -132,10 +115,3 @@
 
 ### [Πώς να χρησιμοποιήσετε το WRAPCOLS σε C# και να αποθηκεύσετε το βιβλίο εργασίας ως XLSX](./how-to-use-wrapcols-in-c-and-save-workbook-as-xlsx/)
 Μάθετε πώς να εφαρμόσετε το WRAPCOLS σε C# και να αποθηκεύσετε το αρχείο ως XLSX.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

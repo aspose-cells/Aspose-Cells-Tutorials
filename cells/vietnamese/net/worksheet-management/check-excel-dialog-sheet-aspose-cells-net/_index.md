@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xác định Dialog Sheets trong Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -162,11 +155,3 @@ Các bước tiếp theo có thể bao gồm khám phá các kỹ thuật thao t
 - **Dùng thử miễn phí & Giấy phép tạm thời**: Bắt đầu bằng bản dùng thử miễn phí hoặc yêu cầu giấy phép tạm thời tại các liên kết tương ứng được cung cấp.
 
 Với hướng dẫn toàn diện này, bạn sẽ được trang bị đầy đủ để tích hợp và tận dụng Aspose.Cells .NET trong các dự án của mình một cách hiệu quả. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

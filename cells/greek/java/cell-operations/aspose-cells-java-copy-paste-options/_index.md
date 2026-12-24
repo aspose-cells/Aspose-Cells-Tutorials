@@ -52,10 +52,6 @@ url: /el/java/cell-operations/aspose-cells-java-copy-paste-options/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να επικολλήσετε τιμές με τις επιλογές αντιγραφής και επικόλλησης του Aspose.Cells
 
 Η αυτοματοποίηση της αναφοράς Excel σε Java σημαίνει ότι μπορείτε να δημιουργήσετε, ενοποιήσετε και μορφοποιήσετε βιβλία εργασίας χωρίς ποτέ να ανοίξετε το Excel χειροκίνητα. Με το **Aspose.Cells** έχετε πλήρη έλεγχο των τύπων, των κρυφών γραμμών και των τιμών κελιών, ώστε οι αναφορές σας να παραμένουν ακριβείς και ελαφριές. Σε αυτό το σεμινάριο θα μάθετε πώς να χρησιμοποιείτε το **CopyOptions.ReferToDestinationSheet** για να διατηρείτε σωστούς τους τύπους και το **PasteOptions** για να επικολλάτε μόνο τις ορατές τιμές που χρειάζεστε.
@@ -224,10 +220,3 @@ A: Ναι, μπορείτε να τα συνδυάσετε πρώτα κάνον
 - [Διαβάστε αρχείο Excel Java – Διαχείριση κελιών κύριου βιβλίου εργασίας με Aspose.Cells](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Προσθήκη δεδομένων σε κελί στο Excel χρησιμοποιώντας Aspose.Cells για Java](/cells/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Μετατροπή δεικτών γραμμής-στήλης κελιού Excel με Aspose.Cells Java](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

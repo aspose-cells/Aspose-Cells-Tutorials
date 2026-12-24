@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός μοτίβου μέσω προγραμματισμού στο Excel
 
 ## Εισαγωγή
@@ -102,11 +96,3 @@ workbook.Save(dataDir + "output.xlsx");
 Απολύτως! Αν αντιμετωπίσετε οποιοδήποτε πρόβλημα, μπορείτε να ζητήσετε βοήθεια από την κοινότητα Aspose. [εδώ](https://forum.aspose.com/c/cells/9).
 ### Πώς μπορώ να εφαρμόσω διαφορετικά μοτίβα σε διαφορετικές περιοχές κελιών;
 Μπορείτε να ορίσετε πολλαπλά `CellArea` αντικείμενα και εφαρμόστε διαφορετικούς κανόνες και στυλ μορφοποίησης υπό όρους σε κάθε περιοχή, όπως απαιτείται.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

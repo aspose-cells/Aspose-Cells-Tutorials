@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ดึงข้อมูล ID เฉพาะของเวิร์กชีตโดยใช้ Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -185,12 +178,3 @@ A5: มีคุณสมบัติที่แข็งแกร่ง รว
 - **ฟอรั่มสนับสนุน**- [ฟอรั่มเซลล์ Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มใช้ประโยชน์จาก Aspose.Cells สำหรับ Java วันนี้เพื่อปรับปรุงความสามารถในการจัดการข้อมูล Excel ของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 加载和分析 Excel 图表
 
 ## 介绍
@@ -169,11 +162,3 @@ for (int i = 0; i < series.Points.Count; i++)
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 踏上使用 Aspose.Cells for .NET 掌握 Excel 数据操作的旅程，开启数据分析和报告的新可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

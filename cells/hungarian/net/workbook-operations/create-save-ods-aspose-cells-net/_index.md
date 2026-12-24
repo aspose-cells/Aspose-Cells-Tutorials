@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ODS fájlok létrehozása és mentése az Aspose.Cells használatával .NET-ben (ODF 1.1 és 1.2)
 
 ## Bevezetés
@@ -198,12 +191,3 @@ Próbáld meg egy tesztprojektben megvalósítani a megoldást, hogy lásd, hogy
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Fedezd fel ezeket az anyagokat, hogy elmélyítsd az Aspose.Cells for .NET ismereteidet és bővítsd a képességeidet. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

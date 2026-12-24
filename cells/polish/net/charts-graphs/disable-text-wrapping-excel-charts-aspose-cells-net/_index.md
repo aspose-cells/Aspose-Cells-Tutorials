@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyłączyć zawijanie tekstu w etykietach danych wykresu programu Excel przy użyciu Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -141,11 +134,3 @@ Odkryj więcej dzięki [Dokumentacja Aspose.Cells](https://reference.aspose.com/
 - **Bezpłatna wersja próbna:** [Aspose Cells Darmowe Pobieranie](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

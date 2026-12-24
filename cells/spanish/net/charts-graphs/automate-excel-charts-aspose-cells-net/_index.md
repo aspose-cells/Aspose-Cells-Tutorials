@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizar gráficos de Excel con Aspose.Cells .NET
 
 ## Dominando la manipulación de gráficos en Excel con Aspose.Cells para .NET
@@ -173,11 +166,3 @@ A5: Limite la carga de datos, procese sólo los elementos necesarios y administr
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 Explora estos recursos para profundizar en la manipulación de Excel con Aspose.Cells. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إنشاء مصنفات العمل وإدارة الارتباطات التشعبية باستخدام Aspose.Cells .NET
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ إدارة ملفات Excel ومعالجتها برمجيًا بكفاءة نقلة نوعية للشركات والمطورين على حد سواء. بفضل قوة Aspose.Cells لـ .NET، يمكنك تبسيط هذه المهام بسهولة. سيرشدك هذا الدليل الشامل خلال إنشاء مصنفات العمل، والحصول على مراجع أوراق العمل، وإضافة الروابط التشعبية، وحفظ عملك باستخدام Aspose.Cells. بنهاية هذا البرنامج التعليمي، ستكون قد أتقنت الميزات الأساسية التي تُحسّن قدراتك في التعامل مع ملفات Excel.
@@ -167,11 +160,3 @@ workbook.Save(outputDir + "/outputAddingLinkToURL.xlsx");
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 
 ابدأ رحلتك مع Aspose.Cells لـ .NET اليوم واكتشف الإمكانات الكاملة لأتمتة ملفات Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

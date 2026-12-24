@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como inserir uma coluna no Excel usando Aspose.Cells .NET: um guia completo
 
 No mundo acelerado dos negócios, automatizar tarefas pode economizar tempo e reduzir erros. Manipular arquivos do Excel programaticamente é uma habilidade crucial, especialmente para geração de relatórios ou atualização de dados financeiros. Este guia completo mostrará como usar o Aspose.Cells para .NET para inserir colunas em um arquivo do Excel de forma eficaz.
@@ -159,12 +152,3 @@ Você aprendeu a inserir uma coluna em um arquivo Excel usando o Aspose.Cells pa
 - **Apoiar**: Junte-se ao [Fórum Aspose](https://forum.aspose.com/c/cells/9) para apoio da comunidade. 
 
 Embarque em sua jornada com o Aspose.Cells hoje mesmo e desbloqueie poderosos recursos de automação do Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

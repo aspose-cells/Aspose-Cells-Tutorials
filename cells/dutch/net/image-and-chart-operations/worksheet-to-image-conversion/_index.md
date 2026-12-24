@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkblad naar afbeeldingconversie in .NET
 
 ## Invoering
@@ -114,11 +108,3 @@ Aspose.Cells ondersteunt verschillende afbeeldingformaten, waaronder JPEG, PNG, 
 U kunt toegang krijgen tot het ondersteuningsforum voor Aspose.Cells [hier](https://forum.aspose.com/c/cells/9).
 ### Hoe verkrijg ik een tijdelijke licentie voor Aspose.Cells?
 Een tijdelijke vergunning kunt u verkrijgen door hun te bezoeken [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

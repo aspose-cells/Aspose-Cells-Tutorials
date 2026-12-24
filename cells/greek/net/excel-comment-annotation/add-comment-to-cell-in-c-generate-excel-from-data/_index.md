@@ -31,10 +31,6 @@ title: Προσθήκη σχολίου σε κελί σε C# – Δημιουρ�
 url: /el/net/excel-comment-annotation/add-comment-to-cell-in-c-generate-excel-from-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη σχολίου σε κελί σε C# – Δημιουργία Excel από δεδομένα
 
 Έχετε ποτέ χρειαστεί να **προσθέσετε σχόλιο σε κελί** ενώ δημιουργείτε αυτόματα ένα αρχείο Excel σε C#; Δεν είστε ο μόνος που διαχειρίζεται αναφορές βασισμένες σε δεδομένα και θέλει αυτά τα μικρά σημειώματα να εμφανίζονται ακριβώς εκεί που ανήκουν. Τα καλά νέα είναι ότι με μερικές γραμμές κώδικα μπορείτε τόσο να **δημιουργήσετε Excel από δεδομένα** όσο και να **αποθηκεύσετε το βιβλίο εργασίας ως xlsx** χωρίς καμία δυσκολία.
@@ -181,8 +177,3 @@ class Program
 - [Προσθήκη φύλλου Excel σε υπάρχον Workbook Csharp Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Δημιουργία Excel Workbook με Διαγράμματα χρησιμοποιώντας Aspose.Cells .NET | Οδηγός βήμα‑βήμα](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Δημιουργία και αποθήκευση Excel Workbook ως PDF σε ASP.NET χρησιμοποιώντας Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

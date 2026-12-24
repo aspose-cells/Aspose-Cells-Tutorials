@@ -7,12 +7,6 @@ weight: 20
 url: /net/excel-page-setup/determine-if-paper-size-of-worksheet-is-automatic/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Determine If Paper Size Of Worksheet Is Automatic
 
 ## Introduction
@@ -119,11 +113,3 @@ As showcased in the guide, you can check the `IsAutomaticPaperSize` property of 
 
 ### Where can I find more information about Aspose.Cells?
 You can find comprehensive documentation and tutorials [here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

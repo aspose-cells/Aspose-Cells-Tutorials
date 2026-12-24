@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートのヘッダーフッターに画像を挿入する
 
 ## 導入
@@ -106,11 +100,3 @@ Aspose.Cellsの機能や特徴について詳しくは、 [ドキュメント](h
 はい、.NET ランタイム環境があれば、.NET と互換性のある任意の開発環境で Aspose.Cells を使用できます。
 ### 問題が発生した場合はどうすればよいですか?
 問題が発生した場合やサポートが必要な場合は、 [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9) コミュニティと開発者からの支援を求めています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

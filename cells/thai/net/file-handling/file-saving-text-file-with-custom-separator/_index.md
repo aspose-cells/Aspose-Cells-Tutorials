@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การบันทึกไฟล์ข้อความด้วยตัวคั่นแบบกำหนดเอง
 
 ## การแนะนำ
@@ -87,11 +81,3 @@ wb.Save(dataDir + "output.csv", options);
 ตรวจสอบเส้นทางไฟล์ของคุณและให้แน่ใจว่าไฟล์ Excel ของคุณไม่ได้เปิดอยู่ในโปรแกรมอื่น หากปัญหายังคงมีอยู่ คุณสามารถขอความช่วยเหลือได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
 ### ฉันสามารถบันทึกในรูปแบบอื่นนอกจาก CSV ได้หรือไม่?
 แน่นอน! Aspose.Cells รองรับรูปแบบต่างๆ รวมถึง XLSX, XLS และแม้แต่ PDF คุณเพียงแค่ต้องเปลี่ยนนามสกุลไฟล์ให้เหมาะสมเมื่อบันทึก
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

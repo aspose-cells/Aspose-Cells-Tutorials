@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Penyempurnaan Buku Kerja dan Bentuk dengan Aspose.Cells untuk .NET
 
 Apakah Anda ingin menyempurnakan buku kerja Excel Anda secara terprogram? Baik Anda mengotomatiskan pembuatan laporan atau membuat lembar kerja interaktif, menguasai seni otomatisasi Excel adalah kuncinya. Panduan lengkap ini akan memandu Anda menggunakan Aspose.Cells for .NET untuk membuat dan mengonfigurasi buku kerja, menambahkan bentuk seperti kotak teks, dan menerapkan gaya seperti WordArt.
@@ -193,11 +186,3 @@ Anda kini telah mempelajari cara membuat, mengonfigurasi, dan menyempurnakan buk
 - **Támogatási fórum**: [Kérdések feltevése](https://forum.aspose.com/c/cells/9)
 
 Sekarang setelah Anda memiliki pengetahuan dan alat untuk membuat buku kerja Excel yang canggih, mengapa tidak mencobanya? Jelajahi kemampuan Aspose.Cells untuk .NET dan lihat bagaimana ia dapat menyederhanakan alur kerja Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

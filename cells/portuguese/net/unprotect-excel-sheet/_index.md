@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desproteger planilha do Excel
 
 ## Introdução
@@ -33,18 +27,9 @@ Se você estiver lidando com planilhas do Excel que estão apenas protegidas (se
 
 Com estes tutoriais, você não só aprenderá a desbloquear e desproteger planilhas do Excel, como também obterá insights sobre os versáteis recursos do Aspose.Cells para .NET. Seja para uso pessoal ou profissional, essas habilidades aprimorarão sua experiência com o Excel. Pronto para se aprofundar? Confira cada tutorial vinculado acima e transforme sua maneira de lidar com arquivos do Excel hoje mesmo!
 
-
 ## Tutoriais 
 | Título | Descrição |
 | --- | --- |
 | [Desbloquear planilha do Excel protegida por senha](./unlock-password-protected-excel-worksheet/) | Aprenda a desbloquear uma planilha do Excel protegida por senha usando o Aspose.Cells para .NET. Tutorial passo a passo em C#. |  
 | [Desbloquear planilha protegida do Excel](./unlock-protected-excel-sheet/) | Aprenda como desbloquear planilhas protegidas do Excel usando o Aspose.Cells para .NET neste tutorial passo a passo para iniciantes. |  
 | [Desproteger planilha simples do Excel](./unprotect-simple-excel-sheet/) | Aprenda a desproteger planilhas do Excel facilmente usando o Aspose.Cells para .NET com este guia passo a passo. Recupere o acesso aos seus dados rapidamente. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

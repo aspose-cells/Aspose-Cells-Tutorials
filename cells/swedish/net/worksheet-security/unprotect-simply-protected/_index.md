@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avskydda enkelt skyddat kalkylblad med Aspose.Cells
 
 ## Introduktion
@@ -82,12 +76,3 @@ Nej, Aspose.Cells fungerar oberoende av Microsoft Excel, så du behöver inte ha
 Ja, det kan du. Aspose.Cells stöder flera format, inklusive `XLSX`Ändra bara sparformatet i enlighet med `Save` metod.
 ### Är Aspose.Cells tillgängligt för andra plattformar än .NET?
 Ja, Aspose.Cells har versioner för Java och andra plattformar, vilket möjliggör liknande funktioner i olika programmeringsmiljöer.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

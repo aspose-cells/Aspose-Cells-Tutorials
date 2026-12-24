@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как удалить связанные комментарии из книг Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -181,11 +174,3 @@ workbook.Save(outDir + "ThreadedCommentsSample_Out.xlsx");
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Начните свой путь к освоению работы с файлами Excel с помощью Aspose.Cells для .NET и повысьте свою производительность уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

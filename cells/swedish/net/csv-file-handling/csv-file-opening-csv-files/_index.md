@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Öppna CSV-filer
 
 ## Introduktion
@@ -76,11 +70,3 @@ Inga ytterligare programvaruinstallationer krävs, men att ha en .NET-utveckling
 Du kan bläddra bland deras [supportforum](https://forum.aspose.com/c/cells/9) för hjälp eller för att få kontakt med andra användare. Det är en fantastisk gemenskap att vara en del av!
 ### Var kan jag köpa Aspose.Cells om jag bestämmer mig för att använda det?
 För att köpa Aspose.Cells, besök helt enkelt [den här länken](https://purchase.aspose.com/buy) för olika licensalternativ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

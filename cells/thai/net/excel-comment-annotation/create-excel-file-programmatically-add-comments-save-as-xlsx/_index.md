@@ -22,10 +22,6 @@ title: สร้างไฟล์ Excel ด้วยโปรแกรม – �
 url: /th/net/excel-comment-annotation/create-excel-file-programmatically-add-comments-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างไฟล์ Excel อย่างอัตโนมัติ – คู่มือฉบับสมบูรณ์
 
 เคยต้องการ **create Excel file programmatically** แต่ไม่แน่ใจว่าจะเริ่มจากตรงไหนหรือไม่? บางทีคุณอาจมองดูแผ่นงานเปล่าและคิดว่า *“ฉันจะใส่คอมเมนต์ลงใน B2 อย่างไรโดยไม่ต้องเปิด Excel?”* คุณไม่ได้เป็นคนเดียว ในบทเรียนนี้เราจะอธิบายขั้นตอนที่แน่นอนเพื่อสร้างไฟล์ `.xlsx` ใส่คอมเมนต์ลงในเซลล์โดยใช้ Smart Markers และสุดท้ายบันทึกผลลัพธ์ลงดิสก์
@@ -189,8 +185,3 @@ class Program
 เราเพิ่งอธิบายวงจรชีวิตทั้งหมดของ **creating an Excel file programmatically** ตั้งแต่การโหลดเทมเพลต, **adding a comment to a cell**, การใช้ **Smart Markers**, และสุดท้าย **saving the workbook as XLSX**. โค้ดสั้น, แนวคิดชัดเจน, และคุณสามารถปรับใช้กับสถานการณ์อัตโนมัติใด ๆ ไม่ว่าจะเป็นรายงาน QA, สรุปการเงิน, หรือแดชบอร์ดประจำวัน.
 
 ลองใช้งาน ปรับข้อความคอมเมนต์ ลองคอลเลกชันของ marker แล้วคุณจะเห็นว่าคุณสามารถสร้างไฟล์ Excel ที่สวยงามได้เร็วแค่ไหนโดยไม่ต้องเปิด UI หากเจอปัญหาใด ๆ ฝากคอมเมนต์ไว้ด้านล่าง; โค้ดสนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

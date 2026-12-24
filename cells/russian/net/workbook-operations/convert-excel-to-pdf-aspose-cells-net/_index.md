@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Преобразование рабочих книг Excel в стилизованные PDF-файлы с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -180,12 +173,3 @@ workbook.Save(outputDir + "/SampleOutput2_out.pdf", opts);
 
 ## Ресурсы
 - **Документация**: Изучите подробные руководства по использованию на сайте [Документация Aspose](https://docs.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحويل التعبئة المتدرجة في Excel إلى HTML باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -143,11 +136,3 @@ wb.save(dataDir + "out_sourceGradientFill.html");
 - **يدعم**: [منتديات أسبوزي](https://forum.aspose.com/c/cells/9)
 
 اتخذ الخطوة التالية في إتقان Aspose.Cells لـ Java واستفد من إمكاناتها الكاملة لتحسين مشاريع عرض البيانات الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

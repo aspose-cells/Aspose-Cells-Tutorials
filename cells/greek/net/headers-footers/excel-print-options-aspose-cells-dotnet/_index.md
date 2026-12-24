@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τις επιλογές εκτύπωσης Excel με το Aspose.Cells .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -215,11 +208,3 @@ workbook.Save(outputDir + "outputSettingPrintOrder.xlsx");
 
 **Ε: Πώς μπορώ να χειριστώ μεγάλα αρχεία Excel με το Aspose.Cells;**
 Α: Αναλύστε τις εργασίες επεξεργασίας ή αυξήστε τους πόρους του συστήματος για να διαχειριστείτε αποτελεσματικά τα μεγαλύτερα αρχεία.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

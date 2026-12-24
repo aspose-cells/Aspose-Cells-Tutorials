@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين Excel باستخدام حساب الصيغة اليدوية باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -155,11 +148,3 @@ workbook.Save(outputDir + "new_workbook.xlsx", SaveFormat.Xlsx);
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 يهدف هذا البرنامج التعليمي إلى توفير أساس متين لتحسين مصنفات Excel باستخدام Aspose.Cells، مما يمكّنك من تحسين أداء تطبيقاتك ووظائفها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

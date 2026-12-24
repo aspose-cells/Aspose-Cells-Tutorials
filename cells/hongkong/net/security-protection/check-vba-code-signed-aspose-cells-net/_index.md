@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 檢查 VBA 程式碼是否已簽名
 
 ## 介紹
@@ -158,11 +151,3 @@ Console.WriteLine("CheckVbaCodeIsSigned executed successfully.");
 - **臨時執照**：透過以下方式取得臨時許可證 [臨時許可證頁面](https://purchase.aspose.com/temporary-license/)
 
 使用 Aspose.Cells for .NET 開始有效地保護和管理 Excel 檔案中的 VBA 專案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

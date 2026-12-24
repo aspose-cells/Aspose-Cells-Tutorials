@@ -59,10 +59,6 @@ title: Hoe lettertypen in HTML insluiten vanuit een DOCX – Complete gids
 url: /nl/net/conversion-and-rendering/how-to-embed-fonts-in-html-from-a-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen in HTML insluiten vanuit een DOCX – Complete gids
 
 Heb je je ooit afgevraagd **hoe je lettertypen kunt insluiten** terwijl je een DOCX‑bestand naar HTML converteert? Je bent niet de enige. Veel ontwikkelaars lopen tegen een probleem aan wanneer de resulterende HTML er op hun eigen machine goed uitziet, maar op een andere computer breekt omdat de benodigde lettertypen ontbreken. Het goede nieuws? Met een paar regels code kun je elk lettertype direct in de HTML insluiten, zodat het precies wordt weergegeven zoals het oorspronkelijke Word‑document—zonder externe lettertypebestanden.
@@ -261,14 +257,8 @@ Happy coding, en moge je HTML altijd net zo gepolijst zijn als je Word‑documen
 
 ## Wat moet je hierna leren?
 
-
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

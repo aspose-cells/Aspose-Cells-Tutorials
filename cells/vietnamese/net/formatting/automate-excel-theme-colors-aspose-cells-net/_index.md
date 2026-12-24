@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động hóa màu chủ đề Excel với Aspose.Cells .NET
 ## Làm chủ Aspose.Cells cho Tự động hóa màu chủ đề Excel
 ### Giới thiệu
@@ -132,11 +125,3 @@ Triển khai các khối try-catch để quản lý các ngoại lệ có thể 
 - **Dùng thử miễn phí**: [Bắt đầu](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Nộp đơn tại đây](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Tham gia thảo luận](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

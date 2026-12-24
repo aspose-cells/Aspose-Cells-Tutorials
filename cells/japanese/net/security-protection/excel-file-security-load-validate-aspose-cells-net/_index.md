@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel ファイルのセキュリティ: Aspose.Cells for .NET でパスワードを読み込み、検証する
 ## 導入
 今日のデータドリブンな環境では、機密情報の保護が不可欠です。財務報告書や機密性の高いプロジェクト文書を管理する場合でも、Excelファイルを不正アクセスから保護することは非常に重要です。このチュートリアルでは、Aspose.Cells for .NETを使用して暗号化されたExcelブックを読み込み、パスワードを検証することで、セキュリティをシームレスに強化する方法を説明します。
@@ -122,11 +115,3 @@ Aspose.Cells を使用する際のパフォーマンスの最適化は重要で�
 - **無料トライアル**： [Aspose.Cellsを無料でお試しください](https://releases.aspose.com/cells/net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

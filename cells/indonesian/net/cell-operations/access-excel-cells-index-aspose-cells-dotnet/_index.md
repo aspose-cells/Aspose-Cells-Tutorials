@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengakses Sel Excel dengan Indeks Menggunakan Aspose.Cells untuk .NET
 
 Selamat datang di panduan lengkap tentang cara mengakses sel Excel berdasarkan indeks baris dan kolom menggunakan Aspose.Cells for .NET. Jika Anda ingin memanipulasi atau mengekstrak data dari file Excel secara terprogram, tutorial ini akan menyediakan alat dan teknik yang diperlukan.
@@ -131,11 +124,3 @@ A: Pertimbangkan untuk menggunakan fitur streaming Aspose.Cells untuk memproses 
 - **Támogatási fórum:** Untuk pertanyaan apa pun, kunjungi [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9).
 
 Mulailah perjalanan Anda dengan Aspose.Cells untuk .NET hari ini dan revolusikan cara Anda menangani file Excel di aplikasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

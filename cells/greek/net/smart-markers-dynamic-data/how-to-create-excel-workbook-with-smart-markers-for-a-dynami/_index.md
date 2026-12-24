@@ -34,10 +34,6 @@ title: Πώς να δημιουργήσετε βιβλίο εργασίας Exce
 url: /el/net/smart-markers-dynamic-data/how-to-create-excel-workbook-with-smart-markers-for-a-dynami/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε ένα βιβλίο εργασίας excel με smart markers για μια dynamic excel report
 
 Αν χρειάζεστε **create excel workbook** προγραμματιστικά, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Χρησιμοποιώντας smart markers μπορείτε **insert data into excel** χωρίς να γράφετε κώδικα κελί‑με‑κελί, κάτι που κάνει τη δημιουργία μιας **dynamic excel report** γρήγορη και εύκολη στη συντήρηση.
@@ -216,8 +212,3 @@ namespace ExcelSmartMarkerDemo
 - [Create Excel workbook programmatically using Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Create Excel Workbook C# – Full Guide to Inserting Arrays into Cells](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
 - [Create Excel Workbook and Write Data in C# – Full Step‑by‑Step Guide](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

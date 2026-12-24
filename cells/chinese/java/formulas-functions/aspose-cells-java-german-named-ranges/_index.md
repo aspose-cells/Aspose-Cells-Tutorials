@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 管理德语区域设置中的命名范围公式
 
 ## 介绍
@@ -163,11 +156,3 @@ wbSource.save("sampleOutputNamedRangeTest.xlsm");
 - **购买**：考虑获取完整许可证，以便广泛使用 [Aspose 购买](https://purchase。aspose.com/buy).
 - **免费试用和临时许可证**：使用 [免费试用](https://releases.aspose.com/cells/java/) 或获得 [临时执照](https://purchase。aspose.com/temporary-license/).
 - **支持**：加入社区并获得支持 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

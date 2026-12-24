@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come personalizzare una casella di testo nei grafici di Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -156,12 +149,3 @@ Per ulteriori approfondimenti:
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Implementando questi passaggi, sarai sulla buona strada per utilizzare efficacemente Aspose.Cells per .NET per migliorare le presentazioni dei tuoi grafici Excel con controlli di testo personalizzati. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

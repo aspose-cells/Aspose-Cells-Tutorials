@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีตั้งค่าเวิร์กบุ๊ก ODS และเพิ่มพื้นหลังกราฟิกใน Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -174,11 +167,3 @@ A5: ใช้ `Workbook` วิธีการคลาสในการตั�
 - **ทดลองใช้งานฟรี**- [Aspose ออกเวอร์ชันสำหรับ .NET](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

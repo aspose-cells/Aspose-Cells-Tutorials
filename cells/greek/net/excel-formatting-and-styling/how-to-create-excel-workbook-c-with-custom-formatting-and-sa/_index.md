@@ -39,10 +39,6 @@ title: Πώς να δημιουργήσετε ένα βιβλίο εργασία
 url: /el/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε Excel workbook C# με προσαρμοσμένη μορφοποίηση και αποθήκευση ως XLSX
 
 Αν χρειάζεστε **να δημιουργήσετε Excel workbook C#** που εισάγει δεδομένα, εφαρμόζει προσαρμοσμένη μορφή αριθμού και αλλάζει το χρώμα γραμματοσειράς του κελιού, αυτό το tutorial σας δείχνει ακριβώς πώς. Θα λάβετε ένα έτοιμο‑για‑εκτέλεση παράδειγμα που παράγει ένα μορφοποιημένο αρχείο `StyleArrayImport.xlsx` σε δευτερόλεπτα.
@@ -303,8 +299,3 @@ Workbook saved successfully to: C:\Users\<YourUser>\Desktop\StyleArrayImport.xls
 - [Create Excel Workbook in C# – Apply Custom Number Format](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Create Excel Workbook with Custom Format – C# Guide](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

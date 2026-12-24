@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng bình luận - Phông chữ, Màu sắc, Căn chỉnh
 
 ## Giới thiệu
@@ -137,11 +131,3 @@ Có, Aspose.Cells hỗ trợ nhiều định dạng khác nhau như XLSX, XLSM, 
 Có, bạn có thể lặp qua một loạt ô và thêm chú thích theo cách lập trình bằng cách sử dụng phương pháp tương tự được nêu trong hướng dẫn này.
 ### Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?
 Để được hỗ trợ, bạn có thể truy cập diễn đàn Aspose [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

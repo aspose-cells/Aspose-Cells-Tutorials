@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm tra xem VBA Project có được bảo vệ và khóa để xem không
 
 ## Giới thiệu
@@ -72,12 +66,3 @@ Aspose.Cells hỗ trợ nhiều ngôn ngữ lập trình bao gồm C#, VB.NET v�
 Bạn có thể mua Aspose.Cells bằng cách truy cập [trang mua hàng](https://purchase.aspose.com/buy).
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?
 Đối với bất kỳ thắc mắc hoặc vấn đề nào, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ chuyên nghiệp.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

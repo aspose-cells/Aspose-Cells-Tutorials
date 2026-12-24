@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าทิศทางหน้ากระดาษใน Excel
 
 ## การแนะนำ
@@ -115,11 +109,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 
 ### Aspose.Cells จัดการไฟล์ Excel ขนาดใหญ่ได้หรือไม่
 ใช่ Aspose.Cells ได้รับการปรับปรุงให้เหมาะสำหรับการจัดการไฟล์ขนาดใหญ่และสามารถดำเนินการต่างๆ ได้อย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

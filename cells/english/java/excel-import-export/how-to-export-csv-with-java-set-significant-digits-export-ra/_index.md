@@ -23,10 +23,6 @@ title: How to Export CSV with Java – Set Significant Digits & Export Range to 
 url: /java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Export CSV with Java – Set Significant Digits & Export Range to CSV
 
 Ever wondered **how to export csv** from a Java workbook without losing numeric precision? Maybe you’ve tried a quick `toString()` and ended up with a mess of rounding errors. That’s a common snag, especially when you need to **set significant digits** for financial data or scientific results.  
@@ -260,8 +256,3 @@ You’ll also find `output/pivot.png` (if a pivot existed) and `output/commented
 
 - **What if my sheet uses a different locale for numbers?**  
   Set `exportOptions.setCultureInfo(new CultureInfo("fr-FR"))` before exporting; this will swap
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

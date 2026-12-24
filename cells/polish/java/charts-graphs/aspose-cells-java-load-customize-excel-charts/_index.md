@@ -57,12 +57,6 @@ url: /pl/java/charts-graphs/aspose-cells-java-load-customize-excel-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksport wykresu do PNG przy użyciu Aspose.Cells Java
 
 ## Wprowadzenie
@@ -255,20 +249,11 @@ Opanowując te kroki, możesz niezawodnie **eksportować wykres do PNG** i integ
 **Testowano z:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak wyeksportować wykresy Excel jako SVG przy użyciu Aspose.Cells Java dla skalowalnej grafiki wektorowej](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Eksport wykresów Excel do PDF przy użyciu Aspose.Cells for Java: Przewodnik po niestandardowych rozmiarach stron](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [Jak dostosować wykresy Excel za pomocą kolorów motywu przy użyciu Aspose.Cells Java](/cells/java/charts-graphs/customize-excel-charts-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```text
 // Direct answer (no code block needed here as per preservation rules)

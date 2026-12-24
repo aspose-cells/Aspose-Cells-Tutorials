@@ -32,10 +32,6 @@ title: Jak používat Excel pro hromadnou korespondenci – Kompletní průvodce
 url: /cs/net/templates-reporting/how-to-use-excel-for-mail-merge-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat Excel pro hromadnou korespondenci – Kompletní průvodce v C#
 
 Už jste se někdy zamysleli, **jak používat Excel pro hromadnou korespondenci** bez ručního otevírání Excelu pokaždé? Nejste v tom jediní. V mnoha firemních dashboardech potřebujeme nasypat data do předem naformátovaného tabulkového listu a poté výsledek odeslat klientovi nebo reportovacímu systému. Dobrá zpráva? Několika řádky C# můžete proměnit prázdnou sešit na plnohodnotnou šablonu pro hromadnou korespondenci a nechat engine udělat těžkou práci.
@@ -258,8 +254,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak přistupovat k buňce Excelu podle názvu pomocí Aspose.Cells pro .NET: krok za krokem](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [Jak přidat okraje do buněk Excelu pomocí Aspose.Cells pro .NET: krok za krokem](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
 - [Jak přidat zalomení stránky v Excelu pomocí Aspose.Cells pro .NET – komplexní průvodce](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

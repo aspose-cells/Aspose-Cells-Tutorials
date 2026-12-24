@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 모양을 앞이나 뒤로 보내기
 
 ## 소개
@@ -117,11 +111,3 @@ Aspose.Cells를 사용하려면 C#이나 .NET에서 지원하는 언어를 사�
 지원이나 문의사항이 있으시면 커뮤니티 포럼을 방문하세요. [여기](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells에 사용할 수 있는 임시 라이센스가 있나요?  
 네, 임시 면허를 신청할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

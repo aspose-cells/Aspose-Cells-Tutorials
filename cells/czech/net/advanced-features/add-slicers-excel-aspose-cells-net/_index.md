@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat slicery do tabulek v Excelu pomocí Aspose.Cells pro .NET
 ## Zavedení
 Vylepšete své excelovské sestavy přidáním dynamických datových filtrů pomocí sliceru. Tato komplexní příručka vám ukáže, jak programově přidávat slicery do excelovských tabulek pomocí **Aspose.Cells pro .NET**, čímž se statické tabulky promění v interaktivní dashboardy.
@@ -140,11 +133,3 @@ Dodržováním tohoto návodu jste se naučili, jak načíst soubor aplikace Exc
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

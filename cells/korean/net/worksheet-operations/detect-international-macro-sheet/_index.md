@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 통합 문서에서 국제 매크로 시트 감지
 
 ## 소개
@@ -84,11 +78,3 @@ Aspose.Cells는 개발자가 Excel 파일을 프로그래밍 방식으로 만들
 Aspose.Cells는 다음을 포함한 다양한 Excel 형식을 지원합니다. `.xls`, `.xlsx`, `.xlsm`, `.csv`, 그리고 더 많은 것들.
 ### Aspose.Cells에 대한 지원은 어디에서 받을 수 있나요?
 Aspose 포럼을 통해 지원을 받을 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

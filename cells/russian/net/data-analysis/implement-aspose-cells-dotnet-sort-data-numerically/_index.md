@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать Aspose.Cells .NET для сортировки числовых данных в Excel
 
 Эффективная сортировка числовых данных имеет решающее значение для улучшения понимания и производительности. Это руководство покажет вам, как использовать Aspose.Cells для .NET для числовой сортировки данных в файлах Excel с помощью C#. Независимо от того, обрабатываете ли вы финансовые данные или другие наборы данных, овладение этим навыком может сэкономить время и повысить точность.
@@ -170,12 +163,3 @@ workbook.Save(dataDir + "outputSortAsNumber.xlsx");
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

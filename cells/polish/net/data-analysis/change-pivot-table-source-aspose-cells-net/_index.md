@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zmienić źródło danych tabeli przestawnej za pomocą Aspose.Cells dla .NET
 
 dzisiejszym świecie opartym na danych zarządzanie i aktualizowanie plików Excela programowo może zaoszczędzić Ci niezliczone godziny, które w przeciwnym razie musiałbyś poświęcić na ręczne aktualizacje. Ten samouczek przeprowadzi Cię przez proces zmiany danych źródłowych w tabeli przestawnej przy użyciu biblioteki Aspose.Cells dla .NET — potężnego narzędzia do automatyzacji zadań Excela.
@@ -191,12 +184,3 @@ A: Przed zastosowaniem nowych danych sprawdź ich poprawność, upewniając się
 - **Bezpłatna wersja próbna**: [Rozpocznij bezpłatny okres próbny](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

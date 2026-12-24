@@ -7,18 +7,11 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用图表数据
 
 ## 介绍
 
 探索 Aspose.Cells for .NET 中图表数据的全面教程。本文为您提供在 Excel 中创建、自定义和提取图表数据的简易指南。无论您是新手还是经验丰富的开发人员，我们的教程都能将复杂的流程分解为易于操作的步骤。通过深入研究这些教程，您将释放 Aspose.Cells 的潜力，让您的图表绘制任务更简单、更高效。加入我们，我们将学习如何创建带数据标记的线条图表、查找图表系列中 X 和 Y 值的类型以及如何从 ODS 文件中提取图表字幕。每个部分都提供详细的解释、提示和技巧，确保您能够在项目中无缝应用这些技术。
-
 
 ## 创建带数据标记的线条图
 在 Excel 中创建图表有时感觉就像在不知道图片是什么样子的情况下尝试解谜。但是使用 Aspose.Cells for .NET，您可以轻松创建带有数据标记的线条图表，它不仅可以显示数据，而且能够以美观的方式呈现。想象一下，能够清晰地展示随时间变化的趋势！本教程将逐步指导您完成整个过程，确保您了解每个部分，从初始化图表到自定义图表外观。这就像在迷宫中拥有一位私人向导，让旅程更加愉快。 [阅读更多](./create-line-with-data-marker-chart/).
@@ -36,11 +29,3 @@
 通过这份详细且易于遵循的指南，学习如何使用 Aspose.Cells for .NET 查找图表系列中 X 和 Y 值的类型。
 ### [获取 ODS 文件的图表副标题](./get-chart-subtitle-for-ods-file/)
 这份详细的分步指南将帮助您了解如何使用 Aspose.Cells for .NET 从 ODS 文件中提取图表字幕。非常适合开发人员使用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

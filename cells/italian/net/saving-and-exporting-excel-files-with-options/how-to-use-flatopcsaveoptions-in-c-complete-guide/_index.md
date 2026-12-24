@@ -65,10 +65,6 @@ title: Come utilizzare FlatOpcSaveOptions in C# – Guida completa
 url: /it/net/saving-and-exporting-excel-files-with-options/how-to-use-flatopcsaveoptions-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come utilizzare FlatOpcSaveOptions in C# – Guida completa
 
 Ti sei mai chiesto **come utilizzare FlatOpcSaveOptions** quando ti serve una rappresentazione XML di una cartella di lavoro Excel? Non sei solo. Molti sviluppatori si trovano in difficoltà nel tentativo di esportare un foglio di calcolo nel formato Flat OPC perché la documentazione è sparsa e gli esempi sembrano a metà.
@@ -304,7 +300,6 @@ Ora che hai padroneggiato **come utilizzare FlatOpcSaveOptions**, considera di e
 
 -
 
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -312,8 +307,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come salvare le cartelle di lavoro .NET come Strict Open XML usando Aspose.Cells](/cells/english/net/workbook-operations/save-net-workbook-strict-openxml-aspose-cells/)
 - [Come salvare file Excel in più formati usando Aspose.Cells .NET (Guida 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Come importare dati XML in Excel con Aspose.Cells per .NET: Guida passo passo](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

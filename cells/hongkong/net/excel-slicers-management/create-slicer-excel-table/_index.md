@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells .NET 中為 Excel 資料表建立切片器
 
 ## 介紹
@@ -106,11 +100,3 @@ Aspose.Cells 提供免費試用，但您需要購買授權才能全面使用。�
   
 ### 我該如何尋求 Aspose.Cells 的支援？
 您可以透過他們專門的支援論壇獲得幫助 [這裡](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

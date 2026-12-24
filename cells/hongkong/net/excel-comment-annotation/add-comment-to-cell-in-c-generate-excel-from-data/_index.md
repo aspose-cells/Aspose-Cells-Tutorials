@@ -27,10 +27,6 @@ title: 在 C# 中為儲存格加入註解 – 從資料產生 Excel
 url: /zh-hant/net/excel-comment-annotation/add-comment-to-cell-in-c-generate-excel-from-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中為儲存格新增註解 – 從資料產生 Excel
 
 有沒有曾經需要在 C# 自動建立 Excel 檔案時 **add comment to cell**？你並不是唯一在處理資料驅動報表且想要在適當位置顯示小註解的人。好消息是，只要幾行程式碼，你就能同時 **generate Excel from data** 與 **save workbook as xlsx**，輕鬆完成。
@@ -177,8 +173,3 @@ class Program
 - [Add Excel Worksheet To Existing Workbook Csharp Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

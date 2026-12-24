@@ -25,10 +25,6 @@ title: C#'de Alternatif Satır Renkleri Uygulama – Adım Adım Rehber
 url: /tr/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Alternatif Satır Renkleri Uygulama – Tam Kılavuz
 
 Veri‑odaklı bir çalışma sayfasına **alternatif satır renkleri uygulamayı** hiç ihtiyaç duydunuz mu ama nereden başlayacağınızı bilemediniz mi? Tek başınıza değilsiniz — çoğu geliştirici, tabloları biraz daha dostane göstermek istediklerinde bu soruna takılır. İyi haber? Sadece birkaç C# satırıyla **satır arka plan rengini ayarlayabilir**, **hafif sarı bir arka plan ekleyebilir** ve anında okunabilirliği artıran şık bir ızgara elde edebilirsiniz.
@@ -244,8 +240,3 @@ C: Evet. Kütüphaneniz koşullu kuralları destekliyorsa, aynı mantığı `MOD
 
 **S: Excel yerine bir PDF tablosunda **satırları alternatif olarak renklendirmem** gerekirse ne yapmalıyım?**  
 C: Çoğu PDF tablo oluşturucu (ör. iTextSharp, PdfSharp) satır başına bir `BackgroundColor` ayarlamanıza izin verir. Aynı modulo hesabı burada da geçerlidir—
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

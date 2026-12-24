@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoạt động biểu đồ nâng cao
 
 ## Giới thiệu
@@ -75,11 +69,3 @@ Tìm hiểu cách thiết lập dữ liệu biểu đồ bằng Aspose.Cells cho
 Tìm hiểu cách thiết lập mã định dạng giá trị của chuỗi biểu đồ trong Aspose.Cells cho .NET với hướng dẫn từng bước chi tiết này. Hoàn hảo cho người mới bắt đầu.
 ### [Sử dụng Sparklines](./using-sparklines/)
 Tìm hiểu cách sử dụng sparkline hiệu quả trong Excel với Aspose.Cells cho .NET. Có hướng dẫn từng bước để có trải nghiệm mượt mà.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

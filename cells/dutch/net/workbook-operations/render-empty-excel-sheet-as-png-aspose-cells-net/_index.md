@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een leeg werkblad weergeven als een PNG-afbeelding met Aspose.Cells voor .NET
 
 ## Invoering
@@ -160,12 +153,3 @@ Klaar om de oplossing te implementeren? Duik dieper in de materie door meer func
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Maak gebruik van deze bronnen om uw begrip en toepassing van Aspose.Cells voor .NET te verdiepen. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

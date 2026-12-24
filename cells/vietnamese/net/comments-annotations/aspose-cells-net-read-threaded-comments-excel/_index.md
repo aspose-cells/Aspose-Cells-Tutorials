@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai Aspose.Cells .NET để đọc các bình luận có luồng trong bảng tính Excel
 
 ## Giới thiệu
@@ -131,11 +124,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng khác c
 - **Mua**: Để biết các tùy chọn cấp phép, hãy truy cập [Trang mua hàng Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**Bắt đầu với phiên bản dùng thử tại [Dùng thử miễn phí Aspose](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: Nộp đơn xin cấp giấy phép tạm thời trên [Trang giấy phép](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

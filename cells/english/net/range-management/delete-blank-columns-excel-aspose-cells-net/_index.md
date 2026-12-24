@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Delete Blank Columns in Excel Using Aspose.Cells for .NET
 
 ## Introduction
@@ -173,12 +166,3 @@ For more detailed information, visit these resources:
 - **Free Trial and Temporary Licenses**: [Get a Free Trial or Temporary License](https://releases.aspose.com/cells/net/)
 
 Explore these resources to deepen your understanding of Aspose.Cells for .NET and take full advantage of its capabilities. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

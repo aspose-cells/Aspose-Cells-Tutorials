@@ -7,14 +7,7 @@ weight: 15
 url: /net/rendering-and-export/get-draw-object-and-bound/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Draw Object Boundaries with Aspose.Cells
-
 
 ## Introduction
 
@@ -162,11 +155,3 @@ You can explore more examples and detailed documentation on their site at [Aspos
 
 ### How can I get support for Aspose.Cells?
 For support, visit the [Aspose Forum](https://forum.aspose.com/c/cells/9) where you can ask questions and get assistance from the community.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

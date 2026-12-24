@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Genereer gegevensbalken in .NET met Aspose.Cells
 
 ## Invoering
@@ -168,11 +161,3 @@ Voor meer gedetailleerde informatie kunt u de volgende bronnen bezoeken:
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin uw datavisualisatiereis met Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gérer les unités automatiques des axes de graphique comme Microsoft Excel
 
 ## Introduction
@@ -160,11 +154,3 @@ Absolument ! Aspose.Cells prend en charge divers formats tels que XLSX, HTML et
 
 ### Où puis-je trouver de l’aide si je rencontre des problèmes ?
 Vous pouvez demander de l'aide à la communauté Aspose [ici](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

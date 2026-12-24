@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wyodrębnij obraz tła ODS za pomocą Aspose.Cells dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -151,12 +144,3 @@ Gotowy, aby to wypróbować? Zanurz się w dokumentacji i zacznij wdrażać!
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/cells/net/)
 
 Aby uzyskać dodatkową pomoc, odwiedź stronę [Forum Aspose](https://forum.aspose.com/c/cells/9). Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adatok exportálása Excelből az Aspose.Cells for .NET használatával: Teljes útmutató
 
 ## Bevezetés
@@ -160,12 +153,3 @@ Ez az útmutató bemutatta, hogyan exportálhat adatokat Excelből az Aspose.Cel
 - **Ingyenes próbaverzió**: [Ismerkedés az Aspose.Cells-szel](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose Közösség](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

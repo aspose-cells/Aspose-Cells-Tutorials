@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดรูปแบบเซลล์ Excel อย่างเชี่ยวชาญด้วย Aspose.Cells สำหรับ Java
 ## การแนะนำ
 คุณกำลังประสบปัญหาในการจัดรูปแบบเซลล์ Excel ใน Java อยู่ใช่หรือไม่ การจัดรูปแบบเซลล์อย่างแม่นยำเป็นสิ่งสำคัญเมื่อต้องสร้างรายงานหรือประมวลผลข้อมูลด้วยโปรแกรม บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการจัดรูปแบบเซลล์ในไฟล์ Excel โดยใช้ Aspose.Cells สำหรับ Java ซึ่งเป็นไลบรารีอันทรงพลังที่ออกแบบมาเพื่องานดังกล่าว
@@ -142,11 +135,3 @@ Worksheet worksheet = workbook.getWorksheets().get(0);
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/cells/java/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

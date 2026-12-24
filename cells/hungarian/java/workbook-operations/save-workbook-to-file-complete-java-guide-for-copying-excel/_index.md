@@ -31,10 +31,6 @@ title: Munkafüzet mentése fájlba – Teljes Java útmutató az Excel tartomá
 url: /hu/java/workbook-operations/save-workbook-to-file-complete-java-guide-for-copying-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Workbook to File – Complete Java Guide for Copying Excel Ranges
 
 Ever wondered how to **save workbook to file** after moving data around in Excel with Java? You're not the only one—developers constantly need to duplicate sheets, shift pivot tables, or just yank a block of cells from one file to another.  
@@ -236,8 +232,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Mesteri Excel fájlkezelés Aspose.Cells for Java segítségével | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Hogyan valósítsunk meg egy névvel ellátott tartományt munkafüzet szinten az Aspose.Cells Java-ban a fejlett Excel adatkezeléshez](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Munkalap másolása egy munkafüzetből a másikba az Aspose.Cells használatával](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

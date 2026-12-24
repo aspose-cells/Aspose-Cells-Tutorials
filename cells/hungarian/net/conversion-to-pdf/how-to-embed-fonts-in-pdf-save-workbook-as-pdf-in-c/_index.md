@@ -24,10 +24,6 @@ title: Hogyan ágyazzunk be betűtípusokat PDF-be – Munkafüzet mentése PDF-
 url: /hu/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be betűtípusokat PDF-be – Munkafüzet mentése PDF-ként C#-ban
 
 Gondolkodtál már azon, **hogyan ágyazzunk be betűtípusokat**, amikor egy Excel‑táblázatot PDF‑be exportálsz? Nem vagy egyedül. Sok fejlesztő a rettegett „hiányzó betűtípus” figyelmeztetést kapja, miután munkafüzetet ment PDF‑ként, és rájön, hogy a végső fájl másik gépen rosszul néz ki.  
@@ -218,8 +214,3 @@ Mentsd el `Program.cs`‑ként, építsd fel a projektet, és futtasd. A PDF pon
 Áttekintettük, **hogyan ágyazzunk be betűtípusokat**, amikor az Aspose.Cells‑szel **munkafüzetet mentünk PDF‑ként**, sorra vettük a kód minden sorát, és elmagyaráztuk, miért fontos a beágyazás egy megbízható **convert excel to pdf** munkafolyamatban. Most már tudod, hogyan **export spreadsheet to pdf**, ellenőrizd a beágyazást, és kezeld a tipikus szélhelyzeteket, mint az egyedi betűtípusok vagy a nagy munkafüzetek.  
 
 Ezután érdemes lehet fejlécek/láblécek hozzáadását, a PDF jelszóval való védelmét, vagy több munkafüzet egyetlen futtatásban történő kötegelt feldolgozását felfedezni. Mindegyik
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

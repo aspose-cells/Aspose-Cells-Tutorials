@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lås upp krypterade Excel-filer med Aspose.Cells för Java: En omfattande guide
 
 ## Introduktion
@@ -169,11 +162,3 @@ Vi uppmuntrar dig att implementera det du lärt dig idag och se hur det kan för
 - **Köpa:** För fullständig åtkomst, köp en licens på [Aspose-köp](https://purchase.aspose.com/buy).
 - **Gratis provperiod:** Börja med en gratis provperiod för att utforska funktioner utan förpliktelser.
 - **Stöd:** Gå med i Aspose-communityn på deras supportforum för hjälp och diskussioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

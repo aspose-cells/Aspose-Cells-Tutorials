@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Munkafüzet-készítés és -stílusok elsajátítása az Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -234,11 +227,3 @@ Készen áll a következő lépésre? Próbálja ki ezeket a megoldásokat még 
 - **Letöltés**: A legújabb verzió elérése innen: [Aspose kiadások](https://releases.aspose.com/cells/net/).
 - **Vásárlási és próbalicencek**: Fedezze fel a vásárlási lehetőségeket és a próbalicenceket a következő oldalon: [Aspose vásárlás](https://purchase.aspose.com/buy) és [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) oldalak.
 - **Támogatási fórum**: Csatlakozz a beszélgetésekhez, vagy tegyél fel kérdéseket a [Aspose támogató közösség](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

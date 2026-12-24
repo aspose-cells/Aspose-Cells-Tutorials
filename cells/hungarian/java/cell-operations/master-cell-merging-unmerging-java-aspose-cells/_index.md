@@ -14,12 +14,6 @@ url: /hu/java/cell-operations/master-cell-merging-unmerging-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre egyesített fejlécű Excel-t az Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -240,11 +234,3 @@ V: Az egyesítés után szerezze meg a bal‑felső cellát, és módosítsa a `
 **Utolsó frissítés:** 2026-03-28  
 **Tesztelve:** Aspose.Cells 25.3 (Java)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

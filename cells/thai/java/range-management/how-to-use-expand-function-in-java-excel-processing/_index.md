@@ -33,10 +33,6 @@ title: วิธีใช้ฟังก์ชัน expand ในการป�
 url: /th/java/range-management/how-to-use-expand-function-in-java-excel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ฟังก์ชัน EXPAND ในการประมวลผล Excel ด้วย Java
 
 หากคุณต้องการ **วิธีใช้ฟังก์ชัน EXPAND** ขณะทำงานกับไฟล์ Excel ใน Java คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจน เมื่อจบบทเรียนคุณจะสามารถอ่านและเขียนโครงการ Java ที่จัดการไฟล์ Excel ที่ขยายช่วงเซลล์แบบไดนามิกด้วยสูตร `EXPAND` ได้
@@ -217,8 +213,3 @@ Feel free to adapt the example to your own projects, and let the `EXPAND` functi
 - [วิธีใช้ SEQUENCE ใน Java Excel Workbook – คู่มือขั้นตอนโดยละเอียด](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
 - [วิธีใช้ WRAPCOLS ใน Java – ตัวอย่าง Excel WRAPCOLS ครบถ้วน](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
 - [วิธีใช้ Reduce ใน Excel ด้วย Java – คู่มือสูตร Lambda](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

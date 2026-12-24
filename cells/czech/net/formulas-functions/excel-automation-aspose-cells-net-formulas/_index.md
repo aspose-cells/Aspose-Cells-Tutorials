@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí automatizace v Excelu: Vytváření a správa vzorců pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -203,11 +196,3 @@ Jste připraveni uvést své nové znalosti do praxe? Vyzkoušejte implementaci 
 - **Podpora:** Potřebujete pomoc? Podívejte se na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9). 
 
 Vydejte se ještě dnes na cestu automatizace Excelu s Aspose.Cells a transformujte způsob, jakým efektivně nakládáte s daty.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

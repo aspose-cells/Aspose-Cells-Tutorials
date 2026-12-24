@@ -35,10 +35,6 @@ title: C# में Excel तालिका से पंक्तियों 
 url: /hi/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Excel तालिका से पंक्तियों को हटाना और उसका नाम बदलना
 
 यदि आपको **C# के साथ काम करते हुए Excel तालिका से पंक्तियों को हटाना** है, तो यह गाइड आवश्यक कदमों को दिखाता है। आप देखेंगे कि **C# में Excel वर्कबुक को कैसे लोड करें**, तालिका से विशिष्ट पंक्तियों को कैसे हटाएँ, और फिर **Excel तालिका का नाम कैसे अपडेट करें** ताकि फ़ाइल संगत बनी रहे।
@@ -251,8 +247,3 @@ using (Workbook wb = new Workbook(inputPath))
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Create Excel Table in C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
 - [Get First Table from Excel Workbook in C# – Complete Guide](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

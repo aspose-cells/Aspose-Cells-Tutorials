@@ -21,10 +21,6 @@ title: C#でExcelをCSVとして保存 – XlsxをCSVにエクスポートする
 url: /ja/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を CSV として保存 – 完全 C# ガイド
 
 Excel を **CSV として保存** したいと思ったことはありますか？しかし、どの API 呼び出しがそれを実現するのか分からないこともあるでしょう。データパイプラインを構築したり、レガシーシステムにデータを供給したり、単にテキストダンプが必要だったりする場合でも、`.xlsx` ファイルを `.csv` ファイルに変換することは多くの開発者にとって共通の壁です。
@@ -238,8 +234,3 @@ using (var outStream = new MemoryStream())
 空の C# プロジェクトから、**save excel as csv** を実現する完全なルーチンまで、オプションの丸めやロケール固有の書式設定も含めて解説しました。これで **load excel workbook**、`TxtSaveOptions` の設定、そして **save workbook as csv** が 30 行程度のコードで完了します。`SignificantDigits` や区切り文字を調整すれば、Aspose.Cells API の柔軟性を実感できるはずです。別言語や別プラットフォームで **export xlsx to csv** が必要な場合も、同様の概念を適用すれば簡単です。
 
 Happy coding, and may your CSVs always be clean, correctly formatted, and ready for the next stage of your data pipeline!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ url: /vi/java/calculation-engine/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng Aspose Cells – Hướng Dẫn Động Cơ Excel cho Java
 
 Nếu bạn đang xây dựng các ứng dụng Java cần đọc, ghi hoặc xử lý các workbook Excel, **cách sử dụng Aspose Cells** là câu hỏi bạn sẽ gặp sớm. Aspose.Cells for Java cung cấp một động cơ tính toán mạnh mẽ có thể đánh giá các công thức phức tạp, xử lý các hàm tùy chỉnh, và cho bạn kiểm soát chi tiết về hành vi tính lại. Trong hướng dẫn này, chúng tôi sẽ đi qua các kịch bản phổ biến nhất, chỉ cho bạn nơi tìm các ví dụ có sẵn, và giải thích tại sao động cơ tính toán là nền tảng cho việc tự động hoá Excel đáng tin cậy.
@@ -105,11 +99,3 @@ A: Mặc định nó sử dụng ngôn ngữ của workbook; bạn có thể ghi
 **Cập nhật lần cuối:** 2026-01-27  
 **Được kiểm tra với:** Aspose.Cells for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

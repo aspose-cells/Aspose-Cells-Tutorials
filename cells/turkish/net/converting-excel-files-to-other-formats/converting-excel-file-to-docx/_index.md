@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Dosyasını .NET'te Programatik Olarak DOCX'e Dönüştürme
 
 ## giriiş
@@ -125,11 +119,3 @@ Evet, çıktıyı bir dosya olarak kaydetmek yerine bir akışa kaydedebilirsini
 
 ### Excel dosya düzeni DOCX dönüşümünü etkiler mi?
 Excel dosyasının düzeni dönüştürme sırasında mümkün olduğunca korunur. Ancak karmaşık biçimlendirme, dönüştürmeden sonra bazı manuel ayarlamalar gerektirebilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

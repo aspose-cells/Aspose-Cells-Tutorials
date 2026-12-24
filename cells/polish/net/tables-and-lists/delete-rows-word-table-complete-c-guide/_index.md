@@ -57,10 +57,6 @@ title: Usuwanie wierszy w tabeli Word – Kompletny przewodnik C#
 url: /pl/net/tables-and-lists/delete-rows-word-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuwanie wierszy w tabeli Word – Kompletny przewodnik C#
 
 Kiedykolwiek potrzebowałeś **delete rows word table**, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam; wielu programistów napotyka ten problem przy czyszczeniu generowanych raportów lub przycinaniu tabel opartych na danych. Dobra wiadomość? Kilka linii C# i Aspose.Words pozwala łatwo usunąć niechciane wiersze, niezależnie od tego, czy jest to pojedynczy wiersz, czy ich partia. W tym przewodniku przeprowadzimy Cię przez *how to delete rows* i nawet omówimy trudniejszy przypadek **delete multiple rows word** w jednym kroku.
@@ -234,8 +230,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak usunąć wiersze w Excelu przy użyciu Aspose.Cells dla Java | Przewodnik i samouczek](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Jak usunąć puste wiersze w Excelu przy użyciu Aspose.Cells .NET do czyszczenia danych](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [Jak wstawiać i usuwać wiersze w Excelu przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thiết lập và xác minh giấy phép Aspose.Cells trong .NET
 
 ## Giới thiệu
@@ -180,11 +173,3 @@ A: Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để đ
 - **Giấy phép tạm thời:** [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 
 Hãy thoải mái khám phá những tài nguyên này và bắt đầu triển khai Aspose.Cells vào dự án của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

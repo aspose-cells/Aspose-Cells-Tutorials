@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie tworzenia skoroszytów i zawijania tekstu w Aspose.Cells dla języka Java
 
 Czy chcesz wykorzystać moc Aspose.Cells for Java do tworzenia dynamicznych skoroszytów Excela? Ten samouczek przeprowadzi Cię przez tworzenie skoroszytu, konfigurowanie arkuszy, dostosowywanie wymiarów komórek, dodawanie tekstu z wyraźnymi podziałami wiersza, stylizowanie komórek do zawijania tekstu i zapisywanie swojej pracy — wszystko przy użyciu Aspose.Cells. Pod koniec tego przewodnika będziesz przygotowany do efektywnego wykorzystania tych funkcji w swoich aplikacjach Java.
@@ -218,11 +211,3 @@ W celu dalszych eksploracji:
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, powinieneś być dobrze przygotowany do implementacji potężnych funkcjonalności Excela przy użyciu Aspose.Cells for Java w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

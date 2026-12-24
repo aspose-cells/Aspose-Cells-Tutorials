@@ -37,10 +37,6 @@ title: Como criar intervalo nomeado no Aspose e gerenciar tabelas em uma planilh
 url: /pt/java/tables-structured-references/how-to-create-named-range-aspose-and-manage-tables-in-a-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar named range aspose e gerenciar tabelas em uma workbook Java
 
 Se você precisar **create named range aspose** enquanto trabalha com arquivos Excel em Java, este tutorial mostra uma solução pronta‑para‑executar. Você verá como adicionar uma tabela, atribuir um nome de exibição à tabela, definir um intervalo nomeado separado, lidar com um conflito de nomes e, finalmente, **save workbook xlsx**. Ao final, você terá um **aspose workbook example** funcional que pode copiar para seu projeto.
@@ -194,8 +190,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que expandem a
 - [Como implementar um Named Range com escopo de Workbook no Aspose.Cells Java para gerenciamento avançado de dados Excel](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Criar Named Range de estilo Excel Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Como criar e salvar um workbook Excel como SVG usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

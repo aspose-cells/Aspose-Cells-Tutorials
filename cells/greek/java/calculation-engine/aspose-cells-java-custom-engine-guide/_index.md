@@ -76,12 +76,6 @@ url: /el/java/calculation-engine/aspose-cells-java-custom-engine-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατάκτηση του Aspose.Cells για Java: υλοποίηση προσαρμοσμένης μηχανής υπολογισμού
 
 ## Εισαγωγή
@@ -292,17 +286,8 @@ public void run() {
 **Δοκιμάστηκε με:** Aspose.Cells for Java 25.3  
 **Συγγραφέας:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Προσαρμοσμένη Συνάρτηση SUM στο Excel χρησιμοποιώντας Aspose.Cells Java: Βελτιώστε τους Υπολογισμούς σας](/cells/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [Πώς να Δημιουργήσετε & Διαμορφώσετε Κελιά Excel Χρησιμοποιώντας Aspose.Cells for Java: Οδηγός Βήμα-Βήμα](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Υλοποίηση Προσαρμοσμένων Γραμματοσειρών στο Aspose.Cells for Java: Πλήρης Οδηγός για Συνεπή Απόδοση Βιβλίου Εργασίας](/cells/java/formatting/custom-fonts-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

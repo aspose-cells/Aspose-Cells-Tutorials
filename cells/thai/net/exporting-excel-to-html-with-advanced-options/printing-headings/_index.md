@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การพิมพ์หัวเรื่องโดยโปรแกรมใน Excel
 
 ## การแนะนำ
@@ -79,11 +73,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 คุณสามารถเข้าถึงฟอรั่มการสนับสนุนได้ [ที่นี่](https://forum.aspose.com/c/cells/9) สำหรับทุกข้อสงสัยและความต้องการการแก้ไขปัญหาของคุณ
 ### สามารถใช้ Aspose.Cells ร่วมกับภาษาการเขียนโปรแกรมอื่นได้หรือไม่?  
 ใช่ Aspose.Cells มีฟีเจอร์เวอร์ชันสำหรับ Java, Python และภาษาอื่นๆ ช่วยให้การพัฒนามีความหลากหลายบนแพลตฟอร์มต่างๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

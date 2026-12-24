@@ -25,10 +25,6 @@ title: Bersihkan UI filter di Excel dengan C# – Hapus Tombol AutoFilter
 url: /id/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Antarmuka Filter Bersih di Excel dengan C# – Menghapus Tombol AutoFilter
 
 Pernah perlu **menghapus antarmuka filter** di lembar Excel tetapi tidak yakin baris kode mana yang sebenarnya menyembunyikan panah drop‑down kecil itu? Anda bukan satu‑satunya. Tombol filter dapat mengganggu ketika Anda mengirim laporan ke pengguna akhir yang tidak pernah perlu mengubah tampilan.  
@@ -228,8 +224,3 @@ Jalankan `dotnet add package EPPlus --version 6.0.8` (atau versi terbaru) sebelu
 ## Kesimpulan
 
 Kami baru saja menunjukkan **cara menghapus AutoFilter** dan **clear filter UI** di workbook Excel menggunakan C#. Inti tiga baris (`AutoFilter = null;`, `ShowHeader = true;`) melakukan pekerjaan utama, sementara boilerplate di sekitarnya membuat solusi
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

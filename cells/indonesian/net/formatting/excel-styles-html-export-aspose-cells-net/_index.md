@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengoptimalkan Buku Kerja Excel dengan Aspose.Cells .NET: Mengelola Gaya dan Ekspor HTML
 
 ## Bevezetés
@@ -206,11 +199,3 @@ A: Tentu saja. Fleksibilitasnya memungkinkan integrasi ke dalam berbagai alur ke
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah mengoptimalkan file Excel Anda dengan Aspose.Cells untuk .NET hari ini dan tingkatkan kemampuan manajemen data Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

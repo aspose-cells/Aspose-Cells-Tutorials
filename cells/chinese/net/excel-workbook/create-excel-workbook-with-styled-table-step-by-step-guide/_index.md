@@ -21,10 +21,6 @@ title: 创建带样式表格的 Excel 工作簿 – 步骤指南
 url: /zh/net/excel-workbook/create-excel-workbook-with-styled-table-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Excel 工作簿 – 完整编程教程
 
 是否曾经需要**create excel workbook**看起来直接从代码中就已完美？也许你正从数据库中提取数据，并希望日期能够以正确的格式显示，而无需在 Excel 中后期手动处理。这是一个常见的痛点——尤其是当输出直接发送到客户的收件箱时，他们期望一切都已准备好使用。
@@ -259,8 +255,3 @@ workbook.CalculateFormula();
 你现在拥有一个完整的、端到端的配方，能够**create excel workbook**、**import datatable to excel**、**set column style**、**export data to excel**，以及**format excel cells date**——全部代码不超过十几行 C#。这种方法快速、可靠，并将格式化逻辑全部封装在代码中，使得最终的电子表格在用户打开的瞬间即已准备好供业务使用。
 
 准备好迎接下一个挑战了吗？尝试添加条件格式、插入图表，或转换 the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

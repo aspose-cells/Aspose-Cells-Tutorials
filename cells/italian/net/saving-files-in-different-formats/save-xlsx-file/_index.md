@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva file XLSX
 
 ## Introduzione
@@ -89,11 +83,3 @@ Assolutamente! Puoi caricare file XLSX esistenti passando il percorso del file a
 Se non ti trovi in un ambiente web, puoi semplicemente salvare la cartella di lavoro in un percorso di file senza utilizzare il `HttpResponse`.
 ### Dove posso trovare ulteriore supporto?
 Puoi accedere al [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per qualsiasi domanda o problema.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

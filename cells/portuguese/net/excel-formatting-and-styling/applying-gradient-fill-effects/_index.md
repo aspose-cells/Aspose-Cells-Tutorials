@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicando efeitos de preenchimento de gradiente no Excel
 
 ## Introdução
@@ -137,11 +131,3 @@ Você pode acessar o fórum de suporte [aqui](https://forum.aspose.com/c/cells/9
 O teste gratuito tem certas limitações, incluindo uma marca d'água nos arquivos de saída. Considere adquirir uma licença para obter a funcionalidade completa.
 ### Onde posso encontrar a documentação do Aspose.Cells?
 Você pode encontrar documentação abrangente [aqui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

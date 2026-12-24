@@ -63,10 +63,6 @@ title: Excel を PowerPoint にエクスポートする方法 – 完全 C# ガ�
 url: /ja/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を PowerPoint にエクスポートする方法 – 完全な C# ガイド
 
 **Excel のデータ**を書式を失わずに直接 PowerPoint のスライドにエクスポートしたいと思ったことはありませんか？ あなただけではありません。多くのレポートパイプラインで、ボトルネックは Excel のブックからチャートやテーブルを洗練されたスライドデッキへ移すことです。良いニュースは、数行の C# コードさえ書けば **Excel を PowerPoint に変換**し、完全に編集可能な PPTX を生成し、チャートの忠実度さえも保持できるということです。
@@ -274,8 +270,3 @@ A: EPPlus などのオープンソースライブラリは Excel の読み取り
 - [Aspose.Cells for .NET を使用した Excel から PowerPoint への変換: 完全ガイド](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET を使用した Excel チャートの PDF エクスポート: ステップバイステップガイド](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用した Excel の HTML エクスポート（グリッドライン付き）](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

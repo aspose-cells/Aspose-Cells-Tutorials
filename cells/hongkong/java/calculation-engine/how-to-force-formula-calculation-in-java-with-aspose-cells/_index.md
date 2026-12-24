@@ -33,10 +33,6 @@ title: 如何在 Java 中使用 Aspose.Cells 強制公式計算
 url: /zh-hant/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Cells 強制公式計算
 
 如果您需要在 Java 工作簿中 **強制公式計算**，本指南將一步步教您如何操作。您將學會 **設定儲存格公式**、呼叫 **EXPAND** 函式，並使用 Aspose.Cells **寫入 Excel 檔案（Java）**，只需幾個簡單步驟。
@@ -178,8 +174,3 @@ Aspose.Cells 為提升大型工作簿的效能，會採取延遲計算的策略�
 - [精通 Aspose Cells Java 中斷公式計算工作簿](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [在 C# 中強制公式計算 – 完整的 Excel 自動化指南](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [使用 Aspose.Cells for .NET 建置自訂計算引擎 | Excel 公式強化](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

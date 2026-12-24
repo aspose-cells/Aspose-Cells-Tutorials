@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ภาพกระเบื้องเป็นพื้นผิวในรูปทรงใน Excel
 
 ## การแนะนำ
@@ -92,11 +86,3 @@ Aspose.Cells เป็นไลบรารี .NET ที่ใช้ในก�
 คุณสามารถขอความช่วยเหลือจากฟอรัมสนับสนุนของ Aspose เพื่อแก้ไขปัญหาหรือข้อสงสัยใดๆ ที่คุณอาจมี
 ### ฉันสามารถซื้อใบอนุญาตสำหรับ Aspose.Cells ได้จากที่ใด
 คุณสามารถซื้อใบอนุญาตโดยตรงจาก [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

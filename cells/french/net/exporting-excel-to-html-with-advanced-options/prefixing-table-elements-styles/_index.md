@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Préfixer les styles des éléments de tableau avec les options d'enregistrement HTML
 
 ## Introduction
@@ -105,11 +99,3 @@ Oui ! Vous pouvez parcourir une plage de cellules et appliquer des styles comme
 Absolument ! Vous pouvez en prendre un [essai gratuit ici](https://releases.aspose.com/) pour tester la bibliothèque.
 ### Puis-je poser des questions sur Aspose.Cells ?  
 Oui, vous pouvez obtenir le soutien de la communauté en publiant vos questions sur le [Forums Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

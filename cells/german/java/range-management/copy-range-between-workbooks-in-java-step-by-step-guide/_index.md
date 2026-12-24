@@ -37,10 +37,6 @@ title: Bereich zwischen Arbeitsmappen in Java kopieren – Schritt‑für‑Schr
 url: /de/java/range-management/copy-range-between-workbooks-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bereich zwischen Arbeitsmappen in Java kopieren – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie in Java **Bereich zwischen Arbeitsmappen kopieren** müssen, bietet Aspose.Cells eine saubere API, die komplexe Objekte wie Pivot‑Tabellen und Bilder verarbeitet. Dieses Tutorial zeigt, wie man **Pivot‑Tabellen‑Arbeitsmappe kopiert**, **Bild nach PowerPoint exportiert** und **AutoFilter aus einer Excel‑Tabelle entfernt**, während der Code leicht lesbar und wartbar bleibt.
@@ -222,8 +218,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Bilder zwischen Arbeitsblättern in Excel mit Aspose.Cells für Java kopieren: Ein umfassender Leitfaden](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Seitenlayout‑Einstellungen zwischen Arbeitsblättern in Excel mit Aspose.Cells Java kopieren](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
 - [Excel‑Arbeitsblätter zwischen Arbeitsmappen kopieren](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تصدير Excel Slicer إلى PDF باستخدام Aspose.Cells لـ Java
 
 ### مقدمة
@@ -136,12 +129,3 @@ public class ExportSlicerToPDF {
 - **يدعم**:للحصول على مزيد من المساعدة، قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 باتباع هذه الإرشادات واستخدام Aspose.Cells لجافا، ستكون جاهزًا لتحويل شرائح Excel إلى ملفات PDF بكفاءة. ابدأ بتطبيق هذا الحل في مشاريعك اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Szeletelők hozzáadása Excel-táblázatokhoz az Aspose.Cells for .NET használatával
 ## Bevezetés
 Javítsa Excel-jelentéseit dinamikus adatszűrők hozzáadásával szeletelők segítségével. Ez az átfogó útmutató bemutatja, hogyan adhat hozzá szeletelőket Excel-táblázatokhoz programozott módon a következővel: **Aspose.Cells .NET-hez**, statikus munkalapok interaktív irányítópultokká alakításával.
@@ -140,11 +133,3 @@ Az útmutató követésével megtanultad, hogyan tölthetsz be egy Excel-fájlt,
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Cells támogatói fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

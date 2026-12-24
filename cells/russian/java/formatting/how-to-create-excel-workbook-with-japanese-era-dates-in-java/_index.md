@@ -34,10 +34,6 @@ title: Как создать рабочую книгу Excel с датами я�
 url: /ru/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать рабочую книгу Excel с датами в японской эре на Java
 
 Если вам нужно **создать рабочую книгу Excel**, в которой хранятся даты в японской эре, это руководство покажет точные шаги. Вы увидите, как установить формат ячейки как General, применить стиль к ячейке Excel и, наконец, **сохранить рабочую книгу XLSX**, чтобы дата интерпретировалась корректно.
@@ -198,8 +194,3 @@ Workbook saved successfully to JapaneseEra.xlsx
 - [Excel Workbook Initialization & Cell Styling using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/formatting/excel-workbook-initialization-cell-styling-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Diagramtengely-érzékelés elsajátítása az Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -152,11 +145,3 @@ V: Fontolja meg ideiglenes licenc igénylését vagy a meglévő megújítását
 - **Támogatás:** [Aspose Fórumok](https://forum.aspose.com/c/cells/9)
 
 Jó kódolást és diagramkezelést az Aspose.Cells for .NET-tel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

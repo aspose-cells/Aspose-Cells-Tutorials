@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit sešity Excelu s přepínači RadioButton pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -199,11 +192,3 @@ A: Ano, zvažte použití rozbalovacích seznamů nebo zaškrtávacích políče
 Pro více informací a zdrojů navštivte následující odkazy:
 - [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net)
 - [Referenční příručka k rozhraní .NET API pro Aspose.Cells](https://apireference.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

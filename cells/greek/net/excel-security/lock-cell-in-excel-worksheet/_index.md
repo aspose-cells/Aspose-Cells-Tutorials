@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φύλλο εργασίας κλειδώματος κελιού στο Excel
 
 ## Εισαγωγή
@@ -121,11 +115,3 @@ workbook.Save(dataDir + "output.xlsx");
 
 ### Είναι το Aspose.Cells δωρεάν στη χρήση;
 Το Aspose.Cells προσφέρει μια δωρεάν δοκιμαστική περίοδο για τους χρήστες. Ωστόσο, για συνεχή χρήση, πρέπει να αγοράσετε μια άδεια χρήσης. Επισκεφθείτε το [Σελίδα αγοράς Aspose](https://purchase.aspose.com/buy) για περισσότερες λεπτομέρειες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

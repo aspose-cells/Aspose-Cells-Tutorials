@@ -33,10 +33,6 @@ title: 匯出已選取的儲存格至 CSV（Java）— 完整指南
 url: /zh-hant/java/excel-import-export/export-selected-cells-to-csv-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中匯出選取儲存格至 CSV – 完整指南
 
 如果您需要從 Excel 活頁簿 **export selected cells to CSV**，本教學提供一個即用的解決方案。完成本指南後，您將能夠 **export Excel range to CSV**，並自訂數字精度，使輸出結果適合後續處理。
@@ -198,8 +194,3 @@ public class CsvExportExample {
 - [使用 Aspose.Cells for .NET 匯出 Excel 為 CSV（含空白列）](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [使用 Aspose Cells Net 匯出 Excel CSV 空白列](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [如何使用 Aspose.Cells for Java 匯出自訂 Excel 屬性為 PDF](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

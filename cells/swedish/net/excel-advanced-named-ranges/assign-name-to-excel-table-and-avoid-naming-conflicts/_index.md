@@ -33,10 +33,6 @@ title: Tilldela namn till en Excel‑tabell och undvik namnkonflikter
 url: /sv/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tilldela namn till Excel-tabell och undvik namnkonflikter
 
 Om du behöver **assign name to Excel table** i ett C#-projekt, visar den här guiden de exakta stegen. Du kommer också att se **how to define named range** korrekt och förstå påverkan när du **add table to worksheet**.
@@ -222,7 +218,6 @@ Experimentera med olika namnscheman, flera kalkylblad eller dynamiska områden. 
 
 *Redo att automatisera fler Excel-uppgifter? Utforska relaterade ämnen som “working with charts in Aspose.Cells”, “exporting workbook to PDF” och “using formulas programmatically”.*
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -230,8 +225,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Convert Table to Range in Excel](/cells/english/net/tables-and-lists/converting-table-to-range/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

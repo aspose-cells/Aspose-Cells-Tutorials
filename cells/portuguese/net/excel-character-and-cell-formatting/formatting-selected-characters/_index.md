@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatando caracteres selecionados no Excel
 
 ## Introdução
@@ -96,11 +90,3 @@ Sim, o Aspose.Cells é compatível com o .NET Core, o que o torna versátil para
 Você pode conferir o [Documentação](https://reference.aspose.com/cells/net/) para exemplos e tutoriais mais detalhados.
 ### Como posso obter uma licença temporária para o Aspose.Cells?
 Você pode obter uma licença temporária através deste [Link de licença temporária](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

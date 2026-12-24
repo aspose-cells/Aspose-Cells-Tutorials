@@ -86,10 +86,6 @@ url: /ja/java/advanced-excel-charts/combined-chart-types/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PNGにチャートをエクスポートし、結合チャート用にデータ系列を追加する
 
 このチュートリアルでは、Excelブックに**データ系列を追加**し、**折れ線グラフと縦棒グラフを結合**し、Aspose.Cells for Java を使用して**チャートを PNG にエクスポート**する方法を学びます。ワークブックの設定、ワークシートへのチャート追加、凡例のカスタマイズ、**ワークブックを XLSX として保存**し、チャートの PNG 画像を生成するまでのすべての手順を順に説明します。最後まで実行すれば、レポートやダッシュボードに埋め込める、すぐに使用できる結合チャートが完成します。
@@ -239,10 +235,3 @@ A: 詳細なドキュメントと追加サンプルは Aspose 参照サイトで
 - [Aspose.Cells for Java を使用して Excel チャートにラベルを追加する方法](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Aspose.Cells for Java を使用してトレンドライン付き Excel チャートを作成し画像にエクスポートする方法](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [Aspose.Cells for Java を使用して Excel チャートを PDF にエクスポート: カスタムページサイズガイド](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

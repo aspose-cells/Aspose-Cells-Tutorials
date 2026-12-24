@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عد عدد الخلايا في ورقة العمل
 
 ## مقدمة
@@ -83,12 +77,3 @@ Aspose.Cells عبارة عن مكتبة قوية لإنشاء ملفات Excel �
 يمكنك استكشاف المزيد على [صفحة توثيق Aspose](https://reference.aspose.com/cells/net/).
 ### كيف أحصل على الدعم لـ Aspose.Cells؟
 يمكنك العثور على المساعدة على [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

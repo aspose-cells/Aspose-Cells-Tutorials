@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel PivotTables with Aspose.Cells in .NET: Load, Sort & Save
 
 ## Introduction
@@ -191,11 +184,3 @@ You've learned how to use Aspose.Cells for .NET to manage PivotTables efficientl
 - Free Trial: [Try Aspose.Cells](https://releases.aspose.com/cells/net/)
 - Temporary License: [Request Here](https://purchase.aspose.com/temporary-license/)
 - Support: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

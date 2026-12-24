@@ -24,10 +24,6 @@ title: 'Powiązanie danych szablonu w Excelu: Wypełnianie szablonów przy użyc
 url: /pl/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Powiązanie danych szablonu w Excel – Wypełnianie szablonów przy użyciu C#
 
 Zastanawiałeś się kiedyś, jak zrobić **template data binding** w Excelu bez pisania niekończących się pętli VBA? Nie jesteś sam. Wielu programistów napotyka problem, gdy muszą wypełnić raport Excel z kodu, szczególnie gdy układ jest już zaprojektowany. Dobra wiadomość? Kilka linii C# pozwala wypełnić szablon Excela, zautomatyzować raportowanie w Excelu i wygenerować raport z szablonu w kilka sekund.
@@ -252,8 +248,3 @@ Eksperymentuj, łam rzeczy, a potem je naprawiaj — tak naprawdę opanujesz **h
 Masz pytania lub trudny scenariusz? zostaw komentarz poniżej i powodzenia w kodowaniu! 
 
 ![przykład powiązania danych szablonu w Excel](https://example.com/images/template-data-binding.png "przykład powiązania danych szablonu w Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

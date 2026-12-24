@@ -34,10 +34,6 @@ title: كيفية إزالة الفلتر التلقائي من الجدول و�
 url: /ar/net/advanced-features/how-to-remove-autofilter-from-table-and-handle-advanced-work/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إزالة الفلتر التلقائي من الجدول ومعالجة مهام دفتر العمل المتقدمة في C#
 
 إذا كنت بحاجة إلى **إزالة الفلتر التلقائي من الجدول** في ملف Excel، يوضح هذا الدليل الخطوات الدقيقة باستخدام Aspose.Cells for .NET. سترى أيضًا كيفية **نسخ النطاق إلى دفتر العمل**، **تصدير المخططات إلى PowerPoint**، و**حفظ دفتر العمل كملف pptx** مع الحفاظ على قابلية تحرير الأشكال. يتضمن الكود الكامل القابل للتنفيذ بحيث يمكنك إدراجه في مشروعك ورؤية النتائج فورًا.
@@ -241,8 +237,3 @@ smartWb.Save("YOUR_DIRECTORY/SmartMarkerResult.xlsx");
 - [كيفية إزالة الفلتر التلقائي من الجدول في Excel باستخدام Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
 - [كيفية نسخ النطاق من Excel وتصديره إلى PowerPoint باستخدام Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
 - [كيفية حفظ PPTX من Excel – دليل كامل لتصدير ورقة Excel إلى PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

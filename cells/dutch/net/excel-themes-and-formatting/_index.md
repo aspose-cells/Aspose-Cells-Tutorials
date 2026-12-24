@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-thema's en opmaak
 
 ## Invoering
@@ -38,11 +32,3 @@ Leer hoe u Excel-thema's programmatisch kunt aanpassen met Aspose.Cells voor .NE
 Leer hoe je themakleuren in Excel kunt verkrijgen en instellen met Aspose.Cells voor .NET met deze gebruiksvriendelijke tutorial. Inclusief complete stapsgewijze handleiding en codevoorbeelden.
 ### [Thema-kleuren programmatisch gebruiken in Excel](./utilizing-theme-colors/)
 Leer hoe u themakleuren programmatisch in Excel toepast met Aspose.Cells voor .NET. Volg onze gedetailleerde handleiding met codevoorbeelden en stapsgewijze instructies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

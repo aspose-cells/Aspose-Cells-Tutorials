@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawienia i dostosowywanie kolorów w programie Excel
 
 ## Wstęp
@@ -28,11 +22,3 @@ Jedną z fascynujących cech programu Excel jest formatowanie warunkowe. Excel a
 ## Ustawienia kolorów i dostosowywanie w samouczkach programu Excel
 ### [Oblicz kolor wybrany przez program MS Excel programowo](./compute-color-chosen-by-ms-excel/)
 Dowiedz się, jak obliczyć kolor wybrany przez MS Excel przy użyciu Aspose.Cells dla .NET. Postępuj zgodnie z tym przewodnikiem krok po kroku, aby uzyskać programowy dostęp do warunkowego formatowania koloru programu Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

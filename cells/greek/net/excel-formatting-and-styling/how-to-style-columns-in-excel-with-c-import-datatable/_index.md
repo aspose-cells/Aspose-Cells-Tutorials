@@ -25,10 +25,6 @@ title: Πώς να μορφοποιήσετε στήλες στο Excel με C# 
 url: /el/net/excel-formatting-and-styling/how-to-style-columns-in-excel-with-c-import-datatable/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μορφοποιήσετε στήλες σε Excel με C# – Εισαγωγή DataTable
 
 Έχετε αναρωτηθεί **πώς να μορφοποιήσετε στήλες** σε ένα φύλλο εργασίας Excel ενώ αντλείτε δεδομένα απευθείας από ένα `DataTable`; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολία όταν χρειάζονται μια γρήγορη πινελιά χρώματος — ίσως κόκκινο για την πρώτη στήλη, μπλε για τη δεύτερη — χωρίς να πρέπει να παίζουν χειροκίνητα με κάθε κελί μετά την εισαγωγή.  
@@ -277,8 +273,3 @@ class Program
 - Χρήση **conditional formatting** για δυναμική επισήμανση τιμών (σχετίζεται με το “color second column excel”).  
 - Εξαγωγή πολλαπλών φύλλων εργασίας από ένα σύνολο `DataTable` (ιδανικό για μηνιαίες dashboards).  
 - Συνδυάστε αυτό με **CSV → DataTable** μετατροπή για να χτίσετε μια ολοκληρωμένη αλυσίδα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

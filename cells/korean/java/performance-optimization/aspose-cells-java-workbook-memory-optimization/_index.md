@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 활용한 마스터 워크북 메모리 최적화
 
 스프레드시트에서 대용량 데이터 세트를 효율적으로 관리하는 것은 개발자들이 흔히 겪는 과제입니다. Aspose.Cells for Java를 사용하면 통합 문서의 메모리 사용량을 미세 조정하여 방대한 데이터 작업을 원활하게 처리할 수 있습니다. 이 튜토리얼에서는 Aspose.Cells Java API를 사용하여 통합 문서를 만들고 구성하는 방법을 안내하며, 특히 메모리 설정 최적화에 중점을 둡니다.
@@ -137,11 +130,3 @@ Workbook wb = new Workbook();
 - **무료 체험:** 무료 체험판을 사용하여 기능을 실험해보세요 [Aspose 릴리스](https://releases.aspose.com/cells/java/)
 - **임시 면허:** 전체 기능에 대한 임시 액세스 권한을 얻으세요 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** 커뮤니티에 참여하여 도움을 받으세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

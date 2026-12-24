@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementace digitálních podpisů XAdES v Excelu pomocí Aspose.Cells pro Javu
 
 V dnešní digitální době je zajištění autenticity a integrity dokumentů klíčové. Ať už jste vývojář nebo organizace nakládající s citlivými daty, přidání digitálního podpisu může poskytnout další vrstvu zabezpečení. Tato komplexní příručka vás provede implementací digitálních podpisů XAdES (XML Advanced Electronic Signatures) v souborech Excelu pomocí Aspose.Cells pro Javu.
@@ -179,12 +172,3 @@ Jste připraveni zvýšit zabezpečení svých dokumentů? Začněte s implement
 - Dočasná licence: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Dodržováním tohoto komplexního průvodce jste se vybavili znalostmi pro zvýšení zabezpečení a spolehlivosti vašich aplikací Java pomocí digitálních podpisů v souborech Excelu. Přejeme vám hodně štěstí při programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

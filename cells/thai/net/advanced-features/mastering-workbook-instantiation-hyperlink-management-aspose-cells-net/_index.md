@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การสร้างอินสแตนซ์เวิร์กบุ๊กและการจัดการไฮเปอร์ลิงก์ด้วย Aspose.Cells .NET
 
 ในโลกปัจจุบันที่ข้อมูลเป็นปัจจัยสำคัญ การจัดการและแก้ไขไฟล์ Excel ด้วยโปรแกรมอย่างมีประสิทธิภาพถือเป็นการเปลี่ยนแปลงครั้งสำคัญสำหรับทั้งธุรกิจและนักพัฒนา ด้วยพลังของ Aspose.Cells สำหรับ .NET คุณสามารถปรับกระบวนการเหล่านี้ให้มีประสิทธิภาพได้อย่างง่ายดาย คู่มือที่ครอบคลุมนี้จะแนะนำคุณเกี่ยวกับการสร้างเวิร์กบุ๊ก การรับข้อมูลอ้างอิงเวิร์กชีต การเพิ่มไฮเปอร์ลิงก์ และการบันทึกงานของคุณโดยใช้ Aspose.Cells เมื่ออ่านบทช่วยสอนนี้จบ คุณจะเชี่ยวชาญคุณลักษณะสำคัญที่ช่วยเพิ่มความสามารถในการจัดการไฟล์ Excel ของคุณ
@@ -167,11 +160,3 @@ Aspose.Cells สำหรับ .NET มีความหลากหลาย�
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 ร่วมออกเดินทางกับ Aspose.Cells สำหรับ .NET วันนี้ และปลดล็อกศักยภาพของระบบอัตโนมัติของไฟล์ Excel อย่างเต็มรูปแบบ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

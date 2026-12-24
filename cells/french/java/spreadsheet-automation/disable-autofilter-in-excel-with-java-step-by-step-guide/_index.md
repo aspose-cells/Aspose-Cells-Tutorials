@@ -46,10 +46,6 @@ title: Désactiver le filtre automatique dans Excel avec Java – Guide étape p
 url: /fr/java/spreadsheet-automation/disable-autofilter-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Désactiver le filtre automatique dans Excel avec Java – Guide étape par étape
 
 Si vous devez **disable autofilter in Excel** avec Java, vous êtes au bon endroit. Que vous nettoyiez un rapport pour le distribuer ou que vous souhaitiez simplement une interface plus épurée pour les utilisateurs finaux, désactiver les listes déroulantes du filtre est un petit ajustement qui fait une grande différence. Dans ce tutoriel, nous vous montrerons également comment **load excel workbook java** et **remove autofilter from excel table** sans casser le reste du fichier.
@@ -238,8 +234,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Automate Excel Filtering with Aspose.Cells in Java: A Comprehensive Guide to AutoFilter Implementation](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

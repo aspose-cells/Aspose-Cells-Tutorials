@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Κατάργηση συγκεκριμένης αλλαγής σελίδας
 
 ## Εισαγωγή
@@ -126,11 +120,3 @@ workbook.Save(dataDir + "RemoveSpecificPageBreak_out.xls");
 
 ### Είναι το Aspose.Cells ένα δωρεάν εργαλείο;  
 Το Aspose.Cells προσφέρει μια δωρεάν δοκιμαστική περίοδο, αλλά για πλήρη λειτουργικότητα, θα χρειαστεί να αγοράσετε μια άδεια χρήσης. Μπορείτε να το ελέγξετε. [εδώ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bảo mật sổ làm việc Excel trong .NET với Aspose.Cells: Triển khai bảo vệ ghi và ghi rõ tác giả
 
 ## Giới thiệu
@@ -164,11 +157,3 @@ A5: Có, nó tích hợp liền mạch với nhiều thành phần .NET khác nh
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bắt đầu hành trình bảo mật và quản lý sổ làm việc Excel hiệu quả với Aspose.Cells .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

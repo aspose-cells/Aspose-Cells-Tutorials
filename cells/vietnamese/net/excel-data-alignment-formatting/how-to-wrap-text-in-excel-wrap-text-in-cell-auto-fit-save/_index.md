@@ -26,10 +26,6 @@ title: 'Cách Ngắt Dòng Văn Bản trong Excel: Ngắt Dòng trong Ô, Tự �
 url: /vi/net/excel-data-alignment-formatting/how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Định Dạng Văn Bản Trong Excel: Định Dạng Văn Bản Trong Ô, Tự Động Điều Chỉnh & Lưu
 
 Bạn đã bao giờ tự hỏi **cách định dạng văn bản** trong một bảng tính Excel mà không cần điều chỉnh độ rộng cột thủ công chưa? Bạn không phải là người duy nhất. Trong nhiều trường hợp báo cáo, một mô tả dài cần ở trong một ô duy nhất, nhưng bạn vẫn muốn cột mở rộng vừa đủ để hiển thị mỗi dòng một cách gọn gàng. Tin tốt là gì? Với Aspose.Cells bạn có thể lập trình để định dạng văn bản trong ô, tự động điều chỉnh cột trong khi vẫn giữ các dòng đã được định dạng, và sau đó **lưu tệp Excel** trong một quy trình liền mạch.
@@ -196,8 +192,3 @@ Tất cả các chủ đề này mở rộng tự nhiên các khái niệm đã 
 ---
 
 *Happy coding! Nếu bạn gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dưới hoặc nhắn tin cho tôi trên Twitter @YourHandle. Hãy giữ cho các bảng tính gọn gàng và mã của bạn còn ngăn nắp hơn nữa.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

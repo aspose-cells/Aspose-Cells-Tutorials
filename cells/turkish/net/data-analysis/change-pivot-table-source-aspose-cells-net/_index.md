@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Pivot Tablo Kaynak Verileri Nasıl Değiştirilir
 
 Günümüzün veri odaklı dünyasında, Excel dosyalarını programatik olarak yönetmek ve güncellemek, aksi takdirde manuel güncellemelere harcanacak sayısız saatten tasarruf etmenizi sağlayabilir. Bu eğitim, Excel görevlerini otomatikleştirmek için güçlü bir araç olan .NET için Aspose.Cells kitaplığını kullanarak bir pivot tablodaki kaynak verileri değiştirme konusunda size rehberlik eder.
@@ -191,12 +184,3 @@ A: Yeni verilerinizi uygulamadan önce doğrulayın ve mevcut pivot tablo yapıl
 - **Ücretsiz Deneme**: [Ücretsiz Deneme ile Başlayın](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Geçici Lisans Başvurusunda Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

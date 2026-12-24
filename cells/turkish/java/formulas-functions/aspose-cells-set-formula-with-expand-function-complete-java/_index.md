@@ -36,10 +36,6 @@ title: Aspose.Cells ile EXPAND işlevi kullanarak formül ayarlama – tam Java 
 url: /tr/java/formulas-functions/aspose-cells-set-formula-with-expand-function-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells set formula with EXPAND function – tam Java rehberi
 
 Programmatically **aspose cells set formula** yapmanız gerekiyorsa, bu öğretici size tam olarak nasıl yapılacağını gösterir. EXPAND işlevini kullanarak başlangıç hücresinden beş satır ve beş sütun genişleyen dinamik bir aralık oluşturmayı, tümünü Java kodundan öğreneceksiniz.
@@ -225,17 +221,10 @@ Bundan sonra keşfedebilecekleriniz:
 
 Farklı başlangıç hücreleri, değişken boyutlar veya adlandırılmış aralıklarla denemeler yaparak otomasyon senaryonuza en uygun hâle getirin. Bu **expand function example** faydalı bulduysanız, ekibinizle paylaşın ya da GitHub’da iyileştirmeler önerin. Kodlamanın tadını çıkarın!
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak ilgili konuları ayrıntılı bir şekilde ele alır. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımları keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Mastering Aspose.Cells Java: How to interrupt formula calculation in Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Convert Excel Tables to Ranges Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
 - [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

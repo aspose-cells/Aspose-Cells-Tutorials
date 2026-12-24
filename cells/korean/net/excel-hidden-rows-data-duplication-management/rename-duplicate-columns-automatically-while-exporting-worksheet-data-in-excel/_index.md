@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 데이터를 내보낼 때 중복 열의 이름을 자동으로 바꾸기
 
 ## 소개
@@ -105,11 +99,3 @@ Aspose에서는 무료 체험판을 제공합니다. [여기](https://releases.a
 Aspose 커뮤니티 포럼은 문제 해결 및 조언을 얻을 수 있는 좋은 리소스입니다. [Aspose 지원](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells에 사용할 수 있는 임시 라이센스가 있나요?
 네! 임시 면허를 신청할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/) 제한 없이 모든 기능을 사용해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

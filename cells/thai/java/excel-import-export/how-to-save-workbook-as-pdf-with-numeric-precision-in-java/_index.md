@@ -32,10 +32,6 @@ title: วิธีบันทึกเวิร์กบุ๊กเป็น 
 url: /th/java/excel-import-export/how-to-save-workbook-as-pdf-with-numeric-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก workbook เป็น PDF พร้อมความแม่นยำของตัวเลขใน Java
 
 หากคุณต้องการ **บันทึก workbook เป็น PDF** พร้อมคงรูปแบบตัวเลขอย่างแม่นยำ คู่มือนี้จะแสดงขั้นตอนอย่างละเอียด คุณจะได้เรียนรู้การ **export Excel to PDF**, การควบคุมจำนวนหลักที่สำคัญ, และการทำให้ PDF ที่ได้ตรงกับความแม่นยำของสเปรดชีตของคุณ
@@ -159,8 +155,3 @@ import com.aspose.cells.PdfSaveOptions;
 - [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
 - [How to Set PDF Options in C# – Export Excel to PDF with Full Control](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
 - [Save Workbook as PDF in C# – Export Excel to PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

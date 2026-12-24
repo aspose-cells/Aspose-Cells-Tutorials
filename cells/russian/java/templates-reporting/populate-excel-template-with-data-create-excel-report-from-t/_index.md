@@ -67,10 +67,6 @@ title: Заполнить шаблон Excel данными – создать 
 url: /ru/java/templates-reporting/populate-excel-template-with-data-create-excel-report-from-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заполнить шаблон Excel данными – Создать Excel‑отчёт из шаблона
 
 Когда‑нибудь нужно было **заполнить шаблон Excel данными**, но не было ясно, какая библиотека справится с этой задачей? Вы не одиноки. Когда вы создаёте ежемесячные дашборды, счета‑фактуры или любые другие таблицы, управляемые данными, делать это вручную быстро превращается в кошмар.  
@@ -303,8 +299,3 @@ Smart Markers учитывают формат ячейки. Если вы зар
 - [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Export XML Data from Excel using Aspose.Cells in Java: Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

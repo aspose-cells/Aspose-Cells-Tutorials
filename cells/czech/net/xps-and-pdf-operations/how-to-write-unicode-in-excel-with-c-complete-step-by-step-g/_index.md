@@ -23,10 +23,6 @@ title: Jak zapisovat Unicode v Excelu pomocí C# – Kompletní průvodce krok z
 url: /cs/net/xps-and-pdf-operations/how-to-write-unicode-in-excel-with-c-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisovat Unicode v Excelu pomocí C# – Kompletní krok‑za‑krokem průvodce
 
 Už jste se někdy zamysleli **jak zapisovat Unicode** do listu Excelu, aniž byste si trhali vlasy? Nejste v tom sami. Vývojáři často potřebují vložit emoji, speciální symboly nebo jazykově specifické znaky do tabulek a běžný trik `Cell.Value = "😀"` často selže kvůli nesouladu kódování.  
@@ -203,8 +199,3 @@ Jste připraveni na další výzvu? Zkuste exportovat stejný sešit do PDF, neb
 Máte otázky ohledně dalších Unicode symbolů, práce s fonty nebo hromadných konverzí? Zanechte komentář níže a šťastné programování! 
 
 ![how to write unicode in Excel using C#](/images/unicode-excel-csharp.png "Screenshot of Excel with Unicode emoji in cell A1")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

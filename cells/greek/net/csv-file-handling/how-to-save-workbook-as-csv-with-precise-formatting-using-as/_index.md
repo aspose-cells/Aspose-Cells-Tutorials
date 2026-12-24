@@ -36,10 +36,6 @@ title: Πώς να αποθηκεύσετε το βιβλίο εργασίας �
 url: /el/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε ένα βιβλίο εργασίας ως CSV με ακριβή μορφοποίηση χρησιμοποιώντας το Aspose.Cells
 
 Εάν χρειάζεστε να **save workbook as CSV** ενώ διατηρείτε μόνο έναν συγκεκριμένο αριθμό σημαντικών ψηφίων, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα μάθετε να διαμορφώνετε **CSV export options**, να ορίζετε τον αριθμό **significant digits** και να δημιουργείτε ένα καθαρό αριθμητικό αρχείο CSV με λίγες μόνο γραμμές C#.
@@ -221,8 +217,3 @@ namespace CsvExportDemo
 - [Αποθήκευση Workbook σε μορφή Text CSV](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Πώς να φορτώσετε και να αποθηκεύσετε Excel ως CSV χρησιμοποιώντας Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Περικοπή & Αποθήκευση αρχείων Excel ως CSV χρησιμοποιώντας Aspose.Cells σε Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

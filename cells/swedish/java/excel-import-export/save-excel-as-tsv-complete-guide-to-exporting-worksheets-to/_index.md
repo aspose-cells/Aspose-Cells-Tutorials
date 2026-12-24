@@ -42,10 +42,6 @@ title: Spara Excel som TSV – Komplett guide för att exportera kalkylblad till
 url: /sv/java/excel-import-export/save-excel-as-tsv-complete-guide-to-exporting-worksheets-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara Excel som TSV – Komplett guide för att exportera kalkylblad till text
 
 Har du någonsin behövt **spara Excel som TSV** men varit osäker på vilken API‑anrop du ska använda? Du är inte ensam. Många utvecklare fastnar när de försöker omvandla ett kalkylblad till en tab‑separerad fil för vidare bearbetning. Den goda nyheten? Med några rader Java och Aspose.Cells kan du exportera ett kalkylblad till text, exportera bladets rena text och till och med exportera Excel‑datat som en sträng utan att svettas.
@@ -259,17 +255,10 @@ Vad blir nästa steg? Prova att exportera flera områden, byta avgränsare i far
 
 Har du frågor eller stöter på en knasig edge case? lämna en kommentar nedan, och lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närliggande ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Effortless Data Export from Excel using Aspose.Cells for Java](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

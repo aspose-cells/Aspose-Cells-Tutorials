@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Nasıl Kullanılır: Benzer Kenarlık Stillerini Excel'den HTML'ye Aktarma
 
 ## giriiş
@@ -140,11 +133,3 @@ Becerilerinizi daha da geliştirmek için Aspose.Cells'in ek özelliklerini keş
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile yolculuğunuza bugün başlayın ve Excel veri aktarımlarınızı yönetme biçiminizi değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

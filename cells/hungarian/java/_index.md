@@ -50,10 +50,6 @@ url: /hu/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan egyesítsünk Excel fájlokat az Aspose.Cells for Java-val
 
 Az Aspose.Cells for Java lehetővé teszi, hogy **how to merge excel** munkafüzeteket gyorsan és megbízhatóan egyesítsen, anélkül, hogy a Microsoft Excel telepítve lenne. Ebben az útmutatóban megtanulja, hogyan állítsa be a könyvtárat, hozzon létre új munkafüzeteket, adjon hozzá adatokat, alkalmazzon formázást, és használja a beépített `Workbook.merge` API-t több fájl egyetlen, publikálásra kész táblázatba való egyesítéséhez.
@@ -215,10 +211,3 @@ V: Hozzon létre egy `Validation` objektumot, állítsa be a `Type`, `Operator` 
 - [Excel lapok létrehozása és elérése, PDF könyvjelzők hozzáadása Aspose.Cells for Java‑val](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Munkafüzet cella manipuláció mestersége Aspose.Cells Java‑val: Teljes útmutató az Excel automatizáláshoz](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Aspose.Cells Java mesterkurzus: Munkafüzetek példányosítása és okos marker-ek használata adatmanipulációhoz](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

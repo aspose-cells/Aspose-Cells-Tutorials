@@ -19,10 +19,6 @@ title: แยกวิเคราะห์ JSON ซ้อนใน C# – ส�
 url: /th/net/smart-markers-dynamic-data/parse-nested-json-c-create-json-payload-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แยกวิเคราะห์ JSON ซ้อนกันใน C# – สร้าง JSON Payload C#  
 
 เคยต้อง **parse nested JSON C#** แต่ไม่รู้จะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคเมื่อข้อมูลของพวกเขามีอาเรย์อยู่ภายในอ็อบเจ็กต์ ข่าวดีคือด้วยไม่กี่บรรทัดของโค้ดคุณสามารถ **create JSON payload C#** ได้และให้ SmartMarkers เดินผ่านโครงสร้างซ้อนกันให้คุณ  
@@ -180,8 +176,3 @@ Order Id: 2
 ลองทดลองดู—สลับอาเรย์ `Orders` เป็นลูกค้า, ใบแจ้งหนี้, หรือข้อมูลลำดับชั้นใด ๆ ที่คุณต้อง **parse nested json c#** รูปแบบจะยังคงเหมือนเดิม  
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

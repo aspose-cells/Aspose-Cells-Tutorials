@@ -30,10 +30,6 @@ title: Bädda in teckensnitt i HTML – Exportera Excel-arbetsbok till HTML med 
 url: /sv/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bädda in teckensnitt i HTML – Exportera Excel-arbetsbok till HTML med Aspose.Cells
 
 Har du någonsin undrat hur man **bäddar in teckensnitt i HTML** när du exporterar ett Excel‑ark? Du är inte ensam. Många utvecklare stöter på problem när den genererade HTML‑koden visar ett generiskt sans‑serif‑teckensnitt istället för den ursprungliga Excel‑stilen. Den goda nyheten? Med ett par kodrader kan du **spara arbetsboken som HTML** och behålla alla teckensnitt intakta.
@@ -181,8 +177,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Ställ in standardteckensnitt i Excel‑till‑HTML‑konvertering med Aspose.Cells för .NET \| Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Hur man exporterar Excel till HTML med rutnätslinjer med Aspose.Cells för .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

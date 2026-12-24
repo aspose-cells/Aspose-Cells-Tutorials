@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando links externos do Excel com Aspose.Cells para .NET
 
 ## Introdução
@@ -168,12 +161,3 @@ Pronto para se aprofundar? Comece a implementar essas técnicas em seus projetos
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Este guia completo ajudará você a dominar a arte de gerenciar pastas de trabalho do Excel com o Aspose.Cells para .NET. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

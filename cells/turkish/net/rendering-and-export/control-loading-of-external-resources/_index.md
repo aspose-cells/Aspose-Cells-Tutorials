@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'de Excel'deki Harici Kaynakları PDF'ye Dönüştürme
 
 ## giriiş
@@ -115,11 +109,3 @@ Evet! Ücretsiz denemeyi şurayı ziyaret ederek alabilirsiniz: [Ücretsiz denem
 Destekle ilgili herhangi bir sorunuz varsa şu adresi ziyaret edebilirsiniz: [Aspose Destek forumu](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells için geçici lisansı nasıl alabilirim?  
 Geçici lisans başvurusunda bulunabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

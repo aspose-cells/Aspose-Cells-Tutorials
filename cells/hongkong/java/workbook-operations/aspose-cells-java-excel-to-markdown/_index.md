@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 載入 Excel 並將其儲存為 Markdown
 
 ## 介紹
@@ -136,11 +129,3 @@ workbook.save(outDir + "/Book1.md", SaveFormat.MARKDOWN); // 儲存為 Markdown�
 - **文件:** 探索綜合指南 [Aspose Cells 文檔](https://reference。aspose.com/cells/java/).
 - **下載：** 取得最新版本 [Aspose 版本](https://releases。aspose.com/cells/java/).
 - **購買與支持：** 如需購買和支持，請訪問 [Aspose 購買](https://purchase.aspose.com/buy) 和 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

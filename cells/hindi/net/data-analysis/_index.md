@@ -5,12 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में डेटा विश्लेषण
 
 डेटा विश्लेषण सूचित निर्णय लेने की आधारशिला है, और एक्सेल कच्चे डेटा को सार्थक अंतर्दृष्टि में बदलने के लिए मजबूत उपकरण प्रदान करता है। .NET के लिए Aspose.Cells डेवलपर्स को डेटा विश्लेषण वर्कफ़्लो को स्वचालित और बढ़ाने के लिए API का एक व्यापक सूट प्रदान करता है। ये ट्यूटोरियल आपको PivotTables, परिष्कृत फ़िल्टरिंग, कस्टम सॉर्टिंग, परिदृश्य प्रबंधन और जटिल डेटा समूहीकरण तकनीकों जैसी उन्नत सुविधाओं का लाभ उठाना सिखाएंगे। चाहे आप वित्तीय रिपोर्टिंग, व्यावसायिक बुद्धिमत्ता या वैज्ञानिक अनुसंधान पर काम कर रहे हों, आप सीखेंगे कि अभूतपूर्व दक्षता और सटीकता के साथ डेटा को प्रोग्रामेटिक रूप से कैसे निकालना, हेरफेर करना और विज़ुअलाइज़ करना है।    
@@ -145,13 +139,3 @@ Aspose.Cells Net के लिए एक कोड ट्यूटोरिय�
 
 ### [.NET के लिए Aspose.Cells के साथ पिवट टेबल्स को स्टाइल करना](./styling-pivot-tables-aspose-cells-dotnet)
 Aspose.Cells Net के लिए एक कोड ट्यूटोरियल
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

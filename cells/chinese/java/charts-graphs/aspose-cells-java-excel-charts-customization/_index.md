@@ -75,12 +75,6 @@ url: /zh/java/charts-graphs/aspose-cells-java-excel-charts-customization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通 Aspose.Cells Java：创建和自定义 Excel 图表
 
 ## 介绍
@@ -299,17 +293,8 @@ A: 将 `*.lic` 文件放置在项目根目录或类路径中的文件夹中，�
 **测试环境：** Aspose.Cells 24.10 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：分步指南](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [使用 Aspose.Cells Java 创建动态 Excel 图表：面向开发者的综合指南](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [使用 Aspose.Cells for Java 在 Excel 中创建气泡图：分步指南](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

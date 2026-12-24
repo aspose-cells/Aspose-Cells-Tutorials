@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimiser les paramètres de récupération automatique du classeur avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -139,11 +132,3 @@ A5 : Visite [Forum d'assistance d'Aspose](https://forum.aspose.com/c/cells/9) po
 - **Télécharger Aspose.Cells :** Obtenez la dernière version à partir de [Page de sortie d'Aspose](https://releases.aspose.com/cells/net/).
 - **Achat et licence :** Pour un accès complet, visitez [Page d'achat d'Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit et licence temporaire :** Commencez par un essai gratuit ou obtenez une licence temporaire sur [Page de licence d'Aspose](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

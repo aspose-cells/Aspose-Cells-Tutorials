@@ -22,10 +22,6 @@ title: Hur man skapar kalkylblad – Steg‑för‑steg guide för dynamisk 
 url: /sv/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar arbetsblad – Komplett C#-handledning
 
 Har du någonsin undrat **hur man skapar arbetsblad** i farten utan att manuellt öppna Excel varje gång? Du är inte ensam. Många utvecklare stöter på problem när de behöver **generera Excel‑blad** från datakällor och vill att varje blad ska ha ett meningsfullt, dynamiskt namn. Den goda nyheten? Med Aspose.Cells kan du automatisera hela processen, **process master sheet**, och slutligen **save workbook as XLSX** på bara några kodrader.
@@ -273,8 +269,3 @@ Var och en av dessa tillägg bygger på samma **process master sheet**‑koncept
 Vi har gått igenom hela kedjan: från att initiera en arbetsbok, infoga en smart‑marker, konfigurera **dynamic worksheet names**, bearbeta master‑bladet för att **generate Excel sheets**, och slutligen **save workbook as XLSX**. Exemplet är komplett, körbart och visar bästa praxis för både prestanda och underhållbarhet.  
 
 Prova det, justera namnmönstret, mata in verkliga affärsdata, och se din Excel‑automation lyfta. Om du stöter på problem, lämna en kommentar nedan — glad kodning!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

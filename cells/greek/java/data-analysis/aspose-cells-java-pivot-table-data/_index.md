@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells για Java: Πρόσβαση σε δεδομένα Συγκεντρωτικού Πίνακα σε αρχεία Excel
 
 ## Εισαγωγή
@@ -180,11 +173,3 @@ String type = pivotTable.getExternalConnectionDataSource().getType();
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://releases.aspose.com/cells/java/)
 
 Βυθιστείτε βαθύτερα στο Aspose.Cells, διευρύνετε τις δεξιότητές σας στην Java και φέρτε επανάσταση στον τρόπο που αλληλεπιδράτε με τα δεδομένα του Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

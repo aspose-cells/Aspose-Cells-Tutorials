@@ -34,10 +34,6 @@ title: Hogyan formázzuk az Excelt – DataTable importálása egyedi formázás
 url: /hu/java/excel-import-export/how-to-style-excel-import-datatable-with-custom-formatting-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan formázzuk az Excelt – DataTable importálása egyedi formázással Java-ban
 
 Gondolkodtál már azon, **hogyan formázzuk az Excelt** programozottan anélkül, hogy manuálisan megnyitnád a fájlt? Nem vagy egyedül. Sok fejlesztőnek kell jelentéseket generálnia, ahol az első oszlop félkövér, a második dátumokat mutat, a többi pedig tiszta elrendezést követ. Ebben az útmutatóban egy teljes, futtatható példán keresztül vezetünk, amely **importál egy DataTable-t Excelbe**, félkövér fejlécet alkalmaz, egy dátumoszlopot formáz, és végül **exportálja a DataTable-t XLSX-be**.
@@ -223,8 +219,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozzunk létre és formázzunk Excel cellákat az Aspose.Cells for Java használatával: Lépésről‑lépésre útmutató](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Hogyan formázzunk Excel cellákat és adjunk hozzá hiperhivatkozásokat az Aspose.Cells for Java használatával](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells for Java: Hogyan hozzunk létre és formázzunk Excel munkafüzeteket hatékonyan](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

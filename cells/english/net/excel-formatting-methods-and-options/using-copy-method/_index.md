@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-formatting-methods-and-options/using-copy-method/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Using Copy Method Programmatically in Excel
 
 ## Introduction
@@ -114,11 +108,3 @@ Aspose.Cells offers a free trial, but for continued use, a license must be purch
 You can seek assistance through the Aspose support forum found [here](https://forum.aspose.com/c/cells/9).
 ### Where can I download the Aspose.Cells library?
 You can download the library from the releases page [here](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: Hogyan exportáljunk Excel-t PPTX-be szerkeszthető alakzatokkal
 url: /hu/java/excel-import-export/how-to-export-excel-to-pptx-with-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk Excel-t PPTX-be szerkeszthető alakzatokkal
 
 Ha **hogyan exportáljunk Excel** fájlokat PowerPoint-be, miközben megőrzöd a szerkeszthető szövegdobozokat és alakzatokat, ez az útmutató végigvezet a teljes folyamaton. Megtanulod, hogyan **állítsd be a nyomtatási területet** egy fókuszált diára, és hogyan **konvertáld az Excel diagram** objektumokat, hogy az export után is teljesen szerkeszthetőek maradjanak.
@@ -237,8 +233,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan állítsuk be a nyomtatási területet Excelben és exportáljunk PowerPointba](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
 - [Excel konvertálása PowerPointba és nyomtatási terület beállítása](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
 - [Nyomtatási terület beállítása Excelben és exportálás PowerPointba – Lépés‑ről‑lépésre útmutató](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

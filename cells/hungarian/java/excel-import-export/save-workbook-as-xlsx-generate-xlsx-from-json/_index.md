@@ -66,10 +66,6 @@ title: Munkafüzet mentése XLSX formátumban – XLSX generálása JSON‑ból
 url: /hu/java/excel-import-export/save-workbook-as-xlsx-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mentsd a munkafüzetet XLSX‑ként – XLSX generálása JSON‑ból
 
 Valaha is szükséged volt **a munkafüzet XLSX‑ként mentésére**, de csak JSON adataid voltak? Nem vagy egyedül ezzel a problémával. Akár API‑válaszokat dolgozol fel, egy konfigurációs fájlt olvasol, vagy egyszerűen csak adat‑vezérelt Excel‑jelentésekkel kísérletezel, a JSON‑t rendezett táblázattá alakítani gyakori igény.
@@ -240,8 +236,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Save XLSX Files Using Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

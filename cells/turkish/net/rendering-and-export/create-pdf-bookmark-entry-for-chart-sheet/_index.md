@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'de Grafik Sayfası için PDF Yer İmi Oluşturma
 
 ## giriiş
@@ -126,11 +120,3 @@ Aspose.Cells ücretsiz deneme sürümü sunsa da, üretimde tam işlevsellik iç
 Kesinlikle! Koddaki benzer yapıyı izleyerek istediğiniz kadar sayfa için yer imi oluşturabilirsiniz.
 ### Daha fazla yardımı nerede bulabilirim?
 Şunu kontrol edebilirsiniz: [Aspose topluluk destek forumu](https://forum.aspose.com/c/cells/9) Herhangi bir sorun veya sorunuz için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

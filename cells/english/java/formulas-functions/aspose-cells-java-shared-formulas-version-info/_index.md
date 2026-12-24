@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells for Java: Managing Shared Formulas and Displaying Version Information
 
 In today's data-driven world, managing complex Excel workbooks efficiently is a critical task for many developers. Whether you're handling extensive datasets or intricate formulas, leveraging powerful libraries like Aspose.Cells for Java can significantly streamline your workflow. This comprehensive guide walks you through using Aspose.Cells to manage shared formulas and display version information, ensuring that your Excel manipulations are both effective and efficient.
@@ -209,12 +202,3 @@ To continue exploring, consider diving deeper into the extensive features offere
 - **Free Trial**: Test features with a free trial at [Aspose Releases](https://releases.aspose.com/cells/java/)
 - **Temporary License**: Apply for a temporary license on the [Aspose Temporary License Page](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: Get help from other users and Aspose experts in the support forum
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

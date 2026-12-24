@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengelola Operasi Panjang di Java dengan Aspose.Cells InterruptMonitor
 
 ## Bevezetés
@@ -169,12 +162,3 @@ A5: Terintegrasi secara mulus melalui API-nya, mendukung pustaka dan kerangka ke
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 
 Dengan panduan ini, Anda akan mampu mengelola operasi panjang di Java menggunakan Aspose.Cells secara efektif. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

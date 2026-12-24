@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tự động điều chỉnh cột và hàng khi tải HTML trong sổ làm việc
 
 ## Giới thiệu
@@ -88,11 +82,3 @@ Bạn có thể áp dụng kiểu bằng các tùy chọn kiểu mở rộng c�
 Có, Aspose.Cells cho .NET hỗ trợ .NET Framework 4.0 trở lên.
 ### Tôi có thể tải các loại nội dung khác ngoài HTML vào Excel bằng Aspose.Cells không?
 Có, Aspose.Cells hỗ trợ tải nhiều định dạng khác nhau như CSV, JSON và XML vào Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

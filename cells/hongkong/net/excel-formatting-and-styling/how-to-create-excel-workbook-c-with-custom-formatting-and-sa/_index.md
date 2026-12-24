@@ -33,10 +33,6 @@ title: 如何使用 C# 建立 Excel 活頁簿並套用自訂格式，另存為 X
 url: /zh-hant/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 建立 Excel 工作簿並套用自訂格式，儲存為 XLSX
 
 如果您需要 **create Excel workbook C#** 來匯入資料、套用自訂數字格式，並變更儲存格字型顏色，本教學將完整示範。您將獲得一個可直接執行的範例，能在數秒內產生已套用樣式的 `StyleArrayImport.xlsx` 檔案。
@@ -297,8 +293,3 @@ Workbook saved successfully to: C:\Users\<YourUser>\Desktop\StyleArrayImport.xls
 - [在 C# 中建立 Excel 工作簿 – 套用自訂數字格式](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [使用自訂格式建立 Excel 工作簿 – C# 指南](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [在 C# 中建立 Excel 工作簿 – 步驟說明寫入日期並儲存為 XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ title: Cara Mengulang Worksheet – Panduan Lengkap untuk Otomatisasi Excel
 url: /id/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengulang Worksheet – Panduan Lengkap untuk Otomatisasi Excel
 
 Pernah bertanya‑tanya **bagaimana cara mengulang worksheet** dalam file Excel tanpa menyalinnya satu per satu secara manual? Anda tidak sendirian. Dalam banyak skenario pelaporan, Anda memiliki sheet template yang perlu diduplikasi untuk setiap bulan, departemen, atau irisan data lainnya. Kabar baiknya? Dengan beberapa baris kode C# Anda dapat **menghasilkan sheet Excel dinamis** secara otomatis, membiarkan workbook tumbuh seiring data Anda.
@@ -249,8 +245,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Merge Worksheets in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

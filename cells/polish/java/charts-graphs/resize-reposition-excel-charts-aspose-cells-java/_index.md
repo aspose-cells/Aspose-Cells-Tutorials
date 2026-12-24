@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zmiana rozmiaru i położenia wykresów programu Excel za pomocą Aspose.Cells dla języka Java
 ## Jak ładować, zmieniać rozmiar i położenie wykresów programu Excel za pomocą Aspose.Cells dla języka Java
 ### Wstęp
@@ -148,11 +141,3 @@ Kolejne kroki mogą obejmować tworzenie wykresów od podstaw lub dostosowywanie
 - **Zakup**Aby kupić licencję, odwiedź stronę [Strona zakupu](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna i licencja tymczasowa**: Wypróbuj Aspose.Cells, pobierając bezpłatną wersję próbną lub uzyskując tymczasową licencję za pomocą odpowiednich linków.
 Zanurz się w tych zasobach, aby opanować manipulacje wykresami w plikach Excela za pomocą Aspose.Cells dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

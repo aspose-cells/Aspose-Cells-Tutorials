@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحميل أوراق محددة باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -175,12 +168,3 @@ workbook.Save(outputDir + "outputLoadSpecificSheets.xlsx");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك لإتقان Aspose.Cells لـ .NET اليوم، واكتشف الإمكانات الكاملة لمعالجة بيانات Excel في تطبيقاتك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

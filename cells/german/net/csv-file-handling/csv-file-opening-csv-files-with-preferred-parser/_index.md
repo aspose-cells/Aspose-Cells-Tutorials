@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Öffnen von CSV-Dateien mit dem bevorzugten Parser
 
 ## Einführung
@@ -134,11 +128,3 @@ Sie können die `Encoding` Eigentum von `TxtLoadOptions` in jedes Kodierungssche
 Sie können das spezifische Datumsformat mithilfe eines benutzerdefinierten Parsers definieren und so die korrekte Analyse der Datumswerte sicherstellen.
 ### Kann ich die Arbeitsmappe in anderen Formaten speichern?
 Ja, mit Aspose.Cells können Sie die Arbeitsmappe in verschiedenen Formaten wie XLSX, CSV, PDF und mehr speichern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

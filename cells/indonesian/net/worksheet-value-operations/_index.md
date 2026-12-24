@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap Értékműveletek
 
 ## Bevezetés
@@ -48,11 +42,3 @@ Tanuld meg, hogyan másolhatsz munkalapokat Excel munkafüzetek között az Aspo
 Tanuld meg, hogyan helyezhetsz át munkalapokat Excel-munkafüzetekben az Aspose.Cells for .NET használatával ezzel a lépésről lépésre szóló útmutatóval. Fejleszd az Excel-fájlkezelésedet.
 ### [Oldaltörés eltávolítása a munkalapról az Aspose.Cells használatával](./remove-specific-page-break/)
 Tanuld meg, hogyan távolíthatsz el bizonyos oldaltöréseket az Excel-munkafüzetekben az Aspose.Cells for .NET segítségével ezzel a részletes, lépésről lépésre szóló útmutatóval.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

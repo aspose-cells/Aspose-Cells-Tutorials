@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การทำงานอัตโนมัติของ Excel ใน Java โดยใช้ Aspose.Cells: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -225,11 +218,3 @@
 ## ทรัพยากร
 - [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/java)
 - [ที่เก็บ GitHub ของ Aspose.Cells สำหรับ Java](https://github.com/aspose-cells/Aspose.Cells-for-Java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

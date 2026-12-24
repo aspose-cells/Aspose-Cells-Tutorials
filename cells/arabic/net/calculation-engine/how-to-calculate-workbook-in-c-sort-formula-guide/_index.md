@@ -22,10 +22,6 @@ title: كيفية حساب دفتر العمل في C# – دليل الفرز �
 url: /ar/net/calculation-engine/how-to-calculate-workbook-in-c-sort-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حساب المصنف في C# – دليل الفرز والصيغة
 
 هل تساءلت يومًا **كيفية حساب قيم المصنف** مباشرةً دون فتح Excel؟ لست وحدك. في العديد من سيناريوهات الأتمتة تحتاج إلى إنشاء ملف Excel، وإدخال بعض الأرقام، وفرزها، وجلب النتائج مرة أخرى إلى تطبيق .NET الخاص بك — كل ذلك برمجيًا.  
@@ -212,8 +208,3 @@ public class WorkbookSorter
 لا تتردد في التجربة — استبدل الأرقام، غيّر النطاق، أو ربط عدة صيغ معًا. الأتمتة تدور حول التكرار السريع، والآن لديك أساس قوي للبناء عليه.
 
 برمجة سعيدة، ولتُحسب مصنفاتك دائمًا بدقة كما تتوقع!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtrisez l'optimisation des classeurs Excel avec Aspose.Cells Java
 
 ## Introduction
@@ -190,12 +183,3 @@ Expérimentez différentes fonctionnalités d'Aspose.Cells, comme la manipulatio
 - **Achetez ou essayez gratuitement :** En savoir plus sur les options d'achat et les essais gratuits sur [Achat Aspose](https://purchase.aspose.com/buy) et [Essais gratuits](https://releases.aspose.com/cells/java/)
 
 Ce guide fournit une base solide pour optimiser vos classeurs Excel avec Aspose.Cells en Java. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

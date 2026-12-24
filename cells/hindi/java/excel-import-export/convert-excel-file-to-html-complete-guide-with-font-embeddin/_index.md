@@ -57,10 +57,6 @@ title: एक्सेल फ़ाइल को HTML में बदलें 
 url: /hi/java/excel-import-export/convert-excel-file-to-html-complete-guide-with-font-embeddin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel फ़ाइल को HTML में बदलें – फ़ॉन्ट एम्बेडिंग के साथ पूर्ण गाइड
 
 क्या आपको कभी **Excel फ़ाइल को HTML में बदलने** की ज़रूरत पड़ी है लेकिन इस बात की चिंता थी कि ब्राउज़र में फ़ॉन्ट सही नहीं दिखेंगे? आप अकेले नहीं हैं। कई रिपोर्टिंग परिदृश्यों में लेआउट Excel में बिल्कुल सही होता है, लेकिन HTML आउटपुट में सामान्य फ़ॉन्ट आ जाते हैं, जिससे डिज़ाइन बिगड़ जाता है।  
@@ -264,7 +260,6 @@ A: परिवर्तन लॉजिक को लूप में रखे
 
 ![Excel फ़ाइल को HTML में बदलने का उदाहरण आउटपुट](https://example.com/images/convert-excel-to-html.png "excel फ़ाइल को html में बदलें")
 
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
@@ -272,8 +267,3 @@ A: परिवर्तन लॉजिक को लूप में रखे
 - [Aspose.Cells Java का उपयोग करके Excel को HTML में बदलें: चरण-दर-चरण गाइड](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Aspose.Cells for .NET का उपयोग करके टूलटिप्स के साथ Excel को HTML में बदलें: चरण-दर-चरण गाइड](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Excel फ़ाइल को HTML में सहेजते समय टिप्पणियों का निर्यात](/cells/english/net/saving-and-exporting-excel-files-with-options/exporting-comments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

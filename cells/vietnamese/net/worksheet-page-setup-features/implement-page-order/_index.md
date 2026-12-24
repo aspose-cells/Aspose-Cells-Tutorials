@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Triển khai thứ tự trang trong trang tính
 
 ## Giới thiệu
@@ -75,12 +69,3 @@ Một số tính năng có thể bị hạn chế nếu không có giấy phép.
 Mặc dù Aspose.Cells cho phép thiết lập in, bạn vẫn cần mở tệp đã lưu trong Excel để xem trước vì Aspose không có tính năng xem trước trực tiếp.
 ### Cài đặt thứ tự trang này có tương thích với các định dạng khác như PDF không?
 Có, sau khi thiết lập, thứ tự trang sẽ được áp dụng cho các bản xuất PDF hoặc các định dạng được hỗ trợ khác, đảm bảo luồng trang nhất quán.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

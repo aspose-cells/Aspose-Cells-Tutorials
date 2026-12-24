@@ -52,10 +52,6 @@ title: Πώς να συμπληρώσετε πρότυπο Excel και να δ�
 url: /el/net/templates-reporting/how-to-populate-excel-template-and-generate-multiple-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να γεμίσετε πρότυπο Excel και να δημιουργήσετε πολλαπλά φύλλα με το Aspose.Cells
 
 Αν χρειάζεστε να **γεμίσετε πρότυπο Excel** με δυναμικά δεδομένα, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Χρησιμοποιώντας τη μηχανή Smart Marker του Aspose.Cells μπορείτε να **δημιουργήσετε πολλαπλά φύλλα**, να αποθηκεύσετε το **Aspose workbook**, και να παραγάγετε μια πλήρη **αναφορά master‑detail** χωρίς χειροκίνητη αντιγραφή ή μακροεντολές VBA.
@@ -284,8 +280,3 @@ class SmartMarkerDetailSheetDemo
 - [Δημιουργία αναφοράς master‑detail σε C# – Γέμισμα προτύπου Excel με SmartMarker](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
 - [Πώς να δημιουργήσετε Excel από πρότυπο με C# και Aspose.Cells](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
 - [Aspose Cells Smart Markers – Γέμισμα προτύπου Excel](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

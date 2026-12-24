@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So wählen Sie Zellbereiche in Excel mit Aspose.Cells für Java aus
 
 ## Einführung
@@ -148,11 +141,3 @@ Um weitere Einblicke zu gewinnen, können Sie verschiedene Datentypen bearbeiten
 - **Support-Forum:** [Aspose.Cells-Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Meistern Sie die Excel-Manipulation mit Aspose.Cells für Java und schöpfen Sie das volle Potenzial Ihrer datengesteuerten Anwendungen aus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

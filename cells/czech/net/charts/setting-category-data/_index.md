@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte tabulku v Excelu s Aspose.Cells pro .NET
 Tento příklad ukazuje, jak vytvořit sešit aplikace Excel, naplnit jej vzorovými daty a vygenerovat sloupcový graf pomocí Aspose.Cells pro .NET. Podrobný návod zahrnuje vytvoření sešitu, přidání dat, nastavení popisků kategorií a konfiguraci grafu. Aspose.Cells poskytuje výkonné API pro automatizaci vytváření a manipulace s soubory aplikace Excel v aplikacích .NET, což usnadňuje programově generovat dynamické grafy.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/setting-category-data" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 
 Chcete-li použít Aspose.Cells pro .NET, postupujte takto:  
@@ -46,11 +35,3 @@ Chcete-li použít Aspose.Cells pro .NET, postupujte takto:
      Aspose.Cells.License license = new Aspose.Cells.License();
      license.SetLicense("Aspose.Cells.lic");
      ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

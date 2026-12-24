@@ -52,10 +52,6 @@ title: Excel Şablon Dosyasını Nasıl Kaydedilir – Adım Adım Kılavuz
 url: /tr/net/templates-reporting/how-to-save-excel-template-file-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Şablon Dosyasını Kaydetme – Tam C# Öğreticisi
 
 Hiç **Excel şablon dosyasını nasıl kaydederim** diye merak ettiniz mi, aynı düzeni tekrar tekrar kullanabilmek için? Yalnız değilsiniz. Birçok geliştirici, daha sonra gerçek verilerle doldurulacak bir elektronik tabloyu temiz bir şekilde dağıtmanın yolunu arıyor ve bu sihir, yer tutucuları doğrudan çalışma kitabının içine gömmekten geçiyor.
@@ -260,8 +256,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın 
 - [Aspose.Cells for .NET ile Excel Dosyaları Oluşturma ve Kaydetme: Tam Kılavuz](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Aspose.Cells .NET Kullanarak Excel Dosyalarını Çoklu Formatlarda Kaydetme (2023 Kılavuzu)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Aspose.Cells Kullanarak Java’da Excel Çalışma Kitabı Kaydetme](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

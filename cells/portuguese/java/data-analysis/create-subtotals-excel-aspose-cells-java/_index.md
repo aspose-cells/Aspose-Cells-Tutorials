@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crie subtotais no Excel usando Aspose.Cells para Java: um guia completo
 
 Criar subtotais em uma pasta de trabalho do Excel é uma tarefa crucial para resumir grandes conjuntos de dados com eficiência. Com a poderosa biblioteca Aspose.Cells para Java, você pode automatizar esse processo programaticamente. Este tutorial guiará você pelo uso do Aspose.Cells para criar subtotais em seus aplicativos Java.
@@ -154,11 +147,3 @@ R: Sim, ele suporta uma ampla variedade de formatos do Excel, incluindo XLS e XL
 - **Fórum de Suporte**: [Comunidade de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia, você estará bem equipado para incorporar funcionalidades de subtotal em seus aplicativos Java usando Aspose.Cells. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

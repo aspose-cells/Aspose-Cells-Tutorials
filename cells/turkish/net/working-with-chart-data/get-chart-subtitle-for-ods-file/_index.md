@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS Dosyası için Grafik Alt Başlığını Alın
 
 ## giriiş
@@ -143,11 +137,3 @@ Değerlendirme amaçlı geçici lisans talebinde bulunmak için Aspose satın al
 
 ### Aspose.Cells için desteği nereden bulabilirim?
 Sorularınızı sorabileceğiniz ve mevcut çözümleri bulabileceğiniz Aspose forumu aracılığıyla destek alabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

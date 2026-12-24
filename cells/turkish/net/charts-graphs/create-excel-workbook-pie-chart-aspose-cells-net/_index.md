@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Pasta Grafiğiyle Excel Çalışma Kitabı Oluşturun
 
 ## giriiş
@@ -234,11 +227,3 @@ Aspose.Cells for .NET kullanarak pasta grafikleriyle Excel çalışma kitapları
 - ".NET için Aspose.Cells"
 - "Excel Çalışma Kitabı Oluştur"
 - "Excel Pasta Grafiği"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

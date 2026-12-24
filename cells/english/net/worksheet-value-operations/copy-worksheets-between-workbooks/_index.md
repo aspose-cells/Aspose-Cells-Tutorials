@@ -7,12 +7,6 @@ weight: 14
 url: /net/worksheet-value-operations/copy-worksheets-between-workbooks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copy Worksheets between Two Workbooks using Aspose.Cells
 
 ## Introduction
@@ -92,11 +86,3 @@ Yes, you can copy a worksheet to an existing workbook by specifying the workshee
 Of course! After copying, use `destinationWorkbook.Worksheets[0].Name = "NewSheetName";` to rename the worksheet.
 ### Do I need a license to use Aspose.Cells?  
 You can try Aspose.Cells with a [free temporary license](https://purchase.aspose.com/temporary-license/) or purchase a full license for unrestricted access.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

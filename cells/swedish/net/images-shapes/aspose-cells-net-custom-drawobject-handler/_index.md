@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra den anpassade DrawObject-händelsehanteraren i Aspose.Cells .NET
 
 Förbättra renderingen av ditt Excel-dokument genom att implementera en anpassad DrawObject-händelsehanterare i Aspose.Cells för .NET. Den här handledningen guidar dig genom att skapa en anpassad hanterare för att bearbeta och anpassa ritoperationer, med fokus på celler och bilder.
@@ -170,11 +163,3 @@ A: Ändra `Draw` metod för att skriva information till en fil eller en annan lo
 - [Få en gratis provperiod](https://releases.aspose.com/cells/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Java를 사용해 Excel에서 AutoFilter 끄는 방법 – 완전 가이�
 url: /ko/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 Excel에서 AutoFilter 끄는 방법 – 완전 가이드
 
 Java로 스프레드시트를 자동화할 때 **Excel에서 AutoFilter를 끄는 방법**이 궁금하셨나요? 워크북을 가져왔는데 모든 테이블에 필터 드롭‑다운 버튼이 남아 있어 최종 사용자를 위해 시트를 깔끔하게 유지하고 싶을 때가 있죠. 이 튜토리얼에서는 바로 그 작업—Excel 테이블에서 필터 버튼을 제거하고 **Java로 Excel 워크북을 로드하는 최선의 방법**을 보여드립니다. 불필요한 내용은 없으며, 실용적이고 바로 실행 가능한 솔루션만 제공합니다.
@@ -253,7 +249,6 @@ Excel 자동화에 대해 더 궁금한 점이 있거나 수십 개 파일을 �
 
 ![Excel에서 필터 버튼이 없는 시트](/images/turn-off-autofilter.png "Illustration of an Excel sheet without filter buttons")
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 단계별 코드 예제와 설명을 제공합니다.
@@ -261,8 +256,3 @@ Excel 자동화에 대해 더 궁금한 점이 있거나 수십 개 파일을 �
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

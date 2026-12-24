@@ -66,10 +66,6 @@ url: /el/java/advanced-features/excel-external-links-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενημερώσετε εξωτερικούς συνδέσμους Excel χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -236,10 +232,3 @@ A: Καλείστε τη `setAbsolutePath()` με τη σωστή βασική �
 - [Πώς να βρείτε κρυφούς εξωτερικούς συνδέσμους σε βιβλία εργασίας Excel χρησιμοποιώντας το Aspose.Cells για Java](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
 - [Τροποποίηση συνδέσεων δεδομένων Excel με το Aspose.Cells για Java – Οδηγός βήμα‑βήμα](/cells/java/advanced-features/master-excel-data-connections-aspose-cells-java/)
 - [Πώς να ενημερώσετε την πηγή πίνακα Pivot Excel με το Aspose.Cells για Java: Αναλυτικός οδηγός](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

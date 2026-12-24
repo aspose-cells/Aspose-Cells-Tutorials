@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operaciones de enlace y configuración
 
 ## Introducción
@@ -31,11 +25,3 @@ Aprenda a vincular propiedades de documentos a contenido en Excel con Aspose.Cel
 
 ### [Crear instancia GridJsOptions – Configurar opciones de la cuadrícula JavaScript](./create-gridjsoptions-instance-configure-grid-options-javascr/)
 Aprenda a crear una instancia de GridJsOptions y configurar opciones de cuadrícula en JavaScript con Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

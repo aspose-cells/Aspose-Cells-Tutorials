@@ -58,10 +58,6 @@ title: Vložit písma do HTML – Exportovat Excel do HTML pomocí C#
 url: /cs/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vkládání fontů do HTML – Export Excel do HTML pomocí C#
 
 Už jste se někdy zamýšleli, jak **vložit fonty do HTML** při exportu sešitu Excel? Nejste v tom jediní. Když sdílíte tabulku jako webovou stránku, chybějící fonty mohou proměnit upravenou zprávu v nečitelný chaos – zejména pokud prohlížeč nemá nainstalovaný původní typ písma.  
@@ -227,8 +223,3 @@ Jste připraveni na další výzvu? Zkuste přidat **interaktivní grafy** do HT
 - [Převod Excel do HTML v Javě pomocí Aspose.Cells: Průvodce krok za krokem](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Export Excel do HTML pomocí Aspose.Cells Java: Průvodce krok za krokem](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [Převod Excel do HTML s tooltipy pomocí Aspose.Cells Java: Komplexní průvodce](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

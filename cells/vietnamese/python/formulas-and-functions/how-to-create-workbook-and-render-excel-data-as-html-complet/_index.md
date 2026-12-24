@@ -71,10 +71,6 @@ title: Cách Tạo Workbook và Hiển Thị Dữ Liệu Excel dưới dạng HT
 url: /vi/python/formulas-and-functions/how-to-create-workbook-and-render-excel-data-as-html-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo Workbook và Hiển Thị Dữ Liệu Excel dưới dạng HTML – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách tạo workbook** một cách lập trình và sau đó hiển thị bảng tính đó trong trình duyệt mà không cần một add‑in Excel nặng nề? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần *chuyển đổi Excel sang HTML* ngay lập tức, đặc biệt khi xây dựng bảng điều khiển hoặc cổng báo cáo. Trong hướng dẫn này, chúng ta sẽ đi qua việc tạo một workbook, **điền dữ liệu vào worksheet**, và cuối cùng **hiển thị dữ liệu Excel trên web** một cách thân thiện bằng bộ render GridJs hỗ trợ lazy‑loading.
@@ -261,8 +257,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Tạo và Xuất Excel sang HTML Sử dụng Aspose.Cells Java | Hướng Dẫn Thao Tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Cách Xuất Dữ liệu Excel sang HTML5 Sử dụng Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Cách Lọc Dữ liệu Hiệu Quả Khi Tải Workbook Excel Sử dụng Aspose.Cells trong Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

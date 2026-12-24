@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Otomatisasi Excel dengan Aspose.Cells .NET: Tutorial Lengkap
 
 ## Bevezetés
@@ -242,12 +235,3 @@ Anda kini telah mempelajari cara mengotomatiskan tugas berulang di Excel menggun
 - "Otomatisasi Excel dengan Aspose.Cells"
 - "Aspose.Cells.NET"
 - “Pemrosesan Penanda Cerdas di Excel”
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

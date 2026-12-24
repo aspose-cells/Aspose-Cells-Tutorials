@@ -23,10 +23,6 @@ title: Jak vytvořit hierarchii pomocí SmartMarker – krok za krokem průvodce
 url: /cs/net/smart-markers-dynamic-data/how-to-create-hierarchy-with-smartmarker-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit hierarchii pomocí SmartMarker – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak vytvořit hierarchii** uvnitř šablony SmartMarker, aniž byste si trhali vlasy? Nejste v tom sami. V mnoha scénářích reportování potřebujete vztah rodič‑potomek – například oddělení a lidi, kteří v nich pracují. Dobrou zprávou je, že SmartMarker to udělá hračkou, jakmile znáte správné kroky.
@@ -212,8 +208,3 @@ Jste připraveni na další výzvu? Zkuste nahradit anonymní typy silně typova
 ![Diagram jak vytvořit hierarchii](image.png){alt="Diagram jak vytvořit hierarchii zobrazující vztah oddělení‑zaměstnanec"}
 
 *Šťastné kódování! Pokud narazíte na problémy, zanechte komentář níže — rád pomohu.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

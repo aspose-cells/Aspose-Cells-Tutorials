@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membaca File Excel Besar Secara Efisien Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -150,12 +143,3 @@ Nyugodtan alkalmazd ezt a megoldást a projektjeidben, és fedezd fel az Aspose.
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9) untuk pertanyaan dan diskusi
 
 Panduan ini memberikan pemahaman menyeluruh tentang cara membaca file Excel berukuran besar dengan Aspose.Cells, memastikan solusi yang efisien dalam aplikasi .NET Anda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

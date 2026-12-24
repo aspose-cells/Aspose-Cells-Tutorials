@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET アプリケーション向け Excel 計算エンジン
 
 ## 概要
@@ -74,13 +69,3 @@ Aspose.Cells を使って Excel の配列を拡張し、データ範囲を動的
 - カスタム数式の実装を必要とするビジネス インテリジェンス ソリューション
 
 チュートリアルを参照して、Aspose.Cells for .NET の計算エンジン機能を習得し、Excel の自動化を次のレベルに引き上げましょう。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

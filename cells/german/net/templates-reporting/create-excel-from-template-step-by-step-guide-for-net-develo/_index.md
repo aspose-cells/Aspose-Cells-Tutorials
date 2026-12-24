@@ -25,10 +25,6 @@ title: Excel aus Vorlage erstellen – Schritt‑für‑Schritt‑Anleitung für
 url: /de/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel aus Vorlage erstellen – Komplettes .NET‑Tutorial
 
 Haben Sie schon einmal **Excel aus einer Vorlage erstellen** müssen und waren dabei mit JSON‑Daten und Arbeitsblattnamen überfordert? Sie sind nicht allein. In vielen Reporting‑Projekten enthält die Vorlage das Layout, während die JSON‑Payload die eigentlichen Werte liefert – und diese beiden zum Laufen zu bringen, kann eine echte Herausforderung sein.  
@@ -270,8 +266,3 @@ Experimentieren Sie gern mit unterschiedlichen JSON‑Strukturen, Umbenennungs�
 Wir haben alles behandelt, was Sie benötigen, um **Excel aus einer Vorlage zu erstellen**, **JSON zu Excel zuzuordnen**, **Excel aus JSON zu befüllen**, **dynamic worksheet naming excel** zu nutzen und schließlich **Excel mit JSON zu generieren**. Der Code ist vollständig, die Erklärungen zeigen *warum* jede Zeile wichtig ist, und Sie verfügen nun über ein solides Fundament, um größere Reporting‑Pipelines zu bauen.
 
 Haben Sie eine besondere Anforderung, die Sie umsetzen möchten? Hinterlassen Sie einen Kommentar unten, und wir lösen das gemeinsam. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

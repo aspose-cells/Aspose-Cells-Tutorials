@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Sumber Data Tabel Pivot Secara Terprogram di .NET
 
 ## Bevezetés
@@ -113,11 +107,3 @@ Tidak! Aspose.Cells adalah pustaka mandiri, yang berarti Anda tidak perlu mengin
 Aspose.Cells menawarkan versi uji coba gratis, tetapi untuk fungsionalitas penuh, Anda harus membeli lisensi. Anda dapat menemukan detailnya [itt](https://purchase.aspose.com/buy).
 ### Di mana saya dapat menemukan lebih banyak contoh dan dukungan?
 Untuk contoh dan dukungan lebih lanjut, lihat [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) dan forum komunitas mereka [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

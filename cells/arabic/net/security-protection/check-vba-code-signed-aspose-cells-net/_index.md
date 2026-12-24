@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية التحقق من توقيع كود VBA باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -158,11 +151,3 @@ Console.WriteLine("CheckVbaCodeIsSigned executed successfully.");
 - **رخصة مؤقتة**:تأمين ترخيص مؤقت عبر [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
 
 ابدأ رحلتك لتأمين وإدارة مشاريع VBA في ملفات Excel بشكل فعال باستخدام Aspose.Cells لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

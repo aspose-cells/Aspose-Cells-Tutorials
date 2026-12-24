@@ -24,10 +24,6 @@ title: Eksport zakresu arkusza w C# – Kompletny przewodnik programistyczny
 url: /pl/net/excel-data-export-retrieval/export-worksheet-range-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksport zakresu arkusza w C# – Kompletny przewodnik programistyczny
 
 Kiedykolwiek potrzebowałeś **eksportować zakres arkusza**, ale domyślny wynik po prostu nie spełniał Twoich oczekiwań? Nie jesteś sam — wielu programistów napotyka ten problem, gdy próbują wyciągnąć blok komórek do pliku CSV lub JSON. Dobra wiadomość? Kilka linijek C# pozwoli Ci nie tylko **eksportować zakres Excel**, ale także **dostosować eksport komórek** do dowolnego formatu wyjściowego.
@@ -180,8 +176,3 @@ Omówiliśmy **jak eksportować zakres arkusza** z pełną kontrolą nad wygląd
 Co dalej? Spróbuj zamienić otaczające nawiasy na format przyjazny JSON lub poeksperymentuj z logiką warunkową pomijającą ukryte wiersze. Możesz także zbadać eksport bezpośrednio do `MemoryStream` w odpowiedziach API webowych — bez potrzeby tworzenia plików tymczasowych.
 
 Jeśli dotrzymałeś instrukcji, masz teraz solidny, wielokrotnego użytku wzorzec do eksportowania dowolnego zakresu arkusza dokładnie w taki sposób, jaki potrzebujesz. Powodzenia w kodowaniu i daj znać w komentarzu, jeśli napotkasz trudności!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

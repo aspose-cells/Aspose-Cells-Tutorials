@@ -48,10 +48,6 @@ title: Cara mengunci baris header Excel dengan Aspose.Cells di C#
 url: /id/net/worksheet-security/how-to-lock-excel-header-row-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengunci baris header Excel dengan Aspose.Cells di C#
 
 Jika Anda perlu **mengunci baris header Excel** sehingga pengguna tidak dapat mengedit judul kolom, panduan ini menunjukkan langkah‑langkah tepatnya. Anda akan melihat cara melindungi header sebuah tabel, memverifikasi perlindungan, dan **menyimpan workbook yang dilindungi** tanpa konfigurasi tambahan.
@@ -204,8 +200,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Aspose Cells Delete Rows – Lindungi Baris Header di Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [cara menghapus baris di Excel dengan C# – lindungi header tabel](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [Cara Mengunci Sel dan Melindungi Lembar di Excel menggunakan Aspose.Cells untuk .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

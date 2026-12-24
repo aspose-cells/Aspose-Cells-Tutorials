@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel'den PDF'e Dönüştürmede Ustalaşma: Kusursuz Sütun Uyumu için Aspose.Cells .NET
 
 ## giriiş
@@ -143,11 +136,3 @@ Farklı yapılandırmaları denemeyi deneyin `PdfSaveOptions` Çıktıyı ihtiya
 - **Ücretsiz Deneme**: Özellikleri keşfetmek için bir denemeyle başlayın [Burada](https://releases.aspose.com/cells/net/).
 - **Geçici Lisans**: Geçici lisans talebinde bulunun [Burada](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Yardım ve tartışmalar için Aspose topluluk forumlarına katılın [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

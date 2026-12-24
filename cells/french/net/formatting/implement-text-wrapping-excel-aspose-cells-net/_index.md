@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implémenter l'habillage de texte dans Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -220,11 +213,3 @@ A5 : Vous pouvez demander de l’aide sur le forum Aspose où les membres de la
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Maintenant que vous disposez de tous les outils et connaissances, essayez d'implémenter l'habillage de texte dans vos projets Excel avec Aspose.Cells pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

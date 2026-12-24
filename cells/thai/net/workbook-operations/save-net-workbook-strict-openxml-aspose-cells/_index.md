@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการบันทึกเวิร์กบุ๊ก .NET เป็นรูปแบบ Open XML ที่เข้มงวดโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -174,11 +167,3 @@ Aspose.Cells สำหรับ .NET สามารถใช้ได้ใน�
 - **ทดลองใช้งานฟรี**- [ทดลองใช้เวอร์ชันฟรี](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

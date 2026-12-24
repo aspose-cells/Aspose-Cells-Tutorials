@@ -33,10 +33,6 @@ title: كيفية حفظ المصنف كملف CSV في C# – دليل خطوة
 url: /ar/net/csv-file-handling/how-to-save-workbook-as-csv-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ المصنف كملف CSV في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **حفظ المصنف كملف CSV** بسرعة، فإن هذا الدليل يوضح لك الطريقة بالضبط. ستشاهد مثالًا كاملاً قابلاً للتنفيذ يحول ملف Excel إلى ملف CSV مع تحديد دقة الأرقام.
@@ -238,8 +234,3 @@ public IActionResult ConvertToCsv()
 - [Save Workbook as CSV – Complete Guide to Export Excel to CSV in C#](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
 - [How to export Excel workbook to CSV with Aspose.Cells in C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
 - [How to save workbook as CSV with precise formatting using Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

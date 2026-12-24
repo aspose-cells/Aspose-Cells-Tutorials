@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort namngivet område i Excel
 
 ## Introduktion
@@ -222,11 +216,3 @@ Den stöder främst .NET-språk som C# och VB.NET, bland andra.
 
 ### Var kan jag söka stöd om jag stöter på problem?
 Du kan besöka [Aspose supportforum](https://forum.aspose.com/c/cells/9) för hjälp med eventuella frågor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 130
 url: /net/excel-page-setup/set-excel-page-orientation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Excel Page Orientation
 
 ## Introduction
@@ -115,11 +109,3 @@ You can request a temporary license from [here](https://purchase.aspose.com/temp
 
 ### Can Aspose.Cells handle large Excel files?
 Yes, Aspose.Cells is optimized for handling large files and can perform various operations efficiently.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Tabelnaam instellen in Excel met Java – Complete gids
 url: /nl/java/tables-structured-references/set-table-name-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelnaam Instellen in Excel met Java – Complete Gids
 
 Wil je **tabelnaam instellen** in een Excel-werkmap met Java? Je bent op de juiste plek. Of je nu een rapportage‑engine bouwt of gewoon een nette spreadsheet nodig hebt, weten *hoe je een tabel maakt* structuren en *genaamde bereik toevoegen* referenties maakt je code veel beter onderhoudbaar.
@@ -203,8 +199,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Genaamde Bereik met Werkmap‑Scope Implementeren in Aspose.Cells Java voor Verbeterd Excel‑Gegevensbeheer](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Hoe Opmerkingen Instellen op Excel‑Lijstobjecten met Aspose.Cells voor Java | Stapsgewijze Gids](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
 - [Hoe de Bron van een Excel‑Draaitabel Bijwerken met Aspose.Cells voor Java: Een Uitgebreide Gids](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

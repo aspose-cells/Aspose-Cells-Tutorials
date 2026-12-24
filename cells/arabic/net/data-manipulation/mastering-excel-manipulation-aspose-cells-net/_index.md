@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # معالجة Excel في .NET باستخدام Aspose.Cells: فتح التنسيق الشرطي
 
 ## مقدمة
@@ -204,11 +197,3 @@ Workbook workbook = new Workbook(SourceDir + "sampleGetIconSetsDataBars.xlsx");
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك لإتقان التعامل مع .NET Excel باستخدام Aspose.Cells وقم بتغيير طريقة تعاملك مع مهام تصور البيانات!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

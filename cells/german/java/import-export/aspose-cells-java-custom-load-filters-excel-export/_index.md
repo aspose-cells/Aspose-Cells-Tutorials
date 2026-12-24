@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java meistern: Benutzerdefinierte Ladefilter implementieren und Excel-Tabellen als Bilder exportieren
 
 ## Einführung
@@ -187,12 +180,3 @@ Zu den nächsten Schritten gehört das Experimentieren mit anderen Funktionen vo
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung sind Sie nun bereit, die Leistungsfähigkeit von Aspose.Cells für Java in Ihren Projekten zu nutzen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

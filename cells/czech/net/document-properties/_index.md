@@ -7,10 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vlastnosti dokumentu
 
 ## Zavedení
@@ -40,22 +36,8 @@ Naučte se, jak v C# pomocí Aspose.Cells uložit soubor XLSB s vlastními vlast
 ### [Jak přidat vlastní vlastnosti do sešitu Excel](./how-to-add-custom-properties-to-an-excel-workbook/)
 Naučte se, jak pomocí Aspose.Cells přidat vlastní vlastnosti do Excel sešitu v C#.
 
-
-
-
-
-
-
-
 ### [Jak uložit XLSB – přidání vlastní vlastnosti v C#](./how-to-save-xlsb-add-custom-property-in-c/)
 Naučte se, jak uložit soubor XLSB a přidat vlastní vlastnost pomocí Aspose.Cells pro .NET v jazyce C#.
-
-
-
-
-
-
-
 
 ### [Jak uložit XLSB s vlastní vlastností – krok za krokem průvodce v C#](./how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
 Naučte se, jak uložit soubor XLSB a přidat vlastní vlastnost pomocí Aspose.Cells pro .NET v jazyce C#.
@@ -71,10 +53,3 @@ Naučte se, jak pomocí Aspose.Cells pro .NET přidat metadata do Excel souboru 
 Naučte se, jak vytvořit vlastní vlastnost v Excelu pomocí Aspose.Cells pro .NET v tomto kompletním průvodci.
 ### [Jak uložit XLSB a přidat vlastní vlastnosti dokumentu v C#](./how-to-save-xlsb-and-add-custom-document-properties-in-c/)
 Naučte se, jak uložit soubor XLSB a přidat vlastní vlastnosti dokumentu pomocí Aspose.Cells pro .NET v jazyce C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

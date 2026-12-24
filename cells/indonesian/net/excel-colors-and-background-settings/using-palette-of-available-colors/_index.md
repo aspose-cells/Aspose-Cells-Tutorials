@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Palet Warna yang Tersedia di Excel
 
 ## Bevezetés
@@ -148,11 +142,3 @@ Tentu saja! Anda dapat memodifikasi `Style` objek `BackgroundColor` properti unt
 
 ### Hol találok további példákat és dokumentációt?
 Kunjungi dokumentasi Aspose.Cells untuk .NET ([https://reference.aspose.com/cells/net/](https://reference.aspose.com/cells/net/)) untuk informasi lengkap dan contoh kode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

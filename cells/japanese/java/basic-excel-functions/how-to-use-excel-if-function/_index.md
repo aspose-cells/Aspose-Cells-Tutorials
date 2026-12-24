@@ -73,12 +73,6 @@ url: /ja/java/basic-excel-functions/how-to-use-excel-if-function/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java の IF 関数を使用した Excel 成績計算
 
 ## はじめに
@@ -203,12 +197,3 @@ A: はい。高性能な数式計算を提供し、50 以上のファイル形�
 - [Aspose.Cells for Java で Excel アドイン関数をマスター](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
 - [Excel 数式を Java で計算: Aspose.Cells で最適化](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Excel のデータ表示をマスター: 数字とカスタム日付書式設定（Aspose.Cells for Java）](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

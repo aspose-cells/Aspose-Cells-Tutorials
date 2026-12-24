@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ mật khẩu Excel
-
 
 ## Giới thiệu về Bảo vệ mật khẩu Excel
 
@@ -131,11 +124,3 @@ Có, bạn có thể thay đổi mật khẩu cho tệp Excel đã được bả
 ### Có bất kỳ hạn chế nào đối với việc bảo vệ bằng mật khẩu trong tệp Excel không?
 
 Bảo vệ bằng mật khẩu trong các tệp Excel là biện pháp bảo mật mạnh mẽ, nhưng điều cần thiết là phải chọn mật khẩu mạnh và giữ bí mật để tối đa hóa bảo mật.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

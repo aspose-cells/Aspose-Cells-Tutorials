@@ -46,10 +46,6 @@ title: Přiřazení názvu buňce v Excelu pomocí Javy – Kompletní průvodce
 url: /cs/java/range-management/assign-name-to-cell-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přiřazení názvu buňce v Excelu pomocí Javy – Kompletní průvodce
 
 Už jste se někdy ptali, jak **přiřadit název buňce** v listu Excelu bez otevření uživatelského rozhraní? Nejste sami. Mnoho vývojářů potřebuje programový způsob, jak označit jedinou buňku, aby na ni vzorce a další kód mohly odkazovat pomocí přátelského identifikátoru. V tomto tutoriálu projdeme čisté řešení v Javě, které nejen přiřadí název buňce, ale také vám ukáže, jak **přidat pojmenovaný rozsah v Excelu**, **vytvořit pojmenovanou buňku** a nakonec **uložit sešit jako XLSX**.
@@ -217,8 +213,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést názvy buněk Excelu na indexy pomocí Aspose.Cells pro Java: krok za krokem](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Mistrovství manipulace s buňkami sešitu pomocí Aspose.Cells v Javě: kompletní průvodce automatizací Excelu](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Iterace sešitu a buněk v Excelu s Aspose.Cells Java: průvodce pro vývojáře](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mise en forme avec Get Style ou Set Style dans Excel
 
 ## Introduction
@@ -136,11 +130,3 @@ Aspose.Cells prend principalement en charge .NET, Java et plusieurs autres langa
 Vous pouvez parcourir les collections de cellules pour appliquer des styles à plusieurs cellules simultanément.
 ### Où puis-je trouver plus de documentation sur Aspose.Cells ?
 Des ressources et de la documentation supplémentaires peuvent être trouvées [ici](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

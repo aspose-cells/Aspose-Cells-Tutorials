@@ -56,10 +56,6 @@ title: 如何使用 Aspose.Cells 在 Java 中取得自訂屬性
 url: /zh-hant/java/workbook-operations/how-to-get-custom-property-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 取得自訂屬性 (Java)
 
 如果您需要為 XLSB 活頁簿 **取得自訂屬性 (Java)**，本教學將提供完整解決方案。我們將一步步說明如何使用 Aspose.Cells for Java **讀取自訂屬性值** 從工作表中取得。
@@ -229,8 +225,3 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 - [如何使用 Aspose.Cells for Java 將自訂 Excel 屬性匯出為 PDF](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Excel 活頁簿自訂屬性管理（Aspose.Cells .NET）](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [如何在 Aspose.Cells Java 中建立自訂靜態值函式](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

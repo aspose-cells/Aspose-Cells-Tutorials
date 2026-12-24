@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderelő szeletelők az Aspose.Cells .NET-ben
 
 ## Bevezetés
@@ -104,11 +98,3 @@ Igen! Ingyenes próbaverzióval kezdheted [itt](https://releases.aspose.com/).
 Igen, beállíthatja a nyomtatási területet egy olyan tartományra, amely több szeletelőt is tartalmaz, és együtt jelenítheti meg őket.
 ### Hol találok támogatást az Aspose.Cells-hez?  
 Közösségi támogatást kaphatsz a [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

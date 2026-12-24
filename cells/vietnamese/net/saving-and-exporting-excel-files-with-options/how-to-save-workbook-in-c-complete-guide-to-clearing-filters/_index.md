@@ -25,10 +25,6 @@ title: Cách lưu Workbook trong C# – Hướng dẫn toàn diện về xóa b�
 url: /vi/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-guide-to-clearing-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu Workbook trong C# – Hướng Dẫn Đầy Đủ về Xóa Bộ Lọc và Xuất Excel
 
 Bạn đã bao giờ tự hỏi **cách lưu workbook** sau khi đã dọn dẹp những mũi tên bộ lọc phiền phức chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần xóa bộ lọc một cách lập trình, đọc một tệp Excel trong C#, và sau đó lưu lại các thay đổi mà không mất dữ liệu. Tin tốt là gì? Thực tế khá đơn giản một khi bạn nắm đúng các bước.
@@ -225,8 +221,3 @@ Hãy thử nghiệm, điều chỉnh các đường dẫn, và khám phá thêm 
 Có câu hỏi hoặc tình huống Excel khó khăn? Để lại bình luận bên dưới, và chúng ta sẽ cùng giải quyết. Chúc lập trình vui vẻ!  
 
 ![Sơ đồ cho thấy quá trình tải workbook, xóa bộ lọc và lưu file – cách lưu workbook](/images/save-workbook-flow.png "cách lưu workbook")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

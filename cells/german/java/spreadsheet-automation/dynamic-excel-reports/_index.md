@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamische Excel-Berichte
-
 
 Dynamische Excel-Berichte bieten eine leistungsstarke Möglichkeit zur Datendarstellung, die sich an Änderungen anpassen und aktualisieren lässt. In dieser Anleitung erfahren Sie, wie Sie dynamische Excel-Berichte mit der Aspose.Cells für Java-API erstellen. 
 
@@ -88,7 +81,6 @@ Dynamische Excel-Berichte sind ein wertvolles Werkzeug für Unternehmen, die auf
 
 Jetzt verfügen Sie über die Grundlage für die Erstellung dynamischer Berichte, die auf Ihre spezifischen Anforderungen zugeschnitten sind. Experimentieren Sie mit verschiedenen Funktionen und erstellen Sie leistungsstarke, datenbasierte Excel-Berichte.
 
-
 ## FAQs
 
 ### 1. Was ist der Vorteil der Verwendung von Aspose.Cells für Java?
@@ -110,12 +102,3 @@ Die Größe Ihrer dynamischen Berichte kann durch den verfügbaren Speicher und 
 ### 5. Kann ich dynamische Berichte in andere Formate exportieren?
 
 Ja, mit Aspose.Cells für Java können Sie Ihre dynamischen Excel-Berichte in verschiedene Formate exportieren, darunter PDF, HTML und mehr, um sie einfach freizugeben und zu verteilen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

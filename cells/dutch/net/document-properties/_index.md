@@ -7,10 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Documenteigenschappen
 
 ## Invoering
@@ -40,22 +36,8 @@ Leer hoe u een XLSB-bestand opslaat met aangepaste documenteigenschappen in C# m
 ### [Hoe aangepaste eigenschappen toe te voegen aan een Excel-werkmap](./how-to-add-custom-properties-to-an-excel-workbook/)
 Leer hoe u aangepaste eigenschappen toevoegt aan een Excel-werkmap met Aspose.Cells voor .NET.
 
-
-
-
-
-
-
-
 ### [Hoe XLSB op te slaan – aangepaste eigenschap toevoegen in C#](./how-to-save-xlsb-add-custom-property-in-c/)
 Leer hoe u een aangepaste eigenschap toevoegt aan een XLSB-bestand met Aspose.Cells voor .NET in C#.
-
-
-
-
-
-
-
 
 ### [Hoe XLSB op te slaan met een aangepaste eigenschap – Stapsgewijze C#‑gids](./how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
 Leer hoe u een XLSB-bestand opslaat met een aangepaste eigenschap in C# met Aspose.Cells.
@@ -71,10 +53,3 @@ Leer hoe u aangepaste documenteigenschappen toevoegt in Excel met Aspose.Cells v
 Leer hoe u een XLSB-bestand opslaat en aangepaste documenteigenschappen toevoegt met Aspose.Cells voor .NET in C#.
 ### [Hoe Excel‑eigenschappen beheren in C# – een stapsgewijze handleiding](./how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/)
 Leer stap voor stap hoe u aangepaste eigenschappen in een Excel‑bestand kunt beheren met C# en Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

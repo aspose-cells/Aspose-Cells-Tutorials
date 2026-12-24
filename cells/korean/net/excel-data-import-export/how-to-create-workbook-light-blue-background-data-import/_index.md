@@ -22,10 +22,6 @@ title: 워크북 만들기 – 연한 파란색 배경, 데이터 가져오기
 url: /ko/net/excel-data-import-export/how-to-create-workbook-light-blue-background-data-import/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크북 만들기 – 연한 파란색 배경, 데이터 가져오기
 
 박스에서 바로 꺼냈을 때 조금 더 예쁘게 보이는 **how to create workbook**을 C#에서 만든 적이 있나요? 데이터베이스에서 `DataTable`을 가져왔는데 기본 흰색 셀에 지치셨다면 이번 튜토리얼에서 새 워크북을 만들고, 열에 연한 파란색 배경을 추가하며, 헤더와 함께 데이터를 가져오는 과정을 기본 Excel 스타일을 사용하면서 단계별로 안내합니다.
@@ -191,8 +187,3 @@ sheet.Cells.ImportDataTable(dataTable, false, 1, 0); // start at row 2 (index 1)
 ```
 
 ## Full Working Example (All
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

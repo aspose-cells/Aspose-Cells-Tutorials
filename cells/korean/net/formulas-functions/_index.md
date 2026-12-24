@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용한 Excel 수식 및 함수
 
 ## 소개
@@ -97,11 +90,3 @@ Aspose.Cells를 사용하여 수식 조작을 익히면 정확한 결과를 제�
 EXPAND 함수를 사용하여 동적 배열을 생성하고, Excel 통합 문서를 프로그래밍 방식으로 구축하는 방법을 단계별로 안내합니다.
 
 ### [C#에서 EXPAND 함수를 사용하여 코탄젠트 계산하는 방법](./how-to-calculate-cotangent-in-c-using-the-expand-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

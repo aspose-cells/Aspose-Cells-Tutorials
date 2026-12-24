@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un grafico Excel con Aspose.Cells per .NET
 Questo esempio illustra come creare una cartella di lavoro di Excel, popolarla con dati di esempio e generare un istogramma utilizzando Aspose.Cells per .NET. La guida dettagliata illustra la creazione di una cartella di lavoro, l'aggiunta di dati, l'impostazione delle etichette di categoria e la configurazione del grafico. Aspose.Cells fornisce una potente API per automatizzare la creazione e la manipolazione di file Excel nelle applicazioni .NET, semplificando la generazione di grafici dinamici a livello di codice.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/setting-category-data" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione  
 
 Per utilizzare Aspose.Cells per .NET, seguire questi passaggi:  
@@ -46,11 +35,3 @@ Per utilizzare Aspose.Cells per .NET, seguire questi passaggi:
      Aspose.Cells.License license = new Aspose.Cells.License();
      license.SetLicense("Aspose.Cells.lic");
      ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

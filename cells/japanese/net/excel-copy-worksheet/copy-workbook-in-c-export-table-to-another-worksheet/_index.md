@@ -47,10 +47,6 @@ title: C#でブックをコピー – テーブルを別のワークシートに
 url: /ja/net/excel-copy-worksheet/copy-workbook-in-c-export-table-to-another-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でブックをコピー – テーブルを別のワークシートにエクスポート
 
 **C# でブックをコピー**しながら、特定のデータ範囲を新しいシートに移動したいと考えたことはありませんか？ 同じ悩みを抱える開発者は多いです。レポートや請求書、データ移行の自動化でこの問題に直面します。朗報です！ Aspose.Cells の数行のコードで、ブックを複製しつつ **テーブルを別のワークシートにエクスポート**する作業をシンプルに実行できます。
@@ -199,8 +195,3 @@ static void ExportRangeToWorkbook(Workbook src, string range, Workbook dest, str
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Copy Data Within Workbook using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

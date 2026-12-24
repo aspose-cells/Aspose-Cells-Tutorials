@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή γραμμής στο Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -94,11 +88,3 @@ fstream.Close();
 Το Aspose.Cells προσφέρει δωρεάν δοκιμαστική περίοδο, αλλά για χρήση σε παραγωγή απαιτείται άδεια χρήσης. Μπορείτε να αποκτήσετε μία. [εδώ](https://purchase.aspose.com/buy).
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;
 Μπορείτε να λάβετε υποστήριξη και να κάνετε ερωτήσεις στο [Φόρουμ Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

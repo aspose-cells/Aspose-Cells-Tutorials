@@ -53,10 +53,6 @@ title: Ställ in talformat i Excel med Java – Komplett guide
 url: /sv/java/formatting/set-number-format-excel-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in talformat Excel i Java – Komplett guide
 
 Har du någonsin undrat hur man **set number format Excel** från ett Java‑program utan att rycka upp håret? Du är inte ensam. Oavsett om du producerar finansiella rapporter eller dumpa sensordata, är det en nödvändig färdighet att få de stora siffrorna att visas snyggt i en *.xlsx*-fil.
@@ -271,8 +267,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man ställer in en aktiv cell i Excel med Aspose.Cells för Java: En komplett guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Ställ in aktiv cell Excel](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Ställ in aktiv cell Excel](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

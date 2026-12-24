@@ -40,10 +40,6 @@ title: Wie man Sonderzeichen in Excel einfügt – Schritt‑für‑Schritt‑An
 url: /de/net/conversion-and-rendering/how-to-insert-special-characters-in-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Sonderzeichen in Excel einfügt – Vollständiges C#‑Tutorial
 
 Haben Sie sich schon einmal gefragt, **wie man Sonderzeichen in Excel** einfügt, ohne sie von einer Webseite zu kopieren und einzufügen? Sie sind nicht allein. In vielen Reporting‑Szenarien benötigen Sie eine musikalische Note, ein Marken­zeichen oder sogar einen Variations‑Selektor direkt in einer Zelle, und anschließend möchten Sie das Blatt vielleicht als Vektorgrafik teilen.  
@@ -254,17 +250,10 @@ Haben Sie weitere Fragen zu **Unicode‑Zeichen in Excel‑Zellen** oder benöti
 
 ![wie man Sonderzeichen in Excel einfügt Beispiel](https://example.com/images/unicode-excel.png "wie man Sonderzeichen in Excel einfügt Beispiel")
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie zusätzliche API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thao tác điều khiển TextBox trong Excel
 
 ## Giới thiệu
@@ -100,11 +94,3 @@ Có, Aspose.Cells cho phép bạn thêm hộp văn bản mới bằng cách sử
 Có, bạn sẽ cần phải mua giấy phép, nhưng Aspose cũng cung cấp [dùng thử miễn phí](https://releases.aspose.com/).
 ### Tôi có thể sử dụng Aspose.Cells với các ngôn ngữ lập trình khác ngoài C# không?
 Có, Aspose.Cells có thể được sử dụng với bất kỳ ngôn ngữ nào hỗ trợ .NET, chẳng hạn như VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

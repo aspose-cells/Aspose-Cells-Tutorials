@@ -50,12 +50,6 @@ url: /es/java/basic-excel-functions/countif-function-in-excel/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear archivo excel java – usar la función COUNTIF en Excel
 
 ## Introducción a la función COUNTIF en Excel usando Aspose.Cells para Java
@@ -222,12 +216,3 @@ R: Puede encontrar tutoriales avanzados y documentación para Aspose.Cells para 
 - [Aspose.Cells para Java: Cómo crear y formatear libros de Excel de manera eficiente](/cells/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [Cómo crear hipervínculos en Excel usando Aspose.Cells para Java - Guía paso a paso](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [Dominar Aspose.Cells para Java: Crear libros de Excel y tablas dinámicas de manera eficiente](/cells/java/data-analysis/aspose-cells-java-excel-pivottables/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

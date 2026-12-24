@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προεπισκόπηση αλλαγής σελίδας του φύλλου εργασίας
 
 ## Εισαγωγή
@@ -47,7 +41,6 @@ using Aspose.Cells;
 ### Δημιουργία νέου αρχείου C#
 
 Ανοίξτε το Visual Studio ή το IDE σας και δημιουργήστε ένα νέο αρχείο C#, αν δεν το έχετε κάνει ήδη. Εδώ θα γράψουμε τον κώδικα υλοποίησής μας.
-
 
 Τώρα, ας αναλύσουμε τον κώδικα για να ενεργοποιήσετε την προεπισκόπηση αλλαγής σελίδας σε αρχεία Excel βήμα προς βήμα.
 
@@ -135,11 +128,3 @@ fstream.Close();
 
 ### Μπορώ να εφαρμόσω προεπισκοπήσεις αλλαγής σελίδας σε πολλά φύλλα εργασίας;
 Ναι, μπορείτε να κάνετε επανάληψη στα φύλλα εργασίας του βιβλίου εργασίας σας και να εφαρμόσετε την ίδια ιδιότητα για το καθένα ξεχωριστά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

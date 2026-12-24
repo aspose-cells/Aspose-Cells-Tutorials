@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyesuaikan Tema Excel Secara Terprogram
 
 ## Bevezetés
@@ -96,11 +90,3 @@ Tidak! Anda dapat membuat tema kustom sebanyak yang dibutuhkan. Pastikan untuk m
 Anda dapat menyimpannya dalam berbagai format seperti XLSX, XLS, CSV, dan banyak lagi!
 ### Di mana saya dapat menemukan dokumentasi tentang Aspose.Cells?  
 Anda dapat menemukan dokumentasi yang lengkap [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen einer Schaltfläche zum Arbeitsblatt in Excel
 
 ## Einführung
@@ -123,11 +117,3 @@ Verwenden Sie die `PlacementType.Move` Eigenschaft, um die Größe der Schaltfl�
 Absolut! Sie können beliebig viele Schaltflächen hinzufügen, indem Sie die `AddButton` Methode mehrmals.
 ### Kann ich das Erscheinungsbild der Schaltfläche weiter anpassen?
 Ja, Sie können viele Eigenschaften ändern, einschließlich der Hintergrundfarbe, des Rahmenstils und mehr.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

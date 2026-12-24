@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إعداد الدلائل وإنشاء المصنفات باستخدام Aspose.Cells .NET
 
 في تطوير البرمجيات الحديثة، تُعدّ إدارة مجلدات الملفات بكفاءة وأتمتة إنشاء مصنفات Excel مهارات أساسية لمهام معالجة البيانات. يرشدك هذا البرنامج التعليمي إلى إنشاء المجلدات برمجيًا واستخدام Aspose.Cells for .NET لإنشاء مصنفات Excel ومعالجتها دون الحاجة إلى تثبيت Microsoft Office.
@@ -244,11 +237,3 @@ license.SetLicense("path_to_your_license_file");
 - **نسخة تجريبية مجانية**: [نسخة تجريبية مجانية من Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**: [التقدم بطلب للحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

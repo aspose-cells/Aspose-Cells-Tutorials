@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel munkafüzet létrehozása és konfigurálása az Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -158,12 +151,3 @@ Megtanultad, hogyan hozhatsz létre és konfigurálhatsz Excel-munkafüzetet az 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el megvalósítani ezeket a megoldásokat a projektjeiben, és használja ki az Aspose.Cells for .NET-et az Excel fájlkezelési feladatainak egyszerűsítéséhez!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

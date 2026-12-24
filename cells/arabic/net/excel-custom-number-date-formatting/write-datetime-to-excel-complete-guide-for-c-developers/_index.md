@@ -23,10 +23,6 @@ title: كتابة التاريخ والوقت إلى إكسل – دليل شا�
 url: /ar/net/excel-custom-number-date-formatting/write-datetime-to-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كتابة التاريخ والوقت إلى Excel – دليل كامل لمطوري C#
 
 هل احتجت يومًا إلى **كتابة التاريخ والوقت إلى Excel** لكنك لم تكن متأكدًا من أي استدعاء API يخزن تاريخ Excel صحيح؟ لست الوحيد. في العديد من الأدوات المؤسسية نحتاج إلى إدراج كائن C# `DateTime` في جدول بيانات، ويجب أن يتصرف الناتج ك تاريخ Excel حقيقي—قابل للفرز، والتصفية، وجاهز لجداول المحور.
@@ -180,8 +176,3 @@ targetCell.Style.Custom = "yyyy\"年\"mm\"月\"dd\"日\"";
 لا تتردد في التجربة—استبدل العصر الياباني بالتقويم الميلادي، غير الخلية المستهدفة، أو صدّر إلى تنسيق ملف مختلف (CSV، ODS). الفكرة الأساسية تبقى نفسها: تحليل، تحويل، و **كتابة التاريخ والوقت إلى Excel** بثقة.
 
 برمجة سعيدة، ولتكن جداولك دائمًا مرتبة بشكل صحيح!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

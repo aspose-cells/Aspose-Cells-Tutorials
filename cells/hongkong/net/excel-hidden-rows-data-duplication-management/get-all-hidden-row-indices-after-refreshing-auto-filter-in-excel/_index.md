@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中刷新自動篩選後取得隱藏行索引
 
 ## 介紹
@@ -138,11 +132,3 @@ Aspose.Cells 提供免費試用，但您需要購買授權才能繼續使用。�
 
 ### 在哪裡可以找到 Aspose.Cells 的文件？
 完整文件可供查閱 [這裡](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

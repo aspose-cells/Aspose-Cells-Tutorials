@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel munkafüzetek létrehozása és testreszabása az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -199,11 +192,3 @@ A4: Természetesen! Töltsön be egy meglévő munkafüzetet, és végezzen mód
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Ezt az átfogó útmutatót követve hatékonyan implementálhatod az Excel munkafüzet-kezelési funkcióit .NET alkalmazásaidban az Aspose.Cells használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

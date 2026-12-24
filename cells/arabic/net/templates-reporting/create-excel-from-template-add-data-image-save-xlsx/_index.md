@@ -29,10 +29,6 @@ title: إنشاء إكسل من قالب – إضافة بيانات، صورة�
 url: /ar/net/templates-reporting/create-excel-from-template-add-data-image-save-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء Excel من قالب – دليل C# الكامل
 
 هل تحتاج إلى **إنشاء Excel من قالب** باستخدام C#؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عند أتمتة التقارير أو الفواتير أو لوحات التحكم. في هذا الدرس سنستعرض حلًا عمليًا من البداية إلى النهاية يوضح لك كيفية تحميل قالب، **إضافة بيانات إلى Excel**، إدراج **صورة في Excel**، وأخيرًا **حفظ المصنف بصيغة XLSX** لتتمكن من إرسال الملف إلى المستخدمين أو الأنظمة المت downstream.
@@ -98,15 +94,8 @@ Worksheet sheet = workbook.Worksheets[0];
 
 مع وجود المصنف في الذاكرة، الخطوة المنطقية التالية هي **إضافة بيانات إلى Excel**. تخيّل أن لديك قائمة بأرقام المبيعات تريد وضعها في جدول يبدأ من الخلية `A2`. إليك طريقة مختصرة للقيام بذلك:
 
-
-
 ## الدروس ذات الصلة
 
 - [How to Insert Images into Excel using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

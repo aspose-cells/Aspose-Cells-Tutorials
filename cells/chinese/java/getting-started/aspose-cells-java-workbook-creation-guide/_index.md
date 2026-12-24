@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 创建和格式化工作簿的综合指南
 
 ## 介绍
@@ -188,11 +181,3 @@ Aspose.Cells for Java 开辟了众多可能性，包括：
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/) 
 
 踏上 Aspose.Cells for Java 之旅，在您的应用程序中释放 Excel 自动化的全部潜力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

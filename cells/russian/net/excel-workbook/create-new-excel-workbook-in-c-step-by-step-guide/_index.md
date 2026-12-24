@@ -24,10 +24,6 @@ title: Создание новой книги Excel в C# — пошаговое
 url: /ru/net/excel-workbook/create-new-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание новой книги Excel в C# – Полное руководство по программированию
 
 Когда‑нибудь вам нужно было **create new Excel workbook** из кода, но вы не знали, с чего начать? Вы не одиноки; многие разработчики сталкиваются с этим, когда автоматизируют отчёты или строят конвейеры данных. В этом руководстве мы покажем, как именно создать новую книгу Excel, записать пару интересных формул и затем **save workbook to file** для последующего просмотра.  
@@ -200,8 +196,3 @@ worksheet.Cells["F1"].Formula = "=EXPAND(D1:D10,4,4)";
 ---
 
 *Счастливого кодинга! Если столкнётесь с проблемами, оставьте комментарий ниже или напишите мне в Twitter @YourHandle. Буду рад помочь.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

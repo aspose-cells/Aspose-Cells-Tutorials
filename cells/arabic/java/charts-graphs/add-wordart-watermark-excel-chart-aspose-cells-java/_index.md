@@ -11,12 +11,6 @@ url: /ar/java/charts-graphs/add-wordart-watermark-excel-chart-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة علامة مائية سرية إلى مخطط Excel باستخدام Aspose.Cells للـ Java
 
 ## مقدمة
@@ -186,11 +180,3 @@ workbook.save(dataDir + "AWArtWToC_out.xlsx");
 **آخر تحديث:** 2026-03-28  
 **تم الاختبار مع:** Aspose.Cells 25.3 للـ Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

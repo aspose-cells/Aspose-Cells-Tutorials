@@ -7,12 +7,6 @@ weight: 15
 url: /net/excel-shape-text-modifications/convert-smart-art-group-shape-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Smart Art to Group Shape in Excel
 
 ## Introduction
@@ -103,11 +97,3 @@ Aspose.Cells offers a free trial, but for continued use, you'll need to purchase
 Yes, you can find helpful resources and support [here](https://forum.aspose.com/c/cells/9).
 ### Can I download Aspose.Cells as a NuGet package?
 Yes, you can easily add it to your project via NuGet Package Manager.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

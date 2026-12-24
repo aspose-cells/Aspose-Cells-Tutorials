@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Filter Otomatis di Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -190,11 +183,3 @@ Pertimbangkan untuk menjelajahi opsi pemfilteran yang lebih canggih atau mengint
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Bereksperimenlah dengan konsep-konsep ini dan jelajahi potensi penuh Aspose.Cells untuk .NET dalam proyek Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la formattazione condizionale in Aspose.Cells Java: una guida completa
 
 ## Introduzione
@@ -182,11 +175,3 @@ Sì, puoi fare riferimento a celle su fogli diversi utilizzando riferimenti Exce
 
 **D4: Come posso garantire la compatibilità con le versioni precedenti di Excel quando salvo le cartelle di lavoro?**
 Specifica il formato di salvataggio desiderato (ad esempio, XLS o XLSX) per mantenere la compatibilità con diverse versioni di Excel. Aspose.Cells supporta diversi formati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Cómo expandir una matriz en Excel y rellenar una plantilla
 url: /es/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo expandir una matriz en Excel y rellenar una plantilla
 
 Si necesitas **cómo expandir una matriz** en Excel mientras rellenas una plantilla pre‑diseñada, esta guía te muestra una solución completa, de extremo a extremo. Usando la función `EXPAND` junto con los Smart Markers de Aspose.Cells, puedes convertir una única referencia de celda en un rango de 5 × 5 y reemplazar automáticamente marcadores como `{IsActive}` con datos en tiempo real.
@@ -196,8 +192,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Exportar datos a Excel: rellenar una plantilla a partir de una matriz en C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Cómo crear una matriz en Excel con C# – Guía paso a paso](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
 - [Procesar datos usando la función de matriz en Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

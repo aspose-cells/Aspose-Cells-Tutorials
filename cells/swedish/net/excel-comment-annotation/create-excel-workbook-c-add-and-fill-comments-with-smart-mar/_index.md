@@ -23,10 +23,6 @@ title: Skapa Excel-arbetsbok i C# – Lägg till och fyll kommentarer med smarta
 url: /sv/net/excel-comment-annotation/create-excel-workbook-c-add-and-fill-comments-with-smart-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok C# – Lägg till och fyll kommentarer med Smart Markers
 
 Har du någonsin behövt **create Excel workbook C#** och undrat hur du bäddar in en kommentar som uppdateras automatiskt? Du är inte ensam. I många rapporteringsscenarier vill du ha en cellkommentar som säger *“Created by Alice on 2024‑07‑15”* utan att hårdkoda namn eller datum varje gång.  
@@ -241,8 +237,3 @@ Experimentera med kodsnuttarna, byt ut datakällan, så kommer du snabbt att bem
 Vi har just gått igenom hela processen för **create excel workbook c#**, **add comment to excel**, och **fill excel comment** med Smart Markers. Lösningen är kompakt, återanvändbar och klar för produktion.  
 
 Prova den, justera platshållarna, och låt biblioteket sköta det tunga arbetet. Om du stöter på problem, lämna en kommentar nedan—lycklig kodning!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

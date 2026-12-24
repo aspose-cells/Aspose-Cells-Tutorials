@@ -31,10 +31,6 @@ title: Hur man skriver datum till Excel i C# – Komplett programmeringsguide
 url: /sv/net/cell-operations/how-to-write-date-excel-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skriver datum i Excel i C# – Komplett programmeringsguide
 
 Har du någonsin undrat **how to write date Excel** celler från C# utan att kämpa med strängformat? Du är inte ensam. Många utvecklare stöter på problem när den japanska kejsarkalendern eller andra lokalspecifika datum smyger sig in i deras kalkylblad. Den goda nyheten? Med några rader kod kan du **set cell value date** korrekt, och hela arbetsboken kan skapas, laddas och sparas helt från ditt .NET‑projekt.
@@ -272,8 +268,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man laddar en Excel-arbetsbok & ställer in skrivaregenskaper med Aspose.Cells för .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Hur man skapar och sparar en Excel-arbetsbok som ODS med Aspose.Cells för .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Mästra arbetsboksoperationer i Aspose.Cells .NET: Ladda Excel-filer och spåra cellprecedenser effektivt](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

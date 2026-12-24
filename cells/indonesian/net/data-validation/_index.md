@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Validasi Data dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -136,11 +129,3 @@ Untuk implementasi validasi yang efisien:
 4. **Aturan Validasi Dokumen**:Menjaga dokumentasi yang jelas tentang validasi yang diterapkan
 
 Dengan menguasai teknik validasi data ini dengan Aspose.Cells untuk .NET, Anda dapat membuat lembar kerja Excel yang memandu pengguna ke arah entri data yang akurat, mencegah kesalahan, dan mempertahankan kualitas data yang tinggi—semuanya secara terprogram tanpa memerlukan instalasi Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

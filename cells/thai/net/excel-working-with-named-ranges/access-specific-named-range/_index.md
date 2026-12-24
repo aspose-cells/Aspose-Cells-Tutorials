@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เข้าถึงช่วงที่มีชื่อเฉพาะใน Excel
 
 ## การแนะนำ
@@ -67,11 +61,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 ใช่ Aspose.Cells รองรับรูปแบบต่างๆ รวมถึง .xls, .xlsx และอื่นๆ อีกมากมาย
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้จากที่ไหน  
 คุณสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ใน [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

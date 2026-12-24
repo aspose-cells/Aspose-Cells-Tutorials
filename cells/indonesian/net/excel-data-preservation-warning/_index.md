@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pelestarian dan Peringatan Data Excel
 
 ## Bevezetés
@@ -40,11 +34,3 @@ Tutorial ini memandu Anda melalui proses menentukan peringatan sortir menggunaka
 Pelajari cara mempertahankan awalan tanda kutip tunggal dalam sel Excel menggunakan Aspose.Cells untuk .NET dengan tutorial langkah demi langkah yang mudah ini.
 ### [Tentukan Peringatan Sortir Saat Mengurutkan Data di Excel](./specify-sort-warning-while-sorting-data-in-excel/)
 Urutkan data Excel dengan mudah menggunakan Aspose.Cells for .NET. Pelajari strategi langkah demi langkah untuk mengelola data Excel secara efektif dalam tutorial lengkap ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

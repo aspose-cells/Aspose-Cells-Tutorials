@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Import DataTables into Excel Using Aspose.Cells for .NET
 
 ## Introduction
@@ -209,11 +202,3 @@ For more information and resources:
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Now that you have all the necessary tools and knowledge, why not give it a try? Implement this solution in your projects to improve data handling efficiency.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

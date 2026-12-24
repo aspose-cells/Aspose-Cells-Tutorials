@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 프로그래밍 방식으로 자체 닫힘 태그 인식
 
 ## 소개
@@ -83,11 +77,3 @@ Console.WriteLine("RecognizeSelfClosingTags executed successfully.\r\n");
 네, Aspose.Cells는 .NET Core를 포함한 여러 .NET 버전과 호환됩니다.
 ### Aspose.Cells 라이선스는 어떻게 구매할 수 있나요?  
 당신은 할 수 있습니다 [여기서 라이센스를 구매하세요](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

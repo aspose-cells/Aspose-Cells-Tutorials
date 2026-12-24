@@ -24,10 +24,6 @@ title: Crea una nuova cartella di lavoro in C# – Importa Markdown in Excel
 url: /it/net/conversion-and-rendering/create-new-workbook-in-c-import-markdown-to-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea una nuova cartella di lavoro in C# – Importa Markdown in Excel
 
 Ti sei mai chiesto come **creare una nuova cartella di lavoro** a partire da una sorgente Markdown senza impazzire? Non sei solo. Molti sviluppatori si trovano in difficoltà quando devono trasformare una documentazione in testo semplice in un foglio Excel ben formattato, soprattutto quando i dati sono contenuti in un file `.md`.
@@ -279,8 +275,3 @@ Prossimi passi consigliati:
 Prova, personalizza la formattazione e lascia che l’automazione dei fogli di calcolo faccia il lavoro pesante per te. Hai domande o un file Markdown strano che non vuole importarsi? Lascia un commento qui sotto—buona programmazione!  
 
 ![Diagram illustrating the flow from Markdown file to Excel workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

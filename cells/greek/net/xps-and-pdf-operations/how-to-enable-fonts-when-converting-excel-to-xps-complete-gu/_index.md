@@ -54,10 +54,6 @@ title: Πώς να ενεργοποιήσετε τις γραμματοσειρ�
 url: /el/net/xps-and-pdf-operations/how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Ενεργοποιήσετε τις Γραμματοσειρές Κατά τη Μετατροπή του Excel σε XPS – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενεργοποιήσετε τις γραμματοσειρές** ώστε η μετατροπή σας από Excel σε XPS να φαίνεται ακριβώς όπως το αρχικό βιβλίο εργασίας; Δεν είστε ο μόνος. Πολλοί προγραμματιστές αντιμετωπίζουν πρόβλημα όταν το παραγόμενο αρχείο XPS χάνει τις προσαρμοσμένες παραλλαγές γραμματοσειρών, αφήνοντας το έγγραφο να φαίνεται αφηρημένο.  
@@ -197,8 +193,3 @@ if (!System.IO.File.Exists(outputPath) || new System.IO.FileInfo(outputPath).Len
 - [Πώς να Ορίσετε Στυλ Γραμματοσειρών στο Excel Χρησιμοποιώντας Aspose.Cells για .NET (Βήμα‑Βήμα Οδηγός)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [Πώς να Εξάγετε Γραμματοσειρές από Αρχεία Excel Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Πώς να Μετατρέψετε Φύλλα Excel σε Εικόνες Χρησιμοποιώντας Aspose.Cells .NET (Βήμα‑Βήμα Οδηγός)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: วิธีฝังฟอนต์เมื่อส่งออก Exc
 url: /th/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์เมื่อส่งออก Excel เป็น HTML ด้วย C#
 
 หากคุณต้องการ **how to embed fonts** ในไฟล์ HTML ที่สร้างจากเวิร์กบุ๊ก Excel นี้ จะมีขั้นตอนที่ชัดเจนในบทแนะนำนี้ การส่งออก Excel เป็น HTML มักจะลบฟอนต์ที่กำหนดเองออก ซึ่งทำให้ความสอดคล้องของภาพลักษณ์ของสเปรดชีตต้นฉบับเสียหาย โดยการกำหนดค่าตัวเลือกที่เหมาะสม คุณสามารถรักษาฟอนต์ทั้งหมดไว้โดยตรงในผลลัพธ์ HTML
@@ -223,8 +219,3 @@ class Program
 - [How to Export Excel to HTML – Complete Programming Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
 - [How to Export Excel to HTML – Step‑by‑Step Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [How to Embed Fonts When Converting Excel to PDF – Complete Guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

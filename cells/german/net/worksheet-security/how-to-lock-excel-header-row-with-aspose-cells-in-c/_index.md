@@ -49,10 +49,6 @@ title: Wie man die Kopfzeile in Excel mit Aspose.Cells in C# sperrt
 url: /de/net/worksheet-security/how-to-lock-excel-header-row-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die Kopfzeile einer Excel‑Tabelle mit Aspose.Cells in C# sperrt
 
 Wenn Sie die **Excel‑Kopfzeile sperren** müssen, damit Benutzer die Spaltentitel nicht bearbeiten können, zeigt Ihnen diese Anleitung die genauen Schritte. Sie sehen, wie Sie die Kopfzeile einer Tabelle schützen, den Schutz überprüfen und **geschützte Arbeitsmappe speichern** ohne zusätzliche Konfiguration.
@@ -200,14 +196,8 @@ Sie haben nun eine zuverlässige, programmgesteuerte Methode, um **Tabellen‑Ko
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
 - [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [how to delete rows in Excel with C# – protect table header](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [How to Lock Cells and Protect Sheets in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

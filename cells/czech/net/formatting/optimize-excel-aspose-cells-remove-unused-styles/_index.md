@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizujte své sešity aplikace Excel pomocí Aspose.Cells: Odstraňte nepoužívané styly
 
 ## Zavedení
@@ -162,11 +155,3 @@ Navštivte [oficiální dokumentace](https://reference.aspose.com/cells/net/) a 
 - **Bezplatná zkušební verze**: [Začít](https://releases.aspose.com/cells/net/)
 - **Dočasná licence**: [Přihlaste se zde](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Ptejte se](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

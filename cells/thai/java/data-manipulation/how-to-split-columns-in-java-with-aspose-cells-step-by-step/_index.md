@@ -34,10 +34,6 @@ title: วิธีแยกคอลัมน์ใน Java ด้วย Aspose
 url: /th/java/data-manipulation/how-to-split-columns-in-java-with-aspose-cells-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแยกคอลัมน์ใน Java ด้วย Aspose.Cells – คู่มือขั้นตอนโดยละเอียด
 
 หากคุณต้องการ **วิธีแยกคอลัมน์** ในแผ่นงาน Excel อย่างโปรแกรมมิ่ง คู่มือนี้จะแสดงกระบวนการทั้งหมดด้วย Aspose.Cells สำหรับ Java คุณจะได้เรียนรู้วิธี **แยกสตริงเป็นคอลัมน์**, **อัตโนมัติการประเมินสูตร Excel**, และ **เขียนสูตรลงในเซลล์** ด้วยโค้ดที่กระชับและพร้อมใช้งานในผลิตภัณฑ์
@@ -222,8 +218,3 @@ public class SplitColumnsExample {
 - [aspose cells java – แบ่งชื่อเป็นคอลัมน์](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
 - [Auto-Fit Excel Columns in Java Using Aspose.Cells](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
 - [วิธีลบคอลัมน์ว่างใน Excel ด้วย Aspose.Cells Java: คู่มือฉบับสมบูรณ์](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

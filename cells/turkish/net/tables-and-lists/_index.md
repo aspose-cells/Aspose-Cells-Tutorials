@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tablolar ve Listeler
 
 ## giriiş
@@ -61,13 +57,6 @@ Aspose.Cells for .NET kullanarak C# içinde bir aralıktan tablo oluşturmayı a
 ### [Word Tablosunda Satırları Silme – Tam C# Rehberi](./delete-rows-word-table-complete-c-guide/)
 Aspose.Words for .NET kullanarak Word tablosundaki satırları nasıl sileceğinizi adım adım öğrenin.
 
-
-
-
-
-
-
-
 ### [Aspose.Cells'te Tablo Başlığını Kaldırma – Tam Kılavuz](./remove-table-header-in-aspose-cells-complete-guide/)
 Aspose.Cells for .NET kullanarak Excel tablolarındaki başlığı nasıl kaldıracağınızı adım adım öğrenin.
 ### [C# ile Excel'de Tabloyu Yeniden Adlandırma – Adım Adım Kılavuz](./how-to-rename-table-in-excel-with-c-step-by-step-guide/)
@@ -76,10 +65,3 @@ Aspose.Cells for .NET kullanarak Excel'de tabloyu yeniden adlandırmayı adım a
 Aspose.Words for .NET kullanarak Word belgelerindeki tablo satırlarını toplu olarak nasıl sileceğinizi adım adım öğrenin.
 ### [C# ile Excel'den Tablo Silme – Adım Adım Kılavuz](./how-to-delete-table-from-excel-using-c-step-by-step-guide/)
 Aspose.Cells for .NET kullanarak C# ile Excel dosyasından tabloyu nasıl sileceğinizi adım adım öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

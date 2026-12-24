@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie czcionki programowo w programie Excel
 
 ## Wstęp
@@ -114,11 +108,3 @@ Aspose.Cells to produkt komercyjny, ale możesz wypróbować go bezpłatnie, kor
 Tak! Możesz ustawić formatowanie całego wiersza lub kolumny na podstawie wartości określonej komórki za pomocą formatowania warunkowego.
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Cells?  
 Obszerną dokumentację i zasoby można znaleźć na stronie [Strona dokumentacji Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

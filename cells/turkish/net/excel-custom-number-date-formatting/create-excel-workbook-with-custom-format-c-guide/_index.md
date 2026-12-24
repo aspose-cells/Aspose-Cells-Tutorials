@@ -78,10 +78,6 @@ title: Özel Formatlı Excel Çalışma Kitabı Oluşturma – C# Rehberi
 url: /tr/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabı Oluşturma ve Özel Biçim – C# Rehberi
 
 Hiç **create excel workbook**'i sıfırdan oluşturmanız, bir hücreye bir sayı yerleştirmeniz ve ardından dosyayı CSV olarak göndermeniz gerektiğinde zorlandınız mı? Tek başınıza değilsiniz. Birçok raporlama hattında Excel dosyası oluşturmanın temel amacı, sadece CSV anlayan başka bir sisteme teslim etmektir ve biçimlendirmeyi doğru yapmak can sıkıcı olabilir.  
@@ -225,8 +221,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Excel Çalışma Kitabı Oluştur ve Kaydet Aspose Cells .NET](/cells/hindi/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Excel Çalışma Kitabı Oluştur ve PDF Olarak Kaydet Aspnet Aspose Cells](/cells/hindi/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel Otomasyonu: Çalışma Kitabı Oluştur ve Listbox Ekle Aspose Cells](/cells/hindi/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

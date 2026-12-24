@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ thiết kế sổ làm việc bằng SmartMarkers trong Aspose.Cells .NET
 
 ## Giới thiệu
@@ -205,11 +198,3 @@ Hãy cân nhắc xử lý sổ làm việc theo từng đợt nhỏ hơn và s�
 
 **Câu hỏi 3: Tôi có thể sử dụng SmartMarkers cho các định dạng tệp không phải Excel không?**
 Aspose.Cells chủ yếu được thiết kế cho các tệp Excel; tuy nhiên, bạn có thể chuyển đổi các định dạng tệp khác sang Excel trước khi áp dụng SmartMarkers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

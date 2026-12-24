@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel から DataTable に HTML 文字列をエクスポートする
 ## 導入
 ExcelスプレッドシートのデータをWeb対応形式にシームレスに変換したいとお考えですか？ `Aspose.Cells` .NETライブラリはこのプロセスを簡素化します。このステップバイステップガイドでは、Aspose.Cells for .NETを使用して、Excelファイル内のセルのHTML文字列値をDataTableにエクスポートする手順を解説します。このガイドを最後まで読めば、ExcelとWeb互換形式の間でデータを変換するスキルを習得できるでしょう。
@@ -130,11 +123,3 @@ Aspose.Cells は大規模なデータセットをサポートしますが、ア�
 - **無料トライアル**： [体験版](https://releases.aspose.com/cells/net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

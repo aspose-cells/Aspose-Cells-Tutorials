@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar e configurar uma pasta de trabalho do Excel com Aspose.Cells .NET
 
 ## Introdução
@@ -158,12 +151,3 @@ Você aprendeu a criar e configurar uma pasta de trabalho do Excel usando o Aspo
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Comece a implementar essas soluções em seus projetos e aproveite o Aspose.Cells para .NET para otimizar suas tarefas de gerenciamento de arquivos do Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

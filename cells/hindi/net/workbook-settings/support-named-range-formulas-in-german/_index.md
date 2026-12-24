@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जर्मन लोकेल में नामित श्रेणी सूत्रों का समर्थन करें
 
 ## परिचय
@@ -81,11 +75,3 @@ Console.WriteLine("SupportNamedRangeFormulasInGermanLocale executed successfully
 हां, Aspose.Cells for .NET एक शक्तिशाली लाइब्रेरी है जो आपको प्रोग्रामेटिक रूप से Excel फ़ाइलें बनाने, पढ़ने और संशोधित करने की अनुमति देती है। आप कई तरह के ऑपरेशन कर सकते हैं, जैसे वर्कशीट बनाना, सेल फ़ॉर्मेट करना और फ़ॉर्मूला और फ़ंक्शन लागू करना।
 ### मैं Aspose.Cells for .NET के लिए अधिक संसाधन और समर्थन कहां पा सकता हूं?
 आप .NET के लिए Aspose.Cells का दस्तावेज़ यहाँ पा सकते हैं [Aspose दस्तावेज़ीकरण वेबसाइट](https://reference.aspose.com/cells/net/)इसके अतिरिक्त, आप लाइब्रेरी का नवीनतम संस्करण डाउनलोड कर सकते हैं। [Aspose.Cells for .NET डाउनलोड पृष्ठ](https://releases.aspose.com/cells/net/)यदि आपको और सहायता की आवश्यकता है या आपके कोई प्रश्न हैं, तो आप Aspose सहायता टीम से संपर्क कर सकते हैं। [Aspose.Cells फ़ोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

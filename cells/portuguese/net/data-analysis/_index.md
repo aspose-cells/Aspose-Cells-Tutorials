@@ -5,12 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Análise de Dados no Excel
 
 análise de dados é a base da tomada de decisões informadas, e o Excel fornece ferramentas robustas para transformar dados brutos em insights significativos. O Aspose.Cells para .NET oferece aos desenvolvedores um conjunto abrangente de APIs para automatizar e aprimorar fluxos de trabalho de análise de dados. Estes tutoriais ensinarão como aproveitar recursos avançados como Tabelas Dinâmicas, filtragem sofisticada, classificação personalizada, gerenciamento de cenários e técnicas complexas de agrupamento de dados. Seja trabalhando com relatórios financeiros, inteligência de negócios ou pesquisa científica, você aprenderá a extrair, manipular e visualizar dados programaticamente com eficiência e precisão sem precedentes.    
@@ -145,13 +139,3 @@ Um tutorial de código para Aspose.Cells Net
 
 ### [Estilizando tabelas dinâmicas com Aspose.Cells para .NET](./styling-pivot-tables-aspose-cells-dotnet)
 Um tutorial de código para Aspose.Cells Net
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

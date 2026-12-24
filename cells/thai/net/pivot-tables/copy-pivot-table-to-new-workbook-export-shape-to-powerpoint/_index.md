@@ -68,10 +68,6 @@ title: คัดลอกตาราง Pivot ไปยังสมุดงา
 url: /th/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอก pivot table ไปยัง workbook ใหม่, ส่งออก shape ไปยัง PowerPoint
 
 หากคุณต้องการ **คัดลอก pivot table ไปยัง workbook ใหม่** พร้อมคงไว้ซึ่งการทำงานของมัน คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าทำอย่างไรด้วย Aspose.Cells คุณยังจะได้เห็นวิธีที่เร็วที่สุดในการ **ส่งออก shape ที่แก้ไขได้ไปยัง PowerPoint** เพื่อให้ textbox ยังคงสามารถแก้ไขได้หลังการแปลง
@@ -234,8 +230,3 @@ workbook.Save("YOUR_DIRECTORY/Presentation.pptx", SaveFormat.Pptx);
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Copy pivot table and export Excel to PPTX with Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
 - [Create New Workbook in C# – Copy Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

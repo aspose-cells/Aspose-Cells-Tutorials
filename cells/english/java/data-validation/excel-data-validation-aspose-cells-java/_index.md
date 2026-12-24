@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create an Excel Data Validation List Using Aspose.Cells for Java
 
 ## Introduction
@@ -208,11 +201,3 @@ This guide has equipped you to create a Data Validation List in an Excel sheet u
 - **Purchase:** Obtain a license via [Aspose Purchase Portal](https://purchase.aspose.com/buy).
 - **Free Trial:** Test features with a free trial on Aspose's site.
 - **Temporary License:** Request a temporary license for extended evaluation at the [License Page](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

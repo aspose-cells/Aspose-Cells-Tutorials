@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera liknande kantstilar programmatiskt i Excel
 
 ## Introduktion
@@ -90,11 +84,3 @@ Ja! Aspose.Cells stöder flera format som XLSX, CSV, PDF och fler.
 Stöd finns tillgängligt via [Aspose-forumet](https://forum.aspose.com/c/cells/9) för samhällshjälp.
 ### Hur laddar jag ner Aspose.Cells?
 Du kan ladda ner den direkt från [Aspose.Cells versionssida](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

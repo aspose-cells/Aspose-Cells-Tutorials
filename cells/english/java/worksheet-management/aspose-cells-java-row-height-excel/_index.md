@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automate Excel Row Height Adjustment Using Aspose.Cells for Java
 
 ## Introduction
@@ -194,11 +187,3 @@ Ready to try it out? Implement what you've learned today in your next project!
 - **Purchase Options**: Find licensing details at [Aspose Purchase](https://purchase.aspose.com/buy).
 - **Free Trial**: Test out Aspose.Cells with their free trial available [here](https://releases.aspose.com/cells/java/).
 - **Support Forums**: Join discussions and ask questions in the [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

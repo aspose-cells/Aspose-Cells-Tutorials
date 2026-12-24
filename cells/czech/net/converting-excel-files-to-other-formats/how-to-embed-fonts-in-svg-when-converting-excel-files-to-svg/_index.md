@@ -48,10 +48,6 @@ title: Jak vložit písma do SVG při převodu souborů Excel do SVG a PowerPoin
 url: /cs/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit písma do SVG při převodu souborů Excel do SVG a PowerPoint
 
 Pokud potřebujete **vložit písma do SVG** při převodu sešitu Excel, tento průvodce vám přesně ukáže, jak na to. Také se naučíte, jak **exportovat graf z Excelu do PowerPointu**, a jak **převést XLSX na SVG** a **převést XLSX na PPTX** s editovatelnými grafy.
@@ -283,8 +279,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Convert Excel Chart To Svg Aspose Cells Net](/cells/german/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Convert Excel Chart To Svg Aspose Cells Net](/cells/french/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

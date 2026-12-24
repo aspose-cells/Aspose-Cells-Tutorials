@@ -38,10 +38,6 @@ title: Jak vytvořit pravidlo podmíněného formátování pro data v Pythonu
 url: /cs/python/formatting/how-to-create-conditional-formatting-rule-for-dates-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit pravidlo podmíněného formátování pro data v Pythonu
 
 Pokud potřebujete **vytvořit pravidlo podmíněného formátování**, které reaguje na data, tento průvodce vám přesně ukáže, jak to provést pomocí Aspose.Cells pro Python. Ať už vytváříte reportingový dashboard nebo automatizovaný tabulkový list, uvidíte, jak zvýraznit včerejší data, použít vlastní barvu pozadí a **automaticky přizpůsobit šířku sloupce**, aby výsledek vypadal profesionálně.
@@ -228,8 +224,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Master Conditional Formatting in Excel Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [How to Extract Conditional Formatting Colors Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-conditional-formatting-colors-aspose-cells-net/)
 - [Master Conditional Formatting with Custom Fonts in Excel using Aspose.Cells for .NET and C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

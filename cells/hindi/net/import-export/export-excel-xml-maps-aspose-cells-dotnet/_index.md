@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel XML मैप्स निर्यात करें
 ## .NET के लिए Aspose.Cells के साथ Excel XML मैप्स को कुशलतापूर्वक निर्यात कैसे करें
 
@@ -124,12 +117,3 @@ global for (int i = 0; i < workbook.Worksheets.XmlMaps.Count; i++) {
 - **सहयता मंच:** [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 हमें उम्मीद है कि यह ट्यूटोरियल आपको अपने प्रोजेक्ट में Aspose.Cells for .NET की शक्ति का उपयोग करने में मदद करेगा। यदि आपके कोई प्रश्न हैं या आपको और सहायता की आवश्यकता है, तो बेझिझक हमसे संपर्क करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulation des types de graphiques
 
 ## Introduction
@@ -55,11 +49,3 @@ Apprenez à appliquer les couleurs des thèmes Microsoft à vos séries de graph
 Apprenez à modifier des graphiques linéaires dans Excel à l’aide d’Aspose.Cells pour .NET avec ce guide détaillé étape par étape.
 ### [Modifier le graphique à secteurs](./modify-pie-chart/)
 Exploitez la puissance d'Aspose.Cells pour .NET pour modifier facilement vos graphiques à secteurs Excel. Suivez ce tutoriel pour des instructions étape par étape.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

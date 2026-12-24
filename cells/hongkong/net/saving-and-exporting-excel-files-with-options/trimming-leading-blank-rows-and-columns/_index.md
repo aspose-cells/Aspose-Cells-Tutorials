@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出時修剪前導空白行和列
 
 ## 介紹
@@ -89,11 +83,3 @@ Aspose.Cells 是一個功能強大的 .NET 程式庫，用於以程式設計方�
 您可以瀏覽 [Aspose.Cells文件網站](https://reference。aspose.com/cells/net/).
 ### 如果我遇到 Aspose.Cells 問題，該怎麼辦？
 您可以向 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 獲得社區的協助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

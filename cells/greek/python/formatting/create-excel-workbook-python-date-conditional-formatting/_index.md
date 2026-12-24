@@ -35,10 +35,6 @@ title: Δημιουργία βιβλίου εργασίας Excel με Python κ
 url: /el/python/formatting/create-excel-workbook-python-date-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία βιβλίου εργασίας Excel με Python και μορφοποίηση υπό συνθήκη βάσει ημερομηνίας
 
 Αν χρειάζεστε **create Excel workbook Python** και αυτόματα να επισημαίνετε κελιά που ταιριάζουν με συγκεκριμένη ημερομηνία, αυτό το tutorial σας δείχνει ακριβώς πώς. Θα μάθετε να εφαρμόζετε **conditional formatting based on date** ώστε οι ημερομηνίες του χθες να φωτίζονται σε ροζ, χρησιμοποιώντας τη βιβλιοθήκη Aspose.Cells.
@@ -254,8 +250,3 @@ print(f"Workbook saved to: {output_path}")
 - [Δημιουργία βιβλίου εργασίας Excel χρησιμοποιώντας Aspose.Cells σε Java: Οδηγός βήμα‑βήμα](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Δημιουργία βιβλίου εργασίας Excel με γραφήματα χρησιμοποιώντας Aspose.Cells .NET | Οδηγός βήμα‑βήμα](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Αυτοματοποίηση Excel: Δημιουργία βιβλίου εργασίας και προσθήκη ListBox χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

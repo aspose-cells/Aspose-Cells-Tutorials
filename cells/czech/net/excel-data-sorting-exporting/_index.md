@@ -7,12 +7,6 @@
 "weight": 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Řazení a export dat v Excelu
 
 ## Zavedení
@@ -36,11 +30,3 @@ S [Export řetězcových hodnot buněk HTML do DataTable v tutoriálu pro Excel]
 V tomto komplexním tutoriálu se naučíte, jak třídit data v Excelu pomocí vlastního třídicího seznamu s Aspose.Cells pro .NET.
 ### [Export HTML řetězcových hodnot buněk do DataTable v Excelu](./export-html-string-value-of-cells-to-datatable-in-excel/)
 Naučte se, jak exportovat řetězcové hodnoty HTML z buněk aplikace Excel do DataTable pomocí Aspose.Cells pro .NET v jednoduchém podrobném tutoriálu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

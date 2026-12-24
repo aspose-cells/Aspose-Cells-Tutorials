@@ -48,10 +48,6 @@ title: 使用 Aspose.Cells 以编程方式保存已填充的工作簿
 url: /zh/net/templates-reporting/save-populated-workbook-programmatically-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以编程方式保存已填充工作簿 – 完整 C# 指南
 
 有没有想过如何在不手动打开 Excel 的情况下 **以编程方式保存已填充工作簿**？你并不是唯一的——许多开发者需要一种可靠的方法来 **从模板生成 Excel 报表**，用于发票、仪表板或审计日志。
@@ -273,8 +269,3 @@ namespace ExcelReportDemo
 - [如何使用 Aspose.Cells for .NET 创建并保存 Excel 工作簿为 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [在 ASP.NET 中使用 Aspose.Cells 创建并保存 Excel 工作簿为 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [使用 Aspose.Cells for .NET 通过自定义字体将 Excel 工作簿保存为 PDF](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

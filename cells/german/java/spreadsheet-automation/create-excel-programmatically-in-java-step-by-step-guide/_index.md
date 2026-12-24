@@ -45,10 +45,6 @@ title: Excel programmgesteuert in Java erstellen – Schritt‑für‑Schritt‑
 url: /de/java/spreadsheet-automation/create-excel-programmatically-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel programmgesteuert in Java erstellen – Vollständiger Leitfaden
 
 Haben Sie jemals **Excel programmgesteuert erstellen** müssen, wussten aber nicht, wo Sie anfangen sollen? Meiner Erfahrung nach ist das größte Hindernis herauszufinden, wie man *write numeric value* mit der genauen Präzision, die Sie benötigen, schreibt, und gleichzeitig **save workbook Excel** Dateien ohne Probleme speichern kann.  
@@ -226,8 +222,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Excel‑Workbook als SVG erstellt und speichert mit Aspose.Cells für Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Wie man Excel nach HTML exportiert mit Aspose.Cells Java \| Workbook‑Operations‑Leitfaden](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Wie man eine Excel‑Datei in Java erstellt und mit Aspose.Cells stylt](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

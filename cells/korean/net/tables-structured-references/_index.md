@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel의 표 및 구조화된 참조
 
 테이블과 구조화된 참조는 원시 데이터를 체계적이고 동적이며 관리하기 쉬운 정보로 변환하는 강력한 Excel 기능입니다. Aspose.Cells for .NET은 개발자가 복잡한 테이블 작업을 자동화하고, 동적으로 명명된 범위를 생성하고, 정교한 데이터 관리 전략을 구현할 수 있도록 지원합니다. 이 튜토리얼에서는 구조화된 참조를 활용하여 데이터 분석, 보고 및 비즈니스 인텔리전스 워크플로를 개선하는 방법을 안내합니다. 최소한의 코딩 작업으로 Excel 테이블을 프로그래밍 방식으로 생성, 스타일 지정 및 조작하고, 사용자 지정 데이터 범위를 구현하고, Excel의 데이터 구성 기능을 최대한 활용하는 방법을 알아보세요.    
@@ -40,13 +34,3 @@ Aspose.Cells for .NET을 사용하여 Excel에서 사용자 지정 데이터 테
 
 ### [Aspose.Cells for .NET을 사용하여 쿼리 테이블 결과를 검색하는 방법: 포괄적인 가이드](./retrieve-query-table-results-aspose-cells-net)
 이 포괄적인 가이드를 통해 Aspose.Cells for .NET을 사용하여 Excel 파일에서 쿼리 테이블 결과를 효율적으로 검색하는 방법을 알아보세요.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

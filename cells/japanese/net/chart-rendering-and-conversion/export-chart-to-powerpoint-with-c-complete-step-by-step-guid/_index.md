@@ -22,10 +22,6 @@ title: C#でチャートをPowerPointにエクスポートする – 完全ス�
 url: /ja/net/chart-rendering-and-conversion/export-chart-to-powerpoint-with-c-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Chart to PowerPoint – Complete Programming Tutorial
 
 **PowerPoint にチャートをエクスポート** しても編集可能な状態を保ちたいと思ったことはありませんか？多くのレポートシナリオでは、スライドデッキ内にライブチャートが必要ですが、手動でコピー＆ペーストするのは手間です。実は、C# の数行でプログラム的に実現できます。
@@ -231,8 +227,3 @@ C# を使って **チャートを PowerPoint にエクスポート** する方�
 問題が発生したらコメントを残すか、公式の Aspose.Cells ドキュメントで最新 API 変更点を確認してください。コーディングを楽しみながら、数行の C# で Excel のチャートを洗練された PowerPoint プレゼンテーションに変換しましょう！
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

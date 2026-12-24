@@ -46,10 +46,6 @@ title: วิธีสร้างอาเรย์ใน Excel ด้วย C#
 url: /th/net/excel-formulas-and-calculation-options/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างอาเรย์ใน Excel ด้วย C# – คู่มือเต็ม
 
 เคยสงสัย **how to create array** ภายในแผ่นงาน Excel โดยไม่ต้องเปิด UI ไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนามักถาม *how to create array* อย่างโปรแกรมเมติกเมื่อพวกเขาต้องการข้อมูลจำนวนมาก, รายงานเทมเพลต, หรือแดชบอร์ดแบบไดนามิก ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# คุณสามารถสร้าง workbook, ใส่สูตรที่ขยายเป็นอาเรย์, คำนวณใหม่, และบันทึกไฟล์—ทั้งหมดโดยไม่ต้องสัมผัส Excel ด้วยตนเอง
@@ -228,8 +224,3 @@ class Program
 - [วิธีสร้าง Workbook Scoped Named Ranges ใน Excel ด้วย Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [วิธีสร้างและจัดรูปแบบ Named Ranges ใน Excel ด้วย Aspose.Cells .NET | คู่มือขั้นตอน](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
 - [วิธีสร้างและใช้ Union Ranges ใน Excel ด้วย Aspose.Cells .NET (คู่มือ C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

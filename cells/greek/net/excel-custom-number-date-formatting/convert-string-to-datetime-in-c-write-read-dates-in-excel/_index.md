@@ -26,10 +26,6 @@ title: Μετατροπή συμβολοσειράς σε DateTime σε C# – �
 url: /el/net/excel-custom-number-date-formatting/convert-string-to-datetime-in-c-write-read-dates-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Συμβολοσειράς σε DateTime – Εγγραφή & Ανάγνωση Ημερομηνιών στο Excel με C#
 
 Έχετε ποτέ χρειαστεί να **convert string to DateTime** ενώ εργάζεστε με αρχεία Excel σε C#; Ίσως λάβατε μια ημερομηνία στη μορφή `"R3/04/01"` από ένα εξωτερικό σύστημα και δεν είστε σίγουροι πώς να τη μετατρέψετε σε ένα κατάλληλο αντικείμενο `DateTime`. Τα καλά νέα είναι ότι η λύση είναι αρκετά απλή—μόνο μερικές γραμμές κώδικα και ένα μικρό κόλπο «force formula calculation».
@@ -185,8 +181,3 @@ class ExcelDateDemo
 Μη διστάσετε να πειραματιστείτε: αλλάξτε τη συμβολοσειρά εισόδου, δοκιμάστε διαφορετικές τοπικές ρυθμίσεις, ή επεκτείνετε τη λογική σε ολόκληρη στήλη. Όταν κυριαρχήσετε σε αυτά τα βασικά, η διαχείριση ημερομηνιών στο Excel γίνεται παιχνιδάκι.
 
 **Next steps** – εξερευνήστε συναφή θέματα όπως **formatting cells as dates**, **using custom number formats**, ή **exporting the workbook back to a stream for web APIs**. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

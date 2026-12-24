@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel चार्ट में WordArt वॉटरमार्क जोड़ें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -191,11 +184,3 @@ Aspose.Cells के साथ काम करते समय, इन प्र
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस की जानकारी](https://releases.aspose.com/cells/net/)
 
 इस गाइड का पालन करके, अब आपको .NET का उपयोग करके Excel चार्ट में WordArt वॉटरमार्क जोड़ने के लिए Aspose.Cells का उपयोग करने के तरीके के बारे में एक मजबूत समझ होनी चाहिए। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

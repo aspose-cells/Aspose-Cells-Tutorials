@@ -36,10 +36,6 @@ title: सेल रेंज को टेबल के रूप में न
 url: /hi/net/excel-data-export-retrieval/how-to-export-cell-range-as-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सेल रेंज को टेबल के रूप में एक्सपोर्ट कैसे करें – पूर्ण C# गाइड
 
 क्या आपने कभी सोचा है **सेल रेंज को टेबल के रूप में एक्सपोर्ट कैसे करें** बिना फ़ॉर्मेटिंग की अजीबताओं से परेशान हुए? आप अकेले नहीं हैं। चाहे आप डेटा को रिपोर्टिंग पाइपलाइन में फीड कर रहे हों या सिर्फ एक तेज़ CSV‑स्टाइल डंप चाहिए, एक्सपोर्ट प्रक्रिया में महारत हासिल करने से आप मैन्युअल कॉपी‑पेस्टिंग में घंटों बचा सकते हैं।
@@ -210,8 +206,3 @@ class ExportCellRangeDemo
 - [Aspose.Cells for .NET का उपयोग करके दृश्यमान Excel पंक्तियों को एक्सपोर्ट कैसे करें: एक चरण‑दर‑चरण गाइड](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Aspose.Cells का उपयोग करके .NET में Excel फ़ाइलें एक्सपोर्ट कैसे करें: एक व्यापक गाइड](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [Aspose.Cells for .NET का उपयोग करके नाम द्वारा Excel सेल तक पहुंच कैसे करें: एक चरण‑दर‑चरण गाइड](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

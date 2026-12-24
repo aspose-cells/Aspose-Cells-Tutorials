@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkmap opslaan in Strict Open XML Spreadsheet-indeling in .NET
 
 ## Invoering
@@ -94,11 +88,3 @@ U kunt de documentatie raadplegen voor gedetailleerde handleidingen en API-refer
 Als u vragen heeft of hulp nodig heeft, kunt u het ondersteuningsforum bezoeken [hier](https://forum.aspose.com/c/cells/9).
 ### Kan ik de werkmap in verschillende formaten opslaan?
 Absoluut! Met Aspose.Cells kunt u uw werkmap opslaan in verschillende formaten, zoals PDF, CSV en meer, afhankelijk van uw behoeften.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

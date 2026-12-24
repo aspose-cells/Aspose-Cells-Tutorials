@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Lanjutan ke PDF dalam .NET
 
 ## Bevezetés
@@ -138,11 +132,3 @@ Selain PDF, Aspose.Cells juga mendukung format seperti XLSX, CSV, HTML, dan bany
 
 ### Van az Aspose.Cells ingyenes verziója?
 Ya, Anda dapat memulai dengan versi uji coba gratis untuk menjelajahi fitur-fiturnya [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

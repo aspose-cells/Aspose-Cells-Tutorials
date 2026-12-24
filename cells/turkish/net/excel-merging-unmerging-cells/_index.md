@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Hücreleri Birleştirme ve Birleştirmeyi Kaldırma
 
 ## giriiş
@@ -28,11 +22,3 @@ Eğitimimizde [Excel'de birleştirilmiş hücrelerin birleştirilmesini kaldırm
 ## Excel'de Hücreleri Birleştirme ve Birleştirmeyi Kaldırma Eğitimleri
 ### [Excel'de Birleştirilmiş Hücreleri Ayırma](./unmerge-merged-cells/)
 Aspose.Cells for .NET kullanarak Excel'de birleştirilmiş hücreleri kolayca ayırın. Daha iyi elektronik tablolar oluşturmak için adım adım kılavuzumuzu izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

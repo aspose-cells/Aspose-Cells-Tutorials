@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ báo cáo Excel: Thêm mũi tên vào Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -218,11 +211,3 @@ A: Truy cập chúng bằng cách sử dụng `getWorksheets().get(index)` với
 
 **H: Có cân nhắc nào về hiệu suất khi xử lý sổ làm việc lớn không?**
 A: Có, tối ưu hóa mã bằng cách giảm thiểu việc tạo đối tượng trong vòng lặp và theo dõi việc sử dụng bộ nhớ để ngăn ngừa rò rỉ. Sử dụng các cấu trúc dữ liệu hiệu quả do Aspose.Cells cung cấp để có hiệu suất tốt hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

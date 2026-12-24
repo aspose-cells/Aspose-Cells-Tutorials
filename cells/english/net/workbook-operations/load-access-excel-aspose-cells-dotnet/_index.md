@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Load and Access Excel Workbooks with Aspose.Cells for .NET: A Complete Guide
 
 In today’s data-driven world, managing and processing Excel files efficiently is crucial for businesses and developers alike. If you're looking to automate the loading and accessing of Excel workbooks in your .NET applications, this guide will walk you through using **Aspose.Cells for .NET** to achieve just that. You'll learn how to load an Excel workbook from a directory, access its worksheets, and retrieve unique identifiers.
@@ -166,11 +159,3 @@ Consider exploring more features like data manipulation or exporting workbooks i
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you're well on your way to mastering Aspose.Cells for .NET in your data processing projects. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

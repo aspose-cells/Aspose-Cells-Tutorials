@@ -31,10 +31,6 @@ title: 'Excel''i Nasıl Dışa Aktarılır: CSV Dönüştürme İçin Adım Adı
 url: /tr/java/excel-import-export/how-to-export-excel-step-by-step-guide-to-csv-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i Nasıl Dışa Aktarılır: Tam CSV Dönüştürme Öğreticisi
 
 Excel verilerini manuel olarak elektronik tabloyu açmadan **Excel'i nasıl dışa aktaracağınızı** hiç merak ettiniz mi? Tek başınıza değilsiniz—birçok geliştirici, bir *.xlsx* çalışma kitabını düz metin CSV dosyasına hızlı ve programatik bir şekilde dönüştürmenin yolunu arıyor. Bu rehberde bir Excel çalışma kitabını CSV'ye dönüştürmeyi, belirli bir aralığı dışa aktarmayı ve sonunda o CSV dizesini bir dosyaya yazmayı adım adım göstereceğiz. Sonunda bunu tam olarak yapan bağımsız bir Java kod parçacığına sahip olacaksınız.
@@ -193,8 +189,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/french/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

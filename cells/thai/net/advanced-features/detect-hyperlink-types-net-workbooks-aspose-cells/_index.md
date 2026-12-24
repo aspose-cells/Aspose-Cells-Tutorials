@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การตรวจจับและการจัดการประเภทไฮเปอร์ลิงก์ในสมุดงาน Excel ของ .NET ด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -164,12 +157,3 @@ A5: ใช้ `LinkType` คุณสมบัติในการแยกแ�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Cells วันนี้และเปลี่ยนแปลงวิธีการจัดการไฟล์ Excel ใน .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

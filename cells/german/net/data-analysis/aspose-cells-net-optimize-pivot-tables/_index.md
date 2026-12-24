@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PivotTable-Optimierung mit Aspose.Cells .NET meistern
 
 ## Einführung
@@ -158,11 +151,3 @@ Sind Sie bereit, Ihre Datenanalysefähigkeiten zu verbessern? Implementieren Sie
 - **Kaufen**: Holen Sie sich Ihre Lizenz über [Aspose Einkaufsportal](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion und temporäre Lizenz**: Beginnen Sie mit einer kostenlosen Testversion oder fordern Sie unter den entsprechenden Links eine temporäre Lizenz an.
 - **Unterstützung**: Bei Fragen besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

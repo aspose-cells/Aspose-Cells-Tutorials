@@ -50,10 +50,6 @@ title: Excel-Arbeitsmappe in C# erstellen – Vollständiger Programmierleitfade
 url: /de/net/excel-workbook/create-excel-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe in C# – Vollständiger Programmierleitfaden
 
 Haben Sie sich jemals gefragt, wie man **Excel-Arbeitsmappe erstellen** in C# ohne sich mit COM‑Interop oder unordentlichen CSV‑Tricks herumzuschlagen? Sie sind nicht allein. Viele Entwickler benötigen einen sauberen, .NET‑nativen Weg, um eine .xlsx‑Datei zu erzeugen, eine Zahl in eine Zelle zu schreiben und dann diesen Wert als schön formatierte Zeichenkette zu exportieren.  
@@ -274,8 +270,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Meistern von Arbeitsmappen‑Operationen in Aspose.Cells .NET&#58; Excel‑Dateien laden und Zell‑Vorgänger effektiv nachverfolgen](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
 - [Meistern der Excel‑Zellformatierung und Arbeitsmappenverwaltung mit Aspose.Cells für .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Meistern von Aspose.Cells für .NET&#58; Fortgeschrittene Arbeitsmappen‑ und Zellverwaltung](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

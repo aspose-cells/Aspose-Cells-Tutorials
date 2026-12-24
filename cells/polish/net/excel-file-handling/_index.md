@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa plików Excel
 
 ## Wstęp
@@ -40,11 +34,3 @@ Dowiedz się, jak zachować separatory dla pustych wierszy w programie Excel prz
 W tym przewodniku krok po kroku dowiesz się, jak za pomocą Aspose.Cells dla platformy .NET ładować tylko widoczne arkusze z plików programu Excel.
 ### [Utwórz plik Excel programowo w C# – samouczek](./create-excel-file-programmatically-in-c-tutorial/)
 Dowiedz się, jak programowo tworzyć pliki Excel w języku C# przy użyciu Aspose.Cells dla .NET w prostym przewodniku krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में वर्कशीट में लेबल जोड़ें
 
 ## परिचय
@@ -104,11 +98,3 @@ Aspose.Cells for .NET एक लाइब्रेरी है जो डेव
 हां, आप लेबल के पाठ के फ़ॉन्ट, आकार और रंग के साथ-साथ इसकी पृष्ठभूमि और बॉर्डर शैलियों को भी अनुकूलित कर सकते हैं।
 ### कार्यपुस्तिका को सहेजते समय मैं त्रुटियों को कैसे संभालूँ?
 सुनिश्चित करें कि आप जिस निर्देशिका में सहेज रहे हैं वह मौजूद है और आपके पास लिखने की अनुमति है। आप किसी भी समस्या को पकड़ने के लिए अपने कोड में अपवादों को भी संभाल सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

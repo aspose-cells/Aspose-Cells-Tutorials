@@ -32,10 +32,6 @@ title: Lembar kerja Excel ke PNG – Panduan Lengkap C# untuk Menyimpan Excel se
 url: /id/net/conversion-and-rendering/excel-worksheet-to-png-complete-c-guide-for-saving-excel-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lembar kerja Excel ke PNG – Panduan Lengkap C# untuk Menyimpan Excel sebagai Gambar
 
 Pernah bertanya-tanya bagaimana cara mengubah **excel worksheet to png** tanpa mengambil screenshot? Anda tidak sendirian. Banyak pengembang perlu **save excel as image** untuk laporan, lampiran email, atau respons API, dan melakukannya secara programatis di C# jauh lebih bersih daripada mengutak‑atik clipboard.
@@ -227,8 +223,3 @@ Ada pertanyaan atau menemukan kasus khusus? Tinggalkan komentar di bawah, dan se
 - [Cara Mengekspor Lembar Kerja Excel ke PNG Menggunakan Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Render Gambar Lembar Kerja Excel Aspose Cells Net](/cells/german/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
 - [Render Gambar Lembar Kerja Excel Aspose Cells Net](/cells/french/net/images-shapes/render-excel-worksheet-image-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

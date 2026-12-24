@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menyiapkan dan Memverifikasi Lisensi Aspose.Cells di .NET
 
 ## Bevezetés
@@ -180,11 +173,3 @@ V: Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk ba
 - **Ideiglenes engedély:** [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 
 Jangan ragu untuk menjelajahi sumber daya ini dan mulai menerapkan Aspose.Cells dalam proyek Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

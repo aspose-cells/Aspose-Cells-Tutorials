@@ -52,10 +52,6 @@ title: Копирование строк из одного листа в дру�
 url: /ru/net/row-and-column-management/copy-rows-from-one-worksheet-to-another-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копирование строк из одного листа в другой — Полное руководство по C#
 
 Когда‑то вам нужно было **скопировать строки из одного листа в другой**, но вы не знали, как сохранить формулы и сводные таблицы? Вы не одиноки. Во многих конвейерах отчётности нам приходится извлекать часть данных из основного листа и помещать её в новую книгу для дальнейшей обработки. Хорошая новость: с Aspose.Cells это можно сделать программно, и вся операция занимает всего несколько строк кода.
@@ -226,8 +222,3 @@ Rows successfully copied! Check C:\Data\Destination.xlsx
 - [Как копировать строки в Excel с помощью Aspose.Cells для .NET: руководство на C#](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
 - [Копирование листа из одной книги в другую с использованием Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Как экспортировать видимые строки Excel с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

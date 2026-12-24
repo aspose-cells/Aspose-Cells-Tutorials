@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan implementáljunk egyéni betűtípus-beállításokat az Aspose.Cells Java-ban Excel formázáshoz
 
 Fedezze fel, hogyan integrálhat zökkenőmentesen egyéni betűtípusokat Excel-dokumentumaiba az Aspose.Cells for Java segítségével. Ez az útmutató segít hatékonyan beállítani és konfigurálni a betűtípus-forrásokat, biztosítva, hogy alkalmazásai a szükséges tipográfiát használják.
@@ -195,12 +188,3 @@ Készen áll a megvalósításra? Kezdje a környezet beállításával, és kez
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ezzel az átfogó útmutatóval most már hatékonyan tudod majd egyéni betűtípus-beállításokat megvalósítani az Aspose.Cells for Java-ban. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

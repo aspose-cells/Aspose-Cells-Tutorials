@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-werkbladen op naam verwijderen met Aspose.Cells in .NET
 
 ## Invoering
@@ -160,11 +153,3 @@ A5: Veelvoorkomende problemen zijn onder meer onjuiste bestandspaden en niet-ove
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Met Aspose.Cells voor .NET kunt u Excel-bestanden efficiënt beheren en uw gegevensbewerkingen stroomlijnen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Excel opslaan als CSV in C# – Complete gids voor het exporteren van XLS
 url: /nl/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel opslaan als CSV – Complete C#‑gids
 
 Heb je ooit **Excel als CSV moeten opslaan** maar wist je niet welke API‑aanroep dat doet? Je bent niet de enige. Of je nu een data‑pipeline bouwt, een legacy‑systeem voedt, of gewoon een snelle tekst‑dump nodig hebt, het converteren van een `.xlsx`‑bestand naar een `.csv`‑bestand is een veelvoorkomend struikelblok voor ontwikkelaars.
@@ -233,8 +229,3 @@ We hebben je meegenomen van een leeg C#‑project naar een volledig functionele 
 Probeer het, pas `SignificantDigits` of het scheidingsteken aan, en je zult snel zien hoe flexibel de Aspose.Cells‑API is voor alledaagse data‑exporttaken. Moet je **xlsx naar csv exporteren** in een andere taal of platform? Dezelfde concepten gelden—vervang gewoon de .NET‑bibliotheek door de Java‑ of Python‑variant.
 
 Happy coding, en moge je CSV‑bestanden altijd schoon, correct geformatteerd en klaar voor de volgende stap in je datapijplijn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

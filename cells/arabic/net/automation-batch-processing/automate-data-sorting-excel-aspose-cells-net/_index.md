@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان فرز البيانات في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -177,11 +170,3 @@ sorter.Sort(workbook.Worksheets[0].Cells, ca);
 - **منتدى الدعم:** [دعم مجتمع Aspose](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا للاستفادة من كامل إمكانات Aspose.Cells لـ .NET في مشاريعك المتعلقة بـ Excel. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

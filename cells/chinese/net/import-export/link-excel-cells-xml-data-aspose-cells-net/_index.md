@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 将 Excel 单元格链接到 XML 数据
 ## 介绍
 将 XML 源中的动态数据集成到 Excel 电子表格中可能颇具挑战性，尤其是在需要实时更新的情况下。使用 Aspose.Cells for .NET，您可以轻松地将 Excel 单元格链接到 XML 映射元素，从而增强数据工作流程的自动化。本教程将指导您如何使用 Aspose.Cells 将 Excel 单元格有效地链接到 XML 数据。
@@ -127,11 +120,3 @@ Console.WriteLine("LinkCellsToXmlMapElements executed successfully.");
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 论坛 - 细胞支持](https://forum.aspose.com/c/cells/9)
 通过遵循这份全面的指南，您将能够将 Aspose.Cells 集成到您的 .NET 应用程序中，从而增强 Excel 自动化功能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

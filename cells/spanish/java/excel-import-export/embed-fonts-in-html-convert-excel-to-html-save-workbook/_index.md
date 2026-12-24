@@ -48,10 +48,6 @@ title: Incrustar fuentes en HTML – Convertir Excel a HTML y guardar el libro d
 url: /es/java/excel-import-export/embed-fonts-in-html-convert-excel-to-html-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incrustar fuentes en HTML – Convertir Excel a HTML y Guardar el Libro de Trabajo
 
 ¿Alguna vez necesitaste **incrustar fuentes en HTML** al *convertir Excel a HTML*? Tal vez estés construyendo un portal de informes y las fuentes web predeterminadas simplemente no son suficientes. La buena noticia es que no tienes que conformarte con un aspecto genérico y aburrido: Aspose.Cells te permite empaquetar las tipografías exactas que usaste en la hoja de cálculo directamente en el archivo HTML generado.
@@ -236,8 +232,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Convertir Excel a HTML en Java usando Aspose.Cells: Guía paso a paso](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Exportar Excel a HTML usando Aspose.Cells para Java: Guía completa](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
 - [Exportar Excel a HTML usando IStreamProvider & Aspose.Cells para Java: Guía exhaustiva](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

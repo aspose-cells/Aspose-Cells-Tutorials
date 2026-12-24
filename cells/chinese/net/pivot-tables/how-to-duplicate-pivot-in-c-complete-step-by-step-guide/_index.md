@@ -20,10 +20,6 @@ title: 如何在 C# 中复制 Pivot – 完整的逐步指南
 url: /zh/net/pivot-tables/how-to-duplicate-pivot-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中复制透视表 – 完整分步指南
 
 是否曾想过 **如何以编程方式复制透视表**，而不是在 Excel 中手动拖拽？你并不孤单。在许多报表流程中，需要在一组全新的行上使用相同的透视布局，手工操作既费时又低效。  
@@ -199,8 +195,3 @@ worksheet.Cells.CopyRows(sourceStart, sourceEnd, destStart, new CopyOptions { Co
 - 将代码集成到 ASP.NET Core API 中，让用户上传文件后即时获得复制透视表的版本。
 
 祝编码愉快，愿你的 Excel 自动化永远顺畅！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

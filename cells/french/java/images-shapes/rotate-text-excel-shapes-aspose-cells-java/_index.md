@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells Java : Rotation de texte avec des formes dans Excel
 
 ## Introduction
@@ -199,11 +192,3 @@ Dans ce tutoriel, nous avons exploré la manipulation de texte dans des formes d
 - Permis temporaire : [Licence Aspose](https://purchase.aspose.com/temporary-license/)
 
 Expérimentez ces techniques et faites passer vos manipulations de documents Excel au niveau supérieur en utilisant Aspose.Cells pour Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

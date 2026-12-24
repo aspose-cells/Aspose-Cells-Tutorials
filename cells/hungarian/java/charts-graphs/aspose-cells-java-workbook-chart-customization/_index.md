@@ -58,12 +58,6 @@ url: /hu/java/charts-graphs/aspose-cells-java-workbook-chart-customization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A munkafüzet létrehozásának és diagram testreszabásának elsajátítása az Aspose.Cells Java-val
 
 ## Bevezetés
@@ -223,17 +217,8 @@ A: Teljesen— a diagram objektumok tulajdonságokat biztosítanak a típus, st�
 **Tesztelve:** Aspose.Cells 25.3 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Excel munkafüzet létrehozása gombbal az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Excel fájl mentése Java-val az Aspose.Cells segítségével – Munkafüzet automatizálás elsajátítása](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Excel munkafüzetek és diagramok létrehozása az Aspose.Cells for Java-val: Átfogó útmutató](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

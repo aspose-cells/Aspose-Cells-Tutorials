@@ -23,10 +23,6 @@ title: Word에서 차트를 내보내는 방법 – 완전 C# 가이드
 url: /ko/net/chart-rendering-and-conversion/how-to-export-charts-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word에서 차트 내보내기 – 완전 C# 가이드
 
 Word 문서에서 **차트를 내보내는 방법**이 필요했지만 어디서 시작해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다; 많은 개발자들이 보고서를 자동화할 때 이 문제에 부딪힙니다. 이 튜토리얼에서는 **차트를 내보내는 방법**을 보여줄 뿐만 아니라 내보낸 파일에 **차트를 포함하는 방법**도 설명하는 실용적인 엔드‑투‑엔드 솔루션을 단계별로 안내합니다. 끝까지 따라오면 몇 줄의 C# 코드만으로 Word에서 차트를 내보낼 수 있게 됩니다.
@@ -157,8 +153,3 @@ namespace ExportChartsDemo
 다음은 무엇을 해볼 수 있을까요? 선택된 차트만 추출하거나 웹용 PNG로 변환하거나, 폴더에 있는 여러 Word 파일을 순회하면서 차트를 일괄 내보내는 배치 프로세스를 자동화해 보세요. 이러한 확장은 지금까지 마스터한 핵심 기술을 기반으로 합니다.
 
 궁금한 점이 있거나 문제가 발생하면 댓글로 알려 주세요, 혹은 여러분만의 적용 사례를 공유해 주세요. 즐거운 코딩 되시고, 차트가 언제나 완벽하게 렌더링되길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके .NET PivotTables में डेटा को रैंक कैसे करें
 
 ## परिचय
@@ -194,11 +187,3 @@ Aspose.Cells .xls और .xlsx सहित Excel फ़ाइल स्वर�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 अपने .NET अनुप्रयोगों में Aspose.Cells का पूर्ण लाभ उठाने और अपनी Excel डेटा प्रबंधन क्षमताओं को बढ़ाने के लिए इन प्रथाओं को लागू करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

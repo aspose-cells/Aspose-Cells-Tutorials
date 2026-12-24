@@ -51,10 +51,6 @@ title: Aspose.Cells를 사용하여 Excel을 HTML로 변환할 때 폰트를 포
 url: /ko/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-converting-excel-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 HTML로 변환할 때 Aspose.Cells로 글꼴을 포함하는 방법
 
 Excel 워크북을 HTML로 변환할 때 글꼴을 포함하는 것은 브라우저 간에 원본 모양을 유지하는 데 필수적입니다. 사용자 지정 글꼴을 그대로 유지하면서 Excel을 HTML로 변환해야 한다면, 이 가이드에서 전체 과정을 보여줍니다. 또한 Excel을 HTML로 내보내는 방법과 일관된 렌더링을 위해 HTML에 글꼴을 포함하는 것이 왜 중요한지도 확인할 수 있습니다.
@@ -237,8 +233,3 @@ class ExcelToHtmlWithEmbeddedFonts
 - [How to Export Excel to HTML – Step‑by‑Step Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [How to Embed Fonts in HTML – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [How to embed fonts when converting Excel to PDF – Step‑by‑Step Guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

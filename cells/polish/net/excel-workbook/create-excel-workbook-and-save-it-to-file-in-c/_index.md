@@ -53,10 +53,6 @@ title: Utwórz skoroszyt Excela i zapisz go do pliku w C#
 url: /pl/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz excel workbook i zapisz go do pliku w C#
 
 Jeśli potrzebujesz **create excel workbook** od podstaw, ten tutorial pokazuje, jak zrobić to w C# przy użyciu Aspose.Cells. Zobaczysz zwięzły, kompletny przykład, który nie tylko tworzy workbook, ale także **save workbook to file** i demonstruje, jak **create excel file programmatically**.
@@ -221,8 +217,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

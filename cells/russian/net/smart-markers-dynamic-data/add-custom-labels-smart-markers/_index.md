@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавьте пользовательские метки с помощью смарт-маркеров в Aspose.Cells
 
 ## Введение
@@ -91,11 +85,3 @@ Aspose.Cells for .NET — это мощная библиотека, котора
 Да, Aspose.Cells для .NET предлагает [бесплатная пробная версия](https://releases.aspose.com/) что позволяет вам оценить возможности и функциональность библиотеки перед совершением покупки.
 ### Где я могу найти дополнительную информацию и поддержку по Aspose.Cells для .NET?
 Вы можете найти [документация](https://reference.aspose.com/cells/net/) и [поддержка форума](https://forum.aspose.com/c/cells/9) для Aspose.Cells for .NET на сайте Aspose. Дополнительно можно приобрести [лицензия](https://purchase.aspose.com/buy) или [запросить временную лицензию](https://purchase.aspose.com/temporary-license/) если вам необходимо использовать библиотеку в коммерческом проекте.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

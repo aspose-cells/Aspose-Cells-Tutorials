@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट का पेपर साइज़ स्वचालित रूप से निर्धारित करें
 
 ## परिचय
@@ -119,11 +113,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जिसे Excel �
 
 ### मैं Aspose.Cells के बारे में अधिक जानकारी कहां पा सकता हूं?
 आप व्यापक दस्तावेज और ट्यूटोरियल पा सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

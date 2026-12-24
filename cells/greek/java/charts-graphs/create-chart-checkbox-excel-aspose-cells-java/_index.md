@@ -48,10 +48,6 @@ url: /el/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε διαδραστικό διάγραμμα Excel με πλαίσια ελέγχου
 
 ## Εισαγωγή
@@ -345,11 +341,3 @@ public class ChartWithCheckbox {
 - [Πώς να προσθέσετε ένα πλαίσιο ελέγχου στο Excel χρησιμοποιώντας το Aspose.Cells for Java: Οδηγός βήμα‑βήμα](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
 - [Δημιουργία δυναμικών διαγραμμάτων Excel με το Aspose.Cells Java: Ένας ολοκληρωμένος οδηγός για προγραμματιστές](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Προσθήκη ετικετών δεδομένων σε διάγραμμα Excel με το Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementa la qualità di stampa del foglio di lavoro
 
 ## Introduzione
@@ -78,12 +72,3 @@ Puoi ottenere una prova gratuita di Aspose.Cells [Qui](https://releases.aspose.c
 Sì! Per domande e supporto, puoi visitare il [Forum di Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Come posso ottenere una licenza temporanea?
 Puoi richiedere una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

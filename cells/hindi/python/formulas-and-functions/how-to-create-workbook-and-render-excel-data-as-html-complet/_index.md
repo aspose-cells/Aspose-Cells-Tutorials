@@ -70,10 +70,6 @@ title: वर्कबुक कैसे बनाएं और एक्से
 url: /hi/python/formulas-and-functions/how-to-create-workbook-and-render-excel-data-as-html-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कबुक कैसे बनाएं और एक्सेल डेटा को HTML में रेंडर करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **वर्कबुक प्रोग्रामेटिकली कैसे बनाएं** और फिर उस स्प्रेडशीट को ब्राउज़र में बिना किसी भारी‑वजन वाले Excel ऐड‑इन के दिखाएँ? आप अकेले नहीं हैं। कई डेवलपर्स को *Excel को HTML में बदलना* तुरंत चाहिए, खासकर जब डैशबोर्ड या रिपोर्टिंग पोर्टल बनाते हैं। इस ट्यूटोरियल में हम वर्कबुक बनाना, **वर्कशीट को डेटा से भरना**, और अंत में **Excel डेटा को वेब‑फ़्रेंडली** तरीके से Lazy‑Loading GridJs रेंडरर की मदद से दिखाना सीखेंगे।
@@ -253,7 +249,6 @@ if __name__ == "__main__":
 
 ![वर्कबुक HTML ग्रिड उदाहरण कैसे बनाएं](excel_grid_example.png "वर्कबुक चरणों के बाद रेंडर किए गए HTML ग्रिड का स्क्रीनशॉट")
 
-
 ## आगे क्या सीखें?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक रिसोर्स में पूर्ण कोड उदाहरण और स्टेप‑बाय‑स्टेप एक्सप्लेनेशन है, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकते हैं और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोचेज़ को एक्सप्लोर कर सकते हैं।
@@ -261,8 +256,3 @@ if __name__ == "__main__":
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

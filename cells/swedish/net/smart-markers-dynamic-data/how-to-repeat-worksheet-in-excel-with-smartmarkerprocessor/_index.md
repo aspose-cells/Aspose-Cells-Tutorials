@@ -50,10 +50,6 @@ title: Hur man upprepar kalkylblad i Excel med SmartMarkerProcessor
 url: /sv/net/smart-markers-dynamic-data/how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så här upprepar du arbetsblad i Excel med SmartMarkerProcessor
 
 Om du behöver **how to repeat worksheet** när du genererar Excel‑rapporter, visar den här guiden en komplett, körbar lösning. I slutet av tutorialen kommer du att kunna **populate Excel with array**‑data, **generate multiple worksheets** och **populate worksheet from list** med hjälp av SmartMarkerProcessor‑biblioteket.
@@ -267,8 +263,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man upprepar arbetsblad – Komplett guide för Excel‑automatisering](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
 - [Skapa arbetsblad per objekt – Hur man upprepar arbetsblad i C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 - [Hur man expanderar en array i Excel och fyller i en mall](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

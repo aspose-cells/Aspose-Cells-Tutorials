@@ -65,10 +65,6 @@ title: Jak exportovat tvar pomocí ShapeExportOptions v Javě
 url: /cs/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat tvar pomocí ShapeExportOptions v Javě
 
 Pokud potřebujete **exportovat tvar pomocí ShapeExportOptions** z Excel sešitu, tento průvodce vám ukáže přesné kroky. Uvidíte, jak zachovat tvar editovatelný při převodu do souboru PPTX, což je nezbytné pro následné úpravy v PowerPointu.
@@ -253,8 +249,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak upravit okraje tvaru v Excelu pomocí Aspose.Cells for Java](/cells/english/java/images-shapes/excel-aspose-cells-java-shape-margins/)
 - [Jak použít 3D formátování tvaru v Excelu pomocí Aspose.Cells for Java](/cells/english/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
 - [Aspose Cells Java průvodce kopírováním tvarů v sešitu](/cells/hindi/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

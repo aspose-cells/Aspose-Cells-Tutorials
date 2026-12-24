@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So exportieren Sie Excel-Arbeitsmappen- und Arbeitsblatteigenschaften mit Aspose.Cells für .NET nach HTML
 
 ## Einführung
@@ -176,12 +169,3 @@ Bereit zum Ausprobieren? Implementieren Sie die Lösung noch heute in Ihren Proj
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Mit Aspose.Cells für .NET können Sie Excel-zu-HTML-Exporte präzise und effizient durchführen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

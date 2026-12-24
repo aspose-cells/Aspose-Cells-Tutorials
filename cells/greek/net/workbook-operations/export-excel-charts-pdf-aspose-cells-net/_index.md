@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εξάγετε γραφήματα Excel σε PDF χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -153,12 +146,3 @@ Console.WriteLine("ChartToPdf executed successfully.");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας και να βελτιστοποιήσετε τη διαδικασία υλοποίησης. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

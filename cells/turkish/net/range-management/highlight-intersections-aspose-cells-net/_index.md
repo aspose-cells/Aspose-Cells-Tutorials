@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel'de Kesişen Aralıkları Vurgulayın
 
 ## giriiş
@@ -166,11 +159,3 @@ Artık Aspose.Cells for .NET kullanarak kesişen aralıkları nasıl algılayaca
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Şimdi bu çözümü uygulama ve Excel elektronik tablo yönetiminizi Aspose.Cells ile bir üst seviyeye taşıma sırası sizde!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

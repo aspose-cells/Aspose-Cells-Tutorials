@@ -25,10 +25,6 @@ title: Экспорт Excel в HTML — Сохранить замороженн�
 url: /ru/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт Excel в HTML – Сохранение замороженных строк в C#
 
 Когда‑то вам нужно **экспортировать Excel в HTML** и возникает вопрос, сохранятся ли замороженные строки, которые вы настраивали часами, после конвертации? Вы не одиноки. Во многих дашбордах верхние строки закрепляются, пока пользователь прокручивает страницу, и потеря этой раскладки в HTML‑просмотре — настоящая боль.
@@ -204,8 +200,3 @@ namespace ExcelToHtmlExport
 Отсюда вы можете дальше экспериментировать — пакетно обрабатывать целую папку, внедрять собственный CSS или встраивать HTML в более крупный портал отчётов. Та же схема работает для **save workbook as html** в любом .NET‑проекте, будь то настольное приложение или облачный сервис.
 
 Есть вопросы по работе с диаграммами, изображениями или защите конфиденциальных данных при экспорте? Оставляйте комментарий или смотрите наши связанные руководства по **convert xlsx to html** с пользовательским стилем и **export excel with freeze** для многолистовых книг. Приятного кодинга и наслаждайтесь плавным переходом от Excel к вебу!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

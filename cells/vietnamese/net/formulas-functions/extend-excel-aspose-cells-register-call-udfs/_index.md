@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mở rộng Excel với Aspose.Cells: Đăng ký và gọi các hàm do người dùng xác định (UDF) trong .NET
 
 ## Giới thiệu
@@ -148,12 +141,3 @@ Bây giờ bạn đã được trang bị để mở rộng khả năng của Ex
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn toàn diện này, bạn sẽ được trang bị đầy đủ để khai thác sức mạnh của UDF trong sổ làm việc Excel bằng Aspose.Cells cho .NET. Chúc bạn lập trình vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

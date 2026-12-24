@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cabeçalhos e rodapés do Excel no Aspose.Cells para .NET
 
 Documentos profissionais do Excel exigem atenção meticulosa ao layout da página e às configurações de impressão. O Aspose.Cells para .NET oferece recursos avançados para configurar programaticamente cabeçalhos, rodapés, margens e outras opções de configuração de página que aprimoram a apresentação do documento. Estes tutoriais guiam você pela implementação de soluções abrangentes de layout de página que garantem que suas planilhas tenham uma aparência impecável, seja visualizadas na tela ou impressas.
@@ -19,7 +12,6 @@ Documentos profissionais do Excel exigem atenção meticulosa ao layout da pági
 Você aprenderá técnicas para criar cabeçalhos e rodapés personalizados com texto, imagens e campos dinâmicos, ajustar as margens da página para otimizar a exibição do conteúdo, definir áreas de impressão para focar em dados relevantes, configurar tamanhos de papel para diferentes requisitos de saída e controlar quebras de página para separação lógica do conteúdo. Esses recursos de configuração de página são essenciais para gerar relatórios profissionais, documentos oficiais e planilhas imprimíveis que mantêm a aparência consistente em diferentes ambientes de visualização.
 
 Se você precisa criar relatórios corporativos com cabeçalhos de marca, preparar demonstrações financeiras com layouts de página consistentes ou gerar exportações de dados com configurações de impressão adequadas, estes tutoriais fornecem a orientação prática necessária para dominar os recursos de configuração de página do Excel programaticamente com o Aspose.Cells para .NET.
-
 
 ## Tutoriais de Cabeçalhos e Rodapés
 
@@ -109,13 +101,3 @@ Aprenda a especificar nomes de trabalhos ao imprimir arquivos do Excel com o Asp
 
 ### [Como definir o tamanho do papel no Excel .NET usando Aspose.Cells para impressão precisa](./tutorial-set-paper-size-net-excel-aspose-cells)
 Aprenda a ajustar as configurações de tamanho de papel em documentos .NET Excel com o Aspose.Cells, garantindo formatos de impressão precisos como A4 ou Carta.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

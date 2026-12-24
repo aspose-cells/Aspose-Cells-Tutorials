@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel 시트를 이미지로 렌더링하는 방법
 ## 소개
 Java 애플리케이션에서 Excel 데이터를 시각화하는 데 어려움을 겪고 계신가요? 이 가이드에서는 강력한 Aspose.Cells for Java 라이브러리를 사용하여 Excel 시트를 이미지로 렌더링하는 방법을 알려드립니다. 보고 기능을 개선하는 개발자든, Excel 시각적 요소를 완벽하게 통합하려는 개발자든, 이 튜토리얼을 통해 각 단계를 단계별로 안내받으실 수 있습니다.
@@ -145,11 +138,3 @@ Java에서 Aspose.Cells를 사용하여 Excel 시트를 이미지로 렌더링�
 - **무료 체험:** [Aspose 무료 체험판](https://releases.aspose.com/cells/java/)
 - **임시 면허:** [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 이러한 도구와 팁을 활용하면 Aspose.Cells를 사용해 Java로 Excel 시트를 렌더링하는 방법을 익히는 데 한 걸음 더 다가갈 수 있습니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

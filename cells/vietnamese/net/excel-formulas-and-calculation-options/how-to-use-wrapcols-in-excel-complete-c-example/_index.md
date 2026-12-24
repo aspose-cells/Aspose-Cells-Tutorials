@@ -50,10 +50,6 @@ title: Cách sử dụng WRAPCOLS trong Excel – Ví dụ C# đầy đủ
 url: /vi/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-excel-complete-c-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng WRAPCOLS trong Excel – Ví dụ C# Hoàn Chỉnh
 
 Bạn đã bao giờ tự hỏi **cách sử dụng WRAPCOLS** để trải một mảng một‑chiều qua lưới các ô chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần **tạo các hàng từ mảng** mà không phải viết vòng lặp cho từng ô.  
@@ -184,8 +180,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Làm Chủ Aspose.Cells Java: Cách Ngắt Quá Trình Tính Toán Công Thức trong Workbook Excel](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Cách Xuất Các Hàng Excel Có Thể Nhìn Thấy Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Cách Tạo và Sử Dụng Union Ranges trong Excel với Aspose.Cells .NET (Hướng Dẫn C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel alakzat- és szövegmódosítások
 
 ## Bevezetés
@@ -72,11 +66,3 @@ Tanuld meg, hogyan érhetsz el nem primitív alakzatokat Excelben az Aspose.Cell
 Tanuld meg, hogyan frissítheted az OLE objektumokat Excelben az Aspose.Cells for .NET használatával egy lépésről lépésre szóló útmutató segítségével, amely zökkenőmentesen fejleszti Excel automatizálási készségeidet.
 ### [Szövegdoboz betűméretének módosítása Excelben C#-val – Teljes útmutató](./change-textbox-font-size-in-excel-with-c-complete-guide/)
 Tanuld meg, hogyan változtathatod meg a szövegdoboz betűméretét Excelben az Aspose.Cells for .NET és C# használatával, lépésről lépésre útmutatóval.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

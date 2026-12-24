@@ -37,10 +37,6 @@ title: Hogyan konvertáljuk az Excelt PNG-re C#‑val – lépésről‑lépésr
 url: /hu/net/converting-excel-files-to-other-formats/how-to-convert-excel-to-png-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk Excel-t PNG-re C#‑val – lépésről‑lépésre útmutató
 
 Ha programozott módon **Excel-t PNG-re** szeretnél konvertálni, ez az útmutató pontosan megmutatja, hogyan teheted ezt az Aspose.Cells for .NET segítségével. Akár jelentéskészítő szolgáltatást, akár automatizált műszerfalat építesz, megtanulod, hogyan exportálj egy Excel-tartományt, mentsd az eredményt PNG fájlként, és kezeld a gyakori szélsőséges eseteket.
@@ -246,8 +242,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan exportáljunk egy Excel munkalapot PNG-re Aspose.Cells Java használatával](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Excel konvertálása PNG‑re, TIFF‑re és PDF‑re Java-ban az Aspose.Cells használatával](/cells/english/java/workbook-operations/render-excel-as-png-tiff-pdf-aspose-cells-java/)
 - [Aspose.Cells Java mesterfokon: Excel konvertálása PNG-re egy egyedi Stream Providerrel](/cells/english/java/advanced-features/aspose-cells-java-custom-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

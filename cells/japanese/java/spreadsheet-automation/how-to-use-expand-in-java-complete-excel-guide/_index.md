@@ -44,10 +44,6 @@ title: JavaでExpandを使用する方法 – 完全なExcelガイド
 url: /ja/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で EXPAND を使う方法 – 完全 Excel ガイド
 
 Excel を Java で自動化するときに **EXPAND の使い方** を疑問に思ったことはありませんか？ 開発者は皆、無限ループを書かずに配列を行に展開する方法を常に質問しています。良いニュースは、単一の数式でそれができ、ワークブックにその数式を挿入する Java コードも意外に短いということです。
@@ -265,8 +261,3 @@ public class ExpandDemoFull {
 - [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

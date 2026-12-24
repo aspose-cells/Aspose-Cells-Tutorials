@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.Cells .NET 進行資料透視表格式化：資料分析師綜合指南
 
 在數據分析和報告領域，將原始數據轉換為富有洞察力的儀表闆對於明智的決策至關重要。 Excel 中的資料透視表是動態彙總和探索複雜資料集的寶貴工具。然而，要有效地格式化這些表格需要專門的技能和工具。 Aspose.Cells for .NET 提供了一個強大的解決方案，可以輕鬆管理 Excel 文件，讓您可以以前所未有的方式自訂資料透視表。
@@ -184,11 +177,3 @@ A：使用以下方法刷新資料透視表 `pivotTable.RefreshData()` 在套用
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 使用 Aspose.Cells for .NET 將您的數據報告提升到新的水平，並從您的數據集中獲得強大的洞察力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

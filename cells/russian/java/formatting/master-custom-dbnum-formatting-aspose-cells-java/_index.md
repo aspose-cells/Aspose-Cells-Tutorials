@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение пользовательского форматирования десятичных чисел с помощью Aspose.Cells в Java
 Откройте для себя мощь форматирования чисел в стиле Excel в ваших приложениях Java с помощью Aspose.Cells. Это всеобъемлющее руководство проведет вас через реализацию пользовательского форматирования десятичных чисел (DBNum), что сделает ваше представление данных точным и профессиональным.
 
@@ -179,11 +172,3 @@ Aspose.Cells позволяет использовать различные пр
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Начните свое путешествие с Aspose.Cells сегодня и улучшите способ обработки данных Excel в Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

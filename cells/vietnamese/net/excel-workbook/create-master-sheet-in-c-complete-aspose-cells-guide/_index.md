@@ -22,10 +22,6 @@ title: Tạo bảng chính trong C# – Hướng dẫn đầy đủ Aspose.Cells
 url: /vi/net/excel-workbook/create-master-sheet-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo sheet master trong C# – Hướng dẫn đầy đủ Aspose.Cells
 
 Bạn đã bao giờ cần **tạo sheet master** trong một tệp Excel nhưng không chắc cách xử lý một loạt các sheet chi tiết có cùng tên gốc? Bạn không đơn độc. Trong nhiều trường hợp báo cáo, bạn sẽ có hàng chục tab chi tiết, và hành vi mặc định của hầu hết các thư viện là ném ngoại lệ khi hai sheet có cùng tên.
@@ -238,8 +234,3 @@ Chắc chắn rồi. Phương thức `Save` ghi ra gói Open XML mà Excel mong 
 | Mẹo | Lý do quan trọng |
 |-----|----------------|
 | **Dispose `Workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o Aspose.Cells .NET: Manipulação de pasta de trabalho e marcadores de PDF
 
 No cenário digital atual, a gestão de dados é crucial para empresas que buscam otimizar suas operações e aumentar a eficiência. Seja lidando com grandes conjuntos de dados ou precisando de uma maneira sistemática de organizar informações em documentos, gerenciar pastas de trabalho do Excel e configurar marcadores de PDF de forma eficaz pode economizar tempo e aumentar a produtividade. Este tutorial guiará você pelo processo de utilização do Aspose.Cells .NET para manipular células de pastas de trabalho e criar marcadores estruturados em PDFs.
@@ -243,11 +236,3 @@ R5: Use técnicas de streaming e processamento em lote para gerenciar o uso de m
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Embarque em sua jornada com o Aspose.Cells .NET hoje mesmo e libere todo o potencial da manipulação do Excel e PDF em seus aplicativos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

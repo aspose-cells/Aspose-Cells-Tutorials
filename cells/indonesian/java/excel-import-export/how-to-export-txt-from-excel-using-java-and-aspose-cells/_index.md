@@ -57,10 +57,6 @@ title: Cara mengekspor txt dari Excel menggunakan Java dan Aspose.Cells
 url: /id/java/excel-import-export/how-to-export-txt-from-excel-using-java-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekspor txt dari Excel menggunakan Java dan Aspose.Cells
 
 Jika Anda perlu **how to export txt** dari sebuah workbook Excel, panduan ini menyediakan solusi lengkap. Anda akan melihat cara mengatur digit signifikan, mempertahankan digit signifikan, dan akhirnya menyimpan workbook sebagai txt dengan hanya beberapa baris kode Java.
@@ -244,8 +240,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang dibangun di atas teknik
 - [Simpan Excel sebagai txt – Panduan Lengkap C# untuk Mengekspor Angka dengan Digit Signifikan](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [Cara mengekspor Excel ke TXT dengan digit signifikan terbatas menggunakan Java](/cells/english/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
 - [Atur Pemisah Sel Kustom – Ekspor Tabel Excel ke TXT](/cells/english/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

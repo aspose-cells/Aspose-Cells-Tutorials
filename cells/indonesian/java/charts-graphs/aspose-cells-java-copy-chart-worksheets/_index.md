@@ -12,12 +12,6 @@ url: /id/java/charts-graphs/aspose-cells-java-copy-chart-worksheets/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyalin Diagram Antara Lembar dengan Aspose.Cells untuk Java
 
 ## Pendahuluan
@@ -220,11 +214,3 @@ A: Aspose.Cells untuk Java mendukung JDK 8 dan yang lebih baru.
 **Terakhir Diperbarui:** 2026-04-05  
 **Diuji Dengan:** Aspose.Cells 25.3 for Java  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

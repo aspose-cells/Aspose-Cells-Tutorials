@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nascondi le schede del foglio di calcolo
 
 ## Introduzione
@@ -123,11 +117,3 @@ No, nascondere le schede è specifico per i formati di file Excel come `.xls` E 
 
 ### Aspose.Cells è lo strumento migliore per manipolare programmaticamente i file Excel?  
 Aspose.Cells è una delle librerie più potenti per la manipolazione di file Excel in .NET. Offre un'ampia gamma di funzionalità e funziona senza la necessità di avere Microsoft Excel installato sul computer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

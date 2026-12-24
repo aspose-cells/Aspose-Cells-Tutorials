@@ -23,10 +23,6 @@ title: Skapa ny arbetsbok – Hur man kopierar ett kalkylblad med en pivottabell
 url: /sv/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ny arbetsbok – Kopiera kalkylblad & pivottabell i C#
 
 Har du någonsin behövt **create new workbook** som innehåller en färdig pivottabell utan att bygga om den från början? Du är inte ensam. I många rapporteringsscenarier har du en huvudfil (`src.xlsx`) med en komplex pivottabell, och du vill skicka en ren kopia (`dest.xlsx`) till en kund eller ett annat system. Den goda nyheten? Du kan göra det på bara två rader C#—och den här guiden visar dig exakt hur.
@@ -252,8 +248,3 @@ Du vet nu hur du **create new workbook** genom att kopiera ett kalkylblad som in
 - Fördjupa dig i Aspose.Cells `WorkbookDesigner` för mallbaserad rapportgenerering.
 
 Prova det, justera sökvägarna, och se hur enkelt det är att leverera rena, pivottabell‑klara arbetsböcker. Har du frågor om kantfall eller licensiering? Lämna en kommentar nedan, och lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

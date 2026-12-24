@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка форматов отображения с помощью пользовательских чисел
 
 ## Введение
@@ -126,12 +120,3 @@ Aspose.Cells поддерживает множество форматов, вк�
 Конечно! Вы можете использовать пользовательские числовые форматы для отображения отрицательных чисел разными цветами или символами.
 ### Является ли Aspose.Cells для .NET бесплатным?
 Aspose.Cells предлагает бесплатную пробную версию, но для полной функциональности вам понадобится действующая лицензия. Вы можете получить [временная лицензия здесь](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

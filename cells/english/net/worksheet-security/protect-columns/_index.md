@@ -7,12 +7,6 @@ weight: 13
 url: /net/worksheet-security/protect-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protect Columns in Worksheet using Aspose.Cells
 
 ## Introduction
@@ -118,12 +112,3 @@ To remove protection, simply call `sheet.Unprotect()`. You can pass a password i
 Yes, you can pass a password as a parameter to `sheet.Protect("yourPassword")` to ensure only authorized users can unprotect the sheet.
 ### Is it possible to protect individual cells instead of entire columns?  
 Yes, you can lock individual cells by accessing each cell’s style and applying the lock property to them.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

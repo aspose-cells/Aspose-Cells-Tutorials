@@ -49,12 +49,6 @@ url: /ar/java/basic-excel-functions/countif-function-in-excel/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملف إكسل جافا – استخدام دالة COUNTIF في إكسل
 
 ## مقدمة عن دالة COUNTIF في إكسل باستخدام Aspose.Cells for Java
@@ -221,12 +215,3 @@ A: يمكنك العثور على دروس متقدمة ووثائق لـ Aspose
 - [Aspose.Cells for Java: كيفية إنشاء وتنسيق دفاتر عمل إكسل بكفاءة](/cells/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [كيفية إنشاء روابط تشعبية في إكسل باستخدام Aspose.Cells for Java - دليل خطوة بخطوة](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [إتقان Aspose.Cells for Java: إنشاء دفاتر عمل إكسل وجداول محورية بكفاءة](/cells/java/data-analysis/aspose-cells-java-excel-pivottables/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengidentifikasi Sel dalam Rentang Bernama Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -173,12 +166,3 @@ Pertimbangkan untuk menjelajahi lebih banyak fitur Aspose.Cells, seperti membuat
 - **Támogatási fórum:** [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
 
 Dengan panduan ini, Anda akan siap memanfaatkan kekuatan Aspose.Cells dalam aplikasi .NET Anda. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

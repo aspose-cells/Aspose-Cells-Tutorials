@@ -7,12 +7,6 @@ weight: 90
 url: /net/excel-display-settings-csharp-tutorials/hide-and-unhide-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hide And Unhide Worksheet
 
 ## Introduction
@@ -150,11 +144,3 @@ Absolutely! You can implement conditional logic in your code to determine whethe
 
 ### How do I get support for Aspose.Cells?
 You can access support through the [Aspose forum](https://forum.aspose.com/c/cells/9) for any questions or issues.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

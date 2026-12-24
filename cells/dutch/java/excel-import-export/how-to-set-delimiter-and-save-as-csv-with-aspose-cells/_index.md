@@ -59,10 +59,6 @@ title: Hoe een scheidingsteken instellen en opslaan als CSV met Aspose.Cells
 url: /nl/java/excel-import-export/how-to-set-delimiter-and-save-as-csv-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een scheidingsteken instellen en opslaan als CSV met Aspose.Cells
 
 Als je **hoe je een scheidingsteken instelt** tijdens het exporteren van gegevens uit een Excel-werkmap, laat deze gids je een complete, end‑to‑end oplossing zien met Aspose.Cells voor Java. Je leert hoe je het CSV‑scheidingsteken configureert, het aantal significante cijfers beperkt, een CSV‑string exporteert en dynamische‑array‑formules vernieuwt na het laden van een werkmap.
@@ -305,8 +301,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel te laden en op te slaan als CSV met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Hoe een CSV‑bestand te laden met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/workbook-operations/load-csv-aspose-cells-java-tutorial/)
 - [Hoe CSV‑bestanden te laden met aangepaste parsers in Java met Aspose.Cells](/cells/english/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

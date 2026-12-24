@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การนำลำดับหน้าไปใช้ในเวิร์กชีต
 
 ## การแนะนำ
@@ -75,12 +69,3 @@ workbook.Save(dataDir + "SetPageOrder_out.xls");
 แม้ว่า Aspose.Cells อนุญาตให้ตั้งค่าการพิมพ์ แต่คุณจะต้องเปิดไฟล์ที่บันทึกใน Excel เพื่อดูตัวอย่าง เนื่องจากไม่มีการดูตัวอย่างโดยตรงใน Aspose
 ### การตั้งค่าลำดับหน้านี้เข้ากันได้กับรูปแบบอื่นเช่น PDF หรือไม่
 ใช่ เมื่อตั้งค่าแล้ว ลำดับหน้าจะใช้กับไฟล์ PDF ที่ส่งออกหรือรูปแบบอื่นที่รองรับ เพื่อให้แน่ใจว่าการไหลของหน้ามีความสม่ำเสมอ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

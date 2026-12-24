@@ -36,10 +36,6 @@ title: Πώς να χωρίσετε στήλες στη Java με το Aspose.Ce
 url: /el/java/data-manipulation/how-to-split-columns-in-java-with-aspose-cells-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χωρίσετε στήλες σε Java με το Aspose.Cells – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **πώς να χωρίσετε στήλες** σε ένα φύλλο εργασίας Excel προγραμματιστικά, αυτός ο οδηγός σας δείχνει τη πλήρη διαδικασία με το Aspose.Cells για Java. Θα μάθετε επίσης πώς να **διαχωρίσετε συμβολοσειρά σε στήλες**, **αυτοματοποιήσετε την αξιολόγηση τύπων Excel** και **γράψετε τύπο σε κελί** χρησιμοποιώντας σύντομο, έτοιμο για παραγωγή κώδικα.
@@ -222,8 +218,3 @@ public class SplitColumnsExample {
 - [aspose cells java – Διαχωρισμός Ονομάτων σε Στήλες](/cells/english/java/cell-operations/aspose-cells-java-split-names-columns/)
 - [Αυτόματη Προσαρμογή Στηλών Excel σε Java Χρησιμοποιώντας Aspose.Cells](/cells/english/java/formatting/aspose-cells-java-auto-fit-excel-columns-guide/)
 - [Πώς να Διαγράψετε Κενές Στήλες στο Excel Χρησιμοποιώντας Aspose.Cells Java&#58; Ένας Πλήρης Οδηγός](/cells/english/java/worksheet-management/delete-blank-columns-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

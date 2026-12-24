@@ -34,10 +34,6 @@ title: Java Excel 처리에서 expand 함수를 사용하는 방법
 url: /ko/java/range-management/how-to-use-expand-function-in-java-excel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Excel 처리에서 EXPAND 함수 사용 방법
 
 Excel 파일을 Java에서 다룰 때 **how to use expand function**이 필요하다면, 이 가이드는 정확히 어떻게 하는지 보여줍니다. 튜토리얼을 마치면 `EXPAND` 수식을 사용해 셀 범위를 동적으로 확장하는 Java 프로젝트에서 Excel 파일을 읽고 쓸 수 있게 됩니다.
@@ -228,8 +224,3 @@ public class ExpandFunctionDemo {
 - [How to Use SEQUENCE in Java Excel Workbook – Step‑by‑Step Guide](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
 - [How to Use WRAPCOLS in Java – Complete Excel WRAPCOLS Example](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
 - [How to Use Reduce in Excel with Java – Lambda Formula Guide](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

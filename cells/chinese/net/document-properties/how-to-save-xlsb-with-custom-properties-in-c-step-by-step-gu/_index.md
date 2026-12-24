@@ -20,10 +20,6 @@ title: 如何在 C# 中保存带有自定义属性的 XLSB – 步骤指南
 url: /zh/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中保存带有自定义属性的 XLSB – 步骤指南
 
 是否曾想过 **如何保存 XLSB** 并在工作表上保留额外的元数据？你并不是唯一有此需求的人。在许多企业场景中，你需要一个二进制的 Excel 文件，同时还能携带自己的键/值对——比如合同编号、处理标记或版本标签。  
@@ -227,8 +223,3 @@ foreach (Worksheet ws in workbook.Worksheets)
 尝试这些想法，你很快就会成为团队中 Excel 自动化的首选专家。如有疑问或遇到棘手场景，欢迎在下方留言，祝编码愉快！  
 
 ![如何使用自定义属性保存 XLSB](/images/how-to-save-xlsb.png)   <!-- Image alt includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

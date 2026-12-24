@@ -36,10 +36,6 @@ title: Comment supprimer le filtre automatique d’un tableau dans Excel à l’
 url: /fr/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment supprimer le filtre automatique d'un tableau dans Excel avec Java
 
 Si vous devez **supprimer le filtre automatique d'un tableau** dans un classeur Excel, ce guide vous montre exactement comment faire. Vous apprendrez à **désactiver le filtre automatique dans Excel**, à charger le classeur avec Java, et éventuellement à masquer les flèches de filtre pour un rendu plus épuré.
@@ -153,8 +149,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Supprimer le filtre automatique d'Excel avec Java – Guide complet](/cells/english/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
 - [Comment effacer le filtre automatique dans Excel avec Java – Guide complet](/cells/english/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
 - [Comment désactiver le filtre automatique dans Excel avec Java – Guide complet](/cells/english/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

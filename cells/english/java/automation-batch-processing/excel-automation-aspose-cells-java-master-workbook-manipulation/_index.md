@@ -52,12 +52,6 @@ schemas:
       a subscription‑based model; all are detailed on the purchase page.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook with Aspose.Cells Java – Full Guide
 
 ## Introduction
@@ -242,12 +236,3 @@ A: You can choose a temporary evaluation license, a perpetual license, or a subs
 - [Master Workbook Cell Manipulation with Aspose.Cells in Java: A Complete Guide to Excel Automation](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Master Workbook Styling in Excel with Aspose.Cells Java: A Comprehensive Guide for Developers](/cells/java/formatting/excel-workbook-styling-aspose-cells-java/)
 - [Excel Automation and Batch Processing Tutorials for Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

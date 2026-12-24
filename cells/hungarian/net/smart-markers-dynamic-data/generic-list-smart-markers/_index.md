@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Általános lista használata az intelligens markerekben az Aspose.Cells függvényben
 
 ## Bevezetés
@@ -170,12 +164,3 @@ Ingyenes próbaverzióval kezdheted innen: [itt](https://releases.aspose.com/), 
 Az intelligens jelölők helyőrzők az Excel-sablonokban, amelyeket az Aspose.Cells feldolgozása során a tényleges adatok helyettesítenek.
 ### Alkalmas az Aspose.Cells nagy adathalmazokhoz?
 Abszolút! Az Aspose.Cells teljesítményre van optimalizálva, így képes hatékonyan kezelni a nagy adathalmazokat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

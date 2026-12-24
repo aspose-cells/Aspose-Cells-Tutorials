@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 中的資料集成
-
 
 資料整合是使用 Excel 的一個重要方面，它使您能夠匯集來自各種來源的信息，對其進行分析並做出明智的決策。在本指南中，我們將引導您完成使用 Aspose.Cells for Java 在 Excel 中進行資料整合的過程。您將找到逐步說明和原始程式碼範例來簡化您的工作流程。
 
@@ -111,11 +104,3 @@ Aspose.Cells for Java 提供免費試用，但需要許可證才能全面使用�
 雖然 Aspose.Cells for Java 是一個強大的選擇，但 Apache POI 等替代方案也提供了 Excel 整合功能。
 
 本綜合指南可以幫助您掌握使用 Aspose.Cells for Java 在 Excel 中進行資料整合。請隨意進一步探索並根據您的特定需求調整這些步驟。祝數據整合順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pembuatan Bagan Excel dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -219,11 +212,3 @@ kelas WorkbookSaving {
 3. **Penelitian Akademis**: Menyajikan temuan penelitian secara efektif menggunakan bagan yang disesuaikan dalam makalah atau presentasi akademis.
 
 4. **Perkiraan Keuangan**: Mengembangkan model keuangan dengan grafik dinamis untuk memprediksi tren dan hasil masa depan untuk perencanaan strategis yang lebih baik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

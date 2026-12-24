@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освойте Aspose.Cells .NET для создания диаграмм: полное руководство по созданию диаграмм Excel на языке C#
 
 ## Введение
@@ -198,12 +191,3 @@ workbook.Save(outputDir + "outputHowToCreateChart.xlsx");
 
 ## Ресурсы
 - **Документация:** Узнайте больше на [Официальная документация Aspose](https://docs.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

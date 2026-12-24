@@ -62,10 +62,6 @@ title: Создание новой книги Excel — руководство �
 url: /ru/net/xps-and-pdf-operations/create-new-excel-workbook-unicode-xps-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание новой книги Excel – Руководство по Unicode и экспорту в XPS
 
 Задумывались ли вы когда‑нибудь, как **create new excel workbook**, который может работать с необычными символами и при этом быть печатаемым в виде XPS‑файла? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно сохранить Unicode‑глиф — например, японский кандзи с селектором варианта — внутри ячейки Excel, а затем экспортировать его в высококачественный XPS‑документ.  
@@ -240,14 +236,8 @@ A: Минимально. Aspose.Cells эффективно обрабатыва�
 
 ![Снимок XPS‑вывода, показывающий специальный Unicode‑символ — create new excel workbook](/images/xps-unicode-output.png)
 
-
 ## Что стоит изучить дальше?
 
 - [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с книгой](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Создать и сохранить книгу Excel как PDF в ASP.NET с использованием Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Экспорт книги Excel в изображение с помощью Aspose.Cells для Java: пошаговое руководство](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: How to Turn Off Auto Filter in Excel with Java – Full Guide
 url: /java/spreadsheet-automation/how-to-turn-off-auto-filter-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Turn Off Auto Filter in Excel with Java – Full Guide
 
 Ever wondered **how to turn off auto filter** in an Excel workbook without opening the file manually? You're not the only one. In many automation pipelines we need to *remove auto filter excel* rows, clean up dropdown arrows, or simply ship a clean copy of a report. The good news? With a few lines of Java you can disable the filter on any table, and the result is a tidy spreadsheet ready for distribution.
@@ -238,17 +234,10 @@ That’s it! You now know **how to turn off auto filter** in Excel, how to **rem
 
 Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Filter Blank Cells in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [Get Hidden Row Indices After Refreshing Auto Filter in Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

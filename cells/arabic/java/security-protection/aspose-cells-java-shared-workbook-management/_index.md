@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان المصنفات المشتركة في Java باستخدام Aspose.Cells
 
 ## مقدمة
@@ -148,11 +141,3 @@ A4: استخدم طرق كفاءة الذاكرة التي توفرها Aspose.C
 - **نسخة تجريبية مجانية**: [تجربة مجانية لـ Aspose Cells](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة**: [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

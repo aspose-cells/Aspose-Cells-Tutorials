@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak sloučit a přejmenovat excelovské listy pomocí Aspose.Cells pro .NET: Podrobný návod
 
 ## Zavedení
@@ -176,11 +169,3 @@ Jste připraveni začít? Implementujte toto řešení ve svém dalším projekt
 - **Bezplatná zkušební verze a dočasná licence**Získejte přístup k bezplatným zkušebním verzím a požádejte o dočasné licence k testování na příslušných stránkách.
 
 Díky tomuto tutoriálu jste nyní vybaveni pro snadné zvládání složitých operací s excelovými soubory pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

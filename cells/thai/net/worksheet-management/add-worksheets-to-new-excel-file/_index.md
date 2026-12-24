@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเวิร์กชีตลงในไฟล์ Excel ใหม่โดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -109,11 +103,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 ใช้ `worksheet.Name = "New Name";` เพื่อตั้งชื่อให้กับแผ่นงานแต่ละแผ่นแบบกำหนดเอง
 ### 5. ฉันจะได้รับการสนับสนุนที่ไหนหากประสบปัญหา?
 หากมีปัญหาใด ๆ โปรดตรวจสอบ [ฟอรั่มสนับสนุน Aspose.Cells](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

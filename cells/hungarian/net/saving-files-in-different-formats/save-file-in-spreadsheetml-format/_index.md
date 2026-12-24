@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fájl mentése SpreadsheetML formátumban
 
 ## Bevezetés
@@ -75,11 +69,3 @@ Igen, az Aspose.Cells ingyenes próbaverziót kínál, de hosszú távú haszná
 Az Aspose.Cells elsősorban a .NET nyelveket támogatja, beleértve a C#-t és a VB.NET-et.
 ### Hol találok további forrásokat és támogatást?
 Hozzáférhetsz a teljes [dokumentáció](https://reference.aspose.com/cells/net/), vagy kérjen segítséget a [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

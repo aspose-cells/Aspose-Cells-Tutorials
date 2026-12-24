@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET용 Aspose.Cells를 사용하여 행 복사
 
 ## 소개
@@ -81,11 +75,3 @@ excelWorkbook1.Save(dataDir + "output.xls");
 네, Aspose.Cells는 .NET Framework, .NET Core, .NET Standard를 지원하여 다양한 .NET 환경에서 유연성을 제공합니다.
 ### Aspose.Cells for .NET을 사용하려면 라이선스가 필요합니까?  
 무료 체험판이 제공되지만 [임시 또는 정식 면허](https://purchase.aspose.com/buy) 모든 기능을 활용하고 모든 제한을 제거하려면 권장됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

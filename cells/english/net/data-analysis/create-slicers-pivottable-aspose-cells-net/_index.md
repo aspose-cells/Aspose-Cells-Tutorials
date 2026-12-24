@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Create Slicers in PivotTables Using Aspose.Cells for .NET
 
 ## Introduction
@@ -200,12 +193,3 @@ For more detailed information and additional resources:
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 By leveraging these resources, you can further enhance your skills in using Aspose.Cells for dynamic Excel data manipulation. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

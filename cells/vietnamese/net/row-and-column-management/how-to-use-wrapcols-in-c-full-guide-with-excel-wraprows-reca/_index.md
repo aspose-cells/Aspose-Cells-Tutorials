@@ -61,10 +61,6 @@ title: Cách sử dụng wrapcols trong C# – Hướng dẫn đầy đủ với
 url: /vi/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cách sử dụng wrapcols trong C# – Hướng dẫn đầy đủ với Excel WRAPROWS & Tính lại công thức
 
 Bạn đã bao giờ tự hỏi **cách sử dụng wrapcols** khi cần chuyển đổi một danh sách dài thành một lưới gọn gàng chưa? Có thể bạn đã thử thủ thuật sao chép‑dán thủ công, nhưng nó chậm, dễ gây lỗi và thực sự phiền phức. Tin tốt là gì? `WRAPCOLS` của Excel (cùng với anh em `WRAPROWS`) có thể thực hiện công việc nặng cho bạn—*và* bạn có thể điều khiển chúng từ mã C#.
@@ -280,7 +276,6 @@ Bạn cứ tự do chỉnh sửa mẫu, thêm kiểu dáng, hoặc tích hợp v
 
 ![Sơ đồ cho thấy cách wrapcols và wraprows biến một cột đơn thành lưới – ví dụ cách sử dụng wrapcols](wrapcols-wraprows-diagram.png "ví dụ cách sử dụng wrapcols")
 
-
 ## Bạn nên học gì tiếp theo?
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -288,8 +283,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách sử dụng Aspose.Cells cho .NET để nhóm hàng và cột trong Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [Cách ẩn hàng và cột trong Excel bằng Aspose.Cells .NET: Hướng dẫn toàn diện](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
 - [Cách tạo và cấu hình Excel Workbooks với Aspose.Cells .NET: Hướng dẫn từng bước](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

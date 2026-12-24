@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formuły i opcje obliczeniowe programu Excel
 
 ## Wstęp
@@ -109,11 +103,3 @@ Dowiedz się, jak przy użyciu Aspose.Cells dla .NET w C# utworzyć skoroszyt Ex
 Krok po kroku pokażemy, jak w C# przy użyciu Aspose.Cells stworzyć skoroszyt Excel i dodać do niego formuły.
 ### [Ewaluacja formuły Excel z dynamicznym zakresem sumy przy użyciu zmiennych](./evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/)
 Dowiedz się, jak programowo ocenić formułę sumującą zakres określany zmiennymi w Aspose.Cells dla .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

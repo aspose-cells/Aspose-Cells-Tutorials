@@ -56,10 +56,6 @@ title: Vytvořit Excel sešit v Pythonu s podmíněným formátováním a barvou
 url: /cs/python/formulas-and-functions/create-excel-workbook-python-with-conditional-formatting-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit Excel workbook python s podmíněným formátováním a barvou pozadí buňky
 
 Pokud potřebujete rychle **create Excel workbook python**, tento průvodce vám přesně ukáže, jak na to. Uvidíte kompletní, spustitelný příklad, který přidává **excel conditional formatting python**, mění **cell background color python** a **format cells date python** pro zvýraznění „Yesterday“.
@@ -287,8 +283,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create Excel Workbook Python – Complete Guide with Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

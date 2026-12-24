@@ -50,10 +50,6 @@ title: Docker-Image erstellen und Docker-Container ausführen – Komplettanleit
 url: /de/python/import-and-export/build-docker-image-and-run-docker-container-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docker‑Image erstellen und Docker‑Container ausführen – Komplettanleitung
 
 Haben Sie sich jemals gefragt, wie man ein **docker image** für eine einfache Web‑App erstellt und es dann reibungslos zum Laufen bringt? Sie sind nicht allein – viele Entwickler stoßen beim ersten Ausprobieren von Containerisierung auf dieselbe Hürde. In diesem Tutorial führen wir Sie durch den gesamten Prozess, vom Schreiben eines Dockerfiles über das Exponieren des richtigen Ports bis hin zur Verwendung von `docker run`, um diesen Port auf Ihren Host zuzuordnen. Am Ende wissen Sie genau, wie man **run docker container** mit korrekter Port‑Zuordnung ausführt, und Sie werden verstehen, warum das Exponieren eines Ports in Docker wichtig ist.
@@ -281,7 +277,6 @@ Was kommt als Nächstes? Versuchen Sie, die Flask‑App durch ein Go‑Binary zu
 
 Viel Spaß beim Containerisieren
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -289,8 +284,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Meistern Sie die Bilddarstellung in Excel mit Aspose.Cells für .NET: Ein umfassender Leitfaden](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
 - [Wie man einem Diagramm ein Bild hinzufügt mit Aspose.Cells für .NET: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [Wie man Bild‑Hyperlinks in .NET‑Arbeitsmappen mit Aspose.Cells für erweiterte Interaktivität hinzufügt](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

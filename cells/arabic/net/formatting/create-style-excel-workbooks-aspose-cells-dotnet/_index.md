@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء مصنفات Excel وتنسيقها باستخدام Aspose.Cells لـ .NET (دليل 2023)
 
 ## مقدمة
@@ -215,11 +208,3 @@ A2: يدعم Aspose.Cells تنسيقات مختلفة، بما في ذلك XLSX�
 - **تحميل**:احصل على أحدث إصدار من [إصدارات Aspose](https://releases.aspose.com/cells/net/)
 - **شراء**:شراء ترخيص أو الحصول على نسخة تجريبية في [شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية على [تنزيلات Aspose](https://downloads.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

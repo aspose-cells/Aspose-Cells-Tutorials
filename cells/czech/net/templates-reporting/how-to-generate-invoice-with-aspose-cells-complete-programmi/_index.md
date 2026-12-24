@@ -43,10 +43,6 @@ title: Jak generovat fakturu pomocí Aspose.Cells – Kompletní programovací p
 url: /cs/net/templates-reporting/how-to-generate-invoice-with-aspose-cells-complete-programmi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak generovat fakturu pomocí Aspose.Cells – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli, **jak generovat fakturu** soubory bez ručního zadávání čísel do Excelu? Nejste v tom sami. V mnoha aplikacích pro malé podniky je problém v tom, že vezmete připravenou šablonu faktury, vložíte data zákazníka a získáte úhledný soubor XLSX připravený k odeslání e-mailem.  
@@ -288,8 +284,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit a uložit Excel soubory pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Jak načíst Excel sešit bez definovaných názvů pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Jak načíst Excel sešit a nastavit velikosti tiskárny pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Festlegen der maximalen Zeilenanzahl gemeinsamer Formeln in Excel
 
 ## Einführung
@@ -105,11 +99,3 @@ Aspose.Cells bietet eine kostenlose Testversion an. Für die weitere Nutzung ist
 Aspose.Cells ermöglicht die nahtlose Bearbeitung von Excel-Dateien, einschließlich der Erstellung, Änderung und Konvertierung von Dateien, ohne dass Microsoft Excel installiert sein muss.
 ### Wo finde ich weitere Dokumentation zu Aspose.Cells?
 Sie können die umfassende Dokumentation einsehen [Hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

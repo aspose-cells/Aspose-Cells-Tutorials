@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastera Excel-automation med Aspose.Cells Java: Skapa direkt arbetsböcker
 
 ## Introduktion
@@ -194,12 +187,3 @@ Utforska avancerade funktioner som diagrammanipulation, formelberäkning och vil
 - **Stöd:** Har du frågor? Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din automatiseringsresa inom Excel idag och lås upp en värld av effektivitet med Aspose.Cells för Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Kích hoạt phân tích thời kỳ Nhật Bản trong C# với Aspose.C
 url: /vi/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bật tính năng phân tích thời kỳ Nhật Bản trong C# với Aspose.Cells
 
 Bạn đã bao giờ cần **enable japanese era parsing** khi tạo file Excel cho khách hàng Nhật Bản chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi lịch Nhật Bản truyền thống (令和, 平成, v.v.) xuất hiện trong dữ liệu. Tin tốt là Aspose.Cells giúp bạn nhận diện các ngày theo thời kỳ này và chuyển chúng thành giá trị Gregorian tiêu chuẩn một cách dễ dàng.
@@ -192,8 +188,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử kết hợp **set workbook 
 - [Load Excel Workbooks with Culture-Specific Dates using Aspose.Cells for .NET](/cells/english/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Load Workbook Culture Specific Dates Aspose Cells Net](/cells/chinese/net/formatting/load-workbook-culture-specific-dates-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

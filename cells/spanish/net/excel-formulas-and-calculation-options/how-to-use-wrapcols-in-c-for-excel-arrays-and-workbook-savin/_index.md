@@ -50,10 +50,6 @@ title: Cómo usar WRAPCOLS en C# para matrices de Excel y guardar el libro de tr
 url: /es/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar WRAPCOLS en C# – agregar fórmulas, forzar cálculo y guardar Excel
 
 Si necesitas **how to use WRAPCOLS** en un proyecto C#, esta guía te muestra exactamente eso y por qué es importante. También aprenderás cómo **force formula calculation**, **write Excel file C#**, y **save workbook to file** usando la biblioteca Aspose.Cells.
@@ -242,8 +238,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Crear nuevo libro de trabajo en C# – agregar fórmula y guardar archivo Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Cómo calcular la cotangente en Excel con C# – crear libro de trabajo, usar EXPAND,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [Cómo guardar páginas específicas de un archivo Excel como PDF usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعطيل شريط جدول المحور برمجيًا في .NET
 
 ## مقدمة
@@ -93,11 +87,3 @@ Aspose.Cells هي مكتبة .NET مصممة لإدارة ملفات Excel وت�
 يدعم Aspose.Cells مجموعة كبيرة من التنسيقات بما في ذلك XLS وXLSX وODS وغيرها الكثير.
 ### كيف يمكنني الحصول على ترخيص مؤقت لـ Aspose.Cells؟
 يمكنك الحصول على ترخيص مؤقت عن طريق زيارة [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

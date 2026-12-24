@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Charger et parcourir des lignes Excel avec Aspose.Cells en Java
 
 ## Introduction
@@ -172,12 +165,3 @@ Vous avez appris à charger et à parcourir les lignes d'un fichier Excel avec A
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 En explorant ces ressources, vous pourrez approfondir votre compréhension d'Aspose.Cells et de ses fonctionnalités. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

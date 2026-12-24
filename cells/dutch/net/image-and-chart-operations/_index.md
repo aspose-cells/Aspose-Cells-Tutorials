@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beeld- en grafiekbewerkingen
 
 ## Invoering
@@ -47,11 +41,3 @@ Leer stap voor stap hoe u een Excel-werkblad met Aspose.Cells in C# opslaat als 
 Leer hoe u Excel-werkbladen naar PNG-afbeeldingen exporteert met Aspose.Cells in een volledige stapsgewijze handleiding.
 ### [Hoe Excel-bereik exporteren als afbeelding met C# en Aspose.Cells](./how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 Leer hoe u een bereik in een Excel-werkblad kunt exporteren als afbeelding met C# en Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

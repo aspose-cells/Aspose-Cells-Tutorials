@@ -62,12 +62,6 @@ url: /zh-hant/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labe
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 更改圖表資料標籤與修改 Excel 圖表
 
 ## 簡介
@@ -268,17 +262,8 @@ A: 能，只要加入 Maven/Gradle 相依性，並將活頁簿處理程式碼注
 **測試環境：** Aspose.Cells 24.12 for Java  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [如何使用 Aspose.Cells for Java 自動調整 Excel 圖表資料標籤](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [如何使用 Aspose.Cells for Java 為 Excel 圖表新增標籤](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [精通 Aspose.Cells Java：Excel 圖表客製化完整指南](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

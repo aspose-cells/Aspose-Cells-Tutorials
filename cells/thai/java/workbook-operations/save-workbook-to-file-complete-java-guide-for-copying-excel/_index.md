@@ -29,10 +29,6 @@ title: บันทึกเวิร์กบุ๊กลงไฟล์ – �
 url: /th/java/workbook-operations/save-workbook-to-file-complete-java-guide-for-copying-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Workbook to File – คู่มือ Java ฉบับสมบูรณ์สำหรับการคัดลอกช่วง Excel
 
 เคยสงสัยไหมว่าจะแบบ **save workbook to file** อย่างไรหลังจากย้ายข้อมูลใน Excel ด้วย Java? คุณไม่ได้เป็นคนเดียว—นักพัฒนาต้องทำการคัดลอกแผ่นงาน, ย้าย pivot table, หรือเพียงแค่ดึงบล็อกเซลล์จากไฟล์หนึ่งไปยังอีกไฟล์หนึ่งอยู่เสมอ  
@@ -240,8 +236,3 @@ The following tutorials cover closely related topics that build on the technique
 - [ทำความชำนาญการจัดการไฟล์ Excel ด้วย Aspose.Cells สำหรับ Java | คู่มือการดำเนินการเวิร์กบุ๊ก](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [วิธีสร้าง Named Range ด้วย Workbook Scope ใน Aspose.Cells Java เพื่อการจัดการข้อมูล Excel ที่ดียิ่งขึ้น](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [คัดลอก Worksheet จาก Workbook หนึ่งไปยังอีก Workbook หนึ่งโดยใช้ Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

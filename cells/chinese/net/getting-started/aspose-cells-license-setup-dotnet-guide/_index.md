@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在.NET中设置和验证Aspose.Cells许可证
 
 ## 介绍
@@ -180,11 +173,3 @@ PM> NuGet\Install-Package Aspose.Cells
 - **临时执照：** [在此请求](https://purchase.aspose.com/temporary-license/)
 
 欢迎随意探索这些资源并立即开始在您的项目中实施 Aspose.Cells！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

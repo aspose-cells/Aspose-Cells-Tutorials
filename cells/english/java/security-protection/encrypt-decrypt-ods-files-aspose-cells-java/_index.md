@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Encrypt and Decrypt ODS Files Using Aspose.Cells for Java
 
 In today's data-driven world, securing sensitive information is paramount. Whether you're dealing with financial reports or personal data, ensuring your files are protected is crucial. This comprehensive guide will walk you through the process of encrypting and decrypting ODS files using Aspose.Cells for Java—a robust library that simplifies these tasks.
@@ -177,11 +170,3 @@ You've now learned how to encrypt and decrypt ODS files using Aspose.Cells for J
 - **Support Forum**: [Aspose Support](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you're well-equipped to implement file encryption and decryption in your Java applications using Aspose.Cells. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

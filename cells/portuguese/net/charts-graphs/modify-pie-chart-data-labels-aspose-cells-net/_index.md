@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como modificar rótulos de dados de gráficos de pizza usando Aspose.Cells .NET: um guia completo
 
 ## Introdução
@@ -159,11 +152,3 @@ A5: Faça um loop em cada `NSeries` no seu gráfico e aplique etapas semelhantes
 - **Teste gratuito:** [Obtenha um teste gratuito](https://releases.aspose.com/cells/net/)
 - **Licença temporária:** [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** Para qualquer dúvida, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحميل الأوراق المرئية فقط في Excel باستخدام Aspose.Cells لـ .NET
 ## مقدمة
 قد يكون التعامل مع مصنفات Excel كبيرة الحجم أمرًا مرهقًا عندما لا تحتاج إلى جميع البيانات. يُحسّن تحميل الأوراق المرئية فقط الأداء والكفاءة بشكل ملحوظ. يرشدك هذا البرنامج التعليمي خلال استخدام **Aspose.Cells لـ .NET** لتحقيق ذلك، تم تطوير مكتبة قوية تسمح بالتفاعل السلس مع ملفات Excel في بيئات .NET.
@@ -130,11 +123,3 @@ Console.WriteLine("Sheet2: A1: {0}", loadWorkbook.Worksheets["Sheet2"].Cells["A1
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

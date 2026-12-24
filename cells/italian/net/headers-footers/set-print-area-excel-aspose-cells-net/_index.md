@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come impostare un'area di stampa in Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -153,11 +146,3 @@ Pronti ad approfondire? Applicate queste tecniche ai vostri progetti e scoprite 
 - **Forum di supporto:** [Supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Utilizzando Aspose.Cells per .NET, è possibile gestire in modo efficiente le aree di stampa nelle cartelle di lavoro di Excel e migliorare i flussi di lavoro di elaborazione dei documenti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

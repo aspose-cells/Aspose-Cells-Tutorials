@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells 스마트 마커에서 동적 수식 사용
 
 ## 소개 
@@ -82,11 +76,3 @@ Aspose.Cells for .NET을 사용하여 스마트 마커에서 동적 수식을 �
 네! 무료 체험판을 다운로드할 수 있습니다. [Aspose.Cells 다운로드 페이지](https://releases.aspose.com/).
 ### Aspose.Cells를 사용하는 동안 문제가 발생하면 어떻게 해야 하나요?  
 지원을 요청할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9) 문제나 질문이 있으면 도움을 받으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

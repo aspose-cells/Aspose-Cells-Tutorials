@@ -53,10 +53,6 @@ title: Чтение даты из Excel в Java с Aspose.Cells – полное
 url: /ru/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение даты из Excel в Java с Aspose.Cells – полное руководство
 
 Если вам нужно **читать дату из Excel** листы, содержащие строки с японскими эпохами, вы попали по адресу. Во многих устаревших бухгалтерских или государственных таблицах дата хранится как “令和3年5月10日”, и преобразование её в стандартный григорианский `LocalDateTime` может быть ошибочным. В этом руководстве показано, шаг за шагом, как включить парсинг с учётом эпох, прочитать значение ячейки и **извлечь datetime из Excel** с помощью Aspose.Cells для Java.
@@ -278,11 +274,3 @@ A: Да, действительная лицензия Aspose.Cells снимае
 - [Разобрать дату японской эпохи из Excel в Java: полное руководство](/cells/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/)
 - [Чтение файлов Excel в Java с Aspose.Cells – полное руководство](/cells/java/automation-batch-processing/aspose-cells-java-excel-manipulation/)
 - [Сохранение книги Excel с Aspose.Cells для Java – полное руководство](/cells/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

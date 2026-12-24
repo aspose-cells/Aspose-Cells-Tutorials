@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation du type de soulignement de police dans Excel
 
 ## Introduction
@@ -124,11 +118,3 @@ Oui ! Aspose propose un essai gratuit et une licence temporaire à des fins d'�
 Aspose.Cells prend en charge divers formats, notamment XLS, XLSX, CSV et bien d'autres.
 ### Où puis-je trouver de l'aide ou du support pour Aspose.Cells ?
 Vous pouvez accéder au support communautaire et aux forums sur le site Web d'Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

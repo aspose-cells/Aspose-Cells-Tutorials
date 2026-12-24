@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: Excel-werkmappen laden en converteren naar PDF
 
 ## Invoering
@@ -172,11 +165,3 @@ A: Absoluut! Je kunt eenvoudig itereren over een verzameling Excel-bestanden, wa
 
 **V: Hoe ga ik om met verschillende landinstellingen of getalnotaties bij het converteren naar PDF?**
 A: Aspose.Cells ondersteunt verschillende landinstellingen, die u tijdens het opslaan kunt configureren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

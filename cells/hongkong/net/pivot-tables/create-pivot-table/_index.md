@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在 Excel 中建立資料透視表
 
 以程式設計方式在 Excel 中建立資料透視表從未如此簡單！使用 Aspose.Cells for .NET，您可以產生 Excel 工作簿、新增結構化資料並建立用於動態資料分析的資料透視表。本教學將引導您初始化工作簿、填充資料、插入資料透視表以及配置其結構 - 全部使用 C# 完成。無論您是自動化報告還是分析銷售數據，此範例都將幫助您有效地簡化流程。  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/pivot-tables/create-pivot-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明
 若要在您的專案中使用 Aspose.Cells for .NET，請依照下列步驟操作：  
 
@@ -52,11 +41,3 @@
 要購買許可證，請訪問 [Aspose 購買頁面](https://purchase。aspose.com/buy).  
 如需完整文檔，請訪問 [Aspose.Cells for .NET文檔](https://docs。aspose.com/cells/net/).  
 若要探索完整的 API 參考，請查看 [Aspose.Cells for .NET API參考](https://reference。aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Comment supprimer des lignes dans Excel avec C# – protéger l’en‑t�
 url: /fr/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment supprimer des lignes dans Excel avec C# – protéger l’en‑tête du tableau
 
 Si vous devez savoir **comment supprimer des lignes** dans une feuille de calcul Excel en utilisant C#, ce guide vous montre une approche sûre qui protège l’en‑tête du tableau. Vous verrez également comment **read excel file c#** sans extraire l’en‑tête dans votre jeu de données, en **skip header rows** efficacement lors du traitement de la feuille.
@@ -186,8 +182,6 @@ Après la suppression, vous pouvez vouloir exporter les données restantes vers 
 
 ## Exemple complet, exécutable
 
-
-
 ## Ce que vous devriez apprendre ensuite
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités supplémentaires de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -195,8 +189,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment insérer et supprimer des lignes dans Excel avec Aspose.Cells pour .NET : guide complet](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Comment protéger des lignes dans Excel en utilisant Aspose.Cells pour .NET : guide complet](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
 - [Comment supprimer les lignes vides dans Excel en utilisant Aspose.Cells .NET pour le nettoyage de données](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

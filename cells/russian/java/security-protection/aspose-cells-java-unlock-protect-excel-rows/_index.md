@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как разблокировать и защитить строки рабочего листа в Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -180,11 +173,3 @@ A5: Бесплатная пробная версия дает полный до�
 - **Скачать**: Последняя версия от [Страница загрузки Aspose](https://releases.aspose.com/cells/java/).
 - **Покупка**: Купить лицензию напрямую через [Портал покупок Aspose](https://purchase.aspose.com/buy) для бесперебойного доступа.
 - **Поддерживать**: Посетите [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) по любым вопросам.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение операций с файлами Excel с помощью Aspose.Cells .NET: открытие, доступ, сортировка и сохранение
 
 ## Введение
@@ -243,11 +236,3 @@ The `DataSorter` объект позволяет сортировать данн
 - **Форум поддержки:** [Поддержка Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Интегрируя Aspose.Cells в свои проекты .NET, вы получаете надежный набор инструментов для управления файлами Excel, который может значительно повысить производительность и возможности обработки данных. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

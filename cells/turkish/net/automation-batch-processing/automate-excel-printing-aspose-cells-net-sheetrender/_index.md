@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells.NET ve SheetRender Kullanarak Excel Sayfalarını Yazdırma
 
 ## giriiş
@@ -202,11 +195,3 @@ A5: `SheetRender` Excel sayfaları için tasarlanmıştır, yazdırma için işl
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzun Aspose.Cells for .NET yolculuğunuzda size yardımcı olmasını umuyoruz. Mutlu kodlama ve yazdırma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

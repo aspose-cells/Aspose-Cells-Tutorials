@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 为 Excel 单元格添加边框
 在当今数据驱动的世界中，清晰有效地呈现信息至关重要。无论您是创建仪表板、财务报表还是项目计划，添加边框都可以显著提升文档的视觉吸引力。本教程将指导您使用 Aspose.Cells for .NET 为 Excel 单元格添加时尚的边框（使用 C#）。
 
@@ -148,11 +141,3 @@ workbook.Save(dataDir + "StyledWorkbook.xls");
 - **免费试用**：免费试用该库 [这里](https://releases.aspose.com/cells/net/)
 - **临时执照**：申请临时许可证以完全访问所有功能 [这里](https://purchase.aspose.com/temporary-license/)
 - **支持**：加入讨论或提问 [Aspose 论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

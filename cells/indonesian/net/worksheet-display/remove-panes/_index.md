@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalapok eltávolítása az Aspose.Cells használatával
 
 ## Bevezetés
@@ -79,11 +73,3 @@ Igen, több munkalapon keresztüli ismétléssel és a `RemoveSplit()` módszerr
 Meglátogathatod a [Aspose.Cells támogatói fórum](https://forum.aspose.com/c/cells/9) kérdéseket feltenni és szakértőktől segítséget kérni.
 ### Az Aspose.Cells működik a .NET Core-ral?  
 Igen, az Aspose.Cells kompatibilis a .NET Core-ral és a .NET Frameworkkel is, így sokoldalúan használható különböző projektekhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแสดงหรือซ่อนส่วนหัวของแถวและคอลัมน์ในเวิร์กชีต
 
 ## การแนะนำ
@@ -140,11 +134,3 @@ Aspose.Cells เป็นไลบรารีที่ต้องเสีย�
 
 ### จะเกิดอะไรขึ้นหากฉันพบปัญหาหรือข้อบกพร่อง?
 หากคุณประสบปัญหาใดๆ ขณะใช้ Aspose.Cells คุณสามารถขอความช่วยเหลือจากผู้เชี่ยวชาญได้ [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Создание Excel‑книги в C# — Полное руковод
 url: /ru/net/excel-workbook/create-excel-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel Workbook в C# – Полное руководство по программированию
 
 Когда‑нибудь задумывались, как **создать Excel workbook** в C# без борьбы с COM‑interop или грязными CSV‑трюками? Вы не одиноки. Многие разработчики нуждаются в чистом, .NET‑native способе создать файл .xlsx, поместить число в ячейку и затем экспортировать это значение в красиво отформатированную строку.  
@@ -273,8 +269,3 @@ Formatted cell value: 12345.68
 - [Мастер операций с Workbook в Aspose.Cells .NET: загрузка Excel‑файлов и отслеживание предшествующих ячеек](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
 - [Мастер форматирования ячеек Excel и управления Workbook с Aspose.Cells для .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Мастер Aspose.Cells для .NET: продвинутое управление Excel Workbook и ячейками](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: C#でExcelの名前をリネームし、テーブル名の競合を回避
 url: /ja/net/excel-advanced-named-ranges/how-to-rename-excel-name-in-c-and-avoid-table-name-conflicts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel の名前をリネームし、テーブル名の競合を回避する方法
 
 エラーを発生させずに **Excel の名前をリネームする方法** が必要な場合、本ガイドでは正確な手順を示します。テーブル名がブックレベルの名前と衝突する理由と、**C# で Excel ワークブックを作成** する際に安全にリネームする方法が分かります。
@@ -298,8 +294,3 @@ namespace ExcelRenameDemo
 - [Assign name to Excel table and avoid naming conflicts](/cells/english/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/)
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Create Excel Workbook in C# – Add Named Range & Set Table Name](/cells/english/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

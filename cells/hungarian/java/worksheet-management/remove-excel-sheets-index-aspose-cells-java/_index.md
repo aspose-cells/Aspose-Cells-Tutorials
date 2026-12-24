@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-táblázatok hatékony eltávolítása index alapján az Aspose.Cells segítségével Java-ban
 ## Bevezetés
 Az Excel-munkafüzetek programozott kezelése kihívást jelenthet, különösen akkor, ha hatékonyan kell eltávolítani a felesleges lapokat. Ez az oktatóanyag bemutatja, hogyan használható. **Aspose.Cells Java-hoz** a munkalapok indexük szerinti gyors és hatékony eltávolításához.
@@ -135,11 +128,3 @@ Részletesebb útmutatókért és dokumentációkért:
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose közösségi támogatás](https://forum.aspose.com/c/cells/9)
 Reméljük, hogy ez az oktatóanyag segít abban, hogy teljes mértékben kihasználd az Aspose.Cells for Java lehetőségeit az adatkezelési feladataidban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

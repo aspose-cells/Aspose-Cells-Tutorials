@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで外部ファイルへのリンクを追加する
 
 ## 導入
@@ -94,11 +88,3 @@ Aspose.Cells は、Excel ファイルをプログラムで作成および操作�
 包括的なガイドと例についてはドキュメントを参照してください。 [ここ](https://reference。aspose.com/cells/net/).
 ### Aspose.Cells ユーザー向けのテクニカル サポートは提供されますか?
 はい、Aspose サポートフォーラムでサポートを受けることができます。 [ここ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

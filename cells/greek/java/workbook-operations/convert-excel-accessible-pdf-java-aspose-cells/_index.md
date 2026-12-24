@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να μετατρέψετε αρχεία Excel σε προσβάσιμα PDF σε Java χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -173,12 +166,3 @@ System.out.println("Conversion to accessible PDF completed successfully!");
 - [Δωρεάν Δοκιμαστική Λήψη](https://releases.aspose.com/cells/java/)
 - [Πληροφορίες Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

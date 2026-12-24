@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-gegevens exporteren met Aspose.Cells .NET: een uitgebreide implementatiehandleiding
 
 **Titel:** Excel-gegevens exporteren met Aspose.Cells .NET - Een complete handleiding voor naadloze gegevensexport
@@ -175,12 +168,3 @@ Je zou nu een goed begrip moeten hebben van hoe je gegevens uit Excel kunt expor
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, bent u goed toegerust om het volledige potentieel van Aspose.Cells voor .NET te benutten bij uw data-exporttaken. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

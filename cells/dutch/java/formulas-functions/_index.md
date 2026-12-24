@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-formules en -functies - Zelfstudies voor Aspose.Cells Java
 
 Leer de rekenmogelijkheden van Excel kennen met onze uitgebreide Aspose.Cells-formuletutorials voor Java-ontwikkelaars. Deze praktische handleidingen laten zien hoe u rekenexpressies maakt en beheert, ingebouwde Excel-functies implementeert, formuleverwijzingen verwerkt en herberekeningsgedrag beheert. Elke tutorial biedt gedetailleerde Java-codevoorbeelden voor het werken met verschillende formuletypen, van eenvoudige rekenkundige tot complexe financiële, statistische en logische functies, waarmee u krachtige gegevensverwerkingsfuncties in uw applicaties kunt bouwen.
@@ -22,7 +15,6 @@ Leer de rekenmogelijkheden van Excel kennen met onze uitgebreide Aspose.Cells-fo
 - Stapsgewijze implementatie met volledige codevoorbeelden
 - Best practices en optimalisatietechnieken
 - Oplossingen voor veelvoorkomende uitdagingen in formules en functies
-
 
 ## Beschikbare tutorials
 
@@ -110,12 +102,3 @@ Leer hoe u de EXPAND-functie in Excel kunt toepassen via Java met Aspose.Cells, 
 - [Download Aspose.Cells voor Java](https://releases.aspose.com/cells/java/)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

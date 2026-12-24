@@ -21,10 +21,6 @@ title: Как создать PDF из рабочей книги — полное
 url: /ru/java/excel-import-export/how-to-create-pdf-from-a-workbook-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать PDF из рабочей книги – Полное руководство по Java
 
 Когда‑нибудь задавались вопросом **how to create PDF** напрямую из рабочей книги Excel без использования сторонних конвертеров? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда им нужен быстрый экспорт в PDF, предварительный просмотр в HTML или сложные формулы массивов — всё сразу.  
@@ -292,8 +288,3 @@ GridJs — легковесная JavaScript‑сетка, которую Aspose
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

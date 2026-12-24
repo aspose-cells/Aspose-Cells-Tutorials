@@ -72,12 +72,6 @@ url: /pt/java/basic-excel-functions/excel-date-functions-tutorial/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de Funções de Data do Excel
 
 Neste tutorial abrangente, **calculate date difference java** é nosso foco principal. Vamos percorrer como usar Aspose.Cells for Java para trabalhar com funções de data do Excel, desde a construção de datas até a obtenção do dia atual, cálculo de diferenças e localização de finais de mês. Seja aprimorando um mecanismo de relatórios ou automatizando planilhas, essas técnicas economizarão tempo e reduzirão erros. Vamos mergulhar!
@@ -270,19 +264,11 @@ Este tutorial ofereceu uma imersão profunda nas funções de data do Excel e de
 **Author:** Aspose  
 **Related Resources:** API Reference [here](https://reference.aspose.com/cells/java/) | Download Free Trial [here](https://releases.aspose.com/cells/java/)
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais Relacionados
 
 - [Domine o Sistema de Data 1904 no Excel Usando Aspose.Cells Java para Operações Eficazes de Células](/cells/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [Domine a Apresentação de Dados no Excel&#58; Formatação Numérica e de Data Personalizada com Aspose.Cells for Java](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Tutoriais de Fórmulas e Funções do Excel para Aspose.Cells Java](/cells/java/formulas-functions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 // Create a date style

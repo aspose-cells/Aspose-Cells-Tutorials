@@ -35,10 +35,6 @@ title: Tạo Workbook Excel có Định dạng trong Java – Hướng dẫn to�
 url: /vi/java/formatting/create-styled-excel-workbook-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Sổ làm việc Excel có Định dạng trong Java – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **create styled excel workbook** từ Java nhưng cảm thấy bối rối vì các chi tiết định dạng? Bạn không phải là người duy nhất. Dù bạn đang lấy dữ liệu từ cơ sở dữ liệu hay xuất báo cáo, việc có được giao diện đúng—ký hiệu tiền tệ, định dạng ngày, tiêu đề in đậm—có thể cảm giác như một công việc nặng nhọc.  
@@ -257,8 +253,3 @@ Các tutorial sau đây liên quan chặt chẽ và mở rộng các kỹ thuậ
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to create excel workbook with Aspose.Cells for Java - Adding a Label Shape](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
 - [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: สร้างแผ่นงานใหม่และคัดลอ�
 url: /th/java/range-management/create-new-worksheet-and-copy-excel-range-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแผ่นงานใหม่และคัดลอกช่วง Excel ด้วย Aspose.Cells
 
 หากคุณต้องการ **สร้างแผ่นงานใหม่** และย้ายข้อมูลภายในไฟล์ Excel, Aspose.Cells ทำให้ขั้นตอนนี้ง่ายดาย คู่มือนี้จะแสดงวิธีคัดลอกช่วง Excel จากแผ่นหนึ่งไปยังอีกแผ่นหนึ่งโดยคงไว้ซึ่ง Pivot Table ใด ๆ ที่อยู่ในช่วงนั้น
@@ -221,8 +217,3 @@ public class ExcelRangeCopy {
 - [Copy Shapes Between Excel Sheets Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

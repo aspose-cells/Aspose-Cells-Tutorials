@@ -33,10 +33,6 @@ title: C#와 Aspose.Cells를 사용하여 Excel을 PowerPoint로 저장하는 �
 url: /ko/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 및 Aspose.Cells를 사용하여 Excel을 PowerPoint로 저장하는 방법
 
 .NET 프로젝트에서 **Excel을 PowerPoint로 저장**해야 하는 경우, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 보여줍니다. XLSX 워크북을 로드하고, 시트의 모든 텍스트 상자를 편집 가능하게 만든 다음, 결과를 PPTX 파일로 내보내는 방법을 몇 줄의 C# 코드만으로 확인할 수 있습니다.
@@ -202,8 +198,3 @@ Microsoft PowerPoint에서 `output.pptx`를 열면 원본 Excel 시트를 그대
 - [Aspose.Cells for .NET를 사용하여 Excel을 PowerPoint로 변환하는 방법: 완전 가이드](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [C#에서 피벗 테이블 복사 – Excel을 PPTX로 변환, 범위 복사 및 텍스트 상자 만들기](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Aspose.Cells .NET를 사용하여 Excel 파일을 여러 형식으로 저장하는 방법 (2023 가이드)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

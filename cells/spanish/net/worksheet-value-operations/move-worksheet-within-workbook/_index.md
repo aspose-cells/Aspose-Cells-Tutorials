@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mover la hoja de trabajo dentro del libro usando Aspose.Cells
 
 ## Introducción
@@ -91,11 +85,3 @@ Sí, puede mover una hoja de cálculo a cualquier posición en el libro especifi
 Aspose.Cells admite varios formatos de Excel, incluidos XLS, XLSX, CSV y muchos más.
 ### ¿Existe una versión gratuita de Aspose.Cells?  
 Sí, Aspose.Cells ofrece una versión de prueba gratuita que puedes explorar antes de comprar. Consulta la [Enlace de prueba gratuito](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: الحصول على عنوان الخلية المحددة في GridJs �
 url: /ar/python/integration-and-interoperability/get-selected-cell-address-in-gridjs-full-javascript-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على عنوان الخلية المحددة – دليل GridJs الكامل لجافاسكريبت
 
 هل احتجت يومًا إلى **الحصول على عنوان الخلية المحددة** من جدول GridJs لكنك لم تكن متأكدًا من أي استدعاء API تستخدمه؟ لست وحدك. في العديد من لوحات الإدارة، ينقر المستخدمون على خلية، يحرّرون قيمة في نافذة منبثقة، ويتوقعون أن يعكس الجدول التغيير فورًا. يوضح لك هذا الدليل بالضبط كيفية استرجاع ذلك العنوان، قراءة السعر الجديد من حقل الإدخال، و**تحديث قيمة خلية الجدول** دون إعادة تحميل الصفحة.
@@ -290,7 +286,6 @@ document.getElementById('cancelBtn').addEventListener('click', () => {
         document.getElementById('editModal').classList
 ```
 
-
 ## ماذا يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -298,8 +293,3 @@ document.getElementById('cancelBtn').addEventListener('click', () => {
 - [Get Address, Cell Count, and Offset for Entire Excel Range](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Get Address Cell Count And Offset For Entire Excel Range](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Get Address Cell Count And Offset For Entire Excel Range](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

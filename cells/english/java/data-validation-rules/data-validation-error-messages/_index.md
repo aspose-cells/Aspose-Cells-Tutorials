@@ -7,14 +7,7 @@ weight: 12
 url: /java/data-validation-rules/data-validation-error-messages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Data Validation Error Messages
-
 
 ## Introduction to Data Validation Error Messages: A Comprehensive Guide
 
@@ -109,11 +102,3 @@ Yes, you can automate the process of generating error messages based on specific
 ### How can I handle validation errors gracefully in my application?
 
 You can catch validation errors and display customized error messages to users, guiding them to correct their input.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

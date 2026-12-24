@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเข้าถึงค่าคุณสมบัติของเอกสารใน .NET
 
 ## การแนะนำ
@@ -91,11 +85,3 @@ Aspose.Cells เป็นไลบรารี .NET อันทรงพลั�
 คุณสมบัติของเอกสารสามารถเป็นได้หลายประเภท เช่น สตริง ตัวเลข วันที่ และบูลีน
 ### มีการทดลองใช้ Aspose.Cells ฟรีหรือไม่
 แน่นอน! คุณสามารถค้นหาตัวเลือกทดลองใช้งานฟรีได้ที่ [ลิงค์นี้](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

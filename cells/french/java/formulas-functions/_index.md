@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutoriels sur les formules et fonctions Excel pour Aspose.Cells Java
 
 Maîtrisez les capacités de calcul d'Excel grâce à nos tutoriels complets sur les formules Aspose.Cells pour développeurs Java. Ces guides pratiques vous expliquent comment créer et gérer des expressions de calcul, implémenter des fonctions Excel intégrées, gérer les références de formules et contrôler le comportement de recalcul. Chaque tutoriel fournit des exemples de code Java détaillés pour travailler avec différents types de formules, des formules arithmétiques simples aux fonctions financières, statistiques et logiques complexes, vous aidant ainsi à développer de puissantes fonctionnalités de traitement de données dans vos applications.
@@ -22,7 +15,6 @@ Maîtrisez les capacités de calcul d'Excel grâce à nos tutoriels complets sur
 - Mise en œuvre étape par étape avec des exemples de code complets
 - Meilleures pratiques et techniques d'optimisation
 - Solutions aux défis courants dans les formules et les fonctions
-
 
 ## Tutoriels disponibles
 
@@ -112,12 +104,3 @@ Apprenez à trier les valeurs uniques dans Excel en définissant des formules ma
 - [Télécharger Aspose.Cells pour Java](https://releases.aspose.com/cells/java/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

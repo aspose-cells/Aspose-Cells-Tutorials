@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar extensão da Web à pasta de trabalho usando Aspose.Cells
 
 ## Introdução
@@ -98,12 +92,3 @@ Com certeza! Você pode adicionar várias extensões da web repetindo os passos 
 Você pode buscar ajuda na comunidade Aspose em seu [fórum de suporte](https://forum.aspose.com/c/cells/9).
 ### Onde posso encontrar mais documentação sobre o Aspose.Cells?
 Você pode acessar a documentação completa do Aspose.Cells [aqui](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

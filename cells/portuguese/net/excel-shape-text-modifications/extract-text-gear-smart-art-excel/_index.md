@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrair texto do tipo de engrenagem Smart Art no Excel
 
 ## Introdução
@@ -121,11 +115,3 @@ O Aspose.Cells oferece um teste gratuito, mas para uso prolongado é necessário
 Com certeza! Você pode encontrar suporte da comunidade em [Fórum Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Posso extrair outros tipos de SmartArt usando este método?
 Sim, com pequenas modificações, você pode extrair texto de várias formas SmartArt alterando as condições no seu código.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

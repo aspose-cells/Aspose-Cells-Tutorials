@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizzare le tabelle pivot di Excel utilizzando Aspose.Cells Java per l'analisi dei dati
 
 ## Introduzione
@@ -176,12 +169,3 @@ Pronti a provarlo? Immergetevi nel [Documentazione di Aspose.Cells](https://refe
 - **Acquistare:** Acquista una licenza su [Pagina di acquisto Aspose](https://purchase.aspose.com/buy)
 - **Prova gratuita:** Funzionalità di prova con un [Licenza di prova gratuita](https://releases.aspose.com/cells/java/)
 - **Licenza temporanea:** Richiedi l'accesso temporaneo tramite il [Pagina della licenza temporanea](https://purchase.aspose.com/temporary)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

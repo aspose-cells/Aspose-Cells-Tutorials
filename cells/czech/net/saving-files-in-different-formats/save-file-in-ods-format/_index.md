@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit soubor ve formátu ODS
 
 ## Zavedení
@@ -77,11 +71,3 @@ Pro podporu můžete navštívit [Fórum Aspose](https://forum.aspose.com/c/cell
 Ano, můžete získat bezplatnou zkušební verzi Aspose.Cells od [místo](https://releases.aspose.com/).
 ### Jak mohu získat dočasnou licenci pro Aspose.Cells?  
 Dočasnou licenci můžete získat od [Nákupní stránka Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

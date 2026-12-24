@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Boş Satırlar İçin Ayırıcıları Koruyun
 
 ## giriiş
@@ -83,11 +77,3 @@ Aspose.Cells CSV, XLSX, PDF ve daha fazlası dahil olmak üzere çeşitli format
 Kapsamlı olana başvurabilirsiniz [belgeleme](https://reference.aspose.com/cells/net/) ve toplum destek forumu [Burada](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells için geçici lisansı nasıl alabilirim?
 Değerlendirme amaçlı geçici lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

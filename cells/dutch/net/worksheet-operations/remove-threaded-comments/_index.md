@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Geneste opmerkingen uit werkblad verwijderen
 
 ## Invoering
@@ -92,12 +86,3 @@ Aspose.Cells ondersteunt zowel geneste opmerkingen als normale opmerkingen in Ex
 Ja, Aspose.Cells is compatibel met alle versies van Excel, inclusief oudere formaten zoals XLS en nieuwere XLSX.
 ### Ondersteunt de bibliotheek multithreading?
 Aspose.Cells is grotendeels ontworpen voor single-threadgebruik. U kunt indien nodig echter threading in uw toepassingslogica implementeren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

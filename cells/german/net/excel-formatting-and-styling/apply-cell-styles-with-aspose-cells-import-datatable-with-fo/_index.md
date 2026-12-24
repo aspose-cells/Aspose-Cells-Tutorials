@@ -57,10 +57,6 @@ title: Zellstile mit Aspose.Cells anwenden – DataTable mit Formatierung import
 url: /de/net/excel-formatting-and-styling/apply-cell-styles-with-aspose-cells-import-datatable-with-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zellstile mit Aspose.Cells anwenden – DataTable mit Formatierung importieren
 
 Haben Sie sich jemals gefragt, wie man **Zellstile** anwendet, wenn man eine `DataTable` in ein Excel‑Blatt einfügt? Sie sind nicht allein. In vielen Reporting‑Szenarien muss die Daten sofort gut aussehen – ohne nachträgliche manuelle Formatierung. Die gute Nachricht ist, dass Aspose.Cells das **Importieren mit Formatierung** mühelos macht, sodass Ihre Zeilen rot oder blau, fett oder beliebig formatiert sein können.
@@ -258,8 +254,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man DataTable in Excel mit Aspose.Cells für .NET importiert (Schritt‑für‑Schritt‑Anleitung)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Wie man Schriftarten in Excel mit Aspose.Cells für .NET festlegt (Schritt‑für‑Schritt‑Anleitung)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [Wie man Textschatten in Excel mit Aspose.Cells .NET anwendet: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

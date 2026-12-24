@@ -32,10 +32,6 @@ title: JSON'dan Excel Çalışma Kitabını Kaydet – Tam C# Rehberi
 url: /tr/net/saving-and-exporting-excel-files-with-options/save-excel-workbook-from-json-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON'dan Excel Çalışma Kitabını Kaydet – Tam C# Kılavuzu
 
 Ever wondered how to **save Excel workbook** after you’ve merged JSON data into it? You’re not the only one. In many reporting or data‑export scenarios you have a JSON payload, you need to **convert JSON to Excel**, and the final step is persisting that sheet on disk.  
@@ -198,14 +194,8 @@ workbook.Save("report.pdf", SaveFormat.Pdf);
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Aspose.Cells Java Kullanarak JSON Verilerini Excel'e Aktarma: Kapsamlı Kılavuz](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Aspose Cells Java ile JSON Verilerini Excel'e Aktarma](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Aspose Cells Java ile JSON Verilerini Excel'e Aktarma](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

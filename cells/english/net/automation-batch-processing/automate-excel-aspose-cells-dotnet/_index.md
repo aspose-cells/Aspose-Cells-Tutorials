@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automate Excel with Aspose.Cells in .NET
 
 ## Introduction
@@ -194,11 +187,3 @@ We've covered how to use Aspose.Cells for .NET to automate Excel tasks effective
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Explore these resources to further enhance your understanding and capabilities with Aspose.Cells for .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

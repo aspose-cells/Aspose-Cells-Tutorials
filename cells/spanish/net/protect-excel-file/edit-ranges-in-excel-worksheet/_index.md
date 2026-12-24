@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Editar rangos en una hoja de cálculo de Excel
 
 ## Introducción
@@ -158,11 +152,3 @@ Si bien este tutorial se centra en .NET, Aspose.Cells está disponible para vari
 
 ### ¿Dónde puedo encontrar más información sobre Aspose.Cells?  
 Puedes explorar la documentación completa [aquí](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

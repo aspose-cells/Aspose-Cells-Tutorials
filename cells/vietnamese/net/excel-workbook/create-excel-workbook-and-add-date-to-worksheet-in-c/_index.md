@@ -34,10 +34,6 @@ title: Tạo workbook Excel và thêm ngày vào worksheet trong C#
 url: /vi/net/excel-workbook/create-excel-workbook-and-add-date-to-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo workbook Excel và thêm ngày vào worksheet trong C#
 
 Nếu bạn cần **tạo workbook Excel** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách **ghi ngày vào Excel** và **lưu file Excel** dưới dạng workbook *.xlsx*. Bạn sẽ thấy một ví dụ đầy đủ, có thể chạy được, phân tích một chuỗi thời kỳ hoàng đế Nhật Bản và lưu `DateTime` kết quả vào ô A1.
@@ -238,8 +234,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Tạo Workbook Excel C# – Thêm Bình luận & Lưu dưới dạng XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Tạo Workbook mới trong C# – Thêm Công thức và Lưu File Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Tạo Workbook Excel – Gói Cột và Lưu dưới dạng XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

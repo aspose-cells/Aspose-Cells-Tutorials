@@ -51,10 +51,6 @@ title: जावा के साथ एक्सेल में डायन�
 url: /hi/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा के साथ Excel में डायनेमिक शीट नाम कैसे जनरेट करें
 
 यदि आपको जावा में Excel टेम्पलेट को भरते समय **डायनेमिक शीट नाम** चाहिए, तो यह गाइड आपको पूरी प्रक्रिया से परिचित कराएगा। आप देखेंगे कि कैसे डेटा के संग्रह से *एकाधिक शीट्स* जनरेट की जा सकती हैं, और प्रत्येक शीट को स्वचालित रूप से एक अनूठा नाम कैसे मिलता है। अंत तक आपके पास एक चलाने योग्य उदाहरण होगा जो डेटा से शीट्स बनाता है और वांछित नामकरण नियम के साथ परिणाम को सहेजता है।
@@ -216,8 +212,3 @@ public class DynamicSheetNamesExample {
 - [जावा में Aspose.Cells के साथ डायनेमिक Excel शीट्स को मास्टर करें: एक व्यापक गाइड](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [डायनेमिक Excel शीट्स Aspose Cells जावा गाइड](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [डायनेमिक Excel शीट्स Aspose Cells जावा गाइड](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-munkafüzetek optimalizálása Java-ban az Aspose.Cells használatával: Teljesítménymutató
 
 ## Bevezetés
@@ -199,12 +192,3 @@ Készen állsz az indulásra? Alkalmazd ezt a megoldást a következő projekted
 3. **Ingyenesen használhatom az Aspose.Cells-t?**
    - Igen, letölthet ideiglenes licencet kiértékelési célokra, vagy vásárolhat teljes licencet kereskedelmi használatra.
 4. **Mik a fő előnyei**
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

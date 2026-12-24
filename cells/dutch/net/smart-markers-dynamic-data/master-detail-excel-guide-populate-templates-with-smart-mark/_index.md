@@ -74,10 +74,6 @@ title: master‑detail Excel‑gids – sjablonen vullen met Smart Markers
 url: /nl/net/smart-markers-dynamic-data/master-detail-excel-guide-populate-templates-with-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # master detail excel – Populeer een Excel‑sjabloon met Smart Markers
 
 Heb je je ooit afgevraagd hoe je **master detail excel** rapportage kunt doen zonder te verdrinken in handmatig copy‑paste? Je bent niet de enige. In veel bedrijven is de behoefte om een master‑detail rapport te genereren—denk aan facturen met regelitems of een productcatalogus met specificaties—een dagelijkse sleur. Het goede nieuws? Met een paar regels C# kun je **excel sjabloon** bestanden automatisch **populeren**, waarbij Smart Markers het zware werk doen.
@@ -248,8 +244,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Genereer dynamische Excel‑rapporten met Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Beheers dynamische Excel‑rapportage: Smart Markers & grafieken met Aspose.Cells voor .NET](/cells/english/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
 - [Beheers Aspose.Cells .NET Smart Markers voor gegevensintegratie in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come migliorare la tua esperienza in Excel: lettura di XML e personalizzazione delle barre multifunzione con Aspose.Cells .NET
 
 Nell'attuale mondo basato sui dati, massimizzare la produttività spesso significa personalizzare gli strumenti per adattarli a flussi di lavoro specifici. È qui che entra in gioco la potenza dell'automazione della personalizzazione della barra multifunzione di Excel tramite file XML. Con Aspose.Cells per .NET, puoi leggere facilmente le configurazioni XML e applicarle alle tue cartelle di lavoro Excel, trasformando il modo in cui interagisci con i fogli di calcolo.
@@ -178,11 +171,3 @@ Seguendo questa guida, hai imparato a leggere file XML e a personalizzare le bar
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Seguendo questo tutorial, sarai pronto a migliorare le tue applicazioni Excel con Aspose.Cells per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

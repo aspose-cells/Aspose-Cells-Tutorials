@@ -32,10 +32,6 @@ title: Habilitar la opción de rango anidado en Aspose.Cells SmartMarker
 url: /es/net/smart-markers-dynamic-data/enable-nested-range-option-in-aspose-cells-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Habilitar la opción de rango anidado en Aspose.Cells SmartMarker
 
 ¿Alguna vez te has preguntado cómo **habilitar la opción de rango anidado** en Aspose.Cells SmartMarkerProcessor? Habilitar esta función te permite trabajar con datos jerárquicos como pedidos y líneas de artículo sin problemas.  
@@ -246,8 +242,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Handle Nested Objects with Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Populate Excel with Nested Data Using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Populate Excel Nested Data Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verrouiller les cellules d'une feuille de calcul à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -31,7 +25,6 @@ Install-Package Aspose.Cells
 2. Environnement de développement : ce tutoriel suppose que vous utilisez un environnement de développement .NET (comme Visual Studio). Assurez-vous qu'il est configuré et prêt à exécuter du code C#.
 
 3. Configuration de la licence (facultatif) : Bien qu'Aspose.Cells puisse être utilisé avec une version d'essai gratuite, vous aurez besoin d'une licence pour bénéficier de toutes les fonctionnalités. Vous pouvez obtenir une [licence temporaire ici](https://purchase.aspose.com/temporary-license/) si vous souhaitez tester l'ensemble des fonctionnalités.
-
 
 ## Importer des packages
 
@@ -116,11 +109,9 @@ Ce code :
 - Enregistre le classeur, avec les cellules verrouillées, dans un nouveau fichier nommé `output.xlsx` dans le répertoire spécifié.
 - Si vous souhaitez écraser le fichier d'origine, vous pouvez utiliser le nom du fichier d'origine à la place.
 
-
 ## Conclusion
 
 Et voilà ! Vous avez réussi à verrouiller des cellules spécifiques dans une feuille de calcul avec Aspose.Cells pour .NET. En suivant ces étapes, vous pouvez protéger les données importantes de vos fichiers Excel et garantir que seules les cellules sélectionnées sont modifiables. Aspose.Cells simplifie l'ajout de cette fonctionnalité avec un minimum de code, rendant vos documents plus sécurisés et professionnels.
-
 
 ## FAQ
 
@@ -138,12 +129,3 @@ Vous pouvez définir `IsLocked` à `false` sur le style de la cellule pour la d�
 
 ### Est-il possible de protéger la feuille de calcul par mot de passe ?
 Oui, Aspose.Cells vous permet d'ajouter un mot de passe lorsque vous protégez la feuille de calcul, ajoutant ainsi une couche de sécurité supplémentaire.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

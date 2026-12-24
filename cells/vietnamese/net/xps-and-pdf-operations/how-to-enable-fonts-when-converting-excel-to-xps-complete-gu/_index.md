@@ -52,10 +52,6 @@ title: Cách bật phông chữ khi chuyển đổi Excel sang XPS – Hướng 
 url: /vi/net/xps-and-pdf-operations/how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Bật Phông Khi Chuyển Đổi Excel Sang XPS – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách bật phông** để quá trình chuyển đổi Excel‑to‑XPS trông giống hệt bản gốc chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi file XPS tạo ra mất các biến thể phông tùy chỉnh, khiến tài liệu trở nên nhợt nhạt.  
@@ -192,14 +188,8 @@ Có câu hỏi về các kịch bản nâng cao—như nhúng phông tùy chỉn
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

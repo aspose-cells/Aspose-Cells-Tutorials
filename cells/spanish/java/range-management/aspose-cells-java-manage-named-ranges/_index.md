@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells Java: Crear y administrar rangos con nombre en archivos de Excel
 
 ## Introducción
@@ -214,12 +207,3 @@ Ya domina la creación, copia y eliminación de rangos con nombre con Aspose.Cel
 
 5. **¿Dónde puedo encontrar más recursos o ayuda de la comunidad?**
    - Visita el [Documentación de Aspose.Cells](https://docs.aspose.com/cells/java/) y unirse a su [foros comunitarios](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

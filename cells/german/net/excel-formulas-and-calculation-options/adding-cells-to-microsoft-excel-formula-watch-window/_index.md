@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen von Zellen zum Formelüberwachungsfenster von Microsoft Excel
 
 ## Einführung
@@ -156,12 +150,3 @@ Eine ausführliche Dokumentation finden Sie auf Aspose.Cells [Hier](https://refe
 
 ### Wie kann ich Probleme melden oder Support für Aspose.Cells anfordern?  
 Sie können Hilfe von der Aspose-Community erhalten in deren [Support-Forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

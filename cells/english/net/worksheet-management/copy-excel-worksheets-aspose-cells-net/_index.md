@@ -12,13 +12,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Copy Excel Worksheets Between Workbooks Using Aspose.Cells for .NET
 
 In today's data-driven world, managing and manipulating Excel workbooks efficiently is invaluable. Whether you're a developer automating reports or an analyst streamlining workflows, copying worksheets between Excel files can save time and reduce errors. This tutorial guides you through using Aspose.Cells for .NET to seamlessly copy worksheets between Excel workbooks.
@@ -194,11 +187,3 @@ Ready to try it out? Implement the solution in your next project and see how muc
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Explore these resources to deepen your understanding and enhance your skills in working with Aspose.Cells for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

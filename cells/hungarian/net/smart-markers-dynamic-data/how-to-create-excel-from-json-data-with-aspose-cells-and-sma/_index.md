@@ -37,10 +37,6 @@ title: Hogyan készítsünk Excel fájlt JSON adatból az Aspose.Cells és a Sma
 url: /hu/net/smart-markers-dynamic-data/how-to-create-excel-from-json-data-with-aspose-cells-and-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre Excel fájlt JSON adatokból az Aspose.Cells és a Smart Marker segítségével
 
 Ha .NET alkalmazásban **Excel fájlt szeretne létrehozni JSON adatokból**, ez a bemutató egy teljes, termék‑kész megoldást mutat be. Megmutatjuk, hogyan ágyazhat be egy JSON tömböt egyetlen cellába, hogyan használhatja az **Smart Marker** funkciót az **Aspose.Cells**‑ben, és hogyan generálhat végső munkafüzetet manuális cella‑cella kódolás nélkül.
@@ -214,8 +210,3 @@ Az alábbi bemutatók szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [JSON adatok importálása Excelbe Aspose.Cells Java segítségével: Átfogó útmutató](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Aspose Cells GridJs bemutató – Excel adatok exportálása JSON-be lazy loadinggal](/cells/english/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/)
 - [Excel létrehozása JSON-ből Aspose.Cells Smart Markerrel](/cells/spanish/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

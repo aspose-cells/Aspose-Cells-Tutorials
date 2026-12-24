@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí manipulace s Excelovými soubory v .NET pomocí Aspose.Cells: Stream a zalomení stránek
 
 V dynamické oblasti vývoje softwaru je zvládnutí programově manipulace s excelovými soubory nezbytné. Ať už generujete sestavy, automatizujete zpracování dat nebo integrujete složité systémy, efektivní manipulace s excelovými soubory vám může ušetřit nespočet hodin. Tato komplexní příručka vás provede používáním Aspose.Cells pro .NET k otevření excelového souboru pomocí FileStream a manipulaci s konci stránek v pracovním listu – a tím transformuje váš přístup k automatizaci Excelu.
@@ -149,11 +142,3 @@ Chcete-li dále rozšířit své možnosti, prozkoumejte další funkce Aspose.C
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Doufáme, že vám tento tutoriál pomůže s jistotou zvládat manipulaci s excelovými soubory. Přejeme vám příjemné programování.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

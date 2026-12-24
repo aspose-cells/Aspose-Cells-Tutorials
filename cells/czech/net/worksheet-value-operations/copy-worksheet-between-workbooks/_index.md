@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírování pracovního listu z jednoho sešitu do druhého pomocí Aspose.Cells
 
 ## Zavedení
@@ -120,12 +114,3 @@ Můžete použít `Cells` vlastnost pro přístup a manipulaci se specifickými 
 Pokud chcete vyloučit formátování, můžete použít vlastní kód ke kopírování hodnot buňku po buňce.
 ### Mohu si tuto funkci vyzkoušet bez licence?  
 Ano, Aspose nabízí [bezplatná zkušební verze](https://releases.aspose.com/) prozkoumat jeho funkce bez omezení.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

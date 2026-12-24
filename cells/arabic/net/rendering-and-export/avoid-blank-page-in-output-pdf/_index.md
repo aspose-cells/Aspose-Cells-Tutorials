@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تجنب ظهور صفحة فارغة في ملف PDF الناتج في Aspose.Cells
 
 ## مقدمة
@@ -90,11 +84,3 @@ Console.WriteLine("AvoidBlankPageInOutputPdfWhenThereIsNothingToPrint executed s
 يمكنك تنزيله من [موقع إلكتروني](https://releases.aspose.com/cells/net/).
 ### كيف أستخدم Aspose.Cells في مشروعي؟
 بعد التنزيل، يمكنك تضمين Aspose.Cells في مشروعك من خلال NuGet Package Manager أو عن طريق إضافة مراجع مباشرة إلى ملفات DLL.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

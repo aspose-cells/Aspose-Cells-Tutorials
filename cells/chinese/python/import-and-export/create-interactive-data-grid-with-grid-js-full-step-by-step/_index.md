@@ -40,10 +40,6 @@ title: 使用 Grid.js 创建交互式数据网格 – 完整分步指南
 url: /zh/python/import-and-export/create-interactive-data-grid-with-grid-js-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Grid.js 创建交互式数据网格 – 完整分步指南
 
 是否曾想过 **创建交互式数据网格**，让用户无需编写后端即可对行进行排序、搜索和分页？你并不孤单。在许多仪表盘中，最大的痛点是把静态的 JSON 转换成一个流畅、可搜索的表格——它的体验像电子表格，却完全在浏览器中运行。
@@ -204,8 +200,6 @@ fetch('grid_data.json')
 
 下面是完整的 HTML 文件，可保存为 `index.html`。在浏览器中打开，即可看到一个完整的 **创建交互式数据网格** 演示，展示 **显示 JSON 数据表格** 的排序、搜索以及帮助按钮功能。
 
-
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -213,8 +207,3 @@ fetch('grid_data.json')
 - [如何使用 Aspose.Cells for Java 创建 Excel 数据验证列表：分步指南](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [如何使用 Aspose.Cells for .NET 在 Excel 中创建复选框 | 数据验证教程](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [使用 Aspose.Cells for Java 创建并导入 XML 数据到 Excel](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

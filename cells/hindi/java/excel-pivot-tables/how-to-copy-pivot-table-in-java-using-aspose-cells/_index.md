@@ -31,10 +31,6 @@ title: Aspose.Cells का उपयोग करके जावा में �
 url: /hi/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to copy pivot table in Java using Aspose.Cells
 
 क्या आपने कभी सोचा है कि **pivot को कॉपी** कैसे किया जाए Excel फ़ाइल में बिना वर्कबुक को मैन्युअली खोले? आप अकेले नहीं हैं। कई रिपोर्टिंग पाइपलाइन में आपको **Excel pivot** टेबल्स को तुरंत डुप्लिकेट करना पड़ता है—शायद एक स्नैपशॉट बनाने के लिए, नई शीट में ले जाने के लिए, या डाउनस्ट्रीम उपयोगकर्ताओं के लिए टेम्प्लेट तैयार करने के लिए।
@@ -216,8 +212,3 @@ public class ExportPivotTableExample {
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Excel Pivot Table Manipulation with Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

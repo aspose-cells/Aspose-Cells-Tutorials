@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-security/advanced-protection-settings-for-excel-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Advanced Protection Settings For Excel Worksheet
 
 ## Introduction
@@ -166,11 +160,3 @@ You’ll need to use the appropriate method to remove or modify the protection s
 
 ### Is there a support forum for Aspose.Cells?
 Absolutely! You can find community support and resources on the [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

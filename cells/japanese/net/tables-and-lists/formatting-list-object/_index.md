@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して Excel のリスト オブジェクトをフォーマットする
 
 ## 導入
@@ -113,11 +107,3 @@ Aspose.Cellsはさまざまな `TableStyleType` 表のスタイルを設定す�
 もちろんです！カスタム数式を設定するには、 `ListColumn.TotalsCalculation` 合計、平均、カスタム数式などの特定の計算を適用するプロパティ。
 ### Excel をインストールせずに Excel ファイルを自動化することは可能ですか?
 はい、Aspose.Cells はスタンドアロン API であり、コードを実行するサーバーまたはマシンに Microsoft Excel がインストールされている必要はありません。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

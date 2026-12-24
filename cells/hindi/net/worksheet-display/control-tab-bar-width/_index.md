@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके वर्कशीट में टैब बार की चौड़ाई को नियंत्रित करें
 
 ## परिचय
@@ -86,12 +80,3 @@ Aspose.Cells मुख्य रूप से .NET भाषाओं को ल
 सेटिंग `ShowTabs` यदि आप 'असत्य' को सेट करते हैं तो इससे कार्यपुस्तिका में सभी शीट टैब छिप जाएंगे, जिससे दृश्य लेआउट में सुधार हो सकता है, यदि आपको उनकी आवश्यकता न हो।
 ### मैं Aspose.Cells के लिए तकनीकी सहायता कैसे प्राप्त करूं?
 आप यहां जाकर सहायता प्राप्त कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

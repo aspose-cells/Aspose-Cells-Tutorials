@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przetwarzanie danych za pomocą funkcji dodatku w programie Excel
 
 ## Wstęp
@@ -115,11 +109,3 @@ Oczywiście! Możesz otrzymać bezpłatną wersję próbną Aspose.Cells [Tutaj]
 Pomoc dotyczącą Aspose.Cells można znaleźć za pośrednictwem ich [forum wsparcia](https://forum.aspose.com/c/cells/9).
 ### Gdzie mogę kupić Aspose.Cells?
 Możesz zakupić Aspose.Cells bezpośrednio ze strony internetowej [Tutaj](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

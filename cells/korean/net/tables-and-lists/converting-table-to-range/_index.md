@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 표를 범위로 변환
 
 ## 소개
@@ -75,12 +69,3 @@ Aspose.Cells는 개발자가 Microsoft Excel을 설치하지 않고도 Excel 파
 포괄적인 문서와 예제는 다음에서 찾을 수 있습니다. [Aspose.Cells 문서 페이지](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells를 사용하는 동안 문제가 발생하면 어떻게 해야 하나요?
 도움과 통찰력을 얻으려면 Aspose 포럼을 방문하세요. [여기](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

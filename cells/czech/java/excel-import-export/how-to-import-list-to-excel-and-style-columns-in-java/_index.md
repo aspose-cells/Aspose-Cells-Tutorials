@@ -55,10 +55,6 @@ title: Jak importovat seznam do Excelu a stylovat sloupce v Javě
 url: /cs/java/excel-import-export/how-to-import-list-to-excel-and-style-columns-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak importovat seznam do Excelu a stylovat sloupce v Javě
 
 Pokud potřebujete **importovat seznam do Excelu** z Java aplikace, tento návod vám ukáže kompletní, připravené řešení. Uvidíte, jak vytvořit Excel sešit, importovat seznam map jako datovou tabulku, použít tučný styl na konkrétní sloupec a uložit výsledek jako soubor **xlsx**.
@@ -233,8 +229,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit seznam datové validace v Excelu s Aspose.Cells pro Java: krok za krokem](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Vytvořit a importovat XML data do Excelu pomocí Aspose.Cells pro Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
 - [Tutoriály pro import a export dat v Excelu pro Aspose.Cells Java](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

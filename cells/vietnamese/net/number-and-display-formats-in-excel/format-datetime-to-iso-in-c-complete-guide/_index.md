@@ -24,10 +24,6 @@ title: Định dạng datetime sang ISO trong C# – Hướng dẫn đầy đủ
 url: /vi/net/number-and-display-formats-in-excel/format-datetime-to-iso-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng datetime sang iso trong C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ cần **định dạng datetime sang iso** nhưng nguồn dữ liệu lại nằm trong một workbook Excel? Có thể ô chứa một niên đại Nhật Bản như “令和3年5月1日” và bạn đang bối rối không biết làm sao chuyển nó thành chuỗi sạch `2021‑05‑01`. Bạn không phải là người duy nhất. Trong hướng dẫn này, chúng tôi sẽ **trích xuất ngày từ excel**, phân tích niên đại Nhật Bản, và sau đó **hiển thị ngày iso** trên console—tất cả chỉ với vài dòng C# và Aspose.Cells.
@@ -220,8 +216,3 @@ Tiếp theo, bạn có thể muốn:
 Bạn có thể thoải mái thử nghiệm với các định dạng ngày khác nhau, múi giờ, hoặc thậm chí lịch tùy chỉnh. Tính linh hoạt của Aspose.Cells có nghĩa là bạn hiếm khi gặp phải rào cản.
 
 Chúc lập trình vui vẻ, và mong mọi ngày của bạn đều tuân thủ chuẩn ISO một cách hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

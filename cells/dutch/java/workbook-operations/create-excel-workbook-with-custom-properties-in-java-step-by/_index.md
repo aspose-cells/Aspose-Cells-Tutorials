@@ -38,10 +38,6 @@ title: Excel-werkmap maken met aangepaste eigenschappen in Java – stapsgewijze
 url: /nl/java/workbook-operations/create-excel-workbook-with-custom-properties-in-java-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak Excel-werkmap met aangepaste eigenschappen in Java – stapsgewijze handleiding
 
 Als je **een Excel-werkmap** programmatisch moet maken, laat deze tutorial je precies zien hoe. Je ziet hoe je een aangepaste eigenschap, zoals een auteur, kunt toevoegen, het bestand opslaat als een XLSB-werkmap en verifieert dat de eigenschap behouden blijft.  
@@ -240,8 +236,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Add Worksheets in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

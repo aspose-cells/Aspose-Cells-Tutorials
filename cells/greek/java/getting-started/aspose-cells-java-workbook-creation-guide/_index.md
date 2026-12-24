@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πλήρης οδηγός για τη δημιουργία και τη μορφοποίηση βιβλίων εργασίας με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -188,11 +181,3 @@ String rawValue = cell.getStringValue(CellValueFormatStrategy.NONE);
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/) 
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells για Java και ξεκλειδώστε όλες τις δυνατότητες του αυτοματισμού του Excel στις εφαρμογές σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

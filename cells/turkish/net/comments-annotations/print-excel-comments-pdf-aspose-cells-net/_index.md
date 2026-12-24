@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Excel Yorumlarını PDF Olarak Yazdırma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -145,12 +138,3 @@ Bu kılavuzu izleyerek, Aspose.Cells for .NET kullanarak bir Excel çalışma sa
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells'i .NET projelerinize entegre ederek Excel işleme ve PDF oluşturma için güçlü yeteneklerin kilidini açabilirsiniz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

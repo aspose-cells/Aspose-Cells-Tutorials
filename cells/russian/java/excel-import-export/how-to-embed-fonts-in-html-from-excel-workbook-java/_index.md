@@ -54,10 +54,6 @@ title: Как встроить шрифты в HTML из книги Excel –�
 url: /ru/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-workbook-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как встроить шрифты в HTML из книги Excel – Java
 
 Когда‑нибудь задумывались **как встроить шрифты** в HTML при конвертации книги Excel с помощью Java? Вы не одиноки — многие разработчики сталкиваются с проблемой, когда сгенерированный HTML переходит к общим шрифтам, нарушая дизайн, тщательно созданный в Excel.  
@@ -199,8 +195,3 @@ Workbook workbook = new Workbook("YOUR_DIRECTORY/fonts.xlsx", loadOptions);
 - [Как загрузить и извлечь шрифты из файлов Excel с помощью Aspose.Cells Java: Полное руководство](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Конвертация Excel в HTML с помощью Aspose.Cells Java: Пошаговое руководство](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Как экспортировать данные Excel в HTML5 с помощью Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Jak vypnout AutoFilter v Excelu pomocí Javy – Kompletní průvodce
 url: /cs/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vypnout AutoFilter v Excelu pomocí Javy – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak vypnout AutoFilter v Excelu**, když automatizujete tabulky z Javy? Možná jste načetli sešit a všimli si otravného tlačítka filtru, které se zobrazuje u každé tabulky, a raději byste, aby list vypadal čistě pro koncové uživatele. V tomto tutoriálu vás provedeme právě tím – odstraněním tlačítka filtru z Excelové tabulky a zároveň vám ukážeme nejlepší způsob, jak **načíst Excel sešit pomocí Javy**. Žádné zbytečnosti, jen praktické, spustitelné řešení.
@@ -253,7 +249,6 @@ Máte další otázky ohledně automatizace Excelu, nebo chcete vidět, jak hrom
 
 ![how to turn off autofilter in excel](/images/turn-off-autofilter.png "Illustration of an Excel sheet without filter buttons")
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
@@ -261,8 +256,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

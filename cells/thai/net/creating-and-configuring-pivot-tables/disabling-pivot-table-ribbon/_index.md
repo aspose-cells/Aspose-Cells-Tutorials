@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปิดใช้งาน Ribbon ตารางสรุปข้อมูลในโปรแกรม .NET
 
 ## การแนะนำ
@@ -93,11 +87,3 @@ Aspose.Cells คือไลบรารี .NET ที่ออกแบบม�
 Aspose.Cells รองรับรูปแบบต่างๆ มากมาย รวมถึง XLS, XLSX, ODS และอื่นๆ อีกมากมาย
 ### ฉันจะขอใบอนุญาตชั่วคราวสำหรับ Aspose.Cells ได้อย่างไร
 คุณสามารถขอใบอนุญาตชั่วคราวได้โดยไปที่ [หน้าใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

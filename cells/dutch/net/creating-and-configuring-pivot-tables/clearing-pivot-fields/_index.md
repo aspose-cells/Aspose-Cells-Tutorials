@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivotvelden programmatisch wissen in .NET
 
 ## Invoering
@@ -156,11 +150,3 @@ U kunt met verschillende Excel-indelingen werken, zoals XLS, XLSX, CSV en nog ve
 
 ### Bestaat er een community die hulp kan bieden met Aspose.Cells?
 Absoluut! De Aspose community support is beschikbaar [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

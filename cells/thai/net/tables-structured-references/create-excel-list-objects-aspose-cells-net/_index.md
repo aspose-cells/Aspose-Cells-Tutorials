@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างวัตถุรายการ Excel ด้วย Aspose.Cells .NET
 
 การสร้างเวิร์กชีต Excel แบบไดนามิกและโต้ตอบได้ถือเป็นสิ่งสำคัญสำหรับการวิเคราะห์ข้อมูล การรายงาน และงานอัตโนมัติที่มีประสิทธิภาพ ด้วย Aspose.Cells สำหรับ .NET คุณสามารถเพิ่มรายการวัตถุ เช่น ตารางที่มีผลรวมและตัวกรองลงในไฟล์ Excel ของคุณได้อย่างมีประสิทธิภาพ คำแนะนำทีละขั้นตอนนี้จะแสดงวิธีการใช้ Aspose.Cells เพื่อสร้างและจัดการรายการวัตถุใน Excel
@@ -167,12 +160,3 @@ workbook.Save(dataDir + "output.xls");
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/cells/net/)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและความสามารถของคุณด้วย Aspose.Cells ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

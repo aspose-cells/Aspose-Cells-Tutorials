@@ -23,10 +23,6 @@ title: Skapa Excel-arbetsbok från JSON – Komplett Aspose.Cells-guide
 url: /sv/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok från JSON – Komplett Aspose.Cells-guide
 
 Har du någonsin behövt **skapa Excel-arbetsbok** från en bit JSON men varit osäker på var du ska börja? Du är inte ensam. Många utvecklare stöter på samma problem när de har en JSON‑payload och behöver ett prydligt kalkylblad för rapportering eller datautbyte.  
@@ -251,8 +247,3 @@ Redo för nästa steg? Försök att mata in en nästlad JSON‑array av objekt, 
 Om du har frågor eller stöter på problem, lämna en kommentar nedan. Lycka till med kodandet, och njut av att förvandla JSON till vackra kalkylblad! 
 
 ![Create Excel workbook with JSON data](/images/create-excel-workbook-json.png "Illustration of a JSON array being transformed into an Excel sheet")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

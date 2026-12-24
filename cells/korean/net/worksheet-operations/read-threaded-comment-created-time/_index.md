@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트에서 스레드 댓글의 생성 시간 읽기
 
 ## 소개
@@ -92,11 +86,3 @@ Aspose.Cells for .NET은 개발자가 .NET 애플리케이션에서 Excel 파일
 물론입니다! 셀 참조를 수정할 수 있습니다. `GetThreadedComments` 모든 셀에서 주석에 액세스하는 방법.
 ### Aspose.Cells에 대한 지원은 어디에서 받을 수 있나요?
 지원을 받으려면 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

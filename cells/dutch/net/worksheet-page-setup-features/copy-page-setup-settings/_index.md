@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopieer pagina-instellingen van bron naar bestemming werkblad
 
 ## Invoering
@@ -92,11 +86,3 @@ U kunt technische ondersteuning krijgen via de [Aspose-ondersteuningsforum](http
 Ja, als u de volledige mogelijkheden van Aspose.Cells wilt testen, kunt u een aanvraag indienen voor een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) om de bibliotheek voor een beperkte tijd te gebruiken.
 ### Kan ik mijn pagina-instellingsopties aanpassen?
 Absoluut! Aspose.Cells biedt een breed scala aan opties voor het aanpassen van pagina-instellingen, waaronder marges, kopteksten, voetteksten en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

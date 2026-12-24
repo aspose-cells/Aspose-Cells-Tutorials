@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 建立並儲存 Excel 97-2003 格式的工作簿
 
 ## 介紹
@@ -242,11 +235,3 @@ workbook.Dispose();
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循本指南，您可以在 .NET 應用程式中使用 Aspose.Cells 處理 Excel 檔案的建立和操作。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

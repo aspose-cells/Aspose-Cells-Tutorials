@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort specifik sidbrytning från kalkylblad med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -81,11 +75,3 @@ För närvarande är Aspose.Cells tillgängligt för .NET, Java och flera andra 
 Ja! Du kan ladda ner en gratis testversion från [Aspose.Cells utgivningssida](https://releases.aspose.com/cells/net/).
 ### Hur får jag support om jag stöter på ett problem?
 Du kan kontakta [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp med eventuella frågor eller problem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

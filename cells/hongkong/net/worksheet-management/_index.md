@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for .NET 管理 Excel 工作表
 
 ## 介紹
@@ -156,11 +150,3 @@
 
 ### [如何使用 C# 在 Excel 檔案中建立多個工作表](./how-to-create-multiple-sheets-in-an-excel-file-using-c/)
 了解如何使用 Aspose.Cells for .NET 以 C# 程式碼在單一 Excel 檔案中一次建立多張工作表的步驟與範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

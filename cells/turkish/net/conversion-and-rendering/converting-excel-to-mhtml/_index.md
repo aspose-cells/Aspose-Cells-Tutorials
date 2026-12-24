@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i .NET'te MHTML'e dönüştürme
 
 ## giriiş
@@ -119,11 +113,3 @@ Destek konularını şu adreste bulabilirsiniz: [Aspose forumu](https://forum.as
 
 ### Aspose.Cells için geçici lisansı nasıl alabilirim?
 Geçici lisans almak için şu adresi ziyaret edebilirsiniz: [bu bağlantı](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

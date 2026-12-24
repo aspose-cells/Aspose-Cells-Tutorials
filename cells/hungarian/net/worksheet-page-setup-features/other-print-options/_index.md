@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéb nyomtatási beállítások a munkalapon
 
 ## Bevezetés
@@ -112,11 +106,3 @@ Igen, számos formátumot támogat, beleértve az XLSX-et, a CSV-t és a HTML-t.
 Ideiglenes engedélyt szerezhet az Aspose-tól. [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
 ### Hol találok támogatást az Aspose.Cells-hez?  
 Segítséget kérhetsz az Aspose közösségtől a következő címen: [Támogatási fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

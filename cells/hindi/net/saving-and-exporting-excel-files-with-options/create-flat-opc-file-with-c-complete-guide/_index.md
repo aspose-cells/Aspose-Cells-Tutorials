@@ -46,10 +46,6 @@ title: C# के साथ फ्लैट OPC फ़ाइल बनाएं �
 url: /hi/net/saving-and-exporting-excel-files-with-options/create-flat-opc-file-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ फ्लैट OPC फ़ाइल बनाएं – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **create flat OPC file** को मैन्युअल रूप से XML से जूझे बिना कैसे बनाया जाए? आप अकेले नहीं हैं। चाहे आपको संस्करण नियंत्रण, स्वचालित परीक्षण, या सिर्फ जिज्ञासा के लिए Excel वर्कबुक का हल्का प्रतिनिधित्व चाहिए, फ्लैट OPC फ़ॉर्मेट एक उपयोगी टूल है।  
@@ -245,8 +241,3 @@ class Program
 - [Create Save Excel File Aspose Cells Dotnet](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Create Save Excel File Aspose Cells Dotnet](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Create Save Excel File Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

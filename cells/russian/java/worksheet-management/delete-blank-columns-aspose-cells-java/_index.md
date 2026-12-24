@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как удалить пустые столбцы в Excel с помощью Aspose.Cells Java
 
 В сегодняшней среде, управляемой данными, эффективное управление электронными таблицами имеет решающее значение как для предприятий, так и для разработчиков. Очистка данных путем удаления ненужных пустых столбцов может значительно улучшить организацию файла Excel. Это всеобъемлющее руководство покажет вам, как использовать Aspose.Cells с Java для бесшовного устранения этих неиспользуемых пространств.
@@ -161,12 +154,3 @@ workbook.save(dataDir + "DBlankColumns_out.xlsx");
 - **Покупка и лицензирование:** Узнайте больше о вариантах покупки на сайте [Покупка Aspose](https://purchase.aspose.com/buy) или получить временную лицензию от [Страница временной лицензии](https://purchase.aspose.com/temporary-license/).
 - **Бесплатная пробная версия:** Начните с бесплатной пробной версии, чтобы протестировать функции [Страница релизов](https://releases.aspose.com/cells/java/)
 - **Поддерживать:** Привлекайте поддержку сообщества [Форум Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

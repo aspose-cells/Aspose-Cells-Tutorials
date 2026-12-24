@@ -57,10 +57,6 @@ title: إعادة حساب جميع صيغ إكسل باستخدام جافا As
 url: /ar/java/calculation-engine/recalculate-all-formulas-excel-with-java-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعادة حساب جميع صيغ Excel باستخدام Java Aspose.Cells
 
 إذا كنت بحاجة إلى **إعادة حساب جميع صيغ Excel** بعد تغيير البيانات في مصنف، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك في Java. عن طريق تحميل ملف Excel باستخدام Aspose.Cells، واستدعاء طريقة واحدة، وحفظ النتيجة، يمكنك تحديث المصفوفات الديناميكية وأي حسابات تعتمد عليها في ثوانٍ.
@@ -259,8 +255,3 @@ public class ExcelFormulaRefresher {
 - [Calculate Excel Formulas Java: Optimize with Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Excel Automation in Java: Load Workbooks & Apply Shared Formulas with Aspose.Cells](/cells/english/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
 - [Detect and Find Formulas in Excel Using Aspose.Cells for Java](/cells/english/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

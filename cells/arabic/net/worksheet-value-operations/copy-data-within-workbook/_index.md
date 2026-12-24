@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ البيانات داخل المصنف باستخدام Aspose.Cells
 
 ## مقدمة
@@ -80,11 +74,3 @@ wb.Save(dataDir + "CopyWithinWorkbook_out.xls");
 ال `AddCopy` تحافظ الطريقة على كل المحتوى والتنسيق، بحيث تبدو الورقة المنسوخة تمامًا مثل الورقة الأصلية.
 ### ماذا لو أردت نسخ ورقة إلى مصنف مختلف؟
 يمكنك استخدام `Copy` طريقة مع الإشارة إلى مصنف آخر، مثل `sheets.Add().Copy(wb.Worksheets["Sheet1"]);`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

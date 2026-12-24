@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 透過 Aspose.Cells 整合掌握 Java 教師課程的實施
 
 ## 介紹
@@ -148,12 +141,3 @@ public void exportStudentData() {
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過掌握這些概念並利用 Aspose.Cells，您就可以很好地處理 Java 應用程式中複雜的資料管理任務。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

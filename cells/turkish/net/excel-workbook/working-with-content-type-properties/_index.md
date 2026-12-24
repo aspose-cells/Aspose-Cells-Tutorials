@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İçerik Türü Özellikleriyle Çalışma
 
 ## giriiş
@@ -129,11 +123,3 @@ Kesinlikle! İçerik türü özelliklerine, düzgün bir şekilde serileştirile
 
 ### Daha fazla dokümanı nerede bulabilirim?
 Daha ayrıntılı rehberlik için şuraya bakın: [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

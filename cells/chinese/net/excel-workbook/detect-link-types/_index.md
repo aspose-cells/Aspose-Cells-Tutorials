@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 检测链接类型
 
 ## 介绍
@@ -153,11 +147,3 @@ Aspose.Cells for .NET 是一个功能强大的库，使开发人员无需安装 
 
 ### 我可以在哪里获得 Aspose.Cells 的支持？  
 如需支持，请查看 Aspose 论坛 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

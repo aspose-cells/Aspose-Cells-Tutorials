@@ -24,10 +24,6 @@ title: Как создать рабочую книгу в C# – пошагов
 url: /ru/net/excel-workbook/how-to-create-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать рабочую книгу в C# – Полный программный учебник
 
 Когда‑нибудь задавались вопросом **how to create workbook** в C# без того, чтобы тратить часы на поиск примеров? Вы не одиноки. Во многих проектах — будь то система отчётности, генератор счетов или инструмент экспорта данных — возможность быстро создать файл Excel является настоящим ускорителем продуктивности.
@@ -257,8 +253,3 @@ Manual looping requires you to create sheets, copy styles, and manage row indice
 * **Pro tip:** Use meaningful sheet names (`Detail_${MasterId}`) to make navigation easier for end‑users.  
 * **Watch out for:** Duplicate sheet names when two master rows share the same ID. Ensure your master key is truly unique.  
 * **Performance tip:** If you’re generating thousands of rows, call `Workbook.BeginUpdate()` before processing and `Workbook.EndUpdate
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

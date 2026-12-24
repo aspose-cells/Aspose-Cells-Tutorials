@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Configure and Save a .NET Workbook for Print Using Aspose.Cells: FitToPages Guide
 
 ## Introduction
@@ -184,11 +177,3 @@ A5: The Aspose support forum is available at [Aspose Forum](https://forum.aspose
 - **Purchase**: For full access, visit [Aspose Purchase](https://purchase.aspose.com/buy).
 - **Free Trial & Temporary License**: Start with a trial or request a temporary license at [Temporary License Page](https://purchase.aspose.com/temporary-license/).
 - **Support**: Need help? Join the community discussion on [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

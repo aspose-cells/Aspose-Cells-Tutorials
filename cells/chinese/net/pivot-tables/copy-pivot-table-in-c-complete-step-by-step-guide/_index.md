@@ -21,10 +21,6 @@ title: 在 C# 中复制数据透视表 – 完整的逐步指南
 url: /zh/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中复制数据透视表 – 完整分步指南
 
 是否曾经需要 **copy pivot table** 从一个工作簿复制到另一个工作簿，并且想知道数据透视表的逻辑是否会随之保留？你并不是唯一有此需求的人。在许多报表流程中，我们会生成一个主工作簿，然后发布一个轻量级的副本，仍然让最终用户能够切片数据。好消息是？只需几行 C# 代码和 Aspose.Cells，就能实现这一点——无需手动操作。
@@ -228,8 +224,3 @@ foreach (PivotTable pt in sourceSheet.PivotTables)
 掌握了 *how to copy pivot* 的编程方法后，你可以自动化报表分发、构建模板生成器，或将 Excel 分析集成到更大的 .NET 服务中。接下来，你可以进一步探索 **export pivot table file** 到其他格式（PDF、CSV），或在 Web API 中实时提供工作簿分析。
 
 有想法想分享——比如跨不同 Excel 版本复制数据透视表，或处理 PowerPivot 模型？欢迎留言，让我们一起讨论。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

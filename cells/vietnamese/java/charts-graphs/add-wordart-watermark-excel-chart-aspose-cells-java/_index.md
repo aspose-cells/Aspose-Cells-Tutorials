@@ -11,12 +11,6 @@ url: /vi/java/charts-graphs/add-wordart-watermark-excel-chart-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Thêm Đánh Dấu Nước Bảo Mật vào Biểu Đồ Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -187,11 +181,3 @@ A: Tìm hình dạng theo tên hoặc chỉ mục trong `chart.getShapes()` và 
 **Cập Nhật Cuối:** 2026-03-28  
 **Kiểm Tra Với:** Aspose.Cells 25.3 cho Java  
 **Tác Giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

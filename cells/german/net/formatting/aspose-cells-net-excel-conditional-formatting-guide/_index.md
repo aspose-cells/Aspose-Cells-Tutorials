@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET für die bedingte Formatierung von Excel beherrschen
 
 ## Einführung
@@ -180,12 +173,3 @@ Herzlichen Glückwunsch! Sie haben gelernt, wie Sie mit Aspose.Cells für .NET l
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Beginnen Sie noch heute mit der Verwendung von Aspose.Cells, um Ihre Excel-Datenverarbeitungsprozesse zu optimieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

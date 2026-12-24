@@ -43,10 +43,6 @@ title: 如何從 Excel 匯出 PDF – 完整指南：將活頁簿儲存為 PDF
 url: /zh-hant/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從 Excel 匯出 PDF – 完整指南：將活頁簿儲存為 PDF
 
 有沒有想過直接從 Excel 活頁簿 **匯出 PDF** 而不需要使用第三方線上工具？你並不孤單。在許多企業應用程式中，你需要即時將試算表轉換成專業外觀的 PDF，而以程式方式執行可節省大量手動工作。
@@ -233,8 +229,3 @@ PDF successfully created at output/compatible.pdf
 - [如何使用 Aspose.Cells for .NET 轉換 Excel 為 PDF/A（完整指南）](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [如何使用 Aspose.Cells for .NET 將 Excel 檔案的特定頁面儲存為 PDF](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 優化 Excel 轉 PDF 的檔案大小](/cells/english/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

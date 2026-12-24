@@ -5,13 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells ile Menzil Yönetimi
 
 ## giriiş
@@ -124,11 +117,3 @@ Aspose.Cells for .NET kullanarak Excel çalışma kitaplarından bölünmüş b�
 ### [.NET için Aspose.Cells'i Kullanarak Excel'de Satırları ve Sütunları Gösterme - Kapsamlı Bir Kılavuz](./unhide-rows-columns-aspose-cells-net)
 
 ### [CopyOptions Kullanarak Aspose.Cells'ta Aralığı Kopyalama](./how-to-copy-range-using-copyoptions-in-aspose-cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

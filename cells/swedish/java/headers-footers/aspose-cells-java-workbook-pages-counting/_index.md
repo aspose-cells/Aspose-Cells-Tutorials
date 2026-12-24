@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beräkna arbetsboks- och kalkylbladssidor med Aspose.Cells Java
 
 I dagens snabba digitala värld är det avgörande att hantera dokument effektivt. Oavsett om du är utvecklare eller dataanalytiker kan det vara ovärderligt att veta hur många sidor din arbetsbok eller ditt kalkylblad kommer att omfatta. Med kraften i Aspose.Cells för Java blir beräkningen av sidantal sömlös, vilket gör att du kan optimera dokumenthantering och presentation. Den här handledningen guidar dig genom implementeringen av en funktion som beräknar och skriver ut det totala antalet sidor i en arbetsbok och dess kalkylblad med hjälp av Aspose.Cells Java.
@@ -195,11 +188,3 @@ A5: Ja, Aspose.Cells kan enkelt integreras i projekt med Maven eller Gradle, vil
 - **Gratis provperiod**: [Börja med en gratis provperiod](https://releases.aspose.com/cells/java/)
 - **Tillfällig licens**: [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Community Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

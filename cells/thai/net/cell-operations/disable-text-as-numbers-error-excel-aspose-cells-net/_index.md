@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ปิดใช้งานการตรวจสอบข้อผิดพลาด 'ข้อความเป็นตัวเลข' ใน Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -175,12 +168,3 @@ A5: เยี่ยมชม [ฟอรั่มสนับสนุน Aspose]
 - **ทดลองใช้งานฟรี**: ลองใช้งานดูด้วย [ใบอนุญาตทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 
 เริ่มใช้งาน Aspose.Cells สำหรับ .NET วันนี้เพื่อเพิ่มประสิทธิภาพงานการทำงานอัตโนมัติของ Excel ของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

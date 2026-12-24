@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Triển khai định hướng trang trong trang tính
 
 ## Giới thiệu
@@ -83,12 +77,3 @@ Aspose.Cells hỗ trợ nhiều phiên bản .NET, bao gồm .NET Framework, .NE
 Để được hỗ trợ, bạn có thể truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) nơi cộng đồng và nhóm có thể giúp đỡ bạn.
 ### Tôi có thể tìm tài liệu đầy đủ ở đâu?
 Bạn có thể tìm thấy tài liệu toàn diện về Aspose.Cells [đây](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

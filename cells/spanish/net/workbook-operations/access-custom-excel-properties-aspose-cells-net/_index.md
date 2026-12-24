@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo acceder a propiedades de documentos personalizados en Excel mediante Aspose.Cells para .NET
 
 ## Introducción
@@ -177,12 +170,3 @@ A estas alturas, ya debería tener una comprensión sólida de cómo acceder a l
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Explora estos recursos para profundizar tus conocimientos y mejorar tus habilidades con Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

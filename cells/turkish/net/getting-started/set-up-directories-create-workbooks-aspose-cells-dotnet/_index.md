@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Dizinler Nasıl Kurulur ve Çalışma Kitapları Nasıl Oluşturulur
 
 Modern yazılım geliştirmede, dosya dizinlerini etkin bir şekilde yönetmek ve Excel çalışma kitabı oluşturmayı otomatikleştirmek, veri işleme görevleri için temel becerilerdir. Bu eğitim, Microsoft Office kurulumu gerektirmeden Excel çalışma kitapları oluşturmak ve düzenlemek için programatik olarak dizinler oluşturma ve Aspose.Cells for .NET kullanma konusunda size rehberlik eder.
@@ -244,11 +237,3 @@ Bilginizi derinleştirmek için bu kaynakları inceleyin:
 - **Ücretsiz Deneme**: [Aspose.Cells Ücretsiz Deneme](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Geçici Lisans Başvurusunda Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

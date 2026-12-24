@@ -23,10 +23,6 @@ title: Text im Textfeld in Excel mit C# fett formatieren – Schritt‑für‑Sc
 url: /de/net/excel-shape-text-modifications/make-textbox-text-bold-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TextBox‑Text in Excel mit C# fett formatieren – Schritt‑für‑Schritt‑Anleitung
 
 Möchten Sie **TextBox‑Text fett** in einer Excel‑Datei mit C# machen? In diesem Tutorial zeigen wir Ihnen genau, wie Sie *ein Excel‑Arbeitsbuch laden*, **die Schriftgröße einer TextBox ändern** und den Text der Form mit Aspose.Cells formatieren.  
@@ -212,8 +208,3 @@ Was kommt als Nächstes? Versuchen Sie, durch jedes Arbeitsblatt zu iterieren un
 Haben Sie eine eigene Variante, die Sie teilen möchten, oder stoßen Sie auf einen unerwarteten Fehler? Hinterlassen Sie einen Kommentar, und lassen Sie uns die Diskussion am Laufen halten. Viel Spaß beim Coden! 
 
 ![make textbox text bold in Excel using C#](/images/make-textbox-text-bold-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

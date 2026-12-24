@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bỏ qua lỗi khi chuyển đổi Excel sang PDF bằng Aspose.Cells
 
 ## Giới thiệu
@@ -83,11 +77,3 @@ Bỏ qua lỗi sẽ cho phép quá trình chuyển đổi tiếp tục, nhưng h
 Bạn có thể nhận được giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 ### Tôi có thể tìm thêm ví dụ về cách sử dụng Aspose.Cells ở đâu?
 Kiểm tra các [tài liệu](https://reference.aspose.com/cells/net/) để biết thêm hướng dẫn và ví dụ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

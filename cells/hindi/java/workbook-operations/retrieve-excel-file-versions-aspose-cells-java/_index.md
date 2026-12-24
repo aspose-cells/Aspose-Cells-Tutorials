@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel फ़ाइल संस्करण कैसे प्राप्त करें: एक डेवलपर गाइड
 
 ## परिचय
@@ -225,11 +218,3 @@ Java के लिए Aspose.Cells का उपयोग करते समय
    - हां, आप उपयोग कर सकते हैं `Workbook` के साथ `LoadOptions` पासवर्ड निर्दिष्ट करने के लिए ऑब्जेक्ट.
 3. **एक्सेल के विभिन्न संस्करणों के साथ काम करते समय कुछ सामान्य कठिनाइयाँ क्या हैं?**
    - विभिन्न संस्करणों में फ़ाइल प्रारूप विनिर्देशों में अंतर के प्रति सचेत रहें, जैसे कि VBA परियोजनाओं या मैक्रोज़ को संभालना।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

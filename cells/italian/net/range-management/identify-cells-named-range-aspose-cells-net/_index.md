@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come identificare le celle in un intervallo denominato utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -173,12 +166,3 @@ Per migliorare ulteriormente le capacità della tua applicazione, valuta la poss
 - **Forum di supporto:** [Comunità di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Con questa guida, sarai pronto a sfruttare la potenza di Aspose.Cells nelle tue applicazioni .NET. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 42
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelの非表示行とデータ重複管理
 
 ## 導入
@@ -36,11 +30,3 @@
 Aspose.Cells for .NET を使用して、Excel のオートフィルターを更新した後に非表示の行インデックスを取得する方法を学びましょう。データ管理を簡素化します。
 ### [Excel データをエクスポートするときに重複する列の名前を自動的に変更する](./rename-duplicate-columns-automatically-while-exporting-worksheet-data-in-excel/)
 Aspose.Cells for .NET を使えば、Excel 内の重複した列の名前を自動的に変更できます。ステップバイステップのガイドに従って、データのエクスポートを簡単に効率化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit sdílený sešit
 
 ## Zavedení
@@ -125,11 +119,3 @@ Podporu a dotazy můžete najít na [Fórum podpory Aspose.Cells](https://forum.
 
 ### Jak mohu začít používat Aspose.Cells?
 Začněte stažením knihovny z [Soubory ke stažení Aspose.Cells](https://releases.aspose.com/cells/net/) stránku a postupujte podle kroků instalace uvedených v této příručce.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

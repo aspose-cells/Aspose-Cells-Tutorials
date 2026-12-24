@@ -10,12 +10,6 @@ url: /zh/java/cell-operations/aspose-cells-java-set-active-cell-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for Java 在 Excel 中向单元格添加数据
 
 在当今数据驱动的应用程序中，**add data to cell** 操作是自动化 Excel 工作流的核心部分。无论您是构建金融模型、调查数据导入器，还是报告引擎，能够以编程方式写入数值并设置活动单元格都能显著提升用户体验。本指南将带您了解如何安装 Aspose.Cells for Java、向单元格添加数据，以及使用该库设置活动单元格、保存工作簿并控制初始视图。
@@ -149,11 +143,3 @@ workbook.save(dataDir + "MakeCellActive_out.xls");
 **最后更新：** 2026-03-07  
 **测试环境：** Aspose.Cells 25.3 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Πώς να προσθέσετε εναλλασσόμενα χρώματ�
 url: /el/net/excel-colors-and-background-settings/how-to-add-alternating-column-colors-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε εναλλασσόμενα χρώματα στηλών στο Excel χρησιμοποιώντας C#
 
 Αν χρειάζεστε **alternating column colors excel** σε μια αναφορά που δημιουργείται από την εφαρμογή σας, αυτός ο οδηγός σας παρουσιάζει μια πλήρη λύση. Θα δείτε πώς να δημιουργήσετε ένα αρχείο Excel από ένα `DataTable`, να ορίσετε το χρώμα φόντου κελιού με στυλ C#, και να εισάγετε το `DataTable` στο Excel εφαρμόζοντας διαφορετικό στυλ σε κάθε στήλη.
@@ -255,8 +251,3 @@ class Program
 - [Set Column Background in Excel with C# – Complete Guide](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
 - [Add background color excel – Alternating Row Styles in C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
 - [Create Workbook C# – Import DataTable to Excel with Styles](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Πώς να δημιουργήσετε PDF από ένα βιβλίο ε�
 url: /el/java/excel-import-export/how-to-create-pdf-from-a-workbook-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε PDF από ένα Workbook – Πλήρης οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ **πώς να δημιουργήσετε PDF** απευθείας από ένα Excel workbook χωρίς να χρησιμοποιείτε τρίτους μετατροπείς; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν χρειάζονται γρήγορη εξαγωγή PDF, προεπισκόπηση HTML ή εξελιγμένες συναρτήσεις πίνακα — όλα σε ένα.  
@@ -294,8 +290,3 @@ public class WorkbookDemo {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

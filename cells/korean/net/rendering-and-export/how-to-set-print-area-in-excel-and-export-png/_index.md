@@ -33,10 +33,6 @@ title: Excel에서 인쇄 영역을 설정하고 PNG로 내보내는 방법
 url: /ko/net/rendering-and-export/how-to-set-print-area-in-excel-and-export-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 인쇄 영역 설정 및 PNG 내보내기
 
 이미지를 만들기 전에 **set print area excel**이 필요하다면, 이 가이드는 정확히 어떻게 하는지 보여줍니다. 또한 특정 범위에서 **how to export png** 파일을 내보내고, **save range as image**, **add picture to worksheet**을 한 번에 반복 가능한 워크플로우로 배우게 됩니다.
@@ -194,8 +190,3 @@ PNG exported successfully to YOUR_DIRECTORY\selected_range.png
 - [Excel에서 인쇄 영역을 설정하고 PowerPoint로 내보내기 – 단계별 가이드](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Aspose.Cells Java로 Excel 인쇄 영역을 HTML로 내보내기](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
 - [Aspose.Cells for .NET을 사용해 Excel에서 인쇄 영역 설정하기](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

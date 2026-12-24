@@ -52,10 +52,6 @@ title: C#でExcelレポートを生成する – ステップバイステップ�
 url: /ja/net/templates-reporting/generate-excel-report-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelレポートの生成 – 完全なC#チュートリアル
 
 Ever needed to **Excelレポートを生成** from a list of orders but weren’t sure where to start? You’re not alone. In many line‑of‑business apps the biggest pain point is turning raw objects into a nicely formatted spreadsheet that non‑technical users can open with a click.  
@@ -326,8 +322,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells for .NET を使用した Excel でのチェックボックス作成方法 | データ検証チュートリアル](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells .NET で Excel データを埋め込む](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [Aspose.Cells Java を使用して Excel を HTML にエクスポートする方法 | ワークブック操作ガイド](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn về hình ảnh và hình dạng Excel cho Aspose.Cells Java
 
 Hướng dẫn về hình ảnh và hình dạng của chúng tôi sẽ chỉ cho bạn cách cải thiện bảng tính Excel bằng các thành phần trực quan bằng cách sử dụng Aspose.Cells trong Java. Những hướng dẫn thực tế này hướng dẫn cách chèn và định dạng hình ảnh, tạo hình dạng tùy chỉnh, triển khai sơ đồ và quản lý các đối tượng vẽ trong bảng tính. Mỗi hướng dẫn đều bao gồm các ví dụ mã Java chi tiết cho các tình huống cải thiện hình ảnh phổ biến, giúp bạn xây dựng các ứng dụng bảng tính hấp dẫn hơn, kết hợp dữ liệu với các thành phần đồ họa một cách hiệu quả.
@@ -22,7 +15,6 @@ Hướng dẫn về hình ảnh và hình dạng của chúng tôi sẽ chỉ ch
 - Triển khai từng bước với các ví dụ mã hoàn chỉnh
 - Thực hành tốt nhất và kỹ thuật tối ưu hóa
 - Giải pháp cho những thách thức phổ biến về hình ảnh và hình dạng
-
 
 ## Hướng dẫn có sẵn
 
@@ -147,12 +139,3 @@ Hướng dẫn chi tiết cách xuất một vùng dữ liệu trong tệp Excel
 - [Tải xuống Aspose.Cells cho Java](https://releases.aspose.com/cells/java/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

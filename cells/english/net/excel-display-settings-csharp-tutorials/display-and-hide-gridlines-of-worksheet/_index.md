@@ -7,12 +7,6 @@ weight: 30
 url: /net/excel-display-settings-csharp-tutorials/display-and-hide-gridlines-of-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Display And Hide Gridlines Of Worksheet
 
 ## Introduction
@@ -142,11 +136,3 @@ You would need to use an Excel Interop library, but Aspose.Cells provides a more
 
 ### What file formats does Aspose.Cells support?  
 Aspose.Cells supports a wide range of formats, including `.xls`, `.xlsx`, `.csv`, `.pdf`, and more.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Aggiungi un menu contestuale personalizzato in Python – Guida completa
 url: /it/python/integration-and-interoperability/add-custom-context-menu-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi un menu contestuale personalizzato in Python – Guida completa
 
 Ti sei mai chiesto come **aggiungere voci di menu contestuale personalizzate** a una griglia di foglio di calcolo che servi da Python? Forse ti serve un rapido pulsante “Mark as Reviewed” che appare quando un utente fa clic con il tasto destro su una cella, scrive un valore nella cella Excel e poi salva la cartella di lavoro aggiornata—tutto senza uscire dall'interfaccia web.  
@@ -264,8 +260,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Preserve Single Quote Prefix of Cell Value or Range in Excel](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Preserve Single Quote Prefix Of Cell Value Or Range In Excel](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

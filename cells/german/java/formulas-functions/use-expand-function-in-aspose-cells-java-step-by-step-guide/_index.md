@@ -37,10 +37,6 @@ title: Verwenden Sie die Expand‑Funktion in Aspose.Cells Java – Schritt‑f�
 url: /de/java/formulas-functions/use-expand-function-in-aspose-cells-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden der Expand-Funktion in Aspose.Cells Java – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie die **use expand function** in einer mit Java erzeugten Excel-Arbeitsmappe verwenden müssen, zeigt Ihnen dieses Tutorial, wie Sie dies mit Aspose.Cells erledigen. Sie lernen, wie Sie **create excel workbook java** erstellen, die `EXPAND`‑Funktion anwenden, **retrieve first array value** abrufen, **read cell value java** lesen und schließlich **write excel file aspose** auf die Festplatte schreiben.
@@ -218,8 +214,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel‑Arbeitsmappe erstellen Aspose Cells Java](/cells/hindi/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Excel‑Arbeitsmappe erstellen und speichern Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Excel‑Arbeitsmappe‑Button erstellen Aspose Cells Java](/cells/hindi/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

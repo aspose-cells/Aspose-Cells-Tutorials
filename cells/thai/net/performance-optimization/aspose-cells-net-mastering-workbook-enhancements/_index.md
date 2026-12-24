@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้งานเวิร์กบุ๊กและการปรับปรุงรูปร่างด้วย Aspose.Cells สำหรับ .NET
 
 คุณกำลังมองหาวิธีปรับปรุงเวิร์กบุ๊ก Excel ของคุณโดยใช้โปรแกรมหรือไม่ ไม่ว่าคุณจะกำลังสร้างรายงานอัตโนมัติหรือสร้างสเปรดชีตแบบโต้ตอบ การเชี่ยวชาญศิลปะในการสร้างอัตโนมัติของ Excel ถือเป็นเรื่องสำคัญ คู่มือที่ครอบคลุมนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ .NET เพื่อสร้างและกำหนดค่าเวิร์กบุ๊ก เพิ่มรูปร่าง เช่น กล่องข้อความ และใช้รูปแบบ เช่น WordArt
@@ -193,11 +186,3 @@ workbook.Save(outputDir + "outputSetPresetWordArtStyle.xlsx");
 - **ฟอรั่มสนับสนุน**- [ถามคำถาม](https://forum.aspose.com/c/cells/9)
 
 ตอนนี้คุณมีความรู้และเครื่องมือในการสร้างเวิร์กบุ๊ก Excel ที่ซับซ้อนแล้ว ทำไมไม่ลองดูล่ะ? สำรวจความสามารถของ Aspose.Cells สำหรับ .NET และดูว่าจะช่วยปรับปรุงเวิร์กโฟลว์ของคุณได้อย่างไร!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

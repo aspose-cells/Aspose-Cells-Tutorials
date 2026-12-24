@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία βιβλίου εργασίας Excel με γράφημα πίτας χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -234,11 +227,3 @@ workbook.Save(outputDir + "outputHowToCreatePieChart.xlsx");
 - "Aspose.Cells για .NET"
 - "Δημιουργία βιβλίου εργασίας Excel"
 - "Πινευματώδες διάγραμμα Excel"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

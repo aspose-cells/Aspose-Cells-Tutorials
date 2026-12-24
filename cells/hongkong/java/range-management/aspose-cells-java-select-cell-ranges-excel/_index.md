@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 在 Excel 中選取儲存格區域
 
 ## 介紹
@@ -148,11 +141,3 @@ Aspose.Cells 與各種 Java 框架無縫集成，使其能夠適應涉及 Web �
 - **支援論壇：** [Aspose.Cells 支持](https://forum.aspose.com/c/cells/9)
 
 使用 Aspose.Cells for Java 掌握 Excel 操作並釋放資料驅動應用程式的全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

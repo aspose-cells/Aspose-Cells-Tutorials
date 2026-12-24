@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java에서 마스터 용지 크기 설정: 머리글과 바닥글을 쉽게 구성
 
 ## Aspose.Cells Java를 사용하여 용지 크기를 설정하는 방법: 개발자 가이드
@@ -222,11 +215,3 @@ Java에서 Aspose.Cells를 사용하여 워크시트 용지 크기를 설정하�
 **추가 자료:**
 - [Aspose.Cells 문서](https://docs.aspose.com/cells/java/)
 - [자바 프로그래밍 기초](https://docs.oracle.com/javase/tutorial/index.html)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

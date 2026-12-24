@@ -38,10 +38,6 @@ title: Wie man den Autofilter aus einer Tabelle entfernt und erweiterte Arbeitsm
 url: /de/net/advanced-features/how-to-remove-autofilter-from-table-and-handle-advanced-work/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man den Autofilter aus einer Tabelle entfernt und erweiterte Arbeitsmappen‑Aufgaben in C# verarbeitet
 
 Wenn Sie den **Autofilter aus einer Tabelle** in einer Excel‑Datei entfernen müssen, zeigt Ihnen dieser Leitfaden die genauen Schritte mit Aspose.Cells für .NET. Außerdem sehen Sie, wie Sie **einen Bereich in eine Arbeitsmappe kopieren**, **Diagramme nach PowerPoint exportieren** und **die Arbeitsmappe als PPTX speichern**, wobei die Formen editierbar bleiben. Der vollständige, ausführbare Code ist enthalten, sodass Sie ihn in Ihr Projekt einfügen und sofort die Ergebnisse sehen können.
@@ -245,8 +241,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man den Autofilter aus einer Tabelle in Excel mit Java entfernt](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
 - [Wie man einen Bereich aus Excel kopiert und mit Java nach PowerPoint exportiert](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
 - [Wie man PPTX aus Excel speichert – Vollständiger Leitfaden zum Export von Excel‑Blättern nach PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Crea una cartella di lavoro Excel e scrivi dati in C# – Guida completa 
 url: /it/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea cartella di lavoro Excel e scrivi dati in C# – Guida completa passo‑passo
 
 Ti sei mai chiesto come **creare una cartella di lavoro Excel e scrivere dati** senza aprire Excel manualmente? Non sei l'unico—gli sviluppatori hanno costantemente bisogno di scaricare JSON, log o risultati calcolati direttamente in un foglio di calcolo. La buona notizia? Con poche righe di C# puoi generare un file Excel, inserire un array JSON in una singola cella e salvare il file dove vuoi.
@@ -264,8 +260,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come creare e salvare una cartella di lavoro Excel come ODS usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Crea e salva cartella di lavoro Excel PDF Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Crea e salva cartella di lavoro Excel Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

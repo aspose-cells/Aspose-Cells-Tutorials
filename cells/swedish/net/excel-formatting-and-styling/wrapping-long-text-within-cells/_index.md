@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Radbryta lång text i celler i Excel
 
 ## Introduktion
@@ -109,11 +103,3 @@ Absolut! Du kan loopa igenom önskat cellområde och tillämpa radbrytningsstile
 Aspose.Cells stöder olika format, inklusive XLSX, CSV och PDF, bland andra.
 ### Var kan jag hitta detaljerad dokumentation om Aspose.Cells?  
 Kolla in [dokumentation](https://reference.aspose.com/cells/net/) för mer information.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

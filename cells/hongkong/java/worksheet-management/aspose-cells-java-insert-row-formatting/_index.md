@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 插入帶格式的行
 
 ## 介紹
@@ -158,11 +151,3 @@ workbook.save(dataDir + "InsertingARowWithFormatting_out.xlsx");
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 準備好在您的 Java 應用程式中實作此解決方案了嗎？試試一下，看看 Aspose.Cells 如何簡化您的 Excel 檔案操作！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

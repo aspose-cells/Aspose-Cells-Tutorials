@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Blocca le celle nel foglio di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -31,7 +25,6 @@ Install-Package Aspose.Cells
 2. Ambiente di sviluppo: questo tutorial presuppone l'utilizzo di un ambiente di sviluppo .NET (come Visual Studio). Assicuratevi che sia configurato e pronto per l'esecuzione di codice C#.
 
 3. Impostazione della licenza (facoltativa): sebbene Aspose.Cells possa essere utilizzato con una prova gratuita, è necessaria una licenza per la piena funzionalità. È possibile ottenere una [licenza temporanea qui](https://purchase.aspose.com/temporary-license/) se vuoi testare il set completo delle funzionalità.
-
 
 ## Importa pacchetti
 
@@ -116,11 +109,9 @@ Questo codice:
 - Salva la cartella di lavoro, con le celle bloccate, in un nuovo file denominato `output.xlsx` nella directory specificata.
 - Se si desidera sovrascrivere il file originale, è possibile utilizzare il nome del file originale.
 
-
 ## Conclusione
 
 Ed è tutto! Hai bloccato con successo celle specifiche in un foglio di lavoro utilizzando Aspose.Cells per .NET. Seguendo questi passaggi, puoi proteggere i dati importanti all'interno dei tuoi file Excel, assicurandoti che solo le celle che scegli siano modificabili. Aspose.Cells semplifica l'aggiunta di questa funzionalità con un codice minimo, rendendo i tuoi documenti più sicuri e professionali.
-
 
 ## Domande frequenti
 
@@ -138,12 +129,3 @@ Puoi impostare `IsLocked` A `false` sullo stile della cella per sbloccarla, quin
 
 ### È possibile proteggere il foglio di lavoro con una password?
 Sì, Aspose.Cells consente di aggiungere una password quando si protegge il foglio di lavoro, aggiungendo un ulteriore livello di sicurezza.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

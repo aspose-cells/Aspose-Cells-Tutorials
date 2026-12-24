@@ -32,10 +32,6 @@ title: Πώς να εξάγετε το Excel σε SVG – Οδηγός Java βή
 url: /el/java/excel-import-export/how-to-export-excel-to-svg-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε το Excel σε SVG – Πλήρης Οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε το Excel σε SVG** χωρίς να χάσετε εκείνες τις κομψές παραλλαγές γραμματοσειρών; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν το παραγόμενο SVG φαίνεται απλό επειδή οι γραμματοσειρές δεν ενσωματώθηκαν.  
@@ -216,8 +212,3 @@ java -cp ".:aspose-cells-23.12.jar" ExcelToSvgExporter
 - [Πώς να Εξάγετε Διαγράμματα Excel ως SVG Χρησιμοποιώντας το Aspose.Cells Java για Κλιμακώσιμα Διανυσματικά Γραφικά](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Εξαγωγή Διαγραμμάτων Excel σε SVG με Aspose Cells Java](/cells/german/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Εξαγωγή Διαγραμμάτων Excel σε SVG με Aspose Cells Java](/cells/french/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

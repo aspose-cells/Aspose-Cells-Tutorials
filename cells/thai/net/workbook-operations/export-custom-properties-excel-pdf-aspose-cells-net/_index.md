@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการส่งออกคุณสมบัติที่กำหนดเองจาก Excel ไปยัง PDF โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -207,11 +200,3 @@ pdfSaveOpt.CustomPropertiesExport = Rendering.PdfCustomPropertiesExport.Standard
 - **ดาวน์โหลด**: การเข้าถึง Aspose.Cells จาก [หน้าเผยแพร่](https://releases.aspose.com/cells/net/)
 - **การซื้อและทดลองใช้**:รับทดลองใช้งานฟรีหรือซื้อใบอนุญาตผ่าน [ลิงค์สั่งซื้อ](https://purchase.aspose.com/buy)
 - **สนับสนุน**: ต้องการความช่วยเหลือ? เยี่ยมชม [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells .NET για επεκτάσεις ιστού Excel
 
 ## Εισαγωγή
@@ -179,11 +172,3 @@ foreach (WebExtensionTaskPane taskPane in taskPanes)
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμή στο [Δωρεάν δοκιμές Aspose](https://releases.aspose.com/cells/net/).
 - **Προσωρινή Άδεια**: Αίτημα προσωρινής άδειας χρήσης στις [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**: Συμμετέχετε σε συζητήσεις και λάβετε υποστήριξη σχετικά με [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

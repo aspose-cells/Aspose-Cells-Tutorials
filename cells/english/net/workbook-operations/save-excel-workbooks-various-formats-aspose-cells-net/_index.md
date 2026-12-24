@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Save Excel Workbooks in Multiple Formats with Aspose.Cells .NET: A Comprehensive Guide
 ## Introduction
 Struggling to convert Excel workbooks into formats like PDF, HTML, or older versions of Excel? In today's interconnected systems, seamless file conversion is vital for efficient workflows. This comprehensive guide will show you how to use Aspose.Cells for .NET—a powerful library designed to handle these tasks effortlessly.
@@ -185,11 +178,3 @@ This tutorial has shown you how to leverage Aspose.Cells for .NET to save Excel 
 - **Download:** [Aspose.Cells Releases](https://releases.aspose.com/cells/net/)
 - **Purchase:** [Buy Aspose.Cells](https://purchase.aspose.com/buy)
 - **Free Trial:** [Get a Free Trial of Aspose.Cells](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

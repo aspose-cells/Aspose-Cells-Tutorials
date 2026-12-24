@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जाँचें कि क्या VBA प्रोजेक्ट सुरक्षित है और देखने के लिए लॉक है
 
 ## परिचय
@@ -72,12 +66,3 @@ Aspose.Cells .NET फ्रेमवर्क के भीतर C#, VB.NET, �
 आप Aspose.Cells को यहाँ जाकर खरीद सकते हैं [खरीद पृष्ठ](https://purchase.aspose.com/buy).
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?
 किसी भी प्रश्न या समस्या के लिए, कृपया यहां जाएं [Aspose फ़ोरम](https://forum.aspose.com/c/cells/9) पेशेवर सहायता प्राप्त करने के लिए.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

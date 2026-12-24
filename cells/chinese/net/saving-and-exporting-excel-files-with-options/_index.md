@@ -7,10 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用选项保存和导出 Excel 文件
 
 ## 介绍
@@ -47,13 +43,6 @@ Aspose.Cells for .NET 为开发人员提供了强大的工具来管理 .NET 应�
 ### [在 C# 中使用 FlatOpcSaveOptions 的完整指南](./how-to-use-flatopcsaveoptions-in-c-complete-guide/)
 了解如何在 C# 中使用 Aspose.Cells 的 FlatOpcSaveOptions 保存 Excel 文件，并通过完整步骤实现高级导出功能。
 
-
-
-
-
-
-
-
 ### [如何在 C# 中保存工作簿 – 清除筛选并导出 Excel 的完整指南](./how-to-save-workbook-in-c-complete-guide-to-clearing-filters/)
 本教程详细演示如何在 C# 使用 Aspose.Cells 保存工作簿、清除筛选并导出为 Excel 文件的完整步骤。
 ### [从 JSON 保存 Excel 工作簿 – 完整 C# 指南](./save-excel-workbook-from-json-complete-c-guide/)
@@ -68,10 +57,3 @@ Aspose.Cells for .NET 为开发人员提供了强大的工具来管理 .NET 应�
 了解如何使用 Aspose.Cells for .NET 在 C# 中创建带自定义工作表属性的 xlsb 文件。
 ### [在 C# 中创建 Excel 工作簿并保存为 XLSB](./create-excel-workbook-c-and-save-as-xlsb/)
 了解如何使用 Aspose.Cells for .NET 在 C# 中创建 Excel 工作簿并将其保存为 XLSB 文件的完整步骤。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

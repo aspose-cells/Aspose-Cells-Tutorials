@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Güvenlik ve Şifreleme
 
 ## giriiş
@@ -38,11 +32,3 @@ Aspose.Cells kullanarak .NET'te şifrelenmiş dosyaların dosya biçimini etkili
 Aspose.Cells for .NET kullanarak Excel dosyalarınızı parola korumasıyla güvence altına alın. Bu kılavuz sizi adım adım şifreleme konusunda yönlendirir.
 ### [.NET'te ODS Dosyalarını Şifreleme](./encrypting-ods-files/)
 Aspose.Cells for .NET kullanarak ODS dosyalarını nasıl şifreleyeceğinizi ve şifresini nasıl çözeceğinizi öğrenin. Verilerinizi güvence altına almak için adım adım bir kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

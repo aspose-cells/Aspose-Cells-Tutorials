@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat Rentang Tidak Berurut Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -195,11 +188,3 @@ Untuk bacaan dan sumber daya lebih lanjut:
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti tutorial ini, Anda sudah berada di jalur yang tepat untuk mengelola dan memanfaatkan rentang yang tidak berurutan secara efisien di Excel menggunakan Aspose.Cells for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

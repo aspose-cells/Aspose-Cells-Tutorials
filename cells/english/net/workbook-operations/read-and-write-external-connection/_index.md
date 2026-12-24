@@ -7,12 +7,6 @@ weight: 24
 url: /net/workbook-operations/read-and-write-external-connection/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read and Write External Connection of XLSB File
 
 ## Introduction
@@ -131,11 +125,3 @@ Yes! You can join the [Aspose.Cells Support Forum](https://forum.aspose.com/c/ce
 
 ### Can I get a temporary license for Aspose.Cells?  
 Yes, Aspose provides a [temporary license](https://purchase.aspose.com/temporary-license/) for users who wish to evaluate the software before purchasing.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

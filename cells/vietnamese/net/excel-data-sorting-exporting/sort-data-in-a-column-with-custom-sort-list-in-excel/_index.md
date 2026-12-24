@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sắp xếp dữ liệu trong một cột với danh sách sắp xếp tùy chỉnh trong Excel
 
 ## Giới thiệu
@@ -144,11 +138,3 @@ Chắc chắn rồi! Bạn có thể mua giấy phép tạm thời nếu muốn 
 
 ### Tôi có thể tải xuống ví dụ hoặc tài liệu về Aspose.Cells không?
 Có! Aspose cung cấp tài liệu mở rộng và các dự án mẫu có thể hỗ trợ bạn rất nhiều. Hãy xem [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة البيانات باستخدام وظيفة إضافية في Excel
 
 ## مقدمة
@@ -115,11 +109,3 @@ Aspose.Cells هي مكتبة .NET تتيح للمطورين إنشاء ملفا�
 يمكنك العثور على الدعم لـ Aspose.Cells من خلال [منتدى الدعم](https://forum.aspose.com/c/cells/9).
 ### أين يمكنني شراء Aspose.Cells؟
 يمكنك شراء Aspose.Cells مباشرة من الموقع الإلكتروني [هنا](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

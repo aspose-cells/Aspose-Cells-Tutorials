@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paginavolgorde in Excel instellen
 
 ## Invoering
@@ -59,7 +53,6 @@ string dataDir = @"C:\Users\YourUsername\Desktop\ExcelFiles\";
 
 ## Stap 2: Een nieuwe werkmap maken
 
-
 Vervolgens moeten we een nieuw werkmapobject maken. Dit object dient als canvas om mee te werken.
 
 Zo maakt u een werkmap:
@@ -71,7 +64,6 @@ Workbook workbook = new Workbook();
 Deze regel initialiseert een nieuw exemplaar van de `Workbook` klasse, wat het kernelement is voor het verwerken van Excel-bestanden in Aspose.Cells.
 
 ## Stap 3: Toegang tot de pagina-instellingen
-
 
 Nu moeten we toegang krijgen tot de `PageSetup` Eigenschap van het werkblad. Hiermee kunt u aanpassen hoe de pagina's worden afgedrukt.
 
@@ -85,7 +77,6 @@ Hier, `workbook.Worksheets[0]` verwijst naar het eerste werkblad in uw werkmap. 
 
 ## Stap 4: De afdrukvolgorde instellen
 
-
 Met de `PageSetup` object, is het tijd om Excel te vertellen hoe u de pagina's wilt afdrukken. U kunt de volgorde instellen als 'Boven dan beneden' of 'Boven dan boven'.
 
 Hier is de code om de afdrukvolgorde in te stellen:
@@ -97,7 +88,6 @@ pageSetup.Order = PrintOrderType.OverThenDown;
 In dit voorbeeld selecteert u `PrintOrderType.OverThenDown` betekent dat Excel de pagina's van boven naar beneden voor elke kolom afdrukt voordat er naar de volgende kolom wordt gegaan. U kunt er ook voor kiezen `PrintOrderType.DownThenOver` als u een andere regeling wenst.
 
 ## Stap 5: Sla de werkmap op
-
 
 Eindelijk is het tijd om je werk op te slaan! Met deze stap zorg je ervoor dat al je aanpassingen bewaard blijven voor toekomstig gebruik.
 
@@ -129,11 +119,3 @@ kunt voor de volgorde van uw paginaafdrukken kiezen tussen 'Op dan Omlaag' en 'O
 
 ### Waar kan ik meer voorbeelden vinden van het gebruik van Aspose.Cells?
 U kunt meer voorbeelden en functionaliteiten bekijken in de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

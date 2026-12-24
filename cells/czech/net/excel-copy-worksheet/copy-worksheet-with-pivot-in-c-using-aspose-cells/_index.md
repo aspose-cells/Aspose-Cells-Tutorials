@@ -49,10 +49,6 @@ title: Kopírovat list s kontingenční tabulkou v C# pomocí Aspose.Cells
 url: /cs/net/excel-copy-worksheet/copy-worksheet-with-pivot-in-c-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírování listu s kontingenční tabulkou v C# pomocí Aspose.Cells
 
 Pokud potřebujete **kopírovat list s kontingenční tabulkou** z jednoho souboru Excel do druhého, tento návod poskytuje kompletní řešení. Uvidíte, jak **kopírovat kontingenční tabulku do nového sešitu**, načíst zdrojový soubor a zachovat všechna data kontingenční tabulky bez ručního přetvoření.
@@ -238,7 +234,6 @@ Tyto rozšíření vám umožní vytvořit robustní automatizační pipeline pr
 
 *Nyní víte, jak kopírovat list obsahující kontingenční tabulku, jak **load excel file aspose.cells**, a proč metoda `Copy` zachovává cache kontingenční tabulky. Použijte tento vzor ve svých projektech a přizpůsobte jej pro více listů nebo cloudové pracovní zatížení.*
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
@@ -246,8 +241,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

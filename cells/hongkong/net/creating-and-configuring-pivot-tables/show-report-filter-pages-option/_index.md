@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中顯示報表過濾頁面選項
 
 ## 介紹
@@ -110,11 +104,3 @@ Aspose.Cells 是一個適用於 .NET 應用程式的多功能程式庫，它允�
 您可以透過 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
 ### 我可以在哪裡購買 Aspose.Cells？
 您可以直接在他們的 [網站](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

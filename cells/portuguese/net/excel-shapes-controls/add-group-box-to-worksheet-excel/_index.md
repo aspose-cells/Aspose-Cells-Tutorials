@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar caixa de grupo à planilha no Excel
 
 ## Introdução
@@ -151,11 +145,3 @@ Com certeza! O Aspose.Cells oferece diversas opções para estilizar formas, inc
 Sim! Você pode experimentar gratuitamente visitando [Teste gratuito do Aspose](https://releases.aspose.com/).
 ### Onde posso encontrar mais recursos ou suporte para o Aspose.Cells?
 O [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) é um excelente lugar para buscar ajuda e compartilhar conhecimento com a comunidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

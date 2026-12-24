@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ochrana specifických buněk v pracovním listu pomocí Aspose.Cells
 
 ## Zavedení
@@ -106,11 +100,3 @@ Ano, Aspose.Cells umožňuje uzamknout celé řádky nebo sloupce úpravou `IsLo
 Chcete-li zrušit ochranu listu, použijte `Unprotect()` metodu, volitelně s poskytnutím hesla, pokud bylo během ochrany nastaveno.
 ### Mohu použít Aspose.Cells pro jiné manipulace v Excelu, jako je přidávání vzorců nebo grafů?
 Rozhodně! Aspose.Cells je robustní knihovna, která umožňuje provádět širokou škálu operací v Excelu, včetně přidávání vzorců, vytváření grafů a mnoha dalších.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

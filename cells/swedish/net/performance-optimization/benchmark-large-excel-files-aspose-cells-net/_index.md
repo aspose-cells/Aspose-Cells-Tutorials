@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Benchmarking av inläsning av stora Excel-filer med Aspose.Cells .NET
 
 ## Introduktion
@@ -192,12 +185,3 @@ Utforska ytterligare funktioner i Aspose.Cells för att ytterligare förbättra 
 - **Supportforum:** [Besök Aspose-supporten](https://forum.aspose.com/c/cells/9)
 
 Nu när du är utrustad med kunskapen för att jämföra stora Excel-filer med hjälp av Aspose.Cells för .NET, prova det och se hur det kan effektivisera dina databehandlingsuppgifter!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

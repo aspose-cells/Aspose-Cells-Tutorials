@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteger com senha ou desproteger pasta de trabalho compartilhada
 
 ## Introdução
@@ -87,11 +81,3 @@ Embora este tutorial seja focado no .NET, o Aspose.Cells também está disponív
 Você pode encontrar mais exemplos e documentação detalhada em [Página de documentação do Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### O que devo fazer se tiver problemas de suporte?
 Se você enfrentar algum desafio, sinta-se à vontade para visitar o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para apoio da comunidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

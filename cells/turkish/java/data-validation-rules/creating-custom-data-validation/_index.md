@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel Veri Doğrulaması Oluşturma
-
 
 ## giriiş
 
@@ -114,11 +107,3 @@ Hata mesajını değiştirerek özelleştirebilirsiniz. `setErrorMessage` 4. Ad�
 ### Aspose.Cells for Java farklı formatlardaki Excel dosyalarıyla çalışır mı?
 
 Evet, Java için Aspose.Cells, XLS, XLSX, XLSM ve daha fazlası dahil olmak üzere çok çeşitli Excel dosya biçimlerini destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelのワークシートにコンボボックスを追加する
 
 ## 導入
@@ -146,11 +140,3 @@ Aspose.Cells は、XLSX、XLS、CSV、PDF などの複数の形式でのファ�
 いいえ、厳密な制限はありません。プロジェクトの必要に応じて、コンボ ボックスをいくつでも追加できます。
 ### Aspose.Cells のサポートを受けるにはどうすればよいですか?
 サポートを受けるには [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

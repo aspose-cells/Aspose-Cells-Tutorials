@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách mở tệp Microsoft Excel 97-2003 bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -182,11 +175,3 @@ Hãy thử triển khai giải pháp này vào các dự án của bạn và xem
 - **Dùng thử miễn phí**: Kiểm tra các tính năng với phiên bản dùng thử miễn phí có sẵn tại [Tải xuống Aspose.Cells cho .NET](https://releases.aspose.com/cells/net/).
 - **Giấy phép tạm thời**: Nộp đơn xin cấp giấy phép tạm thời qua [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Nếu có bất kỳ câu hỏi nào, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

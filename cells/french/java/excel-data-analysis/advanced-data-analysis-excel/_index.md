@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analyse avancée des données Excel
-
 
 ## Introduction
 
@@ -208,11 +201,3 @@ Oui, vous pouvez automatiser les tâches Excel, y compris l’exécution de macr
 ### Vers quels formats puis-je exporter mes résultats d'analyse ?
 
 Aspose.Cells pour Java prend en charge l'exportation des résultats d'analyse vers divers formats, notamment PDF et CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

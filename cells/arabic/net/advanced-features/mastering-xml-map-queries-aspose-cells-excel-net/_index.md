@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان استعلامات خريطة XML في Excel باستخدام Aspose.Cells لـ .NET
 
 في عالم اليوم الذي يعتمد على البيانات، يُعدّ التعامل بكفاءة مع بيانات XML والاستعلام عنها ضمن جداول بيانات Excel أمرًا بالغ الأهمية للشركات والمطورين على حد سواء. تُقدّم مكتبة Aspose.Cells حلاًّ فعّالاً لدمج خرائط XML والاستعلام عنها بسلاسة في تطبيقات .NET باستخدام لغة C#. سيُرشدك هذا الدليل الشامل خلال عملية تنفيذ استعلامات خرائط XML باستخدام Aspose.Cells لـ .NET، مما يُمكّنك من الاستفادة من إمكانيات فعّالة في إدارة البيانات.
@@ -152,11 +145,3 @@ foreach (var item in results)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 
 مع هذا الدليل الشامل، أنت الآن جاهز لاستخدام Aspose.Cells لـ .NET في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

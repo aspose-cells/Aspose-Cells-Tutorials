@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Properti Dokumen di .NET
 
 ## Bevezetés
@@ -79,11 +73,3 @@ Aspose.Cells menawarkan uji coba gratis. Untuk fitur lengkap, diperlukan pembeli
 Anda dapat menemukan dokumentasi yang lengkap [itt](https://reference.aspose.com/cells/net/).
 ### Bagaimana jika saya memerlukan bantuan saat menggunakan Aspose.Cells?
 Meglátogathatod a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dari komunitas dan tim dukungan mereka.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

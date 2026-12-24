@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamiczne tabele przestawne
-
 
 Tabele przestawne są potężnym narzędziem w analizie danych, umożliwiającym podsumowywanie i manipulowanie danymi w arkuszu kalkulacyjnym. W tym samouczku pokażemy, jak tworzyć dynamiczne tabele przestawne przy użyciu interfejsu API Aspose.Cells for Java.
 
@@ -109,11 +102,3 @@ Tak, można stosować filtry w tabelach przestawnych w celu wyświetlania okreś
 ### P5: Czy Aspose.Cells obsługuje zaawansowane funkcje tabeli przestawnej programu Excel?
 
 Tak, Aspose.Cells zapewnia szerokie wsparcie dla zaawansowanych funkcji tabel przestawnych programu Excel, umożliwiając tworzenie złożonych tabel przestawnych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

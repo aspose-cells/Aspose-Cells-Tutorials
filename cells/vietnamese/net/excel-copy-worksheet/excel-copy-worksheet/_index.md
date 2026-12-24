@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Sao chép bảng tính
 
 ## Giới thiệu
@@ -134,11 +128,3 @@ Có, để tránh hình mờ và mở khóa toàn bộ tiềm năng của thư v
 
 ### Tôi có thể chạy Aspose.Cells trên .NET Core không?
 Có, Aspose.Cells hoàn toàn tương thích với cả .NET Framework và .NET Core, khiến nó trở nên linh hoạt cho các ứng dụng đa nền tảng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 워크시트의 행 보호
 
 ## 소개
@@ -112,11 +106,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 행이 보호되면 Excel에서는 시트 보호를 해제하지 않는 한 잠긴 셀을 편집할 수 없습니다.
 ### 특정 범위를 연속으로 보호할 수 있나요?  
 네! 개별 범위를 행으로 잠글 수 있습니다. `IsLocked` 범위 내의 특정 셀에 대한 속성입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

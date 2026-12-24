@@ -31,10 +31,6 @@ title: Δημιουργία Αντικειμένου GridJs – Πλήρης Ο�
 url: /el/python/integration-and-interoperability/create-gridjs-instance-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία GridJs Instance – Πλήρης Οδηγός Python
 
 Αναρωτηθήκατε ποτέ πώς να **create gridjs instance** από την Python χωρίς να τσακώσετε τα μαλλιά σας; Δεν είστε ο μόνος. Είτε δημιουργείτε έναν πίνακα διαχείρισης, έναν κατάλογο προϊόντων, είτε ένα γρήγορο φύλλο εργασίας, η εκκίνηση του GridJs είναι το πρώτο εμπόδιο.  
@@ -251,8 +247,3 @@ if __name__ == "__main__":
 - [Πώς να Δημιουργήσετε και να Διαμορφώσετε Excel Workbooks με Aspose.Cells .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Δημιουργία Προσαρμοσμένου PDF Διαγράμματος Μεγέθους με Aspose.Cells .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/charts-graphs/create-custom-size-chart-pdf-aspose-cells-net/)
 - [Πώς να Δημιουργήσετε μια Προσαρμοσμένη Στατική Συνάρτηση Τιμής σε Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ορίσετε περιθώρια σελίδας Excel χρησιμοποιώντας Aspose.Cells σε Java
 
 ## Εισαγωγή
@@ -173,11 +166,3 @@ workbook.save(dataDir);
    - Προσφέρει ολοκληρωμένη λειτουργικότητα με υψηλή απόδοση και υποστήριξη για διάφορες μορφές Excel, καθιστώντας το ευέλικτο για διαφορετικές ανάγκες.
 5. **Πώς μπορώ να επιλύσω σφάλματα που σχετίζονται με ελλείπουσες εξαρτήσεις στο έργο μου;**
    - Βεβαιωθείτε ότι η διαμόρφωση δημιουργίας σας (Maven ή Gradle) περιλαμβάνει τη σωστή καταχώρηση εξάρτησης για το Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

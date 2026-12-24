@@ -45,10 +45,6 @@ title: Aspose.Cells를 사용하여 Java에서 셀의 Excel 날짜를 읽는 방
 url: /ko/java/cell-operations/get-datetime-from-cell-in-java-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.Cells를 사용하여 셀의 Excel 날짜를 읽는 방법
 
 일본 연호 문자열로 저장된 **how to read Excel** 값을 읽어야 한다면, 올바른 위치에 오셨습니다. 많은 레거시 워크북에는 “Reiwa 3/04/01”와 같은 날짜가 포함되어 있으며, 적절한 `java.time.LocalDateTime`을 추출하는 것은 마치 코드를 풀어내는 것처럼 느껴질 수 있습니다. Aspose.Cells for Java는 이러한 연호 표기를 이해하며, **write value to excel** 셀에 서식을 잃지 않고 값을 쓸 수 있게 해줍니다. 이 가이드에서는 오늘 바로 어떤 Maven 프로젝트에도 붙여넣을 수 있는 완전한 단계별 안내를 제공합니다.
@@ -274,10 +270,3 @@ A: 예, 프로덕션 배포에는 유효한 Aspose.Cells 라이선스가 필요�
 - [Aspose Cells 성능: Java로 Excel 셀 데이터 가져오기](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [Aspose.Cells for Java로 Excel 1904 날짜 시스템 변경](/cells/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [Aspose.Cells와 함께 Java 파일 처리 마스터하기: 효율적인 읽기, 쓰기 및 데이터 처리](/cells/java/workbook-operations/java-file-handling-aspose-cells-read-write-process/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

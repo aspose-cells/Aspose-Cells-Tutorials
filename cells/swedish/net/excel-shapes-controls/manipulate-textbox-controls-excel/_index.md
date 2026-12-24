@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulera textrutekontroller i Excel
 
 ## Introduktion
@@ -100,11 +94,3 @@ Ja, Aspose.Cells låter dig lägga till nya textrutor med hjälp av `AddTextBox`
 Ja, du måste köpa en licens, men Aspose erbjuder även en [gratis provperiod](https://releases.aspose.com/).
 ### Kan jag använda Aspose.Cells med andra programmeringsspråk förutom C#?
 Ja, Aspose.Cells kan användas med alla .NET-stödda språk, till exempel VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

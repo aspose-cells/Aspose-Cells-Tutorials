@@ -45,10 +45,6 @@ title: Как использовать SEQUENCE в Java Excel Workbook — по�
 url: /ru/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать SEQUENCE в Java Excel Workbook – пошаговое руководство
 
 Задумывались когда‑нибудь **как использовать sequence**, чтобы заполнить диапазон ячеек без написания цикла? Вы не одиноки. В современных версиях Excel функция `SEQUENCE` создает диапазон‑разлив (spill‑range) чисел, и с помощью Java вы можете сразу применить эту возможность в рабочей книге.  
@@ -220,8 +216,3 @@ public class SequenceDemo {
 - [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells Java&#58; How to Add XML Maps and Save as XLSX (2023 Guide)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

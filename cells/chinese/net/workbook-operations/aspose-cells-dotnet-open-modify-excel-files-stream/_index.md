@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET：基于流的 Excel 文件操作
 
 ## 介绍
@@ -166,12 +159,3 @@ fstream.Close();
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 我们希望本教程能够帮助您充分利用 Aspose.Cells 的强大功能，完成您的 Excel 相关项目。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

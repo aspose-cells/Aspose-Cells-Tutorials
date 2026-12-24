@@ -52,10 +52,6 @@ title: Jak bezpečně přejmenovat tabulku Excel pomocí Aspose.Cells Java
 url: /cs/java/tables-structured-references/how-to-safely-rename-excel-table-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak bezpečně přejmenovat excel tabulku pomocí Aspose.Cells Java
 
 Pokud potřebujete **přejmenovat excel tabulku** bez způsobení konfliktů v pojmenování na úrovni sešitu, tento průvodce vám přesně ukáže, jak to provést v Javě. Aspose.Cells dokáže detekovat kolizi názvů a vyhodit výjimku, takže musíte situaci ošetřit, aby byl sešit stabilní.
@@ -236,8 +232,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Mistrovství v řízení Excel Query Table pomocí Aspose.Cells v Javě: Kompletní průvodce](/cells/english/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
 - [Jak aktualizovat zdroj Excel Pivot Table pomocí Aspose.Cells pro Javu: Kompletní průvodce](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Řízení Excel Query Table Aspose Cells Java](/cells/hongkong/java/tables-structured-references/excel-query-table-management-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ title: Criar pasta de trabalho Excel com propriedades personalizadas em Java –
 url: /pt/java/workbook-operations/create-excel-workbook-with-custom-properties-in-java-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar pasta de trabalho Excel com propriedades personalizadas em Java – guia passo a passo
 
 Se você precisa **criar pasta de trabalho Excel** programaticamente, este tutorial mostra exatamente como fazer. Você verá como adicionar uma propriedade personalizada, como um autor, salvar o arquivo como uma pasta de trabalho XLSB e verificar se a propriedade persiste.  
@@ -244,8 +240,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Criar pasta de trabalho Excel e adicionar rótulos com Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Como criar e exportar Excel para HTML usando Aspose.Cells Java \| Guia de Operações de Pasta de Trabalho](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Como adicionar planilhas no Excel usando Aspose.Cells for Java: Um Guia Completo](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zjištění typů odkazů v sešitu
 
 ## Zavedení
@@ -90,11 +84,3 @@ Ano, můžete vytvořit oblasti, které zahrnují celé listy, konkrétní řád
 Ujistěte se, že váš soubor Excel obsahuje hypertextové odkazy a že ukazujete na správnou oblast v listu.
 ### Kde najdu více informací o Aspose.Cells?
 Ten/Ta/To [dokumentace](https://reference.aspose.com/cells/net/) je fantastickým zdrojem pro dozvězení se více o jeho funkcích.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

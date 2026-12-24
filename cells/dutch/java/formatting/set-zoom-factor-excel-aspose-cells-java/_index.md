@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # De zoomfactor van een werkblad instellen met Aspose.Cells voor Java
 
 ## Invoering
@@ -146,12 +139,3 @@ Volgende stappen kunnen bestaan uit het verkennen van complexere Excel-manipulat
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Verbeter vandaag nog uw Excel-bestandsverwerking door gebruik te maken van de krachtige functies van Aspose.Cells voor Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

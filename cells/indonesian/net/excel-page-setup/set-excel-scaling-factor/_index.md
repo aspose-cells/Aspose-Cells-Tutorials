@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Faktor Skala Excel
 
 ## Bevezetés
@@ -134,11 +128,3 @@ Dokumentasinya dapat ditemukan [itt](https://reference.aspose.com/cells/net/).
 
 ### Bagaimana saya bisa mendapatkan dukungan teknis untuk Aspose.Cells?  
 Anda dapat menghubungi kami untuk mendapatkan bantuan melalui [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

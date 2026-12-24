@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDFへの変換
 
 ## 導入
@@ -78,11 +72,3 @@ Aspose.Cells を使用して、C# で XLSX ファイルを PDF/A‑1b 形式で�
 動的配列機能を活用し、Excel ワークブックを作成し、PDF に変換する手順をステップバイステップで解説します。
 ### [Aspose.Cells を使用して Excel ワークブックから PDF を保存する方法](./how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/)
 Aspose.Cells を使い、Excel ワークブックを PDF として保存する手順をステップバイステップで解説します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

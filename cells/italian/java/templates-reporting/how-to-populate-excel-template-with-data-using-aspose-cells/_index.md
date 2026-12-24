@@ -50,10 +50,6 @@ title: Come popolare un modello Excel con dati usando Aspose.Cells
 url: /it/java/templates-reporting/how-to-populate-excel-template-with-data-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come popolare un modello Excel con dati usando Aspose.Cells
 
 Se hai bisogno di **populate Excel template with data**, questa guida ti mostra esattamente come farlo. Vedrai anche come **generate Excel report from template** una volta che i marcatori sono risolti, così potrai consegnare una cartella di lavoro completa agli utenti o ai sistemi a valle.
@@ -266,8 +262,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Binding dei dati del modello in Excel: Popolare i modelli con C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
 - [Esportare dati in Excel: Popolare un modello da un array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [ripetere dati in Excel – Popolare il modello con SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

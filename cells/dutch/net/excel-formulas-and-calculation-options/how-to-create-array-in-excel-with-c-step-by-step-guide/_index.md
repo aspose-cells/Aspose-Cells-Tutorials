@@ -48,10 +48,6 @@ title: Hoe maak je een array in Excel met C# – Stapsgewijze handleiding
 url: /nl/net/excel-formulas-and-calculation-options/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een array te maken in Excel met C# – Complete gids
 
 Heb je je ooit afgevraagd **how to create array** in een Excel-werkblad zonder de UI te openen? Je bent niet de enige—ontwikkelaars vragen voortdurend *how to create array* programmatisch wanneer ze bulkgegevens, sjabloonrapporten of dynamische dashboards nodig hebben. Het goede nieuws? Met een paar regels C# kun je een werkmap maken, een formule plaatsen die zich uitbreidt tot een array, opnieuw berekenen en het bestand opslaan—zonder ooit handmatig Excel aan te raken.
@@ -229,8 +225,3 @@ Voel je vrij om te experimenteren, de formule aan te passen, of dit fragment te 
 - [Hoe een werkmap‑bereik‑specifieke benoemde bereiken te maken in Excel met Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Hoe benoemde bereiken te maken en op te maken in Excel met Aspose.Cells .NET | Stapsgewijze gids](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
 - [Hoe uniereeksen te maken en te gebruiken in Excel met Aspose.Cells .NET (C#‑gids)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

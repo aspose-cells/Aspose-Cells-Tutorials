@@ -50,10 +50,6 @@ title: 如何在 Java 中使用 JSON 資料建立 Excel 工作簿
 url: /zh-hant/java/excel-import-export/how-to-create-excel-workbook-in-java-with-json-data/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 JSON 資料建立 Excel 活頁簿
 
 如果您需要 **create Excel workbook java**，開發人員常常會面臨將 JSON 資料載入試算表的挑戰。本指南將向您展示如何 **populate Excel from JSON**，包括如何 **convert JSON array excel** 以及 **populate workbook from json**，以乾淨且可重複的方式。
@@ -268,8 +264,3 @@ template.save("ReportFromTemplate.xlsx", SaveFormat.XLSX);
 - [從 JSON 建立 Excel – 完整 Java 指南與 Aspose.Cells](/cells/english/java/excel-import-export/create-excel-from-json-full-java-guide-with-aspose-cells/)
 - [如何在 Java 中使用 Aspose Smart Markers 將 JSON 轉換為 Excel](/cells/english/java/excel-import-export/how-to-use-aspose-smart-markers-to-convert-json-to-excel-in/)
 - [載入 JSON 檔案 Java – 完整指南將 JSON 轉換為 Excel](/cells/english/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

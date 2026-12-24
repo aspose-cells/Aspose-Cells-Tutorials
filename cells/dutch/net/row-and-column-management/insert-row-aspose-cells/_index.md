@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Een rij invoegen in Aspose.Cells .NET
 
 ## Invoering
@@ -94,11 +88,3 @@ Aspose.Cells ondersteunt verschillende Excel-bestandsindelingen, waaronder XLS, 
 Aspose.Cells biedt een gratis proefperiode aan, maar voor productiegebruik is een licentie vereist. U kunt er een aanschaffen. [hier](https://purchase.aspose.com/buy).
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 U kunt ondersteuning krijgen en vragen stellen in de [Aspose.Cells forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

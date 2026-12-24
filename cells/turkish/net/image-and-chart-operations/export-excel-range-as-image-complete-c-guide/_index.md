@@ -55,10 +55,6 @@ title: Excel Aralığını Görüntü Olarak Dışa Aktarma – Tam C# Rehberi
 url: /tr/net/image-and-chart-operations/export-excel-range-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Aralığını Görüntü Olarak Dışa Aktarma – Tam C# Rehberi
 
 Hiç **export Excel range as image** yapmanız gerekti ama hangi API çağrısını kullanacağınızdan emin değildiniz mi? Yalnız değilsiniz. Raporlama panosu oluşturuyor olun ya da bir PowerPoint slaytı için pivot tablonun bir anlık görüntüsüne ihtiyacınız olsun, bir hücre bloğunu PNG'ye dönüştürmek kullanışlı bir hiledir.
@@ -306,8 +302,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Export Excel Cells to Image Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Export Excel Workbook As Image Using Aspose Cells For Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

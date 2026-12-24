@@ -38,10 +38,6 @@ title: Hoe Aspose.Cells te gebruiken om rijen in een Excel‑tabel te verwijdere
 url: /nl/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Aspose.Cells te gebruiken om rijen te verwijderen in een Excel‑tabel terwijl de header behouden blijft
 
 Als je **aspose cells delete rows** uit een tabel moet verwijderen maar de header‑rij wilt behouden, laat deze gids een volledige, uitvoerbare oplossing zien. Je zult zien waarom een directe aanroep van `ListObject.DeleteRows` faalt wanneer de tabel beschermd is, en hoe je die beperking kunt omzeilen zonder de gegevensintegriteit in gevaar te brengen.
@@ -274,8 +270,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Aspose Cells Delete Rows – Header‑rij beschermen in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Hoe rijen in Excel in te voegen en te verwijderen met Aspose.Cells voor .NET: Een uitgebreide gids](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Hoe lege rijen in Excel te verwijderen met Aspose.Cells .NET voor gegevensopschoning](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

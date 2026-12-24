@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells elsajátítása Java-ban: SmartArt-ábrák konvertálása csoportos alakzatokká
 
 ## Bevezetés
@@ -222,11 +215,3 @@ Nagy Excel-fájlokkal vagy többszörös konverziókkal való munka esetén:
 - Teszteld a teljesítményt különböző környezetekben a stabilitás és a sebesség biztosítása érdekében.
 
 Az útmutató követésével hatékonyan kezelheti és konvertálhatja a SmartArt grafikákat Excelben Java használatával az Aspose.Cells segítségével. Ez a készség jelentősen javítja az összetett feladatok automatizálásának képességét Excel dokumentumokon belül.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-arkoptimering med sammanslagna celler med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -210,12 +203,3 @@ Utforska ytterligare funktioner i Aspose.Cells genom att dyka ner i dess omfatta
 - **Gratis provperiod**Testa Aspose.Cells med en gratis provperiod tillgänglig på [den här länken](https://releases.aspose.com/cells/java/)
 - **Tillfällig licens**Ansök om en tillfällig licens för att utforska avancerade funktioner [här](https://purchase.aspose.com/temporary-license/)
 - **Stöd**För eventuella frågor, besök [Aspose-forumet](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

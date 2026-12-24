@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj łącze do pliku zewnętrznego w programie Excel
 
 ## Wstęp
@@ -94,11 +88,3 @@ Możesz złożyć wniosek o tymczasową licencję [Tutaj](https://purchase.aspos
 Aby uzyskać szczegółowe wskazówki i przykłady, zapoznaj się z dokumentacją [Tutaj](https://reference.aspose.com/cells/net/).
 ### Czy użytkownicy Aspose.Cells mają dostęp do pomocy technicznej?
 Tak, możesz szukać pomocy na forum pomocy technicznej Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

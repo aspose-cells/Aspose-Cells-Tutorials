@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение защиты столбцов Excel с помощью Aspose.Cells для Java
 
 Раскройте весь потенциал ваших рабочих книг Excel, освоив функции защиты столбцов с помощью Aspose.Cells для Java. Это всеобъемлющее руководство проведет вас через разблокировку и блокировку столбцов, а также защиту целых рабочих листов.
@@ -223,11 +216,3 @@ wb.save(dataDir + "PColumnWorksheet_out.xls");
 - [Загрузить последнюю версию](https://releases.aspose.com/cells/java/)
 - [Купить лицензию](https://purchase.aspose.com/buy)
 - [Бесплатный пробный пакет](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

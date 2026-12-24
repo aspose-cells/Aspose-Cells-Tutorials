@@ -23,10 +23,6 @@ title: كيفية إنشاء دفتر عمل في C# – دليل خطوة بخ�
 url: /ar/net/excel-workbook/how-to-create-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء دفتر عمل في C# – دليل برمجة كامل
 
 هل تساءلت يومًا **how to create workbook** في C# دون قضاء ساعات في البحث عن أمثلة؟ أنت لست وحدك. في العديد من المشاريع—سواء كنت تبني محرك تقارير، أو مولد فواتير، أو أداة تصدير بيانات—إمكانية إنشاء ملف Excel في الوقت الفعلي تُعد دفعة حقيقية للإنتاجية.
@@ -256,8 +252,3 @@ foreach (Worksheet sheet in wb.Worksheets)
 * **نصيحة احترافية:** استخدم أسماء أوراق ذات معنى (`Detail_${MasterId}`) لتسهيل التنقل للمستخدم النهائي.  
 * **احذر من:** تكرار أسماء الأوراق عندما يشترك صفان رئيسيان في نفس المعرف. تأكد من أن المفتاح الرئيسي فريد حقًا.  
 * **نصيحة أداء:** إذا كنت تُولِّد آلاف الصفوف، استدعِ `Workbook.BeginUpdate()` قبل المعالجة و`Workbook.EndUpdate`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

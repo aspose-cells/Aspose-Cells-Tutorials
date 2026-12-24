@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 数据屏蔽技术
-
 
 ## 介绍
 
@@ -131,11 +124,3 @@ Aspose.Cells 主要针对 Java，但 Aspose 也为其他语言（如 .NET、C++ 
 ### 如何了解有关数据屏蔽最佳实践的更多信息？
 
 要探索数据屏蔽和数据安全的最佳实践，请考虑参考行业特定的指南并咨询数据安全专家。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

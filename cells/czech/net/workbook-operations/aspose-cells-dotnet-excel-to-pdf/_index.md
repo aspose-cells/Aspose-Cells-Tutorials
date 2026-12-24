@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells pro .NET: Převod souborů Excelu do PDF
 
 ## Zavedení
@@ -169,11 +162,3 @@ A: Ten [Fórum Aspose](https://forum.aspose.com/c/cells/9) je skvělým místem,
 - **Stáhnout**Získejte nejnovější verzi Aspose.Cells z [jejich stránka s vydáními](https://releases.aspose.com/cells/net/).
 - **Nákup**Získejte licenci pro odemknutí všech funkcí prostřednictvím [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze**Začněte testovat s [stažení bezplatné zkušební verze](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

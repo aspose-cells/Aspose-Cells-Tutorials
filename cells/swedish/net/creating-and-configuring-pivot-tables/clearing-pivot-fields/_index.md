@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rensa pivotfält programmatiskt i .NET
 
 ## Introduktion
@@ -156,11 +150,3 @@ Du kan arbeta med olika Excel-format som XLS, XLSX, CSV och många fler.
 
 ### Finns det en gemenskap för hjälp med Aspose.Cells?
 Absolut! Aspose-communitysupporten finns [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

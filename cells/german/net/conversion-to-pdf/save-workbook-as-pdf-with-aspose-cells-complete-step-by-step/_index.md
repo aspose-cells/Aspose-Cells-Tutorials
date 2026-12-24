@@ -24,10 +24,6 @@ title: Arbeitsmappe als PDF mit Aspose.Cells speichern – Vollständige Schritt
 url: /de/net/conversion-to-pdf/save-workbook-as-pdf-with-aspose-cells-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsmappe als PDF speichern – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie jemals **save workbook as pdf** benötigt, waren sich aber nicht sicher, welche Bibliothek Ihre Zahlen unverändert lässt? Sie sind nicht allein. In vielen Projekten müssen wir Excel‑Daten in ein gepflegtes PDF umwandeln, und das richtig zu machen spart Stunden an Fehlersuche.  
@@ -241,8 +237,3 @@ Haben Sie eine Idee, die Sie ausprobieren möchten? Vielleicht möchten Sie das 
 ![save workbook as pdf screenshot](/images/save-workbook-as-pdf.png){alt="save workbook as pdf Beispiel, das die erzeugte PDF-Datei zeigt"}
 
 *Viel Spaß beim Coden! Wenn Sie auf Probleme stoßen, hinterlassen Sie einen Kommentar unten und wir helfen beim Troubleshooting.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

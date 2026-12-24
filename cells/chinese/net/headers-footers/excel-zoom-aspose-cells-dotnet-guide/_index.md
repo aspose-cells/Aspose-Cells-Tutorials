@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握 Excel 工作表缩放调整
 
 您是否希望通过调整工作表缩放比例来增强 Excel 文件的演示效果？本指南将向您展示如何在 .NET 环境中使用强大的 Aspose.Cells 库轻松修改工作表的缩放比例，从而使您的数据更易于访问且更具视觉吸引力。
@@ -159,11 +152,3 @@ A5：缩放级别通常为 10% 至 400%。请确保您的缩放级别在此范�
 - [免费试用版](https://releases.aspose.com/cells/net/)
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

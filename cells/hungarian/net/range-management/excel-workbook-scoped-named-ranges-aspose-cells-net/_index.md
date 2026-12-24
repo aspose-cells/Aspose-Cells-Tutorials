@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan hozhatunk létre munkafüzet hatókörű, elnevezett tartományokat Excelben az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -161,11 +154,3 @@ További kutatás céljából érdemes lehet az Aspose.Cells-t más .NET könyvt
 - **Ingyenes próbaverzió**: [Ideiglenes engedély](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Jelentkezzen itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

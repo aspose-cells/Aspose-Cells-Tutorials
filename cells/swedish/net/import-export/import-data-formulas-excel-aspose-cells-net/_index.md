@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Importera data med formler till Excel med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -206,12 +199,3 @@ Du har nu lärt dig hur du importerar data med formler till Excel-kalkylblad med
 - **Stöd**Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Den här guiden utrustar dig för att effektivt implementera dataimporter med formler med hjälp av Aspose.Cells .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

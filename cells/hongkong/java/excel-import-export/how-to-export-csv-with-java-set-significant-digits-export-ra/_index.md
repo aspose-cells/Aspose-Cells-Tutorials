@@ -21,10 +21,6 @@ title: 如何使用 Java 匯出 CSV – 設定有效位數與匯出範圍至 CSV
 url: /zh-hant/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 匯出 CSV – 設定有效位數與匯出範圍至 CSV
 
 有沒有想過 **如何匯出 csv** 從 Java 工作簿而不失去數值精度？也許你曾嘗試過直接使用 `toString()`，結果卻出現一堆四捨五入錯誤。這是常見的問題，尤其在需要為財務資料或科學結果 **設定有效位數** 時。
@@ -258,8 +254,3 @@ Parsed Japanese date: 2021-04-01T00:00:00
 
 - **What if my sheet uses a different locale for numbers?**  
   在匯出前呼叫 `exportOptions.setCultureInfo(new CultureInfo("fr-FR"))`；這會切換
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel 통합 문서에서 VBA 매크로를 제외하는 방법: 보안 가이드
 
 ## 소개
@@ -198,11 +191,3 @@ public class ExcludeVbaMacros {
 
 3. **필터링 후에도 통합 문서에 VBA가 포함되어 있으면 어떻게 되나요?**
    - 올바른 파일 경로를 확인하고 다음을 확인하세요. `LoadOptions` 올바르게 구성되었습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

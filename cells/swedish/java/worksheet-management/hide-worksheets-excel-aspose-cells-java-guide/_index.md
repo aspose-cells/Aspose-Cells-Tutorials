@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dölj Excel-kalkylblad med Aspose.Cells Java: En steg-för-steg-guide
 
 Att hantera kalkylblad är viktigt i dagens datadrivna miljö, oavsett om du är kontorschef eller mjukvaruutvecklare. Det finns tillfällen då viss information i en Excel-fil behöver döljas av säkerhets- eller enkelhetsskäl. Den här guiden guidar dig genom hur du döljer kalkylblad i Excel-filer med hjälp av Aspose.Cells Java och utrustar dig med kraftfulla verktyg och tekniker.
@@ -145,11 +138,3 @@ Du har nu lärt dig hur du döljer kalkylblad i Excel-filer med hjälp av Aspose
 - [Gratis provperiod](https://releases.aspose.com/cells/java/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crie gráficos de pizza no Excel usando Aspose.Cells para Java
 ## Introdução
 Criar gráficos de pizza envolventes e informativos no Excel pode transformar dados brutos em insights poderosos, permitindo que você tome decisões de negócios informadas rapidamente. Com dificuldades para usar os recursos integrados do Microsoft Excel ou buscando uma solução escalável que se integre perfeitamente aos seus aplicativos Java? O Aspose.Cells para Java está aqui para ajudar.
@@ -178,11 +171,3 @@ Para uma exploração mais aprofundada, considere explorar outros tipos de gráf
    - Com certeza! Você pode criar gráficos de barras, gráficos de linhas e muito mais ajustando o `ChartType`.
 3. **Como lidar com grandes conjuntos de dados no Excel com Java?**
    - Use técnicas eficientes de carregamento de dados e considere fazer streaming para arquivos muito grandes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

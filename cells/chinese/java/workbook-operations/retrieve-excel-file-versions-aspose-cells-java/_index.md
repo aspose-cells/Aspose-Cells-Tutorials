@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 检索 Excel 文件版本：开发人员指南
 
 ## 介绍
@@ -225,11 +218,3 @@ public class ExcelVersionDemo {
    - 是的，你可以使用 `Workbook` 与 `LoadOptions` 对象来指定密码。
 3. **使用不同版本的 Excel 时有哪些常见的陷阱？**
    - 注意不同版本的文件格式规范的差异，例如处理 VBA 项目或宏。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

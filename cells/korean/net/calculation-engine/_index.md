@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET 애플리케이션을 위한 Excel 계산 엔진
 
 ## 개요
@@ -73,13 +68,3 @@ C#에서 강제 수식 계산을 수행하고 Excel 자동화를 완전하게 �
 - 사용자 정의 수식 구현이 필요한 비즈니스 인텔리전스 솔루션
 
 Aspose.Cells for .NET의 계산 엔진 기능을 완벽하게 익히고 Excel 자동화를 한 단계 업그레이드하는 방법에 대한 튜토리얼을 살펴보세요.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

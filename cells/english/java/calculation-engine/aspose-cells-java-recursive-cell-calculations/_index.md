@@ -52,12 +52,6 @@ url: /java/calculation-engine/aspose-cells-java-recursive-cell-calculations/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recursive cell calculation using Aspose.Cells Gradle in Java
 
 ## Introduction
@@ -213,17 +207,8 @@ for (int i = 0; i < 1000000; i++) {
 }
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Optimize Java Excel Loading with Aspose.Cells&#58; Implement Custom Worksheet Filters for Enhanced Performance](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
 - [Mastering Aspose.Cells Java&#58; Implement Smart Markers & Formulas for Excel Automation](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Excel Automation with Aspose.Cells Java&#58; Managing Workbook Properties and Saving Files Efficiently](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -57,10 +57,6 @@ title: Создание рабочей книги Excel на C# – Полно
 url: /ru/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook C# – Full Guide to Inserting Arrays into Cells
 
 Когда‑нибудь вам нужно было **создать excel workbook c#**, но вы не знали, как поместить весь массив в одну ячейку Excel? Вы не одиноки. Во многих сценариях отчётности у вас есть список значений — например коды продуктов или теги — и вы хотите, чтобы они отображались как `A, B, C` в одной ячейке, а не распределялись по строкам. Хорошая новость в том, что движок SmartMarker от Aspose.Cells делает это проще простого.
@@ -258,8 +254,3 @@ worksheet.Cells["B2"].PutValue(joined);
 - [Как создать и сохранить Excel Workbook в формате ODS с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Создание и сохранение Excel Workbook в PDF в ASP.NET с использованием Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Создание и сохранение Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

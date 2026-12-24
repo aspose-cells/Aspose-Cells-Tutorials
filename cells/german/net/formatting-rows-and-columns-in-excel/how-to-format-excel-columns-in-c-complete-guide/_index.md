@@ -31,10 +31,6 @@ title: Wie man Excel‑Spalten in C# formatiert – Vollständiger Leitfaden
 url: /de/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So formatieren Sie Excel‑Spalten in C# – Vollständiger Leitfaden
 
 Haben Sie sich schon einmal gefragt, **wie man Excel‑Spalten** in C# formatiert, ohne sich die Haare zu raufen? Sie sind nicht allein. Egal, ob Sie einen Verkaufsbericht ausgeben oder einen Datenbank‑Dump in ein Tabellenblatt schreiben, ordentlich formatierte Spalten können den Unterschied zwischen „meh“ und „wow“ ausmachen.
@@ -216,17 +212,10 @@ Passen Sie die Farben, Rahmen oder die Bibliothek nach Belieben an. Das Muster b
 
 Fragen oder eigene Styling‑Tipps? Hinterlassen Sie einen Kommentar unten und lassen Sie uns weiter diskutieren. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Features meistern und alternative Implementierungs‑Ansätze in Ihren Projekten erkunden können.
 
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step‑By‑Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تنفيذ التوقيعات الرقمية XAdES في Excel باستخدام Aspose.Cells لـ Java
 
 في عصرنا الرقمي، يُعدّ ضمان صحة وسلامة المستندات أمرًا بالغ الأهمية. سواء كنت مطورًا أو مؤسسة تتعامل مع بيانات حساسة، فإن إضافة توقيع رقمي توفر لك طبقة أمان إضافية. سيرشدك هذا الدليل الشامل إلى كيفية تنفيذ التوقيعات الرقمية XAdES (التوقيعات الإلكترونية المتقدمة XML) في ملفات Excel باستخدام Aspose.Cells لـ Java.
@@ -179,12 +172,3 @@ workbook.save(outputDir + "XAdESSignatureSupport_out.xlsx");
 - رخصة مؤقتة: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 
 باتباع هذا الدليل الشامل، ستكتسب المعرفة اللازمة لتعزيز أمان وموثوقية تطبيقات جافا لديك باستخدام التوقيعات الرقمية في ملفات إكسل. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

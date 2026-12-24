@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การปรับปรุงแผนภูมิเส้น Excel โดยใช้ Aspose.Cells สำหรับ .NET
 
 Excel มีชื่อเสียงในด้านความสามารถในการแสดงภาพข้อมูลที่แข็งแกร่ง โดยเฉพาะอย่างยิ่งผ่านเครื่องมือสร้างแผนภูมิที่ผู้เชี่ยวชาญใช้เป็นประจำ สำหรับผู้ที่ต้องการจัดการและปรับแต่งแผนภูมิเหล่านี้ด้วยโปรแกรมภายในแอปพลิเคชัน .NET Aspose.Cells สำหรับ .NET มอบความยืดหยุ่นและการควบคุมที่ไม่มีใครเทียบได้ คู่มือที่ครอบคลุมนี้จะอธิบายวิธีการปรับปรุงแผนภูมิเส้นในไฟล์ Excel โดยใช้ Aspose.Cells สำหรับ .NET
@@ -141,11 +134,3 @@ workbook.Save("outputModifyLineChart.xlsx");
 - **ดาวน์โหลด Aspose.Cells**: รับเวอร์ชันล่าสุดได้จาก [หน้าเผยแพร่](https://releases-aspose.com/cells/net/).
 - **ซื้อใบอนุญาต**:หากต้องการเข้าถึงฟีเจอร์เต็มรูปแบบ โปรดซื้อใบอนุญาตผ่าน [การซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:ทดสอบคุณสมบัติด้วยการทดลองใช้ฟรีหรือรับใบอนุญาตชั่วคราวจาก [การทดลอง Aspose](https://releases-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 C# 中使用 Aspose.Cells .NET 删除列
 
 在数据管理中，以编程方式更新和操作 Excel 文件通常至关重要。根据需求变更或错误输入从工作表中删除列是一项常见任务。本指南将帮助您在 C# 应用程序中使用 Aspose.Cells for .NET 无缝删除列。
@@ -173,12 +166,3 @@ namespace Aspose.Cells.Examples.CSharp.RowsColumns.InsertingAndDeleting
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 利用 Aspose.Cells for .NET，您可以轻松、高效、精确地在 C# 应用程序中管理 Excel 文件。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

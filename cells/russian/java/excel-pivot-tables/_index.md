@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сводные таблицы Excel
 
 Сводные таблицы Excel — это мощные инструменты для анализа данных и составления отчетов. С помощью Aspose.Cells для Java вы сможете раскрыть весь их потенциал и стать экспертом по сводным таблицам. В этом руководстве мы проведем вас через основные концепции и операции.
@@ -104,11 +98,3 @@ Aspose.Cells для Java позволяет вам автоматизирова�
 
 ### [Как дублировать сводные таблицы с использованием Aspose.Cells Java](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
 Узнайте, как дублировать сводные таблицы в Excel с помощью Aspose.Cells для Java, следуя пошаговым инструкциям.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Otomatisasi Excel: Membuat dan Mengelola Rumus dengan Aspose.Cells .NET
 
 ## Bevezetés
@@ -203,11 +196,3 @@ Siap untuk menerapkan pengetahuan baru Anda? Cobalah menerapkan solusi hari ini 
 - **Támogatás:** Butuh bantuan? Lihat [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9). 
 
 Mulailah perjalanan otomatisasi Excel Anda hari ini dengan Aspose.Cells, dan ubah cara Anda menangani data secara efisien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

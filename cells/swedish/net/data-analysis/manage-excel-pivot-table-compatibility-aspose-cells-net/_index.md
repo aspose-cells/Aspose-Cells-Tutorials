@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här hanterar du kompatibiliteten mellan pivottabeller i Excel och Aspose.Cells för .NET
 ## Introduktion
 Att arbeta med Excel-filer innebär ofta kompatibilitetsproblem vid hantering av pivottabeller mellan olika Excel-versioner eller plattformar. Skillnader i datahantering mellan äldre versioner som Excel 2003 och nyare kan orsaka komplikationer. Den här guiden visar hur du hanterar dessa utmaningar med Aspose.Cells för .NET.
@@ -163,12 +156,3 @@ A: Ja, du kan justera stilar som teckenstorlek, färg och använda radbrytning f
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Börja bemästra Excel-filhantering med Aspose.Cells för .NET idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

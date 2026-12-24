@@ -24,10 +24,6 @@ title: Jak zkopírovat oblast s kontingenčními tabulkami v C# – Kompletní p
 url: /cs/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkopírovat oblast s kontingenčními tabulkami v C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak zkopírovat oblast**, která obsahuje kontingenční tabulku, aniž by se přerušil odkaz na její zdrojová data? Nejste jediní. V mnoha reálných projektech jsem narazil na tento přesně stejný problém – soubory Excel přicházejí se sofistikovanými kontingenčními tabulkami a požadavek je přesunout je nebo duplikovat data jinde.  
@@ -195,8 +191,3 @@ Vyzkoušejte to s vlastními soubory, upravte cílovou adresu a experimentujte s
 ![Diagram ukazující, že zdrojová oblast A1:G20 je zkopírována do A25 ve stejném listu – jak zkopírovat oblast s kontingenčními tabulkami](/images/how-to-copy-range-diagram.png "jak zkopírovat oblast s kontingenčními tabulkami")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

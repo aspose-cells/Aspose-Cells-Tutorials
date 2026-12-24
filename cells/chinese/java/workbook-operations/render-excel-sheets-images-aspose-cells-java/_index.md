@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 将 Excel 工作表渲染为图像
 ## 介绍
 您是否正在为在 Java 应用程序中可视化 Excel 数据而苦恼？本指南将教您如何使用强大的 Aspose.Cells for Java 库将 Excel 工作表渲染为图像。无论您是想增强报表功能的开发人员，还是希望无缝集成 Excel 可视化功能，本教程都将指导您完成每个步骤。
@@ -145,11 +138,3 @@ ImageSaver.saveImage(image, "/RWToGraphicContext_out.png");
 - **免费试用：** [Aspose 免费试用](https://releases.aspose.com/cells/java/)
 - **临时执照：** [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 有了这些工具和技巧，您就可以顺利掌握使用 Aspose.Cells 在 Java 中渲染 Excel 工作表！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

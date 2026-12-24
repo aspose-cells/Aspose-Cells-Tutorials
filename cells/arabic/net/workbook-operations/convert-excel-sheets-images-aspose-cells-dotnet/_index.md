@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحويل جداول بيانات Excel إلى صور باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -209,11 +202,3 @@ lic.SetLicense("path_to_license_file");
 
 ### 3. هل يمكنني تعديل دقة الصورة عند العرض؟
 نعم يمكنك ضبط `Resolution` الممتلكات في `ImageOrPrintOptions` لتخصيص دقة الإخراج.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

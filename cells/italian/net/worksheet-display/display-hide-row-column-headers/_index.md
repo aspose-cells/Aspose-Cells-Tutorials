@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visualizzare o nascondere le intestazioni di riga e colonna nel foglio di lavoro
 
 ## Introduzione
@@ -140,11 +134,3 @@ Puoi esplorare maggiori dettagli e metodi relativi ad Aspose.Cells su [Pagina di
 
 ### Cosa succede se riscontro problemi o bug?
 Se riscontri problemi durante l'utilizzo di Aspose.Cells, puoi chiedere aiuto nel loro forum dedicato [Forum di supporto](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

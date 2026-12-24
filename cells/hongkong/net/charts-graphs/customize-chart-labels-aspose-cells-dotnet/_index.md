@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 自訂 Excel 圖表標籤：完整指南
 
 ## 介紹
@@ -152,12 +145,3 @@ Console.WriteLine("CustomTextForLabels executed successfully.");
 - [免費試用和臨時許可證](https://releases.aspose.com/cells/net/)
 
 使用 Aspose.Cells 深入了解自動化 Excel 解決方案的世界，並立即增強您的資料呈現能力！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

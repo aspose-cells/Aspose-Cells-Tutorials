@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimize Excel Workbooks in Java using Aspose.Cells: A Performance Guide
 
 ## Introduction
@@ -204,12 +197,3 @@ Ready to get started? Implement this solution in your next project and experienc
 3. **Can I use Aspose.Cells for free?**
    - Yes, you can download a temporary license for evaluation purposes or purchase a full license for commercial use.
 4. **What are the main benefits
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

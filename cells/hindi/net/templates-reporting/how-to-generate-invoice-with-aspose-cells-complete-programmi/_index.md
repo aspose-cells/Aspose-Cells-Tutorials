@@ -43,10 +43,6 @@ title: Aspose.Cells के साथ इनवॉइस कैसे जनर�
 url: /hi/net/templates-reporting/how-to-generate-invoice-with-aspose-cells-complete-programmi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells के साथ इनवॉइस कैसे जनरेट करें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी सोचा है **how to generate invoice** फ़ाइलें बिना एक्सेल में मैन्युअल रूप से नंबर टाइप किए बनाना? आप अकेले नहीं हैं। कई छोटे‑व्यवसाय ऐप्स में समस्या यह है कि तैयार इनवॉइस टेम्पलेट लेकर, ग्राहक डेटा डालें, और एक साफ़ XLSX फ़ाइल तैयार करके ईमेल के लिए निकालें।  
@@ -288,8 +284,3 @@ namespace InvoiceGenerator
 - [Aspose.Cells for .NET के साथ Excel फ़ाइलें कैसे बनाएं और सहेजें: एक पूर्ण गाइड](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET का उपयोग करके परिभाषित नामों के बिना Excel वर्कबुक कैसे लोड करें](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Aspose.Cells for .NET में Excel वर्कबुक लोड करें और प्रिंटर साइज सेट करें](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Změna pozice grafů v Excelu pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -174,11 +167,3 @@ V tomto tutoriálu jsme si prošli postupem změny umístění grafů v sešitu 
 - **Dokumentace**Prozkoumejte podrobné průvodce na [Dokumentace Aspose](https://reference.aspose.com/cells/java/).
 - **Stáhnout**: Získejte přístup k nejnovějším verzím z [Aspose Releases](https://releases.aspose.com/cells/java/).
 - **Nákup a bezplatná zkušební verze**Začněte se zkušební verzí nebo nákupem prostřednictvím [Webové stránky společnosti Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

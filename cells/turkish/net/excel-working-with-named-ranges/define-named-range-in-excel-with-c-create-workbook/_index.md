@@ -37,10 +37,6 @@ title: C# ile Excel’de adlandırılmış aralık tanımlama – çalışma kit
 url: /tr/net/excel-working-with-named-ranges/define-named-range-in-excel-with-c-create-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de adlandırılmış aralık tanımlama C# ile – çalışma kitabı oluşturma
 
 Eğer **C# kodundan Excel'de adlandırılmış aralık tanımlamanız** gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. Ayrıca **bir çalışma sayfasına tablo eklemeyi**, **çalışma kitabını programlı olarak oluşturmayı** ve sonunda **IDE'den çıkmadan çalışma kitabını dosyaya kaydetmeyi** de göreceksiniz.
@@ -225,8 +221,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Create Named Range of Cells in Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
 - [How to Implement Named Range Formulas in .NET using Aspose.Cells for Excel Automation](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

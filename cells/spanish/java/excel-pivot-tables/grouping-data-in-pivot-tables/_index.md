@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agrupación de datos en tablas dinámicas
-
 
 Las tablas dinámicas son una herramienta eficaz para analizar y resumir datos en hojas de cálculo. Permiten agrupar y categorizar datos para obtener información valiosa. En este artículo, exploraremos cómo agrupar datos eficazmente en tablas dinámicas con Aspose.Cells para Java, junto con ejemplos de código fuente.
 
@@ -110,11 +103,3 @@ Puede personalizar la agrupación de datos en una tabla dinámica utilizando el 
 ### 3. ¿Puedo automatizar la creación de tablas dinámicas utilizando Aspose.Cells para Java?
 
 Sí, puede automatizar la creación de tablas dinámicas en Excel utilizando Aspose.Cells para Java, como se demuestra en los ejemplos de código fuente proporcionados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

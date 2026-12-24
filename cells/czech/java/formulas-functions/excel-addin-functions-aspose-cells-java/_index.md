@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí registrace funkcí doplňku Excelu pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -210,11 +203,3 @@ Prozkoumejte další funkce, které Aspose.Cells nabízí, nebo jej integrujte s
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu k plnému využití funkcí Excelu v Javě s Aspose.Cells. Přejeme vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

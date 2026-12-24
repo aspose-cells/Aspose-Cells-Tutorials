@@ -23,10 +23,6 @@ title: วิธีแปลงวันที่ญี่ปุ่นใน C# 
 url: /th/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีแปลงวันที่ภาษาญี่ปุ่นใน C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีแปลงวันที่ภาษาญี่ปุ่น** ในสตริงภายในแอปพลิเคชัน .NET หรือไม่? บางทีคุณอาจกำลังทำงานในระบบการเงินที่ได้รับวันที่เช่น “令和3年5月12日” จากลูกค้าชาวญี่ปุ่น และคุณต้องการแปลงเป็น `DateTime` ปกติ คุณไม่ได้อยู่คนเดียว—ปัญหาการแปลภาษามักเกิดขึ้นบ่อยครั้ง  
@@ -307,8 +303,3 @@ class Program
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

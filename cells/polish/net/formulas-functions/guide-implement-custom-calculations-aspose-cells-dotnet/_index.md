@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementacja niestandardowych obliczeń w Aspose.Cells dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -170,11 +163,3 @@ Dzięki wdrożeniu niestandardowego silnika obliczeniowego z Aspose.Cells dla .N
 - **Pobierać:** Zdobądź swoją kopię z [ten link](https://releases.aspose.com/cells/net/).
 - **Zakup:** Aby uzyskać pełne licencje, odwiedź stronę [Strona zakupowa Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna i licencja tymczasowa:** Uzyskaj dostęp do wersji próbnej i opcji tymczasowej licencji na stronie [strona pobierania](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

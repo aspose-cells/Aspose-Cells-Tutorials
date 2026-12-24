@@ -61,10 +61,6 @@ title: Cách lưu sổ làm việc dưới dạng CSV và định dạng ô
 url: /vi/net/csv-file-handling/how-to-save-workbook-as-csv-and-format-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu workbook dưới dạng CSV và định dạng ô
 
 Nếu bạn cần **save workbook as CSV** trong khi giữ nguyên độ chính xác số, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Chúng tôi cũng sẽ trình bày cách **prepend apostrophe to cell** giá trị và **set CultureInfo ja-JP** cho ngày theo thời đại Nhật Bản, tất cả bằng Aspose.Cells .NET.
@@ -267,8 +263,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 
 - [Cách lưu workbook dưới dạng CSV với định dạng chính xác bằng Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
 - [Cách xuất workbook Excel sang CSV với Aspose.Cells trong C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

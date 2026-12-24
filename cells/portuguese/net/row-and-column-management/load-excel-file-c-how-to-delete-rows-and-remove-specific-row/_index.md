@@ -24,10 +24,6 @@ title: Carregar Arquivo Excel C# – Como Excluir Linhas e Remover Linhas Espec�
 url: /pt/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Carregar Arquivo Excel C# – Como Excluir Linhas e Remover Linhas Específicas
 
 Já precisou **carregar arquivo Excel C#** e então remover linhas que não são necessárias? Talvez você esteja limpando um despejo de dados, ou tenha um modelo onde certas linhas precisam desaparecer antes de enviar a planilha ao cliente. De qualquer forma, o problema é o mesmo: você tem um `.xlsx` armazenado no disco, quer abri‑lo no .NET, e precisa **excluir linhas** sem quebrar nenhuma tabela ou objeto de lista oculto.
@@ -199,8 +195,3 @@ Percorremos um cenário prático de **load excel file c#**, demonstramos **como 
 Experimente em um conjunto de dados real — talvez limpando um relatório de vendas ou removendo linhas de teste de um modelo. Quando estiver confortável, experimente exclusões condicionais e operações conscientes de tabelas. A API é robusta o suficiente para scripts simples e processadores em lote de nível empresarial.
 
 Boa codificação, e sinta‑se à vontade para deixar um comentário se encontrar algum problema!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

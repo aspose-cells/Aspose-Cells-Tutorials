@@ -7,12 +7,6 @@ weight: 16
 url: /net/worksheet-operations/get-cell-validation-ods/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Cell Validation in ODS File
 
 ## Introduction
@@ -85,12 +79,3 @@ Aspose.Cells primarily supports .NET languages, including C# and VB.NET.
 You can find assistance in the community forum [here](https://forum.aspose.com/c/cells/9).
 ### How do I apply cell validation in an ODS file?
 You can apply validation using the `Validation` property of the `Cell` class in the Aspose.Cells library.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

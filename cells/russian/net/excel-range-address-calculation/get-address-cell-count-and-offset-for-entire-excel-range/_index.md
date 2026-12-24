@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить адрес, количество ячеек и смещение для всего диапазона Excel
 
 ## Введение
@@ -130,11 +124,3 @@ Aspose.Cells для .NET — мощная библиотека для управ
 Вы можете проверить [Документация Aspose.Cells](https://reference.aspose.com/cells/net/) для получения подробных руководств и ссылок на API.
 ### Как я могу получить поддержку по Aspose.Cells?  
 Для получения поддержки и вопросов посетите [Форум Aspose](https://forum.aspose.com/c/cells/9) где вы можете получить помощь от сообщества и службы поддержки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

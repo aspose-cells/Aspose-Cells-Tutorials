@@ -67,10 +67,6 @@ title: Wypełnij szablon Excela danymi – Utwórz raport Excel ze szablonu
 url: /pl/java/templates-reporting/populate-excel-template-with-data-create-excel-report-from-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wypełnij szablon Excela danymi – Utwórz raport Excel z szablonu
 
 Kiedykolwiek potrzebowałeś **wypełnić szablon Excela danymi**, ale nie byłeś pewien, która biblioteka poradzi sobie z ciężkim zadaniem? Nie jesteś jedyny. Kiedy tworzysz comiesięczne pulpity, faktury lub jakikolwiek arkusz kalkulacyjny oparty na danych, ręczne wprowadzanie szybko staje się koszmarem.  
@@ -301,8 +297,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Wypełnij Excel danymi zagnieżdżonymi przy użyciu Aspose.Cells dla Java: Kompletny przewodnik](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Eksportuj dane XML z Excela przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [Jak tworzyć i formatować komórki Excel przy użyciu Aspose.Cells dla Java: przewodnik krok po kroku](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

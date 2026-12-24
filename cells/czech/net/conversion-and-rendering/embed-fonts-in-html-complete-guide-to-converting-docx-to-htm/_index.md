@@ -70,10 +70,6 @@ title: Vkládání fontů do HTML – Kompletní průvodce převodem DOCX do HTM
 url: /cs/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-to-converting-docx-to-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vkládání fontů do HTML – Kompletní průvodce konverzí DOCX do HTML s plnou podporou fontů
 
 Už jste se někdy zamýšleli, jak vložit fonty do HTML při převodu dokumentu Word? Nejste v tom sami. Mnoho vývojářů narazí na problém, kdy exportované HTML vypadá na jejich počítači dobře, ale na jiném selže, protože chybí fonty. Dobrá zpráva? Vkládání fontů do HTML je hračka, jakmile znáte správné možnosti.
@@ -290,8 +286,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak nakonfigurovat nastavení HTML Cross-Type v Aspose.Cells .NET pro konverzi Excelu do HTML](/cells/english/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
 - [Jak řídit komentáře při exportu HTML v .NET pomocí Aspose.Cells](/cells/english/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
 - [Jak implementovat vlastní Stream Provider pro export HTML v Aspose.Cells .NET](/cells/english/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

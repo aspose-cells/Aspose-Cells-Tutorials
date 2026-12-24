@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan tölthetünk be és kinyerhetünk betűtípusokat Excelből az Aspose.Cells Java segítségével
 
 ## Bevezetés
@@ -164,12 +157,3 @@ Most már elsajátítottad a használat alapjait **Aspose.Cells Java-hoz** munka
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Fedezd fel ezeket az erőforrásokat, hogy elmélyítsd a tudásodat és fejleszd a megvalósításaidat. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exportación de datos sin esfuerzo desde Excel con Aspose.Cells para Java
 
 ## Introducción
@@ -169,11 +162,3 @@ Para obtener más información, explore estos valiosos recursos:
 - **Compra:** [Comprar Aspose.Cells](https://purchase.aspose.com/buy)
 - **Prueba gratuita:** [Pruebe Aspose.Cells gratis](https://releases.aspose.com/cells/java/)
 - **Licencia temporal:** [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /id/java/advanced-excel-charts/trendline-analysis/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan garis tren ke diagram dan ekspor sebagai gambar
 
 Dalam tutorial ini Anda akan belajar cara **menambahkan garis tren ke diagram**, menampilkan nilai R‑squared, dan mengekspor visual ke file PNG atau JPEG menggunakan Aspose.Cells for Java. Anda akan melihat mengapa garis tren penting, cara menyiapkan workbook, dan langkah‑langkah tepat untuk menghasilkan gambar beresolusi tinggi yang dapat disematkan dalam laporan, email, atau halaman web.
@@ -201,11 +197,3 @@ A: Ya. Anda dapat menentukan DPI saat memanggil `chart.toImage()` dan kemudian m
 - [Tambahkan Label Data ke Diagram Excel dengan Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Cara Mengekspor Diagram Excel sebagai SVG Menggunakan Aspose.Cells Java untuk Grafik Vektor Skalabel](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Ekspor Diagram Excel ke PDF Menggunakan Aspose.Cells for Java&#58; Panduan Ukuran Halaman Kustom](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

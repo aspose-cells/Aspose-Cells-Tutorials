@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Excel 导出为 XML Java
-
 
 在本指南中，我们将引导您使用 Aspose.Cells for Java 将 Excel 数据导出为 XML。通过详细的讲解和源代码示例，您将能够快速掌握这项基本操作。
 
@@ -124,11 +117,3 @@ public class ExcelToXMLExporter {
 
 ### 5. 使用 Aspose.Cells for Java 有任何许可要求吗？
    是的，您需要获得 Aspose 的有效许可证才能在生产环境中使用该库。请访问他们的网站了解许可详情。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

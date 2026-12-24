@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dokumentumtulajdonságok elérése .NET-ben
 
 ## Bevezetés
@@ -78,11 +72,3 @@ Bár ingyenes próbaverziót is beszerezhet, a teljes verzióhoz érvényes lice
 Igen, hozzáférhetsz kiterjedt támogatási forrásokhoz, beleértve a fórumokat és a dokumentációt, amelyek elérhetők [itt](https://forum.aspose.com/c/cells/9).
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?
 Ideiglenes engedélyt kérhet a termék kiértékeléséhez a következő címen: [ezt a linket](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

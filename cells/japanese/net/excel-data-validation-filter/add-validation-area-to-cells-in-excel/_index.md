@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelのセルに検証領域を追加する
 
 ## 導入
@@ -134,11 +128,3 @@ Aspose は、C#、Java、Python など、さまざまなプログラミング言
 
 ### Aspose.Cells のサポートはどこで受けられますか?
 以下の団体を通じて支援を求めることができます [サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

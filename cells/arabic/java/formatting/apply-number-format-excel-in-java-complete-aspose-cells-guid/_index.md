@@ -49,10 +49,6 @@ title: تطبيق تنسيق الأرقام في Excel باستخدام Java –
 url: /ar/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق تنسيق الأرقام في Excel باستخدام Java – دليل Aspose.Cells الكامل
 
 هل تساءلت يومًا كيف **تطبيق تنسيق الأرقام في Excel** مباشرة من كود Java؟ ربما تقوم بإعداد تقارير مالية أو تحتاج إلى طريقة سريعة لتنسيق عمود من القيم دون فتح Excel يدويًا. الخبر السار؟ باستخدام Aspose.Cells يمكنك فعل ذلك في بضع أسطر، وستتعلم أيضًا كيف **تطبيق تنسيق العملة في Excel**، **إنشاء مصنف Excel باستخدام Java**، و**استيراد جدول بيانات إلى Excel** كل ذلك في روتين واحد منظم.
@@ -196,8 +192,3 @@ System.out.println("Workbook saved to " + outputPath);
 - [How to Apply Styles to Excel Cells Using Aspose.Cells for Java - Complete Guide](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
 - [Merge Cells & Apply Styles in Excel using Aspose.Cells for Java - A Complete Guide](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
 - [Aspose.Cells for Java&#58; How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

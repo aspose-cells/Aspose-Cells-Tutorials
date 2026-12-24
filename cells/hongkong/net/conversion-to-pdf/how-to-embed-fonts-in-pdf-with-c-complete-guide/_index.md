@@ -52,10 +52,6 @@ title: 如何使用 C# 在 PDF 中嵌入字型 – 完整指南
 url: /zh-hant/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PDF 中嵌入字型（使用 C#） – 完整指南
 
 有沒有想過在使用 C# 匯出 Excel 活頁簿時，**如何在 PDF 中嵌入字型**？你並不是唯一的疑問。缺少字形、意外的備用字型，以及那些令人頭痛的「找不到字型」警告，都可能把原本精緻的報告變成一團糟。  
@@ -276,8 +272,3 @@ class Program
 - [使用 Aspose.Cells for .NET 將 Excel 活頁簿儲存為 PDF（自訂字型）](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 將 Excel 圖表匯出為 PDF 的逐步指南](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [將 Excel 活頁簿儲存為 PDF（自訂字型） Aspose Cells .NET](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Excel से PowerPoint में आकृतियों को नि�
 url: /hi/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel से PowerPoint में Shapes को निर्यात कैसे करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि Excel फ़ाइल से **shapes को कैसे निर्यात करें** और उन्हें PowerPoint डेक में संपादन योग्य रखें? आप अकेले नहीं हैं। चाहे आप रिपोर्टिंग पाइपलाइन बना रहे हों या सिर्फ एक शीट को प्रस्तुति में बदलने का तेज़ तरीका चाहिए, **worksheet को PowerPoint में बदलने** की क्षमता, बिना shape की संपादन योग्यता खोए, आपके कई घंटे का मैन्युअल काम बचा सकती है।
@@ -274,8 +270,3 @@ Exported worksheet with editable shapes.
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [How to Export Excel Cells as Images Using Aspose.Cells for Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

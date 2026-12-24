@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwersja plików Excel do innych formatów
 
 ## Wstęp
@@ -143,10 +137,3 @@ Dowiedz się, jak wyeksportować arkusz Excel do PowerPoint z wykresami, które 
 Dowiedz się, jak osadzić czcionki w SVG przy konwertowaniu plików Excel do SVG i PowerPoint przy użyciu Aspose.Cells dla .NET.
 ### [Osadzanie czcionek w SVG i eksportowanie Excela do PowerPoint przy użyciu C#](./embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/)
 Dowiedz się, jak osadzić czcionki w plikach SVG i wyeksportować arkusz Excel do PowerPoint przy użyciu Aspose.Cells i C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementing Group Box & Radio Button Controls in Excel Using Aspose.Cells for .NET
 
 Creating interactive forms in Excel can significantly boost data entry efficiency by enabling structured input from users. With Aspose.Cells for .NET, you can seamlessly add group box controls and radio buttons to your Excel worksheets. This comprehensive guide will walk you through the process using C#.
@@ -151,11 +144,3 @@ By following this guide, you've learned how to enhance your Excel worksheets wit
 - [Free Trial Download](https://releases.aspose.com/cells/net/)
 - [Temporary License Request](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

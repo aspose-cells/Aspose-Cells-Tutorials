@@ -76,10 +76,6 @@ title: Masukkan komentar ke Excel dengan C# – panduan langkah demi langkah
 url: /id/net/excel-comment-annotation/insert-comment-into-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyisipkan komentar ke Excel dengan C# – panduan langkah demi langkah
 
 Jika Anda perlu **insert comment into Excel** dari aplikasi C#, panduan ini menunjukkan solusi lengkap yang siap dijalankan. Dengan menggunakan templat workbook yang dapat digunakan kembali, Anda dapat **populate Excel template** sel, menambahkan komentar dengan smart marker, dan akhirnya **save Excel file C#**‑style tanpa penyuntingan manual.
@@ -301,8 +297,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Tambah Komentar Excel – Cara Mengisi Templat Excel dengan Smart Markers di](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Cara Menyisipkan Gambar ke Excel menggunakan Aspose.Cells untuk .NET&#58; Panduan Langkah demi Langkah](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Cara Menyisipkan Gambar Tertaut di Excel Menggunakan Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

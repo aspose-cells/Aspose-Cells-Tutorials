@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية دمج مصنفات Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -166,11 +159,3 @@ SourceBook1.Save(outputDir + "outputCombineMultipleWorkbooksSingleWorkbook.xlsx"
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 من خلال استكشاف هذه الموارد، يمكنك تعميق فهمك وإتقانك لـ Aspose.Cells لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

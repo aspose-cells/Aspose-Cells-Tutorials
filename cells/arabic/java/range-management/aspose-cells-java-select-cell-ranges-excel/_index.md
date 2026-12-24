@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحديد نطاقات الخلايا في Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -148,11 +141,3 @@ workbook.save(dataDir + "SROfCInWorksheet_out.xlsx");
 - **منتدى الدعم:** [دعم Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 أتقن التعامل مع Excel باستخدام Aspose.Cells for Java واطلق العنان للإمكانات الكاملة لتطبيقاتك المعتمدة على البيانات!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

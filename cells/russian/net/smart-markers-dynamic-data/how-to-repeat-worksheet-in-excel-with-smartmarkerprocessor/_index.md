@@ -49,10 +49,6 @@ title: Как повторить лист в Excel с помощью SmartMarker
 url: /ru/net/smart-markers-dynamic-data/how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как повторить лист в Excel с помощью SmartMarkerProcessor
 
 Если вам нужно **как повторить лист** при генерации отчетов Excel, это руководство покажет полное, готовое к запуску решение. К концу урока вы сможете **заполнять Excel массивом** данных, **генерировать несколько листов** и **заполнять лист из списка** с использованием библиотеки SmartMarkerProcessor.
@@ -268,8 +264,3 @@ class Program
 - [Как повторять листы — Полное руководство по автоматизации Excel](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
 - [Создание листа для каждого элемента — Как повторить лист в C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 - [Как расширить массив в Excel и заполнить шаблон](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

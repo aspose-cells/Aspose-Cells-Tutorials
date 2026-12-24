@@ -47,10 +47,6 @@ title: Cara menambahkan properti khusus ke buku kerja Excel
 url: /id/net/document-properties/how-to-add-custom-properties-to-an-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan properti khusus ke workbook Excel
 
 Jika Anda perlu **menambahkan properti khusus** ke workbook Excel, panduan ini menunjukkan secara tepat cara melakukannya dengan Aspose.Cells untuk .NET. Anda juga akan belajar cara menambahkan ID proyek, mengatur nama reviewer, dan kemudian **membaca properti khusus** kembali dari file.
@@ -275,8 +271,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Buat Workbook Excel – Tambahkan Properti Khusus dan Simpan sebagai XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Cara Mengakses Properti Dokumen Khusus di Excel Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Menguasai Properti Khusus Excel Menggunakan Aspose.Cells .NET untuk Manajemen Data yang Ditingkatkan](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

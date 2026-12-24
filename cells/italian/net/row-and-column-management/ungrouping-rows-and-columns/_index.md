@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Separare righe e colonne in Excel con Aspose.Cells
 
 ## Introduzione
@@ -102,11 +96,3 @@ Una volta salvato un file Excel, non sarà possibile ripristinare lo stato prece
 Puoi trovare supporto visitando il [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9), dove puoi porre domande e trovare soluzioni.
 ### Posso usare Aspose.Cells senza licenza?
 Sì, puoi utilizzare Aspose.Cells gratuitamente con alcune limitazioni e puoi iniziare con un [licenza temporanea](https://purchase.aspose.com/temporary-license/) per la piena funzionalità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Phân tích DateTime với thời kỳ trị vì của Hoàng đế Nhậ
 url: /vi/net/excel-custom-number-date-formatting/parse-datetime-with-japanese-emperor-reign-using-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân tích DateTime với Niên hiệu Hoàng đế Nhật Bản bằng Aspose.Cells
 
 Nếu bạn cần **phân tích DateTime với Niên hiệu Hoàng đế Nhật Bản** trong một ứng dụng .NET, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác bằng Aspose.Cells. Bằng cách bật lịch niên hiệu Nhật Bản, ghi một chuỗi dựa trên niên hiệu, và đọc giá trị `DateTime` kết quả, bạn sẽ có được các ngày tin cậy, nhận thức văn hoá mà không cần thao tác chuỗi thủ công.
@@ -255,8 +251,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Parse Japanese Era Dates in Excel – Full Guide for C# Developers](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
 - [How to Parse Japanese Dates in C# – Complete Guide](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
 - [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

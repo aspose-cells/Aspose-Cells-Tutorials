@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحويل النص إلى أعمدة في .NET باستخدام Aspose.Cells
 
 ## مقدمة
@@ -161,12 +154,3 @@ wb.Save(outputDir + "outputTextToColumns.xlsx");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 لا تتردد في التواصل معنا عبر منتدى الدعم إذا كانت لديك أي أسئلة أخرى أو كنت بحاجة إلى مساعدة بشأن Aspose.Cells. نتمنى لك برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

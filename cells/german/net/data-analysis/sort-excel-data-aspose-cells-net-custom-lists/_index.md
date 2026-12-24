@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titel: Meistern Sie das Sortieren von Excel-Daten mit benutzerdefinierten Listen unter Verwendung von Aspose.Cells .NET
 
 ## Einführung
@@ -193,11 +186,3 @@ Entdecken Sie weitere Funktionen von Aspose.Cells, um Ihre Datenverarbeitungsfun
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Beginnen Sie noch heute mit der Implementierung dieser Lösungen und optimieren Sie Ihre Excel-Datenverwaltungsaufgaben mit Aspose.Cells für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

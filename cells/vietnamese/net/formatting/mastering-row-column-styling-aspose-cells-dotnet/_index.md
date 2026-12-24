@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ kiểu hàng và cột trong Excel với Aspose.Cells .NET: Hướng dẫn toàn diện dành cho nhà phát triển
 ## Giới thiệu
 Bạn có muốn thay đổi cách định dạng hàng và cột trong tệp Excel của mình bằng C# không? Bạn có thấy mệt mỏi với các tác vụ định dạng thủ công lặp đi lặp lại làm giảm năng suất của mình không? Hướng dẫn toàn diện này giải quyết chính xác vấn đề đó bằng cách tận dụng sức mạnh của Aspose.Cells cho .NET. Bằng cách thành thạo công cụ này, bạn có thể tự động hóa các thao tác tạo kiểu một cách dễ dàng.
@@ -161,11 +154,3 @@ A5: Sử dụng các khả năng xử lý dữ liệu của Aspose như xử lý
 - **Dùng thử miễn phí**: [Dùng thử Aspose.Cells miễn phí](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

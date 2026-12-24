@@ -22,10 +22,6 @@ title: إنشاء مصنف Excel باستخدام C# – إضافة وتعبئة
 url: /ar/net/excel-comment-annotation/create-excel-workbook-c-add-and-fill-comments-with-smart-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel C# – إضافة وتعبئة التعليقات باستخدام Smart Markers
 
 هل احتجت يومًا إلى **create Excel workbook C#** وتساءلت كيف يمكنك تضمين تعليق يتحدث نفسه تلقائيًا؟ لست وحدك. في العديد من سيناريوهات التقارير تريد تعليق خلية يقول *“Created by Alice on 2024‑07‑15”* دون كتابة الاسم أو التاريخ يدويًا في كل مرة.  
@@ -242,8 +238,3 @@ namespace ExcelCommentDemo
 لقد استعرضنا الآن العملية الكاملة لـ **create excel workbook c#**، **add comment to excel**، و **fill excel comment** باستخدام Smart Markers. الحل مدمج، قابل لإعادة الاستخدام، وجاهز للإنتاج.  
 
 جرّبه، عدّل العناصر النائبة، ودع المكتبة تتولى الجزء الصعب. إذا واجهت أي صعوبات، اترك تعليقًا أدناه — برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

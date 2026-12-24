@@ -62,10 +62,6 @@ title: Řazení unikátních hodnot v Excelu – Kompletní Java průvodce nasta
 url: /cs/java/formulas-functions/sort-unique-values-excel-complete-java-guide-to-set-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Řazení unikátních hodnot v Excelu – Kompletní Java průvodce nastavením pole vzorců
 
 Už jste se někdy zamysleli, jak **seřadit unikátní hodnoty v Excelu** bez tahání vzorců? Nejste v tom sami. V mnoha reportovacích scénářích potřebujete čistý, abecedně seřazený seznam jedinečných položek a provádět to ručně je obtížné.  
@@ -323,8 +319,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Sort Excel Files by Cell Color Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-file-sorting-aspose-cells-java/)
 - [Mastering Aspose.Cells Java&#58; How to Interrupt Formula Calculation in Excel Workbooks](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

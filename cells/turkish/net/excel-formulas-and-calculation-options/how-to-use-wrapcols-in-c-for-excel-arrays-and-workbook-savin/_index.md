@@ -50,10 +50,6 @@ title: C#'ta Excel dizileri ve çalışma kitabı kaydetme için WRAPCOLS nasıl
 url: /tr/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-for-excel-arrays-and-workbook-savin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta WRAPCOLS Kullanımı – Formüller Ekleme, Hesaplamayı Zorlamak ve Excel'i Kaydetme
 
 C# projesinde **WRAPCOLS nasıl kullanılır** ihtiyacınız varsa, bu kılavuz tam olarak bunu ve neden önemli olduğunu gösterir. Ayrıca **formül hesaplamayı zorlamayı**, **C# ile Excel dosyası yazmayı** ve **çalışma kitabını dosyaya kaydetmeyi** Aspose.Cells kütüphanesini kullanarak öğreneceksiniz.
@@ -244,8 +240,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [C#'ta Yeni Çalışma Kitabı Oluşturma – Formül Ekleme ve Excel Dosyasını Kaydetme](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [C# ile Excel'de Kotanjant Hesaplama – Çalışma Kitabı Oluşturma, EXPAND Kullanma](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [Aspose.Cells for .NET Kullanarak Excel Dosyasının Belirli Sayfalarını PDF Olarak Kaydetme](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

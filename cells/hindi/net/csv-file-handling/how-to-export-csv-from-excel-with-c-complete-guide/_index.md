@@ -58,10 +58,6 @@ title: C# के साथ Excel से CSV निर्यात कैसे �
 url: /hi/net/csv-file-handling/how-to-export-csv-from-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel से CSV निर्यात करने का तरीका C# के साथ – पूर्ण गाइड
 
 क्या आपने कभी सोचा है **how to export csv** सीधे Excel वर्कबुक से, बिना Excel को खोले? आप अकेले नहीं हैं। कई डेटा‑पाइपलाइन परिदृश्यों में आपको **save workbook as csv** जल्दी से करना होता है, संख्यात्मक सटीकता बनाए रखनी होती है, और प्रक्रिया पूरी तरह स्वचालित होनी चाहिए। यह ट्यूटोरियल आपको ठीक वही दिखाता है—C# का उपयोग करके CSV निर्यात कैसे करें, **set significant digits** को कॉन्फ़िगर करें, और XLSX को CSV में बदलते समय आने वाली अजीब बातों को संभालें।
@@ -290,8 +286,3 @@ Successfully exported CSV to 'C:\Data\numbers_sig.csv'.
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [How to Open and Cleanse CSV Files Using Aspose.Cells for .NET (Data Manipulation Tutorial)](/cells/english/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
 - [Load CSV & Export to JSON Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

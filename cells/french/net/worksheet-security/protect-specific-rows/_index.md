@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protéger des lignes spécifiques dans une feuille de calcul à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -119,11 +113,3 @@ Vous pouvez déverrouiller des cellules spécifiques en accédant à leur style 
 Oui, vous pouvez protéger l’intégralité de la feuille de calcul en appliquant une protection à toutes les cellules et en ne laissant aucune cellule déverrouillée.
 ### Comment puis-je déprotéger une feuille de calcul ?  
 Vous pouvez supprimer la protection en appelant le `Unprotect` méthode sur la feuille de calcul et en fournissant le mot de passe de protection (si un mot de passe a été défini).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

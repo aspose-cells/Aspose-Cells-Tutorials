@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm trang tính mới vào Excel C# Hướng dẫn
 
 ## Giới thiệu
@@ -134,11 +128,3 @@ Hoàn toàn được! Bạn có thể áp dụng các kiểu, định dạng và
 
 ### Tôi có thể tìm thêm thông tin và hỗ trợ ở đâu?  
 Bạn có thể khám phá [tài liệu](https://reference.aspose.com/cells/net/) để có hướng dẫn chi tiết và tham gia hỗ trợ cộng đồng [diễn đàn](https://forum.aspose.com/c/cells/9). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Hoe een Excel‑werkmap te maken en een datum in een cel te schrijven met
 url: /nl/java/cell-operations/how-to-create-excel-workbook-and-write-date-to-cell-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Excel-werkmap te maken en een datum naar een cel te schrijven met Aspose.Cells in Java
 
 Als je **create excel workbook** programmatisch moet maken, laat deze tutorial je precies zien hoe. Je ziet een volledig Java‑voorbeeld dat een Japanse era‑datum parseert en de resulterende `DateTime`‑waarde in een werkbladcel schrijft. Aan het einde van de gids kun je de oplossing dupliceren in elk Java‑project dat Aspose.Cells gebruikt.
@@ -213,8 +209,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to create Excel workbook with Japanese era dates in Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

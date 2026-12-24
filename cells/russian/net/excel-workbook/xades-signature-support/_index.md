@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поддержка подписи Xades
 
 ## Введение
@@ -131,11 +125,3 @@ Aspose.Cells поддерживает различные версии .NET Frame
 
 ### Где я могу получить поддержку, если у меня возникнут проблемы?
 Вы можете посетить [Форум Aspose](https://forum.aspose.com/c/cells/9) за общественную поддержку и помощь.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

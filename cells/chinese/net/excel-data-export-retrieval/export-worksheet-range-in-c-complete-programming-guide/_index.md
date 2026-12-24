@@ -20,10 +20,6 @@ title: 在 C# 中导出工作表范围 – 完整编程指南
 url: /zh/net/excel-data-export-retrieval/export-worksheet-range-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中导出工作表范围 – 完整编程指南
 
 是否曾需要 **export worksheet range**，但默认的输出并不是你想要的？你并不是唯一遇到这种情况的开发者——很多人在尝试将一块单元格导出为 CSV 或 JSON 文件时都会卡住。好消息是，只需几行 C# 代码，你不仅可以 **export excel range**，还能 **customize cell export**，让导出结果匹配任何下游格式。
@@ -176,8 +172,3 @@ exportOptions.CsvSeparator = '\t'; // Tab‑delimited
 接下来可以尝试将方括号包装改为 JSON 友好的格式，或加入条件逻辑跳过隐藏行。你也可以探索直接导出到 `MemoryStream` 以供 Web API 响应使用——无需临时文件。
 
 如果你已经跟随教程完成了上述步骤，现在已经拥有了一套可靠、可复用的模式，能够以任意方式导出工作表范围。祝编码愉快，如有问题欢迎留言交流！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

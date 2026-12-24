@@ -34,10 +34,6 @@ title: Cara memperluas array di Excel dan mengisi template
 url: /id/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memperluas array di Excel dan mengisi template
 
 Jika Anda perlu **cara memperluas array** di Excel sambil mengisi template yang telah dirancang sebelumnya, panduan ini menunjukkan solusi lengkap dari awal hingga akhir. Dengan menggunakan fungsi `EXPAND` bersama Smart Markers dari Aspose.Cells, Anda dapat mengubah referensi satu sel menjadi rentang 5 × 5 dan secara otomatis mengganti penanda seperti `{IsActive}` dengan data nyata.
@@ -195,8 +191,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik
 - [Ekspor Data ke Excel: Isi Template dari Array dalam C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Cara membuat array di Excel dengan C# – Panduan Langkah demi Langkah](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
 - [Memproses Data Menggunakan Fungsi Array di Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

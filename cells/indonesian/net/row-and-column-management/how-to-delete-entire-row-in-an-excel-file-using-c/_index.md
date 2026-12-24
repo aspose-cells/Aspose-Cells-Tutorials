@@ -36,10 +36,6 @@ title: Cara menghapus seluruh baris dalam file Excel menggunakan C#
 url: /id/net/row-and-column-management/how-to-delete-entire-row-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus seluruh baris dalam file Excel menggunakan C#
 
 Jika Anda perlu **delete entire row** dalam sebuah workbook Excel, panduan ini menunjukkan secara tepat cara melakukannya dengan C#. Baik Anda sedang membersihkan data yang diimpor atau membangun alat pelaporan, langkah‑langkah di bawah ini memungkinkan Anda menghapus baris berdasarkan indeksnya dan menyimpan hasilnya tanpa kehilangan data lain.
@@ -217,8 +213,3 @@ Tutorial berikut mencakup topik yang terkait erat yang dibangun di atas teknik y
 - [Cara Menghapus Baris Excel Menggunakan Aspose.Cells .NET: Panduan Komprehensif](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Aspose Cells Delete Rows – Lindungi Baris Header di Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Manajemen Baris Efisien di Excel menggunakan Aspose.Cells untuk Java: Menyisipkan dan Menghapus Baris](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: C#에서 Excel 워크북 만들기 – 사용자 지정 숫자 형식 적
 url: /ko/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 워크북 만들기 – 사용자 지정 숫자 형식 적용
 
 C#에서 Excel 워크북을 만드는 것은 생각보다 쉽습니다. 이 가이드에서는 사용자 지정 숫자 형식을 적용하고, 셀을 과학적 표기법으로 포맷하고, 셀 스타일을 프로그래밍 방식으로 설정한 다음, 워크북을 xlsx 파일로 저장하는 과정을 단계별로 안내합니다.
@@ -230,8 +226,3 @@ class Program
 - [Aspose.Cells for .NET을 사용하여 Excel 워크북을 ODS로 생성 및 저장하는 방법](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose Cells Dotnet으로 Excel 워크북 생성 및 저장](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Aspnet Aspose Cells로 Excel 워크북을 PDF로 생성 및 저장](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

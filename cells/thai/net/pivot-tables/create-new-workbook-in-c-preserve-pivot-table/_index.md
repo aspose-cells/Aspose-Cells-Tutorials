@@ -22,10 +22,6 @@ title: สร้างเวิร์กบุ๊กใหม่ใน C# – �
 url: /th/net/pivot-tables/create-new-workbook-in-c-preserve-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Workbook ใหม่ใน C# – รักษา Pivot Table
 
 เคยต้องการ **create new workbook** ใน C# ที่มีสำเนาตรงของ pivot table จากไฟล์อื่นหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ กระบวนการรายงาน pivot table เป็นหัวใจของการวิเคราะห์ และการสูญเสียคำนิยามของมันเมื่อย้ายข้อมูลเป็นเรื่องน่ากลัว
@@ -188,8 +184,3 @@ namespace PivotCopyDemo
 ขั้นตอนต่อไป? ลองเปลี่ยนช่วงที่คัดลอกให้รวมแผนภูมิที่อ้างอิง pivot เดียวกัน หรือทดลองใช้ `PasteOptions` เพื่อรักษาการจัดรูปแบบอย่างแม่นยำ รูปแบบเดียวกันทำงานกับวัตถุ Aspose.Cells อื่น ๆ เช่น ตารางและ named ranges ดังนั้นคุณสามารถขยายต่อได้ตามต้องการ
 
 มีปัญหาอื่นที่คุณกำลังต่อสู้—เช่น pivot ที่ดึงข้อมูลจาก DB ภายนอก หรือ workbook ที่อยู่บนคลาวด์? แสดงความคิดเห็นด้านล่าง แล้วเราจะช่วยกันแก้ไข ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

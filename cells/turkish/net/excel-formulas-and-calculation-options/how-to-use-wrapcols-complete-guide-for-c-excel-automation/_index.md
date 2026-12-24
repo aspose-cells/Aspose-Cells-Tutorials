@@ -52,10 +52,6 @@ title: WRAPCOLS Nasıl Kullanılır – C# Excel Otomasyonu için Tam Kılavuz
 url: /tr/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WRAPCOLS Nasıl Kullanılır – C# Excel Otomasyonu İçin Tam Kılavuz
 
 C# ile oluşturulan bir Excel dosyasında düz bir listeyi düzenli bir tabloya dönüştürmeniz gerektiğinde **WRAPCOLS nasıl kullanılır** diye hiç merak ettiniz mi? Tek başınıza değilsiniz. Rapor motoru oluşturuyor, anket sonuçlarını dışa aktarıyor ya da sadece veriyle oynuyorsanız, WRAPCOLS işlevi bir diziyi belirttiğiniz sütun sayısına anında yeniden şekillendirebilir.  
@@ -325,8 +321,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells .NET: Excel Çalışma Kitaplarını Programlı Olarak Oluşturma ve Stil Verme](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
 - [Aspose.Cells for .NET ile Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells .NET ile Excel'de Çalışma Kitabı Kapsamlı Adlandırılmış Aralıklar Oluşturma](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

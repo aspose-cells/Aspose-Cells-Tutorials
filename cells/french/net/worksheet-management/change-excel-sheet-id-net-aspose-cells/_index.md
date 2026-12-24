@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment modifier les identifiants des feuilles Excel dans .NET avec Aspose.Cells
 
 La gestion programmatique des fichiers Excel est essentielle dans les environnements actuels centrés sur les données. La modification des identifiants de feuille Excel peut améliorer la cohérence entre les systèmes. Ce tutoriel est donc essentiel pour les développeurs souhaitant intégrer des fonctionnalités Excel à leurs applications ou automatiser des rapports. Nous allons découvrir ici comment modifier efficacement les identifiants de feuille Excel avec Aspose.Cells pour .NET.
@@ -138,12 +131,3 @@ Prêt à passer à l'étape suivante ? Mettez en œuvre ces techniques dans vos
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/cells/net/)
 
 Grâce à ce guide complet, vous êtes désormais équipé pour gérer les identifiants de feuilles Excel en toute confiance avec Aspose.Cells pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

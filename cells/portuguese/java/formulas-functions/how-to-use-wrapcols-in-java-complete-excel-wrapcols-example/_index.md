@@ -51,10 +51,6 @@ title: Como usar WRAPCOLS em Java – Exemplo completo de WRAPCOLS no Excel
 url: /pt/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como usar WRAPCOLS em Java – Exemplo completo de Excel WRAPCOLS
 
 Já se perguntou **como usar WRAPCOLS** quando precisa transformar um array simples em uma tabela organizada no Excel? Você não está sozinho. Muitos desenvolvedores ficam presos ao verem a função `WRAPCOLS` pela primeira vez e pensam: “Como eu realmente escrevo essa fórmula em uma célula a partir do Java?” A boa notícia? É bastante simples depois que você conhece os passos corretos.
@@ -238,17 +234,10 @@ Se encontrar algum problema, deixe um comentário abaixo ou explore a documenta�
 
 ![how to use wrapcols example](/images/wrapcols-demo.png "how to use wrapcols in Java – screenshot of spilled data")
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
 
 - [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

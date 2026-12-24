@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells untuk Java: Memuat dan Menyimpan File Excel Secara Efisien
 
 ## Bevezetés
@@ -224,13 +217,3 @@ Untuk lebih mengeksplorasi kemampuan Aspose.Cells, pertimbangkan untuk mempelaja
    - Direkomendasikan menggunakan JDK 8 atau yang lebih baru.
 2. **Bisakah saya menyimpan file Excel dalam format berbeda menggunakan Aspose.Cells?**
    - Ya, Aspose.Cells mendukung berbagai format keluaran termasuk XLSX, PDF, CSV, dan banyak lagi.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

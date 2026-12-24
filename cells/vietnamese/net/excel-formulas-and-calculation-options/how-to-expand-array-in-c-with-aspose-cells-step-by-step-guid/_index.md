@@ -24,10 +24,6 @@ title: Cách Mở Rộng Mảng trong C# với Aspose.Cells – Hướng Dẫn T
 url: /vi/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Mở Rộng Mảng trong C# với Aspose.Cells – Hướng Dẫn Từng Bước
 
 Bạn đã bao giờ tự hỏi **how to expand array** trong một sheet Excel từ C# mà không phải loay hoay với các vòng lặp rối rắm chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần biến một mảng hằng số nhỏ thành một cột hoặc hàng lớn hơn để thực hiện các phép tính tiếp theo. Tin tốt là gì? Aspose.Cells giúp việc này trở nên đơn giản, và bạn chỉ cần một công thức Excel duy nhất.
@@ -218,8 +214,3 @@ Có câu hỏi về việc sử dụng Aspose.Cells cho các kịch bản phức
 Chúc lập trình vui vẻ, và tận hưởng việc biến những mảng nhỏ thành các cột mạnh mẽ!
 
 ![Diagram showing a C# program creating a workbook, applying the EXPAND formula, and printing results – illustrates how to expand array with Aspose.Cells](https://example.com/expand-array-diagram.png "Sơ đồ cách mở rộng mảng bằng Aspose.Cells trong C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

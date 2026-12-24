@@ -37,10 +37,6 @@ title: Crear libro de Excel en Java y aplicar formatos numéricos a columnas
 url: /es/java/formatting/create-excel-workbook-java-and-apply-column-number-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Excel workbook java y aplicar formatos numéricos a columnas
 
 Si necesitas **create Excel workbook java** y dar estilo a columnas numéricas, esta guía te muestra exactamente cómo. Aprenderás a importar datos SQL a Excel, establecer un formato numérico para cada columna y **save workbook as XLSX** usando la biblioteca Aspose.Cells.
@@ -270,8 +266,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo crear y guardar un libro de Excel como SVG usando Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Crear y guardar libro de Excel Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Crear y guardar libro de Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

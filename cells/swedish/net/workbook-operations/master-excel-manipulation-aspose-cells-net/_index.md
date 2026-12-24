@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-filmanipulation med Aspose.Cells för .NET
 
 ## Introduktion
@@ -133,11 +126,3 @@ A: Optimera minnesanvändningen genom att hantera arbetsboksobjekt noggrant och 
 - **Köp och licensiering**: [Köp Aspose.Cells](https://purchase.aspose.com/buy)
 - **Gratis provperiod och tillfällig licens**Utforska funktioner innan du binder dig med en tillfällig licens.
 - **Stöd**För frågor, besök [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

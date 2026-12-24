@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET で XPS に変換する
 
 ## 導入
@@ -91,11 +85,3 @@ Aspose.Cellsの無料トライアルをお試しください [ここ](https://re
 必要なシートのインデックスを `SheetRender` 手順に従ってオブジェクトを作成します。
 ### Aspose.Cells の詳細情報はどこで入手できますか?
 探索することができます [ドキュメント](https://reference.aspose.com/cells/net/) ライブラリで利用できるより高度な機能とオプションについては、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

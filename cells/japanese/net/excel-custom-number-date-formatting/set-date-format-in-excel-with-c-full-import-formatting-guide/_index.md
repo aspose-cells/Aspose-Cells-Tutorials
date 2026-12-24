@@ -60,10 +60,6 @@ title: C#でExcelの日付形式を設定する – 完全インポート書式�
 url: /ja/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel の日付形式を設定 – 完全インポート書式ガイド
 
 C# のコードから生成した Excel シートで **日付形式を設定** したい、さらに列にカスタムの背景色や文字色を付けたい、という経験はありませんか？ あなただけではありません。多くのレポート作成シナリオでは、データベースから `DataTable` を取得し、ワークシートに貼り付けた後、日付を正しく表示させ、列を適切な色で目立たせようと奮闘します。  
@@ -265,14 +261,8 @@ foreach (DataRow row in dataTable.Rows)
 
 ## 次に学ぶべきこと
 
-
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトに取り入れたりする際に役立ちます。
 
 - [Set Font Color in Excel Cells using Aspose.Cells for .NET](/cells/english/net/formatting/setting-font-color/)
 - [Set Font Color in .NET Excel with Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
 - [Set Excel Column Widths in Pixels Using Aspose.Cells for .NET | Step-by-Step Guide](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

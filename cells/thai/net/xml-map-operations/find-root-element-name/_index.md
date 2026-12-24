@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ค้นหาชื่อองค์ประกอบรากของ XML Map โดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -79,11 +73,3 @@ Root Element Name Of XML Map: [Root Element Name]
 ไม่ ชื่อขององค์ประกอบรูทถูกกำหนดโดยรูปแบบ XML และไม่สามารถแก้ไขได้โดยตรงผ่าน Aspose.Cells
 ### มี Aspose.Cells เวอร์ชันฟรีสำหรับการทดสอบหรือไม่
 ใช่ Aspose เสนอ [ทดลองใช้งานฟรี](https://releases.aspose.com/) เพื่อให้คุณทดลองใช้ Aspose.Cells ก่อนซื้อใบอนุญาต
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Java में Aspose.Cells के साथ Excel रेंज को �
 url: /hi/java/images-shapes/how-to-export-excel-range-as-image-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.Cells के साथ Excel रेंज को इमेज के रूप में एक्सपोर्ट कैसे करें
 
 यदि आपको **Excel रेंज को इमेज के रूप में एक्सपोर्ट** करना है, तो यह ट्यूटोरियल Aspose.Cells लाइब्रेरी का उपयोग करके एक पूर्ण Java समाधान दिखाता है। आप यह भी सीखेंगे कि **सेलेक्टेड सेल्स को इमेज के रूप में एक्सपोर्ट** कैसे करें और **Excel वर्कशीट को पिक्चर के रूप में सेव** कैसे करें, रिपोर्टिंग या डॉक्यूमेंटेशन उद्देश्यों के लिए।
@@ -257,8 +253,3 @@ System.out.println("Image height: " + img.getHeight() + " px");
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Export Excel Cells to Image Using Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Tworzenie pliku Excel programowo – Dodawanie komentarzy i zapisywanie j
 url: /pl/net/excel-comment-annotation/create-excel-file-programmatically-add-comments-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie pliku Excel programowo – Kompletny przewodnik
 
 Czy kiedykolwiek potrzebowałeś **utworzyć plik Excel programowo**, ale nie wiedziałeś, od czego zacząć? Może patrzyłeś na pusty arkusz i pomyślałeś: *„Jak dodać komentarz do B2 bez otwierania Excela?”* Nie jesteś sam. W tym samouczku przeprowadzimy Cię przez dokładne kroki, aby stworzyć plik `.xlsx`, dodać komentarz do komórki przy użyciu Smart Markers i ostatecznie zapisać wynik na dysku.
@@ -190,8 +186,3 @@ Wszystko to opiera się na tych samych koncepcjach, które omówiliśmy — ład
 Przeszliśmy właśnie przez cały cykl życia **creating an Excel file programmatically**, od ładowania szablonu, **dodania komentarza do komórki**, użycia **Smart Markers**, po **zapisanie skoroszytu jako XLSX**. Kod jest krótki, koncepcje jasne i możesz go dostosować do dowolnego scenariusza automatyzacji — raportów QA, podsumowań finansowych czy codziennych pulpitów.
 
 Wypróbuj go, zmodyfikuj tekst komentarza, wypróbuj kolekcję markerów i zobacz, jak szybko możesz generować dopracowane pliki Excel bez otwierania interfejsu. Jeśli napotkasz problem, zostaw komentarz poniżej; miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

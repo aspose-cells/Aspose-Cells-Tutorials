@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till Excel-arbetsblad i befintlig arbetsbok C#-handledning
 
 ## Introduktion
@@ -152,11 +146,3 @@ Du kan hitta stöd och ställa frågor om dem [supportforum](https://forum.aspos
 
 ### Hur får jag en tillfällig licens för Aspose.Cells?
 Du kan begära en tillfällig licens från Asposes webbplats [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

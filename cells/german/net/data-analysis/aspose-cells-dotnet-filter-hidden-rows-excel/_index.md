@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET meistern: Filtern und Abrufen versteckter Zeilenindizes
 
 In der heutigen datengetriebenen Welt ist die effiziente Arbeit mit Excel-Dateien für Unternehmen und Entwickler gleichermaßen entscheidend. Ob Sie Berichte automatisieren oder Datensätze analysieren – die Möglichkeit, Excel-Tabellen programmgesteuert zu bearbeiten, kann unzählige Stunden sparen. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Cells .NET, um Filter anzuwenden und versteckte Zeilenindizes effizient abzurufen.
@@ -172,11 +165,3 @@ Bereit für einen weiteren Schritt? Entdecken Sie weitere Funktionen von Aspose.
 - **Kaufen & Testen**: Informationen zur Lizenzierung finden Sie unter [Aspose Kauf](https://purchase.aspose.com/buy) und versuchen Sie es mit einem [Kostenlose Testlizenz](https://releases.aspose.com/cells/net/)
 
 Begeben Sie sich noch heute auf Ihre Reise, um die Excel-Datenmanipulation mit Aspose.Cells für .NET zu meistern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

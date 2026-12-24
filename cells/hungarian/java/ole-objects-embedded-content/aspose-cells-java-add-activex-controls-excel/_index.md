@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ActiveX-vezérlők hozzáadása Excelhez az Aspose.Cells Java használatával: Teljes útmutató
 
 ## Bevezetés
@@ -199,11 +192,3 @@ V: Bár a teljesítményre optimalizálva van, számos összetett alakzat és ve
 - **Vásárlás**: Licenc vásárlása itt: [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**Kezdésként ingyenes vagy ideiglenes hozzáférést kaphatsz a megadott linkeken keresztül.
 - **Támogatás**Csatlakozz a beszélgetésekhez, vagy tegyél fel kérdéseket a [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

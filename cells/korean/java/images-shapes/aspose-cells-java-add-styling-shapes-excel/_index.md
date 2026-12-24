@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel에 도형을 추가하고 스타일을 지정하는 방법
 
 ## 소개
@@ -176,11 +169,3 @@ Aspose.Cells for Java를 사용하여 Excel 통합 문서에 도형을 추가하
 - **다운로드:** Aspose.Cells 릴리스에 액세스하세요 [여기](https://releases.aspose.com/cells/java/).
 - **구입:** 모든 기능을 사용하려면 라이선스 구매를 고려하세요. [여기](https://purchase.aspose.com/buy).
 - **지원하다:** 도움을 구하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

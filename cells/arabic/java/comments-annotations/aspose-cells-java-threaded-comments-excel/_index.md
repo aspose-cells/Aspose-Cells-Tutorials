@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إدارة التعليقات المترابطة بكفاءة في Excel باستخدام واجهة برمجة تطبيقات Aspose.Cells Java
 
 ## مقدمة
@@ -165,11 +158,3 @@ A1: إنها مكتبة تسمح للمطورين بإنشاء ملفات Excel 
 A2: استخدم تبعيات Maven أو Gradle كما هو موضح سابقًا، وتأكد من أن لديك إعداد JDK المناسب.
 **س3: هل يمكنني إضافة مؤلفين متعددين للتعليقات؟**
 ج3: نعم، يمكنك إضافة مؤلفين متعددين للتعامل مع المعلقين المختلفين في مصنف Excel الخاص بك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

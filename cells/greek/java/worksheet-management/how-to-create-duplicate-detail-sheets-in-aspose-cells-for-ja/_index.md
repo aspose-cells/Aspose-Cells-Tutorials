@@ -48,10 +48,6 @@ title: Πώς να δημιουργήσετε αντίγραφα φύλλα λε
 url: /el/java/worksheet-management/how-to-create-duplicate-detail-sheets-in-aspose-cells-for-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε αντίγραφα φύλλων λεπτομερειών στο Aspose.Cells για Java
 
 Εάν χρειάζεται να **δημιουργήσετε αντίγραφα φύλλων λεπτομερειών** σε ένα βιβλίο εργασίας Excel, το Aspose.Cells για Java το καθιστά απλό. Αυτό το σεμινάριο δείχνει ακριβώς πώς να επιτρέψετε διπλότυπα ονόματα φύλλων κατά τη δημιουργία φύλλων λεπτομερειών με το SmartMarkerProcessor, ώστε να μπορείτε να παραγάγετε ένα βιβλίο εργασίας που περιέχει πολλά φύλλα με το ίδιο όνομα.
@@ -211,8 +207,3 @@ processor.getOptions().setDetailSheetNewName("DetailSheet_{0}");
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Create Access Excel Sheets Add Pdf Bookmarks Aspose Cells Java](/cells/german/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Create Access Excel Sheets Add Pdf Bookmarks Aspose Cells Java](/cells/french/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

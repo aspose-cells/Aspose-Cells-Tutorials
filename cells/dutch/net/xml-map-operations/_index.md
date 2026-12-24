@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML-kaartbewerkingen
 
 ## Invoering
@@ -38,11 +32,3 @@ Met deze stapsgewijze zelfstudie kunt u eenvoudig de naam van het root-element v
 Leer hoe u het XML-pad uit een lijstobjecttabel in Excel kunt ophalen met Aspose.Cells voor .NET. Stapsgewijze handleiding voor .NET-ontwikkelaars.
 ### [Querycelgebieden toegewezen aan XML-kaartpad met behulp van Aspose.Cells](./query-cell-areas-mapped-to-xml-map-path/)
 Leer hoe u XML-gemapte celgebieden in Excel kunt opvragen met Aspose.Cells voor .NET. Deze stapsgewijze handleiding helpt u om gestructureerde XML-gegevens naadloos te extraheren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

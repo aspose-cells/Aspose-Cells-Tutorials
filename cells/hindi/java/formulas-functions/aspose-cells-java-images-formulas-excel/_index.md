@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में महारत हासिल करें: Excel वर्कबुक में छवियाँ और सूत्र जोड़ें
 
 ## परिचय
@@ -301,11 +294,3 @@ workbook.save(outDir + "IPCellReference_out.xlsx");
 
 - रखरखाव में आसानी के लिए सुनिश्चित करें कि कोड साफ और मॉड्यूलर हो।
 - नवीनतम सुविधाओं और प्रदर्शन सुधारों का लाभ उठाने के लिए नियमित रूप से Aspose.Cells को अपडेट करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

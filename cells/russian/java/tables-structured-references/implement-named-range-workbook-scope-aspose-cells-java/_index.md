@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать именованный диапазон с областью действия рабочей книги с помощью Aspose.Cells Java
 
 ## Введение
@@ -149,11 +142,3 @@ A4: Используйте инструменты управления зави�
 A5: Убедитесь, что имена диапазонов уникальны и допустимы во всей рабочей книге, чтобы избежать конфликтов.
 
 Для получения дополнительной информации изучите ресурсы, доступные по адресу [Загрузки Aspose](https://releases.aspose.com/cells/java/) и рассмотрите возможность получения временной лицензии для полнофункционального доступа.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

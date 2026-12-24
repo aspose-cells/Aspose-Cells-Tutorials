@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دليل إدارة كائنات OLE في Excel باستخدام Aspose.Cells لـ .NET
 
 ## كيفية الحصول على معرف الفئة وتعيينه لكائنات OLE المضمنة باستخدام Aspose.Cells لـ .NET
@@ -158,11 +151,3 @@ wb.Save("updatedWorkbook.xls");
 - **نسخة تجريبية مجانية**:قم بتنزيل الإصدارات التجريبية لاختبار ميزات Aspose.Cells [هنا](https://releases.aspose.com/cells/net/).
 - **رخصة مؤقتة**:طلب ترخيص مؤقت لأغراض التقييم [هنا](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:للحصول على مزيد من المساعدة، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

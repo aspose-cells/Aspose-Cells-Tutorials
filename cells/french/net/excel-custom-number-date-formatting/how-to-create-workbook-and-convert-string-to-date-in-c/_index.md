@@ -23,10 +23,6 @@ title: Comment créer un classeur et convertir une chaîne en date en C#
 url: /fr/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un classeur et convertir une chaîne en date en C#
 
 Vous vous êtes déjà demandé **comment créer un classeur** qui transforme un texte brut comme `"R3-04-01"` en une vraie valeur `DateTime` ? Vous n'êtes pas le seul — de nombreux développeurs rencontrent ce problème lorsqu'ils extraient des données de systèmes hérités ou d'entrées utilisateur. Bonne nouvelle ? En quelques lignes de C# et Aspose.Cells, vous pouvez le faire en un clin d'œil, sans analyse manuelle.
@@ -186,8 +182,3 @@ Vous savez maintenant **comment créer un classeur**, **convertir une chaîne en
 Prêt à passer au niveau supérieur ? Essayez d'appliquer un format numérique personnalisé (`Number = 22`) pour afficher les dates au format `yyyy-mm-dd`, ou explorez les utilitaires `DateTimeConversion` d'Aspose.Cells pour des scénarios plus complexes.
 
 Bon codage ! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Öppna CSV-filer med föredragen parser
 
 ## Introduktion
@@ -134,11 +128,3 @@ Du kan ställa in `Encoding` egendom av `TxtLoadOptions` till vilket kodningssch
 Du kan definiera det specifika datumformatet med hjälp av en anpassad parser, vilket säkerställer korrekt parsning av datumvärden.
 ### Kan jag spara arbetsboken i andra format?
 Ja, Aspose.Cells låter dig spara arbetsboken i olika format som XLSX, CSV, PDF med mera.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells .NET: ładowanie skoroszytów bez danych wykresu
 
 W dzisiejszym świecie zorientowanym na dane efektywne zarządzanie skoroszytami programu Excel jest kluczowe dla firm, które chcą usprawnić przepływy pracy związane z przetwarzaniem danych. Jednak ładowanie dużych plików programu Excel może czasami wymagać dużych zasobów i być niepotrzebne, zwłaszcza gdy nie potrzebujesz każdego elementu skoroszytu, takiego jak wykresy. Ten samouczek przeprowadzi Cię przez wykorzystanie Aspose.Cells dla .NET do ładowania skoroszytów programu Excel, wykluczając jednocześnie dane wykresów — funkcja, która znacznie zwiększa wydajność i efektywność.
@@ -165,11 +158,3 @@ Gotowy, aby spróbować? Wdróż to rozwiązanie i zobacz, jak optymalizuje ono 
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Wdróż poniższe kroki, aby zwiększyć możliwości obsługi danych w swojej aplikacji przy użyciu Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

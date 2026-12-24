@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tạo sổ làm việc Excel bằng Aspose.Cells và Images trong Java
 
 ## Giới thiệu
@@ -207,12 +200,3 @@ Khi làm việc với Aspose.Cells và xử lý các tập dữ liệu lớn ho�
 ## Phần kết luận
 
 Bằng cách làm theo hướng dẫn này, bạn đã học cách tích hợp hình ảnh vào sổ làm việc Excel bằng Java và Aspose.Cells. Kỹ thuật này vô cùng hữu ích để nâng cao báo cáo và bản trình bày bằng nội dung trực quan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

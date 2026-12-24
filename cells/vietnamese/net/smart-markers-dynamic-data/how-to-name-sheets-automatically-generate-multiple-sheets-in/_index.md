@@ -23,10 +23,6 @@ title: Cách Đặt Tên Sheet Tự Động – Tạo Nhiều Sheet trong C#
 url: /vi/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Tên Sheet Tự Động – Tạo Nhiều Sheet trong C#
 
 Bạn đã bao giờ tự hỏi **cách đặt tên sheet** trong một workbook Excel mà không phải nhấp “Rename” mỗi lần chưa? Bạn không phải là người duy nhất. Trong nhiều tình huống báo cáo, bạn sẽ có hàng chục sheet chi tiết cần tên có hệ thống, và việc làm thủ công là một cơn ác mộng.  
@@ -237,8 +233,3 @@ Bây giờ bạn đã biết **cách đặt tên sheet** trong một workbook C#
 Tiếp theo bạn sẽ làm gì? Thử thay đổi nguồn dữ liệu thành truy vấn cơ sở dữ liệu, thử nghiệm các định dạng hậu tố tùy chỉnh, hoặc kết hợp nhiều nhóm SmartMarker để xây dựng một engine báo cáo hoàn chỉnh. Không gì là không thể khi để thư viện lo phần đặt tên lặp đi lặp lại.
 
 Nếu bạn thấy hướng dẫn này hữu ích, hãy star trên GitHub, chia sẻ với đồng nghiệp, hoặc để lại bình luận bên dưới với các mẹo đặt tên của bạn. Chúc lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

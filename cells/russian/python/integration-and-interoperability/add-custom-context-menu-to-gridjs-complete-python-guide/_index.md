@@ -33,10 +33,6 @@ title: Добавьте пользовательское контекстное 
 url: /ru/python/integration-and-interoperability/add-custom-context-menu-to-gridjs-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление пользовательского контекстного меню в GridJs – Полное руководство на Python
 
 Когда‑то задавались вопросом, как **добавить пользовательские пункты контекстного меню** в таблицу GridJs, основанную на Excel‑книге? Вы не одиноки. Во многих приложениях с большими объёмами данных нужен контекстный клик, позволяющий пользователям помечать строки, отмечать элементы как проверенные или запускать серверные действия — не покидая сетку.
@@ -291,17 +287,10 @@ def index():
 def command(name):
 ```
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гайде. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогая вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Add Custom XML Parts with ID to Workbook](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

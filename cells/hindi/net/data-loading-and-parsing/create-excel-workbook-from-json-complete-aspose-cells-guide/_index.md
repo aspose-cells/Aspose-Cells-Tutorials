@@ -24,10 +24,6 @@ title: JSON से Excel वर्कबुक बनाएं – संपू�
 url: /hi/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON से Excel वर्कबुक बनाएं – पूर्ण Aspose.Cells गाइड
 
 क्या आपको कभी **Excel वर्कबुक** को JSON के एक टुकड़े से बनाना पड़ा है लेकिन शुरू करने का तरीका नहीं पता था? आप अकेले नहीं हैं। कई डेवलपर्स को वही समस्या आती है जब उनके पास JSON पेलोड होता है और उन्हें रिपोर्टिंग या डेटा‑एक्सचेंज के लिए एक साफ़ स्प्रेडशीट चाहिए होती है।  
@@ -252,8 +248,3 @@ workbook.Worksheets[0].Cells["A1"].SetStyle(style);
 यदि आपके पास प्रश्न हैं या कोई समस्या आती है, तो नीचे टिप्पणी छोड़ें। कोडिंग का आनंद लें, और JSON को सुंदर स्प्रेडशीट में बदलने का मज़ा उठाएँ! 
 
 ![Create Excel workbook with JSON data](/images/create-excel-workbook-json.png "Illustration of a JSON array being transformed into an Excel sheet")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

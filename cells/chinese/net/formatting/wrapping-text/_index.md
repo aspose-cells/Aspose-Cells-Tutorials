@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在 Excel 单元格中换行 
 
 在 Excel 单元格中自动换行可确保长文本条目完全可见，而不会增加列宽。使用 Aspose.Cells for .NET，您可以以编程方式将文本换行应用于 Excel 工作表中的任何单元格。本教程将指导您创建新的 Excel 工作簿、添加工作表、在单元格中插入文本以及启用文本换行。按照这些步骤，您可以在 C# 应用程序中高效地格式化 Excel 文档。  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/wrapping-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明：  
 要使用 Aspose.Cells for .NET，请按照以下步骤操作：  
 
@@ -44,11 +33,3 @@
 要购买许可证，请访问 [Aspose 购买页面](https://purchase。aspose.com/buy).  
 如需完整文档，请访问 [Aspose.Cells for .NET文档](https://docs。aspose.com/cells/net/).  
 要探索完整的 API 参考，请查看 [Aspose.Cells for .NET API参考](https://reference。aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

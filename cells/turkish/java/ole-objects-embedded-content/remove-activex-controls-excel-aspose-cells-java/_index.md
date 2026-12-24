@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel Çalışma Kitaplarından ActiveX Denetimleri Nasıl Kaldırılır
 
 ## giriiş
@@ -190,11 +183,3 @@ Neden bekliyorsunuz? Bu teknikleri bugünden itibaren projelerinize uygulamaya b
 - **Destek Forumu:** [Aspose Destek Topluluğu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells Java ile yolculuğunuza bugün başlayın ve Excel dosya düzenlemenin tüm potansiyelini ortaya çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

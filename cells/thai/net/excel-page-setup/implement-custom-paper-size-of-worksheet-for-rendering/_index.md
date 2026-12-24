@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การนำขนาดกระดาษที่กำหนดเองของแผ่นงานไปใช้งานสำหรับการเรนเดอร์
 
 ## การแนะนำ
@@ -145,11 +139,3 @@ wb.Save(outputDir + "outputCustomPaperSize.pdf");
 
 ### ฉันสามารถปรับแต่งด้านอื่น ๆ ของเวิร์กชีตด้วย Aspose.Cells ได้หรือไม่
 แน่นอน! Aspose.Cells นำเสนอชุดคุณลักษณะที่แข็งแกร่งสำหรับการปรับแต่งเวิร์กชีต รวมถึงสไตล์ สูตร และอื่นๆ อีกมากมาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

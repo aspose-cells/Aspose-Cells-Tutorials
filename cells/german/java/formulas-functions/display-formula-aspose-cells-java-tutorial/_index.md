@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So zeigen Sie Arbeitsblattformeln mit Aspose.Cells für Java an
 
 ## Einführung
@@ -141,11 +134,3 @@ A: Aspose.Cells ist hochkompatibel und kann in Spring, Hibernate oder jedes Java
 - **Kostenlose Testversion**: [Kostenlos testen](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz anfordern**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose Community-Unterstützung](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

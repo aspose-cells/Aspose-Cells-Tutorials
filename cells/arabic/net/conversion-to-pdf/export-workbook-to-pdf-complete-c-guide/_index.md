@@ -23,10 +23,6 @@ title: تصدير المصنف إلى PDF – دليل C# الكامل
 url: /ar/net/conversion-to-pdf/export-workbook-to-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير دفتر العمل إلى PDF – دليل C# الكامل
 
 تصدير دفتر العمل إلى PDF هو طلب شائع عندما تحتاج إلى مشاركة التقارير مع أصحاب المصلحة الذين قد لا يكون لديهم Excel مثبت. في هذا الدرس سنظهر لك أيضًا كيفية **تصدير المخططات إلى PowerPoint**، نسخ **ورقة عمل Pivot Table**، وتضمين الخطوط بحيث يبدو ملف PDF مطابقًا تمامًا لتصميمك على الشاشة.  
@@ -221,8 +217,3 @@ reportWorkbook.Save(@"C:\Temp\CustomFontReport.pdf", pdfOpts);
 
 - **Dynamic Data Sources** – تعلم كيفية تغذية JSON أو DataTable إلى Smart Markers لتقارير في الوقت الحقيقي.  
 - **Advanced PDF Styling** – استكشف `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

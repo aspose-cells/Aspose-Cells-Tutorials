@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visualizza e nascondi le linee della griglia del foglio di lavoro
 
 ## Introduzione
@@ -142,11 +136,3 @@ Dovresti utilizzare una libreria Excel Interop, ma Aspose.Cells fornisce un'API 
 
 ### Quali formati di file supporta Aspose.Cells?  
 Aspose.Cells supporta un'ampia gamma di formati, tra cui `.xls`, `.xlsx`, `.csv`, `.pdf`e altro ancora.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

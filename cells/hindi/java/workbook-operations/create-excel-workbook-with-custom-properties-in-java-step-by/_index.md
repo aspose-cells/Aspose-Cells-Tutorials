@@ -37,10 +37,6 @@ title: जावा में कस्टम प्रॉपर्टीज़ 
 url: /hi/java/workbook-operations/create-excel-workbook-with-custom-properties-in-java-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में कस्टम प्रॉपर्टीज़ के साथ Excel वर्कबुक बनाएं – चरण‑दर‑चरण गाइड
 
 यदि आपको प्रोग्रामेटिकली **create Excel workbook** बनाना है, तो यह ट्यूटोरियल आपको बिल्कुल बताता है कि कैसे करना है। आप देखेंगे कि कैसे एक कस्टम प्रॉपर्टी जैसे author जोड़ें, फ़ाइल को XLSB वर्कबुक के रूप में सहेजें, और यह सत्यापित करें कि प्रॉपर्टी बनी रहती है।  
@@ -237,8 +233,3 @@ Loaded Author: Alice
 - [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Add Worksheets in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

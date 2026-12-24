@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εντοπισμός και κατάργηση συγχώνευσης συγχωνευμένων κελιών στο Excel με το Aspose.Cells για .NET
 ## Οδηγός Διαχείρισης Βοσκοτόπου
 
@@ -149,11 +142,3 @@ Console.WriteLine("Successfully detected and unmerged merged cells.");
 - **Φόρουμ Υποστήριξης**: [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Αναβαθμίστε τη διαχείριση αρχείων Excel με το Aspose.Cells για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

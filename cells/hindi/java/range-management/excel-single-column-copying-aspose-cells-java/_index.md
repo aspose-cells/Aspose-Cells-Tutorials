@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel में एकल कॉलम को कुशलतापूर्वक कॉपी करें
 
 ## परिचय
@@ -144,12 +137,3 @@ workbook.save(outDir + "CSingleColumn_out.xlsx");
 - अस्थायी लाइसेंस: [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Cells Java के साथ प्रोग्रामेटिक एक्सेल ऑटोमेशन की दुनिया में गोता लगाएँ और अपने डेटा हैंडलिंग कार्यों को पहले कभी नहीं की तरह सुव्यवस्थित करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

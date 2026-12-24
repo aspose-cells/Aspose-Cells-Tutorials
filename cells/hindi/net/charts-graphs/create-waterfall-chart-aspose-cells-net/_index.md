@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके .NET में वॉटरफॉल चार्ट कैसे बनाएं: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -174,11 +167,3 @@ Aspose.Cells में उपलब्ध विभिन्न चार्ट 
 
 **प्रश्न: क्या मैं वेब अनुप्रयोग में .NET के लिए Aspose.Cells का उपयोग कर सकता हूँ?**
 उत्तर: हाँ, Aspose.Cells for .NET को वेब ऐप सहित विभिन्न प्रकार के अनुप्रयोगों में एकीकृत किया जा सकता है। सुनिश्चित करें कि आपके पास आवश्यक अनुमतियाँ और कॉन्फ़िगरेशन सेट अप हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

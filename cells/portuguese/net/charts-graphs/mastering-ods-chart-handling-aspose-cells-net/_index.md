@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando o manuseio de gráficos ODS com Aspose.Cells para .NET
 
 Com dificuldades com arquivos ODS e seus gráficos em .NET? Este guia completo orientará você no carregamento de um arquivo ODS, no acesso aos seus gráficos e na recuperação de legendas de gráficos usando o Aspose.Cells para .NET. Ao final, você estará proficiente no gerenciamento de gráficos ODS para aprimorar seus projetos de visualização de dados.
@@ -177,11 +170,3 @@ Agora você domina os conceitos básicos de manipulação de arquivos ODS com o 
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Explore estes recursos para aprimorar ainda mais sua compreensão e suas capacidades com o Aspose.Cells para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

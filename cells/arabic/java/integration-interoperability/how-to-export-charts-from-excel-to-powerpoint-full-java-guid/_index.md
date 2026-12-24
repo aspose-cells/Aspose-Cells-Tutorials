@@ -46,10 +46,6 @@ title: كيفية تصدير المخططات من إكسل إلى باوربو�
 url: /ar/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير المخططات من Excel إلى PowerPoint – دليل Java كامل
 
 هل تساءلت يومًا **how to export charts** من مصنف Excel مباشرةً إلى شريحة PowerPoint؟ لست وحدك—غالبًا ما يحتاج المطورون إلى تحويل جداول البيانات المعتمدة على البيانات إلى عروض تقديمية جاهزة دون عناء النسخ واللصق اليدوي. في هذا الدرس سنستعرض حلًا برمجيًا نظيفًا يتيح لك **convert spreadsheet to PowerPoint**، حفظ النتيجة كملف PPTX، وحتى ضبط معالجة المخططات أثناء التنفيذ.
@@ -260,8 +256,3 @@ public class FullExample {
 - [How to Create and Export Charts in Java Using Aspose.Cells&#58; A Complete Guide](/cells/english/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Export Excel Charts to PDF Using Aspose.Cells for Java&#58; Custom Page Sizes Guide](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

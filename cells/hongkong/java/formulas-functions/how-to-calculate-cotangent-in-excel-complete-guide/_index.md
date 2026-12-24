@@ -63,10 +63,6 @@ title: Excel 中如何計算餘切 – 完整指南
 url: /zh-hant/java/formulas-functions/how-to-calculate-cotangent-in-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中計算餘切 – 完整指南
 
 有沒有想過 **如何在 Excel 中計算餘切** 而不必拿出科學計算機？你並不是唯一有此疑問的人。無論你是在建立財務模型、物理工作表，或只是熱衷於三角函數的玩弄，精通 Excel 中的餘切函數都能為你節省大量時間。
@@ -215,8 +211,6 @@ cells.get("C1").setFormula("=COT(RADIANS(30))"); // cot(30°) ≈ 1.732
 
 以下是你可以直接複製貼上到 IDE 的 **完整原始檔案**。沒有隱藏的相依性，所有需要的內容都在此。
 
-
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，建立在本篇示範的技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
@@ -224,8 +218,3 @@ cells.get("C1").setFormula("=COT(RADIANS(30))"); // cot(30°) ≈ 1.732
 - [如何使用 Excel IF 函數](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [如何使用 Aspose.Cells for Java 設定 Excel 文件版本](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [如何使用 Aspose.Cells .NET 為 Excel 檔案設定語言以支援多語言](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

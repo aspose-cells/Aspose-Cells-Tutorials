@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zabezpiecz lub usuń ochronę udostępnionego skoroszytu hasłem
 
 ## Wstęp
@@ -126,11 +120,3 @@ Aspose.Cells obsługuje głównie .NET, ale mają też biblioteki dla Javy i inn
 
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Możesz uzyskać pomoc poprzez forum wsparcia: [Wsparcie Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

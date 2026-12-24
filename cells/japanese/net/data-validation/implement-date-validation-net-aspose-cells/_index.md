@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使用して .NET で日付検証を実装する方法
 ## Aspose.Cells を使用した .NET アプリケーションのデータ検証
 
@@ -172,11 +165,3 @@ A5: はい、動的なユーザー入力検証のためにバックエンド ロ
 - **無料トライアル:** 無料トライアルで試してみましょう [ここ](https://releases。aspose.com/cells/net/).
 - **一時ライセンス:** 完全な機能を試すには一時ライセンスを申請してください [ここ](https://purchase。aspose.com/temporary-license/).
 - **サポートフォーラム:** さらに質問がある場合は、コミュニティのディスカッションに参加してください [ここ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

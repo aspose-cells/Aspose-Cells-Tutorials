@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ODS-Diagrammhandhabung mit Aspose.Cells für .NET meistern
 
 Sie haben Probleme mit ODS-Dateien und deren Diagrammen in .NET? Diese umfassende Anleitung führt Sie durch das Laden einer ODS-Datei, den Zugriff auf die Diagramme und das Abrufen von Diagrammuntertiteln mit Aspose.Cells für .NET. Am Ende beherrschen Sie die Verwaltung von ODS-Diagrammen, um Ihre Datenvisualisierungsprojekte zu verbessern.
@@ -177,11 +170,3 @@ Sie beherrschen nun die Grundlagen der Handhabung von ODS-Dateien mit Aspose.Cel
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis und Ihre Fähigkeiten mit Aspose.Cells für .NET weiter zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

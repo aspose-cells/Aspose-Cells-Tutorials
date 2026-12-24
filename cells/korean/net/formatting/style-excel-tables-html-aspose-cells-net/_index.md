@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 HTML에서 Excel 표 스타일을 지정하는 방법
 
 ## 소개
@@ -133,11 +126,3 @@ wb.Save("outputTableCssId.html", opts);
 - 무료 체험: [Aspose Cells를 사용해 보세요](https://releases.aspose.com/cells/net/)
 - 임시 면허: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - 지원하다: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

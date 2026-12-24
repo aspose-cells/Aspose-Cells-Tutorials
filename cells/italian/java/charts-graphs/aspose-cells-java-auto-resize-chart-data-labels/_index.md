@@ -13,12 +13,6 @@ url: /it/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come ridimensionare le etichette nei grafici Excel con Aspose.Cells per Java
 
 ## Introduzione
@@ -225,11 +219,3 @@ A: Assolutamente. Applica la stessa chiamata `setResizeShapeToFitText(true)` dop
 **Ultimo aggiornamento:** 2026-03-31  
 **Testato con:** Aspose.Cells 25.3 per Java  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

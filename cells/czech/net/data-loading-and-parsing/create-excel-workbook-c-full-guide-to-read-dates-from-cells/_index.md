@@ -49,10 +49,6 @@ title: Vytvoření Excel sešitu v C# – Kompletní průvodce čtením datumů 
 url: /cs/net/data-loading-and-parsing/create-excel-workbook-c-full-guide-to-read-dates-from-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořit Excel Workbook C# – Kompletní průvodce čtením dat z buněk
 
 Už jste někdy potřebovali **create Excel workbook C#**, ale nebyli jste si jisti, jak získat datum zpět z buňky? Nejste v tom sami. Ať už načítáte stará data, vytváříte nástroj pro reportování, nebo jen automatizujete tabulku, správná manipulace s daty může být skutečnou bolestí hlavy – zejména když zdroj používá ne‑gregoriánský kalendář.
@@ -276,8 +272,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Mistrovství manipulace s Excelem pomocí Aspose.Cells pro Java: Tutoriál operací se sešitem a stylování buněk](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Operace s Excelem Aspose Cells Java: Iterace buněk sešitu](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Operace s Excelem Aspose Cells Java: Načítání sešitu a počítání buněk](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

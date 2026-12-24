@@ -70,10 +70,6 @@ title: Wie man Excel mit Java in TXT exportiert und die signifikanten Stellen be
 url: /de/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel nach TXT exportieren mit begrenzten signifikanten Stellen in Java
 
 Wenn Sie **Excel nach TXT** exportieren und dabei die Anzahl signifikanter Stellen steuern möchten, bietet Ihnen dieser Leitfaden eine sofort einsatzbereite Lösung. Sie sehen, wie Sie die Stellen festlegen, Excel in Text konvertieren und die Ausgabe mit einer einzigen Konfigurationsänderung sauber halten.
@@ -274,17 +270,10 @@ Experimentieren Sie gern mit unterschiedlichen Stellenbegrenzungen und Locales. 
 
 Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Convert Text to Numbers in Excel Using Aspose.Cells for Java](/cells/english/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

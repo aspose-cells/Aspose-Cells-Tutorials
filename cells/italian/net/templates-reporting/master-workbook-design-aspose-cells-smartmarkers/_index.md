@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la progettazione di cartelle di lavoro utilizzando SmartMarkers in Aspose.Cells .NET
 
 ## Introduzione
@@ -205,11 +198,3 @@ Si consiglia di elaborare le cartelle di lavoro in batch più piccoli e di utili
 
 **D3: Posso utilizzare SmartMarkers per formati di file diversi da Excel?**
 Aspose.Cells è progettato principalmente per i file Excel; tuttavia, è possibile convertire altri formati di file in Excel prima di applicare SmartMarkers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

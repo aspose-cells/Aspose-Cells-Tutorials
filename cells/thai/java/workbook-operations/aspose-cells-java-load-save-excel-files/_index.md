@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.Cells สำหรับ Java: โหลดและบันทึกไฟล์ Excel อย่างมีประสิทธิภาพ
 
 ## การแนะนำ
@@ -224,13 +217,3 @@ Aspose.Cells สำหรับ Java มีความหลากหลาย 
    - แนะนำให้ใช้ JDK 8 ขึ้นไป
 2. **ฉันสามารถบันทึกไฟล์ Excel ในรูปแบบต่างๆ โดยใช้ Aspose.Cells ได้หรือไม่**
    - ใช่ Aspose.Cells รองรับรูปแบบเอาต์พุตหลายรูปแบบ รวมถึง XLSX, PDF, CSV และอื่นๆ อีกมากมาย
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

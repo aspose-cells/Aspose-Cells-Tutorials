@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukládání kontingenčních tabulek s vlastním řazením a skrytím v .NET
 
 ## Zavedení
@@ -116,11 +110,3 @@ O dočasnou licenci můžete požádat prostřednictvím [stránka s dočasnou l
 V případě jakýchkoli dotazů nebo problémů můžete navštívit [Fórum Aspose](https://forum.aspose.com/c/cells/9), kde najdete podporu od komunity a týmu Aspose.
 ### Je k dispozici bezplatná zkušební verze pro Aspose.Cells?
 Ano! Před nákupem si můžete stáhnout bezplatnou zkušební verzi Aspose.Cells a vyzkoušet si její funkce. Navštivte [stránka s bezplatnou zkušební verzí](https://releases.aspose.com/) začít.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

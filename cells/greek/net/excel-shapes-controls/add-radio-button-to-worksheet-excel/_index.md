@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη κουμπιού επιλογής σε φύλλο εργασίας στο Excel
 
 ## Εισαγωγή
@@ -141,11 +135,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 Όχι, δεν υπάρχει αυστηρό όριο στον αριθμό των κουμπιών επιλογής που μπορείτε να προσθέσετε. Ωστόσο, είναι καλό να διατηρείτε τη διεπαφή φιλική προς το χρήστη.
 ### Μπορώ να χρησιμοποιήσω το Aspose.Cells με άλλες γλώσσες προγραμματισμού;  
 Ναι, το Aspose.Cells υποστηρίζει πολλές γλώσσες προγραμματισμού, συμπεριλαμβανομένης της Java. Αλλά αυτό το σεμινάριο εστιάζει συγκεκριμένα στο .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

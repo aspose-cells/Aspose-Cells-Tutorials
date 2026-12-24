@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μετατροπή φύλλων Excel σε εικόνες JPEG χρησιμοποιώντας το Aspose.Cells για .NET
 
 Στον σημερινό γρήγορο κόσμο, η αποτελεσματική μετατροπή φύλλων εργασίας Excel σε εικόνες μπορεί να βελτιστοποιήσει τις ροές εργασίας και να βελτιώσει τις παρουσιάσεις. Αυτό το σεμινάριο θα σας καθοδηγήσει στη μετατροπή φύλλων εργασίας Excel σε εικόνες JPEG χρησιμοποιώντας το Aspose.Cells για .NET—μια ισχυρή βιβλιοθήκη που απλοποιεί τις εργασίες χειρισμού αρχείων.
@@ -148,11 +141,3 @@ bitmap.Save(outputDir + "SheetImage.out.jpg");
 - [Δωρεάν δοκιμή](https://releases.aspose.com/cells/net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

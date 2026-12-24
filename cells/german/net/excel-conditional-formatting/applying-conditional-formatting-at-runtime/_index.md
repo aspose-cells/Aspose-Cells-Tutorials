@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anwenden der bedingten Formatierung zur Laufzeit in Excel
 
 ## Einführung
@@ -159,12 +153,3 @@ Sie erhalten Unterstützung durch den Besuch der [Aspose-Supportforum](https://f
 
 ### Benötige ich eine Lizenz, um Aspose.Cells zu verwenden?
 Ja, für die kommerzielle Nutzung ist eine Lizenz erforderlich. Sie können jedoch eine temporäre Lizenz anfordern. [Hier](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

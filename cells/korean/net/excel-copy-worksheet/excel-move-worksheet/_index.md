@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 이동 워크시트
 
 ## 소개
@@ -136,11 +130,3 @@ wb.Save(dataDir + "MoveWorksheet_out.xls");
 
 ### Aspose.Cells를 사용하여 Excel 보고서를 생성할 수 있나요?
 네! Aspose.Cells는 복잡한 Excel 보고서를 원활하게 만들고 생성할 수 있는 강력한 기능을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

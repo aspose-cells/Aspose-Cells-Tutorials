@@ -35,10 +35,6 @@ title: 從 DataTable 建立 Excel 工作表（C#）–逐步指南
 url: /zh-hant/net/excel-data-export-retrieval/create-excel-sheet-from-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 DataTable 建立 Excel 工作表（C#） – 步驟指南
 
 如果您需要 **create excel sheet** 從 `DataTable` 於 C# 中建立，本指南將一步步說明如何操作。您將會看到如何 **export datatable to excel**、新增列、處理重複工作表名稱，最後 **save workbook as xlsx**。
@@ -244,8 +240,3 @@ Workbook saved to YOUR_DIRECTORY\DuplicateSheets.xlsx
 - [如何使用 Aspose.Cells for .NET 建立並儲存 Excel 工作簿為 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [如何使用 Aspose.Cells for Java 建立並儲存 Excel 工作簿為 SVG](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [如何使用 Aspose.Cells Java 建立並匯出 Excel 為 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

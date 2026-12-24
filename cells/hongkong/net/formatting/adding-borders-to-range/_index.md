@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在 Excel 中為某個區域新增邊框
   
 Aspose.Cells for .NET 是一個功能強大的程式庫，使開發人員能夠以程式設計方式建立、操作和格式化 Excel 檔案。在此範例中，我們示範如何使用 C# 為 Excel 工作簿中的特定儲存格區域新增邊框。您將學習如何建立工作簿、存取工作表、定義範圍以及在不同方向上套用粗邊框。本教學提供了一種實用的 Excel 格式化方法，可輕鬆增強電子表格的視覺結構。  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/adding-borders-to-range" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安裝說明：  
 若要使用 Aspose.Cells for .NET，請依照下列安裝步驟操作：  
 
@@ -49,11 +38,3 @@ Aspose.Cells for .NET 是一個功能強大的程式庫，使開發人員能夠�
 要購買許可證，請訪問 [Aspose 購買頁面](https://purchase。aspose.com/buy).  
 如需完整文檔，請訪問 [Aspose.Cells for .NET文檔](https://docs。aspose.com/cells/net/).  
 若要探索完整的 API 參考，請查看 [Aspose.Cells for .NET API參考](https://reference。aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

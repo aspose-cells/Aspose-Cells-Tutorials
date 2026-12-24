@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υποστήριξη XAdESSignature σε βιβλίο εργασίας χρησιμοποιώντας Aspose.Cells
 
 ## Εισαγωγή
@@ -106,11 +100,3 @@ Console.WriteLine("XAdESSignatureSupport executed successfully.");
 Απολύτως! Μπορείτε να λάβετε μια δωρεάν δοκιμή [εδώ](https://releases.aspose.com/).
 ### Πού μπορώ να βρω περισσότερα παραδείγματα και οδηγίες;
 Μπορείτε να εξερευνήσετε περισσότερα παραδείγματα και λεπτομερή τεκμηρίωση στο [Ιστότοπος Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

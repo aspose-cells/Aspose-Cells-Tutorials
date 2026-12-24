@@ -20,10 +20,6 @@ title: 如何使用 WRAPCOLS：在 C# 中创建双列布局
 url: /zh/net/row-and-column-management/how-to-use-wrapcols-create-a-two-column-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 WRAPCOLS：在 C# 中创建两列布局
 
 是否曾经想过 **如何使用 WRAPCOLS**，当你需要在类似 Excel 的工作表中快速实现两列视图时？你并不孤单。许多开发者在尝试将生成的列表拆分为整齐的列而不为每个单元格编写循环时会遇到瓶颈。好消息是？使用 `WRAPCOLS` 函数，你只需在 `A1` 中输入一个公式，让 Excel（或兼容的引擎）完成繁重的工作。
@@ -227,8 +223,3 @@ namespace WrapColsDemo
 - **Exporting to CSV** 在布局完成后导出为 CSV，以便后续处理。
 
 试一试，调整列数，看看 **you** 多快就能原型化 **complex spreadsheets**。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

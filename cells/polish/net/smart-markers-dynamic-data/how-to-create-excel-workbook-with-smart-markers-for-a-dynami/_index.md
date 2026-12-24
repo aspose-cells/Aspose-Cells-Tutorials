@@ -34,10 +34,6 @@ title: Jak stworzyć skoroszyt Excel z inteligentnymi znacznikami do dynamiczneg
 url: /pl/net/smart-markers-dynamic-data/how-to-create-excel-workbook-with-smart-markers-for-a-dynami/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć skoroszyt Excel ze smart markers dla dynamicznego raportu Excel
 
 Jeśli potrzebujesz **utworzyć skoroszyt Excel** programowo, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Korzystając ze smart markers możesz **wstawiać dane do Excela** bez pisania kodu komórka po komórce, co sprawia, że generowanie **dynamicznego raportu Excel** jest szybkie i łatwe w utrzymaniu.
@@ -214,8 +210,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Utwórz skoroszyt Excel programowo przy użyciu Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Utwórz skoroszyt Excel C# – Pełny przewodnik po wstawianiu tablic do komórek](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/)
 - [Utwórz skoroszyt Excel i zapisz dane w C# – Pełny przewodnik krok po kroku](/cells/english/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

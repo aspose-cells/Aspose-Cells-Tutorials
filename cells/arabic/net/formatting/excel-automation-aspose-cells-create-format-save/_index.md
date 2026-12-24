@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان أتمتة Excel باستخدام Aspose.Cells .NET: إنشاء مصنفات العمل وتنسيقها وحفظها
 
 ## مقدمة
@@ -199,12 +192,3 @@ workbook.Save(outputDir + "output_out.xlsx");
 - **تحميل**:ابدأ باستخدام Aspose.Cells باستخدام [صفحة الإصدارات](https://releases.aspose.com/cells/net/)
 - **شراء**:استكشف خيارات الترخيص على [صفحة الشراء](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**:قم بتنزيل نسخة تجريبية لاختبار الميزات في [إصدارات Aspose](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

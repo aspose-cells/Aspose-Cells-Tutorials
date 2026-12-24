@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Különböző betűtípusok alkalmazása Excelben
 
 ## Bevezetés
@@ -123,11 +117,3 @@ Az Aspose.Cells ingyenes próbaverziót kínál. Hosszabb idejű használathoz l
 Az Aspose.Cells különféle formátumokat támogat, beleértve az XLSX, XLS, CSV és egyebeket.
 ### Hol találok támogatást az Aspose.Cells-hez?  
 Segítséget kérhetsz a [Aspose fórum](https://forum.aspose.com/c/cells/9) könyvtárral kapcsolatos bármilyen kérdés esetén.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

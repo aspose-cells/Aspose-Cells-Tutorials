@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implémenter des volets figés dans une feuille de calcul
 
 ## Introduction
@@ -102,11 +96,3 @@ Absolument ! Appelez simplement le `FreezePanes` méthode à nouveau avec de nou
 Oui, les volets figés seront conservés dans la plupart des formats Excel (par exemple, XLS, XLSX) pris en charge par Aspose.Cells.
 ### Puis-je dégeler les vitres ?
 Pour retirer les vitres gelées, appelez simplement `UnfreezePanes()` sur la feuille de travail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

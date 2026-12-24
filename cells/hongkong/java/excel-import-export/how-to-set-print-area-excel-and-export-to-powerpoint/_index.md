@@ -34,10 +34,6 @@ title: 如何設定 Excel 列印區域並匯出至 PowerPoint
 url: /zh-hant/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何設定 Excel 列印區域並匯出至 PowerPoint
 
 如果您需要在分享投影片資料前 **設定 Excel 列印區域**，本教學將完整說明操作步驟。您將會看到如何設定列印區域，然後 **將 Excel 匯出為 pptx** 並保留文字方塊可編輯，讓產生的 PowerPoint 可直接進一步編輯。
@@ -166,8 +162,3 @@ public class ExportEditableShapesToPptx {
 - [如何使用 Aspose.Cells for .NET 在 Excel 中設定列印區域](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [設定列印區域 Excel Aspose Cells .NET](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [設定列印區域 Excel Aspose Cells .NET](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

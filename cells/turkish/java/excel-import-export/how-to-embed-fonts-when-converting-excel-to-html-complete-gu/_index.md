@@ -48,10 +48,6 @@ title: Excel'i HTML'ye dönüştürürken yazı tiplerini nasıl gömülür – 
 url: /tr/java/excel-import-export/how-to-embed-fonts-when-converting-excel-to-html-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i HTML'ye Dönüştürürken Yazı Tiplerini Nasıl Gömülür – Tam Kılavuz
 
 Hiç **how to embed fonts** merak ettiniz mi, böylece Excel'den türetilen HTML, orijinal elektronik tablo gibi tam olarak görünsün? Tek başınıza değilsiniz. Bir Excel dosyasını HTML'ye dönüştürdüğünüzde, varsayılan davranış genellikle özel yazı tiplerini atar ve sayfanız soluk ve uyumsuz görünür. İyi haber? Birkaç Java satırıyla bu yazı tiplerini koruyabilir ve HTML çıktısının piksel‑tam olmasını sağlayabilirsiniz.
@@ -206,8 +202,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells Java Kullanarak Excel Dosyalarından Yazı Tiplerini Yükleme ve Çıkarma: Tam Kılavuz](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Aspose.Cells Java Kullanarak Excel'i HTML'ye Dönüştürme: Adım Adım Kılavuz](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java: Excel Dosyalarının HTML Dönüşümü İçin Görüntü Tercihlerini Ayarlama](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

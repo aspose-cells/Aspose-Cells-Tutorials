@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar automáticamente el nombre de las columnas duplicadas al exportar datos de Excel
 
 ## Introducción
@@ -105,11 +99,3 @@ Puedes personalizar el `RenameStrategy` para adaptarse mejor a sus necesidades, 
 El foro de la comunidad Aspose es un gran recurso para solucionar problemas y obtener asesoramiento: [Soporte de Aspose](https://forum.aspose.com/c/cells/9).
 ### ¿Existe una licencia temporal disponible para Aspose.Cells?
 ¡Sí! Puedes solicitar una licencia temporal. [aquí](https://purchase.aspose.com/temporary-license/) para probar todas las funciones sin restricciones.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

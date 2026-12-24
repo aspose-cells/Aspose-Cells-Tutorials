@@ -26,10 +26,6 @@ title: Créer un nouveau classeur – Comment copier une feuille de calcul avec 
 url: /fr/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouveau classeur – Copier une feuille de calcul et un tableau croisé dynamique en C#
 
 Vous avez déjà eu besoin de **create new workbook** qui contient un tableau croisé dynamique prêt à l'emploi sans le reconstruire à partir de zéro ? Vous n'êtes pas le seul. Dans de nombreux scénarios de reporting, vous avez un fichier maître (`src.xlsx`) avec un tableau croisé dynamique complexe, et vous souhaitez envoyer une copie propre (`dest.xlsx`) à un client ou à un autre système. Bonne nouvelle ? Vous pouvez le faire en seulement deux lignes de C# — et ce guide vous montrera exactement comment.
@@ -253,8 +249,3 @@ Vous savez maintenant comment **create new workbook** en copiant une feuille de 
 - Plonger dans `WorkbookDesigner` d’Aspose.Cells pour la génération de rapports basée sur des modèles.
 
 Essayez, ajustez les chemins, et voyez à quel point il est facile d’expédier des classeurs propres, prêts pour les tableaux croisés dynamiques. Des questions sur les cas limites ou la licence ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

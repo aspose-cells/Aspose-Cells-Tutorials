@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PDF könyvjelző létrehozása a diagramlaphoz az Aspose.Cells-ben
 
 ## Bevezetés
@@ -126,11 +120,3 @@ Bár az Aspose.Cells ingyenes próbaverziót kínál, a teljes funkcionalitás e
 Természetesen! Annyi munkalaphoz hozhatsz létre könyvjelzőket, amennyihez csak szeretnél, ha a kódban egy hasonló struktúrát követsz.
 ### Hol találok további segítséget?
 Megnézheted a [Aspose közösségi támogató fórum](https://forum.aspose.com/c/cells/9) bármilyen probléma vagy kérdés esetén.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

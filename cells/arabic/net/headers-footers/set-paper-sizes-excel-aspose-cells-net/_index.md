@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعيين أحجام الورق وتخصيصها في Excel باستخدام Aspose.Cells .NET
 
 في عالمنا الرقمي اليوم، يُعدّ تخصيص تخطيطات الطباعة أمرًا بالغ الأهمية للمستندات الاحترافية، مثل التقارير والفواتير والعروض التقديمية المليئة بالبيانات. سيوضح لك هذا البرنامج التعليمي كيفية تعيين أحجام الورق وتخصيصها في Excel باستخدام Aspose.Cells for .NET، وهي مكتبة فعّالة لإدارة جداول البيانات.
@@ -202,11 +195,3 @@ Console.WriteLine("PaperLetter: " + ws.PageSetup.PaperWidth + "x" + ws.PageSetup
 - **نسخة تجريبية مجانية**: [جرب Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [دعم مجتمع Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

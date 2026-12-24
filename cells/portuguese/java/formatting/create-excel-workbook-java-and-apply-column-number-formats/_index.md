@@ -38,10 +38,6 @@ title: Criar planilha Excel em Java e aplicar formatos numéricos nas colunas
 url: /pt/java/formatting/create-excel-workbook-java-and-apply-column-number-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar workbook Excel java e aplicar formatos numéricos nas colunas
 
 Se você precisa **criar workbook Excel java** e estilizar colunas numéricas, este guia mostra exatamente como fazer. Você aprenderá a importar dados SQL para o Excel, definir um formato numérico para cada coluna e **salvar o workbook como XLSX** usando a biblioteca Aspose.Cells.
@@ -264,17 +260,10 @@ Ao executar o programa, um arquivo chamado **DataTableWithNumberFormat.xlsx** se
 | **Como aplicar formatos diferentes por coluna?** | Modifique `buildColumnStyles` para inspecionar o nome da coluna ou o tipo de dado e atribuir um formato personalizado (ex.: datas, percentuais). |
 | **Posso escrever diretamente em um `ByteArrayOutputStream`?** | Sim. Substitua `workbook.save(filePath, SaveFormat.XLSX);` por
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas em seus próprios projetos.
 
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

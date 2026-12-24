@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells .NET: Tạo và định dạng sổ làm việc Excel theo chương trình
 
 Trong môi trường kinh doanh dựa trên dữ liệu ngày nay, việc tự động hóa các tác vụ Excel có thể cải thiện đáng kể hiệu quả và năng suất. Với Aspose.Cells for .NET, bạn có thể lập trình và tạo kiểu cho các tệp Excel, tiết kiệm thời gian và đảm bảo tính nhất quán trong toàn bộ quy trình làm việc của mình. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Cells để quản lý sổ làm việc Excel một cách chính xác.
@@ -190,11 +183,3 @@ Bây giờ bạn đã khám phá những điều cơ bản về việc tạo và
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

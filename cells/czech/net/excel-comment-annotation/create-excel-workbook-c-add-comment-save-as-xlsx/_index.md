@@ -23,10 +23,6 @@ title: Vytvořit Excel sešit v C# – Přidat komentář a uložit jako XLSX
 url: /cs/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu C# – Přidání komentáře a uložení jako XLSX
 
 Už jste někdy potřebovali **create Excel workbook C#** a vložit poznámku do buňky, ale nebyli jste si jisti, kde začít? Nejste jediní – vývojáři se neustále ptají, *jak přidat komentář* bez ručního otevírání Excelu.  
@@ -196,8 +192,3 @@ Pokud vás zajímá **add excel comment** programově v jiných kontextech – n
 Přidání komentáře do Excel souboru z C# nemusí být obtížné. Využitím Aspose.Cells Smart Marker enginu získáte stručný, datově řízený způsob, jak **add excel comment**, **generate excel comment** a **save workbook as xlsx** s minimálním množstvím boilerplate kódu.  
 
 Vyzkoušejte to, upravte JSON a sledujte, jak rychle můžete proměnit surová data v elegantní, komentářem obohacený spreadsheet. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

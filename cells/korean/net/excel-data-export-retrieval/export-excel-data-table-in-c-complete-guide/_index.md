@@ -23,10 +23,6 @@ title: C#에서 Excel 데이터 테이블 내보내기 – 완전 가이드
 url: /ko/net/excel-data-export-retrieval/export-excel-data-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 데이터 테이블 내보내기 – 전체 C# 워크스루
 
 워크북에서 .NET `DataTable` 로 **excel data table** 을 내보내고 싶으신가요? 바로 여기입니다—이 가이드는 열 헤더를 유지하고, 소수점 자리수를 제한하며, 처음 100행만 가져오는 방법을 정확히 보여드립니다.  
@@ -206,8 +202,3 @@ class ExportExcelDemo
 |----------|--------|
 | **시트에 병합 셀이 있으면 어떻게 되나요?** | `ExportDataTable` 은 병합 셀을 상단‑좌측 셀의 값으로 평탄화합니다. 별도 처리가 필요하면 먼저 병합을 해제하거나 원시 `Cell` 객체를 직접 읽어야 합니다. |
 | **`DataSet` 으로 내보낼 수 있나요?** | 예—`ExportDataTable` 대신 `ExportDataSet` 을 사용하면 됩니다. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ยกเลิกการป้องกันเวิร์กชีตที่ได้รับการป้องกันโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -82,12 +76,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 ใช่ คุณสามารถทำได้ Aspose.Cells รองรับรูปแบบต่างๆ มากมาย รวมถึง `XLSX`. เพียงเปลี่ยนรูปแบบการบันทึกให้เหมาะสมใน `Save` วิธี.
 ### Aspose.Cells สามารถใช้ได้กับแพลตฟอร์มอื่นนอกเหนือจาก .NET หรือไม่
 ใช่ Aspose.Cells มีเวอร์ชันสำหรับ Java และแพลตฟอร์มอื่นๆ ช่วยให้มีฟังก์ชันการทำงานที่คล้ายคลึงกันในสภาพแวดล้อมการเขียนโปรแกรมที่แตกต่างกัน
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

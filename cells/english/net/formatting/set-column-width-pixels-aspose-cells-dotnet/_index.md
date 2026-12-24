@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Set Column Width in Pixels Using Aspose.Cells .NET
 
 ## Introduction
@@ -178,11 +171,3 @@ In this guide, you learned how to set column widths in pixels using **Aspose.Cel
 - **Support**: Join the community forum for support and discussions.
 
 By following this comprehensive guide, you can confidently set column widths in pixels within your Excel files using Aspose.Cells .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

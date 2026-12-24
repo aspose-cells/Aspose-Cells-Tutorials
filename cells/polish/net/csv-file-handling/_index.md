@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa plików CSV
 
 ## Wstęp
@@ -26,7 +22,6 @@ Na koniec, po otwarciu i przeanalizowaniu plików CSV, będziesz chciał manipul
 Wyobraź to sobie jako organizowanie imprezy — musisz wiedzieć, ilu gości przybędzie, jakie przekąski przygotować i jak rozmieścić gości. Dzięki Aspose.Cells jesteś gospodarzem, który wszystko sprawnie organizuje, zapewniając, że Twoja „impreza danych” przebiega bezproblemowo! 
 
 Aby uzyskać dodatkowe informacje, zapoznaj się z naszymi szczegółowymi samouczkami na temat [otwieranie plików CSV](./csv-file-opening-csv-files/) I [używając preferowanych parserów](./csv-file-opening-csv-files-with-preferred-parser/). Miłego kodowania i oby obsługa plików CSV była coraz bardziej efektywna!
-
 
 ## Samouczki dotyczące obsługi plików CSV
 ### [Otwieranie plików CSV](./csv-file-opening-csv-files/)
@@ -45,13 +40,6 @@ Dowiedz się, jak w C# wyeksportować plik Excel do formatu CSV przy użyciu bib
 Dowiedz się, jak w C# utworzyć nowy skoroszyt i wyeksportować go do formatu CSV przy użyciu Aspose.Cells.
 ### [Jak utworzyć plik CSV z Excela przy użyciu Aspose.Cells w C#](./how-to-create-csv-from-excel-using-aspose-cells-in-c/)
 Dowiedz się, jak w C# wygenerować plik CSV z arkusza Excel przy użyciu Aspose.Cells, krok po kroku.
-
-
-
-
-
-
-
 
 ### [Eksport tabeli do CSV – Kompletny przewodnik C# z niestandardowymi formatami liczb](./export-table-to-csv-complete-c-guide-with-custom-number-form/)
 Dowiedz się, jak wyeksportować tabelę do CSV w C#, używając własnych formatów liczb, krok po kroku.
@@ -79,10 +67,3 @@ Dowiedz się, jak zapisać skoroszyt jako plik CSV w C# przy użyciu Aspose.Cell
 Dowiedz się, jak w C# zapisać skoroszyt jako CSV, krok po kroku, z przykładami kodu.
 ### [Jak zapisać skoroszyt jako CSV i formatować komórki](./how-to-save-workbook-as-csv-and-format-cells/)
 Dowiedz się, jak zapisać skoroszyt jako plik CSV, jednocześnie zachowując formatowanie komórek przy użyciu Aspose.Cells dla .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

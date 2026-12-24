@@ -84,10 +84,6 @@ url: /th/java/charts-graphs/excel-chart-analysis-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างรายงานแผนภูมิ Excel ด้วย Aspose.Cells สำหรับ Java
 
 ## บทนำ
@@ -283,14 +279,6 @@ A: ดูเอกสารอย่างเป็นทางการขอ�
 **Tested With:** Aspose.Cells 24.11 for Java  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 Worksheet worksheet = workbook.getWorksheets().get(0);
 ```
@@ -321,11 +309,3 @@ for (int i = 0; i < series.getPoints().getCount(); i++) {
 - [สร้างแผนภูมิ Excel ด้วย Java และ Aspose.Cells: คู่มือเต็ม](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
 - [สร้างแผนภูมิ Excel แบบไดนามิกด้วย Aspose.Cells Java: คู่มือเชิงลึกสำหรับนักพัฒนา](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [เชี่ยวชาญ Pivot Charts ใน Java: สร้างการแสดงผล Excel แบบไดนามิกด้วย Aspose.Cells](/cells/java/charts-graphs/aspose-cells-java-pivot-charts-excel-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

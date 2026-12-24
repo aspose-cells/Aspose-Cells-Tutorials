@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí pivotních tabulek v Javě s Aspose.Cells
 **Vytváření a úprava kontingenčních tabulek pomocí Aspose.Cells pro Javu**
 
@@ -172,11 +165,3 @@ Prozkoumejte další funkce Aspose.Cells, jako je vytváření grafů, výpočty
 - **Stáhnout:** [Vydání Aspose Cells](https://releases.aspose.com/cells/java/)
 - **Nákup a zkušební verze:** [Nákup a bezplatná zkušební verze Aspose](https://purchase.aspose.com/buy)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

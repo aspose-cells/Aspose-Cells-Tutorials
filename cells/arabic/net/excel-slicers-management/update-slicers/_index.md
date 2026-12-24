@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديث الشرائح في Aspose.Cells .NET
 
 ## مقدمة
@@ -111,11 +105,3 @@ Console.WriteLine("UpdatingSlicer executed successfully.");
 نعم، يمكنك العثور على الدعم والتواصل مع المجتمع من خلال [منتدى Aspose](https://forum.aspose.com/c/cells/9).
 ### ما هي التنسيقات التي يمكنني حفظ المصنف بها؟
 يدعم Aspose.Cells تنسيقات مختلفة بما في ذلك XLS وXLSX وCSV والمزيد!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

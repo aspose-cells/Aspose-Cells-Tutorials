@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir altura de todas as linhas no Excel com Aspose.Cells
 
 ## Introdução
@@ -95,11 +89,3 @@ Com certeza! Você pode definir alturas para linhas específicas usando o `Cells
 Sim, o Aspose.Cells pode ser usado em qualquer framework .NET, o que o torna versátil para vários cenários de aplicação.
 ### Como posso obter suporte para o Aspose.Cells?
 Você pode procurar ajuda ou fazer perguntas no [Fórum Aspose](https://forum.aspose.com/c/cells/9) dedicado aos usuários do Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

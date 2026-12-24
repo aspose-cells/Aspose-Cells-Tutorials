@@ -24,10 +24,6 @@ title: C#'da Ayırıcı ile Sayı Formatlama – Tam Aspose.Cells Rehberi
 url: /tr/net/excel-custom-number-date-formatting/format-number-with-separator-in-c-complete-aspose-cells-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Sayıyı Ayırıcıyla Biçimlendirme – Tam Aspose.Cells Rehberi
 
 Hiç bir elektronik tabloda **format number with separator** yapmanız gerekti ama hangi API çağrısını kullanacağınızdan emin değildiniz mi? Tek başınıza değilsiniz—geliştiriciler veri dışa aktarırken binlik ayırıcılar, ondalık basamaklar ve özel desenlerle sürekli mücadele ediyor.  
@@ -228,8 +224,3 @@ Sonra şu konuları keşfedebilirsiniz:
 * Biçimlendirilmiş dizeleri Aspose.Words ile PDF raporlarına entegre etme.
 
 Bunları deneyin, ve ekibinizde elektronik tablo biçimlendirme konusunda başvurulacak kişi haline geleceksiniz. Kodlamanın tadını çıkarın!   (Image: ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="Aspose.Cells çıktısında ayırıcıyla biçimlendirilmiş sayının görüntüsü"} )
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

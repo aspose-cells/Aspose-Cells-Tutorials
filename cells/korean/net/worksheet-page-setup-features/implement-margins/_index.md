@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트에 여백 구현
 
 ## 소개
@@ -90,11 +84,3 @@ Aspose 포럼을 통해 지원을 받을 수 있습니다. [Aspose.Cells](https:
 물론입니다! Aspose.Cells는 여백 외에도 글꼴, 색상, 테두리 등 다양한 서식 옵션을 제공합니다.
 ### Aspose.Cells 라이선스는 어떻게 구매하나요?  
 라이센스는 다음에서 직접 구매할 수 있습니다. [Aspose 구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

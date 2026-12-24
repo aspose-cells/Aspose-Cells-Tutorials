@@ -24,10 +24,6 @@ title: Kopiowanie tabeli przestawnej w C# – Przewodnik krok po kroku
 url: /pl/net/pivot-tables/copy-pivot-table-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiowanie tabeli przestawnej w C# – Kompletny przewodnik programistyczny
 
 Czy kiedykolwiek potrzebowałeś **skopiować tabelę przestawną** z jednej części skoroszytu do drugiej, ale nie byłeś pewien, jak to zrobić bez utraty połączeń danych? Nie jesteś sam. Wielu programistów napotyka ten problem przy automatyzacji raportów Excel, szczególnie gdy tabela przestawna znajduje się w większym bloku danych. Dobre wieści? Dzięki Aspose.Cells możesz skopiować tabelę przestawną **dokładnie tak, jak wygląda**, a także dowiesz się, jak **skopiować zakres Excel**, **zduplikować tabelę przestawną w Excel**, i nawet **skopiować tabelę przestawną do arkusza** przy użyciu kilku linii C#.
@@ -220,8 +216,3 @@ Omówiliśmy właśnie, jak **skopiować tabelę przestawną** w C# przy użyciu
 Śmiało eksperymentuj: zmień współrzędne docelowe, skopiuj do zupełnie nowego skoroszytu lub nawet iteruj po wielu arkuszach, aby stworzyć skonsolidowany raport. Możliwości są nieograniczone, a dzięki zdobytemu fundamentowi będziesz w stanie dostosować kod do praktycznie każdego zadania automatyzacji Excel.
 
 Szczęśliwego kodowania i niech Twoje tabele przestawne zawsze pozostają idealnie zsynchronizowane!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

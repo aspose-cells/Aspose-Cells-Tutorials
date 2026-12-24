@@ -63,10 +63,6 @@ title: Jak zapisać plik Excel jako tekst przy użyciu Aspose.Cells – przewodn
 url: /pl/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać Excel jako tekst przy użyciu Aspose.Cells – przewodnik krok po kroku
 
 Jeśli potrzebujesz szybko **zapisać Excel jako tekst**, ten tutorial pokazuje dokładnie, jak to zrobić w C# z Aspose.Cells. Zobaczysz, jak **konwertować Excel do txt**, kontrolować precyzję liczb i obsługiwać typowe przypadki brzegowe — wszystko w jednym, gotowym do uruchomienia przykładzie.
@@ -270,8 +266,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Zapisz Excel jako plik tekstowy z niestandardowym separatorem przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Zapisz Excel jako txt – Kompletny przewodnik C# do eksportu liczb z istotnymi cyframi](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [Jak zapisać pliki Excel w wielu formatach przy użyciu Aspose.Cells .NET (przewodnik 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

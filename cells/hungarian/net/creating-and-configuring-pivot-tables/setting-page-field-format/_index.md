@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalmező formátumának programozott beállítása .NET-ben
 
 ## Bevezetés
@@ -116,11 +110,3 @@ Igen, az Aspose.Cells egy önálló függvénykönyvtár, amelyhez nem szükség
 Részletes támogatást és fórumokat a következő címen érhet el: [Aspose támogatás](https://forum.aspose.com/c/cells/9).
 ### Hogyan szerezhetek ideiglenes jogosítványt?
 Ideiglenes jogosítványt szerezhet be [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

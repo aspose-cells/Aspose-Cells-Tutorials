@@ -22,10 +22,6 @@ title: วิธีบันทึกไฟล์ XLSB พร้อมคุณ�
 url: /th/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีบันทึก XLSB พร้อมคุณสมบัติที่กำหนดเองใน C# – คู่มือขั้นตอนโดยละเอียด
 
 เคยสงสัย **วิธีบันทึก XLSB** พร้อมกับเก็บเมตาดาต้าเพิ่มเติมที่แนบกับแผ่นงานหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์ระดับองค์กรคุณต้องการไฟล์ Excel แบบไบนารีที่ยังคงบรรจุคู่คีย์/ค่าของคุณเอง—เช่นหมายเลขสัญญา, ธงการประมวลผล, หรือแท็กเวอร์ชัน
@@ -224,8 +220,3 @@ foreach (Worksheet ws in workbook.Worksheets)
 ลองนำไอเดียเหล่านี้ไปใช้ แล้วคุณจะกลายเป็นผู้เชี่ยวชาญด้านการทำงานอัตโนมัติของ Excel ในทีมของคุณ หากมีคำถามหรือกรณีที่ซับซ้อน แสดงความคิดเห็นด้านล่าง แล้วขอให้โค้ดดิ้งสนุก!  
 
 ![วิธีบันทึก XLSB พร้อมคุณสมบัติที่กำหนดเอง](/images/how-to-save-xlsb.png)   <!-- Image alt includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

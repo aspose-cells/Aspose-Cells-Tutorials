@@ -57,10 +57,6 @@ title: Eksport wykresu Excel do PowerPoint przy użyciu C# – kompletny przewod
 url: /pl/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksport wykresu Excel do PowerPoint przy użyciu C# – kompletny przewodnik Aspose.Cells
 
 Jeśli potrzebujesz **eksportować wykres Excel do PowerPoint**, ten tutorial pokaże Ci, jak zrobić to za pomocą Aspose.Cells i Aspose.Slides w C#. Otrzymasz w pełni edytowalny plik PPTX, który zachowuje dane wykresu i kształty, co umożliwia dalszą pracę projektową.
@@ -276,8 +272,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak przekonwertować Excel do PowerPoint przy użyciu Aspose.Cells dla .NET: Kompletny przewodnik](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Jak wyeksportować wykresy Excel do PDF przy użyciu Aspose.Cells dla .NET: Przewodnik krok po kroku](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Eksportowanie komórek Excel do obrazu przy użyciu Aspose.Cells .NET: Przewodnik krok po kroku](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

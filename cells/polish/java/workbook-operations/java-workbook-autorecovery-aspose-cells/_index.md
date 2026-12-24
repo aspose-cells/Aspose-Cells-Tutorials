@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java Workbook AutoRecovery: Zarządzanie plikami Excela za pomocą Aspose.Cells
 
 **Wstęp**
@@ -180,11 +173,3 @@ Gotowy przejąć kontrolę nad swoimi plikami Excel? Spróbuj wdrożyć to rozwi
 - **Bezpłatna wersja próbna**:Rozpocznij 30-dniowy okres próbny z pełnym zakresem funkcji za pośrednictwem [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/cells/java/).
 - **Licencja tymczasowa**:Uzyskaj jeden do oceny [Tutaj](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Dołącz do dyskusji i poszukaj pomocy w [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

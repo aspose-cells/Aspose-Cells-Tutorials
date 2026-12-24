@@ -22,10 +22,6 @@ title: Como escrever um modelo com marcadores inteligentes – Guia passo a pass
 url: /pt/net/smart-markers-dynamic-data/how-to-write-template-with-smart-markers-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como escrever modelo com Marcadores Inteligentes – Tutorial completo  
 
 Já se perguntou **como escrever modelo** que se expanda automaticamente com base nos seus dados? Você não está sozinho—muitos desenvolvedores encontram um obstáculo quando precisam de um relatório Excel dinâmico, mas não sabem qual recurso da API usar. A boa notícia? Com os Marcadores Inteligentes do Aspose.Cells você pode criar um modelo de célula única, vincular dados hierárquicos e deixar a biblioteca repetir linhas por você. Neste guia também abordaremos **como repetir linhas**, **como vincular dados** e até **como gerar relatório** sem percorrer manualmente as planilhas.
@@ -288,8 +284,3 @@ Respondemos **como escrever modelo** usando os Marcadores Inteligentes do Aspose
 Sinta-se à vontade para experimentar—troque a fonte de dados, adicione mais níveis aninhados ou combine com fórmulas. A flexibilidade dos Marcadores Inteligentes significa que você gasta menos tempo codificando loops e mais tempo entregando valor.
 
 *Feliz codificação! Se você encontrou algum problema, deixe um comentário abaixo ou me chame no Stack Overflow com a tag `aspose-cells`. Vamos manter a conversa em andamento.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

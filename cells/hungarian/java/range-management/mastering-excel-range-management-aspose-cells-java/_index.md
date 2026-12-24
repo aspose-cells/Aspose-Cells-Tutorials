@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel tartománykezelés elsajátítása Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -164,12 +157,3 @@ További olvasmányokért és forrásokért:
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Reméljük, hogy ez az útmutató hasznosnak bizonyult, és arra ösztönöz, hogy mélyebben is elmerülj az Aspose.Cells for Java képességeiben. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

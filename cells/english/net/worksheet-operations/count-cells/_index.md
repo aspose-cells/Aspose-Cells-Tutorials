@@ -7,12 +7,6 @@ weight: 11
 url: /net/worksheet-operations/count-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Count Number of Cells in Worksheet
 
 ## Introduction
@@ -83,12 +77,3 @@ You can utilize the `CountLarge` property for workbooks with cell counts exceedi
 You can explore more on the [Aspose Documentation Page](https://reference.aspose.com/cells/net/).
 ### How do I get support for Aspose.Cells?
 You can find assistance on the [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Vytvořte Excel sešit v Javě a aplikujte formáty čísel ve sloupcích
 url: /cs/java/formatting/create-excel-workbook-java-and-apply-column-number-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte Excel workbook java a aplikujte formáty čísel sloupců
 
 Pokud potřebujete **create Excel workbook java** a stylovat číselné sloupce, tento průvodce vám přesně ukáže, jak na to. Naučíte se importovat SQL data do Excelu, nastavit formát čísla pro každý sloupec a **save workbook as XLSX** pomocí knihovny Aspose.Cells.
@@ -253,8 +249,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

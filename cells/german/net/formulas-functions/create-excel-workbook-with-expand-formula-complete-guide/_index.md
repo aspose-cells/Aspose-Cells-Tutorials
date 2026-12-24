@@ -35,10 +35,6 @@ title: Excel-Arbeitsmappe mit der EXPAND‑Formel erstellen – Komplettanleitun
 url: /de/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe mit EXPAND‑Formel erstellen – Komplettanleitung
 
 Haben Sie sich schon einmal gefragt, wie man **eine Excel‑Arbeitsmappe** programmgesteuert erstellt und eine einzige Formel eine ganze Tabelle für Sie ausfüllen lässt? Sie sind nicht allein. In vielen Reporting‑ oder Daten‑Export‑Szenarien muss man eine Arbeitsmappe in den Downloads‑Ordner eines Benutzers legen, eine Formel über Zellen verteilen und sie automatisch auswerten lassen.  
@@ -226,14 +222,8 @@ Haben Sie Fragen zu Sonderfällen oder bibliotheksspezifischen Eigenheiten? Hint
 
 ## Was Sie als Nächstes lernen sollten
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Features meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Wie man workbook‑weite benannte Bereiche in Excel mit Aspose.Cells .NET erstellt](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel‑Automatisierung mit Aspose.Cells .NET: Arbeitsmappe erstellen & externe Links setzen](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Wie man eine Excel‑Arbeitsmappe lädt & Druckgrößen mit Aspose.Cells für .NET festlegt](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

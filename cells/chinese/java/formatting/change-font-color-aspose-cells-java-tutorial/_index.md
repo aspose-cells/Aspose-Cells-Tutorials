@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 更改 Excel 中的字体颜色
 
 ## 介绍
@@ -184,12 +177,3 @@ Aspose.Cells 支持多种 Excel 格式（例如 XLS、XLSX）。使用 `workbook
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 立即尝试将这些技术融入您的 Java 应用程序中，看看 Aspose.Cells 如何增强您的 Excel 数据处理能力！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

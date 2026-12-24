@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มลายน้ำ WordArt ลงในเวิร์กชีต Excel โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -187,11 +180,3 @@ A: ไม่มีข้อจำกัดที่ชัดเจน แต่�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 ก้าวสู่ขั้นตอนต่อไปในเส้นทางการทำงานอัตโนมัติของ Excel ด้วย Aspose.Cells สำหรับ .NET และสำรวจความสามารถที่ครอบคลุมของมัน ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

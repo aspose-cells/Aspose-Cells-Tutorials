@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 在 Excel 中添加和定位图像：综合指南
 
 **介绍**
@@ -148,11 +141,3 @@ workbook.Save(outputPath); // 保存工作簿
    - 验证输出目录路径是否正确并且具有写入权限。
 5. **我可以通过编程改变图像的大小吗？**
    - 是的，使用类似属性 `picture.WidthScale` 和 `picture。HeightScale`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

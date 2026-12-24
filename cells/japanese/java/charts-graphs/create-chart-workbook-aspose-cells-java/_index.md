@@ -48,10 +48,6 @@ url: /ja/java/charts-graphs/create-chart-workbook-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells チャートで xlsx ファイル（Java）を作成する方法
 
 ## はじめに
@@ -266,11 +262,3 @@ A: [公式ドキュメント](https://docs.aspose.com/cells/java/) で完全な�
 - [Java で Aspose.Cells をマスター：ワークブックの設定とチャートでデータを可視化](/cells/java/charts-graphs/aspose-cells-java-setup-data-visualization/)
 - [Aspose.Cells Java で Excel をマスター：ワークブック作成とチャートカスタマイズ](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Aspose.Cells Java で Excel チャートにデータラベルを追加](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

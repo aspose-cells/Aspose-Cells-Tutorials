@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # शीर्षक: Aspose.Cells के साथ जावा में कस्टम चार्ट स्थानीयकरण लागू करना
 
 ## परिचय
@@ -196,11 +189,3 @@ public void localizeChart(Chart chart) {
 - **सहायता:** [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells के साथ चार्ट को प्रभावी ढंग से स्थानीयकृत करने की अपनी यात्रा शुरू करें, अपने जावा अनुप्रयोगों की पहुंच और प्रभाव को बढ़ाएं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

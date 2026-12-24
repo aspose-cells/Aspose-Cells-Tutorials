@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chroń kolumny w arkuszu kalkulacyjnym za pomocą Aspose.Cells
 
 ## Wstęp
@@ -118,12 +112,3 @@ Aby usunąć ochronę, wystarczy zadzwonić `sheet.Unprotect()`. Możesz podać 
 Tak, możesz przekazać hasło jako parametr `sheet.Protect("yourPassword")` aby mieć pewność, że tylko autoryzowani użytkownicy będą mogli usunąć zabezpieczenie arkusza.
 ### Czy można chronić pojedyncze komórki zamiast całych kolumn?  
 Tak, możesz zablokować poszczególne komórki, uzyskując dostęp do stylu każdej komórki i stosując do nich właściwość blokady.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

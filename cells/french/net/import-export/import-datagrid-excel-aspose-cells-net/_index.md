@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment importer une grille de données dans un classeur Excel à l'aide d'Aspose.Cells pour .NET
 
 ## Introduction
@@ -185,11 +178,3 @@ Pour explorer davantage ce qu'Aspose.Cells peut offrir, pensez à essayer sa doc
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 En exploitant Aspose.Cells pour .NET, vous pouvez considérablement améliorer la capacité de votre application à interagir avec les fichiers Excel, offrant ainsi une solution robuste pour l'exportation de données et la création de rapports. Essayez d'intégrer ce guide à votre projet dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Python ile koşullu biçimlendirme ve hücre arka plan rengi içeren Exce
 url: /tr/python/formulas-and-functions/create-excel-workbook-python-with-conditional-formatting-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Koşullu biçimlendirme ve hücre arka plan rengiyle Excel çalışma kitabı oluşturma python
 
 Eğer **create Excel workbook python** hızlı bir şekilde oluşturmanız gerekiyorsa, bu kılavuz tam olarak nasıl yapılacağını gösterir. **excel conditional formatting python**, **cell background color python** değiştirir ve **format cells date python** ile “Yesterday” vurgusu ekleyen eksiksiz, çalıştırılabilir bir örnek göreceksiniz.  
@@ -291,8 +287,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Excel Çalışma Kitabı Python Oluşturma – Lambda ile Tam Kılavuz](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
 - [Aspose.Cells Kullanarak ASP.NET'te Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

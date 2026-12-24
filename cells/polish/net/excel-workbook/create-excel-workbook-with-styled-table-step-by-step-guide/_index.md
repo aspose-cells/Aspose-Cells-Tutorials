@@ -24,10 +24,6 @@ title: Utwórz skoroszyt Excel ze stylizowaną tabelą – przewodnik krok po kr
 url: /pl/net/excel-workbook/create-excel-workbook-with-styled-table-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel – Kompletny samouczek programistyczny
 
 Czy kiedykolwiek potrzebowałeś **create excel workbook**, które wygląda profesjonalnie od razu po wygenerowaniu w kodzie? Być może pobierasz dane z bazy danych i chcesz, aby daty wyświetlały się w odpowiednim formacie bez późniejszego majsterkowania w Excelu. To powszechny problem — zwłaszcza gdy wynik trafia do skrzynki odbiorczej klienta i oczekuje, że wszystko będzie gotowe do użycia.
@@ -262,8 +258,3 @@ workbook.CalculateFormula();
 Masz teraz kompletny, end‑to‑end przepis na **create excel workbook**, **import datatable to excel**, **set column style**, **export data to excel** oraz **format excel cells date** — wszystko w kilkunastu linijkach C#. Podejście jest szybkie, niezawodne i trzyma kwestie formatowania w kodzie, dzięki czemu gotowy arkusz jest gotowy dla użytkowników biznesowych w momencie otwarcia.
 
 Gotowy na kolejny wyzwanie? Spróbuj dodać formatowanie warunkowe, wstawić wykresy lub przekonwertować
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

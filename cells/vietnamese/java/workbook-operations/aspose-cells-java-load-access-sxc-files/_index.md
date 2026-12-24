@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tải và truy cập tệp SXC bằng Aspose.Cells trong Java: Hướng dẫn toàn diện
 ## Giới thiệu
 Xử lý các định dạng bảng tính cũ như SXC, vốn có trong OpenOffice Calc, có thể là một thách thức. Với Aspose.Cells for Java, bạn có thể tải và thao tác các tệp này một cách hiệu quả bằng sức mạnh của Java. Hướng dẫn này cung cấp hướng dẫn từng bước về cách tải và truy cập dữ liệu từ các tệp SXC bằng Aspose.Cells.
@@ -138,11 +131,3 @@ Aspose.Cells có thể đọc các tệp hỗ trợ macro, nhưng việc thực 
 - **Giấy phép tạm thời:** [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 Bằng cách làm theo hướng dẫn toàn diện này, giờ đây bạn đã sẵn sàng làm việc hiệu quả với các tệp SXC bằng Aspose.Cells for Java. Cho dù bạn là nhà phát triển muốn cải thiện ứng dụng của mình hay tổ chức muốn hợp lý hóa các tác vụ xử lý dữ liệu, Aspose.Cells đều cung cấp các công cụ cần thiết để đạt được các mục tiêu này một cách liền mạch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

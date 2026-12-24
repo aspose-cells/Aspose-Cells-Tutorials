@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengoptimalkan Excel dengan Perhitungan Rumus Manual Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -155,11 +148,3 @@ Dengan menyetel mode perhitungan rumus buku kerja Excel Anda ke manual menggunak
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Tutorial ini bertujuan untuk memberikan dasar yang kuat untuk mengoptimalkan buku kerja Excel menggunakan Aspose.Cells, memberdayakan Anda untuk meningkatkan kinerja dan fungsionalitas aplikasi Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

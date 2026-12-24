@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق تأثيرات التعبئة المتدرجة في Excel
 
 ## مقدمة
@@ -137,11 +131,3 @@ Aspose.Cells هي مكتبة قوية لـ .NET تتيح لك إنشاء ملف�
 النسخة التجريبية المجانية لها بعض القيود، بما في ذلك وضع علامة مائية على ملفات الإخراج. ننصحك بشراء ترخيص للاستفادة من جميع الميزات.
 ### أين يمكنني العثور على وثائق Aspose.Cells؟
 يمكنك العثور على وثائق شاملة [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

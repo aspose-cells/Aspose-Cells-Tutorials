@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 통합 문서를 효율적으로 자동화하세요
 
 ## 소개
@@ -200,11 +193,3 @@ A5: 탐색 [Aspose의 문서](https://reference.aspose.com/cells/net/) 자세한
 - **지원 포럼**: [Aspose 커뮤니티 포럼에 가입하세요](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET으로 여정을 시작하고 오늘부터 Excel 자동화 역량을 강화하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

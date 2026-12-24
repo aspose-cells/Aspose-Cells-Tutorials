@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabellen en gestructureerde verwijzingen in Excel
 
 Tabellen en gestructureerde verwijzingen zijn krachtige Excel-functies die ruwe data omzetten in georganiseerde, dynamische en gemakkelijk te beheren informatie. Aspose.Cells voor .NET stelt ontwikkelaars in staat om complexe tabelbewerkingen te automatiseren, dynamische benoemde bereiken te creëren en geavanceerde databeheerstrategieën te implementeren. Deze tutorials begeleiden u bij het gebruik van gestructureerde verwijzingen om workflows voor data-analyse, rapportage en business intelligence te verbeteren. Leer hoe u programmatisch Excel-tabellen kunt maken, vormgeven en bewerken, aangepaste databereiken kunt implementeren en het volledige potentieel van Excel's dataorganisatiemogelijkheden kunt benutten met minimale programmeerinspanning.    
@@ -40,13 +34,3 @@ Leer hoe u aangepaste gegevenstabellen in Excel implementeert en optimaliseert m
 
 ### [Querytabelresultaten ophalen met Aspose.Cells voor .NET: een uitgebreide handleiding](./retrieve-query-table-results-aspose-cells-net)
 Leer hoe u efficiënt querytabelresultaten uit Excel-bestanden kunt ophalen met Aspose.Cells voor .NET met behulp van deze uitgebreide handleiding.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

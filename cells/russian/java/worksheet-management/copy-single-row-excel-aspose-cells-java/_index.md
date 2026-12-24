@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как скопировать одну строку в Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -170,11 +163,3 @@ A5: Большие файлы и сложные операции могут ув
 - **Форум поддержки**: [Форум Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Изучите эти ресурсы, чтобы углубить свое понимание Aspose.Cells для Java и раскрыть весь потенциал обработки Excel в ваших приложениях.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

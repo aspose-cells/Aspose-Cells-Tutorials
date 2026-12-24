@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar e configurar gráficos dinâmicos no Excel usando Aspose.Cells .NET
 
 ## Introdução
@@ -188,11 +181,3 @@ Pronto para colocar esse conhecimento em prática? Experimente implementar uma s
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Sinta-se à vontade para explorar esses recursos para obter informações mais detalhadas e suporte em sua jornada com o Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Workbook Styling and HTML Export with Aspose.Cells for Java
 In the world of software development, managing Excel files programmatically can be a complex task. Whether you're generating reports or handling data analytics, having the right tools is crucial. Enter **Aspose.Cells for Java**—a powerful library designed to simplify Excel file manipulation in Java applications. This tutorial will guide you through retrieving version information, styling workbooks, and exporting worksheets as HTML with CSS styles separated. By the end of this guide, you'll have a firm grasp on these features, empowering you to integrate sophisticated Excel functionalities into your Java projects.
 
@@ -194,11 +187,3 @@ In this tutorial, you've learned how to harness the power of Aspose.Cells for Ja
 ### Next Steps
 - Experiment with additional features offered by Aspose.Cells.
 - Explore practical implementations in your projects.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

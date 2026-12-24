@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renommer automatiquement les colonnes en double lors de l'exportation de données Excel
 
 ## Introduction
@@ -105,11 +99,3 @@ Vous pouvez personnaliser le `RenameStrategy` pour mieux répondre à vos besoin
 Le forum communautaire Aspose est une excellente ressource pour le dépannage et les conseils : [Assistance Aspose](https://forum.aspose.com/c/cells/9).
 ### Existe-t-il une licence temporaire disponible pour Aspose.Cells ?
 Oui ! Vous pouvez demander un permis temporaire. [ici](https://purchase.aspose.com/temporary-license/) pour tester toutes les fonctionnalités sans restrictions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

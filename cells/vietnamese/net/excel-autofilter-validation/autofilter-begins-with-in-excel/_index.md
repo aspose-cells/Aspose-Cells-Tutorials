@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bộ lọc tự động bắt đầu bằng trong Excel
 
 ## Giới thiệu
@@ -155,11 +149,3 @@ Bạn có thể lọc dữ liệu theo giá trị, điều kiện (như bắt đ
 
 ### Tôi có thể tìm thêm thông tin về Aspose.Cells cho .NET ở đâu?  
 Bạn có thể kiểm tra tài liệu [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

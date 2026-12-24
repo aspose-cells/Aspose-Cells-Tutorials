@@ -12,15 +12,6 @@ url: /el/java/cell-operations/excel-automation-aspose-cells-java-html-cells/
 weight: 1
 ---
 
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε βιβλίο εργασίας με Aspose.Cells for Java: Ενσωμάτωση HTML σε Κελιά
 
 ## Εισαγωγή
@@ -215,14 +206,6 @@ A: Απόλυτα. Η βιβλιοθήκη είναι καθαρά Java και �
 - [Free Trial Download](https://releases.aspose.com/cells/java/)
 - [Acquire Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Community Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

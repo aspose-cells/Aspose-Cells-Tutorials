@@ -60,10 +60,6 @@ title: Tạo file Excel C# – định dạng ô và thiết lập định dạn
 url: /vi/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo file excel c# – định dạng ô và đặt định dạng tiền tệ
 
 Nếu bạn cần **tạo file excel c#** trông chuyên nghiệp, hướng dẫn này sẽ chỉ cho bạn cách định dạng ô excel và đặt định dạng cột thành tiền tệ. Bạn sẽ thấy một ví dụ hoàn chỉnh, từ đầu đến cuối, nhập một `DataTable`, áp dụng tiêu đề in đậm, và đặt định dạng số `$#,##0.00` cho cột giá.
@@ -287,14 +283,8 @@ Chúc bạn lập trình vui vẻ và tận hưởng việc tạo các báo cáo
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các tutorial dưới đây liên quan chặt chẽ và mở rộng các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã nguồn đầy đủ và giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Excel Automation with Aspose.Cells .NET&#58; Create, Format, and Save Workbooks Efficiently](/cells/english/net/formatting/excel-automation-aspose-cells-create-format-save/)
 - [Create & Save Workbooks in Excel 97-2003 Format Using Aspose.Cells](/cells/english/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
 - [Create and Format 3D Charts in Excel Using Aspose.Cells for .NET](/cells/english/net/charts/applying-3d-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

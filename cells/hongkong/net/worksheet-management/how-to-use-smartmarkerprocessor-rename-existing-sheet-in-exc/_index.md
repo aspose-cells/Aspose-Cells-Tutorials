@@ -45,10 +45,6 @@ title: 如何使用 SmartMarkerProcessor – 在 Excel 中重新命名現有工�
 url: /zh-hant/net/worksheet-management/how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 SmartMarkerProcessor – 在 Excel 中重新命名現有工作表
 
 有沒有想過 **如何使用 SmartMarkerProcessor** 在填充資料時重新命名現有工作表？你並不是唯一有這個疑問的人。許多開發人員在模板已經包含「Detail」工作表，而 SmartMarker 引擎嘗試再建立同名工作表時會卡住。好消息是，只要幾行程式碼，你就可以 **自動化 Excel 工作表重新命名**，而不會中斷工作流程。
@@ -290,8 +286,3 @@ Worksheets after processing:
 - [如何使用 Aspose.Cells for .NET 合併與重新命名 Excel 工作表：逐步指南](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [如何在 .NET 中使用 Aspose.Cells 更改 Excel 工作表 ID：完整指南](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
 - [如何使用 Aspose.Cells for .NET 在 Excel 中分組列與欄](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

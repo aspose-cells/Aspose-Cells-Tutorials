@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 工作表安全性
 
 ## 介绍
@@ -76,11 +70,3 @@
 学习如何使用 Aspose.Cells for .NET 在 C# 中锁定 Excel 工作表的表头行，防止其被编辑。
 ### [使用 Aspose.Cells 写入保护工作簿时指定作者](./specify-author-write-protect-workbook/)
 在本分步教程中学习如何使用 Aspose.Cells for .NET 在写保护 Excel 工作簿时指定作者。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

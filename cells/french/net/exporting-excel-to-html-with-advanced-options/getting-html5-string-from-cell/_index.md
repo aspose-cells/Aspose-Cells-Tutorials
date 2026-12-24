@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Récupération d'une chaîne HTML5 à partir d'une cellule dans Excel par programmation
 
 ## Introduction
@@ -92,11 +86,3 @@ Aspose.Cells prend en charge plusieurs langages de programmation, notamment C#, 
 Aspose.Cells est optimisé pour les performances et peut gérer efficacement de grandes feuilles de calcul, ce qui le rend adapté aux applications de niveau entreprise.
 ### Où puis-je trouver plus d’exemples d’utilisation d’Aspose.Cells ?  
 Vous pouvez vous référer à l'intégralité [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) pour plus d'exemples et de tutoriels approfondis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

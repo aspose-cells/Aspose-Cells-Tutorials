@@ -21,10 +21,6 @@ title: HTML에 폰트 삽입하는 방법 – 완전한 C# 가이드
 url: /ko/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML에 폰트 임베드하는 방법 – 완전한 C# 가이드
 
 Excel 워크북을 내보낼 때 **HTML에 폰트를 임베드하는 방법**이 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 개발자들이 생성된 HTML은 자신의 컴퓨터에서는 정상적으로 보이지만 다른 장치에서는 타이포그래피가 사라지는 문제에 부딪힙니다. 좋은 소식은? Aspose.Cells for .NET을 사용하면 정확한 폰트 파일을 HTML 출력물에 직접 임베드할 수 있어 글리프가 누락되는 일이 없습니다.
@@ -211,8 +207,3 @@ Aspose.Cells를 활용해 **HTML에 폰트를 임베드**하는 방법, **수식
 다음 단계가 궁금하신가요? 임베드 폰트를 브랜드 전용 맞춤형 서체로 교체하거나, `Subset` 임베드 모드를 실험해 HTML을 가볍게 유지해 보세요. 동일한 패턴은 PDF, 이미지, CSV 내보내기에도 적용됩니다—단지 `SaveOptions` 클래스를 교체하면 됩니다.
 
 폰트 임베드, 수식 처리, 인쇄 영역 설정 등에 대해 더 궁금한 점이 있으면 아래 댓글을 남기시거나 Aspose 커뮤니티 포럼에 문의해 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

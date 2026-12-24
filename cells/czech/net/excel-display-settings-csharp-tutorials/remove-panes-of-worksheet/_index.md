@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrat panely pracovního listu
 
 ## Zavedení
@@ -128,11 +122,3 @@ Dokumentaci si můžete prohlédnout [zde](https://reference.aspose.com/cells/ne
 
 ### Jak získám podporu pro Aspose.Cells?
 Pro podporu můžete navštívit fórum Aspose na této adrese [odkaz](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

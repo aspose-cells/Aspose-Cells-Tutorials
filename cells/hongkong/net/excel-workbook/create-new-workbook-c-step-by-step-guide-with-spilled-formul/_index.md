@@ -20,10 +20,6 @@ title: C# 建立新工作簿 – 含溢出公式的逐步指南
 url: /zh-hant/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spilled-formul/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立新工作簿 C# – 完整程式教學
 
 有沒有想過如何在不與 COM interop 糾纏的情況下 **create new workbook C#**？你並不孤單。在許多專案中，你需要即時產生 Excel 檔案、插入動態陣列公式，並讓所有內容自動重新整理。  
@@ -186,8 +182,3 @@ namespace WorkbookDemo
 ---  
 
 *如果你覺得本教學有幫助，歡迎為儲存庫加星、與同事分享，或在下方留下評論。你的回饋將驅動未來的指南！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

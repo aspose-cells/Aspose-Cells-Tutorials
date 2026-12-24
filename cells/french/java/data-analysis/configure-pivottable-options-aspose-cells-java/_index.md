@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Configurer les options de tableau croisé dynamique avec Aspose.Cells pour Java : guide complet
 
 ## Introduction
@@ -167,11 +160,3 @@ Les prochaines étapes pourraient inclure l'exploration d'autres fonctionnalité
 - **Essai gratuit**: Testez les fonctionnalités avec un [version d'essai gratuite](https://releases.aspose.com/cells/java/)
 
 Ce guide devrait vous permettre d'exploiter pleinement le potentiel d'Aspose.Cells pour Java et de configurer efficacement vos tableaux croisés dynamiques. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

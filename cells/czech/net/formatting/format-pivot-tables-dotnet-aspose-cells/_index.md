@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí formátování kontingenčních tabulek v .NET pomocí Aspose.Cells
 
 ## Zavedení
@@ -161,12 +154,3 @@ Jste připraveni to uvést do praxe? Vyzkoušejte to a uvidíte, jak to dokáže
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Využitím Aspose.Cells můžete posunout možnosti manipulace s Excelem ve vaší .NET aplikaci na další úroveň. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

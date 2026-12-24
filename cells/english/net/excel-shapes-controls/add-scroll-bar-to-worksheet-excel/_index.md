@@ -7,12 +7,6 @@ weight: 22
 url: /net/excel-shapes-controls/add-scroll-bar-to-worksheet-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Scroll Bar to Worksheet in Excel
 
 ## Introduction
@@ -147,11 +141,3 @@ You can use similar methods as shown for the scroll bar. Just check the document
 Aspose.Cells primarily supports .NET languages, including C# and VB.NET.
 ### Where can I find help if I face issues?
 You can seek help on the [Aspose Forum](https://forum.aspose.com/c/cells/9) for any questions or concerns you have.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

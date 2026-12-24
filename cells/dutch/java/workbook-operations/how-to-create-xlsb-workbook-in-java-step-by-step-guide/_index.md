@@ -35,10 +35,6 @@ title: Hoe maak je een XLSB-werkmap in Java – stapsgewijze handleiding
 url: /nl/java/workbook-operations/how-to-create-xlsb-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een XLSB-werkmap in Java te maken – stapsgewijze handleiding
 
 Als je een **XLSB-werkmap in Java moet maken**, laat deze tutorial je de exacte stappen zien om dit te doen met Aspose.Cells. Je leert ook hoe je **de werkmap als XLSB opslaat** terwijl je aangepaste werkblad‑eigenschappen toevoegt, zodat het bestand klaar is voor downstream‑verwerking of rapportage.
@@ -182,17 +178,10 @@ Wanneer je `CustomProps.xlsb` opent in Excel, kun je de aangepaste eigenschappen
 
 Je weet nu hoe je **een XLSB-werkmap in Java maakt** en **de werkmap als XLSB opslaat** terwijl je aangepaste werkblad‑eigenschappen embedt. Dit end‑to‑end‑voorbeeld toont de kernworkflow die nodig is voor Java‑gebaseerde Excel‑automatisering met Aspose.Cells. Voel je vrij om de code uit te breiden met formules, grafieken of extra werkbladen om aan de behoeften van jouw project te voldoen.
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to save xlsb files with custom properties using Aspose.Cells for Java](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 - [Create new workbook Aspose – add custom property Excel and save as XLSB](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
 - [Create Excel workbook Java using Aspose.Cells – Complete Guide](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: SmartMarkerProcessor를 사용하여 Java에서 워크시트를 생성하
 url: /ko/java/templates-reporting/how-to-generate-worksheets-in-java-using-smartmarkerprocesso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java와 SmartMarkerProcessor를 사용하여 워크시트 생성하기
 
 Excel 파일에 **워크시트를 생성하는 방법**이 필요하다면, 이 가이드는 완전하고 바로 실행 가능한 솔루션을 제공합니다. 처음 두 문장을 읽고 나면 객체 컬렉션에서 워크시트와 동적 Excel 시트를 생성하는 방법을 이해하게 되며, 단일 메서드 호출만으로 Excel 생성을 자동화하는 작동 예제를 얻게 됩니다.
@@ -247,8 +243,3 @@ processor.setDetailSheetNewNameIsPattern(true); // enables pattern replacement
 - [Java로 Excel에서 동적 시트 이름 생성하기](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
 - [템플릿에서 Excel을 생성하고 반복 시트를 생성하기](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
 - [Excel Smart Markers로 보고서 생성 – 전체 Java 가이드](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

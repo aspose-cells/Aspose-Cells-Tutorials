@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabellen en lijsten
 
 ## Invoering
@@ -68,10 +64,3 @@ Leer hoe u met Aspose.Cells de tabelkop uit een Excel-werkblad verwijdert in een
 Leer stap voor stap hoe u een tabel uit een Excel‑werkblad verwijdert met Aspose.Cells voor .NET in C#.
 ### [Meerdere rijen verwijderen in Word – Complete gids voor het verwijderen van tabelrijen](./delete-multiple-rows-word-complete-guide-to-removing-table-r/)
 Leer hoe u meerdere rijen uit een Word-tabel verwijdert met Aspose.Words voor .NET in een eenvoudige stapsgewijze handleiding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

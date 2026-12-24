@@ -31,10 +31,6 @@ title: Cách xuất bảng Excel – Hướng dẫn chi tiết từng bước
 url: /vi/net/excel-data-export-retrieval/how-to-export-excel-table-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất bảng Excel – Hướng dẫn chi tiết từng bước
 
 Bạn đã bao giờ tự hỏi **cách xuất bảng Excel** mà không phải tải toàn bộ workbook vào bộ nhớ chưa? Bạn không phải là người duy nhất. Trong nhiều công việc tự động, hệ thống phía dưới chỉ chấp nhận một tệp `.txt` đơn giản, vì vậy bạn cần **lưu bảng Excel thành tệp .txt** một cách nhanh chóng và đáng tin cậy.  
@@ -236,8 +232,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách xuất tệp Excel trong .NET bằng Aspose.Cells: Hướng dẫn toàn diện](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [Cách xuất các hàng Excel hiển thị bằng Aspose.Cells cho .NET: Hướng dẫn từng bước](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Cách kết hợp các sheet Excel thành một tệp văn bản duy nhất bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

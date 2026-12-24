@@ -45,10 +45,6 @@ url: /ar/java/advanced-excel-charts/chart-annotations/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # توضيحات المخطط
 
 ## مقدمة لتوضيحات المخطط باستخدام Aspose.Cells for Java
@@ -197,11 +193,3 @@ textFrame.getText().getCharacters().setColor(Color.getRed());
 - [إنشاء دفتر عمل وإضافة مخططات باستخدام Aspose.Cells for Java: دليل شامل](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [إضافة صندوق نص إلى مخطط Excel باستخدام Aspose.Cells Java](/cells/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/)
 - [تخصيص تسميات بيانات مخطط Excel باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

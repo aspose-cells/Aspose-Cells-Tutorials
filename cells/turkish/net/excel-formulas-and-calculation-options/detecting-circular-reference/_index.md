@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Programatik Olarak Dairesel Referans Algılama
 
 ## giriiş
@@ -125,11 +119,3 @@ Visual Studio, .NET Framework ve Aspose.Cells kütüphanesinin yüklü olması g
 Evet, Aspose.Cells özelliklerini keşfetmeniz için kullanabileceğiniz ücretsiz bir deneme sürümü sunuyor.
 ### Aspose.Cells hakkında daha fazla bilgiyi nerede bulabilirim?
 Ziyaret edebilirsiniz [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) Detaylı bilgi ve örnekler için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

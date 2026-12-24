@@ -55,10 +55,6 @@ title: Δημιουργία φύλλων εργασίας από λίστα με
 url: /el/java/worksheet-management/create-worksheets-from-list-with-aspose-cells-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία φύλλων εργασίας από λίστα με Aspose.Cells Java – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε φύλλα εργασίας από λίστα** χωρίς να γράψετε εκατοντάδες γραμμές κώδικα; Δεν είστε ο μόνος. Όταν χρειάζεστε ένα νέο φύλλο για κάθε παραγγελία, τιμολόγιο ή γραμμή δεδομένων, η χειροκίνητη διαδικασία είναι εφιάλτης. Τα καλά νέα; Το Aspose.Cells for Java το κάνει παιχνιδάκι, και μπορείτε ακόμη να επιτρέψετε στη μηχανή **να επιτρέπει διπλότυπα ονόματα φύλλων** όταν αυτό ταιριάζει στο σενάριό σας.
@@ -294,8 +290,3 @@ public class DuplicateDetailSheetDemo {
 - [Δημιουργία Βιβλίου Εργασίας Excel χρησιμοποιώντας Aspose.Cells σε Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Δημιουργία και Προσαρμογή Βιβλίων Εργασίας Excel με Aspose.Cells Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
 - [Απόκρυψη Φύλλων Εργασίας Excel με Aspose.Cells Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: Buat buku kerja Excel di Python dan atur latar belakang sel
 url: /id/python/import-and-export/create-excel-workbook-in-python-and-set-cell-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat workbook Excel di Python dan atur latar belakang sel
 
 Buat workbook Excel di Python dan terapkan pemformatan bersyarat dengan hanya beberapa baris kode. Tutorial ini menunjukkan **cara membuat excel** secara programatis, mengatur warna latar belakang sel, menyesuaikan lebar kolom Excel secara otomatis, dan mengisi tanggal di Excel menggunakan pustaka Aspose.Cells.
@@ -234,8 +230,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Buat Workbook Excel Python – Panduan Lengkap](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Buat Workbook Excel Python – Panduan Langkah‑per‑Langkah Lengkap](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
 - [Buat Workbook Excel Python – Panduan Lengkap dengan Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

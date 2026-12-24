@@ -14,12 +14,6 @@ url: /hu/java/cell-operations/excel-automation-aspose-cells-java-insert-multiple
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Több sor beszúrása Excelben az Aspose.Cells for Java segítségével
 
 Az Excel egy széles körben használt eszköz az adatok manipulálásához és elemzéséhez, de az olyan manuális feladatok, mint a **insert multiple rows Excel**, időigényesek és hibára hajlamosak lehetnek. Ez az útmutató bemutatja, hogyan lehet ezt a folyamatot hatékonyan automatizálni az **Aspose.Cells for Java** használatával, megbízható módot biztosítva a **excel automation java** forgatókönyvek kezelésére.
@@ -167,11 +161,3 @@ A: Adja hozzá a Maven/Gradle függőséget, konfigurálja a licencet bean‑ké
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/cells/java/)
 - [Ideiglenes licenc igénylése](https://purchase.aspose.com/temporary-license/)
 - [Közösségi támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

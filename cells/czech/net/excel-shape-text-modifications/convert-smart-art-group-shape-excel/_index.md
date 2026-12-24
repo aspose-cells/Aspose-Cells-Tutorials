@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Smart Art na seskupený tvar v Excelu
 
 ## Zavedení
@@ -103,11 +97,3 @@ Aspose.Cells nabízí bezplatnou zkušební verzi, ale pro další používání
 Ano, můžete najít užitečné zdroje a podporu [zde](https://forum.aspose.com/c/cells/9).
 ### Mohu si stáhnout Aspose.Cells jako balíček NuGet?
 Ano, můžete jej snadno přidat do svého projektu pomocí Správce balíčků NuGet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

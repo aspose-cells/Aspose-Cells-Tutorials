@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuka File Excel Terenkripsi Menggunakan Aspose.Cells untuk .NET: Panduan Aman
 
 Membuka file Excel yang dienkripsi sangat penting bagi pengembang yang menangani data sensitif. Dengan Aspose.Cells untuk .NET, Anda dapat mengelola tugas ini dengan aman dan efisien. Panduan ini memandu Anda menggunakan Aspose.Cells untuk membuka file Excel yang dienkripsi.
@@ -126,11 +119,3 @@ Jelajahi lebih lanjut di [Aspose dokumentáció](https://reference.aspose.com/ce
 - **Ingyenes próbaverzió**: Mulailah dengan uji coba gratis untuk menguji fitur-fiturnya [itt](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély**: Ideiglenes engedély igénylése [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Bergabunglah dalam diskusi dan dapatkan bantuan dari komunitas di [Forum Dukungan Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

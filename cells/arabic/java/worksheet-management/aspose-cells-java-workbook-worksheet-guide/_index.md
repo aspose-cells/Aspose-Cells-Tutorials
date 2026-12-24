@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells Java: دليل شامل لإدارة الكتب وأوراق العمل
 
 ## مقدمة
@@ -213,12 +206,3 @@ public class SaveWorkbookToFile {
    - تعد التقارير المالية وتصدير البيانات وتوليد القوالب الديناميكية من التطبيقات الشائعة.
 5. **كيف يمكنني إصلاح المشكلات المتعلقة بـ Aspose.Cells؟**
    - استشر [الوثائق الرسمية](https://reference.aspose.com/cells/java/) أو اطلب الدعم من منتديات المجتمع.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: C#'de Çalışma Kitabını Nasıl Kaydedilir – Filtreleri Temizleme ve
 url: /tr/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-guide-to-clearing-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Çalışma Kitabını Kaydetme – Filtreleri Temizleme ve Excel'i Dışa Aktarma Tam Kılavuzu
 
 Hiç **çalışma kitabını nasıl kaydedeceğinizi** merak ettiniz mi, özellikle o sinir bozucu filtre oklarını temizledikten sonra? Yalnız değilsiniz. Birçok geliştirici, bir filtreyi programlı olarak kaldırmak, C# içinde bir Excel dosyasını okumak ve ardından verileri kaybetmeden değişiklikleri kalıcı hâle getirmek zorunda kaldığında bir çıkmaza giriyor. İyi haber? Doğru adımları bildiğinizde oldukça basit.
@@ -227,8 +223,3 @@ Deneyin, yolları değiştirin ve ek tablolar ya da çalışma sayfalarıyla oyn
 Sorularınız veya zor bir Excel senaryonuz mu var? Aşağıya yorum bırakın, birlikte sorun giderelim. Kodlamanın tadını çıkarın!  
 
 ![Diagram showing workbook loading, filter clearing, and saving process – how to save workbook](/images/save-workbook-flow.png "how to save workbook")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

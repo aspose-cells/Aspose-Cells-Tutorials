@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 保護工作表中的特定行
 
 ## 介紹
@@ -119,11 +113,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 是的，您可以透過對所有儲存格套用保護並且不解鎖任何儲存格來保護整個工作表。
 ### 如何取消保護工作表？  
 您可以透過撥打 `Unprotect` 方法並提供保護密碼（如果設定了）。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

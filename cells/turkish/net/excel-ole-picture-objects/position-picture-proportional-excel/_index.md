@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Resim Konumlandırma (Orantılı)
 
 ## giriiş
@@ -111,11 +105,3 @@ Kapsamlı içeriğe erişebilirsiniz [belgeleme](https://reference.aspose.com/ce
 Aspose.Cells JPEG, PNG, BMP, GIF ve TIFF gibi çeşitli formatları destekler.
 ### Aspose.Cells için nasıl destek alabilirim?
 Herhangi bir sorunuz varsa, lütfen şu adresi ziyaret edin: [destek forumu](https://forum.aspose.com/c/cells/9) Sorularınızı sorabileceğiniz yer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

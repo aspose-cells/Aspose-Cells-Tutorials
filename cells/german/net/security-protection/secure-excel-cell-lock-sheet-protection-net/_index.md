@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So sperren Sie Zellen und schützen Blätter in Excel mit Aspose.Cells für .NET
 
 ## Einführung
@@ -147,11 +140,3 @@ In diesem Tutorial haben wir untersucht, wie Sie mit Aspose.Cells für .NET einz
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Implementieren Sie diese Funktionen noch heute und verbessern Sie die Sicherheit Ihrer Excel-Arbeitsmappen mit Aspose.Cells für .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

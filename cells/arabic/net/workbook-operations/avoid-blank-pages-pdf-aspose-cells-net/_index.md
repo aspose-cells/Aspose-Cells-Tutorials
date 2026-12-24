@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تجنب الصفحات الفارغة في إخراج PDF باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -165,11 +158,3 @@ Console.WriteLine("AvoidBlankPageInOutputPdfWhenThereIsNothingToPrint executed s
 - **يدعم**: [منتديات أسبوزي](https://forum.aspose.com/c/cells/9)
 
 حاول تنفيذ الحل اليوم وشاهد كيف يمكن لـ Aspose.Cells تعزيز قدرات معالجة المستندات لديك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

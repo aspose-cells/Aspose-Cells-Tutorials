@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export komentářů při ukládání souboru Excel do HTML
 
 ## Zavedení
@@ -87,11 +81,3 @@ Ano! Aspose.Cells podporuje několik exportních formátů, včetně PDF a Wordu
 Aspose.Cells automaticky umisťuje komentáře a zajišťuje jejich zobrazení na správných místech, stejně jako v souboru Excelu.
 ### Je Aspose.Cells kompatibilní se všemi verzemi Excelu?  
 Ano, Aspose.Cells je navržen tak, aby fungoval se všemi hlavními verzemi Excelu, což zajišťuje kompatibilitu s vašimi soubory, ať už jsou ve formátu XLS, XLSX nebo jiných formátech Excelu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

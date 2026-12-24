@@ -64,10 +64,6 @@ title: Jak kopiować tabele przestawne między skoroszytami Excela w Javie
 url: /pl/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak kopiować tabele przestawne między skoroszytami Excel w Javie
 
 Jeśli potrzebujesz **how to copy pivot** tabele z jednego pliku Excel do drugiego, ten przewodnik dostarcza gotowe rozwiązanie. Po przeczytaniu pierwszych dwóch zdań dokładnie będziesz wiedział, które wywołania API zachowują definicję tabeli przestawnej podczas kopiowania zakresu danych.
@@ -260,8 +256,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak tworzyć tabele przestawne w Excelu przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Jak kopiować wiele kolumn w Excelu przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Kopiowanie obrazów między arkuszami w Excelu przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come copiare le impostazioni di impostazione della pagina dal foglio di lavoro di origine a quello di destinazione utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -201,12 +194,3 @@ Ti invitiamo a provare a implementare questa soluzione nei tuoi progetti. Per ul
 - **Acquista una licenza:** [Acquista ora](https://purchase.aspose.com/buy)
 - **Prova gratuita:** [Per iniziare](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea:** [Fai domanda qui](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

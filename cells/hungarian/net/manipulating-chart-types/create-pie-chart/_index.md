@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kördiagram létrehozása
 
 ## Bevezetés
@@ -205,11 +199,3 @@ Igen, minden szeletre különböző színeket alkalmazhat a beállítással. `Is
 
 ### Automatizálhatom több diagram létrehozását egyetlen munkafüzetben?
 Igen, egyetlen Excel-fájlon belül annyi diagramot hozhat létre és testreszabhat, amennyire szüksége van.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

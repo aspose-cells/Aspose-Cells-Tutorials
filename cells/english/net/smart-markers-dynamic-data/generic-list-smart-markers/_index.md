@@ -7,12 +7,6 @@ weight: 20
 url: /net/smart-markers-dynamic-data/generic-list-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Use Generic List in Smart Markers Aspose.Cells
 
 ## Introduction
@@ -170,12 +164,3 @@ You can start with a free trial from [here](https://releases.aspose.com/), but a
 Smart Markers are placeholders in Excel templates that get replaced with actual data when processed by Aspose.Cells.
 ### Is Aspose.Cells suitable for large datasets?
 Absolutely! Aspose.Cells is optimized for performance, making it capable of handling large datasets efficiently.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

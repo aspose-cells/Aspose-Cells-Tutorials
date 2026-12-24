@@ -58,10 +58,6 @@ title: Excel को HTML में निर्यात कैसे करे�
 url: /hi/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को HTML में निर्यात करने का तरीका – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी सोचा है कि **Excel को कैसे निर्यात किया जाए** फ़ाइलों को सीधे वेब‑तैयार फ़ॉर्मेट में बिना लेआउट की ख़ामियों को खोए? आप अकेले नहीं हैं—डेवलपर्स को लगातार स्प्रेडशीट्स को उन उपयोगकर्ताओं के साथ साझा करना पड़ता है जिनके पास Excel स्थापित नहीं हो सकता। अच्छी खबर यह है कि कुछ ही कोड लाइनों से आप **स्प्रेडशीट को HTML में बदल सकते हैं**, फ्रोज़न पेन को बरकरार रख सकते हैं, और एक साफ़ HTML फ़ाइल प्राप्त कर सकते हैं जिसे ब्राउज़र पसंद करते हैं।
@@ -264,7 +260,6 @@ namespace ExcelToHtmlDemo
 
 ![Excel को HTML में निर्यात करने का उदाहरण](/images/export-excel-html.png "Excel को HTML में निर्यात करने – उत्पन्न HTML फ़ाइल का पूर्वावलोकन")
 
-
 ## अब आपको क्या सीखना चाहिए?
 
 निम्नलिखित ट्यूटोरियल्स उन संबंधित विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण-दर-चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर करने में मदद करेंगे।
@@ -272,8 +267,3 @@ namespace ExcelToHtmlDemo
 - [Aspose.Cells for .NET का उपयोग करके ग्रिड लाइनों के साथ Excel को HTML में निर्यात करना](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके Excel से HTML में समान बॉर्डर स्टाइल्स निर्यात करना](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Aspose.Cells for .NET का उपयोग करके Excel वर्कबुक और वर्कशीट प्रॉपर्टीज़ को HTML में निर्यात करना](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

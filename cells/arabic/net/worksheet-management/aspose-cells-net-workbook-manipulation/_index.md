@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع المصنفات وأوراق العمل باستخدام Aspose.Cells لـ .NET
 
 تعامل بكفاءة مع مصنفات Excel في تطبيقات .NET باستخدام مكتبة Aspose.Cells القوية. سيرشدك هذا الدليل الشامل خلال عملية إنشاء مصنفات جديدة، والوصول إلى أوراق العمل، وإدارة نطاقات الخلايا، وإدراج القيم، وتطبيق التفاف النص، وضبط الصفوف تلقائيًا، وحفظ المصنفات.
@@ -192,11 +185,3 @@ wb.Save(outputDir + "/outputAutoFitRowsMergedCells.xlsx");
 - **نسخة تجريبية مجانية:** [احصل على نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة:** [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [منتدى مجتمع Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

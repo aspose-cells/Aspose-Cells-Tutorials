@@ -20,10 +20,6 @@ title: 在 C# 中刷新樞紐分析表 – 匯出並插入為圖像
 url: /zh-hant/net/pivot-tables/how-to-refresh-pivot-in-c-export-and-insert-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中刷新樞紐分析表 – 匯出並插入為圖片
 
 在自動化 Excel 報表時，**如何刷新樞紐分析表** 常常是一大障礙。本教學將一步步示範 **如何刷新樞紐分析表**、將其匯出為 PNG，並將該圖片放入工作表佔位區——全部只需一個可直接執行的程式。
@@ -254,8 +250,3 @@ class Program
 準備好迎接下一個挑戰了嗎？試著將 **如何匯出樞紐分析表** 與多檔案批次處理結合，或探索 **刷新樞紐分析表程式碼** 以支援資料庫、CSV 等動態資料來源。模式相同：載入、刷新、匯出、插入、儲存。
 
 祝程式開發順利，讓你的 Excel 自動化保持新鮮且圖像完美！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # บทช่วยสอน Java ของ Aspose.Cells: การเพิ่มและกำหนดรูปแบบกล่องข้อความใน Excel
 
 ในแวดวงการจัดการข้อมูล การนำเสนอข้อมูลอย่างมีประสิทธิผลถือเป็นสิ่งสำคัญ ไม่ว่าคุณจะกำลังสร้างรายงานโดยละเอียดหรือแดชบอร์ดแบบโต้ตอบ ไฟล์ Excel ที่มีโครงสร้างที่ดีก็สามารถสร้างความแตกต่างได้ คู่มือนี้จะแนะนำคุณเกี่ยวกับการเพิ่มและกำหนดรูปแบบกล่องข้อความโดยใช้ Aspose.Cells สำหรับ Java ซึ่งเป็นไลบรารีอันทรงพลังที่เชื่อมโยงแอปพลิเคชันของคุณกับไฟล์ Microsoft Excel ได้อย่างราบรื่น
@@ -189,11 +182,3 @@ Aspose.Cells สำหรับ Java มอบแพลตฟอร์มอเ�
 ## ทรัพยากร
 - [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [ดาวน์โหลด Aspose.Cells สำหรับ Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

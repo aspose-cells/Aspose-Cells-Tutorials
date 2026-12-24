@@ -24,10 +24,6 @@ title: Crear nuevo libro de trabajo en C# – Guía paso a paso
 url: /es/net/excel-workbook/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un nuevo libro de trabajo en C# – Guía completa de programación
 
 ¿Alguna vez necesitaste **crear un nuevo libro de trabajo** en C# pero no estabas seguro de qué objetos tocar primero? No estás solo; muchos desarrolladores se topan con esa barrera al automatizar archivos de Excel. En este tutorial recorreremos la creación de un libro de trabajo nuevo, la inserción de una tabla, la activación del auto‑filtro y, finalmente, **guardar el libro de trabajo como xlsx**—todo con código claro y ejecutable.
@@ -198,8 +194,3 @@ Comenzamos **creando un nuevo libro de trabajo**, luego aprendimos **cómo añad
 - **Leer libros de trabajo existentes** – reemplaza `new Workbook()` por `new Workbook("ExistingFile.xlsx")` para modificar archivos sobre la marcha.
 
 Siéntete libre de experimentar con estas ideas y no dudes en dejar un comentario si algo no está claro. ¡Feliz codificación y disfruta automatizando Excel con C#!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

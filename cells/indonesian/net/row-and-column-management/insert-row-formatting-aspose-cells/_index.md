@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sisipkan Baris dengan Pemformatan di Aspose.Cells .NET
 
 ## Bevezetés
@@ -105,12 +99,3 @@ Ya, penting untuk menutup aliran berkas untuk melepaskan sumber daya apa pun yan
 Aspose.Cells mendukung berbagai format, termasuk XLSX, CSV, dan PDF, antara lain.
 ### Bagaimana saya dapat mempelajari lebih lanjut tentang fitur Aspose.Cells?
 Anda dapat menjelajahi lebih banyak fitur dan fungsi dengan mengunjungi [dokumentáció](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

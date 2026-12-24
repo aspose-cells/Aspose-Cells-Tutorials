@@ -53,12 +53,6 @@ url: /fr/java/basic-excel-functions/average-function-in-excel/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Calculer la moyenne dans Excel avec Aspose.Cells pour Java
 
 ## Introduction à la fonction AVERAGE dans Excel
@@ -212,11 +206,3 @@ R : Pour une liste complète des fonctionnalités et des capacités avancées, c
 - [Tutoriels d'automatisation Excel et de traitement par lots pour Aspose.Cells Java](/cells/java/automation-batch-processing/)
 - [Maîtriser la manipulation des cellules du classeur avec Aspose.Cells en Java : Guide complet de l'automatisation Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Données à double tri efficaces dans Excel avec Aspose.Cells pour Java : Guide étape par étape](/cells/java/data-analysis/master-dual-sort-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

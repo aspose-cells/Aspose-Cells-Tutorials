@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel'i Otomatikleştirme: Formülleri Aralıklara Ayarlama
 
 ## giriiş
@@ -181,12 +174,3 @@ A5: Evet, ziyaret edin [Aspose Forum](https://forum.aspose.com/c/cells/9) Toplul
 - **Destek**: Aspose forumunda yardım alın
 
 Bu çözümü uygulayın ve Aspose.Cells'in veri işleme görevlerinizi nasıl dönüştürebileceğini keşfedin!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

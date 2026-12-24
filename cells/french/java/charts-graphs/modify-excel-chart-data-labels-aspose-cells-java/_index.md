@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment modifier les étiquettes de données d'un graphique Excel avec Aspose.Cells Java
 
 ## Introduction
@@ -202,11 +195,3 @@ Découvrez des fonctionnalités supplémentaires fournies par Aspose.Cells, tell
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 En utilisant Aspose.Cells pour Java, vous pouvez automatiser et améliorer vos flux de travail Excel avec précision et simplicité. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

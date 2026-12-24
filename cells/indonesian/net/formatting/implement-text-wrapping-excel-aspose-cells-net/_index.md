@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menerapkan Pembungkusan Teks di Excel dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -220,11 +213,3 @@ A5: Anda dapat mencari bantuan dari forum Aspose di mana anggota komunitas dan p
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Sekarang setelah Anda memiliki semua alat dan pengetahuan, cobalah menerapkan pembungkusan teks dalam proyek Excel Anda dengan Aspose.Cells untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

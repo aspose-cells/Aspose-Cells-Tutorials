@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Redigera intervall i Excel-arbetsblad
 
 ## Introduktion
@@ -158,11 +152,3 @@ Absolut! Du kan ladda ner en gratis provversion [här](https://releases.aspose.c
 
 ### Var kan jag hitta mer information om Aspose.Cells?  
 Du kan utforska hela dokumentationen [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

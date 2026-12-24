@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie manipulacji Excelem w Javie: zarządzanie kształtami i kontrolkami ActiveX za pomocą Aspose.Cells
 
 ## Wstęp
@@ -220,11 +213,3 @@ Spróbuj wdrożyć te rozwiązania w swoim kolejnym projekcie i poznaj dalsze fu
 - **Forum wsparcia**: [Społeczność wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z opanowaniem obsługi programu Excel w Javie dzięki Aspose.Cells już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

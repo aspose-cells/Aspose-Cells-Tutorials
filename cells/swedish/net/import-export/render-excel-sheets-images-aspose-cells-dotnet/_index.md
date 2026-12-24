@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man renderar Excel-ark som bilder med Aspose.Cells .NET för sömlös datavisualisering
 
 I dagens datadrivna värld är det avgörande att effektivt kommunicera insikter från komplexa datamängder. Visuella representationer av data, som diagram och bilder, gör det enklare att förmedla resultat. Om du arbetar med Excel-filer i .NET-applikationer och behöver ett smidigt sätt att konvertera kalkylblad till bilder, är den här handledningen för dig. Här utforskar vi hur man använder Aspose.Cells för .NET för att rendera Excel-ark som bilder med anpassningsbara alternativ.
@@ -216,11 +209,3 @@ A: Ja, genom att ställa in `OnlyArea` alternativet i din bildrenderingskonfigur
 - **Gratis provperiod:** [Aspose Gratis Testperioder](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens:** [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose-forum för .Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

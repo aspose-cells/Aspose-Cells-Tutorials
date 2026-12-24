@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET：加载不包含图表数据的工作簿
 
 在当今数据驱动的世界中，高效管理 Excel 工作簿对于希望简化数据处理工作流程的企业至关重要。然而，加载大型 Excel 文件有时会占用大量资源，而且没有必要，尤其是在您不需要工作簿中所有元素（例如图表）的情况下。本教程将指导您利用 Aspose.Cells for .NET 加载 Excel 工作簿，同时排除图表数据——此功能可显著提升性能和效率。
@@ -165,11 +158,3 @@ workbook.Save(OutputDir + "outputLoadTemplateWithoutCharts.pdf", SaveFormat.Pdf)
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 执行这些步骤以使用 Aspose.Cells for .NET 增强应用程序的数据处理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

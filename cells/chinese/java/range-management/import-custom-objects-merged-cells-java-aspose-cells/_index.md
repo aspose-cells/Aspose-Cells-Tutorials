@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 将自定义对象导入合并的 Excel 单元格
 ## 介绍
 您是否曾面临将数据高效导入 Excel 文件的挑战，尤其是在处理合并单元格时？如果没有合适的工具，这项任务可能会令人望而生畏。幸运的是，有了 Aspose.Cells for Java，您可以轻松简化这一流程。本指南将指导您如何使用 Aspose.Cells 将自定义对象导入 Excel 工作表中的合并区域。掌握此功能后，您将提升 Java 应用程序中的数据处理能力。
@@ -164,12 +157,3 @@ workbook.save(outDir + "sampleMergedTemplate_out.xlsx", SaveFormat.XLSX);
 - **临时执照：** [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 现在您已经掌握了知识和工具，深入研究您的项目并了解 Aspose.Cells 如何改变您的数据处理能力！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

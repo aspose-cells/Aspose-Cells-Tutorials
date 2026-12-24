@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filtrer les noms définis lors du chargement du classeur
 
 ## Introduction
@@ -115,11 +109,3 @@ Oui, vous pouvez essayer Aspose.Cells gratuitement pour tester ses fonctionnalit
 
 ### Où puis-je trouver plus d'exemples et de documentation ?
 Vous pouvez trouver une documentation complète et plus d'exemples sur la page de référence Aspose.Cells [ici](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

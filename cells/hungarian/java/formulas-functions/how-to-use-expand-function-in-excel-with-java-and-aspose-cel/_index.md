@@ -36,10 +36,6 @@ title: How to use expand function in Excel with Java and Aspose.Cells
 url: /hu/java/formulas-functions/how-to-use-expand-function-in-excel-with-java-and-aspose-cel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az expand függvényt Excelben Java-val és az Aspose.Cells-szel
 
 Ha **az expand függvényt szeretné használni Excelben** Java‑ból generált táblázatok létrehozásakor, ez az útmutató pontos lépéseket mutat. Megmutatjuk, hogyan hozhat létre egy munkafüzetet, hogyan szúrhat be egy `EXPAND` dinamikus‑tömb képletet, hogyan kényszerítheti a számítást, és hogyan olvashatja ki az eredményt – mindezt az Aspose.Cells for Java segítségével.
@@ -201,8 +197,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Expand Array in Excel with Java – Lépésről‑lépésre útmutató](/cells/english/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/)
 - [Dinamikus tömb képletek Java‑ban: Excel munkafüzet létrehozása és minden képlet kiszámítása](/cells/english/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/)
 - [Hogyan használjuk a SEQUENCE‑t Java Excel munkafüzetben – Lépésről‑lépésre útmutató](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

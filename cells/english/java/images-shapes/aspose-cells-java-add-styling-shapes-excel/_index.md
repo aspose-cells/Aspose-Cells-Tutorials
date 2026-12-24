@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add and Style Shapes in Excel Using Aspose.Cells Java
 
 ## Introduction
@@ -181,11 +174,3 @@ Experiment with different shape types and styles or integrate the library into l
 - **Download:** Access Aspose.Cells releases from [here](https://releases.aspose.com/cells/java/).
 - **Purchase:** For full features, consider purchasing a license [here](https://purchase.aspose.com/buy).
 - **Support:** Seek help on the [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

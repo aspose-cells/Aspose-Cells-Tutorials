@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Behärska villkorsstyrd formatering i Aspose.Cells Java: En komplett guide
 
 ## Introduktion
@@ -182,11 +175,3 @@ Ja, du kan referera till celler mellan olika ark med hjälp av vanliga Excel-ref
 
 **F4: Hur säkerställer jag kompatibilitet med äldre versioner av Excel när jag sparar arbetsböcker?**
 Ange önskat sparformat (t.ex. XLS eller XLSX) för att bibehålla kompatibilitet med olika Excel-versioner. Aspose.Cells stöder flera format.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

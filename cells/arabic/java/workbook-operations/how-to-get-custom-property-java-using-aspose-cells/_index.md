@@ -58,10 +58,6 @@ title: كيفية الحصول على خاصية مخصصة في جافا باس
 url: /ar/java/workbook-operations/how-to-get-custom-property-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الحصول على خاصية مخصصة java باستخدام Aspose.Cells
 
 إذا كنت بحاجة إلى **get custom property java** لملف عمل XLSB، فإن هذا الدليل يوضح لك حلاً كاملاً. سنستعرض كيفية **retrieve custom property value** من ورقة عمل باستخدام Aspose.Cells for Java.
@@ -231,8 +227,3 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 - [كيفية تصدير خصائص Excel المخصصة إلى PDF باستخدام Aspose.Cells للـ Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [إدارة الخصائص المخصصة لدفتر عمل Excel باستخدام Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [كيفية إنشاء دالة قيمة ثابتة مخصصة في Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

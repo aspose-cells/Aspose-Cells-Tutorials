@@ -46,10 +46,6 @@ title: 'Flat OPC 튜토리얼 Aspose: Java에서 Excel 워크북 로드'
 url: /ko/java/excel-import-export/flat-opc-tutorial-aspose-load-excel-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flat OPC 튜토리얼 Aspose – Java에서 Excel 워크북 로드하기
 
 Excel 파일을 zip 아카이브와 씨름하지 않고 **flat opc tutorial aspose** 하길 원하셨나요? 당신만 그런 것이 아닙니다. 많은 Java 개발자들이 버전 관리나 자동 diff를 위해 스프레드시트의 XML‑전용 표현이 필요하고, Aspose Cells가 이를 손쉽게 해줍니다.
@@ -198,8 +194,3 @@ Workbook saved as Flat OPC successfully.
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

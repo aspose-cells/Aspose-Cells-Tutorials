@@ -24,10 +24,6 @@ title: Cómo exportar pivot a PNG en C# – Guía paso a paso
 url: /es/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # cómo exportar una tabla dinámica a PNG en C# – Tutorial completo
 
 ¿Alguna vez te has preguntado **cómo exportar una tabla dinámica** de una hoja de Excel como un archivo PNG nítido? No eres el único—los desarrolladores a menudo necesitan una visual rápida de una tabla dinámica para informes, paneles o adjuntos de correo electrónico. ¿La buena noticia? Con Aspose.Cells puedes cargar el libro de Excel, obtener la primera tabla dinámica, convertirla en una imagen y **guardar la imagen de la tabla dinámica** en solo unas pocas líneas de C#.
@@ -240,8 +236,3 @@ Pruébalos y deja que las imágenes hablen por ti en tu próximo panel.
 ---
 
 ![ejemplo de salida de exportar tabla dinámica](assets/pivot-export-example.png "ejemplo de salida de exportar tabla dinámica")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

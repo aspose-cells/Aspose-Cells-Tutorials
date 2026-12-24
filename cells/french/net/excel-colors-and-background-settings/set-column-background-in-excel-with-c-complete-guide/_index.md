@@ -54,10 +54,6 @@ title: Définir l'arrière-plan d'une colonne dans Excel avec C# – Guide compl
 url: /fr/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le fond de colonne dans Excel avec C# – Guide complet
 
 Vous avez déjà eu besoin de **set column background** dans une feuille de calcul Excel depuis C# mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul—de nombreux développeurs rencontrent ce problème lorsqu'ils essaient pour la première fois de styliser des feuilles de calcul de manière programmatique. La bonne nouvelle ? En quelques lignes de code, vous pouvez **style specific column**, changer le **background color excel column**, et même **import datatable excel** en une seule opération fluide.
@@ -274,8 +270,3 @@ N'hésitez pas à ajuster les couleurs, à étendre le tableau de styles, ou à 
 - [Comment définir la largeur de colonne Excel en pixels avec Aspose.Cells .NET | Guide pour les développeurs](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
 - [Comment définir la largeur de colonne dans Excel avec Aspose.Cells pour .NET - Guide complet](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
 - [Définir les largeurs de colonne Excel en pixels avec Aspose.Cells pour .NET | Guide étape par étape](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

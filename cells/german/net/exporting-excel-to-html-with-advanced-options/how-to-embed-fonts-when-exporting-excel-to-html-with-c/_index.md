@@ -40,10 +40,6 @@ title: Wie man Schriftarten beim Exportieren von Excel nach HTML mit C# einbette
 url: /de/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten beim Exportieren von Excel nach HTML mit C# einbettet
 
 Wenn Sie **Schriftarten einbetten** in einer aus einer Excel‑Arbeitsmappe generierten HTML‑Datei benötigen, zeigt dieses Tutorial die genauen Schritte. Der Export von Excel nach HTML entfernt häufig benutzerdefinierte Schriftarten, was die visuelle Treue der ursprünglichen Tabelle beeinträchtigt. Durch die richtige Konfiguration der Optionen können Sie jede Schriftart direkt im HTML‑Ausgabe erhalten.
@@ -223,8 +219,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Excel nach HTML exportiert – Vollständiger Programmierleitfaden](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
 - [Wie man Excel nach HTML exportiert – Schritt‑für‑Schritt‑Leitfaden](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [Wie man Schriftarten beim Konvertieren von Excel zu PDF einbettet – Vollständiger Leitfaden](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

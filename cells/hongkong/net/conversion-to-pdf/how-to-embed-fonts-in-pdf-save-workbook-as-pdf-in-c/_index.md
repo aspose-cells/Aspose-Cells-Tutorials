@@ -20,10 +20,6 @@ title: 如何在 PDF 中嵌入字型 – 使用 C# 將工作簿另存為 PDF
 url: /zh-hant/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 PDF 中嵌入字型 – 在 C# 中將活頁簿儲存為 PDF
 
 有沒有想過在將 Excel 試算表匯出為 PDF 時 **如何嵌入字型**？你並不孤單。許多開發者在將活頁簿儲存為 PDF 後會看到令人頭疼的「缺少字型」警告，結果發現檔案在其他機器上顯示不正確。
@@ -217,8 +213,3 @@ namespace PdfExportDemo
 我們已說明在使用 Aspose.Cells **將活頁簿儲存為 PDF** 時 **如何嵌入字型**，逐行解析程式碼，並說明為何嵌入字型對於可靠的 **convert excel to pdf** 工作流程至關重要。現在你知道如何 **export spreadsheet to pdf**、驗證嵌入情況，並能處理自訂字型或大型活頁簿等常見問題。  
 
 接下來，你可以探索加入頁首/頁尾、以密碼保護 PDF，或一次批次處理多本活頁簿。Each
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

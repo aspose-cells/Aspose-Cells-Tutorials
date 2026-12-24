@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accéder à toutes les plages nommées dans Excel
 
 ## Introduction
@@ -81,11 +75,3 @@ Aspose.Cells propose un essai gratuit, mais une licence est requise pour une uti
 Vous pouvez visiter le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des informations plus détaillées.
 ### Que dois-je faire si je rencontre des problèmes ?
 Si vous rencontrez des difficultés, vous pouvez demander de l'aide dans le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

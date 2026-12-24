@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Excel 匯出為 XML Java
-
 
 在本綜合指南中，我們將引導您完成使用 Aspose.Cells for Java 將 Excel 資料匯出為 XML 的過程。透過詳細的解釋和原始程式碼範例，您將很快掌握這項基本任務。
 
@@ -124,11 +117,3 @@ public class ExcelToXMLExporter {
 
 ### 5. 使用 Aspose.Cells for Java 有任何許可要求嗎？
    是的，您需要從 Aspose 獲得有效許可證才能在生產環境中使用該庫。請訪問他們的網站以了解許可詳細資訊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

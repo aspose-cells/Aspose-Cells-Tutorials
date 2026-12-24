@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsblattsicherheit
 
 ## Einführung
@@ -77,11 +71,3 @@ Erfahren Sie in diesem Schritt-für-Schritt-Tutorial, wie Sie beim Schreibschutz
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET ein Passwort hinzufügen, um ein Excel-Arbeitsblatt vollständig zu schützen.
 ### [Excel-Headerzeile mit Aspose.Cells in C# sperren](./how-to-lock-excel-header-row-with-aspose-cells-in-c/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET die Kopfzeile eines Excel‑Blatts in C# sperren, um sie vor Änderungen zu schützen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: สร้างเทมเพลต Excel ด้วย Smart Markers ใ
 url: /th/net/smart-markers-dynamic-data/create-excel-template-with-smart-markers-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างเทมเพลต Excel ด้วย Smart Markers ใน C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **create excel template** ที่สามารถตอบสนองต่อข้อมูลได้แบบเรียลไทม์เป็นอย่างไร? คุณไม่ได้เป็นคนเดียว—นักพัฒนาจำนวนมากเจออุปสรรคเมื่อจำเป็นต้องใช้สเปรดชีตที่ใช้ซ้ำได้และเปลี่ยนเนื้อหาตามค่าที่ป้อนเข้ามา  
@@ -237,8 +233,3 @@ Open the file and you’ll see "High" in cell A1.
 - [Excel Automation&#58; สร้าง Workbook และเพิ่ม ListBox ด้วย Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [สร้างและบันทึก Excel Workbook เป็น PDF ใน ASP.NET ด้วย Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [เติมข้อมูลลงใน Excel ด้วย Aspose.Cells และ Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

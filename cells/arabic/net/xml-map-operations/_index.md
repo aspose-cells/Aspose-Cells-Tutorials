@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عمليات خريطة XML
 
 ## مقدمة
@@ -38,11 +32,3 @@
 تعرّف على كيفية الحصول على مسار XML من جدول كائنات القائمة في Excel باستخدام Aspose.Cells لـ .NET. دليل خطوة بخطوة لمطوري .NET.
 ### [استعلام عن مناطق الخلايا المرسومة على مسار خريطة XML باستخدام Aspose.Cells](./query-cell-areas-mapped-to-xml-map-path/)
 تعرّف على كيفية استعلام مساحات الخلايا المُعَيَّنة بـ XML في Excel باستخدام Aspose.Cells لـ .NET. يساعدك هذا الدليل المُفصَّل على استخراج بيانات XML المُهيكلة بسلاسة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

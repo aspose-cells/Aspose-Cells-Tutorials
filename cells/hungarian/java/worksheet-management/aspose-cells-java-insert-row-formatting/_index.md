@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sor beszúrása formázással az Aspose.Cells Java használatával
 
 ## Bevezetés
@@ -158,11 +151,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan szúrhatunk be formázott s
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/cells/9)
 
 Készen állsz arra, hogy ezt a megoldást implementáld a Java alkalmazásodban? Próbáld ki, és nézd meg, hogyan egyszerűsítheti az Aspose.Cells az Excel fájlok kezelését!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

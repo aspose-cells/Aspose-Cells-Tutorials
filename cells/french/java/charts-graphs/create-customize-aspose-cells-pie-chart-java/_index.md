@@ -44,10 +44,6 @@ url: /fr/java/charts-graphs/create-customize-aspose-cells-pie-chart-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un diagramme circulaire java avec Aspose.Cells
 
 ## Introduction
@@ -272,11 +268,3 @@ Vous disposez maintenant d’une recette complète, de bout en bout, pour **cré
 - [Personnaliser les étiquettes de données des graphiques Excel avec Aspose.Cells pour Java&#58; guide étape par étape](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Créer des graphiques Excel dynamiques avec Aspose.Cells Java&#58; guide complet pour les développeurs](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Créer et personnaliser des classeurs Excel avec Aspose.Cells Java&#58; guide étape par étape](/cells/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Konversi Kalender Jepang di C# – Panduan Lengkap
 url: /id/net/excel-custom-number-date-formatting/japanese-calendar-conversion-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konversi Kalender Jepang di C# – Panduan Lengkap
 
 Pernah membutuhkan **japanese calendar conversion** saat mengambil data dari lembar Excel? Anda bukan satu‑satunya yang kebingungan bagaimana mengubah “Reiwa 3‑04‑01” menjadi `DateTime` .NET yang tepat. Dalam tutorial ini kita akan membahas solusi bersih dari awal hingga akhir yang tidak hanya mengonversi tanggal era Jepang tetapi juga menunjukkan cara **extract datetime from excel** dari sel menggunakan Aspose.Cells. Pada akhir tutorial Anda akan memiliki aplikasi konsol yang siap dijalankan serta pemahaman kuat mengapa pengaturan budaya penting.
@@ -261,17 +257,10 @@ Apa selanjutnya? Cobalah memuat workbook dunia nyata, konversi seluruh kolom, at
 
 Ada trik yang ingin Anda bagikan? Tinggalkan komentar, dan selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Master the 1904 Date System in Excel Using Aspose.Cells Java for Effective Cell Operations](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [Excel Cell Reference Conversion Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/cell-operations/excel-cell-reference-conversion-aspose-cells-net/)
 - [Master HTML to Excel Conversion Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/aspose-cells-net-html-layout-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

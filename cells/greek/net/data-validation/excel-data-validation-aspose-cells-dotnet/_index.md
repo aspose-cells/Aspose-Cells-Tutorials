@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Επικύρωση δεδομένων στο Excel με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -239,11 +232,3 @@ workbook.Save(outputDir + "/output.out.xlsx");
 
 2. **Μπορούν οι επικυρώσεις να εφαρμοστούν δυναμικά με βάση τις αλλαγές δεδομένων;**
    Ναι, χρησιμοποιήστε χειριστές συμβάντων για δυναμικό χειρισμό αλλαγών δεδομένων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

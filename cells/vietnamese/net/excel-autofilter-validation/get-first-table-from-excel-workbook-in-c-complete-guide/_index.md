@@ -33,10 +33,6 @@ title: Lấy Bảng Đầu Tiên từ Sổ làm việc Excel trong C# – Hướ
 url: /vi/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy Bảng Đầu Tiên từ Sổ Excel trong C# – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **get first table** từ một sổ Excel trong C# nhưng không chắc cách loại bỏ hàng AutoFilter phiền phức không? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp cùng một khó khăn khi họ nhập bảng tính để báo cáo hoặc thực hiện các nhiệm vụ di chuyển dữ liệu.  
@@ -299,8 +295,3 @@ Nếu bạn thấy hướng dẫn này hữu ích, hãy cho sao, chia sẻ với
 - [Cách Thực Hiện AutoFilter trong Excel bằng Aspose.Cells cho .NET (Hướng Dẫn Phân Tích Dữ Liệu)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Cách Thực Hiện Excel Autofilter 'EndsWith' Sử Dụng Aspose.Cells cho .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
 - [Cách Sử Dụng Autofilter Not Contains trong Aspose.Cells .NET cho Phân Tích Dữ Liệu Excel](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

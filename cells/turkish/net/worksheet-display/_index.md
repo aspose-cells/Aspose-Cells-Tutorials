@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfası Görünümü
 
 ## giriiş
@@ -80,11 +74,3 @@ Bu kapsamlı, adım adım eğitimde Aspose.Cells for .NET kullanarak çalışma 
 Aspose.Cells for .NET kullanarak çalışma sayfası bölmelerini adım adım nasıl böleceğinizi öğrenin. Gelişmiş veri analizi ve görünüm özelleştirmesi için mükemmeldir.
 ### [Çalışma Sayfasına Yakınlaştırma Faktörünü Uygula](./apply-zoom-factor/)
 Aspose.Cells for .NET kullanarak Excel çalışma sayfalarının yakınlaştırma faktörünü ayarlamayı öğrenin. İyileştirilmiş okunabilirlik ve veri sunumu için adım adım kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

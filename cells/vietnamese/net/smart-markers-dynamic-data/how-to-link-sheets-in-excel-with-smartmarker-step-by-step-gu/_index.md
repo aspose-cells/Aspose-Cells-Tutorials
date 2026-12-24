@@ -50,10 +50,6 @@ title: Cách liên kết các sheet trong Excel bằng SmartMarker – Hướng 
 url: /vi/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Liên Kết Các Sheet trong Excel bằng SmartMarker – Hướng Dẫn Từng Bước
 
 Bạn đã bao giờ tự hỏi **cách liên kết các sheet** trong Excel mà không cần sao chép hàng thủ công hoặc viết vô số vòng lặp VBA? Bạn không phải là người duy nhất. Hầu hết các nhà phát triển gặp khó khăn khi họ cần một báo cáo master‑detail sạch sẽ, luôn đồng bộ khi dữ liệu thay đổi. Tin tốt là gì? SmartMarkerProcessor thực hiện phần việc nặng cho bạn, biến một vài dòng C# thành một workbook master‑detail đầy đủ.
@@ -218,8 +214,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Master External Link Formulas in Excel Using Aspose.Cells for Java](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
 - [Master Dynamic Excel Sheets in Java with Aspose.Cells&#58; A Comprehensive Guide](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Master Dynamic Excel Reports Using Aspose.Cells Java&#58; Named Ranges & Complex Formulas](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

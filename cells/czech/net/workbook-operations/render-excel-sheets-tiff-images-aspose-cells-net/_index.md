@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak převést excelovské listy do obrázků TIFF pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -187,11 +180,3 @@ Jste připraveni ponořit se hlouběji? Zkuste implementovat toto řešení ve s
 
 ## Zdroje
 - **Dokumentace**Prozkoumejte komplexní průvodce na adrese [Dokumentace k Aspose.Cells](https://docs.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java でカスタム静的値関数を作成する方法
 
 ## 導入
@@ -179,12 +172,3 @@ public class Main {
 ## FAQセクション
 1. **Aspose.Cells for Java とは何ですか?**
    - 開発者がプログラムによって Excel ファイルを作成、変更、変換できるようにするライブラリ。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

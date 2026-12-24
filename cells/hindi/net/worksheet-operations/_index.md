@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कार्यपत्रक संचालन
 
 ## परिचय
@@ -78,11 +72,3 @@
 .NET के लिए Aspose.Cells का उपयोग करके C# में वर्कशीट का नाम बदलने की पूरी प्रक्रिया सीखें। चरण-दर-चरण मार्गदर्शिका।
 ### [प्रति आइटम वर्कशीट बनाएं – C# में वर्कशीट दोहराना](./create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 Aspose.Cells for .NET का उपयोग करके C# में प्रत्येक आइटम के लिए वर्कशीट बनाना और दोहराना सीखें। चरण‑दर‑चरण मार्गदर्शिका।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

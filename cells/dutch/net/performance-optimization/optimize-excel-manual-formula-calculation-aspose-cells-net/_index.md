@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimaliseer Excel met handmatige formuleberekening met Aspose.Cells voor .NET
 
 ## Invoering
@@ -155,11 +148,3 @@ Door de formuleberekeningsmodus van uw Excel-werkmap in te stellen op handmatig 
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Deze zelfstudie is bedoeld om een solide basis te bieden voor het optimaliseren van Excel-werkmappen met Aspose.Cells, zodat u de prestaties en functionaliteit van uw toepassingen kunt verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

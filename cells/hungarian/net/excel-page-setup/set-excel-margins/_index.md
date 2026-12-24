@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel margók beállítása
 
 ## Bevezetés
@@ -147,11 +141,3 @@ Sajnos a margóbeállítások általában az egész munkalapra vonatkoznak, nem 
 
 ### Milyen formátumokban menthetem el az Excel fájljaimat?
 Az Aspose.Cells különféle formátumokat támogat, beleértve az XLS, XLSX, CSV és PDF fájlokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

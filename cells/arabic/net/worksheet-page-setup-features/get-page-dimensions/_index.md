@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحصول على أبعاد الصفحة من ورقة العمل
 
 ## مقدمة
@@ -85,11 +79,3 @@ Console.WriteLine("PaperLetter: " + sheet.PageSetup.PaperWidth + "x" + sheet.Pag
 على الرغم من أن Aspose.Cells لا يوفر معاينة رسومية، إلا أنه يمكنك إعداد التخطيطات برمجيًا واستخدام معاينات الطباعة في Excel.
 ### كيف أقوم بتثبيت Aspose.Cells لـ .NET؟  
 يمكنك تثبيت Aspose.Cells باستخدام NuGet Package Manager في Visual Studio أو تنزيل DLL من [صفحة تنزيل Aspose.Cells](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

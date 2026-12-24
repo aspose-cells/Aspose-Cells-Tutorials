@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Çalışma Sayfasına Spinner Denetimi Ekleme
 
 ## giriiş
@@ -128,11 +122,3 @@ Aspose.Cells ücretsiz deneme sunuyor ancak üretim kullanımı için ücretli b
 Destek için şu adresi ziyaret edin: [Aspose forumu](https://forum.aspose.com/c/cells/9) Sorularınızı sorabileceğiniz ve cevap bulabileceğiniz yer.
 ### Aynı çalışma sayfasına birden fazla Spinner eklemek mümkün müdür?
 Kesinlikle! Her kontrol için aynı adımları izleyerek ihtiyacınız kadar Spinner ekleyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

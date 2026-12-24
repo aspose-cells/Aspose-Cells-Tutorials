@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengaturan Halaman Excel
 
 ## Bevezetés
@@ -60,7 +54,6 @@ Memformat dokumen Excel Anda dengan benar sering kali dapat menjadi pembeda anta
 
 Dengan begitu banyak tutorial yang tersedia, menguasai Aspose.Cells untuk .NET tidak harus menjadi tugas yang sulit. Setiap panduan dirancang untuk memberikan kejelasan dan solusi praktis yang meningkatkan keterampilan manajemen spreadsheet Anda. Dari pengaturan pencetakan hingga dimensi halaman, setiap tutorial membawa Anda lebih dekat untuk menjadi seorang profesional Excel. Jadi, apakah Anda siap untuk memberikan spreadsheet Anda peningkatan yang layak? Mulailah menjelajahi tutorial kami hari ini dan buka potensi manajemen data Anda! 
 
-
 ## Oktatóanyagok 
 | Cím | Leírás |
 | --- | --- |
@@ -82,11 +75,3 @@ Dengan begitu banyak tutorial yang tersedia, menguasai Aspose.Cells untuk .NET t
 | [Mengatur Kualitas Cetak Excel](./set-excel-print-quality/) Pelajari cara mengatur kualitas cetak Excel menggunakan Aspose.Cells untuk .NET dengan panduan langkah demi langkah kami. Teknik pengodean sederhana untuk hasil cetak yang lebih baik. |  
 | [Mengatur Judul Cetak Excel](./set-excel-print-title/) | Pelajari cara mengatur judul cetak Excel secara efisien menggunakan Aspose.Cells untuk .NET. Sederhanakan proses pencetakan Anda dengan panduan langkah demi langkah kami. |  
 | [Mengatur Faktor Skala Excel](./set-excel-scaling-factor/) | Pelajari cara mudah memanipulasi file Excel dan menyesuaikan faktor skala menggunakan Aspose.Cells untuk .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

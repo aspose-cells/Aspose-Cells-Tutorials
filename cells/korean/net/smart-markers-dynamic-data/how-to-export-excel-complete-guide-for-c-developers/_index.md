@@ -22,10 +22,6 @@ title: Excel 내보내기 방법 – C# 개발자를 위한 완전 가이드
 url: /ko/net/smart-markers-dynamic-data/how-to-export-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 내보내기 – C# 개발자를 위한 완전 가이드
 
 C# 애플리케이션에서 COM interop이나 복잡한 CSV 해킹 없이 **Excel을 내보내는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 즉석에서 깔끔한 스프레드시트를 생성해야 할 때, 특히 출력이 사전에 디자인된 템플릿과 일치해야 할 경우 벽에 부딪히곤 합니다.
@@ -260,8 +256,3 @@ A: Smart Marker 엔진은 디테일 블록을 빈 상태로 남깁니다. 플레
 --- 
 
 ![Excel 내보내기 예시](excel-export.png){alt="Excel 내보내기 예시"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

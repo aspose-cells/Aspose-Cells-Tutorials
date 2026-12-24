@@ -7,12 +7,6 @@ weight: 12
 url: /net/file-handling/file-saving-file-to-stream/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Saving File to Stream
 
 ## Introduction
@@ -93,11 +87,3 @@ Yes, you can use it with limitations by signing up for a [free trial](https://re
 You can seek help from the [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
 ### How can I obtain a temporary license for Aspose.Cells?
 You can apply for a [temporary license](https://purchase.aspose.com/temporary-license/) if you need it for evaluation purposes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

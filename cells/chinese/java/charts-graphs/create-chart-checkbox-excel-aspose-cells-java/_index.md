@@ -44,10 +44,6 @@ url: /zh/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何创建带复选框的交互式 Excel 图表
 
 ## 介绍
@@ -341,11 +337,3 @@ public class ChartWithCheckbox {
 - [如何使用 Aspose.Cells for Java 在 Excel 中添加复选框：分步指南](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
 - [使用 Aspose.Cells Java 创建动态 Excel 图表：面向开发者的综合指南](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [使用 Aspose.Cells Java 为 Excel 图表添加数据标签](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

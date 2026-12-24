@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyesuaikan Baris Secara Otomatis untuk Sel yang Digabungkan Aspose.Cells .NET
 
 ## Bevezetés
@@ -146,11 +140,3 @@ Anda dapat menginstalnya dengan mudah menggunakan NuGet di Visual Studio dengan 
 Dirancang utama untuk .NET, Aspose.Cells juga dapat digunakan dengan bahasa lain yang kompatibel dengan .NET seperti C# dan VB.NET.
 ### Hol találok támogatást az Aspose.Cells-hez?
 Anda dapat menemukan bantuan dan sumber daya di forum Aspose [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

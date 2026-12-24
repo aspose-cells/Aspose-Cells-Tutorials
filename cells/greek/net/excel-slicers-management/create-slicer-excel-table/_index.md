@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αναλυτή για πίνακα Excel στο Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -106,11 +100,3 @@ Console.WriteLine("CreateSlicerToExcelTable executed successfully.");
   
 ### Πώς μπορώ να αναζητήσω υποστήριξη για το Aspose.Cells;
 Μπορείτε να λάβετε βοήθεια μέσω του ειδικού φόρουμ υποστήριξης που διατίθεται [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

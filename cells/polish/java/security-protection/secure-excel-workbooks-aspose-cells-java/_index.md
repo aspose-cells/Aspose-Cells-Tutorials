@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zabezpiecz swoje skoroszyty programu Excel za pomocą Aspose.Cells w Javie
 
 ## Jak utworzyć i zabezpieczyć przed zapisem skoroszyt z autorem za pomocą Aspose.Cells Java
@@ -134,11 +127,3 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak zabezpieczyć sk
 - [Kup licencję](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/java/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modyfikuj wykres kołowy
 
 ## Wstęp
@@ -183,11 +177,3 @@ Wsparcie możesz znaleźć na forach Aspose, gdzie członkowie społeczności i 
 
 ### Czy muszę mieć zainstalowany program Microsoft Excel, aby korzystać z Aspose.Cells?  
 Nie, Aspose.Cells działa niezależnie od Microsoft Excel. Nie musisz go instalować w swoim systemie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

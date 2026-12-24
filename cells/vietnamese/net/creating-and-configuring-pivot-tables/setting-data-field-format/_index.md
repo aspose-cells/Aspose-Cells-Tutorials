@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập Định dạng Trường Dữ liệu theo Chương trình trong .NET
 
 ## Giới thiệu
@@ -119,11 +113,3 @@ Nó hỗ trợ nhiều định dạng khác nhau bao gồm XLS, XLSX, CSV, v.v.
 Bạn có một vài lựa chọn! Bạn có thể mua giấy phép trên [Mua trang](https://purchase.aspose.com/buy). Ngoài ra, một [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) cũng có sẵn.
 ### Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?
 Bạn có thể tìm thấy sự hỗ trợ trên [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

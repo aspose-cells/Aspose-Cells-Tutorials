@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak załadować kod HTML do programu Excel za pomocą Aspose.Cells dla platformy .NET: przewodnik po precyzyjnej konfiguracji
 
 ## Wstęp
@@ -167,12 +160,3 @@ Aby odkryć więcej funkcji i możliwości, rozważ zapoznanie się z dodatkowym
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Teraz, gdy dysponujesz już wiedzą, możesz wypróbować te rozwiązania w swoich projektach i cieszyć się bezproblemową konwersją plików HTML do programu Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

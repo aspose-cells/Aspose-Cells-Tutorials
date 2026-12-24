@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz plik w formacie PDF
 
 ## Wstęp
@@ -90,11 +84,3 @@ Oprócz formatu PDF możesz zapisywać pliki w różnych formatach, takich jak X
 Możesz się z nimi skontaktować za pośrednictwem [forum wsparcia](https://forum.aspose.com/c/cells/9) po pomoc.
 ### Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?
 Ten [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) jest doskonałym źródłem różnorodnych przykładów kodu i samouczków.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

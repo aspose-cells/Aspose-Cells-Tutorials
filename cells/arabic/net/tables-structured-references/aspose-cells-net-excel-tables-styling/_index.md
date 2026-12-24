@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء جداول Excel وتنسيقها باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -202,12 +195,3 @@ workbook.Save(Path.Combine(outputDir, "styled_output.xlsx"));
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 باتباعك هذا الدليل، تكون قد خطوت خطوةً هامةً نحو إتقان Aspose.Cells لـ .NET. استكشف المزيد لاكتشاف إمكانياته الكاملة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

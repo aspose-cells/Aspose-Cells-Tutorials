@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Tombol ke Lembar Kerja di Excel
 
 ## Bevezetés
@@ -123,11 +117,3 @@ Használd a `PlacementType.Move` properti untuk memungkinkan tombol diubah ukura
 Tentu saja! Anda dapat menambahkan tombol sebanyak yang Anda perlukan dengan memanggil `AddButton` metode beberapa kali.
 ### Bisakah saya menyesuaikan tampilan tombol lebih lanjut?
 Ya, Anda dapat mengubah banyak properti, termasuk warna latar belakang, gaya batas, dan banyak lagi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

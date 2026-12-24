@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells .NET: filtraggio e recupero degli indici di riga nascosti
 
 Nell'attuale mondo basato sui dati, lavorare in modo efficiente con i file Excel è fondamentale sia per le aziende che per gli sviluppatori. Che si tratti di automatizzare report o analizzare set di dati, la possibilità di manipolare i fogli di calcolo Excel a livello di programmazione può far risparmiare innumerevoli ore di lavoro. Questo tutorial vi guiderà nell'utilizzo di Aspose.Cells .NET per applicare filtri e recuperare indici di riga nascosti in modo efficiente.
@@ -172,11 +165,3 @@ Pronti ad andare oltre? Esplorate altre funzionalità di Aspose.Cells immergendo
 - **Acquisto e prova**: Per le licenze, visitare [Acquisto Aspose](https://purchase.aspose.com/buy) e prova con un [Licenza di prova gratuita](https://releases.aspose.com/cells/net/)
 
 Intraprendi oggi stesso il tuo viaggio per padroneggiare la manipolazione dei dati Excel utilizzando Aspose.Cells per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

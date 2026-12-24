@@ -23,10 +23,6 @@ title: استخراج التاريخ من إكسل في C# – دليل خطوة
 url: /ar/net/data-loading-and-parsing/extract-date-from-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج التاريخ من Excel – دليل برمجة كامل
 
 هل احتجت يوماً إلى **استخراج التاريخ من Excel** لكنك لم تكن متأكدًا من كيفية التعامل مع الصيغ الخاصة بالثقافات؟ لست وحدك. سواء كنت تستخرج فترة مالية من جدول بيانات ياباني أو تقوم ببساطة بتوحيد التواريخ لخط أنابيب تقارير، فإن الحيلة هي تحميل المصنف بشكل صحيح، قراءة الخلية المناسبة، وإخبار .NET أي ثقافة يجب استخدامها.
@@ -213,8 +209,3 @@ class ExcelDateExtractor
 ---  
 
 ![مثال استخراج التاريخ من Excel](image.png "استخراج التاريخ من Excel"){: alt="استخراج التاريخ من Excel"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

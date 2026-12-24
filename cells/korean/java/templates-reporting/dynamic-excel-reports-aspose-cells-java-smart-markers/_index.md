@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 및 스마트 마커를 사용하여 동적 Excel 보고서 만들기
 
 ## 소개
@@ -235,11 +228,3 @@ A: 네, Aspose.Cells는 Spring Boot와 같은 프레임워크를 사용하는 �
 
 **질문: Aspose.Cells의 라이선스 옵션은 무엇인가요?**
 답변: 무료 체험판, 임시 라이선스, 정식 구매 등의 옵션이 있습니다. 방문하세요 [Aspose 웹사이트](https://purchase.aspose.com/buy) 자세한 내용은.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

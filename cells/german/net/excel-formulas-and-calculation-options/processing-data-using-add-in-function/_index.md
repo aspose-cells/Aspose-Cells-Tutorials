@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verarbeiten von Daten mithilfe der Add-In-Funktion in Excel
 
 ## Einführung
@@ -115,11 +109,3 @@ Absolut! Sie können eine kostenlose Testversion von Aspose.Cells erhalten [Hier
 Sie finden Unterstützung für Aspose.Cells über deren [Support-Forum](https://forum.aspose.com/c/cells/9).
 ### Wo kann ich Aspose.Cells kaufen?
 Sie können Aspose.Cells direkt von der Website kaufen [Hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

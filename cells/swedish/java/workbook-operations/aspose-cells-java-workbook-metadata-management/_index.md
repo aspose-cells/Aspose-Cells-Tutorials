@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra hantering av metadata i arbetsböcker i Java med Aspose.Cells
 
 ## Introduktion
@@ -179,11 +172,3 @@ A5: Besök [Asposes supportforum](https://forum.aspose.com/c/cells/9) för samh�
 - **Gratis provperiod:** Börja med en gratis provperiod för att testa Aspose.Cells funktioner.
 - **Tillfällig licens:** Ansök om en tillfällig licens för fördjupad utvärdering.
 - **Stöd:** Få tillgång till stöd från samhället och professionellt stöd genom [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filter Otomatis dan Validasi Excel
 
 ## Bevezetés
@@ -43,13 +39,6 @@ Pelajari cara mengekstrak tabel pertama dari workbook Excel menggunakan Aspose.C
 ### [Cara Menggunakan AutoFilter dalam Otomatisasi Excel C# – Panduan Lengkap Langkah demi Langkah](./how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
 Panduan lengkap langkah demi langkah menggunakan AutoFilter dalam otomatisasi Excel dengan C# dan Aspose.Cells.
 
-
-
-
-
-
-
-
 ### [Menghapus Autofilter Excel di C# – Panduan Lengkap Langkah demi Langkah](./remove-autofilter-excel-in-c-complete-step-by-step-guide/)
 Panduan lengkap untuk menghapus autofilter pada file Excel menggunakan Aspose.Cells di C# dengan contoh kode langkah demi langkah.
 ### [Hapus AutoFilter di Excel dengan C# – Panduan Langkah demi Langkah](./remove-autofilter-in-excel-with-c-step-by-step-guide/)
@@ -64,10 +53,3 @@ Pelajari cara menyembunyikan panah filter di Excel menggunakan C# dengan Aspose.
 Pelajari cara menambahkan tabel ke Excel, menghapus autofilter, dan menyimpan file menggunakan Aspose.Cells for .NET.
 ### [Hapus autofilter dari Excel di C# – panduan lengkap](./remove-autofilter-from-excel-in-c-complete-guide/)
 Pelajari cara menghapus autofilter di Excel menggunakan Aspose.Cells dengan C# dalam panduan lengkap ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

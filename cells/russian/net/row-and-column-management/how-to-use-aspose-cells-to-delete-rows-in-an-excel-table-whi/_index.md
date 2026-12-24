@@ -37,10 +37,6 @@ title: Как использовать Aspose.Cells для удаления ст
 url: /ru/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать Aspose.Cells для удаления строк в таблице Excel, сохраняя заголовок
 
 Если вам нужно **aspose cells delete rows** из таблицы, но сохранить строку заголовка, это руководство показывает полное, готовое к запуску решение. Вы увидите, почему прямой вызов `ListObject.DeleteRows` не работает, когда таблица защищена, и как обойти это ограничение без ущерба целостности данных.
@@ -273,8 +269,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo gestionar la compatibilidad de tablas dinámicas de Excel con Aspose.Cells para .NET
 ## Introducción
 Trabajar con archivos de Excel suele implicar problemas de compatibilidad al gestionar tablas dinámicas en distintas versiones o plataformas de Excel. Las diferencias en el manejo de datos entre versiones anteriores, como Excel 2003, y las más recientes pueden causar complicaciones. Esta guía le mostrará cómo gestionar estos desafíos con Aspose.Cells para .NET.
@@ -163,12 +156,3 @@ R: Sí, puedes ajustar estilos como el tamaño de fuente, el color y aplicar aju
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Comience hoy mismo a dominar la gestión de archivos de Excel con Aspose.Cells para .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

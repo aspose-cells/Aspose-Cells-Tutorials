@@ -21,10 +21,6 @@ title: تحليل تواريخ العصور اليابانية في إكسل –
 url: /ar/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحليل تواريخ العصور اليابانية – دليل C# كامل
 
 هل احتجت يومًا إلى **تحليل تواريخ العصور اليابانية** من ورقة Excel وتساءلت لماذا تتحول القيم إلى أرقام غريبة؟ لست وحدك. يواجه العديد من المطورين هذه المشكلة عندما لا يتعرف محلل `DateTime` الافتراضي على النمط “Reiwa 1/04/01” المستخدم في التقويمات اليابانية.  
@@ -237,8 +233,3 @@ Workbook saved as japan_dates_converted.xlsx
 جرّبه، عدّل الخيارات، ودع المكتبة تقوم بالعمل الشاق. Happy coding!  
 
 ![لقطة شاشة لتواريخ العصور اليابانية التي تم تحليلها في نافذة وحدة التحكم – مثال تحليل تواريخ العصور اليابانية](/images/parse-japanese-era-dates.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

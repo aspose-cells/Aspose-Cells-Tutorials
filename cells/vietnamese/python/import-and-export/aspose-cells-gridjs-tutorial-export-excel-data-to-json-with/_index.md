@@ -49,10 +49,6 @@ title: Hướng dẫn Aspose Cells GridJs – Xuất dữ liệu Excel sang JSON
 url: /vi/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn Aspose Cells GridJs – Xuất dữ liệu Excel dưới dạng JSON với tải lười
 
 Bạn đã bao giờ tự hỏi làm thế nào **xuất dữ liệu Excel dưới dạng JSON** từ một bảng tính khổng lồ mà không làm trình duyệt bị treo? Trong hướng dẫn Aspose Cells GridJs này, chúng ta sẽ đi qua một giải pháp hoàn chỉnh, sẵn sàng chạy, cho phép bạn **xuất worksheet thành JSON** bằng cách tải lười, vì vậy chỉ những hàng bạn cần mới được lấy khi yêu cầu.
@@ -262,8 +258,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Import JSON Data into Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Load CSV & Export to JSON Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Export Excel Data Using Aspose.Cells .NET&#58; A Complete Guide for Seamless Data Export](/cells/english/net/import-export/export-excel-data-aspose-cells-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

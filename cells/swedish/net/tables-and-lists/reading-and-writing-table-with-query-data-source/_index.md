@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs och skriv tabell med frågedatakälla
 
 ## Introduktion
@@ -97,11 +91,3 @@ En tillfällig licens finns tillgänglig [här](https://purchase.aspose.com/temp
 Du hittar den fullständiga dokumentationen [här](https://reference.aspose.com/cells/net/).
 ### Hur kan jag söka support för Aspose.Cells?  
 För eventuella frågor eller problem kan du besöka Asposes supportforum [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

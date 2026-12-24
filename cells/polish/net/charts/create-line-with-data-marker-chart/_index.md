@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wykres liniowy z znacznikami danych w Aspose.Cells
 
 Ten samouczek pokazuje, jak utworzyć wykres liniowy ze znacznikami danych w skoroszycie programu Excel przy użyciu Aspose.Cells dla .NET. Dowiesz się, jak generować losowe dane, wstawiać je do arkusza kalkulacyjnego i konfigurować atrakcyjny wizualnie wykres z konfigurowalnymi stylami. Przewodnik obejmuje wszystko, od konfiguracji skoroszytu po zapisanie pliku końcowego. Niezależnie od tego, czy automatyzujesz raporty programu Excel, czy ulepszasz wizualizację danych, ten przykład krok po kroku pomoże Ci bezproblemowo wdrożyć wykresy liniowe przy użyciu języka C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/create-line-with-data-marker-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji:  
 
 Aby użyć Aspose.Cells dla .NET w swoim projekcie, wykonaj następujące kroki:  
@@ -54,11 +43,3 @@ Aby skorzystać z bezpłatnej wersji próbnej, odwiedź stronę [Bezpłatna wers
 Aby zakupić licencję przejdź do [Strona zakupu Aspose](https://purchase.aspose.com/buy).  
 Aby uzyskać pełną dokumentację, odwiedź stronę [Dokumentacja Aspose.Cells dla .NET](https://docs.aspose.com/cells/net/).  
 Aby zapoznać się z pełnym odniesieniem do interfejsu API, sprawdź [Aspose.Cells dla .NET API Reference](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

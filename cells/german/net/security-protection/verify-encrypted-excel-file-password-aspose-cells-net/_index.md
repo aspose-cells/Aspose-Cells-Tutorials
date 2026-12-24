@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So überprüfen Sie das Kennwort einer verschlüsselten Excel-Datei mit Aspose.Cells .NET
 
 ## Einführung
@@ -201,11 +194,3 @@ Bereit, tiefer einzutauchen? Versuchen Sie, die Lösung zu implementieren und en
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung sind Sie nun bestens gerüstet, verschlüsselte Excel-Dateien in Ihren .NET-Anwendungen mit Aspose.Cells zu verarbeiten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

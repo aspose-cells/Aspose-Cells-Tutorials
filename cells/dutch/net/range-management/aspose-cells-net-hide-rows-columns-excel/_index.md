@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rijen en kolommen verbergen in Excel met Aspose.Cells .NET
 
 Welkom bij deze uitgebreide handleiding over het gebruik van Aspose.Cells voor .NET om de zichtbaarheid van rijen en kolommen in een Excel-werkblad te beheren. Als u nauwkeurige controle wilt over de weergave van uw spreadsheet, is deze tutorial perfect voor u. We laten zien hoe u Excel-bestanden efficiënt kunt bewerken met Aspose.Cells.
@@ -172,11 +165,3 @@ Klaar voor de volgende stap? Implementeer deze oplossingen vandaag nog in uw pro
 - [Gratis proefperiode](https://releases.aspose.com/cells/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí pojmenovaných oblastí v Excelu s Aspose.Cells pro Javu
 
 Využijte sílu pojmenovaných oblastí v Excelu pomocí Aspose.Cells pro Javu a zefektivnite své úkoly správy dat.
@@ -192,11 +185,3 @@ Nyní jste zvládli vytváření a používání pojmenovaných oblastí pomocí
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu budete dobře vybaveni k využití síly pojmenovaných rozsahů s Aspose.Cells pro Javu ve vašich projektech. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

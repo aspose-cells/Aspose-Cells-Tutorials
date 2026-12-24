@@ -36,10 +36,6 @@ title: Comment exporter Excel vers HTML tout en conservant les volets figés
 url: /fr/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-while-preserving-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter Excel en HTML tout en conservant les volets figés
 
 Si vous devez exporter Excel en HTML et garder les volets figés visibles, ce guide vous montre exactement comment le faire. Vous apprendrez à convertir Excel en HTML, à enregistrer le classeur en HTML, et à préserver les volets figés sans traitement supplémentaire.
@@ -187,8 +183,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Enregistrer Excel en HTML avec volets figés – Guide complet C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
 - [Comment exporter Excel en HTML – Préserver les volets figés en C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Exporter Excel en HTML – Préserver les lignes figées en C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

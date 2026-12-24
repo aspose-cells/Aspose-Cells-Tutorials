@@ -24,10 +24,6 @@ title: Buat PPT dari Excel – Panduan Otomatisasi C# Lengkap
 url: /id/net/converting-excel-files-to-other-formats/create-ppt-from-excel-full-c-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PPT dari Excel – Panduan Otomatisasi C# Lengkap
 
 Pernah bertanya-tanya bagaimana cara **create PPT from Excel** tanpa membuka PowerPoint secara manual? Anda tidak sendirian. Banyak pengembang perlu mengubah spreadsheet menjadi deck slide secara langsung, baik untuk laporan mingguan, dasbor penjualan, atau buletin email otomatis. Kabar baiknya? Dengan beberapa baris C# Anda dapat **convert Excel to PPT**, dan bahkan **automate Excel to PPT** sebagai bagian dari alur kerja yang lebih besar.
@@ -269,8 +265,3 @@ A: Aspose.Cells membaca data dan diagram yang terlihat tetapi mengabaikan makro 
 
 **Q: Bisakah saya menargetkan PowerPoint 97‑2003 (`.ppt`) alih-alih `.pptx`?**  
 A: Ya—cukup ubah enum `SaveFormat`: `presentation.Save(output
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

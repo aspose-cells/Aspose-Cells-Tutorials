@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การแปลง Excel เป็น PDF แบบอัตโนมัติด้วย Aspose.Cells Java
 
 ## การแนะนำ
@@ -165,11 +158,3 @@ public class WorkbookExample {
 - **ฟอรั่มการสนับสนุน:** [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 ควบคุมข้อมูล Excel ของคุณวันนี้ด้วย Aspose.Cells Java และเพลิดเพลินกับพลังของระบบอัตโนมัติ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

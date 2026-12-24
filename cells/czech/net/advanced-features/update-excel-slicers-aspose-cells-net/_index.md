@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak aktualizovat položky v Excelu Slicer pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -204,12 +197,3 @@ Chcete-li dále prozkoumat funkce Aspose.Cells nebo se hlouběji ponořit do jeh
 - **Bezplatná zkušební verze**Vyzkoušejte si funkce s bezplatnou zkušební verzí stažením z [Soubory ke stažení Aspose](https://releases.aspose.com/cells/net/).
 - **Dočasná licence**Požádejte o dočasnou licenci k vyhodnocení na adrese [Dočasná licence Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora**: Získejte podporu prostřednictvím fóra Aspose nebo kontaktujte jejich zákaznický servis.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

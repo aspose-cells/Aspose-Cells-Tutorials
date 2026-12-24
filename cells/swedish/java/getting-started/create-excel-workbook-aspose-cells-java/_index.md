@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa en Excel-arbetsbok med Aspose.Cells i Java
 ## En steg-för-steg-guide
 
@@ -197,12 +190,3 @@ Genom att följa den här guiden har du nu en robust lösning för att skapa och
 - "Aspose.Cells för Java"
 - "Automatisering av Excel-arbetsböcker"
 - "Java Excel-integration"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

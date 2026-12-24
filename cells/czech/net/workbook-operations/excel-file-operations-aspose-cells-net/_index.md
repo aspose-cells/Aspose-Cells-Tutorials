@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí operací s Excelovými soubory pomocí Aspose.Cells .NET: Otevírání, přístup, řazení a ukládání
 
 ## Zavedení
@@ -243,11 +236,3 @@ Dodržováním tohoto průvodce jste se naučili, jak otevírat, přistupovat k 
 - **Fórum podpory:** [Podpora Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Integrací Aspose.Cells do vašich .NET projektů získáte robustní sadu nástrojů pro správu souborů v Excelu, která může výrazně zlepšit produktivitu a možnosti zpracování dat. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrement et exportation de fichiers Excel avec options
 
 ## Introduction
@@ -46,13 +42,6 @@ Simplifiez vos exportations CSV en supprimant les lignes et colonnes vides avec 
 ### [Comment utiliser FlatOpcSaveOptions en C# – Guide complet](./how-to-use-flatopcsaveoptions-in-c-complete-guide/)
 Découvrez comment utiliser FlatOpcSaveOptions en C# avec Aspose.Cells pour .NET, guide complet étape par étape.
 
-
-
-
-
-
-
-
 ### [Comment enregistrer un classeur en C# – Guide complet pour effacer les filtres et exporter Excel](./how-to-save-workbook-in-c-complete-guide-to-clearing-filters/)
 ### [Enregistrer un classeur Excel à partir de JSON – Guide complet C#](./save-excel-workbook-from-json-complete-c-guide/)
 Apprenez à créer et enregistrer un classeur Excel à partir de données JSON en C# avec Aspose.Cells pour .NET.
@@ -66,10 +55,3 @@ Apprenez à enregistrer un classeur Excel en C# avec Aspose.Cells, étape par é
 Apprenez à créer un fichier XLSB avec des propriétés de feuille personnalisées en C# grâce à Aspose.Cells, guide étape par étape.
 ### [Créer un classeur Excel en C# et l’enregistrer au format XLSB](./create-excel-workbook-c-and-save-as-xlsb/)
 Apprenez à créer un classeur Excel en C# et à le sauvegarder au format XLSB avec Aspose.Cells pour .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menampilkan dan Menyembunyikan Header Kolom Baris Lembar Kerja
 
 ## Bevezetés
@@ -133,11 +127,3 @@ Ya, Aspose menyediakan dukungan melalui forum mereka, yang dapat Anda akses [itt
 
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?  
 Anda dapat mengajukan lisensi sementara untuk tujuan evaluasi di [ezt a linket](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

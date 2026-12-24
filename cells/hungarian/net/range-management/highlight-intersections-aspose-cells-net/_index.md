@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jelölje ki a metsző tartományokat az Excelben az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -166,11 +159,3 @@ Most már elsajátítottad, hogyan észlelheted és emelheted ki a metsző tarto
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Most rajtad a sor, hogy megvalósítsd ezt a megoldást, és az Aspose.Cells segítségével magasabb szintre emeld az Excel-táblázatkezelésedet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

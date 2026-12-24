@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells Java: تنفيذ أنماط المصنفات وتدفق البيانات بكفاءة
 
 ## مقدمة
@@ -220,12 +213,3 @@ class LightCellsDataProviderFeature implements LightCellsDataProvider {
 
 ## خاتمة
 باستخدام التقنيات المناسبة، يُصبح Aspose.Cells for Java أداةً قيّمةً لإدارة مصنفات Excel. من خلال تخصيص الأنماط وتنفيذ تدفق بيانات فعّال، يُمكنك تحسين الإنتاجية ومعالجة مجموعات البيانات الكبيرة بسهولة. واصل استكشاف هذه الميزات لإطلاق العنان لإمكاناتك في مشاريعك.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

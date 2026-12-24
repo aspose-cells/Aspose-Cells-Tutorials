@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programmgesteuertes Verfolgen des Dokumentkonvertierungsfortschritts in .NET
 
 ## Einführung
@@ -112,11 +106,3 @@ Ja, mithilfe von Rückrufen können Sie anpassen, wie Seiten während der Konver
 Absolut! Sie können beim Speichern der Arbeitsmappe einen beliebigen Namen für Ihre Ausgabedatei angeben.
 ### Wo finde ich Unterstützung für Aspose.Cells?
 Sie erhalten Unterstützung durch den Besuch der [Aspose-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

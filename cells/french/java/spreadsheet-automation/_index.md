@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatisation des feuilles de calcul
-
 
 Découvrez la puissance d'Aspose.Cells pour Java grâce à nos tutoriels d'automatisation de feuilles de calcul. Apprenez à rationaliser les tâches de données, à manipuler des feuilles de calcul et à générer des rapports sans effort.
 
@@ -87,11 +80,3 @@ Apprenez à ajouter une propriété personnalisée à un classeur Excel et à l�
 
 ### [Comment créer des feuilles à partir d'une liste en Java avec Smart Markers](./how-to-create-sheets-from-list-in-java-using-smart-markers/)
 Apprenez à générer plusieurs feuilles Excel à partir d'une liste d'objets Java en utilisant les Smart Markers d'Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

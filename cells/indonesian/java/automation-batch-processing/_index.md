@@ -8,12 +8,6 @@ url: /id/java/automation-batch-processing/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Workbook Excel Java – Pemrosesan dengan Aspose.Cells
 
 Dalam koleksi ini Anda akan belajar cara **membuat workbook Excel Java** dengan Aspose.Cells untuk Java, memungkinkan Anda **menghasilkan laporan Excel Java** dan mengotomatisasi pemrosesan batch dalam skala besar. Panduan praktis ini membawa Anda melalui skenario dunia nyata—pemrosesan batch puluhan spreadsheet, menghubungkan otomatisasi alur kerja, dan menjadwalkan operasi Excel berulang—sehingga Anda dapat membangun solusi yang kuat dan mudah dipelihara.
@@ -142,11 +136,3 @@ J: Ya—gunakan `PdfSaveOptions options = new PdfSaveOptions(); workbook.save("o
 **Terakhir Diperbarui:** 2026-03-01  
 **Diuji Dengan:** Aspose.Cells untuk Java 24.12  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

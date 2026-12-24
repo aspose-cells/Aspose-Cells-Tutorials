@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover intervalo nomeado no Excel
 
 ## Introdução
@@ -222,11 +216,3 @@ Ele oferece suporte principalmente a linguagens .NET, como C# e VB.NET, entre ou
 
 ### Onde posso buscar suporte se tiver problemas?
 Você pode visitar o [Fórum de suporte Aspose](https://forum.aspose.com/c/cells/9) para obter ajuda com quaisquer dúvidas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

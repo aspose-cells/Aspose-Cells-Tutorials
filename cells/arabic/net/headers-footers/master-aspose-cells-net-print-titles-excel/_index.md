@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells .NET: أتمتة طباعة العناوين في أوراق عمل Excel
 
 ## مقدمة
@@ -168,12 +161,3 @@ workbook.Save(outputDir + "/SetPrintTitle_out.xls");
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 الآن وقد أصبحتَ مُلِمًّا بالمعرفة، لمَ لا تُطبِّق هذه الميزة وتكتشف كيف يُمكنها أن تُغيِّر إدارة مستندات Excel لديك؟ برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

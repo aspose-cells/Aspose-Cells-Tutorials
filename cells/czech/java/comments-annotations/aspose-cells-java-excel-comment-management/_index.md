@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells Java: Efektivní správa komentářů v Excelu
 
 ## Zavedení
@@ -172,11 +165,3 @@ Tento tutoriál se zaměřil na efektivní správu komentářů v Excelu pomocí
    - Ano, s využitím metod jako `addThreadedComment(String cellName, String text)` na `CommentCollection`.
 5. **Jak efektivně zpracovat velké sešity?**
    - Načítávejte pouze nezbytné listy a optimalizujte využití paměti zpracováním dat po částech.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

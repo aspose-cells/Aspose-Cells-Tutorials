@@ -21,10 +21,6 @@ title: 스프레드시트에 마크다운을 로드하는 방법 – Base64 이�
 url: /ko/net/data-loading-and-parsing/how-to-load-markdown-into-a-spreadsheet-decode-base64-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 마크다운을 스프레드시트에 로드하기 – Base64 이미지 디코드
 
 **마크다운을 스프레드시트에 로드하는 방법**은 문서를 데이터로 변환해 분석, 필터링 또는 비기술적인 이해관계자와 공유해야 할 때 흔히 마주치는 장애물입니다. 마크다운에 Base64 문자열로 저장된 이미지가 포함되어 있다면, 가져오기 과정에서 Base64 이미지를 디코드하여 워크북에 실제 그림이 표시되도록 해야 합니다.
@@ -181,8 +177,3 @@ foreach (Picture pic in workbook.Worksheets[0].Pictures)
 다음 단계가 준비되셨나요? 생성된 워크시트에 사용자 정의 스타일을 적용해 보거나, 다양한 헤딩 레벨을 실험해 보세요. 혹은 워크북을 CSV로 내보내어 하위 데이터 파이프라인에 활용할 수도 있습니다. 이제 여러분은 마크다운 로드, Base64 이미지 처리, 워크시트 카운팅이라는 핵심 개념을 마스터했으니, 많은 자동화 시나리오에 적용해 보세요.
 
 코딩 즐겁게! 문제가 생기면 언제든 댓글로 알려 주세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

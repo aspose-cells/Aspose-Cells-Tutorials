@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # निर्यात करते समय अग्रणी रिक्त पंक्तियों और स्तंभों को ट्रिम करना
 
 ## परिचय
@@ -89,11 +83,3 @@ Aspose.Cells एक्सेल फाइलों को प्रोग्र�
 आप इस वेबसाइट पर विभिन्न ट्यूटोरियल और दस्तावेज़ देख सकते हैं। [Aspose.Cells दस्तावेज़ीकरण साइट](https://reference.aspose.com/cells/net/).
 ### यदि मुझे Aspose.Cells के साथ समस्याओं का सामना करना पड़े तो मुझे क्या करना चाहिए?
 आप सहायता और सलाह ले सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) समुदाय से सहायता प्राप्त करने के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

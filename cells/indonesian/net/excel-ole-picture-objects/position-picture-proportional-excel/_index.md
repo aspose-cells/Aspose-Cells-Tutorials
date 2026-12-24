@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Posisi Gambar (Proporsional) di Excel
 
 ## Bevezetés
@@ -111,11 +105,3 @@ Anda dapat mengakses komprehensif [dokumentáció](https://reference.aspose.com/
 Aspose.Cells mendukung berbagai format termasuk JPEG, PNG, BMP, GIF, dan TIFF.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Untuk pertanyaan apa pun, silakan kunjungi [támogató fórum](https://forum.aspose.com/c/cells/9) tempat Anda dapat mengajukan pertanyaan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

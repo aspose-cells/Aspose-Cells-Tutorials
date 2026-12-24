@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sembunyikan Tab Spreadsheet
 
 ## Bevezetés
@@ -123,11 +117,3 @@ Tidak, menyembunyikan tab khusus untuk format file Excel seperti `.xls` és `.xl
 
 ### Apakah Aspose.Cells alat terbaik untuk memanipulasi file Excel secara terprogram?  
 Aspose.Cells adalah salah satu pustaka paling canggih untuk memanipulasi file Excel dalam .NET. Pustaka ini menyediakan berbagai fitur dan berfungsi tanpa perlu menginstal Microsoft Excel di komputer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

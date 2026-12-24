@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มการควบคุมบรรทัดลงในเวิร์กชีตใน Excel
 
 ## การแนะนำ
@@ -135,11 +129,3 @@ Aspose.Cells เป็นไลบรารีที่ต้องชำระ�
 แน่นอน! คุณสามารถตั้งค่าคุณสมบัติสีของเส้นได้โดยใช้เส้น `LineColor` คุณสมบัติ.
 ### ฉันสามารถขอความช่วยเหลือด้านเทคนิคได้ที่ไหน?
 คุณสามารถรับการสนับสนุนได้จาก [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) โดยที่สมาชิกชุมชนและสมาชิกทีม Aspose ช่วยเหลือผู้ใช้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

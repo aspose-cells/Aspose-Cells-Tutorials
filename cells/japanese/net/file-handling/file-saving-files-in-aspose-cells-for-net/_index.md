@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for .NET でファイルを保存する
 
 ## 導入
@@ -144,11 +138,3 @@ XLS、XLSX、XLSB、ODS、PDF など、さまざまな形式をサポートし�
 
 ### Aspose.Cells のサポートはどこで見つかりますか?  
 ヘルプが必要な場合は、 [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

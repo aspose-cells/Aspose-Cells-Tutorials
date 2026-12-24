@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение манипуляций с текстовыми полями в Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -190,12 +183,3 @@ Aspose.Cells может быть интегрирован в различные 
 
 ## Ресурсы
 - **Документация**: Изучите подробные руководства и 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

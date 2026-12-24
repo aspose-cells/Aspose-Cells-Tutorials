@@ -28,10 +28,6 @@ title: Создание книги Excel на C# – Ограничение з�
 url: /ru/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel Workbook C# – Ограничение значимых цифр в Excel
 
 Когда‑нибудь вам нужно было **create excel workbook c#**, но вы не знали, как сделать числа аккуратными? Вы не одиноки. Когда вы помещаете сырое значение double в ячейку, Excel любит показывать каждый десятичный разряд — отлично для учёных, но не очень для бизнес‑отчётов.  
@@ -163,8 +159,3 @@ Happy coding!
 - [Создать и сохранить Excel Workbook в PDF в ASP.NET с использованием Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Как создать и сохранить Excel Workbook в формате ODS с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Создать Excel Workbook с диаграммами, используя Aspose.Cells .NET | Пошаговое руководство](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

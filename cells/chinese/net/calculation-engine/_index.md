@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 适用于 .NET 应用程序的 Excel 计算引擎
 
 ## 概述
@@ -76,13 +71,3 @@ Aspose.Cells for .NET 提供强大的计算引擎，允许开发人员在 Excel 
 - 需要自定义公式实现的商业智能解决方案
 
 探索我们的教程，掌握 Aspose.Cells for .NET 中的计算引擎功能，并将您的 Excel 自动化提升到一个新的水平.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

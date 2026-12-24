@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spécifier l'auteur lors de la protection en écriture du classeur Excel
 
 ## Introduction
@@ -119,11 +113,3 @@ Absolument ! Aspose.Cells fonctionne parfaitement avec les applications de bure
 
 ### Que dois-je faire si j’ai besoin d’aide ?  
 Pour toute question ou dépannage, la communauté Aspose est très utile. Vous pouvez la consulter. [forum d'assistance](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

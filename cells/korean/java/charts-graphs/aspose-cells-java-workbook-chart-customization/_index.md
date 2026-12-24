@@ -56,12 +56,6 @@ url: /ko/java/charts-graphs/aspose-cells-java-workbook-chart-customization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java를 사용한 워크북 생성 및 차트 사용자 지정 마스터하기
 
 ## 소개
@@ -221,17 +215,8 @@ A: 물론입니다—차트 객체는 유형, 스타일, 팔레트 및 개별 �
 **테스트 환경:** Aspose.Cells 25.3 for Java  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Cells for Java를 사용한 버튼으로 Excel 워크북 만들기: 종합 가이드](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Aspose.Cells로 Java에서 Excel 파일 저장 – 워크북 자동화 마스터하기](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Aspose.Cells for Java로 Excel 워크북 및 차트 만들기: 종합 가이드](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

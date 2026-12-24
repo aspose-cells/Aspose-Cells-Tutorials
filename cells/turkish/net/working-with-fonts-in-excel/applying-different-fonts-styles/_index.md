@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Farklı Yazı Tipleri Uygulama
 
 ## giriiş
@@ -123,11 +117,3 @@ Aspose.Cells ücretsiz deneme sunuyor. Uzun süreli kullanım için bir lisans s
 Aspose.Cells, XLSX, XLS, CSV ve daha fazlası dahil olmak üzere çeşitli formatları destekler.
 ### Aspose.Cells için desteği nereden bulabilirim?  
 Yardım isteyebilirsiniz [Aspose forumu](https://forum.aspose.com/c/cells/9) Kütüphaneyle ilgili her türlü sorunuz için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment lire les couleurs des effets de lueur dans Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -158,11 +151,3 @@ Pour une exploration plus approfondie, envisagez d’intégrer cette fonctionnal
 - **Permis temporaire**: [Demandez ici](https://purchase.aspose.com/temporary-license/)
 
 Lancez-vous dès aujourd'hui dans votre voyage pour maîtriser l'automatisation Excel avec Aspose.Cells Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

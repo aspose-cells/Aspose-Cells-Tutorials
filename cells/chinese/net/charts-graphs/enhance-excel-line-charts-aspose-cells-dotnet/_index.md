@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 增强 Excel 折线图
 
 Excel 以其强大的数据可视化功能而闻名，尤其是在专业人士日常使用的图表工具方面。对于希望在 .NET 应用程序中以编程方式管理和自定义这些图表的用户，Aspose.Cells for .NET 提供了无与伦比的灵活性和控制力。本指南将全面探讨如何使用 Aspose.Cells for .NET 增强 Excel 文件中的折线图。
@@ -141,11 +134,3 @@ workbook.Save("outputModifyLineChart.xlsx");
 - **下载 Aspose.Cells**：从获取最新版本 [发布页面](https://releases。aspose.com/cells/net/).
 - **购买许可证**：如需完整功能访问，请通过以下方式购买许可证 [Aspose 购买](https://purchase。aspose.com/buy).
 - **免费试用和临时许可证**：免费试用测试功能或获取临时许可证 [Aspose 试验](https://releases。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

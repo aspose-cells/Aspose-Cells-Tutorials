@@ -24,10 +24,6 @@ title: Apply Alternating Row Colors in C# – Step‑by‑Step Guide
 url: /net/excel-colors-and-background-settings/apply-alternating-row-colors-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Alternating Row Colors in C# – Complete Tutorial
 
 Ever needed to **apply alternating row colors** to a data‑driven worksheet but weren’t sure where to start? You’re not the only one — most developers hit that snag when they first try to make tables look a bit friendlier. The good news? In just a few lines of C# you can **set row background color**, sprinkle in an **add light yellow background**, and end up with a polished grid that instantly improves readability.
@@ -245,8 +241,3 @@ A: Yes. If your library supports conditional rules, you can translate the same l
 
 **Q: What if I need to **color rows alternately** in a PDF table instead of an Excel sheet?**  
 A: Most PDF table generators (e.g., iTextSharp, PdfSharp) let you set a `BackgroundColor` per row. The same modulo calculation applies—
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

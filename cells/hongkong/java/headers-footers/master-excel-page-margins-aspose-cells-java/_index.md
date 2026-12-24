@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 Java 中使用 Aspose.Cells 設定 Excel 頁邊距
 
 ## 介紹
@@ -173,11 +166,3 @@ workbook.save(dataDir);
    - 它提供全面的功能、高效能並支援各種 Excel 格式，可滿足不同的需求。
 5. **如何解決與專案中缺少依賴項相關的錯誤？**
    - 確保您的建置配置（Maven 或 Gradle）包含 Aspose.Cells 的正確相依性條目。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET에서 Aspose.Cells를 사용하여 Excel 피벗 테이블 마스터하기: 로드, 정렬 및 저장
 
 ## 소개
@@ -186,11 +179,3 @@ Aspose.Cells for .NET을 사용하여 피벗 테이블을 효율적으로 관리
 - 무료 체험: [Aspose.Cells를 사용해 보세요](https://releases.aspose.com/cells/net/)
 - 임시 면허: [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 - 지원하다: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

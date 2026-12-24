@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ändern Sie die Größe und Position von Excel-Diagrammen mit Aspose.Cells für Java
 ## So laden, skalieren und positionieren Sie Excel-Diagramme mit Aspose.Cells für Java
 ### Einführung
@@ -148,11 +141,3 @@ Zu den nächsten Schritten könnte das Erstellen von Diagrammen von Grund auf od
 - **Kaufen**: Um eine Lizenz zu kaufen, besuchen Sie die [Kaufseite](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion und temporäre Lizenz**: Testen Sie Aspose.Cells, indem Sie eine kostenlose Testversion herunterladen oder unter den entsprechenden Links eine temporäre Lizenz erwerben.
 Tauchen Sie ein in diese Ressourcen, um Diagrammmanipulationen in Excel-Dateien mit Aspose.Cells für Java zu meistern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

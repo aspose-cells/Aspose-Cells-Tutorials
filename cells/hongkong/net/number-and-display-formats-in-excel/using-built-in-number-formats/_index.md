@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以程式設計方式使用 Excel 內建的數位格式
 
 ## 介紹
@@ -124,12 +118,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 您可以使用 `Range` 物件來選擇多個單元格並一次將樣式應用於它們。
 ### 我需要安裝 Microsoft Excel 才能使用 Aspose.Cells 嗎？
 不，Aspose.Cells 獨立於 Microsoft Excel 運行，因此您不需要在機器上安裝 Excel。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

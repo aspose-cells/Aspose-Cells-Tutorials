@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la gestione delle tabelle delle query di Excel con Aspose.Cells in Java
 
 Gestire in modo efficiente le tabelle di query all'interno dei file Excel è fondamentale per gli sviluppatori che lavorano con fonti dati dinamiche o automatizzano la generazione di report. Questo tutorial vi guiderà attraverso il processo di lettura e scrittura di tabelle di query Excel utilizzando Aspose.Cells per Java, migliorando le vostre competenze di gestione dei dati.
@@ -199,11 +192,3 @@ Hai ora imparato come leggere, modificare e scrivere tabelle di query di Excel u
 - **Licenza temporanea:** Ottienilo tramite [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/)
 
 Buona programmazione e buon divertimento nella gestione dei dati Excel come un professionista con Aspose.Cells per Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

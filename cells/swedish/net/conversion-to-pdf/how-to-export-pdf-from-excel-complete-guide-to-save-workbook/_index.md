@@ -46,10 +46,6 @@ title: Hur man exporterar PDF från Excel – Komplett guide för att spara arbe
 url: /sv/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man exporterar PDF från Excel – Komplett guide för att spara arbetsbok som PDF
 
 Har du någonsin undrat **how to export PDF** direkt från en Excel-arbetsbok utan att behöva jonglera med tredjeparts online‑verktyg? Du är inte ensam. I många företagsapplikationer måste du omvandla ett kalkylblad till en professionellt utseende PDF i farten, och att göra det programatiskt sparar en massa manuellt arbete.
@@ -238,8 +234,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man konverterar Excel till PDF/A med Aspose.Cells för .NET (Omfattande guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Hur man sparar specifika sidor i en Excel‑fil som PDF med Aspose.Cells för .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Hur man optimerar Excel‑till‑PDF‑filstorlek med Aspose.Cells för .NET](/cells/english/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

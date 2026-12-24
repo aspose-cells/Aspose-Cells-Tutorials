@@ -7,12 +7,6 @@ url: /sv/java/calculation-engine/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder Aspose Cells – Excel Engine-handledning för Java
 
 Om du bygger Java‑applikationer som behöver läsa, skriva eller bearbeta Excel‑arbetsböcker, är **how to use Aspose Cells** en fråga du kommer att stöta på tidigt. Aspose.Cells for Java tillhandahåller en kraftfull beräkningsmotor som kan utvärdera komplexa formler, hantera anpassade funktioner och ge dig fin‑granulär kontroll över omberäkningens beteende. I den här guiden går vi igenom de mest populära scenarierna, visar dig var du hittar färdiga exempel och förklarar varför beräkningsmotorn är en hörnsten för pålitlig Excel‑automatisering.
@@ -108,11 +102,3 @@ A: Som standard använder den arbetsbokens språk; du kan åsidosätta det med `
 **Senast uppdaterad:** 2026-01-27  
 **Testad med:** Aspose.Cells for Java 24.12  
 **Författare:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-munkafüzetek és szeletelők kezelése az Aspose.Cells for Java segítségével
 ## Bevezetés
 Elege van abból, hogy manuálisan kell kezelnie a szeletelővel teli, összetett Excel-munkafüzeteket? Akár adatelemző, üzleti szakember vagy szoftverfejlesztő, ezeknek a feladatoknak az automatizálása számtalan órát takaríthat meg Önnek. Ez az átfogó útmutató bemutatja, hogyan használhatja a hatékony Aspose.Cells for Java könyvtárat Excel-fájljai programozott kezeléséhez.
@@ -185,11 +178,3 @@ Következő lépések: Valósítson meg egy kis projektet ezen funkciók felhasz
    - A szeletelők interaktív módot kínálnak az adatok szűrésére és megjelenítésére a kimutatástáblázatokban.
 3. **Használhatom az Aspose.Cells-t licenc nélkül?**
    - Igen, de korlátozásokkal. Fontolja meg ideiglenes vagy állandó licenc igénylését a teljes funkciók használatához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

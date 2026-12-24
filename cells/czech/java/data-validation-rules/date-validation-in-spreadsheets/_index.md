@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ověření data v tabulkách
-
 
 ## Zavedení
 
@@ -115,11 +108,3 @@ Ano, Aspose.Cells pro Javu nabízí širokou škálu funkcí pro práci s Excelo
 ### Kde najdu další zdroje a příklady pro Aspose.Cells pro Javu?
 
 Můžete se odvolat na [Referenční příručka k Aspose.Cells pro Java API](https://reference.aspose.com/cells/java/) pro komplexní dokumentaci a příklady.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

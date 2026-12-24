@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Görüntü Ayarları
 
 ## giriiş
@@ -69,11 +63,3 @@ Sizin için en iyi işe yarayan yaklaşımı bulmak anahtardır. Eğitimlere dal
 | [Çalışma Sayfasının Sayfa Sonu Önizlemesi](./page-break-preview-of-worksheet/) | Excel çalışma sayfalarında sayfa sonu önizlemelerini etkinleştirmek için Aspose.Cells for .NET'i basit adım adım bir eğitimle kullanmayı öğrenin.  
 | [Çalışma Sayfasının Bölmelerini Kaldır](./remove-panes-of-worksheet/) Aspose.Cells for .NET'i kullanarak Excel çalışma sayfanızdan bölmeleri zahmetsizce nasıl kaldıracağınızı adım adım kılavuzumuzla keşfedin. |  
 | [Çalışma Sayfasının Bölmelerini Böl](./split-panes-of-worksheet/) | Aspose.Cells for .NET'te çalışma sayfası bölmelerini adım adım kılavuzumuzla nasıl böleceğinizi öğrenin. Bu kolay eğitimle Excel dosya gezintisini geliştirin. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握圖表軸心偵測
 
 ## 介紹
@@ -152,11 +145,3 @@ Console.WriteLine("Has Secondary Value Axis: " + hasSecondaryValueAxis);
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 使用 Aspose.Cells for .NET 快樂地進行編碼和管理圖表！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

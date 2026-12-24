@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filtrar nombres definidos al cargar el libro de trabajo
 
 ## Introducción
@@ -89,12 +83,3 @@ Filtrar nombres definidos puede ayudar a mejorar el rendimiento, especialmente s
 ¡Sí! Puedes probar Aspose.Cells gratis con su versión de prueba disponible. [aquí](https://releases.aspose.com/).
 ### ¿Dónde puedo encontrar soporte para Aspose.Cells?  
 Puede encontrar apoyo e interactuar con la comunidad en el foro de Aspose. [aquí](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

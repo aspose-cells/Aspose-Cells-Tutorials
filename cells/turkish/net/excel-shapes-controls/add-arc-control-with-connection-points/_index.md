@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bağlantı Noktalarıyla Ark Kontrolü Ekleyin
 
 ## giriiş
@@ -115,11 +109,3 @@ Aspose.Cells.Drawing ad alanında bulunan farklı sınıfları kullanarak dikdö
 XLS, XLSX, CSV ve daha fazlası dahil olmak üzere çeşitli Excel formatlarını oluşturabilir ve düzenleyebilirsiniz.
 ### Aspose.Cells için teknik destek mevcut mu?
 Kesinlikle! Şuraya erişebilirsiniz: [Aspose destek forumu](https://forum.aspose.com/c/cells/9) yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Egyéni tulajdonságok elsajátítása az Aspose.Cells.NET munkafüzetekben
 
 A mai adatvezérelt világban az Excel-munkafüzetek testreszabásának és hatékony kezelésének képessége kulcsfontosságú a vállalkozások és a fejlesztők számára egyaránt. Akár az adatok rendszerezésének javítására, akár konkrét metaadatok hozzáadására van szüksége a táblázataihoz, a .NET-munkafüzetek egyéni tulajdonságainak elsajátítása az Aspose.Cells használatával gyökeres változást hozhat. Ebben az oktatóanyagban végigvezetjük Önt azon, hogyan adhat hozzá egyszerű és dátum/idő egyéni tulajdonságokat egy Excel-munkafüzethez az Aspose.Cells for .NET segítségével.
@@ -186,11 +179,3 @@ Próbálja ki ezeket a megoldásokat még ma, hogy egyszerűsítse Excel-munkafo
 - **Támogatás**: [Csatlakozz az Aspose fórumhoz](https://forum.aspose.com/c/cells/9)
 
 Bátran böngészd át ezeket az anyagokat haladóbb témákért és közösségi támogatásért. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

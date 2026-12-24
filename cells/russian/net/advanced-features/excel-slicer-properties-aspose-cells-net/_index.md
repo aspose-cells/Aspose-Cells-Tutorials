@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как оптимизировать свойства среза Excel с помощью Aspose.Cells .NET для динамической фильтрации данных
 
 ## Введение
@@ -205,12 +198,3 @@ workbook.Save("outputChangeSlicerProperties.xlsx", SaveFormat.Xlsx);
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Не стесняйтесь изучать эти ресурсы и обращаться к сообществу Aspose, если у вас возникнут какие-либо проблемы. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Passwortschutz
-
 
 ## Einführung in den Excel-Passwortschutz
 
@@ -131,11 +124,3 @@ Ja, Sie können das Kennwort für eine bereits geschützte Excel-Datei ändern, 
 ### Gibt es Einschränkungen beim Kennwortschutz in Excel-Dateien?
 
 Der Kennwortschutz in Excel-Dateien ist eine wirksame Sicherheitsmaßnahme. Um die Sicherheit zu maximieren, ist es jedoch wichtig, sichere Kennwörter auszuwählen und diese vertraulich zu behandeln.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

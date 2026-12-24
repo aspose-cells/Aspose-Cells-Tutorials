@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti tabella in intervallo con opzioni
 
 ## Introduzione
@@ -86,11 +80,3 @@ Sebbene sia possibile scaricare una versione di prova gratuita per testarne le f
 Assolutamente sì! Grazie alla ricca documentazione e ai numerosi esempi, i principianti possono familiarizzare rapidamente con l'uso della libreria.
 ### Dove posso trovare supporto per Aspose.Cells?
 Puoi trovare una ricchezza di conoscenze, porre domande e interagire con la comunità nel [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

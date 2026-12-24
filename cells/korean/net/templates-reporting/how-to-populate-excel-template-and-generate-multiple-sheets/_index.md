@@ -49,10 +49,6 @@ title: Aspose.Cells를 사용하여 Excel 템플릿을 채우고 여러 시트�
 url: /ko/net/templates-reporting/how-to-populate-excel-template-and-generate-multiple-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 템플릿을 채우고 Aspose.Cells 로 여러 시트를 생성하는 방법
 
 동적 데이터로 **Excel 템플릿을 채워야** 하는 경우, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 보여줍니다. Aspose.Cells의 Smart Marker 엔진을 사용하면 **여러 시트를 생성**하고, **Aspose 워크북을 저장**하며, 수동 복사나 VBA 매크로 없이 전체 **마스터‑디테일 보고서**를 만들 수 있습니다.
@@ -283,8 +279,3 @@ class SmartMarkerDetailSheetDemo
 - [C#에서 마스터‑디테일 보고서 만들기 – SmartMarker로 Excel 템플릿 채우기](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
 - [C#와 Aspose.Cells를 사용해 템플릿에서 Excel 생성 방법](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
 - [Aspose Cells Smart Markers – Excel 템플릿 채우기](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

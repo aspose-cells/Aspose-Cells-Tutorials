@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektywne ładowanie określonych arkuszy za pomocą Aspose.Cells dla Java
 
 ## Wstęp
@@ -203,12 +196,3 @@ Gotowy, aby przenieść swoje umiejętności obsługi Java Excel na wyższy pozi
 - **Bezpłatna wersja próbna**: [Zacznij tutaj](https://releases.aspose.com/cells/java/)
 - **Licencja tymczasowa**: [Złóż wniosek teraz](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum społeczności](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การบันทึกตารางสรุปข้อมูลด้วยการเรียงลำดับและซ่อนแบบกำหนดเองใน .NET
 
 ## การแนะนำ
@@ -116,11 +110,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารี .NET ท�
 หากมีคำถามหรือปัญหาใดๆ คุณสามารถเยี่ยมชมได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)ซึ่งคุณจะพบกับการสนับสนุนจากชุมชนและทีมงาน Aspose
 ### มีรุ่นทดลองใช้งานฟรีสำหรับ Aspose.Cells หรือไม่
 ใช่! คุณสามารถดาวน์โหลด Aspose.Cells เวอร์ชันทดลองใช้งานฟรีเพื่อทดสอบคุณสมบัติต่างๆ ก่อนตัดสินใจซื้อได้ เยี่ยมชม [หน้าทดลองใช้งานฟรี](https://releases.aspose.com/) เพื่อเริ่มต้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

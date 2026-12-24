@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้ตารางข้อมูลที่กำหนดเองใน Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือที่ครอบคลุม
 
 ในโลกปัจจุบันที่ข้อมูลถูกขับเคลื่อน การจัดการและนำเสนอข้อมูลแบบตารางอย่างมีประสิทธิภาพในแอปพลิเคชันถือเป็นสิ่งสำคัญ ไม่ว่าคุณจะเป็นนักพัฒนาที่ทำงานเกี่ยวกับเครื่องมือปัญญาทางธุรกิจหรือกำลังสร้างแบบจำลองทางการเงิน การฝึกฝนวิธีการจัดการไฟล์ Excel ด้วยโปรแกรมจะช่วยเพิ่มประสิทธิผลได้อย่างมาก บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการนำตารางข้อมูลที่กำหนดเองมาใช้โดยใช้ Aspose.Cells สำหรับ .NET ช่วยให้คุณสามารถผสานฟังก์ชันนี้เข้ากับโครงการของคุณได้อย่างราบรื่น
@@ -229,12 +222,3 @@ wb.Save(OutputDir + "/outputImportTableOptionsShiftFirstRowDown-False.xlsx");
 เพื่อการสำรวจและการสนับสนุนเพิ่มเติม:
 
 - [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

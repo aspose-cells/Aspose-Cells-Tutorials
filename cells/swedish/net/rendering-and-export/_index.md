@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendering och export
 
 ## Introduktion
@@ -72,11 +66,3 @@ Lär dig hur du exporterar en pivottabell till PNG med Aspose.Cells för .NET i 
 Lär dig hur du skapar en PNG-bild av en pivottabell i C# med Aspose.Cells för .NET i en detaljerad steg‑för‑steg‑guide.
 ### [Hur man anger utskriftsområde i Excel och exporterar PNG](./how-to-set-print-area-in-excel-and-export-png/)
 Lär dig hur du ställer in utskriftsområdet i Excel och exporterar det som PNG-bild med Aspose.Cells för .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

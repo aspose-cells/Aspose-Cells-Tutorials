@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasında Satır ve Sütun Başlıklarını Göster veya Gizle
 
 ## giriiş
@@ -140,11 +134,3 @@ Aspose.Cells ile ilgili daha fazla ayrıntıyı ve yöntemi şu adreste keşfede
 
 ### Ya sorunlarla veya hatalarla karşılaşırsam?
 Aspose.Cells kullanırken herhangi bir sorunla karşılaşırsanız, özel yardımlarından yardım isteyebilirsiniz. [Destek Forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manajemen Buku Kerja di Aspose.Cells untuk Java
 ## Bevezetés
 Apakah Anda ingin mengelola versi dan format buku kerja Excel secara efisien dalam aplikasi Java Anda? Panduan ini akan memberdayakan Anda untuk mengambil informasi versi, mengonfigurasi kepatuhan Open XML yang ketat, dan menambahkan data dengan mudah menggunakan pustaka Aspose.Cells yang canggih. Apakah Anda seorang pengembang berpengalaman atau baru dalam manipulasi Excel berbasis Java, tutorial ini akan membekali Anda dengan keterampilan penting untuk manajemen dokumen yang efektif.
@@ -172,12 +165,3 @@ A5: Kunjungi dokumentasi resmi di [Aspose dokumentáció](https://reference.aspo
 ## Erőforrás
 - **Dokumentáció**:Jelajahi panduan lengkap dan referensi API di [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 - **Letöltés**:Akses versi terbaru Aspose.Cells untuk Java dari [Halaman Unduhan](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

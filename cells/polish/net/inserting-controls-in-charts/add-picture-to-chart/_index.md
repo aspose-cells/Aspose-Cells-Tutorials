@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj obraz do wykresu
 
 ## Wstęp
@@ -166,11 +160,3 @@ Aspose.Cells oferuje bezpłatną wersję próbną, ale do korzystania z pełnych
 
 ### Gdzie mogę znaleźć więcej przykładów?
 Sprawdź [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) aby zobaczyć bardziej szczegółowe przykłady i funkcjonalności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

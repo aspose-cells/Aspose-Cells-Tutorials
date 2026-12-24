@@ -50,10 +50,6 @@ title: Hur man lägger till en kommentar i Excel med Aspose.Cells smarta markör
 url: /sv/net/excel-comment-annotation/how-to-add-comment-to-excel-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man lägger till en kommentar i Excel med Aspose.Cells smart markers
 
 Om du behöver **lägga till en kommentar i Excel** programatiskt, visar den här guiden ett koncist, produktionsklart sätt att använda Aspose.Cells smart markers. Oavsett om du genererar rapporter, kommenterar data eller bygger ett revisionsspår, kommer du att se exakt hur du injicerar en kommentar i en cell utan manuell redigering.
@@ -222,8 +218,3 @@ De följande handledningarna täcker närliggande ämnen som bygger vidare på t
 - [Lägg till kommentar i Excel – Hur man fyller i en Excel‑mall med Smart Markers i](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Lägg till bild i Excel‑kommentar med Aspose.Cells för Java: En komplett guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Kommentar automatisera Smart Markers Excel med Aspose.Cells för Java](/cells/french/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

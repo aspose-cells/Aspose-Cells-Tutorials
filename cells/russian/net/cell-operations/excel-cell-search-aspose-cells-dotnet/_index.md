@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение поиска в ячейках Excel с помощью Aspose.Cells для .NET: подробное руководство
 
 ## Введение
@@ -160,11 +153,3 @@ else
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 С этим руководством вы теперь готовы использовать мощь Aspose.Cells для .NET для поиска и управления данными в файлах Excel. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ title: Wie man ein Excel‑Blatt als Bild speichert – Vollständiger C#‑Leit
 url: /de/net/image-and-chart-operations/how-to-save-excel-sheet-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Excel‑Blatt als Bild speichert – Vollständige C#‑Anleitung
 
 Wenn Sie sich jemals gefragt haben, **wie man ein Excel‑Blatt als Bild speichert**, sind Sie hier genau richtig. Egal, ob Sie einen schnellen Schnappschuss für einen Bericht benötigen oder ein Diagramm in einer Webseite einbetten möchten, ein Excel‑Blatt in ein PNG zu verwandeln ist mit der richtigen Bibliothek überraschend einfach. In diesem Tutorial behandeln wir außerdem, wie man **Pivot‑Tabellen als Bild exportiert**, wie man **Arbeitsmappen als PNG speichert** und sogar, wie man **Excel‑Bereiche in Bilder konvertiert** für diese Randfall‑Szenarien.
@@ -293,8 +289,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Export Excel Workbook As Image Using Aspose Cells For Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

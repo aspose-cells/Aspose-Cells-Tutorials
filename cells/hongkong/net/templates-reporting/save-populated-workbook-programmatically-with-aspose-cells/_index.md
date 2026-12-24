@@ -48,10 +48,6 @@ title: 使用 Aspose.Cells 程式化儲存已填充的工作簿
 url: /zh-hant/net/templates-reporting/save-populated-workbook-programmatically-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以程式方式儲存已填充工作簿 – 完整 C# 指南
 
 有沒有想過 **以程式方式儲存已填充工作簿** 而不必手動開啟 Excel？你並不是唯一有此需求的人——許多開發者都需要一個可靠的方式 **從範本產生 Excel 報表**，無論是發票、儀表板或稽核日誌。  
@@ -266,7 +262,6 @@ namespace ExcelReportDemo
 
 試試看，調整範本，讓你的 Excel 自動化變得輕鬆自在。若有問題或想分享有趣的變化，歡迎在下方留言——祝編程愉快！
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南的技術緊密相關，能進一步深化你的技巧。每個資源都提供完整可執行的程式碼範例，並附有逐步說明，協助你掌握更多 API 功能，或在專案中探索其他實作方式。
@@ -274,8 +269,3 @@ namespace ExcelReportDemo
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में सेल से प्रोग्रामेटिक रूप से HTML5 स्ट्रिंग प्राप्त करना
 
 ## परिचय
@@ -92,11 +86,3 @@ Aspose.Cells C#, Java और Python सहित कई प्रोग्रा
 Aspose.Cells प्रदर्शन के लिए अनुकूलित है और बड़ी स्प्रेडशीट को कुशलतापूर्वक संभाल सकता है, जिससे यह एंटरप्राइज़-स्तरीय अनुप्रयोगों के लिए उपयुक्त है।
 ### मैं Aspose.Cells के उपयोग के और अधिक उदाहरण कहां पा सकता हूं?  
 आप सम्पूर्ण जानकारी देख सकते हैं [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/) अधिक उदाहरणों और गहन ट्यूटोरियल के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

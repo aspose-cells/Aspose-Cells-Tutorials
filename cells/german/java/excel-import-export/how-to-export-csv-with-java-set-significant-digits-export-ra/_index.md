@@ -25,10 +25,6 @@ title: CSV mit Java exportieren – Signifikante Stellen festlegen & Exportberei
 url: /de/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man CSV mit Java exportiert – Signifikante Stellen festlegen & Datenbereich als CSV exportieren
 
 Haben Sie sich jemals gefragt, **wie man CSV** aus einer Java‑Arbeitsmappe exportiert, ohne die numerische Präzision zu verlieren? Vielleicht haben Sie es mit einem schnellen `toString()` versucht und sind in einem Wirrwarr von Rundungsfehlern gelandet. Das ist ein häufiges Problem, besonders wenn Sie **signifikante Stellen** für Finanzdaten oder wissenschaftliche Ergebnisse festlegen müssen.  
@@ -262,8 +258,3 @@ Sie finden außerdem `output/pivot.png` (falls eine Pivot‑Tabelle existierte) 
 
 - **Was, wenn mein Blatt eine andere Gebietsschema‑Einstellung für Zahlen verwendet?**  
   Setzen Sie `exportOptions.setCultureInfo(new CultureInfo("fr-FR"))` vor dem Export; dies wird ...
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Hogyan exportáljunk alakzatot az Excelből a PowerPointba Java használa
 url: /hu/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk alakzatot Excelből PowerPointba Java-val
 
 Ha **how to export shape**-t kell exportálni egy Excel munkafüzetből egy PowerPoint diára, ez az útmutató bemutatja a pontos lépéseket. Meg fogja látni, hogyan **convert Excel chart** objektumokat alakítja **shape to PowerPoint**-á, és végül **save shape PPTX**-et a megfelelő export beállításokkal.
@@ -228,8 +224,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan exportáljunk alakzatot ShapeExportOptions segítségével Java-ban](/cells/english/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
 - [Hogyan exportáljunk Excel munkalapot PowerPointba az Aspose.Cells használatával Java-ban](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
 - [Hogyan exportáljunk diagramokat Excelből PowerPointba – Teljes Java útmutató](/cells/english/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

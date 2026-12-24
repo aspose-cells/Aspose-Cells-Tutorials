@@ -32,10 +32,6 @@ title: Povolit možnost vnořeného rozsahu v Aspose.Cells SmartMarker
 url: /cs/net/smart-markers-dynamic-data/enable-nested-range-option-in-aspose-cells-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Povolení možnosti vnořeného rozsahu v Aspose.Cells SmartMarker
 
 Už jste se někdy zamýšleli, jak **povolit možnost vnořeného rozsahu** v Aspose.Cells SmartMarkerProcessor? Povolení této funkce vám umožní pracovat s hierarchickými daty, jako jsou objednávky a položky, bez problémů.  
@@ -246,8 +242,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Zpracování vnořených objektů pomocí Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Naplnění Excelu vnořenými daty pomocí Aspose.Cells pro Java : Kompletní průvodce](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Naplnění Excelu vnořenými daty Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

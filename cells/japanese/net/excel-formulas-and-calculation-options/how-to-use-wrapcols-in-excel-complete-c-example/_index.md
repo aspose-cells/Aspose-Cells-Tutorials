@@ -48,10 +48,6 @@ title: ExcelでWRAPCOLSを使用する方法 – 完全なC#例
 url: /ja/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-excel-complete-c-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel で WRAPCOLS を使用する方法 – 完全な C# 例
 
 一時元配列をセルのグリッドに展開する **WRAPCOLS の使い方** を疑問に思ったことはありませんか？ あなただけではありません。多くの開発者が、各セルごとにループを書かずに **配列から行を生成** したいときに壁にぶつかります。
@@ -182,8 +178,3 @@ C2 = 6
 - [Aspose.Cells Java のマスタリング: Excel ワークブックでの数式計算を中断する方法](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Aspose.Cells for .NET を使用して表示されている Excel 行をエクスポートする方法: ステップバイステップガイド](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [Aspose.Cells .NET (C# ガイド) で Excel の結合範囲を作成・使用する方法](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

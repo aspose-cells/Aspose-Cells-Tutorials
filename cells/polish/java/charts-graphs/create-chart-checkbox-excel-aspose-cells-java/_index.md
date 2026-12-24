@@ -49,10 +49,6 @@ url: /pl/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak stworzyć interaktywny wykres Excel z polami wyboru
 
 ## Wstęp
@@ -346,11 +342,3 @@ O: Praktycznie możesz dodać dziesiątki; wydajność pozostaje stabilna do oko
 - [Jak dodać pole wyboru w Excelu przy użyciu Aspose.Cells for Java: przewodnik krok po kroku](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
 - [Tworzenie dynamicznych wykresów Excel z Aspose.Cells Java: kompleksowy przewodnik dla programistów](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Dodaj etykiety danych do wykresu Excel przy użyciu Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

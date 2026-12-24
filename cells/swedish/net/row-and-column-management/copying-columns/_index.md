@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera kolumner med Aspose.Cells för .NET
 
 ## Introduktion
@@ -86,11 +80,3 @@ Nej, Aspose.Cells fungerar oberoende av Excel, så du behöver inte ha Excel ins
 Ja, genom att läsa in separata arbetsböcker kan du enkelt kopiera data från en arbetsboks kalkylblad till en annan.
 ### Hur får jag support om jag stöter på problem?  
 Du kan besöka [Aspose.Cells supportforum](https://forum.aspose.com/c/cells/9) för hjälp och vägledning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

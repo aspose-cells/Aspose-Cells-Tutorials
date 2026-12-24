@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel डेटा सत्यापन सूची कैसे बनाएं
 
 ## परिचय
@@ -203,11 +196,3 @@ Aspose.Cells के साथ इष्टतम प्रदर्शन के
 - **खरीदना:** के माध्यम से लाइसेंस प्राप्त करें [Aspose खरीद पोर्टल](https://purchase.aspose.com/buy).
 - **मुफ्त परीक्षण:** Aspose की साइट पर निःशुल्क परीक्षण के साथ सुविधाओं का परीक्षण करें।
 - **अस्थायी लाइसेंस:** विस्तारित मूल्यांकन के लिए अस्थायी लाइसेंस का अनुरोध करें [लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

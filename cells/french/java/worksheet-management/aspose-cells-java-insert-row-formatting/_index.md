@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Insérer une ligne avec mise en forme à l'aide d'Aspose.Cells Java
 
 ## Introduction
@@ -158,11 +151,3 @@ Dans ce tutoriel, nous avons découvert comment insérer une ligne avec mise en 
 - **Soutien**: [Forums Aspose](https://forum.aspose.com/c/cells/9)
 
 Prêt à implémenter cette solution dans votre application Java ? Essayez-la et découvrez comment Aspose.Cells peut simplifier vos manipulations de fichiers Excel !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # عمليات Excel فعّالة في Java: تحميل المصنفات وعدّ الخلايا باستخدام Aspose.Cells
 
 ## مقدمة
@@ -153,12 +146,3 @@ long largeCellCount = worksheet.getCells().getCountLarge();
 - **الشراء والترخيص**:استكشف خيارات الترخيص عبر [صفحة الشراء](https://purchase.aspose.com/buy).
 
 ابدأ رحلتك لإتقان التعامل مع جداول البيانات باستخدام Aspose.Cells وقم بتعزيز تطبيقات Java الخاصة بك اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

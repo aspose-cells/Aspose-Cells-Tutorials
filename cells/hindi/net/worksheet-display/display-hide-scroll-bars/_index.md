@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट में स्क्रॉल बार प्रदर्शित करें या छिपाएँ
 
 ## परिचय
@@ -95,11 +89,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जो डेवल�
 यह लाइब्रेरी पढ़ने, लिखने, स्प्रेडशीट को फॉर्मेट करने और जटिल गणना करने जैसी कई प्रकार की सुविधाओं का समर्थन करती है।
 ### मैं अधिक दस्तावेज कहां पा सकता हूं?  
 आप Aspose.Cells की सभी सुविधाओं और कार्यात्मकताओं पर व्यापक दस्तावेज़ पा सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

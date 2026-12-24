@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でネストされたピボット テーブルまたは子ピボット テーブルを検索して更新する
 
 ## 導入
@@ -94,11 +88,3 @@ Aspose.Cells for .NET は、Excel ファイルを管理するための強力な�
 Aspose.Cells を効果的に活用するには、C# または .NET の基本的な知識が役立ちます。
 ### 問題が発生した場合、どうすればサポートを受けられますか?
 確認するには [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9) コミュニティからの援助やサポートを受けるため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

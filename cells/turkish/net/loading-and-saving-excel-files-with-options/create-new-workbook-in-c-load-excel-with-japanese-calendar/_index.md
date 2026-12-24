@@ -25,10 +25,6 @@ title: C#'ta Yeni Çalışma Kitabı Oluştur – Japon Takvimiyle Excel'i Yükl
 url: /tr/net/loading-and-saving-excel-files-with-options/create-new-workbook-in-c-load-excel-with-japanese-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta Yeni Çalışma Kitabı Oluştur – Japon Takvimiyle Excel Yükleme
 
 Hiç **yeni çalışma kitabı oluştur**manız gerektiğinde Excel’in Japon takvimini dikkate almasını nasıl sağlayacağınızı merak ettiniz mi? Tek başınıza değilsiniz. Birçok kurumsal senaryoda, Japon dönem sistemiyle tarihleri saklayan elektronik tablolar alırsınız ve bu tarihleri doğru şekilde çıkarmak gizli bir dili çözmek gibi hissettirebilir.
@@ -232,8 +228,3 @@ Artık **yeni çalışma kitabı oluştur**, doğru bir şekilde **excel’i nas
 Denemeler yapmaktan çekinmeyin—`CalendarType.Japanese` yerine `CalendarType.Hijri` ya da `CalendarType.Gregorian` koyun ve aynı kodun otomatik olarak uyum sağladığını görün. Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da daha derin API bilgileri için Aspose.Cells dokümantasyonuna göz atın.
 
 İyi kodlamalar, ve o gizemli Japon dönem tarihlerini temiz .NET `DateTime` değerlerine dönüştürmenin tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

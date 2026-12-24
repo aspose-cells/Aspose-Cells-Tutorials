@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wstawianie wiersza w programie Excel przy użyciu Aspose.Cells .NET: kompleksowy przewodnik dla programistów C#
 ## Wstęp
 Czy chcesz zautomatyzować zarządzanie plikami Excela za pomocą C#? Aspose.Cells for .NET to potężna biblioteka, która upraszcza te zadania, oferując kompleksowe funkcje. Ten przewodnik przeprowadzi Cię przez wstawianie wierszy do arkusza kalkulacyjnego Excela za pomocą Aspose.Cells for .NET.
@@ -119,11 +112,3 @@ Teraz wiesz, jak sprawnie wstawiać wiersze do arkusza kalkulacyjnego programu E
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z opanowaniem obsługi programu Excel dzięki Aspose.Cells for .NET już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

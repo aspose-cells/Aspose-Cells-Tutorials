@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Melindungi atau Membuka Proteksi Buku Kerja Bersama dengan Kata Sandi
 
 ## Bevezetés
@@ -126,11 +120,3 @@ Aspose.Cells terutama mendukung .NET, tetapi mereka juga memiliki pustaka untuk 
 
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Anda dapat meminta bantuan melalui forum dukungan mereka: [Aspose támogatás](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

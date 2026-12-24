@@ -54,10 +54,6 @@ title: Crear hojas de detalle duplicadas en Excel usando C#
 url: /es/net/excel-copy-worksheet/create-duplicated-detail-sheets-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear hojas de detalle duplicadas en Excel usando C#
 
 Si necesitas **crear hojas de detalle duplicadas** en un libro de Excel, esta guía te lleva a través del proceso completo. Verás cómo **generar múltiples hojas de cálculo** a partir de un conjunto de datos maestro‑detalle y producir un informe de Excel pulido directamente desde tablas.
@@ -304,7 +300,6 @@ namespace ExcelDetailSheetsDemo
             processor.Options.KeepTemplate
 ```
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -312,8 +307,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo nombrar hojas automáticamente – Generar múltiples hojas en C#](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
 - [Cómo crear hojas de cálculo – Guía paso a paso para generación dinámica de Excel](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
 - [Cómo generar informe de Excel en C# – Guía completa usando SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

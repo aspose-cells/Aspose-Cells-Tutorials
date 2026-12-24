@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So legen Sie mit Aspose.Cells Java einen einzelnen Tabellenregisterkartennamen in HTML fest
 
 ## Einführung
@@ -176,11 +169,3 @@ Probieren Sie diese Lösung aus, um zu sehen, wie sie Ihre Excel-zu-HTML-Workflo
 - **Kauflizenz:** Erhalten Sie eine Volllizenz von [Aspose Kauf](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion und temporäre Lizenz:** Beginnen Sie mit einer kostenlosen Testversion oder fordern Sie eine temporäre Lizenz an unter [Aspose Lizenzen](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** Nehmen Sie an Diskussionen teil und erhalten Sie Hilfe auf der [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

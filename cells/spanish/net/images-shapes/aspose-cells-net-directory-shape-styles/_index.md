@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine la creación de directorios y el diseño de formas en Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -222,11 +215,3 @@ En este tutorial, hemos explorado cómo integrar Java eficazmente con Aspose.Cel
 
 3. **¿Puedo personalizar el estilo del guión más allá de las opciones predefinidas en Aspose.Cells?**
    - Si bien existen estilos estándar, como sólido o discontinuo, las personalizaciones pueden requerir lógica adicional fuera de los métodos integrados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como definir uma área de impressão no Excel usando Aspose.Cells para .NET
 
 ## Introdução
@@ -153,11 +146,3 @@ Pronto para se aprofundar? Aplique essas técnicas em seus projetos e veja como 
 - **Fórum de suporte:** [Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Ao utilizar o Aspose.Cells para .NET, você pode gerenciar com eficiência áreas de impressão em pastas de trabalho do Excel e aprimorar seus fluxos de trabalho de processamento de documentos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bereich mit externen Links im Arbeitsblatt abrufen
 
 ## Einführung
@@ -103,12 +97,3 @@ Es unterstützt eine Vielzahl von Dateiformaten, darunter XLS, XLSX, CSV und and
 Ja, Sie können die `GetReferredAreas` Methode zum Zugriff auf externe Referenzen, die mit einem benannten Bereich verknüpft sind.
 ### Gibt es eine kostenlose Testversion für Aspose.Cells?
 Ja, Sie können mit einem [kostenlose Testversion hier](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

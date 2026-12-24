@@ -70,10 +70,6 @@ title: كيفية تضمين الخطوط عند حفظ Excel إلى HTML باس
 url: /ar/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين الخطوط عند حفظ Excel إلى HTML باستخدام C#
 
 تعد طريقة تضمين الخطوط عند حفظ مصنف Excel إلى HTML مطلبًا شائعًا للحفاظ على المظهر الدقيق لجداول البيانات عبر المتصفحات. إذا كنت بحاجة إلى تصدير Excel إلى HTML مع الحفاظ على الخطوط الأصلية، فإن هذا الدليل يوضح لك حلًا كاملًا وجاهزًا للتنفيذ.
@@ -277,8 +273,3 @@ class Program
 - [كيفية تضمين الخطوط عند تصدير Excel إلى HTML باستخدام C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/)
 - [كيفية تضمين الخطوط عند تصدير Excel إلى HTML – دليل C# كامل](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/)
 - [كيفية استخدام wrapcols وتضمين الخطوط عند حفظ Excel إلى HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

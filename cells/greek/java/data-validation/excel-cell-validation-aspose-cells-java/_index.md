@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με την επικύρωση κελιών Excel με το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -211,11 +204,3 @@ public class ValidateCellD1 {
 - Βελτιστοποιήστε τη φόρτωση και τον χειρισμό του βιβλίου εργασίας περιορίζοντας τον αριθμό των κελιών που υποβάλλονται σε επεξεργασία ταυτόχρονα.
 - Χρησιμοποιήστε αποτελεσματικές δομές δεδομένων για τη διαχείριση κανόνων επικύρωσης.
 - Δημιουργήστε το προφίλ της εφαρμογής σας για να εντοπίσετε σημεία συμφόρησης και να τη βελτιστοποιήσετε ανάλογα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

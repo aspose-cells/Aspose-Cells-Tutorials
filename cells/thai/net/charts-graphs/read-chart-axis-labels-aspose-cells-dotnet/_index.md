@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการอ่านป้ายแกนของแผนภูมิโดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -164,11 +157,3 @@ Aspose.Cells มีฟังก์ชันการทำงานที่ห�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 ร่วมออกเดินทางกับ Aspose.Cells วันนี้ และปลดล็อกศักยภาพของการจัดการไฟล์ Excel ใน .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

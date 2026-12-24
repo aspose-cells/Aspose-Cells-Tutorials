@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить заголовки и оси на диаграмме
 
 ## Введение
@@ -221,11 +215,3 @@ Aspose.Cells — мощная библиотека, позволяющая со�
 
 ### Как получить поддержку по Aspose.Cells?
 Вы можете получить общественную поддержку по адресу [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ustawić wysokość wszystkich wierszy w arkuszu kalkulacyjnym za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -157,12 +150,3 @@ A5: Jest przeznaczony do efektywnego zarządzania dużymi zbiorami danych poprze
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Skorzystaj z tych zasobów, aby lepiej poznać Aspose.Cells i zwiększyć możliwości zarządzania plikami w programie Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

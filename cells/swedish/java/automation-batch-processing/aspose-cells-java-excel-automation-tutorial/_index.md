@@ -59,12 +59,6 @@ url: /sv/java/automation-batch-processing/aspose-cells-java-excel-automation-tut
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok Java – Hur man automatiserar Excel med Aspose.Cells för Java
 
 **Introduktion**
@@ -287,16 +281,8 @@ Next steps include exploring advanced features such as pivot tables, chart gener
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Hur man skapar och formaterar Excel-celler med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Hur man skapar och exporterar Excel till HTML med Aspose.Cells Java | Arbetsbok Operationsguide](/cells/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Hur man tar bort rader i Excel med Aspose.Cells för Java | Guide & handledning](/cells/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

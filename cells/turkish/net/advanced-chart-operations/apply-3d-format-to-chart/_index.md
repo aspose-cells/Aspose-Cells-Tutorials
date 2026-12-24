@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D Formatını Tabloya Uygula
 
 ## giriiş
@@ -220,11 +214,3 @@ Evet, grafiklerinizi 3B'nin ötesine taşımak için gölgeler, degradeler ve fa
 
 ### Aspose.Cells için desteği nereden bulabilirim?
 Destek için şu adresi ziyaret edebilirsiniz: [Aspose Forum](https://forum.aspose.com/c/cells/9) Toplum desteği ve yardımı için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

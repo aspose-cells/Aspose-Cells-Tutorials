@@ -59,10 +59,6 @@ title: Cómo establecer el delimitador y guardar como CSV con Aspose.Cells
 url: /es/java/excel-import-export/how-to-set-delimiter-and-save-as-csv-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo establecer el delimitador y guardar como CSV con Aspose.Cells
 
 Si necesitas **cómo establecer el delimitador** al exportar datos desde un libro de Excel, esta guía te muestra una solución completa, de extremo a extremo, usando Aspose.Cells para Java. Aprenderás a configurar el delimitador CSV, limitar el número de dígitos significativos, exportar una cadena CSV y actualizar las fórmulas de matriz dinámica después de cargar un libro de trabajo.
@@ -305,8 +301,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [How to Load a CSV File Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/load-csv-aspose-cells-java-tutorial/)
 - [How to Load CSV Files Using Custom Parsers in Java with Aspose.Cells](/cells/english/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

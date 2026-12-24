@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erweiterte Schutzeinstellungen für Excel-Arbeitsblätter
 
 ## Einführung
@@ -166,11 +160,3 @@ Sie müssen die entsprechende Methode verwenden, um die Schutzeinstellungen prog
 
 ### Gibt es ein Support-Forum für Aspose.Cells?
 Absolut! Community-Support und Ressourcen finden Sie auf der [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

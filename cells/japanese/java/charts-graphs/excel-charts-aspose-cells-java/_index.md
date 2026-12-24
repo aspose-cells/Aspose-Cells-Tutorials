@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用した Excel グラフの作成と書式設定
 
 ## 導入
@@ -243,11 +236,3 @@ Excel スキルを次のレベルに引き上げる準備はできましたか? 
 
 - **ドキュメント**： [Aspose.Cells for Java リファレンス](https://reference.aspose.com/cells/java/)
 - **ダウンロード**： [Aspose.Cells for Java ダウンロードページ](https://downloads.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

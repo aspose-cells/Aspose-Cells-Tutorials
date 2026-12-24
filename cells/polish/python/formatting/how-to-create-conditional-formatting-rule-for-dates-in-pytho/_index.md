@@ -38,10 +38,6 @@ title: Jak utworzyć regułę formatowania warunkowego dla dat w Pythonie
 url: /pl/python/formatting/how-to-create-conditional-formatting-rule-for-dates-in-pytho/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć regułę formatowania warunkowego dla dat w Pythonie
 
 Jeśli potrzebujesz **utworzyć regułę formatowania warunkowego**, która reaguje na daty, ten przewodnik pokaże Ci dokładnie, jak to zrobić przy użyciu Aspose.Cells for Python. Niezależnie od tego, czy tworzysz pulpit nawigacyjny raportów, czy zautomatyzowany arkusz kalkulacyjny, zobaczysz, jak podświetlić wczorajsze daty, zastosować niestandardowy kolor tła oraz **automatycznie dopasować szerokość kolumn**, aby wynik wyglądał profesjonalnie.
@@ -228,8 +224,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Mistrzowskie formatowanie warunkowe w Excelu przy użyciu Aspose.Cells .NET: Kompletny przewodnik](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [Jak wyodrębnić kolory formatowania warunkowego przy użyciu Aspose.Cells dla .NET](/cells/english/net/formatting/extract-conditional-formatting-colors-aspose-cells-net/)
 - [Mistrzowskie formatowanie warunkowe z niestandardowymi czcionkami w Excelu przy użyciu Aspose.Cells dla .NET i C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

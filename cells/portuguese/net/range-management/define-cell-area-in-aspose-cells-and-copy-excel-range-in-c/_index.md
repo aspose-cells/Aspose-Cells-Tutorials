@@ -49,10 +49,6 @@ title: Definir área da célula no Aspose.Cells e copiar intervalo do Excel em C
 url: /pt/net/range-management/define-cell-area-in-aspose-cells-and-copy-excel-range-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir área de célula no Aspose.Cells e copiar intervalo do Excel em C#
 
 Se você precisar **definir área de célula** para um intervalo e, em seguida, copiar esse intervalo na mesma planilha, este guia mostra exatamente como fazer isso com Aspose.Cells para .NET. Seja movendo um relatório baseado em pivot ou duplicando um bloco de dados, você aprenderá o processo completo em apenas alguns passos.
@@ -215,8 +211,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

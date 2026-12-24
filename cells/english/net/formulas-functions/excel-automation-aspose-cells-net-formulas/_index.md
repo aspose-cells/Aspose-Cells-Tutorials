@@ -14,13 +14,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Automation: Creating and Managing Formulas with Aspose.Cells .NET
 
 ## Introduction
@@ -211,11 +204,3 @@ Ready to put your new knowledge into practice? Try implementing a solution today
 - **Support:** Need help? Check out the [Aspose Support Forum](https://forum.aspose.com/c/cells/9). 
 
 Embark on your Excel automation journey today with Aspose.Cells, and transform how you handle data efficiently.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

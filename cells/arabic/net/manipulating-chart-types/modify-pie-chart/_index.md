@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعديل مخطط الفطيرة
 
 ## مقدمة
@@ -183,11 +177,3 @@ Aspose.Cells for .NET هي مكتبة قوية مصممة لإنشاء ملفا�
 
 ### هل أحتاج إلى تثبيت Microsoft Excel لاستخدام Aspose.Cells؟  
 لا، يعمل Aspose.Cells بشكل مستقل عن Microsoft Excel. لا تحتاج إلى تثبيته على نظامك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

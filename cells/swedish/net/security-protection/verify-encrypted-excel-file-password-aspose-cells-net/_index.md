@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man verifierar lösenordet för en krypterad Excel-fil med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -201,11 +194,3 @@ Redo att dyka djupare? Försök att implementera lösningen och utforska de enor
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden bör du nu vara väl rustad för att hantera krypterade Excel-filer i dina .NET-applikationer med hjälp av Aspose.Cells. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

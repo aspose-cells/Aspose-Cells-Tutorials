@@ -47,10 +47,6 @@ title: Cara Menggunakan SmartMarkerProcessor untuk Penamaan Sheet Dinamis
 url: /id/java/worksheet-management/how-to-use-smartmarkerprocessor-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan SmartMarkerProcessor untuk Penamaan Lembar Dinamis
 
 Pernah bertanya‑tanya **bagaimana cara menggunakan SmartMarkerProcessor** ketika Anda perlu menghasilkan sekumpulan lembar detail dari sebuah templat? Anda tidak sendirian—para pengembang terus‑menerus menghadapi kesulitan menjaga nama lembar tetap rapi sementara data menghasilkan puluhan baris. Kabar baik? Dengan beberapa baris kode Java Anda dapat membiarkan SmartMarkerProcessor menangani pekerjaan berat dan memberi setiap worksheet yang dihasilkan nama yang bermakna secara otomatis.
@@ -230,8 +226,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
 - [How to Use Aspose to Manage Excel Hyperlinks in Java](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

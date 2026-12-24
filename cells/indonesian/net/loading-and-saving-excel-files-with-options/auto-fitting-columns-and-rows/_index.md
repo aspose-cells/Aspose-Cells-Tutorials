@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan Kolom dan Baris Secara Otomatis saat Memuat HTML di Buku Kerja
 
 ## Bevezetés
@@ -88,11 +82,3 @@ Anda dapat menerapkan gaya menggunakan opsi gaya Aspose.Cells yang luas setelah 
 Ya, Aspose.Cells untuk .NET mendukung .NET Framework 4.0 dan yang lebih baru.
 ### Bisakah saya memuat jenis konten lain selain HTML ke Excel menggunakan Aspose.Cells?
 Ya, Aspose.Cells mendukung pemuatan berbagai format seperti CSV, JSON, dan XML ke dalam Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

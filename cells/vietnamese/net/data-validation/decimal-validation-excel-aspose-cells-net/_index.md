@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai xác thực thập phân trong các ô Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -172,11 +165,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng nâng c
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu triển khai các kỹ thuật này ngay hôm nay để hợp lý hóa quy trình quản lý dữ liệu Excel của bạn với Aspose.Cells cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

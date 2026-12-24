@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Configurar el interlineado de un cuadro de texto con Aspose.Cells .NET: una guía paso a paso
 
 ## Introducción
@@ -157,11 +150,3 @@ Los próximos pasos podrían incluir la integración de estas técnicas en flujo
 
 5. **¿Cómo puedo dar formato al texto dentro de una forma?**
    - Acceder a la `TextBody` propiedad de la forma para modificar propiedades del texto como el espaciado entre líneas, como se muestra en este tutorial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

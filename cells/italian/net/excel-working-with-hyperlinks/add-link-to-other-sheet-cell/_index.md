@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi collegamento ad altre celle del foglio in Excel
 
 ## Introduzione
@@ -109,11 +103,3 @@ No, Aspose.Cells funziona indipendentemente da Microsoft Excel.
 Assolutamente! Puoi creare più collegamenti ipertestuali che puntano a fogli diversi utilizzando lo stesso approccio.
 ### Dove posso ottenere supporto per Aspose.Cells?  
 Puoi contattare la community Aspose per supporto [Qui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

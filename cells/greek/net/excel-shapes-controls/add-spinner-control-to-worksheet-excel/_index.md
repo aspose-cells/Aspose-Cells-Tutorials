@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη στοιχείου ελέγχου Spinner σε φύλλο εργασίας στο Excel
 
 ## Εισαγωγή
@@ -128,11 +122,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 Για υποστήριξη, επισκεφθείτε την [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) όπου μπορείτε να κάνετε ερωτήσεις και να βρείτε απαντήσεις.
 ### Είναι δυνατόν να προσθέσω πολλαπλούς Spinners στο ίδιο φύλλο εργασίας;
 Απολύτως! Μπορείτε να προσθέσετε όσα Spinners χρειάζεστε ακολουθώντας τα ίδια βήματα για κάθε χειριστήριο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

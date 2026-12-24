@@ -50,10 +50,6 @@ title: Criar Pasta de Trabalho Excel com Datas do Calendário Japonês – Guia 
 url: /pt/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel com Datas do Calendário Japonês – Guia Completo
 
 Já precisou **criar uma pasta de trabalho Excel** que respeite o calendário de eras japonês? Você não está sozinho—muitos desenvolvedores se deparam com dificuldades ao tentar analisar datas como “令和3年5月1日” e inseri‑las em uma planilha. A boa notícia? É muito simples quando você conhece os passos corretos.
@@ -250,8 +246,3 @@ Os tutoriais abaixo cobrem tópicos intimamente relacionados que expandem as té
 - [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

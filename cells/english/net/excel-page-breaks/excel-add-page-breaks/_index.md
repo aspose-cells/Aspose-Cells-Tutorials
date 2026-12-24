@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-page-breaks/excel-add-page-breaks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Add Page Breaks
 
 ## Introduction
@@ -127,11 +121,3 @@ You can save files in formats such as .xls, .xlsx, .csv, and several others depe
 ### Is there a community for Aspose support?
 
 Definitely! You can access the Aspose community forum for support and discussions [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

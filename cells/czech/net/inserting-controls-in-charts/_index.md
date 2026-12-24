@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vkládání ovládacích prvků do grafů
 
 ## Zavedení
@@ -48,11 +42,3 @@ Naučte se, jak snadno přidávat obrázky do grafů v Excelu pomocí Aspose.Cel
 Naučte se, jak přidat textové pole do grafů v Excelu pomocí Aspose.Cells pro .NET. Vylepšete si vizualizaci dat bez námahy.
 ### [Vložit zaškrtávací políčko do listu s grafem](./insert-checkbox-in-chart-sheet/)
 Naučte se, jak snadno vložit zaškrtávací políčko do grafu aplikace Excel pomocí Aspose.Cells pro .NET v tomto podrobném tutoriálu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

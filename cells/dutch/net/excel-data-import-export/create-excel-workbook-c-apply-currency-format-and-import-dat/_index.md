@@ -24,10 +24,6 @@ title: Excel-werkmap maken met C# – Valuta‑opmaak toepassen en DataTable imp
 url: /nl/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkmap maken in C# – Valuta‑opmaak toepassen en DataTable importeren
 
 Heb je ooit **een Excel-werkmap in C#** moeten maken die er al uitziet als een afgewerkt rapport? Misschien haal je verkoopcijfers uit een database en wil je dat de prijskolom als dollars wordt weergegeven zonder handmatig in Excel te rommelen. Klinkt bekend? Je bent niet de enige—de meeste ontwikkelaars lopen tegen dit probleem aan bij hun eerste Excel‑exportautomatisering.
@@ -278,8 +274,3 @@ Van hieruit kun je verder gaan met:
 Probeer die uit, en je wordt snel de go‑to persoon voor Excel‑rapportage in je team. Heb je een eigen twist die je wilt delen? Laat een reactie achter—happy coding!  
 
 ![create excel workbook c# screenshot](image.png "create excel workbook c#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

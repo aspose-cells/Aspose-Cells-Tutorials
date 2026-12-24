@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel의 동적 드롭다운 목록
-
 
 ## Excel의 동적 드롭다운 목록 소개
 
@@ -113,11 +106,3 @@ Aspose.Cells for Java를 사용하여 Excel에서 동적 드롭다운 목록을 
 ### 드롭다운 목록의 항목 수에 제한이 있나요?
 
 드롭다운 목록의 항목 수는 Excel의 최대 워크시트 크기에 따라 제한됩니다. 하지만 사용자 경험을 향상시키기 위해 목록을 간결하고 맥락에 맞게 유지하는 것이 좋습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

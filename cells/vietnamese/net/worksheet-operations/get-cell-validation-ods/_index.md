@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận Xác thực ô trong Tệp ODS
 
 ## Giới thiệu
@@ -85,12 +79,3 @@ Aspose.Cells chủ yếu hỗ trợ các ngôn ngữ .NET, bao gồm C# và VB.N
 Bạn có thể tìm thấy sự trợ giúp trong diễn đàn cộng đồng [đây](https://forum.aspose.com/c/cells/9).
 ### Làm thế nào để áp dụng xác thực ô trong tệp ODS?
 Bạn có thể áp dụng xác thực bằng cách sử dụng `Validation` tài sản của `Cell` lớp trong thư viện Aspose.Cells.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

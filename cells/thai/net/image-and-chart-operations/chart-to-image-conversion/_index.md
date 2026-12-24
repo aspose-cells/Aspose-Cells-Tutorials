@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงแผนภูมิเป็นรูปภาพใน .NET
 
 ## การแนะนำ
@@ -127,11 +121,3 @@ System.Console.WriteLine("Image generated successfully.");
 ใช่ คุณสามารถวนซ้ำแผนภูมิหลายรายการภายในเวิร์กบุ๊กและแปลงทั้งหมดเป็นรูปภาพได้ด้วยโค้ดเพียงไม่กี่บรรทัด
 ### จำนวนแผนภูมิที่สามารถแปลงได้มีขีดจำกัดหรือไม่
 ไม่มีข้อจำกัดโดยธรรมชาติที่กำหนดโดย Aspose.Cells แต่การประมวลผลข้อมูลจำนวนมากอาจขึ้นอยู่กับหน่วยความจำและความสามารถด้านประสิทธิภาพของระบบของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

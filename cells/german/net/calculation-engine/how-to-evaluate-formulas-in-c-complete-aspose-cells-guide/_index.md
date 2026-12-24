@@ -47,10 +47,6 @@ title: Wie man Formeln in C# auswertet – Vollständiger Aspose.Cells Leitfaden
 url: /de/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formeln in C# auswerten – Vollständiger Aspose.Cells Leitfaden
 
 Haben Sie sich schon einmal gefragt, **wie man Formeln** in einer Tabellenkalkulation auswertet, ohne Excel zu öffnen? Vielleicht müssen Sie einen Bericht auf einem Server erstellen, oder Sie bauen eine Daten‑Pipeline, die Excel‑Dateien on‑the‑fly erzeugt. Kurz gesagt, Sie benötigen eine zuverlässige Methode, Zellen programmgesteuert zu berechnen.  
@@ -312,8 +308,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Implement Named Range Formulas in .NET using Aspose.Cells for Excel Automation](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

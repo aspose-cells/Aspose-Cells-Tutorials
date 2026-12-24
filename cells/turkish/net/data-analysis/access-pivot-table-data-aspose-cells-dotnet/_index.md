@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells'i Kullanarak .NET'te Pivot Tablo Dış Veri Kaynaklarına Erişim
 
 ## giriiş
@@ -142,12 +135,3 @@ A5: Dosya yollarınızı ve ağ izinlerinizi kontrol edin. Belirli sorun giderme
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile veri manipülasyonunda ustalaşma yolculuğunuza bugün başlayın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

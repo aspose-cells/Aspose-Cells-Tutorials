@@ -43,10 +43,6 @@ title: 在 Java 中从 Pivot 创建 PNG – 完整逐步指南
 url: /zh/java/excel-pivot-tables/create-png-from-pivot-in-java-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中从透视表创建 PNG – 完整分步指南
 
 有没有想过如何 **从透视表创建 PNG** 而无需手动打开 Excel？也许你需要在报告中嵌入透视图表，或者正在构建一个从 .xlsx 文件实时获取数据的仪表板。好消息是，你不必与 COM 对象或屏幕抓取斗争——Java 可以干净利落地完成这项工作。
@@ -210,8 +206,3 @@ Aspose 为输出图像提供细粒度控制：DPI、缩放、边框，当然还�
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Customize Pivot Table Globalization & PDF Export in Java with Aspose.Cells](/cells/english/java/data-analysis/customize-pivot-table-globalization-pdf-export-java/)
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

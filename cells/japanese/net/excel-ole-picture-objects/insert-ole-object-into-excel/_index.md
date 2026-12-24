@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ExcelにOLEオブジェクトを挿入する
 
 ## 導入
@@ -132,11 +126,3 @@ Aspose.Cellsは、以下のサイトから無料で試用版をダウンロー�
 Aspose.Cells for .NET は主に .NET プラットフォーム向けに設計されています。ただし、Windows、Mac、またはクラウド環境によって機能が異なる場合があります。
 ### 問題が発生した場合、どうすればサポートを受けることができますか?
 サポートは以下からアクセスできます。 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) 開発者が洞察とソリューションを共有する場所です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

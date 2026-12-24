@@ -7,12 +7,6 @@ weight: 11
 url: /net/creating-and-configuring-pivot-tables/clearing-pivot-fields/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Clearing Pivot Fields Programmatically in .NET
 
 ## Introduction
@@ -156,11 +150,3 @@ You can work with various Excel formats like XLS, XLSX, CSV, and many more.
 
 ### Is there a community for help with Aspose.Cells?
 Absolutely! The Aspose community support can be found [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

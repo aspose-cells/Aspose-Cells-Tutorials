@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen des Einfügens von Zeilen und Spalten in .NET mit Aspose.Cells für die Excel-Datenverwaltung
 
 Haben Sie Probleme mit der effizienten Verwaltung Ihrer Excel-Daten in Ihren .NET-Anwendungen? Erfahren Sie, wie Sie Zeilen und Spalten mit Aspose.Cells für .NET nahtlos einfügen. Dieses Tutorial behandelt erweiterte Optionen wie `PasteOptions` für optimales Datenhandling.
@@ -169,11 +162,3 @@ Bereit für den nächsten Schritt? Tauchen Sie tiefer ein in die offizielle [Dok
 - **Kaufen**: Kaufen Sie eine Lizenz über [Aspose Kauf](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: Funktionen herunterladen und testen unter [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: Für erweiterte Tests erhalten Sie von [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

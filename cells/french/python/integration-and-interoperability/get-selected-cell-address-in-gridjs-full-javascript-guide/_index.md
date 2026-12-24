@@ -29,10 +29,6 @@ title: Obtenir l'adresse de la cellule sélectionnée dans GridJs – Guide comp
 url: /fr/python/integration-and-interoperability/get-selected-cell-address-in-gridjs-full-javascript-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir l’adresse de la cellule sélectionnée – Tutoriel complet GridJs JavaScript
 
 Vous avez déjà eu besoin d’**obtenir l’adresse de la cellule sélectionnée** d’un tableau GridJs sans savoir quelle fonction appeler ? Vous n’êtes pas seul. Dans de nombreux panneaux d’administration, les utilisateurs cliquent sur une cellule, modifient une valeur dans une fenêtre modale et s’attendent à ce que la grille reflète immédiatement le changement. Ce tutoriel vous montre exactement comment récupérer cette adresse, lire le nouveau prix depuis un champ de saisie, et **mettre à jour la valeur de la cellule de la grille** sans recharger la page.
@@ -291,7 +287,6 @@ Voici le code complet que vous pouvez copier‑coller dans un fichier HTML uniqu
         document.getElementById('editModal').classList
 ```
 
-
 ## Que devez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -299,8 +294,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Obtenir l’adresse, le nombre de cellules et le décalage pour toute la plage Excel](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Obtenir l’adresse, le nombre de cellules et le décalage pour toute la plage Excel](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Obtenir l’adresse, le nombre de cellules et le décalage pour toute la plage Excel](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # VBA kód módosítása Excelben az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -180,12 +173,3 @@ Ez az útmutató lehetővé teszi, hogy ellenőrizd a VBA-aláírásokat az Exce
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Ezekkel az anyagokkal felkészült leszel arra, hogy elkezdd kihasználni az Aspose.Cells erejét a .NET alkalmazásaidban. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulação de arquivos CSV
 
 ## Introdução
@@ -27,7 +23,6 @@ Pense nisso como se estivesse dando uma festa — você precisa saber quantos co
 
 Para obter mais informações, sinta-se à vontade para verificar nossos tutoriais detalhados em [abrindo arquivos CSV](./csv-file-opening-csv-files/) e [usando analisadores preferenciais](./csv-file-opening-csv-files-with-preferred-parser/). Boa codificação e que seu processamento de CSV seja sempre eficiente!
 
-
 ## Tutoriais de manipulação de arquivos CSV
 ### [Abrindo arquivos CSV](./csv-file-opening-csv-files/)
 Aprenda a abrir arquivos CSV usando o Aspose.Cells para .NET com nosso guia passo a passo completo. Domine a manipulação de dados.
@@ -42,14 +37,8 @@ Aprenda a criar uma nova pasta de trabalho e exportá‑la como CSV usando Aspos
 ### [Como criar CSV a partir do Excel usando Aspose.Cells em C#](./how-to-create-csv-from-excel-using-aspose-cells-in-c/)
 Aprenda a gerar arquivos CSV a partir de planilhas Excel usando Aspose.Cells com C# passo a passo.
 
-
-
-
 ### [Como exportar pasta de trabalho Excel para CSV com Aspose.Cells em C#](./how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
 Aprenda a exportar uma pasta de trabalho Excel para CSV usando Aspose.Cells em C#, passo a passo.
-
-
-
 
 ### [Exportar Tabela para CSV – Guia Completo em C# com Formatos Numéricos Personalizados](./export-table-to-csv-complete-c-guide-with-custom-number-form/)
 Aprenda a exportar tabelas para CSV em C# com Aspose.Cells, incluindo formatos numéricos personalizados para números e datas.
@@ -79,10 +68,3 @@ Aprenda a salvar uma pasta de trabalho como CSV usando C# com um guia completo p
 Aprenda a exportar planilhas Excel para CSV usando C# e Aspose.Cells com um guia passo a passo.
 ### [Salvar Pasta de Trabalho como CSV em C# – Guia passo a passo](./how-to-save-workbook-as-csv-in-c-step-by-step-guide/)
 Aprenda a salvar uma pasta de trabalho como CSV usando C# com um guia passo a passo detalhado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

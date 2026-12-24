@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gửi hình dạng mặt trước hoặc mặt sau trong Excel
 
 ## Giới thiệu
@@ -117,11 +111,3 @@ Bạn có thể thao tác với nhiều hình dạng khác nhau như hình chữ
 Bạn có thể truy cập diễn đàn cộng đồng của họ để được hỗ trợ hoặc giải đáp thắc mắc [đây](https://forum.aspose.com/c/cells/9).
 ### Có giấy phép tạm thời nào cho Aspose.Cells không?  
 Có, bạn có thể yêu cầu giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

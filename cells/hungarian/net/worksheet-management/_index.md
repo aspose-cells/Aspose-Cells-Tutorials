@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkalapkezelés az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -157,11 +151,3 @@ Ismerje meg, hogyan használható az Aspose.Cells for .NET az Excel munkalappane
 
 ### [Több munkalap létrehozása egy Excel-fájlban C# használatával](./how-to-create-multiple-sheets-in-an-excel-file-using-c/)
 Ismerje meg, hogyan hozhat létre több munkalapot egy Excel-fájlban C#-ban az Aspose.Cells for .NET segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

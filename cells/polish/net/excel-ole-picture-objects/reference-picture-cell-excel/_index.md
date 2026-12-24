@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Komórka obrazu odniesienia w programie Excel
 
 ## Wstęp
@@ -112,11 +106,3 @@ Oczywiście! Możesz uzyskać bezpłatną wersję próbną od [Strona bezpłatne
 Aspose.Cells obsługuje różne formaty, w tym XLSX, XLS, CSV, PDF i inne.
 ### Gdzie mogę szukać pomocy, jeśli napotkam problemy?
 Możesz uzyskać wsparcie poprzez [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9), gdzie społeczność i pracownicy Aspose mogą udzielić Ci pomocy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

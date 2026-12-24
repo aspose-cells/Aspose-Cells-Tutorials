@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Полное руководство: преобразование Excel в PDF с помощью Aspose.Cells в Java
 ## Введение
 Конвертация файлов Excel в PDF-файлы является распространенной необходимостью, особенно при работе с внешними ресурсами, такими как изображения или пользовательские шрифты. В этом руководстве показано, как использовать **Aspose.Cells для Java** эффективно управлять этими ресурсами в процессе преобразования путем внедрения индивидуального `IStreamProvider`. Независимо от того, оптимизируете ли вы процесс управления документами или обеспечиваете высокое качество вывода PDF-файлов, это руководство содержит пошаговые инструкции.
@@ -153,11 +146,3 @@ void Run() throws Exception {
 - **Бесплатная пробная версия:** [Бесплатные пробные версии Aspose](https://releases.aspose.com/cells/java/)
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して Excel の図形のテキスト配置を変更する
 
 このチュートリアルでは、Aspose.Cells for .NET を使用して、Excel ワークシート内の図形内のテキスト配置を変更する方法を説明します。Aspose.Cells の強力な機能を活用することで、図形に合わせてテキストが回転するのを防ぎ、テキスト配置プロパティをカスタマイズできます。このチュートリアルでは、Excel ファイルの読み込み、ワークシートへのアクセス、図形内のテキストの変更、そして更新されたブックの保存までを順を追って説明します。レポートの自動化、テンプレートの作成、Excel ビジュアルのカスタマイズなど、どのような作業でも、このステップバイステップのガイドが簡単に行えます。  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/rotate-text-with-shape-inside-worksheet" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順:  
 
 プロジェクトで Aspose.Cells for .NET を使用するには、次の手順に従います。  
@@ -46,11 +35,3 @@
 ライセンスを購入するには、 [Aspose 購入ページ](https://purchase。aspose.com/buy).  
 完全なドキュメントについては、 [Aspose.Cells for .NET ドキュメント](https://docs。aspose.com/cells/net/).  
 完全なAPIリファレンスについては、 [Aspose.Cells for .NET API リファレンス](https://reference。aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

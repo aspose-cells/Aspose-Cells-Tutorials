@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells cho Java: Cải thiện sổ làm việc Excel của bạn bằng Bảng Pivot động
 
 ## Giới thiệu
@@ -212,11 +205,3 @@ A5: Ghé thăm [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/jav
 - **Ủng hộ**: [Diễn đàn cộng đồng](https://forum.aspose.com/c/cells/9)
 
 Chúc bạn viết mã vui vẻ và thoải mái khám phá thêm với Aspose.Cells cho Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

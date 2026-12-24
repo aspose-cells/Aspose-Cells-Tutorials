@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 .NET Excel 文件操作：流和分页符
 
 在瞬息万变的软件开发领域，掌握以编程方式操作 Excel 文件至关重要。无论您是生成报表、自动化数据处理还是集成复杂的系统，高效处理 Excel 文件都能为您节省大量时间。本指南将指导您使用 Aspose.Cells for .NET 通过 FileStream 打开 Excel 文件并操作工作表分页符，彻底革新您的 Excel 自动化方法。
@@ -149,11 +142,3 @@ workbook.Save(outputDir + "/output.xls");
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 希望本教程能帮助您自信地处理 Excel 文件操作。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sayfa Kurulum Ayarlarını Kaynaktan Hedef Çalışma Sayfasına Kopyala
 
 ## giriiş
@@ -92,11 +86,3 @@ Teknik desteğe şu şekilde ulaşabilirsiniz: [Aspose destek forumu](https://fo
 Evet, Aspose.Cells'in tüm yeteneklerini test etmek istiyorsanız, başvuruda bulunabilirsiniz. [geçici lisans](https://purchase.aspose.com/temporary-license/) Kütüphaneyi sınırlı bir süre kullanmak.
 ### Sayfa kurulum seçeneklerimi özelleştirebilir miyim?
 Kesinlikle! Aspose.Cells, sayfa düzenlerini özelleştirmek için kenar boşlukları, üstbilgiler, altbilgiler ve daha fazlası dahil olmak üzere çok çeşitli seçenekler sunar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

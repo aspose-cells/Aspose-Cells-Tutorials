@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till celler i Microsoft Excel-formelövervakningsfönstret
 
 ## Introduktion
@@ -156,12 +150,3 @@ Du kan hitta detaljerad dokumentation om Aspose.Cells [här](https://reference.a
 
 ### Hur kan jag rapportera problem eller söka support för Aspose.Cells?  
 Du kan få hjälp från Aspose-communityn i deras [Supportforum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

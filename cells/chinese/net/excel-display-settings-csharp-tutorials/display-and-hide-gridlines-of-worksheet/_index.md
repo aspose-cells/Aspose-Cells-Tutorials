@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 显示和隐藏工作表的网格线
 
 ## 介绍
@@ -142,11 +136,3 @@ fstream.Close();
 
 ### Aspose.Cells 支持哪些文件格式？  
 Aspose.Cells 支持多种格式，包括 `.xls`， `.xlsx`， `.csv`， `.pdf`等等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

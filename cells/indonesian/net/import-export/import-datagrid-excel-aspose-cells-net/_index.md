@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengimpor DataGrid ke Buku Kerja Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -185,11 +178,3 @@ Untuk mengeksplorasi lebih jauh apa yang ditawarkan Aspose.Cells, pertimbangkan 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan memanfaatkan Aspose.Cells for .NET, Anda dapat meningkatkan kemampuan aplikasi Anda untuk berinteraksi dengan file Excel secara signifikan, sehingga memberikan solusi yang tangguh untuk kebutuhan ekspor dan pelaporan data. Cobalah menerapkan panduan ini dalam proyek Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

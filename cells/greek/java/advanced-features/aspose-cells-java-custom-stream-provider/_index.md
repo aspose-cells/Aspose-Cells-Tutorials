@@ -73,10 +73,6 @@ url: /el/java/advanced-features/aspose-cells-java-custom-stream-provider/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή Excel σε PNG σε Java με προσαρμοσμένο πάροχο ροής
 
 Σε σύγχρονες εφαρμογές που βασίζονται σε δεδομένα, η μετατροπή **excel to png java** είναι μια κοινή απαίτηση για τη δημιουργία στιγμιότυπων φύλλων εργασίας φιλικών προς το web. Είτε χρειάζεστε να ενσωματώσετε μια εικόνα φύλλου εργασίας σε έναν πίνακα ελέγχου, να στείλετε μέσω email μια στατική αναφορά, είτε να αρχειοθετήσετε μια οπτική εγγραφή, το Aspose.Cells for Java κάνει τη διαδικασία απλή. Αυτό το tutorial σας δείχνει πώς να υλοποιήσετε έναν προσαρμοσμένο πάροχο ροής ώστε οι συνδεδεμένες εικόνες να λυθούν από οποιαδήποτε πηγή — σύστημα αρχείων, βάση δεδομένων ή αποθήκευση στο cloud — ενώ εξάγετε το βιβλίο εργασίας ως PNG υψηλής ποιότητας.
@@ -207,14 +203,6 @@ A: Εξερευνήστε θέματα όπως σύνολα pivot, απόδοσ
 **Δοκιμή με:** Aspose.Cells 25.3 (Java)  
 **Συγγραφέας:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import java.io.File;
 import java.io.FileInputStream;
@@ -278,11 +266,3 @@ public class ControlExternalResourcesUsingWorkbookSetting {
 - [Aspose.Cells Java: Πώς να Αρχικοποιήσετε έναν Προσαρμοσμένο Πάροχο Ροής για Αποτελεσματική Διαχείριση Αρχείων](/cells/java/import-export/aspose-cells-java-stream-provider-initialization/)
 - [Aspose.Cells Java: Υλοποίηση Προσαρμοσμένων Φίλτρων Φόρτωσης και Εξαγωγή Φύλλων Excel ως Εικόνες](/cells/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
 - [Βελτιστοποίηση Φόρτωσης Java Excel με Aspose.Cells: Υλοποίηση Προσαρμοσμένων Φίλτρων Φύλλων Εργασίας για Βελτιωμένη Απόδοση](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

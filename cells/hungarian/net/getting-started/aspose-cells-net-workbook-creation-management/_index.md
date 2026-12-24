@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel munkafüzetek létrehozásának és kezelésének elsajátítása Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -191,11 +184,3 @@ A következő lépések magukban foglalhatják a speciális funkciók, például
 - **Ingyenes próbaverzió**: Tesztelje a funkciókat ingyenes próbaverzióval a következő címen: [Próbaverzió letöltése](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély**Szerezzen be egy ideiglenes engedélyt [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Csatlakozz a beszélgetésekhez és kérj segítséget a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

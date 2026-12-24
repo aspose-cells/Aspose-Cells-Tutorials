@@ -24,10 +24,6 @@ title: Tạo Workbook Excel bằng C# – Thêm và Điền bình luận với c
 url: /vi/net/excel-comment-annotation/create-excel-workbook-c-add-and-fill-comments-with-smart-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Excel C# – Thêm và Điền Bình luận bằng Smart Markers
 
 Bạn đã bao giờ cần **tạo workbook Excel C#** và tự hỏi làm thế nào để nhúng một bình luận tự động cập nhật không? Bạn không phải là người duy nhất. Trong nhiều trường hợp báo cáo, bạn muốn một bình luận ô có nội dung *“Created by Alice on 2024‑07‑15”* mà không phải mã cứng tên hoặc ngày mỗi lần.  
@@ -244,8 +240,3 @@ Hãy thử các đoạn code, thay đổi nguồn dữ liệu, và bạn sẽ nh
 Chúng ta vừa đi qua toàn bộ quy trình **tạo workbook Excel C#**, **thêm bình luận vào Excel**, và **điền bình luận Excel** bằng Smart Markers. Giải pháp ngắn gọn, tái sử dụng được và sẵn sàng cho môi trường production.  
 
 Hãy thử, tùy chỉnh các placeholder, và để thư viện lo phần còn lại. Nếu gặp khó khăn, hãy để lại bình luận bên dưới—chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

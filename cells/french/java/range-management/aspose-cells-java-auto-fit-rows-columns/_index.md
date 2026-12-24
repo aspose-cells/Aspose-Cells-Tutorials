@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ajustement automatique des lignes et des colonnes dans Excel avec Aspose.Cells Java : gestion transparente des classeurs
 
 ## Introduction
@@ -170,12 +163,3 @@ Explorez-en davantage sur Aspose.Cells avec ces ressources :
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Grâce à ces outils et connaissances, vous êtes parfaitement équipé pour optimiser vos projets Excel avec Aspose.Cells Java. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

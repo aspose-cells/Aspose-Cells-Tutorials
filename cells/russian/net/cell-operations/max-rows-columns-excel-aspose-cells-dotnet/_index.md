@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Найдите максимальное количество строк и столбцов в Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -172,11 +165,3 @@ Aspose.Cells позволяет динамически переключатьс�
 ## Ресурсы
 - **Документация:** [Документация Aspose.Cells для .NET](https://reference.aspose.com/cells/net/)
 - **Скачать:** [Получите последнюю версию](https://releases.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

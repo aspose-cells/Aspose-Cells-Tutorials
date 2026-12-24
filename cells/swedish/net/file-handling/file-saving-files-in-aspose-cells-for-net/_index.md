@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara filer i Aspose.Cells för .NET
 
 ## Introduktion
@@ -144,11 +138,3 @@ Den stöder olika format som XLS, XLSX, XLSB, ODS, PDF och mer.
 
 ### Var kan jag hitta support för Aspose.Cells?  
 Du kan få hjälp på [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

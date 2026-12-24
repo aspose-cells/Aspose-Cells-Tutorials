@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में नामित श्रेणियाँ बनाना और उनका प्रारूपण करना
 
 ## परिचय
@@ -44,11 +38,3 @@
 इस चरण-दर-चरण मार्गदर्शिका के साथ .NET के लिए Aspose.Cells का उपयोग करके Excel में कक्षों की नामित श्रेणी को आसानी से बनाने का तरीका जानें। अपने डेटा प्रबंधन को सुव्यवस्थित करें।
 ### [एक्सेल में रेंज को प्रारूपित करें](./format-ranges/)
 हमारे विस्तृत चरण-दर-चरण गाइड के साथ .NET के लिए Aspose.Cells का उपयोग करके Excel में श्रेणियों को फ़ॉर्मेट करने की कला में महारत हासिल करें। अपने डेटा प्रस्तुतिकरण को बेहतर बनाएँ।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

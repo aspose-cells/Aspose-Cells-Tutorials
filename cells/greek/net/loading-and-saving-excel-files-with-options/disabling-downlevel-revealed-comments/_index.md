@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απενεργοποίηση αποκαλυπτόμενων σχολίων σε προχωρημένο επίπεδο κατά την αποθήκευση σε HTML
 
 ## Εισαγωγή
@@ -87,11 +81,3 @@ Console.WriteLine("DisableDownlevelRevealedCommentsWhileSavingToHTML executed su
 Όχι, η απενεργοποίηση των αποκαλυπτόμενων σχολίων σε προχωρημένο επίπεδο δεν επηρεάζει την οπτική εμφάνιση του αποτελέσματος HTML. Αποτρέπει μόνο την έκθεση επιπλέον πληροφοριών που προορίζονται για παλαιότερα προγράμματα περιήγησης.
 ### Μπορώ να αποθηκεύσω το βιβλίο εργασίας σε άλλες μορφές εκτός από HTML;
 Ναι, το Aspose.Cells υποστηρίζει μια ποικιλία μορφών εξόδου όπως PDF, CSV και TXT. Μπορείτε να εξερευνήσετε περισσότερες επιλογές στο [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

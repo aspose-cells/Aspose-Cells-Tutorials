@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datamaskeringstekniker
-
 
 ## Introduktion
 
@@ -131,11 +124,3 @@ Prestandaeffekten av datamaskering beror till stor del på komplexiteten hos din
 ### Hur kan jag lära mig mer om bästa praxis för datamaskering?
 
 För att utforska bästa praxis för datamaskering och datasäkerhet, överväg att hänvisa till branschspecifika riktlinjer och rådfråga datasäkerhetsexperter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

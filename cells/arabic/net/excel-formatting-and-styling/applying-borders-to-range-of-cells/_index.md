@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق الحدود على نطاق الخلايا في Excel
 
 ## مقدمة
@@ -96,11 +90,3 @@ Aspose.Cells هي مكتبة قوية لإنشاء ملفات Excel ومعالج
 يمكن لـ Aspose.Cells العمل مع تنسيقات Excel المختلفة، بما في ذلك XLS، وXLSX، وODS، والمزيد.
 ### كيف يمكنني الحصول على الدعم لمشاكل Aspose.Cells؟
 يمكنك الحصول على الدعم من خلال زيارة [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

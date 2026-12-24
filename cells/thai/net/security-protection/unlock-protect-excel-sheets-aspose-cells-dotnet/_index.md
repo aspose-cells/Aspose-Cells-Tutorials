@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ปลดล็อกและปกป้องแผ่นงาน Excel ด้วย Aspose.Cells ใน C#: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -200,11 +193,3 @@ Worksheet sheet = wb.Worksheets[0];
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
 - [ข้อเสนอทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

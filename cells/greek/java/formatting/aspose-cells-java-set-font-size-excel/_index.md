@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ορισμός μεγέθους γραμματοσειράς στο Excel χρησιμοποιώντας το Aspose.Cells Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -189,12 +182,3 @@ public class SetFontSize {
 - **Λήψη:** Αποκτήστε πρόσβαση στην τελευταία έκδοση του Aspose.Cells για Java από το [σελίδα έκδοσης](https://releases.aspose.com/cells/java/).
 - **Αγορά:** Αγοράστε μια άδεια χρήσης απευθείας από το [σελίδα αγοράς](https://purchase.aspose.com/buy) εάν χρειάζεστε πλήρη πρόσβαση.
 - **Δωρεάν δοκιμή:** Ξεκινήστε με μια δωρεάν δοκιμή κατεβάζοντας το
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

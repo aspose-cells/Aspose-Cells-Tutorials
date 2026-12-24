@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ورقة عمل عمليات القيمة
 
 ## مقدمة
@@ -48,11 +42,3 @@
 تعلّم كيفية نقل أوراق العمل في مصنفات Excel باستخدام Aspose.Cells لـ .NET من خلال هذا البرنامج التعليمي خطوة بخطوة. حسّن إدارة ملفات Excel لديك.
 ### [إزالة فاصل صفحة محدد من ورقة العمل باستخدام Aspose.Cells](./remove-specific-page-break/)
 تعرف على كيفية إزالة فواصل الصفحات المحددة في أوراق عمل Excel باستخدام Aspose.Cells لـ .NET باستخدام هذا الدليل المفصل خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

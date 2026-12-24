@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET에서 데이터 막대 생성
 
 ## 소개
@@ -168,11 +161,3 @@ Aspose.Cells for .NET을 사용하여 Excel에서 데이터 막대 이미지를 
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells와 함께 데이터 시각화 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

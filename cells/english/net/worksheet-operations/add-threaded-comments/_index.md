@@ -7,12 +7,6 @@ weight: 10
 url: /net/worksheet-operations/add-threaded-comments/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Threaded Comments in Worksheet
 
 ## Introduction
@@ -79,11 +73,3 @@ While you can try Aspose.Cells with a free trial, a license is required for prod
 After adding comments, you can view them by hovering over the cell where the comment is placed or through the comments pane.
 ### Where can I find more information about Aspose.Cells?  
 You can refer to the [Aspose.Cells documentation](https://reference.aspose.com/cells/net/) for more information and detailed examples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

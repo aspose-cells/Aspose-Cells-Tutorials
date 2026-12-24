@@ -7,12 +7,6 @@ weight: 19
 url: /net/excel-formulas-and-calculation-options/processing-data-using-r1c1/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Processing Data Using R1C1 in Excel
 
 ## Introduction 
@@ -79,11 +73,3 @@ Aspose.Cells offers a free trial, but for extended use, a license must be purcha
 Visit the [Aspose Documentation](https://reference.aspose.com/cells/net/) for comprehensive examples and tutorials.
 ### How can I get support for Aspose.Cells?
 You can ask questions and seek support in the [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

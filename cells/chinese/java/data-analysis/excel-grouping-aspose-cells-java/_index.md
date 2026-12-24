@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 Java 中高效地对 Excel 行和列进行分组
 
 ## 介绍
@@ -181,12 +174,3 @@ license.setLicense("path_to_license_file");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 踏上 Aspose.Cells for Java 之旅，改变您在应用程序中管理 Excel 数据的方式！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

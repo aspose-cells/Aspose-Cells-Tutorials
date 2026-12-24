@@ -22,10 +22,6 @@ title: How to Insert Rows in GridJs – Add Multiple Rows Quickly
 url: /net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Insert Rows in GridJs – Add Multiple Rows Quickly
 
 Ever wondered **how to insert rows** into a GridJs data‑grid without writing a loop that drags on forever? You're not the only one. In many enterprise apps you’ll hit a point where you need to make space for a bulk import, a template, or just a placeholder for future data. The good news? GridJs gives you a single method that does the heavy lifting for you.
@@ -203,8 +199,3 @@ We’ve walked through a clear, end‑to‑end solution for **how to insert rows
 Next steps? Try combining this technique with bulk data imports from CSV files, or experiment with conditional row creation based on user input. If you’re curious about deleting rows, sorting, or applying conditional formatting, those are natural extensions of the same API surface.
 
 Happy coding, and may your grids always stay perfectly sized!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

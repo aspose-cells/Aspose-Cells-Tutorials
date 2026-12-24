@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าชื่อแท็บแผ่นเดียวในการส่งออก HTML
 
 ## การแนะนำ
@@ -115,11 +109,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 การ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) ให้การสนับสนุนชุมชนซึ่งคุณสามารถถามคำถามและค้นหาวิธีแก้ไขได้
 ### เป็นไปได้ไหมที่จะจัดการแผ่นงานที่ซ่อนอยู่ในไฟล์ส่งออก HTML?  
 แน่นอน! โดยการตั้งค่า `options.ExportHiddenWorksheet = true;`, แผ่นที่ซ่อนอยู่จะรวมอยู่ในรายการส่งออก
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

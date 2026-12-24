@@ -47,10 +47,6 @@ title: Crear hojas de cálculo a partir de una lista – Guía de plantilla de E
 url: /es/net/excel-worksheet-csharp-tutorials/create-worksheets-from-list-c-excel-template-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear hojas de cálculo a partir de una lista – Guía de plantilla Excel en C#
 
 ¿Alguna vez necesitaste **crear hojas de cálculo a partir de una lista** pero no estabas seguro de cómo convertir una colección simple en un archivo Excel completo? No estás solo. En muchos escenarios de informes o recursos humanos comienzas con una única plantilla, le proporcionas una lista de departamentos y esperas una hoja nueva para cada entrada, todo sin copiar manualmente las hojas.
@@ -278,8 +274,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear objetos de lista de Excel usando Aspose.Cells .NET: Guía paso a paso](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Cómo combinar hojas de cálculo en Excel usando Aspose.Cells para .NET: Guía completa](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
 - [Cómo desbloquear y proteger hojas de cálculo de Excel usando Aspose.Cells para .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

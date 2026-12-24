@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un signet PDF pour une feuille de graphique dans Aspose.Cells
 
 ## Introduction
@@ -126,11 +120,3 @@ Bien qu'Aspose.Cells propose un essai gratuit, une licence payante est requise p
 Absolument ! Vous pouvez créer des signets pour autant de feuilles que vous le souhaitez en suivant une structure similaire dans le code.
 ### Où puis-je trouver plus d’aide ?
 Vous pouvez consulter le [Forum de soutien communautaire Aspose](https://forum.aspose.com/c/cells/9) pour tout problème ou question.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

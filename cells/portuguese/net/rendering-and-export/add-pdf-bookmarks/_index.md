@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar marcadores de PDF com destinos nomeados em Aspose.Cells
 
 ## Introdução
@@ -117,11 +111,3 @@ Você pode comprar uma licença diretamente de seu [página de compra](https://p
 Ele pode trabalhar com vários formatos, incluindo XLSX, XLS, CSV, PDF e muitos outros.
 ### Onde posso obter ajuda se tiver problemas?
 Você pode encontrar suporte no [Fóruns Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

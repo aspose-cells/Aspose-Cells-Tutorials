@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemformatan dan Gaya Excel
 
 ## Bevezetés
@@ -82,11 +76,3 @@ Pelajari cara menata kolom di Excel menggunakan Aspose.Cells for .NET dengan men
 ### [Cara membuat workbook Excel C# dengan pemformatan khusus dan menyimpan sebagai XLSX](./how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
 Pelajari cara membuat workbook Excel menggunakan C# dengan pemformatan khusus dan menyimpannya sebagai file XLSX.
 ### [Buat file Excel C# – gaya sel dan atur format mata uang](./create-excel-file-c-style-cells-and-set-currency-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

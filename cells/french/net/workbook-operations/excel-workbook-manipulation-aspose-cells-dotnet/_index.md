@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guide complet de manipulation de classeurs Excel avec Aspose.Cells pour .NET
 ## Introduction
 Dans un monde où les données sont omniprésentes, gérer et manipuler efficacement les classeurs Excel est crucial pour les entreprises et les développeurs. Automatiser des tâches comme le traitement de grands ensembles de données ou la génération de rapports permet de gagner du temps et de réduire les erreurs.
@@ -144,11 +137,3 @@ A5 : Enregistrez toujours les classeurs dans des répertoires approuvés et uti
 - **Essai gratuit**: [Essai gratuit d'Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Permis temporaire**: [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

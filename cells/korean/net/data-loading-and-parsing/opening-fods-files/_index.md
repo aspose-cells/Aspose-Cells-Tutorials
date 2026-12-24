@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # FODS 파일 열기
 
 ## 소개
@@ -80,11 +74,3 @@ FODS를 XLSX, CSV, PDF 등 다양한 형식으로 변환할 수 있습니다.
 전체 문서에 액세스할 수 있습니다 [여기](https://reference.aspose.com/cells/net/).
 ### FODS 파일을 여는 중 오류가 발생하면 어떻게 해야 합니까?
 파일 경로를 확인하고, 경로가 존재하는지, 손상되지 않았는지 확인하세요. 다음에서 도움을 요청할 수도 있습니다. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

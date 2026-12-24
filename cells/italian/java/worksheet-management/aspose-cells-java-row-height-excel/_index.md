@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizza la regolazione dell'altezza delle righe di Excel utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -189,11 +182,3 @@ Pronto a provarlo? Applica ciò che hai imparato oggi al tuo prossimo progetto!
 - **Opzioni di acquisto**: Trova i dettagli sulla licenza su [Acquisto Aspose](https://purchase.aspose.com/buy).
 - **Prova gratuita**: Prova Aspose.Cells con la sua versione di prova gratuita disponibile [Qui](https://releases.aspose.com/cells/java/).
 - **Forum di supporto**: Partecipa alle discussioni e fai domande nel [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

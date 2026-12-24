@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Преобразование имен ячеек Excel в индексы строк и столбцов с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -158,12 +151,3 @@ A5: Пробная версия включает все функции, но д�
 - [Форум поддержки сообщества](https://forum.aspose.com/c/cells/9)
 
 Отправьтесь в путешествие с Aspose.Cells и улучшите свои приложения .NET уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

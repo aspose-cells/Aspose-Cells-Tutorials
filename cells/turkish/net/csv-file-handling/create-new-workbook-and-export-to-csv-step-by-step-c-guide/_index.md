@@ -25,10 +25,6 @@ title: Yeni Çalışma Kitabı Oluştur ve CSV'ye Aktar – Adım Adım C# Rehbe
 url: /tr/net/csv-file-handling/create-new-workbook-and-export-to-csv-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yeni Çalışma Kitabı Oluşturma ve CSV’ye Dışa Aktarma – Tam C# Öğreticisi
 
 C#’ta **yeni bir çalışma kitabı oluşturma** ihtiyacı duyup *CSV’ye nasıl dışa aktarılır* sorusunu hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok veri‑boru hattı projesinde son adım temiz bir CSV dosyasıdır ve biçimlendirmeyi doğru yapmak baş ağrısına neden olabilir.  
@@ -213,8 +209,3 @@ Programı çalıştırın, ardından `C:\Temp\out.csv` dosyasını Notepad ya da
 Bu fikirlerle denemeler yapın, bir sorunla karşılaşırsanız yorum bırakın. İyi kodlamalar, ve CSV dışa aktarmalarınız her zaman doğru sayıda anlamlı basamak içersin!
 
 ![C# çalışma kitabının CSV dosyası olarak kaydedilmesinin illüstrasyonu – yeni çalışma kitabı oluşturma](/images/create-new-workbook-csv.png "yeni çalışma kitabı illüstrasyonu")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /zh-hant/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutor
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 完整教學：使用 Aspose Cells for Java 為 Excel 圖表添加標籤
 
 ## 簡介
@@ -179,11 +173,3 @@ A: 有，請前往 [Aspose Forum](https://forum.aspose.com/c/cells/9) 參與討�
 **最後更新：** 2026-03-31  
 **測試環境：** Aspose Cells 25.3 for Java  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

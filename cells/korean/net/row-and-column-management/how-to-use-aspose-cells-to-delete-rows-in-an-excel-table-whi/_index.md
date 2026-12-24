@@ -34,10 +34,6 @@ title: Aspose.Cells를 사용하여 헤더는 유지하면서 Excel 테이블에
 url: /ko/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 Excel 테이블에서 행을 삭제하면서 헤더는 유지하는 방법
 
 테이블에서 **aspose cells delete rows**를 수행하면서 헤더 행은 유지해야 하는 경우, 이 가이드는 완전하고 실행 가능한 솔루션을 제공합니다. 테이블이 보호된 상태에서 `ListObject.DeleteRows`를 직접 호출하면 실패하는 이유와, 데이터 무결성을 해치지 않으면서 해당 제한을 우회하는 방법을 확인할 수 있습니다.
@@ -270,8 +266,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

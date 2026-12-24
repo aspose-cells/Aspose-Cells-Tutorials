@@ -56,10 +56,6 @@ title: C#でExcelファイルを作成 – セルのスタイル設定と通貨�
 url: /ja/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でExcelファイルを作成 – セルのスタイル設定と通貨形式の設定
 
 プロフェッショナルな見た目の **create excel file c#** が必要な方へ。本ガイドでは、Excel のセルにスタイルを適用し、価格列を `$#,##0.00` の通貨形式に設定する方法をステップバイステップで解説します。`DataTable` をインポートし、ヘッダーを太字にし、価格列に数値書式を設定する完全なエンドツーエンドのサンプルをご覧いただけます。
@@ -288,8 +284,3 @@ Console.WriteLine(isCurrency ? "Currency format applied." : "Currency format mis
 - [Excel Automation with Aspose.Cells .NET&#58; Create, Format, and Save Workbooks Efficiently](/cells/english/net/formatting/excel-automation-aspose-cells-create-format-save/)
 - [Create & Save Workbooks in Excel 97-2003 Format Using Aspose.Cells](/cells/english/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
 - [Create and Format 3D Charts in Excel Using Aspose.Cells for .NET](/cells/english/net/charts/applying-3d-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

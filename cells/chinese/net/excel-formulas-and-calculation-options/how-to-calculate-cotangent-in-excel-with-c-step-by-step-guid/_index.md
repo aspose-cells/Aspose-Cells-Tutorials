@@ -23,10 +23,6 @@ title: 如何在 Excel 中使用 C# 计算余切——一步步指南
 url: /zh/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 C# 计算余切 – 完整教程
 
 是否曾想过 **如何直接在 Excel 表格中通过 C# 应用程序计算余切**？也许你在构建金融模型、科学计算器，或仅仅是自动化报表，需要在不将数据导入其他工具的情况下得到角度的余切。好消息是，只需几行代码，你就可以 **创建 Excel 工作簿**，在单元格中写入 `COT` 公式，让 Excel 为你完成计算。
@@ -235,8 +231,3 @@ double cotValue = worksheet.Cells["B1"].DoubleValue; // should be 1.0
 我们已经完整讲解了 **如何在 Excel 中使用 C# 计算余切**。从 **创建 Excel 工作簿** 到 **使用 expand**，再到 **设置单元格公式** 与 **保存 Excel**，完整可运行的示例已呈现在你面前。打开文件、修改公式，观察 Excel 自动完成繁重计算。
 
 如果遇到任何问题，请在下方留言或查阅 Aspose.Cells 文档获取更深入的 API 细节。祝编码愉快，愿你的电子表格始终返回正确的数值！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

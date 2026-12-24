@@ -55,10 +55,6 @@ title: Aspose.Cells स्मार्ट मार्कर्स का उप
 url: /hi/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells स्मार्ट मार्कर्स का उपयोग करके Excel टिप्पणी कैसे डालें
 
 यदि आपको प्रोग्रामेटिक रूप से **Excel टिप्पणी डालें** है, तो Aspose.Cells स्मार्ट मार्कर्स आपको एक साफ़, डेटा‑ड्रिवेन तरीका प्रदान करते हैं। इस ट्यूटोरियल में आप देखेंगे कि **टिप्पणी कैसे जोड़ें** वर्कशीट में स्मार्ट‑मार्कर प्लेसहोल्डर रखकर, मॉडल बनाकर, और मार्कर्स को प्रोसेस करके। पूरा, चलाने योग्य उदाहरण .NET 6+ और नवीनतम Aspose.Cells for .NET लाइब्रेरी के साथ काम करता है।
@@ -247,8 +243,3 @@ namespace InsertExcelCommentDemo
 - [Add Comment Cell in Excel with Aspose.Cells Smart Marker](/cells/english/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
 - [Add Comment to Excel Cell using Aspose.Cells C#](/cells/english/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
 - [How to Insert Comment in Excel using Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

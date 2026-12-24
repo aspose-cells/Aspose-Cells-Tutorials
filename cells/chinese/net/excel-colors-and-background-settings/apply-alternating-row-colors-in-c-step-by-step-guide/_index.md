@@ -21,10 +21,6 @@ title: 在 C# 中应用交替行颜色 – 步骤指南
 url: /zh/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中应用交替行颜色 – 完整教程
 
 是否曾经需要**应用交替行颜色**到数据驱动的工作表，但不确定从何入手？你并不是唯一遇到这种情况的人——大多数开发者在首次尝试让表格看起来更友好时都会卡住。好消息是，只需几行 C# 代码，你就可以**设置行背景颜色**，再**添加浅黄色背景**，从而得到一个即刻提升可读性的精致网格。
@@ -240,8 +236,3 @@ A: 是的。如果你的库支持条件规则，你可以将相同的逻辑转�
 
 **Q: 如果我需要在 PDF 表格而不是 Excel 表格中**交替着色行**怎么办？**  
 A: 大多数 PDF 表格生成器（例如 iTextSharp、PdfSharp）都允许为每行设置 `BackgroundColor`。相同的取模计算同样适用——
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

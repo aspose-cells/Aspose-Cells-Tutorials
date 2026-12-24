@@ -32,10 +32,6 @@ title: Simpan Buku Kerja Excel dari JSON – Panduan Lengkap C#
 url: /id/net/saving-and-exporting-excel-files-with-options/save-excel-workbook-from-json-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Workbook Excel dari JSON – Panduan Lengkap C#
 
 Pernah bertanya-tanya bagaimana cara **save Excel workbook** setelah Anda menggabungkan data JSON ke dalamnya? Anda bukan satu-satunya. Dalam banyak skenario pelaporan atau ekspor data, Anda memiliki payload JSON, Anda perlu **convert JSON to Excel**, dan langkah terakhir adalah menyimpan lembar tersebut ke disk.  
@@ -202,8 +198,6 @@ workbook.Save("report.pdf", SaveFormat.Pdf);
 
 Berikut adalah versi yang dipoles yang mendemonstrasikan **convert JSON to Excel**, menambahkan header, menangani array kosong, dan menyimpan ke tiga format. Salin‑tempel ini ke proyek konsol baru dan jalankan.
 
-
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
 Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber daya mencakup contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan menjelajahi pendekatan implementasi alternatif dalam proyek Anda sendiri.
@@ -211,8 +205,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Import Json Data Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Import Json Data Excel Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

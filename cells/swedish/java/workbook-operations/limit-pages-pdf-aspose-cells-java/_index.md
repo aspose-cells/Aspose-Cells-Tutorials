@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man begränsar PDF-sidor i Java med hjälp av Aspose.Cells: En steg-för-steg-guide
 
 ## Introduktion
@@ -140,11 +133,3 @@ För att fördjupa dina kunskaper kan du utforska ytterligare funktioner som erb
 - **Gratis provperiod**: [Aspose.Cells Gratis provperiod](https://releases.aspose.com/cells/java/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Forum för celler](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

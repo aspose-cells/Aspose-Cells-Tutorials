@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel OLE és képobjektumok
 
 ## Bevezetés
@@ -46,11 +40,3 @@ Tanuld meg, hogyan helyezhetsz el abszolút képeket Excelben az Aspose.Cells fo
 Tanuld meg, hogyan helyezhetsz el arányosan képeket Excelben az Aspose.Cells for .NET segítségével. Tedd vizuálisan vonzóbbá a táblázataidat.
 ### [Referencia képcella Excelben](./reference-picture-cell-excel/)
 Tanuld meg, hogyan hivatkozhatsz képcellára Excelben az Aspose.Cells for .NET használatával ezzel a lépésről lépésre bemutató oktatóanyaggal. Javítsd a táblázataidat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Aspose.Cells के साथ Excel में एरे को कैस�
 url: /hi/net/calculation-engine/how-to-expand-array-in-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में Aspose.Cells के साथ array को कैसे विस्तारित करें
 
 यदि आपको C# से Excel वर्कशीट में **array को विस्तारित करने** की आवश्यकता है, तो यह ट्यूटोरियल सटीक चरण दिखाता है। आप एक Excel वर्कबुक बनाएँगे, `EXPAND` और `REDUCE` जैसे डायनेमिक एरे फ़ंक्शन का उपयोग करेंगे, एक **lambda** एक्यूमुलेटर लागू करेंगे, और अंत में **Excel फ़ाइल को** डिस्क पर लिखेंगे। यह तरीका Aspose.Cells 23.10 या बाद के संस्करण के साथ काम करता है और किसी मैनुअल Excel इंस्टॉलेशन की आवश्यकता नहीं होती।
@@ -194,8 +190,3 @@ Aspose.Cells फ़ॉर्मूले सेट करने पर स्व
 - [How to create Excel workbook C# with a dynamic array formula](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [How to expand array in Excel and populate a template](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
 - [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

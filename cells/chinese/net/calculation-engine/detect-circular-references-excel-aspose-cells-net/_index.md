@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 检测 Excel 中的循环引用
 
 ## 介绍
@@ -196,11 +189,3 @@ Aspose.Cells 有效地管理内存使用情况，使其能够处理大型 Excel 
 
 **Q4：Aspose.Cells 中的迭代计算是什么？**
 迭代计算允许依赖于其他计算单元格的公式被重复评估，直到结果稳定或达到最大迭代次数。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

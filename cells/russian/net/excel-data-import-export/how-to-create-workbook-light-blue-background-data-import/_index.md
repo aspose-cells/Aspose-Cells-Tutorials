@@ -24,10 +24,6 @@ title: Как создать рабочую книгу — светло‑гол
 url: /ru/net/excel-data-import-export/how-to-create-workbook-light-blue-background-data-import/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать книгу Excel – светло‑голубой фон, импорт данных
 
 Когда‑нибудь задумывались **как создать книгу Excel** в C#, которая выглядела бы чуть красивее «из коробки»? Возможно, вы получили `DataTable` из базы данных и устали от скучных, по‑умолчанию белых ячеек. В этом руководстве мы пройдёмся по созданию новой книги, добавлению светло‑голубого фона к столбцу и импорту данных с заголовками — всё это с использованием стандартного стиля, который предоставляет Excel.
@@ -193,8 +189,3 @@ sheet.Cells.ImportDataTable(dataTable, false, 1, 0); // start at row 2 (index 1)
 ```
 
 ## Полный рабочий пример (All
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Több munkalap létrehozása Excelben Java-val – Teljes sablonalapú ú
 url: /hu/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Több munkalap létrehozása Excelben Java‑val – Teljes sablon‑alapú útmutató
 
 Valaha is szükséged volt **több munkalap** létrehozására egy Excel munkafüzetben Java‑alkalmazásból, de nem tudtad, hol kezdjed? Nem vagy egyedül. Legyen szó jelentéskészítő motorról, adat‑export segédeszközről vagy egyszerűen csak egy unalmas táblázati feladat automatizálásáról, a *adatok exportálása munkalapokra* elsajátítása órákat takaríthat meg a kézi munkából.
@@ -280,8 +276,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Export Excel Sheets to Images Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: تصدير الجدول إلى CSV في C# – دليل كامل
 url: /ar/net/csv-file-handling/export-table-to-csv-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير جدول إلى CSV – دليل برمجة كامل
 
 هل احتجت يومًا إلى **export table to CSV** من ورقة عمل Excel لكن لم تكن متأكدًا من الإعدادات التي يجب تعديلها؟ لست وحدك. في العديد من التطبيقات الواقعية ستجد نفسك تستخرج البيانات من جدول منظم وتغذيها إلى نظام آخر لا يفهم سوى ملفات CSV النصية العادية.
@@ -207,8 +203,3 @@ csvWorkbook.Save(@"C:\Exports\converted.xlsx");
 | **File path not writable** | `UnauthorizedAccessException` تم إلقاؤه. | تحقق من وجود المجلد المستهدف وأن العملية لديها أذونات كتابة. |
 
 > **تذكر:** عملية **export table to csv** تعتمد على الإدخال/الإخراج، ليست على المعالج.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

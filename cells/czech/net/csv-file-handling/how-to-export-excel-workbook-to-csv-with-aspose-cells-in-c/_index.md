@@ -46,10 +46,6 @@ title: Jak exportovat sešit Excel do CSV pomocí Aspose.Cells v C#
 url: /cs/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportovat sešit Excel do CSV pomocí Aspose.Cells v C#
 
 Pokud potřebujete **exportovat sešit Excel do CSV**, tento návod vám ukáže, jak to provést pomocí Aspose.Cells v C#. Také uvidíte, jak **převést soubor xlsx do CSV** při řízení desetinných oddělovačů a významných číslic.
@@ -318,8 +314,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Exportovat Excel do CSV s prázdnými řádky pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Převést Excel do CSV pomocí Aspose.Cells .NET: Kompletní průvodce](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Uložit sešit jako CSV v C# – Exportovat Excel do CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

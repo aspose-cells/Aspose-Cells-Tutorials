@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí sparklines v Excelu s Aspose.Cells v .NET: Čtení a sčítání
 
 Minigrafy v Excelu jsou stručné grafické znázornění trendů dat v buňkách, které poskytují rychlý přehled, aniž by zabíraly mnoho místa na listu. Jejich programová správa však může být náročná. Tento tutoriál vás provede čtením a přidáváním minigrafů do listu Excelu pomocí Aspose.Cells pro .NET, zjednoduší váš pracovní postup a zvýší produktivitu.
@@ -183,11 +176,3 @@ A5: Existují i jiné knihovny, ale Aspose.Cells nabízí komplexní funkce a sn
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Využitím těchto zdrojů si můžete prohloubit znalosti a vylepšit své aplikace s Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

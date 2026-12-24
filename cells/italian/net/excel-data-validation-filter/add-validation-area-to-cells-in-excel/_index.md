@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere un'area di convalida alle celle in Excel
 
 ## Introduzione
@@ -134,11 +128,3 @@ Aspose offre librerie per vari linguaggi di programmazione, tra cui C#, Java, Py
 
 ### Dove posso ottenere supporto per Aspose.Cells?
 Puoi cercare assistenza tramite il loro [forum di supporto](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 综合指南：使用 Aspose.Cells .NET 进行数据处理
 
 ## 介绍
@@ -226,11 +219,3 @@ PM> Install-Package Aspose.Cells
 
 4. **我可以自定义报告的输出格式吗？**
    - 当然！Aspose.Cells 提供丰富的格式选项，可根据需要定制您的报告。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

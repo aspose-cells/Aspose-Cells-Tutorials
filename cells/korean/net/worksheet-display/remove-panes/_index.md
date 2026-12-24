@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 워크시트에서 창 제거
 
 ## 소개
@@ -79,11 +73,3 @@ Aspose.Cells는 XLS, XLSX, CSV, PDF 등 다양한 형식을 지원합니다. [�
 방문할 수 있습니다 [Aspose.Cells 지원 포럼](https://forum.aspose.com/c/cells/9) 질문을 하고 전문가의 도움을 받으세요.
 ### Aspose.Cells는 .NET Core와 호환되나요?  
 네, Aspose.Cells는 .NET Core와 .NET Framework와도 호환되므로 다양한 프로젝트 설정에 다양하게 활용할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

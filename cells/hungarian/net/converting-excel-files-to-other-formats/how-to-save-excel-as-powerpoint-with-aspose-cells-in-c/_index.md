@@ -39,10 +39,6 @@ title: Hogyan menthetünk Excel fájlt PowerPointként az Aspose.Cells segítsé
 url: /hu/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el az Excelt PowerPointként az Aspose.Cells használatával C#-ban
 
 Ha programozott módon **Excel mentése PowerPointként** szükséges, ez a bemutató egy teljes, azonnal futtatható megoldást nyújt. Akár jelentéskészítő motor, akár automatizált diakészítő épít, az alábbi lépések lehetővé teszik, hogy egy Excel munkalapot szerkeszthető PPTX diává konvertáljon néhány kódsorral.
@@ -209,8 +205,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Hogyan mentse el az Excelt PowerPointként C# és Aspose.Cells használatával](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
 - [Hogyan mentse el PPTX‑et Excelből – Teljes útmutató az Excel munkalap PowerPointba exportálásához](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
 - [Excel konvertálása PowerPointba – Teljes lépésről‑lépésre útmutató](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

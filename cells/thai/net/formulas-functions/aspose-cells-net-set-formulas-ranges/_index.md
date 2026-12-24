@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การทำให้ Excel อัตโนมัติด้วย Aspose.Cells .NET: การกำหนดสูตรในช่วง
 
 ## การแนะนำ
@@ -181,12 +174,3 @@ A5: ใช่ครับ เยี่ยมชม [ฟอรั่ม Aspose](h
 - **สนับสนุน**:รับความช่วยเหลือจากฟอรั่ม Aspose
 
 นำโซลูชันนี้ไปใช้แล้วค้นพบว่า Aspose.Cells สามารถเปลี่ยนงานการจัดการข้อมูลของคุณได้อย่างไร!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

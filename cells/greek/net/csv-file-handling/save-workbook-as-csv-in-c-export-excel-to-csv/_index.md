@@ -25,10 +25,6 @@ title: Αποθήκευση βιβλίου εργασίας ως CSV σε C# –
 url: /el/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση βιβλίου εργασίας ως CSV σε C# – Εξαγωγή Excel σε CSV
 
 Έχετε ποτέ χρειαστεί να **save workbook as CSV** αλλά δεν ήσασταν σίγουροι πώς να διατηρήσετε τους αριθμούς τακτικούς; Δεν είστε μόνοι. Σε πολλές περιπτώσεις data‑pipeline πρέπει να **export Excel to CSV** διατηρώντας έναν συγκεκριμένο αριθμό σημαντικών ψηφίων, και η βιβλιοθήκη Aspose.Cells το κάνει παιχνιδάκι.
@@ -250,8 +246,3 @@ class CsvExporter
 - Εξερευνήστε το `CsvLoadOptions` της Aspose.Cells αν χρειαστεί ποτέ να διαβάσετε CSV πίσω σε ένα βιβλίο εργασίας.
 
 Νιώστε ελεύθεροι να προσαρμόσετε την ακρίβεια, να προσθέσετε προσαρμοσμένες κεφαλίδες ή να συνδέσετε τον εξαγωγέα
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

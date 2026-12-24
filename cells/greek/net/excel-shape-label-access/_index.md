@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πρόσβαση σε σχήματα και ετικέτες στο Excel
 
 ## Εισαγωγή
@@ -36,11 +30,3 @@
 Μάθετε πώς να αποκτάτε πρόσβαση και να τροποποιείτε ετικέτες αντικειμένων OLE στο Excel χρησιμοποιώντας το Aspose.Cells για .NET. Απλός οδηγός με παραδείγματα κώδικα που περιλαμβάνονται.
 ### [Προσδιορίστε εάν το Shape είναι Smart Art στο Excel](./determine-smart-art-shape-excel/)
 Μάθετε εύκολα να ελέγχετε αν ένα σχήμα στο Excel είναι Smart Art χρησιμοποιώντας το Aspose.Cells για .NET με αυτόν τον οδηγό βήμα προς βήμα. Ιδανικό για την αυτοματοποίηση εργασιών Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

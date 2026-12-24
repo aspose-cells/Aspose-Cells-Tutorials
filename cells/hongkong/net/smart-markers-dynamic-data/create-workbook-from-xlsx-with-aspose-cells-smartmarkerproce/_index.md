@@ -40,10 +40,6 @@ title: 使用 Aspose.Cells SmartMarkerProcessor 從 XLSX 建立工作簿
 url: /zh-hant/net/smart-markers-dynamic-data/create-workbook-from-xlsx-with-aspose-cells-smartmarkerproce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells SmartMarkerProcessor 從 XLSX 建立工作簿
 
 是否曾經需要 **從 XLSX 建立工作簿**，卻不確定該從哪個 API 呼叫開始？你並不孤單——大多數開發者在從簡單的檔案讀取轉向完整的模板引擎時，都會碰到這個問題。
@@ -208,8 +204,3 @@ namespace WorkbookFromXlsxDemo
 - [如何使用 Aspose.Cells for .NET 建立並儲存 Excel 工作簿為 ODS](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [如何在 Excel 中使用 Aspose.Cells .NET 建立工作簿範圍名稱（Workbook Scoped Named Ranges）](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel 自動化：使用 Aspose.Cells for .NET 建立工作簿並加入 ListBox](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ignorera fel i Excel till PDF-rendering med Aspose.Cells
 
 ## Introduktion
@@ -84,11 +78,3 @@ Du kan få en tillfällig licens [här](https://purchase.aspose.com/temporary-li
 Om oväntade beteenden uppstår, kontakta [Aspose supportforum](https://forum.aspose.com/c/cells/9) för vägledning eller hjälp.
 ### Finns det en gratis testversion av Aspose.Cells tillgänglig?
 Ja! Du kan prova Aspose.Cells gratis genom att ladda ner det. [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

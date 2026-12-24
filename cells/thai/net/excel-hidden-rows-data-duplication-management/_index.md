@@ -7,12 +7,6 @@
 "weight": 42
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการแถวที่ซ่อนอยู่และการจำลองข้อมูลของ Excel
 
 ## การแนะนำ
@@ -36,11 +30,3 @@
 ค้นพบวิธีการดึงดัชนีแถวที่ซ่อนอยู่หลังจากรีเฟรชตัวกรองอัตโนมัติใน Excel โดยใช้ Aspose.Cells สำหรับ .NET ทำให้การจัดการข้อมูลของคุณง่ายขึ้น
 ### [เปลี่ยนชื่อคอลัมน์ซ้ำโดยอัตโนมัติเมื่อส่งออกข้อมูล Excel](./rename-duplicate-columns-automatically-while-exporting-worksheet-data-in-excel/)
 เปลี่ยนชื่อคอลัมน์ที่ซ้ำกันใน Excel โดยอัตโนมัติด้วย Aspose.Cells สำหรับ .NET! ปฏิบัติตามคำแนะนำทีละขั้นตอนของเราเพื่อปรับปรุงการส่งออกข้อมูลของคุณได้อย่างง่ายดาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

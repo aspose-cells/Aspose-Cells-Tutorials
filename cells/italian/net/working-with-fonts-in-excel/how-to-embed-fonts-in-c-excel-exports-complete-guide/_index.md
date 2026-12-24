@@ -24,10 +24,6 @@ title: Come incorporare i font nelle esportazioni Excel con C# – Guida complet
 url: /it/net/working-with-fonts-in-excel/how-to-embed-fonts-in-c-excel-exports-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come incorporare i font in esportazioni Excel con C# – Guida completa
 
 Ti sei mai chiesto **come incorporare i font** in un'esportazione Excel in modo che il risultato abbia lo stesso aspetto su ogni macchina? Non sei l'unico. Quando invii un foglio di lavoro a un cliente che non ha installato gli stessi caratteri, il documento può apparire confuso, soprattutto se contiene simboli Unicode speciali. In questo tutorial ti guideremo attraverso una soluzione pratica che non solo mostra **come incorporare i font**, ma tratta anche **export excel to svg**, **how to write unicode** e **how to export xps** usando Aspose.Cells.  
@@ -173,8 +169,3 @@ Abbiamo coperto **how to embed fonts** sia in esportazioni XPS che SVG, dimostra
 Pronto per la prossima sfida? Prova a incorporare un font TrueType personalizzato che non è installato sul server, oppure sperimenta l'esportazione in PDF mantenendo i font incorporati. Entrambi i percorsi si basano sugli stessi principi esplorati qui.
 
 Buon coding, e che i tuoi documenti esportati siano sempre pixel‑perfect!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

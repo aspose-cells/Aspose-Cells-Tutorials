@@ -68,10 +68,6 @@ title: Cómo sumar una fila con Aspose.Cells GridJs en Python
 url: /es/python/workbook-operations/how-to-sum-row-with-aspose-cells-gridjs-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo sumar filas con Aspose.Cells GridJs en Python
 
 ¿Alguna vez te has preguntado **cómo sumar filas** en una hoja de Excel masiva sin colapsar el navegador? No estás solo: las cuadrículas de datos grandes pueden volverse lentas en un instante. ¿La buena noticia? Con Aspose.Cells GridJs puedes cargar filas de forma perezosa, añadir un menú contextual personalizado de GridJs y calcular instantáneamente el total de una fila directamente en el navegador.  
@@ -284,8 +280,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo eliminar una fila de Excel usando Aspose.Cells .NET: Guía completa](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Cómo ocultar encabezados de filas y columnas en Excel usando Aspose.Cells para .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
 - [Cómo desagrupar filas y columnas en Excel usando Aspose.Cells Java: Guía paso a paso](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

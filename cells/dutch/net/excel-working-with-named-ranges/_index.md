@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werken met benoemde bereiken in Excel
 
 ## Invoering
@@ -37,11 +31,3 @@ Ontgrendel de kracht van Excel door toegang te krijgen tot benoemde bereiken met
 ### [Toegang tot een specifiek benoemd bereik in Excel](./access-specific-named-range/)
 Leer hoe u toegang krijgt tot specifieke benoemde bereiken in Excel met behulp van Aspose.Cells voor .NET met deze uitgebreide, stapsgewijze zelfstudie en voorbeeldcode.
 ### [Definieer een benoemd bereik in Excel met C# – maak een werkmap](./define-named-range-in-excel-with-c-create-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

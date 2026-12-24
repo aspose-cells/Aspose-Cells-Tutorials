@@ -21,10 +21,6 @@ title: Aspose Cells Usuń wiersze – Zabezpiecz wiersz nagłówka w Excelu
 url: /pl/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Delete Rows – Ochrona wiersza nagłówka w Excelu
 
 Czy kiedykolwiek próbowałeś **aspose cells delete rows** z tabeli i odkryłeś, że nagłówek zniknął? To powszechny problem przy programowym manipulowaniu arkuszami Excel. W tym przewodniku przeprowadzimy Cię przez kompletną, gotową do uruchomienia rozwiązanie, które **chroni wiersz nagłówka**, pokazuje, jak **retrieve first table**, oraz bezpiecznie **delete Excel table rows** bez uszkadzania struktury.
@@ -272,8 +268,3 @@ Jeśli ten tutorial okazał się pomocny, daj łapkę w górę, podziel się nim
 ---
 
 ![Aspose Cells Delete Rows Example – Header Row Protected](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

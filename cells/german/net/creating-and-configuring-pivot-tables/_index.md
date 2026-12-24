@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen und Konfigurieren von Pivot-Tabellen
 
 ## Einführung
@@ -93,11 +87,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells zwischengespeicherte Pivot-Datensätze in
 Erfahren Sie, wie Sie Pivot-Tabellen in .NET mit Aspose.Cells programmgesteuert sortieren. Eine Schritt-für-Schritt-Anleitung zur Einrichtung, Konfiguration, Sortierung und Speicherung der Ergebnisse als Excel- und PDF-Dateien.
 ### [Rangfolge der PivotTable-Datenanzeigeformate in .NET](./pivot-table-data-display-format-ranking/)
 Erfahren Sie in dieser Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.Cells Ranglisten für PivotTable-Datenanzeigeformate in .NET erstellen und verwalten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -41,10 +41,6 @@ title: Excel メタデータの追加方法 – 完全な C# ワークブック�
 url: /ja/net/document-properties/how-to-add-excel-metadata-complete-c-workbook-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel メタデータの追加方法 – 完全な C# ワークブック ガイド
 
 スプレッドシートを手動で開かずに **Excel メタデータを追加する方法** を考えたことはありませんか？ 同じことで頭を抱えているのはあなただけではありません。多くの業務アプリでは、プロジェクト ID、所有者名、バージョン番号などの情報をブックにタグ付けする必要があり、プログラムで行うことで何時間もの繰り返し作業を削減できます。
@@ -219,17 +215,10 @@ Happy coding, and may your spreadsheets always carry the right metadata!
 
 ![Excel ファイルのプロパティにカスタム メタデータが表示されているスクリーンショット – Excel メタデータの追加方法](/images/excel-metadata-screenshot.png "Excel メタデータの追加方法")
 
-
 ## 次に学ぶべきこと
-
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックを扱っており、ステップバイステップのコード例と解説が含まれています。API の追加機能をマスターしたり、別の実装アプローチを自分のプロジェクトに取り入れたりするのに役立ちます。
 
 - [Add Excel Worksheet To Existing Workbook C# Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

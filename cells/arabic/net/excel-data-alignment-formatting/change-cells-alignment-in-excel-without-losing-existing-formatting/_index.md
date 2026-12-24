@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير محاذاة خلايا Excel دون فقدان التنسيق
 
 ## مقدمة
@@ -184,11 +178,3 @@ Console.WriteLine("ChangeCellsAlignmentAndKeepExistingFormatting executed succes
 
 ### هل يمكنني تطبيق أنماط متعددة في وقت واحد؟
 نعم، يمكنك إنشاء كائنات نمط متعددة وتطبيقها بشكل تسلسلي أو مشروط حسب الحاجة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az alapértelmezett betűtípus-beállítás elsajátítása Excelben HTML-re konvertáláshoz az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -182,11 +175,3 @@ Megtanultad, hogyan állíthatsz be alapértelmezett betűtípust Excel-fájlok 
 - **Vásárlás**: [Vásároljon Aspose.Cells-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: [Próbaverzió letöltése](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Licenckérelem](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

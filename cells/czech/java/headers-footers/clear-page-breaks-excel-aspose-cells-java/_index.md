@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vymazání zalomení stránek v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -194,11 +187,3 @@ V této příručce jsme prozkoumali, jak odstranit vodorovné a svislé zalomen
 **Další kroky:**
 - Experimentujte s různými pracovními listy a sešity, abyste si tyto techniky procvičili.
 - Prozkoumejte další funkce Aspose.Cells pro Javu, které vám pomohou dále vylepšit vaše možnosti práce s dokumenty v Excelu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

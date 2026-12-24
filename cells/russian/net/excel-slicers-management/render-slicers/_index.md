@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рендеринг срезов в Aspose.Cells .NET
 
 ## Введение
@@ -104,11 +98,3 @@ Aspose.Cells — мощная библиотека, позволяющая пр�
 Да, вы можете задать область печати, включающую несколько слайсеров, и визуализировать их вместе.
 ### Где я могу найти поддержку Aspose.Cells?  
 Вы можете получить общественную поддержку по адресу [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Vytvořte Excel sešit v C# – Kompletní programovací průvodce
 url: /cs/net/excel-workbook/create-excel-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu v C# – Kompletní programovací průvodce
 
 Už jste se někdy zamýšleli, jak **vytvořit Excel sešit** v C# bez boje s COM interop nebo nešikovnými CSV triky? Nejste sami. Mnoho vývojářů potřebuje čistý, .NET‑native způsob, jak vytvořit soubor .xlsx, vložit číslo do buňky a poté exportovat tuto hodnotu jako hezky formátovaný řetězec.  
@@ -277,8 +273,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Master Workbook Operations in Aspose.Cells .NET&#58; Load Excel Files and Trace Cell Precedents Effectively](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
 - [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Master Aspose.Cells for .NET&#58; Advanced Excel Workbook and Cell Management](/cells/english/net/advanced-features/excel-aspose-cells-net-create-manage/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

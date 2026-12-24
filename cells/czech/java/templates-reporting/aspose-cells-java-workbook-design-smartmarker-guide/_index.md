@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí návrhu sešitů a zpracování SmartMarkerů pomocí Aspose.Cells v Javě
 
 Vítejte v tomto kompletním průvodci, jak využít Aspose.Cells pro Javu k efektivnímu návrhu sešitů a zpracování inteligentních značek! Pokud chcete zefektivnit automatizované úlohy v Excelu, zejména při práci s datově řízenými sestavami, tento tutoriál vás provede vším, co potřebujete. Na konci této cesty budete zběhlí ve vytváření dynamických sestav v Excelu pomocí technologie SmartMarker.
@@ -202,11 +195,3 @@ Dalšími kroky jsou experimentování se složitějšími šablonami nebo integ
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 
 Využijte sílu Aspose.Cells pro Javu a snadno transformujte své úkoly zpracování dat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ title: Πώς να αποθηκεύσετε αρχεία xlsb με προσαρ�
 url: /el/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε αρχεία xlsb με προσαρμοσμένες ιδιότητες χρησιμοποιώντας το Aspose.Cells για Java
 
 Αν χρειάζεστε **πώς να αποθηκεύσετε xlsb** διατηρώντας πρόσθετα μεταδεδομένα, αυτό το tutorial σας παρέχει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα μάθετε πώς να δημιουργήσετε ένα workbook, να προσθέσετε μια προσαρμοσμένη ιδιότητα και να γράψετε αυτή την ιδιότητα ώστε να παραμένει μετά τη μετατροπή σε XLSB.  
@@ -266,7 +262,6 @@ Workbook saved successfully to output/WorkbookWithCustomProp.xlsb
 
 * **πώς να προσθέσετε ιδιότητα** σε γραφήματα ή ονομασμένες περιοχές
 
-
 ## Τι πρέπει να μάθετε στη συνέχεια;
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετιζόμενα θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας έργα.
@@ -274,8 +269,3 @@ Workbook saved successfully to output/WorkbookWithCustomProp.xlsb
 - [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [How to Save XLSB with a Custom Property – Step‑by‑Step C# Guide](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

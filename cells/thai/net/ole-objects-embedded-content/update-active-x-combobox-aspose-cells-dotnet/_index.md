@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีอัปเดตตัวควบคุม ActiveX ComboBox โดยใช้ Aspose.Cells สำหรับ .NET
 คุณกำลังประสบปัญหาในการอัปเดตตัวควบคุม ActiveX ในไฟล์ Excel ด้วยโปรแกรมหรือไม่ คำแนะนำทีละขั้นตอนนี้จะแสดงวิธีการอัปเดตตัวควบคุม ComboBox โดยใช้ Aspose.Cells สำหรับ .NET เพื่อให้แน่ใจว่าแอปพลิเคชันของคุณสามารถจัดการข้อมูลไดนามิกได้อย่างมีประสิทธิภาพ
 
@@ -172,11 +165,3 @@ A5: แม้ว่าจะมีความยืดหยุ่นสูง 
 - **เวอร์ชันทดลองใช้งานฟรี**- [แอสโพเซ่ รีลีส ฟรี](https://releases.aspose.com/cells/net/)
 - **การขอใบอนุญาตชั่วคราว**- [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 使用 C# 创建 Excel 工作簿 – 步骤指南
 url: /zh/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Excel 工作簿 C# – 步骤指南
 
 是否曾经需要 **create Excel workbook C#** 代码来写入公式并保存文件，但不确定从何入手？你并不孤单。在本教程中，我们将逐步演示一个完整、可运行的示例，展示 **how to use expand**、**how to calculate cotangent**，以及使用流行的 Aspose.Cells 库 **how to write formula to cell** 的确切方法。完成后，你将得到一个可以在 Excel 中打开并立即看到结果的 .xlsx 文件。
@@ -212,8 +208,3 @@ public class ExcelDemo
 * 将工作簿导出为 PDF 或 CSV，以用于报告流水线。
 
 尝试这些想法，实验其他 Excel 函数，让自动化完成繁重工作。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

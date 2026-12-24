@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort rutor i arbetsblad
 
 ## Introduktion
@@ -128,11 +122,3 @@ Du kan komma åt dokumentationen [här](https://reference.aspose.com/cells/net/)
 
 ### Hur får jag support för Aspose.Cells?
 För support kan du besöka Aspose-forumet på detta [länk](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

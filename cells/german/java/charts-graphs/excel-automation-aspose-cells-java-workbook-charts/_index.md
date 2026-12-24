@@ -62,10 +62,6 @@ url: /de/java/charts-graphs/excel-automation-aspose-cells-java-workbook-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meistern der Excel‑Automatisierung: Erstellen von Arbeitsmappen und Diagrammen mit Aspose.Cells Java
 
 ## Einführung
@@ -327,10 +323,3 @@ workbook.save(dataDir + "/HTCLChart_out.xls", SaveFormat.EXCEL_97_TO_2003);
 - [Aspose.Cells Java: Arbeitsmappen erstellen und speichern – Eine Schritt‑für‑Schritt‑Anleitung](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Wie man Diagrammdatenbeschriftungen ändert und Excel‑Diagramme mit Aspose.Cells für Java modifiziert](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Excel‑Automatisierung mit Aspose.Cells Java: Laden & Daten in Arbeitsmappen finden](/cells/java/workbook-operations/excel-automation-aspose-cells-java-load-find-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

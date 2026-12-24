@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatyzacja programu Excel z Aspose.Cells .NET: Tworzenie skoroszytu i ustawianie łączy zewnętrznych
 
 ## Wstęp
@@ -232,12 +225,3 @@ Sprawdź, czy wszystkie ścieżki i nazwy arkuszy są poprawne i czy składnia f
 Przeglądaj te zasoby, aby pogłębić swoją wiedzę na temat możliwości Aspose.Cells. Aby uzyskać dalszą pomoc, dołącz do [Forum Aspose](https://forum.aspose.com/c/cells/9) i nawiąż kontakt z innymi użytkownikami i ekspertami.
 
 Dzięki temu kompleksowemu przewodnikowi będziesz doskonale przygotowany do wykorzystania Aspose.Cells for .NET w projektach automatyzacji w programie Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

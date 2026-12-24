@@ -47,10 +47,6 @@ title: كيفية توسيع المصفوفة في إكسل باستخدام Asp
 url: /ar/net/calculation-engine/how-to-expand-array-in-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية توسيع المصفوفة في Excel باستخدام Aspose.Cells
 
 إذا كنت بحاجة إلى **كيفية توسيع المصفوفة** في ورقة عمل Excel من C#، فإن هذا الدرس يوضح الخطوات الدقيقة. ستقوم بإنشاء مصنف Excel، واستخدام دوال المصفوفة الديناميكية مثل `EXPAND` و `REDUCE`، وتطبيق **lambda** كمجمع، وأخيرًا **كتابة ملف Excel** إلى القرص. يعمل هذا النهج مع Aspose.Cells 23.10 أو أحدث ولا يتطلب تثبيت Excel يدويًا.
@@ -193,8 +189,3 @@ Aspose.Cells لا يقوم تلقائيًا بتقييم الصيغ عند تع�
 - [How to create Excel workbook C# with a dynamic array formula](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [How to expand array in Excel and populate a template](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
 - [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

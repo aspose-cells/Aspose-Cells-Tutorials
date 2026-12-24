@@ -50,10 +50,6 @@ title: C#でExcelの日付を解析する方法 – 完全ガイド
 url: /ja/net/excel-custom-number-date-formatting/how-to-parse-date-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel の日付をパースする方法 – 完全ガイド
 
 Excel のワークシートに保存された **日付をパース** する方法を、文字列変換を手作業で行わずに知りたくありませんか？ あなた一人だけではありません。日本の会計年度の日付や、ヨーロッパの月‑日形式、あるいはロケール固有の文字列を取得する場合でも、C# で信頼できる `DateTime` を得るのは、まるで動く的を追いかけるように感じられることがあります。  
@@ -257,8 +253,3 @@ C# で Excel の日付文字列を **カスタム数値書式 Excel** を適用�
 - [Excel カスタム数値と日付の書式設定](/cells/english/net/excel-custom-number-date-formatting/)
 - [Excel におけるデータプレゼンテーションのマスタリング: Aspose.Cells for Java を使用した数値とカスタム日付書式設定](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Excel カスタム数値日付書式設定](/cells/german/net/excel-custom-number-date-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

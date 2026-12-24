@@ -27,10 +27,6 @@ title: รับที่อยู่ของเซลล์ที่เลื�
 url: /th/python/integration-and-interoperability/get-selected-cell-address-in-gridjs-full-javascript-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับที่อยู่เซลล์ที่เลือก – การสอน JavaScript ของ GridJs อย่างครบถ้วน
 
 เคยต้องการ **รับที่อยู่เซลล์ที่เลือก** จากตาราง GridJs แต่ไม่แน่ใจว่าจะใช้ API ใดหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ แผงผู้ดูแลระบบ ผู้ใช้คลิกที่เซลล์ แก้ไขค่าผ่านโมดัล แล้วคาดว่าตารางจะแสดงการเปลี่ยนแปลงทันที การสอนนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าจะแยกที่อยู่นั้นออกมาอย่างไร อ่านราคาที่ใหม่จากฟิลด์อินพุต และ **อัปเดตค่าของเซลล์ในกริด** โดยไม่ต้องรีโหลดหน้า
@@ -289,7 +285,6 @@ document.getElementById('cancelBtn').addEventListener('click', () => {
         document.getElementById('editModal').classList
 ```
 
-
 ## What Should You Learn Next?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณเอง
@@ -297,8 +292,3 @@ document.getElementById('cancelBtn').addEventListener('click', () => {
 - [รับที่อยู่, จำนวนเซลล์, และออฟเซ็ตสำหรับช่วง Excel ทั้งหมด](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [รับที่อยู่ จำนวนเซลล์ และออฟเซ็ตสำหรับช่วง Excel ทั้งหมด (German)](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [รับที่อยู่ จำนวนเซลล์ และออฟเซ็ตสำหรับช่วง Excel ทั้งหมด (French)](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

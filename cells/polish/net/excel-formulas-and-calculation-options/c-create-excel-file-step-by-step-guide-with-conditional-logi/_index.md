@@ -24,10 +24,6 @@ title: c# tworzenie pliku Excel – Przewodnik krok po kroku z logiką warunkow�
 url: /pl/net/excel-formulas-and-calculation-options/c-create-excel-file-step-by-step-guide-with-conditional-logi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# create excel file – Kompletny tutorial z logiką warunkową
 
 Czy kiedykolwiek potrzebowałeś **c# create excel file**, które automatycznie oznacza ceny jako „High” lub „Low” bez pisania makra? Nie jesteś sam. W wielu scenariuszach raportowych masz listę liczb, ale reguła biznesowa — cena > 100 → „High”, w przeciwnym razie „Low” — musi być osadzona bezpośrednio w arkuszu.  
@@ -197,8 +193,3 @@ Kolejne kroki mogą obejmować:
 - Łączenie Smart Markerów z wykresami dla bardziej rozbudowanych pulpitów.
 
 Wypróbuj, zmodyfikuj warunki i zobacz, jak szybko możesz przekształcić surowe liczby w elegancki raport Excel. Jeśli napotkasz problemy, zostaw komentarz poniżej — miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

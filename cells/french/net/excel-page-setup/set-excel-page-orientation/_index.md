@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir l'orientation de la page Excel
 
 ## Introduction
@@ -115,11 +109,3 @@ Vous pouvez demander une licence temporaire auprès de [ici](https://purchase.as
 
 ### Aspose.Cells peut-il gérer des fichiers Excel volumineux ?
 Oui, Aspose.Cells est optimisé pour la gestion de fichiers volumineux et peut effectuer diverses opérations efficacement.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

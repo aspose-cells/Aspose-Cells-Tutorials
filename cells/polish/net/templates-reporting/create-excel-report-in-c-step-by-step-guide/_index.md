@@ -23,10 +23,6 @@ title: Tworzenie raportu Excel w C# – Przewodnik krok po kroku
 url: /pl/net/templates-reporting/create-excel-report-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie raportu Excel w C# – Przewodnik krok po kroku
 
 Potrzebujesz **utworzyć raport Excel** z danych na żywo? Nie jesteś jedyną osobą, która się nad tym zastanawia. W tym samouczku przejdziemy przez **sposób wypełniania Excela** przy użyciu szablonu obsługiwanego przez SmartMarker, a następnie **wyeksportujemy dane do Excela** jako dopracowany skoroszyt, który możesz przekazać interesariuszom.  
@@ -234,8 +230,3 @@ Masz teraz kompletny, gotowy do kopiowania‑i‑wklejania przewodnik, jak **two
 Wypróbuj to, zmodyfikuj źródło danych i obserwuj, jak raport odświeża się w kilka sekund. Następnie możesz zbadać dodawanie wykresów, formatowanie warunkowe lub nawet generowanie PDF‑ów bezpośrednio ze skoroszytu — każdy z tych elementów jest naturalnym rozszerzeniem poznanych koncepcji.
 
 Masz pytania lub trudny scenariusz? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

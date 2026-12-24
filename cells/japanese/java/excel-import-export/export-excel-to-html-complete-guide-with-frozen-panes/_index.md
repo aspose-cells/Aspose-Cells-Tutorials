@@ -50,10 +50,6 @@ title: Excel を HTML にエクスポート – フリーズペイン付き完�
 url: /ja/java/excel-import-export/export-excel-to-html-complete-guide-with-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を HTML にエクスポート – 凍結ペイン付き完全ガイド
 
 **Excel を HTML にエクスポート**したいですか？完璧な Web 対応スプレッドシートを求めているのはあなただけではありません。このチュートリアルでは、Aspose.Cells for Java を使って **Excel を HTML にエクスポート**する方法を解説し、凍結ペインを保持したまま **Excel を HTML として保存**する手順も紹介します。
@@ -203,7 +199,6 @@ Aspose.Cells を使った **Excel を HTML にエクスポート**の全工程�
 
 ---
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した、密接に関連するテーマを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、プロジェクトで代替実装を検討したりするのに役立ちます。
@@ -211,8 +206,3 @@ Aspose.Cells を使った **Excel を HTML にエクスポート**の全工程�
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Export Excel to HTML Preserving Border Styles Using Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

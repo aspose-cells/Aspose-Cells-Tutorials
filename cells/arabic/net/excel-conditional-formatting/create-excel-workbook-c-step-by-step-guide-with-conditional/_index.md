@@ -22,10 +22,6 @@ title: إنشاء مصنف إكسل C# – دليل خطوة بخطوة مع ا�
 url: /ar/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل Excel باستخدام C# – دليل برمجة كامل
 
 هل احتجت يوماً إلى **إنشاء دفتر عمل Excel C#** بشكل سريع ولم تعرف من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يبدأون بأتمتة التقارير. في هذا الدليل سنوضح لك بالضبط كيفية إنشاء دفتر عمل Excel C# باستخدام Aspose.Cells، وتطبيق التنسيق الشرطي، واستيراد DataTable إلى Excel وأخيراً حفظ الدفتر بصيغة xlsx.  
@@ -216,8 +212,3 @@ class SmartMarkerConditionalDemo
 ---
 
 *هل أنت مستعد لتجربتها بنفسك؟ احصل على الشيفرة، شغّلها، وافتح الملف `SmartMarkersConditional.xlsx` الناتج. إذا واجهت أي صعوبات، اترك تعليقاً أدناه—برمجة سعيدة!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

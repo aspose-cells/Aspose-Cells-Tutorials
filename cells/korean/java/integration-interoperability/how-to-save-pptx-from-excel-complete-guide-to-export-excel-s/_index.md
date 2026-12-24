@@ -44,10 +44,6 @@ title: Excel에서 PPTX 저장 방법 – Excel 시트를 PowerPoint로 내보�
 url: /ko/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 PPTX 저장 방법 – Excel 시트 PowerPoint 내보내기 완전 가이드
 
 Ever wondered **how to save pptx** directly from an Excel workbook without fiddling with copy‑paste gymnastics? You’re not alone. Many developers hit a wall when they need to turn a data‑rich spreadsheet into a presentation‑ready deck, and the manual route quickly becomes a time‑sink.
@@ -308,8 +304,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells for .NET를 사용하여 Excel을 PowerPoint로 변환하는 방법: 완전 가이드](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Aspose.Cells Java를 사용하여 Excel 파일을 다양한 형식으로 저장하는 방법](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Aspose.Cells를 사용하여 Java에서 Excel을 PDF로 변환하는 방법: 단계별 가이드](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

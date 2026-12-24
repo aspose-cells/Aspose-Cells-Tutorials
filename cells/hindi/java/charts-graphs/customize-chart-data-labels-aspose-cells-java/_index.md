@@ -71,10 +71,6 @@ url: /hi/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Aspose.Cells के साथ चार्ट कस्टमाइज़ेशन में महारत: डेटा लेबल शैप्स को संशोधित करें
 
 ## परिचय
@@ -231,8 +227,6 @@ Aspose.Cells को डेटा पाइपलाइन या CRM सिस�
 **परीक्षित संस्करण:** Aspose.Cells 25.3 for Java  
 **लेखक:** Aspose  
 
-
-
 ```java
 Workbook wb = new Workbook("YOUR_DATA_DIRECTORY/sampleSetShapeTypeOfDataLabelsOfChart.xlsx");
 ```
@@ -253,11 +247,3 @@ wb.save("YOUR_OUTPUT_DIRECTORY/outputSetShapeTypeOfDataLabelsOfChart.xlsx");
 - [Aspose.Cells Java का उपयोग करके Excel चार्ट डेटा लेबल संशोधित करें](/cells/java/charts-graphs/modify-excel-chart-data-labels-aspose-cells-java/)
 - [Aspose.Cells for Java के साथ Excel चार्ट लेबल का आकार बदलें](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [Aspose Cells for Java के साथ Excel चार्ट में लेबल जोड़ें](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

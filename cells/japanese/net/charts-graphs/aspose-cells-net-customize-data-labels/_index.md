@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel データ ラベルをカスタマイズする
 
 Aspose.Cells for .NET でデータラベルのカスタマイズをマスターすれば、Excel グラフの潜在能力を最大限に引き出すことができます。このチュートリアルでは、ワークブックの読み込み、ワークシートとグラフへのアクセス、リッチテキストによるデータラベルの拡張、そしてデータのプレゼンテーションを向上させる方法について解説します。
@@ -167,11 +160,3 @@ A5: 公式ドキュメント [Aspose.Cells .NET ドキュメント](https://refe
 - **無料トライアル**： [Aspose.Cells 無料トライアル](https://releases.aspose.com/cells/net/)
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

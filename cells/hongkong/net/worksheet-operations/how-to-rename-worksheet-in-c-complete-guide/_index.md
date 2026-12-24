@@ -28,10 +28,6 @@ title: 如何在 C# 中重新命名工作表 – 完整指南
 url: /zh-hant/net/worksheet-operations/how-to-rename-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中重新命名工作表 – 完整指南
 
 是否曾經想過在不開啟 Excel 的情況下以程式方式 **how to rename worksheet**？你並非唯一有此需求的人。許多開發人員需要即時產生報表，而他們首先會問如何將工作表重新命名為有意義的名稱，例如「Report」。在本指南中，我們將逐步示範一個完整、可執行的範例，說明如何重新命名工作表，並額外介紹建立 Excel 工作簿、設定工作表名稱，甚至建立可稍後重複使用的報表工作表等技巧。
@@ -225,8 +221,3 @@ namespace WorksheetDemo
 - [如何在 Excel 中使用 Aspose.Cells .NET 分割工作表窗格以增強資料分析](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [使用 Aspose.Cells .NET 設定 Excel 工作表分頁顏色 - 完整指南](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 檢查 Excel 工作表密碼保護](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

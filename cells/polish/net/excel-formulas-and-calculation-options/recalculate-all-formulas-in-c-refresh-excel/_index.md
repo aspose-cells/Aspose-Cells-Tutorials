@@ -23,10 +23,6 @@ title: Przelicz wszystkie formuły w C# – odśwież Excel
 url: /pl/net/excel-formulas-and-calculation-options/recalculate-all-formulas-in-c-refresh-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przelicz wszystkie formuły w C# – Odśwież Excel
 
 Zastanawiałeś się kiedyś, jak **przeliczyć wszystkie formuły** w skoroszycie Excel bez ręcznego otwierania go? Nie jesteś jedyny — programiści stale potrzebują sposobu, aby dynamiczne tablice i inne obliczenia były aktualne z poziomu kodu. W tym samouczku przejdziemy krok po kroku przez to: wczytanie pliku Excel, wymuszenie pełnego odświeżenia formuł, a następnie zapis lub ponowne otwarcie skoroszytu.
@@ -245,8 +241,3 @@ Masz scenariusz, którego tutaj nie omówiono? zostaw komentarz lub napisz do mn
 <img src="placeholder.png" alt="Recalculate all formulas in Excel workbook using C#" style="display:none;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

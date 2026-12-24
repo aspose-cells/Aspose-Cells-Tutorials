@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells 在 .NET 中建立瀑布圖：逐步指南
 
 ## 介紹
@@ -174,11 +167,3 @@ workbook.Save("output_out.xlsx");
 
 **Q：我可以在 Web 應用程式中使用 Aspose.Cells for .NET 嗎？**
 答：是的，Aspose.Cells for .NET 可以整合到各種類型的應用程式中，包括 Web 應用程式。確保您已設定必要的權限和配置。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

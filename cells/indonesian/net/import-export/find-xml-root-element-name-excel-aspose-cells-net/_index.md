@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menemukan Nama Elemen Root dari Peta XML di Excel Menggunakan Aspose.Cells untuk .NET
 
 Dalam dunia yang digerakkan oleh data saat ini, mengelola dan memanipulasi data spreadsheet secara efisien sangatlah penting. Sering kali, Anda perlu bekerja dengan peta XML dalam file Excel—mungkin untuk mengintegrasikannya ke dalam sistem lain atau sekadar menganalisis strukturnya. Memahami cara mengekstrak detail tertentu dari peta XML ini, seperti nama elemen akar, dapat menghemat waktu dan meningkatkan alur kerja pemrosesan data Anda. Panduan ini akan memandu Anda menggunakan Aspose.Cells for .NET untuk menemukan nama elemen akar peta XML dalam file Excel, alat canggih yang menyederhanakan tugas spreadsheet yang rumit.
@@ -170,11 +163,3 @@ Anda telah mempelajari cara menemukan nama elemen akar peta XML secara efektif m
 - **Támogatás**:Untuk bantuan, kunjungi [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Terapkan solusi ini dalam proyek Anda hari ini untuk membuka kemampuan hebat dalam manajemen file Excel dengan Aspose.Cells untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

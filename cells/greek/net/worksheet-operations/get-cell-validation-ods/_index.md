@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη επικύρωσης κελιού σε αρχείο ODS
 
 ## Εισαγωγή
@@ -85,12 +79,3 @@ Console.WriteLine("GetCellValidationInODS executed successfully.");
 Μπορείτε να βρείτε βοήθεια στο φόρουμ της κοινότητας [εδώ](https://forum.aspose.com/c/cells/9).
 ### Πώς μπορώ να εφαρμόσω επικύρωση κελιών σε ένα αρχείο ODS;
 Μπορείτε να εφαρμόσετε επικύρωση χρησιμοποιώντας το `Validation` ιδιοκτησία του `Cell` κλάση στη βιβλιοθήκη Aspose.Cells.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة زر الاختيار إلى ورقة العمل في Excel
 
 ## مقدمة
@@ -141,11 +135,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 لا، لا يوجد حد أقصى لعدد أزرار الاختيار التي يمكنك إضافتها. مع ذلك، يُنصح بجعل الواجهة سهلة الاستخدام.
 ### هل يمكنني استخدام Aspose.Cells مع لغات برمجة أخرى؟  
 نعم، يدعم Aspose.Cells لغات برمجة متعددة، بما فيها Java. لكن هذا البرنامج التعليمي يركز تحديدًا على .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

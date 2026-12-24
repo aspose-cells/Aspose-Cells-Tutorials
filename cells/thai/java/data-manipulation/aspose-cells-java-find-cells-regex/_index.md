@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Aspose.Cells ใน Java: การค้นหาเซลล์โดยใช้นิพจน์ทั่วไป
 
 ### การแนะนำ
@@ -159,11 +152,3 @@ cells.find("abc[\\s]*$", null, opt); // ค้นหา 'abc' ตามด้ว
 - **ทดลองใช้งานฟรี:** เริ่มทดลองใช้งานฟรีโดยดาวน์โหลดจาก [ทดลองใช้ Aspose ฟรี](https://releases-aspose.com/cells/java/).
 - **ใบอนุญาตชั่วคราว:** การขอใบอนุญาตชั่วคราว [ที่นี่](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน:** เข้าร่วมฟอรัมชุมชน Aspose ได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

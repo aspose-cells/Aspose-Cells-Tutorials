@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkafüzet beállításai
 
 ## Bevezetés
@@ -54,11 +48,3 @@ Ismerje meg, hogyan kezelheti a névvel ellátott tartományképleteket német t
 Lépésről‑lépésre bemutatja, hogyan hozhat létre japán nyelvű munkafüzetet C#‑ban az Aspose.Cells for .NET segítségével.
 ### [Japán korszak elemzés engedélyezése C#-ban az Aspose.Cells segítségével](./enable-japanese-era-parsing-in-c-with-aspose-cells/)
 Fedezze fel, hogyan engedélyezheti a japán korszak (era) dátumok feldolgozását C#-ban az Aspose.Cells használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

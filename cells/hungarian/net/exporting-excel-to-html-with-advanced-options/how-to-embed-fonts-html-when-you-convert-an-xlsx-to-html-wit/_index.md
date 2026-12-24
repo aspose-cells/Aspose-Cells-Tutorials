@@ -59,10 +59,6 @@ title: Hogyan ágyazzunk be betűtípusokat HTML-be, amikor XLSX-et konvertálun
 url: /hu/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-html-when-you-convert-an-xlsx-to-html-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be betűtípusokat HTML-be, amikor XLSX-et HTML-re konvertálunk az Aspose.Cells segítségével
 
 Ha **embed fonts html**-re van szükséged egy **excel to html conversion** során, ez az útmutató pontos lépéseket mutat. Meg fogod látni, hogyan **convert xlsx to html**, és hogyan tarthatod meg minden egyedi betűtípust a böngészőben extra CSS trükkök nélkül.
@@ -251,8 +247,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan ágyazzunk be betűtípusokat HTML-be Excelből – Teljes útmutató](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
 - [Hogyan ágyazzunk be betűtípusokat HTML-be Excelből – Részletes útmutató](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
 - [Excel konvertálása HTML-re az Aspose.Cells Java segítségével: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: C#'ta çalışma kitabını CSV olarak kaydetme – adım adım rehber
 url: /tr/net/csv-file-handling/how-to-save-workbook-as-csv-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to save workbook as CSV in C# – step‑by‑step guide
 
 Eğer **workbook’u CSV olarak kaydetmek** istiyorsanız, bu eğitim tam olarak nasıl yapılacağını gösterir. Excel dosyasını CSV dosyasına dönüştüren ve sayısal hassasiyeti sınırlayan tam, çalıştırılabilir bir örnek göreceksiniz.  
@@ -233,17 +229,10 @@ Sonraki adım olarak şunları keşfetmeyi düşünün:
 
 Seçenekleri deneyin, kodu projenizin özel gereksinimlerine göre uyarlayın. İyi kodlamalar!
 
-
 ## What Should You Learn Next?
-
 
 Aşağıdaki eğitimler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini öğrenmenize ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak tam çalışan kod örnekleri ve adım‑adım açıklamalar içerir.
 
 - [Save Workbook as CSV – Complete Guide to Export Excel to CSV in C#](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
 - [How to export Excel workbook to CSV with Aspose.Cells in C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
 - [How to save workbook as CSV with precise formatting using Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

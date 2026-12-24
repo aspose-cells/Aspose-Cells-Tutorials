@@ -36,10 +36,6 @@ title: Impor objek khusus ke Excel dengan Aspose.Cells – Panduan Java
 url: /id/java/excel-import-export/import-custom-objects-into-excel-with-aspose-cells-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impor objek khusus ke Excel dengan Aspose.Cells – Panduan Java
 
 Jika Anda perlu **mengimpor objek khusus** ke lembar kerja Excel, panduan ini akan memandu Anda melalui proses lengkap menggunakan Aspose.Cells untuk Java. Anda akan melihat cara **mengimpor data ke Excel**, menerapkan gaya header tebal, dan menghasilkan file `.xlsx` yang siap dibagikan.
@@ -193,8 +189,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun pada teknik ya
 - [Impor Objek Kustom ke Sel Excel yang Digabung Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
 - [Impor Data ArrayList ke Excel dengan Aspose.Cells untuk Java](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
 - [Tutorial Impor dan Ekspor Data Excel untuk Aspose.Cells Java](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

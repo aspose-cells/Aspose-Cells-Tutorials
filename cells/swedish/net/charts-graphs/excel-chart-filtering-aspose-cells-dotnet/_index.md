@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här filtrerar du diagram från Excel-arbetsböcker med Aspose.Cells .NET för förbättrad databehandling
 
 ## Introduktion
@@ -165,11 +158,3 @@ Besök regelbundet [Aspose-dokumentation](https://reference.aspose.com/cells/net
 - **Dokumentation:** Utforska guider på [Aspose-dokumentation](https://reference.aspose.com/cells/net/).
 - **Ladda ner:** Hämta den senaste versionen av Aspose.Cells från [Aspose-utgåvor](https://releases.aspose.com/cells/net/).
 - **Köp och prova:** Överväg ett köp eller en gratis provperiod via [Aspose-köp](https://purchase.aspose.com/buy) och [Gratis provperiod](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A táblázatban használt betűtípusok listájának lekérése
 
 ## Bevezetés
@@ -75,12 +69,3 @@ Igen, igényelhetsz egy ingyenes próbaverziót a [letöltési link](https://rel
 Ha segítségre van szüksége, a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) nagyszerű erőforrás.
 ### Az Aspose.Cells kompatibilis a .NET Core-ral?
 Igen, az Aspose.Cells kompatibilis a .NET Core projektekkel is.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

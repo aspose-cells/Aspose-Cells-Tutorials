@@ -35,10 +35,6 @@ title: Как применить числовой формат в Excel с Aspos
 url: /ru/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как применить числовой формат Excel с Aspose.Cells
 
 Если вам нужно **apply number format excel** при загрузке данных из `DataTable`, это руководство покажет, как это сделать. Вы также узнаете, как **set date format excel**, **set currency format excel** и **preserve header row excel** во время импорта, чтобы полученный лист выглядел профессионально без дополнительной пост‑обработки.
@@ -223,8 +219,3 @@ columnStyles[1] = euroStyle;   // replace the built‑in currency style
 - [apply number format excel – Пошаговое руководство по форматированию столбцов](/cells/english/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
 - [Create Excel Workbook C# – Применить валютный формат и импортировать DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Set date format in Excel with C# – Полное руководство по форматированию при импорте](/cells/english/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

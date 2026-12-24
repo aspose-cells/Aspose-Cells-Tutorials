@@ -44,10 +44,6 @@ title: Hur man utvärderar formel med smarta markörer – Komplett guide
 url: /sv/net/smart-markers-dynamic-data/how-to-evaluate-formula-with-smart-markers-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man utvärderar formel med smarta markörer – Komplett guide
 
 Har du någonsin undrat **hur man utvärderar formel** i en Excel-mall utan att manuellt öppna filen? Du är inte ensam. I många rapporteringsscenarier behöver vi att kalkylbladet räknar ut siffror i realtid, och det enklaste sättet är att låta Aspose.Cells hantera beräkningen via smarta markörer.  
@@ -202,8 +198,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man implementerar Aspose.Cells smarta markörer i C# för dynamisk Excel-rapportering](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Använd dynamiska formler i smarta markörer Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
 - [Utvärdera IsBlank med smarta markörer i Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET で Microsoft Excel 97-2003 ファイルを開く方法
 
 ## 導入
@@ -182,11 +175,3 @@ Aspose.Cells for .NET は、従来の Excel データに関連するさまざま
 - **無料トライアル**無料試用版で機能をテストできます。 [Aspose.Cells for .NET のダウンロード](https://releases。aspose.com/cells/net/).
 - **一時ライセンス**一時ライセンスを申請するには [Aspose の一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
 - **サポート**ご質問がありましたら、 [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

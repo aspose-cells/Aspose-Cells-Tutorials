@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将单元格添加到 Microsoft Excel 公式监视窗口
 
 ## 介绍
@@ -156,12 +150,3 @@ Aspose.Cells 拥有适用于各种平台的库，包括 Java、Android 和云服
 
 ### 我如何报告问题或寻求 Aspose.Cells 的支持？  
 您可以从 Aspose 社区获得帮助 [支持论坛](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

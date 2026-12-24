@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการเวิร์กบุ๊กด้วย Aspose.Cells สำหรับ .NET: การแทนที่แท็ก Excel และการส่งออก PDF
 
 ## การแนะนำ
@@ -203,12 +196,3 @@ A5: แยกสตริงแท็กและวนซ้ำผ่านแ�
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) 
 
 ร่วมออกเดินทางกับ Aspose.Cells สำหรับ .NET วันนี้ และปลดล็อคความสามารถในการจัดการ Excel อันทรงพลังในแอปพลิเคชันของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

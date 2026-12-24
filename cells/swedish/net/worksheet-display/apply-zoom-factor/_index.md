@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använd zoomfaktor på kalkylblad
 
 ## Introduktion
@@ -137,13 +131,3 @@ Aspose.Cells stöder en mängd olika format, inklusive XLS, XLSX, CSV och mer.
 
 ### Var kan jag hitta ytterligare stöd?  
 Du kan hitta stöd på Aspose-forumet [här](https://forum.aspose.com/c/cells/9).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

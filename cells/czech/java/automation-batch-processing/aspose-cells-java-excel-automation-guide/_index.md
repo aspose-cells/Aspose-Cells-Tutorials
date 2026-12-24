@@ -12,12 +12,6 @@ url: /cs/java/automation-batch-processing/aspose-cells-java-excel-automation-gui
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření pojmenovaného rozsahu v Excelu s Aspose Cells Java
 
 ## Úvod
@@ -237,11 +231,3 @@ A: Ano, je čistě Java a běží na Windows, Linuxu i macOS s jakýmkoli JDK 
 **Poslední aktualizace:** 2026-03-04  
 **Testováno s:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

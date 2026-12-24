@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení souboru na určité místo
 
 ## Zavedení
@@ -111,12 +105,3 @@ Ano, Aspose.Cells si můžete vyzkoušet zdarma s omezenou zkušební verzí. [z
 Rozhodně! Pomoc najdete na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
 ### Kde mohu zakoupit Aspose.Cells?
 Můžete si koupit licence Aspose.Cells [zde](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

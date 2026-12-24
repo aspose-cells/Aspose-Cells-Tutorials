@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使って Java で Excel の図形を操作する: 完全ガイド
 
 ## 導入
@@ -192,11 +185,3 @@ Aspose.Cells のより高度な機能を詳しく調べたり、Excel でさま�
 - **無料トライアル**今すぐ無料トライアルで試してみましょう。
 - **一時ライセンス**機能への一時的なフルアクセスを申請します。
 - **サポートフォーラム**ディスカッションに参加して助けを求める [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

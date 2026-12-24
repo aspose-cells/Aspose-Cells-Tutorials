@@ -49,10 +49,6 @@ title: 在 C# 中创建 Excel 工作簿并写入数据 – 完整分步指南
 url: /zh/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Excel 工作簿并在 C# 中写入数据 – 完整分步指南
 
 有没有想过如何在不打开 Excel 的情况下 **create excel workbook and write data**？你并不是唯一有此需求的人——开发者经常需要直接将 JSON、日志或计算结果导入电子表格。好消息是，只需几行 C# 代码，你就可以生成一个 Excel 文件，将 JSON 数组放入单元格，并将文件保存到任意位置。
@@ -261,8 +257,3 @@ using (MemoryStream ms = new MemoryStream())
 - [如何使用 Aspose.Cells for .NET 创建并保存为 ODS 的 Excel 工作簿](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [创建并保存 Excel 工作簿为 PDF（Aspnet Aspose Cells）](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [创建并保存 Excel 工作簿（Aspose Cells .NET）](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

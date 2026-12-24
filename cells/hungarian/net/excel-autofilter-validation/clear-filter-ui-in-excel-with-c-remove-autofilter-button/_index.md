@@ -24,10 +24,6 @@ title: Szűrő felület törlése Excelben C#-val – AutoFilter gomb eltávolí
 url: /hu/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szűrő felület törlése Excelben C#‑vel – AutoFilter gomb eltávolítása
 
 Volt már szükséged arra, hogy **clear filter UI**‑t törölj egy Excel munkalapon, de nem tudtad, melyik kódsor rejti el azt a kis legördülő nyilat? Nem vagy egyedül. A szűrő gomb szemcsípő lehet, amikor egy jelentést küldesz a végfelhasználóknak, akiknek soha nem kell módosítaniuk a nézetet.  
@@ -227,8 +223,3 @@ Futtasd a `dotnet add package EPPlus --version 6.0.8` (vagy a legújabbat) paran
 ## Összegzés
 
 Most megmutattuk, hogyan **remove AutoFilter** és **clear filter UI** egy Excel munkafüzetben C#‑vel. A három soros mag (`AutoFilter = null;`, `ShowHeader = true;`) végzi a nehéz munkát, míg a környező boilerplate a megoldást
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastavení převodu nebo načítání pomocí monitoru přerušení
 
 ## Zavedení
@@ -126,11 +120,3 @@ Ano, upravit zpoždění v `WaitForWhileAndThenInterrupt()` na kratší dobu.
 ### Ovlivní proces přerušení výkon?  
 Dopad je minimální a je to velmi prospěšné pro správu dlouhodobých procesů.
 Více informací naleznete v [Dokumentace k Aspose.Cells pro .NET](https://reference.aspose.com/cells/net/)Pokud potřebujete pomoc, podívejte se na [Fórum podpory](https://forum.aspose.com/c/cells/9) nebo si pořiďte [Bezplatná zkušební verze](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

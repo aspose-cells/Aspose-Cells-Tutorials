@@ -24,10 +24,6 @@ title: Crear libro de Excel en C# – Añadir comentario y guardar como XLSX
 url: /es/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de Excel C# – Añadir comentario y guardar como XLSX
 
 ¿Alguna vez necesitaste **crear un libro de Excel C#** y colocar una nota dentro de una celda, pero no sabías por dónde empezar? No eres el único: los desarrolladores preguntan constantemente *cómo añadir comentario* sin abrir Excel manualmente.  
@@ -197,8 +193,3 @@ Si tienes curiosidad sobre **añadir comentario en Excel** programáticamente en
 Añadir un comentario a un archivo de Excel desde C# no tiene por qué ser una tarea engorrosa. Al aprovechar el motor Smart Marker de Aspose.Cells obtienes una forma concisa y basada en datos para **añadir comentario en Excel**, **generar comentario en Excel** y **guardar el libro como xlsx** con un mínimo de código repetitivo.  
 
 Pruébalo, modifica el JSON y observa lo rápido que puedes transformar datos crudos en una hoja de cálculo pulida y rica en comentarios. ¡Feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

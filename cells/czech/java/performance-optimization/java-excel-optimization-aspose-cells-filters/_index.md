@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizace načítání Excelu v Javě pomocí Aspose.Cells: Implementace vlastních filtrů pracovních listů pro zvýšení výkonu
 
 ## Zavedení
@@ -190,11 +183,3 @@ Jste připraveni posunout své znalosti Javy a Excelu na další úroveň? Zkust
 - **Bezplatná zkušební verze:** Začněte s bezplatnou zkušební verzí od [Stránka s vydáním Aspose](https://releases.aspose.com/cells/java/).
 - **Dočasná licence:** Získejte dočasnou licenci k testování na adrese [Portál dočasných licencí Aspose](https://purchase.aspose.com/temporary-license/).
 - **Podpora:** Získejte pomoc a prodiskutujte problémy na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-pivottabeller med Aspose.Cells i Java: En omfattande guide för dataanalys
 
 ## Introduktion
@@ -188,11 +181,3 @@ A5: Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) för samhällshj
 - **Köpa**Skaffa en fullständig licens för att låsa upp alla funktioner på [Aspose köpsida](https://purchase.aspose.com/buy).
 - **Gratis provperiod**Testa Aspose.Cells med deras [Gratis provperiod](https://releases.aspose.com/cells/java/).
 - **Tillfällig licens**Säker tillfällig åtkomst för omfattande tester på [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

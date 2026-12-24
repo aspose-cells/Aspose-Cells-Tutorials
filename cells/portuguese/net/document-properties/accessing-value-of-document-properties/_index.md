@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acessando o valor das propriedades do documento no .NET
 
 ## Introdução
@@ -91,11 +85,3 @@ Sim, você pode acessar propriedades personalizadas e incorporadas usando a cole
 As propriedades do documento podem ser de vários tipos, incluindo sequência de caracteres, número, data e booleano.
 ### Existe um teste gratuito do Aspose.Cells?
 Com certeza! Você pode encontrar a opção de teste gratuito em [este link](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

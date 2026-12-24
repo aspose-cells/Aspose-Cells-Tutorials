@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vykreslení sekvenčních stránek v Aspose.Cells
 
 ## Zavedení
@@ -105,11 +99,3 @@ U velkých souborů zvažte rozdělení renderu na menší části, abyste efekt
 Ano, `ImageOrPrintOptions` umožňuje nastavení DPI pro vlastní rozlišení pomocí `HorizontalResolution` a `VerticalResolution`.
 ### Co když potřebuji vykreslit pouze část stránky?  
 Můžete použít `PrintArea` nemovitost v `PageSetup` definovat konkrétní oblasti na listu, které se mají vykreslit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

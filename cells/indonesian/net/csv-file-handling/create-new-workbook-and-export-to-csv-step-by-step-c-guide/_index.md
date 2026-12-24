@@ -25,10 +25,6 @@ title: Buat Workbook Baru dan Ekspor ke CSV – Panduan C# Langkah demi Langkah
 url: /id/net/csv-file-handling/create-new-workbook-and-export-to-csv-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Baru dan Ekspor ke CSV – Tutorial Lengkap C#
 
 Pernahkah Anda perlu **create new workbook** dalam C# hanya untuk bertanya-tanya *how to export CSV* tanpa kehilangan presisi? Anda bukan satu-satunya. Dalam banyak proyek data‑pipeline langkah akhir adalah file CSV yang bersih, dan mendapatkan format yang tepat bisa menjadi sakit kepala.  
@@ -213,8 +209,3 @@ Kami telah membahas semua yang Anda perlukan untuk **create new workbook**, meng
 Silakan bereksperimen dengan ide-ide tersebut, dan tinggalkan komentar jika Anda mengalami kendala. Selamat coding, dan semoga ekspor CSV Anda selalu mempertahankan jumlah digit signifikan yang tepat! 
 
 ![Ilustrasi workbook C# yang disimpan sebagai file CSV – buat workbook baru](/images/create-new-workbook-csv.png "ilustrasi buat workbook baru")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

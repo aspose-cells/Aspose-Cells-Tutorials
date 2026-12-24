@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lire les commentaires en fil de discussion dans Excel avec Aspose.Cells .NET
 
 ## Introduction
@@ -141,12 +134,3 @@ Vous devriez maintenant bien comprendre comment lire les commentaires en fil de 
 - **Soutien:** Visitez le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour le soutien de la communauté.
 
 Grâce à ce guide complet, vous êtes désormais équipé pour améliorer vos capacités de gestion d'Excel avec Aspose.Cells pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में एक रेंज में हाइपरलिंक प्राप्त करें
 
 ## परिचय
@@ -113,11 +107,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जो आपके 
 लाइब्रेरी का प्रभावी ढंग से उपयोग करने के लिए C# या .NET में बुनियादी प्रोग्रामिंग ज्ञान की सिफारिश की जाती है।
 ### यदि मुझे Aspose.Cells के साथ कोई समस्या है तो मैं सहायता कैसे प्राप्त कर सकता हूं?
 आप सहायता फ़ोरम तक पहुँच सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

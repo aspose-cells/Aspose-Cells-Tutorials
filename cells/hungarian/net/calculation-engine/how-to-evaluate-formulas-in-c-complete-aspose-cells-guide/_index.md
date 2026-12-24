@@ -48,10 +48,6 @@ title: Hogyan értékeljünk képleteket C#-ban – Teljes Aspose.Cells útmutat
 url: /hu/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan értékeljünk képleteket C#‑ban – Teljes Aspose.Cells útmutató
 
 Gondolkodtál már azon, **hogyan értékeljünk képleteket** egy táblázatban anélkül, hogy megnyitnád az Excelt? Lehet, hogy jelentést kell generálnod egy szerveren, vagy egy adat‑csővezetékben kell Excel‑fájlokat előállítanod „on‑the‑fly”. Röviden, megbízható módra van szükséged a cellák programozott kiszámításához.  
@@ -313,8 +309,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódnak a jelenlegi témához, és a be
 - [Hogyan valósítsuk meg a névvel ellátott tartomány képleteket .NET‑ben az Aspose.Cells for Excel automatizáláshoz](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [Hogyan hozzunk létre és konfiguráljunk Excel munkafüzeteket az Aspose.Cells .NET‑el: Lépés‑ről‑lépésre útmutató](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Hogyan hozzunk létre és formázzunk névvel ellátott tartományokat Excelben az Aspose.Cells .NET‑el | Lépés‑ről‑lépésre útmutató](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

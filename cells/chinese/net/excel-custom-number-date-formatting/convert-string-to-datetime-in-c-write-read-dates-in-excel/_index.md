@@ -22,10 +22,6 @@ title: 在 C# 中将字符串转换为 DateTime – 在 Excel 中写入和读取
 url: /zh/net/excel-custom-number-date-formatting/convert-string-to-datetime-in-c-write-read-dates-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将字符串转换为 DateTime – 在 Excel 中使用 C# 写入和读取日期
 
 是否曾在使用 C# 处理 Excel 文件时需要 **convert string to DateTime**？也许你从外部系统收到形如 `"R3/04/01"` 的日期，却不确定如何将其转换为合适的 `DateTime` 对象。好消息是解决方案相当直接——只需几行代码和一个小技巧 “force formula calculation”。
@@ -181,8 +177,3 @@ class ExcelDateDemo
 欢迎自行尝试：更改输入字符串、切换不同地区设置，或将逻辑扩展到整列。当你熟练掌握这些基础后，Excel 中的日期处理将变得轻而易举。
 
 **后续步骤** – 进一步探索 **将单元格格式化为日期**、**使用自定义数字格式**，或 **将工作簿导出为流供 Web API 使用** 等相关主题。祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

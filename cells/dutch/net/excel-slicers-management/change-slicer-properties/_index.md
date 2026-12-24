@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Slicer-eigenschappen wijzigen in Aspose.Cells .NET
 
 ## Invoering
@@ -167,11 +161,3 @@ Absoluut! Je kunt contact opnemen via de [ondersteuningsforum](https://forum.asp
 
 ### Kan ik Aspose.Cells ook gebruiken om grafieken te maken?
 Jazeker! Aspose.Cells biedt uitgebreide functies voor het maken en bewerken van grafieken, naast slicers en gegevenstabellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

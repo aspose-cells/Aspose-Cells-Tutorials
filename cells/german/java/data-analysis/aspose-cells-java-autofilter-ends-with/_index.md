@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementieren Sie den Autofilter „Endet mit“ in Excel mit Aspose.Cells für Java: Ein umfassender Leitfaden
 
 ## Einführung
@@ -157,12 +150,3 @@ Sind Sie bereit, Ihre Automatisierungskompetenzen zu erweitern? Tauchen Sie tief
 - [Kostenlose Testversion](https://releases.aspose.com/cells/java/)
 - [Antrag auf eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Community Support Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

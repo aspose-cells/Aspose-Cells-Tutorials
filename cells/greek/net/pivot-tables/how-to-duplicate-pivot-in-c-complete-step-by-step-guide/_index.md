@@ -24,10 +24,6 @@ title: Πώς να δημιουργήσετε αντίγραφο του Pivot σ
 url: /el/net/pivot-tables/how-to-duplicate-pivot-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αντιγράψετε ένα Pivot σε C# – Πλήρης Οδηγός Βήμα‑Βήμα
 
 Έχετε αναρωτηθεί ποτέ **πώς να αντιγράψετε pivot** πίνακες προγραμματιστικά χωρίς να τους σύρετε χειροκίνητα στο Excel; Δεν είστε ο μόνος. Σε πολλές αλυσίδες αναφορών απαιτείται η ίδια διάταξη pivot σε ένα νέο σύνολο γραμμών, και η χειροκίνητη εκτέλεση είναι σπατάλη χρόνου.  
@@ -195,8 +191,3 @@ worksheet.Cells.CopyRows(sourceStart, sourceEnd, destStart, new CopyOptions { Co
 - Ενσωματώστε τον κώδικα σε ένα ASP.NET Core API ώστε οι χρήστες να μπορούν να ανεβάσουν ένα αρχείο και να λάβουν αμέσως μια έκδοση με αντιγραμμένο pivot.
 
 Καλό κώδικα, και εύχομαι η αυτοματοποίηση του Excel σας να είναι πάντα ομαλή!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

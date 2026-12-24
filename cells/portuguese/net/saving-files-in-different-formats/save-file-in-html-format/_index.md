@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar arquivo em formato HTML
 
 ## Introdução
@@ -85,11 +79,3 @@ Com o Aspose.Cells, você pode salvar arquivos em vários formatos, incluindo PD
 Com certeza! Você pode encontrar ajuda no [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9).
 ### Como obtenho uma licença temporária?
 Você pode solicitar uma licença temporária através deste link: [Licença Temporária](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

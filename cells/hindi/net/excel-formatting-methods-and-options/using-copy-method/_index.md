@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में प्रोग्रामेटिक रूप से कॉपी विधि का उपयोग करना
 
 ## परिचय
@@ -114,11 +108,3 @@ Aspose.Cells निःशुल्क परीक्षण प्रदान �
 आप Aspose सहायता मंच के माध्यम से सहायता प्राप्त कर सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
 ### मैं Aspose.Cells लाइब्रेरी कहां से डाउनलोड कर सकता हूं?
 आप लाइब्रेरी को रिलीज़ पेज से डाउनलोड कर सकते हैं [यहाँ](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

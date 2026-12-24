@@ -43,10 +43,6 @@ title: Como gerar fatura com Aspose.Cells – Guia completo de programação
 url: /pt/net/templates-reporting/how-to-generate-invoice-with-aspose-cells-complete-programmi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Gerar Fatura com Aspose.Cells – Guia Completo de Programação
 
 Já se perguntou **como gerar fatura** sem digitar manualmente os números no Excel? Você não está sozinho. Em muitos aplicativos de pequenas empresas, o ponto crítico é pegar um modelo de fatura pronto, inserir os dados do cliente e gerar um arquivo XLSX organizado pronto para ser enviado por e‑mail.  
@@ -288,8 +284,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como Criar e Salvar Arquivos Excel com Aspose.Cells para .NET: Um Guia Completo](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Como Carregar uma Pasta de Trabalho Excel sem Nomes Definidos Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Como Carregar uma Pasta de Trabalho Excel e Definir Tamanhos de Impressora Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

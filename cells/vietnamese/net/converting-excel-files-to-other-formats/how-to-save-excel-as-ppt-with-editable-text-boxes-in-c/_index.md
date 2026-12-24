@@ -56,10 +56,6 @@ title: Cách lưu Excel thành PPT với các hộp văn bản có thể chỉnh
 url: /vi/net/converting-excel-files-to-other-formats/how-to-save-excel-as-ppt-with-editable-text-boxes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu Excel thành PPT với các hộp văn bản có thể chỉnh sửa trong C#
 
 Nếu bạn cần **lưu Excel thành PPT** và giữ mọi hộp văn bản và hình dạng có thể chỉnh sửa, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Sử dụng Aspose.Cells for .NET, bạn có thể **chuyển đổi Excel sang PowerPoint** chỉ trong vài dòng mã, giữ nguyên bố cục gốc để bản trình chiếu kết quả có thể được chỉnh sửa trong PowerPoint mà không mất bất kỳ đối tượng nào.
@@ -212,8 +208,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Chuyển Đổi Excel sang PowerPoint Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Toàn Diện](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Cách Thêm và Truy Cập Hộp Văn Bản trong Excel bằng Aspose.Cells .NET | Hướng Dẫn Từng Bước](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [Cách Chuyển Đổi Các Sheet Excel thành Hình Ảnh Sử Dụng Aspose.Cells .NET (Hướng Dẫn Từng Bước)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: जावा का उपयोग करके एक्सेल म�
 url: /hi/java/formatting/how-to-limit-significant-digits-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में significant digits को सीमित करने के लिए Java का उपयोग कैसे करें
 
 यदि आपको बड़े डेटा सेट के लिए **limit significant digits excel** की आवश्यकता है, तो यह गाइड आपको एक पूर्ण समाधान दिखाता है। आप देखेंगे कि कैसे संख्याओं को निश्चित संख्या के significant digits में राउंड किया जाए, अपने worksheets को व्यवस्थित रखा जाए, और डाउनस्ट्रीम गणना त्रुटियों से बचा जा सके।
@@ -238,8 +234,3 @@ System.out.println("Rounded value: " + testCell.getDoubleValue());
 - [How to Open an Excel File Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [How to Add Worksheets in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

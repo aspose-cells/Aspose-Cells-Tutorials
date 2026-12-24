@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo copiar varias columnas en una hoja de cálculo de Excel con Aspose.Cells Java
 ## Introducción
 Reorganice datos eficientemente en Excel con Aspose.Cells para Java. Esta guía completa le muestra cómo automatizar la copia de varias columnas dentro de una hoja de cálculo, ahorrando tiempo y reduciendo errores.
@@ -126,11 +119,3 @@ Esta guía explica cómo copiar varias columnas dentro de una hoja de cálculo c
 - [Descargas de prueba gratuitas](https://releases.aspose.com/cells/java/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

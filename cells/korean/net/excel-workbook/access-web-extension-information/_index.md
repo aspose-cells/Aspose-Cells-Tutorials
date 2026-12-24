@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 웹 확장 정보 액세스
 
 ## 소개
@@ -131,11 +125,3 @@ Aspose.Cells는 C#, VB.NET, ASP.NET을 포함한 여러 언어를 지원합니�
 
 ### Aspose.Cells를 무료로 사용해 볼 수 있나요?
 물론입니다! 방문하시면 무료 체험판을 받으실 수 있습니다. [이 링크](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

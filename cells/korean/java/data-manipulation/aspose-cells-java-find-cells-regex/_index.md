@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 마스터하기: 정규 표현식을 사용하여 셀 찾기
 
 ### 소개
@@ -159,11 +152,3 @@ cells.find("abc[\\s]*$", null, opt); // 셀 내용 끝에 공백 문자가 붙�
 - **무료 체험:** 무료 평가판을 다운로드해서 시작하세요 [Aspose 무료 체험판](https://releases.aspose.com/cells/java/).
 - **임시 면허:** 임시 면허 신청 [여기](https://purchase.aspose.com/temporary-license/).
 - **지원하다:** Aspose 커뮤니티 포럼에 가입하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

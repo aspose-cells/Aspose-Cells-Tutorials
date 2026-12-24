@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel のピボットテーブル リボンを無効にする方法
 
 今日のデータドリブンな環境では、大規模なデータセットの管理と分析が不可欠です。多くの場合、複雑な情報を要約するための強力なツールであるピボットテーブルを含むExcelファイルの操作が必要になります。しかし、Aspose.Cells for Javaを使用してピボットテーブルリボンを無効にし、Excelインターフェースを簡素化したい場合もあります。このチュートリアルでは、まさにそれを実現する手順を説明します。
@@ -163,12 +156,3 @@ A5: 訪問 [Asposeの公式ドキュメント](https://reference.aspose.com/cell
 - **無料トライアル:** [Aspose Cells 無料トライアル](https://releases.aspose.com/cells/java/)
 - **一時ライセンス:** [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** [Asposeフォーラムで質問する](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

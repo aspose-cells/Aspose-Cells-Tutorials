@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép hozzáadása a diagramhoz
 
 ## Bevezetés
@@ -166,11 +160,3 @@ Az Aspose.Cells ingyenes próbaverziót kínál, de a teljes funkciók használa
 
 ### Hol találok további példákat?
 Nézd meg a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) részletesebb példákért és funkciókért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

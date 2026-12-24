@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 清除所有分頁符
 
 ## 介紹
@@ -113,11 +107,3 @@ Aspose.Cells for .NET 是一個功能強大的程式庫，可讓您在 .NET 應�
 
 ### Aspose.Cells 支援哪些格式？
 Aspose.Cells 支援各種電子表格格式，包括 XLS、XLSX、CSV 等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

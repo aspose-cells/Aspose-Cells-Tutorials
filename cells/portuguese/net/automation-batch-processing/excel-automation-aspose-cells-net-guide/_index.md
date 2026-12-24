@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a automação do Excel com Aspose.Cells .NET
 
 ## Introdução
@@ -225,11 +218,3 @@ Pronto para aprimorar suas habilidades de automação do Excel? Comece a impleme
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Explore esses recursos para aprofundar seu conhecimento e aprimorar seus projetos de automação do Excel com o Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

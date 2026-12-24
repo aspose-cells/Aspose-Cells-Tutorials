@@ -35,10 +35,6 @@ title: Wie man den Autofilter aus einer Tabelle in Excel mit Java entfernt
 url: /de/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man den Autofilter aus einer Tabelle in Excel mit Java entfernt
 
 Wenn Sie den **Autofilter aus einer Tabelle** in einer Excel-Arbeitsmappe entfernen müssen, zeigt Ihnen diese Anleitung genau, wie das geht. Sie lernen, den **Autofilter in Excel zu deaktivieren**, die Arbeitsmappe mit Java zu laden und optional die Filterpfeile für ein saubereres Aussehen auszublenden.
@@ -150,8 +146,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Autofilter aus Excel mit Java entfernen – Komplettanleitung](/cells/english/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
 - [Wie man AutoFilter in Excel mit Java löscht – Komplettanleitung](/cells/english/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
 - [Wie man AutoFilter in Excel mit Java ausschaltet – Komplettanleitung](/cells/english/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

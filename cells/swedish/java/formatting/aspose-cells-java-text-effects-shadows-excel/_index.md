@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bem채stra texteffekter och skuggor i Excel med Aspose.Cells Java
 
 ## Formatera Excel-presentationer: L채gg till dynamiska skuggor i former och textrutor
@@ -201,11 +194,3 @@ A5: Ja, att hantera minnet effektivt och bara till채mpa effekter d채r det 채r n�
 - [Gratis provperiod](https://releases.aspose.com/cells/java/)
 - [Tillf채llig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

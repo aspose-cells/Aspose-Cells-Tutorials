@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Workbook and Worksheet Manipulation with Aspose.Cells for .NET
 
 Efficiently handle Excel workbooks in your .NET applications using the powerful Aspose.Cells library. This comprehensive guide will walk you through creating new workbooks, accessing worksheets, managing cell ranges, inserting values, applying text wrapping, auto-fitting rows, and saving workbooks.
@@ -197,11 +190,3 @@ Aspose.Cells supports various spreadsheet formats such as CSV, ODS, etc.
 - **Free Trial:** [Get a Free Trial](https://releases.aspose.com/cells/net/)
 - **Temporary License:** [Obtain a Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum:** [Aspose.Cells Community Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

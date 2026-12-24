@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizace tiskové objednávky v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -179,12 +172,3 @@ Naučili jste se, jak automatizovat konfiguraci tiskových objednávek v sešite
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 S těmito zdroji jste dobře vybaveni k zahájení implementace Aspose.Cells ve vašich projektech v Javě. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

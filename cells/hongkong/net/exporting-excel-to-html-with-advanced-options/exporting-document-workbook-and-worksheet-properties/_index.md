@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以 HTML 格式匯出文件工作簿和工作表屬性
 
 ## 介紹
@@ -144,11 +138,3 @@ Aspose.Cells 支援各種格式，包括 PDF、CSV、XML 等。
 
 ### 有試用版嗎？  
 是的，您可以從 [網站](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

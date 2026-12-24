@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafiekgegevens instellen
 
 ## Invoering
@@ -166,11 +160,3 @@ Absoluut! Je kunt een gratis proefperiode aanvragen. [hier](https://releases.asp
 
 ### Hoe krijg ik technische ondersteuning voor Aspose.Cells?  
 Voor ondersteuning kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

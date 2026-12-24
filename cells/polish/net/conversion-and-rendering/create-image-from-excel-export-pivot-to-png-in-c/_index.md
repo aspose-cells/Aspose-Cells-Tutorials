@@ -24,10 +24,6 @@ title: Utwórz obraz z Excela – eksportuj tabelę przestawną do PNG w C#
 url: /pl/net/conversion-and-rendering/create-image-from-excel-export-pivot-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie obrazu z Excela – Eksport tabeli przestawnej do PNG w C#
 
 Kiedykolwiek potrzebowałeś **utworzyć obraz z Excela**, ale nie wiedziałeś, którego API użyć? Nie jesteś sam — wielu deweloperów napotyka ten problem, gdy próbują zamienić żywą tabelę przestawną na udostępniany plik PNG.  
@@ -249,8 +245,3 @@ Masz teraz solidny, kompleksowy przepis na **utworzenie obrazu z Excela**, konkr
 Co dalej? Spróbuj połączyć ten eksporter z usługą e‑mailową, aby automatycznie wysyłać PNG, lub eksperymentuj z `ImageOrPrintOptions`, aby generować PDF‑y zamiast PNG. Ten sam wzorzec sprawdza się przy zadaniach **convert excel to image** w wielu formatach.
 
 Masz więcej pytań? zostaw komentarz i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

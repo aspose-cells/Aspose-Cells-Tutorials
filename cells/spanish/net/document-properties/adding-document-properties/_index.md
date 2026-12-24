@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar propiedades de documento en .NET
 
 ## Introducción
@@ -79,11 +73,3 @@ Aspose.Cells ofrece una prueba gratuita. Para acceder a todas las funciones, es 
 Puede encontrar documentación completa [aquí](https://reference.aspose.com/cells/net/).
 ### ¿Qué pasa si necesito ayuda mientras uso Aspose.Cells?
 Puedes visitar el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para recibir ayuda de su comunidad y equipo de apoyo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -39,10 +39,6 @@ title: Как встроить шрифты при экспорте Excel в HTM
 url: /ru/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как внедрить шрифты при экспорте Excel в HTML с помощью C#
 
 Если вам нужно **how to embed fonts** в HTML‑файл, сгенерированный из рабочей книги Excel, этот учебник покажет точные шаги. Экспорт Excel в HTML часто удаляет пользовательские шрифты, что нарушает визуальное соответствие оригинальной таблицы. Настроив правильные параметры, вы можете сохранить каждый шрифт непосредственно в HTML‑выводе.
@@ -226,8 +222,3 @@ class Program
 - [Как экспортировать Excel в HTML – Полное руководство по программированию](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-complete-programming-guide/)
 - [Как экспортировать Excel в HTML – Пошаговое руководство](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [Как внедрить шрифты при конвертации Excel в PDF – Полное руководство](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

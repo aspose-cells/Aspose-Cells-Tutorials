@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells Java: реализация SmartMarkers с классом Person для динамических отчетов Excel
 
 ## Введение
@@ -200,12 +193,3 @@ Aspose.Cells можно интегрировать в различные сце�
 - [Поддерживать](https://forum.aspose.com/c/cells/9)
 
 Сделайте следующий шаг и начните внедрять Aspose.Cells в свои проекты уже сегодня!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

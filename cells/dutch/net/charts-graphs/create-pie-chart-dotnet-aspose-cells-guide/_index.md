@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een cirkeldiagram maken in .NET met Aspose.Cells: een stapsgewijze handleiding
 
 ## Invoering
@@ -264,11 +257,3 @@ Klaar om je datavisualisatievaardigheden naar een hoger niveau te tillen? Duik d
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, bent u nu in staat om visueel aantrekkelijke cirkeldiagrammen te maken in .NET-toepassingen met Aspose.Cells. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

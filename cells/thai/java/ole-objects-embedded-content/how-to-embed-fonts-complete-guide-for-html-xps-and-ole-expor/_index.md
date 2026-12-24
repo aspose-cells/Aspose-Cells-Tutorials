@@ -22,10 +22,6 @@ title: วิธีฝังฟอนต์ – คู่มือฉบับ�
 url: /th/java/ole-objects-embedded-content/how-to-embed-fonts-complete-guide-for-html-xps-and-ole-expor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์ – คู่มือฉบับสมบูรณ์สำหรับ HTML, XPS และการส่งออก OLE
 
 เคยสงสัย **วิธีฝังฟอนต์** เมื่อคุณแปลงไฟล์ Excel ไปเป็นหน้าเว็บหรือเอกสารที่พิมพ์ได้หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนเจออุปสรรคเมื่อตัวผลลัพธ์ดูดีบนเครื่องของตนเองแต่พังบนเครื่องอื่นเพราะฟอนต์ที่ต้องการหายไป  
@@ -225,8 +221,3 @@ Smart Markers ช่วยให้คุณผูกแหล่งข้อม
 1. เปิด `embeddedFonts.html` ใน Chrome/Firefox. ตารางควรแสดงด้วยฟอนต์ที่ฝังไว้ (เช่น Arial) แม้ฟอนต์นั้นจะไม่ได้ติดตั้งบนเครื่อง  
 2. เปิด `withVariations.xps` ใน Windows XPS Viewer. Emoji เช่น 👍 ควรแสดงอย่างถูกต้อง  
 3. เปิด `oleEditable.pptx` ใน PowerPoint. ดับเบิล‑คลิกรูป OLE;
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

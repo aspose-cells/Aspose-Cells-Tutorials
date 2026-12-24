@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u Autofilter Not contains gebruikt met Aspose.Cells .NET
 
 ## Invoering
@@ -175,11 +168,3 @@ A: Ja, Aspose.Cells ondersteunt voorwaardelijke opmaak die na filtering kan word
 - **Steun**: Neem deel aan discussies en zoek hulp op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
 
 Door deze handleiding te volgen, bent u nu in staat om uw Excel-gegevensverwerkingstaken te verbeteren met Aspose.Cells. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

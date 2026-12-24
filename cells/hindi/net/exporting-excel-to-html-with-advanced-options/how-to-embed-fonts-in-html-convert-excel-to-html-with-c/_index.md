@@ -24,10 +24,6 @@ title: HTML में फ़ॉन्ट एम्बेड कैसे कर�
 url: /hi/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML में फ़ॉन्ट एम्बेड कैसे करें – C# के साथ Excel को HTML में कनवर्ट करें
 
 क्या आपने कभी सोचा है **HTML में फ़ॉन्ट एम्बेड कैसे करें** ताकि आपका Excel‑to‑HTML कन्वर्ज़न पिक्सेल‑परफेक्ट दिखे? आप अकेले नहीं हैं। जब आप एक वर्कबुक को HTML में एक्सपोर्ट करते हैं, तो डिफ़ॉल्ट रूप से सिस्टम फ़ॉन्ट्स को रेफ़र किया जाता है, जिससे उन मशीनों पर लेआउट टूट सकता है जिनमें वह फ़ॉन्ट इंस्टॉल नहीं है।
@@ -202,8 +198,3 @@ class EmbedFontsDemo
 इसे आज़माएँ, ऑप्शन को ट्यून करें, और एम्बेडेड फ़ॉन्ट्स को भारी काम करने दें। अगर कोई समस्या आती है, तो कमेंट छोड़ें—हैप्पी कोडिंग!  
 
 ![HTML में फ़ॉन्ट एम्बेड करने का उदाहरण](https://example.com/images/embed-fonts.png "HTML में फ़ॉन्ट एम्बेड करने का उदाहरण")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

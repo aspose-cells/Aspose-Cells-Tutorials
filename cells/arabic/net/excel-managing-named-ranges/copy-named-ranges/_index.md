@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ النطاقات المسماة في Excel
 
 ## مقدمة
@@ -121,11 +115,3 @@ Aspose.Cells هي مكتبة .NET تتيح للمطورين إنشاء ملفا�
 يمكنك زيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) للحصول على المساعدة أو لطرح الأسئلة.
 ### أين يمكنني العثور على الوثائق؟
 ال [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/) يقدم معلومات شاملة عن جميع الفئات والأساليب المتاحة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

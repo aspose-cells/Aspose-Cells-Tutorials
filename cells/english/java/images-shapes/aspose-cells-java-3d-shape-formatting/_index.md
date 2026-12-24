@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Apply 3D Shape Formatting in Excel Using Aspose.Cells for Java
 
 ## Introduction
@@ -175,12 +168,3 @@ As next steps, consider exploring additional features offered by Aspose.Cells fo
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9) 
 
 Harness the power of Aspose.Cells Java to transform your Excel data presentation today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

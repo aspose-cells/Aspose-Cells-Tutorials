@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизируйте поиск данных и формул Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -168,11 +161,3 @@ else
 - **Бесплатная пробная версия:** Попробуйте Aspose.Cells с бесплатной пробной версией, доступной по адресу [Релизы Aspose](https://releases.aspose.com/cells/net/).
 - **Временная лицензия:** Получите временный доступ для оценки через [Временная лицензия](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать:** Присоединяйтесь к обсуждению общих проблем и решений в [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

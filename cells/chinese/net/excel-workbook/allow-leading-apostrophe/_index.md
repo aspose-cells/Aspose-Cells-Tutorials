@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 允许前导撇号
 
 ## 介绍
@@ -162,11 +156,3 @@ Aspose.Cells 支持多种格式，例如 XLS、XLSX、CSV 等。
 
 ### 如何购买 Aspose.Cells 的许可证？
 您可以直接从其购买页面购买 Aspose.Cells 的许可证 [这里](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

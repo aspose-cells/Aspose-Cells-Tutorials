@@ -22,10 +22,6 @@ title: C#로 Excel 워크북 만들기 – 주석 추가 및 XLSX로 저장
 url: /ko/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 C# 만들기 – 주석 추가 및 XLSX로 저장
 
 Ever needed to **create Excel workbook C#** and stick a note inside a cell, but weren’t sure where to start? You’re not the only one—developers constantly ask *how to add comment* without opening Excel manually.
@@ -193,8 +189,3 @@ comment.Note = "Directly added comment";
 C#에서 Excel 파일에 주석을 추가하는 것이 번거로운 작업일 필요는 없습니다. Aspose.Cells의 Smart Marker 엔진을 활용하면 최소한의 보일러플레이트로 **excel 주석 추가**, **excel 주석 생성**, 그리고 **워크북을 xlsx로 저장**을 간결하고 데이터 기반 방식으로 수행할 수 있습니다.
 
 한 번 시도해 보고, JSON을 조정해 보세요. 원시 데이터를 깔끔하고 주석이 풍부한 스프레드시트로 빠르게 변환하는 모습을 확인할 수 있을 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

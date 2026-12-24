@@ -22,10 +22,6 @@ title: Tự động tạo hoá đơn – Đặt tên bảng tính động & Lặ
 url: /vi/net/smart-markers-dynamic-data/automate-invoice-generation-dynamic-worksheet-naming-repeati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tự động tạo hoá đơn – Đặt tên Worksheet động & Lặp lại trong C#
 
 Bạn đã bao giờ tự hỏi làm thế nào để **tự động tạo hoá đơn** mà không cần sao chép các sheet thủ công cho mỗi đơn hàng? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cần một worksheet riêng cho mỗi hoá đơn nhưng cũng muốn tên sheet phản ánh số đơn hàng. Trong hướng dẫn này, chúng tôi sẽ giải quyết vấn đề đó bằng cách sử dụng `SmartMarkerProcessor` của SmartMarker và chỉ cho bạn **cách đặt tên worksheet** một cách động đồng thời bao phủ **cách lặp lại worksheet** cho mỗi bản ghi. Khi kết thúc, bạn sẽ có một mẫu C# sẵn sàng chạy tạo ra một workbook trong đó mỗi hoá đơn nằm trên một tab có tên đẹp mắt.
@@ -274,8 +270,3 @@ Chúng ta vừa **tự động tạo hoá đơn** bằng cách tận dụng tín
 Từ việc lấy dữ liệu, thiết lập mẫu, cấu hình `SmartMarkerOptions`, đến xử lý các trường hợp góc cạnh, bạn giờ đã có một giải pháp hoàn chỉnh, có thể chạy ngay. Tiếp theo, hãy thử thêm bảng chi tiết hàng, áp dụng định dạng có điều kiện, hoặc xuất cùng dữ liệu sang PDF để có một quy trình thanh toán hoàn toàn tự động.
 
 Sẵn sàng nâng cấp? Khám phá các chủ đề liên quan như “xuất Excel hàng loạt với Aspose.Cells”, “chuyển đổi worksheet sang PDF”, hoặc “gửi hoá đơn đã tạo qua email trực tiếp từ C#”. Không gì là không thể—chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

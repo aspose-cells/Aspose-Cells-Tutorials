@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thema-kleuren toepassen in grafiekreeksen met Aspose.Cells voor .NET
 ## Invoering
 Het maken van visueel aantrekkelijke grafieken is cruciaal voor een effectieve gegevenspresentatie, en het toepassen van themakleuren kan uw Excel-beelden aanzienlijk verbeteren. Als u ooit moeite hebt gehad met het afstemmen van de esthetiek van een grafiek op een zakelijk of persoonlijk kleurenschema, helpt deze tutorial u het proces te stroomlijnen met Aspose.Cells voor .NET.
@@ -131,11 +124,3 @@ A5: Voor dynamische updates kunt u overwegen om de werkmap of specifieke grafiek
 - **Gratis proefperiode**: [Begin met een gratis proefperiode](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Community Forum voor ondersteuning](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

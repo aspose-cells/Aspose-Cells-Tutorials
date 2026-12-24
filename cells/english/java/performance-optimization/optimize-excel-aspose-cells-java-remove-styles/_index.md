@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimize Excel Files with Aspose.Cells Java: Removing Unused Styles for Enhanced Performance
 
 ## Introduction
@@ -197,11 +190,3 @@ A5: Visit [Aspose's official documentation](https://reference.aspose.com/cells/j
 - **Free Trial**: Test features with a free trial at [Aspose Free Trial](https://releases.aspose.com/cells/java/).
 - **Temporary License**: Apply for a temporary license on their [temporary license page](https://purchase.aspose.com/temporary-license/).
 - **Support**: Join the community forum for support at [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

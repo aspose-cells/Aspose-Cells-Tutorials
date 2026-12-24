@@ -35,10 +35,6 @@ title: كيفية نسخ نطاق من Excel وتصديره إلى PowerPoint ب
 url: /ar/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية نسخ نطاق من Excel وتصديره إلى PowerPoint باستخدام Java
 
 إذا كنت بحاجة إلى **كيفية نسخ نطاق** من مصنف Excel ثم **تصدير Excel إلى PowerPoint**، فإن هذا الدليل يزودك بحل كامل وجاهز للتنفيذ. سترى بالضبط كيفية نسخ نطاق يحتوي على جدول محوري، وإنشاء ورقة عمل جديدة للنسخة، وأخيرًا **تحويل Excel إلى PPTX** باستدعاء طريقة واحدة.
@@ -227,8 +223,3 @@ mvn compile exec:java -Dexec.mainClass=ExcelToPowerPoint
 - [How to Export Excel to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [How to Copy Multiple Columns in Excel Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

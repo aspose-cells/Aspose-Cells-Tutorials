@@ -51,10 +51,6 @@ title: जावा के साथ एक्सेल में एरे क�
 url: /hi/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में एरे को Java के साथ विस्तारित करें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपने कभी सोचा है कि **Excel में एरे को विस्तारित** कैसे किया जाए बिना मैन्युअली सेल्स को ड्रैग किए? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उन्हें प्रोग्रामेटिकली एक डायनामिक रेंज जेनरेट करनी होती है—विशेषकर जब नया Excel `EXPAND` फ़ंक्शन अभी नया‑नया है। इस गाइड में हम आपको बिल्कुल **EXPAND का उपयोग कैसे करें**, फ़ॉर्मूला को वर्कशीट में कैसे डालें, और परिणाम को इच्छित पंक्तियों में कैसे फैलाएँ, दिखाएंगे। अंत तक आप **एक ही Java लाइन में एरे को पंक्तियों में विस्तारित** करना सीख जाएंगे।
@@ -282,8 +278,3 @@ public class ExpandArrayDemo {
 - [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [How to Insert a Column in Excel Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
 - [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

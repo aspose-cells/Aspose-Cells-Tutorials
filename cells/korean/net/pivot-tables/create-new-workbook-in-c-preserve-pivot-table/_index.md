@@ -21,10 +21,6 @@ title: C#에서 새 워크북 만들기 – 피벗 테이블 보존
 url: /ko/net/pivot-tables/create-new-workbook-in-c-preserve-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 새 워크북 만들기 – 피벗 테이블 보존
 
 다른 파일에서 피벗 테이블을 정확히 복사한 **새 워크북을 만들**어야 할 때가 있나요? 여러분만 그런 것이 아닙니다. 많은 보고 파이프라인에서 피벗 테이블은 분석의 핵심이며, 데이터를 옮길 때 정의가 사라지는 일은 악몽과도 같습니다.
@@ -187,8 +183,3 @@ namespace PivotCopyDemo
 다음 단계는? 복사 범위에 동일한 피벗을 참조하는 차트까지 포함해 보거나, `PasteOptions`를 실험해 정확한 서식 유지까지 시도해 보세요. 같은 패턴은 테이블이나 명명된 범위와 같은 다른 Aspose.Cells 객체에도 적용할 수 있으니 자유롭게 확장해 보시기 바랍니다.
 
 외부 DB에서 데이터를 끌어오는 피벗이 있거나, 클라우드에 저장된 워크북을 다루는 경우 등 고민거리가 있다면 아래에 댓글을 남겨 주세요. 함께 해결해 나가겠습니다. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

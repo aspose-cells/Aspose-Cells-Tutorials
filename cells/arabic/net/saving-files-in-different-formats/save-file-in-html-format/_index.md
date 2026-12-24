@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ الملف بتنسيق HTML
 
 ## مقدمة
@@ -85,11 +79,3 @@ Aspose.Cells for .NET هي مكتبة .NET تسمح للمستخدمين بإن�
 بالتأكيد! يمكنك الحصول على المساعدة في [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
 ### كيف أحصل على ترخيص مؤقت؟
 يمكنك طلب ترخيص مؤقت من خلال هذا الرابط: [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

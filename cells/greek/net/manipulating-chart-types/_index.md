@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός τύπων γραφημάτων
 
 ## Εισαγωγή
@@ -55,11 +49,3 @@
 Μάθετε πώς να τροποποιείτε γραφήματα γραμμών στο Excel χρησιμοποιώντας το Aspose.Cells για .NET με αυτόν τον λεπτομερή οδηγό βήμα προς βήμα.
 ### [Τροποποίηση κυκλικού γραφήματος](./modify-pie-chart/)
 Ξεκλειδώστε τη δύναμη του Aspose.Cells για .NET για να τροποποιήσετε τα γραφήματα πίτας του Excel σας χωρίς κόπο. Ακολουθήστε αυτό το σεμινάριο για αναλυτικές οδηγίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

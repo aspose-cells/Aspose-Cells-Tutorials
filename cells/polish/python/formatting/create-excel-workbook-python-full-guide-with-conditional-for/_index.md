@@ -38,10 +38,6 @@ title: Tworzenie skoroszytu Excel w Pythonie – Kompletny przewodnik z formatow
 url: /pl/python/formatting/create-excel-workbook-python-full-guide-with-conditional-for/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook Python – Pełny przewodnik z formatowaniem warunkowym
 
 Zastanawiałeś się kiedyś, jak **create excel workbook python** skrypty, które wyglądają profesjonalnie, bez ręcznego otwierania Excela? Nie jesteś sam. W wielu projektach opartych na danych musimy generować arkusze kalkulacyjne, kolorować komórki i nawet oznaczać daty mieszczące się w określonym przedziale — wszystko z czystego kodu Pythona.
@@ -211,8 +207,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Automatyzacja Excel przy użyciu Aspose.Cells .NET: Tworzenie skoroszytu i ustawianie linków zewnętrznych](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Utwórz i zapisz skoroszyt Excel Aspose Cells Java](/cells/hongkong/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Utwórz i zapisz skoroszyt Excel Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

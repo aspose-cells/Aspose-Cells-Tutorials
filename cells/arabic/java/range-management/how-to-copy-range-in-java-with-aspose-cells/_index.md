@@ -59,10 +59,6 @@ title: كيفية نسخ النطاق في جافا باستخدام Aspose.Cell
 url: /ar/java/range-management/how-to-copy-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية نسخ النطاق في Java باستخدام Aspose.Cells
 
 إذا كنت بحاجة إلى **كيفية نسخ النطاق** في Java، فإن Aspose.Cells يجعل المهمة بسيطة. سواءً كنت تنقل مجموعة خلايا عادية أو جدول محوري كامل الميزات، تتولى المكتبة عملية النسخ مع الحفاظ على الصيغ، الأنماط، وذاكرة التخزين المؤقت للجدول المحوري. في هذا الدليل ستتعلم **نسخ الجدول المحوري**، **تكرار الجدول المحوري**، وحتى **تصدير الجدول المحوري** إلى مصنف جديد مع الحفاظ على جميع التنسيقات.
@@ -271,8 +267,3 @@ public class CopyRangeDemo {
 - [كيفية تحديث مصدر جدول Excel المحوري باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [تحسين تحميل الجداول المحورية في Java باستخدام Aspose.Cells – دليل شامل](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [كيفية نسخ الجدول المحوري في C# – تحويل Excel إلى PPTX، نسخ النطاق وإنشاء مربع نص](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

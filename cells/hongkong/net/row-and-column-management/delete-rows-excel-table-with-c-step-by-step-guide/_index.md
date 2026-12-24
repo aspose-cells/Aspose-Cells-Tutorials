@@ -20,10 +20,6 @@ title: 使用 C# 刪除 Excel 表格列 – 步驟指南
 url: /zh-hant/net/row-and-column-management/delete-rows-excel-table-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 刪除 Excel 表格列 – 完整程式教學
 
 是否曾需要從活頁簿中 **delete rows excel table**，卻不確定該使用哪個 API 呼叫？你並非唯一遇到此問題的人——大多數開發者在首次嘗試以程式方式縮減表格時，都會碰到同樣的障礙。  
@@ -220,8 +216,3 @@ class Program
 * 透過簡單的 `foreach (var file in Directory.GetFiles(...))` 迴圈，對數十本活頁簿執行批次更新。
 
 對 C# 中的 Excel 自動化還有其他問題嗎？留下評論，我們持續討論。祝編程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

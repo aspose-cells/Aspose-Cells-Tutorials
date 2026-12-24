@@ -7,12 +7,6 @@ weight: 120
 url: /net/excel-page-setup/set-excel-page-order/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Excel Page Order
 
 ## Introduction
@@ -59,7 +53,6 @@ string dataDir = @"C:\Users\YourUsername\Desktop\ExcelFiles\";
 
 ## Step 2: Create a New Workbook
 
-
 Next, we need to create a new workbook object. This object will serve as your canvas to work with.
 
 Here is how you can create a workbook:
@@ -71,7 +64,6 @@ Workbook workbook = new Workbook();
 This line initializes a new instance of the `Workbook` class, which is the core element for handling Excel files in Aspose.Cells.
 
 ## Step 3: Access the Page Setup
-
 
 Now, we need to access the `PageSetup` property of the worksheet. This will allow you to adjust how the pages are printed.
 
@@ -85,7 +77,6 @@ Here, `workbook.Worksheets[0]` refers to the first worksheet in your workbook. T
 
 ## Step 4: Set the Printing Order
 
-
 With the `PageSetup` object, it's time to tell Excel how you want the pages printed. You have the option to set the order as either "Over Then Down" or "Down Then Over."
 
 Here’s the code to set the printing order:
@@ -97,7 +88,6 @@ pageSetup.Order = PrintOrderType.OverThenDown;
 In this example, selecting `PrintOrderType.OverThenDown` means that Excel will print the pages starting from the top-down for each column before moving over to the next column. You could also choose `PrintOrderType.DownThenOver` if you prefer a different arrangement.
 
 ## Step 5: Save the Workbook
-
 
 Finally, it’s time to save your work! This step ensures that all your customizations are stored for future use.
 
@@ -129,11 +119,3 @@ You can choose between "Over Then Down" and "Down Then Over" for your page print
 
 ### Where can I find more examples of using Aspose.Cells?
 You can explore more examples and functionalities in the [Aspose.Cells Documentation](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

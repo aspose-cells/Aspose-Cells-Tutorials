@@ -25,10 +25,6 @@ title: Wie man Markdown in Excel lädt – Vollständiger C#‑Leitfaden
 url: /de/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Markdown in Excel lädt – Vollständiger C# Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man Markdown** lädt und sofort in ein Excel‑Blatt verwandelt? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn sie dokumentationsartige Markdown‑Tabellen in ein Tabellenkalkulationsblatt für Berichte oder Datenanalyse‑Aufgaben umwandeln müssen.  
@@ -247,8 +243,3 @@ Als Nächstes könnten Sie:
 - **In andere Formate exportieren** (CSV, PDF) mithilfe derselben `Workbook.Save`‑Überladungen.
 
 Fühlen Sie sich frei zu experimentieren, und falls Sie auf ein Problem stoßen, hinterlassen Sie unten einen Kommentar. Viel Spaß beim Coden und beim Umwandeln dieser Klartext‑Tabellen in gepflegte Excel‑Dashboards!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

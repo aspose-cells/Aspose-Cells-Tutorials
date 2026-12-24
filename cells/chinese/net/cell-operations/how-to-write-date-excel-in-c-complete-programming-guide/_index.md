@@ -28,10 +28,6 @@ title: 如何在 C# 中写入 Excel 日期 – 完整编程指南
 url: /zh/net/cell-operations/how-to-write-date-excel-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中写入 Excel 日期 – 完整编程指南
 
 是否曾经想过 **how to write date Excel** 单元格而不必与字符串格式纠缠？你并不孤单。许多开发者在日本皇纪或其他地区特定日期悄悄出现在电子表格中时会卡住。好消息是，只需几行代码，你就可以 **set cell value date** 正确地写入，并且整个工作簿可以在 .NET 项目中完成创建、加载和保存。
@@ -269,8 +265,3 @@ namespace ExcelDateDemo
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Master Workbook Operations in Aspose.Cells .NET: Load Excel Files and Trace Cell Precedents Effectively](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderování slicerů v Aspose.Cells .NET
 
 ## Zavedení
@@ -104,11 +98,3 @@ Ano! Můžete začít s bezplatnou zkušební verzí [zde](https://releases.aspo
 Ano, oblast tisku můžete nastavit na rozsah, který zahrnuje více slicerů, a vykreslit je společně.
 ### Kde najdu podporu pro Aspose.Cells?  
 Podporu komunity můžete získat na adrese [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

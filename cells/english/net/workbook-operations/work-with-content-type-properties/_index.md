@@ -7,12 +7,6 @@ weight: 28
 url: /net/workbook-operations/work-with-content-type-properties/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Work with Content Type Properties of Workbook
 
 ## Introduction
@@ -85,11 +79,3 @@ You can buy Aspose.Cells by visiting the [purchase link here](https://purchase.a
 Absolutely! You can check out the free trial from [this link](https://releases.aspose.com/).
 ### Where can I find support for Aspose.Cells?
 For any support queries, you can reach out on the [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

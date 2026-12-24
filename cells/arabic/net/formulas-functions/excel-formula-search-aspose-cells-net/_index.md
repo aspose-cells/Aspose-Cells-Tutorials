@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تنفيذ البحث بالصيغ في ملفات Excel باستخدام Aspose.Cells لـ .NET: دليل شامل
 
 ## مقدمة
@@ -152,11 +145,3 @@ Cell cell = worksheet.Cells.Find("=SUM(A5:A10)", null, findOptions);
 - **منتدى الدعم**: [مجتمع Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 بفضل هذه الموارد، ستكون جاهزًا تمامًا لتحسين قدراتك على التعامل مع Excel باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

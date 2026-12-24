@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tìm Loại Giá Trị X và Y Trong Điểm Biểu Đồ Sử Dụng Aspose.Cells  
 
 Trong hướng dẫn này, bạn sẽ học cách xác định loại giá trị X và Y cho các điểm biểu đồ trong tệp Excel bằng Aspose.Cells cho .NET. Điều này hữu ích khi phân tích dữ liệu biểu đồ động trong ứng dụng .NET. Chúng ta sẽ bắt đầu bằng cách tải tệp Excel có chứa biểu đồ, truy cập bảng tính và biểu đồ, tính toán dữ liệu biểu đồ và trích xuất loại giá trị từ một điểm dữ liệu cụ thể. Cuối cùng, chúng ta sẽ in các giá trị này vào bảng điều khiển để xác minh.  
@@ -19,11 +13,6 @@ Aspose.Cells for .NET giúp bạn dễ dàng làm việc với biểu đồ Exce
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/find-type-of-x-and-y-values-of-points-in-chart-series" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Hướng dẫn cài đặt  
 
 Để sử dụng Aspose.Cells cho .NET trong dự án của bạn, hãy làm theo các bước sau:  
@@ -58,11 +47,3 @@ using Aspose.Cells.Charts;
 Để mua giấy phép, hãy truy cập [Trang mua hàng Aspose](https://purchase.aspose.com/buy).  
 Để có tài liệu đầy đủ, hãy truy cập [Tài liệu Aspose.Cells cho .NET](https://docs.aspose.com/cells/net/).  
 Để khám phá tài liệu tham khảo API đầy đủ, hãy xem [Tài liệu tham khảo API Aspose.Cells cho .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

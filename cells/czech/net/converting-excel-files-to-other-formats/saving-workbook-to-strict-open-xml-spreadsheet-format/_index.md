@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení sešitu do formátu Strict Open XML v .NET
 
 ## Zavedení
@@ -94,11 +88,3 @@ Podrobné návody a reference API naleznete v dokumentaci. [zde](https://referen
 Pokud máte dotazy nebo potřebujete pomoc, můžete navštívit fórum podpory [zde](https://forum.aspose.com/c/cells/9).
 ### Mohu uložit sešit v různých formátech?
 Rozhodně! Aspose.Cells vám umožňuje ukládat sešit v různých formátech, jako je PDF, CSV a další, v závislosti na vašich potřebách.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

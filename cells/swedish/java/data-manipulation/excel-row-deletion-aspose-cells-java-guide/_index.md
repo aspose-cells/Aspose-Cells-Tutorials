@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra radborttagning i Excel med Aspose.Cells Java: En omfattande guide
 
 ## Introduktion
@@ -180,11 +173,3 @@ Den här handledningen har visat dig hur du effektivt tar bort flera rader från
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Den här guiden ger en grundlig förståelse för hur man tar bort rader i Excel med hjälp av Aspose.Cells för Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

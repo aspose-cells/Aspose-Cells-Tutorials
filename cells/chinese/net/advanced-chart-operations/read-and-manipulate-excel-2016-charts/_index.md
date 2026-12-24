@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 读取和操作 Excel 2016 图表
 
 ## 介绍
@@ -150,11 +144,3 @@ Aspose.Cells for .NET 是一个以编程方式处理 Excel 文件的库，允许
 
 ### 我可以在哪里获得 Aspose.Cells 的支持？
 您可以在 Aspose 论坛中找到支持和社区讨论 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

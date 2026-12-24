@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel のセルから HTML5 文字列をプログラムで取得する
 
 ## 導入
@@ -92,11 +86,3 @@ Aspose.Cells は、C#、Java、Python などの複数のプログラミング言
 Aspose.Cells はパフォーマンスが最適化されており、大規模なスプレッドシートを効率的に処理できるため、エンタープライズ レベルのアプリケーションに適しています。
 ### Aspose.Cells の使用例をもっと知りたい場合は、どこに行けばよいですか?  
 完全な [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/) さらに多くの例と詳細なチュートリアルについては、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

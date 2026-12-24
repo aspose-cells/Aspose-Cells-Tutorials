@@ -25,10 +25,6 @@ title: كيفية تحليل التواريخ اليابانية في C# – د�
 url: /ar/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحليل تواريخ يابانية في C# – دليل كامل
 
 هل تساءلت يومًا **how to parse japanese** عن سلاسل تواريخ يابانية داخل تطبيق .NET؟ ربما تعمل على نظام مالي يتلقى تواريخ مثل “令和3年5月12日” من عميل ياباني، وتحتاج إلى تحويلها إلى `DateTime` عادي. لست وحدك—مشكلات التوطين تظهر باستمرار.  
@@ -309,8 +305,3 @@ class Program
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

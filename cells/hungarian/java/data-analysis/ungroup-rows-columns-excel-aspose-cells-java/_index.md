@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sorok és oszlopok csoportosításának szétválasztása Excelben az Aspose.Cells Java használatával
 
 ## Bevezetés
@@ -166,12 +159,3 @@ Az Aspose.Cells képességeinek további felfedezéséhez vagy a projektekbe int
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/cells/java/)
 
 Bátran forduljon hozzánk a [Aspose Fórum](https://forum.aspose.com/c/cells/9) Ha további kérdései vannak, vagy segítségre van szüksége. Kezdje el még ma bevezetni ezeket a megoldásokat, és egyszerűsítse Excel-adatkezelését az Aspose.Cells Java segítségével!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

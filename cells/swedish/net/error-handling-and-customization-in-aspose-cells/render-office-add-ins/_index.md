@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendera Office-tillägg i Excel till PDF med Aspose.Cells
 
 ## Introduktion
@@ -80,11 +74,3 @@ Absolut! Aspose.Cells stöder flera format inklusive XLSX, XLS, CSV och mycket m
 Kontrollera om du kan importera namnrymden Aspose.Cells utan fel. Du kan också referera till [dokumentation](https://reference.aspose.com/cells/net/) för mer information.
 ### Var kan jag hitta support för Aspose.Cells?
 Du kan få hjälp från Aspose-communityn och supportforumet som finns på [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

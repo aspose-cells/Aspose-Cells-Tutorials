@@ -27,10 +27,6 @@ title: Ajouter une couleur d’arrière‑plan dans Excel – Styles de lignes a
 url: /fr/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une couleur d'arrière‑plan Excel – Styles de lignes alternées en C#
 
 Vous avez déjà eu besoin d'**ajouter une couleur d'arrière‑plan Excel** aux lignes sans savoir comment le faire sans des milliers de lignes de code fastidieux ? Vous n'êtes pas seul — la plupart des développeurs rencontrent ce problème lorsqu'ils essaient pour la première fois de rendre leurs feuilles de calcul plus qu'un simple dépôt brut de données.  
@@ -289,8 +285,3 @@ class Program
 ```
 
 Exécutez le programme, ouvrez `Report.xlsx`, et vous verrez le fond alterné exactement comme décrit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

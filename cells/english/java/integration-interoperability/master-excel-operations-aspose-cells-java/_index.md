@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Excel Automation in Java Using Aspose.Cells: A Complete Guide
 
 ## Introduction
@@ -230,11 +223,3 @@ In this tutorial, you've learned how to leverage Aspose.Cells for Java to perfor
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java)
 - [Aspose.Cells for Java GitHub Repository](https://github.com/aspose-cells/Aspose.Cells-for-Java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

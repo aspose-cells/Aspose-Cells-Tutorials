@@ -74,10 +74,6 @@ title: Excel 시트를 이미지로 저장하는 방법 – 완전한 C# 가이�
 url: /ko/net/image-and-chart-operations/how-to-save-excel-sheet-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 시트를 이미지로 저장하는 방법 – 완전한 C# 가이드
 
 Excel 시트를 이미지로 저장하는 방법에 대해 궁금했다면, 바로 여기입니다. 보고서를 위한 빠른 스냅샷이 필요하든 웹 페이지에 차트를 삽입하고 싶든, 올바른 라이브러리를 사용하면 Excel 시트를 PNG로 변환하는 것이 놀라울 정도로 쉽습니다. 이 튜토리얼에서는 **피벗 테이블을 이미지로 내보내는 방법**, **워크북을 PNG로 저장하는 방법**, 그리고 **엑셀 범위를 이미지로 변환하는 방법**까지 다룹니다.
@@ -291,8 +287,3 @@ class Program
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Export Excel Workbook As Image Using Aspose Cells For Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

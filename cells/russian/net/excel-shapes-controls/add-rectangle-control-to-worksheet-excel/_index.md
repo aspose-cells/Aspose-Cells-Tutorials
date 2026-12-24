@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить элемент управления «Прямоугольник» на рабочий лист в Excel
 
 ## Введение
@@ -108,11 +102,3 @@ excelbook.Save(dataDir + "book1.out.xls");
 Да, вы можете поместить прямоугольник в определенные строки и столбцы или использовать `PlacementType` контролировать, как он закреплен.
 ### Существует ли бесплатная пробная версия Aspose.Cells?  
 Да, вы можете получить [бесплатная пробная версия](https://releases.aspose.com/) с веб-сайта, чтобы протестировать возможности библиотеки перед покупкой.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Excel 中如何换行文本：在单元格中换行、自动适应并保�
 url: /zh/net/excel-data-alignment-formatting/how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中换行文本：单元格换行、自动适应列宽并保存
 
 是否曾经想过 **如何在 Excel 工作表中换行文本** 而不需要手动调整列宽？你并不是唯一有此困惑的人。在许多报表场景下，长描述需要保留在单个单元格中，但你仍希望列宽恰好扩展到能够整齐显示每一行。好消息是？使用 Aspose.Cells，你可以以编程方式在单元格中换行文本，自动适应列宽并尊重这些换行行，然后 **保存 Excel 文件**，整个过程流畅无缝。
@@ -192,8 +188,3 @@ A: 该操作的时间复杂度为 O(n)，其中 n 为单元格数量。对于超
 ---
 
 *祝编码愉快！如果遇到任何问题，欢迎在下方留言或在 Twitter 上找我 @YourHandle。让我们的电子表格保持整洁，代码更简洁。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

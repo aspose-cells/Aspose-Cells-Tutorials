@@ -11,12 +11,6 @@ url: /ko/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java를 사용한 Excel 셀 행 열 인덱스 변환
 
 ## 소개
@@ -196,11 +190,3 @@ A: 체험판에서도 전체 기능을 사용할 수 있지만, 운영 환경에
 - [Free Trial](https://releases.aspose.com/cells/java/)  
 - [Temporary License](https://purchase.aspose.com/temporary-license/)  
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

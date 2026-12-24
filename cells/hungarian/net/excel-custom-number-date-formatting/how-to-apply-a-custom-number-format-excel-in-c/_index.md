@@ -51,10 +51,6 @@ title: Hogyan alkalmazzunk egyedi számformátumot Excelben C#-ban
 url: /hu/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan alkalmazz egy custom number format excel-et C#-ban
 
 Ha szükséged van egy **custom number format excel**-re, amely egy meghatározott számú jelentős számjegyet jelenít meg, ez az útmutató pontosan megmutatja, hogyan kell ezt C#-ban megtenni. Látni fogod, hogyan állíts be jelentős számjegyeket, hogyan hozz létre egy Excel munkafüzetet, és hogyan mentsd el a munkafüzetet XLSX fájlként – mindezt néhány kódsorral.
@@ -206,8 +202,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Custom Number Format Excel C#‑ban – Teljes útmutató](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
 - [Excel munkafüzet létrehozása C#‑ban – Jelentős számjegyek korlátozása Excelben](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
 - [Hogyan alkalmazz számformátumot Excelben Aspose.Cells‑szel](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

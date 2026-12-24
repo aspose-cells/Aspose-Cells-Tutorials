@@ -31,10 +31,6 @@ title: 如何使用 C# 编程创建 Excel 工作簿
 url: /zh/net/smart-markers-dynamic-data/how-to-create-excel-workbook-programmatically-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 编程创建 Excel 工作簿
 
 如果您需要 **以编程方式创建 Excel 工作簿**，本教程将展示使用 Aspose.Cells 智能标记和 JSON‑style 数据对象的完整解决方案。您将看到如何插入标记、绑定 JSON 数组、处理标记并保存结果——全部在一个可运行的 C# 控制台应用程序中完成。
@@ -234,8 +230,3 @@ namespace ExcelSmartMarkerDemo
 - [Create Excel workbook programmatically using Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Create Excel Workbook from JSON – Complete Aspose.Cells Guide](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [How to Create Workbook with Smart Markers – Aspose.Cells Guide](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

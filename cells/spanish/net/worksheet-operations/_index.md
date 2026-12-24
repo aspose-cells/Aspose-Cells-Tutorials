@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operaciones de la hoja de trabajo
 
 ## Introducción
@@ -78,11 +72,3 @@ Aprenda a crear hojas de cálculo dinámicamente con Aspose.Cells para .NET medi
 Aprenda a renombrar una hoja de trabajo en Excel con Aspose.Cells para .NET mediante C# en esta guía paso a paso.
 ### [Crear hoja de trabajo por elemento – Cómo repetir la hoja de trabajo en C#](./create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 Aprenda a generar una hoja de cálculo por cada elemento y repetirla automáticamente usando Aspose.Cells para .NET en C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

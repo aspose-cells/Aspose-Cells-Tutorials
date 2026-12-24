@@ -34,10 +34,6 @@ title: Αντιγραφή δυναμικού πίνακα μεταξύ φύλλ�
 url: /el/net/pivot-tables/copy-pivot-table-between-worksheets-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή πίνακα pivot μεταξύ φύλλων εργασίας σε C# – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **copy pivot table** από ένα φύλλο σε άλλο σε αρχείο .xlsx, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε με C#. Θα μάθετε πώς να **load Excel workbook C#**, να ορίσετε αντίστοιχες περιοχές και **copy range to worksheet** διατηρώντας το pivot αμετάβλητο. Η λύση λειτουργεί με το Aspose.Cells .NET, μια βιβλιοθήκη που διατηρεί τους ορισμούς των pivot κατά τις λειτουργίες αντιγραφής.
@@ -168,8 +164,3 @@ Sheet1 (original)          Sheet2 (copy)
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [How to copy range with pivot tables in C# – Complete Guide](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

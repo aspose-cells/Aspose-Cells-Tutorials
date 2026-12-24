@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握使用 Aspose.Cells .NET 创建工作簿和合并数据透视表进行数据分析
 
 通过从现有 Excel 文件创建工作簿并应用 Average 和 DistinctCount 等强大的合并函数，释放 Aspose.Cells .NET 的潜力。本指南将指导您完成每个步骤，提升您在 .NET 环境中的数据操作技能。
@@ -196,11 +189,3 @@ Aspose.Cells for .NET 可用于各种实际场景：
 - **下载：** [Aspose.Cells 发布](https://releases.aspose.com/cells/net/)
 - **购买许可证：** [购买 Aspose.Cells](https://purchase.aspose.com/buy)
 - **免费试用和临时许可证：** [Aspose 免费试用](https://releases.aspose.com/cells/net/)， [临时执照](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

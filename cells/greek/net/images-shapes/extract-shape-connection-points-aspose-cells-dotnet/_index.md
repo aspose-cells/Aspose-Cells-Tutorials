@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξαγωγή σημείων σύνδεσης σχήματος με Aspose.Cells για .NET
 ## Εισαγωγή
 Στον κόσμο του αυτοματισμού του Excel, η εξαγωγή σημείων σύνδεσης σχήματος είναι μια κρίσιμη εργασία για τους προγραμματιστές που εργάζονται σε σύνθετα διαγράμματα και διαγράμματα ροής. Αυτό το σεμινάριο αξιοποιεί την ισχυρή βιβλιοθήκη Aspose.Cells για .NET για την αποτελεσματική ανάκτηση αυτών των σημείων χρησιμοποιώντας C#. Είτε αυτοματοποιείτε αναφορές είτε δημιουργείτε εργαλεία οπτικοποίησης δεδομένων, η κατανόηση του τρόπου πρόσβασης στα σημεία σύνδεσης σχήματος μπορεί να βελτιώσει σημαντικά τη λειτουργικότητα της εφαρμογής σας.
@@ -118,11 +111,3 @@ foreach (var pt in connectionPoints)
 - [Δωρεάν δοκιμαστική έκδοση](https://releases.aspose.com/cells/net/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

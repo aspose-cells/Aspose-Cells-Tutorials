@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中存取 OLE 物件標籤
 
 ## 介紹
@@ -131,11 +125,3 @@ OLE 物件是嵌入式文件，可讓您將來自其他 Microsoft Office 應用�
 絕對地！你可以循環 `ws.OleObjects` 存取工作表中的所有嵌入 OLE 物件。
 ### 如何購買 Aspose.Cells 的許可證？  
 您可以直接從 [這裡](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

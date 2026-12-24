@@ -38,10 +38,6 @@ title: Définir une plage nommée dans Excel avec C# – créer un classeur
 url: /fr/net/excel-working-with-named-ranges/define-named-range-in-excel-with-c-create-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir une plage nommée dans Excel avec C# – créer un classeur
 
 Si vous devez **définir une plage nommée dans Excel** à partir du code C#, ce tutoriel vous montre exactement comment le faire. Vous verrez également comment **ajouter un tableau à une feuille de calcul**, créer le classeur **programmatique**, et enfin **enregistrer le classeur dans un fichier** sans quitter l'IDE.
@@ -226,8 +222,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Créer une plage nommée de cellules dans Excel](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
 - [Comment implémenter des formules de plage nommée en .NET avec Aspose.Cells pour l'automatisation Excel](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [Comment créer des plages nommées limitées au classeur dans Excel en utilisant Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

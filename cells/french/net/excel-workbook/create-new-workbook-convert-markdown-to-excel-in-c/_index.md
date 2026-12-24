@@ -25,10 +25,6 @@ title: Créer un nouveau classeur – Convertir le Markdown en Excel en C#
 url: /fr/net/excel-workbook/create-new-workbook-convert-markdown-to-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouveau classeur – Convertir du Markdown en Excel en C#
 
 Vous avez déjà eu besoin de **créer un nouveau classeur** à partir d’une source texte brut et vous vous êtes demandé comment faire entrer ces données dans Excel sans copier‑coller ? Vous n’êtes pas le seul. Dans de nombreux projets—générateurs de rapports, scripts de migration de données, ou simples outils de prise de notes—nous avons un fichier Markdown qui traîne et nous voulons un fichier `.xlsx` propre comme livrable final.  
@@ -200,8 +196,3 @@ Prêt pour l’étape suivante ? Essayez d’enchaîner cette routine avec un 
 Vous avez une variante à partager, ou vous êtes tombé sur un problème ? Laissez un commentaire ci‑dessous, et continuons la discussion. Bon codage !  
 
 ![Capture d’écran de création d’un nouveau classeur](https://example.com/assets/create-new-workbook.png "Exemple de création d’un nouveau classeur")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

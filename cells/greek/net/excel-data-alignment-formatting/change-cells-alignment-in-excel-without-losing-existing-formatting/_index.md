@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αλλαγή της στοίχισης κελιών στο Excel χωρίς απώλεια μορφοποίησης
 
 ## Εισαγωγή
@@ -184,11 +178,3 @@ Console.WriteLine("ChangeCellsAlignmentAndKeepExistingFormatting executed succes
 
 ### Μπορώ να εφαρμόσω πολλά στυλ ταυτόχρονα;
 Ναι, μπορείτε να δημιουργήσετε πολλά αντικείμενα στυλ και να τα εφαρμόσετε διαδοχικά ή υπό όρους, όπως απαιτείται.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

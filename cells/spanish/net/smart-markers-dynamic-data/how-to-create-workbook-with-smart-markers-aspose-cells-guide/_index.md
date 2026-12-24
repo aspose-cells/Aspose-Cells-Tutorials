@@ -22,10 +22,6 @@ title: Cómo crear un libro de trabajo con marcadores inteligentes – Guía de 
 url: /es/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un libro de trabajo con marcadores inteligentes – Guía de Aspose.Cells
 
 ¿Alguna vez te has preguntado **cómo crear un libro de trabajo** que rellene automáticamente los datos desde una fuente JSON? No eres el único: los desarrolladores preguntan constantemente cómo agregar marcadores que extraigan valores de arreglos, especialmente al trabajar con Aspose.Cells. ¿La buena noticia? Es bastante sencillo una vez que comprendes el concepto de marcador inteligente. En este tutorial recorreremos la creación de un libro de trabajo, la adición de marcadores, el uso de un arreglo JSON y la configuración de marcadores inteligentes en Aspose.Cells para que puedas generar archivos Excel al vuelo.
@@ -202,8 +198,3 @@ Hemos recorrido **cómo crear un libro de trabajo** desde cero, **cómo agregar 
 Prueba el código, modifica el JSON y experimenta con marcadores adicionales. Cuando domines estos bloques de construcción, generar informes Excel sofisticados será pan comido. ¿Tienes preguntas o quieres compartir un caso de uso interesante? Deja un comentario abajo—¡feliz codificación!
 
 ![Diagrama que muestra cómo crear un libro de trabajo con marcadores inteligentes en Aspose.Cells](https://example.com/images/create-workbook-smart-markers.png "cómo crear un libro de trabajo con marcadores inteligentes de Aspose.Cells")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

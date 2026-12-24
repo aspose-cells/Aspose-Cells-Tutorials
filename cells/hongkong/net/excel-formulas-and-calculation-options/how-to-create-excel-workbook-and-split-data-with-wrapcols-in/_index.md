@@ -53,10 +53,6 @@ title: 如何在 C# 中建立 Excel 活頁簿並使用 WRAPCOLS 分割資料
 url: /zh-hant/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中建立 Excel 工作簿並使用 WRAPCOLS 分割資料
 
 如果您需要以程式方式 **建立 Excel 工作簿**，本教學將一步步說明如何操作，並示範如何使用 `WRAPCOLS` 函式將 **陣列資料** 分散到多個欄位。您將獲得一個完整、可執行的範例，產生的 `.xlsx` 檔案會將資料分配到三個欄位。
@@ -253,8 +249,3 @@ class ExcelWrapColsDemo
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Create Excel Workbook – Convert Array to Matrix with WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
 - [Create Excel Workbook C# – Step‑by‑Step Guide](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

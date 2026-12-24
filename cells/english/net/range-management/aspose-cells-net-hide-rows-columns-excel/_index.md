@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Hide Rows and Columns in Excel Using Aspose.Cells .NET
 
 Welcome to this comprehensive guide on using Aspose.Cells for .NET to manage the visibility of rows and columns in an Excel worksheet. If you need precise control over your spreadsheet's display, this tutorial is perfect for you. We'll demonstrate how to efficiently manipulate Excel files with Aspose.Cells.
@@ -177,11 +170,3 @@ Ready to take the next step? Implement these solutions in your projects today!
 - [Free Trial](https://releases.aspose.com/cells/net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

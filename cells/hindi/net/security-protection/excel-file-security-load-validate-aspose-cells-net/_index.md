@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel फ़ाइल सुरक्षा: .NET के लिए Aspose.Cells के साथ पासवर्ड लोड और सत्यापित करें
 ## परिचय
 आज के डेटा-संचालित वातावरण में, संवेदनशील जानकारी को सुरक्षित रखना बहुत ज़रूरी है। चाहे वित्तीय रिपोर्ट या गोपनीय प्रोजेक्ट दस्तावेज़ों का प्रबंधन करना हो, अपनी एक्सेल फ़ाइलों को अनधिकृत पहुँच से बचाना सबसे ज़रूरी है। यह ट्यूटोरियल आपको एन्क्रिप्टेड एक्सेल वर्कबुक लोड करने और .NET के लिए Aspose.Cells का उपयोग करके पासवर्ड को सत्यापित करने के बारे में बताता है ताकि सुरक्षा को और भी बेहतर बनाया जा सके।
@@ -122,11 +115,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - **मुफ्त परीक्षण**: [Aspose.Cells को निःशुल्क आज़माएँ](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

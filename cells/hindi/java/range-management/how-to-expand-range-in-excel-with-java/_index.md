@@ -34,10 +34,6 @@ title: जावा के साथ एक्सेल में रेंज �
 url: /hi/java/range-management/how-to-expand-range-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ Excel में रेंज कैसे विस्तारित करें
 
 यदि आपको Java से Excel कार्यपत्रक में **how to expand range** करने की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, चलाने योग्य समाधान प्रदान करता है। आप देखेंगे कि कैसे Excel गणनाओं को **automate excel calculations** करें, Excel फ़ाइल को Java में पढ़ें, और `EXPAND` फ़ंक्शन को बिना अपने IDE छोड़े लागू करें।
@@ -177,8 +173,3 @@ public class ExpandRangeDemo {
 
 - [How to use expand function in Java Excel processing](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
 - [How to Use Expand in Java – Complete Excel Guide](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

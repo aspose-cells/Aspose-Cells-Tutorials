@@ -7,12 +7,6 @@ weight: 17
 url: /net/converting-excel-files-to-other-formats/specifying-html-crosstype-in-output-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specifying HTML CrossType in Output HTML Programmatically in .NET
 
 ## Introduction
@@ -95,11 +89,3 @@ You can install Aspose.Cells via NuGet Package Manager in Visual Studio by runni
 You can find comprehensive documentation on Aspose.Cells [here](https://reference.aspose.com/cells/net/).
 ### What should I do if I encounter an error while saving the HTML file?  
 Make sure that the directory paths are correct and that you have write permissions for the output directory. If the issue persists, check the Aspose support forum for help.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

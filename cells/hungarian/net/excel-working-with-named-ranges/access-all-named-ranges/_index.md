@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzáférés az összes elnevezett tartományhoz az Excelben
 
 ## Bevezetés
@@ -81,11 +75,3 @@ Az Aspose.Cells ingyenes próbaverziót kínál, de a teljes használathoz licen
 Meglátogathatod a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) részletesebb információkért.
 ### Mit tegyek, ha problémákba ütközöm?
 Ha bármilyen problémába ütközik, segítséget kérhet a [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

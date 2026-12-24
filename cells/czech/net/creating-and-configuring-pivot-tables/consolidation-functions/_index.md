@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konsolidační funkce programově v .NET
 
 ## Zavedení
@@ -99,11 +93,3 @@ Můžete získat přístup k komplexní dokumentaci [zde](https://reference.aspo
 Rozhodně! Můžete vyhledat pomoc na jejich [fórum podpory](https://forum.aspose.com/c/cells/9).
 ### Kde si mohu zakoupit licenci pro Aspose.Cells?
 Můžete si koupit licenci [zde](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

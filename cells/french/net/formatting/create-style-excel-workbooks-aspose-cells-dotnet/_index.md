@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer et styliser des classeurs Excel avec Aspose.Cells pour .NET (Guide 2023)
 
 ## Introduction
@@ -215,11 +208,3 @@ A5 : Le [Dépôt GitHub Aspose.Cells](https://github.com/aspose-cells) fournit d
 - **Télécharger**: Obtenez la dernière version à partir de [Sorties d'Aspose](https://releases.aspose.com/cells/net/)
 - **Achat**Achetez une licence ou obtenez un essai sur [Achat Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit**: Commencez par un essai gratuit sur [Téléchargements d'Aspose](https://downloads.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

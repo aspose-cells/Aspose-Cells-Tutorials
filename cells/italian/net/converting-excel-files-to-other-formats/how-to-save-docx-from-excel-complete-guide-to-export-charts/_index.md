@@ -23,10 +23,6 @@ title: Come salvare DOCX da Excel – Guida completa per esportare grafici in Wo
 url: /it/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare DOCX da Excel – Guida completa per esportare grafici in Word
 
 Ti sei mai chiesto **come salvare DOCX** direttamente da una cartella di lavoro Excel senza dover copiare‑incollare manualmente? Forse stai costruendo un motore di reporting e hai bisogno che il grafico appaia automaticamente in un documento Word. La buona notizia? È un gioco da ragazzi con la libreria giusta. In questo tutorial vedremo come convertire un file `.xlsx` in un `.docx`, esportando l’intero workbook **e** i suoi grafici in Word—tutto in poche righe di C#.
@@ -249,8 +245,3 @@ docxOptions.MemorySetting = MemorySetting.MemoryPreference; // uses disk cache
 Ora sai **come salvare DOCX** da un workbook Excel, **come convertire Excel in DOCX** e **come esportare un grafico in Word** usando Aspose.Cells per .NET. I passaggi fondamentali—caricare, configurare, salvare—sono semplici, ma abbastanza flessibili per scenari reali come la generazione di report pronti per il cliente o l’automazione di pipeline documentali.
 
 Hai altre domande? Forse ti serve **export Excel workbook word** con intestazioni personalizzate, o sei curioso di unire più file DOCX dopo l’esportazione. Sentiti libero di esplorare la documentazione di Aspose o lasciare un commento qui sotto. Buona programmazione e divertiti a trasformare fogli di calcolo in documenti Word modificabili senza alcuno sforzo manuale!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ouverture de fichiers CSV avec l'analyseur préféré
 
 ## Introduction
@@ -134,11 +128,3 @@ Vous pouvez définir le `Encoding` propriété de `TxtLoadOptions` à n'importe 
 Vous pouvez définir le format de date spécifique à l'aide d'un analyseur personnalisé, garantissant ainsi l'analyse correcte des valeurs de date.
 ### Puis-je enregistrer le classeur dans d’autres formats ?
 Oui, Aspose.Cells vous permet d'enregistrer le classeur dans différents formats tels que XLSX, CSV, PDF, etc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ochrana konkrétních buněk v listu aplikace Excel
 
 ## Zavedení
@@ -158,11 +152,3 @@ Soubor Excel můžete uložit v různých formátech, včetně XLSX, XLS, CSV a 
 
 ### Kde najdu podrobnější dokumentaci k Aspose.Cells?  
 Více informací o Aspose.Cells pro .NET naleznete v dokumentaci. [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

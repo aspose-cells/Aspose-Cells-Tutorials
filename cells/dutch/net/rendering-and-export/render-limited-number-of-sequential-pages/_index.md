@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sequentiële pagina's weergeven in Aspose.Cells
 
 ## Invoering
@@ -105,11 +99,3 @@ Voor grote bestanden kunt u overwegen de render op te delen in kleinere secties,
 Ja, `ImageOrPrintOptions` maakt het mogelijk om DPI in te stellen voor een aangepaste resolutie door gebruik te maken van `HorizontalResolution` En `VerticalResolution`.
 ### Wat als ik slechts een gedeelte van een pagina wil weergeven?  
 Je kunt de `PrintArea` eigendom in `PageSetup` om specifieke gebieden op een werkblad te definiëren die moeten worden weergegeven.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

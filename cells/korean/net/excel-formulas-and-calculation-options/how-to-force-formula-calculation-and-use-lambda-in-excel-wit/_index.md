@@ -53,10 +53,6 @@ title: C#를 사용하여 Excel에서 수식 계산을 강제하고 람다를 �
 url: /ko/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel에서 수식 계산 강제 및 람다 사용 방법
 
 C#에서 Excel 워크북의 **수식 계산을 강제**해야 하는 경우, 이 가이드는 완전하고 실행 가능한 솔루션을 보여줍니다. 튜토리얼이 끝나면 **Excel에서 spill range 생성**, **Excel에서 람다 사용**, 그리고 Aspose.Cells 라이브러리를 사용한 **dynamic array functions C#** 작업 방법도 알게 됩니다.
@@ -216,8 +212,3 @@ sheet.Cells["C1"].Formula = "FILTER(A1:A5, A1:A5>3)";
 - [C#에서 수식 계산 강제 – Excel 자동화 완전 가이드](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Aspose.Cells for .NET를 사용한 맞춤 계산 엔진 구현 | Excel 수식 향상](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
 - [Aspose.Cells for .NET에서 수동 수식 계산 설정으로 Excel 워크북 최적화](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

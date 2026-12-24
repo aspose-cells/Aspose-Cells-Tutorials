@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-rapporter: Lägga till pilspetsar i Aspose.Cells för Java
 
 ## Introduktion
@@ -218,11 +211,3 @@ A: Få åtkomst till dem med hjälp av `getWorksheets().get(index)` med önskat 
 
 **F: Finns det prestandaaspekter vid bearbetning av stora arbetsböcker?**
 A: Ja, optimera koden genom att minimera objektskapandet inom loopar och övervaka minnesanvändningen för att förhindra läckor. Använd effektiva datastrukturer från Aspose.Cells för bättre prestanda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

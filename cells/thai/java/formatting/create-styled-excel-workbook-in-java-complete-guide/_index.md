@@ -33,10 +33,6 @@ title: สร้าง Excel Workbook ที่มีสไตล์ใน Java 
 url: /th/java/formatting/create-styled-excel-workbook-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Styled Excel Workbook ใน Java – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **create styled excel workbook** จาก Java แต่รู้สึกว่าต้องจัดการรูปแบบเยอะเกินไปหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะดึงข้อมูลจากฐานข้อมูลหรือส่งออกรายงาน การทำให้แสดงผลถูกต้อง—สัญลักษณ์สกุลเงิน, รูปแบบวันที่, หัวข้อหนา—อาจรู้สึกเหมือนงานที่ต้องทำหลายขั้นตอน  
@@ -255,8 +251,3 @@ Aspose.Cells รองรับแถวหลายล้านแถวอย�
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to create excel workbook with Aspose.Cells for Java - Adding a Label Shape](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
 - [Create an Excel Workbook with a Button using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

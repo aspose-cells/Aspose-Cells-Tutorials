@@ -70,10 +70,6 @@ title: Java ile Excel'i TXT'ye Dışa Aktarma – Tam Adım Adım Kılavuz
 url: /tr/java/excel-import-export/export-excel-to-txt-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i TXT'ye Java ile Dışa Aktarma – Tam Adım‑Adım Kılavuz
 
 Hiç **Excel'i TXT'ye nasıl dışa aktaracağınızı** sayısal hassasiyeti kaybetmeden merak ettiniz mi? Belki eski bir sistem için düz metin dökümüne ihtiyacınız var ya da belirli bir anlamlı basamak sayısı bekleyen bir bilimsel veri hattına veri besliyorsunuz. Bu öğreticide **tam, çalıştırılabilir bir Java örneği** üzerinden bunu gösterecek, ayrıca **anlamlı basamakları nasıl ayarlayacağınızı**, **Excel'i metin dosyası olarak nasıl kaydedeceğinizi** ve **çalışma kitabını txt olarak nasıl kaydedeceğinizi** Aspose.Cells kullanarak anlatacağız.
@@ -308,8 +304,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

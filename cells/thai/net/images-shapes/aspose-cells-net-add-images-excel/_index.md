@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มและจัดตำแหน่งรูปภาพใน Excel โดยใช้ Aspose.Cells .NET: คู่มือที่ครอบคลุม
 
 **การแนะนำ**
@@ -148,11 +141,3 @@ workbook.Save(outputPath); // บันทึกสมุดงาน
    - ตรวจสอบว่าเส้นทางไดเร็กทอรีเอาต์พุตถูกต้องและมีสิทธิ์เขียน
 5. **ฉันสามารถเปลี่ยนขนาดรูปภาพโดยใช้โปรแกรมได้หรือไม่**
    - ใช่ ใช้คุณสมบัติเช่น `picture.WidthScale` และ `picture-HeightScale`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

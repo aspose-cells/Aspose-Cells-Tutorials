@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsblatt zu vorhandener Arbeitsmappe hinzufügen C#-Tutorial
 
 ## Einführung
@@ -152,11 +146,3 @@ Sie können Unterstützung finden und Fragen stellen auf ihrer [Support-Forum](h
 
 ### Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?
 Sie können eine temporäre Lizenz von der Aspose-Website anfordern [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

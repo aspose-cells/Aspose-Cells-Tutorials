@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Déverrouiller une feuille de calcul Excel protégée par mot de passe
 
 ## Introduction
@@ -154,11 +148,3 @@ Vous pouvez l'installer via NuGet ou le télécharger directement depuis [ici](h
 
 ### Où puis-je obtenir de l'aide pour Aspose.Cells ?  
 Vous pouvez trouver un soutien communautaire sur le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

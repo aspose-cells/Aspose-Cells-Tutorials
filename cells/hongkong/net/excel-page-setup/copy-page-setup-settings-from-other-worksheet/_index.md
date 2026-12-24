@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從其他工作表複製頁面設置
 
 ## 介紹
@@ -158,11 +152,3 @@ Aspose.Cells 主要支援 .NET 語言，但也有其他針對不同語言的 Asp
 
 ### 我可以獲得 Aspose.Cells 的臨時許可證嗎？  
 絕對地！您可以請求 [臨時執照](https://purchase.aspose.com/temporary-license/) 評價產品。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تحسين جدول المحور باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -158,11 +151,3 @@ Console.WriteLine("Pivot table options set successfully.");
 - **شراء**:احصل على ترخيصك من خلال [بوابة شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية وترخيص مؤقت**:ابدأ بفترة تجريبية مجانية أو اطلب ترخيصًا مؤقتًا من الروابط الخاصة بكل منهما.
 - **يدعم**:لأي استفسارات، قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: C#에서 Excel 이름을 바꾸고 테이블 이름 충돌을 방지하�
 url: /ko/net/excel-advanced-named-ranges/how-to-rename-excel-name-in-c-and-avoid-table-name-conflicts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 이름을 바꾸고 테이블 이름 충돌을 방지하는 방법
 
 오류를 발생시키지 않고 **how to rename excel name**가 필요하다면, 이 가이드는 정확한 단계들을 보여줍니다. 테이블 이름이 워크북 수준 이름과 충돌할 수 있는 이유와 **create excel workbook c#** 프로그램을 만들 때 안전하게 이름을 바꾸는 방법을 확인할 수 있습니다.
@@ -300,8 +296,3 @@ namespace ExcelRenameDemo
 - [Assign name to Excel table and avoid naming conflicts](/cells/english/net/excel-advanced-named-ranges/assign-name-to-excel-table-and-avoid-naming-conflicts/)
 - [How to Rename Table in Excel with C# – Step‑by‑Step Guide](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [Create Excel Workbook in C# – Add Named Range & Set Table Name](/cells/english/net/excel-advanced-named-ranges/create-excel-workbook-in-c-add-named-range-set-table-name/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

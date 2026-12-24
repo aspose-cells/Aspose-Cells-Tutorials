@@ -12,12 +12,6 @@ url: /de/java/automation-batch-processing/aspose-cells-java-excel-automation-gui
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines benannten Bereichs in Excel mit Aspose Cells Java
 
 ## Einführung
@@ -239,11 +233,3 @@ A: Ja, sie ist reines Java und läuft auf Windows, Linux und macOS mit jedem JDK
 **Zuletzt aktualisiert:** 2026-03-04  
 **Getestet mit:** Aspose.Cells 25.3 für Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

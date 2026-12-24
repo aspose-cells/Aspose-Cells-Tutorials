@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteja a planilha inteira usando Aspose.Cells
 
 ## Introdução
@@ -90,11 +84,3 @@ Com certeza! Você pode aplicar diferentes tipos de proteção (como desabilitar
 Você pode percorrer as planilhas na sua pasta de trabalho e aplicar proteção a cada uma delas individualmente.
 ### Como faço para testar se uma planilha está protegida?  
 Você pode verificar se uma planilha está protegida usando o `IsProtected` propriedade do `Worksheet` aula.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

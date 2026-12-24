@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovi un'interruzione di pagina specifica dal foglio di lavoro utilizzando Aspose.Cells
 
 ## Introduzione
@@ -81,11 +75,3 @@ Attualmente, Aspose.Cells è disponibile per .NET, Java e molti altri linguaggi,
 Sì! Puoi scaricare una versione di prova gratuita da [Pagina di rilascio di Aspose.Cells](https://releases.aspose.com/cells/net/).
 ### Come posso ottenere assistenza se riscontro un problema?
 Puoi contattare il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) per ricevere assistenza per qualsiasi domanda o problema.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

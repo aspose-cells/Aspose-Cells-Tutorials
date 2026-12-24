@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Java 中的 Aspose.Cells 将 Excel 文件修剪并保存为 CSV
 
 在当今数据驱动的环境中，有效地管理 Excel 文件并将其转换为 CSV 格式对于实现无缝的数据处理和集成至关重要。本教程将指导您使用 Java 中的 Aspose.Cells 库加载 Excel 工作簿、修剪不必要的空白行和列，并将其保存为 CSV 文件，同时不会影响性能或准确性。
@@ -154,11 +147,3 @@ wb.save(outDir + "outputTrimBlankColumns.csv", opts);
 - [免费试用版下载](https://releases.aspose.com/cells/java/)
 - [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

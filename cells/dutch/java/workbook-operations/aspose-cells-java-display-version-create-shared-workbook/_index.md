@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: versie weergeven en een gedeelde werkmap maken
 
 Wilt u de volledige kracht van Excel-bestanden in uw Java-applicaties benutten? Heeft u moeite met het bijhouden van bibliotheekversies of het efficiënt beheren van gedeelde werkmappen? Deze tutorial begeleidt u bij het gebruik van Aspose.Cells voor Java, zodat u zowel de versie kunt weergeven als een gedeelde werkmap kunt maken. Zo kunt u deze krachtige tool optimaal benutten.
@@ -175,11 +168,3 @@ A: Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor hulp vanuit
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 
 Door deze handleiding te volgen, bent u nu in staat om Aspose.Cells voor Java efficiënt te integreren en te gebruiken in uw projecten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

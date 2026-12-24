@@ -46,10 +46,6 @@ title: Jak exportovat oblast Excelu jako obrázek pomocí C# a Aspose.Cells
 url: /cs/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat oblast Excelu jako obrázek pomocí C# a Aspose.Cells
 
 Pokud potřebujete **exportovat oblast Excelu jako obrázek** v .NET aplikaci, tento návod vám ukáže kompletní, připravené řešení. Ať už publikujete dashboard, vkládáte kontingenční tabulku na webovou stránku nebo generujete miniaturu reportu, můžete libovolnou oblast listu převést na PNG (nebo JPEG) pomocí několika řádků C# kódu.
@@ -269,8 +265,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Export Excel Cells to Image Using Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

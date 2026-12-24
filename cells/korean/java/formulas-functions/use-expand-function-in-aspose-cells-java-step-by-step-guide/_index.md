@@ -34,10 +34,6 @@ title: Aspose.Cells Java에서 expand 함수 사용 – 단계별 가이드
 url: /ko/java/formulas-functions/use-expand-function-in-aspose-cells-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java에서 expand 함수 사용 – 단계별 가이드
 
 Java로 생성된 Excel 워크북에서 **use expand function**이 필요하다면, 이 튜토리얼에서는 Aspose.Cells를 사용하여 수행하는 방법을 보여줍니다. **create excel workbook java**를 만들고, `EXPAND` 함수를 적용하고, **retrieve first array value**, **read cell value java**를 배우며, 마지막으로 **write excel file aspose**를 디스크에 저장하는 방법을 배웁니다.
@@ -217,8 +213,3 @@ Workbook saved to output.xlsx
 - [Create Excel Workbook Aspose Cells Java](/cells/hindi/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Excel Workbook Button Aspose Cells Java](/cells/hindi/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

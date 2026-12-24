@@ -21,10 +21,6 @@ title: 建立 Excel 活頁簿 – 欄位自動換列並另存為 XLSX
 url: /zh-hant/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 工作簿 – 包裝欄位並儲存為 XLSX
 
 是否曾經需要以程式方式 **create Excel workbook**，卻不知道如何讓資料在多欄位佈局中整齊呈現？你並不孤單。在本教學中，我們將一步步說明如何建立工作簿、套用 `WRAPCOLS` 公式以 **wrap columns in Excel**、強制引擎計算結果，最後 **save workbook as XLSX**，讓你能在任何試算表程式中開啟它。
@@ -204,8 +200,3 @@ class Program
 - 將此邏輯整合至 ASP.NET Core 端點，讓使用者點擊一次即可下載客製化報表。
 
 歡迎自行調整欄位數、來源範圍或輸出路徑，以符合專案需求。若遇到任何問題，請在下方留言——祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

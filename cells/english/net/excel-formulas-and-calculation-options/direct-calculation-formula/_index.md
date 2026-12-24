@@ -7,12 +7,6 @@ weight: 14
 url: /net/excel-formulas-and-calculation-options/direct-calculation-formula/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Direct Calculation Formula in Excel Programmatically
 
 ## Introduction
@@ -93,11 +87,3 @@ While helpful, it's not strictly necessary. Using Aspose.Cells allows you to han
 You can find comprehensive documentation [here](https://reference.aspose.com/cells/net/).
 ### How can I get support for Aspose.Cells?
 For support, feel free to reach out on their [support forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Cara menghapus autofilter dari tabel di Excel menggunakan Java
 url: /id/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghapus autofilter dari tabel di Excel menggunakan Java
 
 Jika Anda perlu **menghapus autofilter dari tabel** dalam sebuah workbook Excel, panduan ini menunjukkan cara melakukannya secara tepat. Anda akan belajar **menonaktifkan autofilter di Excel**, memuat workbook dengan Java, dan secara opsional menyembunyikan panah filter untuk tampilan yang lebih bersih.
@@ -147,14 +143,8 @@ Selanjutnya, Anda dapat menjelajahi topik terkait seperti **cara menyembunyikan 
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah demi langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Hapus Autofilter dari Excel dengan Java – Panduan Lengkap](/cells/english/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
 - [Cara Menghapus AutoFilter di Excel Menggunakan Java – Panduan Lengkap](/cells/english/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
 - [Cara Mematikan AutoFilter di Excel dengan Java – Panduan Lengkap](/cells/english/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

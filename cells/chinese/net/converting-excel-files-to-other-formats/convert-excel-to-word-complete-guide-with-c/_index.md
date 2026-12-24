@@ -53,10 +53,6 @@ title: 将 Excel 转换为 Word – 使用 C# 的完整指南
 url: /zh/net/converting-excel-files-to-other-formats/convert-excel-to-word-complete-guide-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将 Excel 转换为 Word – 使用 C# 的完整指南
 
 是否曾想过 **将 Excel 转换为 Word** 而不必手动复制粘贴？你并不是唯一的需求者。无论是需要发送报告、在提案中嵌入图表，还是仅仅想自动化一项枯燥的任务，将电子表格转换为 Word 文档都能为你节省数小时的时间。
@@ -223,15 +219,8 @@ workbook.Save(saveOptions);
 
 下面是一个完整的控制台应用程序示例，演示 **将 Excel 转换为 Word**、**将 Excel 数据导出到 Word 文档**、**如何将 Excel 保存为 DOCX**，以及 **将 Excel 图表转换为 Word**。可以直接复制、粘贴并自行修改。
 
-
-
 ## 接下来你可以学习什么？
 
 - [如何使用 Aspose.Cells for .NET 在 C# 中将 Excel 文件转换为 DOCX](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
 - [如何使用 Aspose.Cells for .NET 将 Excel 转换为 PDF/A（完整指南）](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [如何使用 Aspose.Cells for .NET 将 Excel 转换为 PowerPoint（完整指南）](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

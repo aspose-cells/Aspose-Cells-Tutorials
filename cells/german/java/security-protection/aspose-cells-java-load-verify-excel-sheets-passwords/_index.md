@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Sicheres Laden und Überprüfen von Excel-Tabellenkennwörtern
 
 ## Einführung
@@ -158,12 +151,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie eine Excel-Arbeitsmappe laden, au
 - **Kostenlose Testversion:** [Holen Sie sich eine kostenlose Lizenz](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz:** [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

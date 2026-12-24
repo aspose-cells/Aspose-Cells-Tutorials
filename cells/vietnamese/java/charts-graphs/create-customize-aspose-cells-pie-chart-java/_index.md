@@ -42,10 +42,6 @@ url: /vi/java/charts-graphs/create-customize-aspose-cells-pie-chart-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo biểu đồ tròn java với Aspose.Cells
 
 ## Giới thiệu
@@ -270,11 +266,3 @@ Bây giờ bạn đã có một công thức hoàn chỉnh, từ đầu đến c
 - [Tùy chỉnh nhãn dữ liệu biểu đồ Excel bằng Aspose.Cells cho Java&#58; Hướng dẫn từng bước](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Tạo biểu đồ Excel động với Aspose.Cells Java&#58; Hướng dẫn toàn diện cho nhà phát triển](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Tạo và tùy chỉnh sổ làm việc Excel bằng Aspose.Cells Java&#58; Hướng dẫn từng bước](/cells/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

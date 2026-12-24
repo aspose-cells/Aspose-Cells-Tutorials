@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementering av Aspose.Cells: Manipulering av Excel-arbetsböcker i Java
 
 ## Introduktion
@@ -171,12 +164,3 @@ Utforska ytterligare funktioner i Aspose.Cells, såsom diagrammanipulation eller
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Den här omfattande guiden utrustar dig med den kunskap som behövs för att effektivt hantera Excel-filer med Aspose.Cells för Java. Börja utforska dess fulla potential idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

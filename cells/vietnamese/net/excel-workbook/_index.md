@@ -7,10 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sổ làm việc Excel
 
 ## Giới thiệu
@@ -63,7 +59,6 @@ Tóm lại, Aspose.Cells for .NET mở ra một thế giới khả năng cho b�
 
 Vậy tại sao không nắm bắt cơ hội này để nâng cao kỹ năng Excel của bạn? Mỗi hướng dẫn không chỉ cung cấp hướng dẫn mà còn giúp bạn tham gia vào quá trình học. Với những công cụ này trong tầm tay, bạn sẽ được trang bị tốt để giải quyết mọi thách thức gặp phải. 
 
-
 ## Hướng dẫn 
 | Tiêu đề | Mô tả |
 | --- | --- |
@@ -94,30 +89,9 @@ Vậy tại sao không nắm bắt cơ hội này để nâng cao kỹ năng Exc
 | [Tạo sổ làm việc Excel và lưu vào tệp trong C#](./create-excel-workbook-and-save-it-to-file-in-c/) | Hướng dẫn tạo sổ làm việc Excel và lưu nó vào tệp bằng C# với Aspose.Cells cho .NET. |  
 | [Cách tạo sổ làm việc trong C# – Ghi giá trị và định dạng số](./how-to-create-workbook-in-c-write-value-format-number/) | Tìm hiểu cách tạo sổ làm việc, ghi giá trị và định dạng số trong Excel bằng Aspose.Cells cho .NET với C#. |  
 
-
-
-
-
-
-
-
 | [Tạo sổ làm việc Excel và thêm ngày vào worksheet trong C#](./create-excel-workbook-and-add-date-to-worksheet-in-c/) | Hướng dẫn tạo sổ làm việc Excel và ghi ngày vào worksheet bằng C# với Aspose.Cells. |  
 
-
-
-
-
-
-
-
 | [Tạo sổ làm việc Excel với bảng định dạng – Hướng dẫn từng bước](./create-excel-workbook-with-styled-table-step-by-step-guide/) | Hướng dẫn chi tiết cách tạo sổ làm việc Excel với bảng được định dạng đẹp mắt bằng Aspose.Cells cho .NET. |  
-
-
-
-
-
-
-
 
 | [Tạo Sổ làm việc Mới trong C# – Thêm Công thức và Lưu Tệp Excel](./create-new-workbook-in-c-add-formula-and-save-excel-file/) | Hướng dẫn tạo sổ làm việc mới trong C#, thêm công thức và lưu tệp Excel bằng Aspose.Cells cho .NET. |  
 | [Tạo sổ làm việc Excel C# – Tạo XLSX từ JSON](./create-excel-workbook-c-generate-xlsx-from-json/) | Tìm hiểu cách tạo sổ làm việc Excel bằng C# và chuyển đổi dữ liệu JSON thành tệp XLSX bằng Aspose.Cells cho .NET. |  
@@ -130,10 +104,3 @@ Vậy tại sao không nắm bắt cơ hội này để nâng cao kỹ năng Exc
 | [Tạo Sổ làm việc mới – Chuyển đổi Markdown sang Excel trong C#](./create-new-workbook-convert-markdown-to-excel-in-c/) | Hướng dẫn cách tạo sổ làm việc mới và chuyển đổi nội dung Markdown thành tệp Excel bằng C# và Aspose.Cells. |
 | [Tạo sổ làm việc Excel với Aspose.Cells – Hướng dẫn đầy đủ](./create-excel-workbook-with-aspose-cells-full-guide/) | Tìm hiểu cách tạo sổ làm việc Excel bằng Aspose.Cells cho .NET với hướng dẫn chi tiết từng bước. |  
 | [Tạo sổ làm việc Excel và ghi dữ liệu trong C# – Hướng dẫn đầy đủ từng bước](./create-excel-workbook-and-write-data-in-c-full-step-by-step/) | Hướng dẫn chi tiết cách tạo sổ làm việc Excel và ghi dữ liệu bằng C# sử dụng Aspose.Cells cho .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

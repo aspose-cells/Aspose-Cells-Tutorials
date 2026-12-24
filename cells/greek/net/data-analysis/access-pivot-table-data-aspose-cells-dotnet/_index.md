@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξωτερικές πηγές δεδομένων Συγκεντρωτικού Πίνακα Access στο .NET χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -142,12 +135,3 @@ A5: Ελέγξτε τις διαδρομές αρχείων και τα δικα
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας για να τελειοποιήσετε τον χειρισμό δεδομένων με το Aspose.Cells για .NET σήμερα!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@ weight: 10
 url: /java/excel-data-analysis/data-analysis-functions-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Data Analysis Functions Excel
-
 
 ## Introduction to Data Analysis Functions in Excel using Aspose.Cells for Java
 
@@ -115,11 +108,3 @@ You can customize the appearance of your pivot table by modifying various proper
 ### Where can I find more advanced examples and resources?
 
 For more advanced examples, tutorials, and resources on Aspose.Cells for Java, please visit the [Aspose.Cells for Java documentation](https://reference.aspose.com/cells/java/). You'll find a wealth of information to help you master Excel data analysis with Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

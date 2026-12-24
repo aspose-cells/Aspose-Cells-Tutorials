@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kultúra-specifikus dátumokkal rendelkező Excel-munkafüzetek betöltése az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -184,11 +177,3 @@ A következő lépések közé tartozik az Aspose.Cells további funkcióinak fe
 
 5. **Hol találok további forrásokat az Aspose.Cells-ről?**
    - Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

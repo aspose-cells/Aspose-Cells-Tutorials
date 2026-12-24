@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memasukkan Gambar ke Header dan Footer Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -183,11 +176,3 @@ Langkah selanjutnya termasuk bereksperimen dengan konfigurasi header/footer yang
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Panduan lengkap ini akan membekali Anda dengan pengetahuan untuk menggunakan Aspose.Cells for .NET dengan percaya diri dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

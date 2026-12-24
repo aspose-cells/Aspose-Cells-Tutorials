@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan hozhat létre és formázhat elnevezett tartományokat Excelben az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -177,12 +170,3 @@ Most már elsajátítottad az elnevezett tartományok létrehozását és formá
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Reméljük, hogy ez az útmutató segít hatékonyan kezelni és formázni Excel-adatait az Aspose.Cells .NET használatával. Ha bármilyen kérdése van, forduljon bizalommal a támogatási fórumhoz, vagy tekintse meg az Aspose által biztosított további dokumentációt. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

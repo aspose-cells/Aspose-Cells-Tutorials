@@ -65,12 +65,6 @@ url: /pl/java/advanced-excel-charts/data-labeling/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz PDF z skoroszytu Excel i dodaj etykiety przy użyciu Aspose.Cells for Java
 
 W tym samouczku nauczysz się **tworzyć PDF z plików Excel** programowo przy użyciu Aspose.Cells for Java. Przejdziemy przez tworzenie nowego skoroszytu Excel, dodawanie wiersza nagłówka, etykietowanie kolumn, wstawianie obrazów i ostatecznie eksportowanie arkusza do dokumentu PDF. Odpowiednie etykietowanie zamienia surowe liczby w znaczącą informację, co ułatwia czytanie, analizowanie i udostępnianie arkuszy interesariuszom.
@@ -250,12 +244,3 @@ Masz teraz kompletny, kompleksowy przewodnik do **tworzenia PDF z plików Excel*
 - [Utwórz i uzyskaj dostęp do arkuszy Excel, dodaj zakładki PDF przy użyciu Aspose.Cells for Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells for Java](/cells/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Zapisz plik Excel w Javie z Aspose.Cells – opanowanie automatyzacji skoroszytu](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

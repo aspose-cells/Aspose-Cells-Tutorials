@@ -56,10 +56,6 @@ title: Excel को PowerPoint में निर्यात कैसे क�
 url: /hi/java/excel-import-export/how-to-export-excel-to-powerpoint-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को PowerPoint में निर्यात करने का तरीका – चरण‑दर‑चरण गाइड
 
 यदि आपको **Excel को निर्यात करने का तरीका** एक संपादन योग्य PowerPoint प्रस्तुति में चाहिए, तो यह गाइड पूर्ण समाधान प्रदान करता है। आप देखेंगे कि Excel को PPTX में कैसे बदलें, प्रिंट एरिया सेट करें, और एक स्लाइड डेक बनाएं जिसे आप सीधे PowerPoint में संपादित कर सकते हैं।
@@ -204,8 +200,3 @@ pres.save("YOUR_DIRECTORY/FinalPresentation.pptx", SaveFormat.Pptx);
 - [Aspose.Cells for .NET का उपयोग करके Excel में प्रिंट एरिया कैसे सेट करें](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Aspose.Cells for .NET&#58; का उपयोग करके Excel को PowerPoint में कैसे बदलें – एक पूर्ण गाइड](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [C# में पिवट टेबल कैसे कॉपी करें – Excel को PPTX में बदलें, रेंज कॉपी करें और टेक्स्टबॉक्स बनाएं](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

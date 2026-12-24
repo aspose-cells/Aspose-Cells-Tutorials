@@ -32,10 +32,6 @@ title: Tarik Gambar Terbaru Docker dan Jalankan Kontainer dengan Pemeta Port
 url: /id/python/formulas-and-functions/docker-pull-latest-image-and-run-container-with-port-mapping/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docker Pull Latest Image and Run Container with Port Mapping
 
 Pernah bertanya-tanya bagaimana cara **docker pull latest image** dan langsung memiliki layanan yang mendengarkan di mesin Anda? Anda tidak sendirian—banyak pengembang mengalami hal ini saat pertama kali menjalankan sebuah container. Kabar baiknya? Ini sangat mudah setelah Anda mengetahui perintah yang tepat.
@@ -191,8 +187,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Add an Image to a Chart with Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [Excel to Image Conversion in Java&#58; A Step-by-Step Guide Using Aspose.Cells](/cells/english/java/workbook-operations/excel-image-conversion-aspose-cells-java/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

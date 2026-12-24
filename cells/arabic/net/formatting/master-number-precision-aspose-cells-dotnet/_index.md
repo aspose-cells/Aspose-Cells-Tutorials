@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان دقة الأرقام: تعيين الأرقام المعنوية باستخدام Aspose.Cells .NET
 
 هل سئمت من عدم اتساق دقة الأرقام عند العمل مع ملفات Excel؟ سواءً كانت أخطاء التقريب أو كثرة الأرقام تُربك جداول بياناتك، فإن الحفاظ على دقة البيانات الرقمية أمرٌ بالغ الأهمية في العديد من التطبيقات. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لـ .NET لتعيين عدد الأرقام المعنوية في ملفات Excel، مما يضمن تمثيلًا دقيقًا وواضحًا للبيانات.
@@ -169,11 +162,3 @@ PM> Install-Package Aspose.Cells
 - **يدعم**: https://forum.aspose.com/c/cells/9
 
 بتطبيق هذه الخطوات، ستكتسب فهمًا متينًا للتعامل مع الأرقام المعنوية في ملفات Excel باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

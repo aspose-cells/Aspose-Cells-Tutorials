@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertire cartelle di lavoro Excel in PDF formattati utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -180,12 +173,3 @@ Questo tutorial ti ha guidato nella creazione e nello stile di cartelle di lavor
 
 ## Risorse
 - **Documentazione**: Esplora le guide dettagliate sull'utilizzo su [Documentazione di Aspose](https://docs.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

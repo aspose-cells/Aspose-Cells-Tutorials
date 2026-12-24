@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τον χειρισμό δεδομένων με το Aspose.Cells .NET: Εξαγωγή βιβλίου εργασίας και πίνακα δεδομένων με μορφοποίηση
 
 ## Εισαγωγή
@@ -248,11 +241,3 @@ DataTable dtWithoutStyle = worksheet.Cells.ExportDataTable(0, 0, 1, 1, opts);
 
 - **Απόδειξη με έγγραφα**: [Τεκμηρίωση για το Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Λήψη**: [Εκδόσεις Aspose.Cells](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

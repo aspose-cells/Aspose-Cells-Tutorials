@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Aspose.Cells를 사용하여 Excel에 이미지를 추가하는 방법
 
 ## 소개
@@ -186,12 +179,3 @@ A: 네, 이미지 컬렉션을 반복하고 사용하세요. `sheet.getPictures(
 - **지원하다:** [Aspose 포럼 지원](https://forum.aspose.com/c/cells/9)
 
 다음 프로젝트에 이 솔루션을 구현해보고 Aspose.Cells for Java를 사용하여 Excel 파일에 이미지를 자동으로 삽입하면 얼마나 많은 시간을 절약할 수 있는지 확인해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

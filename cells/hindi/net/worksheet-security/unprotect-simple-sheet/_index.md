@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके सरल शीट को असुरक्षित करें
 
 ## परिचय
@@ -75,12 +69,3 @@ Aspose.Cells निःशुल्क परीक्षण प्रदान �
 हां, Aspose.Cells एक्सेल प्रारूपों की एक विस्तृत श्रृंखला का समर्थन करता है, जिसमें XLS, XLSX और कई अन्य शामिल हैं। 
 ### मैं Aspose.Cells के लिए समर्थन कहां से प्राप्त कर सकता हूं?
 आप यहां पर सहायता पा सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

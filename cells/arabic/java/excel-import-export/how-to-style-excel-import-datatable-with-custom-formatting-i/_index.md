@@ -32,10 +32,6 @@ title: كيفية تنسيق إكسل – استيراد DataTable مع تنسي
 url: /ar/java/excel-import-export/how-to-style-excel-import-datatable-with-custom-formatting-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنسيق Excel – استيراد DataTable مع تنسيق مخصص في Java
 
 هل تساءلت يومًا **عن كيفية تنسيق Excel** برمجياً دون فتح الملف يدويًا؟ لست وحدك. يحتاج العديد من المطورين إلى إنشاء تقارير يكون فيها العمود الأول غامقًا، والعمود الثاني يعرض تواريخ، والبقية تتبع تخطيطًا نظيفًا. في هذا الدليل سنستعرض مثالًا كاملاً قابلاً للتنفيذ **يستورد DataTable إلى Excel**، يطبق عنوانًا غامقًا، ينسق عمود التاريخ، وأخيرًا **يصدر DataTable إلى XLSX**.  
@@ -216,7 +212,6 @@ System.out.println("Header bold? " + isBold);
 
 *نص بديل للصورة: “ورقة Excel منسقة تم إنشاؤها باستخدام Java وAspose.Cells، تُظهر عنوانًا غامقًا وعمود تاريخ منسق.”*
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -224,8 +219,3 @@ System.out.println("Header bold? " + isBold);
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells for Java: How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

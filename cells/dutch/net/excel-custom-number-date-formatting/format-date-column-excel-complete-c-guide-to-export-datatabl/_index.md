@@ -54,10 +54,6 @@ title: Datumkolom opmaken in Excel – Complete C#‑gids voor het exporteren va
 url: /nl/net/excel-custom-number-date-formatting/format-date-column-excel-complete-c-guide-to-export-datatabl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatteer datumkolom Excel – Complete C# gids voor het exporteren van DataTable
 
 Heb je ooit **format date column Excel** moeten gebruiken bij het ophalen van gegevens uit een database, maar bleven de cellen ruwe tijdstempels tonen? Je bent niet de enige. In veel zakelijke apps dumpen de standaardexport een `DateTime`‑waarde zoals `2024‑03‑15 00:00:00` en niemand wil die rommel.  
@@ -311,8 +307,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe DataTable importeren in Excel met Aspose.Cells voor .NET (Stap‑voor‑stap‑gids)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Excel‑gegevens exporteren naar DataTable met Aspose.Cells voor .NET: Een volledige gids](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [HTML‑strings exporteren van Excel naar DataTable met Aspose.Cells voor .NET: Een stap‑voor‑stap‑gids](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

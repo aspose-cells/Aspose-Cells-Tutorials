@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Usando fontes personalizadas em caixas de texto do Excel com Aspose.Cells para .NET: um guia completo
 
 ## Introdução
@@ -183,12 +176,3 @@ Para mais exploração e solução de problemas:
 - **Fórum de Suporte**:Envolva-se com a comunidade em [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Esperamos que este tutorial tenha sido informativo e ajude você a usar o Aspose.Cells de forma eficaz em seus projetos. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

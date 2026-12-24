@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # एक्सेल से पीडीएफ रूपांतरण में महारत हासिल करना: परफेक्ट कॉलम फिटिंग के लिए Aspose.Cells .NET
 
 ## परिचय
@@ -143,11 +136,3 @@ book.Save(OutputDir + "/" + pdfFileName, saveOptions);
 - **मुफ्त परीक्षण**: सुविधाओं का पता लगाने के लिए परीक्षण से शुरुआत करें [यहाँ](https://releases.aspose.com/cells/net/).
 - **अस्थायी लाइसेंस**: अस्थायी लाइसेंस का अनुरोध करें [यहाँ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: सहायता और चर्चा के लिए Aspose समुदाय फ़ोरम में शामिल हों [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

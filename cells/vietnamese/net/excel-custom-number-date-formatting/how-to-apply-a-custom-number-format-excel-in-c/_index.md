@@ -51,10 +51,6 @@ title: Cách áp dụng định dạng số tùy chỉnh trong Excel bằng C#
 url: /vi/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách áp dụng custom number format excel trong C#
 
 Nếu bạn cần một **custom number format excel** hiển thị một số lượng chữ số có nghĩa cụ thể, hướng dẫn này sẽ chỉ cho bạn cách thực hiện trong C#. Bạn sẽ thấy cách đặt chữ số có nghĩa, tạo một workbook Excel, và lưu workbook dưới dạng tệp XLSX — chỉ với vài dòng mã.
@@ -206,8 +202,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Định dạng số tùy chỉnh Excel trong C# – Hướng dẫn đầy đủ](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
 - [Tạo workbook Excel C# – Giới hạn chữ số có nghĩa trong Excel](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
 - [Cách áp dụng định dạng số excel với Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

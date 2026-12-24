@@ -34,10 +34,6 @@ title: Szorzótábla létrehozása Excelben Python segítségével – Teljes ú
 url: /hu/python/import-and-export/create-multiplication-table-in-excel-with-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szorzótábla létrehozása Excelben Python segítségével – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **create multiplication table**-t lehet létrehozni Excelben anélkül, hogy kézzel beírnád minden cellát? Nem vagy egyedül. Sok jelentési helyzetben gyorsan szükség van egy 5×5‑ös (vagy nagyobb) termékrácsra, és kézzel elkészíteni időpocsékolás.
@@ -208,8 +204,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Aspose.Cells .NET Tutorial: How to Create and Modify Excel Workbooks Easily](/cells/english/net/workbook-operations/aspose-cells-net-create-modify-excel-workbooks/)
 - [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

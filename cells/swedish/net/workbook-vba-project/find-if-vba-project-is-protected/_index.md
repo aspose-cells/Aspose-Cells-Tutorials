@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta reda på om VBA-projektet är skyddat med Aspose.Cells
 
 ## Introduktion
@@ -81,11 +75,3 @@ Nej, för att skydda ett VBA-projekt krävs ett lösenord. Se till att välja et
 Aspose.Cells erbjuder en gratis testversion, men en licens måste köpas för långvarig användning. Du kan kolla in [prisalternativ här](https://purchase.aspose.com/buy).
 ### Var kan jag hitta ytterligare stöd?  
 Du kan kontakta supportgruppen för Aspose.Cells [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

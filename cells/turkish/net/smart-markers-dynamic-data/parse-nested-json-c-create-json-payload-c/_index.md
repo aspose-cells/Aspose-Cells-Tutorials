@@ -21,10 +21,6 @@ title: İç İçe JSON'u C#'ta Ayrıştır – JSON Yükünü C#'ta Oluştur
 url: /tr/net/smart-markers-dynamic-data/parse-nested-json-c-create-json-payload-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # İç İçe JSON'u C# ile Ayrıştırma – JSON Yükü Oluşturma C#  
 
 Hiç **parse nested JSON C#** yapmanız gerekti ama nereden başlayacağınızı bilemediğiniz oldu mu? Tek değilsiniz—birçok geliştirici, verileri nesneler içinde diziler içerdiğinde bir duvara çarpar. İyi haber şu ki, birkaç satır kodla hem **create JSON payload C#** oluşturabilir hem de SmartMarkers’ın iç içe yapıyı sizin için dolaşmasını sağlayabilirsiniz.  
@@ -182,8 +178,3 @@ Tam bir **parse nested json c#** örneğini, **create json payload c#** adımın
 Denemekten çekinmeyin—`Orders` dizisini müşteriler, faturalar veya **parse nested json c#** yapmanız gereken herhangi bir hiyerarşik veriyle değiştirin. Desen aynı kalır.
 
 Kodlamaktan keyif alın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Cách Định Dạng Các Cột Excel trong C# – Hướng Dẫn Toàn D
 url: /vi/net/formatting-rows-and-columns-in-excel/how-to-format-excel-columns-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Định Dạng Cột Excel trong C# – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách định dạng cột Excel** trong C# mà không phải rối bời? Bạn không phải là người duy nhất. Dù bạn đang xuất báo cáo bán hàng hay đổ dữ liệu cơ sở dữ liệu vào bảng tính, việc làm cho các cột trông gọn gàng có thể tạo ra sự khác biệt giữa “bình thường” và “ấn tượng”.
@@ -215,17 +211,10 @@ Hãy thoải mái thay đổi màu sắc, thêm viền, hoặc chuyển sang th�
 
 Có câu hỏi hoặc muốn chia sẻ mẹo định dạng của bạn? Để lại bình luận bên dưới và cùng nhau thảo luận. Chúc bạn lập trình vui vẻ!
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step‑By‑Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

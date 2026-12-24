@@ -40,10 +40,6 @@ title: How to Insert Special Characters in Excel – Step‑by‑Step Guide
 url: /net/conversion-and-rendering/how-to-insert-special-characters-in-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Insert Special Characters in Excel – Complete C# Tutorial
 
 Ever wondered **how to insert special characters in Excel** without copying‑and‑pasting from a web page? You're not the only one. In many reporting scenarios you need a musical note, a trademark sign, or even a variation selector right inside a cell, and then you might want to share that sheet as a vector graphic.  
@@ -254,17 +250,10 @@ Got more questions about **using Unicode characters in Excel cells** or need hel
 
 ![how to insert special characters in excel example](https://example.com/images/unicode-excel.png "how to insert special characters in excel example")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

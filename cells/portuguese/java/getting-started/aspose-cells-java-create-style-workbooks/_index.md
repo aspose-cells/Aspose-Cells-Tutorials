@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crie e estilize pastas de trabalho do Excel com Aspose.Cells Java
 ## Introdução
 No mundo da gestão de dados, criar planilhas visualmente atraentes e bem estruturadas é crucial. Seja você um desenvolvedor que cria sistemas de relatórios automatizados ou simplesmente busca aprimorar suas planilhas do Excel programaticamente, o Aspose.Cells para Java oferece uma solução eficiente. Este guia o orientará no uso do Aspose.Cells para criar planilhas, estilizar células e salvar documentos como PDF com opções avançadas de personalização.
@@ -145,11 +138,3 @@ Pronto para o próximo desafio? Experimente implementar uma solução no seu pro
 - [Teste grátis](https://releases.aspose.com/cells/java/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

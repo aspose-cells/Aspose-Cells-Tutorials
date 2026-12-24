@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rozszerzenie programu Excel o Aspose.Cells: rejestrowanie i wywoływanie funkcji zdefiniowanych przez użytkownika (UDF) w środowisku .NET
 
 ## Wstęp
@@ -148,12 +141,3 @@ Teraz możesz rozszerzyć możliwości programu Excel, używając Aspose.Cells d
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu kompleksowemu przewodnikowi będziesz dobrze wyposażony, aby wykorzystać moc funkcji UDF w skoroszytach programu Excel przy użyciu Aspose.Cells dla .NET. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

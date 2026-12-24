@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření sjednocené oblasti buněk v Excelu
 
 ## Zavedení
@@ -88,11 +82,3 @@ Pro pomoc můžete navštívit [Fórum Aspose](https://forum.aspose.com/c/cells/
 Ano! Aspose.Cells je k dispozici pro více jazyků, včetně Javy, Pythonu a dalších. Podporu pro vámi zvolený jazyk naleznete v dokumentaci k Aspose.
 ### Existuje způsob, jak získat dočasnou licenci pro Aspose.Cells?
 Ano, můžete získat [dočasná licence](https://purchase.aspose.com/temporary-license/) pro účely hodnocení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

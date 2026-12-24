@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή αρχείου Excel σε DOCX μέσω προγραμματισμού σε .NET
 
 ## Εισαγωγή
@@ -125,11 +119,3 @@ Console.WriteLine("ConvertExcelFileToDocx executed successfully.");
 
 ### Επηρεάζει η διάταξη του αρχείου Excel τη μετατροπή DOCX;
 Η διάταξη του αρχείου Excel διατηρείται όσο το δυνατόν περισσότερο κατά τη μετατροπή. Ωστόσο, η σύνθετη μορφοποίηση ενδέχεται να απαιτεί κάποια χειροκίνητη προσαρμογή μετά τη μετατροπή.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

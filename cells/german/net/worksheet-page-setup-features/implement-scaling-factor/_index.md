@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skalierungsfaktor im Arbeitsblatt implementieren
 
 ## Einführung
@@ -29,7 +23,6 @@ Bevor wir beginnen, stellen Sie sicher, dass Sie die folgenden Anforderungen erf
 - Lizenz: Für alle Funktionen erhalten Sie eine [Aspose temporäre Lizenz](https://purchase.aspose.com/temporary-license/) oder erwägen Sie den Kauf eines [Volllizenz](https://purchase.aspose.com/buy).
 
 Stellen Sie sicher, dass Sie Aspose.Cells für .NET installiert haben. Sobald alles bereit ist, importieren wir die erforderlichen Namespaces.
-
 
 ## Pakete importieren
 
@@ -52,9 +45,7 @@ Jedes Projekt benötigt einen Speicherort für die generierte Datei. Definieren 
 string dataDir = "Your Document Directory";
 ```
 
-
 Diese Zeile initialisiert einen Pfad zum Ordner, in dem die Ausgabedatei gespeichert wird. Ersetzen Sie `"Your Document Directory"` mit dem tatsächlichen Pfad, in den die Excel-Datei verschoben werden soll. Einfach, oder? Fahren wir mit dem nächsten Schritt fort.
-
 
 ## Schritt 2: Instanziieren des Arbeitsmappenobjekts
 
@@ -65,9 +56,7 @@ Um mit der Arbeit mit Excel-Dateien zu beginnen, erstellen Sie eine Instanz des 
 Workbook workbook = new Workbook();
 ```
 
-
 Hier initialisieren wir eine neue `Workbook` Objekt. Stellen Sie sich eine Arbeitsmappe als eine vollständige Excel-Datei vor, die mehrere Arbeitsblätter enthalten kann. Im Moment ist sie leer, aber bereit für Änderungen.
-
 
 ## Schritt 3: Zugriff auf das erste Arbeitsblatt
 
@@ -78,9 +67,7 @@ Nachdem Sie die Arbeitsmappe eingerichtet haben, greifen wir auf das erste Arbei
 Worksheet worksheet = workbook.Worksheets[0];
 ```
 
-
 `Worksheets[0]` wird hier verwendet, um das erste Arbeitsblatt abzurufen. Wenn Sie mit Excel vertraut sind, wählen Sie einfach das erste Blatt Ihrer Arbeitsmappe aus. Wir halten die Dinge einfach und arbeiten mit dem ersten Blatt.
-
 
 ## Schritt 4: Skalierungsfaktor für das Arbeitsblatt festlegen
 
@@ -91,9 +78,7 @@ Nun zum Kern des Tutorials: dem Einrichten des Skalierungsfaktors. Hier passen S
 worksheet.PageSetup.Zoom = 100;
 ```
 
-
 In dieser Zeile wenden wir einen Skalierungsfaktor von 100 % an, d. h. das Arbeitsblatt wird in seiner tatsächlichen Größe angezeigt. Sie können diesen Wert Ihren Bedürfnissen anpassen, z. B. auf 50 für eine kleinere Ansicht oder 150 für eine größere. Dies ist besonders praktisch, um Daten auf eine einzelne Seite zu bringen oder sie für verschiedene Geräte anzupassen.
-
 
 ## Schritt 5: Speichern Sie die Arbeitsmappe mit dem angewendeten Skalierungsfaktor
 
@@ -104,9 +89,7 @@ Abschließend speichern Sie die Arbeitsmappe. Nach dem Speichern behält Ihr Arb
 workbook.Save(dataDir + "ScalingFactor_out.xls");
 ```
 
-
 Hier speichern wir die Arbeitsmappe mit dem Dateinamen `ScalingFactor_out.xls`. Diese Datei enthält Ihr Arbeitsblatt mit dem angewendeten Skalierungsfaktor. Stellen Sie sicher, dass Ihr angegebener Pfad (in `dataDir`) ist korrekt, Sie werden also keine Probleme haben, die Datei zu finden.
-
 
 ## Abschluss
 
@@ -128,11 +111,3 @@ Das Festlegen eines Skalierungsfaktors von 0 ist ungültig und führt wahrschein
 
 ### Benötige ich eine Lizenz, um die Skalierungsfaktorfunktion von Aspose.Cells für .NET zu verwenden?  
 Sie können es versuchen mit einem [kostenlose Testversion](https://releases.aspose.com/), aber für die volle Funktionalität ist ein [vorübergehend](https://purchase.aspose.com/temporary-license/) oder eine kostenpflichtige Lizenz wird empfohlen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

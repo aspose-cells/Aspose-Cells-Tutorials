@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Υλοποίηση προσαρμοσμένων γραμματοσειρών στο Aspose.Cells για Java: Εξασφάλιση συνεπούς απόδοσης βιβλίου εργασίας
 
 ## Εισαγωγή
@@ -200,11 +193,3 @@ public class SaveWorkbookAsPDF {
 
 4. **Πώς μπορώ να ενημερώσω το Aspose.Cells στο Maven;**
    - Αλλάξτε τον αριθμό έκδοσης στο `pom.xml` αρχείο στην πιο πρόσφατη έκδοση και ανανεώστε τις εξαρτήσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

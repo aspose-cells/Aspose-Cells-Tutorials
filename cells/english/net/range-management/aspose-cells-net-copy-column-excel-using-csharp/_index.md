@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Copy a Single Column in Excel Using C# with Aspose.Cells .NET
 
 ## Introduction
@@ -157,12 +150,3 @@ To further your understanding, try experimenting with different methods provided
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Feel free to explore these resources as you expand your skills with Aspose.Cells for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

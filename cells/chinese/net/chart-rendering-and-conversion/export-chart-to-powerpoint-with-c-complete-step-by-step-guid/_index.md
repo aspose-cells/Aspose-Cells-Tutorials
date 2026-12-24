@@ -22,10 +22,6 @@ title: 使用 C# 将图表导出到 PowerPoint – 完整的逐步指南
 url: /zh/net/chart-rendering-and-conversion/export-chart-to-powerpoint-with-c-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将图表导出到 PowerPoint – 完整编程教程
 
 是否曾想过如何在不失去可编辑性的情况下 **export chart to PowerPoint**？在许多报告场景中，你需要在幻灯片中嵌入实时图表，但手动复制粘贴非常麻烦。好消息是，只需几行 C# 代码即可实现程序化导出。
@@ -231,8 +227,3 @@ Aspose.Cells 会将 *当前* 数据值复制到 PowerPoint 图表中。它 **不
 如果遇到任何问题，欢迎在下方留言或查阅官方 Aspose.Cells 文档获取最新 API 变更。祝编码愉快，尽情用几行 C# 将 Excel 图表转化为精美的 PowerPoint 演示文稿吧！
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

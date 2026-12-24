@@ -51,10 +51,6 @@ title: Salva cartella di lavoro come XLSX con Smart Marker – Esporta ordini in
 url: /it/java/excel-import-export/save-workbook-as-xlsx-with-smart-marker-export-orders-to-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva la cartella di lavoro come XLSX con Smart Marker – Esporta Ordini in Excel
 
 Ti è mai capitato di dover **salvare la cartella di lavoro come xlsx** senza sapere come trasformare una collezione di ordini in fogli Excel ordinati? Non sei solo. In molti scenari di reporting i dati vivono in oggetti e vuoi un foglio di calcolo rifinito senza dover creare manualmente righe e colonne.  
@@ -319,14 +315,8 @@ Esegui la classe, individua `
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Crea una cartella di lavoro Excel usando Aspose.Cells in Java: Guida passo‑passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Salva una cartella di lavoro Excel con Aspose.Cells per Java – Guida completa](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Come caricare e salvare Excel come CSV usando Aspose.Cells per Java: Guida completa](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

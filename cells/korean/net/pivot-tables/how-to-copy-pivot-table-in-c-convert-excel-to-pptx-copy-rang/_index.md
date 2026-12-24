@@ -23,10 +23,6 @@ title: C#에서 피벗 테이블 복사하기 – Excel을 PPTX로 변환, 범�
 url: /ko/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 피벗 테이블 복사하기 – 완전한 Excel → PPTX 가이드
 
 피벗 테이블을 한 워크북에서 다른 워크북으로 복사하는 방법은 Excel 기반 보고서를 자동화할 때 자주 묻는 질문입니다. 이번 튜토리얼에서는 **Aspose.Cells for .NET**을 사용한 세 가지 실제 시나리오를 살펴봅니다: 피벗 테이블 범위 복사, 워크시트를 PPTX 파일로 내보내면서 편집 가능한 텍스트 상자 만들기, Smart Markers를 이용해 JSON 배열을 단일 셀에 채우기.  
@@ -242,8 +238,3 @@ A: 가능합니다. 각 워크시트를 순회하면서 동일한 `ImageOrPrintO
 
 **Q: JSON 배열에 중첩 객체가 포함된 경우는 어떻게 해야 하나요?**  
 A: `ArrayAsSingle = false`로 설정하고, 중첩 구조를 반복 처리할 수 있는 커스텀 템플릿을 사용하십시오.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

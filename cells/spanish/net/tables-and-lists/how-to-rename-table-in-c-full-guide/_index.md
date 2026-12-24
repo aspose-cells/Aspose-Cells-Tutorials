@@ -49,10 +49,6 @@ title: Cómo renombrar una tabla en C# – Guía completa
 url: /es/net/tables-and-lists/how-to-rename-table-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo renombrar una tabla en C# – Guía completa
 
 ¿Alguna vez te has preguntado **cómo renombrar una tabla** en un documento Word mientras escribes código de automatización en C#? No eres el único; los desarrolladores se topan constantemente con el problema de que una tabla ya tiene un nombre y la API lanza una excepción. En este tutorial recorreremos una forma limpia y defensiva de renombrar esa tabla, **set table name c#** de forma segura, e incluso **assign unique name to table** cuando ocurran colisiones.
@@ -300,8 +296,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo combinar y renombrar hojas de Excel usando Aspose.Cells para .NET&#58; Guía paso a paso](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Cómo eliminar hojas de Excel por nombre usando Aspose.Cells en .NET para una gestión eficiente de archivos](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
 - [Cómo personalizar el nombre de la pestaña de una hoja única en HTML usando Aspose.Cells para .NET](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

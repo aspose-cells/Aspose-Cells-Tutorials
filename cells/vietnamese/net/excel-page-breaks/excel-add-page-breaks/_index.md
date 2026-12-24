@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Thêm Ngắt Trang
 
 ## Giới thiệu
@@ -127,11 +121,3 @@ Bạn có thể lưu tệp ở các định dạng như .xls, .xlsx, .csv và nh
 ### Có cộng đồng nào hỗ trợ Aspose không?
 
 Chắc chắn rồi! Bạn có thể truy cập diễn đàn cộng đồng Aspose để được hỗ trợ và thảo luận [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

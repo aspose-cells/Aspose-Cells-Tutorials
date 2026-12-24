@@ -56,10 +56,6 @@ title: How to copy pivot table to a new workbook in Java
 url: /java/excel-pivot-tables/how-to-copy-pivot-table-to-a-new-workbook-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to copy pivot table to a new workbook in Java
 
 If you need to **copy pivot table** from one Excel file to another, this guide shows you a complete, runnable solution. You’ll see how to preserve the pivot definition, keep all formatting, and avoid common pitfalls when copying an Excel range.
@@ -182,17 +178,10 @@ You now know how to **copy pivot table** to a new workbook in Java while preserv
 
 From here you can explore related topics such as **how to copy pivot** across different worksheets, embed charts alongside pivots, or automate batch processing of multiple workbooks. Experiment with the `CopyOptions` settings to fit your specific automation needs, and you’ll have a robust Excel manipulation toolkit at your fingertips.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create New Workbook in Java – Full Guide to Copy Pivot Table](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [Copy Pivot Table Between Workbooks – Step‑by‑Step Java Guide](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

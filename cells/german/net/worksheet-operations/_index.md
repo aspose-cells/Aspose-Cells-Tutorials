@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsblattoperationen
 
 ## Einführung
@@ -78,11 +72,3 @@ Entfesseln Sie die Leistungsfähigkeit von Excel mit Aspose.Cells für .NET. Ler
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET dynamisch Arbeitsblätter erstellen und Excel-Dateien programmgesteuert generieren.
 ### [Arbeitsblatt pro Element erstellen – So wiederholen Sie ein Arbeitsblatt in C#](./create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET für jedes Element ein Arbeitsblatt erstellen und wiederholen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

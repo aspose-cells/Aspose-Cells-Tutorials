@@ -23,10 +23,6 @@ title: Ανανέωση Πίνακα Pivot του Excel σε C# – Εξαγωγ
 url: /el/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανανέωση Πίνακα Pivot του Excel σε C# – Εξαγωγή ως PNG Εικόνα
 
 Έχετε ποτέ χρειαστεί να **ανανεώσετε έναν πίνακα pivot του Excel** από μια εφαρμογή C# και στη συνέχεια να τον μετατρέψετε σε εικόνα; Δεν είστε οι μόνοι που το σκέφτεστε. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα πώς να **ανανεώσετε έναν πίνακα pivot του Excel**, **φορτώσετε ένα Excel workbook με C#**, και τελικά **εξάγετε τον pivot ως εικόνα** — όλα σε ένα καθαρό, εκτελέσιμο απόσπασμα.
@@ -227,8 +223,3 @@ A: Το Aspose.Cells μπορεί να ανανεώσει εξωτερικές �
 Νιώστε ελεύθεροι να πειραματιστείτε, να σπάσετε πράγματα, και να θέσετε ερωτήσεις στα σχόλια — καλή προγραμματιστική!
 
 ![Στιγμιότυπο πίνακα pivot Excel](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

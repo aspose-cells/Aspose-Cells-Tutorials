@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lange tekst in cellen in Excel omwikkelen
 
 ## Invoering
@@ -109,11 +103,3 @@ Absoluut! Je kunt door het gewenste celbereik heen lussen en de tekstomloop op d
 Aspose.Cells ondersteunt verschillende formaten, waaronder XLSX, CSV en PDF.
 ### Waar kan ik gedetailleerde documentatie over Aspose.Cells vinden?  
 Bekijk de [documentatie](https://reference.aspose.com/cells/net/) voor meer informatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

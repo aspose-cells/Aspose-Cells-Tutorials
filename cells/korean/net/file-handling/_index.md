@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파일 처리
 
 ## 소개
@@ -36,11 +30,3 @@ Aspose.Cells를 사용하여 .NET에서 파일 저장의 강력한 기능을 활
 이 단계별 가이드에는 예제가 가득하며, Aspose.Cells for .NET을 사용하여 Excel 파일을 스트림에 저장하는 방법을 알아보세요.
 ### [사용자 정의 구분 기호를 사용하여 텍스트 파일 저장](./file-saving-text-file-with-custom-separator/)
 Aspose.Cells for .NET을 사용하여 사용자 지정 구분 기호를 사용하여 텍스트 파일을 저장하는 방법을 알아보세요. 단계별 가이드와 팁이 포함되어 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

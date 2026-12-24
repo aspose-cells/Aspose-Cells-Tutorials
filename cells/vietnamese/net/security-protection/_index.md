@@ -5,13 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bảo mật và bảo vệ Excel trong Aspose.Cells cho .NET
 
 Bảo mật dữ liệu bảng tính nhạy cảm là yêu cầu quan trọng đối với nhiều ứng dụng kinh doanh. Aspose.Cells for .NET cung cấp các khả năng mạnh mẽ để triển khai nhiều biện pháp bảo mật khác nhau giúp bảo vệ tài liệu Excel khỏi truy cập và sửa đổi trái phép. Các hướng dẫn này trình bày cách áp dụng các giải pháp bảo mật toàn diện theo chương trình để bảo vệ nội dung bảng tính của bạn trong khi vẫn duy trì quyền truy cập phù hợp cho người dùng được ủy quyền.
@@ -19,7 +12,6 @@ Bảo mật dữ liệu bảng tính nhạy cảm là yêu cầu quan trọng đ
 Bạn sẽ học các kỹ thuật mã hóa sổ làm việc bằng mật khẩu mạnh, áp dụng chữ ký số để xác thực và xác minh tính toàn vẹn, triển khai bảo vệ bảng tính để ngăn chặn các thay đổi về cấu trúc, khóa các ô cụ thể trong khi cho phép chỉnh sửa các ô khác, bảo vệ các dự án VBA khỏi bị giả mạo và quản lý quyền đối với tài liệu. Các tính năng bảo mật này cho phép các ứng dụng đáp ứng các yêu cầu về tuân thủ, bảo vệ sở hữu trí tuệ và duy trì tính bảo mật dữ liệu khi chia sẻ tài liệu Excel.
 
 Cho dù bạn cần bảo mật bảng tính tài chính, bảo vệ mẫu báo cáo, triển khai kiểm soát truy cập dựa trên vai trò hay đảm bảo tính xác thực của tài liệu, các hướng dẫn này sẽ cung cấp hướng dẫn thực tế để triển khai các biện pháp bảo mật Excel hiệu quả trong các ứng dụng .NET của bạn.
-
 
 ## Hướng dẫn về bảo mật và bảo vệ
 
@@ -130,13 +122,3 @@ Hướng dẫn mã cho Aspose.Cells Net
 
 ### [Xác minh và bảo vệ mật khẩu bảng tính bằng Aspose.Cells cho .NET](./verify-password-protection-aspose-cells-net)
 Tìm hiểu cách xác minh mật khẩu bảo vệ của bảng tính Excel bằng Aspose.Cells cho .NET. Hướng dẫn này bao gồm thiết lập, triển khai và khắc phục sự cố.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

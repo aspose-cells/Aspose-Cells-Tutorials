@@ -68,10 +68,6 @@ title: Hogyan exportáljunk alakzatot a ShapeExportOptions használatával Java-
 url: /hu/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk alakzatot a ShapeExportOptions használatával Java-ban
 
 Ha **alakzatot szeretne exportálni a ShapeExportOptions segítségével** egy Excel munkafüzetből, ez az útmutató pontos lépéseket mutat. Megtudja, hogyan tartsa az alakzatot szerkeszthető állapotban, amikor PPTX fájlba konvertálja, ami elengedhetetlen a PowerPoint‑ban történő további szerkesztéshez.
@@ -258,8 +254,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Adjust Shape Margins in Excel Using Aspose.Cells for Java](/cells/english/java/images-shapes/excel-aspose-cells-java-shape-margins/)
 - [How to Apply 3D Shape Formatting in Excel Using Aspose.Cells for Java](/cells/english/java/images-shapes/aspose-cells-java-3d-shape-formatting/)
 - [Aspose Cells Java Workbook Shape Copying Guide](/cells/hindi/java/images-shapes/aspose-cells-java-workbook-shape-copying-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

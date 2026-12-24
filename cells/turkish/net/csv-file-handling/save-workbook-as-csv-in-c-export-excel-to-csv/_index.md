@@ -25,10 +25,6 @@ title: C#'de çalışma kitabını CSV olarak kaydet – Excel'i CSV'ye aktar
 url: /tr/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma kitabını CSV olarak kaydet – Excel’i CSV’ye Dışa Aktarma
 
 Hiç **çalışma kitabını CSV olarak kaydetmek** gerektiğinde sayıları düzgün tutmanın nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz. Birçok veri‑akışı senaryosunda **Excel’i CSV’ye dışa aktarmamız** gerekir ve belirli bir anlamlı basamak sayısını korumamız gerekir; Aspose.Cells kütüphanesi bu işi çocuk oyuncağı haline getiriyor.
@@ -250,8 +246,3 @@ Artık C#’ta **çalışma kitabını CSV olarak kaydetmek** için sağlam, ür
 - CSV’yi tekrar bir çalışma kitabına okumak isterseniz Aspose.Cells’ün `CsvLoadOptions` özelliğini keşfedin.
 
 Kesinliği istediğiniz gibi ayarlamaktan, özel başlıklar eklemekten veya dışa aktarıcıyı bağlamaktan çekinmeyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

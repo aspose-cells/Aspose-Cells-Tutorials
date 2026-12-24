@@ -55,10 +55,6 @@ title: Aspose.Cells를 사용하여 일본 황제 연호로 DateTime 파싱
 url: /ko/net/excel-custom-number-date-formatting/parse-datetime-with-japanese-emperor-reign-using-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용한 일본 천황 연호로 DateTime 파싱
 
 .NET 애플리케이션에서 **일본 천황 연호를 사용해 DateTime을 파싱**해야 하는 경우, 이 가이드는 Aspose.Cells를 이용해 정확히 수행하는 방법을 보여줍니다. 일본 연호 달력을 활성화하고, 연호 기반 문자열을 작성한 뒤, 결과 `DateTime` 값을 읽어들임으로써 수동 문자열 조작 없이 신뢰할 수 있는 문화‑특화 날짜를 얻을 수 있습니다.
@@ -245,7 +241,6 @@ Parsed Gregorian date: 2021-05-10
 
 다양한 연호 문자열을 실험하고, 잘못된 입력을 처리하며, 솔루션을 대규모 데이터 가져오기 파이프라인에 통합해 보세요. 즐거운 코딩 되세요!
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 배운 기술을 확장하는 데 도움이 되는 관련 주제를 다룹니다. 각 리소스는 단계별 설명과 완전한 코드 예제를 제공하므로, 프로젝트에 새로운 API 기능을 적용하거나 대체 구현 방식을 탐색하는 데 유용합니다.
@@ -253,8 +248,3 @@ Parsed Gregorian date: 2021-05-10
 - [Parse Japanese Era Dates in Excel – Full Guide for C# Developers](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
 - [How to Parse Japanese Dates in C# – Complete Guide](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
 - [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

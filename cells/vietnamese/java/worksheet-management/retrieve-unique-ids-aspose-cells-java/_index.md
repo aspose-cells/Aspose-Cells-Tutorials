@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lấy ID duy nhất của bảng tính bằng cách sử dụng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -185,12 +178,3 @@ A5: Nó cung cấp các tính năng mạnh mẽ, bao gồm hỗ trợ đa nền 
 - **Diễn đàn hỗ trợ**: [Diễn đàn Aspose Cells](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu sử dụng Aspose.Cells for Java ngay hôm nay để nâng cao khả năng xử lý dữ liệu Excel của bạn!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

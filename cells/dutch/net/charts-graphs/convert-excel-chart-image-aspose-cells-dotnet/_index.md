@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een Excel-grafiek converteren naar een afbeelding met Aspose.Cells .NET
 
 ## Invoering
@@ -155,11 +148,3 @@ Klaar om je diagrammen te converteren? Probeer het eens en ontdek de flexibilite
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Na het volgen van deze tutorial bent u nu in staat om Excel-grafieken naadloos om te zetten naar afbeeldingen met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

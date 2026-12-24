@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bildlaufleisten des Arbeitsblatts anzeigen und ausblenden
 
 ## Einführung
@@ -48,7 +42,6 @@ Lassen Sie uns die Aufgabe nun in überschaubare Schritte unterteilen.
 
 Hier geben Sie den Pfad zu der Excel-Datei an, mit der Sie arbeiten möchten.
 
-
 ```csharp
 string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
@@ -58,7 +51,6 @@ Ersetzen `YOUR DOCUMENT DIRECTORY` mit dem tatsächlichen Pfad, in dem Ihre Exce
 ## Schritt 2: Erstellen eines Dateistreams
 
 Hier erstellen Sie einen Dateistream zum Lesen der Excel-Datei.
-
 
 ```csharp
 FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
@@ -70,7 +62,6 @@ Der `FileStream` Mit der Klasse können Sie Dateien lesen und in sie schreiben. 
 
 Als nächstes müssen Sie eine `Workbook` Objekt, das Ihre Excel-Datei im Code darstellt.
 
-
 ```csharp
 Workbook workbook = new Workbook(fstream);
 ```
@@ -80,7 +71,6 @@ Das `Workbook` Das Objekt enthält jetzt alle Daten und Einstellungen Ihrer Exce
 ## Schritt 4: Vertikale Bildlaufleiste ausblenden
 
 Jetzt kommt der spaßige Teil! Sie können die vertikale Bildlaufleiste ausblenden, um eine übersichtlichere Benutzeroberfläche zu erstellen.
-
 
 ```csharp
 workbook.Settings.IsVScrollBarVisible = false;
@@ -92,7 +82,6 @@ Durch die Einstellung `IsVScrollBarVisible` Zu `false`wird die vertikale Bildlau
 
 Genau wie beim vertikalen Scrollen können Sie auch die horizontale Bildlaufleiste ausblenden.
 
-
 ```csharp
 workbook.Settings.IsHScrollBarVisible = false;
 ```
@@ -103,7 +92,6 @@ Hier machen wir auch die horizontale Bildlaufleiste unsichtbar. Dadurch haben Si
 
 Nachdem Sie die Sichtbarkeitseinstellungen geändert haben, müssen Sie Ihre Änderungen speichern. 
 
-
 ```csharp
 workbook.Save(dataDir + "output.xls");
 ```
@@ -113,7 +101,6 @@ Dieser Code speichert die geänderte Arbeitsmappe unter einem neuen Namen (`outp
 ## Schritt 7: Schließen Sie den Dateistream
 
 Denken Sie zuletzt immer daran, Ihre Dateiströme zu schließen, um Systemressourcen freizugeben.
-
 
 ```csharp
 fstream.Close();
@@ -141,11 +128,3 @@ Sie können mit verschiedenen Excel-Formaten arbeiten, darunter .xls, .xlsx, .xl
 
 ### Was ist, wenn bei der Verwendung von Aspose.Cells Probleme auftreten?  
 Sie können im Aspose-Supportforum Hilfe suchen oder Probleme melden [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

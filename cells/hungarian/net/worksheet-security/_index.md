@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap biztonság
 
 ## Bevezetés
@@ -79,11 +73,3 @@ Ismerje meg, hogyan adhat jelszót egy Excel munkalaphoz az Aspose.Cells for .NE
 
 ### [Hogyan zárolja az Excel fejlécsorát az Aspose.Cells használatával C#-ban](./how-to-lock-excel-header-row-with-aspose-cells-in-c/)
 Ismerje meg, hogyan zárolhatja az Excel fejlécsorát az Aspose.Cells for .NET segítségével C# nyelven.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

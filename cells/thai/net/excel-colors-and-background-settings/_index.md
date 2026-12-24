@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตั้งค่าสีและพื้นหลังของ Excel
 
 ## การแนะนำ
@@ -44,11 +38,3 @@
 เรียนรู้วิธีกำหนดสีแถวสลับใน Worksheet ด้วย Aspose.Cells สำหรับ .NET เพื่อเพิ่มความชัดเจนและความสวยงามให้กับสเปรดชีตของคุณ
 ### [การใช้สีแถวสลับใน Excel ด้วย C# – คู่มือฉบับสมบูรณ์](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 เรียนรู้วิธีการใช้สีแถวสลับใน Excel ด้วย Aspose.Cells สำหรับ .NET เพื่อทำให้ตารางดูเป็นระเบียบและอ่านง่าย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

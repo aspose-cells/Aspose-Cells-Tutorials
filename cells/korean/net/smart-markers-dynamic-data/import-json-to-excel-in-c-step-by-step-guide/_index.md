@@ -50,10 +50,6 @@ title: C#에서 JSON을 Excel로 가져오기 – 단계별 가이드
 url: /ko/net/smart-markers-dynamic-data/import-json-to-excel-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 JSON을 Excel로 가져오기 – 단계별 가이드
 
 C#으로 json을 excel에 가져와야 한다면, 이 튜토리얼이 전체 과정을 단계별로 안내합니다. JSON을 DataSet에 로드하고, 스마트 마커를 적용한 뒤, 결과를 xlsx 파일로 저장하는 방법을 배웁니다. 동일한 접근 방식으로 json을 xlsx로 변환하여 보고 파이프라인이나 데이터 마이그레이션 스크립트에 활용할 수 있습니다.
@@ -219,8 +215,3 @@ namespace JsonToExcelDemo
 - [Aspose.Cells for .NET을 사용해 JSON을 Excel로 손쉽게 가져오기](/cells/english/net/import-export/import-json-excel-aspose-cells-net/)
 - [Aspose.Cells Java를 사용한 JSON 데이터 Excel 가져오기: 종합 가이드](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Aspose.Cells Java를 사용해 JSON을 Excel로 효율적으로 가져오기: 종합 가이드](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

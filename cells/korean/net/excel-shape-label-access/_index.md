@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 도형 및 레이블 액세스
 
 ## 소개
@@ -36,11 +30,3 @@ Excel 파일 작업 시 도형과 레이블을 효율적으로 관리하면 생�
 Aspose.Cells for .NET을 사용하여 Excel에서 OLE 개체 레이블에 액세스하고 수정하는 방법을 알아보세요. 코드 예제가 포함된 간단한 가이드입니다.
 ### [Excel에서 모양이 스마트 아트인지 확인](./determine-smart-art-shape-excel/)
 Aspose.Cells for .NET을 사용하여 Excel에서 도형이 스마트 아트인지 확인하는 방법을 단계별 가이드를 통해 쉽게 알아보세요. Excel 작업 자동화에 매우 유용합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

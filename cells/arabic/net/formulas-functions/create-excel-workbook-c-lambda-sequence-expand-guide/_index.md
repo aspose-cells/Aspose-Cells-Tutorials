@@ -23,10 +23,6 @@ title: إنشاء مصنف إكسل C# – دليل Lambda و SEQUENCE و EXPAND
 url: /ar/net/formulas-functions/create-excel-workbook-c-lambda-sequence-expand-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل Excel باستخدام C# – دليل Lambda و SEQUENCE و EXPAND
 
 هل احتجت يومًا إلى **إنشاء دفتر عمل Excel باستخدام C#** لتقرير آلي، لكنك لم تكن متأكدًا من أي استدعاءات API تستخدم؟ لست وحدك—العديد من المطورين يواجهون نفس المشكلة عندما يغوصون لأول مرة في إنشاء Excel برمجيًا. في هذا الدليل ستشاهد مثالًا كاملاً قابلاً للتنفيذ يغطي كل شيء من **دالة SEQUENCE في Excel** إلى **دالة LAMBDA القوية في Excel**، وحتى كيفية **توسيع مصفوفة Excel**.
@@ -205,8 +201,3 @@ Workbook saved to: C:\Users\YourName\Desktop\NewFunctions.xlsx
 
 - **حفظ إلى تدفق بدلاً من ملف؟**  
   `work
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

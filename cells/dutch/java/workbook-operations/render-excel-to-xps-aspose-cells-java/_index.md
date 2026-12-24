@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-bladen converteren naar XPS-indeling met Aspose.Cells Java
 
 ## Invoering
@@ -190,11 +183,3 @@ A5: Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temp
 - **Aankoop:** Koop een licentie rechtstreeks via [Aspose Aankooppagina](https://purchase.aspose.com/buy) indien nodig.
 - **Gratis proefperiode:** Begin met een gratis proefperiode om de mogelijkheden van de software te evalueren [Aspose gratis proefversies](https://releases.aspose.com/cells/java/).
 - **Steun:** Neem deel aan discussies en zoek hulp op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Seitenumbrüche in Excel mit Aspose.Cells für .NET löschen: Ein umfassender Leitfaden
 
 ## Einführung
@@ -149,11 +142,3 @@ Wir empfehlen Ihnen, diese Lösung auszuprobieren und die umfangreichen Funktion
 - **Support-Forum:** [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Verbessern Sie durch die Nutzung von Aspose.Cells für .NET Ihre Excel-Dateiverwaltung und sorgen Sie für eine nahtlose Datenpräsentation in Ihren Projekten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

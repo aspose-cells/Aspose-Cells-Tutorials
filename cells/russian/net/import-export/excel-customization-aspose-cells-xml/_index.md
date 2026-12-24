@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как улучшить работу с Excel: чтение XML и настройка лент с помощью Aspose.Cells .NET
 
 В современном мире, где все основано на данных, максимизация производительности часто означает настройку инструментов в соответствии с конкретными рабочими процессами. Вот где в игру вступает мощь автоматизации настройки ленты Excel с помощью XML-файлов. С Aspose.Cells для .NET вы можете без усилий читать XML-конфигурации и применять их к своим книгам Excel, преобразуя способ взаимодействия с электронными таблицами.
@@ -178,11 +171,3 @@ wb.Save(OutputFilePath);
 - [Форумы поддержки](https://forum.aspose.com/c/cells/9)
 
 Следуя этому руководству, вы теперь готовы улучшить свои приложения Excel с помощью Aspose.Cells для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

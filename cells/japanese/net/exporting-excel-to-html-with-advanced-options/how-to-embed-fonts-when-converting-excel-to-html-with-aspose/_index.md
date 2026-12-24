@@ -50,10 +50,6 @@ title: Aspose.CellsでExcelをHTMLに変換する際にフォントを埋め込�
 url: /ja/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-converting-excel-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して Excel を HTML に変換する際にフォントを埋め込む方法
 
 Excel ワークブックを HTML に変換する際にフォントを埋め込むことは、ブラウザ間で元の外観を保つために重要です。カスタムフォントを保持したまま Excel を HTML に変換したい場合、本ガイドではその完全な手順を示します。また、Excel を HTML としてエクスポートする方法と、HTML にフォントを埋め込むことが一貫したレンダリングにとってなぜ重要かも解説します。
@@ -236,8 +232,3 @@ Happy coding!
 - [How to Export Excel to HTML – Step‑by‑Step Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [How to Embed Fonts in HTML – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [How to embed fonts when converting Excel to PDF – Step‑by‑Step Guide](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

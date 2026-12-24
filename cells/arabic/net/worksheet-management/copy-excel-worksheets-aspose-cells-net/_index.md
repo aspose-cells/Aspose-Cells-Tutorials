@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية نسخ أوراق عمل Excel بين المصنفات باستخدام Aspose.Cells لـ .NET
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ إدارة مصنفات Excel ومعالجتها بكفاءة أمرًا بالغ الأهمية. سواء كنت مطورًا تُؤتمت التقارير أو محللًا يُبسّط سير العمل، فإن نسخ أوراق العمل بين ملفات Excel يُوفّر الوقت ويُقلّل الأخطاء. يُرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لـ .NET لنسخ أوراق العمل بين مصنفات Excel بسلاسة.
@@ -188,11 +181,3 @@ excelWorkbook1.Save(outputPath);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 استكشف هذه الموارد لتعميق فهمك وتطوير مهاراتك في استخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

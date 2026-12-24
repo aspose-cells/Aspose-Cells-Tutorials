@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 密码保护或取消保护共享工作簿
 
 ## 介绍
@@ -87,11 +81,3 @@ Aspose.Cells 提供免费试用，但如需继续使用且不受限制，则需�
 您可以在 [Aspose.Cells文档页面](https://reference。aspose.com/cells/net/).
 ### 如果遇到支持问题该怎么办？
 如果您遇到任何挑战，请随时访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 寻求社区支持。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

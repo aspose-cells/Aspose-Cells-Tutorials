@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beheers het renderen van afbeeldingen in Excel met Aspose.Cells voor .NET
 
 ## Pixelformaat instellen en afbeeldingen renderen met Aspose.Cells voor .NET
@@ -161,12 +154,3 @@ Je beheerst nu de installatie van Aspose.Cells voor .NET om de rendering van afb
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Experimenteer gerust met de code en configuraties om ze aan te passen aan jouw specifieke behoeften. Aarzel niet om contact op te nemen via de Aspose-forums als je problemen ondervindt. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa các bình luận có luồng khỏi bảng tính
 
 ## Giới thiệu
@@ -92,12 +86,3 @@ Aspose.Cells hỗ trợ chú thích theo luồng và chú thích thông thườn
 Có, Aspose.Cells tương thích với mọi phiên bản Excel, bao gồm các định dạng cũ hơn như XLS và XLSX mới hơn.
 ### Thư viện có hỗ trợ đa luồng không?
 Aspose.Cells chủ yếu được thiết kế để sử dụng luồng đơn; tuy nhiên, bạn có thể triển khai luồng trong logic ứng dụng của mình nếu cần.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

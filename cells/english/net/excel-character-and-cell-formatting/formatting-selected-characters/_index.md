@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-character-and-cell-formatting/formatting-selected-characters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatting Selected Characters in Excel
 
 ## Introduction
@@ -96,11 +90,3 @@ Yes, Aspose.Cells is compatible with .NET Core, making it versatile for various 
 You can check out the [Documentation](https://reference.aspose.com/cells/net/) for more in-depth examples and tutorials.
 ### How can I get a temporary license for Aspose.Cells?
 You can obtain a temporary license through this [Temporary license link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ url: /vi/java/advanced-excel-charts/waterfall-charts/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biểu đồ thác nước
 
 ## Giới thiệu về biểu đồ thác nước sử dụng Aspose.Cells cho Java
@@ -165,14 +161,6 @@ A: Có. Sau khi sửa đổi giá trị ô, chỉ cần lưu lại workbook—bi
 **Được kiểm tra với:** Aspose.Cells cho Java (mới nhất)  
 **Tác giả:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 ```
@@ -217,11 +205,3 @@ workbook.save("WaterfallChart.xlsx");
 - [Tùy chỉnh nhãn dữ liệu biểu đồ Excel bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Thêm nhãn dữ liệu vào biểu đồ Excel với Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Cách tạo và xuất biểu đồ trong Java sử dụng Aspose.Cells: Hướng dẫn đầy đủ](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

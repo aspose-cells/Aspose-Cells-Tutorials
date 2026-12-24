@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Доступ к определенному именованному диапазону в Excel
 
 ## Введение
@@ -67,11 +61,3 @@ Aspose.Cells для .NET — это мощная библиотека, кото�
 Да, Aspose.Cells поддерживает различные форматы, включая .xls, .xlsx и другие.
 ### Где я могу получить поддержку по Aspose.Cells?  
 Поддержку Aspose.Cells вы можете найти в [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल आकृतियाँ और नियंत्रण
 
 ## परिचय
@@ -50,7 +44,6 @@ Excel में जटिल डेटा या फ़ॉर्म के स�
 Aspose.Cells के साथ, आप बुनियादी डेटा प्रविष्टि से कहीं अधिक कर सकते हैं। [ग्रुप बॉक्स](./add-group-box-to-worksheet-excel/) संबंधित नियंत्रणों को एक साथ रखने के लिए या [चेक बॉक्स](./add-checkbox-to-worksheet-excel/) कार्यों को पूर्ण के रूप में चिह्नित करने के लिए? यह सब कोड की कुछ ही पंक्तियों की दूरी पर है। और अगर आपको इंटरैक्टिव फ़ॉर्म बनाने की ज़रूरत है, तो [रेडियो की बटन](./add-radio-button-to-worksheet-excel/) ट्यूटोरियल आपको दिखाएगा कि एकल-विकल्प विकल्पों को सहजता से कैसे जोड़ा जाए।
 
 ## जटिल डेटा इंटरैक्शन को सरल बनाना
-
 
 The [स्क्रॉल बार](./add-scroll-bar-to-worksheet-excel/) यह सुविधा बड़े डेटासेट के लिए एकदम सही है, जहाँ उपयोगकर्ताओं को अपनी स्थिति का ट्रैक खोए बिना तेज़ी से नेविगेट करने की आवश्यकता होती है। और हर नियंत्रण पर विस्तृत ट्यूटोरियल के साथ, जैसे कि बुनियादी आकृतियों से [तीर](./add-arrow-head-to-shape-excel/) जैसे जटिल वस्तुओं के लिए [आयत नियंत्रण](./add-rectangle-control-to-worksheet-excel/), आप सीखेंगे कि अपनी एक्सेल फाइलों के हर पहलू को कैसे बढ़ाया जाए।
 
@@ -97,11 +90,3 @@ The [स्क्रॉल बार](./add-scroll-bar-to-worksheet-excel/) य�
 इस व्यापक ट्यूटोरियल में .NET के लिए Aspose.Cells का उपयोग करके Excel वर्कशीट में लाइन नियंत्रण जोड़ना और अनुकूलित करना सीखें।
 ### [कनेक्शन पॉइंट के साथ आर्क नियंत्रण जोड़ें](./add-arc-control-with-connection-points/)
 इस विस्तृत गाइड में जानें कि Aspose.Cells for .NET का उपयोग करके कनेक्शन बिंदुओं के साथ आर्क नियंत्रण कैसे जोड़ें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

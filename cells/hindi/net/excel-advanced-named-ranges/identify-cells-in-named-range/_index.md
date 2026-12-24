@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में नामित श्रेणी में कक्षों की पहचान करें
 
 ## परिचय
@@ -135,11 +129,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 
 ### मैं Aspose.Cells के बारे में अधिक जानकारी कहां पा सकता हूं?
 जाँचें [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/) व्यापक गाइड और एपीआई संदर्भ के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

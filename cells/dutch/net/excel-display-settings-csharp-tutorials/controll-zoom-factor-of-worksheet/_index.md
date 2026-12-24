@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zoomfactor van werkblad controleren
 
 ## Invoering
@@ -160,11 +154,3 @@ Je kunt het downloaden van [deze link](https://releases.aspose.com/cells/net/).
 
 ### Hoe krijg ik ondersteuning voor Aspose.Cells?
 Ondersteuning is beschikbaar via het communityforum [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

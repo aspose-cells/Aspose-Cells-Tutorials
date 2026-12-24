@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrakce OLE objektů ze souboru aplikace Excel pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -196,11 +189,3 @@ Chcete-li dále prozkoumat možnosti Aspose.Cells, zvažte experimentování s d
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu jste nyní vybaveni k tomu, abyste s jistotou zvládali vložené objekty v souborech Excelu pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

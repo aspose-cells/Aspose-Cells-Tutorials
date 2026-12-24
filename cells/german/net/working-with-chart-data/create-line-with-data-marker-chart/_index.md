@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie ein Liniendiagramm mit Datenmarkierungen
 
 ## Einführung
@@ -204,11 +198,3 @@ Ja, Sie können Diagramme direkt als Bilder exportieren, indem Sie `Chart.ToImag
 
 ### Unterstützt Aspose.Cells 3D-Diagramme?  
 Ja, Aspose.Cells unterstützt eine Vielzahl von Diagrammtypen, einschließlich 3D-Diagrammen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

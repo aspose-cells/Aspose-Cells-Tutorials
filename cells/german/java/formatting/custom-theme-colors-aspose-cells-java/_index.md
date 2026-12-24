@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Benutzerdefinierte Designfarben in Aspose.Cells Java beherrschen: Ein umfassendes Tutorial
 ## Einführung
 Möchten Sie die Optik Ihrer Excel-Berichte durch benutzerdefinierte Designfarben verbessern? Mit Aspose.Cells für Java ist die Erstellung eines personalisierten Farbschemas einfach und effektiv. Dieses Tutorial führt Sie durch die programmgesteuerte Einrichtung und Anwendung benutzerdefinierter Designfarben mit Java. In dieser Schritt-für-Schritt-Anleitung lernen Sie, wie Sie die Ästhetik Ihrer Tabellen mühelos verbessern.
@@ -133,11 +126,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie benutzerdefinierte Designfarben in
 - Kaufen Sie eine Lizenz: [Kaufseite](https://purchase.aspose.com/buy)
 - Kostenlose Testversion: [Testen Sie Aspose kostenlos](https://releases.aspose.com/cells/java/)
 - Temporäre Lizenz: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

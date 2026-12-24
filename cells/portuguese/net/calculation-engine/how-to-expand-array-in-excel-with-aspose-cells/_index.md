@@ -49,10 +49,6 @@ title: Como expandir uma matriz no Excel com Aspose.Cells
 url: /pt/net/calculation-engine/how-to-expand-array-in-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como expandir array no Excel com Aspose.Cells
 
 Se você precisa **como expandir array** em uma planilha Excel a partir de C#, este tutorial mostra os passos exatos. Você criará um workbook Excel, usará funções de array dinâmico como `EXPAND` e `REDUCE`, aplicará um acumulador **lambda**, e finalmente **escrever arquivo Excel** para o disco. A abordagem funciona com Aspose.Cells 23.10 ou posterior e não requer instalação manual do Excel.
@@ -195,8 +191,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como criar workbook Excel C# com uma fórmula de array dinâmico](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [Como expandir array no Excel e preencher um modelo](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
 - [Como Expandir Array em C# com Aspose.Cells – Guia passo a passo](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

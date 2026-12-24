@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастерство настройки диаграмм с помощью Aspose.Cells: отображение диапазонов ячеек в виде меток данных
 
 ## Введение
@@ -164,11 +157,3 @@ Console.WriteLine("ShowCellRangeAsDataLabels executed successfully.");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Погрузитесь в документацию и предоставленные ресурсы, чтобы еще больше улучшить свои навыки работы с Aspose.Cells для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

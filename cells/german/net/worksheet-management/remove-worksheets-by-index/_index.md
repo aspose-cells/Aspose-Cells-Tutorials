@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Entfernen Sie Arbeitsblätter nach Index mit Aspose.Cells
 
 ## Einführung
@@ -87,12 +81,3 @@ Nein, sobald ein Arbeitsblatt entfernt wird, wird es dauerhaft aus dieser Arbeit
 Ja, Aspose.Cells kann mehrere Dateiformate verarbeiten, darunter XLSX, CSV und PDF.
 ### Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?  
 Sie erhalten eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) zur Evaluierung, die für eine begrenzte Zeit die volle Funktionalität bietet.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

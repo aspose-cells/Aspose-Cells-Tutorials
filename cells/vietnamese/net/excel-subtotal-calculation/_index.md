@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tổng phụ và phép tính Excel
 
 ## Giới thiệu
@@ -34,11 +28,3 @@ Bạn đã bao giờ tự hỏi công thức khó chịu đó lấy dữ liệu 
 Tìm hiểu cách tạo tổng phụ trong Excel bằng Aspose.Cells cho .NET với hướng dẫn từng bước dễ dàng này.
 ### [Theo dõi tiền lệ trong Excel](./tracing-precedents-in-excel/)
 Tìm hiểu cách theo dõi các tiền lệ trong Excel bằng Aspose.Cells cho .NET! Khám phá hướng dẫn mã từng bước giúp nâng cao kỹ năng sử dụng bảng tính của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Реализовать пользовательский размер бумаги на рабочем листе для рендеринга
 
 ## Введение
@@ -95,11 +89,3 @@ Aspose.Cells для .NET — это мощная библиотека, кото�
 Aspose.Cells предлагает бесплатную пробную версию; однако для продолжения использования после пробного периода требуется покупка лицензии. Вы можете изучить больше [здесь](https://purchase.aspose.com/buy).
 ### Где я могу получить поддержку, если у меня возникнут проблемы?
 Вы можете получить поддержку и взаимодействовать с сообществом на [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

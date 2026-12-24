@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datenvalidierungsregeln
-
 
 ## Grundlegendes zu Datenvalidierungsregeln
 Datenvalidierungsregeln sind ein entscheidender Aspekt bei der Erstellung und Verwaltung von Excel-Tabellen. Mit Aspose.Cells für Java verbessern Sie Ihre Excel-Kenntnisse und gewährleisten mühelos Datengenauigkeit. In dieser Tutorial-Reihe tauchen wir tief in die Welt der Datenvalidierungsregeln ein und führen Sie Schritt für Schritt durch den Prozess.
@@ -44,11 +37,3 @@ Lernen Sie die Datenvalidierung in Excel mit Aspose.Cells für Java. Implementie
 Erfahren Sie, wie Sie bedingte Datenvalidierung mit Aspose.Cells für Java implementieren. Schritt-für-Schritt-Anleitung mit Quellcode für die präzise Datenverarbeitung in Excel-Tabellen.
 ### [Eingabenachricht bei der Datenvalidierung](./input-message-in-data-validation/)
 Erfahren Sie, wie Sie die Datenvalidierung in Excel mit Aspose.Cells für Java verbessern. Schritt-für-Schritt-Anleitung mit Codebeispielen zur Verbesserung der Datengenauigkeit und Benutzerführung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

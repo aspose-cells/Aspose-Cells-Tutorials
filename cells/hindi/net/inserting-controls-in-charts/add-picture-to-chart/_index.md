@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट में चित्र जोड़ें
 
 ## परिचय
@@ -166,11 +160,3 @@ Aspose.Cells निःशुल्क परीक्षण प्रदान �
 
 ### मैं और अधिक उदाहरण कहां पा सकता हूं?
 इसकी जाँच पड़ताल करो [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/) अधिक विस्तृत उदाहरण और कार्यक्षमताओं के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

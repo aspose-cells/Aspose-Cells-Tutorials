@@ -25,10 +25,6 @@ title: Excel‑Arbeitsmappe in C# erstellen – Schritt‑für‑Schritt‑Anlei
 url: /de/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe in C# erstellen – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie schon einmal **Excel workbook C#**‑Code schreiben müssen, der Formeln einfügt und die Datei speichert, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein. In diesem Tutorial gehen wir ein komplettes, ausführbares Beispiel durch, das zeigt, **wie man expand verwendet**, **wie man den Kotangens berechnet** und genau **wie man eine Formel in eine Zelle schreibt** mit der beliebten Aspose.Cells‑Bibliothek. Am Ende haben Sie eine .xlsx, die Sie in Excel öffnen und die Ergebnisse sofort sehen können.
@@ -217,8 +213,3 @@ Als Nächstes könnten Sie erkunden:
 * Die Arbeitsmappe in PDF oder CSV exportieren für Reporting‑Pipelines.
 
 Probieren Sie diese Ideen aus, experimentieren Sie mit anderen Excel‑Funktionen und lassen Sie die Automatisierung die schwere Arbeit übernehmen. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

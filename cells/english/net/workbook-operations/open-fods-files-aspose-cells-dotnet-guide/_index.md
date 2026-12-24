@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering FODS File Management in .NET with Aspose.Cells: A Comprehensive Guide
 ## Introduction
 Handling Flat OPC Document Structure (FODS) files can be challenging in .NET applications, especially with the growing need for industrial automation. This guide provides a detailed walkthrough on using Aspose.Cells for .NET to open and manage FODS files efficiently.
@@ -110,11 +103,3 @@ Ready to take your skills to the next level? Try implementing these techniques i
 - **Free Trial**: [Try Aspose.Cells for Free](https://releases.aspose.com/cells/net/)
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/) 
 By following this guide, you are now equipped to efficiently open and manage FODS files with Aspose.Cells for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak zaimplementować niestandardową fabrykę MemoryStream w .NET za pomocą Aspose.Cells
 
 ## Wstęp
@@ -199,11 +192,3 @@ Zachęcamy do wypróbowania tych rozwiązań w swoich projektach. Miłego kodowa
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu przewodnikowi będziesz na dobrej drodze do opanowania obsługi niestandardowych funkcji. `MemoryStream` implementacje w aplikacjach .NET z Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

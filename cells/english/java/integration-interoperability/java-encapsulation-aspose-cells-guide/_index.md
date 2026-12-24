@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementing Encapsulated Data Objects in Java with Aspose.Cells
 
 ## Introduction
@@ -224,11 +217,3 @@ By following this guide, you've learned how to create encapsulated data objects 
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Feel free to explore these resources for more information and support.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

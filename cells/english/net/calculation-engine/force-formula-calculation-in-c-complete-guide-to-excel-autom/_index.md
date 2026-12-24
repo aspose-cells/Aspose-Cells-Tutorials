@@ -24,10 +24,6 @@ title: Force Formula Calculation in C# – Complete Guide to Excel Automation
 url: /net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Force Formula Calculation in C# – Complete Guide to Excel Automation
 
 Ever needed to **force formula calculation** in an Excel file generated from C# but weren’t sure where to start? You’re not alone. Many developers hit a wall when they want to *calculate Excel formulas* on the fly, especially with newer Office‑365 functions like `REDUCE` or when turning a Markdown document into a spreadsheet.  
@@ -256,8 +252,3 @@ Give it a spin, tweak the formulas, swap out the Markdown source, and you’ll h
 ![force formula calculation diagram](force-formula-calculation.png "Diagram illustrating force formula calculation process")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

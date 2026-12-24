@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลข้อมูลโดยใช้ฟังก์ชันในตัวใน Excel
 
 ## การแนะนำ
@@ -115,11 +109,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีที่�
 ไม่ Aspose.Cells ทำงานแยกจาก Microsoft Excel
 ### ฉันจะสนับสนุนการสอบถามเกี่ยวกับ Aspose.Cells ได้อย่างไร
 คุณสามารถโพสต์คำถามของคุณได้ใน [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

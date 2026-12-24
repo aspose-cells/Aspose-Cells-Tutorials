@@ -23,10 +23,6 @@ title: 'Xuất dữ liệu sang Excel: Đổ dữ liệu vào mẫu từ một m
 url: /vi/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Dữ Liệu ra Excel: Đổ Dữ Liệu vào Mẫu từ Mảng trong C#
 
 Bạn đã bao giờ **xuất dữ liệu ra Excel** nhưng không biết làm sao biến một mảng đơn giản thành một workbook được định dạng đẹp mắt? Bạn không phải là người duy nhất—hầu hết các nhà phát triển đều gặp khó khăn này khi lần đầu chia sẻ dữ liệu với những người không chuyên. Tin tốt là chỉ với vài dòng C# bạn có thể **tải một mẫu Excel**, chèn dữ liệu vào, và ngay lập tức **tạo một báo cáo Excel** trông chuyên nghiệp.
@@ -227,8 +223,3 @@ Chúng ta vừa đi qua một giải pháp hoàn chỉnh để **xuất dữ li�
 Tiếp theo bạn muốn làm gì? Hãy thử thay thế kiểu ẩn danh bằng một lớp `Order` thực tế, thêm các marker phức tạp hơn như `${OrderDate:MM/dd/yyyy}`, hoặc tích hợp logic này vào một Web API trả về file theo yêu cầu. Mẫu này cũng áp dụng cho hoá đơn, bảng tồn kho, hoặc bất kỳ đầu ra dạng bảng nào bạn cần chia sẻ.
 
 Có câu hỏi hay kịch bản khó? Để lại bình luận bên dưới, và chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

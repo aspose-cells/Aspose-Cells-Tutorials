@@ -65,10 +65,6 @@ title: Hogyan töröljünk sorokat egy Excel táblából C#-val
 url: /hu/net/row-and-column-management/how-to-delete-rows-from-excel-table-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel táblázat sorainak törlése C#‑ban – teljes programozási útmutató
 
 Ha **sorokat kell törölni egy Excel táblázatból** egy .xlsx fájlban, ez a tutorial pontosan megmutatja, hogyan teheted ezt C#‑ban. Egy tömör, futtatható példát láthatsz, amely betölti az Excel munkafüzetet, eltávolítja a megadott sorokat az első táblázatból, és elmenti az eredményt. A megközelítés a népszerű Aspose.Cells könyvtárral működik, és más .NET Excel API‑kra is adaptálható.
@@ -271,8 +267,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Excel fájl betöltése C# – Hogyan töröljünk sorokat és távolítsunk el konkrét sorokat](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
 - [Hogyan szúrjunk be és töröljünk sorokat Excelben az Aspose.Cells for .NET‑vel: Átfogó útmutató](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Hogyan töröljünk üres sorokat Excelben az Aspose.Cells .NET‑vel az adat tisztításához](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

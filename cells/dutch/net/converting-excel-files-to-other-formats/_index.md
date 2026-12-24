@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-bestanden converteren naar andere formaten
 
 ## Invoering
@@ -166,10 +160,3 @@ Leer hoe u een werkmap als CSV opslaat en Excel-gegevens exporteert naar TXT met
 Leer hoe u Excel-werkbladen opslaat als TXT-bestanden met Aspose.Cells in C#.
 
 ### [Word maken vanuit Excel – Snelle C#-gids](./create-word-from-excel-quick-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

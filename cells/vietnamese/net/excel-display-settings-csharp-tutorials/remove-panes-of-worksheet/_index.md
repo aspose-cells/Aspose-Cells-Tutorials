@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa các ô của bảng tính
 
 ## Giới thiệu
@@ -128,11 +122,3 @@ Bạn có thể truy cập tài liệu [đây](https://reference.aspose.com/cell
 
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Cells?
 Để được hỗ trợ, bạn có thể truy cập diễn đàn Aspose tại đây [liên kết](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: XLSB Çalışma Kitabını Programlı Olarak Oluşturun – Tam Java Rehb
 url: /tr/java/workbook-operations/create-xlsb-workbook-programmatically-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSB Çalışma Kitabını Programlı Olarak Oluşturma – Tam Java Rehberi
 
 Excel'i açmadan **XLSB çalışma kitabını programlı olarak oluşturmayı** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, ek meta veriler taşıyan bir ikili Excel dosyasına ihtiyaç duyduklarında—örneğin proje kimlikleri, sahipler veya herhangi bir özel işaret—tamamen kod‑ilk yaklaşımıyla çalışmak zorunda kaldıklarında bir engelle karşılaşıyor.  
@@ -187,14 +183,8 @@ Bir sonraki meydan okumaya hazır mısınız? İkinci bir çalışma sayfası ek
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalarla tam çalışan kod örnekleri içerir.
 
 - [Create Workbook and Set Custom Paper Size Using Aspose.Cells for Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

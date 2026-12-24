@@ -51,10 +51,6 @@ title: Hur man genererar dynamiska bladnamn i Excel med Java
 url: /sv/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man genererar dynamiska bladnamn i Excel med Java
 
 Om du behöver **dynamiska bladnamn** när du fyller i en Excel‑mall i Java, guidar den här handledningen dig genom hela processen. Du kommer att se hur du *genererar flera blad* från en samling data, och hur varje blad automatiskt får ett unikt namn. I slutet har du ett körbart exempel som skapar blad från data och sparar resultatet med önskad namngivningskonvention.
@@ -216,8 +212,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Master Dynamic Excel Sheets in Java with Aspose.Cells: A Comprehensive Guide](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamic Excel Sheets Aspose Cells Java Guide](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

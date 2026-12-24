@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 차트의 텍스트 상자를 사용자 지정하는 방법
 
 ## 소개
@@ -156,12 +149,3 @@ Excel 차트에 텍스트 상자 컨트롤을 추가하면 데이터 표현의 �
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/cells/9)
 
 이 단계들을 구현하면 Aspose.Cells for .NET을 효과적으로 활용하여 사용자 지정 텍스트 상자 컨트롤로 Excel 차트 프레젠테이션을 더욱 향상할 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

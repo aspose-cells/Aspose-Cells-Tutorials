@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells implementeren voor Java: stijlgebaseerde celzoekopdrachten in Excel onder de knie krijgen
 
 ## Invoering
@@ -191,12 +184,3 @@ A4: Zorg ervoor dat de celstijlen exact overeenkomen en dat het werkblad correct
 A5: Gebruik de `save()` methode op een `Workbook` object, waarbij het uitvoerpad wordt opgegeven.
 
 Voor meer informatie kunt u terecht op [Officiële documentatie van Aspose](https://reference.aspose.com/cells/java/), of als u specifieke vragen heeft, neem dan contact op met hun [ondersteuningsforum](https://forum.aspose.com/c/cells/9)Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

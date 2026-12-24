@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # محاذاة وتنسيق بيانات Excel
 
 ## مقدمة
@@ -39,11 +33,3 @@
 تعرّف على كيفية تغيير محاذاة خلايا Excel دون فقدان التنسيق باستخدام Aspose.Cells لـ .NET. اتبع دليلنا الشامل خطوة بخطوة للتحكم السلس.
 ### [كيفية لف النص في Excel: لف النص داخل الخلية، ضبط تلقائي وحفظ](./how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/)
 تعلم كيفية لف النص داخل خلايا Excel، ضبط العرض تلقائيًا وحفظ الملف باستخدام Aspose.Cells لـ .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में पूर्ववर्ती उदाहरणों का अनुरेखण
 
 ## परिचय
@@ -94,12 +88,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जिसका उ�
 हां, Aspose.Cells .NET कोर का समर्थन करता है, इसलिए आप इसे विभिन्न .NET फ्रेमवर्क में उपयोग कर सकते हैं।
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?  
 आप यहाँ से सहायता प्राप्त कर सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

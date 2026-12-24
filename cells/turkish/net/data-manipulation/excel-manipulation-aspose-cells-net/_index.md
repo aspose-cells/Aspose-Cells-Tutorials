@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel Dosya İşlemede Ustalaşma
 
 ## giriiş
@@ -157,11 +150,3 @@ A5: Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk de
 - **Satın almak:** Lisans satın almak için şu adresi ziyaret edin: [Aspose Satın Alma Portalı](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme:** Ücretsiz denemeyle başlayın [Aspose Ücretsiz Denemeler](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans:** Geçici bir lisans alın [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

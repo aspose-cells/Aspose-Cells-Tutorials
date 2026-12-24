@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta proprietà personalizzate in PDF da Excel
 
 ## Introduzione
@@ -100,11 +94,3 @@ Per l'uso commerciale è richiesta una licenza, ma è anche possibile provare il
 Puoi trovare supporto dalla community e porre domande nel forum Aspose [Qui](https://forum.aspose.com/c/cells/9).
 ### Posso personalizzare l'output PDF salvato?
 Assolutamente! Il `PdfSaveOptions` La classe fornisce varie proprietà che consentono una personalizzazione dettagliata dell'output PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ title: Hướng dẫn Excel master-detail – điền mẫu bằng Smart Markers
 url: /vi/net/smart-markers-dynamic-data/master-detail-excel-guide-populate-templates-with-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # master detail excel – Điền dữ liệu vào mẫu Excel bằng Smart Markers
 
 Bạn đã bao giờ tự hỏi làm sao để **master detail excel** báo cáo mà không phải sao chép‑dán thủ công? Bạn không phải là người duy nhất. Ở nhiều doanh nghiệp, nhu cầu tạo báo cáo master‑detail—ví dụ hoá đơn có các mục chi tiết hoặc danh mục sản phẩm kèm thông số—là công việc hằng ngày. Tin tốt? Chỉ với vài dòng C# bạn có thể **populate excel template** tự động, để Smart Markers thực hiện phần việc nặng.
@@ -250,8 +246,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Master Dynamic Excel Reporting: Smart Markers & Charts with Aspose.Cells for .NET](/cells/english/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
 - [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

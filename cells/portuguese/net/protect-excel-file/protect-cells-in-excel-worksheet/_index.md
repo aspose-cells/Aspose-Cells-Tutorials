@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteger células na planilha do Excel
 
 ## Introdução
@@ -165,11 +159,3 @@ A documentação pode ser encontrada [aqui](https://reference.aspose.com/cells/n
 
 ### Em quais formatos de arquivo posso salvar arquivos do Excel?
 O Aspose.Cells suporta vários formatos, incluindo XLSX, XLS, CSV e muito mais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ανακτήσετε εκδόσεις αρχείων Excel χρησιμοποιώντας το Aspose.Cells για Java: Οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -225,11 +218,3 @@ public class ExcelVersionDemo {
    - Ναι, μπορείτε να χρησιμοποιήσετε `Workbook` με ένα `LoadOptions` αντίρρηση για τον καθορισμό κωδικών πρόσβασης.
 3. **Ποιες είναι μερικές συνηθισμένες παγίδες κατά την εργασία με διαφορετικές εκδόσεις του Excel;**
    - Λάβετε υπόψη τις διαφορές στις προδιαγραφές μορφής αρχείων μεταξύ των εκδόσεων, όπως ο χειρισμός έργων VBA ή μακροεντολών.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

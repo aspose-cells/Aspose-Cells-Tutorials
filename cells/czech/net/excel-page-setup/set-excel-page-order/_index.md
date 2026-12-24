@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení pořadí stránek v Excelu
 
 ## Zavedení
@@ -59,7 +53,6 @@ string dataDir = @"C:\Users\YourUsername\Desktop\ExcelFiles\";
 
 ## Krok 2: Vytvořte nový sešit
 
-
 Dále musíme vytvořit nový objekt sešitu. Tento objekt bude sloužit jako plátno pro práci.
 
 Zde je návod, jak si můžete vytvořit sešit:
@@ -71,7 +64,6 @@ Workbook workbook = new Workbook();
 Tento řádek inicializuje novou instanci třídy `Workbook` třída, která je základním prvkem pro práci s excelovými soubory v Aspose.Cells.
 
 ## Krok 3: Otevřete Nastavení stránky
-
 
 Nyní potřebujeme přístup k `PageSetup` vlastnost listu. To vám umožní upravit způsob tisku stránek.
 
@@ -85,7 +77,6 @@ Zde, `workbook.Worksheets[0]` odkazuje na první list ve vašem sešitu. `PageSe
 
 ## Krok 4: Nastavení pořadí tisku
 
-
 S `PageSetup` objekt, je čas sdělit Excelu, jak chcete stránky vytisknout. Máte možnost nastavit pořadí buď „Přes, pak dolů“, nebo „Dolů, pak přes“.
 
 Zde je kód pro nastavení pořadí tisku:
@@ -97,7 +88,6 @@ pageSetup.Order = PrintOrderType.OverThenDown;
 V tomto příkladu výběrem `PrintOrderType.OverThenDown` znamená, že Excel vytiskne stránky shora dolů pro každý sloupec a poté přejde k dalšímu sloupci. Můžete také zvolit `PrintOrderType.DownThenOver` pokud preferujete jiné uspořádání.
 
 ## Krok 5: Uložení sešitu
-
 
 Konečně je čas uložit si práci! Tento krok zajistí, že všechna vaše úpravy budou uložena pro budoucí použití.
 
@@ -129,11 +119,3 @@ Pro pořadí tisku stránek si můžete vybrat mezi možnostmi „Přes a pak do
 
 ### Kde najdu další příklady použití Aspose.Cells?
 Další příklady a funkce si můžete prohlédnout v [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

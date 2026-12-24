@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программная установка границы в Excel
 
 ## Введение
@@ -157,11 +151,3 @@ workbook.Save(dataDir + "output.xlsx");
 
 ### Где я могу получить поддержку, если у меня возникнут проблемы?  
 По любым вопросам или проблемам, с которыми вы столкнулись, вы можете посетить форум поддержки Aspose: [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

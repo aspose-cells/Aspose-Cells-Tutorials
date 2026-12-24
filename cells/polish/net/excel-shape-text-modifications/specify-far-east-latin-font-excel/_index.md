@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Określ czcionkę Dalekiego Wschodu i Łacińską w programie Excel
 
 ## Wstęp
@@ -107,11 +101,3 @@ Tak, Aspose oferuje bezpłatny okres próbny. Możesz [pobierz tutaj](https://re
 Możesz poprosić o wsparcie i znaleźć cenne zasoby na [Fora Aspose](https://forum.aspose.com/c/cells/9).
 ### Gdzie mogę kupić Aspose.Cells?
 Możesz zakupić Aspose.Cells bezpośrednio od [Strona internetowa Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

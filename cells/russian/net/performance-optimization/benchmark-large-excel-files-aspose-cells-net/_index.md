@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Сравнительный анализ загрузки больших файлов Excel с использованием Aspose.Cells .NET
 
 ## Введение
@@ -192,12 +185,3 @@ Aspose.Cells может интегрироваться с базами данн�
 - **Форум поддержки:** [Посетите службу поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Теперь, когда вы обладаете знаниями о том, как проводить сравнительный анализ больших файлов Excel с помощью Aspose.Cells для .NET, попробуйте этот инструмент и посмотрите, как он может оптимизировать ваши задачи по обработке данных!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение исходных данных сводной таблицы программным способом в .NET
 
 ## Введение
@@ -113,11 +107,3 @@ Aspose.Cells — это мощная библиотека .NET для работ
 Aspose.Cells предлагает бесплатную пробную версию, но для полной функциональности вам придется приобрести лицензию. Подробности вы можете найти [здесь](https://purchase.aspose.com/buy).
 ### Где я могу найти больше примеров и поддержки?
 Для получения дополнительных примеров и поддержки посетите [Документация Aspose.Cells](https://reference.aspose.com/cells/net/) и их форум сообщества [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

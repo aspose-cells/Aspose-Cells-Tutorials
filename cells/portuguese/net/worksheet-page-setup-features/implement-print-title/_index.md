@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar Imprimir Título na Planilha
 
 ## Introdução
@@ -79,11 +73,3 @@ Você pode verificar a documentação [aqui](https://reference.aspose.com/cells/
 Você pode baixá-lo de [este link](https://releases.aspose.com/cells/net/).
 ### Existe uma maneira de obter suporte para o Aspose.Cells?
 Sim, para obter suporte, você pode visitar o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para assistência.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

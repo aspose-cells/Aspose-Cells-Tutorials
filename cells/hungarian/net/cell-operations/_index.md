@@ -5,13 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cellaműveletek az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -105,11 +98,3 @@ Sajátítsa el a megosztott Excel-munkafüzetek módosítási előzménynaplóin
 ### [Excel olvasása és írása C# – Teljes útmutató az Excel cellák olvasásához és írásához](./read-write-excel-c-complete-guide-to-reading-and-writing-exc/)
 ### [Hogyan írjunk dátumot Excelbe C#-ban – Teljes programozási útmutató](./how-to-write-date-excel-in-c-complete-programming-guide/)
 Ismerje meg, hogyan írhat dátumértékeket Excel cellákba C#-ban az Aspose.Cells for .NET segítségével, lépésről lépésre példákkal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

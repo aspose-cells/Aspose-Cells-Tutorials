@@ -65,10 +65,6 @@ title: كيفية حساب القاطع في إكسل – دليل كامل
 url: /ar/java/formulas-functions/how-to-calculate-cotangent-in-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حساب الظل المقلوب (Cotangent) في Excel – دليل كامل
 
 هل تساءلت يومًا **كيف تحسب الظل المقلوب في Excel** دون الحاجة إلى آلة حاسبة علمية؟ لست وحدك. سواء كنت تبني نموذجًا ماليًا، أو ورقة عمل في الفيزياء، أو مجرد محب للعب بالثلثيات، فإن إتقان دالة الظل المقلوب في Excel يمكن أن يوفر لك الكثير من الوقت.
@@ -274,8 +270,3 @@ Cotangent of π/4 (B1): " + cells.get("B1").getStringValue());
 - [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [How to Set Language in Excel Files Using Aspose.Cells .NET for Multilingual Support](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

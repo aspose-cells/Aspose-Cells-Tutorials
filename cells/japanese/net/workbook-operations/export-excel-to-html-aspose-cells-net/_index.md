@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用してフレーム スクリプトなしで Excel を HTML にエクスポートする
 
 ## 導入
@@ -160,12 +153,3 @@ Console.WriteLine("HtmlExportFrameScripts executed successfully.");
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 これらのリソースがあれば、あらゆる課題に対処し、Aspose.Cells for .NET を最大限に活用できるようになります。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

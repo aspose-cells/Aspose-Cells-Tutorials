@@ -24,10 +24,6 @@ title: C# ile Excel'de filtre oklarını gizleme – Tam Kılavuz
 url: /tr/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hide filter arrows excel with C# – Tam Kılavuz
 
 Hiç **hide filter arrows excel**'i manuel olarak her sütuna tıklamadan gizlemeyi düşündünüz mü? Tek başınıza değilsiniz—bu küçük açılır oklar, bir çalışma sayfasını rapora gömünce ya da dosyayı teknik olmayan kullanıcılarla paylaştığınızda gürültülü olabilir. İyi haber şu ki, sadece birkaç satır C# kodu ile programatik olarak kapatabilirsiniz.
@@ -241,8 +237,3 @@ Buradan, toplu veri çıkarımı için **load excel file c#** gibi ilgili konula
 Kodlamaktan keyif alın, ve elektronik tablolarınız düzenli kalsın! 
 
 ![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

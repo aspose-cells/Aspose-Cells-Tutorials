@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Inaktivera felkontrollen "Text som siffror" i Excel med Aspose.Cells för .NET
 
 ## Introduktion
@@ -175,12 +168,3 @@ A5: Besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9) för hjälp
 - **Gratis provperiod**: Testa det med en [Gratis provlicens](https://releases.aspose.com/cells/net/)
 
 Börja implementera Aspose.Cells för .NET idag för att effektivisera dina automatiseringsuppgifter i Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

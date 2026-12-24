@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # JavaでAspose.Cellsを使用してExcelのページ余白を設定する方法
 
 ## 導入
@@ -173,11 +166,3 @@ Aspose.Cells Java を使用する場合は、パフォーマンスを最適化�
    - 高いパフォーマンスとさまざまな Excel 形式のサポートを備えた包括的な機能を提供し、さまざまなニーズに柔軟に対応します。
 5. **プロジェクト内の依存関係の不足に関連するエラーを解決するにはどうすればよいですか?**
    - ビルド構成 (Maven または Gradle) に Aspose.Cells の正しい依存関係エントリが含まれていることを確認します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

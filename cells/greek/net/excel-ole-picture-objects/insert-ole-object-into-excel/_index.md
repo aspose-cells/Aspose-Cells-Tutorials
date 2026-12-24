@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή αντικειμένου OLE στο Excel
 
 ## Εισαγωγή
@@ -132,11 +126,3 @@ workbook.Save(dataDir + "output.out.xls");
 Το Aspose.Cells για .NET έχει σχεδιαστεί κυρίως για την πλατφόρμα .NET. Ωστόσο, η λειτουργικότητα ενδέχεται να διαφέρει σε διαφορετικά περιβάλλοντα Windows, Mac ή cloud.
 ### Πώς μπορώ να λάβω βοήθεια εάν αντιμετωπίσω προβλήματα;
 Μπορείτε να έχετε πρόσβαση στην υποστήριξη μέσω του [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) όπου οι προγραμματιστές μοιράζονται πληροφορίες και λύσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

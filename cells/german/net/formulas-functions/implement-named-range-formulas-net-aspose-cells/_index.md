@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie benannte Bereichsformeln in .NET mit Aspose.Cells
 
 ## Einführung
@@ -174,12 +167,3 @@ Sie haben nun gelernt, wie Sie benannte Bereichsformeln in einem lokalisierten K
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Bringen Sie Ihre Excel-Automatisierung auf die nächste Stufe, indem Sie noch heute benannte Bereichsformeln mit Aspose.Cells für .NET implementieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

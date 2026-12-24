@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تصفية المخططات من مصنفات Excel باستخدام Aspose.Cells .NET لتحسين معالجة البيانات
 
 ## مقدمة
@@ -165,11 +158,3 @@ workbook.Save(outputDir + "outputFilteringObjects.pdf", pOptions);
 - **التوثيق:** استكشف الأدلة في [وثائق Aspose](https://reference.aspose.com/cells/net/).
 - **تحميل:** احصل على أحدث إصدار من Aspose.Cells من [إصدارات Aspose](https://releases.aspose.com/cells/net/).
 - **الشراء والتجربة:** فكر في الشراء أو التجربة المجانية عبر [شراء Aspose](https://purchase.aspose.com/buy) و [نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

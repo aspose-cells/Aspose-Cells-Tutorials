@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Utilize Smart Markers for Dynamic Data in Worksheets
 
 Welcome to the definitive guide on harnessing the power of Aspose.Cells for Java to implement smart markers and access worksheets seamlessly. In this tutorial, we'll explore how you can automate Excel file generation with dynamic data using Aspose.Cells' robust features.
@@ -209,11 +202,3 @@ A5: Visit the [Aspose documentation](https://reference.aspose.com/cells/java/) f
 - **Free Trial**: [Trial Downloads](https://releases.aspose.com/cells/java/)
 - **Temporary License**: [Get Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose Support](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

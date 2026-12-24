@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bereiche des Arbeitsblatts entfernen
 
 ## Einführung
@@ -128,11 +122,3 @@ Sie können auf die Dokumentation zugreifen [Hier](https://reference.aspose.com/
 
 ### Wie erhalte ich Support für Aspose.Cells?
 Für Unterstützung können Sie das Aspose-Forum unter diesem Link besuchen. [Link](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Tabel Pivot di Java dengan Aspose.Cells
 
 ## Bevezetés
@@ -218,11 +211,3 @@ A: Muat hanya lembar kerja yang diperlukan atau gunakan API streaming untuk memp
 
 **T: Apa saja kendala umum saat mengonfigurasi tabel pivot di Java menggunakan Aspose.Cells?
 V:** Pastikan indeks dan posisi yang benar telah ditetapkan untuk menghindari kesalahan perhitungan. Selalu uji konfigurasi Anda dengan data sampel sebelum menerapkannya ke buku kerja produksi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

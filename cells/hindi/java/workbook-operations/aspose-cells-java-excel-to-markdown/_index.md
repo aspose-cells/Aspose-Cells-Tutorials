@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java के लिए Aspose.Cells के साथ Excel को Markdown के रूप में कैसे लोड और सेव करें
 
 ## परिचय
@@ -136,11 +129,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - **दस्तावेज़ीकरण:** विस्तृत मार्गदर्शिकाएँ यहाँ देखें [एस्पोज सेल्स दस्तावेज़ीकरण](https://reference.aspose.com/cells/java/).
 - **डाउनलोड करना:** नवीनतम संस्करण प्राप्त करें [एस्पोज रिलीज](https://releases.aspose.com/cells/java/).
 - **खरीद और समर्थन:** खरीदारी और समर्थन संबंधी प्रश्नों के लिए, यहां जाएं [Aspose खरीद](https://purchase.aspose.com/buy) और [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

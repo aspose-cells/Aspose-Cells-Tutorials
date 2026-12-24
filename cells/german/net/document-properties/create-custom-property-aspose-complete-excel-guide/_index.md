@@ -51,10 +51,6 @@ title: Benutzerdefinierte Eigenschaft in Aspose erstellen – Vollständiger Exc
 url: /de/net/document-properties/create-custom-property-aspose-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom Property Aspose erstellen – Vollständiger Excel‑Leitfaden
 
 Haben Sie sich schon einmal gefragt, wie man **custom property aspose** für eine Excel‑Arbeitsmappe erstellt, ohne VBA zu verwenden? Sie sind nicht allein. In vielen Reporting‑Szenarien muss ein Blatt mit einer *ReportId* oder anderen Metadaten versehen werden, die direkt in der Datei gespeichert werden. Glücklicherweise macht Aspose.Cells das ganz einfach, und in diesem Tutorial sehen Sie genau, wie man custom property excel hinzufügt, den custom property‑Wert abruft und sogar eine Excel‑Datei mit Aspose in wenigen Zeilen C# liest.
@@ -194,14 +190,8 @@ Probieren Sie es in Ihrem nächsten Reporting‑Projekt aus – Ihr zukünftiges
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Excel Workbook Property Management Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 특정 명명된 범위에 액세스
 
 ## 소개
@@ -67,11 +61,3 @@ Aspose.Cells의 무료 평가판을 웹사이트에서 다운로드할 수 있�
 네, Aspose.Cells는 .xls, .xlsx 등 다양한 형식을 지원합니다.
 ### Aspose.Cells에 대한 지원은 어디에서 받을 수 있나요?  
 Aspose.Cells에 대한 지원은 다음에서 찾을 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

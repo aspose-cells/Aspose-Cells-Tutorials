@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells Java: Πώς να εισάγετε γραμμές σε βιβλία εργασίας του Excel
 
 ## Εισαγωγή
@@ -199,11 +192,3 @@ workbook.save(outDir + "InsertingARow_out.xls", SaveFormat.EXCEL_97_TO_2003);
 - **Υποστήριξη:** Συμμετέχετε σε συζητήσεις και ζητήστε βοήθεια [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells για Java σήμερα και φέρτε επανάσταση στον τρόπο που χειρίζεστε τα δεδομένα του Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

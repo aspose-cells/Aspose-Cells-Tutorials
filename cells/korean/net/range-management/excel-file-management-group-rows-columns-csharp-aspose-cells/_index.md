@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용한 Excel 파일 조작 마스터하기: 행 및 열 그룹화
 
 ## 소개
@@ -194,11 +187,3 @@ Aspose.Cells에서 행 및 열 그룹화를 완벽하게 활용하면 Excel 데�
 - **지원하다**: 도움이 필요하면 Aspose 커뮤니티 포럼에 가입하세요.
 
 Excel 파일 관리 실력을 한 단계 끌어올릴 준비가 되셨나요? 지금 바로 Aspose.Cells로 이 강력한 기능들을 구현해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

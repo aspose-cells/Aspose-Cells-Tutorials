@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إضافة المراجع في مشاريع VBA باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -142,11 +135,3 @@ using Aspose.Cells;
 - نسخة تجريبية مجانية: [ابدأ تجربة مجانية](https://releases.aspose.com/cells/net/)
 - رخصة مؤقتة: [اطلب هنا](https://purchase.aspose.com/temporary-license/)
 - منتدى الدعم: [مجتمع Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

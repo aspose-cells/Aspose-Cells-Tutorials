@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-táblázatok védelme az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -173,12 +166,3 @@ Készen állsz az Excel-táblázataid védelmére? Kezdd a mellékelt kódrészl
 További támogatásért csatlakozzon a [Aspose Közösségi Fórum](https://forum.aspose.com/c/cells/9) hogy kapcsolatba léphessen más felhasználókkal és szakértőkkel.
 
 Kezdje el az útját Excel-munkafüzetei biztonságossá tétele érdekében még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

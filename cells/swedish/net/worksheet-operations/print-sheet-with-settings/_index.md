@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skriv ut ark med ytterligare inställningar
 
 ## Introduktion
@@ -97,11 +91,3 @@ Aspose.Cells erbjuder en gratis provperiod, men för att få tillgång till alla
 Du kan justera utskriftsinställningar och alternativ via `ImageOrPrintOptions` och `PrinterSettings` klasser enligt dina krav.
 ### Var kan jag hitta support för Aspose.Cells?  
 Du kan söka hjälp från Aspose-communityn genom att besöka deras [supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

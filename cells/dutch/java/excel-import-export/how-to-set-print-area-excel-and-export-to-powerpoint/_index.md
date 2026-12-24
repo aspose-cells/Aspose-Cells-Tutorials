@@ -37,10 +37,6 @@ title: Hoe het afdrukgebied in Excel instellen en exporteren naar PowerPoint
 url: /nl/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe stel je het afdrukgebied in Excel in en exporteer je naar PowerPoint
 
 Als je **het afdrukgebied in Excel** moet instellen voordat je de gegevens in een slide‑deck deelt, laat deze tutorial je precies zien hoe. Je ziet hoe je het afdrukgebied configureert en vervolgens **Excel naar pptx exporteert** terwijl tekstvakken bewerkbaar blijven, zodat de resulterende PowerPoint klaar is voor verdere bewerking.
@@ -162,17 +158,10 @@ Door **het afdrukgebied in Excel** te beheersen, **Excel naar pptx te exporteren
 
 ---
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Hoe een afdrukgebied instellen in Excel met Aspose.Cells voor .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: حفظ إكسل كـ HTML – دليل شامل مع أمثلة الكو�
 url: /ar/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-with-code-samples/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ Excel كـ HTML – دليل كامل مع أمثلة الشيفرة
 
 هل تساءلت يومًا **كيف تحفظ Excel كـ HTML** دون فقدان التنسيق؟ ربما جربت النسخ واللصق من Excel إلى صفحة ويب وانتهى بك الأمر إلى فوضى من الجداول المكسورة. الخبر السار؟ ببضع أسطر من C# يمكنك تصدير مصنف *.xlsx* مباشرة إلى HTML نظيف، مع الحفاظ على الصفوف المجمدة، الأنماط، والصيغ كما هي.
@@ -286,8 +282,3 @@ namespace ExcelToHtmlDemo
 - [تصدير Excel إلى HTML باستخدام Aspose.Cells لـ .NET: دليل كامل](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [كيفية تصدير Excel إلى HTML مع خطوط الشبكة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [كيفية تصدير أنماط الحدود المتشابهة من Excel إلى HTML باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

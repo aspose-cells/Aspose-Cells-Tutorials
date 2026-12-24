@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Seitenumbrüche
 
 ## Einführung
@@ -35,11 +29,3 @@ Was ist, wenn Sie nur bestimmte Seitenumbrüche entfernen möchten? Hier hilft u
 | [Excel Seitenumbrüche hinzufügen](./excel-add-page-breaks/) | Erfahren Sie in dieser Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.Cells für .NET ganz einfach Seitenumbrüche in Excel einfügen. Optimieren Sie Ihre Tabellenkalkulationen. |  
 | [Excel Alle Seitenumbrüche löschen](./excel-clear-all-page-breaks/) | Entdecken Sie eine einfache Anleitung zum Löschen aller Seitenumbrüche in Excel mit Aspose.Cells für .NET. Folgen Sie unserer Schritt-für-Schritt-Anleitung für schnelle Ergebnisse. |  
 | [Excel: Bestimmten Seitenumbruch entfernen](./excel-remove-specific-page-break/) | Erfahren Sie in dieser umfassenden Schritt-für-Schritt-Anleitung ganz einfach, wie Sie mit Aspose.Cells für .NET bestimmte Seitenumbrüche aus Excel-Dateien entfernen. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

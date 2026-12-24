@@ -71,10 +71,6 @@ title: जावा का उपयोग करके सीमित मह�
 url: /hi/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा का उपयोग करके सीमित महत्वपूर्ण अंकों के साथ Excel को TXT में निर्यात करें
 
 यदि आपको **Excel को TXT में निर्यात** करने की आवश्यकता है और साथ ही महत्वपूर्ण अंकों की संख्या को नियंत्रित करना है, तो यह गाइड एक तैयार‑से‑चलाने वाला समाधान प्रदान करता है। आप देखेंगे कि अंकों को कैसे सेट करें, Excel को टेक्स्ट में कैसे बदलें, और एक ही कॉन्फ़िगरेशन परिवर्तन से आउटपुट को साफ़ कैसे रखें।
@@ -282,8 +278,3 @@ public class SignificantDigitsDemo {
 - [Aspose.Cells for Java का उपयोग करके Excel में टेक्स्ट को नंबर में बदलना](/cells/english/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [Aspose.Cells Java का उपयोग करके Excel को HTML में बनाना और निर्यात करना | वर्कबुक ऑपरेशन्स गाइड](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells for Java का उपयोग करके कस्टम Excel प्रॉपर्टीज़ को PDF में निर्यात करना](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

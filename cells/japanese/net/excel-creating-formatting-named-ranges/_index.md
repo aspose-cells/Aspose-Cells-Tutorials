@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel で名前付き範囲を作成して書式設定する
 
 ## 導入
@@ -44,11 +38,3 @@
 このステップバイステップガイドでは、Aspose.Cells for .NET を使用して Excel で名前付きセル範囲を簡単に作成する方法を学習します。データ管理を効率化します。
 ### [Excelで範囲を書式設定する](./format-ranges/)
 Aspose.Cells for .NET の包括的なステップバイステップガイドで、Excel で範囲の書式設定をマスターしましょう。データプレゼンテーションのレベルアップにつながります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

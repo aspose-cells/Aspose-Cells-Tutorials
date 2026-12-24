@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat zaškrtávací políčko do listu v Excelu
 
 ## Zavedení
@@ -109,11 +103,3 @@ I když můžete zkušební verzi používat zdarma, pro nepřetržité použív
 Kompletní dokumentace je k dispozici [zde](https://reference.aspose.com/cells/net/).
 ### Jak mohu získat podporu pro Aspose.Cells?
 Pokud máte jakékoli dotazy nebo potřebujete pomoc, můžete navštívit fórum podpory Aspose. [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

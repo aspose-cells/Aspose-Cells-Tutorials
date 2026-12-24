@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Split Worksheet Panes in Excel Using Aspose.Cells .NET
 
 **Enhance Your Data Analysis by Splitting Worksheet Panes with Aspose.Cells for .NET**
@@ -186,11 +179,3 @@ Optimize performance by limiting the number of splits and using efficient data s
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey with Aspose.Cells for .NET and revolutionize the way you handle Excel data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

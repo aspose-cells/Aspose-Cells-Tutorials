@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Personnalisation de l'effet exposant sur le texte dans Excel
 
 ## Introduction
@@ -112,12 +106,3 @@ Oui ! Aspose.Cells est compatible avec .NET Framework et .NET Core.
 Vous pouvez participer au forum communautaire pour obtenir de l'aide [ici](https://forum.aspose.com/c/cells/9).
 ### Où puis-je télécharger Aspose.Cells ?
 Vous pouvez facilement le télécharger à partir du site Web [ici](https://releases.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

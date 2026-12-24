@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un bouton à une feuille de calcul dans Excel
 
 ## Introduction
@@ -123,11 +117,3 @@ Utilisez le `PlacementType.Move` propriété permettant au bouton de se redimens
 Absolument ! Vous pouvez ajouter autant de boutons que nécessaire en appelant le `AddButton` méthode plusieurs fois.
 ### Puis-je personnaliser davantage l’apparence du bouton ?
 Oui, vous pouvez modifier de nombreuses propriétés, notamment la couleur d’arrière-plan, le style de bordure, etc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

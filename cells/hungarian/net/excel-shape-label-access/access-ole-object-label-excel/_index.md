@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzáférés az OLE objektum címkéjéhez az Excelben
 
 ## Bevezetés
@@ -131,11 +125,3 @@ Igen! Kipróbálhatod [itt](https://releases.aspose.com/).
 Abszolút! Át lehet ugrani `ws.OleObjects` a munkalap összes beágyazott OLE-objektumának eléréséhez.
 ### Hogyan vásárolhatok licencet az Aspose.Cells-hez?  
 Licenc vásárlása közvetlenül a [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

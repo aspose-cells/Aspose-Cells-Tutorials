@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Excel 확장: .NET에서 사용자 정의 함수(UDF) 등록 및 호출
 
 ## 소개
@@ -148,12 +141,3 @@ workbook.Save("outputPath\\test_udf.xlsx", Aspose.Cells.SaveFormat.Xlsx);
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 포괄적인 가이드를 따라 하면 Aspose.Cells for .NET을 사용하여 Excel 통합 문서에서 UDF의 강력한 기능을 활용할 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

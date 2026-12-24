@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Exclude VBA Macros from Excel Workbooks Using Aspose.Cells for Java: A Security Guide
 
 ## Introduction
@@ -203,11 +196,3 @@ Ready to implement this solution? Start with a free trial today!
 
 3. **What if my workbook still includes VBA after filtering?**
    - Ensure the correct file path and verify that `LoadOptions` are properly configured.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

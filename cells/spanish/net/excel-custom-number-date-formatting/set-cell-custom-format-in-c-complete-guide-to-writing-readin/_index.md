@@ -26,10 +26,6 @@ title: Establecer formato personalizado de celda en C# – Guía completa para e
 url: /es/net/excel-custom-number-date-formatting/set-cell-custom-format-in-c-complete-guide-to-writing-readin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer formato personalizado de celda – Escribir y leer fechas en Excel con C#
 
 ¿Alguna vez necesitaste **establecer un formato personalizado de celda** en un archivo Excel desde C# pero no sabías por dónde empezar? No estás solo. En muchas herramientas de generación de informes o utilidades de exportación de datos la fecha debe aparecer en una localidad específica—piensa en fechas de era japonesa, calendarios fiscales o cadenas ISO‑8601.  
@@ -202,8 +198,3 @@ Hemos demostrado cómo **establecer un formato personalizado de celda** en C# pa
 - Prueba **leer archivos CSV grandes** y convertirlos a Excel con la misma lógica de manejo de fechas.  
 
 Siéntete libre de experimentar con diferentes localidades, patrones personalizados o incluso zonas horarias. Si encuentras algún inconveniente, deja un comentario abajo—¡feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して ODS ファイルにピボット テーブルを作成する: ステップバイステップ ガイド
 
 ## 導入
@@ -175,12 +168,3 @@ Aspose.Cells for .NET を使用して、ODS ファイルにピボットテーブ
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 ツールと知識が揃ったので、今すぐ Aspose.Cells for .NET を使用して ODS ファイルで動的なピボット テーブルを作成し始めましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

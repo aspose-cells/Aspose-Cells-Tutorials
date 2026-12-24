@@ -48,10 +48,6 @@ title: Tạo Thuộc tính Tùy chỉnh Aspose – Hướng dẫn Excel toàn di
 url: /vi/net/document-properties/create-custom-property-aspose-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Thuộc Tính Tùy Chỉnh Aspose – Hướng Dẫn Toàn Diện Excel
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create custom property aspose** cho một workbook Excel mà không cần viết VBA chưa? Bạn không phải là người duy nhất. Trong nhiều tình huống báo cáo, bạn cần gắn thẻ một sheet bằng *ReportId* hoặc một số siêu dữ liệu nằm ngay trong tệp. May mắn là Aspose.Cells làm cho việc này trở nên dễ dàng, và trong hướng dẫn này bạn sẽ thấy chính xác cách **add custom property excel**, **retrieve custom property value**, và thậm chí **read excel file aspose** chỉ trong vài dòng C#.
@@ -196,8 +192,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Quản Lý Thuộc Tính Tùy Chỉnh Workbook Excel Sử Dụng Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Lưu Excel dưới dạng Tệp Văn Bản với Dấu Phân Cách Tùy Chỉnh sử dụng Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Quản Lý Thuộc Tính Workbook Excel Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

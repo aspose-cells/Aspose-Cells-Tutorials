@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gérer et nommer les zones de texte dans Excel à l'aide d'Aspose.Cells pour Java
 
 Gérer efficacement les zones de texte dans vos classeurs Excel peut simplifier la présentation des données et améliorer l'interaction utilisateur. Ce tutoriel vous guidera dans l'utilisation d'Aspose.Cells pour Java pour gérer et nommer les zones de texte, un outil puissant permettant d'automatiser la manipulation des fichiers Excel.
@@ -193,11 +186,3 @@ Dans les prochaines étapes, envisagez d’explorer d’autres fonctionnalités 
 
 **5. Comment résoudre les erreurs d’exécution liées aux dépendances manquantes ?**
    - Vérifiez la configuration de build de votre projet (Maven/Gradle) pour vous assurer que toutes les dépendances Aspose.Cells nécessaires sont correctement incluses.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

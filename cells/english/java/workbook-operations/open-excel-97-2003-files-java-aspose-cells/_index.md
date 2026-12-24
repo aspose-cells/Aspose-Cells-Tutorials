@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Open Microsoft Excel 97/2003 Files in Java Using Aspose.Cells
 
 ## Introduction
@@ -151,11 +144,3 @@ A: Visit the official [Aspose documentation](https://reference.aspose.com/cells/
 - **Temporary License:** [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Start managing Excel files in Java with Aspose.Cells today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

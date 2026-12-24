@@ -54,10 +54,6 @@ title: Jak vymazat AutoFilter v Excelu pomocí Javy – kompletní průvodce
 url: /cs/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vymazat AutoFilter v Excelu pomocí Javy – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak vymazat autofilter** v tabulce, když ji zpracováváte programově? Možná jste vytvořili rutinu pro import dat, ale přetrvávající filtr skryje řádky a naruší vaše výpočty. V tomto tutoriálu projdeme stručné, připravené řešení pro produkci, které **vymaže auto‑filter** v souboru Excel pomocí Javy.  
@@ -286,8 +282,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Implement Autofilter in Aspose.Cells for Java: A Complete Guide](/cells/english/java/data-analysis/autofilter-aspose-cells-java-guide/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [How to Filter Blank Cells in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

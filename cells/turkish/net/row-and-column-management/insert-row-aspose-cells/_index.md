@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET'te Bir Satır Ekleme
 
 ## giriiş
@@ -94,11 +88,3 @@ Aspose.Cells, XLS, XLSX, CSV ve daha fazlası dahil olmak üzere çeşitli Excel
 Aspose.Cells ücretsiz deneme sunuyor ancak üretim kullanımı için lisans gerekiyor. Bir tane edinebilirsiniz [Burada](https://purchase.aspose.com/buy).
 ### Aspose.Cells için desteği nereden bulabilirim?
 Destek alabilir ve sorularınızı sorabilirsiniz. [Aspose.Cells forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

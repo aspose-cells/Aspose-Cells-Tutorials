@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Excel 工作表新增至現有工作簿 C# 教學課程
 
 ## 介紹
@@ -152,11 +146,3 @@ Aspose.Cells 為使用者提供免費試用，讓他們可以在購買前測試�
 
 ### 如何取得 Aspose.Cells 的臨時授權？
 您可以從 Aspose 網站申請臨時許可證 [這裡](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

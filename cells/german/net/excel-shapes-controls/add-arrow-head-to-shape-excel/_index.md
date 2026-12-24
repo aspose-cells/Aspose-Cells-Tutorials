@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pfeilspitze zur Form in Excel hinzufügen
 
 ## Einführung
@@ -127,11 +121,3 @@ Nein, Aspose.Cells ist eine eigenständige Bibliothek. Stellen Sie sicher, dass 
 Absolut! Aspose.Cells unterstützt verschiedene Formen, darunter Rechtecke, Ellipsen und mehr.
 ### Wo finde ich zusätzliche Dokumentation?
 Eine umfassende Dokumentation zur Verwendung von Aspose.Cells für .NET finden Sie [Hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

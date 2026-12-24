@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 통합 문서 쓰기 보호 중 작성자 지정
 
 ## 소개
@@ -85,12 +79,3 @@ Aspose.Cells는 개발자가 Excel 파일을 프로그래밍 방식으로 만들
 네, Aspose.Cells는 데스크톱, 웹, 서비스 지향 프로젝트를 포함한 다양한 .NET 애플리케이션과 호환됩니다.
 ### Aspose.Cells에 대한 추가 문서는 어디에서 찾을 수 있나요?
 포괄적인 문서는 다음에서 제공됩니다. [Aspose.Cells 참조 가이드](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

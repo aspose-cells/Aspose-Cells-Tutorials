@@ -30,10 +30,6 @@ title: Python में Worksheet को GridJS से बाइंड करे
 url: /hi/python/integration-and-interoperability/bind-worksheet-to-gridjs-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में GridJS के साथ Worksheet को बाइंड करें – पूर्ण चरण‑दर‑चरण मार्गदर्शिका
 
 क्या आपने कभी सोचा है कि **bind worksheet to GridJS** को JavaScript की जटिलताओं के बिना कैसे किया जाए? आप अकेले नहीं हैं। कई Python डेवलपर्स को Excel शीट को एक सुगम, क्लाइंट‑साइड टेबल में बदलने का तेज़ तरीका चाहिए, और `cells` वर्कबुक और `gridjs` Python रैपर का संयोजन इसे एक आसान काम बना देता है।
@@ -223,8 +219,3 @@ print(config_json)   # In a real app, you’d send this to your template or API
 - [Aspose.Cells for .NET का उपयोग करके परिभाषित नामों के बिना Excel वर्कबुक कैसे लोड करें](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके Excel वर्कबुक लोड करें और प्रिंटर साइज सेट करें](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET का उपयोग करके Excel वर्कबुक और शीट प्रॉपर्टीज़ को HTML में एक्सपोर्ट करें](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

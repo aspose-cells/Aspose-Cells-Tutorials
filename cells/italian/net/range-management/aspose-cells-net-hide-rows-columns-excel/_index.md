@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come nascondere righe e colonne in Excel utilizzando Aspose.Cells .NET
 
 Benvenuti a questa guida completa sull'utilizzo di Aspose.Cells per .NET per gestire la visibilità di righe e colonne in un foglio di lavoro Excel. Se avete bisogno di un controllo preciso sulla visualizzazione del vostro foglio di calcolo, questo tutorial è perfetto per voi. Vi mostreremo come manipolare in modo efficiente i file Excel con Aspose.Cells.
@@ -172,11 +165,3 @@ Pronti a fare il passo successivo? Implementate queste soluzioni nei vostri prog
 - [Prova gratuita](https://releases.aspose.com/cells/net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

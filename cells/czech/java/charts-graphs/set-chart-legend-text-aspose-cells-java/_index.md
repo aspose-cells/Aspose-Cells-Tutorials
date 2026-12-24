@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nastavit text legendy grafu v Aspose.Cells v Javě
 ## Grafy a tabulky
 
@@ -150,11 +143,3 @@ Nyní byste si měli být jisti úpravou legend grafů pomocí Aspose.Cells pro 
 - **Nákup**Kupte si licenci pro produkční použití na [Nákup Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze a dočasná licence**Vyhodnoťte funkce s bezplatnou zkušební verzí nebo dočasnou licencí.
 - **Podpora**Pro pomoc navštivte [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

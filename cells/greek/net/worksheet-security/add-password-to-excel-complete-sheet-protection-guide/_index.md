@@ -24,10 +24,6 @@ title: Προσθήκη κωδικού στο Excel – Πλήρης οδηγό�
 url: /el/net/worksheet-security/add-password-to-excel-complete-sheet-protection-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη κωδικού πρόσβασης στο Excel – Οδηγός Πλήρους Προστασίας Φύλλου
 
 Έχετε αναρωτηθεί ποτέ πώς να **προσθέσετε κωδικό πρόσβασης σε αρχεία Excel** χωρίς να τρελαίνεστε; Δεν είστε μόνοι—πολλοί προγραμματιστές συναντούν δυσκολίες όταν πρέπει να κλειδώσουν ευαίσθητα δεδομένα σε υπολογιστικά φύλλα. Το καλό νέο; Με λίγες γραμμές C# και Aspose.Cells μπορείτε να ενεργοποιήσετε την προστασία φύλλου, να επιλέξετε τις ακριβείς επιλογές προστασίας Excel που χρειάζεστε, και ακόμη να επιτρέψετε επιλεγμένα ξεκλείδωτα κελιά για πιο ομαλή εμπειρία χρήστη.
@@ -214,8 +210,3 @@ class ProtectSheetDemo
 ---
 
 *Καλή προγραμματιστική! Αν αυτός ο οδηγός σας βοήθησε να προσθέσετε κωδικό πρόσβασης στο Excel, ενημερώστε μας στα σχόλια ή μοιραστείτε τις δικές σας προσαρμογές. Όσο περισσότερο μαθαίνουμε μαζί, τόσο πιο ασφαλή γίνονται τα υπολογιστικά μας φύλλα.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

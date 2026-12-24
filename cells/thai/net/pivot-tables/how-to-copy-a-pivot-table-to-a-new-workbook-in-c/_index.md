@@ -74,10 +74,6 @@ title: วิธีคัดลอกตาราง Pivot ไปยังเว
 url: /th/net/pivot-tables/how-to-copy-a-pivot-table-to-a-new-workbook-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคัดลอก Pivot Table ไปยัง Workbook ใหม่ใน C#
 
 หากคุณต้องการ **how to copy pivot table** จากไฟล์ Excel หนึ่งไปยัง Workbook ใหม่ คู่มือนี้จะแสดงขั้นตอนที่แน่นอน คุณจะได้เรียนรู้วิธี **load excel workbook c#**, กำหนดช่วงข้อมูลต้นทาง, และ **copy range to new workbook** พร้อมรักษา Pivot ไว้ไม่เสียหาย
@@ -285,8 +281,3 @@ A: ทำไม่ได้ Pivot จำเป็นต้องมีแคช�
 - [สร้าง Workbook ใหม่ใน C# – คัดลอก Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
 - [วิธีคัดลอก Pivot Table ใน Excel ด้วย C# และ Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [คัดลอก Pivot Table ไปยัง Workbook ใหม่, ส่งออก Shape ไปยัง PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Cách sử dụng WRAPCOLS trong Java – Ví dụ đầy đủ WRAPCOLS 
 url: /vi/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng WRAPCOLS trong Java – Ví dụ Hoàn Chỉnh Excel WRAPCOLS
 
 Bạn đã bao giờ tự hỏi **cách sử dụng WRAPCOLS** khi cần chuyển một mảng đơn giản thành một bảng gọn gàng trong Excel chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi lần đầu nhìn thấy hàm `WRAPCOLS` và nghĩ: “Làm sao tôi viết công thức này vào ô từ Java?” Tin tốt? Nó khá đơn giản một khi bạn nắm đúng các bước.
@@ -238,17 +234,10 @@ Nếu gặp bất kỳ khó khăn nào, hãy để lại bình luận bên dư�
 
 ![ví dụ cách sử dụng wrapcols](/images/wrapcols-demo.png "cách sử dụng wrapcols trong Java – ảnh chụp dữ liệu tràn")
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh cùng giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Cách Chọn Vùng Ô trong Excel Sử Dụng Aspose.Cells cho Java (Hướng Dẫn 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 - [Cách Đặt Ô Hoạt Động trong Excel Sử Dụng Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Cách Chèn Hàng vào Sổ Làm Việc Excel Sử Dụng Aspose.Cells cho Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

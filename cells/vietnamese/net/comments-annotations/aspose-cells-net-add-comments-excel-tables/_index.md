@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thêm chú thích vào bảng Excel bằng Aspose.Cells .NET: Hướng dẫn từng bước
 
 Tăng cường tính rõ ràng trong bảng tính Excel là rất quan trọng để quản lý và báo cáo dữ liệu hiệu quả. Hướng dẫn này hướng dẫn bạn cách thêm chú thích vào bảng hoặc danh sách các đối tượng trong tệp Excel bằng Aspose.Cells .NET, đảm bảo trình bày dữ liệu của bạn vừa rõ ràng vừa cung cấp thông tin.
@@ -135,11 +128,3 @@ Hãy thử nghiệm những khái niệm này để xem chúng phù hợp như t
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

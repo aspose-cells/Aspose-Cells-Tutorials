@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regex-Ersetzung
 
 ## Einführung
@@ -141,11 +135,3 @@ Ja, Sie können komplexere Regex-Muster erstellen, um mehrere Begriffe gleichzei
 
 ### Wo finde ich weitere Beispiele und Dokumentation für Aspose.Cells?  
 Eine umfassende Dokumentation finden Sie [Hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

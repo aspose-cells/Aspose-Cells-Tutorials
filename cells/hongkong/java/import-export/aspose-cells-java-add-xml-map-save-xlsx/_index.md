@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java：新增 XML 映射並儲存為 XLSX
 
 在當今數據驅動的世界中，有效地管理和轉換數據對於各種規模的企業至關重要。無論您是希望簡化營運的企業，還是從事複雜資料整合專案的開發人員，掌握以程式設計方式操作 Excel 檔案的藝術都可以顯著提高工作效率。本教學將指導您使用 Aspose.Cells Java 將 XML 地圖新增至工作簿並將其儲存為 XLSX 文件，從而解鎖強大的資料處理功能。
@@ -139,11 +132,3 @@ Workbook wb = new Workbook();
 - [購買許可證](https://purchase.aspose.com/buy)
 - [免費試用](https://releases.aspose.com/cells/java/)
 - [臨時許可證資訊](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

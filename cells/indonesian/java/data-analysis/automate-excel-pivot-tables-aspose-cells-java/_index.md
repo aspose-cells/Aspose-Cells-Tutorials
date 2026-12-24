@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengotomatiskan Tabel Pivot Excel Menggunakan Aspose.Cells Java untuk Analisis Data
 
 ## Bevezetés
@@ -176,12 +169,3 @@ Siap untuk mencobanya? Terjunlah ke dalam [Aspose.Cells dokumentáció](https://
 - **Vásárlás:** Beli lisensi di [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** Uji fitur dengan [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély:** Ajukan akses sementara melalui [Ideiglenes licencoldal](https://purchase.aspose.com/temporary)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

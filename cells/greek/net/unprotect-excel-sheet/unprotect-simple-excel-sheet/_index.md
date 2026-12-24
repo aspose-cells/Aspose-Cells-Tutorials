@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατάργηση προστασίας απλού φύλλου Excel
 
 ## Εισαγωγή
@@ -128,11 +122,3 @@ workbook.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με τη χρήση του Aspose.Cells;
 Μπορείτε να ανατρέξετε στο [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/) για λεπτομερείς οδηγούς και αναφορές API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

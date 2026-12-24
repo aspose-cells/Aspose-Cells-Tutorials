@@ -22,10 +22,6 @@ title: Como salvar a Tabela Dinâmica como imagem – Guia passo a passo
 url: /pt/net/image-and-chart-operations/how-to-save-pivot-as-an-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Salvar Pivot como Imagem – Tutorial Completo em C#
 
 Já se perguntou **como salvar pivot** diretamente de uma planilha Excel sem abrir o arquivo manualmente? Você não está sozinho. Em muitos pipelines de relatórios a tabela dinâmica é o visual final, e o próximo passo — incorporá‑la em um PDF, enviá‑la por e‑mail ou colocá‑la em um dashboard — requer uma imagem estática. A boa notícia? Com apenas algumas chamadas de API você pode **como salvar pivot** sem nenhuma interação de UI.
@@ -250,8 +246,3 @@ Próximos passos? Experimente incorporar o PNG gerado em um PDF usando Aspose.PD
 Tem dúvidas sobre casos extremos, licenciamento ou desempenho? Deixe um comentário abaixo e feliz codificação! 
 
 ![como salvar pivot](/images/pivot-save-example.png "como salvar pivot")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

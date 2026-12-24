@@ -49,10 +49,6 @@ title: Vytvořte Docker image a spusťte Docker kontejner – kompletní průvod
 url: /cs/python/import-and-export/build-docker-image-and-run-docker-container-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Docker obrazu a spuštění Docker kontejneru – Kompletní průvodce
 
 Už jste se někdy zamysleli, jak **build docker image** pro jednoduchou webovou aplikaci a pak ji spustit bez problémů? Nejste sami – mnoho vývojářů narazí na stejnou překážku, když poprvé zkouší kontejnerizaci. V tomto tutoriálu projdeme celý proces, od psaní Dockerfile až po vystavení správného portu a nakonec použití `docker run` k namapování tohoto portu na váš hostitel. Na konci přesně budete vědět, jak **run docker container** s správným mapováním portů, a uvidíte, proč je vystavení portu v Dockeru důležité.
@@ -287,8 +283,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Master Image Rendering in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
 - [How to Add an Image to a Chart with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [How to Add Image Hyperlinks in .NET Workbooks Using Aspose.Cells for Enhanced Interactivity](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

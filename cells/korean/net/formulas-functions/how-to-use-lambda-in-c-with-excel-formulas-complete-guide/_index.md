@@ -23,10 +23,6 @@ title: C#에서 람다와 엑셀 수식을 사용하는 방법 – 완전 가이
 url: /ko/net/formulas-functions/how-to-use-lambda-in-c-with-excel-formulas-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#와 Excel 수식에서 Lambda 사용 방법 – 완전 가이드
 
 Ever wondered **how to use lambda** when you’re automating Excel from C#? You’re not alone. Many developers hit a wall when they need to combine the power of Excel’s new dynamic array functions with C#’s `LAMBDA` capability. The good news? It’s actually pretty straightforward once you see the pieces fit together.
@@ -256,8 +252,3 @@ Hyperbolic cotangent of 1: 1.31303528549933
 - **Edge case:** 워크북에 휘발성 함수(예: `NOW()`)에 의존하는 수식이 포함된 경우, 모든 수식을 설정한 후 `workbook.Calculate()`를 호출하여 최신 상태를 유지하십시오.
 - **Performance note:** 대규모 스필의 경우 `EXPAND` 호출에서 크기를 제한하는 것을 고려하세요; 그렇지 않으면 필요 이상으로 메모리를 할당할 수 있습니다.
 - **Compatibility:** The `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

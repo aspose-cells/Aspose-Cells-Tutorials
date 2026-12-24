@@ -5,17 +5,9 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # الصور والأشكال في Excel
 تُحوّل العناصر المرئية مستندات Excel من مجرد مستودعات بيانات إلى عروض تقديمية جذابة وغنية بالمعلومات. يُوفر Aspose.Cells لـ .NET للمطورين واجهات برمجة تطبيقات قوية ومرنة لإنشاء الصور والمخططات ورسومات SmartArt وغيرها من المكونات الرسومية وتعديلها وإدارتها برمجيًا. سواء كنت تُنشئ تقارير، أو تُنشئ لوحات معلومات تفاعلية، أو تُحسّن من عرض البيانات، ستُرشدك هذه الدروس التعليمية إلى تقنيات مُتقدمة لمعالجة الصور والأشكال. من إضافة رسوم توضيحية مُخصصة إلى تطبيق تأثيرات تنسيق وعرض مُتطورة، ستتعلم كيفية الاستفادة من Aspose.Cells لإنشاء جداول بيانات احترافية وجذابة بصريًا بأقل جهد برمجي.
     
-
 ## دروس الصور والأشكال
 
 ### [كيفية إضافة أشكال قوسية في Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](./add-arc-shapes-excel-aspose-cells)
@@ -176,13 +168,3 @@
 
 ### [كيفية أتمتة تحديث نص SmartArt في Excel باستخدام Aspose.Cells .NET](./update-smartart-text-aspose-cells-net)
 تعرف على كيفية أتمتة تحديث نص SmartArt في مصنفات Excel باستخدام Aspose.Cells لـ .NET، مما يوفر الوقت ويقلل الأخطاء.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ยกเลิกการป้องกันแผ่นงานโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -96,12 +90,3 @@ Aspose.Cells ไม่มีฟีเจอร์การกู้คืนร�
 หากรหัสผ่านไม่ถูกต้อง ระบบจะแสดงข้อยกเว้นเพื่อป้องกันการเข้าถึงโดยไม่ได้รับอนุญาต ตรวจสอบให้แน่ใจว่ารหัสผ่านที่ให้มาตรงกับรหัสผ่านที่ใช้ป้องกันชีต
 ### Aspose.Cells เข้ากันได้กับรูปแบบไฟล์ Excel ต่างๆ หรือไม่  
 ใช่ Aspose.Cells รองรับรูปแบบ Excel ต่างๆ รวมถึง XLSX, XLS และ XLSM ช่วยให้คุณมีความยืดหยุ่นในการทำงานกับประเภทไฟล์ที่แตกต่างกัน
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

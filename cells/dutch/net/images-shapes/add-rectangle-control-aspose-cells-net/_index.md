@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een rechthoekbesturingselement toevoegen met Aspose.Cells voor .NET
 
 In de snelle wereld van vandaag kan het automatiseren van taken in Excel tijd besparen en fouten aanzienlijk verminderen. Het toevoegen van interactieve elementen zoals rechthoekige besturingselementen verbetert de gebruikersinteractie en functionaliteit. Deze tutorial begeleidt u bij het integreren van een rechthoekig besturingselement in uw .NET-toepassingen met behulp van Aspose.Cells.
@@ -149,11 +142,3 @@ A5: Zorg ervoor dat u een geldig licentiebestand in uw project hebt ingesteld om
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9)
 
 Door deze uitgebreide handleiding te volgen, bent u goed toegerust om de rechthoekbesturingsfunctionaliteit van Aspose.Cells effectief te integreren in uw .NET-toepassingen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

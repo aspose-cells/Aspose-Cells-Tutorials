@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Automation med Aspose.Cells Java: Laddar och hittar data
 
 ## Introduktion
@@ -162,12 +155,3 @@ Vid det här laget bör du vara bekväm med att ladda Excel-filer till arbetsbö
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa mot effektiv Excel-automation idag med Aspose.Cells för Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

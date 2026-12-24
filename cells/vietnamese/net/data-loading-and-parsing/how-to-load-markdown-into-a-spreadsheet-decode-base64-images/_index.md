@@ -22,10 +22,6 @@ title: Cách tải Markdown vào bảng tính – Giải mã hình ảnh Base64
 url: /vi/net/data-loading-and-parsing/how-to-load-markdown-into-a-spreadsheet-decode-base64-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải Markdown vào bảng tính – Giải mã hình ảnh Base64
 
 **Cách tải markdown vào một bảng tính** là một rào cản phổ biến khi bạn cần chuyển tài liệu thành dữ liệu có thể phân tích, lọc, hoặc chia sẻ với các bên không chuyên môn. Nếu markdown của bạn chứa các hình ảnh được nhúng dưới dạng chuỗi Base64, bạn sẽ muốn giải mã các hình ảnh Base64 trong quá trình nhập để workbook hiển thị hình ảnh thực thay vì chuỗi ký tự rối.
@@ -182,8 +178,3 @@ Bây giờ bạn đã biết **cách tải markdown** vào một bảng tính, *
 Sẵn sàng cho bước tiếp theo? Hãy thử thêm kiểu dáng tùy chỉnh cho các worksheet được tạo, thử nghiệm với các mức tiêu đề khác nhau, hoặc khám phá việc xuất workbook ra CSV cho các pipeline dữ liệu tiếp theo. Những khái niệm bạn vừa nắm vững—tải markdown, xử lý hình ảnh Base64, và đếm worksheets—là những khối xây dựng cho nhiều kịch bản tự động hoá.
 
 Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu gặp bất kỳ khó khăn nào!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

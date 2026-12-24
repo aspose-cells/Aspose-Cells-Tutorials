@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szerokość paska karty kontrolnej arkusza kalkulacyjnego
 
 ## Wstęp
@@ -115,11 +109,3 @@ Po prostu zresetuj `workbook.Settings.SheetTabBarWidth` do wartości domyślnej 
 
 ### Czy Aspose.Cells obsługuje inne opcje dostosowywania kart?
 Tak, kolorem karty, widocznością i innymi opcjami wyświetlania można sterować również za pomocą Aspose.Cells for .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

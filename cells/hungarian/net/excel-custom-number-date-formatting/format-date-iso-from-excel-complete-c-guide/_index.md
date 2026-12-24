@@ -25,10 +25,6 @@ title: ISO dátum formázása Excelből – Teljes C# útmutató
 url: /hu/net/excel-custom-number-date-formatting/format-date-iso-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ISO dátum formázása Excelből – Teljes C# útmutató
 
 Valaha is szükséged volt **ISO dátum formázására**, amikor dátumokat nyersz ki egy Excel táblázatból? Lehet, hogy japán era dátumokkal küzdesz, vagy egyszerűen csak egy tiszta `yyyy‑MM‑dd` karakterláncot szeretnél egy API payloadhez. Ebben az útmutatóban pontosan megmutatjuk, hogyan **olvasd be az Excel datetime** cellákat, **nyerd ki az Excel datetime** értékeket, és alakítsd őket ISO‑8601 formátumba – találgatás nélkül.
@@ -212,8 +208,3 @@ Mindent lefedtünk, ami ahhoz kell, hogy **ISO dátumot formázz** egy Excel mun
 Következő lépés? Próbáld meg egy egész oszlop dátumait bejárni, írd vissza az ISO eredményeket egy új lapra, vagy küldd közvetlenül egy JSON payload‑ba egy webszolgáltatáshoz. Ha érdekelnek más naptár rendszerek (héber, iszlám), az Aspose.Cells és a .NET `CultureInfo` ugyanolyan könnyedén támogatja őket.
 
 Van kérdésed vagy egy makacs dátumformátum, amit nem tudsz feltörni? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

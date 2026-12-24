@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Copy Shapes Between Excel Sheets Using Aspose.Cells for .NET: A Complete Guide
 
 ## Introduction
@@ -151,11 +144,3 @@ Ready to apply what you've learned? Try implementing these techniques in your ne
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Explore these resources for more advanced functionalities and support!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

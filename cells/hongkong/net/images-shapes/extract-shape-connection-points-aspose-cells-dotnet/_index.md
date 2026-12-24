@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 擷取形狀連接點
 ## 介紹
 在 Excel 自動化領域，提取形狀連接點對於處理複雜圖表和流程圖的開發人員來說是一項至關重要的任務。本教學利用強大的 Aspose.Cells for .NET 函式庫透過 C# 有效地檢索這些點。無論您是自動化報告還是建立資料視覺化工具，了解如何存取形狀連接點都可以顯著增強應用程式的功能。
@@ -118,11 +111,3 @@ foreach (var pt in connectionPoints)
 - [免費試用版](https://releases.aspose.com/cells/net/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

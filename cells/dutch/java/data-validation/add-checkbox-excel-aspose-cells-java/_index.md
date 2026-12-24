@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een selectievakje toevoegen in Excel met Aspose.Cells voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -223,11 +216,3 @@ We moedigen u aan om deze oplossingen in uw projecten te implementeren. Veel ple
 
 **V4: Hoe beheer ik selectievakjes in gedeelde werkmappen?**
 - Zorg voor de juiste machtigingen en overweeg om specifieke cellen te vergrendelen om onbedoelde wijzigingen te voorkomen bij het gebruik van selectievakjes in gedeelde omgevingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

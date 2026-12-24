@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ जावा में कस्टम पार्सर्स का उपयोग करके CSV फ़ाइलें कैसे लोड करें
 
 ## परिचय
@@ -242,12 +235,3 @@ Aspose.Cells क्या पेशकश कर सकता है, इसक�
 
 5. **यदि मुझे कोई समस्या आती है तो मैं सहायता कहां से प्राप्त कर सकता हूं?**
    - दौरा करना [एस्पोज फोरम](https://forum.aspose.com/) सामुदायिक विशेषज्ञों से सहायता प्राप्त करें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

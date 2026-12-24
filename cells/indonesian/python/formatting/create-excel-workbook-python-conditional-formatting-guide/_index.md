@@ -49,10 +49,6 @@ title: Membuat Workbook Excel dengan Python – Panduan Pemformatan Bersyarat
 url: /id/python/formatting/create-excel-workbook-python-conditional-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Excel Python – Panduan Pemformatan Bersyarat
 
 Pernah bertanya-tanya bagaimana cara **create Excel workbook Python** dari awal dan membuatnya tampak rapi tanpa membuka UI? Anda tidak sendirian. Banyak pengembang menemui kesulitan ketika mereka perlu **set cell background color** atau menerapkan gaya berbasis tanggal secara programatis.  
@@ -264,8 +260,3 @@ Selamat coding, dan silakan bagikan variasi Anda sendiri di komentar!
 - [Menguasai Pemformatan Sel Excel dan Manajemen Workbook dengan Aspose.Cells untuk .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Cara Membuat Named Ranges yang Terbatas pada Workbook di Excel Menggunakan Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

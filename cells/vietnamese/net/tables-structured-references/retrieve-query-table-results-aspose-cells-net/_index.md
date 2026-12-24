@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách lấy kết quả bảng truy vấn bằng Aspose.Cells cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -161,11 +154,3 @@ Sẵn sàng triển khai những gì bạn đã học? Hãy thử thiết lập 
 - **Đơn xin cấp giấy phép tạm thời**: Nộp đơn xin cấp giấy phép tạm thời tại [Trang giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 
 Hãy bắt đầu hành trình của bạn với Aspose.Cells .NET và mở khóa những khả năng mới trong việc xử lý dữ liệu Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

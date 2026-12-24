@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thiết lập lề trang Excel bằng Aspose.Cells trong Java
 
 ## Giới thiệu
@@ -173,11 +166,3 @@ Hướng dẫn này cung cấp cho bạn kiến thức để thiết lập lề 
    - Nó cung cấp chức năng toàn diện với hiệu suất cao và hỗ trợ nhiều định dạng Excel khác nhau, đáp ứng nhiều nhu cầu khác nhau.
 5. **Làm thế nào để giải quyết lỗi liên quan đến việc thiếu phụ thuộc trong dự án của tôi?**
    - Đảm bảo cấu hình bản dựng của bạn (Maven hoặc Gradle) bao gồm mục phụ thuộc chính xác cho Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

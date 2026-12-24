@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройки цветов и фона Excel
 
 ## Введение
@@ -43,11 +37,3 @@
 ### [Применение чередования цветов строк в Excel с C# – Полное руководство](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 Узнайте, как с помощью Aspose.Cells для .NET реализовать чередование цветов строк в Excel, улучшив читаемость таблиц.
 ### [Как добавить чередующиеся цвета столбцов в Excel с помощью C#](./how-to-add-alternating-column-colors-in-excel-using-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

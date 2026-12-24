@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elnevezett tartomány eltávolítása az Excelben
 
 ## Bevezetés
@@ -222,11 +216,3 @@ Elsősorban a .NET nyelveket támogatja, mint például a C# és a VB.NET, több
 
 ### Hol kérhetek segítséget, ha problémáim vannak?
 Meglátogathatod a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) segítségért bármilyen kérdés esetén.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

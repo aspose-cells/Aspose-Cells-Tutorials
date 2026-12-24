@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biçim Yorumları - Yazı Tipi, Renk, Hizalama
 
 ## giriiş
@@ -137,11 +131,3 @@ Evet, Aspose.Cells XLSX, XLSM, CSV, ODS ve daha fazlası gibi çeşitli formatla
 Evet, bu eğitimde özetlenen benzer bir yaklaşımı kullanarak bir dizi hücre arasında döngü oluşturabilir ve programlı olarak yorumlar ekleyebilirsiniz.
 ### Aspose.Cells için desteği nereden alabilirim?
 Destek için Aspose forumunu ziyaret edebilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

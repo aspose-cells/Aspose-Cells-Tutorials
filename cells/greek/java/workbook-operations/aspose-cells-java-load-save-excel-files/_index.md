@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells για Java: Αποτελεσματική φόρτωση και αποθήκευση αρχείων Excel
 
 ## Εισαγωγή
@@ -224,13 +217,3 @@ public class DefineCellArea {
    - Συνιστάται το JDK 8 ή νεότερη έκδοση.
 2. **Μπορώ να αποθηκεύσω ένα αρχείο Excel σε διαφορετικές μορφές χρησιμοποιώντας το Aspose.Cells;**
    - Ναι, το Aspose.Cells υποστηρίζει πολλαπλές μορφές εξόδου, όπως XLSX, PDF, CSV και άλλα.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

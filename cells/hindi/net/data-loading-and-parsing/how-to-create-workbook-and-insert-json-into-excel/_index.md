@@ -24,10 +24,6 @@ title: वर्कबुक कैसे बनाएं और एक्से
 url: /hi/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कबुक कैसे बनाएं और JSON को Excel में डालें
 
 क्या आप कभी सोचते रहे हैं **वर्कबुक कैसे बनाएं** जिसमें पहले से ही वह डेटा हो जिसकी आपको ज़रूरत है, बिना मैन्युअल रूप से पंक्तियों को कॉपी‑पेस्ट किए? शायद आपके पास एक वेब सर्विस से आने वाला JSON पेलोड है और आप इसे तुरंत Excel शीट में देखना चाहते हैं। इस ट्यूटोरियल में हम बिल्कुल वही करेंगे—**वर्कबुक कैसे बनाएं**, JSON को Excel में लोड करें, और यहाँ तक कि SmartMarker विकल्पों को इस तरह ट्यून करें कि एरेज़ आपकी अपेक्षा के अनुसार व्यवहार करें।
@@ -210,8 +206,3 @@ namespace JsonToExcelDemo
 कोई सवाल या कूल यूज़‑केस शेयर करना चाहते हैं? नीचे कमेंट करें, और बातचीत जारी रखें। Happy coding!  
 
 ![how to create workbook illustration](workbook-json.png){alt="वर्कबुक बनाने का उदाहरण"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

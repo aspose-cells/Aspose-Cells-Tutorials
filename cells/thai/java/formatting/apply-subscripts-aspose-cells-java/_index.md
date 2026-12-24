@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การใช้ตัวห้อยใน Excel โดยใช้ Aspose.Cells สำหรับ Java
 
 ในโลกปัจจุบันที่ขับเคลื่อนด้วยข้อมูล การนำเสนอข้อมูลอย่างชัดเจนและถูกต้องถือเป็นสิ่งสำคัญ ความท้าทายทั่วไปอย่างหนึ่งที่นักพัฒนามักเผชิญเมื่อทำการทำงานอัตโนมัติของ Excel คือการใช้การจัดรูปแบบข้อความพิเศษ เช่น อักษรตัวห้อยหรือตัวยกในเซลล์ด้วยการเขียนโปรแกรม คู่มือที่ครอบคลุมนี้จะแสดงวิธีใช้ไลบรารี Aspose.Cells ใน Java เพื่อจัดรูปแบบอักษรตัวห้อยได้อย่างง่ายดาย
@@ -148,11 +141,3 @@ workbook.save(dataDir + "ASubscript_out.xls");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 ทดลองใช้ Aspose.Cells สำหรับ Java เพื่อปลดล็อกความสามารถในการทำงานอัตโนมัติของ Excel ที่ทรงพลัง และอย่าลังเลที่จะสำรวจเอกสารที่ครอบคลุมเพื่อรับข้อมูลเชิงลึกเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

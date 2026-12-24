@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 프로그래밍 방식으로 직접 계산 공식
 
 ## 소개
@@ -93,11 +87,3 @@ Aspose.Cells for .NET은 Excel 파일을 프로그래밍 방식으로 관리하�
 포괄적인 문서를 찾을 수 있습니다 [여기](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?
 지원이 필요하면 언제든지 연락하세요. [지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

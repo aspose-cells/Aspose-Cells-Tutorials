@@ -22,10 +22,6 @@ title: Cómo crear un PDF a partir de un libro de trabajo – Guía completa de 
 url: /es/java/excel-import-export/how-to-create-pdf-from-a-workbook-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear PDF a partir de un libro de trabajo – Guía completa de Java
 
 ¿Alguna vez te has preguntado **cómo crear PDF** directamente desde un libro de Excel sin depender de convertidores de terceros? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando necesitan una exportación rápida a PDF, una vista previa en HTML o fórmulas de matriz avanzadas, todo en una sola operación.  
@@ -293,8 +289,3 @@ GridJs es una cuadrícula ligera de JavaScript que Aspose puede renderizar en HT
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

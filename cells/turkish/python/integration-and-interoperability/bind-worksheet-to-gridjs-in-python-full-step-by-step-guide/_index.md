@@ -30,10 +30,6 @@ title: Python’da Çalışma Sayfasını GridJS’e Bağlama – Tam Adım Adı
 url: /tr/python/integration-and-interoperability/bind-worksheet-to-gridjs-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasını GridJS'e Python’da Bağlama – Tam Adım‑Adım Kılavuz
 
 JavaScript akrobatik hareketleri yapmadan **çalışma sayfasını GridJS'e bağlamanın** nasıl yapılacağını hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok Python geliştiricisi, bir Excel sayfasını şık, istemci‑tarafı bir tabloya dönüştürmenin hızlı bir yoluna ihtiyaç duyuyor ve `cells` çalışma kitabı ile `gridjs` Python sarmalayıcısının birleşimi bu işi çocuk oyuncağı haline getiriyor.
@@ -223,8 +219,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere yakın konular�
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

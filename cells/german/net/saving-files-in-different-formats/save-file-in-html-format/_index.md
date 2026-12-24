@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datei im HTML-Format speichern
 
 ## Einführung
@@ -85,11 +79,3 @@ Mit Aspose.Cells können Sie Dateien in verschiedenen Formaten speichern, darunt
 Absolut! Hilfe finden Sie im [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
 ### Wie erhalte ich eine vorläufige Lizenz?
 Über diesen Link können Sie eine temporäre Lizenz anfordern: [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

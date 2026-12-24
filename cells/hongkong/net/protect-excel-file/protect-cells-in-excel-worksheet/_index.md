@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保護 Excel 工作表中的儲存格
 
 ## 介紹
@@ -165,11 +159,3 @@ Aspose.Cells 提供免費試用，但繼續使用需要授權。您可以獲得�
 
 ### 我可以將 Excel 檔案儲存為哪些文件格式？
 Aspose.Cells 支援多種格式，包括 XLSX、XLS、CSV 等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

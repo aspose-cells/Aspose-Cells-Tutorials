@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # SEO-gazdag oktatóanyag létrehozása: Munkafüzet színeinek testreszabása Aspose.Cells Java segítségével
 
 ## Bevezetés
@@ -226,11 +219,3 @@ Próbáld meg ezeket a testreszabásokat megvalósítani a projektjeidben, és f
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9) 
 
 Indulj el az Aspose.Cells segítségével még ma, és alakítsd át a táblázatkezelő adatok kezelésének módját!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestione efficiente dei file CSV in Java con Aspose.Cells: guida per sviluppatori
 
 ## Introduzione
@@ -183,12 +176,3 @@ R4: Sì, ma assicurati che la versione del JDK sia 8 o superiore per prestazioni
 
 **D5: Posso automatizzare le importazioni CSV secondo una pianificazione?**
 A5: Assolutamente sì. Integra questo processo in un'attività o servizio pianificato per automatizzare gli aggiornamenti dei dati.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

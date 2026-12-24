@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie niestandardowej konwersji stron PDF za pomocą Aspose.Cells dla .NET
 
 Witamy w tym kompleksowym przewodniku dotyczącym korzystania z Aspose.Cells dla .NET w celu wykonywania niestandardowych wywołań zwrotnych konwersji stron PDF. Idealny dla tych, którzy potrzebują precyzji w konwertowaniu dokumentów Excela do plików PDF — zwłaszcza przy selektywnym uwzględnianiu lub wykluczaniu stron — ten samouczek umożliwi Ci konwersję określonych stron ze skoroszytu Excela do pliku PDF przy użyciu solidnych funkcji Aspose.Cells.
@@ -157,12 +150,3 @@ Eksperymentuj z innymi funkcjami, takimi jak eksportowanie wykresów lub oblicza
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Gotowy do zastosowania swoich nowych umiejętności? Zacznij od wdrożenia tego przewodnika w swoim kolejnym projekcie i poznaj pełny potencjał Aspose.Cells dla .NET. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

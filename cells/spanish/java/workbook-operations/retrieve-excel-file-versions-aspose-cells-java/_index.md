@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo recuperar versiones de archivos de Excel con Aspose.Cells para Java: Guía para desarrolladores
 
 ## Introducción
@@ -225,11 +218,3 @@ En este tutorial, exploramos cómo aprovechar Aspose.Cells para Java para recupe
    - Sí, puedes utilizarlo `Workbook` con un `LoadOptions` objeto para especificar contraseñas.
 3. **¿Cuáles son algunos errores comunes al trabajar con diferentes versiones de Excel?**
    - Tenga en cuenta las diferencias en las especificaciones de formato de archivo entre versiones, como el manejo de proyectos VBA o macros.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Autofilter en Validatie
 
 ## Invoering
@@ -41,13 +37,6 @@ Leer hoe u met Aspose.Cells de eerste tabel uit een Excel-werkmap haalt in C# me
 ### [Hoe AutoFilter te gebruiken in C# Excel-automatisering – Volledige stapsgewijze handleiding](./how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
 Leer hoe u AutoFilter in C# kunt toepassen voor Excel-automatisering met een gedetailleerde stap‑voor‑stap handleiding.
 
-
-
-
-
-
-
-
 ### [Verwijder autofilter in Excel met C# – Complete stapsgewijze gids](./remove-autofilter-excel-in-c-complete-step-by-step-guide/)
 Leer hoe u met Aspose.Cells in .NET een autofilter uit een Excel‑werkblad verwijdert, stap voor stap uitgelegd.
 ### [Verwijder AutoFilter in Excel met C# – stapsgewijze gids](./remove-autofilter-in-excel-with-c-step-by-step-guide/)
@@ -64,10 +53,3 @@ Leer hoe u met Aspose.Cells in .NET een autofilter uit Excel‑tabellen verwijde
 Leer hoe u de autofilter in Excel verwijdert met C# en Aspose.Cells in deze volledige gids.
 ### [Hoe u autofilter in Excel uitschakelt met C# – volledige gids](./how-to-disable-autofilter-in-excel-with-c-complete-guide/)
 Leer hoe u met Aspose.Cells in .NET een autofilter in een Excel‑werkblad uitschakelt, stap voor stap uitgelegd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

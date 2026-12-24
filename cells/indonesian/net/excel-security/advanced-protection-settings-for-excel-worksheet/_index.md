@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengaturan Perlindungan Lanjutan Untuk Lembar Kerja Excel
 
 ## Bevezetés
@@ -166,11 +160,3 @@ Anda perlu menggunakan metode yang tepat untuk menghapus atau mengubah pengatura
 
 ### Apakah ada forum dukungan untuk Aspose.Cells?
 Tentu saja! Anda dapat menemukan dukungan dan sumber daya komunitas di [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs skapandetid för trådade kommentarer i kalkylbladet
 
 ## Introduktion
@@ -92,11 +86,3 @@ Ja, du kan prova Aspose.Cells gratis genom att besöka [gratis provsida](https:/
 Absolut! Du kan ändra cellreferensen i `GetThreadedComments` metod för att komma åt kommentarer från vilken cell som helst.
 ### Var kan jag få support för Aspose.Cells?
 För stöd kan du besöka [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

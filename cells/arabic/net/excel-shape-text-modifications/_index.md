@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعديلات الأشكال والنصوص في Excel
 
 ## مقدمة
@@ -72,11 +66,3 @@
 تعرف على كيفية تحديث كائنات OLE في Excel باستخدام Aspose.Cells لـ .NET من خلال دليل خطوة بخطوة، مما يعزز مهارات أتمتة Excel لديك بسلاسة.
 ### [تغيير حجم خط مربع النص في Excel باستخدام C# – دليل كامل](./change-textbox-font-size-in-excel-with-c-complete-guide/)
 تعلّم كيفية تغيير حجم الخط في مربعات النص في Excel باستخدام Aspose.Cells لـ .NET مع C#. دليل خطوة بخطوة ومثال برمجي.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

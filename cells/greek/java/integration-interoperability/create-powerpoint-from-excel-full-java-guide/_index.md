@@ -78,10 +78,6 @@ title: Δημιουργία PowerPoint από Excel – Πλήρης Οδηγό�
 url: /el/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία PowerPoint από Excel – Πλήρης Οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ πώς να **create PowerPoint from Excel** χωρίς να ανοίγετε τις εφαρμογές χειροκίνητα; Δεν είστε οι μόνοι. Πολλοί από εμάς χρειάζεται να μετατρέπουν τα δεδομένα‑πλούσια φύλλα εργασίας σε παρουσιάσεις‑έτοιμες διαφάνειες, είτε για εβδομαδιαίες ανασκοπήσεις πωλήσεων είτε για γρήγορες ενημερώσεις ενδιαφερομένων. Τα καλά νέα; Με λίγες γραμμές κώδικα Java μπορείτε να αυτοματοποιήσετε όλη τη διαδικασία—χωρίς αντιγραφή‑επικόλληση, χωρίς χειροκίνητη μορφοποίηση.
@@ -290,8 +286,3 @@ public class ExcelToPowerPoint {
 - [Πώς να Μετατρέψετε το Excel σε PDF με Java Χρησιμοποιώντας το Aspose.Cells: Οδηγός Βήμα‑Βήμα](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Πώς να Μετατρέψετε Φύλλα Excel σε Μορφή XPS Χρησιμοποιώντας το Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
 - [Πώς να Μετατρέψετε το Excel σε PowerPoint Χρησιμοποιώντας το Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

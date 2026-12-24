@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelでデータを並べ替える際に並べ替えの警告を指定する
 
 ## 導入
@@ -153,11 +147,3 @@ Aspose.Cells は、開発者がプログラムによって Excel ファイルを
 
 ### Aspose.Cells のサポートを受けるにはどうすればよいですか?  
 サポートを受けるには [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中以编程方式打印标题
 
 ## 介绍
@@ -79,11 +73,3 @@ Aspose.Cells for .NET 是一个功能强大的库，允许开发人员以编程�
 您可以访问支持论坛 [这里](https://forum.aspose.com/c/cells/9) 满足您的所有疑问和故障排除需求。
 ### Aspose.Cells 可以与其他编程语言一起使用吗？  
 是的，Aspose.Cells 具有 Java、Python 和其他语言版本，允许跨平台进行多功能开发。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

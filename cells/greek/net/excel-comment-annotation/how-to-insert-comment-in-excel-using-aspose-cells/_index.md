@@ -52,10 +52,6 @@ title: Πώς να εισάγετε σχόλιο στο Excel χρησιμοπο
 url: /el/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εισάγετε Σχόλιο σε Excel χρησιμοποιώντας Aspose.Cells
 
 Έχετε αναρωτηθεί ποτέ **πώς να εισάγετε σχόλιο** σε ένα φύλλο Excel χωρίς να ανοίξετε το αρχείο χειροκίνητα; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζεται να δημιουργήσουν Excel από αρχεία προτύπων, να προσθέσουν σημειώσεις και να στείλουν το αποτέλεσμα στους τελικούς χρήστες — όλα με κώδικα. Σε αυτό το tutorial θα περάσουμε από ένα πρακτικό παράδειγμα που όχι μόνο δείχνει **πώς να εισάγετε σχόλιο**, αλλά επίσης επιδεικνύει πώς να δημιουργήσετε Excel από πρότυπο, να δημιουργήσετε πρότυπο βιβλίου εργασίας Excel και να συμπληρώσετε δεδομένα προτύπου Excel χρησιμοποιώντας smart markers του Aspose.Cells.
@@ -271,8 +267,3 @@ excelComment.IsVisible = false; // hide by default
 - [Συμπλήρωση Excel με Δεδομένα Χρησιμοποιώντας Aspose.Cells και Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Πώς να Αυτοματοποιήσετε τα Excel Smart Markers με Aspose.Cells για Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Πώς να Εφαρμόσετε τα Aspose.Cells Smart Markers σε C# για Δυναμική Αναφορά Excel](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Kopiera arbetsbok i C# – Exportera tabell till ett annat arbetsblad
 url: /sv/net/excel-copy-worksheet/copy-workbook-in-c-export-table-to-another-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera arbetsbok i C# – Exportera tabell till ett annat kalkylblad
 
 Har du någonsin undrat hur man **copy workbook in C#** medan man också flyttar ett specifikt dataområde till ett nytt blad? Du är inte ensam. Många utvecklare stöter på detta problem när de automatiserar rapporter, fakturor eller datamigreringar. De goda nyheterna? Med några rader Aspose.Cells‑kod kan du både duplicera arbetsboken och **export table to another worksheet** i ett enda, prydligt arbetsflöde.
@@ -200,8 +196,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Kopiera kalkylblad från en arbetsbok till en annan med Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Kopiera blad inom en arbetsbok med Aspose.Cells för .NET – Steg‑för‑steg‑guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Kopiera data inom en arbetsbok med Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-data-within-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

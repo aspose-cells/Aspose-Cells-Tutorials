@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Użyj właściwości HTML w inteligentnych znacznikach Aspose.Cells .NET
 
 ## Wstęp
@@ -91,11 +85,3 @@ Tak, o ile poprawnie sformatujesz znaczniki inteligentne, możesz używać kodu 
 Działa głównie z formatami Excela, takimi jak XLS, XLSX i CSV.
 ### Czy dla Aspose.Cells dostępna jest obsługa klienta?
 Tak, możesz uzyskać dostęp do pomocy technicznej [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

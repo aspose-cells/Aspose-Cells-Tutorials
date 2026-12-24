@@ -53,10 +53,6 @@ title: Leer fecha de Excel en Java con Aspose.Cells – guía completa
 url: /es/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leer fecha de Excel en Java con Aspose.Cells – guía completa
 
 Si necesitas **leer fecha de Excel** en hojas de cálculo que contienen cadenas de era japonesa, has llegado al lugar correcto. En muchas hojas de cálculo contables o gubernamentales heredadas la fecha se almacena como “令和3年5月10日”, y convertirla a un `LocalDateTime` gregoriano estándar puede ser propenso a errores. Este tutorial te muestra, paso a paso, cómo habilitar el análisis sensible a eras, leer el valor de la celda y **extraer datetime de Excel** usando Aspose.Cells para Java.
@@ -270,11 +266,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Analizar fecha de era japonesa desde Excel en Java – Guía completa](/cells/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/)
 - [Leer archivo Excel Java con Aspose.Cells – Guía completa](/cells/java/automation-batch-processing/aspose-cells-java-excel-manipulation/)
 - [Guardar libro de trabajo Excel con Aspose.Cells para Java – Guía completa](/cells/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara filen i PDF-format
 
 ## Introduktion
@@ -90,11 +84,3 @@ Förutom PDF kan du spara filer i olika format som XLSX, CSV och HTML.
 Du kan nå ut via deras [supportforum](https://forum.aspose.com/c/cells/9) för hjälp.
 ### Var kan jag hitta fler exempel på hur man använder Aspose.Cells?
 De [Aspose-dokumentation](https://reference.aspose.com/cells/net/) är en utmärkt resurs för olika kodexempel och handledningar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java के लिए Aspose.Cells का उपयोग करके कस्टम दिनांक प्रारूपों के साथ Excel को PDF में कुशलतापूर्वक रूपांतरित करें
 ## परिचय
 एक्सेल फाइलों को मैन्युअल रूप से पीडीएफ में बदलने में परेशानी हो रही है, जो कस्टम डेट फॉर्मेट को सुरक्षित रखता है? इस प्रक्रिया को सरल बनाएं **जावा के लिए Aspose.Cells**यह मार्गदर्शिका दर्शाती है कि रूपांतरण को कुशलतापूर्वक स्वचालित कैसे किया जाए, जिससे यह सुनिश्चित हो सके कि आपकी डेटा प्रस्तुति बरकरार रहे।
@@ -139,11 +132,3 @@ A5: सामुदायिक सहायता के लिए Aspose फ�
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 इस गाइड का पालन करके, अब आप Java के लिए Aspose.Cells का उपयोग करके अपने दस्तावेज़ रूपांतरण प्रक्रियाओं को सुव्यवस्थित करने के लिए सुसज्जित हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

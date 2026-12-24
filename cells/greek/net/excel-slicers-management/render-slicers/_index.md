@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Απόδοση αναλυτών στο Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -104,11 +98,3 @@ Console.WriteLine("RenderingSlicer executed successfully.");
 Ναι, μπορείτε να ορίσετε την περιοχή εκτύπωσης σε ένα εύρος που περιλαμβάνει πολλαπλούς αναλυτές και να τους αποδώσετε μαζί.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;  
 Μπορείτε να λάβετε υποστήριξη από την κοινότητα στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

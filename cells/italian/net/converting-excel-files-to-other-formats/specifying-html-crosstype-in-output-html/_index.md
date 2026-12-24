@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specificare HTML CrossType nell'output HTML a livello di programmazione in .NET
 
 ## Introduzione
@@ -95,11 +89,3 @@ Aspose.Cells offre una versione di prova gratuita. Puoi scaricarla dal loro [sit
 Puoi trovare una documentazione completa su Aspose.Cells [Qui](https://reference.aspose.com/cells/net/).
 ### Cosa devo fare se riscontro un errore durante il salvataggio del file HTML?  
 Assicurati che i percorsi delle directory siano corretti e di disporre dei permessi di scrittura per la directory di output. Se il problema persiste, consulta il forum di supporto di Aspose per assistenza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

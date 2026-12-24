@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přizpůsobení vzorců v Excelu pomocí GlobalizationSettings pomocí Aspose.Cells pro Javu
 ## Zavedení
 V dnešním globalizovaném světě se software musí bezproblémově přizpůsobovat různým jazykům a regionům. Při práci s tabulkami v Javě pomocí Aspose.Cells se můžete setkat s potřebou přizpůsobit názvy vzorců požadavkům lokalizace. Tento tutoriál vás provede přizpůsobením vzorců v Excelu implementací... `GlobalizationSettings` v Aspose.Cells pro Javu.
@@ -147,11 +140,3 @@ Nyní byste měli mít důkladné znalosti o tom, jak upravovat vzorce v Excelu 
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 Využijte tyto zdroje k dalšímu zlepšení vašich znalostí a implementačních dovedností s Aspose.Cells pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

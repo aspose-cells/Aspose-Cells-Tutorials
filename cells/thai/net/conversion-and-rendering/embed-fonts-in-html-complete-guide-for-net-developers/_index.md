@@ -54,10 +54,6 @@ title: ฝังฟอนต์ใน HTML – คู่มือฉบับส
 url: /th/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-for-net-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฝังฟอนต์ใน HTML – คู่มือฉบับสมบูรณ์สำหรับนักพัฒนา .NET
 
 เคยสงสัยไหมว่า **embed fonts in html** อย่างไรให้หน้าเว็บของคุณดูเหมือนกับเอกสาร Word ดั้งเดิม? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ เมื่อคุณต้อง **convert docx to html** สำหรับพอร์ทัลลูกค้าหรือแพลตฟอร์ม e‑learning ฟอนต์ที่หายไปเป็นสาเหตุหลักที่ทำให้การออกแบบเสียความแม่นยำ  
@@ -237,8 +233,3 @@ Aspose.Words เคารพแฟล็กการให้สิทธิ์�
 - [แปลง Excel เป็น HTML อย่างมีประสิทธิภาพด้วย Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
 - [แปลง Excel เป็น HTML พร้อมการนำเสนอที่ดียิ่งขึ้นด้วย Aspose.Cells ใน .NET](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
 - [แปลง Excel เป็น HTML ด้วย Aspose.Cells Java: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET 中的工作表到影像的轉換
 
 ## 介紹
@@ -114,11 +108,3 @@ Aspose.Cells 支援各種圖片格式，包括 JPEG、PNG、BMP 和 GIF。
 您可以造訪 Aspose.Cells 的支援論壇 [這裡](https://forum。aspose.com/c/cells/9).
 ### 如何取得 Aspose.Cells 的臨時授權？
 可以透過訪問他們的 [臨時執照頁面](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

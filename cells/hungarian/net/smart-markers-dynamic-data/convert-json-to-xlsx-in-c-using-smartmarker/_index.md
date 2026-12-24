@@ -55,10 +55,6 @@ title: JSON konvertálása XLSX-re C#-ban a SmartMarker segítségével
 url: /hu/net/smart-markers-dynamic-data/convert-json-to-xlsx-in-c-using-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON konvertálása XLSX-be C#-ban a SmartMarker használatával
 
 Ha **JSON-t kell konvertálni XLSX-be C#-ban**, ez az útmutató megmutatja, hogyan **importálhatja a JSON-t Excelbe** és **töltheti fel az Excelt JSON-ból** néhány kódsorral. Meg fogja látni, hogyan **hozzon létre egy Excel munkafüzetet C#-ban**, konfigurálja a SmartMarker processzort, és végül **importálja a JSON-t a munkalap** celláiba.
@@ -203,8 +199,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [JSON konvertálása Excelbe C#-al – Lépésről‑lépésre útmutató](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
 - [Hogyan illesszünk be JSON-t Excel sablonba – Lépésről‑lépésre](/cells/english/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
 - [Excel munkafüzet létrehozása C#-ban – JSON beillesztése és mentése XLSX-ként](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

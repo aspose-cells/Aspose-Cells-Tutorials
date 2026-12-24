@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Képek beszúrása Excelbe Java és Aspose.Cells használatával
 
 ## Bevezetés
@@ -235,11 +228,3 @@ A4: Győződjön meg arról, hogy a könyvtár elérési utak léteznek, és ren
 
 **5. kérdés: Az Aspose.Cells képes kezelni a különböző képformátumokat?**
 A5: Igen, különféle formátumokat támogat, beleértve a JPEG, PNG, BMP, GIF és másokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

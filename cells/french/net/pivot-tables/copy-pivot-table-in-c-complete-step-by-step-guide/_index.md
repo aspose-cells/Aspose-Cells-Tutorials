@@ -25,10 +25,6 @@ title: Copier un tableau croisé dynamique en C# – Guide complet étape par é
 url: /fr/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier un tableau croisé dynamique en C# – Guide complet étape par étape
 
 Vous avez déjà eu besoin de **copier un tableau croisé dynamique** d’un classeur à un autre et vous vous êtes demandé si la logique du tableau restait intacte après le déplacement ? Vous n’êtes pas seul. Dans de nombreux pipelines de reporting, nous générons un classeur maître, puis nous distribuons une copie allégée qui permet toujours aux utilisateurs finaux de découper les données. La bonne nouvelle ? Avec quelques lignes de C# et Aspose.Cells, vous pouvez faire exactement cela—sans aucune manipulation manuelle.
@@ -232,8 +228,3 @@ Nous avons couvert tout ce qu’il faut savoir pour **copier un tableau croisé 
 Maintenant que vous savez *comment copier un tableau croisé dynamique* de façon programmatique, vous pouvez automatiser la distribution de rapports, créer des générateurs de modèles, ou intégrer l’analyse Excel dans des services .NET plus larges. Prochaine étape : explorer **export pivot table file** vers d’autres formats (PDF, CSV) ou intégrer le classeur dans une API web pour des analyses à la volée.
 
 Vous avez une variante à partager—par exemple copier des tableaux entre différentes versions d’Excel ou gérer des modèles PowerPivot ? Laissez un commentaire, et continuons la discussion. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

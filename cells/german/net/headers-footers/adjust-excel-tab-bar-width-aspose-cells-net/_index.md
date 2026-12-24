@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So passen Sie die Breite der Excel-Registerkartenleiste mit Aspose.Cells für .NET an
 
 ## Einführung
@@ -186,11 +179,3 @@ Wir ermutigen Sie, diese Lösungen in Ihren eigenen Projekten zu implementieren 
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Wir hoffen, diese Anleitung hat Ihnen beim Anpassen der Excel-Tab-Leistenbreite mit Aspose.Cells für .NET geholfen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用した Excel の数式と関数
 
 ## 導入
@@ -151,11 +144,3 @@ Excel の数式にはさまざまな形式があり、それぞれに Aspose.Cel
 4. **ドキュメント**複雑な数式構造を明確に文書化します
 
 Aspose.Cells for .NET でこれらの数式機能を習得すると、Excel をインストールしなくても正確で動的な結果を提供する高度な計算エンジンをスプレッドシートに作成できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

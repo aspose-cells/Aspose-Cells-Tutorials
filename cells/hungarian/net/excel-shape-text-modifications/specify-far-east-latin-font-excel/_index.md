@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Távol-keleti és latin betűtípus megadása Excelben
 
 ## Bevezetés
@@ -107,11 +101,3 @@ Igen, az Aspose ingyenes próbaverziót kínál. [töltsd le itt](https://releas
 Kérhetsz támogatást és értékes forrásokat találhatsz a következő oldalon: [Aspose fórumok](https://forum.aspose.com/c/cells/9).
 ### Hol lehet Aspose.Cells-t vásárolni?
 Az Aspose.Cells-t közvetlenül a következő címen vásárolhatja meg: [Aspose weboldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

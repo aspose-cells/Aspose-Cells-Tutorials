@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение работы с файлами Excel с помощью Aspose.Cells в Java
 ## Введение
 Работа с файлами Excel программным способом может быть сложной, особенно когда дело касается таких задач, как загрузка или сохранение документов и управление фигурами в рабочих листах. Благодаря мощной библиотеке Aspose.Cells в Java эти задачи становятся управляемыми и эффективными. В этом руководстве вы узнаете, как использовать Aspose.Cells для Java для загрузки и сохранения файлов Excel, а также для управления позициями Z-порядка фигур в ваших электронных таблицах.
@@ -161,11 +154,3 @@ sh4.toFrontOrBack(-2); // Перейти назад, уменьшив его з�
 - **Бесплатная пробная версия:** [Начать бесплатную пробную версию](https://releases.aspose.com/cells/java/)
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Поддержка ячеек Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

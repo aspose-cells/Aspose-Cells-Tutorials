@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Tutorial: Adding and Styling Text Boxes in Excel
 
 In the realm of data management, presenting information effectively is crucial. Whether you're crafting detailed reports or interactive dashboards, a well-structured Excel file can make all the difference. This guide will walk you through adding and styling text boxes using Aspose.Cells for Java—a powerful library that seamlessly bridges your applications with Microsoft Excel files.
@@ -194,11 +187,3 @@ Try implementing these techniques in your projects today and experience the enha
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)
 - [Download Aspose.Cells for Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

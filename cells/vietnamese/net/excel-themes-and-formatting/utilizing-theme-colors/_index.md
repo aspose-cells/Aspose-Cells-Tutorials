@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng màu chủ đề trong Excel theo chương trình
 
 ## Giới thiệu
@@ -125,11 +119,3 @@ Không, Aspose.Cells hoạt động độc lập với Excel, cho phép bạn l�
 Có, bạn cũng có thể thiết lập màu RGB hoặc HEX tùy chỉnh, nhưng sử dụng màu chủ đề sẽ đảm bảo khả năng tương thích với các chủ đề được xác định trước của Excel.
 ### Làm thế nào để tôi có thể dùng thử Aspose.Cells miễn phí?
 Bạn có thể nhận được bản dùng thử miễn phí từ [Trang dùng thử miễn phí Aspose.Cells](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

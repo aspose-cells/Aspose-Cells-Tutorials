@@ -35,10 +35,6 @@ title: إنشاء مصنف إكسل في بايثون مع تنسيق شرطي
 url: /ar/python/formatting/create-excel-workbook-in-python-with-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel في Python مع التنسيق الشرطي
 
 إذا كنت بحاجة إلى **create Excel workbook python** لمهمة تقارير، يوضح لك هذا الدليل كيفية إنشاء مصنف وتطبيق قاعدة تنسيق شرطي تُبرز تواريخ الأمس. سترى الشيفرة الدقيقة، سبب وجود كل سطر، وكيفية تعديل الحل لنطاقات تواريخ أخرى.
@@ -225,8 +221,6 @@ print(f"Workbook saved to {output_path}")
 
 إذا كنت ترغب في تأكيد التنسيق دون فتح Excel، يمكنك فحص نمط خلية بعد الحفظ:
 
-
-
 ## ماذا يجب أن تتعلم بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -234,8 +228,3 @@ print(f"Workbook saved to {output_path}")
 - [أتمتة Excel: إنشاء مصنف وإضافة ListBox باستخدام Aspose.Cells لـ .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [إنشاء مصنف Excel وإضافة تسميات باستخدام Aspose.Cells للـ Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [أتمتة Excel: إنشاء مصنف وإضافة ListBox باستخدام Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

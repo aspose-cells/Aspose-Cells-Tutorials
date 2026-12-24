@@ -76,10 +76,6 @@ url: /ru/java/advanced-excel-charts/trendline-analysis/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить линию тренда к диаграмме и экспортировать её как изображение
 
 В этом руководстве вы узнаете, как **добавить линию тренда к диаграмме**, отобразить значение R‑квадрат и экспортировать визуализацию в файл PNG или JPEG с помощью Aspose.Cells for Java. Вы увидите, почему линии тренда важны, как подготовить рабочую книгу и какие точные шаги нужны для создания изображения высокого разрешения, которое можно встроить в отчёты, электронные письма или веб‑страницы.
@@ -202,11 +198,3 @@ workbook.save("output.xlsx");
 - [Добавить подписи данных к диаграмме Excel с помощью Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Как экспортировать диаграммы Excel в SVG с помощью Aspose.Cells Java для масштабируемой векторной графики](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Экспортировать диаграммы Excel в PDF с помощью Aspose.Cells for Java: Руководство по пользовательским размерам страниц](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

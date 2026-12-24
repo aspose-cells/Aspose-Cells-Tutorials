@@ -23,10 +23,6 @@ title: كيفية تصدير Excel إلى HTML – الحفاظ على تجمي�
 url: /ar/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيف تصدر Excel إلى HTML – الحفاظ على تجميد الألواح في C#
 
 هل تساءلت يومًا **كيف تصدر Excel** إلى تنسيق صديق للويب دون فقدان تلك الصفوف أو الأعمدة المجمدة المفيدة؟ لست وحدك. عندما تحتاج إلى مشاركة جدول بيانات على موقع ويب، آخر ما تريد هو عرض مكسور حيث يختفي الرأس عند التمرير.  
@@ -256,8 +252,3 @@ namespace ExcelToHtmlExporter
 **الخطوات التالية:** جرّب CSS مخصص، صَدِّر أوراق عمل محددة فقط، أو دمج هذه المنطق في API بـ ASP.NET Core بحيث يتمكن المستخدمون من رفع ملف XLSX والحصول فورًا على معاينة HTML مصقولة.  
 
 هل لديك أسئلة حول *freeze panes export* أو عن تفاصيل أخرى لتحويل Excel إلى HTML؟ اترك تعليقًا أدناه، ونتمنى لك برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

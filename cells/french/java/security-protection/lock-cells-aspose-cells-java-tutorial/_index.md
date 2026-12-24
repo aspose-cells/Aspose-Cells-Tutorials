@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verrouiller des cellules dans Excel avec Aspose.Cells pour Java
 Exploitez le potentiel de la gestion sécurisée des données en apprenant à verrouiller les cellules d'un classeur Excel avec Aspose.Cells pour Java. Ce guide complet couvre tous les aspects, de la configuration de votre environnement à la mise en œuvre de la protection des cellules.
 
@@ -161,12 +154,3 @@ A5 : Utilisez les fonctionnalités de streaming et traitez les données par blo
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Passez à l’étape suivante de votre parcours de gestion des données avec Aspose.Cells pour Java et commencez à implémenter ces puissantes fonctionnalités dès aujourd’hui !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

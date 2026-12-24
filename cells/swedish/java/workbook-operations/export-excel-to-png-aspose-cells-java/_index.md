@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man exporterar ett Excel-arbetsblad till PNG med hjälp av Aspose.Cells Java
 
 ## Introduktion
@@ -168,12 +161,3 @@ Utforska ytterligare funktioner i Aspose.Cells, som PDF-konvertering eller kalky
 - **Gratis provperiod:** [Starta gratis provperiod](https://releases.aspose.com/cells/java/)
 - **Tillfällig licens:** [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose-forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

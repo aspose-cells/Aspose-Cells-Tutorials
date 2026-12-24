@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 新增分頁符
 
 ## 介紹
@@ -127,11 +121,3 @@ Aspose.Cells 是一個功能強大的程式庫，用於在 .NET 應用程式中�
 ### 是否有 Aspose 支持社區？
 
 確實！您可以造訪 Aspose 社群論壇尋求支持和討論 [這裡](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

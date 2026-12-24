@@ -24,10 +24,6 @@ title: Tambahkan Kata Sandi ke Excel – Panduan Lengkap Perlindungan Lembar
 url: /id/net/worksheet-security/add-password-to-excel-complete-sheet-protection-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan password ke Excel – Panduan Perlindungan Lembar Lengkap
 
 Pernah bertanya-tanya bagaimana cara **add password to Excel** file tanpa membuat frustasi? Anda bukan satu-satunya—banyak pengembang mengalami kebuntuan ketika harus mengunci data sensitif di spreadsheet. Kabar baik? Dengan beberapa baris C# dan Aspose.Cells Anda dapat mengaktifkan perlindungan lembar, memilih opsi perlindungan lembar excel yang tepat, dan bahkan mengizinkan pemilihan sel yang tidak terkunci untuk pengalaman pengguna yang lebih mulus.
@@ -212,8 +208,3 @@ Silakan bereksperimen—mungkin Anda akan mengunci seluruh suite laporan atau ha
 ---
 
 *Selamat coding! Jika panduan ini membantu Anda menambahkan password ke Excel, beri tahu kami di komentar atau bagikan penyesuaian Anda sendiri. Semakin banyak kita belajar bersama, semakin aman spreadsheet kita.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 共有ブックの変更ログ履歴を更新する
 
 ## 導入
@@ -95,12 +89,3 @@ Aspose.Cells for .NET は、.NET アプリケーション内で Excel ファイ�
 ヘルプが必要な場合は、 [Aspose.Cells フォーラム](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells を購入するにはどうすればよいですか?
 安全にご購入いただけます [ここ](https://purchase。aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

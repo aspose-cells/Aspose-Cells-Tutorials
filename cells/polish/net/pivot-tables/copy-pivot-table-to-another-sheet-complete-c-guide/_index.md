@@ -30,10 +30,6 @@ title: Kopiowanie tabeli przestawnej do innego arkusza – kompletny przewodnik 
 url: /pl/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiowanie tabeli przestawnej do innego arkusza – Kompletny przewodnik C#
 
 Czy kiedykolwiek musiałeś **skopiować tabelę przestawną do innego arkusza**, obawiając się utraty segmentatorów, pól obliczeniowych lub formatowania? Nie jesteś sam. Wielu programistów napotyka ten problem przy automatyzacji raportów Excel, a frustracja jest realna. W tym przewodniku przeprowadzimy Cię przez czyste, kompleksowe rozwiązanie, które **zachowuje tabelę przestawną** dokładnie tak, jak wygląda.
@@ -194,17 +190,10 @@ Jeśli chcesz iść dalej, rozważ:
 
 ![Zrzut ekranu pokazujący skopiowaną tabelę przestawną w nowym arkuszu](copy-pivot-screenshot.png "przykład kopiowania tabeli przestawnej do innego arkusza")
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Jak zmienić źródło danych tabeli przestawnej przy użyciu Aspose.Cells for .NET | Przewodnik analizy danych](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Mistrzowskie formatowanie tabel przestawnych w .NET przy użyciu Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
 - [Dostęp do zewnętrznych źródeł danych tabeli przestawnej w .NET przy użyciu Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

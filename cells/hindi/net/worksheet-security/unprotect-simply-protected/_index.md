@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके Simply Protected वर्कशीट को अनप्रोटेक्ट करें
 
 ## परिचय
@@ -82,12 +76,3 @@ Aspose.Cells for .NET .NET एप्लीकेशन में Excel फ़ा
 हाँ, आप कर सकते हैं। Aspose.Cells कई प्रारूपों का समर्थन करता है, जिनमें शामिल हैं `XLSX`.बस उसी के अनुसार सेव फॉर्मेट को बदलें `Save` तरीका।
 ### क्या Aspose.Cells .NET के अलावा अन्य प्लेटफॉर्म के लिए उपलब्ध है?
 हां, Aspose.Cells में जावा और अन्य प्लेटफार्मों के लिए संस्करण हैं, जो विभिन्न प्रोग्रामिंग वातावरणों में समान कार्यक्षमता की अनुमति देते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

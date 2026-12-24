@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crea una cartella di lavoro Excel con un grafico a torta utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -234,11 +227,3 @@ Creare cartelle di lavoro Excel con grafici a torta utilizzando Aspose.Cells per
 - "Aspose.Cells per .NET"
 - "Crea cartella di lavoro Excel"
 - "Grafico a torta di Excel"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

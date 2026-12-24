@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## Letterkleur instellen in Excel-cellen met Aspose.Cells
   
 Deze tutorial laat zien hoe je de tekstkleur in een Excel-cel instelt met Aspose.Cells voor .NET. Je leert hoe je een Excel-werkmap maakt, een werkblad toevoegt, de waarde en stijl van een cel wijzigt en een aangepaste tekstkleur toepast. Door deze stappen te volgen, kun je de celopmaak in Excel-bestanden programmatisch beheren met C#. Dit is vooral handig voor het genereren van rapporten, het markeren van belangrijke gegevens en het verbeteren van de leesbaarheid van spreadsheets.  
  
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-color" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installatie-instructies  
 Volg deze stappen om Aspose.Cells voor .NET te gebruiken:  
 
@@ -50,11 +39,3 @@ Volg deze stappen om Aspose.Cells voor .NET te gebruiken:
 Om een licentie te kopen, ga naar [Aspose Aankooppagina](https://purchase.aspose.com/buy).  
 Voor volledige documentatie, bezoek [Aspose.Cells voor .NET-documentatie](https://docs.aspose.com/cells/net/).  
 Voor de volledige API-referentie kunt u terecht op [Aspose.Cells voor .NET API-referentie](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

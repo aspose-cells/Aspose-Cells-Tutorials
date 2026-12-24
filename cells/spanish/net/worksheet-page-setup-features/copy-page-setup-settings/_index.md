@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar ajustes de configuración de página de la hoja de trabajo de origen a la de destino
 
 ## Introducción
@@ -92,11 +86,3 @@ Puede acceder al soporte técnico a través del [Foro de soporte de Aspose](http
 Sí, si desea probar todas las capacidades de Aspose.Cells, puede solicitar una [licencia temporal](https://purchase.aspose.com/temporary-license/) utilizar la biblioteca por tiempo limitado.
 ### ¿Puedo personalizar las opciones de configuración de mi página?
 ¡Por supuesto! Aspose.Cells ofrece una amplia gama de opciones para personalizar la configuración de página, incluyendo márgenes, encabezados, pies de página y más.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

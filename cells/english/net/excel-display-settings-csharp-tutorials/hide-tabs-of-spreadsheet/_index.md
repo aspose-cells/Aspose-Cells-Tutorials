@@ -7,12 +7,6 @@ weight: 100
 url: /net/excel-display-settings-csharp-tutorials/hide-tabs-of-spreadsheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hide Tabs Of Spreadsheet
 
 ## Introduction
@@ -123,11 +117,3 @@ No, hiding tabs is specific to Excel file formats like `.xls` and `.xlsx`. File 
 
 ### Is Aspose.Cells the best tool for manipulating Excel files programmatically?  
 Aspose.Cells is one of the most powerful libraries for manipulating Excel files in .NET. It provides a wide range of features and works without needing Microsoft Excel installed on the machine.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

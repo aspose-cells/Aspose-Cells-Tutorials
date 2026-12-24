@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizace velikosti souboru Excelu pomocí úrovní komprese .NET v Aspose.Cells
 
 ## Zavedení
@@ -184,12 +177,3 @@ A5: Rozhodně, používejte skripty nebo je snadno integrujte do stávajících 
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Posuňte správu souborů Excelu na novou úroveň s Aspose.Cells .NET a užívejte si bezproblémový a optimalizovaný výkon. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

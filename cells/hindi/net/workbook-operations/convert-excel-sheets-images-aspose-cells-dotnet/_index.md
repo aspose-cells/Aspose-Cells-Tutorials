@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel शीट को छवियों में कैसे परिवर्तित करें
 
 ## परिचय
@@ -209,11 +202,3 @@ lic.SetLicense("path_to_license_file");
 
 ### 3. क्या मैं रेंडरिंग करते समय छवि रिज़ॉल्यूशन समायोजित कर सकता हूँ?
 हाँ, आप सेट कर सकते हैं `Resolution` संपत्ति में `ImageOrPrintOptions` आउटपुट रिज़ोल्यूशन को अनुकूलित करने के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

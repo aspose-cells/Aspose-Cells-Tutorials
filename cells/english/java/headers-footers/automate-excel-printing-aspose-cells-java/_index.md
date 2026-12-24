@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automate Excel Printing in Java Using Aspose.Cells
 
 Unlock the power of Aspose.Cells for Java to automate your Excel printing tasks effortlessly. This comprehensive guide will walk you through creating a workbook from an Excel file, accessing worksheets, and printing both workbooks and individual sheets using Aspose.Cells—a premier library designed for handling Excel files with ease.
@@ -216,11 +209,3 @@ For more information, visit these helpful resources:
 - **Purchase**: [Buy Aspose.Cells](https://purchase.aspose.com/buy)
 - **Free Trial**: [Try Aspose.Cells Free](https://releases.aspose.com/cells/java/)
 - **Temporary License**: [Request Temporary License]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

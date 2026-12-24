@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 結合セルの行の自動調整 Aspose.Cells .NET
 
 ## 導入
@@ -146,11 +140,3 @@ Aspose.Cells は、Excel ファイルをプログラムで作成、操作、変�
 Aspose.Cells は主に .NET 向けに設計されていますが、C# や VB.NET などの他の .NET 互換言語でも使用できます。
 ### Aspose.Cells のサポートはどこで見つかりますか?
 Asposeフォーラムでヘルプとリソースを見つけることができます [ここ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

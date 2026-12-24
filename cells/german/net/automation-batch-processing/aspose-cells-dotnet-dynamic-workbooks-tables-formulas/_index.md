@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dynamische Excel-Arbeitsmappen mit Aspose.Cells .NET
 
 ## Einführung
@@ -182,11 +175,3 @@ Dieses Tutorial bietet eine umfassende Anleitung zum Erstellen dynamischer Arbei
    - Eine leistungsstarke Bibliothek, die Entwicklern die Arbeit mit Excel-Tabellen in einer .NET-Umgebung ermöglicht und Funktionen wie Arbeitsmappenerstellung, Datenmanipulation und Formelberechnungen bietet.
 2. **Wie installiere ich Aspose.Cells für .NET?**
    - Verwenden Sie die oben angegebenen Befehle der .NET-CLI oder der Package Manager-Konsole.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Πώς να δημιουργήσετε βιβλίο εργασίας με
 url: /el/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-output-high-low/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε βιβλίο εργασίας με Smart Markers – Έξοδος Υψηλό Χαμηλό
 
 Έχετε αναρωτηθεί ποτέ **πώς να δημιουργήσετε βιβλίο εργασίας** που αυτόματα αποφασίζει αν μια τιμή είναι «Υψηλή» ή «Χαμηλή»; Ίσως δημιουργείτε έναν οικονομικό πίνακα ελέγχου και χρειάζεστε αυτή τη λογική ενσωματωμένη απευθείας στο αρχείο Excel. Σε αυτό το tutorial θα περάσουμε ακριβώς από αυτό—χρησιμοποιώντας τα smart markers του Aspose.Cells για **output high low** τιμές, **create Excel programmatically**, και τελικά **save workbook xlsx** για διανομή.
@@ -181,8 +177,3 @@ workbook.Save("report.csv", SaveFormat.Csv);
 - **Add styling** – χρησιμοποιήστε αντικείμενα `Style` για να χρωματίσετε τα κελιά “High” κόκκινα, τα κελιά “Low” πράσινα.  
 
 Νιώστε ελεύθεροι να πειραματιστείτε, να σπάσετε πράγματα, και να επιστρέψετε με ερωτήσεις. Καλό κώδικα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

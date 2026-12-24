@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中以编程方式设置边框
 
 ## 介绍
@@ -157,11 +151,3 @@ workbook.Save(dataDir + "output.xlsx");
 
 ### 如果遇到问题，我可以在哪里获得支持？  
 您可以访问 Aspose 支持论坛来解决遇到的任何疑问或问题： [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

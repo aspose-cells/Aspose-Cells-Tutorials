@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 Java 中的資料透視表
 
 ## 介紹
@@ -218,11 +211,3 @@ pivotField.setNumber(10);  // 套用預定義格式，例如貨幣或百分比�
 
 **Q：使用 Aspose.Cells 在 Java 中配置資料透視表時有哪些常見的陷阱？
 一個：** 確保設定正確的索引和位置以避免計算錯誤。在將設定套用到生產工作簿之前，請務必使用範例資料進行測試。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

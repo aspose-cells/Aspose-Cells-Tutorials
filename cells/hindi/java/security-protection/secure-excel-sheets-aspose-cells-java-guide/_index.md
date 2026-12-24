@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके एक्सेल शीट को कैसे सुरक्षित करें
 
 ## परिचय
@@ -173,12 +166,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 अतिरिक्त सहायता के लिए, जुड़ें [Aspose सामुदायिक मंच](https://forum.aspose.com/c/cells/9) अन्य उपयोगकर्ताओं और विशेषज्ञों से जुड़ने के लिए।
 
 आज ही अपनी एक्सेल वर्कबुक को सुरक्षित करने की यात्रा शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

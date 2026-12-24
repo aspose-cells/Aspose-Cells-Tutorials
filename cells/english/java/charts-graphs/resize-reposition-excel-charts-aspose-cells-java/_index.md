@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Resize and Reposition Excel Charts with Aspose.Cells for Java
 ## How to Load, Resize, and Reposition Excel Charts Using Aspose.Cells for Java
 ### Introduction
@@ -153,11 +146,3 @@ Next steps could include creating charts from scratch or customizing other aspec
 - **Purchase**: To buy a license, visit the [Purchase Page](https://purchase.aspose.com/buy).
 - **Free Trial & Temporary License**: Try out Aspose.Cells by downloading a free trial or obtaining a temporary license at their respective links.
 Dive into these resources to master chart manipulations in Excel files with Aspose.Cells for Java. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

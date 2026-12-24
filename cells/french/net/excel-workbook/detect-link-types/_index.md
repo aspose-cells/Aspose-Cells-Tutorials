@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Détecter les types de liens
 
 ## Introduction
@@ -153,11 +147,3 @@ Vous pouvez travailler avec des types de documents internes, externes, de courri
 
 ### Où puis-je obtenir de l'aide pour Aspose.Cells ?  
 Pour obtenir de l'aide, consultez le forum Aspose [ici](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

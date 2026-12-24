@@ -7,12 +7,6 @@ weight: 16
 url: /net/worksheet-page-setup-features/manage-paper-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manage Paper Size of Worksheet
 
 ## Introduction
@@ -82,12 +76,3 @@ Just replace `.Save(dataDir + "ManagePaperSize_out.xls")` with `.Save(dataDir + 
 Yes, Aspose.Cells allows you to adjust many settings like orientation, scaling, margins, and headers/footers through `worksheet.PageSetup`.
 ### How do I get a free trial of Aspose.Cells?
 You can download a free trial version from the [Aspose.Cells download page](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

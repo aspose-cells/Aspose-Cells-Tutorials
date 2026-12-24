@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimisation des classeurs Excel avec Aspose.Cells .NET : gestion des styles et exportation HTML
 
 ## Introduction
@@ -206,11 +199,3 @@ R : Oui, utilisez les meilleures pratiques de gestion de la mémoire et supprime
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Commencez dès aujourd'hui à optimiser vos fichiers Excel avec Aspose.Cells pour .NET et améliorez vos capacités de gestion des données !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

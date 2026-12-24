@@ -24,10 +24,6 @@ title: Crea una nuova cartella di lavoro C# – Guida passo passo con formule sp
 url: /it/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spilled-formul/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea nuovo workbook C# – Guida completa di programmazione
 
 Ti sei mai chiesto come **create new workbook C#** senza combattere con COM interop? Non sei l’unico. In molti progetti è necessario generare al volo un file Excel, inserire una formula di array dinamico e far sì che tutto si aggiorni automaticamente.  
@@ -190,8 +186,3 @@ Pronto per il passo successivo? Prova a sostituire il valore statico `5` con un 
 ---  
 
 *Se hai trovato utile questo tutorial, considera di mettere una stella al repository, condividerlo con i colleghi o lasciare un commento qui sotto. Il tuo feedback alimenta le guide future!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

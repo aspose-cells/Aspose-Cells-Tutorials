@@ -53,10 +53,6 @@ title: Vložit písma do SVG při exportu Excelu do SVG
 url: /cs/java/excel-import-export/embed-fonts-in-svg-while-exporting-excel-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vkládání fontů do SVG při exportu Excelu do SVG
 
 Pokud potřebujete **embed fonts in SVG while exporting Excel to SVG**, tento tutoriál vám přesně ukáže, jak to provést pomocí Aspose.Cells pro Java. Také se podíváme na to, jak **set print area**, **set print options**, a **use WRAPCOLS function** pro formátování dat bez ztráty rozvržení.
@@ -225,8 +221,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

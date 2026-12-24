@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Előre definiált stílusok és formázás használata az Excelben
 
 ## Bevezetés
@@ -106,11 +100,3 @@ A próbaverzió korlátozhat bizonyos funkciókat, de nagyszerű módja annak, h
 Stílusos betűtípusokat, színeket, szegélyeket és sok mást is beállíthatsz, ami lehetővé teszi a táblázataid széleskörű testreszabását.
 ### Hol találok részletesebb dokumentációt?
 Tekintse meg az átfogó [dokumentáció](https://reference.aspose.com/cells/net/) további példákért és funkciókért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

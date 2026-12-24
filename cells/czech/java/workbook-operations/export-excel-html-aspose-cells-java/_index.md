@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Export Excelu do HTML pomocí Aspose.Cells v Javě
 ## Operace se sešitem
 
@@ -168,12 +161,3 @@ Pro více informací se podívejte na tyto zdroje:
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 
 Nyní, když máte všechny informace, je čas uvést tyto dovednosti do praxe a zjistit, jak Aspose.Cells dokáže transformovat vaše schopnosti zpracování dat!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

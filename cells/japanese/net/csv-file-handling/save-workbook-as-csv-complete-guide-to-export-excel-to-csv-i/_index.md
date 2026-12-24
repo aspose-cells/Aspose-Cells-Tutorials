@@ -55,10 +55,6 @@ title: ワークブックをCSVとして保存 – C#でExcelをCSVにエクス�
 url: /ja/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を CSV にエクスポートする完全ガイド – C# でブックを CSV として保存
 
 Excel のブックを **CSV として保存** するときに精度が失われたことはありませんか？テキストエディタに Excel ファイルをドラッグしたら、数字が乱れた経験があるかもしれません。そのフラストレーションは本当です。特に、下流の分析で科学的表記をそのまま保ちたい場合はなおさらです。このチュートリアルでは、**Excel を CSV にエクスポート** する正確な手順を C# で解説し、数値が 5 桁の有効数字精度を保つように出力を設定し、 「Excel を CSV として保存する方法」 の疑問を根本から解決します。
@@ -270,8 +266,3 @@ using (var ms = new MemoryStream())
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

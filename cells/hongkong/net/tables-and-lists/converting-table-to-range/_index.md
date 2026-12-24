@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中將表格轉換為區域
 
 ## 介紹
@@ -75,12 +69,3 @@ Aspose.Cells 是一個功能強大的 .NET 程式庫，可讓開發人員建立�
 您可以在 [Aspose.Cells文件頁面](https://reference。aspose.com/cells/net/).
 ### 如果我在使用 Aspose.Cells 時遇到問題怎麼辦？
 您可以造訪 Aspose 論壇尋求協助和見解 [這裡](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

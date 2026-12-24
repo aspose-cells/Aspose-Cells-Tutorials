@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afbeelding toevoegen aan Excel-opmerking met Aspose.Cells voor Java: een complete handleiding
 
 ## Invoering
@@ -173,11 +166,3 @@ Voor meer diepgaande informatie en extra functies:
 - [Aankoop- of proeflicentie](https://purchase.aspose.com/buy)
 - [Gratis proefversie](https://releases.aspose.com/cells/java/)
 - [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

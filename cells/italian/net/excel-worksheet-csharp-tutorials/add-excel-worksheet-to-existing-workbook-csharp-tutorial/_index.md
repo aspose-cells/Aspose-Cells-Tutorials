@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere un foglio di lavoro Excel a una cartella di lavoro esistente - Tutorial C#
 
 ## Introduzione
@@ -152,11 +146,3 @@ Puoi trovare supporto e porre domande su di loro [forum di supporto](https://for
 
 ### Come posso ottenere una licenza temporanea per Aspose.Cells?
 Puoi richiedere una licenza temporanea dal sito web di Aspose [Qui](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

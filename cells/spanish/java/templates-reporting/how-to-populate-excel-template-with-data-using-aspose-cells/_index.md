@@ -50,10 +50,6 @@ title: Cómo rellenar una plantilla de Excel con datos usando Aspose.Cells
 url: /es/java/templates-reporting/how-to-populate-excel-template-with-data-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo rellenar una plantilla de Excel con datos usando Aspose.Cells
 
 Si necesitas **populate Excel template with data**, esta guía te muestra exactamente cómo hacerlo. También verás cómo **generate Excel report from template** una vez que los marcadores se resuelvan, para que puedas entregar un libro de trabajo terminado a los usuarios o sistemas downstream.
@@ -264,8 +260,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Vinculación de datos de plantilla en Excel: Rellenar plantillas con C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
 - [Exportar datos a Excel: Rellenar una plantilla desde un array en C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [repetir datos en excel – Rellenar plantilla con SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

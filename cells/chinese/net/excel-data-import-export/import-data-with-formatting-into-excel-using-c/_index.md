@@ -19,10 +19,6 @@ title: 使用 C# 将带格式的数据导入 Excel
 url: /zh/net/excel-data-import-export/import-data-with-formatting-into-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 将带格式的数据导入 Excel
 
 是否曾经需要 **import data with formatting** 到 Excel 工作簿，但却只得到一张普通、乏味的表格？你并不孤单。当开发者发现默认导入会剥除他们在源数据中精心设置的所有颜色和样式时，往往会碰到这个问题。
@@ -283,8 +279,3 @@ class Program
 ## 结论
 
 You now have a solid, end
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna velikosti a umístění grafu v Excelu pomocí Aspose.Cells 
 Aspose.Cells pro .NET poskytuje výkonné API pro programovou práci s excelovými soubory. Tento příklad ukazuje, jak změnit velikost a umístění grafu v excelovém sešitu pomocí Aspose.Cells. Ať už potřebujete upravit rozměry grafu nebo jej přesunout na konkrétní místo, tento tutoriál vás provede celým procesem pomocí snadno srozumitelného kódu C#. Využitím Aspose.Cells můžete bezproblémově manipulovat s excelovými grafy a zajistit tak přesné formátování vašich sestav a vizuálních datových prezentací.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/change-chart-size-and-position" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci:  
 
 Chcete-li použít Aspose.Cells pro .NET, postupujte takto:  
@@ -55,11 +44,3 @@ Pro bezplatnou zkušební verzi navštivte [Bezplatná zkušební verze Aspose](
 Chcete-li zakoupit licenci, přejděte na [Nákupní stránka Aspose](https://purchase.aspose.com/buy).  
 Úplnou dokumentaci naleznete na [Dokumentace k Aspose.Cells pro .NET](https://docs.aspose.com/cells/net/).  
 Chcete-li si prohlédnout kompletní referenci API, podívejte se na [Referenční příručka k Aspose.Cells pro .NET API](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

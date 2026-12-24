@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعطيل شريط PivotTable في Excel باستخدام Aspose.Cells لـ Java
 
 في بيئة اليوم المعتمدة على البيانات، تُعدّ إدارة مجموعات البيانات الضخمة وتحليلها أمرًا بالغ الأهمية. غالبًا ما يتضمن ذلك العمل مع ملفات Excel التي تتضمن جداول محورية، وهي أداة فعّالة لتلخيص المعلومات المعقدة. مع ذلك، قد ترغب أحيانًا في تبسيط واجهة Excel عن طريق تعطيل شريط جداول محورية باستخدام Aspose.Cells لجافا. سيرشدك هذا البرنامج التعليمي خلال عملية تحقيق ذلك.
@@ -163,12 +156,3 @@ System.out.println("Disable Pivot Table Ribbon executed successfully.");
 - **نسخة تجريبية مجانية:** [تجربة مجانية لـ Aspose Cells](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة:** [الحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتديات الدعم:** [اطرح الأسئلة على منتدى Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

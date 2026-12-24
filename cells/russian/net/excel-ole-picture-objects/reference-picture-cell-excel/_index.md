@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ссылка на ячейку изображения в Excel
 
 ## Введение
@@ -112,11 +106,3 @@ Aspose.Cells — это библиотека .NET для управления ф
 Aspose.Cells поддерживает различные форматы, включая XLSX, XLS, CSV, PDF и другие.
 ### Куда я могу обратиться за поддержкой, если у меня возникнут проблемы?
 Вы можете получить поддержку через [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9), где сообщество и сотрудники Aspose могут помочь вам с вашими вопросами.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

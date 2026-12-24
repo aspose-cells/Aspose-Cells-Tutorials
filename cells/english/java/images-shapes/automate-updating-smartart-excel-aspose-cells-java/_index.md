@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automate Updating SmartArt Graphics in Excel with Aspose.Cells for Java
 
 ## Introduction
@@ -180,11 +173,3 @@ A5: Visit [Aspose's documentation](https://reference.aspose.com/cells/java/) or 
 - **Purchase License**: Consider purchasing a license for full access to features.
 - **Free Trial**: Test out Aspose.Cells with a free trial available on their website.
 - **Support Forums**: Join discussions and seek help at [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

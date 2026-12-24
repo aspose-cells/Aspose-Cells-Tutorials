@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να προσθέσετε μια γραμμή υπογραφής σε μια εικόνα στο Excel χρησιμοποιώντας Java και Aspose.Cells
 
 ## Εισαγωγή
@@ -175,12 +168,3 @@ workbook.save(dataDir + "CSignatureLine_out.xlsx");
 - **Απόδειξη με έγγραφα:** Εξερευνήστε λεπτομερείς οδηγούς στο [Αναφορά Aspose](https://reference.aspose.com/cells/java/).
 - **Λήψη βιβλιοθήκης:** Αποκτήστε πρόσβαση στις πιο πρόσφατες εκδόσεις από [Σελίδα κυκλοφοριών](https://releases.aspose.com/cells/java/).
 - **Άδεια Αγοράς:** Επίσκεψη [Αγοράστε κύτταρα Aspose](https://purchase.aspose.com/buy) για να αποκτήσετε την μόνιμη άδεια οδήγησης.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

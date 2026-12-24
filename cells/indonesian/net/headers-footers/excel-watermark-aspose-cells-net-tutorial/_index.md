@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Tanda Air di Excel Menggunakan Aspose.Cells .NET
 
 Di dunia digital saat ini, melindungi data sensitif Anda sangat penting saat berbagi dokumen seperti spreadsheet. Menambahkan tanda air—isyarat visual yang halus namun kuat—dapat menunjukkan kerahasiaan atau kepemilikan. Panduan lengkap ini memandu Anda menggunakan Aspose.Cells untuk .NET guna menambahkan dan menyesuaikan efek teks tanda air di lembar Excel.
@@ -171,12 +164,3 @@ Fedezze fel a további testreszabási lehetőségeket a [Aspose.Cells dokumentá
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Sekarang setelah Anda memiliki pengetahuannya, saatnya untuk mempraktikkan teknik ini dan mengamankan dokumen Excel Anda secara efektif!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

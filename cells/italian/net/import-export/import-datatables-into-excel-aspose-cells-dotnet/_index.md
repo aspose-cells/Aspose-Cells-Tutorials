@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come importare DataTable in Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -204,11 +197,3 @@ Per ulteriori informazioni e risorse:
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Ora che hai tutti gli strumenti e le conoscenze necessarie, perché non provarci? Implementa questa soluzione nei tuoi progetti per migliorare l'efficienza nella gestione dei dati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

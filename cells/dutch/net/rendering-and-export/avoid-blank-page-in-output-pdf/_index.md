@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vermijd lege pagina's in de uitvoer-PDF in Aspose.Cells
 
 ## Invoering
@@ -90,11 +84,3 @@ Ja, Aspose.Cells is ontworpen om grote werkmappen efficiënt te verwerken zonder
 Je kunt het downloaden van de [website](https://releases.aspose.com/cells/net/).
 ### Hoe gebruik ik Aspose.Cells in mijn project?
 Nadat u Aspose.Cells hebt gedownload, kunt u het opnemen in uw project via NuGet Package Manager of door rechtstreeks verwijzingen naar de DLL's toe te voegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء نطاقات غير متسلسلة باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -195,11 +188,3 @@ Workbook workbook = new Workbook();
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا البرنامج التعليمي، ستكون على الطريق الصحيح لإدارة النطاقات غير المتسلسلة والاستفادة منها بكفاءة في Excel باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

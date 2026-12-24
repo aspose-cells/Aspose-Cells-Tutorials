@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إدارة المصنفات في Aspose.Cells لـ Java
 ## مقدمة
 هل تبحث عن إدارة إصدارات وتنسيقات مصنفات Excel بكفاءة في تطبيقات Java؟ سيمكنك هذا الدليل من استرداد معلومات الإصدارات، وتهيئة التوافق الصارم مع Open XML، وإضافة البيانات بسلاسة باستخدام مكتبة Aspose.Cells القوية. سواء كنت مطورًا متمرسًا أو جديدًا في التعامل مع Excel باستخدام Java، سيزودك هذا البرنامج التعليمي بالمهارات الأساسية لإدارة المستندات بفعالية.
@@ -172,12 +165,3 @@ A3: الوصول إلى الخلية المطلوبة عبر `sheet.getCells().g
 ## موارد
 - **التوثيق**:استكشف الأدلة الشاملة ومراجع واجهة برمجة التطبيقات على [وثائق Aspose](https://reference.aspose.com/cells/java/).
 - **تحميل**:يمكنك الوصول إلى أحدث إصدار من Aspose.Cells لـ Java من [صفحة التنزيلات](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

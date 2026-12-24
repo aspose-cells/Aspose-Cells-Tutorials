@@ -22,10 +22,6 @@ title: إنشاء جدول Excel في C# – دليل خطوة بخطوة
 url: /ar/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء جدول Excel في C# – دليل خطوة‑بخطوة
 
 هل احتجت يوماً إلى **إنشاء جدول Excel** برمجياً باستخدام C#؟ يمكن أن يكون إنشاء جدول Excel سهلًا عندما تعرف الخطوات الصحيحة. في هذا الدرس سنستعرض مثالًا كاملاً وقابلًا للتنفيذ يوضح **كيفية إضافة جدول**، **تحديد نطاق الجدول**، **إخفاء رأس الجدول**، وحتى **تعطيل مرشح الجدول** – كل ذلك دون مغادرة بيئة التطوير المتكاملة الخاصة بك.
@@ -226,8 +222,3 @@ Aspose.Cells يكتشف الصيغة تلقائيًا بناءً على امتد
 بعد ذلك، قد تستكشف **كيفية إضافة جدول** ببيانات ديناميكية، تطبيق أنماط مخصصة، أو تصدير المصنف نفسه إلى PDF. كل هذه المواضيع تبني على الأساس الذي تعلمته الآن، لذا لا تتردد في التجربة وتكييف المقتطف مع مشاريعك الخاصة.
 
 هل لديك طريقة مبتكرة تريد مشاركتها؟ اترك تعليقًا أدناه، ونتمنى لك برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

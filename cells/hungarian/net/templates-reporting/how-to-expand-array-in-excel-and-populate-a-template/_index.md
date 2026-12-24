@@ -34,10 +34,6 @@ title: Hogyan bővítsük a tömböt Excelben, és töltsünk fel egy sablont
 url: /hu/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan bővítsünk tömböt Excelben és töltsünk ki egy sablont
 
 Ha **hogyan bővítsünk tömböt** Excelben egy előre megtervezett sablon kitöltése közben, ez az útmutató egy teljes, vég‑től‑végig megoldást mutat be. Az `EXPAND` függvény és az Aspose.Cells Smart Markers használatával egyetlen cellahivatkozást 5 × 5 tartománnyá alakíthat, és automatikusan helyettesítheti a `{IsActive}` jelölőket élő adatokkal.
@@ -195,8 +191,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Adatok exportálása Excelbe: Sablon kitöltése tömbből C#‑ban](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Hogyan hozzunk létre tömböt Excelben C#‑val – Lépésről‑lépésre útmutató](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
 - [Adatok feldolgozása tömbfüggvény használatával Excelben](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

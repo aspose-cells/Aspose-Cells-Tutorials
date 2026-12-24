@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 워크시트의 특정 행 보호
 
 ## 소개
@@ -119,11 +113,3 @@ Aspose.Cells for .NET을 사용하여 Excel 워크시트의 특정 행을 보호
 네, 모든 셀에 보호를 적용하고 잠금 해제된 셀은 하나도 두지 않으면 전체 워크시트를 보호할 수 있습니다.
 ### 워크시트의 보호를 해제하려면 어떻게 해야 하나요?  
 전화를 걸어 보호를 제거할 수 있습니다. `Unprotect` 워크시트에서 방법을 선택하고 보호 암호(설정된 경우)를 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

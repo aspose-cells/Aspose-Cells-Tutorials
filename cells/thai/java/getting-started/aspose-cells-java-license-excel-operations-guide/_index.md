@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การใช้งาน Aspose.Cells ใน Java: การตั้งค่าใบอนุญาตและคู่มือการใช้งาน Excel
 
 ## การแนะนำ
@@ -217,11 +210,3 @@ workbook.save(outDir + "OpeningExistingFile_out.ods", SaveFormat.ODS);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 หากทำตามคู่มือนี้ คุณจะพร้อมที่จะใช้ประโยชน์จาก Aspose.Cells ในแอปพลิเคชัน Java เพื่อการทำงานอัตโนมัติของ Excel ได้อย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /ru/java/advanced-features/add-slicers-excel-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить срез в Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -277,14 +273,6 @@ A: Use `worksheet.getSlicers().removeAt(index)`, where `index` corresponds to th
 **Тестировано с:** Aspose.Cells 25.3 for Java  
 **Автор:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 
@@ -362,11 +350,3 @@ public class SaveExcelWorkbookWithSlicer {
 - [Управление рабочими книгами Excel и срезами с помощью Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/java/workbook-operations/manage-excel-workbooks-aspose-cells-java/)
 - [Мастерство сводных таблиц в Excel с использованием Aspose.Cells for Java&#58; A Comprehensive Guide to Data Analysis](/cells/java/data-analysis/excel-pivot-tables-aspose-cells-java-tutorial/)
 - [Как эффективно фильтровать данные при загрузке рабочих книг Excel с помощью Aspose.Cells в Java](/cells/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

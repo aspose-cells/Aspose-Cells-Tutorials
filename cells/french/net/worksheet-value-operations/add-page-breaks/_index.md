@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter des sauts de page dans une feuille de calcul à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -80,12 +74,3 @@ Vous pouvez supprimer un saut de page en utilisant le `HouizontalPageBreaks.Remo
 Aspose.Cells ne fournit pas de fonctionnalité automatique pour ajouter des sauts de page en fonction de la taille du contenu, mais vous pouvez calculer par programmation où les sauts doivent se produire en fonction du nombre de lignes/colonnes.
 ### Puis-je définir des sauts de page en fonction d’une plage spécifique de cellules ?
 Oui, vous pouvez spécifier des sauts de page pour n'importe quelle cellule ou plage en fournissant la référence de cellule correspondante, telle que « A1 » ou « B15 ».
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

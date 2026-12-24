@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrement du fichier dans le flux
 
 ## Introduction
@@ -93,11 +87,3 @@ Oui, vous pouvez l'utiliser avec des limitations en vous inscrivant à un [essai
 Vous pouvez demander de l'aide auprès du [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
 ### Comment puis-je obtenir une licence temporaire pour Aspose.Cells ?
 Vous pouvez postuler pour un [permis temporaire](https://purchase.aspose.com/temporary-license/) si vous en avez besoin à des fins d'évaluation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

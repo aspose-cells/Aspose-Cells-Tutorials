@@ -29,10 +29,6 @@ title: JavaでExcelをPDFに変換する際にフォントを埋め込む方法
 url: /ja/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を PDF に変換する際にフォントを埋め込む方法（Java）
 
 **フォントを埋め込む方法** が気になったことはありませんか？PDF が元の Excel シートと全く同じ見た目になるようにしたいですよね。実は多くの開発者が、生成された PDF がデフォルトフォントにフォールバックしてレイアウトが崩れるという壁にぶつかっています。朗報です。Aspose.Cells for Java の数行のコードさえ書けば、**Excel を PDF に変換** しつつ、すべての書体をそのまま保持できます。
@@ -227,8 +223,3 @@ PDF を開き、**File → Properties → Fonts** を確認してください。
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convert Excel to Optimized PDF using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

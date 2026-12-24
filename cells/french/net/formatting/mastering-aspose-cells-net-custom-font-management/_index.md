@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la gestion des polices personnalisées dans Aspose.Cells .NET pour la mise en forme des documents Excel
 
 Vous cherchez des solutions efficaces pour gérer les ressources de polices lors de la génération de documents Excel avec Aspose.Cells .NET ? Ce guide complet vous guidera dans la configuration de dossiers de polices personnalisés pour garantir un rendu précis et cohérent de vos documents par vos applications.
@@ -173,11 +166,3 @@ Vous avez appris à définir des dossiers de polices personnalisés et à gérer
 - [Téléchargement d'essai gratuit](https://releases.aspose.com/cells/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

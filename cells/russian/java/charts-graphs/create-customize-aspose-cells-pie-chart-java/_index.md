@@ -45,10 +45,6 @@ url: /ru/java/charts-graphs/create-customize-aspose-cells-pie-chart-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать круговую диаграмму java с Aspose.Cells
 
 ## Введение
@@ -273,12 +269,3 @@ A: Да, действительная лицензия удаляет водян
 - [Настройка подписей данных диаграмм Excel с помощью Aspose.Cells for Java: пошаговое руководство](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Создание динамических диаграмм Excel с Aspose.Cells Java: полное руководство для разработчиков](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Создание и настройка Excel рабочих книг с помощью Aspose.Cells Java: пошаговое руководство](/cells/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

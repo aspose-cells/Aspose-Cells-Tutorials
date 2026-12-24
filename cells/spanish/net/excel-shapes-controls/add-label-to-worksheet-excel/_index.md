@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar una etiqueta a una hoja de cálculo en Excel
 
 ## Introducción
@@ -104,11 +98,3 @@ Sí, aunque puedes probar Aspose.Cells gratis con limitaciones, se requiere una 
 Sí, puedes personalizar la fuente, el tamaño y el color del texto de la etiqueta, así como sus estilos de fondo y borde.
 ### ¿Cómo manejo los errores al guardar el libro de trabajo?
 Asegúrate de que el directorio donde vas a guardar exista y de que tengas permisos de escritura. También puedes gestionar excepciones en tu código para detectar cualquier problema.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách nhập DataTables vào Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -204,11 +197,3 @@ Sử dụng các tùy chọn định dạng của Aspose.Cells để định d�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bây giờ bạn đã có tất cả các công cụ và kiến thức cần thiết, tại sao không thử? Triển khai giải pháp này vào các dự án của bạn để cải thiện hiệu quả xử lý dữ liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

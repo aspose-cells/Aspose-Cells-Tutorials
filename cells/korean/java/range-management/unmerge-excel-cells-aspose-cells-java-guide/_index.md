@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 Excel 셀 병합 해제: 단계별 가이드
 
 ## 소개
@@ -172,11 +165,3 @@ workbook.save("path/to/your/output/file.xlsx");
 - **무료 체험:** 체험판으로 실험을 시작하세요 [Aspose 무료 체험판](https://releases.aspose.com/cells/java/).
 - **임시 면허:** 확장 테스트를 신청하려면 다음을 수행하십시오. [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
 - **지원하다:** 커뮤니티에 참여하고 도움을 받으세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

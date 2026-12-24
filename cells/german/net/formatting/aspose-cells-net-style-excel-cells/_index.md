@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Zellen einfach formatieren mit Aspose.Cells .NET: Ein vollständiger Leitfaden für C#-Entwickler
 
 Entdecken Sie, wie Sie den Prozess der Formatierung von Excel-Zellen mit Aspose.Cells für .NET optimieren und so sowohl das Erscheinungsbild als auch die Funktionalität Ihrer Tabellen verbessern können.
@@ -190,11 +183,3 @@ Sie haben nun gelernt, wie Sie mit Aspose.Cells für .NET einen Zellbereich erst
 - **Unterstützung**: Engagieren Sie sich in der Community oder suchen Sie im Aspose-Forum nach Hilfe. 
 
 Beginnen Sie noch heute mit der Transformation Ihrer Excel-Dateien mit Aspose.Cells für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo convertir hojas de Excel a formato XPS con Aspose.Cells Java
 
 ## Introducción
@@ -190,11 +183,3 @@ A5: Visita [Página de licencia temporal de Aspose](https://purchase.aspose.com/
 - **Compra:** Compre una licencia directamente a través de [Página de compra de Aspose](https://purchase.aspose.com/buy) Si es necesario.
 - **Prueba gratuita:** Comience con una prueba gratuita para evaluar las capacidades del software en [Pruebas gratuitas de Aspose](https://releases.aspose.com/cells/java/).
 - **Apoyo:** Únase a las discusiones y busque ayuda en el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

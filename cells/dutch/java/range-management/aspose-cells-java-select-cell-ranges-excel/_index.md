@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Celbereiken selecteren in Excel met Aspose.Cells voor Java
 
 ## Invoering
@@ -148,11 +141,3 @@ Voor verdere verkenning kunt u verschillende gegevenstypen manipuleren of uw opl
 - **Ondersteuningsforum:** [Aspose.Cells-ondersteuning](https://forum.aspose.com/c/cells/9)
 
 Leer Excel manipuleren met Aspose.Cells voor Java en ontgrendel het volledige potentieel van uw datagestuurde applicaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

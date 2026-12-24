@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta cellvalidering i ODS-fil
 
 ## Introduktion
@@ -85,12 +79,3 @@ Aspose.Cells stöder främst .NET-språk, inklusive C# och VB.NET.
 Du kan hitta hjälp i communityforumet [här](https://forum.aspose.com/c/cells/9).
 ### Hur tillämpar jag cellvalidering i en ODS-fil?
 Du kan tillämpa validering med hjälp av `Validation` egendomen tillhörande `Cell` klassen i Aspose.Cells-biblioteket.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

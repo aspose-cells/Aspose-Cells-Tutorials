@@ -24,10 +24,6 @@ title: Πώς να εξάγετε το Excel – Πλήρης οδηγός γι�
 url: /el/net/smart-markers-dynamic-data/how-to-export-excel-complete-guide-for-c-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε Excel – Πλήρης Οδηγός για Προγραμματιστές C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε Excel** από μια εφαρμογή C# χωρίς να παλεύετε με το COM interop ή ακατάστατες λύσεις CSV; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδια όταν πρέπει να δημιουργήσουν επαγγελματικά φύλλα εργασίας εν κινήσει, ειδικά όταν το αποτέλεσμα πρέπει να ταιριάζει με ένα προ‑σχεδιασμένο πρότυπο.
@@ -262,8 +258,3 @@ using (var ms = new MemoryStream())
 --- 
 
 ![how to export excel example](excel-export.png){alt="πώς να εξάγετε excel παράδειγμα"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

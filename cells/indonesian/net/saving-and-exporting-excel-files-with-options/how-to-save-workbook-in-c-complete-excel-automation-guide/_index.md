@@ -25,10 +25,6 @@ title: Cara Menyimpan Workbook di C# – Panduan Lengkap Otomatisasi Excel
 url: /id/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan Workbook di C# – Panduan Otomasi Excel Lengkap
 
 Pernah bertanya-tanya **cara menyimpan workbook** di C# setelah Anda mengolah data? Anda tidak sendirian. Kebanyakan pengembang mengalami kebuntuan ketika laporan terlihat sempurna di layar tetapi tidak dapat menulis kembali ke disk. Dalam tutorial ini kita akan membahas contoh lengkap yang tidak hanya menunjukkan **cara menyimpan workbook**, tetapi juga mencakup **cara memuat Excel**, **cara membuat sheet**, **cara menggunakan kembali sheet**, dan **cara menghasilkan laporan**—semua dengan Aspose.Cells.
@@ -191,8 +187,3 @@ Kami baru saja membahas **cara menyimpan workbook** di C# dari awal hingga akhir
 Siap untuk tantangan berikutnya? Coba tambahkan chart yang memvisualisasikan kuantitas pesanan, atau ubah format output menjadi CSV untuk proses downstream. Prinsip yang sama—memuat, memproses, dan menyimpan—tetap berlaku, sehingga Anda akan sering menggunakan pola ini dalam banyak tugas pelaporan.
 
 Jika Anda menemukan kendala atau memiliki ide untuk ekstensi, silakan tinggalkan komentar. Selamat coding, dan nikmati pengalaman mulus akhirnya dapat **menyimpan workbook** persis seperti yang Anda butuhkan!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отображение и скрытие полос прокрутки рабочего листа
 
 ## Введение
@@ -48,7 +42,6 @@ using Aspose.Cells;
 
 Здесь вы указываете путь к файлу Excel, с которым хотите работать.
 
-
 ```csharp
 string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 ## Шаг 2: Создание потока файлов
 
 Здесь вы создаете файловый поток для чтения файла Excel.
-
 
 ```csharp
 FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
@@ -70,7 +62,6 @@ The `FileStream` класс позволяет вам читать и писат
 
 Далее вам необходимо создать `Workbook` объект, представляющий ваш файл Excel в коде.
 
-
 ```csharp
 Workbook workbook = new Workbook(fstream);
 ```
@@ -80,7 +71,6 @@ Workbook workbook = new Workbook(fstream);
 ## Шаг 4: Скройте вертикальную полосу прокрутки
 
 А теперь самое интересное! Вы можете скрыть вертикальную полосу прокрутки, чтобы сделать интерфейс более понятным.
-
 
 ```csharp
 workbook.Settings.IsVScrollBarVisible = false;
@@ -92,7 +82,6 @@ workbook.Settings.IsVScrollBarVisible = false;
 
 Как и в случае с вертикальной прокруткой, вы также можете скрыть горизонтальную полосу прокрутки.
 
-
 ```csharp
 workbook.Settings.IsHScrollBarVisible = false;
 ```
@@ -103,7 +92,6 @@ workbook.Settings.IsHScrollBarVisible = false;
 
 После изменения настроек видимости необходимо сохранить изменения. 
 
-
 ```csharp
 workbook.Save(dataDir + "output.xls");
 ```
@@ -113,7 +101,6 @@ workbook.Save(dataDir + "output.xls");
 ## Шаг 7: Закройте поток файлов
 
 Наконец, всегда помните о необходимости закрывать потоки файлов, чтобы освободить системные ресурсы.
-
 
 ```csharp
 fstream.Close();
@@ -141,11 +128,3 @@ Aspose.Cells не является полностью бесплатным, но
 
 ### Что делать, если у меня возникнут проблемы при использовании Aspose.Cells?  
 Вы можете обратиться за помощью или сообщить о проблемах на форуме поддержки Aspose. [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

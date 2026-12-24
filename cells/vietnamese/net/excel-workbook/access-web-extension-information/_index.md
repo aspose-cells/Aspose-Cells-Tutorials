@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập thông tin mở rộng web
 
 ## Giới thiệu
@@ -131,11 +125,3 @@ Aspose.Cells hỗ trợ nhiều ngôn ngữ, bao gồm C#, VB.NET và ASP.NET.
 
 ### Tôi có thể dùng thử Aspose.Cells miễn phí không?
 Chắc chắn rồi! Bạn có thể dùng thử miễn phí bằng cách truy cập [liên kết này](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

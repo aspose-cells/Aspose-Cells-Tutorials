@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Korzystanie z funkcji Podkreśl czcionkę w programie Excel
 
 ## Wstęp
@@ -124,11 +118,3 @@ Tak! Aspose oferuje bezpłatną wersję próbną i tymczasową licencję do cel�
 Aspose.Cells obsługuje różne formaty, w tym XLS, XLSX, CSV i wiele innych.
 ### Gdzie mogę znaleźć pomoc lub wsparcie dotyczące Aspose.Cells?
 Dostęp do wsparcia społeczności i forów można uzyskać na stronie internetowej Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,12 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel sablonok és jelentéskészítés
 
 ## Bevezetés
@@ -86,11 +80,3 @@ Tanulja meg, hogyan bővíthet tömböt Excelben és töltheti fel egy sablonba.
 
 ### [Hogyan töltsünk fel Excel sablont és generáljunk több munkalapot az Aspose.Cells segítségével](./how-to-populate-excel-template-and-generate-multiple-sheets)
 Ismerje meg, hogyan tölthet fel adatokat egy Excel sablonba, és automatikusan generálhat több munkalapot az Aspose.Cells használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: 'مثال على دالة REDUCE في Excel: حساب الفاكتوري�
 url: /ar/python/formulas-and-functions/excel-reduce-function-example-compute-factorial-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # مثال على دالة Excel REDUCE: حساب العامل الضربي باستخدام Python
 
 هل تساءلت يومًا كيف تحصل على **مثال على دالة Excel REDUCE** نظيف دون التعامل مع ماكرو VBA؟ لست وحدك. في هذا الدليل سنستعرض استخدام دالة REDUCE مع دالة SEQUENCE لحساب العامل الضربي — كل ذلك من خلال سكريبت Python يتواصل مع مصنف Excel.
@@ -158,8 +154,3 @@ print(worksheet.cells["B1"].value)  # → 5040
 - [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [How To Use Excel If Function](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

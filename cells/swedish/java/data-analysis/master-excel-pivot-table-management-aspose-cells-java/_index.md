@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excels pivottabellhantering med Aspose.Cells Java
 
 ## Introduktion
@@ -210,11 +203,3 @@ Genom att följa den här guiden har du nu de verktyg som behövs för att effek
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Börja utforska funktionerna i Aspose.Cells för Java idag och höj dina datahanteringsprocesser!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

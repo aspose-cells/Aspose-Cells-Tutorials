@@ -24,10 +24,6 @@ title: Ustaw format daty w Excelu w C# – Kompletny przewodnik krok po kroku
 url: /pl/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ustaw format daty w Excel – Kompletny przewodnik C#
 
 Czy kiedykolwiek miałeś problem z **ustawieniem formatu daty w Excel** podczas generowania arkuszy kalkulacyjnych w locie? Nie jesteś sam. Wielu programistów napotyka na problem, gdy komórka wyświetla surowy ciąg znaków zamiast prawidłowej daty, szczególnie w przypadku japońskich dat epokowych lub niestandardowych ciągów lokalizacyjnych.  
@@ -179,8 +175,3 @@ Omówiliśmy wszystko, co potrzebne, aby **ustawić format daty w Excel**, **odc
 - **Daty uwzględniające strefę czasową:** Połącz `DateTimeOffset` z numerami seryjnymi Excela dla aplikacji globalnych.
 
 Śmiało eksperymentuj, dodawaj formatowanie warunkowe lub wprowadzaj daty do bazy danych. Jeśli napotkasz jakiekolwiek problemy, zostaw komentarz — miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

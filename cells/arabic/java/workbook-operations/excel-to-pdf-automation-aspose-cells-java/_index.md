@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة تحويل Excel إلى PDF باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -165,11 +158,3 @@ public class WorkbookExample {
 - **منتدى الدعم:** [مجتمع دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 قم بالتحكم في بيانات Excel الخاصة بك اليوم باستخدام Aspose.Cells Java واستمتع بقوة الأتمتة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

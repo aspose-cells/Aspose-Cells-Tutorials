@@ -26,10 +26,6 @@ title: Crear rango de referencia de tabla dinámica – Exportar imagen de tabla
 url: /es/net/rendering-and-export/create-pivot-reference-range-export-pivot-table-image-as-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear rango de referencia de tabla dinámica – Exportar imagen de tabla dinámica como PNG
 
 ¿Necesitas **crear rango de referencia de tabla dinámica** en un libro de Excel usando C#? También puedes **exportar imagen de tabla dinámica** y **guardar rango de Excel como png** con solo unas pocas líneas de código. En mi experiencia, convertir una tabla dinámica activa en una imagen estática es una forma práctica de incrustar análisis en informes, correos electrónicos o paneles sin tener que incluir todo el libro.
@@ -232,8 +228,3 @@ Acabas de aprender cómo **crear rango de referencia de tabla dinámica**, **exp
 Desde aquí puedes explorar exportación por lotes, diferentes formatos de imagen (SVG, JPEG) o incluso incrustar el PNG en PDFs o documentos Word. El cielo es el límite una vez que tienes la tabla dinámica capturada como un gráfico estático.
 
 ¿Tienes preguntas o un escenario complicado? Deja un comentario abajo, ¡y feliz codificación!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

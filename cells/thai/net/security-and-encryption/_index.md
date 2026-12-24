@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ความปลอดภัยและการเข้ารหัส
 
 ## การแนะนำ
@@ -38,11 +32,3 @@
 รักษาความปลอดภัยไฟล์ Excel ของคุณด้วยการป้องกันด้วยรหัสผ่านโดยใช้ Aspose.Cells สำหรับ .NET คู่มือนี้จะแนะนำคุณทีละขั้นตอนในการเข้ารหัส
 ### [การเข้ารหัสไฟล์ ODS ใน .NET](./encrypting-ods-files/)
 เรียนรู้วิธีการเข้ารหัสและถอดรหัสไฟล์ ODS โดยใช้ Aspose.Cells สำหรับ .NET คำแนะนำทีละขั้นตอนในการรักษาความปลอดภัยข้อมูลของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

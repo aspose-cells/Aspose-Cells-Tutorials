@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Åtkomst till Excel-former och etiketter
 
 ## Introduktion
@@ -36,11 +30,3 @@ Mekanismen är enkel. Med rätt kodavsnitt lär du dig hur du gör detta utan an
 Lär dig hur du kommer åt och ändrar OLE-objektetiketter i Excel med Aspose.Cells för .NET. Enkel guide med kodexempel inkluderade.
 ### [Avgör om formen är Smart Art i Excel](./determine-smart-art-shape-excel/)
 Lär dig enkelt att kontrollera om en form i Excel är Smart Art med hjälp av Aspose.Cells för .NET med den här steg-för-steg-guiden. Perfekt för att automatisera Excel-uppgifter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

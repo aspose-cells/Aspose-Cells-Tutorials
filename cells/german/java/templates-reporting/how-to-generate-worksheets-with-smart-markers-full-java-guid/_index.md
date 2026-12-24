@@ -52,10 +52,6 @@ title: Wie man Arbeitsblätter mit Smart Markern generiert – Vollständiger Ja
 url: /de/java/templates-reporting/how-to-generate-worksheets-with-smart-markers-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Arbeitsblätter mit Smart Markers generiert – Vollständiger Java‑Leitfaden
 
 Haben Sie sich jemals gefragt, **wie man Arbeitsblätter** automatisch aus einer einzigen Excel‑Vorlage erzeugt? Sie sind nicht allein. Viele Entwickler stoßen an ihre Grenzen, wenn sie für jedes Element einer Liste ein separates Blatt benötigen – denken Sie an Mitarbeiterberichte, Monatsabrechnungen oder Produktkataloge. Die gute Nachricht? Smart Markers ermöglichen das mit nur wenigen Code‑Zeilen.
@@ -220,17 +216,10 @@ Experimentieren Sie gern – ersetzen Sie die `Employee`‑Liste durch Kunden, A
 
 ---
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren Projekten erkunden können.
 
 - [Wie man Excel Smart Markers mit Aspose.Cells für Java automatisiert](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Wie man Arbeitsblätter in Excel mit Aspose.Cells für Java hinzufügt: Ein vollständiger Leitfaden](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [Wie man Excel in PDF in Java mit Aspose.Cells konvertiert: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: Разбор вложенного JSON C# – Создание JSON‑pa
 url: /ru/net/smart-markers-dynamic-data/parse-nested-json-c-create-json-payload-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parse Nested JSON C# – Create JSON Payload C#  
 
 Когда‑то вам нужно было **parse nested JSON C#**, но вы не знали, с чего начать? Вы не одиноки — многие разработчики сталкиваются с проблемой, когда их данные содержат массивы внутри объектов. Хорошая новость в том, что несколькими строками кода вы можете как **create JSON payload C#**, так и позволить SmartMarkers пройтись по вложенной структуре за вас.  
@@ -181,8 +177,3 @@ Order Id: 2
 Экспериментируйте — заменяйте массив `Orders` на клиентов, счета или любые иерархические данные, которые нужно **parse nested json c#**. Паттерн остаётся тем же.
 
 Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

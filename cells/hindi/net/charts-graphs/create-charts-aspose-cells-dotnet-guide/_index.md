@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # चार्ट निर्माण के लिए मास्टर Aspose.Cells .NET: C# में Excel चार्ट बनाने के लिए एक व्यापक गाइड
 
 ## परिचय
@@ -198,12 +191,3 @@ workbook.Save(outputDir + "outputHowToCreateChart.xlsx");
 
 ## संसाधन
 - **दस्तावेज़ीकरण:** अधिक जानकारी के लिए देखें [Aspose का आधिकारिक दस्तावेज़](https://docs.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

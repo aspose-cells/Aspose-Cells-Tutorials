@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スプレッドシートでのフォントの操作
 
 ## 導入
@@ -40,11 +34,3 @@ Aspose.Cells for .NET を使用して PDF 保存オプションの既定のフ�
 Aspose.Cells for .NET を使用して、ワークブックのレンダリングにカスタムフォントを指定する方法を学びます。完璧なPDF出力を実現するためのステップバイステップガイドです。
 ### [グリッド内テキストボックスのフォントを変更する – 完全ステップバイステップガイド](./change-textbox-font-in-a-grid-complete-step-by-step-guide/)
 Aspose.Cells for .NET を使用して、グリッド内のテキストボックスのフォントを変更する手順をステップバイステップで解説します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

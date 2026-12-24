@@ -54,10 +54,6 @@ title: Как внедрять шрифты при сохранении Excel в
 url: /ru/java/excel-import-export/how-to-embed-fonts-when-saving-excel-as-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как встраивать шрифты при сохранении Excel в HTML – полное руководство
 
 Если вам нужно **встраивать шрифты** при экспорте рабочей книги Excel в HTML, это руководство покажет точные шаги. Встраивание шрифтов гарантирует, что сгенерированный HTML‑файл отображает ту же типографику, что и оригинальная рабочая книга, даже на системах, где отсутствуют необходимые шрифты. Вы также узнаете, как **включить встраивание шрифтов** с помощью Aspose.Cells for Java, надёжного способа **сохранить Excel в HTML** с полной визуальной точностью.
@@ -218,8 +214,3 @@ Aspose.Cells может встраивать только те шрифты, к�
 - [Как встраивать шрифты при сохранении Excel в HTML с Aspose.Cells для C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 - [Как использовать wrapcols и встраивать шрифты при сохранении Excel в HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 - [Как встраивать шрифты в HTML при сохранении рабочей книги](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

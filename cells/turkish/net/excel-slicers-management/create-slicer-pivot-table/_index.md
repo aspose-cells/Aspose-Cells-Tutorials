@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET'te Pivot Tablo için Dilimleyici Oluşturma
 
 ## giriiş
@@ -107,11 +101,3 @@ Aspose.Cells ücretli bir kütüphanedir, ancak deneme süresi boyunca ücretsiz
 Kontrol edebilirsiniz [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) Daha detaylı bilgi için.
 ### Aspose.Cells desteği almanın bir yolu var mı?
 Kesinlikle! Destek için bize ulaşabilirsiniz [Aspose'nin forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

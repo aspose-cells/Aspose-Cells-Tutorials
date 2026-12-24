@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apertura di file CSV con il parser preferito
 
 ## Introduzione
@@ -134,11 +128,3 @@ Puoi impostare il `Encoding` proprietà di `TxtLoadOptions` a qualsiasi schema d
 È possibile definire il formato data specifico utilizzando un parser personalizzato, assicurando la corretta analisi dei valori di data.
 ### Posso salvare la cartella di lavoro in altri formati?
 Sì, Aspose.Cells consente di salvare la cartella di lavoro in vari formati, come XLSX, CSV, PDF e altri.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

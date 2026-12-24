@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # CSV fájlok hatékony olvasása és konvertálása Aspose.Cells Java segítségével
 
 ## Bevezetés
@@ -157,11 +150,3 @@ A5: Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cel
 - **Ingyenes próbaverzió:** Kezdje ingyenes próbaverzióval innen: [Aspose kiadások](https://releases.aspose.com/cells/java/).
 - **Ideiglenes engedély:** Szerezzen be ideiglenes engedélyt meghosszabbított tesztelésre a következő címen: [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Kérjen segítséget és közösségi támogatást a [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

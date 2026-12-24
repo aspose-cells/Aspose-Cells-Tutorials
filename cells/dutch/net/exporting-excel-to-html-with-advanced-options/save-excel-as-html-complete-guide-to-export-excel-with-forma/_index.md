@@ -53,10 +53,6 @@ title: Excel opslaan als HTML – Complete gids voor het exporteren van Excel me
 url: /nl/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-guide-to-export-excel-with-forma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel opslaan als HTML – Complete gids voor het exporteren van Excel met opmaak
 
 Heb je je ooit afgevraagd hoe je **Excel als HTML kunt opslaan** zonder de kleuren, randen of getalopmaak te verliezen? Je bent niet de enige. In veel rapportagescenario's heb je een web‑klare weergave van een werkmap nodig, en de snelste manier is om het bestand direct naar HTML te exporteren.  
@@ -273,8 +269,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel naar HTML te exporteren met rasterlijnen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Excel naar HTML exporteren met behoud van randstijlen met Aspose.Cells voor Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
 - [HTML naar Excel converteren met Aspose.Cells .NET: Een uitgebreide gids](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

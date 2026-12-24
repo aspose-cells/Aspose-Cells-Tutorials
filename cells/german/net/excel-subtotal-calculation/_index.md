@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Zwischensumme und Berechnung
 
 ## Einführung
@@ -34,11 +28,3 @@ Haben Sie sich schon einmal gefragt, woher diese lästige Formel ihre Daten bezi
 Erfahren Sie in diesem einfachen Schritt-für-Schritt-Tutorial, wie Sie mit Aspose.Cells für .NET Zwischensummen in Excel erstellen.
 ### [Präzedenzfälle in Excel verfolgen](./tracing-precedents-in-excel/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET Präzedenzfälle in Excel verfolgen! Entdecken Sie Schritt-für-Schritt-Code-Tutorials, die Ihre Tabellenkalkulationskenntnisse verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

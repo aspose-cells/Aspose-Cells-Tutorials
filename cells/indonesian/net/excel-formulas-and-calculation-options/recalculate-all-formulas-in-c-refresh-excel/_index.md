@@ -24,10 +24,6 @@ title: Hitung Ulang Semua Rumus di C# – Segarkan Excel
 url: /id/net/excel-formulas-and-calculation-options/recalculate-all-formulas-in-c-refresh-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hitung Ulang Semua Rumus di C# – Segarkan Excel
 
 Pernah bertanya-tanya bagaimana cara **menghitung ulang semua rumus** dalam sebuah workbook Excel tanpa membukanya secara manual? Anda bukan satu-satunya—para pengembang terus-menerus membutuhkan cara untuk menjaga dynamic arrays dan perhitungan lainnya tetap terbaru melalui kode. Dalam tutorial ini kami akan membahas langkah demi langkah: memuat file Excel, memaksa penyegaran penuh rumus, dan kemudian menyimpan atau membuka kembali workbook tersebut.  
@@ -242,8 +238,3 @@ Ada skenario yang belum dibahas di sini? Tinggalkan komentar atau hubungi saya d
 <img src="placeholder.png" alt="Hitung ulang semua rumus dalam workbook Excel menggunakan C#" style="display:none;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

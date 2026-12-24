@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementace chyb a booleovských hodnot v ruštině nebo jiných jazycích
 
 ## Zavedení
@@ -110,12 +104,3 @@ Pro prodloužení `RussianGlobalization` třída pro podporu více chybových ho
 Ano, `GlobalizationSettings` Třída je společnou funkcí v různých produktech Aspose, včetně Aspose.Cells pro .NET, Aspose.Cells pro .NET a Aspose.PDF pro .NET. Můžete si vytvořit podobnou vlastní třídu nastavení globalizace a použít ji s dalšími produkty Aspose, abyste zajistili konzistentní jazykové prostředí napříč vašimi aplikacemi.
 ### Kde najdu více informací a zdrojů o Aspose.Cells pro .NET?
 Více informací a zdrojů o Aspose.Cells pro .NET naleznete na [Webové stránky s dokumentací Aspose](https://reference.aspose.com/cells/net/)Zde najdete podrobné reference API, uživatelské příručky, příklady a další užitečné zdroje, které vám pomohou s vaším vývojem.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

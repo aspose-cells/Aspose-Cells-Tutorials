@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exportieren Sie Excel-Zellen in ein Bild mit Aspose.Cells .NET
 
 ## So exportieren Sie einen Zellbereich aus einem Excel-Arbeitsblatt mit Aspose.Cells .NET in ein Bild
@@ -194,12 +187,3 @@ Entdecken Sie die [Aspose-Dokumentation](https://reference.aspose.com/cells/net/
 - **Unterstützung**: [Aspose-Foren](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Technik sind Sie nun in der Lage, spezielle Excel-Datenexportaufgaben mühelos und präzise zu erledigen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

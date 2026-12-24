@@ -48,10 +48,6 @@ title: Hur man låser Excel‑rubrikrad med Aspose.Cells i C#
 url: /sv/net/worksheet-security/how-to-lock-excel-header-row-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur du låser Excel‑radhuvud med Aspose.Cells i C#
 
 Om du behöver **låsa Excel‑radhuvud** så att användare inte kan redigera kolumnrubriker, visar den här guiden de exakta stegen. Du kommer att se hur du skyddar rubriken i en tabell, verifierar skyddet och **sparar ett skyddat arbetsbok** utan extra konfiguration.
@@ -204,8 +200,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [Aspose Cells Ta bort rader – Skydda radhuvud i Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [hur man tar bort rader i Excel med C# – skydda tabellhuvud](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [Hur du låser celler och skyddar blad i Excel med Aspose.Cells för .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

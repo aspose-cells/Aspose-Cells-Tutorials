@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Workbook Operations in Aspose.Cells .NET: A Comprehensive Guide to Loading Workbooks and Tracing Cell Precedents
 
 ## Introduction
@@ -153,11 +146,3 @@ Throughout this guide, we've explored how Aspose.Cells for .NET simplifies Excel
 - [Free Trial License](https://releases.aspose.com/cells/net/)
 - [Temporary License Information](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

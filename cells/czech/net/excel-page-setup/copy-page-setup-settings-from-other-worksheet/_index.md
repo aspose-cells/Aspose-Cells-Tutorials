@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírování nastavení stránky z jiného listu
 
 ## Zavedení
@@ -158,11 +152,3 @@ Podporu můžete získat prostřednictvím [Fórum Aspose](https://forum.aspose.
 
 ### Mohu získat dočasnou licenci pro Aspose.Cells?  
 Rozhodně! Můžete požádat o [dočasná licence](https://purchase.aspose.com/temporary-license/) k vyhodnocení produktu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

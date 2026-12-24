@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # गतिशील डेटा के लिए Aspose.Cells में स्मार्ट मार्कर
 
 ## परिचय
@@ -165,7 +161,6 @@ C# में नेस्टेड JSON को पार्स करके JSON
 
 ### [Aspose.Cells स्मार्ट मार्कर के साथ एक्सेल रिपोर्ट सूची कैसे बनाएं](./how-to-create-excel-report-list-with-aspose-cells-smart-mark/)
 
-
 ### [डेटा को एक्सेल में निर्यात करें – स्मार्ट मार्कर्स के साथ एक्सेल टेम्प्लेट को पॉप्युलेट करने की पूर्ण गाइड](./export-data-to-excel-complete-guide-to-populate-excel-templa/)
 
 ### [स्मार्ट मार्कर के साथ कई शीट्स उत्पन्न करें – पूर्ण C# गाइड](./generate-multiple-sheets-with-smartmarker-complete-c-guide/)
@@ -187,10 +182,3 @@ C# में नेस्टेड JSON को पार्स करके JSON
 ### [SmartMarkerProcessor के साथ Excel में वर्कशीट दोहराने का तरीका](./how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/)
 
 ### [C# में Excel टेम्प्लेट्स के लिए वर्कशीट स्मार्ट मार्कर का विस्तार करें](./expand-worksheet-smart-markers-in-c-for-excel-templates/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

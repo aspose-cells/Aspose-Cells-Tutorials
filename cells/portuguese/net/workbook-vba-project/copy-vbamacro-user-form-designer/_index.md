@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar o armazenamento do VBAMacro User Form Designer para a pasta de trabalho usando Aspose.Cells
 
 ## Introdução
@@ -136,11 +130,3 @@ Embora seja altamente recomendado por seus recursos fáceis de usar, qualquer ID
 Você pode explorar o [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) para mais exemplos e explicações mais detalhadas.
 ### Como resolvo problemas ao usar o Aspose.Cells?
 Você deve visitar o [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9) para obter ajuda da comunidade e da equipe de suporte da Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

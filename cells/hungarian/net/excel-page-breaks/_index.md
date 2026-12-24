@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldaltörések Excelben
 
 ## Bevezetés
@@ -35,11 +29,3 @@ Mi van, ha csak bizonyos oldaltöréseket szeretne eltávolítani? Erről szól 
 | [Oldaltörések hozzáadása Excelben](./excel-add-page-breaks/) | Tanulja meg, hogyan adhat hozzá egyszerűen oldaltöréseket az Excelben az Aspose.Cells for .NET használatával ebben a lépésenkénti útmutatóban. Egyszerűsítse táblázatait. |  
 | [Excelben az összes oldaltörés törlése](./excel-clear-all-page-breaks/) | Fedezzen fel egy egyszerű útmutatót az összes oldaltörés törléséhez Excelben az Aspose.Cells for .NET használatával. Kövesse lépésről lépésre szóló útmutatónkat a gyors eredmények érdekében. |  
 | [Excelben eltávolítja a megadott oldaltörést](./excel-remove-specific-page-break/) | Tanulja meg könnyedén, hogyan távolíthat el bizonyos oldaltöréseket Excel-fájlokból az Aspose.Cells for .NET segítségével ebben az átfogó, lépésről lépésre szóló útmutatóban. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

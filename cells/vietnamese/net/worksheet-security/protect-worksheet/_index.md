@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ toàn bộ bảng tính bằng Aspose.Cells
 
 ## Giới thiệu
@@ -90,11 +84,3 @@ Chắc chắn rồi! Bạn có thể áp dụng nhiều loại bảo vệ khác 
 Bạn có thể lặp qua các trang tính trong sổ làm việc của mình và áp dụng chế độ bảo vệ cho từng trang tính riêng lẻ.
 ### Làm thế nào để kiểm tra xem một bảng tính có được bảo vệ hay không?  
 Bạn có thể kiểm tra xem một bảng tính có được bảo vệ hay không bằng cách sử dụng `IsProtected` tài sản của `Worksheet` lớp học.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

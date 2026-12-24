@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 .NET 中操作 Excel：解鎖條件格式
 
 ## 介紹
@@ -204,11 +197,3 @@ Workbook workbook = new Workbook(SourceDir + "sampleGetIconSetsDataBars.xlsx");
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/cells/9)
 
 踏上使用 Aspose.Cells 掌握 .NET Excel 操作的旅程，並改變您處理資料視覺化任務的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

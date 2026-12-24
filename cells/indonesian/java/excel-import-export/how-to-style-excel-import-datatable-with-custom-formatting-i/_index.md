@@ -32,10 +32,6 @@ title: Cara Menata Excel – Impor DataTable dengan Pemformatan Kustom di Java
 url: /id/java/excel-import-export/how-to-style-excel-import-datatable-with-custom-formatting-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menata Excel – Mengimpor DataTable dengan Pemformatan Kustom di Java
 
 Pernah bertanya-tanya **how to style Excel** lembar kerja secara programatis tanpa membuka file secara manual? Anda tidak sendirian. Banyak pengembang perlu menghasilkan laporan di mana kolom pertama tebal, kolom kedua menampilkan tanggal, dan sisanya mengikuti tata letak bersih. Dalam panduan ini kami akan membahas contoh lengkap yang dapat dijalankan yang **imports a DataTable into Excel**, menerapkan header tebal, memformat kolom tanggal, dan akhirnya **exports DataTable to XLSX**.  
@@ -221,8 +217,3 @@ Tutorial berikut mencakup topik yang terkait erat yang membangun teknik yang dit
 - [Cara Membuat & Memformat Sel Excel Menggunakan Aspose.Cells untuk Java: Panduan Langkah‑Demi‑Langkah](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Cara Menata Sel Excel dan Menambahkan Hyperlink Menggunakan Aspose.Cells untuk Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells untuk Java: Cara Membuat dan Memformat Workbook Excel Secara Efisien](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

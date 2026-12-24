@@ -24,10 +24,6 @@ title: Αποθήκευση του Excel ως txt – Πλήρης οδηγός 
 url: /el/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Excel ως txt – Πλήρης Οδηγός C# για Εξαγωγή Αριθμών με Σημαντικά Ψηφία
 
 Έχετε ποτέ χρειαστεί να **αποθηκεύσετε το Excel ως txt** αλλά ανησυχείτε ότι οι αριθμοί θα χάσουν την ακρίβειά τους; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν προσπαθούν να εξάγουν το Excel σε txt και καταλήγουν είτε με πάρα πολλά δεκαδικά ψηφία είτε με ένα στρογγυλοποιημένο χάος.  
@@ -261,8 +257,3 @@ class Program
 
 *Image: Ένα στιγμιότυπο του παραγόμενου αρχείου `Numbers.txt` που εμφανίζει στρογγυλοποιημένες τιμές.*  
 *Alt text: “Αρχείο Numbers.txt που εμφανίζει 12350, 0.0001235, και -98800 μετά την αποθήκευση του Excel ως txt με 4 σημαντικά ψηφία.”*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

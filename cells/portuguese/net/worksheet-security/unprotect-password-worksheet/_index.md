@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desproteja uma planilha protegida por senha usando Aspose.Cells
 
 ## Introdução
@@ -93,11 +87,3 @@ Com certeza, desproteger sua planilha usando sua própria senha é seguro, desde
 Você pode explorar o completo [Documentação aqui](https://reference.aspose.com/cells/net/).
 ### Como posso comprar o Aspose.Cells?
 Você pode comprar Aspose.Cells diretamente em [este link de compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

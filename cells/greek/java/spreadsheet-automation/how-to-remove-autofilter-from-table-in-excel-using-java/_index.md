@@ -36,10 +36,6 @@ title: Πώς να αφαιρέσετε το αυτόματο φίλτρο απ�
 url: /el/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αφαιρέσετε το autofilter από πίνακα στο Excel χρησιμοποιώντας Java
 
 Αν χρειάζεται να **αφαιρέσετε το autofilter από πίνακα** σε ένα βιβλίο εργασίας Excel, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα μάθετε να **απενεργοποιήσετε το autofilter στο Excel**, να φορτώσετε το βιβλίο εργασίας με Java και, προαιρετικά, να κρύψετε τα βέλη φίλτρου για πιο καθαρή εμφάνιση.
@@ -153,8 +149,3 @@ public class RemoveAutoFilter {
 - [Remove Autofilter from Excel with Java – Complete Guide](/cells/english/java/spreadsheet-automation/remove-autofilter-from-excel-with-java-complete-guide/)
 - [How to Clear AutoFilter in Excel Using Java – Complete Guide](/cells/english/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/)
 - [How to Turn Off AutoFilter in Excel with Java – Complete Guide](/cells/english/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

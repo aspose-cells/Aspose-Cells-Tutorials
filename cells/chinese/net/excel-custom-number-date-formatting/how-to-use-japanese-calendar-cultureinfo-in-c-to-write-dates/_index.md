@@ -34,10 +34,6 @@ title: 如何在 C# 中使用日本历法 CultureInfo 将日期写入 Excel
 url: /zh/net/excel-custom-number-date-formatting/how-to-use-japanese-calendar-cultureinfo-in-c-to-write-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用日本历法 CultureInfo 将日期写入 Excel
 
 如果您在 C# 中处理日期时需要 **使用日本历法 CultureInfo**，本指南将手把手教您实现。您将学习如何解析包含日本元号的日期字符串（例如 *Reiwa 2/5/1*），并使用 NPOI 库将得到的 `DateTime` 写入 Excel 工作表的第一个单元格。
@@ -274,8 +270,3 @@ dotnet run
 - [Create Excel Workbook with Japanese Calendar Dates – Full Guide](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
 - [Parse Japanese Era Dates in Excel – Full Guide for C# Developers](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
 - [How to create Excel workbook and parse Japanese dates in C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

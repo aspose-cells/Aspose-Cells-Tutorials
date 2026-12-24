@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 Aspose.Cells Java 中创建自定义静态值函数
 
 ## 介绍
@@ -179,12 +172,3 @@ public class Main {
 ## 常见问题解答部分
 1. **什么是 Aspose.Cells for Java？**
    - 允许开发人员以编程方式创建、修改和转换 Excel 文件的库。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

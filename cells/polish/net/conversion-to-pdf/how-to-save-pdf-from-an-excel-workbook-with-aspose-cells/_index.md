@@ -69,10 +69,6 @@ title: Jak zapisać PDF ze skoroszytu Excel przy użyciu Aspose.Cells
 url: /pl/net/conversion-to-pdf/how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać PDF z skoroszytu Excel przy użyciu Aspose.Cells
 
 Jeśli potrzebujesz **jak zapisać PDF** z skoroszytu Excel, ten przewodnik pokazuje gotowy do produkcji przepływ pracy przy użyciu Aspose.Cells dla .NET. Nauczysz się, jak dynamicznie rozszerzać zakres, zachować selektory wariantów czcionek Unicode podczas zapisywania, importować dokument Markdown bezpośrednio do arkusza oraz zastosować logikę Smart Marker z wyrażeniami warunkowymi.
@@ -277,8 +273,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak zapisać określone strony pliku Excel jako PDF przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Zapisz skoroszyt Excel jako PDF z niestandardowymi czcionkami przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Jak wyeksportować PDF z Excela – Kompletny przewodnik zapisu skoroszytu jako PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

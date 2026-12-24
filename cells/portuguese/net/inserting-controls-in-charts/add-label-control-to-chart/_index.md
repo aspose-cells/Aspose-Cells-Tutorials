@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar controle de rótulo ao gráfico
 
 ## Introdução
@@ -167,11 +161,3 @@ Se você definir o tipo de posicionamento como fixo, ele se moverá com os dados
 
 ### Onde posso encontrar documentação mais detalhada do Aspose.Cells?
 Confira o [documentação](https://reference.aspose.com/cells/net/) para guias abrangentes e referências de API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

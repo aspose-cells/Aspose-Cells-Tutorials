@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel の図形とラベルへのアクセス
 
 ## 導入
@@ -36,11 +30,3 @@ Excelファイルで作業する際、図形やラベルを効率的に管理す
 Aspose.Cells for .NET を使用して、Excel の OLE オブジェクトラベルにアクセスし、変更する方法を学びます。コード例を含む簡単なガイドです。
 ### [Excelで図形がスマートアートかどうかを判断する](./determine-smart-art-shape-excel/)
 このステップバイステップガイドでは、Aspose.Cells for .NET を使って Excel の図形がスマートアートかどうかを簡単に確認する方法を学習できます。Excel タスクの自動化に最適です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

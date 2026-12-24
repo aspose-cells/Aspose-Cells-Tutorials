@@ -7,12 +7,6 @@
 "weight": 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sortering och export av Excel-data
 
 ## Introduktion
@@ -36,11 +30,3 @@ Med den [Exportera HTML-strängvärde från celler till datatabell i Excel-handl
 Lär dig hur du sorterar data i Excel med hjälp av en anpassad sorteringslista med Aspose.Cells för .NET i den här omfattande handledningen.
 ### [Exportera HTML-strängvärde från celler till datatabell i Excel](./export-html-string-value-of-cells-to-datatable-in-excel/)
 Lär dig hur du exporterar HTML-strängvärden från Excel-celler till en DataTable med hjälp av Aspose.Cells för .NET i en enkel steg-för-steg-handledning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

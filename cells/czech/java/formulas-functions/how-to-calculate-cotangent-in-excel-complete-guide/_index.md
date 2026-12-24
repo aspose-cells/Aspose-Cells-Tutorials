@@ -66,10 +66,6 @@ title: Jak vypočítat kotangens v Excelu – kompletní průvodce
 url: /cs/java/formulas-functions/how-to-calculate-cotangent-in-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vypočítat kotangens v Excelu – Kompletní průvodce
 
 Už jste se někdy zamysleli **jak vypočítat kotangens v Excelu** bez použití vědecké kalkulačky? Nejste v tom sami. Ať už vytváříte finanční model, fyzikální pracovní list nebo prostě rádi hrajete s trigonometrickými funkcemi, zvládnutí funkce kotangens v Excelu vám může ušetřit spoustu času.
@@ -216,8 +212,6 @@ Funkce `MAP` (dostupná v novějších verzích Excelu) aplikuje `COT` na každ�
 
 Níže je **celý zdrojový soubor**, který můžete zkopírovat a vložit do svého IDE. Žádné skryté závislosti, vše, co potřebujete, je zde.
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -225,8 +219,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak používat funkci IF v Excelu](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Jak nastavit verzi Excel dokumentu pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [Jak nastavit jazyk v Excel souborech pomocí Aspose.Cells .NET pro vícejazyčnou podporu](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

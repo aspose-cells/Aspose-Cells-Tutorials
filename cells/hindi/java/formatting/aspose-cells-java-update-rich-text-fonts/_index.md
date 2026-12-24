@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में महारत हासिल करना: रिच टेक्स्ट सेल और फ़ॉन्ट सेटिंग को अपडेट करना
 
 ## परिचय
@@ -201,12 +194,3 @@ A5: एक्सेल रिपोर्ट निर्माण को स्
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 अपने अगले जावा प्रोजेक्ट में इस समाधान को लागू करने का प्रयास करें और Aspose.Cells की शक्ति का प्रत्यक्ष अनुभव करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

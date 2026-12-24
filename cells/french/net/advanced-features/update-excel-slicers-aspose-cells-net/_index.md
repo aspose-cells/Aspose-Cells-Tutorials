@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment mettre à jour les éléments du segment Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -204,12 +197,3 @@ Pour explorer davantage les fonctionnalités d'Aspose.Cells ou approfondir ses c
 - **Essai gratuit**Testez les fonctionnalités avec un essai gratuit en téléchargeant depuis [Téléchargements d'Aspose](https://releases.aspose.com/cells/net/).
 - **Permis temporaire**:Demandez une licence temporaire pour évaluation à [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Accédez au support via le forum Aspose ou contactez leur service client.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

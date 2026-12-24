@@ -38,10 +38,6 @@ title: Hogyan hozhatunk létre névvel ellátott tartományt az Aspose segítsé
 url: /hu/java/tables-structured-references/how-to-create-named-range-aspose-and-manage-tables-in-a-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozhatunk létre névvel ellátott tartományt az Aspose segítségével, és kezelhetünk táblákat egy Java munkafüzetben
 
 Ha Java‑ban Excel fájlokkal dolgozva **create named range aspose** funkcióra van szükséged, ez a tutorial egy azonnal futtatható megoldást mutat be. Megmutatjuk, hogyan adhatunk hozzá egy táblát, hogyan adhatunk a táblához megjelenítési nevet, hogyan definiálhatunk egy külön névvel ellátott tartományt, hogyan kezelhetünk névütközést, és végül **save workbook xlsx**. A végére egy működő **aspose workbook example**‑t kapsz, amelyet beilleszthetsz a projektedbe.
@@ -195,8 +191,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Create Style Named Range Excel Aspose Cells Java](/cells/english/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

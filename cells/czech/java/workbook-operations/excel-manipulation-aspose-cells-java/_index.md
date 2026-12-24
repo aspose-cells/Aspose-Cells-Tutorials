@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Načítání a iterování řádků Excelu pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -172,12 +165,3 @@ Optimalizace výkonu při práci s Aspose.Cells:
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Prozkoumáním těchto zdrojů si můžete prohloubit znalosti o Aspose.Cells a jeho možnostech. Přeji vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

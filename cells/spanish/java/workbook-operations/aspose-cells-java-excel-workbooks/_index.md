@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells Java: Automatización de libros de Excel
 
 ## Introducción
@@ -214,11 +207,3 @@ Ya domina la creación y administración de libros de Excel con Aspose.Cells par
 
 3. **¿Existe soporte para otros formatos de archivos de Excel además de XLSX?**
    - ¡Por supuesto! Aspose.Cells admite varios formatos, incluidos XLS y CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

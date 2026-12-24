@@ -24,10 +24,6 @@ title: 'Liaison de données de modèle dans Excel : remplir les modèles avec 
 url: /fr/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Liaison de données de modèle dans Excel – Remplir des modèles avec C#
 
 Vous êtes-vous déjà demandé comment faire de la **liaison de données de modèle** dans Excel sans écrire d’interminables boucles VBA ? Vous n’êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu’ils doivent remplir un rapport Excel depuis le code, surtout lorsque la mise en page est déjà conçue. La bonne nouvelle ? En quelques lignes de C# vous pouvez remplir un modèle Excel, automatiser la génération de rapports Excel et créer un rapport à partir d’un modèle en quelques secondes.
@@ -252,8 +248,3 @@ Expérimentez, cassez des choses, puis réparez‑les—c’est ainsi que l’on
 Des questions ou un scénario difficile ? Laissez un commentaire ci‑dessous, et bon codage ! 
 
 ![template data binding example in Excel](https://example.com/images/template-data-binding.png "template data binding example in Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

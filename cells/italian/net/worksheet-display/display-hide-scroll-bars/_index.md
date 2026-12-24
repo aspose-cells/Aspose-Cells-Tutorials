@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visualizzare o nascondere le barre di scorrimento nel foglio di lavoro
 
 ## Introduzione
@@ -95,11 +89,3 @@ Sebbene Aspose.Cells offra una prova gratuita, per sbloccare tutte le funzionali
 La libreria supporta un'ampia gamma di funzionalità, come la lettura, la scrittura, la formattazione di fogli di calcolo e l'esecuzione di calcoli complessi.
 ### Dove posso trovare ulteriore documentazione?  
 Puoi trovare una documentazione completa su tutte le caratteristiche e funzionalità di Aspose.Cells [Qui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

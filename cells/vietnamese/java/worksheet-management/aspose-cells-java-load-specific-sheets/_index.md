@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tải hiệu quả các trang tính cụ thể với Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -203,12 +196,3 @@ Bạn đã sẵn sàng nâng cao kỹ năng xử lý Java Excel của mình chư
 - **Dùng thử miễn phí**: [Bắt đầu tại đây](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời**: [Nộp đơn ngay](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn cộng đồng](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트의 데이터 레이블 모양 유형 설정
 
 ## 소개
@@ -162,11 +156,3 @@ Aspose.Cells는 상용 제품이지만 무료 평가판을 제공하며 이를 �
 
 ### Aspose.Cells를 사용하는 데 문제가 발생하면 어디에서 도움을 받을 수 있나요?  
 문제가 발생하면 [지원 포럼](https://forum.aspose.com/c/cells/9) 전문가의 도움을 받을 수 있는 좋은 자료입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

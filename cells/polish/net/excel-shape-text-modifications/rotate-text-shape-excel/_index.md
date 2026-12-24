@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obróć tekst z kształtem w programie Excel
 
 ## Wstęp
@@ -116,11 +110,3 @@ Tak, tę funkcjonalność można zastosować do starszych formatów obsługiwany
 Możesz zapoznać się z kompleksową ofertą [dokumentacja](https://reference.aspose.com/cells/net/) aby uzyskać więcej informacji.
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Możesz poprosić o wsparcie odwiedzając stronę [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

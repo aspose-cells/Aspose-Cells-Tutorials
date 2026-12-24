@@ -21,10 +21,6 @@ title: 匯出 Excel 至 PowerPoint – 完整 C# 指南
 url: /zh-hant/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出 Excel 至 PowerPoint – 完整 C# 指南
 
 需要 **export Excel to PowerPoint** 嗎？你來對地方了。無論你是在製作每週的銷售簡報，或是自動化報告流程，將 Excel 工作表轉換成 PowerPoint 投影片組合，都能為你節省大量的複製貼上時間。  
@@ -223,8 +219,3 @@ A: 完全可以。Aspose.Cells 是純 .NET 函式庫，只要安裝 .NET 執行�
 執行程式碼、調整列印區域，便能看到 Excel 資料神奇地出現在 PowerPoint 中——不再需要手動複製貼上。若遇到問題，請參考 Aspose.Cells 文件或在下方留言。祝開發愉快！  
 
 ![Diagram showing export excel to powerpoint workflow](/images/export-excel-to-powerpoint.png "export excel to powerpoint workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

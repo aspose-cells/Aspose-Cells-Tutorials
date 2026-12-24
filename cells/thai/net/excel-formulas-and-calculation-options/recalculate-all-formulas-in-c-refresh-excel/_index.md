@@ -22,10 +22,6 @@ title: คำนวณสูตรทั้งหมดใหม่ใน C# –
 url: /th/net/excel-formulas-and-calculation-options/recalculate-all-formulas-in-c-refresh-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คำนวณสูตรทั้งหมดใหม่ใน C# – รีเฟรช Excel
 
 เคยสงสัยไหมว่า **คำนวณสูตรทั้งหมดใหม่** ในไฟล์ Excel workbook อย่างไรโดยไม่ต้องเปิดไฟล์ด้วยตนเอง? คุณไม่ได้เป็นคนเดียว—นักพัฒนาต้องการวิธีทำให้ dynamic arrays และการคำนวณอื่น ๆ อยู่ในสถานะอัปเดตจากโค้ดอยู่เสมอ ในบทเรียนนี้เราจะพาคุณผ่านขั้นตอนนั้นอย่างละเอียด: โหลดไฟล์ Excel, บังคับให้สูตรทั้งหมดรีเฟรช, แล้วบันทึกหรือเปิด workbook อีกครั้ง  
@@ -242,8 +238,3 @@ A1 after recalculation: 12345
 <img src="placeholder.png" alt="Recalculate all formulas in Excel workbook using C#" style="display:none;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

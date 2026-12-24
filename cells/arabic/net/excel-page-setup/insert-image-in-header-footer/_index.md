@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج صورة في رأس الصفحة وتذييلها
 
 ## مقدمة
@@ -157,11 +151,3 @@ inFile.Close();
 
 ### أين يمكنني العثور على وثائق إضافية لـ Aspose.Cells؟
 يمكنك العثور على وثائق مفصلة [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

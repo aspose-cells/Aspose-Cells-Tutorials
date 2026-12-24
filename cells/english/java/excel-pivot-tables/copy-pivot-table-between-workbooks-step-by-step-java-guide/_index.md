@@ -33,10 +33,6 @@ title: Copy Pivot Table Between Workbooks – Step‑by‑Step Java Guide
 url: /java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copy Pivot Table Between Workbooks – Complete Java Tutorial
 
 Ever needed to **copy pivot table** from one workbook to another and wondered why the usual copy‑paste tricks keep breaking the layout? You're not alone. In many reporting pipelines the pivot lives in a master file, but downstream processes demand a lightweight copy.  
@@ -217,17 +213,10 @@ We just demonstrated **how to copy pivot** from one workbook to another using As
 
 If you’ve got questions about handling large workbooks or preserving external data sources, drop a comment below. Happy coding, and enjoy the freedom of programmatic Excel automation!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Excel Pivot Table Manipulation with Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automate Excel Pivot Table Styling and Saving with Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

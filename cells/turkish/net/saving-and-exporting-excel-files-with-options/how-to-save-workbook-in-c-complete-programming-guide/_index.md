@@ -60,10 +60,6 @@ title: C#'ta Çalışma Kitabını Kaydetme – Tam Programlama Rehberi
 url: /tr/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Çalışma Kitabını Kaydetme – Tam Programlama Rehberi
 
 Programatik olarak değişiklikler yaptıktan sonra **çalışma kitabını nasıl kaydedeceğinizi** hiç merak ettiniz mi? Belki bir Excel sayfası yüklediniz, birkaç hücreyi değiştirdiniz ve şimdi dosyayı diske geri koymanız gerekiyor—*en son formül sonuçlarını* kaybetmeden. İyi haber? Aspose.Cells gibi sağlam bir kütüphane ile oldukça basit.
@@ -197,8 +193,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells .NET Kullanarak Excel Dosyalarını Birden Çok Formatta Kaydetme (2023 Rehberi)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Aspose.Cells for .NET Kullanarak Tanımlı İsimler Olmadan Excel Çalışma Kitabı Yükleme](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Aspose.Cells for .NET Kullanarak Excel Dosyasının Belirli Sayfalarını PDF Olarak Kaydetme](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

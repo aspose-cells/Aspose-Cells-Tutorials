@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regex csere
 
 ## Bevezetés
@@ -141,11 +135,3 @@ Igen, összetettebb reguláris kifejezésmintákat is létrehozhatsz, hogy egysz
 
 ### Hol találok további példákat és dokumentációt az Aspose.Cells-hez?  
 Átfogó dokumentációt találhat [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

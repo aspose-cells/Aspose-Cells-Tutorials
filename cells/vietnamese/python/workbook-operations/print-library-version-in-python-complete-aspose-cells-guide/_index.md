@@ -29,10 +29,6 @@ title: In phiên bản thư viện trong Python – Hướng dẫn đầy đủ 
 url: /vi/python/workbook-operations/print-library-version-in-python-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # In Phiên bản Thư viện trong Python – Hướng dẫn Toàn diện Aspose.Cells
 
 Bạn đã bao giờ tự hỏi **cách in phiên bản thư viện** của một gói bên thứ ba mà không phải lục lọi tài liệu chưa? Bạn không phải là người duy nhất. Trong nhiều dự án, bạn cần xác nhận rằng bản dựng Aspose.Cells đúng đã được cài đặt, đặc biệt khi các pipeline CI hoặc nhiều môi trường khác nhau tham gia. Bài hướng dẫn này sẽ chỉ cho bạn cách **in phiên bản thư viện** cho Aspose.Cells trong Python, và trong quá trình này chúng ta cũng sẽ đề cập tới **cách lấy phiên bản gói**, **lấy thông tin phiên bản python**, và cách đúng để **import aspose.cells python**.
@@ -220,14 +216,8 @@ Có câu hỏi nào về việc quản lý phiên bản hoặc các khả năng 
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm mã mẫu đầy đủ với các giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Retrieve Aspose.Cells Version in Java: A Step-by-Step Guide](/cells/english/java/getting-started/retrieve-aspose-cells-version-java-guide/)
 - [How to Implement a Version Checker for Aspose.Cells in C# - Performance Optimization Guide](/cells/english/net/performance-optimization/implement-version-checker-aspose-cells-dotnet-csharp/)
 - [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

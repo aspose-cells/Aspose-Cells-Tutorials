@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดรูปแบบด้วย Get Style หรือ Set Style ใน Excel
 
 ## การแนะนำ
@@ -136,11 +130,3 @@ Aspose.Cells รองรับ .NET, Java และภาษาการเข�
 คุณสามารถวนซ้ำผ่านคอลเลกชันเซลล์เพื่อใช้สไตล์กับเซลล์หลายเซลล์พร้อมๆ กันได้
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.Cells ได้จากที่ใด
 สามารถดูทรัพยากรและเอกสารเพิ่มเติมได้ [ที่นี่](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

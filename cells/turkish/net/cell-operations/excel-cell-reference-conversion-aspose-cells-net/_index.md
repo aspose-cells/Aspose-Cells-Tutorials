@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel Hücre Referans Dönüşümünde Ustalaşma
 
 ## giriiş
@@ -156,11 +149,3 @@ Aspose.Cells for .NET ile ilgili daha fazla bilgi ve araç için aşağıdaki ka
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells ile Excel işlemlerinde ustalaşma yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

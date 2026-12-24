@@ -50,10 +50,6 @@ title: 如何在 C# 中使用 Aspose.Cells 完成 Flat OPC 教學
 url: /zh-hant/net/saving-files-in-different-formats/how-to-complete-a-flat-opc-tutorial-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flat OPC 教學 – 使用 Aspose.Cells 將 Excel 工作簿儲存為 Flat OPC
 
 如果您正在尋找 **flat OPC 教學**，本指南將向您展示如何 **載入 Excel 工作簿** 並使用 Aspose.Cells for C# 匯出為 Flat OPC 檔案格式。無論您是需要輕量級、基於 XML 的 XLSX 檔案表示以供版本控制或自訂處理，以下步驟都會提供完整、可執行的解決方案。
@@ -240,8 +236,3 @@ namespace FlatOpcDemo
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Load Excel Files Without VBA Macros Using Aspose.Cells for .NET | Workbook Operations Guide](/cells/english/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

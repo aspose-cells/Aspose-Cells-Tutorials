@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acceda a la información de la extensión web de Excel mediante Aspose.Cells
 
 ## Introducción
@@ -102,11 +96,3 @@ No, Aspose.Cells funciona de forma independiente, por lo que no necesita tener E
 Puedes explorar el [documentación](https://reference.aspose.com/cells/net/) para guías y recursos detallados.
 ### ¿Hay una prueba gratuita disponible para Aspose.Cells?
 ¡Sí! Puedes obtener una prueba gratuita. [aquí](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

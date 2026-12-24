@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie Arbeitsblätter in Excel mit Aspose.Cells für Java hinzu: Eine vollständige Anleitung
 
 In der heutigen datengetriebenen Welt kann die programmgesteuerte Verwaltung von Excel-Tabellen für Entwickler entscheidend sein. Ob Sie Berichte automatisieren oder Tabellenkalkulationsfunktionen in Ihre Anwendungen integrieren, der effektive Umgang mit Excel-Dateien ist entscheidend. Dieses Tutorial führt Sie durch die Verwendung von Aspose.Cells für Java, um Arbeitsblätter nahtlos in eine bestehende Tabelle einzufügen.
@@ -191,11 +184,3 @@ A5: Schauen Sie sich die [Aspose-Dokumentation](https://reference.aspose.com/cel
 - **Kostenlose Testversion**: Beginnen Sie mit einer kostenlosen Testversion unter [Aspose-Veröffentlichungen](https://releases.aspose.com/cells/java/).
 - **Temporäre Lizenz**: Erhalten Sie vorübergehenden Zugriff von [Hier](https://purchase.aspose.com/temporary-license/).
 - **Support-Forum**: Nehmen Sie an Diskussionen teil und erhalten Sie Hilfe auf der [Support-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

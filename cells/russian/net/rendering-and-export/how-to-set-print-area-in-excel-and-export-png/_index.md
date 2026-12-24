@@ -35,10 +35,6 @@ title: Как установить область печати в Excel и эк�
 url: /ru/net/rendering-and-export/how-to-set-print-area-in-excel-and-export-png/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как задать область печати в Excel и экспортировать PNG
 
 Если вам нужно **set print area excel** перед созданием изображения, это руководство покажет, как это сделать. Вы также узнаете, **how to export png** файлы из определённого диапазона, **save range as image**, и **add picture to worksheet** в едином, повторяемом рабочем процессе.
@@ -196,8 +192,3 @@ PNG exported successfully to YOUR_DIRECTORY\selected_range.png
 - [Задать область печати в Excel и экспортировать в PowerPoint – пошаговое руководство](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Экспортировать область печати Excel в HTML с Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
 - [Как задать область печати в Excel с помощью Aspose.Cells для .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

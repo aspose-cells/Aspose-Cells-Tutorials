@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して Excel ブックの VBA プロジェクトをパスワードで保護する
 
 ## 導入
@@ -76,12 +70,3 @@ Aspose.Cellsは無料トライアルを提供していますが、フルアク�
 はい、VBAプロジェクトの保護を解除するには、 `Unprotect` 正しいパスワードを入力することでこのメソッドを実行できます。
 ### パスワード保護はすべての Excel バージョンで機能しますか?
 はい、Excel ファイルが適切な形式 (.xlsm) である限り、パスワード保護は異なる Excel バージョン間で機能します。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على معرف فريد لورقة العمل
 
 ## مقدمة
@@ -85,11 +79,3 @@ Aspose.Cells هي مكتبة .NET تسمح للمطورين بقراءة ملف�
 يمكنك العمل مع تنسيقات Excel المختلفة، بما في ذلك XLSX، وXLS، وCSV، والمزيد.
 ### هل هناك نسخة تجريبية مجانية متاحة لـ Aspose.Cells؟
 نعم! يمكنك تجربته مجانًا قبل شراء الترخيص. اطلع على النسخة التجريبية المجانية. [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

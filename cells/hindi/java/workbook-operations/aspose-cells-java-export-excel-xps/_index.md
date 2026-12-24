@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java के लिए Aspose.Cells के साथ Excel को XPS में निर्यात करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -185,12 +178,3 @@ Aspose.Cells को अन्य प्रणालियों के साथ
 - **सहयता मंच:** [एस्पोज सेल्स सपोर्ट](https://forum.aspose.com/c/cells/9)
 
 इस गाइड के साथ, आप जावा में Aspose.Cells का उपयोग करके एक्सेल फ़ाइलों को परिवर्तित करना शुरू करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

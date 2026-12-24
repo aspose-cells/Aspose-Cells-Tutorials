@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga kontroller i diagram
 
 ## Introduktion
@@ -48,11 +42,3 @@ Lär dig hur du enkelt lägger till bilder i Excel-diagram med Aspose.Cells för
 Lär dig hur du lägger till en textbox i diagram i Excel med Aspose.Cells för .NET. Förbättra din datavisualisering utan ansträngning.
 ### [Infoga kryssruta i diagramblad](./insert-checkbox-in-chart-sheet/)
 Lär dig hur du enkelt infogar en kryssruta i ett Excel-diagram med hjälp av Aspose.Cells för .NET med den här steg-för-steg-handledningen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

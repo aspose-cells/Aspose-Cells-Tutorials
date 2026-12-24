@@ -48,10 +48,6 @@ title: Hoe de headerrij van Excel vergrendelen met Aspose.Cells in C#
 url: /nl/net/worksheet-security/how-to-lock-excel-header-row-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Excel-koprij te vergrendelen met Aspose.Cells in C#
 
 Als je de **Excel-koprij** moet vergrendelen zodat gebruikers kolomtitels niet kunnen bewerken, laat deze gids je de exacte stappen zien. Je ziet hoe je de kop van een tabel beschermt, de bescherming verifieert, en **een beschermd werkboek opslaat** zonder extra configuratie.
@@ -204,8 +200,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Aspose Cells Delete Rows – Koprij in Excel beschermen](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Rijen verwijderen in Excel met C# – tabelkop beschermen](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [Cellen vergrendelen en bladen beschermen in Excel met Aspose.Cells voor .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

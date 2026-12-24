@@ -60,10 +60,6 @@ title: Convert XLSX to PPTX – Complete Guide to Export Editable Shapes
 url: /java/excel-import-export/convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert XLSX to PPTX – Complete Guide to Export Editable Shapes
 
 Ever wondered how to **convert XLSX to PPTX** without turning your beautiful charts and diagrams into flat images? You're not the only one. Many developers hit a wall when they need a PowerPoint deck that still lets the recipient tweak shapes, resize text boxes, or adjust connectors. The good news? Aspose makes this painless, and in this tutorial we’ll show you exactly **how to export shapes** and **how to keep shapes** editable during the conversion.
@@ -248,17 +244,10 @@ We’ve walked through the entire process of **convert xlsx to pptx**, showing e
 
 If you hit any snags, check the Aspose documentation for the latest `ImageOrPrintOptions` properties, or drop a comment below. Happy coding, and enjoy the freedom of editable PowerPoint decks generated straight from Excel!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Convert Excel to PDF in Java Using Aspose.Cells&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Convert SmartArt to Group Shapes in Java using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/java/images-shapes/convert-smartart-group-shapes-java/)
 - [How to Add and Style Shapes in Excel Using Aspose.Cells Java](/cells/english/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

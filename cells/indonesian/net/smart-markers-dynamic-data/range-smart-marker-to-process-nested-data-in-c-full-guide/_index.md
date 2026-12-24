@@ -71,10 +71,6 @@ title: Penanda pintar rentang untuk memproses data bersarang di C# – Panduan L
 url: /id/net/smart-markers-dynamic-data/range-smart-marker-to-process-nested-data-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penanda pintar rentang untuk memproses data bersarang di C# – Tutorial Lengkap  
 
 Pernah bertanya-tanya bagaimana cara **range smart marker to process nested data** tanpa menulis loop tak berujung? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika templat Excel mereka harus mencerminkan objek hierarkis seperti pesanan dengan item baris.  
@@ -297,8 +293,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Otomatisasi Workbook Excel dengan Aspose.Cells .NET: Manfaatkan Smart Markers untuk Pemrosesan Data Efisien](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Menangani Objek Bersarang dengan Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Menguasai Aspose.Cells .NET Smart Markers & Integrasi DataTable untuk Manajemen Data Efisien di Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

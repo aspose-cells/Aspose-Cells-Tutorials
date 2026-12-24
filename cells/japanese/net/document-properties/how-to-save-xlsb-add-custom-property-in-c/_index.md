@@ -21,10 +21,6 @@ title: XLSB の保存方法 – C#でカスタム プロパティを追加する
 url: /ja/net/document-properties/how-to-save-xlsb-add-custom-property-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSB の保存方法 – C# でカスタム プロパティを追加する
 
 **XLSB** ファイルを保存しつつ、メタデータの一部を埋め込む方法を考えたことはありますか？たとえば、非表示の **ProjectId** が必要なレポート エンジンを構築している場合や、下流処理のためにワークシートにタグ付けしたい場合です。**how to save xlsb** は難しいことではありませんが、カスタム プロパティと組み合わせると、多くの開発者が見落としがちな小さなひねりが加わります。
@@ -266,8 +262,3 @@ A: Not directly. Users can view it via **File → Info → Properties → Advanc
 プロパティ名を変更したり、互換性のために XLSX 形式に切り替えたりして自由に実験してください。難しいシナリオがあればコメントで教えてください。一緒に解決しましょう。Happy coding!  
 
 ![how to save xlsb example](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie wyszukiwania komórek w programie Excel w środowisku .NET za pomocą Aspose.Cells
 
 ## Wstęp
@@ -221,11 +214,3 @@ Gotowy, aby zacząć? Przeglądaj nasze zasoby i zacznij wdrażać te rozwiązan
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, będziesz dobrze wyposażony do implementacji solidnych funkcji wyszukiwania Excel w swoich aplikacjach .NET przy użyciu Aspose.Cells. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

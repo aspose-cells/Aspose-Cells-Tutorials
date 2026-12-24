@@ -25,10 +25,6 @@ title: เพิ่มคอมเมนต์ใน Excel – วิธีเ�
 url: /th/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มคอมเมนต์ Excel – คู่มือเต็มสำหรับการเติมข้อมูลในเทมเพลต Excel ด้วย C#
 
 เคยต้องการ **add comment Excel** ไฟล์อย่างรวดเร็วแต่ไม่แน่ใจว่าจะใส่ข้อความที่กำหนดเองลงในแผ่นงานที่ออกแบบไว้ล่วงหน้าอย่างไรไหม? คุณไม่ได้เป็นคนเดียว ในหลายกระบวนการรายงานหรือ QA วิธีที่ง่ายที่สุดคือการใส่คอมเมนต์ลงในเซลล์โดยไม่ต้องเปิด Excel ด้วยตนเอง  
@@ -215,8 +211,3 @@ foreach (Comment c in wb.Worksheets[0].Comments)
 ต่อไปคุณอาจลองเชื่อมต่อหลาย marker—คอมเมนต์, ค่าเซลล์, รูปภาพ—ในเทมเพลตเดียว, หรือรวมขั้นตอนนี้เข้าไปในบริการพื้นหลังที่สร้างรายงาน QA รายวัน รูปแบบนี้ขยายได้และหลักการเดียวกันใช้ได้กับเวิร์กบุ๊กที่ซับซ้อนทุกประเภท
 
 มีสถานการณ์ที่ไม่ได้ครอบคลุมในที่นี้หรือไม่? แสดงความคิดเห็น, เราจะสำรวจร่วมกัน. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

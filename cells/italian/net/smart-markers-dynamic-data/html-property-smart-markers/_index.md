@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizzare la proprietà HTML in Smart Markers Aspose.Cells .NET
 
 ## Introduzione
@@ -91,11 +85,3 @@ Sì, se formatti correttamente i marcatori intelligenti, puoi usare l'HTML in qu
 Funziona principalmente con formati Excel come XLS, XLSX e CSV.
 ### È disponibile un servizio di assistenza clienti per Aspose.Cells?
 Sì, puoi accedere al supporto da [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

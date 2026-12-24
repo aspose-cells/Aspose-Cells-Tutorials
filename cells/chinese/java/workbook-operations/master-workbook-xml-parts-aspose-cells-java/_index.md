@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 管理工作簿 XML 部分：综合指南
 
 ## 介绍
@@ -202,11 +195,3 @@ public class InitializeWorkbook {
 - **购买和许可**：探索购买或获取临时许可证的选项 [Aspose 购买](https://purchase.aspose.com/buy) 和 [临时执照](https://purchase。aspose.com/temporary-license/).
 
 立即踏上 Aspose.Cells for Java 之旅，改变您在应用程序中处理 Excel 工作簿的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

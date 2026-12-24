@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Caricamento e analisi dei file
 
 ## Introduzione
@@ -72,11 +66,3 @@ Scopri come generare file Excel da dati JSON usando C# con Aspose.Cells, passo d
 Scopri come creare una cartella di lavoro Excel in C# e leggere correttamente le date dalle celle con Aspose.Cells per .NET.
 ### [Analizza la data dell'era giapponese in C# – Guida completa](./parse-japanese-era-date-in-c-complete-guide/)
 Scopri come analizzare le date dell'era giapponese in C# con Aspose.Cells, includendo esempi pratici e passaggi dettagliati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση περιοχών στο Excel
 
 ## Εισαγωγή
@@ -200,11 +194,3 @@ Console.WriteLine("FormatRanges1 executed successfully."); // Μήνυμα επ�
 
 ### Τι πρέπει να κάνω εάν αντιμετωπίσω προβλήματα κατά τη χρήση του Aspose.Cells;
 Αν αντιμετωπίσετε οποιεσδήποτε δυσκολίες, μη διστάσετε να επισκεφθείτε το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) για βοήθεια από την κοινότητα και τους ειδικούς της Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

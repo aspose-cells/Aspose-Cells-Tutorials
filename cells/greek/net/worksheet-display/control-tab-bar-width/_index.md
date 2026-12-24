@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έλεγχος πλάτους γραμμής καρτελών στο φύλλο εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -86,12 +80,3 @@ workbook.Save(dataDir + "output.xls");
 Σύνθεση `ShowTabs` Η τιμή σε false θα αποκρύψει όλες τις καρτέλες φύλλου στο βιβλίο εργασίας, κάτι που μπορεί να βελτιώσει την οπτική διάταξη εάν δεν τις χρειάζεστε.
 ### Πώς μπορώ να λάβω τεχνική υποστήριξη για το Aspose.Cells;
 Μπορείτε να αναζητήσετε υποστήριξη επισκεπτόμενοι την [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

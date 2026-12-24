@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Подсчитать количество ячеек на рабочем листе
 
 ## Введение
@@ -83,12 +77,3 @@ Aspose.Cells — это надежная библиотека для созда�
 Вы можете узнать больше на [Страница документации Aspose](https://reference.aspose.com/cells/net/).
 ### Как получить поддержку по Aspose.Cells?
 Вы можете найти помощь на [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Ustalaşma: Zengin Metin Hücrelerini ve Yazı Tipi Ayarlarını Güncelleme
 
 ## giriiş
@@ -201,12 +194,3 @@ C5: Excel rapor üretimini otomatikleştirmek için Java tabanlı web uygulamala
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu çözümü bir sonraki Java projenizde deneyin ve Aspose.Cells'in gücünü bizzat deneyimleyin!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

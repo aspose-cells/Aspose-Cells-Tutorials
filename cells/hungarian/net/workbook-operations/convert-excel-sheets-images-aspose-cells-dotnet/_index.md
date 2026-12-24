@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan konvertálhatunk Excel-táblázatokat képekké az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -209,11 +202,3 @@ Az EMF (Enhanced Metafile) formátum kiváló minőséget biztosít, és támoga
 
 ### 3. Be tudom állítani a kép felbontását renderelés közben?
 Igen, beállíthatod a `Resolution` ingatlan `ImageOrPrintOptions` a kimeneti felbontás testreszabásához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

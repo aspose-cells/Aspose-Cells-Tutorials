@@ -36,10 +36,6 @@ title: Java를 사용하여 Excel을 PowerPoint로 내보내는 방법
 url: /ko/java/excel-import-export/how-to-export-excel-to-powerpoint-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 Excel을 PowerPoint로 내보내는 방법
 
 Excel을 PowerPoint로 내보내야 한다면, 이 튜토리얼은 깔끔한 Java 솔루션을 보여줍니다. **Aspose.Cells Java**를 사용하면 차트 서식을 유지하고 생성된 PPTX 파일에서 **편집 가능한 텍스트 상자**를 활성화할 수 있습니다.
@@ -191,8 +187,3 @@ Microsoft PowerPoint에서 `output.pptx`를 열면 Excel 차트를 그대로 복
 - [데이터 프레젠테이션 향상을 위한 Aspose.Cells Java를 사용한 Excel 텍스트 상자 생성 및 구성 방법](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
 - [확장 가능한 벡터 그래픽(SVG)으로 Excel 차트를 내보내는 Aspose.Cells Java 사용 방법](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Aspose.Cells Java를 사용해 Excel 워크시트를 PNG로 내보내는 방법](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

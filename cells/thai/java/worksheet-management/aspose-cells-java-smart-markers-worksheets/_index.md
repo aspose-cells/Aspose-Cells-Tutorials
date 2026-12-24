@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้ Aspose.Cells ใน Java: ใช้ Smart Markers สำหรับข้อมูลไดนามิกในเวิร์กชีต
 
 ยินดีต้อนรับสู่คู่มือฉบับสมบูรณ์เกี่ยวกับการใช้ความสามารถของ Aspose.Cells สำหรับ Java เพื่อนำมาร์กเกอร์อัจฉริยะและการเข้าถึงเวิร์กชีตมาใช้งานได้อย่างราบรื่น ในบทช่วยสอนนี้ เราจะมาสำรวจว่าคุณสามารถทำให้การสร้างไฟล์ Excel เป็นแบบอัตโนมัติด้วยข้อมูลแบบไดนามิกโดยใช้คุณสมบัติอันแข็งแกร่งของ Aspose.Cells ได้อย่างไร
@@ -204,11 +197,3 @@ A5: เยี่ยมชม [เอกสารประกอบ Aspose](https
 - **ทดลองใช้งานฟรี**- [ดาวน์โหลดทดลองใช้งาน](https://releases.aspose.com/cells/java/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

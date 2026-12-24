@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تنسيق البيانات في جافا باستخدام Aspose.Cells
 
 أهلاً بكم في دليل شامل مصمم لمساعدتك على الاستفادة من إمكانيات Aspose.Cells لجافا، مع التركيز على إمكانيات تنسيق البيانات. سواء كنت تُعدّ تقارير مالية، أو تُصدر فواتير، أو تُحلل مجموعات بيانات، فإن إتقان هذه التقنيات سيُبسّط سير عملك ويُحسّن إنتاجيتك.
@@ -211,11 +204,3 @@ validation.addArea("B2", "B10");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك نحو إتقان Excel مع Aspose.Cells for Java اليوم وأحدث ثورة في طريقة إدارة البيانات!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

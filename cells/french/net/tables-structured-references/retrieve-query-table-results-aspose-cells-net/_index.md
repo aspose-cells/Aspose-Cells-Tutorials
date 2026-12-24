@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment récupérer les résultats d'une table de requête avec Aspose.Cells pour .NET : guide étape par étape
 
 ## Introduction
@@ -161,11 +154,3 @@ Prêt à mettre en pratique ce que vous avez appris ? Essayez de créer un peti
 - **Demande de permis temporaire**:Demandez un permis temporaire à [Page de licence temporaire Aspose](https://purchase.aspose.com/temporary-license/)
 
 Lancez-vous dans votre voyage avec Aspose.Cells .NET et débloquez de nouvelles possibilités dans la manipulation des données Excel !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

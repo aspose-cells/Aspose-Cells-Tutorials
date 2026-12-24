@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Cell Merging and Styling i Aspose.Cells för .NET: En utvecklarguide
 
 ## Introduktion
@@ -224,11 +217,3 @@ A4: Även om direkta förhandsvisningar inte är tillgängliga kan du spara och 
 
 **F5: Hur hanterar jag stora datamängder effektivt med Aspose.Cells?**
 A5: För optimal prestanda med stora datamängder, överväg att använda minneseffektiva tekniker som strömmande databehandling.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

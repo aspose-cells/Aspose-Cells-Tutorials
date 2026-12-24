@@ -42,10 +42,6 @@ title: Заполнить шаблон Excel – Заполнить данны�
 url: /ru/net/smart-markers-dynamic-data/populate-excel-template-fill-excel-data-via-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Заполнение шаблона Excel – Заполнение данных Excel с помощью SmartMarker
 
 Когда‑нибудь вам нужно было **заполнить шаблон Excel**, но вы не знали, как автоматизировать процесс? В этом руководстве мы покажем, как **заполнять Excel данными** с помощью Aspose.Cells SmartMarker — инструмента, который превращает статическую книгу в динамический генератор отчётов.
@@ -218,15 +214,8 @@ processor.Process(ws, data, new SmartMarkerOptions {
 
 Ниже представлена полностью самостоятельная программа, которую можно скопировать в консольное приложение. В ней указаны все директивы `using`, подготовка данных, обработка и сохранение.
 
-
-
 ## Что изучать дальше?
 
 - [Заполнение Excel данными с помощью Aspose.Cells и Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Как заполнять ячейки Excel с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [Автоматизация экспорта данных Excel с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

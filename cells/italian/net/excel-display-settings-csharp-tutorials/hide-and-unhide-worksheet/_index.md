@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Foglio di lavoro per nascondere e visualizzare
 
 ## Introduzione
@@ -150,11 +144,3 @@ Assolutamente! Puoi implementare la logica condizionale nel tuo codice per deter
 
 ### Come posso ottenere supporto per Aspose.Cells?
 Puoi accedere al supporto tramite [Forum di Aspose](https://forum.aspose.com/c/cells/9) per qualsiasi domanda o problema.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

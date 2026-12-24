@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać kontrolkę prostokąta za pomocą Aspose.Cells dla .NET
 
 dzisiejszym szybkim świecie automatyzacja zadań w programie Excel może zaoszczędzić czas i znacznie zmniejszyć liczbę błędów. Dodawanie interaktywnych elementów, takich jak kontrolki prostokątne, zwiększa interakcję użytkownika i funkcjonalność. Ten samouczek przeprowadzi Cię przez proces integrowania kontrolki prostokątnej z aplikacjami .NET przy użyciu Aspose.Cells.
@@ -149,11 +142,3 @@ A5: Upewnij się, że w projekcie ustawiono prawidłowy plik licencji, aby unikn
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu kompleksowemu przewodnikowi będziesz dobrze wyposażony, aby skutecznie zintegrować funkcjonalność kontroli prostokąta Aspose.Cells z aplikacjami .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

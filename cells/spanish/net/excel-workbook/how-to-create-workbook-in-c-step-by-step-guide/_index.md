@@ -24,10 +24,6 @@ title: Cómo crear un libro de trabajo en C# – Guía paso a paso
 url: /es/net/excel-workbook/how-to-create-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un Workbook en C# – Tutorial de Programación Completo
 
 ¿Alguna vez te has preguntado **cómo crear un workbook** en C# sin pasar horas buscando ejemplos? No estás solo. En muchos proyectos—ya sea que estés construyendo un motor de informes, un generador de facturas o una herramienta de exportación de datos—poder generar un archivo Excel al vuelo es un verdadero impulso de productividad.
@@ -257,8 +253,3 @@ El bucle manual requiere crear hojas, copiar estilos y gestionar índices de fil
 * **Consejo pro:** Usa nombres de hoja significativos (`Detail_${MasterId}`) para facilitar la navegación a los usuarios finales.  
 * **Cuidado con:** Nombres de hoja duplicados cuando dos filas maestras comparten el mismo ID. Asegúrate de que tu clave maestra sea realmente única.  
 * **Consejo de rendimiento:** Si generas miles de filas, llama a `Workbook.BeginUpdate()` antes de procesar y a `Workbook.EndUpdate`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

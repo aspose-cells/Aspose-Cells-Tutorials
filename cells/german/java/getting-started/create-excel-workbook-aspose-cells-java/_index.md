@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie eine Excel-Arbeitsmappe mit Aspose.Cells in Java
 ## Eine Schritt-für-Schritt-Anleitung
 
@@ -197,12 +190,3 @@ Mit dieser Anleitung verfügen Sie nun über eine robuste Lösung zum Erstellen 
 - „Aspose.Cells für Java“
 - „Excel-Arbeitsmappenautomatisierung“
 - „Java-Excel-Integration“
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

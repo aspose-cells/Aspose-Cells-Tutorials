@@ -24,10 +24,6 @@ title: Копировать сводную таблицу в Java — сохра
 url: /ru/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Копировать сводную таблицу в Java – Сохранить её, экспортировать в PPTX
 
 Когда‑нибудь нужно было **скопировать сводную таблицу** из одной книги в другую, не теряя исходное определение сводной? Вы не одиноки в этом. Во многих реальных проектах вам придётся перемещать данные, и последнее, чего вы хотите, — это сломанная сводная таблица, вызывающая ошибки во время выполнения.  
@@ -196,8 +192,3 @@ public class CompleteExcelAutomation {
         Workbook srcWb = new Workbook("YOUR_DIRECTORY/src.xlsx");
         Worksheet srcSheet = srcWb.getWorksheets
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

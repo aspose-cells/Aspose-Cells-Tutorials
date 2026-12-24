@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 邊框和格式選項
 
 ## 介紹
@@ -38,11 +32,3 @@
 了解如何使用 Aspose.Cells for .NET 在 Excel 中以程式設計方式設定字體。使用時尚的字體增強您的電子表格。
 ### [在 Excel 中以程式設定模式](./setting-pattern/)
 透過本逐步教學學習如何使用 Aspose.Cells for .NET 在 Excel 中以程式設計方式設定模式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

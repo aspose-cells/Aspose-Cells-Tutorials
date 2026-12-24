@@ -58,10 +58,6 @@ url: /zh/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 aspose cells java 管理 Excel 超链接
 
 ## 介绍
@@ -260,11 +256,3 @@ workbook.save(outputDir + "HyperlinksSample_out.xlsx");
 - [如何使用 Aspose.Cells for Java 添加 Excel 超链接 – 步骤指南](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 查找 Excel 工作簿中的隐藏外部链接](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
 - [在 Java 中使用 Aspose.Cells 高效处理大型 Excel 文件](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

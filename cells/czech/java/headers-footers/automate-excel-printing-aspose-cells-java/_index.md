@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizace tisku v Excelu v Javě pomocí Aspose.Cells
 
 Odemkněte sílu knihovny Aspose.Cells pro Javu a bez námahy automatizujte tiskové úlohy z Excelu. Tato komplexní příručka vás provede vytvořením sešitu ze souboru Excelu, přístupem k pracovním listům a tiskem sešitů i jednotlivých listů pomocí knihovny Aspose.Cells – prvotřídní knihovny určené pro snadnou práci s excelovými soubory.
@@ -211,11 +204,3 @@ Pro více informací navštivte tyto užitečné zdroje:
 - **Nákup**: [Koupit Aspose.Cells](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.Cells zdarma](https://releases.aspose.com/cells/java/)
 - **Dočasná licence**: [Žádost o dočasnou licenci]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

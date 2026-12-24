@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Triển khai lề trong bảng tính
 
 ## Giới thiệu
@@ -90,11 +84,3 @@ Bạn có thể tìm thấy sự hỗ trợ thông qua diễn đàn Aspose dành
 Chắc chắn rồi! Aspose.Cells cho phép nhiều tùy chọn định dạng ngoài lề, bao gồm phông chữ, màu sắc và đường viền.
 ### Làm thế nào để mua giấy phép sử dụng Aspose.Cells?  
 Bạn có thể mua giấy phép trực tiếp từ [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

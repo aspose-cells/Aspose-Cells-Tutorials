@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera utskriftsområde till HTML i Excel programmatiskt
 
 ## Introduktion
@@ -104,11 +98,3 @@ Ja, Aspose.Cells stöder olika format, inklusive PDF, CSV och JSON.
 Absolut! Aspose.Cells möjliggör robusta automatiseringsmöjligheter för olika Excel-operationer.
 ### Var kan jag hitta mer hjälp eller dokumentation?
 Kolla in [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) eller besök [supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementeer bevroren deelvensters in werkbladen
 
 ## Invoering
@@ -102,11 +96,3 @@ Absoluut! Bel gewoon de `FreezePanes` methode opnieuw met nieuwe parameters om d
 Ja, bevroren deelvensters blijven bewaard in de meeste Excel-indelingen (bijv. XLS, XLSX) die door Aspose.Cells worden ondersteund.
 ### Kan ik de ruiten ontdooien?
 Om bevroren ruiten te verwijderen, belt u eenvoudig `UnfreezePanes()` op het werkblad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

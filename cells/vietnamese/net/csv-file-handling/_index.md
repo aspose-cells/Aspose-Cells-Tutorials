@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý tệp CSV
 
 ## Giới thiệu
@@ -26,7 +22,6 @@ Cuối cùng, sau khi bạn đã mở và phân tích các tệp CSV, bạn sẽ
 Hãy nghĩ về việc tổ chức một bữa tiệc—bạn cần biết có bao nhiêu khách đến, cần chuẩn bị đồ ăn nhẹ nào và sắp xếp chỗ ngồi như thế nào. Với Aspose.Cells, bạn là người tổ chức mọi thứ một cách hiệu quả, đảm bảo "bữa tiệc dữ liệu" của bạn diễn ra suôn sẻ! 
 
 Để có thêm thông tin chi tiết, hãy thoải mái xem hướng dẫn chi tiết của chúng tôi về [mở tệp CSV](./csv-file-opening-csv-files/) Và [sử dụng trình phân tích cú pháp ưa thích](./csv-file-opening-csv-files-with-preferred-parser/). Chúc bạn viết mã vui vẻ và xử lý CSV ngày càng hiệu quả!
-
 
 ## Hướng dẫn xử lý tệp CSV
 ### [How to save workbook as CSV in C# – step‑by‑step guide](./how-to-save-workbook-as-csv-in-c-step-by-step-guide/)
@@ -49,14 +44,8 @@ Hướng dẫn chi tiết cách tạo workbook mới và xuất dữ liệu sang
 ### [Cách tạo CSV từ Excel bằng Aspose.Cells trong C#](./how-to-create-csv-from-excel-using-aspose-cells-in-c/)
 Hướng dẫn chi tiết cách chuyển đổi file Excel sang CSV bằng Aspose.Cells trong C#.
 
-
-
-
 ### [Cách xuất Excel sang CSV trong C# với Aspose.Cells](./how-to-export-excel-to-csv-in-c-with-aspose-cells/)
 Hướng dẫn chi tiết cách xuất tệp Excel sang CSV bằng C# sử dụng Aspose.Cells, bao gồm các tùy chọn và ví dụ thực tế.
-
-
-
 
 ### [Xuất bảng sang CSV – Hướng dẫn C# đầy đủ với định dạng số tùy chỉnh](./export-table-to-csv-complete-c-guide-with-custom-number-form/)
 Hướng dẫn chi tiết cách xuất bảng dữ liệu sang tệp CSV trong C#, bao gồm việc áp dụng định dạng số tùy chỉnh.
@@ -80,10 +69,3 @@ Hướng dẫn chi tiết cách lưu workbook thành tệp CSV với định d�
 Hướng dẫn chi tiết cách lưu workbook thành tệp CSV với định dạng tùy chỉnh trong C# bằng Aspose.Cells.
 ### [Lưu Workbook dưới dạng CSV trong C# – Hướng dẫn lập trình đầy đủ](./save-workbook-as-csv-in-c-complete-programming-guide/)
 Hướng dẫn chi tiết cách lưu workbook thành tệp CSV bằng Aspose.Cells cho .NET trong C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

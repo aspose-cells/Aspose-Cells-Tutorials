@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteggi il foglio di lavoro Excel
 
 ## Introduzione
@@ -133,11 +127,3 @@ Sì, è possibile scorrere tutti i fogli di lavoro di una cartella di lavoro e a
 
 ### Dove posso trovare altri esempi?
 Puoi esplorare la documentazione dettagliata e gli esempi [Qui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

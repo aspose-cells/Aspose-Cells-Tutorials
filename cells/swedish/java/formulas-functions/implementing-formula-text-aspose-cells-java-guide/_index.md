@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar FormulaText i Aspose.Cells för Java: En steg-för-steg-guide
 
 ## Introduktion
@@ -186,11 +179,3 @@ Redo att ta dina kunskaper om automatisering av kalkylblad till nästa nivå? B�
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att utnyttja Aspose.Cells med Java kan du effektivt hantera och manipulera Excel-filer i dina applikationer. Utforska ytterligare funktioner för att maximera dess potential i dina projekt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

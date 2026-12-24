@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells 中自动填充跨表数据
 
 ## 介绍
@@ -125,11 +119,3 @@ Aspose.Cells 提供了丰富的格式化选项，可应用于自动填充的数�
 当然！Aspose.Cells 可以处理各种数据源，包括数据库。您可以使用 `DataTableReader` 或 `DataReader` 类连接到您的数据库并使用数据进行自动填充。
 ### 有没有办法实现跨表自动填充数据的整个过程的自动化？
 是的，您可以创建一个可重用的组件或方法来封装我们在本教程中介绍的步骤。这样，您可以轻松地将自动填充逻辑集成到您的应用程序或脚本中，使其成为一个无缝且自动化的过程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

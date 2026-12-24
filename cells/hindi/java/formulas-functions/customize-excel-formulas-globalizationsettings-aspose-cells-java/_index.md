@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java के लिए Aspose.Cells का उपयोग करके GlobalizationSettings के साथ Excel फ़ॉर्मूला को अनुकूलित करें
 ## परिचय
 आज की वैश्वीकृत दुनिया में, सॉफ़्टवेयर को विभिन्न भाषाओं और क्षेत्रों में सहजता से अनुकूलित होना चाहिए। Aspose.Cells का उपयोग करके जावा में स्प्रेडशीट के साथ काम करते समय, आपको स्थानीयकरण आवश्यकताओं के लिए फ़ॉर्मूला नामों का मिलान करने की आवश्यकता का सामना करना पड़ सकता है। यह ट्यूटोरियल आपको एक्सेल फ़ॉर्मूला को लागू करके कस्टमाइज़ करने के बारे में मार्गदर्शन करता है `GlobalizationSettings` Aspose.Cells में Java के लिए.
@@ -147,11 +140,3 @@ public class WorkbookFormulaLocalization {
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 Aspose.Cells for Java के साथ अपनी समझ और कार्यान्वयन कौशल को और बेहतर बनाने के लिए इन संसाधनों का लाभ उठाएँ। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

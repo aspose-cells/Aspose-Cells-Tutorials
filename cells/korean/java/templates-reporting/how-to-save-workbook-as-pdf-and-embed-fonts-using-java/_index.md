@@ -36,10 +36,6 @@ title: Java를 사용하여 워크북을 PDF로 저장하고 글꼴을 포함하
 url: /ko/java/templates-reporting/how-to-save-workbook-as-pdf-and-embed-fonts-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java를 사용하여 워크북을 PDF로 저장하고 글꼴을 포함하는 방법
 
 만약 **save workbook as PDF**를 수행하고 결과 파일이 모든 장치에서 동일한 글꼴을 표시하도록 보장해야 한다면, 이 튜토리얼이 정확한 방법을 알려드립니다. 글꼴을 포함하면 원본 글꼴이 설치되지 않은 시스템에서 PDF를 열 때 발생하는 누락된 글리프 문제를 방지할 수 있습니다. 이 가이드에서는 **convert Excel workbook to PDF**를 수행하면서 **how to embed fonts in PDF**를 단 세 줄의 코드만으로 배우게 됩니다.
@@ -243,8 +239,3 @@ public class SaveWorkbookAsPdf {
 - [How to Embed Fonts in PDF – Save Workbook as PDF in C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
 - [how to embed fonts when converting Excel to PDF with Java](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
 - [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

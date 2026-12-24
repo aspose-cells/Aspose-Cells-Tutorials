@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementera variabel array med smarta markörer Aspose.Cells
 
 ## Introduktion
@@ -94,12 +88,3 @@ Absolut! Smarta markörer kan användas för alla datatyper du kan hantera i dat
 Du kan hitta stöd på [Aspose-forumet](https://forum.aspose.com/c/cells/9), där samhället och personalen kan hjälpa dig med din fråga.
 ### Finns det en gratis provversion av Aspose.Cells?  
 Ja, du kan prova Aspose.Cells gratis genom att ladda ner deras testversion! [Ladda ner den här](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

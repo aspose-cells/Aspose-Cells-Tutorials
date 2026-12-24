@@ -47,10 +47,6 @@ title: วิธีปิด AutoFilter ใน Excel ด้วย Java – ค�
 url: /th/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีปิด AutoFilter ใน Excel ด้วย Java – คู่มือเต็ม
 
 เคยสงสัย **วิธีปิด AutoFilter ใน Excel** ขณะทำการอัตโนมัติสเปรดชีตด้วย Java หรือไม่? บางครั้งคุณอาจนำเข้าเวิร์กบุ๊กแล้วพบปุ่มกรองที่แสดงอยู่บนทุกตาราง และต้องการให้แผ่นงานดูเรียบง่ายสำหรับผู้ใช้ปลายทาง ในบทแนะนำนี้เราจะอธิบายขั้นตอนการลบปุ่มกรองออกจากตาราง Excel พร้อมแสดงวิธี **โหลด Excel workbook using Java** ที่ดีที่สุด ไม่มีส่วนเกิน เพียงโซลูชันที่ทำงานได้จริง
@@ -253,7 +249,6 @@ Workbook largeWb = new Workbook(inputPath, opts);
 
 ![วิธีปิด autofilter ใน excel](/images/turn-off-autofilter.png "Illustration of an Excel sheet without filter buttons")
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้เกี่ยวข้องอย่างใกล้ชิดกับเทคนิคที่ใช้ในคู่มือนี้ แต่ขยายไปยังฟีเจอร์ API เพิ่มเติมและแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
@@ -261,8 +256,3 @@ Workbook largeWb = new Workbook(inputPath, opts);
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel Çalışma Kitaplarında Ustalaşın
 ## Aspose.Cells .NET Kullanarak Excel Çalışma Kitapları Nasıl Oluşturulur ve Yönetilir
 ### giriiş
@@ -147,12 +140,3 @@ Bir sonraki adımı atmaya hazır mısınız? Bu çözümleri bugün uygulamalar
    - XLSX'in yanı sıra CSV, PDF ve daha fazlası dahil olmak üzere çeşitli formatları destekleyerek çıktı seçeneklerinde esneklik sağlar.
 5. **Formüllerin doğru hesaplanmamasıyla ilgili sorunları nasıl giderebilirim?**
    - Tüm referansların doğru olduğundan emin olun, kullanın `book.CalculateFormula()` yeniden hesaplamayı zorlamak ve formül sözdizimindeki hataları kontrol etmek için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

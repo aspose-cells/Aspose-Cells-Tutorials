@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo extraer colores de formato condicional con Aspose.Cells para .NET
 
 ## Introducción
@@ -186,12 +179,3 @@ Aprendió a extraer colores de formato condicional con Aspose.Cells en un entorn
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Explore más y comience a implementar Aspose.Cells en sus proyectos hoy mismo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

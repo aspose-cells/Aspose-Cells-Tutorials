@@ -24,10 +24,6 @@ title: Excel munkafüzet létrehozása C#-ban – Lambda, SEQUENCE és EXPAND ú
 url: /hu/net/formulas-functions/create-excel-workbook-c-lambda-sequence-expand-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása C#‑ban – Lambda, SEQUENCE és EXPAND útmutató
 
 Valaha is szükséged volt **Excel munkafüzet C#‑ban** egy automatizált jelentéshez, de nem tudtad, melyik API‑hívásokat használd? Nem vagy egyedül – sok fejlesztő ugyanazzal a problémával szembesül, amikor először programozottan generál Excel‑t. Ebben az útmutatóban egy teljes, futtatható példát láthatsz, amely lefedi az új **SEQUENCE függvény Excel**-t, a hatékony **LAMBDA függvény Excel**-t, és még azt is, hogyan **expand array Excel** eredményeket.  
@@ -206,8 +202,3 @@ Workbook saved to: C:\Users\YourName\Desktop\NewFunctions.xlsx
 
 - **Mentés stream‑be fájl helyett?**  
   `work
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

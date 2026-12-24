@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET'te Excel'den HTML'ye Dönüştürme için HTML Çapraz Tür Ayarları Nasıl Yapılandırılır
 
 ## giriiş
@@ -192,12 +185,3 @@ Artık Aspose.Cells for .NET ile HTML Cross-Type ayarlarını yapılandırma kon
 
 - **Belgeler:** [Aspose.Cells .NET Belgeleri](https://reference.aspose.com/cells/net/)
 - **İndirmek:** [.NET için Aspose.Cells'i edinin](https:
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

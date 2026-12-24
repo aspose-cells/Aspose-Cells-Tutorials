@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyłączyć sprawdzanie zgodności w plikach Excela za pomocą Aspose.Cells dla Java
 
 ## Wstęp
@@ -134,11 +127,3 @@ Postępując zgodnie z tym przewodnikiem, dowiedziałeś się, jak wyłączyć s
 - [Uzyskaj bezpłatną wersję próbną](https://releases.aspose.com/cells/java/)
 - [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia społeczności](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

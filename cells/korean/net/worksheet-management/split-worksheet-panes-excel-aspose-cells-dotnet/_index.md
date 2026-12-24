@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 워크시트 창을 분할하는 방법
 
 **Aspose.Cells for .NET을 사용하여 워크시트 창을 분할하여 데이터 분석을 향상시키세요**
@@ -181,11 +174,3 @@ Aspose.Cells는 Microsoft Office를 설치할 필요가 없으므로 Excel을 �
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET으로 여정을 시작하고 Excel 데이터를 처리하는 방식을 혁신해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

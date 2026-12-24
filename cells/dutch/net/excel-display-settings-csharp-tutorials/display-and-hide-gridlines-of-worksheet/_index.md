@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rasterlijnen van werkblad weergeven en verbergen
 
 ## Invoering
@@ -142,11 +136,3 @@ Hiervoor hebt u een Excel Interop-bibliotheek nodig, maar Aspose.Cells biedt een
 
 ### Welke bestandsformaten ondersteunt Aspose.Cells?  
 Aspose.Cells ondersteunt een breed scala aan formaten, waaronder `.xls`, `.xlsx`, `.csv`, `.pdf`, en meer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

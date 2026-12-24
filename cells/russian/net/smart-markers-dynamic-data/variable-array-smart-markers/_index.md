@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Реализация массива переменных с помощью интеллектуальных маркеров Aspose.Cells
 
 ## Введение
@@ -94,12 +88,3 @@ Aspose.Cells — это библиотека .NET, которая позволя
 Вы можете найти поддержку на [Форум Aspose](https://forum.aspose.com/c/cells/9), где сообщество и сотрудники могут помочь вам с вашим вопросом.
 ### Существует ли бесплатная пробная версия Aspose.Cells?  
 Да, вы можете попробовать Aspose.Cells бесплатно, загрузив пробную версию! [Загрузить здесь](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

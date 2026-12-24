@@ -15,12 +15,6 @@ url: /hu/java/charts-graphs/aspose-cells-java-create-customize-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oszlopdiagram létrehozása Aspose.Cells Java-val
 
 A mai adat‑központú alkalmazásokban az **oszlopdiagram generálása** gyorsan és programozottan nyers számokat alakíthat át világos vizuális betekintéssé. Legyen szó jelentés‑műszerfalról, elemző eszközről vagy egyszerű export funkcióról, az Aspose.Cells for Java egy folyékony API‑t biztosít a **chart java** projektekhez anélkül, hogy az Excel felületével kellene foglalkozni. Ebben az útmutatóban megtanulja, hogyan állítsa be a könyvtárat, **populate Excel cells**, adjon hozzá egy **chart sheet**‑et, testre szabja a **chart title**‑t, és végül **export workbook excel**‑t fájlba.
@@ -242,11 +236,3 @@ A: Töltse fel a cellákat a `cells.importArray()` segítségével, és minimali
 - [Ingyenes próba](https://releases.aspose.com/cells/java/)
 - [Ideiglenes licenc kérése](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

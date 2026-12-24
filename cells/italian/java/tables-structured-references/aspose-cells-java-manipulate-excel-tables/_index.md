@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: padroneggiare la manipolazione delle tabelle Excel
 
 ## Introduzione
@@ -173,12 +166,3 @@ Per ulteriori approfondimenti, ti consigliamo di leggere più a fondo la documen
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, sarai sulla buona strada per sfruttare appieno il potenziale di Aspose.Cells per Java nei tuoi progetti. Buon coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: เพิ่มสีพื้นหลังใน Excel – สไต�
 url: /th/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add background color excel – Alternating Row Styles in C#
 
 เคยต้องการ **add background color excel** แถวแต่ไม่แน่ใจว่าจะทำอย่างไรโดยไม่ต้องเขียนโค้ดหลายพันบรรทัดไหม? คุณไม่ได้เป็นคนเดียว—นักพัฒนาส่วนใหญ่ก็เจออุปสรรคนี้เมื่อต้องการทำให้สเปรดชีตของพวกเขาดูมากกว่าการ dump ข้อมูลแบบดิบ  
@@ -285,8 +281,3 @@ class Program
 ```
 
 รันโปรแกรม, เปิด `Report.xlsx`, แล้วคุณจะเห็นพื้นหลังสลับตามที่อธิบายไว้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

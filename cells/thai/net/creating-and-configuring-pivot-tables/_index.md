@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างและการกำหนดค่าตารางสรุปข้อมูล
 
 ## การแนะนำ
@@ -93,11 +87,3 @@ Aspose.Cells ยังรองรับการทำงานอัตโน�
 เรียนรู้วิธีการเรียงลำดับตารางสรุปข้อมูลใน .NET โดยใช้ Aspose.Cells คำแนะนำทีละขั้นตอนที่ครอบคลุมถึงการตั้งค่า การกำหนดค่า การเรียงลำดับ และการบันทึกผลลัพธ์เป็นไฟล์ Excel และ PDF
 ### [การจัดอันดับรูปแบบการแสดงข้อมูลตารางสรุปข้อมูลใน .NET](./pivot-table-data-display-format-ranking/)
 เรียนรู้วิธีการสร้างและจัดการการจัดอันดับรูปแบบการแสดงข้อมูลตารางสรุปข้อมูลใน .NET โดยใช้ Aspose.Cells ด้วยคู่มือทีละขั้นตอนนี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

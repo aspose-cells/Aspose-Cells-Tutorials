@@ -59,10 +59,6 @@ title: Cách sao chép các ô giữa các workbook Excel trong Java
 url: /vi/java/workbook-operations/how-to-copy-cells-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sao chép ô giữa các workbook Excel trong Java
 
 Nếu bạn cần **copy cells** từ một Excel workbook sang một workbook khác bằng Java, hướng dẫn này sẽ cho bạn một cách đáng tin cậy để thực hiện. Bạn sẽ học cách **load Excel workbook Java**, sao chép một phạm vi có thể chứa pivot table, và cuối cùng **save workbook file** với dữ liệu đã sao chép.
@@ -277,8 +273,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Lưu Workbook Mới trong Java – Hướng Dẫn Sao Chép Phạm Vi Giữa Các Workbook](/cells/english/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
 - [Cách sao chép pivot tables giữa các workbook Excel trong Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
 - [Cách sao chép phạm vi trong Java – Sao chép Pivot Table với Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertieren Sie Excel mit Aspose.Cells Java in optimiertes PDF: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -154,11 +147,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie eine Excel-Datei in ein `Workbook
 - [Unterstützung](https://forum.aspose.com/c/cells/9)
 
 Machen Sie den nächsten Schritt auf Ihrem Entwicklungsweg, indem Sie mit Aspose.Cells für Java experimentieren und Ihre Excel-zu-PDF-Konvertierungsprozesse noch heute verbessern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

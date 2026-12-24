@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εξάγετε δεδομένα XML από το Excel με το Aspose.Cells σε Java
 
 ## Εισαγωγή
@@ -153,11 +146,3 @@ for (int i = 0; i < wb.getWorksheets().getXmlMaps().getCount(); i++) {
 - **Αγορά**Αποκτήστε εμπορική άδεια μέσω [Αγορά Aspose](https://purchase.aspose.com/buy) για πλήρη πρόσβαση στο προϊόν.
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμή για να αξιολογήσετε τις δυνατότητες στο [Δωρεάν δοκιμές Aspose](https://releases.aspose.com/cells/java/).
 - **Προσωρινή Άδεια**Αποκτήστε προσωρινή άδεια από [Προσωρινές Άδειες Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

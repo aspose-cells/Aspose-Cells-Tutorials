@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wiadomość wejściowa w walidacji danych
-
 
 ## Wprowadzenie do walidacji danych
 
@@ -151,11 +144,3 @@ Tak, możesz ustawić różne komunikaty o błędach dla różnych reguł walida
 ### Gdzie mogę znaleźć więcej informacji o Aspose.Cells dla Java?
 
 Aby uzyskać więcej informacji na temat Aspose.Cells dla języka Java i jego funkcji, zapoznaj się z dokumentacją pod adresem [Tutaj](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

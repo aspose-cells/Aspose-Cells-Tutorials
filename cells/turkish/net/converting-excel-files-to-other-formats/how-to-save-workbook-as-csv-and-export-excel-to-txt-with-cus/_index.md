@@ -37,10 +37,6 @@ title: Çalışma kitabını CSV olarak kaydetme ve Excel'i C#'ta özel biçimle
 url: /tr/net/converting-excel-files-to-other-formats/how-to-save-workbook-as-csv-and-export-excel-to-txt-with-cus/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Çalışma Kitabını CSV Olarak Kaydetme ve Excel'i Özel Biçimlendirme ile TXT Olarak Dışa Aktarma
 
 Eğer **save workbook as CSV** yaparken bir çalışma sayfasını düz metin olarak dışa aktarmak ve özel bir sayı biçimi uygulamak istiyorsanız, bu rehber size eksiksiz, doğrudan çalıştırılabilir bir çözüm gösterir. Sayısal hassasiyeti nasıl koruyacağınızı, her hücre değerini nasıl büyük harfe dönüştüreceğinizi ve Japonça dönem tarihlerini nasıl işleyeceğinizi göreceksiniz—hepsi Aspose.Cells for .NET ile.
@@ -259,8 +255,3 @@ Bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsaya
 - [Çalışma Kitabını Metin CSV Formatına Kaydet](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Çalışma Kitabını Metin CSV Formatına Kaydet](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Çalışma Kitabını Metin CSV Formatına Kaydet](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

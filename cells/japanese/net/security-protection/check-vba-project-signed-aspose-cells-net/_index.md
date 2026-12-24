@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # セキュリティ強化のため、Aspose.Cells .NET を使用して Excel ファイル内の VBA プロジェクト署名を検証する方法
 
 ## 導入
@@ -170,12 +163,3 @@ Aspose.Cells は機能が豊富ですが、特に商用アプリケーション�
 - **サポートフォーラム:** [Aspose サポートコミュニティ](https://forum.aspose.com/c/cells/9)
 
 このチュートリアルが、Aspose.Cells for .NET を使用した Excel ファイル処理能力の向上に役立つことを願っています。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

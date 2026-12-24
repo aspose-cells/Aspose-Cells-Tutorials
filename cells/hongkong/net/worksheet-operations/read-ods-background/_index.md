@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 讀取 ODS 背景影像
 
 ## 介紹
@@ -98,11 +92,3 @@ Aspose.Cells 提供免費試用，但您可能需要付費授權才能繼續使�
 絕對地！ Aspose.Cells 支援多種格式，如 XLS、XLSX、CSV 等。
 ### 如果我遇到困難，可以去哪裡尋求協助？
 您可以訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求社區和開發人員的幫助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

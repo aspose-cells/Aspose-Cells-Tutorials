@@ -25,10 +25,6 @@ title: Skapa PDF från Excel i C# – Steg‑för‑steg‑guide
 url: /sv/net/conversion-to-pdf/create-pdf-from-excel-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa PDF från Excel i C# – Komplett programmeringshandledning
 
 Har du någonsin behövt **skapa PDF från Excel** men varit osäker på vilket bibliotek eller vilka inställningar du ska välja? Du är inte ensam. I många kontorsautomatiseringsprojekt ber chefen om en ett‑klicks‑export, och utvecklaren hamnar med att leta igenom dokumentationen efter en pålitlig lösning.  
@@ -214,8 +210,3 @@ Om du är redo att gå vidare, överväg:
 * **Combining PDFs** – Efter konvertering, slå ihop flera PDF‑filer med **Aspose.Pdf** för en enda rapport.
 
 Känn dig fri att experimentera med de avancerade `PdfSaveOptions` vi nämnde, eller lämna en kommentar om du stöter på problem. Lycka till med kodandet, och njut av enkelheten att förvandla kalkylblad till polerade PDF‑filer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

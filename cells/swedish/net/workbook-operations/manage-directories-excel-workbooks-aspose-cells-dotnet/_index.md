@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra hantering av .NET-kataloger och Excel-arbetsböcker med Aspose.Cells
 
 Att hantera kataloger och skapa komplexa Excel-arbetsböcker är vanliga uppgifter inom mjukvaruutveckling, särskilt när man arbetar med datatunga applikationer. Den här handledningen guidar dig genom processen att kontrollera katalogernas existens, skapa kataloger om det behövs och hantera Excel-arbetsböcker med Aspose.Cells för .NET.
@@ -202,11 +195,3 @@ För vidare utforskning:
 - [Forum för samhällsstöd](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa mot att bemästra katalog- och Excel-arbetsbokshantering idag med Aspose.Cells för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

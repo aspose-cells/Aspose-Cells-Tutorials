@@ -33,10 +33,6 @@ title: Tutorial gridjs untuk pemula – Membuat Lembar Kerja Interaktif dengan P
 url: /id/python/integration-and-interoperability/gridjs-tutorial-for-beginners-build-interactive-worksheets-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # tutorial gridjs untuk pemula – Bangun Worksheet Interaktif di Python
 
 Pernah bertanya-tanya bagaimana mengubah worksheet bergaya Excel biasa menjadi grid yang halus dan siap web tanpa menulis satu baris JavaScript? **gridjs tutorial for beginners** siap membantu. Dalam panduan ini kami akan membuat instance `GridJs`, mengaitkan worksheet, mengaktifkan fitur penjelasan formula yang berguna, menyesuaikan delay tooltip, dan akhirnya mengambil konfigurasi JSON sisi klien untuk debugging atau penyematan.
@@ -246,8 +242,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Tampilkan Formula Aspose Cells Java Tutorial](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
 - [Cara Menghapus Baris di Excel Menggunakan Aspose.Cells untuk Java | Panduan & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Cara Membuat Kotak Centang di Excel menggunakan Aspose.Cells untuk .NET | Tutorial Validasi Data](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

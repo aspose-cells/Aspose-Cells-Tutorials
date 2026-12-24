@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รับการตรวจสอบเซลล์ในไฟล์ ODS
 
 ## การแนะนำ
@@ -85,12 +79,3 @@ Aspose.Cells รองรับภาษา .NET เป็นหลัก รว
 คุณสามารถหาความช่วยเหลือได้จากฟอรั่มชุมชน [ที่นี่](https://forum-aspose.com/c/cells/9).
 ### ฉันจะใช้การตรวจสอบเซลล์ในไฟล์ ODS ได้อย่างไร
 คุณสามารถสมัครการตรวจสอบโดยใช้ `Validation` ทรัพย์สินของ `Cell` คลาสในไลบรารี Aspose.Cells
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

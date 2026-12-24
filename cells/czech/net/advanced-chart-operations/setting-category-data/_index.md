@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení dat kategorie
 
 ## Zavedení
@@ -190,11 +184,3 @@ Grafy můžete přidat vytvořením nového objektu grafu a jeho propojením s o
 
 ### Kde najdu další příklady použití Aspose.Cells?
 Další příklady a podrobnou dokumentaci si můžete prohlédnout na [Stránka s dokumentací k Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

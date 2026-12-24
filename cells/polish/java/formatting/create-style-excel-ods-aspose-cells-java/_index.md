@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie i stylizowanie plików Excel/ODS za pomocą Aspose.Cells dla Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -170,12 +163,3 @@ Poznaj bardziej zaawansowane funkcje Aspose.Cells, takie jak tworzenie wykresów
 - **Bezpłatna wersja próbna**: [Aspose.Cells Bezpłatna wersja próbna](https://releases.aspose.com/cells/java/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Wsparcie forum Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

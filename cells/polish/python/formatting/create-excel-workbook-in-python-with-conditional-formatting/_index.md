@@ -37,10 +37,6 @@ title: Utwórz skoroszyt Excel w Pythonie z formatowaniem warunkowym
 url: /pl/python/formatting/create-excel-workbook-in-python-with-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel w Pythonie z formatowaniem warunkowym
 
 Jeśli potrzebujesz **utworzyć skoroszyt Excel w Pythonie** do zadania raportowego, ten przewodnik pokazuje, jak wygenerować skoroszyt i zastosować regułę formatowania warunkowego, która podświetla wczorajsze daty. Zobaczysz dokładny kod, dlaczego każda linia istnieje oraz jak dostosować rozwiązanie do innych zakresów dat.
@@ -227,8 +223,6 @@ Po otwarciu `TimePeriodExample.xlsx`:
 
 Jeśli chcesz potwierdzić formatowanie bez otwierania Excela, możesz sprawdzić styl komórki po zapisaniu:
 
-
-
 ## Co powinieneś się nauczyć dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każde źródło zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -236,8 +230,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Automatyzacja Excel: Utwórz skoroszyt i dodaj ListBox przy użyciu Aspose.Cells dla .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Utwórz skoroszyt Excel i dodaj etykiety przy użyciu Aspose.Cells dla Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Automatyzacja Excel: Utwórz skoroszyt, dodaj ListBox przy użyciu Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

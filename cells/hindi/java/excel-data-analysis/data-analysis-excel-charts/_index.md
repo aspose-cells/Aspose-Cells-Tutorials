@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डेटा विश्लेषण एक्सेल चार्ट
-
 
 ## परिचय
 
@@ -121,11 +114,3 @@ Aspose.Cells for Java कई तरह के चार्ट प्रकार
 ### मैं Aspose.Cells for Java पर अधिक संसाधन और ट्यूटोरियल कहां पा सकता हूं?
 
 Java के लिए Aspose.Cells पर अधिक संसाधनों और ट्यूटोरियल के लिए, दस्तावेज़ देखें [यहाँ](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

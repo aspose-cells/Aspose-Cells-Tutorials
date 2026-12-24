@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用智慧標記 Aspose.Cells 處理巢狀對象
 
 ## 介紹
@@ -103,11 +97,3 @@ Aspose.Cells 中的智慧標記可讓您使用佔位符標記輕鬆地將資料�
 歡迎參觀 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 如有任何疑問。
 ### 我可以處理複雜的巢狀資料結構嗎？  
 絕對地！ Aspose.Cells 旨在有效處理複雜的巢狀物件。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

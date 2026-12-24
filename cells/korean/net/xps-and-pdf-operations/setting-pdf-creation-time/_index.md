@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 PDF 생성 시간 설정
 
 ## 소개
@@ -82,11 +76,3 @@ Aspose.Cells는 개발자가 Excel 파일을 만들고, 조작하고, 변환할 
 네, 파일 목록을 반복하여 각 파일에 동일한 변환 프로세스를 적용할 수 있습니다.
 ### Aspose.Cells에 대한 지원은 어디에서 받을 수 있나요?
 Aspose 커뮤니티에서 지원을 받을 수 있습니다. [지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

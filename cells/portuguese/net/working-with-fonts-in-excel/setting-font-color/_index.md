@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir cor da fonte no Excel
 
 ## Introdução
@@ -122,11 +116,3 @@ Com certeza! O Aspose.Cells é compatível com vários frameworks, incluindo o .
 A documentação oferece uma riqueza de exemplos e guias. Você pode conferir [aqui](https://reference.aspose.com/cells/net/).
 ### E se eu precisar de suporte?  
 Se você encontrar problemas, você pode visitar o [Fórum de suporte Aspose](https://forum.aspose.com/c/cells/9) para assistência.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,10 +61,6 @@ title: Εξαγωγή Πίνακα Pivot ως Εικόνα με C# – Πλήρ�
 url: /el/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Πίνακα Pivot ως Εικόνα με C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **εξάγετε πίνακα pivot ως εικόνα** απευθείας από ένα βιβλίο εργασίας του Excel χωρίς να τραβήξετε στιγμιότυπο οθόνης; Δεν είστε οι μόνοι. Σε πολλές περιπτώσεις αναφοράς—σκεφτείτε αυτοματοποιημένα dashboards ή συνημμένα σε email—το να έχετε μια καθαρή εικόνα ενός πίνακα pivot είναι πολύ πιο βολικό από ένα ακατέργαστο αρχείο `.xlsx`.  
@@ -263,8 +259,3 @@ class ExportPivotImage
 - [Δημιουργία Πίνακα Pivot στο Excel Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Πώς να Αλλάξετε τα Δεδομένα Πηγής του Πίνακα Pivot Χρησιμοποιώντας Aspose.Cells για .NET | Οδηγός Ανάλυσης Δεδομένων](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Αριστεία Διαμόρφωση Πίνακα Pivot σε .NET Χρησιμοποιώντας Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

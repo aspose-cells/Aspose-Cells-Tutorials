@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트의 고유 ID 가져오기
 
 ## 소개
@@ -85,11 +79,3 @@ Visual Studio의 NuGet 패키지 관리자를 사용하여 설치할 수 있습�
 XLSX, XLS, CSV 등 다양한 Excel 형식으로 작업할 수 있습니다.
 ### Aspose.Cells에 대한 무료 체험판이 있나요?
 네! 라이선스를 구매하기 전에 무료로 체험해 보실 수 있습니다. 무료 체험판을 확인해 보세요. [여기](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 创建和保存 Excel 文件的指南
 
 ## 介绍
@@ -165,11 +158,3 @@ Aspose.Cells for .NET 可用于各种实际场景：
 - **购买：** 想要获得完整许可证？请访问 [Aspose 购买页面](https://purchase.aspose.com/buy)
 - **免费试用：** 开始免费试用 [Aspose 免费试用](https://releases.aspose.com/cells/net/)
 - **临时执照：** 申请临时许可证以进行延长评估 [Aspose临时许可证](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 10
 url: /net/worksheet-security/allow-edit-ranges/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Allow Users to Edit Ranges in Worksheet using Aspose.Cells
 
 ## Introduction
@@ -106,11 +100,3 @@ Absolutely. Each `ProtectedRange` can have its own unique password, giving you g
 If you don’t define editable ranges, the entire worksheet will be non-editable once protected.
 ### Is the protected range visible to other users?
 No, the protection is internal. Users will only be prompted to enter a password if they try to edit the protected area.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

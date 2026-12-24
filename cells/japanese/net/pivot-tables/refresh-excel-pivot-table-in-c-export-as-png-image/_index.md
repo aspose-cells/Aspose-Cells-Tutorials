@@ -20,10 +20,6 @@ title: C#でExcelピボットテーブルを更新 – PNG画像としてエク�
 url: /ja/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel ピボットテーブルを更新 – PNG 画像としてエクスポート
 
 Excel のピボットテーブルを **C# アプリケーションから更新**し、さらに画像に変換したいことはありませんか？ 同じことで頭を抱えている人はあなただけではありません。このチュートリアルでは、**Excel ピボットテーブルを更新**し、**Excel ワークブックを C# で読み込む**、そして最終的に **ピボットを画像としてエクスポート**する方法を、クリーンで実行可能なコードスニペットと共に解説します。
@@ -224,8 +220,3 @@ A: Aspose.Cells はファイルに埋め込まれた外部接続を更新でき�
 ぜひ実験し、疑問点があればコメントで質問してください。Happy coding!
 
 ![Refresh Excel pivot table screenshot](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

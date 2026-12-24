@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 .NET C# 中实现自动筛选：综合指南
 
 ## 介绍
@@ -150,11 +143,3 @@ using Aspose.Cells;
 - **临时执照：** [在此请求](https://purchase.aspose.com/temporary-license/)
 
 深入了解自动化 Excel 数据管理并立即提高您的工作效率！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

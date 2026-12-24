@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してリスト オブジェクト テーブルから XML パスを取得する
 
 ## 導入
@@ -84,11 +78,3 @@ XML パスを取得すると、XML データを Excel ファイルと統合す�
 はい、Aspose.Cells は .NET Core、.NET Framework、およびその他のさまざまなプラットフォームと完全に互換性があるため、さまざまなプロジェクトに幅広く使用できます。
 ### Aspose.Cells for .NET を使用するにはライセンスが必要ですか?
 はい、Aspose.Cellsを本番環境でご利用いただくにはライセンスが必要です。 [一時ライセンス](https://purchase.aspose.com/temporary-license/) またはフルライセンスを購入してください [Aspose 購入ページ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

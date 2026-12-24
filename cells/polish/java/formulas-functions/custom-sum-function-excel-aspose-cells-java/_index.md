@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Niestandardowa funkcja SUMA w programie Excel przy użyciu Aspose.Cells Java: Ulepsz swoje obliczenia
 
 ## Wstęp
@@ -139,11 +132,3 @@ Aby dalej eksplorować funkcje Aspose.Cells, rozważ eksperymentowanie z innymi 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Zacznij eksperymentować z Aspose.Cells for Java już dziś i odkryj nowe możliwości w zadaniach związanych z przetwarzaniem danych!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

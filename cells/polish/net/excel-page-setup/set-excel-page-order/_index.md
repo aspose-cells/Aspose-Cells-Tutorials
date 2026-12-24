@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw kolejność stron w programie Excel
 
 ## Wstęp
@@ -59,7 +53,6 @@ string dataDir = @"C:\Users\YourUsername\Desktop\ExcelFiles\";
 
 ## Krok 2: Utwórz nowy skoroszyt
 
-
 Następnie musimy utworzyć nowy obiekt skoroszytu. Ten obiekt będzie służył jako płótno do pracy.
 
 Oto jak utworzyć skoroszyt:
@@ -71,7 +64,6 @@ Workbook workbook = new Workbook();
 Ta linia inicjuje nową instancję `Workbook` Klasa, która stanowi podstawowy element obsługi plików Excel w Aspose.Cells.
 
 ## Krok 3: Uzyskaj dostęp do ustawień strony
-
 
 Teraz musimy uzyskać dostęp do `PageSetup` właściwość arkusza kalkulacyjnego. Pozwoli Ci to dostosować sposób drukowania stron.
 
@@ -85,7 +77,6 @@ Tutaj, `workbook.Worksheets[0]` odnosi się do pierwszego arkusza w skoroszycie.
 
 ## Krok 4: Ustaw kolejność drukowania
 
-
 Z `PageSetup` obiekt, czas powiedzieć Excelowi, jak chcesz, aby strony były drukowane. Masz możliwość ustawienia kolejności jako „Over Then Down” lub „Down Then Over”.
 
 Oto kod służący do ustawienia kolejności drukowania:
@@ -97,7 +88,6 @@ pageSetup.Order = PrintOrderType.OverThenDown;
 W tym przykładzie wybranie `PrintOrderType.OverThenDown` oznacza, że Excel wydrukuje strony zaczynając od góry do dołu dla każdej kolumny przed przejściem do następnej kolumny. Możesz również wybrać `PrintOrderType.DownThenOver` jeśli wolisz inny układ.
 
 ## Krok 5: Zapisz skoroszyt
-
 
 Na koniec czas zapisać swoją pracę! Ten krok zapewnia, że wszystkie Twoje dostosowania zostaną zapisane do wykorzystania w przyszłości.
 
@@ -129,11 +119,3 @@ Możesz wybrać pomiędzy kolejnością drukowania stron „Over Then Down” i 
 
 ### Gdzie mogę znaleźć więcej przykładów użycia Aspose.Cells?
 Więcej przykładów i funkcjonalności można znaleźć w [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

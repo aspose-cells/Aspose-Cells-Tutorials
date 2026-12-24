@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 통합 문서 및 워크시트 페이지 계산
 
 오늘날처럼 빠르게 변화하는 디지털 세상에서 효율적인 문서 관리는 매우 중요합니다. 개발자든 데이터 분석가든, 통합 문서나 워크시트의 페이지 수를 아는 것은 매우 중요합니다. Aspose.Cells for Java의 강력한 기능을 활용하면 페이지 수 계산이 더욱 간편해져 문서 처리 및 프레젠테이션을 최적화할 수 있습니다. 이 튜토리얼에서는 Aspose.Cells Java를 사용하여 통합 문서와 워크시트의 총 페이지 수를 계산하고 인쇄하는 기능을 구현하는 방법을 안내합니다.
@@ -195,11 +188,3 @@ A5: 네, Aspose.Cells는 Maven이나 Gradle을 사용하여 프로젝트에 쉽�
 - **무료 체험**: [무료 체험판으로 시작하세요](https://releases.aspose.com/cells/java/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

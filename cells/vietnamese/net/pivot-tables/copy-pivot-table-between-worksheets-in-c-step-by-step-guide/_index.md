@@ -34,10 +34,6 @@ title: Sao chép bảng tổng hợp giữa các trang tính trong C# – hướ
 url: /vi/net/pivot-tables/copy-pivot-table-between-worksheets-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép bảng tổng hợp giữa các worksheet trong C# – hướng dẫn chi tiết
 
 Nếu bạn cần **copy pivot table** từ một sheet sang sheet khác trong tệp .xlsx, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng C#. Bạn sẽ học cách **load Excel workbook C#**, xác định các phạm vi phù hợp, và **copy range to worksheet** trong khi giữ nguyên bảng tổng hợp. Giải pháp hoạt động với Aspose.Cells .NET, một thư viện giữ nguyên định nghĩa pivot trong quá trình sao chép.
@@ -161,17 +157,10 @@ Bây giờ bạn đã biết cách **copy pivot table** giữa các worksheet tr
 
 **Chúc lập trình vui vẻ!**
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Tạo Workbook Mới – Cách Sao chép Worksheet có Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Tạo Excel Workbook Mới – Sao chép & Nhân bản Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Cách sao chép phạm vi với pivot tables trong C# – Hướng dẫn đầy đủ](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

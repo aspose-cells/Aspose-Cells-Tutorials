@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Text in Excel-Zellen horizontal ausrichten
 
 ## Einführung
@@ -96,11 +90,3 @@ Absolut! Aspose.Cells bietet umfangreiche Optionen zur Zellenformatierung, einsc
 Aspose.Cells unterstützt eine Vielzahl von Excel-Formaten, darunter XLS, XLSX und mehr.
 ### Wo erhalte ich Support für Aspose.Cells?
 Hilfe finden Sie auf der [Aspose.Cells Support-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

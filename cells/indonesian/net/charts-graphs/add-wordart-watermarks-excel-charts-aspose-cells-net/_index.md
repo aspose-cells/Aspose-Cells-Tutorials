@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menambahkan Tanda Air WordArt ke Bagan Excel Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah
 
 ## Bevezetés
@@ -191,11 +184,3 @@ Dalam tutorial ini, kami menjajaki cara menambahkan tanda air WordArt ke bagan E
 - [Informasi Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/cells/net/)
 
 Dengan mengikuti panduan ini, Anda sekarang akan memiliki pemahaman yang kuat tentang cara menggunakan Aspose.Cells untuk menambahkan tanda air WordArt dalam bagan Excel menggunakan .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

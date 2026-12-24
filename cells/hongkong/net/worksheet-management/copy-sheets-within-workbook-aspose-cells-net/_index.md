@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在工作簿中複製工作表
 ## 介紹
 您是否希望在 C# 中自動化和簡化 Excel 操作？無論是管理大型資料集或自動產生報告，在工作簿中複製工作表的能力都可以顯著提高工作效率。當需要複製和組織資料而無需手動編輯電子表格時，此功能至關重要。在本指南中，我們將探討 Aspose.Cells for .NET 如何實現高效率的基於程式碼的工作表複製。
@@ -127,11 +120,3 @@ wb.Save(dataDir + "CopyWithinWorkbook_out.xls");
 - **購買和免費試用**：開始試用或購買許可證 [Aspose 購買](https://purchase.aspose.com/buy) 和 [免費試用](https://releases。aspose.com/cells/net/).
 - **支援**：加入社區 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 如有任何疑問。
 立即開始使用 Aspose.Cells 簡化 Excel 操作的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

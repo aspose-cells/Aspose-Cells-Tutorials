@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automate Excel Print Order Using Aspose.Cells for Java
 
 ## Introduction
@@ -184,12 +177,3 @@ You've learned how to automate the configuration of print orders in Excel workbo
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 With these resources, you're well-equipped to start implementing Aspose.Cells in your Java projects. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

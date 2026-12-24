@@ -56,10 +56,6 @@ title: C# में Aspose.Cells का उपयोग करके Excel स�
 url: /hi/net/csv-file-handling/how-to-create-csv-from-excel-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके C# में Excel से CSV कैसे बनाएं
 
 यदि आपको .NET प्रोजेक्ट में **Excel से CSV बनाना** है, तो यह गाइड आपको दिखाएगा कि कैसे कुछ ही C# कोड की लाइनों से Excel वर्कबुक को CSV फ़ाइल में बदलें। आप देखेंगे कि कैसे **Excel को CSV में बदलें**, महत्वपूर्ण अंकों की संख्या को कॉन्फ़िगर करें, और **Excel को CSV के रूप में सहेजें** एक ऐसे तरीके से जो बड़े, प्रोडक्शन‑ग्रेड फ़ाइलों के लिए काम करता है।
@@ -229,8 +225,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Save workbook as CSV in C# – Export Excel to CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [Convert Excel to CSV using Aspose.Cells .NET: A Complete Guide](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Convert CSV to Excel with Aspose.Cells for Java – Workbook & Cell Operations Guide](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

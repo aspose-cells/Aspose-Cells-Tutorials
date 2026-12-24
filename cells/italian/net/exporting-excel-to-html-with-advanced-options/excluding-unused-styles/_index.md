@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esclusione degli stili non utilizzati durante l'esportazione di Excel in HTML
 
 ## Introduzione
@@ -109,11 +103,3 @@ Sì! Aspose.Cells supporta la conversione di file Excel in vari formati, tra cui
 Puoi ottenere aiuto dalla community e dal forum di supporto di Aspose.Cells [Qui](https://forum.aspose.com/c/cells/9).
 ### È possibile includere stili non utilizzati se ne ho bisogno?  
 Assolutamente! Basta impostare `opts.ExcludeUnusedStyles` A `false` per includere tutti gli stili, usati o non usati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

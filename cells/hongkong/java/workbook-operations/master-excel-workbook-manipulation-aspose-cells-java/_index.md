@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 Java 中的 Excel 工作簿操作
 
 ## 介紹
@@ -237,11 +230,3 @@ Aspose.Cells for Java 可用於各種實際場景：
 
 1. **如何安裝 Aspose.Cells for Java？**
    - 使用 Maven 或 Gradle 將其直接從儲存庫包含到您的專案中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

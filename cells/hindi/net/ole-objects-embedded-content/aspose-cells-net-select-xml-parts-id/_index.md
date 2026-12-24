@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET में महारत हासिल करना: ID के आधार पर कस्टम XML पार्ट्स का चयन करें
 
 ## परिचय
@@ -200,11 +193,3 @@ Aspose.Cells की क्षमता का और अधिक पता ल�
 - **सहयता मंच**: इस बातचीत में शामिल हों [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 .NET के लिए Aspose.Cells में महारत हासिल करने के लिए अपनी यात्रा शुरू करें और Excel डेटा प्रबंधन में नई संभावनाओं को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

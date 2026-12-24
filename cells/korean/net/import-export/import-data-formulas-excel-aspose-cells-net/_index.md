@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 수식이 포함된 데이터를 Excel로 가져오기
 
 ## 소개
@@ -206,12 +199,3 @@ Aspose.Cells .NET으로 작업할 때:
 - **지원하다**: 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드는 Aspose.Cells .NET을 사용하여 수식을 포함한 데이터 가져오기를 효율적으로 구현하는 방법을 안내합니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

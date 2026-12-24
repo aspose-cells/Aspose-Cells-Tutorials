@@ -52,10 +52,6 @@ title: Cómo guardar un archivo de plantilla de Excel – Guía paso a paso
 url: /es/net/templates-reporting/how-to-save-excel-template-file-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar un archivo de plantilla de Excel – Tutorial completo en C#
 
 ¿Alguna vez te has preguntado **cómo guardar un archivo de plantilla de Excel** para poder reutilizar el mismo diseño una y otra vez? No estás solo. Muchos desarrolladores necesitan una forma limpia de distribuir una hoja de cálculo que luego se llena con datos reales, y el truco consiste en incrustar marcadores de posición directamente dentro del libro.
@@ -260,8 +256,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo crear y guardar archivos de Excel con Aspose.Cells para .NET: Guía completa](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Cómo guardar archivos de Excel en varios formatos usando Aspose.Cells .NET (Guía 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Cómo guardar un libro de Excel en Java usando Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells Java: Memeriksa Versi dan Memuat Peta XML
 
 ## Bevezetés
@@ -215,11 +208,3 @@ A2: Pastikan jalur berkas sudah benar dan skema XML sesuai dengan format yang di
 
 **Q3: Dapatkah saya menggunakan Aspose.Cells tanpa lisensi untuk lingkungan produksi?**
 A3: Lisensi sementara atau yang dibeli sangat penting untuk menghilangkan batasan evaluasi dalam pengaturan produksi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

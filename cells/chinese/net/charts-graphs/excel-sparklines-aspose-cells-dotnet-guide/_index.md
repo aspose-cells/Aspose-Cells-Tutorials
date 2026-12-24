@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 在 .NET 中使用 Aspose.Cells 掌握 Excel 迷你图：读取和添加
 
 Excel 迷你图是单元格内数据趋势的简洁图形表示，它能够快速洞察数据趋势，且不会占用工作表的太多空间。但通过编程方式管理迷你图可能颇具挑战性。本教程将指导您使用 Aspose.Cells for .NET 读取迷你图并将其添加到 Excel 工作表中，从而简化工作流程并提高工作效率。
@@ -183,11 +176,3 @@ A5：虽然存在其他库，但 Aspose.Cells 提供了全面的功能并且易�
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 通过利用这些资源，您可以加深您的理解并使用 Aspose.Cells 增强您的应用程序。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

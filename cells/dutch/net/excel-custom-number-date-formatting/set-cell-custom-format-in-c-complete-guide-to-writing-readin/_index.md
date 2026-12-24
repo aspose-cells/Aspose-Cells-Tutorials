@@ -25,10 +25,6 @@ title: Cel aangepast formaat instellen in C# – Complete gids voor het schrijve
 url: /nl/net/excel-custom-number-date-formatting/set-cell-custom-format-in-c-complete-guide-to-writing-readin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cel aangepast formaat instellen – Datums schrijven & lezen in Excel met C#
 
 Heb je ooit **cel aangepast formaat** moeten instellen in een Excel‑bestand vanuit C# maar wist je niet waar te beginnen? Je bent niet de enige. In veel rapportagetools of data‑export utilities moet de datum in een specifieke locale verschijnen – denk aan Japanse era‑datums, fiscale kalenders of ISO‑8601‑strings.  
@@ -201,8 +197,3 @@ We hebben laten zien hoe je **cel aangepast formaat** in C# instelt om Japanse e
 - Probeer **grote CSV‑bestanden te lezen** en ze met dezelfde datum‑logica naar Excel te converteren.  
 
 Voel je vrij om te experimenteren met verschillende locales, aangepaste patronen of zelfs tijdzones. Als je tegen problemen aanloopt, laat dan een reactie achter — happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 工作表显示
 
 ## 介绍
@@ -80,11 +74,3 @@ Aspose.Cells 的另一个重要优势是能够调整工作表中的缩放比例�
 通过分步指南学习如何使用 Aspose.Cells for .NET 拆分工作表窗格。非常适合改进数据分析和自定义视图。
 ### [将缩放系数应用于工作表](./apply-zoom-factor/)
 学习如何使用 Aspose.Cells for .NET 调整 Excel 工作表的缩放比例。逐步指导，提升可读性和数据呈现效果。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

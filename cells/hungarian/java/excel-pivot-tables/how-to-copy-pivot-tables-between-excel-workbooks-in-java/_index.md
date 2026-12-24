@@ -65,10 +65,6 @@ title: Hogyan másolhatók pivot táblák Excel munkafüzetek között Java-ban
 url: /hu/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan másolhatók a pivot táblák Excel munkafüzetek között Java-ban
 
 Ha **how to copy pivot** táblákat kell átmásolni egy Excel fájlból a másikba, ez az útmutató egy azonnal futtatható megoldást nyújt. Az első két mondat végére pontosan tudni fogja, mely API hívások őrzik meg a pivot definíciót a adat tartomány másolása során.
@@ -261,8 +257,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan hozzunk létre pivot táblákat Excelben az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Hogyan másoljunk több oszlopot Excelben az Aspose.Cells Java használatával: Teljes útmutató](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Képek másolása munkalapok között Excelben az Aspose.Cells for Java használatával: Átfogó útmutató](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

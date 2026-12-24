@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε σχήματα αντιγραφής μεταξύ φύλλων εργασίας χρησιμοποιώντας Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -226,11 +219,3 @@ Workbook workbook = new Workbook("sampleCopyShapesBetweenWorksheets.xlsx");
 4. **Μπορεί το Aspose.Cells να χειριστεί σύνθετα σχήματα όπως εικόνες και γραφήματα;**
    
    Ναι, υποστηρίζει την αντιγραφή μιας ευρείας γκάμας σχημάτων, συμπεριλαμβανομένων εικόνων, γραφημάτων και πλαισίων κειμένου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

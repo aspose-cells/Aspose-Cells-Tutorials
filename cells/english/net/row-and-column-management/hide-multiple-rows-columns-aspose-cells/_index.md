@@ -7,12 +7,6 @@ weight: 16
 url: /net/row-and-column-management/hide-multiple-rows-columns-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hide Multiple Rows and Columns in Aspose.Cells .NET
 
 ## Introduction
@@ -109,11 +103,3 @@ No, hiding rows or columns does not impact the file size, as the data remains in
 Aspose.Cells supports various file formats including XLS, XLSX, CSV, and more. Check the [documentation](https://reference.aspose.com/cells/net/) for the full list.
 ### How can I try Aspose.Cells for free?  
 You can download a [free trial](https://releases.aspose.com/) or apply for a [temporary license](https://purchase.aspose.com/temporary-license/) for Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

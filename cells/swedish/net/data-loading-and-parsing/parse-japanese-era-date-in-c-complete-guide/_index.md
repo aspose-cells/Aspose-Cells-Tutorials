@@ -46,10 +46,6 @@ title: Tolka japanskt era‑datum i C# – Komplett guide
 url: /sv/net/data-loading-and-parsing/parse-japanese-era-date-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parse Japanese era date in C# – Complete Guide
 
 Har du någonsin behövt **pars​a japanskt era‑datum** i en .NET‑app och undrat varför resultatet ser felaktigt ut? Du är inte ensam. I många äldre system kommer datum i formatet “R3‑04‑01”, och du måste omvandla dem till en ren **format datetime yyyy-mm-dd**‑sträng för API:er eller databaser.  
@@ -238,8 +234,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Hur man implementerar datumvalidering i .NET med Aspose.Cells: En omfattande guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
 - [Ändra Exceldatumssystem till 1904 med Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
 - [Hur man implementerar och formaterar Excel‑kommentarer med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/comments-annotations/implement-format-excel-comments-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

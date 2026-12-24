@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizace sliceru v Aspose.Cells .NET
 
 ## Zavedení
@@ -111,11 +105,3 @@ Rozhodně! Můžete procházet `Slicers` kolekci a aplikovat změny na více pr�
 Ano, podporu a spojení s komunitou můžete najít prostřednictvím [Fórum Aspose](https://forum.aspose.com/c/cells/9).
 ### V jakých formátech mohu uložit svůj sešit?
 Aspose.Cells podporuje různé formáty včetně XLS, XLSX, CSV a dalších!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

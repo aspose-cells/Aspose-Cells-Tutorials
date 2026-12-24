@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κατανόηση τύπων πινάκων και προσαρμοσμένων υπολογισμών με το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -233,11 +226,3 @@ workbook.save(outDir + "output.pdf");
 - [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Λήψη Aspose.Cells για Java](https://releases.aspose.com/cells/java/)
 - [Αγοράστε μια άδεια χρήσης](https://purchase.aspose.com/pricing/aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

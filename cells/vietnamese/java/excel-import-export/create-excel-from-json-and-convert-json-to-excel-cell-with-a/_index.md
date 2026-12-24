@@ -52,10 +52,6 @@ title: Tạo Excel từ JSON và chuyển đổi JSON sang ô Excel bằng Aspos
 url: /vi/java/excel-import-export/create-excel-from-json-and-convert-json-to-excel-cell-with-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Excel từ JSON và chuyển JSON thành ô Excel bằng Aspose.Cells
 
 Nếu bạn cần **tạo Excel từ JSON** trong một ứng dụng Java, hướng dẫn này sẽ dẫn bạn qua toàn bộ quy trình. Bạn sẽ thấy cách **chuyển JSON thành ô Excel** bằng tính năng Smart Marker của Aspose.Cells, kết thúc bằng một workbook đã sẵn sàng sử dụng.
@@ -199,8 +195,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Efficiently Import JSON to Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [Import JSON Data into Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

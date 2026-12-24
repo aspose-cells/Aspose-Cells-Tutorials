@@ -24,10 +24,6 @@ title: 'Esporta dati in Excel: Popola un modello da un array in C#'
 url: /it/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta dati in Excel: Popola un modello da un array in C#
 
 Hai mai avuto bisogno di **esportare dati in Excel** ma non sapevi come trasformare un semplice array in una cartella di lavoro ben formattata? Non sei solo—la maggior parte degli sviluppatori si imbatte in questo ostacolo quando tenta per la prima volta di condividere dati con stakeholder non tecnici. La buona notizia è che con poche righe di C# puoi **caricare un modello Excel**, aggiungere i tuoi dati e generare istantaneamente un **report Excel** dall'aspetto professionale.
@@ -226,8 +222,3 @@ Abbiamo appena illustrato una soluzione completa per **export data to Excel** us
 Cosa fare dopo? Prova a sostituire il tipo anonimo con una vera classe `Order`, aggiungi marker più complessi come `${OrderDate:MM/dd/yyyy}`, o integra questa logica in una Web API che restituisce il file su richiesta. Lo stesso schema funziona per fatture, fogli di inventario o qualsiasi output tabellare che devi condividere.
 
 Hai domande o uno scenario complicato? Lascia un commento qui sotto, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

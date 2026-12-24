@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크시트에서 행 보호
 
 ## 소개
@@ -142,11 +136,3 @@ Aspose.Cells는 사용자가 Excel 파일을 프로그래밍 방식으로 만들
 
 ### Aspose.Cells에 대한 지원은 어디에서 받을 수 있나요?
 방문할 수 있습니다 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 도움과 지역 사회의 지침을 구합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

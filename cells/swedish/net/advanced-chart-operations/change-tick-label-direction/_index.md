@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra riktningen på ticketiketten
 
 ## Introduktion
@@ -148,11 +142,3 @@ Sök gärna hjälp på [Aspose-forumet](https://forum.aspose.com/c/cells/9); com
 
 ### Kan jag få en tillfällig licens?  
 Ja, du kan ansöka om en tillfällig licens [här](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Editar comentários encadeados na planilha
 
 ## Introdução
@@ -103,12 +97,3 @@ Você pode começar com um teste gratuito disponível [aqui](https://releases.as
 Você pode acessar a documentação completa [aqui](https://reference.aspose.com/cells/net/).
 ### E se eu tiver problemas ao usar o Aspose.Cells?
 Para qualquer dúvida ou assistência, sinta-se à vontade para visitar o fórum de suporte [aqui](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

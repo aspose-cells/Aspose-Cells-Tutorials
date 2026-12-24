@@ -75,12 +75,6 @@ url: /th/java/basic-excel-functions/how-to-use-excel-if-function/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คำนวณเกรดใน Excel ด้วยฟังก์ชัน IF ใน Aspose.Cells สำหรับ Java
 
 ## บทนำ
@@ -206,12 +200,3 @@ A: ใช่. ไลบรารีนี้ให้การคำนวณส
 - [เชี่ยวชาญฟังก์ชัน Excel Add-In ด้วย Aspose.Cells for Java](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
 - [คำนวณสูตร Excel ด้วย Java: ปรับประสิทธิภาพด้วย Aspose.Cells](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [เชี่ยวชาญการนำเสนอข้อมูลใน Excel: การจัดรูปแบบตัวเลขและวันที่แบบกำหนดเองด้วย Aspose.Cells for Java](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

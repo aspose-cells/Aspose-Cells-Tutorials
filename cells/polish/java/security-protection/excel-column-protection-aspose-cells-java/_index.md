@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie ochrony kolumn w programie Excel za pomocą Aspose.Cells dla języka Java
 
 Odblokuj pełny potencjał swoich skoroszytów programu Excel, opanowując funkcje ochrony kolumn za pomocą Aspose.Cells for Java. Ten kompleksowy przewodnik przeprowadzi Cię przez odblokowywanie i blokowanie kolumn, a także ochronę całych arkuszy.
@@ -223,11 +216,3 @@ Dzięki opanowaniu Aspose.Cells for Java nauczyłeś się, jak skutecznie odblok
 - [Pobierz najnowszą wersję](https://releases.aspose.com/cells/java/)
 - [Kup licencję](https://purchase.aspose.com/buy)
 - [Bezpłatny pakiet próbny](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

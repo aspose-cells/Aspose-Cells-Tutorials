@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Quản lý Sổ làm việc trong Aspose.Cells cho Java
 ## Giới thiệu
 Bạn có muốn quản lý hiệu quả các phiên bản và định dạng sổ làm việc Excel trong các ứng dụng Java của mình không? Hướng dẫn này sẽ giúp bạn truy xuất thông tin phiên bản, cấu hình tuân thủ Open XML nghiêm ngặt và thêm dữ liệu một cách liền mạch bằng thư viện Aspose.Cells mạnh mẽ. Cho dù bạn là một nhà phát triển dày dạn kinh nghiệm hay mới làm quen với các thao tác Excel dựa trên Java, hướng dẫn này sẽ trang bị cho bạn các kỹ năng thiết yếu để quản lý tài liệu hiệu quả.
@@ -172,12 +165,3 @@ A5: Truy cập tài liệu chính thức tại [Tài liệu Aspose](https://refe
 ## Tài nguyên
 - **Tài liệu**: Khám phá các hướng dẫn toàn diện và tài liệu tham khảo API tại [Tài liệu Aspose](https://reference.aspose.com/cells/java/).
 - **Tải về**: Truy cập phiên bản mới nhất của Aspose.Cells cho Java từ [Trang tải xuống](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

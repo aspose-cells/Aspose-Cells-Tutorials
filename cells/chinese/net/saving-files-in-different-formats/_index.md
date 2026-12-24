@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以不同格式保存文件
 
 ## 介绍
@@ -66,11 +60,3 @@
 通过本分步指南，了解如何使用 Aspose.Cells for .NET 保存 XLSX 文件。轻松简化您的 Excel 管理。
 ### [如何在 C# 中使用 Aspose.Cells 完成平面 OPC 教程](./how-to-complete-a-flat-opc-tutorial-with-aspose-cells-in-c/)
 本教程演示如何在 C# 中使用 Aspose.Cells 完成平面 OPC 文件的创建与保存。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

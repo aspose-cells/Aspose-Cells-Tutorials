@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 實作 Aspose.Cells for Java：掌握 Excel 中基於樣式的儲存格搜尋
 
 ## 介紹
@@ -191,12 +184,3 @@ A4：確保單元格樣式完全匹配並且工作表正確載入。檢查搜尋
 A5：使用 `save()` 方法 `Workbook` 對象，指定輸出路徑。
 
 如需更多資源，您可以訪問 [Aspose的官方文檔](https://reference.aspose.com/cells/java/)或如果你有具體問題，請聯絡他們的 [支援論壇](https://forum.aspose.com/c/cells/9)。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -72,10 +72,6 @@ title: Tạo Workbook Excel bằng Python – Hướng dẫn đầy đủ
 url: /vi/python/import-and-export/create-excel-workbook-python-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Excel bằng Python – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi làm sao **create Excel workbook python**‑style mà không cần mở Excel? Có thể bạn cần chuyển một danh sách nhiệt độ độ C sang độ F ngay lập tức, và không muốn sao chép‑dán công thức thủ công. Trong hướng dẫn này, chúng ta sẽ giải quyết đúng vấn đề đó: bạn sẽ thấy cách tạo một tệp Excel, đưa một cột dữ liệu độ C, và sau đó **convert celsius to fahrenheit** bằng một công thức duyên dáng sử dụng **MAP function** và một **lambda**.
@@ -213,8 +209,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách tạo và lưu Workbook Excel dưới dạng SVG bằng Aspose.Cells cho Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Cách tạo và xuất Excel sang HTML bằng Aspose.Cells Java \| Hướng dẫn thao tác Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Cách tạo và lưu Workbook Excel dưới dạng ODS bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

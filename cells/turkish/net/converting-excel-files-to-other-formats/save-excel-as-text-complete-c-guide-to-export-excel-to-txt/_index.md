@@ -23,10 +23,6 @@ title: Excel'i Metin Olarak Kaydet – Excel'i TXT'ye Dışa Aktarmak İçin Tam
 url: /tr/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i Metin Olarak Kaydet – Tam C# Rehberi
 
 Hiç **Excel'i metin olarak kaydetmek** gerektiğinde hangi API çağrısını kullanacağınızı bilemediniz mi? Tek başınıza değilsiniz. Birçok geliştirici **Excel'i txt olarak dışa aktarmaya** çalışırken varsayılan interop kütüphanelerinin hantal ve yavaş olması nedeniyle takılı kalıyor.  
@@ -216,8 +212,3 @@ Denemekten çekinmeyin—ayırıcıyı değiştirin, basamak hassasiyetini ayarl
 ---
 
 *Kodlamanız keyifli olsun! Herhangi bir sorunla karşılaşırsanız, aşağıya yorum bırakın ya da Aspose topluluk forumlarında sorununuzu paylaşın. Hep birlikte başaracağız.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 30
 url: /net/excel-page-breaks/excel-remove-specific-page-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Remove Specific Page Break
 
 ## Introduction
@@ -126,11 +120,3 @@ Absolutely! Just change the index number in `workbook.Worksheets[index]` to targ
 
 ### Is Aspose.Cells a free tool?  
 Aspose.Cells offers a free trial, but for full functionality, you will need to purchase a license. You can check it out [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

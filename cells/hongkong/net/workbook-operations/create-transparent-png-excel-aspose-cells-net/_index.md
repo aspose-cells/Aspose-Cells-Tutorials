@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 從 Excel 建立透明 PNG
 
 在當今數據驅動的世界中，以視覺方式呈現資訊對於有效溝通至關重要。通常，您可能需要將 Excel 工作表轉換為可無縫整合到網頁或簡報中的圖片。本教學將指導您使用 Aspose.Cells for .NET 將 Excel 電子表格轉換為透明 PNG 圖像。
@@ -144,11 +137,3 @@ sr.ToImage(0, outputDir + "outputCreateTransparentImage.png");
 - **免費試用**： [Aspose.Cells 免費試用](https://releases.aspose.com/cells/net/)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

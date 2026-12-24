@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells for Java: Style and Pivot Table Customization
 ## Introduction
 When working with data in Excel spreadsheets using Java, styling and customizing pivot tables can transform your reports from mundane to visually compelling. This guide will walk you through how to leverage Aspose.Cells for Java to create custom styles and apply them to pivot tables, enhancing readability and professional appearance.
@@ -182,11 +175,3 @@ By following this guide, you've learned how to enhance your Excel reports using 
 ## Resources
 - [Aspose.Cells Documentation](https://reference.aspose.com/cells/java/)
 - [Download Aspose.Cells for Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

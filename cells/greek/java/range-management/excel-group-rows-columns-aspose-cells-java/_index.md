@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ομαδοποίηση και Σχεδίαση Γραμμών και Στηλών του Excel με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -195,11 +188,3 @@ license.setLicense("path_to_license_file");
 
 ## Πόροι
 - **Απόδειξη με έγγραφα**: [Τεκμηρίωση Java για το Aspose.Cells](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

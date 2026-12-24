@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel の用紙サイズを設定およびカスタマイズする方法
 
 今日のデジタル環境では、レポート、請求書、データ量の多いプレゼンテーションといったプロフェッショナルな文書では、印刷レイアウトのカスタマイズが不可欠です。このチュートリアルでは、スプレッドシート管理のための強力なライブラリであるAspose.Cells for .NETを使用して、Excelで用紙サイズを設定およびカスタマイズする方法を説明します。
@@ -202,11 +195,3 @@ Aspose.Cells は、Web アプリケーション、デスクトップ ソフト�
 - **無料トライアル**： [Aspose.Cells を試す](https://releases.aspose.com/cells/net/)
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose コミュニティ サポート](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

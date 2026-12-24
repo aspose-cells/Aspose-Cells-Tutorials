@@ -60,10 +60,6 @@ title: Как переместить сводную таблицу на друг
 url: /ru/net/pivot-tables/how-to-move-pivot-table-to-another-sheet-in-c-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как переместить сводную таблицу на другой лист в C# с использованием Aspose.Cells
 
 Если вам нужно **переместить сводную таблицу на другой лист** в файле .xlsx, это руководство покажет вам точные шаги. Вы также узнаете, как **загрузить Excel workbook C#** с помощью Aspose.Cells, скопировать связанную сводную таблицу и сохранить результат, не теряя соединений данных.
@@ -283,8 +279,3 @@ sourceSheet.CopyRows(0, 40, pivotRange, true, destSheet, destStartRow);
 - [Копировать сводную таблицу на другой лист — Полное руководство C#](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
 - [Как скопировать сводную таблицу в Excel с помощью C# и Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Создать сводную таблицу в Excel с использованием Aspose.Cells для .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

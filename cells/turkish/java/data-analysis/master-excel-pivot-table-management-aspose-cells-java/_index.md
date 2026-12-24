@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java ile Excel Pivot Tablo Yönetiminde Ustalaşma
 
 ## giriiş
@@ -210,11 +203,3 @@ Bu kılavuzu takip ederek artık Aspose.Cells for Java kullanarak Excel pivot ta
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java'nın yeteneklerini keşfetmeye bugün başlayın ve veri yönetimi süreçlerinizi bir üst seviyeye taşıyın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

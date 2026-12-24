@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Extract Conditional Formatting Colors with Aspose.Cells for .NET
 
 ## Introduction
@@ -191,12 +184,3 @@ You've learned how to extract conditional formatting colors using Aspose.Cells i
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Explore further and start implementing Aspose.Cells in your projects today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

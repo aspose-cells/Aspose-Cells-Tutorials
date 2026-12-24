@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เข้าถึงรูปร่างที่ไม่ใช่แบบดั้งเดิมใน Excel
 
 ## การแนะนำ
@@ -128,11 +122,3 @@ foreach (ShapePathPoint pathPoint in segmentPoints)
 Aspose.Cells มีคุณลักษณะอันทรงพลังในการจัดการสเปรดชีต Excel ด้วยโปรแกรมโดยไม่จำเป็นต้องติดตั้ง Excel บนเครื่องของคุณ
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน
 คุณสามารถรับความช่วยเหลือและการสนับสนุนจากฟอรัมชุมชน Aspose [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

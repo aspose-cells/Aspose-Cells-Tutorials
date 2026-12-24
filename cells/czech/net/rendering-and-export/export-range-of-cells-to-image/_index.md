@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export rozsahu buněk do obrázku pomocí Aspose.Cells
 
 ## Zavedení
@@ -114,11 +108,3 @@ Přestože je Aspose.Cells poměrně robustní, extrémně velké rozsahy mohou 
 Rozhodně! Tento kód můžete integrovat do větších aplikací nebo skriptů a automatizovat tak úlohy v Excelu.
 ### Kde mohu získat další podporu?
 Pro další pomoc navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

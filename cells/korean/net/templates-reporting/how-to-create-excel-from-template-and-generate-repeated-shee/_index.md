@@ -34,10 +34,6 @@ title: 템플릿에서 Excel을 만들고 반복 시트를 생성하는 방법
 url: /ko/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 템플릿에서 Excel을 생성하고 시트를 반복해서 만들기
 
 `DataSet`의 각 행마다 워크시트를 자동으로 복제해야 할 때, 이 튜토리얼은 정확한 방법을 보여줍니다. Aspose.Cells의 스마트 마커를 사용하면 **데이터셋을 시트로 내보내기**, 워크시트 반복, 그리고 **여러 워크시트**가 포함된 워크북을 직접 루프 코드를 작성하지 않고도 만들 수 있습니다.
@@ -228,8 +224,3 @@ namespace ExcelTemplateRepeater
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java: Create and Save Excel Workbooks - A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Create and Customize Excel Workbooks Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

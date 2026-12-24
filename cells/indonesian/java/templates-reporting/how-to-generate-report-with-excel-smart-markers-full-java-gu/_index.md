@@ -55,10 +55,6 @@ title: Cara Membuat Laporan dengan Excel Smart Markers – Panduan Java Lengkap
 url: /id/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Laporan dengan Excel Smart Markers – Panduan Lengkap Java
 
 Pernah bertanya-tanya **bagaimana cara menghasilkan laporan** dari template Excel tanpa menulis jutaan baris kode looping? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika harus mengambil data dari basis data, menyalurkannya ke workbook master‑detail, dan tetap menjaga tampilan tetap rapi.  
@@ -295,8 +291,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Mengotomatiskan Excel Smart Markers dengan Aspose.Cells untuk Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Isi Excel dengan Data Menggunakan Aspose.Cells dan Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Cara Membuat Pivot Table di Excel Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

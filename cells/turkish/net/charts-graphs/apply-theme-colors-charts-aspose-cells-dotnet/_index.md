@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Grafik Serilerinde Tema Renkleri Nasıl Uygulanır
 ## giriiş
 Görsel olarak çekici grafikler oluşturmak, etkili veri sunumu için çok önemlidir ve tema renkleri uygulamak Excel görsellerinizi önemli ölçüde iyileştirebilir. Grafik estetiğini kurumsal veya kişisel bir renk şemasına uydurma konusunda zorluk çektiyseniz, bu eğitim Aspose.Cells for .NET kullanarak süreci kolaylaştırmanıza yardımcı olacaktır.
@@ -131,11 +124,3 @@ C5: Dinamik güncellemeler için, veriler değiştikçe çalışma kitabını ve
 - **Ücretsiz Deneme**: [Ücretsiz Deneme ile Başlayın](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Destek için Aspose Topluluk Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

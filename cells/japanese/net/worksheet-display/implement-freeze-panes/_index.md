@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートにウィンドウ枠の固定を実装する
 
 ## 導入
@@ -102,11 +96,3 @@ Aspose.Cells は例外をスローするため、値がワークシートの範�
 はい、Aspose.Cells でサポートされているほとんどの Excel 形式 (XLS、XLSX など) では、固定ペインは保持されます。
 ### ペインをフリーズ解除できますか?
 固定ペインを削除するには、次のように呼び出します。 `UnfreezePanes()` ワークシート上。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

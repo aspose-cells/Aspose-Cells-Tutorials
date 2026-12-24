@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 中的数据集成
-
 
 数据集成是使用 Excel 的关键环节，它使您能够整合来自不同来源的信息，进行分析并做出明智的决策。在本指南中，我们将引导您使用 Aspose.Cells for Java 在 Excel 中进行数据集成。您将找到分步说明和源代码示例，以简化您的工作流程。
 
@@ -111,11 +104,3 @@ Aspose.Cells for Java 提供免费试用，但需要许可证才能完整使用�
 虽然 Aspose.Cells for Java 是一个强大的选择，但 Apache POI 等替代方案也提供了 Excel 集成功能。
 
 本指南全面易懂，助您掌握如何使用 Aspose.Cells for Java 在 Excel 中进行数据集成。欢迎进一步探索，并根据您的具体需求调整这些步骤。祝您数据集成愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

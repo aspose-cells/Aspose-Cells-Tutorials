@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel의 추가 기능에서 함수 등록 및 호출
 
 ## 소개
@@ -113,11 +107,3 @@ Excel 추가 기능은 사용자가 Excel의 기능을 확장할 수 있도록 �
 네! 동일한 추가 기능 파일에서 여러 기능을 등록할 수 있습니다. `RegisterAddInFunction` 방법.
 ### Aspose.Cells에 대한 추가 문서는 어디에서 찾을 수 있나요?  
 사이트에서 포괄적인 문서를 탐색할 수 있습니다. [여기](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

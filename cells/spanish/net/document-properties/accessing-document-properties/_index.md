@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Acceder a las propiedades del documento en .NET
 
 ## Introducción
@@ -78,11 +72,3 @@ Si bien puede obtener una prueba gratuita, se requiere una licencia válida para
 Sí, puede acceder a amplios recursos de soporte, incluidos foros y documentación, disponibles [aquí](https://forum.aspose.com/c/cells/9).
 ### ¿Cómo puedo obtener una licencia temporal para Aspose.Cells?
 Puede solicitar una licencia temporal para evaluar el producto visitando [este enlace](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

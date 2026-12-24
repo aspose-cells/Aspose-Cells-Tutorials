@@ -24,10 +24,6 @@ title: Αποθήκευση βιβλίου εργασίας Excel από JSON �
 url: /el/net/templates-reporting/save-excel-workbook-from-json-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Excel Workbook από JSON – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **αποθηκεύσετε ένα Excel workbook** που τροφοδοτείται από δυναμικά δεδομένα JSON; Δεν είστε οι μόνοι. Σε πολλές περιπτώσεις αναφοράς τα δεδομένα ζουν σε μια υπηρεσία web, αλλά οι επιχειρησιακοί χρήστες θέλουν ακόμα ένα επαγγελματικό αρχείο Excel — πλήρες με διάταξη προτύπου και ένα ξεχωριστό φύλλο λεπτομερειών για κάθε εγγραφή.
@@ -211,8 +207,3 @@ class Program
 Έχετε ερωτήσεις ή θέλετε να μοιραστείτε τις δικές σας παραλλαγές; Αφήστε ένα σχόλιο παρακάτω — καλή κωδικοποίηση!
 
 ![Διάγραμμα της ροής εργασίας SmartMarker που δείχνει JSON → Processor → Numbered Sheets (save excel workbook)](image-placeholder.png){alt="παράδειγμα αποθήκευσης excel workbook"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

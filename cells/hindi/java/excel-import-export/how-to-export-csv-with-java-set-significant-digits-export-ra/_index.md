@@ -24,10 +24,6 @@ title: जावा के साथ CSV निर्यात कैसे क�
 url: /hi/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java के साथ CSV निर्यात कैसे करें – महत्वपूर्ण अंक सेट करें और रेंज को CSV में निर्यात करें
 
 क्या आपने कभी **CSV निर्यात** को Java वर्कबुक से बिना संख्यात्मक शुद्धता खोए करने के बारे में सोचा है? शायद आपने जल्दी‑से `toString()` इस्तेमाल किया और राउंडिंग त्रुटियों के झंझट में फँस गए। यह एक आम समस्या है, विशेषकर जब आपको वित्तीय डेटा या वैज्ञानिक परिणामों के लिए **महत्वपूर्ण अंक** सेट करने की आवश्यकता होती है।  
@@ -261,8 +257,3 @@ Parsed Japanese date: 2021-04-01T00:00:00
 
 - **यदि मेरी शीट में संख्याओं के लिए अलग लोकैल है तो क्या करें?**  
   निर्यात से पहले `exportOptions.setCultureInfo(new CultureInfo("fr-FR"))` सेट करें; यह स्विच करेगा
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie tworzenia i zarządzania skoroszytami programu Excel za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -191,11 +184,3 @@ Kolejne kroki mogą obejmować zapoznanie się z funkcjami zaawansowanymi, takim
 - **Bezpłatna wersja próbna**:Wypróbuj funkcje za pomocą bezpłatnej wersji próbnej na stronie [Pobierz wersję próbną](https://releases.aspose.com/cells/net/).
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję od [Tutaj](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Dołącz do dyskusji i poszukaj pomocy w [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

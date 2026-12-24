@@ -35,10 +35,6 @@ title: Δημιουργία βιβλίου εργασίας Excel σε C# – Ε
 url: /el/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία βιβλίου εργασίας Excel σε C# – Εφαρμογή προσαρμοσμένης μορφής αριθμού
 
 Η δημιουργία βιβλίου εργασίας Excel σε C# είναι πιο εύκολη από ό,τι νομίζετε. Σε αυτόν τον οδηγό θα σας δείξουμε πώς να εφαρμόσετε μια προσαρμοσμένη μορφή αριθμού, πώς να μορφοποιήσετε ένα κελί σε επιστημονική σημειογραφία, πώς να ορίσετε το στυλ του κελιού προγραμματιστικά και, τέλος, πώς να αποθηκεύσετε το βιβλίο εργασίας σε αρχείο xlsx.
@@ -234,8 +230,3 @@ class Program
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

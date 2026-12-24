@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer et formater des tableaux croisés dynamiques avec Aspose.Cells pour .NET : guide complet
 
 ## Introduction
@@ -214,12 +207,3 @@ Vous avez appris à créer et à mettre en forme des tableaux croisés dynamique
 - « Créer des tableaux croisés dynamiques avec Aspose.Cells »
 - « Formater les données Excel avec Aspose.Cells »
 - « Analyser les données des applications .NET avec Aspose.Cells »
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

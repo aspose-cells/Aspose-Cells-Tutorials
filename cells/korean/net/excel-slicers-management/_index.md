@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 슬라이서 관리
 
 ## 소개
@@ -51,11 +45,3 @@ Aspose.Cells for .NET을 사용하여 Excel 슬라이서를 개선해 보세요.
 Aspose.Cells for .NET으로 렌더링 슬라이서를 마스터하세요. 자세한 가이드를 따라 시각적으로 매력적인 Excel 프레젠테이션을 손쉽게 만들어 보세요.
 ### [Aspose.Cells .NET에서 슬라이서 업데이트](./update-slicers/)
 이 단계별 가이드를 통해 Aspose.Cells for .NET을 사용하여 Excel에서 슬라이서를 업데이트하는 방법을 알아보고 데이터 분석 기술을 향상시키세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

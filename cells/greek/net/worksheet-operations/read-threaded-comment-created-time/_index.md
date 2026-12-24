@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάγνωση της ώρας δημιουργίας των σχολίων σε νήματα στο φύλλο εργασίας
 
 ## Εισαγωγή
@@ -92,11 +86,3 @@ Console.WriteLine("ReadThreadedCommentCreatedTime executed successfully.");
 Απολύτως! Μπορείτε να τροποποιήσετε την αναφορά κελιού στο `GetThreadedComments` μέθοδος για την πρόσβαση σε σχόλια από οποιοδήποτε κελί.
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Για υποστήριξη, μπορείτε να επισκεφθείτε την [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

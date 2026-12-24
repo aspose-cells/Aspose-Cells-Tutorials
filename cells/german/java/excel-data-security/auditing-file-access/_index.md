@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Überwachen des Dateizugriffs
-
 
 ## Einführung in die Überwachung des Dateizugriffs
 
@@ -135,11 +128,3 @@ Sie können Filterlogik implementieren in der `FileAccessLogger` Klasse. Fügen 
 ### Welche anderen Aktionen kann ich außer dem Öffnen und Speichern von Dateien protokollieren?
 
 Sie können die `ExcelFileManager` Klasse zum Protokollieren anderer Aktionen wie Bearbeiten, Löschen oder Freigeben von Dateien, abhängig von den Anforderungen Ihrer Anwendung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

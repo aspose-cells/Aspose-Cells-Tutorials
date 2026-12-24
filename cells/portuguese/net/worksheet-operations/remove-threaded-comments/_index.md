@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover comentários encadeados da planilha
 
 ## Introdução
@@ -92,12 +86,3 @@ O Aspose.Cells suporta comentários encadeados e comentários regulares no Excel
 Sim, o Aspose.Cells é compatível com todas as versões do Excel, incluindo formatos mais antigos como XLS e o mais recente XLSX.
 ### A biblioteca suporta multithreading?
 O Aspose.Cells foi projetado principalmente para uso de thread único; no entanto, você pode implementar threading na lógica do seu aplicativo, se necessário.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

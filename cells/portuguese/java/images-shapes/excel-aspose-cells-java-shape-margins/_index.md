@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como ajustar margens de formas no Excel usando Aspose.Cells para Java
 
 ## Introdução
@@ -209,12 +202,3 @@ Como próximos passos, considere explorar recursos mais avançados do Aspose.Cel
 - **Documentação**: Explore guias detalhados em [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Download**: Obtenha as versões mais recentes de [Lançamentos Aspose](https://releases.aspose.com/cells/java/)
 - **Comprar**: Para comprar uma licença, visite o site oficial da Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

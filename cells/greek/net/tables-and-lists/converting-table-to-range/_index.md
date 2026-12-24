@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή πίνακα σε εύρος στο Excel
 
 ## Εισαγωγή
@@ -75,12 +69,3 @@ wb.Save(dataDir + "output.xlsx");
 Μπορείτε να βρείτε αναλυτική τεκμηρίωση και παραδείγματα στο [Σελίδα τεκμηρίωσης Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Τι γίνεται αν αντιμετωπίσω κάποιο πρόβλημα κατά τη χρήση του Aspose.Cells;
 Μπορείτε να αναζητήσετε υποστήριξη επισκεπτόμενοι το φόρουμ Aspose για βοήθεια και πληροφορίες. [εδώ](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

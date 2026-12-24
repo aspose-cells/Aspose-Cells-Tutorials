@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके .NET में पिवट टेबल्स में महारत हासिल करें: एक व्यापक गाइड
 
 ## परिचय
@@ -193,12 +186,3 @@ wb.Save(outputDir + "/outputSpecifyAbsolutePositionOfPivotItem.xlsx");
 ## संसाधन
 - **दस्तावेज़ीकरण:** [Aspose.Cells .NET संदर्भ](https://reference.aspose.com/cells/net/)
 - **डाउनलोड करना:** [.NET के लिए Aspose.Cells](https://www.nuget.org/packages/Aspose.Cells/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

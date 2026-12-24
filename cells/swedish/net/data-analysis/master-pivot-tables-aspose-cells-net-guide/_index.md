@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Behärska pivottabeller i .NET med hjälp av Aspose.Cells: En omfattande guide
 
 ## Introduktion
@@ -193,12 +186,3 @@ A: Använd effektiva minneshanteringsmetoder, som att kassera objekt som inte l�
 ## Resurser
 - **Dokumentation:** [Aspose.Cells .NET-referens](https://reference.aspose.com/cells/net/)
 - **Ladda ner:** [Aspose.Cells för .NET](https://www.nuget.org/packages/Aspose.Cells/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

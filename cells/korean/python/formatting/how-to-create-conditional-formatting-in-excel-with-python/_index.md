@@ -35,10 +35,6 @@ title: Python을 사용하여 Excel에서 조건부 서식 만들기
 url: /ko/python/formatting/how-to-create-conditional-formatting-in-excel-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 Excel에서 조건부 서식 만들기
 
 Python으로 작업하면서 Excel 파일에 **조건부 서식**을 **만들어야** 할 경우, 이 가이드는 정확한 방법을 보여줍니다. **create excel workbook python** 스타일로 워크북을 만들고, 서식 범위를 정의하며, IDE를 떠나지 않고 날짜를 강조 표시하는 방법을 배웁니다.
@@ -207,8 +203,3 @@ print(f"Workbook saved to {output_path}")
 - [Create Excel workbook Python date conditional formatting](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [How to apply time period conditional formatting in Excel using Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
 - [Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

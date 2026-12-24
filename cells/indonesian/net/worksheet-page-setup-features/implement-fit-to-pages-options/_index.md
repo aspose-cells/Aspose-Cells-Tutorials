@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oldalakhoz igazítás beállítások megvalósítása a munkalapon
 
 ## Bevezetés
@@ -86,12 +80,3 @@ A [dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatás
 Természetesen! A vásárlási lehetőségeket itt találja. [itt](https://purchase.aspose.com/buy).
 ### Mit tegyek, ha problémákba ütközöm az Aspose.Cells használata során?
 Ha segítségre van szükséged, felteheted kérdéseidet az Aspose-on. [támogató fórum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

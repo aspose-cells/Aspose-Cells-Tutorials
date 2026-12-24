@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellen in een benoemd bereik identificeren in Excel
 
 ## Invoering
@@ -135,11 +129,3 @@ Hoewel het niet verplicht is, kunt u met basiskennis van C# of .NET de functies 
 
 ### Waar kan ik meer informatie vinden over Aspose.Cells?
 Controleer de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/) voor uitgebreide handleidingen en API-referenties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

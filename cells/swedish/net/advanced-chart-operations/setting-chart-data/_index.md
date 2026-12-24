@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Data för inställningsdiagram
 
 ## Introduktion
@@ -166,11 +160,3 @@ Absolut! Du kan få tillgång till en gratis provperiod [här](https://releases.
 
 ### Hur får jag teknisk support för Aspose.Cells?  
 För stöd kan du besöka [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

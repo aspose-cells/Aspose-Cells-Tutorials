@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Excel Manipülasyonunda Ustalaşma: Aspose.Cells ile Şekilleri ve ActiveX Denetimlerini Yönetme
 
 ## giriiş
@@ -220,11 +213,3 @@ Bu çözümleri bir sonraki projenizde uygulamaya çalışın ve daha fazla işl
 - **Destek Forumu**: [Aspose Destek Topluluğu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells ile Java'da Excel manipülasyonunda ustalaşma yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

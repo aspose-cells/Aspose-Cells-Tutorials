@@ -48,10 +48,6 @@ title: 如何在 Python 中懶加載 Excel 數據 – 完整指南
 url: /zh-hant/python/integration-and-interoperability/how-to-lazy-load-excel-data-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Python 中延遲載入 Excel 資料 – 完整指南
 
 如何在 Python 中延遲載入大型 Excel 活頁簿是處理數十億列資料時的常見挑戰。是否曾打開試算表，看到腳本卡住不前？在本教學中，你將學會 **如何延遲載入** 資料、**如何綁定工作表** 物件、**如何限制欄位**、以及 **如何取得設定** 供前端 GridJs 元件使用——全部採用直觀的 `load excel workbook python` 工作流程。
@@ -254,8 +250,3 @@ if __name__ == "__main__":
 - [如何使用 Aspose.Cells 在 .NET 中高效載入 Excel 檔案](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [如何在 Java 中使用 Aspose.Cells 載入不含圖表的 Excel 檔案：完整指南](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [如何在 .NET 中載入與修改 Excel 檔案：完整指南](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

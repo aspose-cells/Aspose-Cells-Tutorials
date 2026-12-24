@@ -33,10 +33,6 @@ title: Aspose Cells로 JSON을 Excel에 삽입 – 전체 Java 가이드
 url: /ko/java/excel-import-export/insert-json-into-excel-with-aspose-cells-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON을 Excel에 삽입하기 – Aspose.Cells를 활용한 완전한 Java 튜토리얼
 
 CSV 파서를 작성하거나 셀을 수동으로 복사하지 않고 **JSON을 Excel에 삽입**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 JSON 페이로드—예를 들어 사용자 목록—를 바로 깔끔하게 포맷된 스프레드시트에 넣어야 할 때 난관에 부딪히곤 합니다. 좋은 소식은? Aspose.Cells for Java와 *smart markers*라는 똑똑한 기능을 사용하면 전체 과정이 몇 줄의 코드로 해결됩니다.
@@ -211,8 +207,3 @@ Aspose.Cells는 한 단계 깊이의 중첩을 별도 열로 평탄화합니다.
 - [Aspose.Cells Java를 사용하여 Excel에 JSON 데이터 가져오기&#58; 종합 가이드](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용하여 JSON을 효율적으로 Excel에 가져오기&#58; 종합 가이드](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용하여 Excel 워크북에 행 삽입하기](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

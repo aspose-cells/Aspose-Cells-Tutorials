@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Укажите поля формул при импорте данных в таблицу Excel
 
 ## Введение
@@ -186,12 +180,3 @@ Aspose.Cells — это библиотека .NET, предназначенна�
 
 ### Что делать, если у меня возникнут проблемы при использовании Aspose?
 Вы можете обратиться за помощью на форум поддержки Aspose. [здесь](https://forum.aspose.com/c/cells/9).
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

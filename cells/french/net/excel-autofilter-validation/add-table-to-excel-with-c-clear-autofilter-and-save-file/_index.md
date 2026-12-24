@@ -50,10 +50,6 @@ title: Ajouter un tableau à Excel avec C# – Effacer le filtre automatique et 
 url: /fr/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter un tableau à Excel avec C# – Effacer l’AutoFiltre et enregistrer le fichier
 
 Vous êtes-vous déjà demandé **comment ajouter un tableau à Excel** avec C# sans perdre patience ? Vous n'êtes pas le seul. La plupart des développeurs rencontrent un problème lorsqu'ils créent un tableau structuré, y appliquent un AutoFilter, puis réalisent plus tard qu'ils doivent effacer ce filtre avant d'enregistrer. Dans ce tutoriel, nous parcourrons l’ensemble du processus : ajouter un tableau à Excel, appliquer un **exemple d'autofilter Excel c#**, effacer ce filtre, et enfin **enregistrer le fichier Excel c#** sans aucun résidu.
@@ -263,8 +259,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment implémenter AutoFilter dans Excel avec Aspose.Cells pour .NET (Guide d'analyse de données)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Comment ajouter des segments aux tableaux Excel avec Aspose.Cells pour .NET : Guide complet](/cells/english/net/advanced-features/add-slicers-excel-aspose-cells-net/)
 - [Comment ajouter des bordures aux cellules Excel avec Aspose.Cells pour .NET : Guide étape par étape](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

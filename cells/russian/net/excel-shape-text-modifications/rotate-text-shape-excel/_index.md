@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Поворот текста с помощью фигуры в Excel
 
 ## Введение
@@ -116,11 +110,3 @@ Aspose.Cells поддерживает множество форматов Excel,
 Вы можете изучить всеобъемлющую [документация](https://reference.aspose.com/cells/net/) для более подробной информации.
 ### Как получить поддержку по Aspose.Cells?
 Вы можете обратиться за поддержкой, посетив [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

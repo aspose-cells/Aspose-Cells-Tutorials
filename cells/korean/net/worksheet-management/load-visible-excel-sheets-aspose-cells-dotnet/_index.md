@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 표시된 시트만 로드하는 방법
 ## 소개
 모든 데이터가 필요하지 않을 때 대용량 Excel 통합 문서를 처리하는 것은 번거로울 수 있습니다. 보이는 시트만 로드하면 성능과 효율성이 크게 향상됩니다. 이 튜토리얼에서는 **.NET용 Aspose.Cells** 이를 달성하기 위해 .NET 환경에서 Excel 파일과 원활하게 상호 작용할 수 있는 강력한 라이브러리가 필요합니다.
@@ -130,11 +123,3 @@ EPPlus나 NPOI와 같은 다른 라이브러리가 Excel 파일을 처리할 수
 - [무료 체험](https://releases.aspose.com/cells/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

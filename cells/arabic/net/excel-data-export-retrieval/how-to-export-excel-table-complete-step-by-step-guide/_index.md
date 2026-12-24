@@ -30,10 +30,6 @@ title: كيفية تصدير جدول إكسل – دليل كامل خطوة ب
 url: /ar/net/excel-data-export-retrieval/how-to-export-excel-table-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير جدول Excel – دليل خطوة بخطوة كامل
 
 هل تساءلت يومًا **كيف تصدر جدول Excel** دون سحب كامل المصنف إلى الذاكرة؟ لست الوحيد. في العديد من وظائف الأتمتة النظام المتلقي يقبل فقط ملف `.txt` بسيط، لذا تحتاج إلى **حفظ جدول Excel إلى ملف .txt** بسرعة وبشكل موثوق.  
@@ -235,8 +231,3 @@ namespace ExcelTableExport
 - [How to Export Excel Files in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
 - [How to Export Visible Excel Rows Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [How to Combine Excel Sheets into a Single Text File Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

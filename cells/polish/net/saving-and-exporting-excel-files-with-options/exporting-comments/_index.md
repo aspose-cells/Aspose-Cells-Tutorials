@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportowanie komentarzy podczas zapisywania pliku Excel w formacie HTML
 
 ## Wstęp
@@ -87,11 +81,3 @@ Tak! Aspose.Cells obsługuje wiele formatów eksportu, w tym PDF i Word. Możesz
 Aspose.Cells automatycznie obsługuje rozmieszczenie komentarzy, zapewniając, że pojawią się one w odpowiednich miejscach, tak jak w pliku Excel.
 ### Czy Aspose.Cells jest kompatybilny ze wszystkimi wersjami programu Excel?  
 Tak, Aspose.Cells jest zaprojektowany do współpracy ze wszystkimi głównymi wersjami programu Excel, zapewniając kompatybilność z plikami bez względu na to, czy są w formacie XLS, XLSX czy innym formacie programu Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

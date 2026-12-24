@@ -48,12 +48,6 @@ url: /cs/java/basic-excel-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Základní funkce Excelu
 
 ## Úvod do základních funkcí Excelu
@@ -108,8 +102,6 @@ Odemkněte tajemství textových funkcí v Excelu s Aspose.Cells pro Java. Nauč
 ### [Datumové funkce v Excelu – tutoriál](./excel-date-functions-tutorial/)
 Naučte se datumové funkce v Excelu pomocí Aspose.Cells pro Java. Prozkoumejte krok‑za‑krokem tutoriály se zdrojovým kódem.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Často kladené otázky
 
 **Q: Kterou základní funkci Excelu bych měl použít k součtu sloupce čísel?**  
@@ -138,10 +130,3 @@ A: Ne, Aspose.Cells implementuje vlastní výpočetní engine, takže všechny z
 - [Efektivní manipulace s Excel sešitem v Javě pomocí Aspose.Cells](/cells/java/workbook-operations/excel-workbook-manipulation-java-aspose-cells/)
 - [Tutoriály manipulace s daty v Excelu pro Aspose.Cells Java](/cells/java/data-manipulation/)
 - [Tutoriály automatizace a dávkového zpracování Excelu pro Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

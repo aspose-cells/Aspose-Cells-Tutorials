@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel चार्ट लोड और विश्लेषण करें
 
 ## परिचय
@@ -169,11 +162,3 @@ Aspose.Cells को अन्य सिस्टम के साथ एकी�
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET के साथ Excel डेटा हेरफेर में महारत हासिल करने के लिए अपनी यात्रा शुरू करें और डेटा विश्लेषण और रिपोर्टिंग में नई संभावनाओं को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

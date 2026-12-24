@@ -22,10 +22,6 @@ title: Skapa Excel-arbetsbok – Konvertera array till matris med WRAPCOLS
 url: /sv/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok – Konvertera array till matris med WRAPCOLS
 
 Har du någonsin behövt **skapa Excel-arbetsbok** från grunden och plötsligt kört fast när du försökte omforma data? Du är inte ensam. Många utvecklare börjar med en enkel array, bara för att upptäcka att Excel förväntar sig ett riktigt 2‑D‑område.  
@@ -190,8 +186,3 @@ Dessa utökningar behåller kärnidén—**skapa Excel-arbetsbok**, **konvertera
 ---
 
 **Sammanfattning:** Du har nu ett koncist, fullt funktionellt sätt att skapa en Excel‑fil, omforma platt data med `WRAPCOLS`, säkerställa att värdena beräknas och skriva resultatet till disk. Ta koden, justera arrayen och låt ditt nästa data‑export‑uppdrag bli en barnlek. Lycka till med kodandet!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET meistern: Benutzerdefinierte XML-Teile nach ID auswählen
 
 ## Einführung
@@ -200,11 +193,3 @@ Für weitere Informationen und Unterstützung können Sie diese Ressourcen in Be
 - **Support-Forum**: Nehmen Sie an der Unterhaltung teil auf der [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich auf Ihre Reise zur Beherrschung von Aspose.Cells für .NET und erschließen Sie sich neue Möglichkeiten im Excel-Datenmanagement!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

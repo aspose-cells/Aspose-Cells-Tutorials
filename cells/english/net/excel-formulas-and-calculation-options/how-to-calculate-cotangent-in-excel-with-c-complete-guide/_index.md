@@ -33,10 +33,6 @@ title: How to Calculate Cotangent in Excel with C# – Complete Guide
 url: /net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Calculate Cotangent in Excel with C# – Complete Guide
 
 Ever wondered **how to calculate cotangent** inside an Excel sheet from C# code? You're not the only one—developers building reporting tools or scientific calculators hit this roadblock all the time. In this tutorial we’ll walk through a hands‑on example that not only shows the cotangent calculation but also demonstrates how to **create Excel workbook**, **set cell formula**, **write array formula**, and finally **retrieve cell value**—all with Aspose.Cells.
@@ -179,17 +175,10 @@ Next, you might explore more advanced formulas—perhaps `SUMPRODUCT` with dynam
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [How to Adjust Excel Cell Size in Pixels Using Aspose.Cells for .NET](/cells/english/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak przekonwertować wypełnienie gradientowe programu Excel na HTML za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -143,11 +136,3 @@ A5: Tak, przejrzyj katalog plików Excela i zastosuj logikę konwersji iteracyjn
 - **Wsparcie**: [Fora Aspose](https://forum.aspose.com/c/cells/9)
 
 Zrób kolejny krok w opanowaniu narzędzia Aspose.Cells for Java i wykorzystaj jego pełny potencjał, aby udoskonalić swoje projekty prezentacji danych!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

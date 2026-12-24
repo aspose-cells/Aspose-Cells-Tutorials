@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tính toán số trang Workbook và Worksheet với Aspose.Cells Java
 
 Trong thế giới kỹ thuật số phát triển nhanh như ngày nay, việc quản lý tài liệu hiệu quả là rất quan trọng. Cho dù bạn là nhà phát triển hay nhà phân tích dữ liệu, việc biết sổ làm việc hoặc bảng tính của bạn sẽ bao gồm bao nhiêu trang có thể vô cùng hữu ích. Với sức mạnh của Aspose.Cells for Java, việc tính toán số trang trở nên liền mạch, cho phép bạn tối ưu hóa việc xử lý và trình bày tài liệu. Hướng dẫn này hướng dẫn bạn cách triển khai tính năng tính toán và in tổng số trang trong sổ làm việc và các bảng tính của sổ làm việc đó bằng Aspose.Cells Java.
@@ -195,11 +188,3 @@ A5: Có, Aspose.Cells có thể dễ dàng tích hợp vào các dự án bằng
 - **Dùng thử miễn phí**: [Bắt đầu với bản dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

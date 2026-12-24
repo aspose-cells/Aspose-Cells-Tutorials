@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizace souborů Excelu pomocí Aspose.Cells v Javě: Odstranění nepoužívaných stylů pro lepší výkon
 
 ## Zavedení
@@ -192,11 +185,3 @@ A5: Návštěva [Oficiální dokumentace Aspose](https://reference.aspose.com/ce
 - **Bezplatná zkušební verze**Vyzkoušejte si funkce s bezplatnou zkušební verzí na [Bezplatná zkušební verze Aspose](https://releases.aspose.com/cells/java/).
 - **Dočasná licence**Požádejte o dočasnou licenci na jejich [stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Připojte se k komunitnímu fóru a získejte podporu na adrese [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

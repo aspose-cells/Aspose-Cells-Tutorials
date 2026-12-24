@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Set a Custom Paper Size in Aspose.Cells .NET for PDF Rendering
 ## Introduction
 Are you struggling with the default paper sizes when rendering worksheets to PDFs using .NET libraries? With Aspose.Cells for .NET, you can customize paper dimensions to meet specific business or printing requirements. This tutorial guides you through setting a custom paper size for worksheet rendering.
@@ -149,11 +142,3 @@ Ready to try it yourself? Begin implementing your custom paper size settings tod
 - **Temporary License**: [Request Here](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 Take control of your document rendering with Aspose.Cells and start optimizing your workflow today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Create Excel Workbook in C# – Step‑by‑Step Guide
 url: /net/excel-workbook/create-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook in C# – Step‑by‑Step Guide
 
 Ever needed to **create Excel workbook** in C# for a reporting tool, but weren’t sure where to start? You’re not alone—many developers hit the same wall when they first try to automate spreadsheets. The good news is that with a few lines of code you can spin up a workbook, control how numbers appear, write a value to a cell, and dump the file to disk.  
@@ -197,8 +193,3 @@ You now know how to **create Excel workbook** in C#, control the display precisi
 Ready for the next step? Try swapping the Aspose.Cells dependency for EPPlus and see how the API differs, or experiment with styling (fonts, colors) to make the generated spreadsheets look production‑ready. The world of **c# generate excel file** is vast, and you’ve just taken the first, most important stride.
 
 Happy coding, and may your spreadsheets always stay perfectly precise!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

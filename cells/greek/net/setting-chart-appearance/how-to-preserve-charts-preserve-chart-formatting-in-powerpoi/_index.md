@@ -53,10 +53,6 @@ title: πώς να διατηρήσετε τα διαγράμματα – δια
 url: /el/net/setting-chart-appearance/how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να διατηρήσετε τα διαγράμματα – διατήρηση μορφοποίησης διαγράμματος στο PowerPoint C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να διατηρήσετε τα διαγράμματα** όταν χρειάζεται να εξάγετε ή να επεξεργαστείτε ένα αρχείο PowerPoint προγραμματιστικά; Ίσως να έχετε δοκιμάσει μια γρήγορη αποθήκευση και το διάγραμμα να μετατράπηκε σε στατική εικόνα, σπάζοντας την δυνατότητα επεξεργασίας που βασιζόσασταν.
@@ -201,8 +197,3 @@ A: Το μέγεθος της διαφάνειας αποθηκεύεται στ
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [How to Create Charts in Excel Using Aspose.Cells for .NET&#58; A Developer's Guide](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

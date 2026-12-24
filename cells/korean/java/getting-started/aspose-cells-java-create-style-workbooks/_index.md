@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel 통합 문서 만들기 및 스타일 지정
 ## 소개
 데이터 관리 분야에서는 시각적으로 매력적이고 체계적인 스프레드시트를 만드는 것이 매우 중요합니다. 자동화된 보고서 시스템을 구축하는 개발자든, 단순히 Excel 통합 문서를 프로그래밍 방식으로 개선하려는 개발자든, Aspose.Cells for Java는 효율적인 솔루션을 제공합니다. 이 가이드에서는 Aspose.Cells를 사용하여 통합 문서를 만들고, 셀 스타일을 지정하고, 고급 사용자 지정 옵션을 사용하여 문서를 PDF로 저장하는 방법을 안내합니다.
@@ -145,11 +138,3 @@ workbook.save(outDir + "/CFOnSUCharacters2_out.pdf", opts);
 - [무료 체험](https://releases.aspose.com/cells/java/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

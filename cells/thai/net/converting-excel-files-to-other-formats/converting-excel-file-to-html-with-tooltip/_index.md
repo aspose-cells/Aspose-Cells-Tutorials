@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงไฟล์ Excel เป็น HTML ด้วย Tooltip ใน .NET
 
 ## การแนะนำ
@@ -111,7 +105,6 @@ workbook.Save(outputDir + "AddTooltipToHtmlSample_out.html", options);
 ### สามารถแปลงไฟล์ Excel ที่มีหลายแผ่นงานเป็นไฟล์ HTML ไฟล์เดียวได้หรือไม่
 ใช่! Aspose.Cells ช่วยให้คุณควบคุมวิธีการจัดการชีตหลายชีตในระหว่างการแปลง คุณสามารถส่งออกชีตทั้งหมดเป็นหน้า HTML แยกกันหรือรวมเป็นไฟล์เดียวก็ได้
 
-
 ### ฉันสามารถปรับแต่งลักษณะที่ปรากฏของคำแนะนำเครื่องมือใน HTML ได้หรือไม่
 แม้ว่า Aspose.Cells จะเพิ่มคำอธิบายเครื่องมือพื้นฐาน แต่คุณสามารถปรับแต่งรูปแบบเพิ่มเติมได้โดยใช้ CSS และ JavaScript ในไฟล์ HTML หลังจากการแปลง
 
@@ -120,11 +113,3 @@ Aspose.Cells รองรับรูปแบบ Excel หลากหลาย
 
 ### ฉันสามารถทดลองใช้ Aspose.Cells ฟรีได้หรือไม่?
 ใช่ Aspose เสนอ [ทดลองใช้งานฟรี](https://releases.aspose.com/) สำหรับผลิตภัณฑ์ทั้งหมดของเรา คุณจึงสามารถสำรวจความสามารถทั้งหมดได้ก่อนตัดสินใจซื้อ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

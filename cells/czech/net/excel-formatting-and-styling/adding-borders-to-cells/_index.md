@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání ohraničení buněk v Excelu
 
 ## Zavedení
@@ -118,11 +112,3 @@ Pro podporu můžete navštívit stránky Aspose.Cells. [fórum podpory](https:/
 Ano, můžete požádat o dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
 ### Mohu si pomocí Aspose.Cells přizpůsobit více než jen ohraničení?
 Rozhodně! Můžete změnit barvy buněk, písma, vzorce a mnoho dalšího. Možnosti jsou nekonečné.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

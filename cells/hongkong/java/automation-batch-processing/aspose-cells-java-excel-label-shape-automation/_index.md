@@ -68,12 +68,6 @@ url: /zh-hant/java/automation-batch-processing/aspose-cells-java-excel-label-sha
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 建立 Excel 工作簿：新增標籤形狀
 
 ## 簡介
@@ -284,12 +278,3 @@ A: 可前往 [Aspose 的支援論壇](https://forum.aspose.com/c/cells/9) 或參
 - [Aspose.Cells Java：建立與儲存 Excel 工作簿 - 步驟指南](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [使用 Aspose.Cells for Java 以按鈕建立 Excel 工作簿：完整指南](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [使用 Aspose.Cells Java 建立 Excel 工作簿 - 完整指南](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

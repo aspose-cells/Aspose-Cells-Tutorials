@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwertuj arkusze Excela do plików PDF za pomocą Aspose.Cells dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -200,11 +193,3 @@ tym samouczku dowiedziałeś się, jak zautomatyzować konwersję arkuszy kalkul
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Teraz, gdy posiadasz wiedzę pozwalającą na konwersję arkuszy Excela do plików PDF przy użyciu Aspose.Cells dla .NET, zacznij automatyzować swój przepływ pracy już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

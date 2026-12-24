@@ -7,12 +7,6 @@ weight: 16
 url: /net/tables-and-lists/setting-comment-of-table-or-list/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set Comment of Table or List in Excel
 
 ## Introduction
@@ -86,12 +80,3 @@ If you want to use Aspose.Cells beyond the trial limitations, you will need to p
 Absolutely! You can seek help on their support forum [here](https://forum.aspose.com/c/cells/9).
 ### Where can I find more details on Aspose.Cells features?  
 For comprehensive documentation, head over to the [Aspose.Cells documentation page](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

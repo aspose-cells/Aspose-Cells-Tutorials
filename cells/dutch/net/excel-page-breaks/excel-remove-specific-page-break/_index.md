@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Specifieke pagina-einde verwijderen
 
 ## Invoering
@@ -126,11 +120,3 @@ Absoluut! Verander gewoon het indexnummer in `workbook.Worksheets[index]` om het
 
 ### Is Aspose.Cells een gratis tool?  
 Aspose.Cells biedt een gratis proefperiode aan, maar voor volledige functionaliteit moet u een licentie aanschaffen. U kunt het bekijken [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

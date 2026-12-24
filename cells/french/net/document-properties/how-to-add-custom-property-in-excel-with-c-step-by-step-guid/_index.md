@@ -26,10 +26,6 @@ title: Comment ajouter une propriété personnalisée dans Excel avec C# – Gui
 url: /fr/net/document-properties/how-to-add-custom-property-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter une propriété personnalisée dans Excel avec C# – Guide étape par étape
 
 Vous vous êtes déjà demandé **comment ajouter une propriété personnalisée** à un fichier Excel en utilisant C# ? Dans ce tutoriel, nous allons parcourir le chargement d’un classeur Excel, l’accès aux propriétés personnalisées et l’affichage du résultat dans la console. C’est un scénario assez courant lorsque vous devez étiqueter une feuille avec des métadonnées comme « Department » ou « Budget » sans modifier les données visibles.
@@ -229,8 +225,3 @@ Nous venons de couvrir **comment ajouter une propriété personnalisée** à une
 Ensuite, vous pourriez explorer **access custom properties c#** au niveau du classeur, ou expérimenter avec des types de données plus complexes comme les dates et les booléens. Si vous êtes curieux d’automatiser la génération de rapports, consultez notre guide sur **write console output c#** pour la journalisation de grands ensembles de données, ou plongez dans la série **load excel workbook c#** pour une manipulation avancée des feuilles.
 
 N’hésitez pas à ajuster les noms des propriétés, ajouter vos propres métadonnées, et intégrer ce modèle dans des pipelines de traitement de données plus importants. Bon codage, et que vos feuilles de calcul restent richement annotées !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

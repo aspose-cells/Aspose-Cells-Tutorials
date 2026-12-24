@@ -50,10 +50,6 @@ title: How to use Aspose.Cells WRAPCOLS to split a row into columns in C#
 url: /net/row-and-column-management/how-to-use-wrapcols-to-split-a-row-into-columns-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to use WRAPCOLS to split a row into columns in C#
 
 If you need to **how to use WRAPCOLS** in a C# project, this guide shows you a complete, runnable solution. You’ll see how to split a row into columns, automate an Excel workbook, trigger Excel formula calculation, and finally save the Excel file C# style.
@@ -236,17 +232,10 @@ You now know **how to use WRAPCOLS** in C# to **split row into columns**, fully 
 
 Feel free to experiment with different source ranges and column counts—adjust the formula, re‑run the calculation, and watch the workbook update instantly. Happy coding!
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [how to use wrapcols in C# – Full Guide with Excel WRAPROWS & Recalculate Formulas](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [How to Use WRAPCOLS – Complete Guide for C# Excel Automation](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
 - [How to Use WRAPCOLS in C# – Reshape an Array to a Matrix in Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

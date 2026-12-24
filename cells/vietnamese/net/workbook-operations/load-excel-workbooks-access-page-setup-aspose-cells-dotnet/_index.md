@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tải và truy cập thiết lập trang trong sổ làm việc Excel bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -160,11 +153,3 @@ Sẵn sàng áp dụng kiến thức mới học được vào thực tế? Hãy
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Thông tin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

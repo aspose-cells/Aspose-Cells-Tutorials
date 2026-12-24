@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ลบตัวแบ่งหน้าเฉพาะออกจากเวิร์กชีตโดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -81,11 +75,3 @@ workbook.Save(dataDir + "RemoveSpecificPageBreak_out.xls");
 ใช่! คุณสามารถดาวน์โหลดเวอร์ชันทดลองใช้งานฟรีได้จาก [หน้าการเผยแพร่ Aspose.Cells](https://releases-aspose.com/cells/net/).
 ### ฉันจะได้รับการสนับสนุนได้อย่างไรหากพบปัญหา?
 คุณสามารถติดต่อได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) เพื่อขอความช่วยเหลือเกี่ยวกับข้อสงสัยหรือปัญหาต่างๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

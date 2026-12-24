@@ -52,10 +52,6 @@ title: 在 Java 中如何複製範圍 – 使用 Aspose.Cells 複製樞紐分析
 url: /zh-hant/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中複製範圍 – 使用 Aspose.Cells 複製樞紐分析表
 
 有沒有想過 **如何在不破壞樞紐分析表完整性的情況下**，將一個 Excel 工作簿的範圍複製到另一個工作簿？你並不是唯一有此需求的人。在許多報表流程中，需要 *複製 Excel 範圍* 同時保留樞紐分析表的邏輯，幾乎是每天的頭痛問題。幸好 Aspose.Cells for Java 可以輕鬆搞定，本文將示範一個完整、可執行的範例，說明如何 **載入 Excel 工作簿**、複製樞紐分析表，並儲存結果。
@@ -249,7 +245,6 @@ public class CopyPivotDemo {
 
 ![Diagram illustrating how a range with a pivot table is copied from one workbook to another](https://example.com/images/how-to-copy-range-diagram.png "how to copy range diagram")
 
-
 ## 接下來該學什麼？
 
 以下教學與本篇內容密切相關，能進一步深化你對 API 的掌握，並提供其他實作方式的範例程式碼。
@@ -257,8 +252,3 @@ public class CopyPivotDemo {
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [How to Copy Multiple Columns in Excel Using Aspose.Cells Java: A Complete Guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

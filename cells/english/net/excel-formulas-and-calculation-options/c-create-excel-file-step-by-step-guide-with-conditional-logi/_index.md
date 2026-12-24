@@ -22,10 +22,6 @@ title: c# create excel file – Step‑by‑Step Guide with Conditional Logic
 url: /net/excel-formulas-and-calculation-options/c-create-excel-file-step-by-step-guide-with-conditional-logi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # c# create excel file – Complete Tutorial with Conditional Logic
 
 Ever needed to **c# create excel file** that automatically tags prices as “High” or “Low” without writing a macro? You’re not the only one. In many reporting scenarios you have a list of numbers, but the business rule—price > 100 → “High”, otherwise “Low”—must be embedded directly in the spreadsheet.  
@@ -195,8 +191,3 @@ Next steps could include:
 - Combining Smart Markers with charts for richer dashboards.
 
 Give it a try, tweak the conditions, and watch how quickly you can turn raw numbers into a polished Excel report. If you hit any snags, drop a comment below—happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Získejte šířku a výšku papíru v pracovním listu
 
 ## Zavedení
@@ -114,11 +108,3 @@ Základní znalost programování pomůže, ale pro snazší pochopení můžete
 
 ### Kde najdu další příklady?
 Ten/Ta/To [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/) nabízí nepřeberné množství příkladů a návodů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

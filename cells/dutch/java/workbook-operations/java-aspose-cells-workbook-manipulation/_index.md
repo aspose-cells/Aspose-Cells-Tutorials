@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkboekmanipulatie in Java onder de knie krijgen met Aspose.Cells
 
 ## Invoering
@@ -190,11 +183,3 @@ Klaar om er dieper in te duiken? Probeer deze functies eens in je volgende proje
 - [Community Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ga op reis met Aspose.Cells en ontdek het volledige potentieel van Excel-automatisering in Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

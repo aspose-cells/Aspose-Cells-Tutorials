@@ -70,10 +70,6 @@ title: Comment enregistrer un PDF à partir d’un classeur Excel avec Aspose.Ce
 url: /fr/net/conversion-to-pdf/how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un PDF à partir d'un classeur Excel avec Aspose.Cells
 
 Si vous devez **enregistrer un PDF** à partir d'un classeur Excel, ce guide vous montre un flux de travail prêt pour la production utilisant Aspose.Cells pour .NET. Vous apprendrez comment étendre dynamiquement une plage, préserver les sélecteurs de variation de police Unicode lors de l’enregistrement, importer un document Markdown directement dans une feuille de calcul, et appliquer la logique Smart Marker avec des expressions conditionnelles.
@@ -273,14 +269,8 @@ class Program
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

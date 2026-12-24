@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java ile Excel'de Çalışma Sayfası Satırlarının Kilidini Açma ve Koruma
 
 ## giriiş
@@ -180,11 +173,3 @@ A5: Ücretsiz deneme tam erişime izin verir ancak bir filigran ekler. Geçici b
 - **İndirmek**: En son sürüm [Aspose'un indirme sayfası](https://releases.aspose.com/cells/java/).
 - **Satın almak**: Lisansı doğrudan şu şekilde satın alın: [Aspose'un satın alma portalı](https://purchase.aspose.com/buy) Kesintisiz erişim için.
 - **Destek**: Ziyaret edin [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Herhangi bir sorunuz varsa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: Utwórz nowy arkusz w C# – Kompletny przewodnik po dynamicznych formuł
 url: /pl/net/excel-worksheet-csharp-tutorials/create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie nowego arkusza w C# – Kompletny przewodnik po dynamicznych formułach tablicowych
 
 Zastanawiałeś się kiedyś, jak **utworzyć nowy arkusz** w C# bez ręcznego otwierania Excela? Nie jesteś sam. Wielu programistów musi generować raporty, sortować dane w locie i udostępniać wynik jako plik .xlsx – wszystko z poziomu kodu.  
@@ -270,8 +266,3 @@ Powodzenia w kodowaniu i niech twoje arkusze zawsze będą posortowane!
 - [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Utwórz i zapisz skoroszyt Excel jako PDF w ASP.NET przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Jak utworzyć i stylizować tabele Excel przy użyciu Aspose.Cells for .NET | Przewodnik krok po kroku](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

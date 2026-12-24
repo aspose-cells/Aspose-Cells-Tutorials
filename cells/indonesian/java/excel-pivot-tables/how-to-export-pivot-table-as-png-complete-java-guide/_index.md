@@ -30,10 +30,6 @@ title: Cara Mengekspor Pivot Table sebagai PNG – Panduan Java Lengkap
 url: /id/java/excel-pivot-tables/how-to-export-pivot-table-as-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengekspor Tabel Pivot sebagai PNG – Panduan Java Lengkap
 
 Pernah bertanya-tanya **cara mengekspor data pivot** dari sebuah workbook Excel tanpa kehilangan styling-nya? Mungkin Anda membutuhkan diagram pivot itu untuk laporan, lampiran email, atau thumbnail cepat di dashboard. Dalam tutorial ini kami akan memandu langkah‑langkah tepat untuk **menyimpan rentang sebagai PNG** menggunakan Aspose.Cells for Java, dan kami akan menjelaskan mengapa setiap baris kode penting. Tanpa basa‑basi, hanya solusi yang dapat dijalankan yang dapat Anda salin‑tempel hari ini.
@@ -202,8 +198,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengekspor Worksheet Excel ke PNG Menggunakan Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Mengekspor Workbook Excel sebagai Gambar Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Cara Membuat Tabel Pivot di Excel Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

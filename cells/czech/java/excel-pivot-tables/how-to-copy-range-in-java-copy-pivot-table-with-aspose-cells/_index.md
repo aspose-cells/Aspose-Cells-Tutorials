@@ -54,10 +54,6 @@ title: Jak zkopírovat oblast v Javě – Kopírování kontingenční tabulky p
 url: /cs/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkopírovat oblast v Javě – Kopírování kontingenční tabulky pomocí Aspose.Cells
 
 Už jste se někdy zamýšleli, **jak zkopírovat oblast** z jednoho sešitu Excel do druhého, aniž byste ztratili integritu kontingenční tabulky? Nejste v tom sami. V mnoha reportovacích řetězcích je potřeba *duplikovat oblast Excel* a zachovat logiku kontingenční tabulky, což je každodenní problém. Naštěstí Aspose.Cells pro Javu to dělá hračkou a v tomto tutoriálu projdeme kompletním, spustitelným příkladem, který vám také ukáže, jak **načíst sešit Excel**, zkopírovat kontingenční tabulku a uložit výsledek.
@@ -258,8 +254,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak implementovat pojmenovanou oblast s rozsahem sešitu v Aspose.Cells Java pro pokročilou správu dat v Excelu](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Jak zkopírovat více sloupců v Excelu pomocí Aspose.Cells Java: Kompletní průvodce](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET Kopírování dat v rozsahu](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

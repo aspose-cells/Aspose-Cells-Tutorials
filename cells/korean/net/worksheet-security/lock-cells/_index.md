@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 워크시트의 셀 잠금
 
 ## 소개
@@ -31,7 +25,6 @@ Install-Package Aspose.Cells
 2. 개발 환경: 이 튜토리얼에서는 Visual Studio와 같은 .NET 개발 환경을 사용한다고 가정합니다. C# 코드를 실행할 수 있도록 환경이 설정되어 있는지 확인하세요.
 
 3. 라이선스 설정(선택 사항): Aspose.Cells는 무료 평가판으로 사용할 수 있지만, 전체 기능을 사용하려면 라이선스가 필요합니다. [여기 임시 면허증](https://purchase.aspose.com/temporary-license/) 전체 기능 세트를 테스트하고 싶다면.
-
 
 ## 패키지 가져오기
 
@@ -116,11 +109,9 @@ workbook.Save(dataDir + "output.xlsx");
 - 잠긴 셀이 있는 통합 문서를 새 파일에 저장합니다. `output.xlsx` 지정된 디렉토리에 있습니다.
 - 원본 파일을 덮어쓰려면 원본 파일 이름을 대신 사용하면 됩니다.
 
-
 ## 결론
 
 이것으로 끝입니다! Aspose.Cells for .NET을 사용하여 워크시트의 특정 셀을 성공적으로 잠갔습니다. 다음 단계를 따라 하면 Excel 파일 내의 중요한 데이터를 보호하고 선택한 셀만 편집할 수 있도록 할 수 있습니다. Aspose.Cells를 사용하면 최소한의 코드로 이 기능을 쉽게 추가할 수 있어 문서의 보안과 전문성을 더욱 강화할 수 있습니다.
-
 
 ## 자주 묻는 질문
 
@@ -138,12 +129,3 @@ workbook.Save(dataDir + "output.xlsx");
 
 ### 워크시트에 암호로 보호할 수 있나요?
 네, Aspose.Cells를 사용하면 워크시트를 보호할 때 비밀번호를 추가하여 보안을 한층 더 강화할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

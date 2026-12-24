@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa en pivottabell i Excel med hjälp av Aspose.Cells
 
 Att skapa pivottabeller i Excel programmatiskt har aldrig varit enklare! Med Aspose.Cells för .NET kan du generera en Excel-arbetsbok, lägga till strukturerad data och skapa en pivottabell för dynamisk dataanalys. Den här handledningen guidar dig genom att initiera en arbetsbok, fylla i data, infoga en pivottabell och konfigurera dess struktur – allt i C#. Oavsett om du automatiserar rapporter eller analyserar försäljningsdata, hjälper det här exemplet dig att effektivisera processen.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/pivot-tables/create-pivot-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar
 För att använda Aspose.Cells för .NET i ditt projekt, följ dessa steg:  
 
@@ -52,11 +41,3 @@ För att använda Aspose.Cells för .NET i ditt projekt, följ dessa steg:
 För att köpa en licens, gå till [Aspose köpsida](https://purchase.aspose.com/buy).  
 För fullständig dokumentation, besök [Aspose.Cells för .NET-dokumentation](https://docs.aspose.com/cells/net/).  
 För att utforska hela API-referensen, kolla in [Aspose.Cells för .NET API-referens](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

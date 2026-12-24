@@ -46,10 +46,6 @@ title: Hogyan szúrjunk be Unicode karaktereket az Excelben, és mentsük PDF‑
 url: /hu/net/conversion-to-pdf/how-to-insert-unicode-in-excel-and-save-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan illesszünk Unicode karaktert Excelbe és mentsük PDF‑ként
 
 Gondoltad már, **hogyan illesszünk unicode** karaktert egy Excel munkalapra anélkül, hogy összezavart szöveget kapnál? Nem vagy egyedül – a fejlesztők gyakran akadnak el, amikor ritka karaktereket, például emojikat vagy történelmi szimbólumokat kell tárolniuk. A jó hír? Néhány C# sorral egyszerre **hogyan illesszünk unicode** karaktert, és **excel mentése pdf‑ként** műveletet is végrehajthatsz egy tiszta munkafolyamatban.
@@ -217,8 +213,3 @@ Próbáld ki, állítsd a betűméretet, adj hozzá egy képet, és nézd, ahogy
 - [Excel munkafüzet létrehozása és mentése PDF‑ként ASP.NET‑ben az Aspose.Cells használatával](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel munkafüzet mentése PDF‑ként egyedi betűtípusokkal az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Hogyan exportáljuk az Excel diagramokat PDF‑be az Aspose.Cells for .NET használatával: lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

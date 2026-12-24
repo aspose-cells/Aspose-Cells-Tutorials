@@ -64,10 +64,6 @@ title: Συμπερίληψη Εξαγωγής Τύπων σε Java – Μετα
 url: /el/java/excel-import-export/include-formulas-export-in-java-convert-excel-cells-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συμπερίληψη Εξαγωγής Τύπων σε Java – Μετατροπή Κελιών Excel σε Κείμενο
 
 Έχετε χρειαστεί ποτέ να **συμπεριλάβετε εξαγωγή τύπων** όταν εξάγετε δεδομένα από ένα βιβλίο εργασίας Excel; Ίσως δημιουργείτε μια υπηρεσία αναφορών που πρέπει να διατηρεί τους αρχικούς τύπους ενώ παράλληλα παρέχει ένα καθαρό κείμενο. Σε αυτήν την περίπτωση, βρίσκεστε στο σωστό μέρος. Αυτός ο οδηγός σας καθοδηγεί στη μετατροπή κελιών Excel σε απλό κείμενο—*συμπεριλαμβανομένων* τυχόν ενσωματωμένων τύπων—χρησιμοποιώντας το Aspose.Cells for Java.
@@ -276,8 +272,3 @@ eto.setSeparator(',');
 - [Πώς να Δημιουργήσετε και να Εξάγετε Excel σε HTML Χρησιμοποιώντας Aspose.Cells Java | Οδηγός Λειτουργιών Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Πώς να Μετατρέψετε Excel σε PDF σε Java Χρησιμοποιώντας Aspose.Cells&#58; Οδηγός Βήμα‑Βήμα](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Εξαγωγή Workbook Excel ως Εικόνα Χρησιμοποιώντας Aspose.Cells for Java&#58; Οδηγός Βήμα‑Βήμα](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

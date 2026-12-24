@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra arbetsboksinstansiering och hyperlänkhantering med Aspose.Cells .NET
 
 dagens datadrivna värld är det revolutionerande för både företag och utvecklare att effektivt hantera och manipulera Excel-filer programmatiskt. Med kraften i Aspose.Cells för .NET kan du enkelt effektivisera dessa uppgifter. Den här omfattande guiden guidar dig genom hur du skapar arbetsböcker, hämtar kalkylbladsreferenser, lägger till hyperlänkar och sparar ditt arbete med Aspose.Cells. I slutet av den här handledningen kommer du att ha bemästrat viktiga funktioner som förbättrar dina Excel-filhanteringsmöjligheter.
@@ -167,11 +160,3 @@ Utforska mer avancerade funktioner i [Aspose.Cells-dokumentation](https://refere
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Ge dig ut på din resa med Aspose.Cells för .NET idag och frigör den fulla potentialen hos Excel-filautomation!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

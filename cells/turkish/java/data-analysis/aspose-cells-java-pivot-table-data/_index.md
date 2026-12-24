@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells'e Hakim Olma: Excel Dosyalarındaki Pivot Tablo Verilerine Erişim
 
 ## giriiş
@@ -180,11 +173,3 @@ Aspose.Cells'in ek özelliklerini ve yeteneklerini inceleyerek daha fazlasını 
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/cells/java/)
 
 Aspose.Cells'i daha derinlemesine inceleyin, Java becerilerinizi geliştirin ve Excel verileriyle etkileşiminizi kökten değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

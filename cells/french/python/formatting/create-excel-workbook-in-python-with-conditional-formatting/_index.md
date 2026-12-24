@@ -37,10 +37,6 @@ title: Créer un classeur Excel en Python avec mise en forme conditionnelle
 url: /fr/python/formatting/create-excel-workbook-in-python-with-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel en Python avec mise en forme conditionnelle
 
 Si vous devez **create Excel workbook python** pour une tâche de reporting, ce guide vous montre comment générer un classeur et appliquer une règle de mise en forme conditionnelle qui met en évidence les dates d’hier. Vous verrez le code exact, pourquoi chaque ligne existe, et comment adapter la solution à d’autres plages de dates.
@@ -229,8 +225,6 @@ Lorsque vous ouvrez `TimePeriodExample.xlsx` :
 
 Si vous souhaitez confirmer la mise en forme sans ouvrir Excel, vous pouvez inspecter le style d’une cellule après l’enregistrement :
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -238,8 +232,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Excel Automation : Créer un classeur et ajouter une ListBox avec Aspose.Cells pour .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Créer un classeur Excel et ajouter des étiquettes avec Aspose.Cells pour Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Excel Automation Créer un classeur Ajouter Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

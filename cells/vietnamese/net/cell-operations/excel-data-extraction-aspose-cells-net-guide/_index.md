@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ trích xuất dữ liệu Excel: Hướng dẫn toàn diện sử dụng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -189,11 +182,3 @@ Các bước tiếp theo có thể bao gồm tích hợp các khả năng này v
 
 **2. Tôi có thể xuất dữ liệu không phải số bằng Aspose.Cells không?**
 Có, hãy sử dụng kiểu dữ liệu phù hợp hoặc chuyển đổi chúng thành chuỗi để tương thích.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

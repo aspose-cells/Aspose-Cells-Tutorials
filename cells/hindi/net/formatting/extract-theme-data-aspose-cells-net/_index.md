@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C# में .NET के लिए Aspose.Cells का उपयोग करके Excel थीम डेटा निकालें और प्रबंधित करें | चरण-दर-चरण मार्गदर्शिका
 
 आज की डेटा-संचालित दुनिया में, अपनी एक्सेल फ़ाइलों के लिए एक सुसंगत और पेशेवर उपस्थिति बनाए रखना महत्वपूर्ण है। चाहे रिपोर्ट तैयार करना हो या सहकर्मियों के साथ स्प्रेडशीट साझा करना हो, स्टाइलिंग को प्रबंधित करना पठनीयता और सौंदर्य को बढ़ाता है। यह मार्गदर्शिका दर्शाती है कि C# में .NET के लिए Aspose.Cells का उपयोग करके Excel कार्यपुस्तिकाओं से थीम डेटा कैसे निकाला जाए। इस ट्यूटोरियल के अंत तक, आप इन तकनीकों को अपनी परियोजनाओं में सहजता से एकीकृत कर लेंगे।
@@ -168,12 +161,3 @@ license.SetLicense("Aspose.Cells.lic");
 - **मुफ्त परीक्षण:** [Aspose.Cells को निःशुल्क आज़माएँ](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

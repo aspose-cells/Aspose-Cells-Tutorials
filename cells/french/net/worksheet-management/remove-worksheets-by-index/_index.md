@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer les feuilles de calcul par index à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -87,12 +81,3 @@ Non, une fois qu'une feuille de calcul est supprimée, elle est définitivement 
 Oui, Aspose.Cells peut gérer plusieurs formats de fichiers, notamment XLSX, CSV et PDF.
 ### Comment obtenir une licence temporaire pour Aspose.Cells ?  
 Vous pouvez obtenir un [permis temporaire](https://purchase.aspose.com/temporary-license/) pour l'évaluation, qui offre toutes les fonctionnalités pendant une durée limitée.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

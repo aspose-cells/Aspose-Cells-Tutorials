@@ -62,10 +62,6 @@ title: Hogyan hozzunk létre Excel munkafüzetet pénznem formátummal és félk
 url: /hu/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre Excel munkafüzetet pénznemformátummal és félkövér betűtípussal Java-ban
 
 Ha programozott módon **szeretnél Excel munkafüzetet létrehozni**, ez az útmutató pontosan megmutatja, hogyan. Végigvezetünk egy munkafüzet felépítésén, egy pénznemformátum alkalmazásán, félkövér betűtípus hozzáadásán, valamint az Aspose.Cells **style importálás** funkciójának használatán, hogy minden importált cella konzisztens legyen.
@@ -257,8 +253,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

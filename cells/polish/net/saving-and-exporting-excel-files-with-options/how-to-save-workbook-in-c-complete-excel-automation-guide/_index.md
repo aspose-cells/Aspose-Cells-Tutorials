@@ -25,10 +25,6 @@ title: Jak zapisać skoroszyt w C# – Kompletny przewodnik po automatyzacji Exc
 url: /pl/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać skoroszyt w C# – Kompletny przewodnik po automatyzacji Excel
 
 Zastanawiałeś się kiedyś **jak zapisać skoroszyt** w C# po przetworzeniu danych? Nie jesteś sam. Większość programistów napotyka problem, gdy raport wygląda idealnie na ekranie, ale odmawia zapisania się na dysku. W tym tutorialu przeprowadzimy pełnoprawny przykład, który nie tylko pokaże ci **jak zapisać skoroszyt**, ale także omówi **jak wczytać Excel**, **jak utworzyć arkusz**, **jak ponownie użyć arkusza** oraz **jak wygenerować raport** — wszystko przy użyciu Aspose.Cells.
@@ -191,8 +187,3 @@ Właśnie omówiliśmy **jak zapisać skoroszyt** w C# od początku do końca, p
 Gotowy na kolejne wyzwanie? Spróbuj dodać wykres wizualizujący ilości zamówień lub zmień format wyjściowy na CSV dla dalszego przetwarzania. Te same zasady — wczytywanie, przetwarzanie i zapisywanie — nadal obowiązują, więc będziesz używać tego wzorca w wielu zadaniach raportowych.
 
 Jeśli napotkasz problem lub masz pomysły na rozszerzenia, śmiało zostaw komentarz. Szczęśliwego kodowania i ciesz się płynnym doświadczeniem, w końcu będąc w stanie **zapisać skoroszyt** dokładnie tak, jak potrzebujesz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

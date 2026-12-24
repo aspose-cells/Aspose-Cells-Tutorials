@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إدارة أجزاء XML الخاصة بمصنف العمل باستخدام Aspose.Cells لـ Java: دليل شامل
 
 ## مقدمة
@@ -202,11 +195,3 @@ public class InitializeWorkbook {
 - **الشراء والترخيص**:استكشف خيارات شراء أو الحصول على ترخيص مؤقت في [شراء Aspose](https://purchase.aspose.com/buy) و [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/).
 
 ابدأ رحلتك مع Aspose.Cells for Java اليوم، وقم بتغيير طريقة تعاملك مع مصنفات Excel في تطبيقاتك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

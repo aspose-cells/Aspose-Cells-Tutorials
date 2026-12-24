@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar rangos con nombre en Excel
 
 ## Introducción
@@ -121,11 +115,3 @@ Aspose.Cells ofrece diferentes versiones para varios lenguajes, incluidos Java y
 Puedes visitar el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para solicitar ayuda o hacer preguntas.
 ### ¿Dónde puedo encontrar la documentación?
 El [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) Proporciona información completa sobre todas las clases y métodos disponibles.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

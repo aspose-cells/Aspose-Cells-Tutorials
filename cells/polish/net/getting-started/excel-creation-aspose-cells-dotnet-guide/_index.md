@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć i stylizować pliki Excela za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -201,11 +194,3 @@ Gotowy, aby zacząć? Zanurz się w świecie programowo zarządzanych plików Ex
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Ten przewodnik zapewnia solidne podstawy do tworzenia i stylizowania plików Excel przy użyciu Aspose.Cells w .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

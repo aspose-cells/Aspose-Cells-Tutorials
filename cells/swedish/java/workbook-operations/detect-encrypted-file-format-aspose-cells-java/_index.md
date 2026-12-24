@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man identifierar filformatet för krypterade filer med hjälp av Aspose.Cells Java
 
 ## Introduktion
@@ -201,11 +194,3 @@ Nästa steg inkluderar att experimentera med olika filtyper, integrera denna fun
 - **Tillfällig licens:** [Få tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Genom att följa den här guiden är du nu utrustad för att implementera filformatsdetektering för krypterade filer med hjälp av Aspose.Cells i Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

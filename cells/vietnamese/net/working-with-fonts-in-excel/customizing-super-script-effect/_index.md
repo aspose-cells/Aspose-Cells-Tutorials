@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh hiệu ứng Super Script trên văn bản trong Excel
 
 ## Giới thiệu
@@ -112,12 +106,3 @@ Có! Aspose.Cells tương thích với cả .NET Framework và .NET Core.
 Bạn có thể tham gia diễn đàn cộng đồng để được hỗ trợ [đây](https://forum.aspose.com/c/cells/9).
 ### Tôi có thể tải Aspose.Cells ở đâu?
 Bạn có thể dễ dàng tải xuống từ trang web [đây](https://releases.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

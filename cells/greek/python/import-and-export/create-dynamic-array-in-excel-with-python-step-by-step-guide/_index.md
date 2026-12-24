@@ -33,10 +33,6 @@ title: Δημιουργία Δυναμικού Πίνακα στο Excel με Py
 url: /el/python/import-and-export/create-dynamic-array-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Δυναμικού Πίνακα στο Excel με Python – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε δυναμικούς πίνακες** τύπους στο Excel χωρίς να αφήσετε το script Python σας; Δεν είστε ο μόνος. Είτε αυτοματοποιείτε μια μηνιαία αναφορά είτε δημιουργείτε μια ελαφριά μηχανή δεδομένων, η δυνατότητα να εισάγετε έναν τύπο `SEQUENCE` σε ένα βιβλίο εργασίας, να επαναϋπολογίσετε και να αντλήσετε το εύρος διασποράς πίσω στο Python είναι ένας μετασχηματιστής.
@@ -215,8 +211,3 @@ Matrix values:
 - [Επεξεργασία Δεδομένων Χρησιμοποιώντας τη Συνάρτηση Array στο Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
 - [Δημιουργία Δυναμικών Γραμμικών Διαγραμμάτων στο Excel Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [Δημιουργία Δυναμικών Διαγραμμάτων Excel με Aspose.Cells Java: Ολοκληρωμένος Οδηγός για Προγραμματιστές](/cells/english/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

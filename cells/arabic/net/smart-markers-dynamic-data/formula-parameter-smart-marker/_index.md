@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام معلمة الصيغة في حقل العلامة الذكية Aspose.Cells
 
 ## مقدمة
@@ -114,12 +108,3 @@ Aspose.Cells هي مكتبة .NET لمعالجة مستندات Excel برمجي
 يمكنك إنشاء ومعالجة وحفظ تنسيقات ملفات Excel المختلفة بما في ذلك XLSX وXLS وCSV والمزيد.
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟  
 للحصول على الدعم، قم بزيارة [منتدى الدعم](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

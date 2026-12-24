@@ -30,10 +30,6 @@ title: Incorpora i font PDF con Aspose.Cells – Guida completa C#
 url: /it/net/xps-and-pdf-operations/embed-fonts-pdf-with-aspose-cells-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incorporare i font PDF con Aspose.Cells – Guida completa C#
 
 Ti sei mai chiesto come **incorporare i font PDF** quando converti una cartella di lavoro Excel con Aspose.Cells? Non sei solo—molti sviluppatori si trovano in difficoltà quando il PDF generato appare errato su macchine che non hanno i font di origine installati.  
@@ -226,8 +222,6 @@ Poiché la cache della pivot vive nel foglio di lavoro, copiare le righe **non**
 
 Unendo tutto, ecco il programma completo che puoi inserire in un’app console e eseguire subito:
 
-
-
 ## Cosa dovresti imparare dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑a‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -235,8 +229,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Export Excel Slicers to PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

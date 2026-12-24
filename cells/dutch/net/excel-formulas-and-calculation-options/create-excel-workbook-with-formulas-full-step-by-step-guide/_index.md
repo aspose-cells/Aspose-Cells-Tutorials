@@ -48,10 +48,6 @@ title: Maak een Excel-werkmap met formules – volledige stapsgewijze handleidin
 url: /nl/net/excel-formulas-and-calculation-options/create-excel-workbook-with-formulas-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkmap maken met formules – Complete gids
 
 Heb je je ooit afgevraagd hoe je **excel-werkmap** programmatisch kunt maken en de formules actief blijven wanneer je het bestand opent? Je bent niet de enige. Of je nu een rapportage‑engine bouwt, een factuurgenerator, of gewoon een dagelijkse dump automatiseert, de mogelijkheid om cel‑formule in te stellen, pi‑formule te berekenen, en vervolgens **excel met formules exporteren** bespaart je uren handmatig gedoe.
@@ -231,7 +227,6 @@ Voel je vrij om te experimenteren, dingen kapot te maken, en daarna met je eigen
 
 ![Voorbeeld van Excel-werkmap maken screenshot](excel-workbook-example.png "Voorbeeld van Excel-werkmap maken met formules in A1 en B1")
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden getoond. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -239,8 +234,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel-automatisering met Aspose.Cells .NET: Werkboeken en formuleberekeningen](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Excel-automatisering met Aspose.Cells .NET: Werkboek maken & externe koppelingen instellen](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Hoe een Excel-werkmap maken en opslaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converter tabela em intervalo no Excel
 
 ## Introdução
@@ -75,12 +69,3 @@ Com certeza! Você pode criar novas tabelas no arquivo Excel mesmo depois de con
 Você pode encontrar documentação e exemplos abrangentes no [Página de documentação do Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### E se eu encontrar um problema ao usar o Aspose.Cells?
 Você pode buscar suporte visitando o fórum Aspose para obter ajuda e insights [aqui](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменить основные линии сетки на диаграмме
 
 ## Введение
@@ -199,11 +193,3 @@ Aspose.Cells поддерживает множество форматов фай
 
 ### Где я могу найти документацию по Aspose.Cells?  
 Подробную документацию можно найти по адресу [Документация Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

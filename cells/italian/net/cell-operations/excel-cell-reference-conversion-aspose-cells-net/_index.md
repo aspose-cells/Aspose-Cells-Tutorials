@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la conversione dei riferimenti di cella di Excel con Aspose.Cells .NET
 
 ## Introduzione
@@ -156,11 +149,3 @@ Per ulteriori informazioni e strumenti relativi ad Aspose.Cells per .NET, esplor
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Inizia oggi stesso il tuo viaggio per padroneggiare le operazioni di Excel con Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

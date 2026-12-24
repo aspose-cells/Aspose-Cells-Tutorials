@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Преобразование таблиц Excel в PDF-файлы с помощью Aspose.Cells для .NET: пошаговое руководство
 
 ## Введение
@@ -200,11 +193,3 @@ for (int j = 0; j < workbook.Worksheets.Count; j++) {
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Теперь, когда вы обладаете знаниями о том, как преобразовывать таблицы Excel в PDF-файлы с помощью Aspose.Cells для .NET, начните автоматизировать свой рабочий процесс уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

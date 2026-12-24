@@ -54,10 +54,6 @@ title: Vytvořte Excel sešit v Pythonu – Kompletní krok‑za‑krokem průvo
 url: /cs/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu v Pythonu – Kompletní krok‑za‑krokem průvodce
 
 Potřebujete **create Excel workbook python** styl? V tomto tutoriálu vás provedeme tvorbou sešitu od nuly, **add formula to cell**, **concatenate a range with commas**, **calculate workbook formulas** a nakonec **read cell value python**.  
@@ -249,8 +245,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

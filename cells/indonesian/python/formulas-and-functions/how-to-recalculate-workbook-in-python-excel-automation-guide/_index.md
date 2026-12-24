@@ -52,10 +52,6 @@ title: Cara Menghitung Ulang Workbook dengan Python – Panduan Otomatisasi Exce
 url: /id/python/formulas-and-functions/how-to-recalculate-workbook-in-python-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menghitung Ulang Workbook di Python – Panduan Otomatisasi Excel
 
 Pernah bertanya-tanya **how to recalculate workbook** setelah Anda menambahkan formula ke dalam lembar? Anda tidak sendirian. Dalam banyak proyek dunia nyata, Anda mengirim data dari Python, menaburkan kombinasi MAP/LAMBDA yang canggih ke Excel, dan kemudian menatap lembar yang tidak berubah karena mesin tidak pernah menjalankan engine perhitungannya.  
@@ -221,8 +217,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

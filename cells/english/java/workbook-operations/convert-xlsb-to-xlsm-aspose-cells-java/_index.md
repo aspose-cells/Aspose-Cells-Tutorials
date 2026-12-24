@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convert XLSB to XLSM Using Aspose.Cells for Java: A Step-by-Step Guide
 
 ## Introduction
@@ -176,12 +169,3 @@ For further reading and resources:
 - **Support Forum:** [Aspose Support](https://forum.aspose.com/c/cells/9)
 
 Start implementing this solution today and enhance your Excel file handling with Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

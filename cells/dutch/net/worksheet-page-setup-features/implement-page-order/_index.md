@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Paginavolgorde in werkblad implementeren
 
 ## Invoering
@@ -75,12 +69,3 @@ Sommige functies zijn mogelijk beperkt zonder licentie. U kunt het proberen [Asp
 Met Aspose.Cells kunt u wel afdrukken, maar om een voorbeeld te bekijken, moet u het opgeslagen bestand in Excel openen. Aspose biedt namelijk geen rechtstreeks voorbeeld.
 ### Is deze instelling voor de paginavolgorde compatibel met andere formaten, zoals PDF?
 Ja, zodra de paginavolgorde is ingesteld, wordt deze toegepast op PDF-exporten of andere ondersteunde formaten. Zo wordt een consistente paginastroom gegarandeerd.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

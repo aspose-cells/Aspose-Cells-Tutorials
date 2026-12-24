@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo PNG trong suốt từ Excel bằng Aspose.Cells .NET
 
 Trong thế giới dữ liệu ngày nay, việc trình bày thông tin trực quan là rất quan trọng để giao tiếp hiệu quả. Thông thường, bạn có thể cần chuyển đổi các trang tính Excel thành hình ảnh tích hợp liền mạch vào các trang web hoặc bản trình bày. Hướng dẫn này hướng dẫn bạn cách chuyển đổi bảng tính Excel thành hình ảnh PNG trong suốt bằng Aspose.Cells cho .NET.
@@ -144,11 +137,3 @@ Hãy thử chuyển đổi các loại trang tính khác nhau và khám phá cá
 - **Dùng thử miễn phí**: [Bản dùng thử miễn phí Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programové používání vestavěných číselných formátů v Excelu
 
 ## Zavedení
@@ -124,12 +118,3 @@ Rozhodně! Styly můžete použít na celé řádky nebo sloupce pomocí `Rows` 
 Můžete použít `Range` objekt pro výběr více buněk a použití stylů na všechny najednou.
 ### Potřebuji pro použití Aspose.Cells nainstalovaný Microsoft Excel?
 Ne, Aspose.Cells funguje nezávisle na Microsoft Excelu, takže Excel na svém počítači nainstalovaný není.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

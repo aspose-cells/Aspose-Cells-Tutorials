@@ -53,10 +53,6 @@ title: Cách phân tích ngày trong Excel bằng C# – Hướng dẫn đầy �
 url: /vi/net/excel-custom-number-date-formatting/how-to-parse-date-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách phân tích ngày trong Excel bằng C# – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách phân tích ngày** được lưu trong một worksheet Excel mà không phải tự mình xử lý chuyển đổi chuỗi? Bạn không phải là người duy nhất. Dù bạn đang lấy ngày tài chính Nhật Bản, các kết hợp tháng‑ngày châu Âu, hay bất kỳ chuỗi đặc thù vùng miền nào, việc có được một `DateTime` đáng tin cậy trong C# có thể giống như việc truy đuổi một mục tiêu đang di chuyển.  
@@ -260,8 +256,3 @@ Có định dạng ngày lạ mà bạn không thể phá vỡ? Hãy để lại
 - [Excel Custom Number and Date Formatting](/cells/english/net/excel-custom-number-date-formatting/)
 - [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Excel Custom Number Date Formatting](/cells/german/net/excel-custom-number-date-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

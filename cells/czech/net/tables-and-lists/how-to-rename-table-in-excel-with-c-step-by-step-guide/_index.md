@@ -25,10 +25,6 @@ title: Jak přejmenovat tabulku v Excelu pomocí C# – krok za krokem
 url: /cs/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přejmenovat tabulku v Excelu pomocí C# – krok za krokem průvodce
 
 Už jste se někdy zamysleli nad **jak přejmenovat tabulku** v sešitu Excelu programově? Možná automatizujete měsíční report a výchozí „Table1“ vám už nevyhovuje. Dobrá zpráva? Přejmenování tabulky je hračka, když použijete C# a knihovnu Aspose.Cells.  
@@ -242,8 +238,3 @@ Probrali jsme **jak přejmenovat tabulku** v Excelu pomocí C# od začátku až 
 Vyzkoušejte to na svých vlastních reportech — třeba přejmenujte tabulku „RawData“ na něco obchodně přívětivějšího, nebo generujte názvy za běhu na základě aktuálního měsíce. Tento vzor se škáluje, ať už pracujete s jedním listem nebo s celou kolekcí sešitů.  
 
 Pokud se vám tento průvodce líbil, zvažte prozkoumání souvisejících témat, jako je **jak přidat novou tabulku**, **jak smazat tabulku** nebo **jak programově nastavit styly tabulky**. Pokračujte v experimentování a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

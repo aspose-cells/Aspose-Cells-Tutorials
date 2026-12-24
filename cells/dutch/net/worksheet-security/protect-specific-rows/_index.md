@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specifieke rijen in werkblad beveiligen met Aspose.Cells
 
 ## Invoering
@@ -119,11 +113,3 @@ U kunt specifieke cellen ontgrendelen door toegang te krijgen tot hun stijl en d
 Ja, u kunt het hele werkblad beveiligen door alle cellen te beveiligen en geen enkele cel ontgrendeld te laten.
 ### Hoe kan ik de beveiliging van een werkblad opheffen?  
 U kunt de bescherming verwijderen door de `Unprotect` methode op het werkblad en het opgeven van het beveiligingswachtwoord (indien ingesteld).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

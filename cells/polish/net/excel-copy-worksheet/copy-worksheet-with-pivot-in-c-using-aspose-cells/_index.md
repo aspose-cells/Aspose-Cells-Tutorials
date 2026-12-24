@@ -49,10 +49,6 @@ title: Kopiowanie arkusza z tabelą przestawną w C# przy użyciu Aspose.Cells
 url: /pl/net/excel-copy-worksheet/copy-worksheet-with-pivot-in-c-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiowanie arkusza z tabelą przestawną w C# przy użyciu Aspose.Cells
 
 Jeśli potrzebujesz **skopiować arkusz z tabelą przestawną** z jednego pliku Excel do drugiego, ten przewodnik zapewnia kompletne rozwiązanie. Zobaczysz, jak **skopiować tabelę przestawną do nowego skoroszytu**, załadować plik źródłowy i zachować wszystkie dane tabeli przestawnej bez ręcznego odtwarzania.
@@ -245,8 +241,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Copy Worksheet from One Workbook to Another using Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

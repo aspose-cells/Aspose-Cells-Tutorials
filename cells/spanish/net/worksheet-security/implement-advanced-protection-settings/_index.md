@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar configuraciones de protección avanzadas en la hoja de cálculo usando Aspose.Cells
 
 ## Introducción
@@ -105,12 +99,3 @@ Aspose.Cells admite una amplia gama de formatos, incluidos XLS, XLSX, CSV y much
 Sí, Aspose.Cells le permite bloquear y desbloquear celdas de forma selectiva según sea necesario.
 ### ¿Dónde puedo encontrar soporte para Aspose.Cells?
 Puedes visitar el [Foro de Aspose](https://forum.aspose.com/c/cells/9) Para apoyo y consultas de la comunidad.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

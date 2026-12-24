@@ -63,12 +63,6 @@ url: /ar/java/advanced-excel-charts/data-labeling/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء PDF من مصنف Excel وإضافة تسميات باستخدام Aspose.Cells للغة Java
 
 في هذا الدرس ستتعلم **كيفية إنشاء PDF من Excel** برمجياً باستخدام Aspose.Cells للغة Java. سنستعرض إنشاء مصنف Excel جديد، إضافة صف رأس، تسمية الأعمدة، إدراج الصور، وأخيراً تصدير الورقة إلى مستند PDF. التحويل الصحيح للتسميات يحول الأرقام الخام إلى معلومات ذات معنى، مما يجعل جداول البيانات أسهل للقراءة والتحليل والمشاركة مع أصحاب المصلحة.
@@ -248,11 +242,3 @@ workbook.save("labeled_data.pdf");
 - [إنشاء والوصول إلى أوراق Excel، إضافة إشارات PDF باستخدام Aspose.Cells للغة Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [كيفية إنشاء وحفظ مصنف Excel كملف SVG باستخدام Aspose.Cells للغة Java](/cells/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [حفظ ملف Excel Java باستخدام Aspose.Cells – إتقان أتمتة المصنف](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

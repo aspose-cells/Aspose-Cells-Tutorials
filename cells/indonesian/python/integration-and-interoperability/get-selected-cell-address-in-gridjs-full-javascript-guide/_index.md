@@ -29,10 +29,6 @@ title: Dapatkan Alamat Sel yang Dipilih di GridJs – Panduan JavaScript Lengkap
 url: /id/python/integration-and-interoperability/get-selected-cell-address-in-gridjs-full-javascript-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dapatkan Alamat Sel yang Dipilih – Tutorial Lengkap GridJs JavaScript
 
 Pernahkah Anda perlu **mendapatkan alamat sel yang dipilih** dari tabel GridJs tetapi tidak yakin panggilan API mana yang harus digunakan? Anda bukan satu‑satunya. Di banyak panel admin, pengguna mengklik sebuah sel, mengedit nilai dalam modal, dan mengharapkan grid menampilkan perubahan secara langsung. Tutorial ini menunjukkan cara tepat untuk mengambil alamat tersebut, membaca harga baru dari bidang input, dan **memperbarui nilai sel grid** tanpa memuat ulang halaman.
@@ -291,17 +287,10 @@ Berikut adalah kode lengkap yang dapat Anda salin‑tempel ke satu berkas HTML. 
         document.getElementById('editModal').classList
 ```
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Get Address, Cell Count, and Offset for Entire Excel Range](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Get Address Cell Count And Offset For Entire Excel Range](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Get Address Cell Count And Offset For Entire Excel Range](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

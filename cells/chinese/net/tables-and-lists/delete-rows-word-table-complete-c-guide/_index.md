@@ -54,10 +54,6 @@ title: 删除 Word 表格行 – 完整 C# 指南
 url: /zh/net/tables-and-lists/delete-rows-word-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 删除 Word 表格行 – 完整 C# 指南
 
 是否曾经需要**删除 Word 表格行**但不知从何入手？你并不孤单；许多开发者在清理生成的报告或裁剪数据驱动的表格时都会遇到这个难题。好消息是？只需几行 C# 代码和 Aspose.Words，你就可以轻松删除不需要的行，无论是一行还是一批。在本指南中，我们将逐步讲解*如何删除行*，甚至涵盖一次性**删除多个 Word 行**的更复杂情况。
@@ -231,8 +227,3 @@ class TableCleaner
 - [如何使用 Aspose.Cells for Java 删除 Excel 行 | 指南与教程](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [如何使用 Aspose.Cells .NET 删除 Excel 空白行以进行数据清理](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 插入和删除 Excel 行：全面指南](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Прочитайте эффект свечения фигуры в Excel
 
 ## Введение
@@ -91,11 +85,3 @@ Aspose.Cells для .NET — это мощная библиотека, кото�
 Вы можете обратиться за помощью на форум поддержки Aspose. [здесь](https://forum.aspose.com/c/cells/9).
 ### Есть ли способ получить временную лицензию для Aspose.Cells?  
 Да! Вы можете получить временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

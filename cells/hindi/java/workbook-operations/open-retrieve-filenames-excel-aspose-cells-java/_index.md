@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में Aspose.Cells का उपयोग करके XLSX फ़ाइलों से फ़ाइल नाम कैसे खोलें और पुनर्प्राप्त करें
 ## परिचय
 जावा अनुप्रयोगों में Microsoft Excel फ़ाइलों को संभालना चुनौतीपूर्ण हो सकता है, खासकर जब XLSX जैसे जटिल प्रारूपों से निपटना हो। यह ट्यूटोरियल जावा के लिए शक्तिशाली Aspose.Cells लाइब्रेरी का परिचय देता है, जो आपको Excel 2007 (XLSX) फ़ाइल खोलने और उसका फ़ाइल नाम प्राप्त करने में मार्गदर्शन करता है।
@@ -133,11 +126,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/cells/java/)
 - [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

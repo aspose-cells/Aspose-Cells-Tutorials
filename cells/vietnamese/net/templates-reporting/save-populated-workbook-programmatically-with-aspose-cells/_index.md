@@ -51,10 +51,6 @@ title: Lưu workbook đã được điền dữ liệu bằng cách lập trình
 url: /vi/net/templates-reporting/save-populated-workbook-programmatically-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu workbook đã được điền dữ liệu bằng chương trình – Hướng dẫn đầy đủ C#
 
 Bạn đã bao giờ tự hỏi làm thế nào để **lưu workbook đã được điền dữ liệu bằng chương trình** mà không cần mở Excel thủ công? Bạn không phải là người duy nhất—nhiều nhà phát triển cần một cách đáng tin cậy để **tạo báo cáo Excel từ mẫu** cho hoá đơn, bảng điều khiển hoặc nhật ký kiểm toán.  
@@ -276,8 +272,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách tạo và lưu một workbook Excel dưới dạng ODS bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Tạo và lưu workbook Excel dưới dạng PDF trong ASP.NET bằng Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Lưu workbook Excel dưới dạng PDF với phông chữ tùy chỉnh bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

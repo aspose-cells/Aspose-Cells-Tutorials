@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkboekontwerp onder de knie krijgen met behulp van SmartMarkers in Aspose.Cells .NET
 
 ## Invoering
@@ -205,11 +198,3 @@ Overweeg om werkmappen in kleinere batches te verwerken en efficiënte datastruc
 
 **V3: Kan ik SmartMarkers gebruiken voor andere bestandsindelingen dan Excel?**
 Aspose.Cells is primair ontworpen voor Excel-bestanden. U kunt echter ook andere bestandsindelingen naar Excel converteren voordat u SmartMarkers toepast.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

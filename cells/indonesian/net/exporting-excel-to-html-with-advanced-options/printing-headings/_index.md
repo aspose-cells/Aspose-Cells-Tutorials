@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mencetak Judul Secara Terprogram di Excel
 
 ## Bevezetés
@@ -79,11 +73,3 @@ Meskipun Anda dapat menggunakan Aspose.Cells dengan uji coba gratis, lisensi sem
 Hozzáférhetsz a támogatási fórumhoz [itt](https://forum.aspose.com/c/cells/9) untuk semua pertanyaan dan kebutuhan pemecahan masalah Anda.
 ### Bisakah Aspose.Cells digunakan dengan bahasa pemrograman lain?  
 Ya, Aspose.Cells menghadirkan versi untuk Java, Python, dan bahasa lainnya, yang memungkinkan pengembangan serbaguna di berbagai platform.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

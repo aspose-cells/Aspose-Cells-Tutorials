@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konwertuj tabelę na zakres w programie Excel
 
 ## Wstęp
@@ -75,12 +69,3 @@ Oczywiście! Możesz tworzyć nowe tabele w pliku Excel nawet po przekonwertowan
 Pełną dokumentację i przykłady można znaleźć na stronie [Strona dokumentacji Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Co zrobić, jeśli podczas korzystania z Aspose.Cells wystąpi problem?
 Możesz szukać wsparcia, odwiedzając forum Aspose, aby uzyskać pomoc i informacje [Tutaj](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

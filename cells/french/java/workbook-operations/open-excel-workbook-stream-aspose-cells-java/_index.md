@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ouvrir un classeur Excel à partir d'un flux à l'aide d'Aspose.Cells Java
 
 **Introduction**
@@ -171,11 +164,3 @@ Dans ce guide, nous avons expliqué comment ouvrir un classeur Excel à partir d
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide complet, vous serez bien équipé pour exploiter Aspose.Cells pour Java dans vos projets, améliorant à la fois la fonctionnalité et l'efficacité.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

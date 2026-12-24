@@ -41,10 +41,6 @@ title: Excel을 TSV로 저장 – 워크시트를 텍스트로 내보내는 완�
 url: /ko/java/excel-import-export/save-excel-as-tsv-complete-guide-to-exporting-worksheets-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 TSV로 저장 – 워크시트를 텍스트로 내보내는 완전 가이드
 
 Excel을 **TSV로 저장**해야 하는데 어떤 API 호출을 사용해야 할지 몰라 고민한 적 있나요? 혼자가 아닙니다. 많은 개발자들이 스프레드시트를 탭 구분 파일로 변환하려다 막히곤 합니다. 좋은 소식은, 몇 줄의 Java와 Aspose.Cells만 있으면 워크시트를 텍스트로 내보내고, 시트 평문을 내보내며, Excel 데이터 문자열을 손쉽게 추출할 수 있다는 것입니다.
@@ -265,8 +261,3 @@ Java와 Aspose.Cells를 이용해 **Excel을 TSV로 저장**하는 모든 과정
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Effortless Data Export from Excel using Aspose.Cells for Java](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

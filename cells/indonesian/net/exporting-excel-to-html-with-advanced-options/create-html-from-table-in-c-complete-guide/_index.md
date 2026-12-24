@@ -49,10 +49,6 @@ title: Buat HTML dari tabel di C# – Panduan Lengkap
 url: /id/net/exporting-excel-to-html-with-advanced-options/create-html-from-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat HTML dari tabel di C# – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **membuat HTML dari data tabel** yang berada di dalam workbook Excel? Mungkin Anda perlu menyematkan tabel bergaya spreadsheet di halaman web, atau Anda sekadar ingin cara cepat untuk berbagi tampilan read‑only tanpa file Excel yang berat. Pada tutorial ini kita akan membahas solusi praktis end‑to‑end yang **mengekspor excel table html**, **mengonversi excel table html**, dan akhirnya **menyimpan excel table html** sebagai file di disk—semua hanya dengan beberapa baris C#.
@@ -219,17 +215,10 @@ Siap untuk langkah selanjutnya? Cobalah menambahkan CSS khusus ke HTML yang diha
 
 Selamat coding!
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [How to Convert Excel Files to HTML Using Aspose.Cells for .NET: Hiding Overlaid Content](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

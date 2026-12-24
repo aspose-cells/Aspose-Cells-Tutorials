@@ -8,12 +8,6 @@ url: /id/java/calculation-engine/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Aspose Cells – Tutorial Mesin Excel untuk Java
 
 Jika Anda membangun aplikasi Java yang perlu membaca, menulis, atau memproses workbook Excel, **cara menggunakan Aspose Cells** adalah pertanyaan yang akan Anda temui sejak awal. Aspose.Cells untuk Java menyediakan mesin perhitungan yang kuat yang dapat mengevaluasi rumus kompleks, menangani fungsi khusus, dan memberi Anda kontrol detail atas perilaku perhitungan ulang. Dalam panduan ini kami akan membahas skenario paling populer, menunjukkan di mana menemukan contoh siap pakai, dan menjelaskan mengapa mesin perhitungan merupakan fondasi penting untuk otomatisasi Excel yang andal.
@@ -111,11 +105,3 @@ A: Secara default mesin menggunakan lokal workbook; Anda dapat menggantinya deng
 **Last Updated:** 2026-01-27  
 **Tested With:** Aspose.Cells for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

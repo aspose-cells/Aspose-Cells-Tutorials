@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java: バージョンと Excel の制限を確認する
 
 ## 導入
@@ -185,12 +178,3 @@ XLS ファイルは最大 65,536 行と 256 列をサポートしますが、XLS
 ## リソース
 - **ドキュメント**： [Aspose Cells for Java リファレンス](https://reference.aspose.com/cells/java/)
 - **ダウンロード**： [Aspose Cells リリース](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Excel'i PNG olarak dışa aktarma – tam adım adım rehber
 url: /tr/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i PNG'ye Dışa Aktarma – Tam Adım‑Adım Kılavuz
 
 Bu kılavuz, Aspose.Cells for .NET kullanarak tüm süreci adım adım gösterir. İster **Excel aralığını görüntü olarak kaydet**, bir çalışma sayfası resmini rapora ekle, ister bir gösterge paneli için **pivot tablo görüntüsünü dışa aktar**, aşağıdaki adımlar size çalıştırmaya hazır bir çözüm sunar.
@@ -226,8 +222,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan yakınd
 - [Aspose.Cells Java Kullanarak Excel Çalışma Sayfasını PNG'ye Dışa Aktarma](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Aspose.Cells for Java ile Excel Çalışma Kitabını Görüntü Olarak Dışa Aktarma: Adım‑Adım Kılavuz](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Aspose.Cells for Java Kullanarak Excel Hücrelerini Görüntü Olarak Dışa Aktarma](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

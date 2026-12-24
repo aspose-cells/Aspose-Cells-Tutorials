@@ -45,10 +45,6 @@ title: Δημιουργία Excel προγραμματιστικά σε Java –
 url: /el/java/spreadsheet-automation/create-excel-programmatically-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel προγραμματιστικά σε Java – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **create Excel programmatically** αλλά δεν ήξερατε από πού να ξεκινήσετε; Κατά την εμπειρία μου, το μεγαλύτερο εμπόδιο είναι να καταλάβετε πώς να *write numeric value* με την ακριβή ακρίβεια που χρειάζεστε ενώ ταυτόχρονα μπορείτε να **save workbook Excel** αρχεία χωρίς προβλήματα.  
@@ -226,8 +222,3 @@ Excel file created: significant-digits.xlsx
 - [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Excel Workbook ως SVG χρησιμοποιώντας το Aspose.Cells για Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Πώς να Δημιουργήσετε και να Εξάγετε Excel σε HTML Χρησιμοποιώντας το Aspose.Cells Java | Οδηγός Λειτουργιών Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Πώς να Δημιουργήσετε Αρχείο Excel σε Java και να Το Στυλιζάσετε με το Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

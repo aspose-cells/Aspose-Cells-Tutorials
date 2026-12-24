@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přizpůsobení popisků kontingenčních tabulek v .NET pomocí Aspose.Cells
 
 ## Zavedení
@@ -207,11 +200,3 @@ A5: Kontaktujte podporu Aspose s údaji o vaší aktuální licenci a proberte s
 - **Stáhnout:** [Soubory ke stažení Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Nákup:** [Koupit Aspose.Cells](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze:** [Zahájit bezplatnou zkušební verzi](https://www.aspose.com/purchase/pricing.aspx?k=aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

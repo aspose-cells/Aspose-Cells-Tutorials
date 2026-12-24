@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi các đường lưới chính trong biểu đồ
 
 ## Giới thiệu
@@ -199,11 +193,3 @@ Aspose.Cells hỗ trợ nhiều định dạng tệp, bao gồm XLSX, XLS, CSV v
 
 ### Tôi có thể tìm tài liệu về Aspose.Cells ở đâu?  
 Bạn có thể tham khảo tài liệu chi tiết tại [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

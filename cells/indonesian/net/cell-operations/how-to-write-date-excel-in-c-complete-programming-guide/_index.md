@@ -31,10 +31,6 @@ title: Cara Menulis Tanggal Excel di C# – Panduan Pemrograman Lengkap
 url: /id/net/cell-operations/how-to-write-date-excel-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menulis Tanggal Excel di C# – Panduan Pemrograman Lengkap
 
 Pernah bertanya‑tanya **bagaimana menulis tanggal Excel** dari C# tanpa harus berurusan dengan format string? Anda tidak sendirian. Banyak pengembang menemui kendala ketika kalender Kaisar Jepang atau tanggal spesifik locale lainnya muncul di spreadsheet mereka. Kabar baiknya? Dengan beberapa baris kode Anda dapat **mengatur nilai sel tanggal** dengan benar, dan seluruh workbook dapat dibuat, dimuat, serta disimpan sepenuhnya dari dalam proyek .NET Anda.
@@ -272,8 +268,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Master Workbook Operations in Aspose.Cells .NET: Load Excel Files and Trace Cell Precedents Effectively](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel'de Veri Sunumunda Ustalaşma: Java için Aspose.Cells ile Sayı ve Özel Tarih Biçimlerini Uygulama
 
 ## giriiş
@@ -174,11 +167,3 @@ Artık Aspose.Cells for Java kullanarak sayı ve özel tarih biçimlerinin nası
 - [Ücretsiz Deneme Erişimi](https://releases.aspose.com/cells/java/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

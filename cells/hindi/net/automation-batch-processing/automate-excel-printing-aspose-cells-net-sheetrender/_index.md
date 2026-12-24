@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells.NET और SheetRender का उपयोग करके एक्सेल शीट प्रिंट करना
 
 ## परिचय
@@ -202,11 +195,3 @@ A5: जबकि `SheetRender` एक्सेल शीट के लिए ड
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 हमें उम्मीद है कि आपको यह गाइड Aspose.Cells for .NET के साथ अपनी यात्रा में मददगार लगेगी। कोडिंग और प्रिंटिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

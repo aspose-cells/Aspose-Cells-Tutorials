@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel में अंडाकार आकृतियाँ जोड़ें और अनुकूलित करें
 
 ## परिचय
@@ -179,11 +172,3 @@ excelbook.save("YOUR_OUTPUT_DIRECTORY/AddingAnOvalShape_out.xls");
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 इस गाइड का पालन करके, अब आप Java के लिए Aspose.Cells का उपयोग करके कस्टम आकृतियों के साथ अपनी एक्सेल स्प्रेडशीट को बेहतर बनाने के लिए तैयार हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

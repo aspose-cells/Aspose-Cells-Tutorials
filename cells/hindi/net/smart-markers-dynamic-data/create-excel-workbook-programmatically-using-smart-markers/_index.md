@@ -31,10 +31,6 @@ title: स्मार्ट मार्कर्स का उपयोग क
 url: /hi/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Markers का उपयोग करके प्रोग्रामेटिकली Excel वर्कबुक बनाएं
 
 यदि आपको **प्रोग्रामेटिकली Excel वर्कबुक बनानी** है, तो यह गाइड Aspose.Cells .NET के साथ इसे कैसे किया जाए, दिखाता है। आप यह भी जानेंगे **एक ही डेटा स्रोत से कई डिटेल शीट्स कैसे बनाएं** और अंत में **वर्कबुक को xlsx फ़ाइल के रूप में सेव करें** बिना किसी मैनुअल स्टेप के।
@@ -249,8 +245,3 @@ namespace ExcelSmartMarkerDemo
 - [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Create Excel Workbook C# – Insert JSON and Save as XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

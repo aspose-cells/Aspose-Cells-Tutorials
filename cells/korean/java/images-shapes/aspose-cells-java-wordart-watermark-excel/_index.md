@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에 WordArt 워터마크를 추가하는 방법
 
 ## 소개
@@ -235,11 +228,3 @@ workbook.save(outDir + "/AWArtWToWorksheet_out.xls");
 - **무료 체험**: 다음을 통해 평가판 라이센스를 얻으십시오. [Aspose 무료 체험판](https://releases.aspose.com/cells/java/).
 - **임시 면허**: 임시 접근을 요청합니다. [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/).
 - **지원 포럼**: 커뮤니티에 참여하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

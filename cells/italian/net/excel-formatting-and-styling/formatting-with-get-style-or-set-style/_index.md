@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formattazione con Ottieni stile o Imposta stile in Excel
 
 ## Introduzione
@@ -136,11 +130,3 @@ Aspose.Cells supporta principalmente .NET, Java e molti altri linguaggi di progr
 È possibile scorrere le raccolte di celle per applicare stili a più celle contemporaneamente.
 ### Dove posso trovare ulteriore documentazione su Aspose.Cells?
 Ulteriori risorse e documentazione possono essere trovate [Qui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

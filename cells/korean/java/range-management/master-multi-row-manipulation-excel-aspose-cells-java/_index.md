@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 Excel에서 다중 행 조작 마스터하기
 
 ## 소개
@@ -195,11 +188,3 @@ A5: 통합 문서를 Excel에 저장하고 열어서 변경 사항을 시각적�
 - **지원하다**: 문제가 있는 경우 다음을 통해 문의하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
 
 Aspose.Cells for Java에 대한 이해와 역량을 심화할 수 있는 다음 리소스를 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

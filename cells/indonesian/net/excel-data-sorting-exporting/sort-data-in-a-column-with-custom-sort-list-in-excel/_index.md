@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengurutkan Data dalam Kolom dengan Daftar Urutan Kustom di Excel
 
 ## Bevezetés
@@ -144,11 +138,3 @@ Tentu saja! Anda dapat memperoleh lisensi sementara jika Anda ingin menguji fitu
 
 ### Dapatkah saya mengunduh contoh atau dokumentasi untuk Aspose.Cells?
 Ya! Aspose menyediakan dokumentasi dan contoh proyek yang lengkap yang dapat sangat membantu Anda. Lihat [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

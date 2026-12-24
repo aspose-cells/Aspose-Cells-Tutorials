@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Implement Smart Markers & Formulas for Excel Automation
 
 ## Introduction
@@ -210,11 +203,3 @@ By implementing the features covered in this tutorial, you have unlocked powerfu
 - **Download:** Get the latest version from [Aspose Releases](https://releases.aspose.com/cells/java/).
 - **Purchase:** Access different licensing options via [Aspose Purchase](https://purchase.aspose.com/buy).
 - **Free Trial and Temporary License:** Start with a free trial or obtain a temporary license at [Aspose Free Trial](https://releases.aspose.com/cells/java/) and [Temporary License](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

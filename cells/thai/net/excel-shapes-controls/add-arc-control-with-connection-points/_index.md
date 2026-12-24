@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มการควบคุมส่วนโค้งด้วยจุดเชื่อมต่อ
 
 ## การแนะนำ
@@ -115,11 +109,3 @@ Aspose.Cells เป็นไลบรารี .NET อันทรงพลั�
 คุณสามารถสร้างและจัดการรูปแบบ Excel ต่างๆ รวมถึง XLS, XLSX, CSV และอื่นๆ อีกมากมาย
 ### มีการสนับสนุนด้านเทคนิคสำหรับ Aspose.Cells หรือไม่
 แน่นอน! คุณสามารถเข้าถึง [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) เพื่อขอความช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

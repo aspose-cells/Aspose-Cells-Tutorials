@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anteprima interruzione di pagina del foglio di lavoro
 
 ## Introduzione
@@ -47,7 +41,6 @@ using Aspose.Cells;
 ### Crea un nuovo file C#
 
 Apri Visual Studio o l'IDE e crea un nuovo file C#, se non l'hai già fatto. È qui che scriveremo il codice di implementazione.
-
 
 Ora analizziamo passo dopo passo il codice per abilitare l'anteprima delle interruzioni di pagina nei file Excel.
 
@@ -135,11 +128,3 @@ Assolutamente! Puoi ottenere assistenza tramite [Forum di supporto di Aspose](ht
 
 ### Posso applicare anteprime delle interruzioni di pagina a più fogli di lavoro?
 Sì, puoi scorrere i fogli di lavoro della tua cartella di lavoro e applicare la stessa proprietà a ciascuno di essi singolarmente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

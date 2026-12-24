@@ -53,10 +53,6 @@ title: 如何在 Excel 中使用 Java 关闭自动筛选 – 完整指南
 url: /zh/java/spreadsheet-automation/how-to-turn-off-auto-filter-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 Java 关闭自动筛选 – 完整指南
 
 是否曾想过 **如何在不手动打开文件的情况下关闭 Excel 工作簿中的自动筛选**？你并不是唯一有此需求的人。在许多自动化流水线中，我们需要 *删除自动筛选的 Excel 行*、清除下拉箭头，或仅仅交付一份干净的报告副本。好消息是，只需几行 Java 代码，就能在任意表格上禁用筛选，得到一份整洁的电子表格，随时可供分发。
@@ -235,7 +231,6 @@ A: 可以。Aspose.Cells 是纯 Java 库，无需安装 Excel。
 
 祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式，每篇都提供完整可运行的代码示例和逐步说明。
@@ -243,8 +238,3 @@ A: 可以。Aspose.Cells 是纯 Java 库，无需安装 Excel。
 - [How to Filter Blank Cells in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [Get Hidden Row Indices After Refreshing Auto Filter in Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

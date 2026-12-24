@@ -21,10 +21,6 @@ title: 如何在 HTML 中嵌入字型 – 使用 C# 將 Excel 轉換為 HTML
 url: /zh-hant/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 HTML 中嵌入字型 – 使用 C# 將 Excel 轉換為 HTML
 
 有沒有想過 **how to embed fonts in HTML**，讓你的 Excel 轉 HTML 的結果像素完美？你並不是唯一的疑問。當你將活頁簿匯出為 HTML 時，預設會參考系統字型，若機器未安裝這些字型就會導致版面崩壞。
@@ -199,8 +195,3 @@ class EmbedFontsDemo
 試試看，微調選項，讓嵌入的字型幫你完成繁重工作。若遇到任何問題，歡迎留言——祝開發愉快！
 
 ![如何在 HTML 中嵌入字型範例](https://example.com/images/embed-fonts.png "如何在 HTML 中嵌入字型")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

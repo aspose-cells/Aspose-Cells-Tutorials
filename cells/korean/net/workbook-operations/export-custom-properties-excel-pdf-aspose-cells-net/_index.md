@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel에서 PDF로 사용자 지정 속성을 내보내는 방법
 
 ## 소개
@@ -207,11 +200,3 @@ pdfSaveOpt.CustomPropertiesExport = Rendering.PdfCustomPropertiesExport.Standard
 - **다운로드**: Aspose.Cells에 액세스 [출시 페이지](https://releases.aspose.com/cells/net/)
 - **구매 및 체험**: 무료 평가판을 받거나 다음을 통해 라이센스를 구매하세요. [구매 링크](https://purchase.aspose.com/buy)
 - **지원하다**: 도움이 필요하신가요? 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

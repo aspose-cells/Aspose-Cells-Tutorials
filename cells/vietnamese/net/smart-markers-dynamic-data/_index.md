@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Smart Markers trong Aspose.Cells cho dữ liệu động
 
 ## Giới thiệu
@@ -120,10 +116,3 @@ Mở khóa sức mạnh của Aspose.Cells. Tìm hiểu cách triển khai mản
 ### [Chèn placeholder smart marker vào Excel bằng C#](./insert-smart-marker-placeholder-in-excel-with-c/)
 
 ### [Cách lặp lại trang tính trong Excel bằng SmartMarkerProcessor](./how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-táblázatok tartományokká konvertálása Aspose.Cells Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -174,12 +167,3 @@ Fedezze fel további információit ezekkel az erőforrásokkal:
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Használd ki az Aspose.Cells-t Java projektjeidhez, és egyszerűsítsd az Excel fájlok kezelését még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

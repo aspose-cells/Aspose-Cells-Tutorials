@@ -37,10 +37,6 @@ title: Come esportare Excel in PowerPoint con Java
 url: /it/java/excel-import-export/how-to-export-excel-to-powerpoint-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come esportare Excel in PowerPoint con Java
 
 Se hai bisogno di **esportare Excel in PowerPoint**, questo tutorial ti mostra una soluzione Java pulita. Usando **Aspose.Cells Java** puoi preservare la formattazione dei grafici e abilitare **caselle di testo modificabili** nel file PPTX generato.
@@ -191,8 +187,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come creare e configurare caselle di testo in Excel usando Aspose.Cells Java per una presentazione dati migliorata](/cells/english/java/images-shapes/create-text-boxes-excel-aspose-cells-java/)
 - [Come esportare i grafici Excel come SVG usando Aspose.Cells Java per grafica vettoriale scalabile](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Come esportare un foglio di lavoro Excel in PNG usando Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

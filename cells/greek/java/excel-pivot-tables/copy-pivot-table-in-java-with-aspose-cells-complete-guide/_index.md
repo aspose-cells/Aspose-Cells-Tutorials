@@ -79,10 +79,6 @@ title: Αντιγραφή Πίνακα Συγκεντρωτικών Στοιχε
 url: /el/java/excel-pivot-tables/copy-pivot-table-in-java-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή Πίνακα Pivot σε Java με Aspose.Cells – Πλήρης Οδηγός
 
 Έχετε ποτέ χρειαστεί να **αντιγράψετε πίνακα pivot** από ένα αρχείο Excel σε άλλο αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι. Σε πολλές αλυσίδες αναφορών πρέπει να μεταφέρουμε μια σύνοψη που βασίζεται σε pivot από ένα κύριο βιβλίο εργασίας σε ένα ελαφρύ αρχείο για διανομή, και η χειροκίνητη εκτέλεση είναι επίπονη.  
@@ -284,7 +280,6 @@ A: Το βιβλίο εργασίας προέλευσης ανοίγεται σ
 
 ![Διάγραμμα αντιγραφής πίνακα pivot που δείχνει τα βιβλία εργασίας προέλευσης και προορισμού](https://example.com/images/copy-pivot-table-diagram.png)
 
-
 ## What Should You Learn Next?
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικά θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -292,8 +287,3 @@ A: Το βιβλίο εργασίας προέλευσης ανοίγεται σ
 - [Πώς να ενημερώσετε την πηγή πίνακα Pivot του Excel με Aspose.Cells για Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Βελτιστοποίηση φόρτωσης πίνακα Pivot σε Java χρησιμοποιώντας Aspose.Cells: Ένας ολοκληρωμένος οδηγός](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [Διαχείριση πίνακα Pivot του Excel με Aspose.Cells Java: Ένας ολοκληρωμένος οδηγός](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie einen Versionsprüfer für Aspose.Cells in C#: Ein umfassender Leitfaden
 
 ## Einführung
@@ -147,11 +140,3 @@ Dieses Tutorial behandelte die Einrichtung und Verwendung eines Versionsprüfers
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser umfassenden Anleitung können Sie Aspose.Cells für .NET nahtlos in Ihre Projekte integrieren und ein robustes System aufrechterhalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

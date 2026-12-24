@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurieren der Eigenschaft „Link zur Inhaltsdokumenteigenschaft“ in .NET
 
 ## Einführung
@@ -152,11 +146,3 @@ Ja, aber die kostenlose Version hat Einschränkungen. Sie können eine [vorläuf
 
 ### Kann ich diese Funktion mit anderen Dokumentformaten wie CSV verwenden?
 Nein, diese Funktion ist speziell für Excel-Dateien, da CSV-Dateien keine benutzerdefinierten Dokumenteigenschaften unterstützen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

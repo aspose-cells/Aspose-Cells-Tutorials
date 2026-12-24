@@ -52,10 +52,6 @@ title: แปลง docx เป็น svg – คู่มือเต็มส�
 url: /th/net/conversion-and-rendering/convert-docx-to-svg-full-guide-for-saving-word-as-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลง docx เป็น svg – คู่มือขั้นตอนเต็ม
 
 เคยสงสัยไหมว่า **แปลง docx เป็น svg** อย่างไรโดยไม่ต้องพึ่งพาเครื่องมือของบุคคลที่สาม? คุณไม่ได้เป็นคนเดียวที่มีคำถามนี้ นักพัฒนาหลายคนต้องการแปลงไฟล์ Word ให้เป็น SVG ที่สะอาดและขยายได้สำหรับกราฟิกบนเว็บ และวิธีการทำจริง ๆ นั้นค่อนข้างตรงไปตรงมาด้วย Aspose.Words for .NET
@@ -267,8 +263,3 @@ Successfully converted docx to svg → YOUR_DIRECTORY\var.svg
 - [วิธีสร้างและบันทึก Excel Workbook เป็น SVG ด้วย Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [วิธีแปลงแผนภูมิ Excel เป็น SVG ด้วย Aspose.Cells ใน Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [วิธีส่งออกแผนภูมิ Excel เป็น SVG ด้วย Aspose.Cells Java สำหรับกราฟิกเวกเตอร์ขยายได้](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

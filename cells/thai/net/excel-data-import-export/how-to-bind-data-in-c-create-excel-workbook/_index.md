@@ -22,10 +22,6 @@ title: วิธีผูกข้อมูลใน C# – สร้าง Exce
 url: /th/net/excel-data-import-export/how-to-bind-data-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีผูกข้อมูลใน C# – สร้าง Excel Workbook
 
 เคยสงสัย **วิธีผูกข้อมูล** ไปยังแผนภูมิใน C# โดยไม่ต้องบิดผมจนเสียหัวไหม? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาจำนวนมากมักเจออุปสรรคเมื่อจำเป็นต้องสร้างไฟล์ Excel แบบโปรแกรมที่ดูเหมือนไฟล์ที่พวกเขาสร้างด้วยมือ  
@@ -188,8 +184,3 @@ class WaterfallDemo
 พร้อมก้าวต่อไปหรือยัง? ลองเพิ่ม Series หลายชุด, ทดลองแผนภูมิแบบ stacked, หรืออัตโนมัติการสร้างรายงานรายเดือนที่ส่งอีเมลให้ผู้มีส่วนได้ส่วนเสีย ความเป็นไปได้ไม่มีที่สิ้นสุดเมื่อคุณเชี่ยวชาญการอัตโนมัติ Excel ด้วย Aspose.Cells
 
 Happy coding, and may your spreadsheets always render perfectly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

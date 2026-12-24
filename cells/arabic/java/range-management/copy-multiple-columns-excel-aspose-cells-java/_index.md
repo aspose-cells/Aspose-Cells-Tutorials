@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية نسخ أعمدة متعددة في ورقة عمل Excel باستخدام Aspose.Cells Java
 ## مقدمة
 أعد ترتيب البيانات بكفاءة في Excel باستخدام Aspose.Cells لجافا. يوضح لك هذا الدليل الشامل كيفية أتمتة نسخ أعمدة متعددة داخل ورقة عمل، مما يوفر الوقت ويقلل الأخطاء.
@@ -126,11 +119,3 @@ workbook.save(outDir + "CMultipleColumns_out.xlsx");
 - [تنزيلات تجريبية مجانية](https://releases.aspose.com/cells/java/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

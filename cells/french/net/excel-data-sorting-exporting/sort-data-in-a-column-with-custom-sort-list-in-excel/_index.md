@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trier les données d'une colonne avec une liste de tri personnalisée dans Excel
 
 ## Introduction
@@ -144,11 +138,3 @@ Absolument ! Vous pouvez acquérir une licence temporaire si vous souhaitez tes
 
 ### Puis-je télécharger des exemples ou de la documentation pour Aspose.Cells ?
 Oui ! Aspose fournit une documentation complète et des exemples de projets qui peuvent vous être très utiles. Consultez le [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

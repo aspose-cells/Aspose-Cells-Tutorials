@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มลายน้ำ WordArt ลงในแผนภูมิ Excel โดยใช้ Aspose.Cells .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -191,11 +184,3 @@ using Aspose.Cells.Drawing;
 - [ข้อมูลการทดลองใช้ฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/cells/net/)
 
 เมื่อปฏิบัติตามคำแนะนำนี้แล้ว คุณควรจะเข้าใจอย่างถ่องแท้ถึงวิธีใช้ Aspose.Cells เพื่อเพิ่มลายน้ำ WordArt ในแผนภูมิ Excel โดยใช้ .NET แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

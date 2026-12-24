@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Főkönyvtár és munkafüzet kezelése .NET-ben az Aspose.Cells használatával Excel automatizáláshoz
 
 ## Bevezetés
@@ -196,11 +189,3 @@ Nézd meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) és
 - **Támogatási fórum:** [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
 
 Ezzel az útmutatóval most már felkészülhetsz arra, hogy könyvtárakat hozz létre és kezelj, valamint Excel-munkafüzeteket szabj testre az Aspose.Cells használatával .NET-ben. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

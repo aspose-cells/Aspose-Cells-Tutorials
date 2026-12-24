@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells: Φόρτωση Excel & Ορισμός χρόνου δημιουργίας PDF
 
 ## Εισαγωγή
@@ -172,11 +165,3 @@ workbook.Save(outputDir + "output.pdf", options);
 - **Αγορά:** Αποκτήστε άδεια μέσω [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή & Προσωρινή άδεια χρήσης:** Δοκιμάστε το Aspose.Cells δωρεάν στο [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/cells/net/) και να ζητήσουν προσωρινή άδεια από [Σελίδα Προσωρινής Άδειας Χρήσης Aspose](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** Γίνετε μέλος της κοινότητας στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Arbeitsblatt an GridJS in Python binden – Vollständige Schritt‑für�
 url: /de/python/integration-and-interoperability/bind-worksheet-to-gridjs-in-python-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsblatt an GridJS in Python binden – Vollständige Schritt‑für‑Schritt-Anleitung
 
 Haben Sie sich jemals gefragt, wie man **bind worksheet to GridJS** ohne JavaScript‑Akrobatik bindet? Sie sind nicht allein. Viele Python‑Entwickler benötigen eine schnelle Möglichkeit, ein Excel‑Blatt in eine elegante clientseitige Tabelle zu verwandeln, und die Kombination aus einem `cells`‑Workbook und dem `gridjs`‑Python‑Wrapper macht das zum Kinderspiel.
@@ -207,8 +203,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Excel‑Workbook ohne definierte Namen mit Aspose.Cells für .NET lädt](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Wie man ein Excel‑Workbook lädt und Druckgrößen mit Aspose.Cells für .NET festlegt](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Exportieren von Excel‑Workbook‑ und Arbeitsblatt‑Eigenschaften nach HTML mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

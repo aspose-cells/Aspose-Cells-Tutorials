@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xml 映射操作
 
 ## 介紹
@@ -38,11 +32,3 @@
 了解如何使用 Aspose.Cells for .NET 從 Excel 中的清單物件表取得 XML 路徑。 .NET 開發人員的分步指南。
 ### [使用 Aspose.Cells 查詢對應到 Xml 地圖路徑的儲存格區域](./query-cell-areas-mapped-to-xml-map-path/)
 了解如何使用 Aspose.Cells for .NET 在 Excel 中查詢 XML 對應的儲存格區域。本逐步指南可協助您無縫擷取結構化 XML 資料。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak otwierać i czyścić pliki CSV za pomocą Aspose.Cells dla .NET (manipulacja danymi)
 
 ## Wstęp
@@ -166,11 +159,3 @@ Następne kroki obejmują eksplorację bardziej zaawansowanych funkcji Aspose.Ce
 - **Bezpłatna wersja próbna:** [Rozpocznij](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa:** [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Zadaj pytania](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

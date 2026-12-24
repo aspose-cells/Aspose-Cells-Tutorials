@@ -50,10 +50,6 @@ title: Zmiana rozmiaru czcionki w polu tekstowym w Excelu przy użyciu C# – Ko
 url: /pl/net/excel-shape-text-modifications/change-textbox-font-size-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmienianie rozmiaru czcionki w polu tekstowym w Excelu przy użyciu C# – Kompletny przewodnik
 
 Potrzebujesz **zmienić rozmiar czcionki w polu tekstowym** w arkuszu Excel przy użyciu C#? Jesteś we właściwym miejscu. Niezależnie od tego, czy generujesz raporty, tworzysz pulpit nawigacyjny, czy po prostu dopracowujesz szablon, dostosowanie wyglądu pola tekstowego może sprawić, że Twój arkusz będzie wyglądał znacznie bardziej profesjonalnie.
@@ -252,8 +248,3 @@ Jeśli wolisz szybki podgląd wizualny, wyobraź sobie następujący diagram:
 - [Zmiana rozmiaru czcionki w Excelu](/cells/english/net/working-with-fonts-in-excel/changing-font-size/)
 - [Jak dostosować rozmiar czcionki w komórkach Excela przy użyciu Aspose.Cells .NET | Kompletny przewodnik](/cells/english/net/formatting/customize-font-size-excel-aspose-cells-dotnet/)
 - [Jak ustawić style czcionki w Excelu przy użyciu Aspose.Cells dla .NET (przewodnik krok po kroku)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

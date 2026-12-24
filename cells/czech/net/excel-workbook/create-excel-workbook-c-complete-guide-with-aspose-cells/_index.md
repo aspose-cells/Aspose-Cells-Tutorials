@@ -45,10 +45,6 @@ title: Vytvořte Excel sešit v C# – Kompletní průvodce s Aspose.Cells
 url: /cs/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu C# – Kompletní průvodce s Aspose.Cells
 
 Už jste někdy potřebovali **vytvořit Excel sešit C#** od nuly a přemýšleli, jak vložit živé vzorce, aniž byste museli otevírat Excel? Nejste v tom sami. Ať už budujete reporting engine, generátor faktur nebo jen automatizujete zpracování dat, zvládnutí **psaní Excel vzorců** programově vám ušetří hodiny ruční práce.
@@ -254,8 +250,3 @@ Nebojte se experimentovat a neváhejte zanechat komentář, pokud narazíte na p
 - [Display Formulas in Excel Using Aspose.Cells .NET: A Comprehensive Guide for Efficient Workbook Management](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

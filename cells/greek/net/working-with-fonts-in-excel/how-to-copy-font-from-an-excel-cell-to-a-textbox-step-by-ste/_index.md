@@ -28,10 +28,6 @@ title: Πώς να αντιγράψετε τη γραμματοσειρά από
 url: /el/net/working-with-fonts-in-excel/how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να αντιγράψετε τη γραμματοσειρά από ένα κελί Excel σε ένα TextBox – Πλήρες C# Tutorial
 
 Έχετε ποτέ χρειαστεί να **αντιγράψετε τη γραμματοσειρά** από ένα κελί λογιστικού φύλλου και να κάνετε ένα UI text box να φαίνεται ακριβώς το ίδιο; Δεν είστε ο μόνος. Σε πολλά εργαλεία αναφοράς ή προσαρμοσμένα dashboards, θα βρείτε τον εαυτό σας να αντλεί δεδομένα από το Excel και στη συνέχεια προσπαθεί να διατηρήσει την οπτική πιστότητα—συγγενή γραμματοσειράς, μέγεθος και χρώμα—ακέραια.  
@@ -261,8 +257,3 @@ notesTextBox.Style["color"] = hex; // for web‑based grids
 Έχετε περισσότερες ερωτήσεις; Αφήστε ένα σχόλιο ή εξερευνήστε συναφή θέματα όπως “dynamic Excel‑to‑UI binding” και “theme‑aware colour conversion”. Καλή προγραμματιστική!
 
 ![παράδειγμα αντιγραφής γραμματοσειράς](placeholder-image.jpg "πώς να αντιγράψετε τη γραμματοσειρά από κελί Excel σε TextBox")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

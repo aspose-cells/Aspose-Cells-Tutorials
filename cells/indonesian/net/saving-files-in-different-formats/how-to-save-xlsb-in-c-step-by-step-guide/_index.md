@@ -22,10 +22,6 @@ title: Cara Menyimpan XLSB di C# – Panduan Langkah demi Langkah
 url: /id/net/saving-files-in-different-formats/how-to-save-xlsb-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan XLSB di C# – Tutorial Pemrograman Lengkap
 
 Pernah bertanya‑tanya **cara menyimpan XLSB di C#** tanpa harus berurusan dengan aliran file tingkat‑rendah? Anda tidak sendirian. Dalam banyak aplikasi korporat kita memerlukan workbook biner yang kompak, dan cara tercepat adalah membiarkan sebuah pustaka menangani pekerjaan berat tersebut.
@@ -158,8 +154,3 @@ Kami telah membahas semua yang perlu Anda ketahui tentang **cara menyimpan XLSB 
 Langkah selanjutnya? Coba tambahkan lebih banyak worksheet, isi sel dengan data, atau bereksperimen dengan tipe properti lain (tanggal, angka, Boolean). Anda juga dapat menjelajahi teknik **menulis Excel C#** untuk grafik, formula, atau proteksi kata sandi—semua dibangun di atas objek `Workbook` yang sama seperti yang kami gunakan di sini.
 
 Punya pertanyaan lebih lanjut tentang otomatisasi Excel, atau ingin melihat cara menyisipkan gambar dalam XLSB? Tinggalkan komentar, dan selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

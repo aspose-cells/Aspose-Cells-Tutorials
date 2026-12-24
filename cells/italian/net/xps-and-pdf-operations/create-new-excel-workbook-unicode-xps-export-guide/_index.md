@@ -63,10 +63,6 @@ title: Crea una nuova cartella di lavoro Excel – Guida all’esportazione Unic
 url: /it/net/xps-and-pdf-operations/create-new-excel-workbook-unicode-xps-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Nuova Cartella di Lavoro Excel – Guida all'Esportazione Unicode & XPS
 
 Ti sei mai chiesto come **create new excel workbook** possa gestire caratteri complessi e allo stesso tempo essere stampabile come file XPS? Non sei l'unico. Molti sviluppatori si trovano in difficoltà quando devono memorizzare un glifo Unicode — ad esempio un kanji giapponese con un selettore di variante — all'interno di una cella Excel, per poi esportarlo come documento XPS ad alta fedeltà.  
@@ -241,14 +237,8 @@ Hai una domanda o un caso d'uso interessante? Lascia un commento qui sotto, e bu
 
 ![Screenshot dell'output XPS che mostra il carattere Unicode speciale – create new excel workbook](/images/xps-unicode-output.png)
 
-
 ## Cosa Dovresti Imparare Dopo?
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑by‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

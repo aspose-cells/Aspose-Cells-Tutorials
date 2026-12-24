@@ -28,10 +28,6 @@ title: Créer un classeur maître‑détail avec le Smart Marker d’Aspose.Cell
 url: /fr/net/smart-markers-dynamic-data/create-master-detail-workbook-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur maître‑détail avec Aspose.Cells Smart Marker
 
 Vous avez déjà eu besoin de **créer un classeur maître‑détail** mais vous êtes resté bloqué au moment où vous devez dupliquer les feuilles pour chaque ligne de données ? Vous n'êtes pas le seul. Dans de nombreux scénarios de reporting, vous vous retrouvez à écrire du VBA répétitif ou à copier‑coller manuellement, ce qui est à la fois source d’erreurs et chronophage.  
@@ -270,8 +266,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Créer un classeur Excel avec Aspose.Cells en Java : guide étape par étape](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Manipulation avancée de fichiers Excel avec Aspose.Cells pour Java | Guide des opérations sur les classeurs](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Automatisation Excel avec Aspose.Cells Java : création de classeur maître et visibilité des colonnes/ligne](/cells/english/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

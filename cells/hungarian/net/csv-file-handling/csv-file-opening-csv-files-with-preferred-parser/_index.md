@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSV-fájlok megnyitása az előnyben részesített elemzővel
 
 ## Bevezetés
@@ -134,11 +128,3 @@ Beállíthatja a `Encoding` tulajdona `TxtLoadOptions` bármilyen kódolási sé
 A dátumformátumot egyéni elemzővel adhatja meg, biztosítva a dátumértékek helyes elemzését.
 ### Menthetem a munkafüzetet más formátumban is?
 Igen, az Aspose.Cells lehetővé teszi a munkafüzet mentését különböző formátumokban, például XLSX, CSV, PDF és egyebekben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

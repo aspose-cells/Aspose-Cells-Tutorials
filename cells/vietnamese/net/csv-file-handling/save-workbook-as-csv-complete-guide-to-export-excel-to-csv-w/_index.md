@@ -38,10 +38,6 @@ title: Lưu Sổ làm việc dưới dạng CSV – Hướng dẫn toàn diện 
 url: /vi/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Workbook dưới dạng CSV – Hướng dẫn đầy đủ xuất Excel sang CSV với kiểm soát chữ số
 
 Bạn đã bao giờ tự hỏi **cách giới hạn đầu ra CSV** khi xuất một workbook Excel chưa? Có thể bạn đã thử **ghi số vào ô** và file CSV kết quả trông lộn xộn, với hàng loạt chữ số thập phân không cần thiết. Tin tốt là với Aspose.Cells bạn có thể **lưu workbook dưới dạng CSV** đồng thời kiểm soát chính xác số chữ số có nghĩa. Trong tutorial này chúng ta sẽ đi qua từng bước, từ tạo workbook đến cấu hình `CsvSaveOptions` để file chứa đúng dữ liệu bạn muốn.
@@ -205,8 +201,3 @@ Các tutorial sau đây liên quan chặt chẽ tới các kỹ thuật đã tr�
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

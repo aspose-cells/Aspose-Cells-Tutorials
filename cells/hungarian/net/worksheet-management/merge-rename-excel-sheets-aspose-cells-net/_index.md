@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-táblázatok egyesítése és átnevezése az Aspose.Cells for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -176,11 +169,3 @@ Készen áll a kezdésre? Alkalmazza ezt a megoldást a következő projektjébe
 - **Ingyenes próbaverzió és ideiglenes licenc**: Ingyenes próbaverziókhoz férhet hozzá, és ideiglenes tesztelési licenceket igényelhet a megfelelő oldalakon.
 
 Ennek az oktatóanyagnak a követésével most már könnyedén kezelhetsz összetett Excel fájlműveleteket az Aspose.Cells for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

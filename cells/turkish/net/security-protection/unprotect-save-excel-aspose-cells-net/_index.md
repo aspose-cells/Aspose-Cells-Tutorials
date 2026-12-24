@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET'te Ustalaşma: Excel Çalışma Kitaplarının Korumasını Kaldırma ve Kaydetme
 
 ## giriiş
@@ -172,11 +165,3 @@ Sonraki adımlar, hücreleri biçimlendirme veya Aspose.Cells kullanarak grafikl
 - **Geçici Lisans:** Tam özellikli erişim için geçici bir lisans talep edin [Burada](https://purchase.aspose.com/temporary-license/)
 
 Bu kılavuzla artık Aspose.Cells for .NET'i kullanarak Excel dosyalarını güvenle işleyebilecek donanıma sahipsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

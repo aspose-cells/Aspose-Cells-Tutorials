@@ -50,10 +50,6 @@ title: คัดลอก Pivot Table ใน C# ด้วย Aspose.Cells – �
 url: /th/net/pivot-tables/copy-pivot-table-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอก Pivot Table ใน C# ด้วย Aspose.Cells – คู่มือฉบับสมบูรณ์
 
 หากคุณต้องการ **copy pivot table** จากตำแหน่งหนึ่งไปยังอีกตำแหน่งหนึ่งในไฟล์ Excel โดยใช้ C# บทแนะนำนี้จะแสดงวิธีทำ คุณจะได้เห็นวิธีแก้ไขที่กระชับและครบถ้วนตั้งแต่การโหลดเวิร์กบุ๊ก การทำสำเนา pivot table และการรักษารายละเอียดการจัดรูปแบบทั้งหมด
@@ -204,8 +200,3 @@ The following tutorials cover closely related topics that build on the technique
 - [สร้าง Excel Workbook ใหม่ – คัดลอก & ทำสำเนา Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [สร้าง Pivot Table ใน Excel ด้วย Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [เปลี่ยนรูปแบบ Pivot Table ของ Excel อย่างมีประสิทธิภาพโดยใช้ Aspose.Cells for .NET](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

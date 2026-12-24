@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengelola Rentang Bernama di Excel
 
 ## Bevezetés
@@ -32,11 +26,3 @@ Ada kalanya rentang bernama menjadi usang atau hanya memenuhi buku kerja Anda. U
 Pelajari cara menyalin rentang bernama di Excel menggunakan Aspose.Cells untuk .NET dengan panduan langkah demi langkah terperinci kami. Sempurna untuk pemula.
 ### [Hapus Rentang Bernama di Excel](./remove-named-range/)
 Pelajari cara menghapus rentang bernama di Excel menggunakan Aspose.Cells untuk .NET dengan petunjuk langkah demi langkah yang terperinci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

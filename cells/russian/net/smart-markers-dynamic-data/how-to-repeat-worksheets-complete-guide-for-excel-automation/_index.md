@@ -77,10 +77,6 @@ title: Как повторять листы — Полное руководст�
 url: /ru/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как дублировать листы — Полное руководство по автоматизации Excel
 
 Когда‑нибудь задумывались **как дублировать листы** в файле Excel без ручного копирования их один за другим? Вы не одиноки. Во многих сценариях отчётности у вас есть лист‑шаблон, который нужно дублировать для каждого месяца, отдела или любого другого фрагмента данных. Хорошая новость? С несколькими строками C# вы можете **автоматически генерировать динамические листы Excel**, позволяя книге расти вместе с вашими данными.
@@ -246,8 +242,3 @@ namespace ExcelWorksheetRepeater
 - [Создание динамических Excel‑отчётов с помощью Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Как объединять и переименовывать листы Excel с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Как объединять листы в Excel с помощью Aspose.Cells для .NET: полное руководство](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

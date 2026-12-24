@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 实现 Excel 自动筛选器“EndsWith”
 
 在当今数据驱动的世界中，高效地过滤和管理海量数据集对于企业和开发人员都至关重要。无论您是在处理财务报告还是销售分析，拥有合适的工具都能显著简化您的工作流程。Excel 自动筛选功能是此领域的一项强大功能，它允许用户根据特定条件无缝地筛选数据。在本教程中，我们将深入探讨如何使用 Aspose.Cells for .NET（一个强大的库，可简化 Excel 文件的编程操作）实现“EndsWith”筛选器。
@@ -156,11 +149,3 @@ workbook.Save("outSourceSampleCountryNames.xlsx");
 - **免费试用**：从免费版本开始 [Aspose 版本](https://releases.aspose.com/cells/net/)
 - **临时执照**：通过临时许可证申请完整功能访问权限 [Aspose临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**：加入社区并提出问题 [Aspose 论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

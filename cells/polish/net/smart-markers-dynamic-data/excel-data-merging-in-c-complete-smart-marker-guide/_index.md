@@ -67,10 +67,6 @@ title: Łączenie danych Excel w C# – Kompletny przewodnik po Smart Marker
 url: /pl/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # scalanie danych Excel w C# – Kompletny przewodnik po Smart Marker
 
 Kiedykolwiek potrzebowałeś wykonać **scalanie danych Excel** w C# bez pisania żmudnych pętli? Nie jesteś jedyny — programiści ciągle pytają: *„Jak scalić zagnieżdżone kolekcje w jednym skoroszycie i jednocześnie zachować przejrzysty arkusz szczegółów?”* Dobra wiadomość jest taka, że silnik **Smart Marker** Aspose.Cells radzi sobie z tym za Ciebie, a ten przewodnik poprowadzi Cię krok po kroku.
@@ -269,17 +265,10 @@ Masz pytania lub trudny kształt danych, z którym walczysz? zostaw komentarz po
 
 ---
 
-
 ## Co powinieneś nauczyć się dalej?
-
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Aspose.Cells Java: Mastering Excel Workbook Connections for Data Integration and Analysis](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

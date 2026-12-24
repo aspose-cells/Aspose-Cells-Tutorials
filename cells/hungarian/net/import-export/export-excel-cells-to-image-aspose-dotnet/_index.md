@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel cellák exportálása képfájlba az Aspose.Cells .NET segítségével
 
 ## Hogyan exportálhatunk cellatartományt egy Excel munkalapból egy képbe az Aspose.Cells .NET használatával
@@ -194,12 +187,3 @@ Fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) r
 - **Támogatás**: [Aspose Fórumok](https://forum.aspose.com/c/cells/9)
 
 Ennek a technikának az elsajátításával most már könnyedén és pontosan tudod kezelni a speciális Excel adatexportálási feladatokat. Jó programozást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

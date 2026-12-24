@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Δημιουργία καταλόγου και μορφοποίηση σχημάτων στο Excel με το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -222,11 +215,3 @@ com.aspose.cells.Workbook.save(workbook, outputDir + "/book1.out.xls"); // Απ�
 
 3. **Μπορώ να προσαρμόσω το στυλ παύλας πέρα από τις προκαθορισμένες επιλογές στο Aspose.Cells;**
    - Ενώ υπάρχουν τυπικά στυλ όπως συμπαγή ή διακεκομμένη, οι προσαρμογές ενδέχεται να απαιτούν πρόσθετη λογική εκτός των ενσωματωμένων μεθόδων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

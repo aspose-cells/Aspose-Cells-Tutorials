@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استيراد جدول بيانات إلى ورقة عمل Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -184,12 +177,3 @@ workbook.Save(outputDir + "output.xls");
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 
 إذا كان لديك أي أسئلة، تواصل معنا على [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).برمجة سعيدة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

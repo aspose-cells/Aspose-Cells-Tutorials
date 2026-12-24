@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να διαγράψετε κενές στήλες στο Excel χρησιμοποιώντας το Aspose.Cells Java
 
 Στο σημερινό περιβάλλον που βασίζεται σε δεδομένα, η αποτελεσματική διαχείριση υπολογιστικών φύλλων είναι ζωτικής σημασίας τόσο για τις επιχειρήσεις όσο και για τους προγραμματιστές. Ο καθαρισμός των δεδομένων με την αφαίρεση περιττών κενών στηλών μπορεί να βελτιώσει σημαντικά την οργάνωση των αρχείων Excel. Αυτός ο ολοκληρωμένος οδηγός θα σας δείξει πώς να χρησιμοποιείτε το Aspose.Cells με Java για να εξαλείψετε απρόσκοπτα αυτούς τους αχρησιμοποίητους χώρους.
@@ -161,12 +154,3 @@ workbook.save(dataDir + "DBlankColumns_out.xlsx");
 - **Αγορά και Άδεια Χρήσης:** Μάθετε περισσότερα σχετικά με τις επιλογές αγοράς στο [Αγορά Aspose](https://purchase.aspose.com/buy) ή να λάβετε προσωρινή άδεια από [Σελίδα Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/).
 - **Δωρεάν δοκιμή:** Ξεκινήστε με μια δωρεάν δοκιμή για να δοκιμάσετε λειτουργίες από το [Σελίδα κυκλοφοριών](https://releases.aspose.com/cells/java/)
 - **Υποστήριξη:** Ασχοληθείτε με την υποστήριξη της κοινότητας σχετικά με [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

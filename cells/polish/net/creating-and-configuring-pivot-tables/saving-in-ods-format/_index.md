@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisywanie tabeli przestawnej w formacie ODS programowo w .NET
 
 ## Wstęp
@@ -133,11 +127,3 @@ Obsługuje wiele formatów, w tym XLSX, XLS, ODS, PDF i wiele innych.
 Pomoc można znaleźć na [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
 ### Czy jest dostępna licencja tymczasowa?
 Tak, możesz ubiegać się o tymczasową licencję za pośrednictwem witryny Aspose [Tutaj](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

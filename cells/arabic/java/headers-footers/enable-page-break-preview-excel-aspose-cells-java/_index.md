@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تمكين معاينة فواصل الصفحات في Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -192,11 +185,3 @@ workbook.save(dataDir + "PageBreakPreview_out.xls");
 - **النسخة التجريبية المجانية والترخيص المؤقت:** اختبر الميزات باستخدام نسخة تجريبية مجانية أو ترخيص مؤقت في [هذا الرابط](https://releases.aspose.com/cells/java/)
 
 مع هذا الدليل الشامل، أنت جاهز تمامًا لاستخدام Aspose.Cells لجافا لتمكين معاينات فواصل الصفحات بفعالية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creazione e salvataggio di cartelle di lavoro Excel con Aspose.Cells per .NET
 
 La creazione e la gestione di cartelle di lavoro di Excel a livello di programmazione è fondamentale per gli sviluppatori che si occupano di attività di gestione dei dati. **Aspose.Cells per .NET** semplifica questo processo, consentendo di automatizzare facilmente la creazione e la manipolazione delle cartelle di lavoro. Questo tutorial ti guiderà nell'utilizzo di Aspose.Cells per creare una nuova cartella di lavoro, aggiungere controlli etichetta, configurare le proprietà e salvare il documento in modo efficiente.
@@ -161,11 +154,3 @@ Per migliorare ulteriormente le tue competenze, esplora le funzionalità aggiunt
 - [Ottieni una prova gratuita](https://releases.aspose.com/cells/net/)
 - [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

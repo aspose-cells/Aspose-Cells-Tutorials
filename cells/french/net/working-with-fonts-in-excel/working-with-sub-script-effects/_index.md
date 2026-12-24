@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Travailler avec les effets de sous-script dans Excel
 
 ## Introduction
@@ -108,11 +102,3 @@ Aspose.Cells propose un essai gratuit, mais pour une utilisation prolongée, vou
 Vous pouvez trouver de l'aide et poser des questions sur le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
 ### Comment obtenir une licence temporaire pour Aspose.Cells ?
 Vous pouvez demander un permis temporaire via le [Page de licence temporaire](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

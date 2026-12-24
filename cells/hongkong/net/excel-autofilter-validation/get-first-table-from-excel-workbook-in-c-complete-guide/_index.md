@@ -31,10 +31,6 @@ title: 在 C# 中從 Excel 活頁簿取得第一個表格 – 完整指南
 url: /zh-hant/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Excel 工作簿中取得第一個表格（C#） – 完整指南
 
 是否曾需要在 C# 中 **get first table**（取得第一個表格）自 Excel 工作簿，但不確定如何去除那惱人的 AutoFilter 列？你並不孤單。許多開發者在匯入試算表以進行報告或資料遷移時，都會遇到相同的障礙。  
@@ -281,8 +277,3 @@ package.SaveAs(new FileInfo(outputPath));
 - [如何在 Excel 中使用 Aspose.Cells for .NET 實作 AutoFilter（資料分析指南）](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [如何使用 Aspose.Cells for .NET 實作 Excel Autofilter 'EndsWith'](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
 - [如何在 Aspose.Cells .NET 中使用 Autofilter Not Contains 進行 Excel 資料分析](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

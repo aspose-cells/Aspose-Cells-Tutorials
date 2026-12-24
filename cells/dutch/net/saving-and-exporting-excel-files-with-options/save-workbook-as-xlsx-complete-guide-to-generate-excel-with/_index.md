@@ -30,10 +30,6 @@ title: Werkmap opslaan als XLSX – Complete gids voor het genereren van Excel m
 url: /nl/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx-complete-guide-to-generate-excel-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkboek opslaan als XLSX – Complete gids voor het genereren van Excel met gegevens
 
 Heb je ooit **save workbook as XLSX** moeten doen, maar wist je niet welke API‑aanroepen het bestand daadwerkelijk naar schijf schrijven? Je bent niet de enige. Of je nu een rapportagedashboard bouwt of een één‑klik exportknop, het beheersen van **generate Excel with data** is een onmisbare vaardigheid voor elke .NET‑ontwikkelaar.
@@ -190,8 +186,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Dynamische Excel‑rapporten genereren met Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Excel‑werkboeken automatiseren met Aspose.Cells .NET: Smart Markers gebruiken voor efficiënte gegevensverwerking](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Excel‑werkboek maken en opslaan als PDF in ASP.NET met Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

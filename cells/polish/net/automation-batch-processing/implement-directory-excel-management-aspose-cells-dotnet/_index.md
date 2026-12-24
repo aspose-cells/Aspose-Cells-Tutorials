@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie zarządzania katalogami i programem Excel za pomocą Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -180,11 +173,3 @@ Poznaj zaawansowane funkcje Aspose.Cells, takie jak tworzenie wykresów, importo
 - **Pobierać:** [Pobierz Aspose.Cells dla .NET](https://releases.aspose.com/cells/net/)
 - **Zakup i wersja próbna:** Zapoznaj się z opcjami zakupu lub pobierz bezpłatną wersję próbną na stronie [Strona zakupu Aspose](https://purchase.aspose.com/buy)
 - **Licencja tymczasowa:** Złóż wniosek o tymczasową licencję na [Strona Aspose'a](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσαρμογή ρυθμίσεων μορφοποίησης μιας στήλης
 
 ## Εισαγωγή
@@ -127,11 +121,3 @@ workbook.Save(dataDir + "book1.out.xls");
 Ναι, το Aspose.Cells για .NET υποστηρίζει τόσο το .NET Framework όσο και το .NET Core.
 ### Μπορώ να δοκιμάσω το Aspose.Cells πριν το αγοράσω;  
 Ναι, μπορείτε να αποκτήσετε ένα [δωρεάν δοκιμή](https://releases.aspose.com/) ή να ζητήσετε ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

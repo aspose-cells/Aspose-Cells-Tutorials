@@ -62,12 +62,6 @@ url: /id/java/automation-batch-processing/aspose-cells-java-smart-markers-excel-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Smart Markers: Mengotomatiskan Excel dengan Java
 
 ## Pendahuluan
@@ -275,12 +269,3 @@ J: Pastikan nama marker persis cocok dengan nama sumber data dan sintaks marker 
 - [Menguasai Aspose.Cells Java: Implementasi Smart Markers & Formula untuk Otomatisasi Excel](/cells/java/formulas-functions/aspose-cells-java-smart-markers-formulas/)
 - [Menguasai Aspose.Cells Java: Membuat Workbook & Memanfaatkan Smart Markers untuk Manipulasi Data](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)
 - [Membuat Laporan Excel Dinamis Menggunakan Aspose.Cells Java dan Smart Markers](/cells/java/templates-reporting/dynamic-excel-reports-aspose-cells-java-smart-markers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

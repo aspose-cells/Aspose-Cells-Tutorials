@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 保護整個工作表
 
 ## 介紹
@@ -90,11 +84,3 @@ fstream.Close();
 您可以循環遍歷工作簿中的工作表並對每個工作表單獨套用保護。
 ### 如何測試工作表是否受到保護？  
 您可以使用以下方式檢查工作表是否受保護 `IsProtected` 的財產 `Worksheet` 班級。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

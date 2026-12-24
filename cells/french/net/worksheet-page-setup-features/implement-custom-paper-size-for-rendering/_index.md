@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implémenter un format de papier personnalisé dans la feuille de calcul pour le rendu
 
 ## Introduction
@@ -95,11 +89,3 @@ Vous pouvez enregistrer votre classeur dans différents formats, notamment XLSX,
 Aspose.Cells propose un essai gratuit ; cependant, l'achat d'une licence est requis pour une utilisation continue au-delà de la période d'essai. Vous pouvez en savoir plus. [ici](https://purchase.aspose.com/buy).
 ### Où puis-je obtenir de l’aide si je rencontre des problèmes ?
 Vous pouvez obtenir du soutien et vous engager avec la communauté sur le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

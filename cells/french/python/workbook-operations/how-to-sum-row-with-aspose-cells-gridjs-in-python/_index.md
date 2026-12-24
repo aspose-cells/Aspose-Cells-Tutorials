@@ -68,10 +68,6 @@ title: Comment additionner une ligne avec Aspose.Cells GridJs en Python
 url: /fr/python/workbook-operations/how-to-sum-row-with-aspose-cells-gridjs-in-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment additionner une ligne avec Aspose.Cells GridJs en Python
 
 Vous vous êtes déjà demandé **comment additionner une ligne** dans une feuille Excel massive sans bloquer le navigateur ? Vous n'êtes pas seul — les grilles de données volumineuses peuvent devenir lentes en un instant. Bonne nouvelle ? Avec Aspose.Cells GridJs, vous pouvez charger les lignes paresseusement, ajouter un menu contextuel GridJs personnalisé, et calculer instantanément le total d’une ligne directement dans le navigateur.  
@@ -277,17 +273,10 @@ Grâce à ce modèle, vous pouvez étendre la grille avec d’autres calculs au 
 
 Vous avez une variante à essayer ? Peut‑être additionner uniquement les lignes visibles après un filtre, ou regrouper les lignes avant de les additionner ? Laissez un commentaire ci‑dessous, et continuons la discussion. Bon codage !
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Delete an Excel Row Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [How to Hide Row and Column Headers in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/hide-row-column-headers-excel-aspose-cells-net/)
 - [How to Ungroup Rows & Columns in Excel using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/data-analysis/ungroup-rows-columns-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

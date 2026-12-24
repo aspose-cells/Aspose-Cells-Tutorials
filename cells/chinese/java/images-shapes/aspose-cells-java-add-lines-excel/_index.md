@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 在 Excel 中添加线条
 
 ## 介绍
@@ -190,11 +183,3 @@ System.out.println("Excel file with lines saved successfully!");
 - **支持：** [Aspose.Cells 论坛](https://forum.aspose.com/c/cells/9)
 
 本指南旨在帮助您掌握有效使用 Aspose.Cells Java 增强 Excel 文档所需的知识和工具。立即开始实践这些技巧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dinamik Veriler için Aspose.Cells'deki Akıllı İşaretleyiciler
 
 ## giriiş
@@ -137,13 +133,6 @@ C# kullanarak Excel dosyalarında veri birleştirme işlemlerini Smart Marker il
 ### [C# ile Smart Markers Kullanarak Excel Şablonu Oluşturma – Tam Kılavuz](./create-excel-template-with-smart-markers-in-c-complete-guide/)
 C# ve Aspose.Cells ile Smart Markers kullanarak tam bir Excel şablonu oluşturmayı adım adım öğrenin.
 
-
-
-
-
-
-
-
 ### [Akıllı İşaretleyicilerle Çalışma Kitabı Oluşturma – Yüksek Düşük Çıktı](./how-to-create-workbook-with-smart-markers-output-high-low/)
 Aspose.Cells for .NET ile Akıllı İşaretleyicileri kullanarak yüksek ve düşük değerli bir çalışma kitabı oluşturmayı öğrenin.
 
@@ -203,10 +192,3 @@ Smart Markers kullanarak şablonları doldurup master-detail ilişkili Excel rap
 ### [C# ile Excel'de Akıllı İşaretçi Yer Tutucusu Ekleme](./insert-smart-marker-placeholder-in-excel-with-c/)
 
 ### [SmartMarkerProcessor ile Excel'de Çalışma Sayfasını Tekrarlama](./how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

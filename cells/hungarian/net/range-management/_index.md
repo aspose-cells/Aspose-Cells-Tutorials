@@ -5,13 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tartománykezelés az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -164,11 +157,3 @@ A felhasználók által látható tartalmak kezelése:
 - **Szerkesztési tartományok engedélyezése**: Védett munkalapokon szerkeszthető területek meghatározása
 
 Ezen fejlett tartománykezelési technikák elsajátításával hatékonyabb Excel automatizálási megoldásokat hozhat létre, amelyek az egyes cellák helyett logikai adatcsoportokkal dolgoznak, csökkentve a kód bonyolultságát és javítva a teljesítményt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la gestion des tables de requêtes Excel avec Aspose.Cells en Java
 
 Gérer efficacement les tables de requêtes dans des fichiers Excel est essentiel pour les développeurs travaillant avec des sources de données dynamiques ou automatisant la génération de rapports. Ce tutoriel vous guide dans la lecture et l'écriture de tables de requêtes Excel avec Aspose.Cells pour Java, améliorant ainsi vos compétences en gestion de données.
@@ -199,11 +192,3 @@ Vous avez maintenant appris à lire, modifier et écrire des tables de requêtes
 - **Licence temporaire :** Obtenez-le via [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/)
 
 Bon codage et profitez de la gestion des données Excel comme un pro avec Aspose.Cells pour Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

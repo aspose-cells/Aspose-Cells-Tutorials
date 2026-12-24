@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formulevelden specificeren bij het importeren van gegevens naar een Excel-blad
 
 ## Invoering
@@ -186,12 +180,3 @@ Aanvullende voorbeelden en documentatie vindt u op de [Aspose documentatiepagina
 
 ### Wat moet ik doen als ik problemen ondervind bij het gebruik van Aspose?
 kunt hulp zoeken via het Aspose-ondersteuningsforum [hier](https://forum.aspose.com/c/cells/9).
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

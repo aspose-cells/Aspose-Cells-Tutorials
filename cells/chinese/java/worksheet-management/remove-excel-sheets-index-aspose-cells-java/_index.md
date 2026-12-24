@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 通过索引高效删除 Excel 工作表
 ## 介绍
 以编程方式管理 Excel 工作簿可能颇具挑战性，尤其是在需要高效移除不必要的工作表时。本教程演示了如何使用 **Aspose.Cells for Java** 快速有效地按索引删除工作表。
@@ -135,11 +128,3 @@ A：循环遍历索引来调用 `removeAt()` 对于要删除的每张工作表�
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose 社区支持](https://forum.aspose.com/c/cells/9)
 我们希望本教程能够帮助您充分发挥 Aspose.Cells for Java 的潜力，更好地完成数据管理任务。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

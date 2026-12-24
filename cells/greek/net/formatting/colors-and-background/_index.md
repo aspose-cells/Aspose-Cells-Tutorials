@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-  
 # Εφαρμογή χρωμάτων και φόντου στο Excel χρησιμοποιώντας το Aspose.Cells
   
 Το Aspose.Cells για .NET επιτρέπει στους προγραμματιστές να μορφοποιούν μέσω προγραμματισμού φύλλα εργασίας Excel εφαρμόζοντας χρώματα και στυλ φόντου σε κελιά. Αυτό το παράδειγμα δείχνει πώς να δημιουργήσετε ένα βιβλίο εργασίας Excel, να προσθέσετε ένα φύλλο εργασίας, να προσαρμόσετε στυλ κελιών με διαφορετικά χρώματα προσκηνίου και φόντου και να αποθηκεύσετε το αρχείο σε μορφή Excel 97-2003. Αξιοποιώντας το Aspose.Cells, οι προγραμματιστές μπορούν εύκολα να βελτιώσουν την αισθητική των υπολογιστικών φύλλων και την αναγνωσιμότητα των δεδομένων.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/colors-and-background" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης  
 Για να ξεκινήσετε με το Aspose.Cells για .NET, ακολουθήστε τα εξής βήματα:  
 
@@ -48,11 +37,3 @@
 Για να αγοράσετε μια άδεια χρήσης, μεταβείτε στη διεύθυνση [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy).  
 Για πλήρη τεκμηρίωση, επισκεφθείτε την ιστοσελίδα [Τεκμηρίωση Aspose.Cells για .NET](https://docs.aspose.com/cells/net/).  
 Για να εξερευνήσετε την πλήρη αναφορά API, ανατρέξτε στο [Aspose.Cells για αναφορά API .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

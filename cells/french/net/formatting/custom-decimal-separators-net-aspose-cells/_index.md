@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les séparateurs décimaux et de groupe personnalisés dans Excel .NET avec Aspose.Cells
 
 ## Introduction
@@ -148,11 +141,3 @@ Personnaliser les séparateurs décimaux et de groupes avec Aspose.Cells pour .N
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/cells/net/)
 
 Ce guide complet devrait vous permettre de personnaliser efficacement les séparateurs décimaux et de groupe dans les fichiers Excel à l'aide d'Aspose.Cells pour .NET, améliorant ainsi vos capacités de gestion des données.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

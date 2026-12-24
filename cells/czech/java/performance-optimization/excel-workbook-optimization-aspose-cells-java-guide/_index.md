@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizace sešitů v Excelu s Aspose.Cells v Javě
 
 ## Zavedení
@@ -190,12 +183,3 @@ Experimentujte s různými funkcemi knihovny Aspose.Cells, jako je manipulace s 
 - **Zakoupit nebo vyzkoušet zdarma:** Více informací o možnostech nákupu a bezplatných zkušebních verzích naleznete na [Nákup Aspose](https://purchase.aspose.com/buy) a [Bezplatné zkušební verze](https://releases.aspose.com/cells/java/)
 
 Tato příručka poskytuje solidní základ pro optimalizaci vašich excelových sešitů pomocí Aspose.Cells v Javě. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

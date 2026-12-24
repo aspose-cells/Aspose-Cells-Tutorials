@@ -54,10 +54,6 @@ title: 刪除 Word 表格列 – 完整 C# 指南
 url: /zh-hant/net/tables-and-lists/delete-rows-word-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 刪除 Word 表格列 – 完整 C# 指南
 
 有沒有遇過想 **delete rows word table** 卻不知從何下手？你並不孤單；許多開發者在清理產生的報表或裁剪資料驅動的表格時，都會卡在這裡。好消息是，只要幾行 C# 程式碼搭配 Aspose.Words，就能輕鬆移除不需要的列，無論是一列還是一批。在本指南中，我們將一步步說明 *how to delete rows*，甚至涵蓋 **delete multiple rows word** 的一次性刪除技巧。
@@ -233,8 +229,3 @@ A: 先透過 `doc.FirstSection.HeadersFooters` 集合取得表格，然後套用
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

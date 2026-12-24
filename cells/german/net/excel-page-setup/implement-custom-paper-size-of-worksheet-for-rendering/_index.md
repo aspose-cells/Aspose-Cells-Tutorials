@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementieren Sie eine benutzerdefinierte Papiergröße des Arbeitsblatts zum Rendern
 
 ## Einführung
@@ -145,11 +139,3 @@ Sie erreichen uns über das Aspose-Supportforum [Hier](https://forum.aspose.com/
 
 ### Kann ich mit Aspose.Cells andere Aspekte des Arbeitsblatts anpassen?
 Absolut! Aspose.Cells bietet umfangreiche Funktionen zum Anpassen von Arbeitsblättern, darunter Stile, Formeln und vieles mehr.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

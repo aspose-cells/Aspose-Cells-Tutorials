@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握 Excel 自動化：高效開啟、格式化、儲存和管理文件
 
 ## 介紹
@@ -172,11 +165,3 @@ using Aspose.Cells;
 - **免費試用：** 從免費試用開始 [Aspose 的網站](https://releases.aspose.com/cells/net/)
 - **臨時執照：** 取得臨時執照 [這裡](https://purchase.aspose.com/temporary-license/)
 - **支持：** 加入 Aspose 社區 [支援論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

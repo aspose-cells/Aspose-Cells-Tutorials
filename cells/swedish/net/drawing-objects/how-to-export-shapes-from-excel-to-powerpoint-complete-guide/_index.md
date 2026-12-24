@@ -65,10 +65,6 @@ title: Hur man exporterar former från Excel till PowerPoint – Komplett guide
 url: /sv/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så exporterar du former från Excel till PowerPoint – Komplett guide
 
 Har du någonsin undrat **hur man exporterar former** från en Excel‑fil och behåller dem redigerbara i en PowerPoint‑presentation? Du är inte ensam. Oavsett om du bygger en rapporteringspipeline eller bara behöver ett snabbt sätt att omvandla ett kalkylblad till en presentation, kan möjligheten att **konvertera kalkylblad till PowerPoint** utan att förlora formredigerbarhet spara dig timmar av manuellt arbete.
@@ -274,8 +270,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man exporterar ett Excel‑kalkylblad till PNG med Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Hur man exporterar Excel‑celler som bilder med Aspose.Cells för Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
 - [Hur man exporterar Excel‑diagram som SVG med Aspose.Cells Java för skalbara vektorgrafik](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

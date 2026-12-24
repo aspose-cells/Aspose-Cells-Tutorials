@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So laden und greifen Sie mit Aspose.Cells für .NET auf Excel-Arbeitsmappen zu: Eine vollständige Anleitung
 
 In der heutigen datengetriebenen Welt ist die effiziente Verwaltung und Verarbeitung von Excel-Dateien für Unternehmen und Entwickler gleichermaßen entscheidend. Wenn Sie das Laden und den Zugriff auf Excel-Arbeitsmappen in Ihren .NET-Anwendungen automatisieren möchten, führt Sie dieser Leitfaden durch die Verwendung von **Aspose.Cells für .NET** um genau das zu erreichen. Sie erfahren, wie Sie eine Excel-Arbeitsmappe aus einem Verzeichnis laden, auf ihre Arbeitsblätter zugreifen und eindeutige Kennungen abrufen.
@@ -161,11 +154,3 @@ Erwägen Sie die Erkundung weiterer Funktionen wie Datenmanipulation oder den Ex
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Wenn Sie dieser Anleitung folgen, sind Sie auf dem besten Weg, Aspose.Cells für .NET in Ihren Datenverarbeitungsprojekten zu meistern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

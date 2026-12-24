@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में प्रोग्रामेटिक रूप से डेटा फ़ील्ड प्रारूप सेट करना
 
 ## परिचय
@@ -119,11 +113,3 @@ workbook.Save(dataDir + "output.xls");
 आपके पास कुछ विकल्प हैं! आप लाइसेंस खरीद सकते हैं [खरीदें पेज](https://purchase.aspose.com/buy)वैकल्पिक रूप से, एक [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) भी उपलब्ध है.
 ### यदि मुझे कोई समस्या हो तो मैं सहायता कहां से प्राप्त कर सकता हूं?
 आप उनकी वेबसाइट पर सहायता पा सकते हैं [सहयता मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

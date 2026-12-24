@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉ định phiên bản tài liệu của tệp Excel theo chương trình trong .NET
 
 ## Giới thiệu
@@ -81,11 +75,3 @@ Bạn có thể khám phá Aspose.Cells bằng [dùng thử miễn phí](https:/
 Có, Aspose.Cells có thể được sử dụng trong cả ứng dụng máy tính để bàn và web. Nó rất linh hoạt và tích hợp tốt với các khuôn khổ web .NET.
 ### Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?  
 Bạn có thể truy cập cộng đồng và hỗ trợ thông qua [Diễn đàn hỗ trợ Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

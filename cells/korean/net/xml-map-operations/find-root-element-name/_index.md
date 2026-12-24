@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 XML 맵의 루트 요소 이름 찾기
 
 ## 소개
@@ -79,11 +73,3 @@ Aspose.Cells는 스키마에 대해 XML의 유효성을 검사하지 않지만 E
 아니요, 루트 요소 이름은 XML 스키마에 따라 결정되며 Aspose.Cells를 통해 직접 수정할 수 없습니다.
 ### 테스트용 Aspose.Cells 무료 버전이 있나요?
 예, Aspose는 다음을 제공합니다. [무료 체험](https://releases.aspose.com/) 라이선스를 구매하기 전에 Aspose.Cells를 사용해 볼 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

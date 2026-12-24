@@ -34,10 +34,6 @@ title: تصدير الخلايا المحددة إلى CSV في جافا – د�
 url: /ar/java/excel-import-export/export-selected-cells-to-csv-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير الخلايا المحددة إلى CSV في Java – دليل كامل
 
 إذا كنت بحاجة إلى **تصدير الخلايا المحددة إلى CSV** من مصنف Excel، فإن هذا الدرس يوضح لك حلاً جاهزًا للتنفيذ. بحلول نهاية الدليل، ستكون قادرًا على **تصدير نطاق Excel إلى CSV** بدقة أرقام مخصصة، مما يجعل الناتج نظيفًا للمعالجة اللاحقة.
@@ -197,8 +193,3 @@ public class CsvExportExample {
 - [تصدير Excel إلى CSV مع صفوف فارغة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [تصدير Excel CSV صفوف فارغة Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [كيفية تصدير خصائص Excel المخصصة إلى PDF باستخدام Aspose.Cells لـ Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

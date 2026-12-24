@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění konkrétního konce stránky z pracovního listu pomocí Aspose.Cells
 
 ## Zavedení
@@ -81,11 +75,3 @@ Aspose.Cells je v současné době k dispozici pro .NET, Javu a několik další
 Ano! Zkušební verzi zdarma si můžete stáhnout z [Stránka s vydáním Aspose.Cells](https://releases.aspose.com/cells/net/).
 ### Jak získám podporu, pokud narazím na problém?
 Můžete se obrátit na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) pro pomoc s jakýmikoli dotazy nebo problémy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

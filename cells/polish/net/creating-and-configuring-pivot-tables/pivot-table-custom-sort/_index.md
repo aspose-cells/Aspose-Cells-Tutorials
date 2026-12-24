@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sortowanie niestandardowe tabeli przestawnej programowo w .NET
 
 ## Wstęp
@@ -136,11 +130,3 @@ Tak! Możesz wypróbować za darmo odwiedzając [Link do bezpłatnej wersji pró
 Oczywiście! Możesz dodać i sortować wiele pól w zależności od swoich wymagań.
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?
 Społeczność jest bardzo aktywna, a pytania możesz zadawać na ich forum [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

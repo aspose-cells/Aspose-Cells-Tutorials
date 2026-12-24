@@ -35,10 +35,6 @@ title: Sao chép bảng pivot và xuất Excel sang PPTX với Aspose.Cells
 url: /vi/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép bảng tổng hợp và xuất Excel sang PPTX với Aspose.Cells
 
 Nếu bạn cần sao chép một bảng tổng hợp từ một bảng tính này sang bảng tính khác và sau đó xuất tệp Excel sang bản trình bày PowerPoint, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Sử dụng Aspose.Cells, bạn có thể tạo một tệp PPTX có thể chỉnh sửa và lưu workbook dưới dạng PPTX chỉ với vài dòng mã C#.
@@ -194,8 +190,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề có liên quan
 - [Cách sao chép Pivot Table trong C# – Chuyển Excel sang PPTX, Sao chép Range & Tạo Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Tạo Workbook Excel mới – Sao chép & Nhân bản Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Tạo Pivot Table trong Excel bằng Aspose.Cells cho .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

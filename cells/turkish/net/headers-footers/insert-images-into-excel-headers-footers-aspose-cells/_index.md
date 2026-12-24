@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Başlıklara ve Altbilgilere Resim Ekleme
 
 ## giriiş
@@ -183,11 +176,3 @@ Sonraki adımlar arasında farklı başlık/altbilgi yapılandırmalarını dene
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı rehber, projelerinizde Aspose.Cells for .NET'i güvenle kullanmanız için gereken bilgiyle sizi donatmalıdır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

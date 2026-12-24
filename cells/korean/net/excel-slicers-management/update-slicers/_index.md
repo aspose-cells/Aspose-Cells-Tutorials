@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET에서 슬라이서 업데이트
 
 ## 소개
@@ -111,11 +105,3 @@ Console.WriteLine("UpdatingSlicer executed successfully.");
 네, 다음을 통해 지원을 받고 커뮤니티와 연결할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
 ### 통합 문서를 어떤 형식으로 저장할 수 있나요?
 Aspose.Cells는 XLS, XLSX, CSV 등 다양한 형식을 지원합니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

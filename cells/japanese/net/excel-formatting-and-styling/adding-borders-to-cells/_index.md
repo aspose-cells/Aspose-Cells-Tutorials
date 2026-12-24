@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelのセルに罫線を追加する
 
 ## 導入
@@ -118,11 +112,3 @@ Aspose.Cells は、Microsoft Excel をインストールしなくても開発者
 はい、一時ライセンスを申請できます [ここ](https://purchase。aspose.com/temporary-license/).
 ### Aspose.Cells を使用して境界線以外のものをカスタマイズできますか?
 もちろんです！セルの色、フォント、数式など、様々な要素を変更できます。可能性は無限大です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

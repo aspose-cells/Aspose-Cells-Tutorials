@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie współdzielonych skoroszytów w Javie z Aspose.Cells
 
 ## Wstęp
@@ -148,11 +141,3 @@ A5: Tak, dobrze integruje się z popularnymi frameworkami, takimi jak Spring i H
 - **Bezpłatna wersja próbna**: [Aspose Cells Bezpłatna wersja próbna](https://releases.aspose.com/cells/java/)
 - **Licencja tymczasowa**: [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

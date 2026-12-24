@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So konvertieren Sie eine Excel-Datei mit Aspose.Cells für .NET in eine DOCX-Datei
 
 Sind Sie es leid, Ihre Excel-Tabellen manuell in Word-Dokumente zu konvertieren? Die Konvertierung von Excel-Dateien in Word kann zeitaufwändig und fehleranfällig sein, insbesondere bei großen Datensätzen oder komplexer Formatierung. Dieses Tutorial zeigt, wie Sie diesen Prozess mit Aspose.Cells für .NET in C# automatisieren. Mit den leistungsstarken Funktionen von Aspose.Cells können Sie Ihre Tabellen effizient und einfach in editierbare Word-Dokumente umwandeln.
@@ -149,11 +142,3 @@ A5: Absolut! Automatisieren Sie den Konvertierungsprozess, indem Sie ihn in ein 
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Erkunden Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und die Funktionen von Aspose.Cells in Ihren Anwendungen zu erweitern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

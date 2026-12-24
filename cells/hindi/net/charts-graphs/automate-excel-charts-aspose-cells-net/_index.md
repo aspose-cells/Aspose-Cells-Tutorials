@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel चार्ट को स्वचालित करें
 
 ## .NET के लिए Aspose.Cells के साथ Excel में चार्ट हेरफेर में महारत हासिल करें
@@ -173,11 +166,3 @@ A5: डेटा लोडिंग को सीमित करें, के�
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells के साथ Excel में हेरफेर की अपनी समझ को गहरा करने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

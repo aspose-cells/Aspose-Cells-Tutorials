@@ -25,10 +25,6 @@ title: Δημιουργία βιβλίου εργασίας Excel από JSON �
 url: /el/net/excel-data-import-export/create-excel-workbook-from-json-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel Workbook από JSON – Πλήρες C# Tutorial
 
 Κάποτε χρειάστηκε να **δημιουργήσετε excel workbook** από ένα JSON payload αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι μόνος· πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν προσπαθούν να μετατρέψουν δεδομένα API σε ένα τακτοποιημένο φύλλο εργασίας. Τα καλά νέα; Με λίγες γραμμές C# και Aspose.Cells μπορείς να **export json to xlsx**, **generate excel from json**, και **populate excel from json** χωρίς να χρησιμοποιήσεις τρίτους μετατροπείς.
@@ -262,8 +258,3 @@ chart.Title.Text = "Scores by Name";
 Τι θα κάνεις μετά; Δοκίμασε να αντικαταστήσεις το στατικό JSON με κλήση API, πρόσθεσε conditional formatting βάσει των σκορ, ή δημιούργησε πολλαπλά φύλλα για διαφορετικούς τομείς δεδομένων. Το ίδιο μοτίβο λειτουργεί για CSV, XML ή ακόμη και σύνολα αποτελεσμάτων βάσεων δεδομένων — απλώς άλλαξε τη συμβολοσειρά προέλευσης και προσαρμόζε το SmartMarker token.
 
 Καλή προγραμματιστική δουλειά, και οι λογιστικές σου φύλλα να παραμένουν πάντα τακτοποιημένα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

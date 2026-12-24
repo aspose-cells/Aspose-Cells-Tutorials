@@ -22,10 +22,6 @@ title: Jak powiązać dane w C# – Utwórz skoroszyt Excel
 url: /pl/net/excel-data-import-export/how-to-bind-data-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak powiązać dane w C# – Utwórz skoroszyt Excel
 
 Zastanawiałeś się kiedyś **jak powiązać dane** z wykresem w C#, nie tracąc włosów? Nie jesteś jedyny. Wielu programistów napotyka trudności, gdy muszą programowo generować pliki Excel, które naprawdę *wyglądają* tak, jakby je tworzyli ręcznie.  
@@ -188,8 +184,3 @@ Masz teraz kompletny przykład od początku do końca, który demonstruje **jak 
 Gotowy na kolejny krok? Spróbuj dodać wiele serii, eksperymentuj z wykresami skumulowanymi lub zautomatyzuj generowanie miesięcznych raportów, które będą wysyłane e‑mailem do interesariuszy. Nie ma granic, gdy opanujesz podstawy automatyzacji Excel przy użyciu Aspose.Cells.
 
 Szczęśliwego kodowania i niech Twoje arkusze kalkulacyjne zawsze renderują się perfekcyjnie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

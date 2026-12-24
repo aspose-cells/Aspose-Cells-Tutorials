@@ -24,10 +24,6 @@ title: Hoe een werkmap te berekenen in C# – Sorteren & Formulegids
 url: /nl/net/calculation-engine/how-to-calculate-workbook-in-c-sort-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Werkmap te Berekenen in C# – Sort & Formula Gids
 
 Heb je je ooit afgevraagd **hoe je een werkmap berekent** waarden on‑the‑fly zonder Excel te openen? Je bent niet de enige. In veel automatiseringsscenario's moet je een Excel‑bestand aanmaken, enkele getallen invoeren, ze sorteren en de resultaten terughalen in je .NET‑app—allemaal programmatically.  
@@ -214,8 +210,3 @@ Wat is het volgende? Probeer dit te combineren met andere functies zoals `FILTER
 Voel je vrij om te experimenteren—vervang de getallen, wijzig het bereik, of koppel meerdere formules aan elkaar. Automatisering draait om snel itereren, en nu heb je een solide basis om op voort te bouwen.
 
 Veel plezier met coderen, en moge je workbooks altijd precies berekenen zoals je verwacht!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

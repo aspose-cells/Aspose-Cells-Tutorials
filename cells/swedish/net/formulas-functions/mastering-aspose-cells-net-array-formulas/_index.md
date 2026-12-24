@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra arrayformler i .NET med Aspose.Cells: En omfattande guide
 
 ## Introduktion
@@ -149,11 +142,3 @@ Redo att ta dina färdigheter till nästa nivå? Försök att implementera dessa
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa med Aspose.Cells och lås upp den fulla potentialen av kalkylbladsautomation i .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

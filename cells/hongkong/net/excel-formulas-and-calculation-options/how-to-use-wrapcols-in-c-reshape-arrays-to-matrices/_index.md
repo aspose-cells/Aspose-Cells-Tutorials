@@ -44,10 +44,6 @@ title: 如何在 C# 中使用 WRAPCOLS – 將陣列重新塑形為矩陣
 url: /zh-hant/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-reshape-arrays-to-matrices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 WRAPCOLS – 重新塑形陣列為矩陣
 
 有沒有想過 **如何使用 WRAPCOLS**，當你需要把一串平面的數字列表轉成整齊的表格？你並不孤單——許多開發者在嘗試把一維列表轉成二維格子時，常會卡住，因為要寫大量的迴圈程式碼。好消息是？WRAPCOLS 函數（有時稱為 wrap columns function）只需一行就能完成繁重的工作，且你可以直接從 C# 把它放入 Excel 活頁簿。
@@ -204,15 +200,8 @@ workbook.CalculateFormula();
 
 ## 完整可執行範例（直接複製貼上）
 
-
-
 ## 相關教學
 
 - [如何使用 Aspose.Cells for .NET 在圖表中將儲存格範圍顯示為資料標籤](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
 - [如何使用 Aspose.Cells for .NET 在 Excel 中分組列與欄](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [如何使用 Excel IF 函數](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

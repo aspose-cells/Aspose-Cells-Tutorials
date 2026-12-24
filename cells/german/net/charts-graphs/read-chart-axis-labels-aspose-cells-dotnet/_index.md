@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So lesen Sie Diagrammachsenbeschriftungen mit Aspose.Cells für .NET
 
 ## Einführung
@@ -164,11 +157,3 @@ Um die Funktionen von Aspose.Cells noch weiter zu erforschen, können Sie sich m
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Cells und erschließen Sie das Potenzial der Excel-Dateibearbeitung in .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

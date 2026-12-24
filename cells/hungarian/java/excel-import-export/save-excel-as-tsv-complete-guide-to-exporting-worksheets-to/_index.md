@@ -43,10 +43,6 @@ title: Excel mentése TSV-ként – Teljes útmutató a munkalapok szövegfájlb
 url: /hu/java/excel-import-export/save-excel-as-tsv-complete-guide-to-exporting-worksheets-to/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel mentése TSV formátumban – Teljes útmutató a munkalapok szövegként történő exportálásához
 
 Valaha szükséged volt **save Excel as TSV**-re, de nem tudtad, melyik API hívást kell használni? Nem vagy egyedül. Sok fejlesztő akad el, amikor megpróbál egy táblázatot tabulátorral elválasztott fájlba konvertálni az utófeldolgozáshoz. A jó hír? Néhány Java és Aspose.Cells sorral exportálhatod a munkalapot szövegként, exportálhatod a lap tiszta szövegét, és még az Excel adatkarakterláncot is anélkül, hogy izzadnál.
@@ -251,8 +247,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan exportáljunk Excel adatokat HTML5-be Aspose.Cells Java használatával](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
 - [Könnyed adat exportálás Excelből Aspose.Cells for Java használatával](/cells/english/java/import-export/aspose-cells-java-excel-data-export/)
 - [Hogyan exportáljunk egy Excel munkalapot PNG-be Aspose.Cells Java használatával](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

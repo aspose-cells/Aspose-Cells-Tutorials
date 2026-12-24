@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells .NET : actualiser efficacement les formes liées aux graphiques Excel avec C#
 
 ## Introduction
@@ -183,11 +176,3 @@ Prêt à améliorer vos compétences Excel ? Mettez en œuvre ces techniques da
 - [Télécharger Aspose.Cells pour .NET](https://releases.aspose.com/cells/net/)
 - [Acheter la licence Aspose.Cells](https://purchase.aspose.com/buy)
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

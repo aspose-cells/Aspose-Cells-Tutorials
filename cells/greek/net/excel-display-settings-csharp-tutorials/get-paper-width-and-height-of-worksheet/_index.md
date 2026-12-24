@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη πλάτους και ύψους χαρτιού του φύλλου εργασίας
 
 ## Εισαγωγή
@@ -114,11 +108,3 @@ Console.WriteLine("PaperLetter: " + ws.PageSetup.PaperWidth + "x" + ws.PageSetup
 
 ### Πού μπορώ να βρω περισσότερα παραδείγματα;
 Ο [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/) προσφέρει μια πληθώρα παραδειγμάτων και εκπαιδευτικών βοηθημάτων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

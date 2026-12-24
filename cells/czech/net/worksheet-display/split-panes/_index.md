@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozdělení panelů v pracovním listu pomocí Aspose.Cells
 
 ## Zavedení
@@ -81,12 +75,3 @@ Rozhodně! Nastavením různých aktivních buněk můžete v listu vytvořit sv
 Ano, použijte `RemoveSplit()` metoda pro odstranění rozdělených panelů z listu.
 ### Potřebuji licenci k používání Aspose.Cells?  
 Ano, i když si můžete Aspose.Cells vyzkoušet s bezplatnou zkušební verzí, pro neomezený přístup je vyžadována licence. Můžete získat dočasnou licenci. [zde](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

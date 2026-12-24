@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells .NET: Filtrado y recuperación de índices de filas ocultas
 
 En el mundo actual, impulsado por los datos, trabajar eficientemente con archivos de Excel es crucial tanto para empresas como para desarrolladores. Ya sea que automatice informes o analice conjuntos de datos, la capacidad de manipular hojas de cálculo de Excel programáticamente puede ahorrarle incontables horas. Este tutorial le guiará en el uso de Aspose.Cells .NET para aplicar filtros y recuperar índices de filas ocultas de forma eficiente.
@@ -172,11 +165,3 @@ Hemos explicado cómo configurar Aspose.Cells para .NET, aplicar autofiltros y r
 - **Compra y prueba**:Para obtener licencias, visite [Compra de Aspose](https://purchase.aspose.com/buy) y prueba con un [Licencia de prueba gratuita](https://releases.aspose.com/cells/net/)
 
 ¡Embárquese hoy mismo en su viaje para dominar la manipulación de datos de Excel utilizando Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

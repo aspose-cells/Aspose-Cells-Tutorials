@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení souboru aplikace Excel ve formátu xlsb 2007
 
 ## Zavedení
@@ -75,11 +69,3 @@ Formát xls je starší a je založen na binární struktuře souborů, zatímco
 Licenci si můžete zakoupit přímo od [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
 ### Jak mohu vyhledat podporu pro problémy s Aspose.Cells?
 Pokud narazíte na nějaké problémy nebo máte dotazy, neváhejte navštívit [fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

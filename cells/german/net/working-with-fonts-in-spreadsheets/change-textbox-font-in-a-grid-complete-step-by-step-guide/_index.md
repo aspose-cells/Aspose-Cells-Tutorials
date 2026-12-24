@@ -55,10 +55,6 @@ title: Schriftart des Textfelds in einem Raster ändern – Vollständige Schrit
 url: /de/net/working-with-fonts-in-spreadsheets/change-textbox-font-in-a-grid-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Textbox‑Schriftart in einem Grid ändern – Komplett‑Anleitung Schritt für Schritt
 
 Haben Sie schon einmal die **Textbox‑Schriftart** in einem Data‑Grid ändern müssen, wussten aber nicht, welche Eigenschaft Sie anpassen sollten? Sie sind nicht allein – die meisten Entwickler stoßen auf dieses Problem, wenn sie editierbare Tabellen oder Dashboards bauen. In diesem Tutorial zeigen wir Ihnen genau, wie Sie die Textbox‑Schriftart ändern, die Farbe programmgesteuert setzen und sogar die Schriftgröße Zelle für Zelle anpassen.
@@ -292,8 +288,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Change Font Color in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

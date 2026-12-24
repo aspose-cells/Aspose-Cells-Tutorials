@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel Grafiğini Görüntüye Nasıl Dönüştürebilirsiniz
 
 ## giriiş
@@ -155,11 +148,3 @@ Grafiklerinizi dönüştürmeye başlamaya hazır mısınız? Deneyin ve veriler
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu eğitimi takip ederek artık Aspose.Cells for .NET kullanarak Excel grafiklerini sorunsuz bir şekilde görsellere dönüştürebilecek donanıma sahipsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

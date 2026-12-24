@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel फ़ाइलों में VBA प्रोजेक्ट लॉक की जाँच करने के लिए .NET के लिए Aspose.Cells का उपयोग कैसे करें
 
 ## परिचय
@@ -153,11 +146,3 @@ Excel फ़ाइलों के बड़े सेट के साथ क�
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET के साथ अपनी यात्रा शुरू करते समय इन संसाधनों का अन्वेषण करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

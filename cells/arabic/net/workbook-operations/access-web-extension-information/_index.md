@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الوصول إلى معلومات ملحق الويب الخاص بـ Excel باستخدام Aspose.Cells
 
 ## مقدمة
@@ -102,11 +96,3 @@ Aspose.Cells هي مكتبة لـ .NET تسهل التعامل مع ملفات E
 يمكنك استكشاف [التوثيق](https://reference.aspose.com/cells/net/) للحصول على أدلة وموارد مفصلة.
 ### هل هناك نسخة تجريبية مجانية متاحة لـ Aspose.Cells؟
 نعم! يمكنك الحصول على نسخة تجريبية مجانية [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wdrożyć walidację dziesiętną w komórkach programu Excel za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -172,11 +165,3 @@ Kolejne kroki mogą obejmować eksplorację bardziej zaawansowanych funkcji Aspo
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Zacznij wdrażać te techniki już dziś, aby usprawnić procesy zarządzania danymi w programie Excel dzięki Aspose.Cells dla platformy .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

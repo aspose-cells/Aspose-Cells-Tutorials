@@ -30,10 +30,6 @@ title: Uložit sešit jako XLSX – Kompletní průvodce generováním Excelu s 
 url: /cs/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx-complete-guide-to-generate-excel-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení sešitu jako XLSX – Kompletní průvodce generováním Excelu s daty
 
 Už jste někdy potřebovali **uložit sešit jako XLSX**, ale nebyli jste si jisti, které volání API skutečně zapisují soubor na disk? Nejste sami. Ať už vytváříte dashboard pro reportování nebo tlačítko pro jednorázový export, ovládnutí **generování Excelu s daty** je nezbytná dovednost pro každého .NET vývojáře.
@@ -196,8 +192,3 @@ Následující tutoriály se věnují úzce souvisejícím tématům, která sta
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Automate Excel Workbooks with Aspose.Cells .NET&#58; Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

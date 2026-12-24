@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้สีธีมในชุดแผนภูมิโดยใช้ Aspose.Cells สำหรับ .NET
 ## การแนะนำ
 การสร้างแผนภูมิที่ดึงดูดสายตาถือเป็นสิ่งสำคัญสำหรับการนำเสนอข้อมูลอย่างมีประสิทธิภาพ และการใช้สีตามธีมสามารถปรับปรุงภาพใน Excel ของคุณได้อย่างมาก หากคุณเคยประสบปัญหาในการจับคู่ความสวยงามของแผนภูมิกับรูปแบบสีขององค์กรหรือส่วนบุคคล บทช่วยสอนนี้จะช่วยปรับกระบวนการให้ราบรื่นยิ่งขึ้นโดยใช้ Aspose.Cells สำหรับ .NET
@@ -131,11 +124,3 @@ A5: สำหรับการอัปเดตแบบไดนามิก 
 - **ทดลองใช้งานฟรี**- [เริ่มต้นด้วยการทดลองใช้ฟรี](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรัมชุมชน Aspose สำหรับการสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

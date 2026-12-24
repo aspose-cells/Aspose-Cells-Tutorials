@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ridimensiona e riposiziona il grafico in Excel utilizzando Aspose.Cells 
 Aspose.Cells per .NET offre una potente API per lavorare con i file Excel a livello di programmazione. Questo esempio illustra come ridimensionare e riposizionare un grafico in una cartella di lavoro di Excel utilizzando Aspose.Cells. Che si tratti di modificare le dimensioni del grafico o di spostarlo in una posizione specifica, questo tutorial illustra il processo con codice C# di facile utilizzo. Sfruttando Aspose.Cells, è possibile manipolare i grafici di Excel in modo fluido, garantendo la formattazione precisa di report e presentazioni visive dei dati.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/change-chart-size-and-position" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione:  
 
 Per utilizzare Aspose.Cells per .NET, seguire questi passaggi:  
@@ -55,11 +44,3 @@ Per una prova gratuita, visita [Prova gratuita di Aspose](https://releases.aspos
 Per acquistare una licenza, vai a [Pagina di acquisto Aspose](https://purchase.aspose.com/buy).  
 Per la documentazione completa, visitare [Documentazione di Aspose.Cells per .NET](https://docs.aspose.com/cells/net/).  
 Per esplorare il riferimento API completo, consulta [Riferimento API Aspose.Cells per .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

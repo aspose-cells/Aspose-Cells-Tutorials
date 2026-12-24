@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Use ICellsDataTableDataSource para o Designer de Pasta de Trabalho
 
 ## Introdução
@@ -141,11 +135,3 @@ Aspose.Cells oferece um teste gratuito, mas o acesso completo requer uma licenç
 Com certeza! Basta preencher o `CustomerList` com entradas adicionais antes de executar o programa.
 ### Onde posso obter ajuda se estiver preso?  
 Aspose tem um [fórum de suporte](https://forum.aspose.com/c/cells/9) onde os usuários podem fazer perguntas e obter assistência da comunidade e da equipe do Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

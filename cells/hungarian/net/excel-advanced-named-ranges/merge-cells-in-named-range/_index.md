@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellák egyesítése elnevezett tartományban Excelben
 
 ## Bevezetés
@@ -185,11 +179,3 @@ Nem, egy egyesített tartomány egyetlen cellaként viselkedik, így nem alkalma
 
 ### Hogyan férhetek hozzá egy egyesített cellához az egyesítés után?  
 Az egyesítés után továbbra is elérheti az egyesített cellát a bal felső sarok koordinátáinak használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

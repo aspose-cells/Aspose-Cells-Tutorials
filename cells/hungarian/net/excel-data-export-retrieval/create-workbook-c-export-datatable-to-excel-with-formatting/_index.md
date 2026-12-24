@@ -23,10 +23,6 @@ title: Munkafüzet létrehozása C# – DataTable exportálása Excelbe formáz�
 url: /hu/net/excel-data-export-retrieval/create-workbook-c-export-datatable-to-excel-with-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkafüzet létrehozása C#‑ban – DataTable exportálása Excelbe formázással
 
 Volt már szükséged **create workbook C#**‑ra, és egy `DataTable`‑t Excelbe exportálni egyedi stílussal? Nem vagy egyedül. Sok üzleti alkalmazásban az a követelmény, hogy egy szépen formázott táblázatot generáljunk, amelyet egy nem technikai felhasználó azonnal megnyithat és megérthet.  
@@ -284,8 +280,3 @@ class ExcelExporter
         // Optional polish
         worksheet.AutoFitColumns();
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

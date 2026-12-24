@@ -20,10 +20,6 @@ title: テキストボックスに太字フォントを適用する – ステ�
 url: /ja/net/working-with-fonts-in-excel/apply-bold-font-to-a-textbox-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # テキストボックスに太字フォントを適用する – 完全な C# チュートリアル
 
 テキストボックスに **太字フォントを適用** したいと思ったことはありませんか？ でもどこから始めればいいか分からないこともあります。多くの UI フレームワークでは API がやや散在しており、 “bold” という語は `Bold`、`Weight`、あるいは別の `FontStyle` 列挙型といったプロパティに隠れていることがあります。  
@@ -229,8 +225,3 @@ namespace BoldFontDemo
 実験し、繰り返し、重要な場所で太字テキストで UI をより強調させましょう。ハッピーコーディング！
 
 ![Screenshot of a window displaying a bold “Note” textbox – apply bold font example](https://example.com/images/bold-font-textbox.png "apply bold font example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

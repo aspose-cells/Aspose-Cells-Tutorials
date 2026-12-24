@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells के साथ एन्क्रिप्टेड एक्सेल फ़ाइलें अनलॉक करें: एक व्यापक गाइड
 
 ## परिचय
@@ -169,11 +162,3 @@ Aspose.Cells के साथ काम करते समय इष्टत�
 - **खरीदना:** पूर्ण पहुँच के लिए, यहाँ से लाइसेंस खरीदें [Aspose खरीद](https://purchase.aspose.com/buy).
 - **मुफ्त परीक्षण:** बिना किसी प्रतिबद्धता के सुविधाओं का पता लगाने के लिए निःशुल्क परीक्षण से शुरुआत करें।
 - **सहायता:** सहायता और चर्चा के लिए Aspose समुदाय के समर्थन मंचों पर शामिल हों।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

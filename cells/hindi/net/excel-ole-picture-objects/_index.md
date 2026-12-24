@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल OLE और पिक्चर ऑब्जेक्ट्स
 
 ## परिचय
@@ -46,11 +40,3 @@ Excel OLE और पिक्चर ऑब्जेक्ट पर केंद
 .NET के लिए Aspose.Cells का उपयोग करके Excel में छवियों को आनुपातिक रूप से रखना सीखें। अपनी स्प्रेडशीट को अधिक आकर्षक बनाएँ।
 ### [एक्सेल में संदर्भ चित्र कक्ष](./reference-picture-cell-excel/)
 इस चरण-दर-चरण ट्यूटोरियल के साथ .NET के लिए Aspose.Cells का उपयोग करके Excel में चित्र सेल को संदर्भित करना सीखें। अपनी स्प्रेडशीट को बेहतर बनाएँ।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

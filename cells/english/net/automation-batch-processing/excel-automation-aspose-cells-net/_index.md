@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Automation with Aspose.Cells .NET: Creating a Workbook and Setting External Links
 
 ## Introduction
@@ -237,12 +230,3 @@ Ensure that all paths and sheet names are correct and double-check your formula 
 Explore these resources to deepen your understanding of Aspose.Cells capabilities. For further assistance, join the [Aspose Forum](https://forum.aspose.com/c/cells/9) and connect with other users and experts.
 
 With this comprehensive guide, you're well-equipped to leverage Aspose.Cells for .NET in your Excel automation projects!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

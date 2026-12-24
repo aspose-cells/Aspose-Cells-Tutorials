@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xuất dữ liệu Excel sang HTML5 bằng Aspose.Cells Java
 
 ## Giới thiệu
@@ -173,11 +166,3 @@ A: Tham gia [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để đư
 - **Tài liệu:** Khám phá hướng dẫn sử dụng chuyên sâu tại [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/).
 - **Tải xuống:** Nhận phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/cells/java/).
 - **Mua và cấp phép:** Tìm hiểu thêm về giấy phép và mua hàng tại [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

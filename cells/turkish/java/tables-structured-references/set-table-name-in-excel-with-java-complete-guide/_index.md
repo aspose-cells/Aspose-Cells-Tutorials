@@ -45,10 +45,6 @@ title: Java ile Excel'de Tablo Adını Ayarlama – Tam Kılavuz
 url: /tr/java/tables-structured-references/set-table-name-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Tablo Adı Ayarlama – Java ile Tam Kılavuz
 
 Java ile bir Excel çalışma kitabında **tablo adı ayarlamak** ister misiniz? Doğru yerdesiniz. Rapor motoru oluşturuyor olun ya da sadece düzenli bir elektronik tabloya ihtiyacınız olsun, *how to create table* yapıları ve *add named range* referanslarını bilmek kodunuzu çok daha sürdürülebilir kılar.
@@ -203,8 +199,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells Java ile Çalışma Kitabı Kapsamında Named Range Nasıl Uygulanır – Gelişmiş Excel Veri Yönetimi](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Aspose.Cells for Java Kullanarak Excel Liste Nesnelerine Yorum Ekleme | Adım Adım Kılavuz](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
 - [Aspose.Cells for Java ile Excel Pivot Tablo Kaynağını Güncelleme: Kapsamlı Rehber](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

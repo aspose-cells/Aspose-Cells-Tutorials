@@ -23,10 +23,6 @@ title: Zpracování japonských dat era v Excelu – Kompletní průvodce pro v�
 url: /cs/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parsování japonských era datumů – kompletní C# tutoriál
 
 Už jste někdy potřebovali **parsovat japonské era datumy** z Excelového listu a přemýšleli, proč se hodnoty mění na podivná čísla? Nejste v tom sami. Mnoho vývojářů narazí na tento problém, když výchozí parser `DateTime` nepozná formát „Reiwa 1/04/01“ používaný v japonských kalendářích.  
@@ -239,8 +235,3 @@ Máte jinou éru nebo smíšený kalendář v tabulce? Stačí vyměnit `DateTim
 Vyzkoušejte to, upravte možnosti a nechte knihovnu udělat těžkou práci. Šťastné programování!  
 
 ![Snímek obrazovky parsovaných japonských era datumů v konzolovém okně – příklad parsování japonských era datumů](/images/parse-japanese-era-dates.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

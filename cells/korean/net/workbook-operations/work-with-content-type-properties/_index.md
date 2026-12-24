@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 통합 문서의 콘텐츠 유형 속성 작업
 
 ## 소개
@@ -85,11 +79,3 @@ Aspose.Cells를 구매하려면 다음 사이트를 방문하세요. [구매 링
 물론입니다! 무료 체험판을 확인해 보세요. [이 링크](https://releases.aspose.com/).
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?
 지원 문의사항은 다음 주소로 문의하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

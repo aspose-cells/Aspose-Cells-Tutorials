@@ -36,10 +36,6 @@ title: How to use Japanese calendar CultureInfo in C# to write dates to Excel
 url: /net/excel-custom-number-date-formatting/how-to-use-japanese-calendar-cultureinfo-in-c-to-write-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to use Japanese calendar CultureInfo in C# to write dates to Excel
 
 If you need to **use Japanese calendar CultureInfo** while working with dates in C#, this guide shows you exactly how. You’ll learn to parse a date string that contains a Japanese era name (for example, *Reiwa 2/5/1*) and then write the resulting `DateTime` into the first cell of an Excel worksheet using the NPOI library.
@@ -269,17 +265,10 @@ Next, you might explore:
 
 Feel free to experiment with different era strings, larger data sets, or integrating this logic into ASP.NET Core APIs that generate Excel reports on the fly. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Excel Workbook with Japanese Calendar Dates – Full Guide](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
 - [Parse Japanese Era Dates in Excel – Full Guide for C# Developers](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
 - [How to create Excel workbook and parse Japanese dates in C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

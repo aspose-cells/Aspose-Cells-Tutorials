@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anwenden von Verlaufsfülleffekten in Excel
 
 ## Einführung
@@ -137,11 +131,3 @@ Sie können auf das Support-Forum zugreifen [Hier](https://forum.aspose.com/c/ce
 Die kostenlose Testversion unterliegt gewissen Einschränkungen, z. B. einem Wasserzeichen auf den Ausgabedateien. Für den vollen Funktionsumfang empfiehlt sich der Erwerb einer Lizenz.
 ### Wo finde ich die Aspose.Cells-Dokumentation?
 Eine umfassende Dokumentation finden Sie [Hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

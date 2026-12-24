@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET に列を挿入する
 
 ## 導入
@@ -99,11 +93,3 @@ fstream.Close();
 右側の列のデータは 1 列分シフトされますが、既存のデータはすべて保持されます。
 ### Aspose.Cells は .NET Core と互換性がありますか?  
 はい、Aspose.Cells は .NET Core をサポートしているため、さまざまな .NET アプリケーションに幅広く使用できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

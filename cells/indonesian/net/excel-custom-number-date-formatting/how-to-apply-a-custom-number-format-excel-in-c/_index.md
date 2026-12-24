@@ -51,10 +51,6 @@ title: Cara menerapkan format angka khusus di Excel dengan C#
 url: /id/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menerapkan **custom number format excel** di C#
 
 Jika Anda memerlukan **custom number format excel** yang menampilkan jumlah digit signifikan tertentu, panduan ini menunjukkan cara melakukannya di C#. Anda akan melihat cara mengatur digit signifikan, membuat workbook Excel, dan menyimpan workbook sebagai file XLSX—semua dengan beberapa baris kode.
@@ -208,8 +204,3 @@ Tutorial berikut mencakup topik terkait yang membangun di atas teknik yang ditun
 - [Custom Number Format Excel in C# – Complete Guide](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
 - [Create Excel Workbook C# – Limit Significant Digits Excel](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
 - [How to apply number format excel with Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

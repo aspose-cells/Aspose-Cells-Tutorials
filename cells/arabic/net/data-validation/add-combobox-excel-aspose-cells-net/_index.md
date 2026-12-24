@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دليل شامل لإضافة عنصر تحكم ComboBox في .NET باستخدام Aspose.Cells
 
 ### مقدمة
@@ -183,11 +176,3 @@ workbook.Save(dataDir + "book1.out.xls");
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 سيزودك هذا الدليل الشامل بالمعرفة والأدوات اللازمة لتطبيق عناصر تحكم ComboBox بفعالية في تطبيقات .NET باستخدام Aspose.Cells. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

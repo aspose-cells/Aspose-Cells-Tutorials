@@ -53,10 +53,6 @@ title: วิธีใช้มาร์คเกอร์ใน Aspose.Cells �
 url: /th/net/smart-markers-dynamic-data/how-to-use-markers-in-aspose-cells-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Markers ใน Aspose.Cells สำหรับการตั้งชื่อแผ่นงานแบบไดนามิกใน Excel
 
 เคยสงสัย **วิธีใช้ markers** เพื่อเปลี่ยนเทมเพลต Excel แบบคงที่ให้กลายเป็นเวิร์กบุ๊ก master‑detail ที่ครบถ้วนหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องมีความสามารถ *dynamic sheet naming excel* โดยเฉพาะเมื่อชื่อแผ่นงานต้องสะท้อนค่าข้อมูลที่มาจาก JSON หรือฐานข้อมูล  
@@ -279,8 +275,3 @@ namespace DynamicSheetNamingDemo
 - [วิธีการใช้ Aspose.Cells Smart Markers ใน C# สำหรับการรายงาน Excel แบบไดนามิก](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [สร้างรายงาน Excel แบบไดนามิกโดยใช้ Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [เชี่ยวชาญ Aspose.Cells .NET: ใช้ Smart Markers และ Custom Labels สำหรับรายงาน Excel แบบไดนามิก](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

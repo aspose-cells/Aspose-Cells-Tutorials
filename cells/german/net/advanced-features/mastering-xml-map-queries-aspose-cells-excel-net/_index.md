@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # XML-Map-Abfragen in Excel mit Aspose.Cells für .NET meistern
 
 In der heutigen datengetriebenen Landschaft ist die effiziente Handhabung und Abfrage von XML-Daten in Excel-Tabellen für Unternehmen und Entwickler gleichermaßen entscheidend. Die Aspose.Cells-Bibliothek bietet eine robuste Lösung für die nahtlose Integration und Abfrage von XML-Maps in Ihren .NET-Anwendungen mit C#. Dieser umfassende Leitfaden führt Sie durch die Implementierung von XML-Map-Abfragen mit Aspose.Cells für .NET und ermöglicht Ihnen den Zugriff auf leistungsstarke Funktionen im Datenmanagement.
@@ -152,11 +145,3 @@ Sie haben nun gelernt, wie Sie Aspose.Cells für .NET einrichten und nutzen, um 
 - **Temporäre Lizenz**: [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 
 Mit diesem umfassenden Leitfaden sind Sie nun bereit, Aspose.Cells für .NET in Ihren Projekten zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@ weight: 13
 url: /java/excel-pivot-tables/dynamic-pivot-tables/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamic Pivot Tables
-
 
 Pivot tables are a powerful tool in data analysis, allowing you to summarize and manipulate data in a spreadsheet. In this tutorial, we will explore how to create dynamic pivot tables using the Aspose.Cells for Java API.
 
@@ -109,11 +102,3 @@ Yes, you can apply filters to pivot tables to display specific data subsets.
 ### Q5: Does Aspose.Cells support Excel's advanced pivot table features?
 
 Yes, Aspose.Cells provides extensive support for Excel's advanced pivot table features, allowing you to create complex pivot tables.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

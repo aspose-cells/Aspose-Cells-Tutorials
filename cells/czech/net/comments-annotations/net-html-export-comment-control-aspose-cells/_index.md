@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak ovládat komentáře v exportu HTML z .NET pomocí Aspose.Cells
 
 ## Zavedení
@@ -174,11 +167,3 @@ Prozkoumejte další funkce Aspose.Cells pro další vylepšení vašich aplikac
 - **Bezplatná zkušební verze:** [Začít](https://releases.aspose.com/cells/net/)
 - **Dočasná licence:** [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Podpora Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Exporter Excel vers DataTable en C# – Guide étape par étape
 url: /fr/net/excel-data-import-export/export-excel-to-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter Excel vers DataTable en C# – Guide étape par étape
 
 Vous avez déjà eu besoin d'**exporter Excel vers DataTable** mais vous ne saviez pas quels indicateurs activer ? Vous n'êtes pas seul—de nombreux développeurs rencontrent le même obstacle lorsqu'ils essaient pour la première fois d'extraire les données d'une feuille de calcul dans un `DataTable`.  
@@ -238,8 +234,3 @@ Vous disposez maintenant d’une **solution complète et autonome pour exporter 
 N'hésitez pas à expérimenter—essayez peut‑être d'exporter une feuille plus grande, ou combinez cela avec **how to export excel to datatable** depuis un partage réseau. Le modèle reste le même, et le code est prêt pour la production.
 
 ![Diagramme du flux de conversion Excel → DataTable – export excel to datatable](https://example.com/placeholder.png "diagramme export excel to datatable")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

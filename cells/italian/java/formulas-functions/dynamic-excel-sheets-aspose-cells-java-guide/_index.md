@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggia i fogli Excel dinamici in Java con Aspose.Cells: una guida completa
 
 ## Introduzione
@@ -189,11 +182,3 @@ Esplora le funzionalità avanzate in [Documentazione di Aspose](https://referenc
 - **Forum di supporto:** [Supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Sfrutta la potenza di Aspose.Cells per Java nel tuo prossimo progetto e potenzia le tue capacità di automazione di Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

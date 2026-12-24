@@ -62,10 +62,6 @@ title: Hogyan mozgassuk a pivot táblát egy másik munkalapra C#-ban az Aspose.
 url: /hu/net/pivot-tables/how-to-move-pivot-table-to-another-sheet-in-c-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mozgassuk a pivot táblát egy másik munkalapra C#-ban az Aspose.Cells használatával
 
 Ha **pivot táblát szeretne egy másik munkalapra mozgatni** egy .xlsx fájlban, ez az útmutató pontos lépéseket mutat be. Megtanulhatja, hogyan **töltsön be Excel munkafüzetet C#-ban** az Aspose.Cells segítségével, hogyan másolja a kapcsolódó pivot táblát, és hogyan mentse el az eredményt adatkapcsolatok elvesztése nélkül.
@@ -280,17 +276,10 @@ Most már rendelkezik egy teljes, termelés‑kész módszerrel a **pivot tábl�
 
 Nyugodtan kísérletezzen különböző forrásfájlokkal, több pivot táblával vagy egyedi cél elrendezésekkel. Ugyanez a minta alkalmazható függetlenül a munkafüzet méretétől vagy összetettségétől. Boldog kódolást!
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsék az API további funkcióinak elsajátítását és alternatív megvalósítási megközelítések felfedezését a saját projektjeiben.
 
 - [Pivot tábla másolása egy másik munkalapra – Teljes C# útmutató](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
 - [Hogyan másoljunk pivot táblát Excelben C# és Aspose.Cells használatával](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Pivot tábla létrehozása Excelben az Aspose.Cells for .NET használatával](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

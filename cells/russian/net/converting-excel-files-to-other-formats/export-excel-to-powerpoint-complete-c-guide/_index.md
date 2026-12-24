@@ -24,10 +24,6 @@ title: Экспорт Excel в PowerPoint – Полное руководс�
 url: /ru/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт Excel в PowerPoint – Полное руководство на C#
 
 Нужно **экспортировать Excel в PowerPoint**? Вы попали по адресу. Будь то создание еженедельной презентации продаж или автоматизация конвейера отчётности, преобразование листа Excel в набор слайдов PowerPoint может сэкономить часы работы по копированию‑вставке.  
@@ -241,8 +237,3 @@ namespace ExcelToPowerPointDemo
 Запустите код, поиграйте с областью печати и наблюдайте, как данные из Excel волшебным образом появляются в PowerPoint — без ручного копирования‑вставки. Если возникнут проблемы, обратитесь к документации Aspose.Cells или оставьте комментарий ниже. Приятного кодинга!  
 
 ![Диаграмма, показывающая процесс экспорта Excel в PowerPoint](/images/export-excel-to-powerpoint.png "процесс экспорта Excel в PowerPoint")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

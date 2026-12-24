@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εξαγάγετε ιδιότητες βιβλίου εργασίας και φύλλου εργασίας του Excel σε HTML χρησιμοποιώντας το Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -176,12 +169,3 @@ Console.WriteLine("ExportDocumentWorkbookAndWorksheetPropertiesInHTML executed s
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Χρησιμοποιώντας το Aspose.Cells για .NET, έχετε τη δυνατότητα να χειρίζεστε εξαγωγές από Excel σε HTML με ακρίβεια και αποτελεσματικότητα. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

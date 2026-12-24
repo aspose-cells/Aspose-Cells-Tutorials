@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man konverterar ett Excel-diagram till en bild med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -155,11 +148,3 @@ Redo att börja konvertera dina diagram? Testa det och utforska flexibiliteten s
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här handledningen är du nu utrustad för att sömlöst konvertera Excel-diagram till bilder med hjälp av Aspose.Cells för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

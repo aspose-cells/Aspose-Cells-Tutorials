@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells .NET: Importowanie niestandardowych obiektów do scalonych komórek
 
 ## Wstęp
@@ -187,11 +180,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie importować niestand
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Życzymy przyjemnego kodowania i odkrywamy pełen potencjał Aspose.Cells w aplikacjach .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

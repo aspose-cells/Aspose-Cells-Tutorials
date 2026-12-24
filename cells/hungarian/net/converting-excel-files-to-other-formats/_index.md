@@ -7,10 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel fájlok konvertálása más formátumokba
 
 ## Bevezetés
@@ -107,16 +103,10 @@ Ismerje meg, hogyan hozhat létre PPT prezentációt Excel-fájlokból C#‑ban 
 ### [PowerPoint létrehozása Excelből az Aspose.Cells‑szel – lépésről‑lépésre útmutató](./create-powerpoint-from-excel-with-aspose-cells-step-by-step/)
 Ismerje meg, hogyan hozhat PowerPoint‑prezentációt Excel‑adatokból az Aspose.Cells segítségével, részletes lépésről‑lépésre útmutatóval.
 
-
-
-
 ### [PowerPoint létrehozása Excelből az Aspose.Cells segítségével](./how-to-create-powerpoint-from-excel-using-aspose-cells/)
 Ismerje meg, hogyan hozhat létre PowerPoint-prezentációt Excel-adatokból az Aspose.Cells for .NET segítségével.
 ### [Hogyan csomagoljuk be a cellákat és konvertáljuk az Excelt PowerPointba C#‑ban](./how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/)
 Ismerje meg, hogyan lehet cellákat körbevonni és Excel-fájlokat PowerPoint prezentációvá konvertálni C#‑ban az Aspose.Cells segítségével.
-
-
-
 
 ### [Excel mentése Docx formátumba C#‑val – Teljes lépésről‑lépésre útmutató](./save-excel-as-docx-with-c-complete-step-by-step-guide/)
 Ismerje meg, hogyan menthet Excel-fájlt DOCX formátumba C#‑ban az Aspose.Cells for .NET segítségével, részletes kódpéldákkal.
@@ -151,10 +141,3 @@ Ismerje meg, hogyan exportálhat Excel-fájlokat TXT formátumba C#-ban az Aspos
 ### [Excel mentése PowerPointba C# és Aspose.Cells használatával](./how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
 ### [Excel mentése PowerPointba Aspose.Cells használatával C#-ban](./how-to-save-excel-as-powerpoint-with-aspose-cells-in-c/)
 Tanulja meg, hogyan menthet Excel-fájlt PowerPoint prezentációként C#-ban az Aspose.Cells könyvtár segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Hoe werkbladen in Excel koppelen met SmartMarker – Stapsgewijze gids
 url: /nl/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe werkbladen in Excel koppelen met SmartMarker – Stapsgewijze gids
 
 Heb je je ooit afgevraagd **hoe je werkbladen** in Excel kunt koppelen zonder handmatig rijen te kopiëren of eindeloze VBA‑lussen te schrijven? Je bent niet de enige. De meeste ontwikkelaars lopen tegen een muur aan wanneer ze een overzichtelijk master‑detail‑rapport nodig hebben dat synchroon blijft terwijl de gegevens veranderen. Het goede nieuws? SmartMarkerProcessor doet het zware werk voor je en verandert een paar regels C# in een volledig master‑detail‑werkboek.
@@ -200,8 +196,6 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 
 Alles samenvoegend, hier is een compleet, kant‑klaar programma dat je direct kunt uitvoeren.
 
-
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stapsgewijze uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -209,8 +203,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Externe koppelformules in Excel met Aspose.Cells voor Java](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
 - [Dynamische Excel‑bladen in Java met Aspose.Cells: Een uitgebreide gids](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Dynamische Excel‑rapporten met Aspose.Cells Java: benoemde bereiken & complexe formules](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

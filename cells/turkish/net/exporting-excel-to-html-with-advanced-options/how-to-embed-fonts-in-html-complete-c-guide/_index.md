@@ -23,10 +23,6 @@ title: HTML'de Yazı Tiplerini Gömme – Tam C# Rehberi
 url: /tr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML'de Yazı Tipi Gömme – Tam C# Kılavuzu
 
 Excel çalışma kitabını dışa aktarırken **HTML'de yazı tiplerini nasıl gömeceğinizi** hiç merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, oluşturulan HTML'in kendi makinesinde güzel göründüğünde ancak başka bir cihazda tipografisini kaybettiğinde bir duvara çarpar. İyi haber? Aspose.Cells for .NET ile tam olarak yazı tipi dosyalarını HTML çıktısına gömebilirsiniz—artık eksik glif yok.
@@ -213,8 +209,3 @@ Yazı tiplerini gömmek font başına yaklaşık 100‑200 KB ekler (boyuta ba
 Bir sonraki adım için ne yapacaksınız? Gömülü fontu marka‑özel bir tipografiyle değiştirin ya da HTML'inizi hafif tutmak için `Subset` gömme modunu deneyin. Aynı desen PDF, resim ve hatta CSV dışa aktarmaları için de geçerli—sadece `SaveOptions` sınıfını değiştirin.
 
 Yazı tipi gömme, formül işleme veya yazdırma alanı hileleri hakkında daha fazla sorunuz mu var? Aşağıya yorum bırakın ya da Aspose topluluk forumlarında bana ulaşın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

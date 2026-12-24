@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelファイルを2007 xlsb形式で保存する
 
 ## 導入
@@ -75,11 +69,3 @@ xls 形式は古く、バイナリ ファイル構造に基づいていますが
 ライセンスは直接購入することができます [Aspose 購入ページ](https://purchase。aspose.com/buy).
 ### Aspose.Cells の問題に関するサポートを受けるにはどうすればよいですか?
 何か問題や質問がある場合は、お気軽に [サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET開發人員使用Aspose.Cells和C#在Excel中實現高效的資料搜索
 
 在當今數據驅動的世界中，有效地管理和搜尋大量資料集可能是一項具有挑戰性的任務。無論您是建立業務應用程式的開發人員還是處理電子表格的分析師，在 Excel 文件中快速找到特定資訊的能力都是無價的。本教學將指導您使用 Aspose.Cells for .NET 和 C# 有效地搜尋 Excel 檔案中的資料。
@@ -157,12 +150,3 @@ else
 - **支援**：加入討論並尋求協助 [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 利用 Aspose.Cells for .NET 的強大功能來轉換您的 Excel 資料管理能力。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

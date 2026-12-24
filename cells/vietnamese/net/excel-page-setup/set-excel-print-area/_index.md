@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập vùng in Excel
 
 ## Giới thiệu
@@ -123,11 +117,3 @@ Tài liệu toàn diện có sẵn trên [Trang web tài liệu Aspose.Cells](ht
 
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Cells như thế nào?
 Đối với bất kỳ thắc mắc hoặc vấn đề nào, bạn có thể liên hệ qua [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

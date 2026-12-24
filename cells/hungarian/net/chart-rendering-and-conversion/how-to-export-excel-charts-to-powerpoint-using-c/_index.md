@@ -60,10 +60,6 @@ title: Hogyan exportáljunk Excel-diagramokat PowerPointba C#‑val
 url: /hu/net/chart-rendering-and-conversion/how-to-export-excel-charts-to-powerpoint-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel diagramok exportálása PowerPointba C#-val
 
 Ha **Excel diagramokat szeretne exportálni PowerPointba**, ez az útmutató egy komplett, azonnal futtatható megoldáson keresztül vezet végig. Akár jelentéskészítő irányítópultot épít, akár diakészleteket automatizál, láthatja, hogyan tartanak néhány C# sor a diagram alakzatokat teljesen szerkeszthető állapotban a konverzió után.
@@ -227,8 +223,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Excel diagram exportálása PowerPointba C#-val – komplett Aspose.Cells útmutató](/cells/english/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
 - [Hogyan exportáljunk Excel-t PowerPointba C#-val – komplett útmutató](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
 - [Hogyan exportáljunk alakzatokat Excelből PowerPointba – komplett útmutató](/cells/english/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

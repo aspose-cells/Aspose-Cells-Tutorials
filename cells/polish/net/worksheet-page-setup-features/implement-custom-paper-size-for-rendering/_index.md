@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wdrażanie niestandardowego rozmiaru papieru w arkuszu kalkulacyjnym do renderowania
 
 ## Wstęp
@@ -95,11 +89,3 @@ Możesz zapisać skoroszyt w różnych formatach, w tym XLSX, XLS i PDF i innych
 Aspose.Cells oferuje bezpłatną wersję próbną; jednak zakup licencji jest wymagany do dalszego korzystania po okresie próbnym. Możesz odkryć więcej [Tutaj](https://purchase.aspose.com/buy).
 ### Gdzie mogę uzyskać pomoc, jeśli napotkam problemy?
 Możesz uzyskać wsparcie i zaangażować się w społeczność na [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

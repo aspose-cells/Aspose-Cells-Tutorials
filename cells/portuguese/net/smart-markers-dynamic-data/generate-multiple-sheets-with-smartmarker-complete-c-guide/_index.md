@@ -45,10 +45,6 @@ title: Gerar Múltiplas Planilhas com SmartMarker – Guia Completo de C#
 url: /pt/net/smart-markers-dynamic-data/generate-multiple-sheets-with-smartmarker-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gerar Múltiplas Planilhas com SmartMarker – Guia Completo em C#
 
 Já precisou **gerar múltiplas planilhas** a partir de um único modelo, mas não tinha certeza de como tornar o processo realmente dinâmico? Você não está sozinho—muitos desenvolvedores encontram esse obstáculo ao trabalhar com automação de Excel. Felizmente, o motor **SmartMarker** do Aspose.Cells facilita **criar planilhas dinâmicas** em tempo real, sem escrever nenhum código de loop de baixo nível.
@@ -249,7 +245,6 @@ Se encontrar algum problema, deixe um comentário abaixo ou consulte a documenta
 
 ![Diagrama mostrando o fluxo do array de dados → processamento SmartMarker → múltiplas planilhas](/images/generate-multiple-sheets-diagram.png "gerar múltiplas planilhas usando SmartMarker")
 
-
 ## O que você deve aprender a seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -257,8 +252,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como Mesclar e Renomear Planilhas Excel usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Como Combinar Planilhas Excel em um Único Arquivo de Texto usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
 - [Converter Planilhas Excel para PDFs usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

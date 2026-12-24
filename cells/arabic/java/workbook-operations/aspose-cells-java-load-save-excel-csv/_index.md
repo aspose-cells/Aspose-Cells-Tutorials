@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحميل وحفظ Excel بتنسيق CSV باستخدام Aspose.Cells لـ Java
 ## مقدمة
 قد يكون تحويل مجموعات بيانات Excel إلى صيغ نصية مثل CSV مع الحفاظ على تفاصيل محددة، مثل الفواصل، أمرًا صعبًا. يوضح هذا الدليل الشامل كيفية استخدام Aspose.Cells لـ Java لتحميل مصنفات Excel وتكوينها وحفظها بكفاءة كملفات CSV. بنهاية هذا البرنامج التعليمي، ستتقن هذه العمليات في تطبيقات Java.
@@ -124,11 +117,3 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/java/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Πώς να εξάγετε διαγράμματα από το Excel στ�
 url: /el/java/integration-interoperability/how-to-export-charts-from-excel-to-word-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε Διαγράμματα από το Excel στο Word – Οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε διαγράμματα** από ένα αρχείο Excel κατευθείαν σε ένα έγγραφο Word; Δεν είστε ο μόνος. Είτε ετοιμάζετε μια παρουσίαση πωλήσεων, μια τεχνική αναφορά ή ένα εκπαιδευτικό φυλλάδιο, η μεταφορά αυτών των κομψών διαγραμμάτων Excel στο Word μπορεί να φαίνεται σαν να τρυπάτε δόντια.  
@@ -212,8 +208,3 @@ Workbook workbook = new Workbook(excelPath.toString());
 - [Πώς να Εξάγετε Διαγράμματα Excel ως SVG Χρησιμοποιώντας Aspose.Cells Java για Κλιμακώσιμα Διανυσματικά Γραφικά](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Εξαγωγή Διαγραμμάτων Excel σε PDF Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Προσαρμοσμένων Μεγεθών Σελίδας](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [Πώς να Εξάγετε Ένα Φύλλο Εργασίας Excel σε PNG Χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حماية المصنف المشترك بكلمة مرور أو إلغاء حمايته
 
 ## مقدمة
@@ -126,11 +120,3 @@ Aspose.Cells هو منتج تجاري، ولكن يمكنك تجربته مجا�
 
 ### كيف أحصل على الدعم لـ Aspose.Cells؟
 يمكنك التواصل للحصول على المساعدة من خلال منتدى الدعم الخاص بهم: [دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

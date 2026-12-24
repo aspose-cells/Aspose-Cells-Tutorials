@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Auteur opgeven bij schrijfbeveiliging van Excel-werkmap
 
 ## Invoering
@@ -119,11 +113,3 @@ Absoluut! Aspose.Cells werkt naadloos in zowel desktop- als webapplicaties die .
 
 ### Wat moet ik doen als ik ondersteuning nodig heb?  
 Voor vragen en het oplossen van problemen is de Aspose-community erg behulpzaam. Je kunt hun website bezoeken. [ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

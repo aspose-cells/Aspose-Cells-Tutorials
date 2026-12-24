@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở tập tin chỉ có dữ liệu
 
 ## Giới thiệu
@@ -83,11 +77,3 @@ Aspose.Cells là một sản phẩm thương mại, nhưng bạn có thể dùng
 Bạn có thể tìm thêm ví dụ và hướng dẫn trong tài liệu Aspose.Cells.
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Cells?
 Để được hỗ trợ, bạn có thể truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) để nhận được sự trợ giúp từ cộng đồng hoặc các kênh hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

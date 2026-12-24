@@ -22,10 +22,6 @@ title: 如何嵌入字体——HTML、XPS 与 OLE 导出的完整指南
 url: /zh/java/ole-objects-embedded-content/how-to-embed-fonts-complete-guide-for-html-xps-and-ole-expor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何嵌入字体 – HTML、XPS 和 OLE 导出完整指南
 
 是否曾经想过在将 Excel 工作簿转换为网页或可打印文档时**如何嵌入字体**？你并不孤单。许多开发者会遇到这样的情况：输出在自己的机器上看起来正常，但在其他机器上因为缺少所需字体而出现问题。
@@ -225,8 +221,3 @@ Smart Markers 允许你将数据源（Map、JSON、DataTable）直接绑定到 E
 1. 在 Chrome/Firefox 中打开 `embeddedFonts.html`。即使机器未安装该字体（例如 Arial），表格也应使用嵌入的字体显示。  
 2. 在 Windows XPS Viewer 中打开 `withVariations.xps`。表情符号（如 👍）应正确渲染。  
 3. 在 PowerPoint 中打开 `oleEditable.pptx`。双击 OLE 形状；
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment signer numériquement des projets VBA Excel avec Aspose.Cells pour .NET : guide complet
 
 ## Introduction
@@ -184,12 +177,3 @@ Prêt à mettre en œuvre cette solution ? Consultez les ressources officielles
 ## Ressources
 - [Documentation d'Aspose.Cells](https://docs.aspose.com/cells/net/)
 - [Présentation de la signature numérique](https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.x509certificates.x509certificate2?view=net-7.0)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

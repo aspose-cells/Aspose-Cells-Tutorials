@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να συγχωνεύσετε και να διαμορφώσετε κελιά στο Excel χρησιμοποιώντας το Aspose.Cells για Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -171,12 +164,3 @@ _worksheet.autoFitRows(options);
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Αγκαλιάστε τη δύναμη του Aspose.Cells για Java στο επόμενο έργο σας στο Excel και μεταμορφώστε τον τρόπο που χειρίζεστε τα δεδομένα με ευκολία!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

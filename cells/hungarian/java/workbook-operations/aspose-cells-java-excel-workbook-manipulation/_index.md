@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása Excel munkafüzet-kezeléshez
 
 ## Az Aspose.Cells Java implementálása Excel munkafüzet-manipulációhoz
@@ -161,11 +154,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan használhatjuk az Aspose.Ce
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
 
 Most pedig tedd próbára új készségeidet Excel munkafüzetek létrehozásával vagy módosításával az Aspose.Cells for Java segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

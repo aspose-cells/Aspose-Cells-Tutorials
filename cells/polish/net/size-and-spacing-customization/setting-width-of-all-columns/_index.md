@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw szerokość wszystkich kolumn za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -89,11 +83,3 @@ Tak! Aspose.Cells obsługuje wiele formatów plików Excel, w tym .xlsx, .xlsm, 
 Oczywiście! Możesz sprawdzić bezpłatną wersję próbną z [ten link](https://releases.aspose.com/).
 ### Jak uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Możesz skontaktować się z pomocą techniczną na [Forum Aspose](https://forum.aspose.com/c/cells/9), gdzie pomocna społeczność i zespół są gotowi pomóc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

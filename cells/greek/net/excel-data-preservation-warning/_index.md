@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διατήρηση και προειδοποίηση δεδομένων Excel
 
 ## Εισαγωγή
@@ -40,11 +34,3 @@
 Μάθετε πώς να διατηρείτε τα προθέματα μονών εισαγωγικών σε κελιά του Excel χρησιμοποιώντας το Aspose.Cells για .NET με αυτό το εύκολο βήμα προς βήμα σεμινάριο.
 ### [Καθορισμός προειδοποίησης ταξινόμησης κατά την ταξινόμηση δεδομένων στο Excel](./specify-sort-warning-while-sorting-data-in-excel/)
 Ταξινομήστε δεδομένα Excel εύκολα χρησιμοποιώντας το Aspose.Cells για .NET. Μάθετε στρατηγικές βήμα προς βήμα για την αποτελεσματική διαχείριση δεδομένων Excel σε αυτό το ολοκληρωμένο σεμινάριο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

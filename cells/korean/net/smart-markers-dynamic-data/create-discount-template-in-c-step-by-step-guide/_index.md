@@ -21,10 +21,6 @@ title: C#에서 할인 템플릿 만들기 – 단계별 가이드
 url: /ko/net/smart-markers-dynamic-data/create-discount-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 할인 템플릿 만들기 – 전체 C# 워크스루
 
 판매 보고서를 위해 **create discount template**이 필요했지만 숫자를 자동으로 스프레드시트에 넣는 방법을 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 이 튜토리얼에서는 **create discount template**을 정확히 만드는 방법, **apply discount in spreadsheet** 셀에 적용하는 방법, **inject data into template** 하는 방법, 그리고 스마트 마커를 위한 **define variable prefix**까지—모두 깔끔한 C# 코드로 보여드립니다.
@@ -230,8 +226,3 @@ class Program
 이러한 확장은 핵심 아이디어를 유지하면서 할인 템플릿의 활용도를 크게 높여줍니다.
 
 질문이나 멋진 활용 사례가 있나요? 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

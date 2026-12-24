@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SXC fájlok megnyitása
 
 ## Bevezetés
@@ -95,11 +89,3 @@ Az Aspose.Cells egy prémium termék, és bár vannak ingyenes próbaverziók, a
 Igen! Miután betöltötte az SXC fájlt egy Workbook objektumba, könnyedén módosíthatja a celláiban lévő adatokat.
 ### Hol találok további információt az Aspose.Cells-ről?
 További részletekért és a speciális funkciókért lásd a [dokumentáció](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

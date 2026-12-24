@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vooraf gedefinieerde stijlen en opmaak in Excel gebruiken
 
 ## Invoering
@@ -106,11 +100,3 @@ De proefversie beperkt mogelijk bepaalde functies, maar het is een geweldige man
 U kunt lettertypen, kleuren, randen en nog veel meer aanpassen, waardoor u uw spreadsheets naar eigen wens kunt aanpassen.
 ### Waar kan ik meer gedetailleerde documentatie vinden?
 Bekijk de uitgebreide [documentatie](https://reference.aspose.com/cells/net/) voor meer voorbeelden en functies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

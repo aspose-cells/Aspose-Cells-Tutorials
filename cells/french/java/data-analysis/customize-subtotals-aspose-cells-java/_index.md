@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personnaliser les sous-totaux avec Aspose.Cells pour Java
 
 ## Introduction
@@ -156,11 +149,3 @@ Essayez d’implémenter ces solutions dans votre prochain projet pour voir comm
 - **Essai gratuit**: https://releases.aspose.com/cells/java/
 - **Permis temporaire**: https://purchase.aspose.com/temporary-license/
 - **Soutien**: https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

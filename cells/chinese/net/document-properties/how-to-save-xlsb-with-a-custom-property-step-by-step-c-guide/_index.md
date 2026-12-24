@@ -20,10 +20,6 @@ title: 如何使用自定义属性保存 XLSB – C# 逐步指南
 url: /zh/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何保存带有自定义属性的 XLSB – 完整 C# 教程
 
 是否曾想过 **如何在为工作表附加元数据后保存 XLSB**？也许你正在构建一个财务仪表板，需要为每个工作表标记所属部门，或者你只是想嵌入一些不属于单元格数据的额外信息。简而言之，你需要 **打开 XLSB 文件**、**创建自定义属性**，然后 **保存工作簿** 而不破坏二进制格式。
@@ -236,8 +232,3 @@ namespace XlsbCustomPropertyDemo
 如果本教程对你有帮助，请点个赞，分享给团队成员，或在下方留言分享你的使用场景。祝编码愉快，愿你的电子表格始终标注清晰！
 
 ![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

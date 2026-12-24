@@ -21,10 +21,6 @@ title: Aspose.CellsでワークブックをPDFとして保存する – 完全�
 url: /ja/net/conversion-to-pdf/save-workbook-as-pdf-with-aspose-cells-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークブックを pdf として保存 – 完全ステップバイステップガイド
 
 Ever needed to **save workbook as pdf** but weren't sure which library would keep your numbers intact? You're not alone. In many projects we have to turn Excel data into a polished PDF, and doing it the right way saves hours of debugging.  
@@ -236,8 +232,3 @@ class Program
 *コーディングを楽しんでください！問題が発生したら、下にコメントを残してください。一緒にトラブルシューティングします。*
 
 ![save workbook as pdf スクリーンショット](/images/save-workbook-as-pdf.png){alt="生成された PDF ファイルを示す save workbook as pdf の例"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

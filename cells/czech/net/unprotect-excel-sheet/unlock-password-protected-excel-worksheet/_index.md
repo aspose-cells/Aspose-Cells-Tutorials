@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odemknout list aplikace Excel chráněný heslem
 
 ## Zavedení
@@ -154,11 +148,3 @@ Můžete si ho nainstalovat přes NuGet nebo si ho stáhnout přímo z [zde](htt
 
 ### Kde mohu získat podporu pro Aspose.Cells?  
 Podporu ze strany komunity najdete na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

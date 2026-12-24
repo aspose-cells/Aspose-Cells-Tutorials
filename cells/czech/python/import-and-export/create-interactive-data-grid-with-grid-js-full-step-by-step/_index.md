@@ -44,10 +44,6 @@ title: Vytvořte interaktivní datovou mřížku pomocí Grid.js – Kompletní 
 url: /cs/python/import-and-export/create-interactive-data-grid-with-grid-js-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte interaktivní datovou mřížku pomocí Grid.js – Kompletní průvodce krok za krokem
 
 Už jste se někdy zamýšleli, jak **vytvořit interaktivní datovou mřížku**, která uživatelům umožní řadit, vyhledávat a stránkovat řádky bez psaní backendu? Nejste v tom sami. V mnoha řídicích panelech je největším problémem převést statický výpis JSON do elegantní, prohledávatelné tabulky – něco, co se cítí jako tabulkový procesor, ale běží úplně v prohlížeči.
@@ -273,7 +269,6 @@ Níže je kompletní HTML soubor, který můžete uložit jako `index.html`. Ote
 </html
 ```
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -281,8 +276,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit seznam validace dat v Excelu pomocí Aspose.Cells pro Java: Průvodce krok za krokem](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Jak vytvořit zaškrtávací políčka v Excelu pomocí Aspose.Cells pro .NET | Tutoriál o validaci dat](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Vytvoření a import XML dat do Excelu pomocí Aspose.Cells pro Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

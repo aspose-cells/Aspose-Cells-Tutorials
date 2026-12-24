@@ -55,10 +55,6 @@ title: Python ile Excel Çalışma Kitabı Oluşturma – Tam Adım Adım Kılav
 url: /tr/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python ile Excel Çalışma Kitabı Oluşturma – Tam Adım‑Adım Kılavuz
 
 Python ile **Excel çalışma kitabı oluşturma** stiline mi ihtiyacınız var? Bu öğreticide sıfırdan bir çalışma kitabı oluşturmayı, **hücreye formül eklemeyi**, **virgüllerle bir aralığı birleştirmeyi**, **çalışma kitabı formüllerini hesaplamayı** ve sonunda **Python ile hücre değerini okumayı** adım adım göstereceğiz.  
@@ -250,8 +246,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayalı olarak 
 - [Excel Otomasyonu: Aspose.Cells for .NET ile Çalışma Kitabı Oluşturma ve ListBox Ekleme](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Aspose.Cells Java Kullanarak Excel'i HTML'ye Nasıl Oluşturur ve Dışa Aktarırız | Çalışma Kitabı İşlemleri Rehberi](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Excel Otomasyonu Çalışma Kitabı Oluşturma ListBox Ekleme Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

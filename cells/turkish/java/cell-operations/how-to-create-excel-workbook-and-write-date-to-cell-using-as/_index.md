@@ -37,10 +37,6 @@ title: Aspose.Cells kullanarak Java'da Excel çalışma kitabı oluşturma ve h�
 url: /tr/java/cell-operations/how-to-create-excel-workbook-and-write-date-to-cell-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Aspose.Cells kullanarak Excel çalışma kitabı oluşturma ve hücreye tarih yazma
 
 Programlı olarak **create excel workbook** oluşturmanız gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. Japon dönemi tarihini ayrıştıran ve ortaya çıkan `DateTime` değerini bir çalışma sayfası hücresine yazan eksiksiz bir Java örneği göreceksiniz. Kılavuzun sonunda, Aspose.Cells kullanan herhangi bir Java projesinde çözümü çoğaltabilecek durumda olacaksınız.
@@ -215,8 +211,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to create Excel workbook with Japanese era dates in Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Új munkalap létrehozása és Excel-tartomány másolása az Aspose.Cell
 url: /hu/java/range-management/create-new-worksheet-and-copy-excel-range-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új munkalap létrehozása és Excel tartomány másolása az Aspose.Cells segítségével
 
 Ha **új munkalapot kell létrehozni** és adatokat mozgatni egy Excel fájlban, az Aspose.Cells egyszerűvé teszi. Ez az útmutató pontosan bemutatja, hogyan másolhatunk egy Excel tartományt az egyik lapról a másikra, miközben megőrzik a tartományon belüli pivot táblákat.
@@ -221,8 +217,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Copy Shapes Between Excel Sheets Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/images-shapes/copy-shapes-between-sheets-aspose-cells-dotnet/)
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

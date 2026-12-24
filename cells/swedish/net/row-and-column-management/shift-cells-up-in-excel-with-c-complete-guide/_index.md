@@ -50,10 +50,6 @@ title: Flytta celler upp i Excel med C# – Komplett guide
 url: /sv/net/row-and-column-management/shift-cells-up-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Flytta celler upp i Excel med C# – Komplett guide
 
 Har du någonsin funderat på hur man **flyttar celler upp** efter att ha raderat rader i en Excel‑fil? Du är inte ensam. Oavsett om du rensar importerad data eller trimmar en massiv rapport, är förmågan att ta bort de första raderna utan att bryta en tabell en nödvändig färdighet för alla C#‑utvecklare.
@@ -243,8 +239,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Ta bort flera rader i Excel med Aspose.Cells .NET: En omfattande guide för datamanipulering](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Hur man infogar och tar bort rader i Excel med Aspose.Cells för .NET: En omfattande guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Hur man tar bort tomma rader i Excel med Aspose.Cells .NET för datarengöring](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

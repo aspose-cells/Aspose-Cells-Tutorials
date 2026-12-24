@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Łączenie komórek w programie Excel przy użyciu Aspose.Cells dla platformy .NET
   
 Aspose.Cells for .NET to potężna biblioteka do programowej pracy z plikami Excela. W tym samouczku nauczysz się, jak scalać komórki w arkuszu kalkulacyjnym Excela za pomocą języka C#. Zaczynamy od utworzenia nowego skoroszytu, uzyskania dostępu do arkusza kalkulacyjnego i scalania określonych komórek w celu wydajnego sformatowania dokumentu. Ten przewodnik krok po kroku pomoże Ci usprawnić manipulację arkuszem kalkulacyjnym za pomocą Aspose.Cells for .NET.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/merging-cells" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrukcje instalacji  
 Aby użyć Aspose.Cells dla .NET w swoim projekcie, wykonaj następujące kroki:  
 
@@ -49,11 +38,3 @@ Aby użyć Aspose.Cells dla .NET w swoim projekcie, wykonaj następujące kroki:
 Aby zakupić licencję przejdź do [Strona zakupu Aspose](https://purchase.aspose.com/buy).  
 Aby uzyskać pełną dokumentację, odwiedź stronę [Dokumentacja Aspose.Cells dla .NET](https://docs.aspose.com/cells/net/).  
 Aby zapoznać się z pełnym odniesieniem do interfejsu API, sprawdź [Aspose.Cells dla .NET API Reference](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

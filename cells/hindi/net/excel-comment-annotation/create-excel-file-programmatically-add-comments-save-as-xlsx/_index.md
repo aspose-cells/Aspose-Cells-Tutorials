@@ -23,10 +23,6 @@ title: प्रोग्रामेटिक रूप से एक्से�
 url: /hi/net/excel-comment-annotation/create-excel-file-programmatically-add-comments-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # प्रोग्रामेटिक रूप से Excel फ़ाइल बनाना – पूर्ण गाइड
 
 क्या आपको कभी **create Excel file programmatically** करने की ज़रूरत पड़ी है लेकिन शुरू करने का तरीका नहीं पता था? शायद आप एक खाली वर्कशीट को देख रहे थे और सोच रहे थे, *“Excel खोले बिना B2 में टिप्पणी कैसे डालूँ?”* आप अकेले नहीं हैं। इस ट्यूटोरियल में हम ठीक‑ठीक चरणों के माध्यम से बताएँगे कि कैसे एक `.xlsx` फ़ाइल बनायीँ, Smart Markers का उपयोग करके किसी सेल पर टिप्पणी जोड़ें, और अंत में परिणाम को डिस्क पर सहेजें।
@@ -190,8 +186,3 @@ class Program
 हमने अभी **creating an Excel file programmatically** का पूरा जीवनचक्र देखा—टेम्पलेट लोड करने से, **सेल में टिप्पणी जोड़ने** तक, **Smart Markers** का उपयोग, और अंत में **वर्कबुक को XLSX के रूप में सहेजना**। कोड छोटा है, अवधारणाएँ स्पष्ट हैं, और आप इसे किसी भी ऑटोमेशन परिदृश्य में अनुकूलित कर सकते हैं—चाहे QA रिपोर्ट, वित्तीय सारांश, या दैनिक डैशबोर्ड हों।
 
 इसे आज़माएँ, टिप्पणी टेक्स्ट को बदलें, मार्करों का संग्रह आज़माएँ, और देखें कि आप बिना UI खोले कितनी जल्दी परिष्कृत Excel फ़ाइलें बना सकते हैं। यदि कोई समस्या आती है, तो नीचे टिप्पणी छोड़ें; कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

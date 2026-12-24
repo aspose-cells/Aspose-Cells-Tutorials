@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Удалить существующие настройки принтера рабочих листов
 
 ## Введение
@@ -167,11 +161,3 @@ Aspose.Cells — мощная библиотека, которая позвол�
 
 ### Есть ли временная лицензия?  
 Конечно! Вы можете подать заявку на [временная лицензия](https://purchase.aspose.com/temporary-license/) для доступа ко всем функциям без ограничений в течение ограниченного времени.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-munkafüzet
 
 ## Bevezetés
@@ -63,7 +59,6 @@ Az Excel-táblázatokban definiált nevek hasznosak lehetnek az adatok kezelés�
 
 Miért ne ragadnád meg ezt a lehetőséget, hogy fejleszd Excel-készségeidet? Minden oktatóanyag nemcsak útmutatást nyújt, hanem bevon a tanulási folyamatba is. Ezekkel az eszközökkel a kezedben leszel felkészülve arra, hogy megbirkózz bármilyen kihívással, amivel szembesülsz. 
 
-
 ## Oktatóanyagok 
 | Cím | Leírás |
 | --- | --- |
@@ -106,10 +101,3 @@ Miért ne ragadnád meg ezt a lehetőséget, hogy fejleszd Excel-készségeidet?
 | [Új munkafüzet létrehozása – Markdown konvertálása Excelbe C#‑ban](./create-new-workbook-convert-markdown-to-excel-in-c/) | Ismerje meg, hogyan hozhat létre új munkafüzetet, és konvertálja a Markdown szöveget Excelbe C#‑ban az Aspose.Cells for .NET segítségével. |
 | [Munkafüzet létrehozása C#-ban – Érték írása és számformázás](./how-to-create-workbook-in-c-write-value-format-number/) | Ismerje meg, hogyan hozhat létre új munkafüzetet C#-ban, írhat értékeket cellákba, és formázhat számokat az Aspose.Cells for .NET segítségével. |
 | [Excel munkafüzet létrehozása Aspose.Cells segítségével – Teljes útmutató](./create-excel-workbook-with-aspose-cells-full-guide/) | Lépésről lépésre bemutatja, hogyan hozhat létre teljes Excel munkafüzetet Aspose.Cells használatával. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

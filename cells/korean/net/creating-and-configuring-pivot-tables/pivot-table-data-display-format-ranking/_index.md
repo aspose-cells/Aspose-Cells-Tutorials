@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 피벗 테이블 데이터 표시 형식 순위
 
 ## 소개
@@ -107,11 +101,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 모든 기능을 사용하�
 포괄적인 내용을 참조할 수 있습니다. [Aspose.Cells 문서](https://reference.aspose.com/cells/net/) 자세한 지침과 API 참조는 여기에서 확인하세요.
 ### 문제가 발생하면 어떻게 하나요?
 문제가 발생하면 커뮤니티에 연락하여 지원을 받으세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

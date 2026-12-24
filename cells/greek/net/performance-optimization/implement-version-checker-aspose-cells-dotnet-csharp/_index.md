@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε έναν Έλεγχο Έκδοσης για το Aspose.Cells σε C#: Ένας Πλήρης Οδηγός
 
 ## Εισαγωγή
@@ -147,11 +140,3 @@ namespace Aspose.Cells.Examples.CSharp.Introduction
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Ακολουθώντας αυτόν τον ολοκληρωμένο οδηγό, μπορείτε να ενσωματώσετε απρόσκοπτα το Aspose.Cells για .NET στα έργα σας και να διατηρήσετε ένα ισχυρό σύστημα. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

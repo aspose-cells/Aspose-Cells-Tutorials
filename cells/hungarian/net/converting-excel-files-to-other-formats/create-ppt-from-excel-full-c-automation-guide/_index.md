@@ -24,10 +24,6 @@ title: PPT létrehozása Excelből – Teljes C# automatizálási útmutató
 url: /hu/net/converting-excel-files-to-other-formats/create-ppt-from-excel-full-c-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PPT létrehozása Excelből – Teljes C# automatizálási útmutató
 
 Gondolkodtál már azon, hogyan **hozz létre PPT-t Excelből** anélkül, hogy manuálisan megnyitnád a PowerPointot? Nem vagy egyedül. Sok fejlesztőnek kell a táblázatokat azonnal diavetítéssé alakítania, legyen szó heti jelentésekről, értékesítési műszerfalakról vagy automatizált e‑mail hírlevelekről. A jó hír? Néhány C# sorral **konvertálhatod az Excelt PPT‑be**, és akár **automatizálhatod az Excel‑t PPT‑vé** is egy nagyobb munkafolyamat részeként.
@@ -269,8 +265,3 @@ A: Az Aspose.Cells a látható adatokat és diagramokat olvassa, de a VBA makró
 
 **Q: Célzhatok PowerPoint 97‑2003 (`.ppt`) formátumot a `.pptx` helyett?**  
 A: Igen – csak módosítsd a `SaveFormat` enumot: `presentation.Save(output
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

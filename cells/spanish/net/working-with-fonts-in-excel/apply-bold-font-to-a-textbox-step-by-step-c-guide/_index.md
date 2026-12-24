@@ -24,10 +24,6 @@ title: Aplicar fuente en negrita a un cuadro de texto – Guía paso a paso en C
 url: /es/net/working-with-fonts-in-excel/apply-bold-font-to-a-textbox-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar Fuente en Negrita a un Cuadro de Texto – Tutorial Completo de C#
 
 ¿Alguna vez necesitaste **aplicar fuente en negrita** a un cuadro de texto pero no sabías por dónde empezar? No estás solo. En muchos frameworks de UI la API parece un poco dispersa, y la palabra “bold” puede ocultarse detrás de propiedades como `Bold`, `Weight` o incluso un enum `FontStyle` separado.  
@@ -233,8 +229,3 @@ Ahora sabes exactamente cómo **aplicar fuente en negrita** a un `GridJsTextbox`
 Experimenta, itera y permite que tu UI hable más fuerte con texto en negrita donde realmente importa. ¡Feliz codificación!  
 
 ![Screenshot of a window displaying a bold “Note” textbox – apply bold font example](https://example.com/images/bold-font-textbox.png "apply bold font example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

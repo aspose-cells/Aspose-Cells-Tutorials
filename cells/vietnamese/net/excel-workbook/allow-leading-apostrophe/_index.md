@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cho phép dấu nháy đơn đứng đầu
 
 ## Giới thiệu
@@ -162,11 +156,3 @@ Aspose.Cells hỗ trợ nhiều định dạng khác nhau, chẳng hạn như XL
 
 ### Làm thế nào để mua giấy phép sử dụng Aspose.Cells?
 Bạn có thể mua giấy phép cho Aspose.Cells trực tiếp từ trang mua hàng của họ [đây](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

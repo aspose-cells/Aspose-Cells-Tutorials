@@ -35,10 +35,6 @@ title: Aspose.Cells nastavení vzorce s funkcí EXPAND – kompletní Java prův
 url: /cs/java/formulas-functions/aspose-cells-set-formula-with-expand-function-complete-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells nastavení vzorce s funkcí EXPAND – kompletní průvodce pro Java
 
 Pokud potřebujete **aspose cells set formula** programově, tento tutoriál vám přesně ukáže, jak na to. Naučíte se používat funkci EXPAND k vytvoření dynamického rozsahu, který se rozšíří o pět řádků a pět sloupců od počáteční buňky, vše z Java kódu.
@@ -231,8 +227,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Mistrovství Aspose.Cells Java: Jak přerušit výpočet vzorců v Excelu](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Převod tabulek Excel na rozsahy pomocí Aspose.Cells Java: Průvodce krok za krokem](/cells/english/java/tables-structured-references/convert-excel-tables-ranges-aspose-cells-java/)
 - [Jak nastavit verzi Excel dokumentu pomocí Aspose.Cells pro Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

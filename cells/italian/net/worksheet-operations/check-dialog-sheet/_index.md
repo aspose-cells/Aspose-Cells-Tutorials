@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controlla se il foglio di lavoro è un foglio di dialogo
 
 ## Introduzione
@@ -133,12 +127,3 @@ Controlla attentamente il percorso del file specificato nel codice e assicurati 
 
 ### Dove posso ottenere supporto per Aspose.Cells?  
 Puoi ottenere aiuto su [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

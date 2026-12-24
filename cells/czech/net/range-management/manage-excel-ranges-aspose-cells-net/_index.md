@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivně vytvářejte a spravujte oblasti Excelu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -178,11 +171,3 @@ Jste připraveni udělat další krok? Zkuste tato řešení implementovat do sv
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Využijte tyto zdroje k hlubšímu ponoření se do Aspose.Cells pro .NET a vylepšení svých dovedností v automatizaci Excelu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar fórmula de célula local semelhante à fórmula de intervalo local
 
 ## Introdução
@@ -89,12 +83,3 @@ Sim, você pode redefinir os nomes das funções removendo o personalizado `Glob
 Não, o `GlobalizationSettings` A classe foi projetada para substituir o comportamento das funções internas do Excel, não para criar funções personalizadas. Se precisar criar funções personalizadas, você pode usar a `UserDefinedFunction` classe em Aspose.Cells.
 ### Este recurso está disponível em todas as versões do Aspose.Cells para .NET?
 Sim, o `GlobalizationSettings` classe e a capacidade de personalizar nomes de funções está disponível em todas as versões do Aspose.Cells para .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

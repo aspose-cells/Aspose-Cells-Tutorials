@@ -7,12 +7,6 @@ weight: 26
 url: /net/creating-and-configuring-pivot-tables/saving-with-custom-sort-and-hide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Saving Pivot Tables with Custom Sort and Hide in .NET
 
 ## Introduction
@@ -116,11 +110,3 @@ You can apply for a temporary license through the [temporary license page](https
 For any questions or issues, you can visit the [Aspose forum](https://forum.aspose.com/c/cells/9), where you’ll find support from the community and Aspose team.
 ### Is there a free trial available for Aspose.Cells?
 Yes! You can download a free trial version of Aspose.Cells to test its features before making a purchase. Visit the [free trial page](https://releases.aspose.com/) to get started.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

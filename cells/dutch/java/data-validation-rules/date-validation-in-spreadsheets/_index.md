@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datumvalidatie in spreadsheets
-
 
 ## Invoering
 
@@ -115,11 +108,3 @@ Ja, Aspose.Cells voor Java biedt een breed scala aan functies voor het werken me
 ### Waar kan ik meer bronnen en voorbeelden vinden voor Aspose.Cells voor Java?
 
 U kunt verwijzen naar de [Aspose.Cells voor Java API-referentie](https://reference.aspose.com/cells/java/) voor uitgebreide documentatie en voorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

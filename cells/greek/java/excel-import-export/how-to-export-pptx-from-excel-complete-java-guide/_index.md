@@ -50,10 +50,6 @@ title: Πώς να εξάγετε PPTX από το Excel – Πλήρης οδη
 url: /el/java/excel-import-export/how-to-export-pptx-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε PPTX από το Excel – Πλήρης Οδηγός Java
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε pptx** απευθείας από ένα βιβλίο εργασίας Excel χωρίς να χάσετε την επεξεργασιμότητα; Δεν είστε οι μόνοι. Πολλοί προγραμματιστές συναντούν εμπόδια όταν πρέπει να μετατρέψουν υπολογιστικά φύλλα σε διαφάνειες παρουσίασης άμεσα, ειδικά όταν τα διαγράμματα και τα σχήματα πρέπει να παραμείνουν επεξεργάσιμα. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα από μια πρακτική λύση με χρήση Aspose.Cells και Aspose.Slides, δείχνοντάς σας ακριβώς **πώς να εξάγετε pptx** διατηρώντας την αρχική διάταξη.
@@ -261,8 +257,3 @@ public class ExportShapesToPptx {
 - [Export Excel Print Area to HTML with Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

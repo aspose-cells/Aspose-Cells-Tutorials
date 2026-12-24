@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การจัดการข้อมูล Excel อย่างเชี่ยวชาญด้วย Aspose.Cells ใน Java: คู่มือฉบับสมบูรณ์
 
 **ปลดล็อกศักยภาพทั้งหมดของข้อมูล Excel ของคุณด้วย Aspose.Cells สำหรับ Java เรียนรู้วิธีการโหลดและวนซ้ำผ่านเวิร์กบุ๊ก Excel ได้อย่างง่ายดาย**
@@ -174,11 +167,3 @@ for (int row = 0; row <= cells.getMaxDataRow(); row++) { // วนซ้ำผ�
 - **ทดลองใช้งานฟรี:** [ลองใช้ Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **ใบอนุญาตชั่วคราว:** [สมัครที่นี่](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

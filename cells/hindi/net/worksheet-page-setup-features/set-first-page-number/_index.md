@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट का प्रथम पृष्ठ क्रमांक सेट करें
 
 ## परिचय
@@ -79,12 +73,3 @@ workbook.Save(dataDir + "SetFirstPageNumber_out.xls");
 हां, Aspose.Cells आपको हेडर, फुटर और मार्जिन जैसे विभिन्न वर्कशीट गुणों को नियंत्रित करने की अनुमति देता है।
 ### मैं Aspose.Cells पर अधिक दस्तावेज़ कहां पा सकता हूं?  
 विस्तृत गाइड और API संदर्भों के लिए, यहां जाएं [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

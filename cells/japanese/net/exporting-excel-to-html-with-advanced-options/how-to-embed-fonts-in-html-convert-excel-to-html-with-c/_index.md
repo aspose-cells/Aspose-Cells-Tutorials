@@ -21,10 +21,6 @@ title: HTMLにフォントを埋め込む方法 – C#でExcelをHTMLに変換
 url: /ja/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLにフォントを埋め込む方法 – C#でExcelをHTMLに変換
 
 Excel を HTML にエクスポートする際、**HTML にフォントを埋め込む方法**を知りたくありませんか？ あなただけではありません。ワークブックを HTML にエクスポートすると、既定ではシステムフォントへの参照が生成されます。そのため、フォントがインストールされていないマシンではレイアウトが崩れてしまいます。
@@ -199,8 +195,3 @@ class EmbedFontsDemo
 ぜひ試してみて、オプションを微調整し、埋め込まれたフォントにお任せください。問題があればコメントで教えてください—ハッピーコーディング！
 
 ![HTML にフォントを埋め込む例](https://example.com/images/embed-fonts.png "HTML にフォントを埋め込む例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

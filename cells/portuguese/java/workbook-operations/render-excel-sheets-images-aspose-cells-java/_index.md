@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como renderizar planilhas do Excel como imagens usando Aspose.Cells para Java
 ## Introdução
 Você tem dificuldades para visualizar dados do Excel em seus aplicativos Java? Este guia ensinará como renderizar planilhas do Excel em imagens usando a poderosa biblioteca Aspose.Cells para Java. Seja você um desenvolvedor que aprimora funcionalidades de relatórios ou busca integrar recursos visuais do Excel perfeitamente, este tutorial o guiará por cada etapa.
@@ -145,11 +138,3 @@ Você aprendeu a renderizar planilhas do Excel como imagens usando Aspose.Cells 
 - **Teste gratuito:** [Testes gratuitos do Aspose](https://releases.aspose.com/cells/java/)
 - **Licença temporária:** [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 Com essas ferramentas e dicas, você está no caminho certo para dominar a renderização de planilhas do Excel em Java com o Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

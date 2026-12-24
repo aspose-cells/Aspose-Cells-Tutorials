@@ -22,10 +22,6 @@ title: إنشاء مصنف جديد وتصدير إكسل إلى TXT بدقة
 url: /ar/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف جديد – تصدير Excel إلى TXT مع تنسيق رقمي دقيق
 
 هل تساءلت يومًا كيف تنشئ كائنات **create new workbook** في C# وتفريغها فورًا إلى ملف نصي عادي؟ لست وحدك. في العديد من سيناريوهات خطوط البيانات نحتاج إلى **export Excel to TXT** مع الحفاظ على قابلية قراءة الأرقام، مما يعني تحديد عدد الأرقام التي تظهر بعد الفاصلة العشرية.  
@@ -216,8 +212,3 @@ class Program
 ---
 
 ![Create new workbook example](/images/create-new-workbook.png "Screenshot showing a C# IDE with the create new workbook code")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

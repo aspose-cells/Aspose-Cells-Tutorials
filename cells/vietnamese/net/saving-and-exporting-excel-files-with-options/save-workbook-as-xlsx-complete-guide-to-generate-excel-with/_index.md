@@ -30,10 +30,6 @@ title: Lưu sổ làm việc dưới dạng XLSX – Hướng dẫn toàn diện
 url: /vi/net/saving-and-exporting-excel-files-with-options/save-workbook-as-xlsx-complete-guide-to-generate-excel-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Workbook dưới dạng XLSX – Hướng Dẫn Toàn Diện để Tạo Excel với Dữ liệu
 
 Bạn đã bao giờ cần **save workbook as XLSX** nhưng không chắc các cuộc gọi API nào thực sự ghi tệp lên đĩa? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một bảng điều khiển báo cáo hay một nút xuất khẩu một‑click, việc nắm vững cách **generate Excel with data** là kỹ năng cần có cho bất kỳ nhà phát triển .NET nào.
@@ -194,8 +190,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Tạo báo cáo Excel động bằng Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Tự động hoá workbook Excel với Aspose.Cells .NET: Sử dụng Smart Markers để xử lý dữ liệu hiệu quả](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Tạo và lưu workbook Excel dưới dạng PDF trong ASP.NET bằng Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

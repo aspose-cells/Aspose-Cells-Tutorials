@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Stylisez facilement vos cellules Excel avec Aspose.Cells .NET : Guide complet pour les développeurs C#
 
 Découvrez comment rationaliser le processus de stylisation des cellules Excel avec Aspose.Cells pour .NET, améliorant ainsi à la fois l'apparence et les fonctionnalités de vos feuilles de calcul.
@@ -190,11 +183,3 @@ Vous savez maintenant comment créer et styliser une plage de cellules avec Aspo
 - **Soutien**: Engagez-vous avec la communauté ou demandez de l'aide sur le forum Aspose. 
 
 Commencez à transformer vos fichiers Excel dès aujourd'hui avec Aspose.Cells pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

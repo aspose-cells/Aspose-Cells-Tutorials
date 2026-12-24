@@ -25,10 +25,6 @@ title: नया एक्सेल वर्कबुक बनाएं – �
 url: /hi/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नया Excel वर्कबुक बनाएं – पिवट टेबल की कॉपी और डुप्लिकेट
 
 क्या आपको कभी **create new Excel workbook** की आवश्यकता पड़ी है जो मौजूदा फ़ाइल से एक जटिल पिवट टेबल को ले जाता है? आप अकेले नहीं हैं—कई डेवलपर्स रिपोर्टिंग पाइपलाइन को ऑटोमेट करते समय इस समस्या का सामना करते हैं। अच्छी खबर यह है कि कुछ ही C# लाइनों और Aspose.Cells लाइब्रेरी के साथ आप **how to copy pivot** जल्दी से कर सकते हैं, **duplicate pivot table**, और **save workbook as new** बिना Excel को मैन्युअल रूप से खोले।
@@ -200,8 +196,3 @@ class Program
 * वर्कबुक को PDF या CSV में एक्सपोर्ट करना ताकि डाउनस्ट्रीम सिस्टम्स में उपयोग हो सके।
 
 इसे आज़माएँ, रेंज को समायोजित करें, और ऑटोमेशन को आपके रिपोर्टिंग वर्कफ़्लो से थकाऊ काम हटाने दें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lees geneste opmerkingen in Excel met Aspose.Cells .NET
 
 ## Invoering
@@ -141,12 +134,3 @@ zou nu een goed begrip moeten hebben van hoe u gegroepeerde opmerkingen in Excel
 - **Steun:** Bezoek de [Aspose Forum](https://forum.aspose.com/c/cells/9) voor steun van de gemeenschap.
 
 Met deze uitgebreide handleiding bent u nu klaar om uw Excel-verwerkingsmogelijkheden te verbeteren met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

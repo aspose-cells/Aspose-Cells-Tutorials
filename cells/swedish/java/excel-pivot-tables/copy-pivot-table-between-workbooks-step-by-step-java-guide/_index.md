@@ -33,10 +33,6 @@ title: Kopiera pivottabell mellan arbetsböcker – Steg‑för‑steg Java‑gu
 url: /sv/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera pivottabell mellan arbetsböcker – Komplett Java‑handledning
 
 Har du någonsin behövt **copy pivot table** från en arbetsbok till en annan och undrat varför de vanliga copy‑paste‑knepen alltid förstör layouten? Du är inte ensam. I många rapporteringspipeline lever pivottabellen i en huvudfil, men nedströmsprocesser kräver en lättviktig kopia.  
@@ -224,8 +220,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Excel-pivottabellmanipulation med Aspose.Cells Java&#58; En omfattande guide](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [Hur man uppdaterar Excel-pivottabellens källa med Aspose.Cells för Java&#58; En omfattande guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automatisera styling och sparande av Excel-pivottabell med Aspose.Cells för Java&#58; En omfattande guide](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

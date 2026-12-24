@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel képletek és függvények az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -121,11 +114,3 @@ Tanulja meg, hogyan számíthatja ki a kotangens függvényt Excelben C#-ban, mu
 
 ### [Hogyan számítsuk ki a kotangenset C#-ban az EXPAND függvény használatával](./how-to-calculate-cotangent-in-c-using-the-expand-function)
 Tanulja meg, hogyan számíthatja ki a kotangens függvényt C#-ban az EXPAND függvény segítségével Excel munkafüzetben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

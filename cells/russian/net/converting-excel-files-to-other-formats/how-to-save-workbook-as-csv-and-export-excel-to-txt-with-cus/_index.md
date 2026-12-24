@@ -38,10 +38,6 @@ title: Как сохранить рабочую книгу в CSV и экспо�
 url: /ru/net/converting-excel-files-to-other-formats/how-to-save-workbook-as-csv-and-export-excel-to-txt-with-cus/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить книгу в формате CSV и экспортировать Excel в TXT с пользовательским форматированием на C#
 
 Если вам нужно **save workbook as CSV**, а также экспортировать лист как обычный текст и применить пользовательский числовой формат, это руководство покажет готовое решение, готовое к запуску. Вы увидите, как сохранить числовую точность, преобразовать значение каждой ячейки в верхний регистр и работать с датами японской эры — всё с помощью Aspose.Cells для .NET.
@@ -260,8 +256,3 @@ Japanese era date formatted: 4/1/2021
 - [Сохранить книгу в текстовый CSV‑формат](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Сохранить книгу в текстовый CSV‑формат](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Сохранить книгу в текстовый CSV‑формат](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

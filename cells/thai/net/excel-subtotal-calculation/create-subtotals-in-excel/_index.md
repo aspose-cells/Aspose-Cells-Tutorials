@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างผลรวมย่อยใน Excel
 
 ## การแนะนำ
@@ -90,11 +84,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 คุณสามารถทำได้ [ทดลองใช้งานฟรี](https://releases.aspose.com/) ของ Aspose.Cells เพื่อสำรวจคุณลักษณะต่างๆ ก่อนตัดสินใจซื้อ
 ### มีตัวเลือกการสนับสนุนอะไรบ้าง?
 หากมีปัญหาใดๆ สามารถเข้าไปเยี่ยมชมได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) เพื่อรับความช่วยเหลือและแบ่งปันข้อมูลเชิงลึกกับชุมชนผู้ใช้และนักพัฒนา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

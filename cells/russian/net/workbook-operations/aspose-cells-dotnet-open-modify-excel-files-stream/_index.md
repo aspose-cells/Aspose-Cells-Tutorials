@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells .NET: потоковая обработка файлов Excel
 
 ## Введение
@@ -166,12 +159,3 @@ fstream.Close();
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Мы надеемся, что этот урок помог вам использовать возможности Aspose.Cells для ваших проектов, связанных с Excel. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

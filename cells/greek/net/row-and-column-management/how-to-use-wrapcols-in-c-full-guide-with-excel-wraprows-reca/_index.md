@@ -61,10 +61,6 @@ title: πώς να χρησιμοποιήσετε το wrapcols σε C# – Πλ
 url: /el/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # πώς να χρησιμοποιήσετε wrapcols σε C# – Πλήρης Οδηγός με Excel WRAPROWS & Επαναϋπολογισμό Τύπων
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το wrapcols** όταν χρειάζεται να μετασχηματίσετε μια μακριά λίστα σε ένα τακτικό πλέγμα; Ίσως έχετε δοκιμάσει το χειροκίνητο κόπ‑παστ, αλλά είναι αργό, επιρρεπές σε σφάλματα και, ειλικρινά, ενοχλητικό. Τα καλά νέα; Το `WRAPCOLS` του Excel (και ο αδελφός του `WRAPROWS`) μπορεί να κάνει τη βαριά δουλειά για εσάς—*και* μπορείτε να τα ελέγξετε από κώδικα C#.
@@ -285,8 +281,3 @@ class Program
 - [How to Use Aspose.Cells for .NET to Group Rows and Columns in Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [How to Hide Rows and Columns in Excel Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

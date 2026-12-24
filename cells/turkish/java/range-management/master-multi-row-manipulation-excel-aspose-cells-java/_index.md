@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'yı Kullanarak Excel'de Çok Satırlı Manipülasyonda Ustalaşın
 
 ## giriiş
@@ -195,11 +188,3 @@ C5: Değişiklikleri görsel olarak incelemek veya hücre değerlerini programl�
 - **Destek**: Herhangi bir sorun için bize ulaşın [Aspose forumu](https://forum.aspose.com/c/cells/9).
 
 Aspose.Cells for Java ile ilgili anlayışınızı ve yeteneklerinizi derinleştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

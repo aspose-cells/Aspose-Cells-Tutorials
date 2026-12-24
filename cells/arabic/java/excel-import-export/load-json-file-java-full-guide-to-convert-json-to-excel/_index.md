@@ -30,10 +30,6 @@ title: تحميل ملف JSON في Java – دليل كامل لتحويل JSON 
 url: /ar/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل ملف JSON في Java – دليل كامل لتحويل JSON إلى Excel
 
 هل احتجت يومًا إلى **تحميل ملف JSON في Java** ورؤية تلك البيانات في جدول بيانات بطريقة سحرية؟ في العديد من المشاريع—لوحات التقارير، أدوات ترحيل البيانات، أو سكريبتات الإدارة البسيطة—ستجد نفسك تتمنى طريقة بنقرة واحدة لتحويل JSON إلى ملف Excel مرتب.  
@@ -232,8 +228,3 @@ public class JsonToExcelDemo {
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Import Json Data Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Import Json Data Excel Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

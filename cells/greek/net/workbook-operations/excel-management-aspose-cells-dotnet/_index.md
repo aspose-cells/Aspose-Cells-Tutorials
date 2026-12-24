@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη διαχείριση αρχείων Excel σε .NET με το Aspose.Cells
 
 ## Εισαγωγή
@@ -153,11 +146,3 @@ workbook.Save("YOUR_OUTPUT_DIRECTORY" + "/output.out.xls");
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμή στο [Aspose Releases](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για προσωρινή άδεια μέσω [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης και Κοινότητας**Συμμετέχετε σε συζητήσεις και λάβετε υποστήριξη στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

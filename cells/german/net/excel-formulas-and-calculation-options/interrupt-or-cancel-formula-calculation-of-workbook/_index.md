@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formelberechnung der Arbeitsmappe unterbrechen oder abbrechen
 
 ## Einführung
@@ -89,12 +83,3 @@ Ganz und gar nicht! Aspose.Cells bietet eine hervorragende Dokumentation und Bei
 Ja! Sie können je nach den Anforderungen Ihrer Anwendung verschiedene Logiken und Berechnungen anwenden, einschließlich Bedingungen für die Unterbrechung von Berechnungen, wie in diesem Tutorial gezeigt.
 ### Wo finde ich Unterstützung für Aspose.Cells?
 Sie können Unterstützung über das Aspose-Forum erhalten [Hier](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

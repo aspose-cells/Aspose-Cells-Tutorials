@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มความคิดเห็นแบบเธรดในเวิร์กชีต
 
 ## การแนะนำ
@@ -79,11 +73,3 @@ Console.WriteLine("AddThreadedComments executed successfully."); // ข้อค
 หลังจากเพิ่มความคิดเห็นแล้ว คุณสามารถดูได้โดยเลื่อนเมาส์ไปเหนือเซลล์ที่วางความคิดเห็นไว้หรือผ่านบานหน้าต่างความคิดเห็น
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Cells ได้จากที่ไหน  
 คุณสามารถอ้างอิงได้ที่ [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/net/) สำหรับข้อมูลเพิ่มเติมและตัวอย่างโดยละเอียด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chia ngăn bảng tính trong Excel bằng Aspose.Cells .NET
 
 **Nâng cao khả năng phân tích dữ liệu của bạn bằng cách chia nhỏ các ô bảng tính với Aspose.Cells cho .NET**
@@ -181,11 +174,3 @@ Tối ưu hóa hiệu suất bằng cách giới hạn số lần phân tách v�
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình của bạn với Aspose.Cells cho .NET và cách mạng hóa cách bạn xử lý dữ liệu Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

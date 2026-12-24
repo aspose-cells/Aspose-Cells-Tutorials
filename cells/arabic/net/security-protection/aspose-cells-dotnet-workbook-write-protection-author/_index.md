@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تأمين مصنفات Excel في .NET باستخدام Aspose.Cells: تنفيذ الحماية ضد الكتابة وإسناد المؤلف
 
 ## مقدمة
@@ -164,11 +157,3 @@ A4: بشكل عام، يتعامل Aspose.Cells مع الملفات الكبير
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك لتأمين مصنفات Excel وإدارتها بشكل فعال مع Aspose.Cells .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

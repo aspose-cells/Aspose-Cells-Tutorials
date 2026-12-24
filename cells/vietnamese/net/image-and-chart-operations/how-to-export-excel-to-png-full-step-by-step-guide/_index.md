@@ -35,10 +35,6 @@ title: Cách xuất Excel sang PNG – hướng dẫn chi tiết từng bước
 url: /vi/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất Excel sang PNG – hướng dẫn chi tiết từng bước
 
 Nếu bạn cần **cách xuất Excel sang PNG**, hướng dẫn này sẽ đưa bạn qua toàn bộ quá trình sử dụng Aspose.Cells cho .NET. Cho dù bạn muốn **lưu phạm vi Excel dưới dạng hình ảnh**, nhúng ảnh worksheet vào báo cáo, hoặc **xuất ảnh bảng pivot** cho bảng điều khiển, các bước dưới đây sẽ cung cấp cho bạn một giải pháp sẵn sàng chạy.
@@ -228,8 +224,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Cách xuất một Worksheet Excel sang PNG bằng Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Xuất Workbook Excel dưới dạng hình ảnh bằng Aspose.Cells cho Java: Hướng dẫn chi tiết](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Cách xuất các ô Excel dưới dạng hình ảnh bằng Aspose.Cells cho Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

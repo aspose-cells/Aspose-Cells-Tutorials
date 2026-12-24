@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保存为 HTML 时禁用下层显示的评论
 
 ## 介绍
@@ -87,11 +81,3 @@ Console.WriteLine("DisableDownlevelRevealedCommentsWhileSavingToHTML executed su
 不会。禁用向下显示注释不会影响 HTML 输出的视觉效果。它只会阻止显示原本供旧版浏览器使用的额外信息。
 ### 除了 HTML 之外，我可以将工作簿保存为其他格式吗？
 是的，Aspose.Cells 支持多种输出格式，例如 PDF、CSV 和 TXT。您可以在 [文档](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

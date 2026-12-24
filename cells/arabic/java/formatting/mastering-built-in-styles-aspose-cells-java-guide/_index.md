@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان الأنماط المضمنة في Aspose.Cells لـ Java: دليل شامل
 
 ## مقدمة
@@ -164,12 +157,3 @@ A4: تتضمن المشكلات الشائعة مسارات الملفات غي�
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 هل أنت مستعد لتحسين ملفات Excel لديك باستخدام الأنماط المدمجة؟ طبّق هذه التقنيات واستكشف الإمكانات الكاملة لـ Aspose.Cells لـ Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

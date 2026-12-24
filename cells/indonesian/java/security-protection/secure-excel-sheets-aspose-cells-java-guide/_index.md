@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengamankan Lembar Excel Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -173,12 +166,3 @@ Siap melindungi lembar Excel Anda? Mulailah dengan mencoba potongan kode yang di
 Untuk dukungan tambahan, bergabunglah dengan [Aspose Közösségi Fórum](https://forum.aspose.com/c/cells/9) hogy kapcsolatba léphessen más felhasználókkal és szakértőkkel.
 
 Mulailah perjalanan Anda untuk mengamankan buku kerja Excel Anda hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

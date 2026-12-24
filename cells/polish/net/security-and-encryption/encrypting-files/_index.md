@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Szyfrowanie plików w .NET
 
 ## Wstęp
@@ -90,11 +84,3 @@ Tak, możesz pobrać bezpłatną wersję próbną z ich strony [strona interneto
 Pomoc można uzyskać za pośrednictwem forum Aspose pod adresem [Wsparcie Aspose](https://forum.aspose.com/c/cells/9).
 ### Jak mogę kupić Aspose.Cells?
 Możesz zakupić licencję od [strona zakupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

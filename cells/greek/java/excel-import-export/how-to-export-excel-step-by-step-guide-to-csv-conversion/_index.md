@@ -31,10 +31,6 @@ title: 'Πώς να εξάγετε το Excel: Οδηγός βήμα‑βήμα 
 url: /el/java/excel-import-export/how-to-export-excel-step-by-step-guide-to-csv-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε Excel: Πλήρης Οδηγός Μετατροπής σε CSV
 
 Έχετε αναρωτηθεί **πώς να εξάγετε δεδομένα Excel** χωρίς να ανοίξετε το φύλλο χειροκίνητα; Δεν είστε μόνοι—πολλοί προγραμματιστές χρειάζονται έναν γρήγορο, προγραμματιζόμενο τρόπο για να μετατρέψουν ένα βιβλίο εργασίας *.xlsx* σε ένα απλό αρχείο CSV. Σε αυτόν τον οδηγό θα περάσουμε από τη μετατροπή ενός βιβλίου εργασίας Excel σε CSV, την εξαγωγή ενός συγκεκριμένου εύρους και, τέλος, τη γραφή του CSV σε αρχείο. Στο τέλος θα έχετε ένα αυτόνομο απόσπασμα Java που κάνει ακριβώς αυτό.
@@ -193,8 +189,3 @@ public class ExcelToCsvExporter {
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/french/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export uživatelských vlastností do PDF z Excelu
 
 ## Zavedení
@@ -100,11 +94,3 @@ Pro komerční použití je vyžadována licence, ale produkt si můžete zpoč�
 Podporu komunity a otázky můžete najít na fóru Aspose. [zde](https://forum.aspose.com/c/cells/9).
 ### Mohu si přizpůsobit uložený výstup PDF?
 Rozhodně! `PdfSaveOptions` Třída poskytuje různé vlastnosti, které umožňují detailní přizpůsobení výstupu PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

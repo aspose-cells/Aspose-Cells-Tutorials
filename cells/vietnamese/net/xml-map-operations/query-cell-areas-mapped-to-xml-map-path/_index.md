@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy vấn vùng ô được ánh xạ tới đường dẫn bản đồ Xml bằng Aspose.Cells
 
 ## Giới thiệu
@@ -104,11 +98,3 @@ Có, cần có giấy phép để có đầy đủ chức năng. Bạn có thể
 Hoàn toàn được! Bạn có thể trích xuất dữ liệu được truy vấn và ghi vào tệp Excel khác hoặc bất kỳ định dạng nào khác được Aspose.Cells hỗ trợ.
 ### Có thể truy vấn bản đồ XML ở các định dạng khác ngoài Excel (.xlsx) không?  
 Ánh xạ XML được hỗ trợ trong các tệp .xlsx. Đối với các định dạng khác, chức năng có thể bị hạn chế hoặc không được hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

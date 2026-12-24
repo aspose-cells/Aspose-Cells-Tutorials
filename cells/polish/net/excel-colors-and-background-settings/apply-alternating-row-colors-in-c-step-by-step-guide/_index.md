@@ -25,10 +25,6 @@ title: Zastosuj naprzemienne kolory wierszy w C# – Przewodnik krok po kroku
 url: /pl/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj Naprzemienne Kolory Wierszy w C# – Kompletny Poradnik
 
 Kiedykolwiek potrzebowałeś **zastosować naprzemienne kolory wierszy** w arkuszu opartym na danych, ale nie wiedziałeś od czego zacząć? Nie jesteś sam — większość programistów napotyka ten problem przy pierwszej próbie uczynienia tabel bardziej przyjaznymi dla oka. Dobra wiadomość? W kilku linijkach C# możesz **ustawić kolor tła wiersza**, dodać **jasnożółte tło**, i uzyskać wypolerowaną siatkę, która od razu poprawia czytelność.
@@ -246,8 +242,3 @@ O: Tak. Jeśli Twoja biblioteka obsługuje reguły warunkowe, możesz przenieś�
 
 **P: Co zrobić, jeśli muszę **color rows alternately** w tabeli PDF zamiast arkusza Excel?**  
 O: Większość generatorów tabel PDF (np. iTextSharp, PdfSharp) pozwala ustawić `BackgroundColor` dla każdego wiersza. Ta sama kalkulacja modulo ma zastosowanie—
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Πώς να δημιουργήσετε πολλαπλά φύλλα σε �
 url: /el/net/worksheet-management/how-to-create-multiple-sheets-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε πολλαπλά φύλλα σε ένα αρχείο Excel χρησιμοποιώντας C#
 
 Αν χρειάζεται να **δημιουργήσετε πολλαπλά φύλλα** σε ένα βιβλίο εργασίας Excel από C#, αυτό το tutorial σας παρέχει μια έτοιμη λύση. Στο τέλος του οδηγού θα έχετε ένα πρόγραμμα που δημιουργεί ένα κύριο φύλλο, δημιουργεί φύλλα λεπτομερειών μέσω smart markers και αποθηκεύει το αποτέλεσμα ως αρχείο **XLSX**—ενώ διαχειρίζεται με ασφάλεια **διπλά ονόματα φύλλων**.
@@ -249,8 +245,3 @@ namespace ExcelMultipleSheetsDemo
 - [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Create excel workbook and save it to file in C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: Δημιουργία Νέου Βιβλίου Εργασίας Excel – �
 url: /el/net/xps-and-pdf-operations/create-new-excel-workbook-unicode-xps-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Νέου Φύλλου Εργασίας Excel – Οδηγός Unicode & XPS
 
 Έχετε αναρωτηθεί ποτέ πώς να **create new excel workbook** που μπορεί να διαχειριστεί πολύπλοκους χαρακτήρες και να είναι ακόμη εκτυπώσιμη ως αρχείο XPS; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν πρέπει να αποθηκεύσουν ένα Unicode glyph—όπως ένα ιαπωνικό kanji με επιλογέα παραλλαγής—μέσα σε ένα κελί του Excel, και στη συνέχεια να το εξάγουν ως έγγραφο XPS υψηλής πιστότητας.
@@ -241,14 +237,8 @@ A: Ελάχιστη. Το Aspose.Cells επεξεργάζεται τις συμ�
 
 ![Στιγμιότυπο του εξόδου XPS που εμφανίζει τον ειδικό Unicode χαρακτήρα – create new excel workbook](/images/xps-unicode-output.png)
 
-
 ## Τι Πρέπει Να Μάθετε Στη Σειρά;
 
 - [Πώς να Δημιουργήσετε και να Εξάγετε Excel σε HTML Χρησιμοποιώντας Aspose.Cells Java | Οδηγός Λειτουργιών Φύλλου Εργασίας](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Δημιουργία και Αποθήκευση Φύλλου Εργασίας Excel ως PDF σε ASP.NET Χρησιμοποιώντας Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Εξαγωγή Φύλλου Εργασίας Excel ως Εικόνα Χρησιμοποιώντας Aspose.Cells για Java: Οδηγός Βήμα‑βήμα](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

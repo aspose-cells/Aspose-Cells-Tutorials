@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Configure Text Box Line Spacing with Aspose.Cells .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -162,11 +155,3 @@ Next steps could include integrating these techniques into larger data processin
 
 5. **How do I format text within a shape?**
    - Access the `TextBody` property of the shape to modify text properties like line spacing, as demonstrated in this tutorial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

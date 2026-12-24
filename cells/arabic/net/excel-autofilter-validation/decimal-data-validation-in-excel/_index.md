@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من صحة البيانات العشرية في Excel
 
 ## مقدمة
@@ -78,7 +72,6 @@ Workbook workbook = new Workbook();
 اعتبر دفتر العمل لوحةً بيضاء لبياناتك. في هذه المرحلة، لا يحتوي على أي محتوى، ولكنه جاهز للرسم.
 
 ## الخطوة 4: إنشاء ورقة العمل والوصول إليها
-
 
 الآن، دعنا نقوم بإنشاء ورقة عمل والوصول إلى الورقة الأولى في المصنف:
 
@@ -218,11 +211,3 @@ workbook.Save(dataDir + "output.out.xls");
 
 ### أين يمكنني العثور على مزيد من وثائق Aspose.Cells؟
 يمكنك استكشاف الوثائق الشاملة [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

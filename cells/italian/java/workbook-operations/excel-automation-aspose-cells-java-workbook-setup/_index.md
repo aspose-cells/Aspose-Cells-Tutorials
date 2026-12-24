@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la configurazione delle pagine di cartelle di lavoro e fogli di lavoro con Aspose.Cells Java
 
 ## Introduzione
@@ -176,12 +169,3 @@ A5: Esplora l'intero [documentazione](https://reference.aspose.com/cells/java/) 
 - **Supporto**: https://forum.aspose.com/c/cells/9
 
 Ora tocca a te sperimentare e implementare queste potenti funzionalità nei tuoi progetti Java usando Aspose.Cells. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Сохранить рабочую книгу в PDF с помощью Asp
 url: /ru/net/conversion-to-pdf/save-workbook-as-pdf-with-aspose-cells-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить рабочую книгу в pdf – Полное пошаговое руководство
 
 Когда‑то вам нужно было **save workbook as pdf**, но вы не знали, какая библиотека сохранит ваши числа без искажений? Вы не одиноки. Во многих проектах требуется превратить данные Excel в аккуратный PDF, и правильный подход экономит часы отладки.  
@@ -241,8 +237,3 @@ class Program
 ![save workbook as pdf screenshot](/images/save-workbook-as-pdf.png){alt="пример save workbook as pdf, показывающий сгенерированный PDF файл"}
 
 *Счастливого кодинга! Если столкнётесь с проблемами, оставьте комментарий ниже — разберём вместе.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

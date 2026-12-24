@@ -47,10 +47,6 @@ title: C# के साथ Excel में ऑटोफ़िल्टर को
 url: /hi/net/excel-autofilter-validation/how-to-disable-autofilter-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में autofilter को C# के साथ कैसे निष्क्रिय करें – पूर्ण गाइड
 
 यदि आपको **Excel में autofilter को निष्क्रिय** करना है, तो यह गाइड आपको C# से इसे कैसे करें, बिल्कुल दिखाता है। चाहे आप प्रकाशन से पहले रिपोर्ट को साफ़ कर रहे हों या डेटा‑एक्सपोर्ट पाइपलाइन को स्वचालित कर रहे हों, फ़िल्टर को हटाने से वर्कशीट में सभी पंक्तियाँ दिखाई देती हैं। आप यह भी सीखेंगे कि **Excel तालिका से autofilter को हटाना** एक ही, विश्वसनीय कॉल में कैसे किया जाता है।
@@ -231,8 +227,3 @@ foreach (var tbl in worksheet.Tables)
 - [C# का उपयोग करके Excel तालिकाओं से autofilter कैसे हटाएँ](/cells/english/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
 - [C# के साथ Excel में फ़िल्टर UI साफ़ करें – AutoFilter बटन हटाएँ](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [C# Excel ऑटोमेशन में AutoFilter कैसे उपयोग करें – पूर्ण चरण‑दर‑चरण गाइड](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

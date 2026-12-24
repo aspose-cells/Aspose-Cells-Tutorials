@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellen samenvoegen en opsplitsen in Excel
 
 ## Invoering
@@ -28,11 +22,3 @@ In onze tutorial over [Samengevoegde cellen in Excel ongedaan maken](./unmerge-m
 ## Zelfstudies over het samenvoegen en opheffen van cellen in Excel
 ### [Samengevoegde cellen in Excel ontkoppelen](./unmerge-merged-cells/)
 Splits samengevoegde cellen in Excel eenvoudig op met Aspose.Cells voor .NET. Volg onze stapsgewijze handleiding om betere spreadsheets te maken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Come creare una cartella di lavoro con Smart Markers – Output Alto Bass
 url: /it/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-output-high-low/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare una cartella di lavoro con Smart Markers – Output High Low
 
 Ti sei mai chiesto **come creare una cartella di lavoro** che decide automaticamente se un valore è “High” o “Low”? Forse stai costruendo un cruscotto finanziario e hai bisogno di questa logica integrata direttamente nel file Excel. In questo tutorial ti guideremo passo passo—usando gli smart markers di Aspose.Cells per **output high low**, **create Excel programmatically**, e infine **save workbook xlsx** per la distribuzione.
@@ -179,8 +175,3 @@ Ora hai un modello solido e riutilizzabile per la generazione dinamica di Excel.
 - **Aggiungi stile** – usa oggetti `Style` per colorare le celle “High” di rosso, le celle “Low” di verde.  
 
 Sentiti libero di sperimentare, rompere le cose e tornare con domande. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

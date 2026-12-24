@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เข้าถึงป้ายชื่อวัตถุ OLE ใน Excel
 
 ## การแนะนำ
@@ -131,11 +125,3 @@ OLE Object เป็นไฟล์ฝังตัวที่ช่วยให
 แน่นอน! คุณสามารถวนซ้ำได้ `ws.OleObjects` เพื่อเข้าถึงวัตถุ OLE ที่ฝังทั้งหมดในเวิร์กชีต
 ### ฉันจะซื้อใบอนุญาตสำหรับ Aspose.Cells ได้อย่างไร?  
 คุณสามารถซื้อใบอนุญาตโดยตรงจาก [ที่นี่](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

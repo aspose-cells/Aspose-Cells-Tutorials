@@ -70,10 +70,6 @@ url: /zh-hant/java/cell-operations/aspose-cells-java-cell-index-to-name-conversi
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將儲存格索引轉換為名稱（使用 Aspose.Cells for Java）
 
 ## 介紹
@@ -260,11 +256,3 @@ A: Aspose 提供專屬的 [支援論壇](https://forum.aspose.com/c/cells/9) 供
 - [使用 Aspose.Cells for Java 依索引存取 Excel 儲存格：完整指南](/cells/java/cell-operations/aspose-cells-java-access-cells-by-index/)
 - [使用 Aspose.Cells Java 轉換 Excel 儲存格列欄索引](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 將 CSV 轉換為 Excel – 工作簿與儲存格操作指南](/cells/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

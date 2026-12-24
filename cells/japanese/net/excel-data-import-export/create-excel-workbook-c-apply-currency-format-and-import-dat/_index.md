@@ -20,10 +20,6 @@ title: C#でExcelブックを作成 – 通貨形式を適用し、DataTableを�
 url: /ja/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブック C# の作成 – 通貨形式を適用し DataTable をインポート
 
 すでに完成されたレポートのような **Excel ワークブック C#** を作成したことがありますか？たとえばデータベースから売上数字を取得し、価格列を手動で Excel を操作せずにドル表記にしたい、というケースです。心当たりはありませんか？同じ問題に直面する開発者は多いです――Excel エクスポートを自動化し始めたときにこの壁にぶつかります。
@@ -274,8 +270,3 @@ A: After import, set `worksheet.Cells.Rows[0].Hidden = true;` or simply pass `fa
 ぜひ試してみて、チーム内の Excel レポート作成の頼りになる存在になってください。独自の工夫や質問があればコメントでシェアしてください—Happy coding!
 
 ![create excel workbook c# screenshot](image.png "create excel workbook c#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Operace s buňkami v Aspose.Cells pro .NET
 
 ## Zavedení
@@ -104,11 +97,3 @@ Zvládněte proces aktualizace protokolů historie revizí ve sdílených sešit
 
 ### [Jak zapisovat datum v Excelu v C# – Kompletní programovací průvodce](./how-to-write-date-excel-in-c-complete-programming-guide/)
 Naučte se, jak pomocí Aspose.Cells pro .NET správně zapisovat datumové hodnoty do souborů Excel v C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

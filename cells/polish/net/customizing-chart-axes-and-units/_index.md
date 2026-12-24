@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostosowywanie osi i jednostek wykresu
 
 ## Wstęp
@@ -33,11 +27,3 @@ Teraz, gdy opanowałeś już obsługę jednostek automatycznych, czas zająć si
 Dowiedz się, jak obsługiwać automatyczne jednostki osi wykresu w programie Excel jak profesjonalista, używając Aspose.Cells dla .NET! Zawiera samouczek krok po kroku.
 ### [Odczytaj etykiety osi po obliczeniu wykresu](./read-axis-labels-after-calculating-chart/)
 Odblokuj swój potencjał dzięki Aspose.Cells dla .NET. Dowiedz się, jak łatwo czytać etykiety osi wykresu w naszym szczegółowym przewodniku krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

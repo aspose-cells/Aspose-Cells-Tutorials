@@ -62,12 +62,6 @@ url: /vi/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc Tệp Excel Java – Thao Tác Ô Bảng Tính Chủ Đạo với Aspose.Cells
 
 ## Giới thiệu
@@ -262,17 +256,8 @@ Trong hướng dẫn này chúng tôi đã trình bày mọi thứ bạn cần �
 **Tested With:** Aspose.Cells for Java 25.3  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Các Hướng dẫn Liên quan
 
 - [Làm chủ các thao tác Workbook Excel với Aspose.Cells Java: Hướng dẫn toàn diện cho nhà phát triển](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-creation/)
 - [Master Aspose.Cells Java for Excel Workbook Management: Comprehensive Guide](/cells/java/workbook-operations/aspose-cells-java-excel-workbook-manipulation/)
 - [Làm chủ Định dạng Ô Excel với Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/java/formatting/aspose-cells-java-cell-styling-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

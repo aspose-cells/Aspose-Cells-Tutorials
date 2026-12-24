@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nahrazení regulárního výrazu
 
 ## Zavedení
@@ -141,11 +135,3 @@ Ano, můžete vytvářet složitější vzory regulárních výrazů, které bud
 
 ### Kde najdu další příklady a dokumentaci k Aspose.Cells?  
 Najdete zde komplexní dokumentaci [zde](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

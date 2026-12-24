@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 Excel에서 페이지 나누기 지우기
 
 ## 소개
@@ -194,11 +187,3 @@ Excel에서 페이지 나누기를 지우면 다음과 같은 여러 가지 경�
 **다음 단계:**
 - 다양한 워크시트와 연습장을 사용해 이러한 기술을 연습해 보세요.
 - Java용 Aspose.Cells의 추가 기능을 살펴보고 Excel 문서 처리 기능을 더욱 향상시켜 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

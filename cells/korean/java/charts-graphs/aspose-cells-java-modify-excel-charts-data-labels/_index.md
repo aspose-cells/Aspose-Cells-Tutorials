@@ -63,12 +63,6 @@ url: /ko/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java를 사용하여 차트 데이터 레이블을 변경하고 Excel 차트를 수정하는 방법
 
 ## 소개
@@ -255,17 +249,8 @@ A: 예, Maven/Gradle 의존성을 추가하고 워크북 처리 코드를 Spring
 **Tested With:** Aspose.Cells 24.12 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Cells for Java를 사용하여 Excel에서 차트 데이터 레이블 자동 크기 조정 방법](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [Aspose.Cells for Java를 사용하여 Excel 차트에 레이블 추가하는 방법](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [Aspose.Cells Java로 Excel 차트 맞춤화 마스터: 완전 가이드](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

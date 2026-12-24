@@ -23,10 +23,6 @@ title: Créer un nouveau classeur et exporter Excel en TXT avec précision
 url: /fr/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouveau classeur – Exporter Excel vers TXT avec un format numérique précis
 
 Vous êtes-vous déjà demandé comment **créer un nouveau classeur** en C# et le déposer immédiatement dans un fichier texte ? Vous n'êtes pas le seul. Dans de nombreux scénarios de pipelines de données, nous devons **exporter Excel vers TXT** tout en gardant les nombres lisibles, ce qui signifie limiter le nombre de chiffres après la virgule.  
@@ -217,8 +213,3 @@ N’hésitez pas à expérimenter — modifiez la valeur de `SignificantDigits
 ---
 
 ![Create new workbook example](/images/create-new-workbook.png "Screenshot showing a C# IDE with the create new workbook code")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

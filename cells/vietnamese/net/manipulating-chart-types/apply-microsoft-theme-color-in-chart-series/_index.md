@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng Microsoft Theme Color trong Chart Series
 
 ## Giới thiệu
@@ -176,11 +170,3 @@ Bạn có thể khám phá tài liệu Aspose.Cells [đây](https://reference.as
 
 ### Tôi có được hỗ trợ nếu gặp vấn đề không?
 Có! Bạn có thể ghé thăm diễn đàn Aspose [đây](https://forum.aspose.com/c/cells/9) để được cộng đồng hỗ trợ và giải đáp thắc mắc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

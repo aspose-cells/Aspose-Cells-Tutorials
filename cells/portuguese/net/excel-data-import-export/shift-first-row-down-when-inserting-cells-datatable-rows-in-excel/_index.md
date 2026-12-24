@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Deslocar a primeira linha para baixo ao inserir linhas de uma tabela de dados no Excel
 
 ## Introdução
@@ -182,11 +176,3 @@ Você pode criar uma variedade de formatos de arquivo do Excel, incluindo XLSX, 
 
 ### Onde posso obter suporte para o Aspose.Cells?
 Você pode fazer perguntas ou encontrar ajuda no [Fóruns Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

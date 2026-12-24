@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как экспортировать пользовательские свойства из Excel в PDF с помощью Aspose.Cells .NET
 
 ## Введение
@@ -207,11 +200,3 @@ pdfSaveOpt.CustomPropertiesExport = Rendering.PdfCustomPropertiesExport.Standard
 - **Скачать**: Доступ к Aspose.Cells из [Страница релизов](https://releases.aspose.com/cells/net/)
 - **Покупка и пробная версия**: Получите бесплатную пробную версию или приобретите лицензии через [Ссылка для покупки](https://purchase.aspose.com/buy)
 - **Поддерживать**: Нужна помощь? Посетите [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

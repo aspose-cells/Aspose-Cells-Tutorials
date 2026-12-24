@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como adicionar pontas de seta no Excel com Aspose.Cells para .NET: um guia passo a passo
 
 ## Introdução
@@ -192,11 +185,3 @@ Próximos passos? Experimente diferentes configurações de linha e integre essa
 - **Licença de compra**: Adquira sua licença completa para uso comercial [aqui](https://purchase.aspose.com/buy).
 - **Teste grátis**: Baixe uma versão temporária para testar os recursos em [Teste gratuito do Aspose](https://releases.aspose.com/cells/net/).
 - **Apoiar**: Para perguntas, junte-se ao fórum da comunidade Aspose em [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

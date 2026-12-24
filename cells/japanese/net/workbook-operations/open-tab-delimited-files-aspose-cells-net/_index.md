@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用してタブ区切りファイルを開く方法
 
 タブ区切りファイルを効率的に開くのは、特に大規模なデータセットや特殊な設定を扱う場合、困難な場合があります。この包括的なガイドでは、Aspose.Cells for .NET を使用して、C# アプリケーションでこれらのファイルをシームレスに開く方法を詳しく説明します。
@@ -147,12 +140,3 @@ Aspose.Cells をさらに複雑なデータ処理ワークフローに統合し�
 - **無料トライアルと一時ライセンス**： [Asposeを無料でお試しください](https://releases.aspose.com/cells/net/) | [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 
 このチュートリアルが Aspose.Cells for .NET の導入に役立つことを願っています。コーディングを楽しみましょう！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

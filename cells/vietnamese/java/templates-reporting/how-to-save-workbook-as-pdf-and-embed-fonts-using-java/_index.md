@@ -39,10 +39,6 @@ title: Cách lưu sổ làm việc dưới dạng PDF và nhúng phông chữ b�
 url: /vi/java/templates-reporting/how-to-save-workbook-as-pdf-and-embed-fonts-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu workbook dưới dạng PDF và nhúng phông chữ bằng Java
 
 Nếu bạn cần **lưu workbook dưới dạng PDF** và đảm bảo rằng tệp kết quả hiển thị cùng một phông chữ trên mọi thiết bị, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Nhúng phông chữ ngăn ngừa các vấn đề thiếu glyph khi PDF được mở trên hệ thống không có các kiểu chữ gốc được cài đặt. Trong hướng dẫn này, bạn cũng sẽ học **cách nhúng phông chữ trong PDF** khi **chuyển đổi Excel workbook sang PDF** chỉ với ba dòng mã.
@@ -246,8 +242,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Embed Fonts in PDF – Save Workbook as PDF in C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
 - [how to embed fonts when converting Excel to PDF with Java](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
 - [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

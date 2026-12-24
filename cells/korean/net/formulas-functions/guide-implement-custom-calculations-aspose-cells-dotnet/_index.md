@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET용 Aspose.Cells에서 사용자 지정 계산 구현: 단계별 가이드
 
 ## 소개
@@ -170,11 +163,3 @@ Aspose.Cells for .NET을 사용하여 사용자 지정 계산 엔진을 구현�
 - **다운로드:** 다음에서 사본을 받으세요. [이 링크](https://releases.aspose.com/cells/net/).
 - **구입:** 전체 라이센스를 보려면 방문하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy).
 - **무료 체험판 및 임시 라이센스:** 평가판 및 임시 라이센스 옵션에 액세스하세요. [다운로드 페이지](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

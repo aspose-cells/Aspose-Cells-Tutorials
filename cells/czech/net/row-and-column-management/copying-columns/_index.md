@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírování sloupců pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -86,11 +80,3 @@ Ne, Aspose.Cells funguje nezávisle na Excelu, takže Excel nainstalovaný není
 Ano, načtením samostatných sešitů můžete snadno kopírovat data z listu jednoho sešitu do druhého.
 ### Jak získám podporu, pokud narazím na problémy?  
 Můžete navštívit [Fórum podpory Aspose.Cells](https://forum.aspose.com/c/cells/9) o pomoc a vedení.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

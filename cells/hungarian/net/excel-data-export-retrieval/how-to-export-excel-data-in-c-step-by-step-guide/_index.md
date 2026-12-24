@@ -25,10 +25,6 @@ title: Excel adatok exportálása C#‑ban – Lépésről lépésre útmutató
 url: /hu/net/excel-data-export-retrieval/how-to-export-excel-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk Excel adatokat C#-ban – Teljes programozási útmutató
 
 Gondolkodtál már azon, **hogyan exportálj excel** adatokat anélkül, hogy elveszítenéd az eredeti formázást? Lehet, hogy már próbáltál gyors másolás‑beillesztést, és a dátumok „44728” formában jelentek meg, vagy hiányoznak az oszlopfejlécek. Ez frusztráló, igaz? Ebben az útmutatóban egy tiszta, vég‑től‑végig megoldást mutatunk be, amellyel beolvashatsz egy Excel munkalapot, megőrizheted a számformátumot, exportálhatsz oszlopnevekkel, és még csak a szükséges sorokat is kiválaszthatod.
@@ -275,8 +271,3 @@ Most végigvettük, **hogyan exportálj excel** adatokat az Aspose.Cells segíts
 Készen állsz a következő kihívásra? Próbáld meg közvetlenül CSV‑be exportálni, miközben megtartod az eredeti számformátumot, vagy küldd a `DataTable`‑t egy Entity Framework Core kontextusba tömeges adatbázis‑beillesztéshez. Mindkét forgatókönyv az itt bemutatott alapokra épül.
 
 Ha hasznosnak találtad ezt az útmutatót
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

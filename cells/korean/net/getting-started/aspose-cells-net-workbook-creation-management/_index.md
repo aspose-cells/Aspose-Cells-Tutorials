@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 활용한 Excel 통합 문서 생성 및 관리 마스터하기
 
 ## 소개
@@ -191,11 +184,3 @@ workbook.Save(outputDir + "/ScalingFactor_out.xls");
 - **무료 체험**: 무료 체험판을 통해 기능을 테스트하세요 [체험판 다운로드](https://releases.aspose.com/cells/net/).
 - **임시 면허**: 임시 면허를 취득하다 [여기](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 토론에 참여하고 도움을 요청하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

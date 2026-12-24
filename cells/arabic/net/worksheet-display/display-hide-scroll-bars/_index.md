@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض أو إخفاء أشرطة التمرير في ورقة العمل
 
 ## مقدمة
@@ -95,11 +89,3 @@ Aspose.Cells هي مكتبة .NET تسمح للمطورين بإنشاء ملف�
 تدعم المكتبة مجموعة واسعة من الميزات مثل القراءة والكتابة وتنسيق جداول البيانات وإجراء العمليات الحسابية المعقدة.
 ### أين يمكنني العثور على مزيد من الوثائق؟  
 يمكنك العثور على وثائق شاملة حول جميع ميزات ووظائف Aspose.Cells [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

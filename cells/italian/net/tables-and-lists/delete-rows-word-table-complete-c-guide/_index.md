@@ -58,10 +58,6 @@ title: Elimina righe tabella Word – Guida completa C#
 url: /it/net/tables-and-lists/delete-rows-word-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elimina righe tabella Word – Guida completa C#
 
 Hai mai avuto bisogno di **delete rows word table** ma non sapevi da dove cominciare? Non sei solo; molti sviluppatori incontrano questo ostacolo quando puliscono report generati o riducono tabelle basate sui dati. La buona notizia? Con poche righe di C# e Aspose.Words puoi rimuovere facilmente le righe indesiderate, sia che si tratti di una singola riga sia di un gruppo di esse. In questa guida vedremo *how to delete rows* e copriremo anche il caso più complesso di **delete multiple rows word** in un unico passaggio.
@@ -235,8 +231,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

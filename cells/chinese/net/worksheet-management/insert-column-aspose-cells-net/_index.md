@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 在 Excel 中插入列：综合指南
 
 在快节奏的商业世界中，自动化任务可以节省时间并减少错误。以编程方式操作 Excel 文件是一项关键技能，尤其是在生成报告或更新财务数据时。本指南将向您展示如何使用 Aspose.Cells for .NET 有效地将列插入 Excel 文件。
@@ -159,12 +152,3 @@ Aspose.Cells for .NET 可用于各种实际场景：
 - **支持**：加入 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 寻求社区支持。 
 
 立即踏上 Aspose.Cells 之旅，解锁强大的 Excel 自动化功能！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

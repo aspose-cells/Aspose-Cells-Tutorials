@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Công thức và hàm Excel với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -116,11 +109,3 @@ Hướng dẫn tính giá trị cotangent trong Excel bằng C# sử dụng hàm
 
 ### [Cách sử dụng SEQUENCE trong C# – Tạo sổ làm việc Excel](./how-to-use-sequence-in-c-create-excel-workbook/)
 Hướng dẫn cách tạo công thức SEQUENCE trong C# để tự động tạo dãy số trong workbook Excel bằng Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

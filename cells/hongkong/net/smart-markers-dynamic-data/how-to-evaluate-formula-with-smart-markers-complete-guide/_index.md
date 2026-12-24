@@ -41,10 +41,6 @@ title: 如何使用智慧標記評估公式 – 完整指南
 url: /zh-hant/net/smart-markers-dynamic-data/how-to-evaluate-formula-with-smart-markers-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用智慧標記評估公式 – 完整指南
 
 有沒有想過 **如何在 Excel 範本中評估公式** 而不必手動開啟檔案？你並不孤單。在許多報表情境下，我們需要即時讓試算表計算數值，而最簡單的方式就是讓 Aspose.Cells 透過智慧標記處理計算。
@@ -199,8 +195,3 @@ namespace SmartMarkerFormulaDemo
 - [如何在 C# 中實作 Aspose.Cells 智慧標記以進行動態 Excel 報表](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [在智慧標記中使用動態公式](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
 - [使用智慧標記評估 IsBlank](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

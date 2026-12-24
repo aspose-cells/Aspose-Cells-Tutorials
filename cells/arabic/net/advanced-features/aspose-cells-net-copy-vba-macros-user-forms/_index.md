@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية نسخ وحدات الماكرو ونماذج المستخدم في VBA باستخدام Aspose.Cells .NET
 
 في عالمنا اليوم الذي يعتمد على البيانات، يُمكن لأتمتة المهام في Excel باستخدام وحدات ماكرو VBA أن تُحسّن الإنتاجية بشكل ملحوظ. يُرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells .NET لنسخ وحدات ماكرو VBA ونماذج المستخدم بين ملفات Excel بسهولة.
@@ -201,11 +194,3 @@ Console.WriteLine("Workbook saved successfully.");
 - [تنزيل النسخة التجريبية المجانية](https://releases.aspose.com/cells/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

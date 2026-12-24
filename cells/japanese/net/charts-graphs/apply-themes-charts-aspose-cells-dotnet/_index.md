@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET で Excel グラフにテーマを適用する方法
 
 ## 導入
@@ -154,11 +147,3 @@ Aspose.Cells を使用する際のパフォーマンスを最適化するには:
 - **ダウンロード**最新バージョンを入手する [Aspose リリース](https://releases。aspose.com/cells/net/).
 - **購入**継続使用のためのライセンスを確保する [Aspose 購入](https://purchase。aspose.com/buy).
 - **無料トライアルと一時ライセンス**Aspose.Cellsを無料トライアルまたは一時ライセンスでお試しください。 [Aspose 無料トライアル](https://releases.aspose.com/cells/net/) そして [一時ライセンス](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

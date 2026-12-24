@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中以程式設計方式將 Excel 檔案轉換為 PDF（A-1a）
 
 ## 介紹
@@ -85,11 +79,3 @@ Aspose.Cells 是一個付費庫，但你可以嘗試使用 [免費試用版](htt
 除了 PDF/A-1a，Aspose.Cells 還支援 PDF/A-1b，這是另一個文件存檔標準，儘管不如 A-1a 嚴格。
 ### 我需要安裝 Microsoft Excel 才能使用 Aspose.Cells 嗎？
 不，您不需要安裝 Excel。 Aspose.Cells 是一個獨立的 .NET 函式庫，它不依賴 Excel 來操作或轉換 Excel 檔案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中查找和刷新嵌套或子数据透视表
 
 ## 介绍
@@ -94,11 +88,3 @@ Aspose.Cells for .NET 是一个功能强大的 Excel 文件管理库，可让您
 C# 或 .NET 的基本知识有助于有效利用 Aspose.Cells。
 ### 如果我遇到问题，如何获得帮助？
 您可以检查 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9) 寻求社区的帮助或支持。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

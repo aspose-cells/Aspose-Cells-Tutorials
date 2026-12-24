@@ -15,12 +15,6 @@ url: /id/java/advanced-features/aspose-cells-java-excel-db-connections/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kelola Koneksi DB Excel untuk Dasbor Excel Dinamis dengan Aspose.Cells untuk Java
 
 Dalam aplikasi berbasis data saat ini, **mengelola koneksi DB Excel** adalah keterampilan penting, terutama ketika Anda ingin membuat **dasbor excel dinamis** yang menyegarkan secara otomatis dari basis data langsung. Tutorial ini memandu Anda menggunakan Aspose.Cells untuk Java untuk **mendaftar koneksi data excel**, mengambil **detail koneksi db**, dan **memodifikasi parameter koneksi db excel** sehingga dasbor Anda tetap mutakhir tanpa intervensi manual.
@@ -204,11 +198,3 @@ A: Gunakan `dbConn.setCommand("NEW SQL QUERY")` dan kemudian simpan workbook unt
 **Terakhir Diperbarui:** 2026-03-17  
 **Diuji Dengan:** Aspose.Cells for Java 25.3  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Πώς να γράψετε Lambda στο Excel με Python – Οδηγό
 url: /el/python/import-and-export/how-to-write-lambda-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Γράψετε Lambda στο Excel με Python – Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ **how to write lambda** σε έναν τύπο του Excel όταν αυτοματοποιείτε λογιστικά φύλλα από Python; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν δυσκολίες προσπαθώντας να συνδυάσουν τη δύναμη των νέων δυναμικών συναρτήσεων πίνακα του Excel με μια ροή εργασίας που οδηγείται από Python. Σε αυτό το tutorial θα περάσουμε από ένα πλήρες, εκτελέσιμο παράδειγμα που σας δείχνει ακριβώς αυτό — και θα αγγίξουμε επίσης τα **create excel workbook python**, **how to read cells**, και το χρήσιμο πρότυπο **how to use byrow**.
@@ -215,8 +211,3 @@ Row averages: [20.0, 15.0, 12.0, 0.0, 200.0]
 - [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως ODS χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Πώς να φορτώσετε ένα βιβλίο εργασίας Excel χωρίς ορισμένα ονόματα χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Πώς να δημιουργήσετε περιορισμένα ονομαστικά εύρη σε βιβλίο εργασίας Excel χρησιμοποιώντας Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

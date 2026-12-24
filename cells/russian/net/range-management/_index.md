@@ -5,13 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Управление диапазонами с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -164,11 +157,3 @@
 - **Разрешить редактирование диапазонов**: Определите конкретные редактируемые области на защищенных листах
 
 Освоив эти передовые методы управления диапазонами, вы сможете создавать более эффективные решения для автоматизации Excel, работающие с логическими группами данных, а не с отдельными ячейками, что снижает сложность кода и повышает производительность.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

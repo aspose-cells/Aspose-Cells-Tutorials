@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Configurar encabezados y pies de página en Excel con Aspose.Cells .NET: guía paso a paso
 
 ## Introducción
@@ -163,11 +156,3 @@ R: ¡Por supuesto! Aspose.Cells es compatible con .NET Standard, lo que lo hace 
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Explora estos recursos para profundizar tus conocimientos y mejorar tus habilidades en la automatización de Excel con Aspose.Cells. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

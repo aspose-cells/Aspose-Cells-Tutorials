@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تحسين مصنفات Excel باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -190,12 +183,3 @@ vbaProj.save(outDir + "VBAReferences_out.xlsm");
 - **شراء أو تجربة مجانًا:** تعرف على المزيد حول خيارات الشراء والتجارب المجانية على [شراء Aspose](https://purchase.aspose.com/buy) و [التجارب المجانية](https://releases.aspose.com/cells/java/)
 
 يوفر هذا الدليل أساسًا متينًا لتحسين مصنفات Excel لديك باستخدام Aspose.Cells في Java. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

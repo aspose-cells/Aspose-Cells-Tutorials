@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak importować tablice do programu Excel za pomocą Aspose.Cells dla .NET: przewodnik krok po kroku
 
 Czy jesteś zmęczony ręcznym wprowadzaniem danych do arkuszy kalkulacyjnych programu Excel? Automatyzacja tego zadania może zaoszczędzić Ci czasu i zmniejszyć liczbę błędów. Ten przewodnik pokaże Ci, jak używać Aspose.Cells dla .NET do importowania tablic bezpośrednio do plików programu Excel.
@@ -180,12 +173,3 @@ Nauczyłeś się, jak automatyzować wprowadzanie danych do programu Excel za po
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś teraz wyposażony, aby wykorzystać Aspose.Cells dla .NET w swoich projektach. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

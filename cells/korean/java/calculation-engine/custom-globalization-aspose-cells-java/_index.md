@@ -46,12 +46,6 @@ url: /ko/java/calculation-engine/custom-globalization-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.Cells를 사용하여 글로벌화 추가하기
 
 ## 소개
@@ -271,11 +265,3 @@ A: 거의 영향을 주지 않습니다. 라이브러리는 셀 값을 렌더링
 - [Aspose.Cells Java: 사용자 지정 계산 엔진 가이드](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [Aspose Cells 사용 방법 – Java용 Excel 엔진 튜토리얼](/cells/java/calculation-engine/)
 - [Aspose Cells Maven 의존성 – Java에서 Aspose.Cells를 사용한 Excel 데이터 연결 관리](/cells/java/advanced-features/aspose-cells-java-excel-external-data-connections/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

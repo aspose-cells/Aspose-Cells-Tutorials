@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定 PDF 儲存選項的預設字體
 
 ## 介紹
@@ -110,11 +104,3 @@ Aspose.Cells 是一個功能強大的 .NET 程式庫，可讓開發人員無需�
 Aspose.Cells 是一款商業產品，但您可以免費試用有限的試用版。要獲得全部功能，您需要購買許可證。
 ### 在哪裡可以找到對 Aspose.Cells 的支援？
 您可以透過造訪以下網站取得 Aspose.Cells 的支持 [Aspose 論壇](https://forum.aspose.com/c/cells/9)，您可以在其中提出問題並與其他用戶和開發人員分享見解。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

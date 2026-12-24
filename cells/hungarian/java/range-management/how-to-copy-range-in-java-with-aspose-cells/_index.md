@@ -60,10 +60,6 @@ title: Hogyan másolhatunk tartományt Java-ban az Aspose.Cells segítségével
 url: /hu/java/range-management/how-to-copy-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan másolhatunk tartományt Java-ban az Aspose.Cells segítségével
 
 Ha **hogyan másolhat tartományt** Java-ban, az Aspose.Cells egyszerűvé teszi a feladatot. Akár egy egyszerű cellatömböt, akár egy teljes funkcionalitású pivot táblát mozgat, a könyvtár kezeli a másolási műveletet, miközben megőrzi a képleteket, stílusokat és a pivot gyorsítótárat. Ebben az útmutatóban megtanulja, hogyan **másolhat pivot táblát**, **duplikálhat pivot táblát**, és akár **exportálhat pivot táblát** egy új munkafüzetbe teljes formázással.
@@ -270,8 +266,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a b
 - [Hogyan frissíthető az Excel pivot tábla forrása Aspose.Cells for Java-val: Átfogó útmutató](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Pivot tábla betöltésének optimalizálása Java-ban az Aspose.Cells használatával – Átfogó útmutató](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [Hogyan másolhat pivot táblát C#‑ban – Excel konvertálása PPTX‑be, tartomány másolása és szövegdoboz létrehozása](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajouter une extension Web au classeur à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -98,12 +92,3 @@ Absolument ! Vous pouvez ajouter plusieurs extensions Web en répétant les ét
 Vous pouvez demander de l'aide à la communauté Aspose sur leur [forum d'assistance](https://forum.aspose.com/c/cells/9).
 ### Où puis-je trouver plus de documentation sur Aspose.Cells ?
 Vous pouvez accéder à la documentation complète d'Aspose.Cells [ici](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

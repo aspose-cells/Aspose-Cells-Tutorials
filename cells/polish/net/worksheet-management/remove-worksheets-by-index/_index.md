@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuwanie arkuszy roboczych według indeksu za pomocą Aspose.Cells
 
 ## Wstęp
@@ -87,12 +81,3 @@ Nie, po usunięciu arkusza kalkulacyjnego jest on trwale usuwany z tej instancji
 Tak, Aspose.Cells obsługuje wiele formatów plików, w tym XLSX, CSV i PDF.
 ### Jak uzyskać tymczasową licencję na Aspose.Cells?  
 Możesz dostać [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) do oceny, która zapewnia pełną funkcjonalność przez ograniczony czas.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

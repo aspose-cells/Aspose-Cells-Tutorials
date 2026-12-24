@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين ملفات Excel بكفاءة باستخدام Aspose.Cells لـ Java
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ إدارة ملفات Excel بكفاءة برمجيًا أمرًا بالغ الأهمية للشركات والمطورين على حد سواء. بفضل قوة Aspose.Cells لـ Java، يمكنك إنشاء مصنفات العمل ومعالجتها وتحسينها بسلاسة في تطبيقاتك. سيرشدك هذا البرنامج التعليمي خلال إنشاء مثيل لمصنف عمل باستخدام Aspose.Cells وتحرير الموارد غير المُدارة بفعالية لضمان الأداء الأمثل.
@@ -177,12 +170,3 @@ wb1.dispose();
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 ابدأ بتنفيذ هذه التقنيات في مشاريعك اليوم واستمتع بفوائد إدارة المصنفات المحسنة باستخدام Aspose.Cells لـ Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

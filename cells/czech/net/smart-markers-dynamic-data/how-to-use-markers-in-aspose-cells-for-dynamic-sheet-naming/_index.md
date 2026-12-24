@@ -54,10 +54,6 @@ title: Jak používat značky v Aspose.Cells pro dynamické pojmenování listů
 url: /cs/net/smart-markers-dynamic-data/how-to-use-markers-in-aspose-cells-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak používat značky v Aspose.Cells pro dynamické pojmenování listů v Excelu
 
 Už jste se někdy zamýšleli **jak používat značky** k přeměně statické šablony Excelu na plnohodnotnou master‑detail sešit? Nejste sami. Mnoho vývojářů narazí na problém, když potřebují *dynamic sheet naming excel* funkce, zejména když názvy listů musí odrážet hodnoty pocházející z JSON nebo databáze.  
@@ -282,8 +278,3 @@ Odtud můžete zkoumat pokročilejší scénáře – přidávat tabulky, stylov
 - [Jak implementovat Aspose.Cells Smart Markers v C# pro dynamické Excel reportování](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Generování dynamických Excel reportů pomocí Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Mistrovství Aspose.Cells .NET: Implementace Smart Markers a vlastních štítků pro dynamické Excel reporty](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

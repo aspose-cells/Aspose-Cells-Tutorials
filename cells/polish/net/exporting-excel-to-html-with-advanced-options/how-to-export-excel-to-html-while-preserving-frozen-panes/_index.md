@@ -36,10 +36,6 @@ title: Jak wyeksportować Excel do HTML, zachowując zamrożone okienka
 url: /pl/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-while-preserving-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportowanie Excela do HTML z zachowaniem zamrożonych okienek
 
 Jeśli potrzebujesz wyeksportować Excel do HTML i zachować widoczne zamrożone okienka, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Nauczysz się konwertować Excel do HTML, zapisywać skoroszyt jako HTML oraz zachowywać zamrożone okienka bez dodatkowego przetwarzania.
@@ -189,8 +185,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Save Excel as HTML with Frozen Panes – Complete C# Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
 - [How to Export Excel to HTML – Preserve Frozen Panes in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Export Excel to HTML – Preserve Frozen Rows in C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

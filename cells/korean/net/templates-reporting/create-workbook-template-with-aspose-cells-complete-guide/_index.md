@@ -29,10 +29,6 @@ title: Aspose.Cells로 워크북 템플릿 만들기 – 완전 가이드
 url: /ko/net/templates-reporting/create-workbook-template-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells 로 워크북 템플릿 만들기 – 완전 가이드
 
 부서, 지역, 혹은 제품 라인마다 자동으로 확장되는 **워크북 템플릿**을 만들고 싶으셨나요? 여러분만 그런 것이 아닙니다. 많은 보고 시나리오에서 각 데이터 행마다 워크시트를 반복하는 단일 Excel 파일이 필요합니다—예를 들어 월간 판매 시트나 인사 명부와 같은 경우죠.  
@@ -241,8 +237,3 @@ Department: Finance    Employees: 12
 - [Aspose.Cells for .NET을 사용하여 정의된 이름 없이 Excel 워크북 로드하기](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용하여 Excel 워크북 로드 및 프린터 크기 설정하기](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Aspose.Cells를 사용하여 Java에서 Excel 워크북 만들기: 단계별 가이드](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

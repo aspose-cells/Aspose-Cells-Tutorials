@@ -43,10 +43,6 @@ title: Excel에서 PDF 내보내는 방법 – 워크북을 PDF로 저장하는 
 url: /ko/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 PDF로 내보내는 방법 – 워크북을 PDF로 저장하는 완전 가이드
 
 Excel 워크북에서 **PDF로 내보내는 방법**을 써드‑파티 온라인 도구 없이 직접 해보고 싶으신가요? 혼자가 아닙니다. 많은 기업 애플리케이션에서 스프레드시트를 즉시 전문적인 PDF로 변환해야 하는 경우가 많으며, 이를 프로그래밍 방식으로 처리하면 수작업을 크게 줄일 수 있습니다.
@@ -235,8 +231,3 @@ PDF successfully created at output/compatible.pdf
 - [Aspose.Cells for .NET을 사용한 Excel을 PDF/A로 변환하는 방법 (포괄 가이드)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET을 사용해 Excel 파일의 특정 페이지를 PDF로 저장하는 방법](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용한 Excel to PDF 파일 크기 최적화 방법](/cells/english/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

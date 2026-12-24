@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spåra beroende celler i Excel
 
 ## Introduktion
@@ -148,11 +142,3 @@ Absolut! Aspose.Cells är utformat för att fungera effektivt med stora Excel-fi
 
 ### Kan jag köpa Aspose.Cells?
 Ja! Du kan köpa Aspose.Cells via deras [köpsida](https://purchase.aspose.com/buy) för flexibla licensalternativ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

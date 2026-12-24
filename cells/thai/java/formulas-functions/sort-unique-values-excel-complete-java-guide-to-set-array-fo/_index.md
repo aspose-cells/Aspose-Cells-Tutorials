@@ -60,10 +60,6 @@ title: จัดเรียงค่าที่ไม่ซ้ำใน Excel 
 url: /th/java/formulas-functions/sort-unique-values-excel-complete-java-guide-to-set-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เรียงลำดับค่าที่ไม่ซ้ำใน Excel – คู่มือ Java ฉบับสมบูรณ์สำหรับการตั้งสูตรแบบอาเรย์
 
 เคยสงสัยไหมว่า **sort unique values Excel** ทำอย่างไรโดยไม่ต้องลากสูตรไปมา? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์การรายงานคุณต้องการรายการที่สะอาดและเรียงตามตัวอักษรของรายการที่ไม่ซ้ำกัน และการทำด้วยตนเองเป็นเรื่องยุ่งยาก.  
@@ -311,8 +307,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Sort Excel Files by Cell Color Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/data-analysis/excel-file-sorting-aspose-cells-java/)
 - [Mastering Aspose.Cells Java&#58; How to Interrupt Formula Calculation in Excel Workbooks](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

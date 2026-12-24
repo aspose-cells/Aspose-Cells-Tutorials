@@ -32,10 +32,6 @@ title: Hoe Excel opmaken – DataTable importeren met aangepaste opmaak in Java
 url: /nl/java/excel-import-export/how-to-style-excel-import-datatable-with-custom-formatting-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel Stijlen – DataTable Importeren met Aangepaste Opmaak in Java
 
 Heb je je ooit afgevraagd **how to style Excel** bladen programmatisch te stylen zonder het bestand handmatig te openen? Je bent niet de enige. Veel ontwikkelaars moeten rapporten genereren waarbij de eerste kolom vetgedrukt is, de tweede datums toont, en de rest een nette lay-out volgt. In deze gids lopen we een volledig, uitvoerbaar voorbeeld door dat **imports a DataTable into Excel**, een vetgedrukte kop toepast, een datumkolom opmaakt, en uiteindelijk **exports DataTable to XLSX**.
@@ -219,8 +215,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel‑cellen te Maken & Op te Maken met Aspose.Cells for Java: Een Stapsgewijze Gids](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Hoe Excel‑cellen te Stijlen en Hyperlinks Toe te Voegen met Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells for Java: Hoe Excel‑werkboeken Efficiënt te Maken en Op te Maken](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: 使用 C# 在 Excel 中创建折线迷你图 – 完整编程指南
 url: /zh/net/charts/create-line-sparkline-in-excel-with-c-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 C# 创建折线微型图 – 完整编程指南
 
 是否曾想过如何在 Excel 文件中使用 C# **创建折线微型图**？你并不是唯一的——开发者经常问：“如何在不手动打开 Excel 的情况下向报告添加微型图？”好消息是，只需几行代码，就能在工作簿内部直接生成精美的折线微型图，无需 UI。
@@ -236,8 +232,3 @@ namespace SparklineDemo
 - [Excel 自动化：使用 Aspose.Cells for .NET 创建工作簿并添加 ListBox](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Excel 自动化：创建工作簿并添加 ListBox（Aspose Cells）](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Excel 自动化：创建工作簿并添加 ListBox（Aspose Cells）](/cells/french/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

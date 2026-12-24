@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استبدال Regex في المصنف باستخدام Aspose.Cells
 
 ## مقدمة
@@ -136,11 +130,3 @@ Aspose.Cells هي مكتبة قوية للعمل مع ملفات Excel في تط
 
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟
 يمكنك الحصول على الدعم من خلال زيارة [منتدى أسبوزي](https://forum.aspose.com/c/cells/9) للحصول على المساعدة والاستفسارات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

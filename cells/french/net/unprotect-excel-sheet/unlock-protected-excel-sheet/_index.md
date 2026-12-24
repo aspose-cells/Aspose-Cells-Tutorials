@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Déverrouiller la feuille Excel protégée
 
 ## Introduction
@@ -134,11 +128,3 @@ Absolument ! Après le déverrouillage, vous pouvez enregistrer le classeur dan
 
 ### Où puis-je trouver plus de tutoriels Aspose.Cells ?
 Vous pouvez vérifier le [Documentation Aspose](https://reference.aspose.com/cells/net/) pour des guides détaillés et des exemples.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

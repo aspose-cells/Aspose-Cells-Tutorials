@@ -47,10 +47,6 @@ title: 如何使用 Aspose.Cells 填充 Excel 模板并生成多个工作表
 url: /zh/net/templates-reporting/how-to-populate-excel-template-and-generate-multiple-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 填充 Excel 模板并生成多个工作表
 
 如果您需要 **填充 Excel 模板** 并使用动态数据，本指南提供了一个完整、可直接运行的解决方案。借助 Aspose.Cells 的 Smart Marker 引擎，您可以 **生成多个工作表**、保存 **Aspose 工作簿**，并生成完整的 **主‑从报表**，无需手动复制或 VBA 宏。
@@ -283,8 +279,3 @@ class SmartMarkerDetailSheetDemo
 - [在 C# 中创建主从报表 – 使用 SmartMarker 填充 Excel 模板](/cells/english/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/)
 - [如何使用 C# 和 Aspose.Cells 从模板生成 Excel](/cells/english/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/)
 - [Aspose Cells Smart Markers – 填充 Excel 模板](/cells/english/java/templates-reporting/aspose-cells-smart-markers-populate-excel-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

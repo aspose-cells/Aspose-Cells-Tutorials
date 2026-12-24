@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用して Excel のグラデーション塗りつぶしを HTML に変換する方法
 
 ## 導入
@@ -143,11 +136,3 @@ A5: はい、Excel ファイルのディレクトリをループし、変換ロ�
 - **サポート**： [Aspose フォーラム](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java を習得するための次のステップに進み、その潜在能力を最大限に活用してデータ プレゼンテーション プロジェクトを強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

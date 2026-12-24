@@ -65,12 +65,6 @@ url: /it/java/automation-batch-processing/excel-filtering-aspose-cells-java-tuto
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come filtrare Excel con Aspose.Cells per Java
 
 ## Introduzione
@@ -263,11 +257,3 @@ Inizia a sfruttare la potenza di Aspose.Cells per Java per migliorare oggi le tu
 - [Master Aspose.Cells per Java: Caricare e modificare workbook Excel in modo efficiente](/cells/java/workbook-operations/aspose-cells-java-load-modify-excel/)
 - [Automazione Excel con Aspose.Cells Java: Guida completa alla manipolazione dei workbook](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-master-workbook-manipulation/)
 - [Ottimizza il caricamento di Excel Java con Aspose.Cells: Implementa filtri personalizzati per fogli di lavoro per prestazioni migliorate](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java : comment initialiser un fournisseur de flux personnalisé pour une gestion efficace des fichiers
 
 ## Introduction
@@ -180,12 +173,3 @@ Prêt à implémenter cette solution ? Essayez dès aujourd'hui de configurer l
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous serez sur la bonne voie pour maîtriser Aspose.Cells pour Java et améliorer les capacités de gestion de fichiers de votre application. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

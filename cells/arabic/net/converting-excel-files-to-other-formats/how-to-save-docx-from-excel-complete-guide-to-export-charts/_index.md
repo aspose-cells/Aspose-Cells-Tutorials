@@ -22,10 +22,6 @@ title: كيفية حفظ ملف DOCX من Excel – دليل كامل لتصدي
 url: /ar/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ DOCX من Excel – دليل كامل لتصدير المخططات إلى Word
 
 هل تساءلت يومًا **كيف تحفظ DOCX** مباشرةً من مصنف Excel دون نسخ‑لصق يدوي؟ ربما تكون تبني محرك تقارير وتحتاج إلى ظهور المخطط في مستند Word تلقائيًا. الخبر السار؟ الأمر سهل جدًا مع المكتبة المناسبة. في هذا الدرس سنستعرض تحويل ملف `.xlsx` إلى `.docx`، وتصدير المصنف بالكامل **و** مخططاته إلى Word—كل ذلك في بضع أسطر من C#.
@@ -236,8 +232,3 @@ docxOptions.MemorySetting = MemorySetting.MemoryPreference; // uses disk cache
 أنت الآن تعرف **كيفية حفظ DOCX** من مصنف Excel، وكيفية **convert Excel to DOCX**، وكيفية **export chart to Word** باستخدام Aspose.Cells لـ .NET. الخطوات الأساسية—التحميل، التكوين، الحفظ—بسطة، لكنها مرنة بما يكفي لتطبيقات العالم الحقيقي مثل إنشاء تقارير جاهزة للعميل أو أتمتة خطوط أنابيب المستندات.
 
 هل لديك المزيد من الأسئلة؟ ربما تحتاج إلى **export Excel workbook word** مع رؤوس مخصصة، أو تتساءل عن دمج ملفات DOCX متعددة بعد التصدير. لا تتردد في استكشاف وثائق Aspose أو ترك تعليق أدناه. برمجة سعيدة، واستمتع بتحويل جداول البيانات إلى مستندات Word قابلة للتعديل دون أي جهد يدوي!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Cómo incrustar fuentes en PDF con C# – Guía completa
 url: /es/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo incrustar fuentes en PDF con C# – Guía completa
 
 ¿Alguna vez te has preguntado **cómo incrustar fuentes en PDF** al exportar un libro de Excel desde C#? No eres el único. Glifos faltantes, sustituciones inesperadas y esas temidas advertencias de “fuente no encontrada” pueden convertir un informe pulido en un desastre.  
@@ -276,8 +272,3 @@ Si encuentras algún problema, deja un comentario abajo o consulta la documentac
 - [Guardar libro de Excel como PDF con fuentes personalizadas usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Cómo exportar gráficos de Excel a PDF usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Guardar libro de Excel PDF fuentes personalizadas Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

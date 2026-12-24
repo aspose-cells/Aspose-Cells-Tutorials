@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel adatrendezés elsajátítása Aspose.Cells Java segítségével
 
 ## Bevezetés
@@ -212,11 +205,3 @@ Javasoljuk, hogy próbáld meg megvalósítani az itt tárgyalt megoldást a pro
 - **Támogatási fórum**: [Aspose.Cells támogatás](https://forum.aspose.com/c/cells/9)
 
 Ezt az átfogó útmutatót követve magabiztosan megvalósíthatja és optimalizálhatja az Excel adatrendezést Java alkalmazásaiban az Aspose.Cells használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

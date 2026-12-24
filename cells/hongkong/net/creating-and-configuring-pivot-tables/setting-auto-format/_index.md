@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中以程式設計方式設定資料透視表的自動格式
 
 ## 介紹
@@ -99,11 +93,3 @@ Aspose.Cells 是一個功能強大的 .NET 程式庫，用於處理 Excel 文件
 確保資料透視表被正確引用並且自動格式類型存在 - 否則，它可能會恢復到預設設定。
 ### 我可以使用計劃任務來自動執行此程序嗎？
 是的！透過將此程式碼合併到排程任務中，您可以定期自動產生和格式化報告。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

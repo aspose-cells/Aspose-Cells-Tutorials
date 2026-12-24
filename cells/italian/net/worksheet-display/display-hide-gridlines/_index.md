@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visualizzare o nascondere le linee della griglia nel foglio di lavoro
 
 ## Introduzione
@@ -86,12 +80,3 @@ Aspose.Cells offre una prova gratuita, ma per un utilizzo intensivo o per funzio
 Assolutamente! Aspose.Cells è estremamente versatile e offre un'ampia gamma di proprietà per la manipolazione dei fogli di lavoro, come la formattazione delle celle, l'aggiunta di formule e molto altro.
 ### Dove posso ottenere supporto per l'utilizzo di Aspose.Cells?
 Per supporto e domande riguardanti Aspose.Cells, puoi visitare il sito [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

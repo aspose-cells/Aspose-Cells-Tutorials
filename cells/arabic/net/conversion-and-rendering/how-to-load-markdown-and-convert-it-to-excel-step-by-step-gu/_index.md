@@ -23,10 +23,6 @@ title: كيفية تحميل ماركداون وتحويله إلى إكسل –
 url: /ar/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل ملف ماركداون وتحويله إلى إكسل – دليل خطوة بخطوة
 
 هل تساءلت يومًا **كيف يتم تحميل ملف ماركداون** والحصول فورًا على ملف إكسل منه؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى تحويل الوثائق، التقارير، أو حتى الملاحظات البسيطة المكتوبة بـ Markdown إلى جدول بيانات يمكن للمستخدمين التجاريين التلاعب به.  
@@ -239,8 +235,3 @@ foreach (Cell cell in wb.Worksheets[0].Cells)
 لا تتردد في التجربة، مشاركة ما توصلت إليه، أو طرح أسئلتك في التعليقات. برمجة سعيدة، واستمتع بتحويل ماركداون إلى جداول بيانات قوية!  
 
 ![مخطط يوضح تدفق ملف ماركداون عبر MarkdownLoadOptions إلى Workbook وأخيرًا إلى ملف إكسل – يوضح كيفية تحميل ماركداون وتحويله إلى إكسل]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

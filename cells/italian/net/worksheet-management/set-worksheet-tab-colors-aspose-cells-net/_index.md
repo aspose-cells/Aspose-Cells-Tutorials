@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la manipolazione di Excel con Aspose.Cells .NET: impostazione dei colori delle schede del foglio di lavoro
 
 ## Introduzione
@@ -165,12 +158,3 @@ Hai imparato come aprire, accedere e modificare le cartelle di lavoro di Excel u
 - **Forum di supporto:** [Partecipa alla discussione](https://forum.aspose.com/c/cells/9)
 
 Buona programmazione e lasciate che i vostri file Excel brillino di chiarezza e organizzazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

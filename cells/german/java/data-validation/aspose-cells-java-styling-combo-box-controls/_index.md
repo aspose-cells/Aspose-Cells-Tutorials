@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java meistern: Zellen formatieren und ComboBox-Steuerelemente hinzufügen
 ## Einführung
 Haben Sie Schwierigkeiten, Excel-Aufgaben zu automatisieren oder Tabellenkalkulationsfunktionen mit Java zu verbessern? **Aspose.Cells für Java** Ermöglicht das programmgesteuerte Erstellen, Gestalten und Verwalten von Excel-Arbeitsblättern. Dieses Tutorial führt Sie durch wichtige Funktionen wie das Gestalten von Zellen und das Hinzufügen von Kombinationsfeldern in einem Excel-Arbeitsblatt mit Aspose.Cells für Java.
@@ -136,11 +129,3 @@ Versuchen Sie, diese Lösungen in Ihren Projekten zu implementieren, um zu sehen
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich mit Aspose.Cells für Java auf Ihre Reise und schöpfen Sie das volle Potenzial der Excel-Automatisierung aus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

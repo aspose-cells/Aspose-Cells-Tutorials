@@ -31,10 +31,6 @@ title: jak osadzić czcionki przy konwertowaniu Excela do PDF w Javie
 url: /pl/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # jak osadzić czcionki przy konwertowaniu Excela do PDF w Javie
 
 Zastanawiałeś się kiedyś **jak osadzić czcionki**, aby Twój PDF wyglądał dokładnie tak jak oryginalny arkusz Excel na każdym komputerze? Nie jesteś sam — wielu programistów napotyka problem, w którym wygenerowany PDF przechodzi na domyślne czcionki, psując układ. Dobra wiadomość jest taka, że kilkoma wierszami kodu Aspose.Cells Java możesz **konwertować Excel do PDF** i zachować każdy krój pisma.
@@ -224,14 +220,8 @@ Co dalej? Spróbuj dodać własny folder czcionek do ścieżki `java.awt.Font` J
 
 ## Co powinieneś nauczyć się dalej?
 
-
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Jak konwertować Excel do PDF w Javie przy użyciu Aspose.Cells&#58; Przewodnik krok po kroku](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Jak wczytać i wyodrębnić czcionki z plików Excel przy użyciu Aspose.Cells Java&#58; Kompletny przewodnik](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Konwertowanie Excela do zoptymalizowanego PDF przy użyciu Aspose.Cells Java&#58; Przewodnik krok po kroku](/cells/english/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

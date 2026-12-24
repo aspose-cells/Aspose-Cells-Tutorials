@@ -69,10 +69,6 @@ title: Vytvořte Excel sešit v Pythonu a nastavte pozadí buňky
 url: /cs/python/import-and-export/create-excel-workbook-in-python-and-set-cell-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu v Pythonu a nastavení pozadí buňky
 
 Vytvořte Excel sešit v Pythonu a aplikujte podmíněné formátování pomocí jen několika řádků kódu. Tento tutoriál vám ukáže **jak vytvořit excel** soubory programově, nastavit barvu pozadí buňky, automaticky přizpůsobit šířku sloupců v Excelu a naplnit data v Excelu pomocí knihovny Aspose.Cells.
@@ -234,8 +230,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření Excel sešitu v Pythonu – Kompletní průvodce](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [Vytvoření Excel sešitu v Pythonu – Kompletní krok‑za‑krokem průvodce](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
 - [Vytvoření Excel sešitu v Pythonu – Kompletní průvodce s Lambdou](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

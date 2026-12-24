@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Címkevezérlő hozzáadása a diagramhoz
 
 ## Bevezetés
@@ -167,11 +161,3 @@ Ha rögzített elhelyezési típusra állítja, akkor a diagramadatokkal együtt
 
 ### Hol találok részletesebb Aspose.Cells dokumentációt?
 Nézd meg a [dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

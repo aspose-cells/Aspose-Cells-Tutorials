@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertieren Sie Excel-Tabellen mit Aspose.Cells für .NET in JPEG-Bilder
 
 In der heutigen schnelllebigen Welt kann die effiziente Konvertierung von Excel-Tabellen in Bilder Arbeitsabläufe optimieren und Präsentationen verbessern. Dieses Tutorial führt Sie durch die Umwandlung von Excel-Tabellen in JPEG-Bilder mit Aspose.Cells für .NET – einer leistungsstarken Bibliothek, die die Dateibearbeitung vereinfacht.
@@ -148,11 +141,3 @@ Die nächsten Schritte umfassen das Experimentieren mit verschiedenen Rendering-
 - [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

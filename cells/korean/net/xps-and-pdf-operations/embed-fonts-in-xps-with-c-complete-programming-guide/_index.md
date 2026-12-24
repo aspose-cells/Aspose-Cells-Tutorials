@@ -30,10 +30,6 @@ title: C#로 XPS에 폰트 삽입 – 완전 프로그래밍 가이드
 url: /ko/net/xps-and-pdf-operations/embed-fonts-in-xps-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 로 XPS에 폰트 포함하기 – 완전 프로그래밍 가이드
 
 **XPS에 폰트를 포함**해야 하는데 어떤 API 플래그를 설정해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다—PDF나 다른 문서를 XPS 형식으로 내보낼 때 많은 개발자들이 같은 장벽에 부딪힙니다. 좋은 소식은? 몇 줄의 C# 코드와 올바른 옵션만 있으면 폰트를 XPS 파일에 고정시켜 어디서든 일관된 렌더링을 보장할 수 있다는 것입니다.
@@ -211,17 +207,10 @@ C#과 **Aspose.PDF for .NET**을 사용해 **XPS에 폰트를 포함**하는 방
 
 라이선스, 서브셋, 성능 등에 대한 질문이 있으면 댓글을 남겨 주세요. 즐거운 코딩 되세요!
 
-
 ## 다음에 배울 내용
-
 
 아래 튜토리얼은 이번 가이드에서 다룬 기술을 기반으로 하며, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용할 수 있도록 단계별 코드 예제를 제공합니다.
 
 - [Export Excel to XPS with Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Render Excel to PNG, TIFF, PDF with Custom Fonts in .NET Using Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

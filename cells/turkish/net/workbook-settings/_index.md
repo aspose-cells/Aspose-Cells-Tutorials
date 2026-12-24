@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabı Ayarları
 
 ## giriiş
@@ -56,11 +50,3 @@ Aspose.Cells for .NET kullanarak C# uygulamalarında Japon takvim dönemi (era) 
 
 ### [C#'ta Japon Çalışma Kitabı Oluşturma – Tam Adım Adım Kılavuz](./create-japanese-workbook-in-c-complete-step-by-step-guide/)
 Aspose.Cells for .NET kullanarak C# ile Japonca bir çalışma kitabı oluşturmayı adım adım öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

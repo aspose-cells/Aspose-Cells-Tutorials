@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как разъединить ячейки в Excel с помощью Aspose.Cells для Java: пошаговое руководство
 
 ## Введение
@@ -151,11 +144,3 @@ Aspose.Cells Java можно использовать в различных ре
 - **Временная лицензия**: Получите временную лицензию для расширенного тестирования от [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/)
 
 С этим руководством вы будете хорошо подготовлены к работе с операциями Excel в Java с использованием Aspose.Cells. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

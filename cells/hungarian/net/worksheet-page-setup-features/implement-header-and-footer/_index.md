@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fejléc és lábléc megvalósítása a munkalapon
 
 ## Bevezetés
@@ -57,7 +51,6 @@ Workbook excel = new Workbook();
 
 Itt létrehoztunk egy `Workbook` objektum, amely az Excel-fájlunkat képviseli. `PageSetup` A munkalapon módosíthatjuk a fejléc és a lábléc beállításait.
 
-
 ## 2. lépés: A Munkalap és az Oldalbeállítás tulajdonságainak elérése
 
 Az Aspose.Cells fájlban minden munkalaphoz tartozik egy `PageSetup` tulajdonság, amely az elrendezési jellemzőket, beleértve a fejléceket és lábléceket is, szabályozza. Nézzük meg a `PageSetup` objektum a munkalapunkhoz.
@@ -69,7 +62,6 @@ PageSetup pageSetup = excel.Worksheets[0].PageSetup;
 
 Ezzel, `pageSetup` mostantól tartalmazza a fejlécek és láblécek testreszabásához szükséges összes beállítást.
 
-
 ## 3. lépés: A fejléc bal oldalának beállítása
 
 Az Excelben a fejlécek három részre vannak osztva: balra, középre és jobbra. Kezdjük azzal, hogy a bal oldali részt úgy állítjuk be, hogy a munkalap nevét jelenítse meg.
@@ -80,7 +72,6 @@ pageSetup.SetHeader(0, "&A");
 ```
 
 Használat `&A` lehetővé teszi a munkalap nevének dinamikus megjelenítését. Ez különösen hasznos, ha több munkalap van egy munkafüzetben, és azt szeretné, hogy minden fejléc tükrözze a munkalap címét.
-
 
 ## 4. lépés: Dátum és idő hozzáadása a fejléc közepéhez
 
@@ -96,7 +87,6 @@ Ebben a kódban:
 - `&T` beilleszti az aktuális időt.
 - `"Times New Roman,Bold"` A Times New Roman betűtípust félkövér betűtípussal használja ezekre az elemekre.
 
-
 ## 5. lépés: Fájlnév megjelenítése a fejléc jobb oldalán
 
 A fejléc kiegészítéséhez jelenítsük meg a fájlnevet a jobb oldalon, a betűtípus-beállítással együtt.
@@ -109,7 +99,6 @@ pageSetup.SetHeader(2, "&\"Times New Roman,Bold\"&12&F");
 - `&F` a fájlnevet jelöli, egyértelművé téve, hogy a kinyomtatott oldalak melyik fájlhoz tartoznak.
 - `&12` 12-re módosítja a betűméretet ebben a szakaszban.
 
-
 ## 6. lépés: Egyéni betűtípusú szöveg hozzáadása a bal oldali lábléchez
 
 Tovább a láblécekhez! Először a bal oldali lábléc szakaszt fogjuk egyéni szöveggel és egy megadott betűtípussal beállítani.
@@ -120,7 +109,6 @@ pageSetup.SetFooter(0, "Hello World! &\"Courier New\"&14 123");
 ```
 
 A `&\"Courier New\"&14` fenti kódban a beállítás 14-es méretű "Courier New" betűtípust alkalmaz a megadott szövegre (`123`). A szöveg többi része az alapértelmezett lábléc betűtípussal marad.
-
 
 ## 7. lépés: Oldalszám beillesztése a lábléc közepére
 
@@ -133,7 +121,6 @@ pageSetup.SetFooter(1, "&P");
 
 Itt, `&P` hozzáadja az aktuális oldalszámot a lábléc középső részéhez. Ez egy apró részlet, de elengedhetetlen a professzionális megjelenésű dokumentumokhoz.
 
-
 ## 8. lépés: A teljes oldalszám megjelenítése a jobb oldali láblécben
 
 Végül, fejezzük be a láblécet az oldalszám jobb oldali részén történő megjelenítésével.
@@ -145,7 +132,6 @@ pageSetup.SetFooter(2, "&N");
 
 - `&N` Megjeleníti az oldalak teljes számát, így az olvasók megtudhatják a dokumentum hosszúságát.
 
-
 ## 9. lépés: A munkafüzet mentése
 
 Miután beállította a fejléceket és lábléceket, itt az ideje menteni a munkafüzetet. Ez az utolsó lépés egy teljesen testreszabott fejlécekkel és láblécekkel rendelkező Excel-fájl létrehozásához.
@@ -156,7 +142,6 @@ excel.Save(dataDir + "SetHeadersAndFooters_out.xls");
 ```
 
 Ez a sor a fájlt a megadott könyvtárba menti a beállított fejlécekkel és láblécekkel együtt.
-
 
 ## Következtetés
 
@@ -178,11 +163,3 @@ Igen, használhatsz különféle dinamikus kódokat (például `&D` dátumra vag
 
 ### Hogyan tudom beállítani a fejléc vagy a lábléc magasságát?  
 Az Aspose.Cells opciókat kínál a következőn belül: `PageSetup` osztály a fejléc és lábléc margóinak beállításához, így szabályozhatod a térközöket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

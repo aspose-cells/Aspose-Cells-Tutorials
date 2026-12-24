@@ -21,10 +21,6 @@ title: 새 워크북 만들기 – 피벗 테이블이 포함된 워크시트 �
 url: /ko/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 새 워크북 만들기 – 워크시트 및 피벗 테이블 복사 (C#)
 
 이미 **create new workbook** 를 만들면서 이미 준비된 피벗 테이블을 처음부터 다시 만들지 않고 포함하고 싶었던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 보고 시나리오에서 복잡한 피벗이 포함된 마스터 파일(`src.xlsx`)이 있고, 이를 클라이언트나 다른 시스템에 깨끗한 복사본(`dest.xlsx`)으로 전달하고 싶을 때가 있습니다. 좋은 소식은? C# 두 줄만으로도 가능하며, 이 가이드에서 정확히 어떻게 하는지 보여드립니다.
@@ -252,8 +248,3 @@ namespace CopyPivotDemo
 - Aspose.Cells의 `WorkbookDesigner` 를 이용해 템플릿 기반 보고서 생성 탐색
 
 경로만 바꿔서 시도해 보고, 깨끗하고 피벗‑준비된 워크북을 손쉽게 배포해 보세요. 엣지 케이스나 라이선스 관련 질문이 있으면 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel 워크시트를 이미지로 변환
 
 Excel은 강력한 도구이지만, 프레젠테이션이나 보고서를 위해 워크시트를 이미지 형태로 만들어야 할 때가 있습니다. 이 종합 가이드에서는 Aspose.Cells for .NET을 사용하여 Excel 워크시트를 이미지로 변환하는 방법을 보여줍니다. 이 튜토리얼을 마치면 Aspose.Cells를 사용하여 데이터 시각화 기능을 향상시키는 방법을 알게 될 것입니다.
@@ -167,11 +160,3 @@ Excel 워크시트를 이미지로 변환하는 실제 사용 사례는 다음�
 - **무료 체험**: [무료 버전을 사용해 보세요](https://releases.aspose.com/cells/net/)
 
 이 튜토리얼이 Aspose.Cells for .NET을 효과적으로 활용하여 Excel 데이터 처리 능력을 향상시키는 데 도움이 되기를 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

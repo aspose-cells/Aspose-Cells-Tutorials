@@ -52,10 +52,6 @@ title: Créer un nouveau classeur en Java – Guide complet pour copier un table
 url: /fr/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouveau classeur en Java – Guide complet pour copier un tableau croisé dynamique
 
 Vous êtes‑vous déjà demandé comment **create new workbook** en Java tout en conservant un tableau croisé dynamique complexe ? Vous n'êtes pas le seul à vous creuser la tête à ce sujet. Dans de nombreuses applications de reporting, vous devez déplacer un tableau croisé dynamique d'un fichier source vers un nouveau classeur, peut‑être pour l'envoyer à un client ou pour effectuer d'autres calculs. La bonne nouvelle ? En quelques lignes, vous pouvez faire exactement cela—sans aucun copier‑coller manuel.
@@ -243,8 +239,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [How to Create Pivot Tables in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

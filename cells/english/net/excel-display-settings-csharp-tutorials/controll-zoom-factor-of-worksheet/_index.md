@@ -7,12 +7,6 @@ weight: 20
 url: /net/excel-display-settings-csharp-tutorials/controll-zoom-factor-of-worksheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Controll Zoom Factor Of Worksheet
 
 ## Introduction
@@ -160,11 +154,3 @@ You can download it from [this link](https://releases.aspose.com/cells/net/).
 
 ### How do I get support for Aspose.Cells?
 Support is available from the community forum [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

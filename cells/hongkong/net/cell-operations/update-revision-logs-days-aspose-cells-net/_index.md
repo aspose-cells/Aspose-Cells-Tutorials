@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 更新共用工作簿中保留修訂日誌歷史記錄的日期
 
 ## 介紹
@@ -173,11 +166,3 @@ wb.Save(outputDir + "outputShared_DaysPreservingHistory.xlsx");
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循這份綜合指南，您將能夠使用 Aspose.Cells for .NET 有效地管理共用工作簿中的修訂日誌。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

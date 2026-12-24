@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lindungi Baris Tertentu di Lembar Kerja Excel
 
 ## Bevezetés
@@ -158,11 +152,3 @@ Tidak, Aspose.Cells adalah pustaka .NET dan dapat bekerja secara offline setelah
 
 ### Hol kaphatok támogatást az Aspose.Cells-hez?  
 Untuk pertanyaan atau dukungan apa pun, Anda dapat mengunjungi [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

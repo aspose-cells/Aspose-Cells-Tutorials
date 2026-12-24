@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kolommen kopiëren met Aspose.Cells voor .NET
 
 ## Invoering
@@ -86,11 +80,3 @@ Nee, Aspose.Cells werkt onafhankelijk van Excel. U hoeft Excel dus niet te insta
 Ja, door afzonderlijke werkmappen te laden, kunt u eenvoudig gegevens van het werkblad van de ene werkmap naar het werkblad van de andere werkmap kopiëren.
 ### Hoe krijg ik ondersteuning als ik problemen ondervind?  
 U kunt de [Aspose.Cells ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp en begeleiding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

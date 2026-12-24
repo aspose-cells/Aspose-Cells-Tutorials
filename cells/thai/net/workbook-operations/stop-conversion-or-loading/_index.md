@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # หยุดการแปลงหรือการโหลดโดยใช้ Interrupt Monitor
 
 ## การแนะนำ
@@ -126,11 +120,3 @@ Thread.Sleep() สร้างการหน่วงเวลาไว้ก�
 ### กระบวนการขัดจังหวะจะมีผลกระทบต่อประสิทธิภาพการทำงานหรือไม่?  
 ผลกระทบนั้นน้อยมากและเป็นประโยชน์อย่างยิ่งในการจัดการกระบวนการที่ดำเนินการในระยะยาว
 สำหรับข้อมูลเพิ่มเติมโปรดดูที่ [เอกสาร Aspose.Cells สำหรับ .NET](https://reference.aspose.com/cells/net/)หากคุณต้องการความช่วยเหลือ โปรดดู [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9) หรือรับ [ทดลองใช้งานฟรี](https://releases-aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

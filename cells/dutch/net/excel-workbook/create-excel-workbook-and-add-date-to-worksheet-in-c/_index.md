@@ -35,10 +35,6 @@ title: Maak een Excel-werkmap en voeg een datum toe aan het werkblad in C#
 url: /nl/net/excel-workbook/create-excel-workbook-and-add-date-to-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak excel-werkmap en voeg datum toe aan werkblad in C#
 
 Als je programmatically **excel-werkmap moet maken**, laat deze gids zien hoe je **datum naar excel kunt schrijven** en **excel-bestand kunt opslaan** als een *.xlsx* werkmap. Je ziet een compleet, uitvoerbaar voorbeeld dat een Japanse keizerlijke jaartal‑string parseert en de resulterende `DateTime` opslaat in cel A1.
@@ -239,8 +235,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Excel-werkmap maken C# – Opmerking toevoegen & opslaan als XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Nieuwe werkmap maken in C# – Formule toevoegen en Excel‑bestand opslaan](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Excel-werkmap maken – Kolommen omsluiten en opslaan als XLSX](/cells/english/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

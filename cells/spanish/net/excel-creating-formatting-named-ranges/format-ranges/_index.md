@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formato de rangos en Excel
 
 ## Introducción
@@ -200,11 +194,3 @@ Aspose.Cells es compatible con .NET Framework 4.0 y versiones posteriores, inclu
 
 ### ¿Qué debo hacer si encuentro problemas al utilizar Aspose.Cells?
 Si enfrenta algún desafío, no dude en visitar el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9) para obtener ayuda de la comunidad y de los expertos de Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

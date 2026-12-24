@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengontrol Bilah Gulir Excel dengan Aspose.Cells .NET
 
 ## Bevezetés
@@ -173,11 +166,3 @@ Anda kini telah menguasai cara mengendalikan visibilitas bilah gulir di Excel me
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah mengoptimalkan alur kerja Excel Anda hari ini dengan Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: जावा में नया वर्कबुक बनाएं �
 url: /hi/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में नया वर्कबुक बनाएं – पिवट टेबल कॉपी करने की पूरी गाइड
 
 क्या आपने कभी सोचा है कि **जावा में नया वर्कबुक** कैसे बनाएं जबकि जटिल पिवट टेबल को बरकरार रखें? आप अकेले नहीं हैं जो इस पर सिर खुजला रहे हैं। कई रिपोर्टिंग ऐप्स में आपको पिवट को स्रोत फ़ाइल से एक नई वर्कबुक में ले जाना पड़ता है, शायद क्लाइंट को भेजने के लिए या आगे की गणनाओं के लिए। अच्छी खबर? कुछ ही लाइनों के साथ आप यह कर सकते हैं—कोई मैन्युअल कॉपी‑पेस्ट की ज़रूरत नहीं।
@@ -246,8 +242,3 @@ Pivot table copied successfully!
 - [Aspose.Cells for Java का उपयोग करके Excel में पिवट टेबल कैसे बनाएं: एक व्यापक गाइड](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Aspose.Cells for Java के साथ Excel पिवट टेबल स्रोत को कैसे अपडेट करें: एक व्यापक गाइड](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Aspose.Cells Java के साथ Excel को HTML में कैसे एक्सपोर्ट करें | वर्कबुक ऑपरेशन्स गाइड](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

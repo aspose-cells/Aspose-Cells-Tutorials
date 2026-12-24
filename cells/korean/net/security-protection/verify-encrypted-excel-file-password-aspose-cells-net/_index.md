@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 암호화된 Excel 파일의 비밀번호를 확인하는 방법
 
 ## 소개
@@ -201,11 +194,3 @@ Excel 파일 비밀번호를 확인하는 것이 매우 유용한 실제 사용 
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드를 따라 하면 이제 Aspose.Cells를 사용하여 .NET 애플리케이션에서 암호화된 Excel 파일을 처리할 수 있는 준비가 완료되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

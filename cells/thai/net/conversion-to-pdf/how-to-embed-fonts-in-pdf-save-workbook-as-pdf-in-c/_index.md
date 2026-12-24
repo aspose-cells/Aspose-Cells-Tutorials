@@ -22,10 +22,6 @@ title: วิธีฝังฟอนต์ใน PDF – บันทึกเ�
 url: /th/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์ใน PDF – บันทึก Workbook เป็น PDF ใน C#
 
 เคยสงสัย **วิธีฝังฟอนต์** เมื่อคุณส่งออกสเปรดชีต Excel เป็น PDF หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอ ปัญหา “missing font” ที่น่ากลัวหลังจากบันทึก workbook เป็น PDF แล้วพบว่าไฟล์สุดท้ายแสดงผลไม่ถูกต้องบนเครื่องอื่น  
@@ -217,8 +213,3 @@ namespace PdfExportDemo
 เราได้อธิบาย **วิธีฝังฟอนต์** เมื่อคุณ **บันทึก workbook เป็น pdf** ด้วย Aspose.Cells, ผ่านแต่ละบรรทัดของโค้ด และอธิบายว่าการฝังฟอนต์สำคัญอย่างไรสำหรับ workflow **convert excel to pdf** ที่เชื่อถือได้ ตอนนี้คุณรู้วิธี **export spreadsheet to pdf**, ตรวจสอบการฝังฟอนต์, และจัดการกรณีขอบเขตทั่วไปเช่นฟอนต์กำหนดเองหรือ workbook ขนาดใหญ่  
 
 ต่อไป คุณอาจสำรวจการเพิ่มส่วนหัว/ส่วนท้าย, ป้องกัน PDF ด้วยรหัสผ่าน, หรือทำการประมวลผลหลาย workbook ในการรันเดียว แต่ละ  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

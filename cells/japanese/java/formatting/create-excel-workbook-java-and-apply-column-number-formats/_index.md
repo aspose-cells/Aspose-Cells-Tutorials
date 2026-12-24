@@ -33,10 +33,6 @@ title: JavaでExcelワークブックを作成し、列の数値フォーマッ�
 url: /ja/java/formatting/create-excel-workbook-java-and-apply-column-number-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブックを Java で作成し、列の数値書式を適用する
 
 **Excel ワークブックを Java で作成**し、数値列に書式を設定したい場合、本ガイドで手順をすべて解説します。SQL データを Excel にインポートし、各列に数値書式を設定し、**Aspose.Cells ライブラリ**を使用して **XLSX としてワークブックを保存**する方法を学べます。
@@ -266,8 +262,3 @@ public class CreateExcelWorkbookJava {
 - [Aspose.Cells for Java を使用して Excel ワークブックを SVG として作成および保存する方法](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells for Java で Excel ワークブックを作成・保存する（ヒンディー語）](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java で Excel ワークブックを作成・保存する（ドイツ語）](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

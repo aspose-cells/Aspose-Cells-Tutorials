@@ -66,12 +66,6 @@ url: /cs/java/automation-batch-processing/aspose-cells-java-excel-workbook-autom
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidat horní index do buňky Excel – Uložit soubor Excel Java s Aspose.Cells
 
 ## Úvod
@@ -265,17 +259,8 @@ Využijte tyto nástroje k ovládnutí projektů **create excel workbook java**,
 **Testováno s:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Automatizace Excelu s Aspose.Cells pro Java: Průvodce stylováním sešitu a buněk](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [Mistrovská manipulace s buňkami sešitu pomocí Aspose.Cells v Java: Kompletní průvodce automatizací Excelu](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Automatizace Excelu a dávkové zpracování tutoriály pro Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

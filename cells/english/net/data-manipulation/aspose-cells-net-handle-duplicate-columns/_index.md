@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Managing Duplicate Columns in Excel with Aspose.Cells .NET
 ## Introduction
 Efficiently managing data in spreadsheets is essential, especially when dealing with duplicate columns in Excel files. Automating the process of creating workbooks, writing column names, inserting data, and exporting while handling duplicates can be challenging. Fortunately, Aspose.Cells for .NET offers a powerful solution to streamline these tasks. In this tutorial, we'll explore how to use Aspose.Cells to create workbooks, manage data seamlessly, and handle duplicate columns effectively.
@@ -142,11 +135,3 @@ In this tutorial, we explored how Aspose.Cells for .NET can simplify workbook cr
 - [Free Trial](https://releases.aspose.com/cells/net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

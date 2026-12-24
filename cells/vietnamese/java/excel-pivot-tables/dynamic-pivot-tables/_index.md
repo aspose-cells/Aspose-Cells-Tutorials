@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảng Pivot động
-
 
 Pivot table là một công cụ mạnh mẽ trong phân tích dữ liệu, cho phép bạn tóm tắt và thao tác dữ liệu trong bảng tính. Trong hướng dẫn này, chúng ta sẽ khám phá cách tạo các pivot table động bằng cách sử dụng Aspose.Cells for Java API.
 
@@ -109,11 +102,3 @@ Có, bạn có thể áp dụng bộ lọc cho bảng trục để hiển thị 
 ### Câu hỏi 5: Aspose.Cells có hỗ trợ các tính năng bảng trục nâng cao của Excel không?
 
 Có, Aspose.Cells cung cấp hỗ trợ toàn diện cho các tính năng bảng trục nâng cao của Excel, cho phép bạn tạo các bảng trục phức tạp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

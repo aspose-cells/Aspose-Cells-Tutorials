@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Veri Doğrulama ve Filtreleme
 
 ## giriiş
@@ -32,11 +26,3 @@ Excel, veri yönetimi söz konusu olduğunda bir güç merkezidir, ancak bazen d
 C# ve Aspose.Cells kullanarak Excel'de gelişmiş filtrelerin nasıl uygulanacağını öğrenin. Kolay uygulama için adım adım kılavuz dahildir.
 ### [Excel'deki Hücrelere Doğrulama Alanı Ekleme](./add-validation-area-to-cells-in-excel/)
 Aspose.Cells for .NET'i kullanarak Excel'de doğrulama alanları eklemeyi adım adım kılavuzumuzla öğrenin. Veri bütünlüğünüzü artırın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

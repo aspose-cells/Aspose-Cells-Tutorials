@@ -47,10 +47,6 @@ title: Vložit písma do HTML – Převést Excel do HTML a uložit sešit
 url: /cs/java/excel-import-export/embed-fonts-in-html-convert-excel-to-html-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit písma do HTML – převod Excelu do HTML a uložení sešitu
 
 Už jste někdy potřebovali **vložit písma do HTML**, když *převádíte Excel do HTML*? Možná budujete portál pro reportování a výchozí webová písma vám nevyhovují. Dobrou zprávou je, že se nemusíte spokojit s nevýrazným, generickým vzhledem — Aspose.Cells vám umožní zabalit přesně ty typy písma, které jste použili v tabulce, přímo do vygenerovaného souboru HTML.
@@ -233,8 +229,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převést Excel do HTML v Javě pomocí Aspose.Cells: Průvodce krok za krokem](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Exportovat Excel do HTML pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
 - [Exportovat Excel do HTML pomocí IStreamProvider a Aspose.Cells pro Java: Obsáhlý průvodce](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

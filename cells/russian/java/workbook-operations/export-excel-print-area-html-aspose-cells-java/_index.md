@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells Java: загрузка и экспорт области печати Excel в HTML
 
 ## Введение
@@ -228,11 +221,3 @@ wb.save(outDir + "/outputInlineCharts.html", options);
 - **Бесплатная пробная версия:** Получите пробные лицензии для тестирования функций на [Бесплатные пробные версии Aspose](https://releases.aspose.com/cells/java/)
 - **Временная лицензия:** Запросите временную лицензию для расширенной оценки по адресу [Страница лицензии](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать:** Получите помощь от сообщества или службы поддержки Aspose по их [Форум](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

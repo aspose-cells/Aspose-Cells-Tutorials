@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine o Aspose.Cells para Java: Estilo e personalização de tabela dinâmica
 ## Introdução
 Ao trabalhar com dados em planilhas do Excel usando Java, estilizar e personalizar tabelas dinâmicas pode transformar seus relatórios comuns em visualmente atraentes. Este guia mostrará como utilizar o Aspose.Cells para Java para criar estilos personalizados e aplicá-los a tabelas dinâmicas, aprimorando a legibilidade e a aparência profissional.
@@ -177,11 +170,3 @@ Seguindo este guia, você aprendeu a aprimorar seus relatórios do Excel usando 
 ## Recursos
 - [Documentação do Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Baixe Aspose.Cells para Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicazione di effetti di riempimento sfumato in Excel
 
 ## Introduzione
@@ -137,11 +131,3 @@ Puoi accedere al forum di supporto [Qui](https://forum.aspose.com/c/cells/9) se 
 La prova gratuita presenta alcune limitazioni, tra cui una filigrana sui file di output. Si consiglia di acquistare una licenza per usufruire di tutte le funzionalità.
 ### Dove posso trovare la documentazione di Aspose.Cells?
 Puoi trovare una documentazione completa [Qui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

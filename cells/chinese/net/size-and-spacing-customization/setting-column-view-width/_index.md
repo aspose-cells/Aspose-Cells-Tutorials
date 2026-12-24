@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for .NET 设置列视图宽度（以像素为单位）
 
 ## 介绍
@@ -85,11 +79,3 @@ Aspose.Cells 是一个 .NET 库，允许开发人员创建和操作 Excel 电子
 当然！您可以免费试用 Aspose.Cells [这里](https://releases。aspose.com/).
 ### 我可以在哪里找到帮助或支持？
 如需支持，请查看 Aspose 论坛 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

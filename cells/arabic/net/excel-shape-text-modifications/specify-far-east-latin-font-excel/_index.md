@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد الخط الشرقي واللاتيني في Excel
 
 ## مقدمة
@@ -107,11 +101,3 @@ Aspose.Cells عبارة عن مكتبة .NET لإنشاء وإدارة جداو�
 يمكنك طلب الدعم والعثور على موارد قيمة على [منتديات Aspose](https://forum.aspose.com/c/cells/9).
 ### أين يمكنني شراء Aspose.Cells؟
 يمكنك شراء Aspose.Cells مباشرة من [موقع Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

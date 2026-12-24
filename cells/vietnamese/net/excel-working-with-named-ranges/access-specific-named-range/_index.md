@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập phạm vi được đặt tên cụ thể trong Excel
 
 ## Giới thiệu
@@ -67,11 +61,3 @@ Có, bạn có thể truy cập nhiều phạm vi được đặt tên bằng c�
 Có, Aspose.Cells hỗ trợ nhiều định dạng khác nhau bao gồm .xls, .xlsx, v.v.
 ### Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?  
 Bạn có thể tìm thấy hỗ trợ cho Aspose.Cells trong [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

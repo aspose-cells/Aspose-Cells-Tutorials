@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Eksportowanie skoroszytów programu Excel do formatu SpreadsheetML przy użyciu Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -143,11 +136,3 @@ Typowe problemy obejmują nieprawidłowe ścieżki plików i błędy uprawnień.
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Jeśli napotkasz jakiekolwiek problemy lub będziesz mieć dalsze pytania, możesz skontaktować się z nami na forum pomocy technicznej. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gruppera rader och kolumner i Excel med Aspose.Cells
 
 ## Introduktion
@@ -106,12 +100,3 @@ Absolut. Ring `GroupRows` eller `GroupColumns` metod på varje område du vill g
 Ja, även om en testversion är tillgänglig behöver du en licens för att låsa upp alla funktioner. Du kan få en tillfällig licens. [här](https://purchase.aspose.com/temporary-license/).
 ### Kan jag gruppera rader och kolumner med villkorlig logik?  
 Ja! Du kan skapa villkorlig gruppering genom att införliva logik i din kod innan grupperingen, beroende på informationen i varje rad eller kolumn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

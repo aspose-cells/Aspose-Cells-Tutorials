@@ -22,10 +22,6 @@ title: Cách làm mới Pivot và chèn hình ảnh vào Excel – Hướng dẫ
 url: /vi/net/pivot-tables/how-to-refresh-pivot-and-insert-image-into-excel-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách làm mới pivot và chèn hình ảnh vào Excel – Hướng dẫn đầy đủ
 
 Bạn đã bao giờ tự hỏi **cách làm mới pivot** khi dữ liệu nguồn thay đổi, và sau đó chèn một biểu đồ hoặc hình ảnh bảng mới ngay vào cùng một sheet chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình báo cáo, dữ liệu nằm trong cơ sở dữ liệu, bảng pivot kéo nó vào, và tệp Excel cuối cùng cần hiển thị các số mới nhất dưới dạng hình ảnh—để người dùng downstream không thể vô tình chỉnh sửa nguồn.  
@@ -220,8 +216,3 @@ Tiếp theo, bạn có thể khám phá:
 Bạn có thể thoải mái thử nghiệm—thay PNG bằng JPEG, thay đổi DPI, hoặc thêm nhiều hình ảnh. Ý tưởng cốt lõi vẫn giữ nguyên: giữ dữ liệu luôn mới, chụp nó dưới dạng hình ảnh, và nhúng vào nơi bạn cần.
 
 Chúc lập trình vui vẻ! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

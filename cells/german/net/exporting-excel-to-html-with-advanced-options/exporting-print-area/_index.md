@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Druckbereich in Excel programmgesteuert in HTML exportieren
 
 ## Einführung
@@ -104,11 +98,3 @@ Obwohl Aspose.Cells eine kostenlose Testversion anbietet, ist für die weitere N
 Absolut! Aspose.Cells ermöglicht robuste Automatisierungsmöglichkeiten für verschiedene Excel-Operationen.
 ### Wo finde ich weitere Hilfe oder Dokumentation?
 Schauen Sie sich die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) oder besuchen Sie die [Support-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

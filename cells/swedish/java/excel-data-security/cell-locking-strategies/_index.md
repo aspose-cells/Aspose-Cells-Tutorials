@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Strategier för celllåsning
-
 
 ## Introduktion
 
@@ -140,11 +133,3 @@ Ja, du kan villkorligt låsa celler baserat på specifika kriterier med hjälp a
 ### Hur kan jag testa mina strategier för celllåsning?
 
 För att säkerställa effektiviteten hos dina strategier för celllåsning, testa dem noggrant med olika scenarier och användarroller. Kontrollera att dina låsregler överensstämmer med dina datasäkerhetsmål.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

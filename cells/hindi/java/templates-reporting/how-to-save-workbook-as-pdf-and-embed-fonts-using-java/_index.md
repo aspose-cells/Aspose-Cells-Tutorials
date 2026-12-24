@@ -39,10 +39,6 @@ title: Java का उपयोग करके वर्कबुक को PDF
 url: /hi/java/templates-reporting/how-to-save-workbook-as-pdf-and-embed-fonts-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java का उपयोग करके वर्कबुक को PDF के रूप में सहेजें और फ़ॉन्ट एम्बेड करें
 
 यदि आपको **वर्कबुक को PDF के रूप में सहेजना** है और यह सुनिश्चित करना है कि परिणामी फ़ाइल किसी भी डिवाइस पर समान फ़ॉन्ट दिखाए, तो यह ट्यूटोरियल आपको बिल्कुल वही दिखाता है। फ़ॉन्ट एम्बेड करने से PDF खोलते समय मूल टाइपफ़ेस न होने पर भी गायब‑ग्लिफ़ समस्याओं से बचा जा सकता है। इस गाइड में आप सीखेंगे **PDF में फ़ॉन्ट एम्बेड करने** का तरीका जबकि आप **Excel वर्कबुक को PDF में बदलते** हैं केवल तीन लाइनों के कोड से।
@@ -239,7 +235,6 @@ public class SaveWorkbookAsPdf {
 
 कोड को अपने प्रोजेक्ट के अनुसार अनुकूलित करने, नमूना डेटा को वास्तविक वर्कशीट से बदलने, और अपने परिणाम साझा करने में संकोच न करें। हैप्पी कोडिंग!
 
-
 ## अगला आप क्या सीखें?
 
 नीचे दिए गए ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण कर सकें।
@@ -247,8 +242,3 @@ public class SaveWorkbookAsPdf {
 - [How to Embed Fonts in PDF – Save Workbook as PDF in C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
 - [how to embed fonts when converting Excel to PDF with Java](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
 - [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

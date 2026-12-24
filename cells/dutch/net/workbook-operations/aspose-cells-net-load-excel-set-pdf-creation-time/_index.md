@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells onder de knie krijgen: Excel laden en PDF-creatietijd instellen
 
 ## Invoering
@@ -172,11 +165,3 @@ Ontdek de verdere functionaliteiten van Aspose.Cells door u te verdiepen in diag
 - **Aankoop:** Verkrijg een licentie via [Aspose Aankooppagina](https://purchase.aspose.com/buy)
 - **Gratis proefversie en tijdelijke licentie:** Probeer Aspose.Cells gratis op [Aspose gratis proefperiode](https://releases.aspose.com/cells/net/) en vraag een tijdelijke vergunning aan bij [Aspose Tijdelijke Licentiepagina](https://purchase.aspose.com/temporary-license/)
 - **Steun:** Sluit je aan bij de community op [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

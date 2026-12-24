@@ -35,10 +35,6 @@ title: Tạo sổ làm việc Excel và lưu dưới dạng PDF với mảng đ�
 url: /vi/net/conversion-to-pdf/create-excel-workbook-and-save-as-pdf-with-dynamic-arrays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo workbook Excel và lưu dưới dạng PDF với mảng động
 
 Nếu bạn cần **tạo workbook Excel** bằng mã và sau đó **lưu workbook dưới dạng PDF**, hướng dẫn này sẽ chỉ cho bạn một giải pháp hoàn chỉnh, từ đầu đến cuối bằng C#. Bạn cũng sẽ thấy cách **tràn mảng động** bằng cách sử dụng **hàm EXPAND**, đây là cách hiện đại để tạo mảng mà không cần VBA.  
@@ -214,8 +210,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

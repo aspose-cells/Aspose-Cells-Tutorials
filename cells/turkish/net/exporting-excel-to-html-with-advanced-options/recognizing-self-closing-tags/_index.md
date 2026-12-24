@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Programatik Olarak Kendini Kapatan Etiketleri Tanıma
 
 ## giriiş
@@ -83,11 +77,3 @@ Destek için şu adresi ziyaret edin: [Aspose forumu](https://forum.aspose.com/c
 Evet, Aspose.Cells .NET Core da dahil olmak üzere birçok .NET sürümüyle uyumludur.
 ### Aspose.Cells için lisansı nasıl satın alabilirim?  
 Yapabilirsiniz [buradan lisans satın alın](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

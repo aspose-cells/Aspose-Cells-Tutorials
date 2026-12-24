@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsblatt C#-Tutorials
 
 ## Einführung
@@ -40,11 +34,3 @@ Der Zugriff auf bestimmte Arbeitsblätter über den Namen oder Index kann sich m
 | [Excel-Arbeitsblatt nach Namen abrufen C#-Tutorial](./get-excel-worksheet-by-name-csharp-tutorial/) | Greifen Sie in C# mit einer Schritt-für-Schritt-Anleitung auf Excel-Arbeitsblätter nach Namen zu und verwenden Sie Aspose.Cells für .NET für eine bessere Codeeffizienz. |  
 | [Neues Arbeitsblatt in C# erstellen – Vollständiger Leitfaden zu dynamischen Array-Formeln](./create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/) | Erfahren Sie, wie Sie mit Aspose.Cells in C# ein neues Arbeitsblatt erstellen und dynamische Array-Formeln einsetzen. |  
 | [Arbeitsblätter aus Liste erstellen – C# Excel-Vorlagenleitfaden](./create-worksheets-from-list-c-excel-template-guide/) | Erfahren Sie, wie Sie mit Aspose.Cells für .NET Arbeitsblätter aus einer Liste erstellen und Vorlagen nutzen. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

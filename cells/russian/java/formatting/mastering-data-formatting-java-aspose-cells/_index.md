@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение форматирования данных в Java с помощью Aspose.Cells
 
 Добро пожаловать в комплексное руководство, призванное помочь вам использовать мощь Aspose.Cells для Java, уделяя особое внимание возможностям форматирования данных. Независимо от того, готовите ли вы финансовые отчеты, генерируете счета или анализируете наборы данных, освоение этих методов упростит ваш рабочий процесс и повысит производительность.
@@ -211,11 +204,3 @@ validation.addArea("B2", "B10");
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Начните свой путь к мастерству работы с Excel с помощью Aspose.Cells для Java уже сегодня и измените свой подход к управлению данными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

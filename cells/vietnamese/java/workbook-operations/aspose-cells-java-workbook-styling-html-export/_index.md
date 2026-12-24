@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ phong cách sổ làm việc và xuất HTML với Aspose.Cells cho Java
 Trong thế giới phát triển phần mềm, việc quản lý các tệp Excel theo chương trình có thể là một nhiệm vụ phức tạp. Cho dù bạn đang tạo báo cáo hay xử lý phân tích dữ liệu, việc có đúng công cụ là rất quan trọng. Nhập **Aspose.Cells cho Java**—một thư viện mạnh mẽ được thiết kế để đơn giản hóa thao tác tệp Excel trong các ứng dụng Java. Hướng dẫn này sẽ hướng dẫn bạn cách lấy thông tin phiên bản, tạo kiểu cho sổ làm việc và xuất bảng tính dưới dạng HTML với các kiểu CSS được tách biệt. Đến cuối hướng dẫn này, bạn sẽ nắm vững các tính năng này, giúp bạn tích hợp các chức năng Excel phức tạp vào các dự án Java của mình.
 
@@ -189,11 +182,3 @@ Trong hướng dẫn này, bạn đã học cách khai thác sức mạnh của 
 ### Các bước tiếp theo
 - Thử nghiệm các tính năng bổ sung do Aspose.Cells cung cấp.
 - Khám phá những ứng dụng thực tế trong dự án của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

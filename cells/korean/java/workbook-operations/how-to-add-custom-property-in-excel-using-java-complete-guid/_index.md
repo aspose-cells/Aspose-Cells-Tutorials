@@ -63,10 +63,6 @@ title: Java를 사용하여 Excel에 사용자 정의 속성 추가하는 방법
 url: /ko/java/workbook-operations/how-to-add-custom-property-in-excel-using-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 Java를 사용하여 사용자 정의 속성 추가하기 – 완전 가이드
 
 Java에서 Excel 워크북에 **사용자 정의 속성을 추가하는 방법**이 궁금하셨나요? 보고서 엔진을 구축하면서 각 파일에 프로젝트 식별자, 버전 번호 또는 다운스트림 프로세스가 나중에 읽을 수 있는 메타데이터를 태그해야 할 수도 있습니다. 좋은 소식은? 적절한 라이브러리만 있으면 꽤 간단합니다.
@@ -247,8 +243,3 @@ ProjectId = 12345
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

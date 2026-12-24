@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trabajar con fuentes en Excel
 
 ## Introducción
@@ -74,11 +68,3 @@ Aprenda a incrustar fuentes en archivos Excel exportados con C# usando Aspose.Ce
 Aprenda a copiar el formato de fuente de una celda de Excel a un TextBox usando Aspose.Cells para .NET en esta guía paso a paso.
 ### [Aplicar fuente en negrita a un cuadro de texto – Guía paso a paso en C#](./apply-bold-font-to-a-textbox-step-by-step-c-guide/)
 Aprenda a aplicar negrita a un cuadro de texto en Excel usando Aspose.Cells para .NET con C# paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

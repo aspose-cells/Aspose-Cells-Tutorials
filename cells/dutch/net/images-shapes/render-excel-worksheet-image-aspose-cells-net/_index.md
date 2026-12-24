@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converteer Excel-werkblad naar afbeelding met Aspose.Cells voor .NET
 
 Excel is een krachtige tool, maar soms hebt u uw werkbladen in afbeeldingsvorm nodig voor presentaties of rapporten. In deze uitgebreide handleiding laten we u zien hoe u een Excel-werkblad naar een afbeelding converteert met Aspose.Cells voor .NET. Aan het einde van deze tutorial weet u hoe u Aspose.Cells kunt gebruiken om uw datavisualisatiemogelijkheden te verbeteren.
@@ -167,11 +160,3 @@ In deze tutorial heb je geleerd hoe je Aspose.Cells voor .NET kunt gebruiken om 
 - **Gratis proefperiode**: [Probeer de gratis versie uit](https://releases.aspose.com/cells/net/)
 
 We hopen dat deze tutorial je helpt om Aspose.Cells voor .NET effectief te gebruiken en je Excel-gegevensverwerking te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -28,10 +28,6 @@ title: 使用 Aspose.Cells 建立工作簿範本 – 完整指南
 url: /zh-hant/net/templates-reporting/create-workbook-template-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 建立工作簿範本 – 完整指南
 
 有沒有想過如何 **create workbook template** 能夠自動為每個部門、地區或產品線擴展？你並不是唯一有此需求的人。在許多報告情境中，你需要一個 Excel 檔案，為每筆資料列重複工作表——例如每月銷售表或人力資源名冊。  
@@ -238,8 +234,3 @@ Department: Finance    Employees: 12
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

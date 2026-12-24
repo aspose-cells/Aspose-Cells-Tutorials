@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET
 
 ## Introduction
@@ -186,12 +179,3 @@ For further exploration of Aspose.Cells .NET, consider these resources:
 - **Support Forum**: [Aspose Community Support](https://forum.aspose.com/c/cells/9)
 
 Happy coding, and enjoy the power of Aspose.Cells for .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

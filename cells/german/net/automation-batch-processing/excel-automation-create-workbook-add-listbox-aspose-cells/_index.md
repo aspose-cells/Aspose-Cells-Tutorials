@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Automatisierung meistern: Erstellen Sie eine Arbeitsmappe und fügen Sie eine ListBox mit Aspose.Cells für .NET hinzu
 
 ## Einführung
@@ -207,12 +200,3 @@ Bereit, tiefer einzutauchen? Versuchen Sie, diese Konzepte in Ihrem nächsten Pr
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf Ihre Reise zur Meisterung der Excel-Automatisierung mit Aspose.Cells für .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

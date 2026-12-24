@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här förbättrar du din Excel-upplevelse: Läsa XML och anpassa menyfliksområdet med Aspose.Cells .NET
 
 I dagens datadrivna värld innebär maximering av produktivitet ofta att anpassa dina verktyg för att passa specifika arbetsflöden. Det är här kraften i att automatisera anpassning av Excel-menyprogrammet med hjälp av XML-filer kommer in i bilden. Med Aspose.Cells för .NET kan du enkelt läsa XML-konfigurationer och tillämpa dem i dina Excel-arbetsböcker, vilket förändrar hur du interagerar med kalkylblad.
@@ -178,11 +171,3 @@ Genom att följa den här guiden har du lärt dig hur du läser XML-filer och an
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här handledningen är du nu rustad att förbättra dina Excel-applikationer med Aspose.Cells för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

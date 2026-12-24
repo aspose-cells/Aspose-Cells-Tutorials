@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET에서 셀 병합 및 스타일 지정 마스터하기: 개발자 가이드
 
 ## 소개
@@ -224,11 +217,3 @@ A4: 직접 미리 볼 수는 없지만 개발 중에 중간 버전을 저장하�
 
 **Q5: Aspose.Cells를 사용하여 대용량 데이터 세트를 효율적으로 처리하려면 어떻게 해야 하나요?**
 A5: 대용량 데이터 세트에서 최적의 성능을 얻으려면 스트리밍 데이터 처리와 같은 메모리 효율적인 기술을 사용하는 것을 고려하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

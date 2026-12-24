@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp do określonego zakresu nazwanego w programie Excel
 
 ## Wstęp
@@ -67,11 +61,3 @@ Tak, możesz uzyskać dostęp do wielu zakresów nazwanych, wywołując `GetRang
 Tak, Aspose.Cells obsługuje różne formaty, w tym .xls, .xlsx i inne.
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?  
 Pomoc dotyczącą Aspose.Cells można znaleźć w [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

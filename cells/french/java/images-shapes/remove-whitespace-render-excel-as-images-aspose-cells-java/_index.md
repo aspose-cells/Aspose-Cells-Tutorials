@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Supprimez les espaces et affichez les feuilles Excel sous forme d'images avec Aspose.Cells pour Java
 
 ## Introduction
@@ -191,11 +184,3 @@ A2 : Chaque feuille est rendue par défaut comme une image individuelle. Combin
 
 **Q3 : Quels sont les formats d’image pris en charge dans Aspose.Cells pour Java ?**
 A3 : Les formats pris en charge incluent EMF, PNG, JPEG, BMP et GIF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

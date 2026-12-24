@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉ định Phông chữ để Hiển thị Sổ làm việc
 
 ## Giới thiệu
@@ -99,11 +93,3 @@ Nói chung là có! Bạn có thể sử dụng bất kỳ phông chữ nào đ�
 Nếu bạn không chỉ định thư mục phông chữ hoặc nếu thư mục không đúng, tệp PDF đầu ra có thể không hiển thị đúng phông chữ mong muốn.
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Cells như thế nào?  
 Bạn có thể truy cập hỗ trợ hoặc đặt câu hỏi trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

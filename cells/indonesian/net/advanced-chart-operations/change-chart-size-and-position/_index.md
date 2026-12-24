@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ubah Ukuran dan Posisi Bagan
 
 ## Bevezetés
@@ -139,11 +133,3 @@ Anda dapat menemukan dukungan di situs khusus mereka [Támogatási fórum](https
 
 ### Van ideiglenes jogosítvány?  
 Ya, Anda dapat memperoleh lisensi sementara untuk mengevaluasi Aspose.Cells untuk jangka waktu pendek, yang tersedia [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

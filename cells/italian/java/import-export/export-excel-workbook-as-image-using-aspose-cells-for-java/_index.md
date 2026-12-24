@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Esportazione di una cartella di lavoro di Excel come immagine utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -134,11 +127,3 @@ Pronti a provarlo? Visitate il [Documentazione di Aspose](https://reference.aspo
 - [Acquista una licenza](https://purchase.aspose.com/buy)
 - [Prova gratuita e licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Supporto alla comunità](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

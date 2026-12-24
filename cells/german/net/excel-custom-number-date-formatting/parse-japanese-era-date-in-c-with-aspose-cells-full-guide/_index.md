@@ -60,10 +60,6 @@ title: Japanisches Ära‑Datum in C# mit Aspose.Cells parsen – Vollständige 
 url: /de/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Japanisches Ära‑Datum in C# mit Aspose.Cells – Vollständige Anleitung
 
 Haben Sie jemals **parse japanese era date**‑Zeichenketten direkt aus einer Excel‑Tabelle verarbeiten müssen? Vielleicht holen Sie Daten aus einem Altsystem, das noch „令和3年5月12日“ verwendet, und Sie möchten ein sauberes `DateTime` für Berichte erhalten. In diesem Tutorial führen wir Sie durch ein vollständiges, sofort ausführbares Beispiel, das diese era‑formatierten Zeichenketten in korrekte C#‑Datumswerte umwandelt – ganz ohne Rätselraten.
@@ -269,8 +265,3 @@ Haben Sie ein spezielles Problem? Hinterlassen Sie einen Kommentar, und wir lös
 - [Wie man Datumsvalidierung in .NET mit Aspose.Cells implementiert: Ein umfassender Leitfaden](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
 - [Excel-Datumsystem auf 1904 umstellen mit Aspose.Cells .NET](/cells/english/net/calculation-engine/change-excel-date-system-aspose-cells-net/)
 - [Excel effizient in PDF konvertieren mit benutzerdefinierten Datumsformaten mittels Aspose.Cells für Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

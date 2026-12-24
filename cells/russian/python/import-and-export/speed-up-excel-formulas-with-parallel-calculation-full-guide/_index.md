@@ -55,10 +55,6 @@ title: Ускорьте формулы Excel с помощью параллел�
 url: /ru/python/import-and-export/speed-up-excel-formulas-with-parallel-calculation-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ускорьте формулы Excel с помощью параллельных вычислений – Полное руководство
 
 **Ускорьте формулы Excel**, включив параллельные вычисления в Aspose.Cells. В этом руководстве вы увидите, **как включить параллельную** обработку, **пересчитать все формулы** и в конечном итоге **повысить скорость вычислений в Excel** для массивных книг.  
@@ -241,17 +237,10 @@ if __name__ == "__main__":
 
 Есть вопросы или хотите поделиться своими историями ускорения? Оставьте комментарий ниже – мне интересно узнать, как эти приёмы работают в вашем окружении. Счастливого кодинга!
 
-
 ## Что изучать дальше?
-
 
 В следующих руководствах рассматриваются тесно связанные темы, которые развивают техники, продемонстрированные в этом материале. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Excel Formulas and Calculation Options](/cells/english/net/excel-formulas-and-calculation-options/)
 - [Excel Formulas And Calculation Options](/cells/german/net/excel-formulas-and-calculation-options/)
 - [Direct Calculation Formulas in Excel using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

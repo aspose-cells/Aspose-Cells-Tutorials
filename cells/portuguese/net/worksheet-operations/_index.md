@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operações de planilha
 
 ## Introdução
@@ -78,11 +72,3 @@ Libere o poder do Excel com o Aspose.Cells para .NET. Aprenda a manipular IDs de
 Aprenda a criar planilhas dinamicamente no Excel usando Aspose.Cells para .NET com este guia passo a passo.
 ### [Criar Planilha por Item – Como Repetir Planilha em C#](./create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 Aprenda a criar uma nova planilha para cada item em uma coleção, repetindo a estrutura da planilha original usando Aspose.Cells para .NET em C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

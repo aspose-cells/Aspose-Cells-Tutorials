@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der Excel-Tabellenoptimierung mit zusammengeführten Zellen mithilfe von Aspose.Cells für Java
 
 ## Einführung
@@ -210,12 +203,3 @@ Entdecken Sie weitere Funktionen von Aspose.Cells, indem Sie in die umfangreiche
 - **Kostenlose Testversion**: Testen Sie Aspose.Cells mit einer kostenlosen Testversion unter [dieser Link](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz**Beantragen Sie eine temporäre Lizenz, um erweiterte Funktionen zu erkunden [Hier](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: Bei Fragen besuchen Sie die [Aspose Forum](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

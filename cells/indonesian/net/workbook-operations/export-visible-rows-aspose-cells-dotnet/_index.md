@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Látható Excel sorok exportálása az Aspose.Cells for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -151,11 +144,3 @@ Most már alaposan ismered az Aspose.Cells for .NET használatát Excel-munkafü
 - **Ingyenes próbaverzió**: Kezdje ingyenes próbaverzióval [itt](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély**Jelentkezz egyre, hogy korlátozások nélkül tesztelhesd a haladó képességeket.
 - **Támogatás**Bármilyen kérdés esetén forduljon a hivatalos támogatási fórumhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

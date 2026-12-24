@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un graphique Excel avec Aspose.Cells pour .NET
 Cet exemple montre comment créer un classeur Excel, le remplir avec des données d'exemple et générer un histogramme avec Aspose.Cells pour .NET. Ce guide pas à pas décrit la création d'un classeur, l'ajout de données, la définition des étiquettes de catégorie et la configuration du graphique. Aspose.Cells fournit une API puissante pour automatiser la création et la manipulation de fichiers Excel dans les applications .NET, facilitant ainsi la génération de graphiques dynamiques par programmation.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/setting-category-data" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instructions d'installation  
 
 Pour utiliser Aspose.Cells pour .NET, suivez ces étapes :  
@@ -46,11 +35,3 @@ Pour utiliser Aspose.Cells pour .NET, suivez ces étapes :
      Aspose.Cells.License license = new Aspose.Cells.License();
      license.SetLicense("Aspose.Cells.lic");
      ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

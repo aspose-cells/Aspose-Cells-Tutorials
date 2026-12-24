@@ -24,10 +24,6 @@ title: Cách xuất Excel có định dạng – Giữ nguyên định dạng s�
 url: /vi/net/number-and-display-formats-in-excel/how-to-export-excel-with-formatting-preserve-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất Excel với định dạng – Bảo toàn định dạng số
 
 Bạn đã bao giờ tự hỏi **cách xuất Excel** dữ liệu trong khi giữ nguyên giao diện của từng ô như bạn thấy trong workbook chưa? Có thể bạn cần gửi báo cáo cho khách hàng, cung cấp dữ liệu cho một điều khiển lưới, hoặc chỉ đơn giản lưu các giá trị vào cơ sở dữ liệu. Vấn đề thường gặp là mất định dạng số hoặc công thức biến thành chuỗi thô.  
@@ -247,8 +243,3 @@ Từ đây bạn có thể:
 Bạn có thể tự do thử nghiệm các định dạng khác nhau (tiền tệ, phần trăm) và các khối dữ liệu lớn hơn. Nếu gặp bất kỳ vấn đề nào, hãy quay lại bảng **những lỗi thường gặp** – nó bao gồm những trục trặc phổ biến nhất khi bạn **xuất excel với định dạng**.
 
 Chúc lập trình vui vẻ, và hy vọng các bảng tính đã xuất luôn trông hoàn hảo như bản gốc!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

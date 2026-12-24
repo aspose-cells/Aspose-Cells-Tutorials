@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Funciones de análisis de datos de Excel
-
 
 ## Introducción a las funciones de análisis de datos en Excel con Aspose.Cells para Java
 
@@ -115,11 +108,3 @@ Puede personalizar la apariencia de su tabla dinámica modificando diversas prop
 ### ¿Dónde puedo encontrar ejemplos y recursos más avanzados?
 
 Para obtener ejemplos, tutoriales y recursos más avanzados sobre Aspose.Cells para Java, visite el sitio web [Documentación de Aspose.Cells para Java](https://reference.aspose.com/cells/java/)Encontrará una gran cantidad de información que le ayudará a dominar el análisis de datos de Excel con Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

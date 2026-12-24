@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatieren mit „Stil abrufen“ oder „Stil festlegen“ in Excel
 
 ## Einführung
@@ -136,11 +130,3 @@ Aspose.Cells unterstützt hauptsächlich .NET, Java und mehrere andere Programmi
 Sie können Zellsammlungen durchlaufen, um Stile auf mehrere Zellen gleichzeitig anzuwenden.
 ### Wo finde ich weitere Dokumentation zu Aspose.Cells?
 Weitere Ressourcen und Dokumentation finden Sie [Hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

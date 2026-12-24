@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo detectar formatos de archivos de Excel cifrados con Aspose.Cells para .NET
 ## Introducción
 En el mundo actual, dominado por los datos, la gestión segura de archivos cifrados es un reto común para desarrolladores y profesionales de TI. Ya sea garantizar la confidencialidad de la información sensible o verificar la compatibilidad del formato de un documento cifrado con otro software, estas tareas pueden ser complejas. Aspose.Cells para .NET simplifica estos procesos.
@@ -146,11 +139,3 @@ Hemos explorado cómo detectar el formato de archivos Excel cifrados con Aspose.
 - [Prueba gratuita](https://releases.aspose.com/cells/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

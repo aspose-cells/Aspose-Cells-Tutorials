@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen Sie einen Slicer für eine Pivot-Tabelle in Aspose.Cells .NET
 
 ## Einführung
@@ -107,11 +101,3 @@ Aspose.Cells ist eine kostenpflichtige Bibliothek, Sie können sie jedoch währe
 Sie können die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) für weitere Details.
 ### Gibt es eine Möglichkeit, Support für Aspose.Cells zu erhalten?
 Absolut! Sie erreichen uns unter [Asposes Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

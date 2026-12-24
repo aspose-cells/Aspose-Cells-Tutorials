@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 開啟加密的 Excel 檔案：安全指南
 
 對於處理敏感資料的開發人員來說，開啟加密的 Excel 檔案至關重要。使用 Aspose.Cells for .NET，您可以安全且有效率地管理此任務。本指南將指導您使用 Aspose.Cells 開啟加密的 Excel 檔案。
@@ -126,11 +119,3 @@ Aspose.Cells 針對效能進行了最佳化，特別是對於大型資料集，�
 - **免費試用**：先免費試用一下，測試一下其功能 [這裡](https://releases。aspose.com/cells/net/).
 - **臨時執照**申請臨時執照 [這裡](https://purchase。aspose.com/temporary-license/).
 - **支援**：加入討論並從社群獲得協助 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

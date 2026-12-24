@@ -51,10 +51,6 @@ title: Espandi l'array in Excel con Java – Guida passo passo
 url: /it/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Espandere un Array in Excel con Java – Guida Completa di Programmazione
 
 Ti sei mai chiesto come **espandere un array in Excel** senza trascinare manualmente le celle? Non sei solo. Molti sviluppatori si trovano in difficoltà quando devono generare programmaticamente un intervallo dinamico—soprattutto quando la nuova funzione Excel `EXPAND` è ancora fresca. In questa guida ti mostreremo esattamente **come usare EXPAND**, inserire la formula in un foglio di lavoro e far sì che il risultato si estenda nelle righe desiderate. Alla fine sarai in grado di **espandere un array in righe** con una singola riga di codice Java.
@@ -280,8 +276,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come inserire righe nei workbook Excel usando Aspose.Cells per Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [Come inserire una colonna in Excel usando Aspose.Cells per Java - Guida completa](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
 - [Come selezionare intervalli di celle in Excel usando Aspose.Cells per Java (Guida 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

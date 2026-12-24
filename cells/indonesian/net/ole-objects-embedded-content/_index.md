@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Objek OLE Excel & Konten Tertanam di Aspose.Cells .NET
 
 Bekerja dengan objek OLE (Object Linking and Embedding) dan konten tertanam sangat penting untuk membuat dokumen Excel yang kaya dan interaktif. Aspose.Cells untuk .NET menyediakan kemampuan canggih untuk mengelola elemen-elemen ini secara terprogram dengan presisi dan fleksibilitas. Tutorial ini akan memandu Anda dalam menanamkan berbagai jenis file, mengekstrak objek OLE, mengelola bagian XML kustom, dan menangani kontrol ActiveX dalam buku kerja Excel Anda.
@@ -19,7 +12,6 @@ Bekerja dengan objek OLE (Object Linking and Embedding) dan konten tertanam sang
 Teknologi OLE memungkinkan Anda untuk menggabungkan berbagai jenis konten—seperti file audio, dokumen, atau aplikasi—langsung ke dalam spreadsheet Anda sambil mempertahankan fungsionalitas aslinya. Dengan menguasai teknik-teknik ini, Anda akan membuat dokumen Excel yang lebih dinamis dan interaktif, meningkatkan penyajian data, dan menyederhanakan alur kerja dokumen. Apakah Anda perlu menyematkan file WAV, mengekstrak objek yang disematkan, atau memanipulasi bagian XML kustom, Aspose.Cells untuk .NET menawarkan solusi komprehensif untuk mengotomatiskan proses-proses ini tanpa memerlukan instalasi Microsoft Excel.
 
 Ikuti tutorial langkah demi langkah ini untuk mempelajari cara bekerja dengan lancar dengan objek OLE, konten tertanam, file tertaut, dan lampiran di aplikasi .NET Anda.
-
 
 ## Tutorial Objek OLE & Konten Tertanam
 
@@ -55,13 +47,3 @@ Pelajari cara mudah menghapus kontrol ActiveX dari Excel menggunakan Aspose.Cell
 
 ### [Memperbarui ActiveX ComboBox di Excel Menggunakan Aspose.Cells untuk .NET - Panduan Langkah demi Langkah](./update-active-x-combobox-aspose-cells-dotnet)
 Pelajari cara memperbarui kontrol ActiveX ComboBox di Excel menggunakan Aspose.Cells untuk .NET dengan panduan lengkap ini. Ideal untuk pengembang yang membutuhkan solusi data dinamis.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

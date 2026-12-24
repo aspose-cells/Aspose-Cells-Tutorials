@@ -21,10 +21,6 @@ title: Excelから画像を作成 – C#でピボットテーブルをPNGにエ�
 url: /ja/net/conversion-and-rendering/create-image-from-excel-export-pivot-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel から画像を作成 – ピボットを PNG にエクスポート (C#)
 
 Ever needed to **create image from Excel** but weren't sure which API to pull? You're not alone—many devs hit that roadblock when they try to turn a live pivot table into a sharable PNG.  
@@ -246,8 +242,3 @@ imageOptions.PrintArea = "A1:D20";
 次のステップは？このエクスポーターをメールサービスと連携させて PNG を自動送信したり、`ImageOrPrintOptions` を使って PNG の代わりに PDF を生成したりしてみてください。同じパターンは **convert excel to image** のタスク全般に活用できます。
 
 質問があればコメントを残してください。ハッピーコーディング！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

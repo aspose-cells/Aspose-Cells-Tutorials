@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Villkorsstyrd formatering i Excel
 
 ## Introduktion
@@ -25,8 +19,6 @@ Med Aspose.Cells för .NET är det otroligt enkelt att tillämpa villkorsstyrd f
 
 Vill du utforska fler exempel? Fördjupa dig i [tillämpa villkorsstyrd formatering vid körning i Excel](./applying-conditional-formatting-at-runtime/) guide för att bemästra den här funktionen.
 
-
-
 ## Handledningar för villkorsstyrd formatering i Excel
 ### [Använda villkorsstyrd formatering vid körning i Excel](./applying-conditional-formatting-at-runtime/)
 Lär dig hur du använder villkorsstyrd formatering vid körning i Excel med Aspose.Cells för .NET i den här omfattande steg-för-steg-guiden.
@@ -34,11 +26,3 @@ Lär dig hur du använder villkorsstyrd formatering vid körning i Excel med Asp
 Lär dig hur du skapar en Excel-arbetsbok i C# med villkorsstyrd formatering i en detaljerad steg‑för‑steg‑guide.
 ### [Skapa villkorsstyrd formatering i Excel med Aspose.Cells – steg‑för‑steg‑guide](./create-conditional-formatting-in-excel-with-aspose-cells-ste/)
 Lär dig att skapa villkorsstyrd formatering i Excel med Aspose.Cells i en tydlig steg‑för‑steg‑guide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

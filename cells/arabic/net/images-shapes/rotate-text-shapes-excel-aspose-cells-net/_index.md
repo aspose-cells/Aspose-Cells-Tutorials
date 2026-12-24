@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تدوير النص مع الأشكال في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -138,11 +131,3 @@ Console.WriteLine("Rotation executed successfully.");
 - **يدعم**:لأي استفسارات، قم بزيارة منتدى الدعم على [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).
 
 ابدأ اليوم في تحسين مستندات Excel الخاصة بك من خلال الاستفادة من Aspose.Cells لـ .NET واكتشف إمكانيات جديدة في عرض البيانات!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

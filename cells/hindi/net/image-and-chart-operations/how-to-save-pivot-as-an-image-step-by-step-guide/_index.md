@@ -22,10 +22,6 @@ title: पिवट को इमेज के रूप में कैसे 
 url: /hi/net/image-and-chart-operations/how-to-save-pivot-as-an-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot को इमेज के रूप में सहेजना – पूर्ण C# ट्यूटोरियल
 
 क्या आपने कभी सोचा है **how to save pivot** सीधे Excel वर्कशीट से बिना फ़ाइल को मैन्युअल रूप से खोले? आप अकेले नहीं हैं। कई रिपोर्टिंग पाइपलाइन में पिवट टेबल अंतिम विज़ुअल होती है, और अगला कदम—इसे PDF में एम्बेड करना, ईमेल करना, या डैशबोर्ड पर डालना—एक स्थिर इमेज की आवश्यकता होती है। अच्छी खबर? केवल कुछ API कॉल्स के साथ आप **how to save pivot** बिना किसी UI इंटरैक्शन के कर सकते हैं।
@@ -250,8 +246,3 @@ namespace PivotExportDemo
 एज केस, लाइसेंसिंग, या परफ़ॉर्मेंस के बारे में प्रश्न हैं? नीचे कमेंट करें, और कोडिंग का आनंद लें! 
 
 ![how to save pivot](/images/pivot-save-example.png "how to save pivot")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

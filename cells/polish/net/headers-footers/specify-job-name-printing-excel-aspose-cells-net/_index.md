@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak określić nazwę zadania podczas drukowania plików Excela przy użyciu Aspose.Cells dla .NET
 
 ## Wstęp
@@ -167,11 +160,3 @@ A5: Rozważ odczytywanie i drukowanie danych w blokach lub skorzystaj ze struktu
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Opanowując te techniki, będziesz dobrze wyposażony do obsługi złożonych zadań drukowania w aplikacjach .NET przy użyciu Aspose.Cells. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

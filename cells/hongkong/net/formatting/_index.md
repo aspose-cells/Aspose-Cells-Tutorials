@@ -5,13 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 進行 Excel 格式化
 
 ## 介紹
@@ -38,23 +31,6 @@
 - 優化格式以獲得更好的性能
 
 ## 熱門格式化教程
-
-{{< tutorial-card link="./adding-borders-to-range/" title="使用 Aspose.Cells 在 Excel 中為某個區域新增邊框" imgSrc="./adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./colors-and-background/" title="使用 Aspose.Cells 在 Excel 中套用顏色和背景" imgSrc="./colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./merging-cells/" title="使用 Aspose.Cells for .NET 合併 Excel 中的儲存格" imgSrc="./merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-color/" title="使用 Aspose.Cells 設定 Excel 儲存格中的字體顏色" imgSrc="./setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-name/" title="使用 Aspose.Cells 在 Excel 中設定字體名稱" imgSrc="./setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-size/" title="使用 Aspose.Cells 在 Excel 中設定字體大小" imgSrc="./setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./text-alignment-horizontal/" title="使用 Aspose.Cells 在 Excel 中實現水平文字對齊" imgSrc="./text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./wrapping-text/" title="使用 Aspose.Cells 在 Excel 儲存格中換行" imgSrc="./wrapping-text/images/thumb.png" >}}
-
 
 ## 所有格式化教程
 
@@ -273,11 +249,3 @@
 
 ### [如何使用 Aspose.Cells for .NET 在 Excel 中換行文字 |格式化教學課程](./wrap-text-excel-aspose-cells-net)
 了解如何使用 Aspose.Cells for .NET 在 Excel 檔案中換行，透過保持儲存格內容可見而不擴大列寬來確保專業格式和增強的可讀性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

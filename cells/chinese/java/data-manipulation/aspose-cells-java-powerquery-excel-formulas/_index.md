@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 访问和处理 Excel PowerQuery 公式
 
 在数据管理和分析领域，从 Excel 工作簿中提取洞察至关重要。随着数据源的日益复杂，专业人员常常难以处理 Excel 文件中嵌入的 PowerQuery 公式。本教程将指导您使用 Aspose.Cells for Java（一个旨在简化此类任务的强大库）访问和处理这些公式。
@@ -170,11 +163,3 @@ Aspose.Cells 为大文件提供高效的内存处理，让您以最少的资源�
 - **文档**：了解更多关于 Aspose.Cells 功能的信息 [参考资料.aspose.com](https://reference。aspose.com/cells/java/).
 - **下载**：从以下位置获取 Aspose.Cells 的最新版本 [releases.aspose.com](https://releases。aspose.com/cells/java/).
 - **购买**：购买许可证或申请试用 [purchase.aspose.com](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

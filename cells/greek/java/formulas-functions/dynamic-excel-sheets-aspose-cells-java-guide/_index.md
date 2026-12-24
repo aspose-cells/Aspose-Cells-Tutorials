@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μάθετε Δυναμικά Φύλλα Excel σε Java με το Aspose.Cells: Ένας Πλήρης Οδηγός
 
 ## Εισαγωγή
@@ -189,11 +182,3 @@ workbook.save(outDir + "/TAVertical_out.xls");
 - **Φόρουμ υποστήριξης:** [Υποστήριξη Aspose](https://forum.aspose.com/c/cells/9)
 
 Αγκαλιάστε τη δύναμη του Aspose.Cells για Java στο επόμενο έργο σας και βελτιώστε τις δυνατότητες αυτοματοποίησης του Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

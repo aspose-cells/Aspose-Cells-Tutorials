@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leer y escribir una tabla con una fuente de datos de consulta
 
 ## Introducción
@@ -97,11 +91,3 @@ Hay una licencia temporal disponible [aquí](https://purchase.aspose.com/tempora
 Puedes encontrar la documentación completa [aquí](https://reference.aspose.com/cells/net/).
 ### ¿Cómo puedo buscar soporte para Aspose.Cells?  
 Para cualquier pregunta o problema, puede visitar el foro de soporte de Aspose [aquí](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

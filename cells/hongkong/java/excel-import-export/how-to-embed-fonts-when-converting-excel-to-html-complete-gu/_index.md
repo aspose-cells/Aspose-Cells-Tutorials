@@ -45,10 +45,6 @@ title: 將 Excel 轉換為 HTML 時如何嵌入字型 – 完整指南
 url: /zh-hant/java/excel-import-export/how-to-embed-fonts-when-converting-excel-to-html-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在將 Excel 轉換為 HTML 時嵌入字型 – 完整指南
 
 有沒有想過 **如何嵌入字型**，讓由 Excel 產生的 HTML 看起來與原始試算表完全相同？你並不是唯一有此疑問的人。將 Excel 檔案轉換為 HTML 時，預設行為往往會捨棄自訂字型，導致頁面顯得平淡且不匹配。好消息是？只需幾行 Java 程式碼，就能保留這些字型，讓 HTML 輸出呈現像素級的完美。
@@ -203,8 +199,3 @@ import java.io.IOException;
 - [如何使用 Aspose.Cells Java 載入與提取 Excel 檔案中的字型：完整指南](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [使用 Aspose.Cells Java 將 Excel 轉換為 HTML：逐步指南](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java：如何設定 Excel 檔案 HTML 轉換的圖像偏好設定](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

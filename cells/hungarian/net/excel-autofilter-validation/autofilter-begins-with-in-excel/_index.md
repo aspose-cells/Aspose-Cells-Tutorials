@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az Autofilter ezzel kezdődik az Excelben
 
 ## Bevezetés
@@ -155,11 +149,3 @@ Az adatokat érték, feltétel (például „kezdődik” vagy „végződik”)
 
 ### Hol találok további információt az Aspose.Cells for .NET-ről?  
 Ellenőrizheti a dokumentációt [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Ustalaşma: Hücreleri Şekillendirme ve ComboBox Kontrolleri Ekleme
 ## giriiş
 Excel görevlerini otomatikleştirmekte veya elektronik tablo işlevlerini Java ile geliştirmekte zorluk mu çekiyorsunuz? **Java için Aspose.Cells** Excel çalışma sayfalarını programatik olarak oluşturmanıza, biçimlendirmenize ve yönetmenize olanak tanır. Bu eğitim, Aspose.Cells for Java kullanarak bir Excel çalışma sayfasında hücreleri biçimlendirme ve birleşik kutu denetimleri ekleme gibi temel özelliklerde size rehberlik eder.
@@ -136,11 +129,3 @@ Bu çözümleri projelerinize uygulayarak bunların veri işleme ve raporlama ye
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java ile yolculuğunuza başlayın ve Excel otomasyonunun tüm potansiyelini ortaya çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

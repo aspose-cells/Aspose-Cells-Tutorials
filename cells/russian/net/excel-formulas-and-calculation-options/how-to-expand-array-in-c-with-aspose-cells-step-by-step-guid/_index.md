@@ -24,10 +24,6 @@ title: Как расширить массив в C# с помощью Aspose.Cel
 url: /ru/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как расширить массив в C# с помощью Aspose.Cells – пошаговое руководство
 
 Когда‑нибудь задумывались **как расширить массив** в листе Excel из C# без мучительных циклов? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужно превратить небольшой фиксированный массив в более длинный столбец или строку для последующих вычислений. Хорошая новость? Aspose.Cells делает это проще простого, и всё можно выполнить одной формулой Excel.
@@ -218,8 +214,3 @@ namespace ExpandArrayDemo
 Счастливого кодинга и приятного превращения крошечных массивов в могучие столбцы! 
 
 ![Диаграмма, показывающая программу C#, создающую рабочую книгу, применяющую формулу EXPAND и выводящую результаты – иллюстрирует как расширить массив с помощью Aspose.Cells](https://example.com/expand-array-diagram.png "Диаграмма того, как расширить массив с использованием Aspose.Cells в C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

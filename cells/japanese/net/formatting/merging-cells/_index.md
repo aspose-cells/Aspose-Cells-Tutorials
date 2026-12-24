@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for .NET を使用して Excel のセルを結合する
   
 Aspose.Cells for .NETは、Excelファイルをプログラムで操作するための強力なライブラリです。このチュートリアルでは、C#を使ってExcelワークシート内のセルを結合する方法を学びます。まず、新しいブックを作成し、ワークシートにアクセスし、特定のセルを結合してドキュメントを効率的に書式設定します。このステップバイステップガイドは、Aspose.Cells for .NETを使ったスプレッドシート操作を効率化するのに役立ちます。  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/merging-cells" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順  
 プロジェクトで Aspose.Cells for .NET を使用するには、次の手順に従います。  
 
@@ -49,11 +38,3 @@ Aspose.Cells for .NETは、Excelファイルをプログラムで操作するた
 ライセンスを購入するには、 [Aspose 購入ページ](https://purchase。aspose.com/buy).  
 完全なドキュメントについては、 [Aspose.Cells for .NET ドキュメント](https://docs。aspose.com/cells/net/).  
 完全なAPIリファレンスについては、 [Aspose.Cells for .NET API リファレンス](https://reference。aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

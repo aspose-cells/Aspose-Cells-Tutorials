@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ファイルアクセスの監査
-
 
 ## ファイルアクセス監査の概要
 
@@ -135,11 +128,3 @@ public class Main {
 ### ファイルを開いたり保存したりする以外に、どのようなアクションを記録できますか?
 
 延長することができます `ExcelFileManager` アプリケーションの要件に応じて、ファイルの編集、削除、共有などの他のアクションをログに記録するクラスです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

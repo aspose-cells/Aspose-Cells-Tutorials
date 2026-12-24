@@ -61,10 +61,6 @@ title: set useflatopc true – كيفية حفظ ملفات Excel بصيغة Fla
 url: /ar/java/performance-optimization/set-useflatopc-true-how-to-save-excel-workbooks-with-flat-op/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # set useflatopc true – دليل كامل لحفظ ملفات Excel باستخدام Flat OPC في Java
 
 هل تساءلت يوماً كيف **set useflatopc true** عند تصدير مصنف Excel باستخدام Aspose.Cells for Java؟ ربما واجهت مشكلة في تصحيح ملف XLSX تالف، أو تحتاج إلى حزمة قابلة للقراءة من قبل الإنسان لتغييرات التحكم في الإصدارات. على أي حال، لست وحدك. في هذا الدرس سنستعرض الخطوات الدقيقة لتمكين تنسيق Flat OPC، نشرح *لماذا* قد ترغب في ذلك، ونزودك بمثال جاهز للتنفيذ يمكنك لصقه في بيئة التطوير المتكاملة اليوم.
@@ -277,8 +273,3 @@ saveOptions.setUseFlatOpc(false); // or simply don't call it
 - [Create XLSX Files Using Aspose.Cells Java: A Complete Guide for Developers](/cells/english/java/getting-started/create-xlsx-files-aspose-cells-java-guide/)
 - [Aspose.Cells Java: How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

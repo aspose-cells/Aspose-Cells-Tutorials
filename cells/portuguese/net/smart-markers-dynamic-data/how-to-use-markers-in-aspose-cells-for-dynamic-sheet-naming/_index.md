@@ -56,10 +56,6 @@ title: Como usar marcadores no Aspose.Cells para nomeação dinâmica de planilh
 url: /pt/net/smart-markers-dynamic-data/how-to-use-markers-in-aspose-cells-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Usar Marcadores no Aspose.Cells para Nomeação Dinâmica de Planilhas no Excel
 
 Já se perguntou **como usar marcadores** para transformar um modelo estático do Excel em uma planilha mestre‑detalhe completa? Você não está sozinho. Muitos desenvolvedores encontram dificuldades quando precisam de recursos de *nomeação dinâmica de planilhas excel*, especialmente quando os nomes das planilhas devem refletir valores de dados provenientes de JSON ou de um banco de dados.  
@@ -282,8 +278,3 @@ A partir daqui, você pode explorar cenários mais avançados — adicionando ta
 - [Como Implementar Smart Markers do Aspose.Cells em C# para Relatórios Dinâmicos no Excel](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Gerar Relatórios Dinâmicos no Excel Usando Smart Markers do Aspose.Cells .NET](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Dominar Aspose.Cells .NET: Implementar Smart Markers e Rótulos Personalizados para Relatórios Dinâmicos no Excel](/cells/english/net/advanced-features/aspose-cells-net-smart-markers-custom-labels/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

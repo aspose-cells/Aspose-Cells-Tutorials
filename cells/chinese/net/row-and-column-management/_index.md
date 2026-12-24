@@ -7,10 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 行列管理
 
 ## 介绍
@@ -102,14 +98,8 @@
 ### [如何在 GridJs 中插入行 – 高效添加多行网格](./how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/)
 通过本分步指南，学习在 GridJs 中高效插入多行，实现网格数据的快速扩展。
 
-
-
-
 ### [使用 Aspose.Cells for .NET 创建 Excel 工作簿并转置列到行](./create-excel-workbook-c-and-transpose-column-to-row/)
 了解如何使用 Aspose.Cells for .NET 在 C# 中创建 Excel 工作簿并将列转置为行，实现数据重排。
-
-
-
 
 ### [使用 Aspose.Cells for .NET 加载 Excel 文件 – 删除行和特定行](./load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
 了解如何在 C# 中使用 Aspose.Cells 加载 Excel 并删除指定的行或批量行，提供完整代码示例。
@@ -135,10 +125,3 @@
 学习如何使用 Aspose.Cells for .NET 在 C# 中从 Excel 表中删除行的完整步骤指南。
 ### [使用 C# 从 Excel 表中删除行](./how-to-delete-rows-from-excel-table-with-c/)
 了解如何使用 Aspose.Cells for .NET 在 C# 中删除 Excel 表中的行，提供详细步骤和示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

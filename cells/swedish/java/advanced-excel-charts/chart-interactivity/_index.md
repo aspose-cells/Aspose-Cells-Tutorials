@@ -48,12 +48,6 @@ url: /sv/java/advanced-excel-charts/chart-interactivity/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till datalabels i Excel-diagram och ändra diagramtyp – Aspose.Cells Java
 
 Interaktiva diagram ger dina Excel-rapporter en ny nivå av insikt, och **hur man lägger till verktygstips** gör informationen omedelbart läsbar. I den här handledningen kommer du att lära dig hur du **lägger till datalabels i Excel-diagram**, **ändrar diagramtypen**, och skapar interaktiva Java‑lösningar med Aspose.Cells. Vi visar också hur du lägger till verktygstips och en enkel drill‑down‑hyperlänk så att din publik kan utforska data på djupet.
@@ -210,11 +204,3 @@ Du vet nu hur du **lägger till datalabels i Excel‑diagram**, **ändrar Excel�
 - [Hur man ändrar Excel-diagram och datalabels med Aspose.Cells för Java](/cells/java/charts-graphs/aspose-cells-java-modify-excel-charts-data-labels/)
 - [Extrahera Excel-diagramaxel‑etiketter med Aspose.Cells Java: En omfattande guide](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
 - [Skapa bubbeldiagram i Excel med Aspose.Cells för Java: En steg‑för‑steg‑guide](/cells/java/charts-graphs/aspose-cells-java-create-bubble-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

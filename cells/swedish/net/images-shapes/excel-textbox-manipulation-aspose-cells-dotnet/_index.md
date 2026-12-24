@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra manipulation av textrutor i Excel med Aspose.Cells för .NET: En omfattande guide
 
 ## Introduktion
@@ -151,11 +144,3 @@ Utforska ytterligare funktioner som erbjuds av Aspose.Cells, såsom diagrammanip
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Omfamna kraften i Aspose.Cells för .NET och revolutionera dina Excel-filhanteringsuppgifter idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

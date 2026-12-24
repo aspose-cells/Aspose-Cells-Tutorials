@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sledování průběhu konverze dokumentů programově v .NET
 
 ## Zavedení
@@ -112,11 +106,3 @@ Ano, pomocí zpětných volání si můžete přizpůsobit, jak se stránky zpra
 Rozhodně! Při ukládání sešitu můžete pro výstupní soubor zadat libovolný název.
 ### Kde najdu podporu pro Aspose.Cells?
 Podporu můžete získat návštěvou [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

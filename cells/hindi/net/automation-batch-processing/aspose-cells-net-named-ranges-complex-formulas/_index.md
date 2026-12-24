@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ गतिशील Excel कार्यपुस्तिकाएँ बनाएँ: नामित श्रेणियाँ और जटिल सूत्र
 
 ## परिचय
@@ -170,11 +163,3 @@ book.Save(@"YOUR_OUTPUT_DIRECTORY\outputSettingComplexFormulaOfRange.xlsx");
 - **सहयता मंच:** [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 अपनी परियोजनाओं में Aspose.Cells for .NET की समझ और कार्यान्वयन को गहरा करने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

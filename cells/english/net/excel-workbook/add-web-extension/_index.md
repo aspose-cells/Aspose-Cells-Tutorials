@@ -7,12 +7,6 @@ weight: 40
 url: /net/excel-workbook/add-web-extension/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Web Extension
 
 ## Introduction
@@ -152,11 +146,3 @@ Aspose.Cells is primarily for .NET applications but also has versions for Java a
 
 ### Where can I find support for Aspose.Cells?
 If you encounter any issues or have questions, visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for assistance.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

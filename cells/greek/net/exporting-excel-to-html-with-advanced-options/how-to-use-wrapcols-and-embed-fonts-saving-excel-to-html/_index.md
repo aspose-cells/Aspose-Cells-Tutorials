@@ -39,10 +39,6 @@ title: Πώς να χρησιμοποιήσετε το wrapcols και να εν
 url: /el/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το wrapcols και να ενσωματώσετε γραμματοσειρές αποθηκεύοντας το Excel σε HTML
 
 Αν χρειάζεστε **πώς να χρησιμοποιήσετε το wrapcols** σε έναν τύπο Aspose.Cells, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα μάθετε επίσης πώς να **ενσωματώσετε γραμματοσειρές σε HTML** και **αποθηκεύσετε το Excel ως HTML** ώστε το αποτέλεσμα να φαίνεται ταυτόσημο σε όλα τα προγράμματα περιήγησης.  
@@ -147,8 +143,3 @@ class HtmlExportDemo
 - [Πώς να Χρησιμοποιήσετε το WRAPCOLS σε C# – Δημιουργία Βιβλίου Εργασίας Excel με Συναρτήσεις Περιτύλιξης](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Πώς να Ενσωματώσετε Γραμματοσειρές σε HTML – Μετατροπή Excel σε HTML με C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
 - [Πώς να Μετατρέψετε Αρχεία Excel σε HTML Χρησιμοποιώντας το Aspose.Cells για .NET: Απόκρυψη Επικάλυψης Περιεχομένου](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

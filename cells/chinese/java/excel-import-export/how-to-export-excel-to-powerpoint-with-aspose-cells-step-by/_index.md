@@ -58,10 +58,6 @@ title: 如何使用 Aspose.Cells 将 Excel 导出到 PowerPoint – 步骤指南
 url: /zh/java/excel-import-export/how-to-export-excel-to-powerpoint-with-aspose-cells-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 将 Excel 导出到 PowerPoint – 步骤指南
 
 如果您需要 **how to export Excel** 到 PowerPoint 演示文稿，本教程提供一个完整、可直接运行的解决方案。阅读前两句话后，您将明确知道哪些 API 调用可以将 `.xlsx` 文件转换为可编辑的 `.pptx`。该方法适用于包含图表、图片或其他形状的任何工作簿，并且只需几行 Java 代码。
@@ -290,8 +286,3 @@ public class ExcelToPowerPoint {
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Export Excel to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/)
 - [How to Export Excel to PowerPoint with C# – Complete Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

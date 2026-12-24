@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल वर्कशीट में विशिष्ट कक्षों को सुरक्षित करें
 
 ## परिचय
@@ -158,11 +152,3 @@ Aspose.Cells for .NET, C# का उपयोग करके Excel फ़ाइ
 
 ### मैं Aspose.Cells पर अधिक विस्तृत दस्तावेज़ कहां पा सकता हूं?  
 आप दस्तावेज़ में .NET के लिए Aspose.Cells के बारे में अधिक जानकारी प्राप्त कर सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

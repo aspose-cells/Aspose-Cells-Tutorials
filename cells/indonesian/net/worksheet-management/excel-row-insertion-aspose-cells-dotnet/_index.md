@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sorok beszúrása és feltöltése Excelben az Aspose.Cells .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -175,12 +168,3 @@ Az útmutató követésével megtanultad, hogyan kezelheted hatékonyan az Excel
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Merülj el az Aspose.Cells for .NET világában, és add ki az Excel fájlkezelésben rejlő összes lehetőséget a projektjeidben!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

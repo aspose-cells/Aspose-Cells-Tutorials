@@ -27,10 +27,6 @@ title: Wie man Schriftarten beim Konvertieren von Excel in PDF einbettet – Vol
 url: /de/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten einbettet beim Konvertieren von Excel zu PDF – Vollständige Anleitung
 
 Haben Sie sich jemals gefragt, **wie man Schriftarten einbettet**, damit Ihre Excel‑zu‑PDF‑Konvertierung auf jedem Rechner exakt gleich aussieht? Sie sind nicht allein. Fehlende Schriftarten sind die stillen Übeltäter, die ein perfekt gestaltetes Tabellenblatt in ein wirres Durcheinander verwandeln, sobald es in einem PDF‑Betrachter angezeigt wird.  
@@ -225,8 +221,3 @@ Probieren Sie es aus: Betten Sie eine benutzerdefinierte Unternehmensschriftart 
 - Untersuchen Sie **PDF/A‑Konformität**, falls Sie archivierungsfähige PDFs benötigen.  
 
 Haben Sie weitere Fragen oder einen kniffligen Sonderfall? Hinterlassen Sie unten einen Kommentar, und viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

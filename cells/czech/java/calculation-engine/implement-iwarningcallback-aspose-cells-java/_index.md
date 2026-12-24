@@ -77,10 +77,6 @@ url: /cs/java/calculation-engine/implement-iwarningcallback-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zacházet s varováními pomocí IWarningCallback v Aspose.Cells Java
 
 ## Úvod
@@ -268,11 +264,3 @@ Nyní víte, **jak zacházet s varováními** v Aspose.Cells pro Java implementa
 - [Aspose.Cells Java: Průvodce vlastním výpočetním enginem](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [Mistrovství manuálního výpočetního režimu v Aspose.Cells Java](/cells/java/calculation-engine/aspose-cells-java-manual-calculation-mode/)
 - [Mistrovství Aspose.Cells Java: Jak přerušit výpočet vzorců v Excel sešitech](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

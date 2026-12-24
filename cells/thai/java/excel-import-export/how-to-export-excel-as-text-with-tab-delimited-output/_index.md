@@ -52,10 +52,6 @@ title: วิธีส่งออก Excel เป็นข้อความโ
 url: /th/java/excel-import-export/how-to-export-excel-as-text-with-tab-delimited-output/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก Excel เป็นข้อความแบบแยกด้วยแท็บ
 
 หากคุณต้องการ **ส่งออก Excel เป็นข้อความ** บทแนะนำนี้จะพาคุณผ่านกระบวนการทั้งหมดในการสร้างไฟล์ที่แยกด้วยแท็บจากเวิร์กบุ๊ก ไม่ว่าคุณจะสร้าง pipeline การย้ายข้อมูลหรือเพียงต้องการดัมพ์แบบ CSV อย่างรวดเร็วสำหรับการประมวลผลต่อไป ขั้นตอนด้านล่างจะช่วยให้คุณ **บันทึกข้อความสเปรดชีต** พร้อมควบคุมตัวคั่นและการใส่เครื่องหมายอัญประกาศได้อย่างเต็มที่
@@ -203,8 +199,3 @@ try (PrintWriter pw = new PrintWriter(new FileWriter("output/manual.txt"))) {
 - [how to export excel – Tab‑Delimited Text Guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-export-excel-tab-delimited-text-guide/)
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [How to save Excel as text with Aspose.Cells – step‑by‑step guide](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

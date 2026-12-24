@@ -45,10 +45,6 @@ title: Export dat do Excelu – Kompletní průvodce vyplněním šablony Excelu
 url: /cs/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Data to Excel – Full Walkthrough with Smart Markers
 
 Už jste se někdy zamýšleli, jak **exportovat data do Excelu** bez psaní stovek řádků boilerplate kódu? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují naplnit existující šablonu tabulky hierarchickými daty – například master‑detail reporty, faktury nebo souhrny objednávek. Dobrá zpráva? S Smart Markers v Aspose.Cells můžete **naplnit Excel šablonu** jediným voláním, automaticky **přidat detailní list** a nakonec **uložit sešit xlsx** bez zbytečného úsilí.
@@ -212,8 +208,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Automate Excel Workbooks with Aspose.Cells .NET: Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

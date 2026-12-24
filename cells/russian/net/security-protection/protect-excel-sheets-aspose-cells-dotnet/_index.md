@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать параметры защиты рабочего листа в .NET с помощью Aspose.Cells
 ## Введение
 Управление конфиденциальными данными в электронных таблицах имеет решающее значение для предотвращения непреднамеренных изменений или удалений. Это всеобъемлющее руководство покажет вам, как использовать **Aspose.Cells для .NET** для эффективной защиты ваших таблиц Excel, гарантируя, что вносить изменения смогут только авторизованные пользователи, а также разрешая выполнение определенных действий.
@@ -137,11 +130,3 @@ A5: Реализуйте блоки try-catch вокруг файловых оп
 - [Бесплатный пробный доступ](https://releases.aspose.com/cells/net/)
 - [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

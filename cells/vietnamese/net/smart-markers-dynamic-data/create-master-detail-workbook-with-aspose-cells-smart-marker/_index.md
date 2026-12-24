@@ -28,10 +28,6 @@ title: Tạo Workbook Master Detail với Aspose.Cells Smart Marker
 url: /vi/net/smart-markers-dynamic-data/create-master-detail-workbook-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Master Detail Workbook với Aspose.Cells Smart Marker
 
 Bạn đã bao giờ cần **tạo workbook master‑detail** nhưng cảm thấy bế tắc khi phải sao chép các sheet cho mỗi hàng dữ liệu? Bạn không phải là người duy nhất. Trong nhiều tình huống báo cáo, bạn thường phải viết VBA lặp đi lặp lại hoặc sao chép‑dán thủ công, điều này dễ gây lỗi và tốn thời gian.  
@@ -263,7 +259,6 @@ namespace MasterDetailDemo
 
 ## Kết luận
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng dựa trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên đều có các ví dụ mã hoàn chỉnh kèm giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -271,8 +266,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo Workbook Excel bằng Aspose.Cells trong Java: Hướng dẫn từng bước](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Quản lý tệp Excel Master bằng Aspose.Cells cho Java \| Hướng dẫn thao tác Workbook](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Tự động hóa Excel với Aspose.Cells Java: Tạo Workbook Master và Kiểm soát Hiển thị Cột/Hàng](/cells/english/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

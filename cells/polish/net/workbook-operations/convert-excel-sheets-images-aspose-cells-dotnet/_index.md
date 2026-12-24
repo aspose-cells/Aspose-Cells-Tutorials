@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak konwertować arkusze Excela na obrazy za pomocą Aspose.Cells .NET
 
 ## Wstęp
@@ -209,11 +202,3 @@ Format EMF (Enhanced Metafile) zachowuje wysoką jakość i obsługuje grafikę 
 
 ### 3. Czy mogę dostosować rozdzielczość obrazu podczas renderowania?
 Tak, możesz ustawić `Resolution` nieruchomość w `ImageOrPrintOptions` aby dostosować rozdzielczość wyjściową.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

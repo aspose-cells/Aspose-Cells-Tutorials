@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خيارات ملائمة صفحات Excel
 
 ## مقدمة
@@ -115,11 +109,3 @@ Aspose.Cells عبارة عن مكتبة .NET قوية لإدارة ملفات Ex
 
 ### هل يمكنني الحصول على ترخيص مؤقت لـ Aspose.Cells؟
 نعم، يوفر Aspose خيارًا للحصول على ترخيص مؤقت، والذي يمكنك طلبه [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

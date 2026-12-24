@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Quản lý thư mục chính và sổ làm việc trong .NET bằng Aspose.Cells để tự động hóa Excel
 
 ## Giới thiệu
@@ -196,11 +189,3 @@ Kiểm tra các [Tài liệu Aspose](https://reference.aspose.com/cells/net/) v�
 - **Diễn đàn hỗ trợ:** [Cộng đồng hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Với hướng dẫn này, giờ đây bạn đã có đủ khả năng tạo và quản lý thư mục cũng như tùy chỉnh sổ làm việc Excel bằng Aspose.Cells trong .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

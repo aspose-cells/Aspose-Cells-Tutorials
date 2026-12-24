@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter largura e altura do papel da planilha
 
 ## Introdução
@@ -114,11 +108,3 @@ Conhecimento básico de codificação ajuda, mas você pode seguir tutoriais par
 
 ### Onde posso encontrar mais exemplos?
 O [Documentação do Aspose.Cells](https://reference.aspose.com/cells/net/) oferece uma riqueza de exemplos e tutoriais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

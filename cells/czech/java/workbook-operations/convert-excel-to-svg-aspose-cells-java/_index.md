@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod excelových tabulek do SVG pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -185,12 +178,3 @@ Zkuste tyto kroky implementovat s ukázkovým sešitem z vašich vlastních proj
    - Kromě SVG podporuje i další obrazové formáty, jako například PNG, JPEG a PDF.
 5. **Jak zpracuji velké soubory Excelu v Javě?**
    - Optimalizujte správu paměti a zvažte dávkové zpracování pro efektivní práci s velkými soubory.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

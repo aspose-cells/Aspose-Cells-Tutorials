@@ -32,10 +32,6 @@ title: نسخ جدول محوري بين أوراق العمل في C# – دل�
 url: /ar/net/pivot-tables/copy-pivot-table-between-worksheets-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ جدول محوري بين أوراق العمل في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **نسخ جدول محوري** من ورقة إلى أخرى في ملف .xlsx، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام C#. ستتعلم كيفية **تحميل مصنف Excel C#**، تعريف النطاقات المتطابقة، و**نسخ النطاق إلى ورقة العمل** مع الحفاظ على الجدول المحوري. يعمل الحل مع Aspose.Cells .NET، وهي مكتبة تحافظ على تعريفات الجداول المحورية أثناء عمليات النسخ.
@@ -168,8 +164,3 @@ Sheet1 (original)          Sheet2 (copy)
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [How to copy range with pivot tables in C# – Complete Guide](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

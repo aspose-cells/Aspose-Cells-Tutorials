@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells का उपयोग करके Excel में पंक्तियों और स्तंभों को कैसे छिपाएँ
 
 गतिशील व्यावसायिक दुनिया में, कुशल स्प्रेडशीट प्रबंधन महत्वपूर्ण है। चाहे आप रिपोर्ट बना रहे हों या डेटा व्यवस्थित कर रहे हों, विशिष्ट पंक्तियों या स्तंभों को छिपाने से पठनीयता में काफी सुधार हो सकता है और प्रक्रियाओं को सुव्यवस्थित किया जा सकता है। यह व्यापक गाइड आपको एक्सेल फ़ाइलों में पंक्तियों और स्तंभों को सहजता से छिपाने के लिए जावा के साथ Aspose.Cells लाइब्रेरी का उपयोग करने के बारे में बताती है।
@@ -147,11 +140,3 @@ workbook.save(outDir + "/HidingRowsandColumns_out.xls");
 - [लाइसेंस खरीदें या निःशुल्क परीक्षण प्राप्त करें](https://purchase.aspose.com/buy)
 
 क्या आप अपने एक्सेल फ़ाइल प्रबंधन को बेहतर बनाने के लिए तैयार हैं? आज ही अपने प्रोजेक्ट में इन समाधानों को लागू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

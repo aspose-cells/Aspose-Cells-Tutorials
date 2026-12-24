@@ -20,10 +20,6 @@ title: C#でセルのカスタム書式を設定 – Excelでの日付の書き�
 url: /ja/net/excel-custom-number-date-formatting/set-cell-custom-format-in-c-complete-guide-to-writing-readin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # セルのカスタム書式設定 – C#でExcelの日付を書き込み・読み取り
 
 C#からExcelファイルの**セルのカスタム書式設定**を行う必要があったが、どこから始めればよいか分からないことはありませんか？ あなただけではありません。多くのレポートツールやデータエクスポートユーティリティでは、日付を特定のロケールで表示する必要があります—たとえば和暦、会計年度、またはISO‑8601文字列などです。  
@@ -196,8 +192,3 @@ foreach (var culture in cultures)
 - **大規模 CSV ファイルの読み取り**と同様の日時処理ロジックで Excel へ変換してみる。
 
 さまざまなロケールやカスタムパターン、さらにはタイムゾーンでも自由に試してみてください。問題が発生したら下にコメントを残してください—楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

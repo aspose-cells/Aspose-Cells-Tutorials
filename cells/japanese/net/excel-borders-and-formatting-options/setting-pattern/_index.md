@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel でプログラム的にパターンを設定する
 
 ## 導入
@@ -102,11 +96,3 @@ Aspose.Cells を使用すると、XLS、XLSX、CSV など、さまざまな Exce
 もちろんです！何か問題が発生した場合は、Asposeコミュニティにご相談ください。 [ここ](https://forum。aspose.com/c/cells/9).
 ### 異なるセル範囲に異なるパターンを適用するにはどうすればよいですか?
 複数定義できます `CellArea` オブジェクトを作成し、必要に応じて各領域に異なる条件付き書式ルールとスタイルを適用します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

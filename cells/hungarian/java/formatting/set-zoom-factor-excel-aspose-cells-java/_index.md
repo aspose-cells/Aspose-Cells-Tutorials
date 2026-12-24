@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan állítsuk be egy munkalap nagyítási tényezőjét az Aspose.Cells for Java használatával?
 
 ## Bevezetés
@@ -146,12 +139,3 @@ A következő lépések magukban foglalhatják a bonyolultabb Excel-manipuláci�
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Fejleszd Excel fájlkezelésedet még ma az Aspose.Cells for Java hatékony funkcióinak kihasználásával!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 如何在 C# 中設定儲存格自動換行並將 Excel 轉換為 PowerPo
 url: /zh-hant/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中換行儲存格並將 Excel 轉換為 PowerPoint
 
 如果您需要在 Excel 工作表中 **how to wrap cells**，然後將該工作表轉換成 PowerPoint 簡報，本指南將提供一個完整、可直接執行的解決方案。閱讀完前兩句後，您將清楚知道哪個 API 呼叫負責換行，哪個方法負責將檔案儲存為 PPTX。
@@ -193,8 +189,3 @@ dotnet run
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Wrap Text in Excel Using Aspose.Cells for .NET | Formatting Tutorial](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

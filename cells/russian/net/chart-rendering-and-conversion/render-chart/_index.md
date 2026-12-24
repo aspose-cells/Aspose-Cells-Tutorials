@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Рендеринг диаграммы
 
 ## Введение
@@ -40,7 +34,6 @@ using Aspose.Cells.Rendering;
 ```
 
 Эти пространства имен предоставят вам доступ к функциональным возможностям библиотеки Aspose.Cells, что позволит вам легко создавать и изменять диаграммы.
-
 
 Теперь, когда мы рассмотрели предварительные условия и импорт, давайте погрузимся в тонкости рендеринга диаграммы! Мы разобьем это на понятные, управляемые шаги.
 
@@ -187,11 +180,3 @@ chart.ToPdf(outputDir + "outputChartRendering.pdf");
 
 ### Нужна ли мне лицензия для использования Aspose.Cells?
 Да, для дальнейшего использования после окончания пробного периода требуется лицензия, но вы можете подать заявку на временную лицензию. [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

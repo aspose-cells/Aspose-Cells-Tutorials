@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trabajar con colores de Excel mediante programación
 
 ## Introducción
@@ -158,11 +152,3 @@ Puedes comprar una licencia para Aspose.Cells [aquí](https://purchase.aspose.co
 
 ### ¿Puedo obtener una licencia temporal para Aspose.Cells?
 Sí, Aspose te permite obtener una licencia temporal para fines de evaluación. Puedes encontrarla. [aquí](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

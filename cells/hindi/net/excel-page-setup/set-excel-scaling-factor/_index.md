@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल स्केलिंग फैक्टर सेट करें
 
 ## परिचय
@@ -134,11 +128,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 
 ### मैं Aspose.Cells के लिए तकनीकी सहायता कैसे प्राप्त कर सकता हूं?  
 आप सहायता के लिए संपर्क कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

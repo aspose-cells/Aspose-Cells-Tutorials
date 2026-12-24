@@ -24,10 +24,6 @@ title: Agregar contraseña a Excel – Guía completa de protección de hojas
 url: /es/net/worksheet-security/add-password-to-excel-complete-sheet-protection-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar contraseña a Excel – Guía completa de protección de hoja
 
 ¿Alguna vez te has preguntado cómo **agregar contraseña a Excel** sin volverte loco? No eres el único: muchos desarrolladores se topan con un obstáculo cuando necesitan bloquear datos sensibles en hojas de cálculo. ¿La buena noticia? Con unas pocas líneas de C# y Aspose.Cells puedes habilitar la protección de hoja, elegir exactamente las opciones de protección de hoja de Excel que necesitas y, incluso, permitir celdas desbloqueadas seleccionadas para una experiencia de usuario más fluida.
@@ -214,8 +210,3 @@ Siéntete libre de experimentar—tal vez bloquees toda una suite de informes o 
 ---
 
 *¡Feliz codificación! Si esta guía te ayudó a agregar contraseña a Excel, cuéntanos en los comentarios o comparte tus propias personalizaciones. Cuanto más aprendamos juntos, más seguras serán nuestras hojas de cálculo.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

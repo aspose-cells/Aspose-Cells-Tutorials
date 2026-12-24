@@ -7,10 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автофильтр и проверка Excel
 
 ## Введение
@@ -59,10 +55,3 @@
 Узнайте, как добавить таблицу в Excel с помощью C#, очистить автофильтр и сохранить файл, используя Aspose.Cells для .NET.
 ### [Удалить автофильтр из Excel в C# – полное руководство](./remove-autofilter-from-excel-in-c-complete-guide/)
 Узнайте, как полностью удалить автофильтр из Excel с помощью Aspose.Cells для .NET и C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

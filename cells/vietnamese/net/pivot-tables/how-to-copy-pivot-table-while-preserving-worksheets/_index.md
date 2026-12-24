@@ -70,10 +70,6 @@ title: Cách sao chép bảng tổng hợp mà vẫn giữ nguyên các bảng t
 url: /vi/net/pivot-tables/how-to-copy-pivot-table-while-preserving-worksheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sao chép pivot table trong khi giữ nguyên các worksheet
 
 Nếu bạn cần **how to copy pivot table** từ một workbook sang workbook khác mà không mất pivot cache nền, hướng dẫn này cung cấp một giải pháp sẵn sàng chạy. Bạn cũng sẽ thấy cách **copy worksheet with pivot** và cách **save workbook as pptx** trong khi giữ nguyên các textbox có thể chỉnh sửa. Tất cả các ví dụ sử dụng Aspose.Cells for .NET mới nhất, vì vậy bạn có thể chèn mã vào bất kỳ dự án C# nào và thấy kết quả ngay lập tức.
@@ -324,8 +320,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Tạo Workbook Mới – Cách Sao chép Worksheet có Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Cách Sao chép Pivot Table trong C# – Chuyển Excel sang PPTX, Sao chép Range & Tạo Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Sao chép Sheets trong Workbook bằng Aspose.Cells cho .NET - Hướng dẫn Từng Bước](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

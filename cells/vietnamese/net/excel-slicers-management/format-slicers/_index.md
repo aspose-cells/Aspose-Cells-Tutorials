@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng Slicer trong Aspose.Cells .NET
 
 ## Giới thiệu
@@ -114,11 +108,3 @@ Bạn có thể mua giấy phép [đây](https://purchase.aspose.com/buy) hoặc
 Chắc chắn rồi! Slicer cho phép người dùng lọc và khám phá dữ liệu một cách tương tác trong các tệp Excel của bạn.
 ### Tôi có thể lưu bảng tính của mình ở định dạng nào?  
 Aspose.Cells hỗ trợ nhiều định dạng khác nhau như XLSX, XLS và CSV, cùng nhiều định dạng khác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

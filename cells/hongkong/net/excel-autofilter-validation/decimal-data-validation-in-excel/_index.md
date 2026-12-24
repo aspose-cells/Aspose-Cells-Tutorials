@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 中的小數資料驗證
 
 ## 介紹
@@ -78,7 +72,6 @@ Workbook workbook = new Workbook();
 將工作簿視為資料的空白畫布。此時，它還沒有任何內容，但已準備好進行繪製。
 
 ## 步驟 4：建立並存取工作表
-
 
 現在，讓我們建立一個工作表並存取工作簿中的第一個工作表：
 
@@ -218,11 +211,3 @@ Aspose.Cells 提供免費試用，但您需要許可證才能長期使用。您�
 
 ### 在哪裡可以找到更多 Aspose.Cells 文件？
 您可以探索豐富的文檔 [這裡](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

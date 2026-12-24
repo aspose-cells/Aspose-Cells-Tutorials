@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تكوين خيارات PivotTable باستخدام Aspose.Cells لـ Java: دليل شامل
 
 ## مقدمة
@@ -167,11 +160,3 @@ wb.save("SettingPivotTableOption_out.xlsx");
 - **نسخة تجريبية مجانية**: اختبار الميزات مع [نسخة تجريبية مجانية](https://releases.aspose.com/cells/java/)
 
 يُمكّنك هذا الدليل من الاستفادة الكاملة من إمكانات Aspose.Cells لجافا في تهيئة جداول البيانات المحورية بفعالية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

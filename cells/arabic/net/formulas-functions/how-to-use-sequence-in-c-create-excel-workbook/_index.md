@@ -60,10 +60,6 @@ title: كيفية استخدام SEQUENCE في C# – إنشاء مصنف إكس
 url: /ar/net/formulas-functions/how-to-use-sequence-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام SEQUENCE في C# – إنشاء مصنف Excel
 
 هل تساءلت يومًا **كيف تستخدم SEQUENCE** لإخراج قائمة من الأرقام في ورقة Excel من C#؟ لست وحدك. سواء كنت تبني لوحة تقارير، أو تغذي شبكة بيانات، أو تحتاج فقط إلى طريقة سريعة لتوليد المعرفات، فإن إتقان هذه الحيلة يوفر عليك عناء التعامل مع الحلقات.
@@ -254,8 +250,3 @@ for (int i = 0; i < 5; i++)
 - [كيفية إنشاء وتكوين مصنفات Excel باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [كيفية إنشاء وحفظ ملفات Excel باستخدام Aspose.Cells for .NET: دليل شامل](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [كيفية إنشاء وتنسيق مصنفات Excel باستخدام Aspose.Cells for .NET (دليل 2023)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

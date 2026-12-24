@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení barevného pozadí v souboru ODS
 
 ## Zavedení
@@ -105,11 +99,3 @@ Můžete si ho stáhnout z [Stránka ke stažení Aspose.Cells](https://releases
 Rozhodně! Zkušební verzi Aspose.Cells si můžete zdarma vyzkoušet na [Zkušební stránka Aspose.Cells](https://releases.aspose.com/).
 ### Jaké typy souborů mohu vytvářet pomocí Aspose.Cells?
 Můžete vytvářet různé formáty tabulek, včetně XLSX, XLS, ODS a mnoha dalších.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

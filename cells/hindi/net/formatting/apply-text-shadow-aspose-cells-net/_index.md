@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel में टेक्स्ट शैडो कैसे लागू करें
 
 ## परिचय
@@ -142,11 +135,3 @@ Aspose.Cells के साथ काम करते समय, निम्न�
 - **मुफ्त परीक्षण**Aspose.Cells का मूल्यांकन करने के लिए एक निःशुल्क परीक्षण के साथ आरंभ करें।
 - **अस्थायी लाइसेंस**यदि आपको विस्तारित पहुंच की आवश्यकता है तो अनुरोध करें।
 - **सहायता**: संपर्क करें [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) सहायता के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

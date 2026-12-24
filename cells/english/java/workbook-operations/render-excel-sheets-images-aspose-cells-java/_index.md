@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Render Excel Sheets as Images Using Aspose.Cells for Java
 ## Introduction
 Are you struggling to visualize Excel data in your Java applications? This guide will teach you how to render Excel sheets into images using the powerful Aspose.Cells for Java library. Whether you're a developer enhancing reporting functionalities or looking to integrate Excel visuals seamlessly, this tutorial will walk you through each step.
@@ -150,11 +143,3 @@ You've learned how to render Excel sheets as images using Aspose.Cells in Java. 
 - **Free Trial:** [Aspose Free Trials](https://releases.aspose.com/cells/java/)
 - **Temporary License:** [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
 With these tools and tips, you're well on your way to mastering Excel sheet rendering in Java with Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

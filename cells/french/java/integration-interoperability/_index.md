@@ -5,13 +5,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tutoriels d'intégration Aspose.Cells pour applications Java
 
 Nos tutoriels d'intégration vous expliquent comment combiner Aspose.Cells avec d'autres systèmes pour créer des solutions complètes de traitement de documents en Java. Ces guides pas à pas illustrent l'intégration avec d'autres produits Aspose, des bibliothèques Java tierces et des services externes. Chaque tutoriel inclut des exemples de code Java pratiques pour la mise en œuvre de workflows multiformats et l'échange de données entre différents types de documents, vous aidant ainsi à créer des applications connectées exploitant toute la puissance de l'écosystème de traitement de documents d'Aspose.
@@ -22,7 +15,6 @@ Nos tutoriels d'intégration vous expliquent comment combiner Aspose.Cells avec 
 - Mise en œuvre étape par étape avec des exemples de code complets
 - Meilleures pratiques et techniques d'optimisation
 - Solutions aux défis courants en matière d'intégration et d'interopérabilité
-
 
 ## Tutoriels disponibles
 
@@ -116,12 +108,3 @@ Apprenez à intégrer GridJS dans un processus Excel Java et à publier les fich
 - [Télécharger Aspose.Cells pour Java](https://releases.aspose.com/cells/java/)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

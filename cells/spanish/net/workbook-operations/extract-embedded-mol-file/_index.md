@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraer el archivo Mol incrustado del libro de trabajo
 
 ## Introducción
@@ -99,11 +93,3 @@ Sí, siempre que el formato de archivo sea compatible con Aspose.Cells.
 ¡Por supuesto! Puedes automatizar este proceso colocando el código en una tarea programada o un script.
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.Cells?
 Puedes consultar el [Documentación de Aspose.Cells](https://reference.aspose.com/cells/net/) para más detalles y ejemplos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

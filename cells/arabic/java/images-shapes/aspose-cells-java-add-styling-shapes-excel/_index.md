@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة الأشكال وتنسيقها في Excel باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -176,11 +169,3 @@ excelBook.save(outDir + "/StyledRectangle_out.xls");
 - **تحميل:** الوصول إلى إصدارات Aspose.Cells من [هنا](https://releases.aspose.com/cells/java/).
 - **شراء:** للحصول على الميزات الكاملة، فكر في شراء ترخيص [هنا](https://purchase.aspose.com/buy).
 - **يدعم:** اطلب المساعدة على [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

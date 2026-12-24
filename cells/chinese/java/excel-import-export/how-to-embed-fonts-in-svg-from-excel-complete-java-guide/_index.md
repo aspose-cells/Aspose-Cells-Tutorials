@@ -60,10 +60,6 @@ title: 如何在 Excel 中将字体嵌入 SVG – 完整 Java 指南
 url: /zh/java/excel-import-export/how-to-embed-fonts-in-svg-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 SVG 中嵌入来自 Excel 的字体 – 完整 Java 指南
 
 如何在 SVG 中嵌入来自 Excel 工作簿的字体是开发者常见的问题，因为他们需要在网页上呈现清晰、可缩放的图形。无论是将销售仪表盘转化为矢量插图，还是仅仅希望 Excel 中的图表在浏览器中保持完全一致，正确处理字体都是关键。在本教程中，我们将演示 **export Excel to SVG** 的全过程，并确保每个字形都被嵌入，使最终文件真正自包含。
@@ -196,8 +192,6 @@ options.setSaveFormat(SaveFormat.EMF); // for EMF
 
 下面是完整、可直接运行的 Java 程序，整合了本文讨论的每一步。复制粘贴后，修改路径，即可使用。
 
-
-
 ## 接下来该学习什么？
 
 以下教程与本指南紧密相关，帮助你进一步掌握 API 功能并探索其他实现方式：
@@ -205,8 +199,3 @@ options.setSaveFormat(SaveFormat.EMF); // for EMF
 - [Convert Excel to SVG Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Convert Excel Sheets to SVG using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

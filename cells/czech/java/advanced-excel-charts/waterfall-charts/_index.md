@@ -75,10 +75,6 @@ url: /cs/java/advanced-excel-charts/waterfall-charts/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vodopádové grafy
 
 ## Úvod do vodopádových grafů pomocí Aspose.Cells pro Java
@@ -171,14 +167,6 @@ A: Ano. Po úpravě hodnot v buňkách stačí znovu uložit sešit – graf aut
 **Testováno s:** Aspose.Cells pro Java (nejnovější)  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import com.aspose.cells.*;
 ```
@@ -223,11 +211,3 @@ workbook.save("WaterfallChart.xlsx");
 - [Přizpůsobení popisků dat v Excel grafu pomocí Aspose.Cells pro Java: Průvodce krok za krokem](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Přidání popisků dat do Excel grafu s Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Jak vytvořit a exportovat grafy v Javě pomocí Aspose.Cells: Kompletní průvodce](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

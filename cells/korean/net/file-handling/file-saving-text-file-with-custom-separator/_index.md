@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 사용자 정의 구분 기호를 사용하여 텍스트 파일 저장
 
 ## 소개
@@ -87,11 +81,3 @@ wb.Save(dataDir + "output.csv", options);
 파일 경로를 확인하고 Excel 파일이 다른 프로그램에서 열려 있지 않은지 확인하세요. 문제가 지속되면 다음에서 도움을 받을 수 있습니다. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
 ### CSV 이외의 다른 형식으로 저장할 수 있나요?
 물론입니다! Aspose.Cells는 XLSX, XLS, 심지어 PDF까지 다양한 형식을 지원합니다. 저장할 때 파일 확장자만 변경하면 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

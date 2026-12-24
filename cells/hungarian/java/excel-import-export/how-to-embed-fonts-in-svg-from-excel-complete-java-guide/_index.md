@@ -62,10 +62,6 @@ title: Hogyan ágyazzunk be betűtípusokat SVG-be Excelből – Teljes Java út
 url: /hu/java/excel-import-export/how-to-embed-fonts-in-svg-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be betűtípusokat SVG-be Excelből – Teljes Java útmutató
 
 A betűtípusok SVG-be ágyazása egy Excel munkafüzetből gyakori kérdés a fejlesztők körében, akiknek éles, skálázható grafikára van szükségük a weben. Akár egy értékesítési műszerfalat vektorgrafikává alakítod, akár egyszerűen csak azt szeretnéd, hogy az Excel‑alapú diagramjaid pontosan úgy jelenjenek meg a böngészőben, mint a asztali alkalmazásban, a betűtípusok helyes kezelése elengedhetetlen. Ebben az útmutatóban végigvezetünk a **export Excel to SVG** folyamatán, miközben biztosítjuk, hogy minden glif be legyen ágyazva, így a végső fájl valóban önálló lesz.
@@ -231,14 +227,8 @@ public class ExcelToSvg {
 
 ## Mit érdemes legközelebb megtanulni?
 
-
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás teljesen működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Convert Excel to SVG Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [Convert Excel Sheets to SVG using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/convert-excel-to-svg-aspose-cells-java/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

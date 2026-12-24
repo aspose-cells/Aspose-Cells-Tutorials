@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda miniatyrdiagram
 
 ## Introduktion
@@ -175,11 +169,3 @@ Du kan få tillgång till detaljerad dokumentation och exempel för Aspose.Cells
 
 ### Finns det en gratis provperiod tillgänglig?
 Ja, du kan ladda ner en gratis testversion av Aspose.Cells [här](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

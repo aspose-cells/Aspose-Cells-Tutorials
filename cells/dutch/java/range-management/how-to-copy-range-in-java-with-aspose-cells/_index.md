@@ -60,10 +60,6 @@ title: Hoe een bereik te kopiëren in Java met Aspose.Cells
 url: /nl/java/range-management/how-to-copy-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een bereik te kopiëren in Java met Aspose.Cells
 
 Als je **hoe een bereik te kopiëren** in Java nodig hebt, maakt Aspose.Cells de taak eenvoudig. Of je nu een regulier celblok of een volledig uitgeruste draaitabel verplaatst, de bibliotheek behandelt de kopieerbewerking terwijl formules, stijlen en de draaitabelcache intact blijven. In deze gids leer je **draaitabel kopiëren**, **draaitabel dupliceren**, en zelfs **draaitabel exporteren** naar een nieuw werkboek met volledige opmaak.
@@ -268,8 +264,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel‑draaitabelbron bij te werken met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Draaitabel‑laden optimaliseren in Java met Aspose.Cells – Een uitgebreide gids](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [Hoe draaitabel te kopiëren in C# – Excel naar PPTX converteren, bereik kopiëren & tekstvak maken](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

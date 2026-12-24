@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mengelola Kolom Duplikat di Excel dengan Aspose.Cells .NET
 ## Bevezetés
 Mengelola data secara efisien dalam spreadsheet sangatlah penting, terutama saat menangani kolom duplikat dalam file Excel. Mengotomatiskan proses pembuatan buku kerja, penulisan nama kolom, penyisipan data, dan pengeksporan sambil menangani duplikat dapat menjadi tantangan. Untungnya, Aspose.Cells untuk .NET menawarkan solusi hebat untuk menyederhanakan tugas-tugas ini. Dalam tutorial ini, kita akan mempelajari cara menggunakan Aspose.Cells untuk membuat buku kerja, mengelola data dengan lancar, dan menangani kolom duplikat secara efektif.
@@ -137,11 +130,3 @@ Dalam tutorial ini, kami mengeksplorasi bagaimana Aspose.Cells for .NET dapat me
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

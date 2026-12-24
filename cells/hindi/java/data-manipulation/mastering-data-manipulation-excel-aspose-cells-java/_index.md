@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ Excel में डेटा हेरफेर में महारत हासिल करें
 
 ## परिचय
@@ -211,12 +204,3 @@ Java के लिए Aspose.Cells को विभिन्न वास्त�
 - **खरीद और लाइसेंसिंग**: खरीद विकल्पों का पता लगाएं और एक अस्थायी लाइसेंस प्राप्त करें [Aspose का खरीद पृष्ठ](https://purchase.aspose.com/buy).
 
 आज आपने जो सीखा है, उसका प्रयोग करें और दूसरों से संपर्क करने में संकोच न करें। [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) किसी भी प्रश्न या सहायता के लिए। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

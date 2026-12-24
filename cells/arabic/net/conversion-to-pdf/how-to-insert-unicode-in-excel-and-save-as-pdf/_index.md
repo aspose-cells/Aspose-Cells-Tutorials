@@ -44,10 +44,6 @@ title: كيفية إدراج Unicode في Excel وحفظه كملف PDF
 url: /ar/net/conversion-to-pdf/how-to-insert-unicode-in-excel-and-save-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إدراج Unicode في Excel وحفظه كملف PDF
 
 هل تساءلت يومًا **how to insert unicode** عن كيفية إدراج Unicode في ورقة عمل Excel دون أن ينتهي بك الأمر بنص مشوه؟ لست وحدك—غالبًا ما يواجه المطورون صعوبة عندما يحتاجون إلى تخزين أحرف نادرة مثل الرموز التعبيرية أو الرموز التاريخية. الخبر السار؟ ببضع أسطر من C# يمكنك كل من **how to insert unicode** ثم **save excel as pdf** في سير عمل واحد ونظيف.
@@ -215,8 +211,3 @@ namespace UnicodeExcelToPdf
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: วิธีเปลี่ยนชื่อตารางใน Excel 
 url: /th/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเปลี่ยนชื่อ Table ใน Excel ด้วย C# – คู่มือขั้นตอนโดยละเอียด
 
 เคยสงสัย **วิธีเปลี่ยนชื่อ table** ในไฟล์ Excel อย่างโปรแกรมเมติกหรือไม่? บางทีคุณอาจกำลังทำอัตโนมัติรายงานรายเดือนและชื่อเริ่มต้น “Table1” ไม่พอใช้แล้ว ข่าวดีคือ? การเปลี่ยนชื่อ table ทำได้ง่ายเมื่อใช้ C# และไลบรารี Aspose.Cells  
@@ -250,8 +246,3 @@ A: Excel จำกัดชื่อ table ไว้ที่ 255 ตัวอ�
 ลองนำไปใช้กับรายงานของคุณ—อาจเปลี่ยนชื่อ table “RawData” ให้เป็นชื่อที่เป็นมิตรกว่า, หรือสร้างชื่อแบบไดนามิกตามเดือนปัจจุบัน. แนวทางนี้สามารถขยายได้ไม่ว่าจะเป็นการจัดการชีทเดียวหรือคอลเลกชัน workbook ทั้งหมด.  
 
 หากคุณพบว่าคู่มือนี้มีประโยชน์, ลองสำรวจหัวข้อที่เกี่ยวข้องเช่น **วิธีเพิ่ม table ใหม่**, **วิธีลบ table**, หรือ **วิธีจัดรูปแบบสไตล์ของ table อย่างโปรแกรมเมติก**. ทดลองต่อไปและขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

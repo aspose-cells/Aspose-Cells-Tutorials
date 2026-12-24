@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Adatok importálása képletekkel Excelbe az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -206,12 +199,3 @@ Most már megtanultad, hogyan importálhatsz képletekkel ellátott adatokat Exc
 - **Támogatás**Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Ez az útmutató felkészít arra, hogyan valósíthatsz meg hatékonyan adatimportálást képletekkel az Aspose.Cells .NET használatával. Jó programozást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

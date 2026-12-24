@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Automatisierung mit Aspose.Cells .NET: Arbeitsmappe erstellen und externe Links setzen
 
 ## Einführung
@@ -232,12 +225,3 @@ Stellen Sie sicher, dass alle Pfade und Blattnamen korrekt sind, und überprüfe
 Entdecken Sie diese Ressourcen, um Ihr Verständnis der Funktionen von Aspose.Cells zu vertiefen. Für weitere Unterstützung besuchen Sie bitte die [Aspose Forum](https://forum.aspose.com/c/cells/9) und vernetzen Sie sich mit anderen Benutzern und Experten.
 
 Mit diesem umfassenden Leitfaden sind Sie bestens gerüstet, um Aspose.Cells für .NET in Ihren Excel-Automatisierungsprojekten zu nutzen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

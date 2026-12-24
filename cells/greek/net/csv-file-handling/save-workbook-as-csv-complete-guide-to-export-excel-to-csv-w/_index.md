@@ -39,10 +39,6 @@ title: Αποθήκευση βιβλίου εργασίας ως CSV – Πλή�
 url: /el/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Βιβλίου Εργασίας ως CSV – Πλήρης Οδηγός για Εξαγωγή Excel σε CSV με Ελεγχόμενα Ψηφία
 
 Έχετε αναρωτηθεί ποτέ **πώς να περιορίσετε την έξοδο CSV** όταν εξάγετε ένα βιβλίο εργασίας Excel; Ίσως έχετε προσπαθήσει να **γράψετε αριθμό σε κελί** και το παραγόμενο CSV φαίνεται ακατάστατο, με έναν τοίχο δεκαδικών ψηφίων που δεν χρειάζεστε. Τα καλά νέα είναι ότι με το Aspose.Cells μπορείτε να **αποθηκεύσετε το βιβλίο εργασίας ως CSV** ελέγχοντας με ακρίβεια τον αριθμό των σημαντικών ψηφίων. Σε αυτόν τον οδηγό θα περάσουμε από κάθε βήμα, από τη δημιουργία ενός βιβλίου εργασίας μέχρι τη ρύθμιση του `CsvSaveOptions` ώστε το αρχείο να περιέχει ακριβώς τα δεδομένα που θέλετε.
@@ -204,8 +200,3 @@ else
 - [Φόρτωση και Αποθήκευση Excel CSV Aspose Cells .NET](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Φόρτωση και Αποθήκευση Excel CSV Aspose Cells .NET](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Φόρτωση και Αποθήκευση Excel CSV Aspose Cells .NET](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

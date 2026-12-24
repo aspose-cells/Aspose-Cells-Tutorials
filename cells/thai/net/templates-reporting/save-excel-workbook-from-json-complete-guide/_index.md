@@ -21,10 +21,6 @@ title: บันทึกเวิร์กบุ๊ก Excel จาก JSON –
 url: /th/net/templates-reporting/save-excel-workbook-from-json-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Excel Workbook from JSON – คู่มือฉบับสมบูรณ์
 
 เคยต้อง **บันทึก Excel workbook** ที่ข้อมูลมาจาก JSON แบบไดนามิกหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ ในหลาย ๆ สถานการณ์การรายงานข้อมูลอยู่บนเว็บเซอร์วิส แต่ผู้ใช้ธุรกิจยังต้องการไฟล์ Excel ที่ดูเป็นมืออาชีพ — มีเลเอาต์เทมเพลตและแผ่นรายละเอียดแยกสำหรับแต่ละเรคคอร์ด
@@ -226,8 +222,3 @@ class Program
 ![Diagram of the SmartMarker workflow showing JSON → Processor → Numbered Sheets (save excel workbook)](image-placeholder.png){alt="ตัวอย่างการบันทึก Excel workbook"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

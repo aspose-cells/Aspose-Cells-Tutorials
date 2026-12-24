@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vkládat obrázky do záhlaví a zápatí pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -183,11 +176,3 @@ Další kroky zahrnují experimentování s různými konfiguracemi záhlaví/z�
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Tato komplexní příručka by vám měla poskytnout znalosti pro sebevědomé používání Aspose.Cells pro .NET ve vašich projektech. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

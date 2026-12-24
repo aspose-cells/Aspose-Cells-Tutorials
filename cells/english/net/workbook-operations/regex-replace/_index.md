@@ -7,12 +7,6 @@ weight: 25
 url: /net/workbook-operations/regex-replace/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regex Replace in Workbook using Aspose.Cells
 
 ## Introduction
@@ -136,11 +130,3 @@ Aspose.Cells is built for .NET; however, you can run .NET applications on macOS 
 
 ### Where can I find support for Aspose.Cells?
 You can get support by visiting the [Aspose Forum](https://forum.aspose.com/c/cells/9) for assistance and questions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

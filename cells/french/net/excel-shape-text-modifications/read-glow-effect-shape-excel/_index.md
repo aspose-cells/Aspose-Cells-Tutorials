@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lire l'effet de lueur de la forme dans Excel
 
 ## Introduction
@@ -91,11 +85,3 @@ Une documentation plus détaillée est disponible sur le site [Page de référen
 Vous pouvez demander de l'aide sur le forum d'assistance Aspose [ici](https://forum.aspose.com/c/cells/9).
 ### Existe-t-il un moyen d’obtenir une licence temporaire pour Aspose.Cells ?  
 Oui ! Vous pouvez obtenir un permis temporaire. [ici](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

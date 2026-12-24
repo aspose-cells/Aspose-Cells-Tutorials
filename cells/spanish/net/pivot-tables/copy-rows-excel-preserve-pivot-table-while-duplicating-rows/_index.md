@@ -23,10 +23,6 @@ title: copiar filas excel – Preservar tabla dinámica al duplicar filas
 url: /es/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # copiar filas excel – Preservar tabla dinámica al duplicar filas
 
 ¿Alguna vez necesitaste **copy rows excel** mientras mantienes la tabla dinámica intacta? En este tutorial recorreremos una solución completa y ejecutable que te muestra **how to copy rows**, mantiene activo el comportamiento **preserve pivot table**, e incluso **duplicate rows with pivot** entre hojas usando Aspose.Cells for .NET.
@@ -195,8 +191,3 @@ Acabamos de demostrar un patrón limpio de **copy rows excel** que mantiene la i
 Si encuentras algún problema, deja un comentario abajo o envíame un mensaje en GitHub. ¡Feliz codificación, y disfruta del tiempo que ahorraste al no arrastrar Excel manualmente!
 
 <img src="copy-rows-excel.png" alt="copy rows excel diagram" style="max-width:100%; height:auto;" />
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

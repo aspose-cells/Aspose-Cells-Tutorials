@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementace záhlaví a zápatí v pracovním listu
 
 ## Zavedení
@@ -57,7 +51,6 @@ Workbook excel = new Workbook();
 
 Zde jsme vytvořili `Workbook` objekt, který představuje náš soubor Excel. `PageSetup` na listu můžeme upravit možnosti záhlaví a zápatí.
 
-
 ## Krok 2: Přístup k vlastnostem listu a nastavení stránky
 
 V Aspose.Cells má každý pracovní list `PageSetup` vlastnost, která řídí funkce rozvržení, včetně záhlaví a zápatí. Pojďme se podívat na `PageSetup` objekt pro náš pracovní list.
@@ -69,7 +62,6 @@ PageSetup pageSetup = excel.Worksheets[0].PageSetup;
 
 S tímto, `pageSetup` nyní obsahuje všechna nastavení potřebná k přizpůsobení záhlaví a zápatí.
 
-
 ## Krok 3: Nastavení levé části záhlaví
 
 Záhlaví v Excelu jsou rozdělena do tří částí: levá, středová a pravá. Začněme nastavením levé části pro zobrazení názvu listu.
@@ -80,7 +72,6 @@ pageSetup.SetHeader(0, "&A");
 ```
 
 Používání `&A` umožňuje dynamicky zobrazit název listu. To je obzvláště užitečné, pokud máte v sešitu více listů a chcete, aby každé záhlaví odráželo název daného listu.
-
 
 ## Krok 4: Přidejte datum a čas do středu záhlaví
 
@@ -96,7 +87,6 @@ V tomto kódu:
 - `&T` vloží aktuální čas.
 - `"Times New Roman,Bold"` Na tyto prvky se použije tučné písmo Times New Roman.
 
-
 ## Krok 5: Zobrazení názvu souboru v pravé části záhlaví
 
 Pro dokončení záhlaví zobrazme na pravé straně název souboru spolu s úpravou písma.
@@ -109,7 +99,6 @@ pageSetup.SetHeader(2, "&\"Times New Roman,Bold\"&12&F");
 - `&F` představuje název souboru, který jasně ukazuje, do kterého souboru patří vytištěné stránky.
 - `&12` změní velikost písma pro tuto sekci na 12.
 
-
 ## Krok 6: Přidání textu s vlastním písmem do sekce levé patičky
 
 Přejdeme k zápatím! Začneme nastavením levé části zápatí s vlastním textem a zadaným stylem písma.
@@ -120,7 +109,6 @@ pageSetup.SetFooter(0, "Hello World! &\"Courier New\"&14 123");
 ```
 
 Ten/Ta/To `&\"Courier New\"&14` nastavení ve výše uvedeném kódu použije na zadaný text písmo „Courier New“ o velikosti 14 (`123`). Zbytek textu zůstává ve výchozím písmu zápatí.
-
 
 ## Krok 7: Vložte číslo stránky do středu zápatí
 
@@ -133,7 +121,6 @@ pageSetup.SetFooter(1, "&P");
 
 Zde, `&P` přidá aktuální číslo stránky do střední části zápatí. Je to malý detail, ale zásadní pro profesionálně vypadající dokumenty.
 
-
 ## Krok 8: Zobrazení celkového počtu stránek v pravé části zápatí
 
 Nakonec doplňme zápatí zobrazením celkového počtu stránek v pravé části.
@@ -145,7 +132,6 @@ pageSetup.SetFooter(2, "&N");
 
 - `&N` poskytuje celkový počet stránek a informuje čtenáře o délce dokumentu.
 
-
 ## Krok 9: Uložení sešitu
 
 Jakmile nastavíte záhlaví a zápatí, je čas sešit uložit. Toto je poslední krok k vygenerování souboru aplikace Excel s plně přizpůsobenými záhlavími a zápatími.
@@ -156,7 +142,6 @@ excel.Save(dataDir + "SetHeadersAndFooters_out.xls");
 ```
 
 Tento řádek uloží soubor do vámi určeného adresáře s vlastními záhlavími a zápatími.
-
 
 ## Závěr
 
@@ -178,11 +163,3 @@ Ano, můžete použít různé dynamické kódy (například `&D` pro datum nebo
 
 ### Jak mohu upravit výšku záhlaví nebo zápatí?  
 Aspose.Cells nabízí možnosti v rámci `PageSetup` třída pro úpravu okrajů záhlaví a zápatí, což vám dává kontrolu nad rozestupy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

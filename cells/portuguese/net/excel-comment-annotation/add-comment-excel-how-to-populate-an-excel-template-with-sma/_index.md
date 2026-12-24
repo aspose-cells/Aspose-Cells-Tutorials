@@ -27,10 +27,6 @@ title: Adicionar Comentário Excel – Como Preencher um Modelo Excel com Marcad
 url: /pt/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar Comentário no Excel – Guia Completo para Preencher um Modelo Excel com C#
 
 Já precisou **adicionar comentário Excel** em arquivos de forma dinâmica, mas não sabia como inserir texto personalizado em uma planilha pré‑definida? Você não está sozinho. Em muitos fluxos de trabalho de relatórios ou QA, a solução mais simples é colocar um comentário em uma célula sem abrir o Excel manualmente.  
@@ -217,8 +213,3 @@ Acabamos de percorrer uma forma concreta de **adicionar comentário Excel** prog
 Qual o próximo passo? Experimente encadear múltiplos marcadores — comentários, valores de célula, imagens — em um único modelo, ou integre esta rotina a um serviço em segundo plano que produz relatórios diários de QA. O padrão escala, e os mesmos princípios se aplicam independentemente da complexidade da sua planilha.
 
 Tem um cenário que não foi abordado aqui? Deixe um comentário, e exploraremos juntos. Boa codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

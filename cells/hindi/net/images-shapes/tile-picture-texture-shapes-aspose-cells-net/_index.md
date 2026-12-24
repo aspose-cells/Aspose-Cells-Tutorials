@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके आकृतियों के अंदर बनावट के रूप में चित्र को टाइल कैसे करें
 
 ## परिचय
@@ -150,11 +143,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 - **क्रय लाइसेंस:** [Aspose.Cells खरीदें](https://purchase.aspose.com/buy)
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस:** [निःशुल्क प्रयास करें या अस्थायी लाइसेंस प्राप्त करें](https://releases.aspose.com/cells/net/)
 - **सहयता मंच:** [Aspose.Cells सामुदायिक समर्थन](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

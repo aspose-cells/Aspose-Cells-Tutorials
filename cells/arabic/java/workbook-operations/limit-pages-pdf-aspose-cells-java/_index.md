@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحديد عدد صفحات PDF في جافا باستخدام Aspose.Cells: دليل خطوة بخطوة
 
 ## مقدمة
@@ -140,11 +133,3 @@ wb.save(dataDir + "LNOfPagesGenerated_out.pdf", options);
 - **نسخة تجريبية مجانية**: [نسخة تجريبية مجانية من Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى Aspose للخلايا](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

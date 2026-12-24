@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere interruzioni di pagina in Excel utilizzando Aspose.Cells per .NET
 
 Nel moderno mondo basato sui dati, gestire in modo efficiente fogli di calcolo di grandi dimensioni è fondamentale. Report e documenti diventano spesso complessi, rendendo le interruzioni di pagina essenziali per migliorare la leggibilità e l'organizzazione. Questa guida vi mostrerà come utilizzare Aspose.Cells per .NET per inserire interruzioni di pagina orizzontali e verticali nelle cartelle di lavoro di Excel, semplificando il flusso di lavoro e migliorando la presentazione dei dati.
@@ -177,11 +170,3 @@ Esplora ulteriormente sperimentando altre funzionalità offerte da Aspose.Cells,
 - [Prova gratuita](https://releases.aspose.com/cells/net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

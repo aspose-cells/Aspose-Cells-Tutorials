@@ -70,10 +70,6 @@ title: Встраивание шрифтов в HTML – Полное руко�
 url: /ru/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-to-converting-docx-to-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Встраивание шрифтов в HTML – Полное руководство по конвертации DOCX в HTML с полной поддержкой шрифтов
 
 Когда‑то задавались вопросом, как встраивать шрифты в HTML при конвертации документа Word? Вы не одиноки. Многие разработчики сталкиваются с тем, что экспортированный HTML выглядит нормально на их машине, но ломается на другой, потому что шрифты отсутствуют. Хорошая новость? Встраивание шрифтов в HTML – проще простого, если знать правильные параметры.
@@ -306,8 +302,3 @@ using (MemoryStream htmlStream = new MemoryStream())
 - [Как настроить параметры HTML Cross‑Type в Aspose.Cells .NET для конвертации Excel в HTML](/cells/english/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
 - [Как управлять комментариями при экспорте HTML в .NET с помощью Aspose.Cells](/cells/english/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
 - [Как реализовать пользовательский провайдер потоков для экспорта HTML в Aspose.Cells .NET](/cells/english/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

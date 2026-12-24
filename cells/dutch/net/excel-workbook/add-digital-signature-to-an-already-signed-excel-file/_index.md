@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitale handtekening toevoegen aan een reeds ondertekend Excel-bestand
 
 ## Invoering
@@ -158,11 +152,3 @@ Controleer de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net
 
 ### Hoe kan ik een tijdelijke licentie voor Aspose.Cells krijgen?
 U kunt een tijdelijke vergunning aanvragen bij [De aankooppagina van Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

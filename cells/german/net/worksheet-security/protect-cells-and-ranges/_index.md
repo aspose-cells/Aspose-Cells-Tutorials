@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schützen Sie Zellen und Bereiche im Arbeitsblatt mit Aspose.Cells
 
 ## Einführung
@@ -104,11 +98,3 @@ Zum Schutz des gesamten Blattes verwenden Sie einfach die `Protect()` Methode mi
 Absolut! Sie können beliebig viele editierbare Bereiche hinzufügen, indem Sie `allowRanges.Add()` mehrmals.
 ### Welche weiteren Sicherheitsfunktionen bietet Aspose.Cells?
 Aspose.Cells unterstützt verschiedene Sicherheitsfunktionen wie Arbeitsmappenverschlüsselung, Festlegen von Dateikennwörtern und Schutz von Zellen und Blättern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

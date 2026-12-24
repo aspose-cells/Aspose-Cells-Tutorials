@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anpassa rader automatiskt för sammanslagna celler Aspose.Cells .NET
 
 ## Introduktion
@@ -146,11 +140,3 @@ Du kan enkelt installera det med hjälp av NuGet i Visual Studio med kommandot: 
 Aspose.Cells är huvudsakligen utformat för .NET, men kan även användas med andra .NET-kompatibla språk som C# och VB.NET.
 ### Var kan jag hitta support för Aspose.Cells?
 Du kan hitta hjälp och resurser på Aspose-forumet [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

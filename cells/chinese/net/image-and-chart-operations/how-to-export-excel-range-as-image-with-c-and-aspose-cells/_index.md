@@ -44,10 +44,6 @@ title: 如何使用 C# 和 Aspose.Cells 将 Excel 区域导出为图像
 url: /zh/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 和 Aspose.Cells 将 Excel 区域导出为图像
 
 如果您需要在 .NET 应用程序中**将 Excel 区域导出为图像**，本指南提供了一个完整、可直接运行的解决方案。无论是发布仪表板、在网页中嵌入数据透视表，还是生成报告缩略图，您都可以仅用几行 C# 代码将任意工作表区域转换为 PNG（或 JPEG）。
@@ -265,8 +261,3 @@ class Program
 - [使用 Aspose.Cells .NET 将 Excel 单元格导出为图像：分步指南](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [使用 Aspose.Cells for Java 将 Excel 工作簿导出为图像](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [如何使用 Aspose.Cells Java 将 Excel 工作表导出为 PNG](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

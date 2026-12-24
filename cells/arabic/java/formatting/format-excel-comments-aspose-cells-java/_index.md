@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تنسيق التعليقات في Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -202,12 +195,3 @@ workbook.save(outDir + "/outputChangeCommentFontColor.xlsx");
 
 **3. كيف أتعامل مع ملفات Excel الكبيرة بكفاءة؟**
 - قم بتحسين استخدام الذاكرة وهياكل البيانات كما هو موضح في قسم اعتبارات الأداء.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

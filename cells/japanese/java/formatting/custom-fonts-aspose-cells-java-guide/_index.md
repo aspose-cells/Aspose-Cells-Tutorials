@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java でカスタム フォントを実装する: 一貫したワークブックのレンダリングを実現する
 
 ## 導入
@@ -200,11 +193,3 @@ public class SaveWorkbookAsPDF {
 
 4. **Maven で Aspose.Cells を更新するにはどうすればよいですか?**
    - バージョン番号を変更する `pom.xml` ファイルを最新リリースに更新し、依存関係を更新します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

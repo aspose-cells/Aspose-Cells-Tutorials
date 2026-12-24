@@ -10,12 +10,6 @@ keywords:
 - set bubble chart data
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create Chart: Excel Bubble Chart with Aspose.Cells Java
 
 Enhance your Excel reports with dynamic bubble charts using Aspose.Cells for Java. In this tutorial, you'll learn **how to create chart** objects that visualize data as bubble charts, making your presentations more insightful and interactive. We'll walk through every step—from setting up the development environment to configuring the chart data and finally saving the workbook.
@@ -201,11 +195,3 @@ A: Visit the [Aspose's temporary license page](https://purchase.aspose.com/tempo
 **Last Updated:** 2026-04-02  
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

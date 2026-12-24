@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Расширенное преобразование в PDF в .NET
 
 ## Введение
@@ -138,11 +132,3 @@ Aspose.Cells — это мощная библиотека для работы с
 
 ### Существует ли бесплатная версия Aspose.Cells?
 Да, вы можете начать с бесплатной пробной версии, чтобы изучить возможности. [здесь](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

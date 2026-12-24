@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegevensbehoud en waarschuwing in Excel
 
 ## Invoering
@@ -40,11 +34,3 @@ Deze tutorial begeleidt je door het proces van het specificeren van sorteerwaars
 Leer hoe u enkele aanhalingstekens als voorvoegsel in Excel-cellen kunt behouden met Aspose.Cells voor .NET met deze eenvoudige stapsgewijze zelfstudie.
 ### [Sorteerwaarschuwing opgeven tijdens het sorteren van gegevens in Excel](./specify-sort-warning-while-sorting-data-in-excel/)
 Sorteer moeiteloos Excel-gegevens met Aspose.Cells voor .NET. Leer stapsgewijze strategieën om Excel-gegevens effectief te beheren in deze uitgebreide tutorial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

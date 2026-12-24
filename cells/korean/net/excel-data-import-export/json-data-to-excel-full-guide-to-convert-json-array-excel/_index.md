@@ -66,10 +66,6 @@ title: JSON 데이터를 엑셀로 – JSON 배열을 엑셀로 변환하는 전
 url: /ko/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # json data to excel – 완전 단계별 가이드
 
 대량 문자열을 복사‑붙여넣기 없이 **json data to excel** 하는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 대부분의 개발자는 JSON 배열을 워크시트에 바로 덤프하고 깔끔하게 보이길 기대할 때 같은 장벽에 부딪힙니다.  
@@ -274,8 +270,3 @@ using (Workbook wb = new Workbook())
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [How to Import XML Data into Excel with Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

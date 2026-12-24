@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestione dei file
 
 ## Introduzione
@@ -36,11 +30,3 @@ Sfrutta la potenza del salvataggio dei file in .NET utilizzando Aspose.Cells. Im
 Scopri come salvare un file Excel in un flusso utilizzando Aspose.Cells per .NET con questa guida dettagliata ricca di esempi.
 ### [Salvataggio del file di testo con separatore personalizzato](./file-saving-text-file-with-custom-separator/)
 Scopri come salvare un file di testo con un separatore personalizzato utilizzando Aspose.Cells per .NET. Guida passo passo e suggerimenti inclusi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在Excel中套用不同的字體樣式
 
 ## 介紹
@@ -123,11 +117,3 @@ Aspose.Cells 提供免費試用。如需延長使用時間，您需要購買許�
 Aspose.Cells 支援各種格式，包括 XLSX、XLS、CSV 等。
 ### 在哪裡可以找到對 Aspose.Cells 的支援？  
 您可以在 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 對於任何與圖書館相關的問題。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

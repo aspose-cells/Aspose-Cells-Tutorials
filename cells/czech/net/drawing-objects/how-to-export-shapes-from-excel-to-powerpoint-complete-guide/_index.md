@@ -65,10 +65,6 @@ title: Jak exportovat tvary z Excelu do PowerPointu – kompletní průvodce
 url: /cs/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat tvary z Excelu do PowerPointu – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak exportovat tvary** z Excelového souboru a zachovat je editovatelné v PowerPointové prezentaci? Nejste v tom sami. Ať už budujete reportingový pipeline nebo jen potřebujete rychlý způsob, jak převést tabulku na prezentaci, schopnost **převést list do PowerPointu** bez ztráty editovatelnosti tvarů vám může ušetřit hodiny manuální práce.
@@ -274,8 +270,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [How to Export Excel Cells as Images Using Aspose.Cells for Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการส่งออกตัวแบ่งส่วน Excel ไปยัง PDF โดยใช้ Aspose.Cells สำหรับ .NET
 ## การแนะนำ
 กำลังประสบปัญหาในการส่งออกตัวแบ่งส่วน Excel ไปยังรูปแบบ PDF อย่างมีประสิทธิภาพหรือไม่ คำแนะนำนี้จะช่วยคุณได้! ด้วยไลบรารี Aspose.Cells ใน .NET การส่งออกตัวแบ่งส่วน Excel ไปยัง PDF เป็นเรื่องง่าย ในบทช่วยสอนนี้ เราจะมาดูวิธีการใช้ Aspose.Cells สำหรับ .NET เพื่อปรับปรุงกระบวนการแปลงเอกสารของคุณ
@@ -100,11 +93,3 @@ workbook.Save(OutputDir + "SampleSlicerChart.pdf", SaveFormat.Pdf);
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose.Cells ฟรี](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS 형식으로 파일 저장
 
 ## 소개
@@ -77,11 +71,3 @@ ODS는 Open Document Spreadsheet의 약자로, LibreOffice와 OpenOffice를 포�
 네, Aspose.Cells의 무료 평가판을 받을 수 있습니다. [대지](https://releases.aspose.com/).
 ### Aspose.Cells에 대한 임시 라이선스를 어떻게 받을 수 있나요?  
 임시면허를 취득할 수 있습니다. [Aspose 구매 페이지](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

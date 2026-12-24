@@ -37,10 +37,6 @@ title: जावा में सटीक संख्यात्मक स्
 url: /hi/java/excel-import-export/how-to-save-workbook-as-csv-with-precise-numeric-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में सटीक संख्यात्मक फ़ॉर्मेटिंग के साथ वर्कबुक को CSV के रूप में सहेजें
 
 यदि आपको **save workbook as CSV** करना है और संख्यात्मक मानों को नियंत्रित रखना है, तो यह गाइड आपको ठीक‑ठीक बताता है कि इसे कैसे करें। चाहे आप डाउनस्ट्रीम डेटा पाइपलाइन के लिए Excel को CSV में एक्सपोर्ट कर रहे हों या रिपोर्टिंग के लिए वर्कबुक को CSV में बदल रहे हों, नीचे दिए गए चरण आपको एक पूर्ण, तैयार‑चलाने‑योग्य समाधान प्रदान करते हैं।
@@ -216,8 +212,3 @@ public static void exportToCsv(String excelPath, String csvPath, int precision) 
 - [वर्कबुक को CSV के रूप में सहेजें – Excel को CSV में एक्सपोर्ट करने के लिए पूर्ण जावा गाइड](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
 - [Aspose.Cells for Java का उपयोग करके वर्कबुक को CSV के रूप में सहेजें – चरण‑दर‑चरण गाइड](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
 - [Aspose.Cells for Java का उपयोग करके Excel को CSV में लोड और सहेजने का तरीका: एक व्यापक गाइड](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

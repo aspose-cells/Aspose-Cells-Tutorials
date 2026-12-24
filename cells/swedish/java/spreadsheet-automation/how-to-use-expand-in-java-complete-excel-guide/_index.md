@@ -47,10 +47,6 @@ title: Hur man använder Expand i Java – Komplett Excel‑guide
 url: /sv/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så använder du EXPAND i Java – Komplett Excel‑guide
 
 Har du någonsin undrat **hur man använder expand** när du automatiserar Excel med Java? Du är inte ensam – utvecklare frågar ständigt hur man expanderar en array till rader utan att skriva ändlösa loopar. Den goda nyheten är att du kan göra det med en enda formel, och Java‑koden för att injicera den formeln i en arbetsbok är förvånansvärt kort.
@@ -268,8 +264,3 @@ De följande tutorialerna täcker närbesläktade ämnen som bygger vidare på t
 - [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [How to Save Excel Files in Various Formats Using Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

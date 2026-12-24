@@ -55,10 +55,6 @@ title: كيفية تصدير ملف txt من Excel باستخدام Java و Aspo
 url: /ar/java/excel-import-export/how-to-export-txt-from-excel-using-java-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير txt من Excel باستخدام Java و Aspose.Cells
 
 إذا كنت بحاجة إلى **how to export txt** من مصنف Excel، فإن هذا الدليل يقدم حلاً كاملاً. ستتعرف على كيفية ضبط الأرقام ذات الأهمية، الحفاظ على الأرقام ذات الأهمية، وأخيرًا حفظ المصنف كملف txt ببضع أسطر من كود Java فقط.
@@ -240,8 +236,3 @@ txtOptions.setEnableMemoryOptimization(true);
 - [Save Excel as txt – Complete C# Guide to Export Numbers with Significant Digits](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [How to export Excel to TXT with limited significant digits using Java](/cells/english/java/excel-import-export/how-to-export-excel-to-txt-with-limited-significant-digits-u/)
 - [Set Custom Cell Separator – Export Excel Table to TXT](/cells/english/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

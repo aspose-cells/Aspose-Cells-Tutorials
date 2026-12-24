@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديث وحساب العناصر في جدول محوري في .NET
 
 ## مقدمة
@@ -86,11 +80,3 @@ Aspose.Cells for .NET عبارة عن مكتبة قوية تسمح للمطور�
 يدعم Aspose.Cells تنسيقات مختلفة، بما في ذلك XLSX، وXLS، وCSV، وPDF، والمزيد.
 ### كيف أحصل على الدعم لـ Aspose.Cells؟
 يمكنك طلب المساعدة في المنتديات المجتمعية المتاحة لـ Aspose.Cells [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

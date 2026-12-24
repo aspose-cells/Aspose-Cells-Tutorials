@@ -11,12 +11,6 @@ url: /th/java/cell-operations/excel-automation-aspose-cells-java-workbook-manipu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ค้นหาเซลล์ตามค่าใน Excel ด้วย Aspose.Cells Java: การสร้าง Workbook และการจัดการเซลล์ขั้นสูง
 
 ## Introduction
@@ -251,11 +245,3 @@ A: ใช่, จำเป็นต้องมีใบอนุญาตเช
 **Last Updated:** 2026-03-20  
 **Tested With:** Aspose.Cells 25.3 (Java)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

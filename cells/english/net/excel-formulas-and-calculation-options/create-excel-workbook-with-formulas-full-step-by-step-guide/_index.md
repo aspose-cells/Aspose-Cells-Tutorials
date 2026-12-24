@@ -47,10 +47,6 @@ title: Create Excel Workbook with Formulas – Full Step‑by‑Step Guide
 url: /net/excel-formulas-and-calculation-options/create-excel-workbook-with-formulas-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook with Formulas – Complete Guide
 
 Ever wondered how to **create excel workbook** programmatically and have the formulas stay alive when you open the file? You're not the only one. Whether you're building a reporting engine, an invoice generator, or just automating a daily dump, being able to set cell formula, calculate pi formula, and then **export excel with formulas** saves you hours of manual tweaking.
@@ -230,17 +226,10 @@ Feel free to experiment, break things, and then come back with your own tweaks. 
 
 ![Create Excel workbook example screenshot](excel-workbook-example.png "Create Excel workbook example showing formulas in A1 and B1")
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Excel Automation with Aspose.Cells .NET&#58; Mastering Workbook & Formula Calculations](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

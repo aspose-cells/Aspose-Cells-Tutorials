@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel táblázat optimalizálás elsajátítása egyesített cellákkal az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -210,12 +203,3 @@ Fedezze fel az Aspose.Cells további funkcióit a kiterjedt dokumentációjának
 - **Ingyenes próbaverzió**Próbálja ki az Aspose.Cells ingyenes próbaverzióját a következő címen: [ezt a linket](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély**Igényeljen ideiglenes licencet a speciális funkciók felfedezéséhez [itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**Bármilyen kérdés esetén látogassa meg a [Aspose Fórum](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

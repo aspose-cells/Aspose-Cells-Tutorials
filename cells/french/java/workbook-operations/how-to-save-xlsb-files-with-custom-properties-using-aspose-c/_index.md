@@ -59,10 +59,6 @@ title: Comment enregistrer des fichiers xlsb avec des propriétés personnalisé
 url: /fr/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer des fichiers xlsb avec des propriétés personnalisées à l'aide d'Aspose.Cells pour Java
 
 Si vous devez savoir **how to save xlsb** tout en conservant des métadonnées supplémentaires, ce tutoriel vous fournit une solution complète, prête à l'emploi. Vous apprendrez à créer un classeur, ajouter une propriété personnalisée et écrire cette propriété afin qu'elle survive à la conversion XLSB.  
@@ -272,8 +268,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment enregistrer des fichiers Excel dans différents formats à l'aide d'Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Comment enregistrer un classeur Excel en Java à l'aide d'Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [Comment enregistrer un XLSB avec une propriété personnalisée – Guide étape par étape C#](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

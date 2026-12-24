@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して Excel スライサーを PDF にエクスポートする
 
 ### 導入
@@ -136,12 +129,3 @@ public class ExportSlicerToPDF {
 - **サポート**さらに詳しいサポートについては、 [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
 
 これらのガイドラインに従い、Aspose.Cells for Java を活用することで、Excel スライサーを効率的に PDF に変換できるようになります。このソリューションを今すぐプロジェクトに導入しましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

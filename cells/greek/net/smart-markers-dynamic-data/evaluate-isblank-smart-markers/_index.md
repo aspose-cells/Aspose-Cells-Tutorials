@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αξιολόγηση του IsBlank με έξυπνους δείκτες στο Aspose.Cells
 
 ## Εισαγωγή
@@ -118,11 +112,3 @@ workbook.Save(outputDir + @"outputSampleIsBlank.xlsx");
 Ενώ υπάρχει διαθέσιμη μια δωρεάν δοκιμαστική περίοδος, η συνεχής χρήση θα απαιτήσει την αγορά άδειας χρήσης. Περισσότερες λεπτομέρειες μπορείτε να βρείτε. [εδώ](https://purchase.aspose.com/buy).
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Μπορείτε να βρείτε υποστήριξη στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9) όπου η κοινότητα και η τεχνική υποστήριξη είναι ενεργές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

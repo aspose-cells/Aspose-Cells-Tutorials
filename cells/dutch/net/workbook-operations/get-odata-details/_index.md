@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OData-details uit werkmap ophalen met Aspose.Cells
 
 ## Invoering
@@ -86,11 +80,3 @@ Ja! Je kunt Aspose.Cells gratis uitproberen. Ga gewoon naar de [gratis proefpagi
 Als u hulp nodig heeft, kunt u het beste terecht bij de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9), waar u vragen kunt stellen en contact kunt leggen met andere gebruikers.
 ### Kan ik Aspose.Cells voor commerciële doeleinden gebruiken?  
 Ja, dat kan! Houd er wel rekening mee dat je een licentie moet aanschaffen. Je kunt de prijsopties bekijken op de [kooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

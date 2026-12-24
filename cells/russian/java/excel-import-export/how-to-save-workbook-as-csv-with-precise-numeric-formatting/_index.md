@@ -37,10 +37,6 @@ title: Как сохранить рабочую книгу в CSV с точны�
 url: /ru/java/excel-import-export/how-to-save-workbook-as-csv-with-precise-numeric-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить рабочую книгу в CSV с точным числовым форматированием в Java
 
 Если вам нужно **save workbook as CSV** и контролировать числовые значения, это руководство покажет, как это сделать. Независимо от того, экспортируете ли вы Excel в CSV для последующих конвейеров данных или конвертируете рабочую книгу в CSV для отчетности, приведённые ниже шаги предоставляют полное, готовое к запуску решение.
@@ -216,8 +212,3 @@ public static void exportToCsv(String excelPath, String csvPath, int precision) 
 - [Сохранить рабочую книгу как CSV – Полное руководство Java по экспорту Excel в CSV](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
 - [Сохранить рабочую книгу как CSV с помощью Aspose.Cells for Java – пошаговое руководство](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
 - [Как загрузить и сохранить Excel как CSV с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Работа со шрифтами в Excel
 
 ## Введение
@@ -74,11 +68,3 @@
 Узнайте, как скопировать шрифт из ячейки Excel в TextBox с помощью Aspose.Cells для .NET в этом пошаговом руководстве.
 ### [Применение полужирного шрифта к текстовому полю – пошаговое руководство C#](./apply-bold-font-to-a-textbox-step-by-step-c-guide/)
 Узнайте, как с помощью Aspose.Cells для .NET применить полужирный шрифт к текстовому полю в Excel, используя C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้ Aspose.Cells เพื่อคัดลอกรูปร่างระหว่างเวิร์กชีตสำหรับ .NET
 
 ## การแนะนำ
@@ -226,11 +219,3 @@ Workbook workbook = new Workbook("sampleCopyShapesBetweenWorksheets.xlsx");
 4. **Aspose.Cells สามารถจัดการกับรูปร่างที่ซับซ้อน เช่น รูปภาพ และแผนภูมิได้หรือไม่**
    
    ใช่ รองรับการคัดลอกรูปร่างต่างๆ มากมาย รวมถึงรูปภาพ แผนภูมิ และกล่องข้อความ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

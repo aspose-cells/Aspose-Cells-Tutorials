@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して Excel で 3D グラフを作成し、書式設定する 
 
 Aspose.Cells for .NETは、開発者がExcelファイルをプログラムで作成、操作、書式設定できる強力なライブラリです。この例では、新しいExcelブックを作成し、ワークシートにデータを挿入し、グラフを追加し、グラフ系列に3D書式を適用する方法を紹介します。このガイドに従うことで、C#を使用してカテゴリデータを設定し、グラフのプロパティを設定し、3D効果で視覚効果を高める方法を習得できます。  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/applying-3d-format" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順  
 Aspose.Cells for .NET を使用するには、次の手順に従います。  
 
@@ -47,11 +36,3 @@ Aspose.Cells for .NET を使用するには、次の手順に従います。
      using System;
      using System.Drawing;
      ```  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

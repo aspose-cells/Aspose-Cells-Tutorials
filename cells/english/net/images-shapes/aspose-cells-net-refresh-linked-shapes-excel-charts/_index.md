@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells .NET: Refresh Excel Charts Linked Shapes Efficiently with C#
 
 ## Introduction
@@ -188,11 +181,3 @@ Ready to take your Excel skills to the next level? Implement these techniques in
 - [Download Aspose.Cells for .NET](https://releases.aspose.com/cells/net/)
 - [Purchase Aspose.Cells License](https://purchase.aspose.com/buy)
 - [Free Trial and Temporary License](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

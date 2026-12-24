@@ -12,12 +12,6 @@ url: /cs/java/cell-operations/excel-automation-aspose-cells-java-html-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit sešit pomocí Aspose.Cells pro Java: Vkládání HTML do buněk
 
 ## Úvod
@@ -211,14 +205,6 @@ A: Rozhodně. Knihovna je čistě Java a funguje v jakémkoli prostředí, kde
 - [Free Trial Download](https://releases.aspose.com/cells/java/)
 - [Acquire Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Community Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -47,10 +47,6 @@ title: डायनामिक शीट नामकरण के लिए Sm
 url: /hi/java/worksheet-management/how-to-use-smartmarkerprocessor-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartMarkerProcessor का उपयोग डायनामिक शीट नेमिंग के लिए कैसे करें
 
 क्या आपने कभी सोचा है **SmartMarkerProcessor का उपयोग कैसे करें** जब आपको टेम्पलेट से कई डिटेल शीट्स निकालनी हों? आप अकेले नहीं हैं—डेवलपर्स अक्सर शीट नामों को व्यवस्थित रखने की कोशिश में फँस जाते हैं जबकि डेटा दर्जनों पंक्तियों को उत्पन्न करता है। अच्छी खबर? कुछ ही Java लाइनों के साथ आप SmartMarkerProcessor को भारी काम करने दे सकते हैं और प्रत्येक जेनरेटेड वर्कशीट को स्वचालित रूप से एक सार्थक नाम दे सकते हैं।
@@ -230,8 +226,3 @@ processor.setDetailSheetNewName("Report_{0}_{1}");
 - [Aspose.Cells का उपयोग Java में Excel Slicer ऑटोमेशन के लिए कैसे करें](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
 - [Aspose का उपयोग Java में Excel हाइपरलिंक्स मैनेज करने के लिए कैसे करें](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells का उपयोग करके Java में Excel को PDF में बदलने की स्टेप‑बाय‑स्टेप गाइड](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Java에서 Excel 열을 문자열로 변환 – 내보내기 가이드
 url: /ko/java/cell-operations/convert-cell-to-string-in-java-complete-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Excel 열을 문자열로 변환 – 내보내기 가이드
 
 Java에서 Excel 파일을 다룰 때 **convert excel column to string**이 필요했던 적이 있나요? 특히 원본 데이터에 ID나 과학적 값과 같이 정확히 표시된 숫자를 그대로 보존하고 싶을 때 흔히 발생하는 문제입니다. 이 튜토리얼에서는 셀 값을 문자열로 저장하도록 강제할 뿐만 아니라 **how to export excel cell as text**를 과학적 표기와 같은 사용자 지정 설정을 사용해 보여주는 실전 솔루션을 단계별로 안내합니다.
@@ -279,8 +275,3 @@ A: 물론입니다. 내보내기 전에 조건부 서식을 적용하면 워크�
 - [Aspose.Cells Java를 사용하여 Excel 셀 행 열 인덱스 변환](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용하여 Excel을 텍스트로 변환: 종합 가이드](/cells/java/workbook-operations/convert-excel-text-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용하여 인덱스를 셀 이름으로 변환하는 방법](/cells/java/cell-operations/aspose-cells-java-cell-index-to-name-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

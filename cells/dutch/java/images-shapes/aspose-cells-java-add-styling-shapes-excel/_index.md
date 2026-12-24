@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vormen toevoegen en stylen in Excel met Aspose.Cells Java
 
 ## Invoering
@@ -176,11 +169,3 @@ Experimenteer met verschillende vormtypen en -stijlen of integreer de bibliothee
 - **Downloaden:** Toegang tot Aspose.Cells-releases van [hier](https://releases.aspose.com/cells/java/).
 - **Aankoop:** Voor alle functies kunt u overwegen een licentie aan te schaffen [hier](https://purchase.aspose.com/buy).
 - **Steun:** Zoek hulp op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

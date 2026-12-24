@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # احصل على خطوط الشبكة الرئيسية للرسم البياني
 
 ## مقدمة
@@ -173,11 +167,3 @@ Aspose.Cells for .NET عبارة عن واجهة برمجة تطبيقات قو�
 
 ### هل هناك نسخة تجريبية مجانية متاحة لـ Aspose.Cells؟
 نعم! يمكنك تجربته عن طريق تنزيله من [هنا](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

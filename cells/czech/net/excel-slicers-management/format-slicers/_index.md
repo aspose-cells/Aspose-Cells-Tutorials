@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování slicerů v Aspose.Cells .NET
 
 ## Zavedení
@@ -114,11 +108,3 @@ Můžete si zakoupit licenci [zde](https://purchase.aspose.com/buy) nebo získat
 Rozhodně! Průřezy umožňují uživatelům interaktivně filtrovat a prozkoumávat data v souborech aplikace Excel.
 ### V jakých formátech mohu uložit svůj sešit?  
 Aspose.Cells podporuje různé formáty, jako například XLSX, XLS a CSV, mimo jiné.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

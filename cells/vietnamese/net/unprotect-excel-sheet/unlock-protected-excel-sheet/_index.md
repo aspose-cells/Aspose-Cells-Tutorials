@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở khóa trang tính Excel được bảo vệ
 
 ## Giới thiệu
@@ -134,11 +128,3 @@ Chắc chắn rồi! Sau khi mở khóa, bạn có thể lưu sổ làm việc �
 
 ### Tôi có thể tìm thêm hướng dẫn về Aspose.Cells ở đâu?
 Bạn có thể kiểm tra [Tài liệu Aspose](https://reference.aspose.com/cells/net/) để biết hướng dẫn chi tiết và ví dụ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

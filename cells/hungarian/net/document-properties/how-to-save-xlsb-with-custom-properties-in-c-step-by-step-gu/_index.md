@@ -25,10 +25,6 @@ title: Hogyan menthetünk XLSB fájlt egyedi tulajdonságokkal C#-ban – Lépé
 url: /hu/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthetünk XLSB‑t egyedi tulajdonságokkal C#‑ban – Lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan menthetünk XLSB‑t**, miközben extra metaadatokat is csatolunk egy munkalaphoz? Nem vagy egyedül. Sok vállalati helyzetben szükség van egy bináris Excel fájlra, amely mégis tartalmazza a saját kulcs/érték párokat – gondolj egy szerződés‑azonosítóra, egy feldolgozási jelzőre vagy egy verziócímkére.  
@@ -227,8 +223,3 @@ Innen tovább felfedezheted:
 Próbáld ki ezeket az ötleteket, és hamarosan te leszel a csapatod Excel‑automatizálásának szakértője. Van kérdésed vagy egy bonyolult szituáció? Írj egy megjegyzést alul, és jó kódolást kívánunk!  
 
 ![How to save XLSB with custom property](/images/how-to-save-xlsb.png)   <!-- Image alt includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

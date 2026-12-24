@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyembunyikan Konten yang Dilapisi dengan Cross Hide Right saat Menyimpan ke HTML
 
 ## Bevezetés
@@ -88,11 +82,3 @@ Tentu saja! Aspose.Cells mendukung berbagai format Excel termasuk XLS, XLSX, dan
 Támogatást találhatsz a [Aspose Fórum](https://forum.aspose.com/c/cells/9) tempat Anda dapat mengajukan pertanyaan dan berbagi pengalaman.
 ### Hogyan vásárolhatok Aspose.Cells-t?
 Anda dapat membeli Aspose.Cells dengan mengunjungi [vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

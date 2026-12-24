@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener índices de filas ocultas después de actualizar el filtro automático en Excel
 
 ## Introducción
@@ -138,11 +132,3 @@ Puede buscar ayuda de la comunidad Aspose a través de [Foro de Aspose](https://
 
 ### ¿Dónde puedo encontrar la documentación de Aspose.Cells?
 La documentación completa está disponible [aquí](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

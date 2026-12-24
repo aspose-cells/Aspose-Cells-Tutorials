@@ -22,10 +22,6 @@ title: How to Write Template with Smart Markers – Step‑by‑Step Guide
 url: /net/smart-markers-dynamic-data/how-to-write-template-with-smart-markers-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Write Template with Smart Markers – Full Tutorial  
 
 Ever wondered **how to write template** that expands automatically based on your data? You’re not alone—many developers hit a wall when they need a dynamic Excel report but don’t know which API feature to tap. The good news? With Aspose.Cells Smart Markers you can craft a single cell template, bind hierarchical data, and let the library repeat rows for you. In this guide we’ll also cover **how to repeat rows**, **how to bind data**, and even **how to generate report** files without manually looping through worksheets.
@@ -290,8 +286,3 @@ Feel free to experiment—swap the data source, add more nested levels, or combi
 ---
 
 *Happy coding! If you ran into any snags, drop a comment below or ping me on Stack Overflow with the tag `aspose-cells`. Let’s keep the conversation going.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

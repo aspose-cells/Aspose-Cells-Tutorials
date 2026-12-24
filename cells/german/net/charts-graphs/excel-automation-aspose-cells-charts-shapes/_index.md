@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Automatisierung meistern: Erstellen Sie Diagramme und Formen in Excel-Arbeitsmappen mit Aspose.Cells für .NET
 
 ## Einführung
@@ -171,12 +164,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie die Erstellung von Excel-Arbeitsma
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung sind Sie nun in der Lage, anspruchsvolle Excel-Arbeitsmappen mit Aspose.Cells für .NET zu erstellen. Entdecken und erweitern Sie noch heute Ihre Automatisierungsmöglichkeiten!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल पेज ब्रेक जोड़ें
 
 ## परिचय
@@ -127,11 +121,3 @@ Aspose.Cells .NET अनुप्रयोगों में Excel फ़ाइ
 ### क्या Aspose समर्थन के लिए कोई समुदाय है?
 
 ज़रूर! आप सहायता और चर्चा के लिए Aspose समुदाय फ़ोरम तक पहुँच सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

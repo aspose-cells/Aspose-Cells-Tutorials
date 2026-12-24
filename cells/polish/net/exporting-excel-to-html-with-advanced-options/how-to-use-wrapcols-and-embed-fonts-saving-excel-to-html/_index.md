@@ -35,10 +35,6 @@ title: Jak używać wrapcols i osadzać czcionki przy zapisywaniu Excela do HTML
 url: /pl/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać wrapcols i osadzać czcionki zapisując Excel jako HTML
 
 Jeśli potrzebujesz **how to use wrapcols** w formule Aspose.Cells, ten przewodnik pokaże Ci dokładne kroki. Dowiesz się także, jak **osadzać czcionki w HTML** i **zapisać Excel jako HTML**, aby wynik wyglądał identycznie we wszystkich przeglądarkach.  
@@ -143,8 +139,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak używać WRAPCOLS w C# – Tworzenie skoroszytu Excel z funkcjami Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Jak osadzać czcionki w HTML – Konwertowanie Excela do HTML przy użyciu C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
 - [Jak konwertować pliki Excel do HTML przy użyciu Aspose.Cells dla .NET: Ukrywanie nakładającej się zawartości](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

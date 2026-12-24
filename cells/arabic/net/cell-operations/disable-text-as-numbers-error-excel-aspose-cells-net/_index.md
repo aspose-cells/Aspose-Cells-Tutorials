@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تعطيل التحقق من الخطأ "النص كأرقام" في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -175,12 +168,3 @@ A1: Aspose.Cells هي مكتبة قوية لإدارة جداول بيانات E
 - **نسخة تجريبية مجانية**:جربها مع [رخصة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 
 ابدأ بتنفيذ Aspose.Cells لـ .NET اليوم لتبسيط مهام أتمتة Excel الخاصة بك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

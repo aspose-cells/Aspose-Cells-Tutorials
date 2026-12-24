@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyodrębnić kolory formatowania warunkowego za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -186,12 +179,3 @@ Nauczyłeś się, jak wyodrębnić kolory formatowania warunkowego za pomocą As
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Poznaj bliżej Aspose.Cells i zacznij wdrażać je w swoich projektach już dziś!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

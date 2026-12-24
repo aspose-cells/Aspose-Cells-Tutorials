@@ -25,10 +25,6 @@ title: Lettertypen insluiten in HTML bij het exporteren van Excel – Complete C
 url: /nl/net/exporting-excel-to-html-with-advanced-options/embed-fonts-html-when-exporting-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts html bij het exporteren van Excel – Complete C# gids
 
 Heb je ooit **embed fonts html** nodig gehad bij het converteren van een Excel-werkmap naar een web‑klare pagina? Je bent niet de enige—veel ontwikkelaars lopen tegen een probleem aan wanneer de gegenereerde HTML er op hun machine goed uitziet, maar de exacte typografie verliest in een andere browser. Het goede nieuws? Met een paar regels C# en Aspose.Cells kun je **export excel html** die de oorspronkelijke lettertypen direct in het bestand bevat.
@@ -194,8 +190,3 @@ Je hebt nu een complete, end‑to‑end oplossing voor **embed fonts html** tijd
 Wat is het volgende? Probeer meerdere werkbladen te exporteren naar één HTML‑pagina, experimenteer met verschillende afbeeldingsopties (`HtmlSaveOptions.ImageFormat`), of combineer dit met een PDF‑conversie om zowel web‑ als printformaten aan te bieden. De mogelijkheden zijn eindeloos, en nu heb je de kerntechniek onder de knie.
 
 Veel plezier met coderen, en voel je vrij om een reactie achter te laten als je ergens tegenaan loopt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

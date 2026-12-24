@@ -19,10 +19,6 @@ title: สร้างแผ่นงานแบบไดนามิกด้�
 url: /th/net/smart-markers-dynamic-data/create-dynamic-worksheets-with-smart-markers-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Worksheet แบบไดนามิกด้วย Smart Markers ใน Aspose.Cells
 
 เคยสงสัยไหมว่า **จะสร้าง worksheet แบบไดนามิก** ที่ขยายอัตโนมัติตามข้อมูลของคุณได้อย่างไร? บางทีคุณอาจมองดูเทมเพลต Excel ที่คงที่แล้วคิดว่า “ต้องมีวิธีที่ฉลาดกว่านี้”. ข่าวดีคือคุณสามารถ **สร้าง worksheet แบบไดนามิก** ได้อย่างรวดเร็วโดยใช้ **smart markers aspose.cells**  
@@ -240,8 +236,3 @@ namespace ExcelDynamicDemo
 ตอนนี้คุณมีสูตรครบวงจรจากต้นจนจบสำหรับ **การสร้าง worksheet แบบไดนามิก** ด้วย smart markers ของ Aspose.Cells. เพียงเตรียมแหล่งข้อมูล, โหลดเทมเพลตที่มี markers, ปรับ `SmartMarkerOptions`, แล้วเรียก processor, คุณก็ให้ไลบรารีทำงานหนักทั้งหมดให้เอง.  
 
 จากนี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

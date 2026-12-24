@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como girar texto com formas no Excel usando Aspose.Cells para .NET
 
 ## Introdução
@@ -138,11 +131,3 @@ A: Visita [Documentação do Aspose.Cells](https://reference.aspose.com/cells/ne
 - **Apoiar**: Para qualquer dúvida, visite o fórum de suporte em [Fórum Aspose](https://forum.aspose.com/c/cells/9).
 
 Comece hoje mesmo a aprimorar seus documentos do Excel aproveitando o Aspose.Cells para .NET e descubra novas possibilidades na apresentação de dados!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

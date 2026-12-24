@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Java 中的 Aspose.Cells 從 Excel 匯出 XML 數據
 
 ## 介紹
@@ -153,11 +146,3 @@ for (int i = 0; i < wb.getWorksheets().getXmlMaps().getCount(); i++) {
 - **購買**：透過以下方式取得商業許可證 [Aspose 購買](https://purchase.aspose.com/buy) 以獲得完整的產品存取權限。
 - **免費試用**：先免費試用，評估功能 [Aspose 免費試用](https://releases。aspose.com/cells/java/).
 - **臨時執照**：從 [Aspose 臨時許可證](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

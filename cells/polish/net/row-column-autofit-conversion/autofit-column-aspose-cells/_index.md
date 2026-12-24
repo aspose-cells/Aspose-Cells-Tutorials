@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatyczne dopasowanie kolumny w Aspose.Cells .NET
 
 ## Wstęp
@@ -100,11 +94,3 @@ Aspose.Cells to płatna biblioteka, ale dostępna jest bezpłatna wersja próbna
 Szczegółową dokumentację i przykłady można znaleźć na stronie [Strona dokumentacji Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Gdzie mogę uzyskać pomoc techniczną dotyczącą Aspose.Cells?  
 Jeśli masz pytania lub potrzebujesz pomocy, możesz odwiedzić stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) po pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

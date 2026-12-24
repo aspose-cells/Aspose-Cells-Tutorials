@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přizpůsobení motivů aplikace Excel pomocí Aspose.Cells .NET: Komplexní průvodce pro programátory
 
 ## Zavedení
@@ -156,11 +149,3 @@ Díky tomuto tutoriálu jste se naučili, jak si přizpůsobit šablony aplikace
 - **Bezplatná zkušební verze:** Začněte zkušební verzí a otestujte funkce na [Bezplatná zkušební verze Aspose](https://releases.aspose.com/cells/net/)
 
 Implementace vlastních motivů v Excelu pomocí Aspose.Cells pro .NET může transformovat prezentaci vašich dat. Vyzkoušejte to a uvidíte rozdíl ve svých projektech!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Jak zapisać skoroszyt jako CSV w C# – przewodnik krok po kroku
 url: /pl/net/csv-file-handling/how-to-save-workbook-as-csv-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać skoroszyt jako CSV w C# – przewodnik krok po kroku
 
 Jeśli potrzebujesz szybko **zapisać skoroszyt jako CSV**, ten samouczek pokaże Ci dokładnie, jak to zrobić. Zobaczysz kompletny, uruchamialny przykład, który konwertuje plik Excel na plik CSV, jednocześnie ograniczając precyzję liczb.  
@@ -235,8 +231,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Zapisz skoroszyt jako CSV – Kompletny przewodnik po eksporcie Excel do CSV w C#](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/)
 - [Jak wyeksportować skoroszyt Excel do CSV przy użyciu Aspose.Cells w C#](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
 - [Jak zapisać skoroszyt jako CSV z precyzyjnym formatowaniem przy użyciu Aspose.Cells](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

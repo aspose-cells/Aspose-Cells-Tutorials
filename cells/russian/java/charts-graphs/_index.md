@@ -8,13 +8,6 @@ url: /ru/java/charts-graphs/
 weight: 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание диаграмм Excel Java с Aspose.Cells
 
 Изучите, как **create excel chart java** и создавать убедительные визуализации данных с нашими руководствами по диаграммам Aspose.Cells для Java. Эти подробные инструкции проведут вас через создание различных типов диаграмм, настройку элементов диаграммы, форматирование визуальных компонентов и работу с динамическими источниками данных. Каждый урок включает практические примеры кода Java, демонстрирующие, как реализовать профессионально выглядящие диаграммы, эффективно визуализирующие данные ваших электронных таблиц и повышающие аналитические возможности ваших Java‑приложений на основе Excel.
@@ -208,8 +201,6 @@ weight: 9
 ### [Как задать текст легенды диаграммы в Aspose.Cells Java: Полное руководство](./set-chart-legend-text-aspose-cells-java/)
 Узнайте, как настраивать легенды диаграмм с помощью Aspose.Cells for Java. Руководство охватывает установку текста легенды, интеграцию библиотеки и оптимизацию ваших визуализаций данных.
 
-
-
 ## Дополнительные ресурсы
 
 - [Документация Aspose.Cells for Java](https://docs.aspose.com/cells/java/)
@@ -217,15 +208,6 @@ weight: 9
 - [Скачать Aspose.Cells for Java](https://releases.aspose.com/cells/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ## Часто задаваемые вопросы
 

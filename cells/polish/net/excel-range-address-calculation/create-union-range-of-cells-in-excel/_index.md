@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz zakres Unii komórek w programie Excel
 
 ## Wstęp
@@ -88,11 +82,3 @@ Aby uzyskać pomoc, możesz odwiedzić stronę [Forum Aspose](https://forum.aspo
 Tak! Aspose.Cells jest dostępny dla wielu języków, w tym Java, Python i innych. Wsparcie dla wybranego języka znajdziesz w dokumentacji Aspose.
 ### Czy istnieje sposób na uzyskanie tymczasowej licencji na Aspose.Cells?
 Tak, możesz uzyskać [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) celach ewaluacyjnych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

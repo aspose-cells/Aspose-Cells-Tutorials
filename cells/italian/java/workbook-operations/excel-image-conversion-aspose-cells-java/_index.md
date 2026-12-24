@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la conversione da Excel a immagine in Java con Aspose.Cells
 
 ## Introduzione
@@ -141,12 +134,3 @@ Con Aspose.Cells per Java, convertire i fogli di lavoro Excel in immagini è sem
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Con questa guida completa, sei pronto a implementare conversioni da Excel a immagini nei tuoi progetti Java utilizzando Aspose.Cells. Buon lavoro!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

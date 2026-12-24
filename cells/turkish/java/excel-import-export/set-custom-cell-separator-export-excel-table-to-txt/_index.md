@@ -36,10 +36,6 @@ title: Özel Hücre Ayırıcıyı Ayarla – Excel Tablosunu TXT'ye Dışa Aktar
 url: /tr/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel Hücre Ayırıcı Ayarla – Excel Tablosunu TXT’ye Dışa Aktar
 
 Özel hücre ayırıcı, bir Excel sayfasından düzenli bir metin dökümü elde etmek istediğinizde ihtiyacınız olan gizli sosdur. **excel tablosunu txt’ye dışa aktarma** işlemini virgül ve satır sonu karışıklığı olmadan nasıl yapacağınızı hiç merak ettiniz mi? Bu öğreticide, bir çalışma kitabını yüklemekten **çalışma sayfasını txt dosyası olarak kaydetme** ve istediğiniz ayırıcıyı kullanmaya kadar tüm süreci Aspose.Cells for Java ile adım adım inceleyeceğiz.
@@ -174,8 +170,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel Text Custom Separator Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel Text Custom Separator Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

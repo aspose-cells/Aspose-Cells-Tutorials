@@ -22,10 +22,6 @@ title: 如何在 C# 中匯出 Excel 資料 – 步驟指南
 url: /zh-hant/net/excel-data-export-retrieval/how-to-export-excel-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中匯出 Excel 資料 – 完整程式指南
 
 有沒有想過 **如何匯出 Excel** 資料而不失去原始格式？也許你曾嘗試快速複製貼上，結果日期變成「44728」或缺少欄位標題。這真的很令人沮喪，對吧？在本教學中，你將看到一個乾淨、端到端的方式來讀取 Excel 工作表、保留數字格式、匯出欄位名稱，甚至只挑選你需要的列。
@@ -272,8 +268,3 @@ namespace ExcelExportDemo
 準備好接受下一個挑戰了嗎？試著直接匯出為 CSV 同時保留原始數字格式，或將 `DataTable` 推入 Entity Framework Core 以批次寫入資料庫。上述情境皆建立在本教學的基礎上。
 
 如果你覺得本指南對你有幫助
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

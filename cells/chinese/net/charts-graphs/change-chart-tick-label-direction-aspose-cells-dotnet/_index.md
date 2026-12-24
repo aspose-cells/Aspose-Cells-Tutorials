@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 Aspose.Cells for .NET 中更改图表刻度标签方向
 
 ## 介绍
@@ -181,11 +174,3 @@ Console.WriteLine("Tick label direction changed successfully.");
 - **支持论坛：** [Aspose 支持](https://forum.aspose.com/c/cells/9)
 
 通过学习本教程，您现在可以使用 Aspose.Cells for .NET 增强您的图表功能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

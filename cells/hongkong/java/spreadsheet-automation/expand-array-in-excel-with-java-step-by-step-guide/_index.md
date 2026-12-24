@@ -47,10 +47,6 @@ title: 使用 Java 在 Excel 中擴充陣列 – 逐步教學
 url: /zh-hant/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 Java 展開陣列 – 完整程式指南
 
 有沒有想過 **在 Excel 中展開陣列** 而不必手動拖曳儲存格？你並不孤單。許多開發者在需要以程式方式產生動態範圍時會卡關——尤其是當全新的 Excel `EXPAND` 函數尚未普及時。在本指南中，我們將完整示範 **如何使用 EXPAND**、將公式插入工作表，並讓結果自動溢位到所需的列。完成後，你將能在一行 Java 程式碼中 **將陣列展開至列**。
@@ -278,8 +274,3 @@ public class ExpandArrayDemo {
 - [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [How to Insert a Column in Excel Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
 - [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

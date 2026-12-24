@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 解鎖受密碼保護的 Excel 工作表
 
 ## 介紹
@@ -154,11 +148,3 @@ Aspose.Cells 支援各種 Excel 格式，包括 XLS、XLSX、CSV 等。
 
 ### 我可以在哪裡獲得 Aspose.Cells 的支援？  
 您可以在 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

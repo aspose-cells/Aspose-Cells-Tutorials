@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้การจัดรูปแบบตามเงื่อนไขใน Aspose.Cells Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -182,11 +175,3 @@ book.save(outDir + "ASToARAC_out.xlsx");
 
 **คำถามที่ 4: ฉันจะมั่นใจได้อย่างไรว่ามีความเข้ากันได้กับ Excel เวอร์ชันเก่าเมื่อบันทึกสมุดงาน?**
 ระบุรูปแบบการบันทึกที่ต้องการ (เช่น XLS หรือ XLSX) เพื่อรักษาความเข้ากันได้กับ Excel เวอร์ชันต่างๆ Aspose.Cells รองรับรูปแบบต่างๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

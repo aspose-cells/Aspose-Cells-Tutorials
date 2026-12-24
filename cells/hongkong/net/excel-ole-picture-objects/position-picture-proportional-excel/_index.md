@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 中的位置圖片（比例）
 
 ## 介紹
@@ -111,11 +105,3 @@ Aspose.Cells 是一個強大的 .NET 程式庫，使用者無需安裝 Microsoft
 Aspose.Cells 支援各種格式，包括 JPEG、PNG、BMP、GIF 和 TIFF。
 ### 我如何獲得 Aspose.Cells 的支援？
 如有任何疑問，歡迎訪問 [支援論壇](https://forum.aspose.com/c/cells/9) 您可以在那裡提出問題。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: ส่งออกแผนภูมิไปยัง PowerPoint ด้�
 url: /th/net/chart-rendering-and-conversion/export-chart-to-powerpoint-with-c-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกแผนภูมิไปยัง PowerPoint – บทเรียนการเขียนโปรแกรมแบบครบถ้วน
 
 เคยสงสัยไหมว่า **ส่งออกแผนภูมิไปยัง PowerPoint** อย่างไรโดยไม่สูญเสียความสามารถในการแก้ไข? ในหลายกรณีของการรายงานคุณต้องการแผนภูมิที่ยังคงเป็นแบบไดนามิกภายในสไลด์เด็ค แต่การคัดลอกและวางด้วยมือเป็นเรื่องน่าเบื่อ ข่าวดีคือคุณสามารถทำได้โดยใช้โค้ด C# เพียงไม่กี่บรรทัด
@@ -231,8 +227,3 @@ Aspose.Cells จะคัดลอกค่าข้อมูล *ปัจจ�
 หากพบปัญหาใด ๆ อย่าลังเลที่จะแสดงความคิดเห็นด้านล่างหรือดูเอกสารอย่างเป็นทางการของ Aspose.Cells สำหรับการเปลี่ยนแปลง API ล่าสุด. Happy coding, และสนุกกับการเปลี่ยนแผนภูมิ Excel ให้เป็นงานนำเสนอ PowerPoint ที่ดูเป็นมืออาชีพด้วยเพียงไม่กี่บรรทัดของ C#!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

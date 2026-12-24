@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение операций с книгами Excel с помощью Aspose.Cells Java
 
 Excel — мощный инструмент, но иногда его собственные возможности недостаточны при работе со сложными задачами обработки данных или интеграции в более крупные системы. Знакомьтесь с Aspose.Cells for Java — надежной библиотекой, которая упрощает создание, загрузку и изменение рабочих книг Excel программным способом. В этом подробном руководстве мы рассмотрим, как использовать возможности Aspose.Cells Java для выполнения основных операций с рабочими книгами Excel.
@@ -218,11 +211,3 @@ excelWorkbook.save(outDir + "CopyingRows_out.xls");
 - **Поддерживать**: Присоединяйтесь к сообществу и ищите помощь на форуме Aspose: [Поддержка сообщества](https://forum.aspose.com/c/cells/9).
 
 Следуя этому руководству, вы будете хорошо подготовлены к использованию возможностей Aspose.Cells for Java в ваших проектах, связанных с Excel. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

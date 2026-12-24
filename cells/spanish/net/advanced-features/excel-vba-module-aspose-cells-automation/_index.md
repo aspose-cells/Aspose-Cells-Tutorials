@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la automatización de Excel: Agregar un módulo VBA a libros de Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -156,11 +149,3 @@ Si bien son potentes, es esencial garantizar que los scripts de VBA complejos se
 - **Foro de soporte:** [Soporte de células Aspose](https://forum.aspose.com/c/cells/9)
 
 Con esta guía completa, estarás bien preparado para implementar módulos de VBA en Excel usando Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Táblázatok renderelése egyéni betűtípusokkal az Aspose.Cells .NET használatával: Teljes útmutató
 
 ## Bevezetés
@@ -157,11 +150,3 @@ Ez az útmutató lehetővé teszi, hogy az Aspose.Cells .NET használatával egy
 - **Ingyenes próbaverzió**: [Aspose ingyenes letöltések](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

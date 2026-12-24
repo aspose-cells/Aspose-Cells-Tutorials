@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # علامة تبويب العرض في جدول البيانات
 
 ## مقدمة
@@ -101,11 +95,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### هل هناك نسخة تجريبية مجانية لـ Aspose.Cells؟
 نعم يمكنك تنزيل [تجربة مجانية هنا](https://releases.aspose.com/) لاستكشاف الميزات الكاملة لـ Aspose.Cells قبل الشراء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

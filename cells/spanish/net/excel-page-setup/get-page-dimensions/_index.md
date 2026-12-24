@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener dimensiones de la página
 
 ## Introducción
@@ -149,11 +143,3 @@ Puede consultar la documentación aquí: [Documentación de Aspose.Cells](https:
 
 ### ¿Cómo puedo obtener soporte para Aspose.Cells?
 Puede obtener ayuda visitando el foro de soporte de Aspose: [Soporte de Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

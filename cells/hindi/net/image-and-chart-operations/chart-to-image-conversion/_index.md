@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में चार्ट से छवि रूपांतरण
 
 ## परिचय
@@ -127,11 +121,3 @@ System.Console.WriteLine("Image generated successfully.");
 हां, आप किसी कार्यपुस्तिका में अनेक चार्टों को लूप कर सकते हैं और कोड की कुछ पंक्तियों में उन सभी को छवियों में परिवर्तित कर सकते हैं।
 ### क्या मेरे द्वारा परिवर्तित किये जा सकने वाले चार्टों की संख्या की कोई सीमा है?
 Aspose.Cells द्वारा कोई अंतर्निहित सीमा नहीं लगाई गई है, लेकिन बड़ी मात्रा में डेटा का प्रसंस्करण आपके सिस्टम की मेमोरी और प्रदर्शन क्षमताओं पर निर्भर हो सकता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

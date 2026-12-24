@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo proteger libros de Excel con Aspose.Cells para .NET: una guía completa
 Descubra el poder de proteger fácilmente libros de Excel compartidos con Aspose.Cells para .NET. En esta guía, aprenderá a proteger y desproteger libros, administrar propiedades y optimizar el rendimiento.
 
@@ -148,11 +141,3 @@ Para mejorar aún más su experiencia:
 - **Descargar:** Acceda a las últimas versiones de Aspose.Cells para .NET [aquí](https://releases.aspose.com/cells/net/).
 - **Licencia de compra:** Compre una licencia completa para desbloquear todas las funciones sin limitaciones.
 - **Prueba gratuita:** Comience con la prueba gratuita para evaluar las capacidades de Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

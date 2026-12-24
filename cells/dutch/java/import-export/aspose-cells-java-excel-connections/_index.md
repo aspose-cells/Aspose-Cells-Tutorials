@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java onder de knie krijgen: Excel-werkmapverbindingen beheren
 
 ## Invoering
@@ -205,11 +198,3 @@ Wanneer u met grote werkmappen of veel verbindingen werkt, kunt u het volgende o
 - Optimaliseer het geheugengebruik door ongebruikte objecten snel te sluiten.
 - Verwerk gegevens in delen als u met grote datasets werkt.
 - Werk Aspose.Cells voor Java regelmatig bij om te profiteren van prestatieverbeteringen en bugfixes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

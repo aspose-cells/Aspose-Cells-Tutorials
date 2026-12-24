@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hinzufügen und Anpassen ovaler Formen in Excel mit Aspose.Cells Java
 
 ## Einführung
@@ -179,11 +172,3 @@ A: Überprüfen Sie die Speichernutzungsmuster und optimieren Sie Ihren Code, um
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung können Sie Ihre Excel-Tabellen nun mit Aspose.Cells für Java um benutzerdefinierte Formen erweitern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

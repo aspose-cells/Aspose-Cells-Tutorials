@@ -23,10 +23,6 @@ title: วิธีสร้างรายงาน Excel ด้วย C# – �
 url: /th/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างรายงาน Excel ด้วย C# – คู่มือฉบับเต็มโดยใช้ SmartMarker
 
 เคยสงสัย **วิธีสร้างรายงาน Excel** ด้วย C# โดยไม่ต้องเขียนโค้ดเซลล์‑ต่อ‑เซลล์ตลอดเวลาไหม? คุณไม่ได้เป็นคนเดียว นักพัฒนาส่วนใหญ่มักเจออุปสรรคเมื่อจำเป็นต้องสร้างรายงานหลายชีตที่มีความสัมพันธ์แบบ master‑detail — เช่น คำสั่งซื้อและรายการสินค้า — แต่ไม่อยากสร้างโค้ดซ้ำทุกครั้ง
@@ -275,8 +271,3 @@ smartMarkerOptions.EndTag = ">>";
 - การทำ **c# excel automation** อัตโนมัติที่ดึงข้อมูลจาก API หรือฐานข้อมูล
 
 ลองทำ ปรับเทมเพลต แล้วคุณจะเห็นว่าการแปลงข้อมูลดิบให้เป็นรายงาน Excel ที่สวยงามทำได้เร็วแค่ไหน มีคำถามหรือกรณีการใช้งานที่น่าสนใจ? แสดงความคิดเห็นด้านล่าง — Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

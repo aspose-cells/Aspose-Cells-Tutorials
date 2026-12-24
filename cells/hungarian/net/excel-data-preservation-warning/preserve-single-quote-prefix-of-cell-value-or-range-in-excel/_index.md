@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A cellaérték vagy -tartomány egyetlen idézőjele előtagjának megőrzése Excelben
 
 ## Bevezetés
@@ -205,11 +199,3 @@ Meglátogathatod a [támogató fórum](https://forum.aspose.com/c/cells/9) köz�
 
 ### Kipróbálhatom az Aspose.Cells-t vásárlás nélkül?  
 Természetesen! Ingyenes próbaverziót is igénybe vehet. [itt](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

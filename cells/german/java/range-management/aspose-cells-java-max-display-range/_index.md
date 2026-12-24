@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zugriff auf den maximalen Anzeigebereich in Excel-Arbeitsmappen mit Aspose.Cells Java
 ## Einführung
 Die Navigation in großen Excel-Arbeitsmappen kann eine Herausforderung sein, insbesondere wenn der maximale Anzeigebereich eines Arbeitsblatts ermittelt werden muss. Dieses Tutorial nutzt Aspose.Cells für Java, um diesen wichtigen Aspekt effizient zu verstehen.
@@ -118,11 +111,3 @@ Bereit, dies in die Praxis umzusetzen? Versuchen Sie, die Lösung in Ihrem näch
 - **Kostenlose Testversion:** [Kostenlose Testversionen von Aspose herunterladen](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz:** [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose Support-Community](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

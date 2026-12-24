@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo desagrupar filas y columnas en Excel con Aspose.Cells Java
 
 ## Introducción
@@ -166,12 +159,3 @@ Para explorar más a fondo las capacidades de Aspose.Cells o integrar funciones 
 - [Prueba gratuita y licencia temporal](https://releases.aspose.com/cells/java/)
 
 No dudes en comunicarte con nosotros en [Foro de Aspose](https://forum.aspose.com/c/cells/9) Si tiene más preguntas o necesita ayuda, ¡empiece a implementar estas soluciones hoy mismo y optimice la gestión de datos de Excel con Aspose.Cells Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

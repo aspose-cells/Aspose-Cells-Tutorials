@@ -38,10 +38,6 @@ title: Crea una cartella di lavoro Excel in Java e applica formati numerici alle
 url: /it/java/formatting/create-excel-workbook-java-and-apply-column-number-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare una cartella di lavoro Excel in Java e applicare formati numerici alle colonne
 
 Se hai bisogno di **creare una cartella di lavoro Excel in Java** e formattare le colonne numeriche, questa guida ti mostra esattamente come fare. Imparerai a importare dati SQL in Excel, impostare un formato numerico per ogni colonna e **salvare la cartella di lavoro come XLSX** usando la libreria Aspose.Cells.
@@ -264,17 +260,10 @@ L’esecuzione del programma crea un file chiamato **DataTableWithNumberFormat.x
 | **Come applicare formati diversi per colonna?** | Modifica `buildColumnStyles` per ispezionare il nome della colonna o il tipo di dato e assegnare un formato personalizzato (es. date, percentuali). |
 | **Posso scrivere direttamente su un `ByteArrayOutputStream`?** | Sì. Sostituisci `workbook.save(filePath, SaveFormat.XLSX);` con
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

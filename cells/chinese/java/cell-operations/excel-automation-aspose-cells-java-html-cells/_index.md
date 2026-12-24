@@ -11,12 +11,6 @@ url: /zh/java/cell-operations/excel-automation-aspose-cells-java-html-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 创建工作簿：在单元格中嵌入 HTML
 
 ## 介绍
@@ -212,14 +206,6 @@ workbook.save(outDir + "/DisplayBullets_out.xlsx");
 - [免费试用下载](https://releases.aspose.com/cells/java/)
 - [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - [社区支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inserir caixa de seleção na planilha de gráfico
 
 ## Introdução
@@ -149,11 +143,3 @@ Você pode comprar Aspose.Cells em seu [link de compra](https://purchase.aspose.
 
 ### Como posso obter suporte se tiver problemas?  
 A Aspose oferece um fórum de suporte onde você pode tirar dúvidas e encontrar soluções. Confira [página de suporte](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

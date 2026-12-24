@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como criar uma pasta de trabalho e definir um tamanho de papel personalizado usando Aspose.Cells para Java
 
 ## Introdução
@@ -173,12 +166,3 @@ Para explorar mais os recursos do Aspose.Cells, mergulhe no [documentação](htt
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Mergulhe no Aspose.Cells para Java e eleve seus projetos de automação do Excel hoje mesmo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

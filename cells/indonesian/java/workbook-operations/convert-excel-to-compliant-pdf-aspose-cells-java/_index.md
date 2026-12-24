@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konversi Excel ke PDF yang Sesuai Menggunakan Aspose.Cells di Java
 
 ## Bevezetés
@@ -197,11 +190,3 @@ Siap untuk mempraktikkan apa yang telah Anda pelajari? Cobalah menerapkan solusi
 
 5. **Di mana saya dapat menemukan informasi lebih lanjut tentang berbagai standar PDF/A?**
    - Felfedezheted a [Organisasi Internasional untuk Standardisasi (ISO)](https://www.iso.org/standards.html) situs web untuk dokumentasi terperinci tentang berbagai tingkat kepatuhan PDF/A.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

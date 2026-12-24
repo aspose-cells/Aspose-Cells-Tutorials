@@ -53,10 +53,6 @@ title: Как встроить шрифты в PDF с помощью C# – П�
 url: /ru/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как встраивать шрифты в PDF с помощью C# – Полное руководство
 
 Когда‑нибудь задавались вопросом, **как встраивать шрифты в PDF** при экспорте рабочей книги Excel из C#? Вы не одиноки. Отсутствующие глифы, неожиданные замены и те страшные предупреждения «font not found» могут превратить отшлифованный отчет в беспорядок.  
@@ -281,8 +277,3 @@ class Program
 - [Сохранить рабочую книгу Excel как PDF с пользовательскими шрифтами, используя Aspose.Cells для .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Как экспортировать диаграммы Excel в PDF с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Сохранить рабочую книгу Excel PDF пользовательские шрифты Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

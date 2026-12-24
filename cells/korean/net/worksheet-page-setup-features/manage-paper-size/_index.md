@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트의 용지 크기 관리
 
 ## 소개
@@ -82,12 +76,3 @@ Aspose.Cells를 사용하면 A4에만 국한되지 않고 다양한 용지 크�
 예, Aspose.Cells를 사용하면 방향, 크기 조정, 여백, 머리글/바닥글과 같은 많은 설정을 조정할 수 있습니다. `worksheet.PageSetup`.
 ### Aspose.Cells 무료 체험판을 받으려면 어떻게 해야 하나요?
 무료 체험판을 다운로드할 수 있습니다. [Aspose.Cells 다운로드 페이지](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

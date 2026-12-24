@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تعيين عرض العمود في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -160,12 +153,3 @@ fstream.Close();
 - [دعم المجتمع](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل الشامل، أصبحتَ الآن جاهزًا للاستفادة من كامل إمكانات Aspose.Cells لـ .NET في إدارة مستندات Excel بفعالية. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してワークブックの先頭のアポストロフィを許可する
 
 ## 導入
@@ -120,11 +114,3 @@ Aspose.Cells for .NETは以下からダウンロードできます。 [ダウン
 あ `WorkbookDesigner` は、データ バインディング用のスマート マーカーを含むテンプレート Excel ファイルの操作に使用される Aspose.Cells のクラスです。
 ### 質問がある場合、どこでサポートを受けられますか?  
 Asposeサポートフォーラムをご覧ください [ここ](https://forum.aspose.com/c/cells/9) ご質問や問題がある場合は、お問い合わせください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

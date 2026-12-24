@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να δημιουργήσετε Συγκεντρωτικούς Πίνακες σε .NET χρησιμοποιώντας το Aspose.Cells: Ένας Πλήρης Οδηγός
 
 ## Εισαγωγή
@@ -173,12 +166,3 @@ cells.Workbook.Save("pivotTable_test_out.xls");
 - [Φόρουμ Υποστήριξης Κοινότητας](https://forum.aspose.com/c/cells/9) 
 
 Αξιοποιήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας και να βελτιώσετε τις εφαρμογές σας χρησιμοποιώντας το Aspose.Cells. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

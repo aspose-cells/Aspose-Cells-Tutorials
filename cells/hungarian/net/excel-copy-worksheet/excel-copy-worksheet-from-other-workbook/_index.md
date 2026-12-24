@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkalap másolása másik munkafüzetből
 
 ## Bevezetés
@@ -149,11 +143,3 @@ Részletes dokumentációt találhat [itt](https://reference.aspose.com/cells/ne
 
 ### Van bármilyen támogatás az Aspose.Cells felhasználók számára?  
 Természetesen! Támogatást kaphatsz a következőn keresztül: [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

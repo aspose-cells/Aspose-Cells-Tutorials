@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 中的递归选项优化 Excel 计算时间
 
 ## 介绍
@@ -188,11 +181,3 @@ Aspose.Cells 是一个在 .NET 环境中以编程方式管理 Excel 文件的库
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 通过学习本教程，您将能够使用 Aspose.Cells for .NET 高效地处理 Excel 计算。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθορισμός έκδοσης εγγράφου αρχείου Excel μέσω προγραμματισμού στο .NET
 
 ## Εισαγωγή
@@ -81,11 +75,3 @@ wb.Save("outputSpecifyDocumentVersionOfExcelFile.xlsx", SaveFormat.Xlsx);
 Ναι, το Aspose.Cells μπορεί να χρησιμοποιηθεί τόσο σε εφαρμογές για υπολογιστές όσο και σε εφαρμογές ιστού. Είναι εξαιρετικά ευέλικτο και ενσωματώνεται άψογα με τα .NET web frameworks.
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Cells;  
 Μπορείτε να έχετε πρόσβαση στην κοινότητα και την υποστήριξη μέσω του [Φόρουμ υποστήριξης Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

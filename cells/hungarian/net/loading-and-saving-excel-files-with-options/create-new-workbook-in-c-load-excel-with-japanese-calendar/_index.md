@@ -23,10 +23,6 @@ title: Új munkafüzet létrehozása C#‑ban – Excel betöltése japán napt�
 url: /hu/net/loading-and-saving-excel-files-with-options/create-new-workbook-in-c-load-excel-with-japanese-calendar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új munkafüzet létrehozása C#‑ban – Excel betöltése japán naptárral
 
 Valaha szükséged volt már **create new workbook** C#‑ban, de nem tudtad, hogyan lehet az Excelt a japán naptárra figyelni? Nem vagy egyedül. Sok vállalati helyzetben olyan táblázatokat kapsz, amelyek a dátumokat a japán era rendszerben tárolják, és ezek helyes kinyerése olyan, mintha egy titkos nyelvet kellene megfejteni.
@@ -222,8 +218,3 @@ Most már tudod, hogyan **create new workbook**, helyesen **how to load excel**,
 Nyugodtan kísérletezz – cseréld le a `CalendarType.Japanese`‑t `CalendarType.Hijri`‑ra vagy `CalendarType.Gregorian`‑ra, és figyeld, ahogy a kód automatikusan alkalmazkodik. Ha bármilyen problémába ütközöl, hagyj megjegyzést alább, vagy nézd meg az Aspose.Cells dokumentációt a mélyebb API‑részletekért.
 
 Boldog kódolást, és élvezd, ahogy a titokzatos japán era dátumokat tiszta .NET `DateTime` értékekké alakítod!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -67,12 +67,6 @@ url: /zh-hant/java/automation-batch-processing/master-excel-automation-aspose-ce
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 工作簿（Java） – 大型檔案與 Aspose.Cells
 
 在本教學中，您將學習如何 **create excel workbook java**，同時有效處理龐大的試算表。以程式方式管理 Excel 檔案可能相當具挑戰性，尤其在需要 **handle large Excel files** 時。使用正確的工具——**Aspose.Cells for Java**——您可以自動化工作簿的建立、修改與保護，並且對大型資料集保持良好效能。我們將示範如何建立 Excel 工作簿、產生空檔案，並以密碼保護它。
@@ -246,17 +240,8 @@ A: 探索官方 [Aspose.Cells documentation](https://reference.aspose.com/cells/
 **測試版本：** Aspose.Cells for Java 25.3  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [在 Java 中使用 Aspose.Cells 高效處理大型 Excel 檔案](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
 - [精通 Aspose.Cells for Java 工作簿管理：高效管理 Excel 版本與格式](/cells/java/workbook-operations/aspose-cells-java-workbook-management-guide/)
 - [使用 Aspose.Cells Java 進行 Excel 自動化：高效管理工作簿屬性與儲存檔案](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

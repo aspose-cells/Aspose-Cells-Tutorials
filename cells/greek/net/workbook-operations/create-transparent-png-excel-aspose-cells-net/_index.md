@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Δημιουργία διαφανών PNG από το Excel χρησιμοποιώντας το Aspose.Cells .NET
 
 Στον σημερινό κόσμο που βασίζεται στα δεδομένα, η οπτική παρουσίαση πληροφοριών είναι ζωτικής σημασίας για την αποτελεσματική επικοινωνία. Συχνά, μπορεί να χρειαστεί να μετατρέψετε φύλλα Excel σε εικόνες που ενσωματώνονται άψογα σε ιστοσελίδες ή παρουσιάσεις. Αυτό το σεμινάριο σας καθοδηγεί στη μετατροπή ενός υπολογιστικού φύλλου Excel σε μια διαφανή εικόνα PNG χρησιμοποιώντας το Aspose.Cells για .NET.
@@ -144,11 +137,3 @@ sr.ToImage(0, outputDir + "outputCreateTransparentImage.png");
 - **Δωρεάν δοκιμή**: [Δωρεάν Δοκιμές Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

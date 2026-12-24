@@ -20,10 +20,6 @@ title: 在 C# 中创建新工作簿 – 步骤指南
 url: /zh/net/workbook-operations/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建新工作簿 – 步骤指南
 
 想要 **在 C# 中创建新工作簿** 而不抓狂吗？在本教程中，我们将完整演示整个过程，从 **添加标题行** 到在出现问题时 **记录错误信息**。无论您是自动化报告流水线，还是仅需一个一次性任务的快速电子表格，下面的步骤都能让您快速实现。
@@ -174,8 +170,3 @@ Error deleting range: Cannot delete a range that consists solely of header rows.
 运行代码，修改标题名称，或添加更多工作表——根据您的需求自由发挥。接下来您可以探索单元格格式化、插入公式或导出为 CSV。这些主题自然是本教程的延伸，欢迎深入研究。
 
 对特定库有疑问或需要将其适配到 .NET 6 吗？在下方留言吧，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

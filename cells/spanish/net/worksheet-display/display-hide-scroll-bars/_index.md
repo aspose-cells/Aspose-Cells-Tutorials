@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mostrar u ocultar barras de desplazamiento en la hoja de cálculo
 
 ## Introducción
@@ -95,11 +89,3 @@ Aunque Aspose.Cells ofrece una prueba gratuita, para desbloquear todas las funci
 La biblioteca admite una amplia gama de funciones, como leer, escribir, formatear hojas de cálculo y realizar cálculos complejos.
 ### ¿Dónde puedo encontrar más documentación?  
 Puede encontrar documentación completa sobre todas las características y funcionalidades de Aspose.Cells [aquí](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

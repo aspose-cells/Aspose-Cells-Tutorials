@@ -7,12 +7,6 @@ weight: 11
 url: /net/saving-and-exporting-excel-files-with-options/getting-warnings-while-loading-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Getting Warnings while Loading Excel File in .NET
 
 ## Introduction
@@ -92,11 +86,3 @@ You can buy Aspose.Cells directly from their [purchase page](https://purchase.as
 You can handle various warnings like duplicate defined names, formula warnings, and style warnings using the `WarningCallback`.
 ### Where can I find documentation on Aspose.Cells?
 You can check out the comprehensive [documentation here](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

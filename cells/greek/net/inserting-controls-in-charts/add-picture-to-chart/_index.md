@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη εικόνας σε γράφημα
 
 ## Εισαγωγή
@@ -166,11 +160,3 @@ Console.WriteLine("AddingPictureInChart executed successfully.");
 
 ### Πού μπορώ να βρω περισσότερα παραδείγματα;
 Δείτε το [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/) για πιο λεπτομερή παραδείγματα και λειτουργίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

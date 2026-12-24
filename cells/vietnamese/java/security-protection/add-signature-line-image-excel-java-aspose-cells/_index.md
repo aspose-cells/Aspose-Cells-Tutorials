@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm dòng chữ ký vào hình ảnh trong Excel bằng Java và Aspose.Cells
 
 ## Giới thiệu
@@ -175,12 +168,3 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này và 
 - **Tài liệu:** Khám phá hướng dẫn chi tiết tại [Tham khảo Aspose](https://reference.aspose.com/cells/java/).
 - **Tải xuống thư viện:** Truy cập phiên bản mới nhất từ [Trang phát hành](https://releases.aspose.com/cells/java/).
 - **Mua giấy phép:** Thăm nom [Mua Aspose Cells](https://purchase.aspose.com/buy) để có được giấy phép vĩnh viễn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

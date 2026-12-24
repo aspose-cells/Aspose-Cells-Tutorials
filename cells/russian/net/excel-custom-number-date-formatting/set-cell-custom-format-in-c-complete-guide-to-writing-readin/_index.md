@@ -25,10 +25,6 @@ title: Установка пользовательского формата яч
 url: /ru/net/excel-custom-number-date-formatting/set-cell-custom-format-in-c-complete-guide-to-writing-readin/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить пользовательский формат ячейки – запись и чтение дат в Excel с помощью C#
 
 Когда‑то вам нужно **установить пользовательский формат ячейки** в файле Excel из C#, но вы не знали, с чего начать? Вы не одиноки. Во многих инструментах отчётности или утилитах экспорта данных дата должна отображаться в определённой локали — например, даты японской эры, финансовые календари или строки ISO‑8601.  
@@ -201,8 +197,3 @@ foreach (var culture in cultures)
 - Попробуйте **читать большие CSV‑файлы** и преобразовывать их в Excel, используя ту же логику обработки дат.  
 
 Экспериментируйте с разными локалями, пользовательскими шаблонами или даже часовыми поясами. Если возникнут вопросы, оставляйте комментарий ниже — happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

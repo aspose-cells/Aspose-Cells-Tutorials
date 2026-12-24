@@ -24,10 +24,6 @@ title: Analisar datas de eras japonesas no Excel – Guia completo para desenvol
 url: /pt/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analisar Datas de Era Japonesa – Tutorial Completo em C#
 
 Já precisou **analisar datas de era japonesa** de uma planilha Excel e se perguntou por que os valores continuam se transformando em números estranhos? Você não está sozinho. Muitos desenvolvedores encontram esse problema quando o analisador padrão `DateTime` não reconhece o estilo “Reiwa 1/04/01” usado nos calendários japoneses.  
@@ -240,8 +236,3 @@ Tem uma era diferente ou uma planilha de calendário misto? Basta trocar `DateTi
 Experimente, ajuste as opções e deixe a biblioteca fazer o trabalho pesado. Feliz codificação!  
 
 ![Captura de tela das datas de era japonesa analisadas em uma janela de console – exemplo de parse japanese era dates](/images/parse-japanese-era-dates.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

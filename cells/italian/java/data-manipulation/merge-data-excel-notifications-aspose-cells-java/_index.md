@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come implementare Aspose.Cells in Java per unire dati con notifiche
 
 ## Introduzione
@@ -221,12 +214,3 @@ Ecco alcuni scenari reali in cui è possibile applicare l'unione dei dati con le
 ## Conclusione
 
 Seguendo questa guida, hai imparato come utilizzare efficacemente Aspose.Cells per Java per unire dati in modelli Excel ricevendo notifiche in tempo reale. Questa funzionalità è preziosa negli scenari che richiedono aggiornamenti dinamici dei contenuti con supervisione di ogni fase.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

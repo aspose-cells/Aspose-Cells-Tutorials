@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo importar tablas de datos a Excel usando Aspose.Cells para .NET
 
 ## Introducción
@@ -204,11 +197,3 @@ Para más información y recursos:
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 Ahora que tienes todas las herramientas y los conocimientos necesarios, ¿por qué no probarlo? Implementa esta solución en tus proyectos para optimizar la gestión de datos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

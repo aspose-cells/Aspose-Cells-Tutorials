@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 텍스트 상자 컨트롤 조작
 
 ## 소개
@@ -100,11 +94,3 @@ workbook.Save(dataDir + "output.out.xls");
 예, 라이센스를 구매해야 하지만 Aspose도 제공합니다. [무료 체험](https://releases.aspose.com/).
 ### C# 외의 다른 프로그래밍 언어에서도 Aspose.Cells를 사용할 수 있나요?
 네, Aspose.Cells는 VB.NET 등 .NET을 지원하는 모든 언어와 함께 사용할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

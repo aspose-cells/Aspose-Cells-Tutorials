@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add Arc Shapes in Excel Using Aspose.Cells for .NET
 
 ## Introduction
@@ -198,12 +191,3 @@ For further exploration, consider integrating this functionality within larger a
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Take your Excel automation to the next level by experimenting with these powerful features in `Aspose.Cells for .NET`!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cara Mengikat Data di C# – Membuat Workbook Excel
 url: /id/net/excel-data-import-export/how-to-bind-data-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengikat Data di C# – Membuat Workbook Excel
 
 Pernah bertanya‑tanya **cara mengikat data** ke sebuah diagram di C# tanpa membuat rambut rontok? Anda tidak sendirian. Banyak pengembang menemui kebuntuan ketika harus secara programatis menghasilkan file Excel yang benar‑benar *mirip* dengan yang mereka buat secara manual.  
@@ -190,8 +186,3 @@ Anda kini memiliki contoh lengkap end‑to‑end yang memperlihatkan **how to bi
 Siap untuk langkah berikutnya? Coba tambahkan beberapa seri, bereksperimen dengan diagram stacked, atau otomatisasi pembuatan laporan bulanan yang dikirim via email ke pemangku kepentingan. Langit adalah batasnya setelah Anda menguasai dasar‑dasar otomasi Excel dengan Aspose.Cells.
 
 Selamat coding, semoga spreadsheet Anda selalu tampil sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

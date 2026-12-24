@@ -22,10 +22,6 @@ title: إنشاء مستند Word من Excel – دليل C# سريع
 url: /ar/net/converting-excel-files-to-other-formats/create-word-from-excel-quick-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء Word من Excel – دليل برمجة كامل
 
 هل احتجت يومًا إلى **إنشاء Word من Excel** لكن لم تكن متأكدًا أي API تستخدم؟ لست وحدك—العديد من المطورين يواجهون نفس المشكلة عندما يحاولون تحويل جدول بيانات إلى تقرير Word مصقول.  
@@ -173,8 +169,3 @@ static void BatchConvert(string sourceFolder, string targetFolder)
 - **تصدير إلى PDF** بعد خطوة DOCX للحصول على نسخة للقراءة فقط (`doc.Save(pdfPath, SaveFormat.Pdf)`).  
 
 لا تتردد في التجربة، ولا تتردد في ترك تعليق إذا صادفت سيناريو لم نغطه. برمجة سعيدة، واستمتع بتحويل تلك الجداول إلى تقارير Word مصقولة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

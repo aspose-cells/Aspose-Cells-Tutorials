@@ -50,10 +50,6 @@ title: Hur man fyller en Excel-mall med data med Aspose.Cells
 url: /sv/java/templates-reporting/how-to-populate-excel-template-with-data-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så fyller du i Excel-mall med data med Aspose.Cells
 
 Om du behöver **populate Excel template with data**, visar den här guiden exakt hur du gör det. Du får också se hur du **generate Excel report from template** när markörerna har lösts, så att du kan leverera en färdig arbetsbok till användare eller nedströmsystem.
@@ -264,8 +260,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Mall‑databindning i Excel: Fyll i mallar med C#](/cells/english/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/)
 - [Exportera data till Excel: Fyll i en mall från en array i C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Upprepa data i Excel – Fyll i mall med SmartMarker](/cells/english/net/smart-markers-dynamic-data/repeat-data-in-excel-populate-template-with-smartmarker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

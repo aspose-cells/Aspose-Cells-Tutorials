@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimaliseer het laden van Java Excel met Aspose.Cells: implementeer aangepaste werkbladfilters voor verbeterde prestaties
 
 ## Invoering
@@ -190,11 +183,3 @@ Klaar om je Java- en Excel-vaardigheden naar een hoger niveau te tillen? Probeer
 - **Gratis proefperiode:** Begin met een gratis proefperiode van [Aspose's Releasepagina](https://releases.aspose.com/cells/java/).
 - **Tijdelijke licentie:** Verkrijg een tijdelijke licentie voor testen bij [Aspose's tijdelijke licentieportaal](https://purchase.aspose.com/temporary-license/).
 - **Steun:** Krijg hulp en bespreek problemen op de [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

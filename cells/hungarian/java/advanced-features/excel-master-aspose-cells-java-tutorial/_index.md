@@ -63,12 +63,6 @@ url: /hu/java/advanced-features/excel-master-aspose-cells-java-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre Excel-fájlt Java-ban és formázzuk azt az Aspose.Cells segítségével
 
 Az Excel-fájlok programozott létrehozása ijesztőnek tűnhet, különösen, ha **create excel file java**‑ra van szükség jelentésekhez, adatbevitelhez vagy dokumentumautomatizáláshoz. Ebben az útmutatóban végigvezetünk egy munkafüzet generálásán, a cellaértékek beállításán, a gazdag betűstílus alkalmazásán, és végül a **save excel workbook java**‑ra – mindezt az Aspose.Cells for Java segítségével. A végére egy újrahasználható sablont kap, amelyet bármely üzletkritikus jelentési forgatókönyvhöz kiterjeszthet.
@@ -244,17 +238,8 @@ A: A gyakorlati korlát a rendszer memóriájától függ; a tipikus alkalmazás
 
 ---
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Excel-kezelés mesterfokon az Aspose.Cells for Java segítségével: Munkafüzet műveletek és cellaformázás oktatóanyag](/cells/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Az Aspose.Cells for Java mesterfokon: Haladó Excel stílus és betűkezelés útmutató](/cells/java/formatting/aspose-cells-java-style-font-management/)
 - [Excel-fájl mentése Java-val az Aspose.Cells segítségével – Munkafüzet automatizálás mesterfokon](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

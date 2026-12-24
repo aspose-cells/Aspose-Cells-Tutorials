@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mensajes de error de validación de datos
-
 
 ## Introducción a los mensajes de error de validación de datos: una guía completa
 
@@ -109,11 +102,3 @@ Sí, puede automatizar el proceso de generación de mensajes de error basados en
 ### ¿Cómo puedo gestionar con elegancia los errores de validación en mi aplicación?
 
 Puede detectar errores de validación y mostrar mensajes de error personalizados a los usuarios, guiándolos para corregir sus entradas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Excel Metaverilerini Nasıl Eklenir – Tam C# Çalışma Kitabı Rehberi
 url: /tr/net/document-properties/how-to-add-excel-metadata-complete-c-workbook-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Metaverisini Nasıl Eklenir – Tam C# Çalışma Kitabı Rehberi
 
 Hiç **Excel metaverisini** bir dosyaya, elektronik tabloyu manuel olarak açmadan eklemeyi düşündünüz mü? Bu konuda yalnız değilsiniz. Birçok iş uygulamasında bir çalışma kitabını proje kimliği, sahibi adı veya sürüm numarası gibi bilgilerle etiketlemeniz gerekir ve bunu programatik olarak yapmak, tekrarlayan saatlerce süren işi ortadan kaldırır.
@@ -223,17 +219,10 @@ Bir sonraki adımı atmaya hazırsanız, şunları deneyin:
 
 ![Excel dosyası özelliklerinde özel metaveri gösteren ekran görüntüsü – nasıl excel metaverisi eklenir](/images/excel-metadata-screenshot.png "nasıl excel metaverisi eklenir")
 
-
 ## Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakın konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Add Excel Worksheet To Existing Workbook C# Tutorial](/cells/english/net/excel-worksheet-csharp-tutorials/add-excel-worksheet-to-existing-workbook-csharp-tutorial/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

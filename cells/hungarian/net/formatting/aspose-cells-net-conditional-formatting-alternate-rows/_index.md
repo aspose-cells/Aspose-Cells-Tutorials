@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET elsajátítása: Feltételes formázás alkalmazása váltakozó sorokra
 
 ## Bevezetés
@@ -191,12 +184,3 @@ Kísérletezzen különböző stílusokkal és feltételekkel az adatprezentáci
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ezzel az útmutatóval jó úton haladsz a feltételes formázás elsajátítása felé az Aspose.Cells segítségével. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Фильтрация определенных имен при загрузке рабочей книги
 
 ## Введение
@@ -89,12 +83,3 @@ Console.WriteLine("FilterDefinedNamesWhileLoadingWorkbook executed successfully.
 Да! Вы можете попробовать Aspose.Cells бесплатно, пробная версия доступна [здесь](https://releases.aspose.com/).
 ### Где я могу найти поддержку Aspose.Cells?  
 Вы можете найти поддержку и пообщаться с сообществом на форуме Aspose. [здесь](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

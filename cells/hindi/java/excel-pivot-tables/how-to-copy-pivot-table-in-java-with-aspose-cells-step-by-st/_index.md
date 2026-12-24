@@ -49,10 +49,6 @@ title: Aspose.Cells के साथ जावा में पिवट टे�
 url: /hi/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में Aspose.Cells के साथ पिवट टेबल कैसे कॉपी करें – चरण‑दर‑चरण गाइड
 
 यदि आपको Java एप्लिकेशन में **पिवट टेबल कैसे कॉपी करें** की आवश्यकता है, तो यह गाइड आपको सटीक चरणों के माध्यम से ले जाएगा। चाहे आप रिपोर्टिंग इंजन बना रहे हों या डेटा माइग्रेशन को स्वचालित कर रहे हों, आप देखेंगे कि कैसे रेंज को नई शीट में कॉपी किया जाए जबकि पिवट टेबल की परिभाषा और डेटा संरक्षित रहे।
@@ -234,8 +230,3 @@ sourceRange.copy(destinationSheet.getCells().createRange("A1"), opt);
 - [Java में रेंज कैसे कॉपी करें और पिवट टेबल को संरक्षित रखें](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
 - [Java में नया वर्कबुक बनाएं – पिवट टेबल कॉपी करने के लिए पूर्ण गाइड](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [वर्कबुक्स के बीच पिवट टेबल कॉपी करें – चरण‑दर‑चरण Java गाइड](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

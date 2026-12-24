@@ -24,10 +24,6 @@ title: Neues Arbeitsbuch in C# erstellen – Schritt‑für‑Schritt‑Anleitun
 url: /de/net/excel-workbook/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neues Arbeitsbuch in C# erstellen – Vollständiger Programmierleitfaden
 
 Haben Sie jemals ein **create new workbook** in C# benötigen, waren sich aber nicht sicher, welche Objekte Sie zuerst ansprechen sollten? Sie sind nicht allein; viele Entwickler stoßen bei der Automatisierung von Excel‑Dateien auf dieses Problem. In diesem Tutorial führen wir Sie durch das Erstellen eines frischen Arbeitsbuchs, das Einfügen einer Tabelle, das Umschalten des Auto‑Filters und schließlich **save workbook as xlsx** – alles mit klarem, ausführbarem Code.
@@ -196,8 +192,3 @@ Wir begannen mit **create new workbook**, dann lernten wir **how to add table**,
 - **Read existing workbooks** – ersetzen Sie `new Workbook()` durch `new Workbook("ExistingFile.xlsx")`, um Dateien unterwegs zu ändern.
 
 Probieren Sie diese Ideen gern aus und zögern Sie nicht, einen Kommentar zu hinterlassen, wenn etwas unklar ist. Viel Spaß beim Coden und beim Automatisieren von Excel mit C#!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

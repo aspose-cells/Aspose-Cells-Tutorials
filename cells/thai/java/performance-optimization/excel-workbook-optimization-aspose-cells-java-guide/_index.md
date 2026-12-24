@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เพิ่มประสิทธิภาพเวิร์กบุ๊ก Excel ของคุณด้วย Aspose.Cells Java
 
 ## การแนะนำ
@@ -190,12 +183,3 @@ Aspose.Cells สำหรับ Java สามารถใช้ได้ใน�
 - **ซื้อหรือลองใช้งานฟรี:** เรียนรู้เพิ่มเติมเกี่ยวกับตัวเลือกการซื้อและการทดลองใช้ฟรีได้ที่ [การซื้อ Aspose](https://purchase.aspose.com/buy) และ [ทดลองใช้งานฟรี](https://releases.aspose.com/cells/java/)
 
 คู่มือนี้ให้พื้นฐานที่มั่นคงสำหรับการเพิ่มประสิทธิภาพเวิร์กบุ๊ก Excel ของคุณด้วย Aspose.Cells ใน Java ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

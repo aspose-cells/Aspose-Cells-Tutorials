@@ -53,10 +53,6 @@ title: C# के साथ Excel में तिथि को पार्स �
 url: /hi/net/excel-custom-number-date-formatting/how-to-parse-date-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में C# के साथ तिथि पार्स कैसे करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि Excel वर्कशीट में संग्रहीत **तिथि को कैसे पार्स करें** बिना मैन्युअल स्ट्रिंग रूपांतरणों के? आप अकेले नहीं हैं। चाहे आप जापानी वित्तीय तिथियाँ, यूरोपीय माह‑दिन संयोजन, या किसी भी स्थानीय‑विशिष्ट स्ट्रिंग निकाल रहे हों, C# में एक विश्वसनीय `DateTime` प्राप्त करना एक चलती हुई लक्ष्य को पकड़ने जैसा लग सकता है।  
@@ -255,14 +251,8 @@ From here you can **format Excel cell date** for reports, feed the `DateTime` in
 
 Got a quirky date format you can’t crack? Drop a comment, and we’ll troubleshoot together. Happy coding!
 
-
 ## Related Tutorials
 
 - [Excel कस्टम नंबर और तिथि फ़ॉर्मेटिंग](/cells/english/net/excel-custom-number-date-formatting/)
 - [Excel में डेटा प्रस्तुति में महारत: Aspose.Cells for Java के साथ नंबर और कस्टम तिथि फ़ॉर्मेटिंग](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Excel कस्टम नंबर तिथि फ़ॉर्मेटिंग](/cells/german/net/excel-custom-number-date-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

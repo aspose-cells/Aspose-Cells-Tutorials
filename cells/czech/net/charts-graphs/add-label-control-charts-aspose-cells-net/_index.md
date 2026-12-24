@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přidání ovládacího prvku popisku do grafů pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -164,12 +157,3 @@ A5: Rozhodně. Použijte podmíněnou logiku v kódu C# k dynamickému umisťov�
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu k zvládnutí vizualizace dat s Aspose.Cells a pozvedněte způsob, jakým prezentujete a analyzujete data!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

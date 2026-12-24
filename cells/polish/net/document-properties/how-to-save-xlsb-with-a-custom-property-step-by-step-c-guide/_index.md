@@ -25,10 +25,6 @@ title: Jak zapisać plik XLSB z niestandardową właściwością – przewodnik 
 url: /pl/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać plik XLSB z własną właściwością – Kompletny samouczek C#
 
 Zastanawiałeś się kiedyś, **jak zapisać XLSB**, po tym jak do arkusza dołączyłeś metadane? Może tworzysz pulpit finansowy i musisz oznaczyć każdy arkusz jego działem, albo po prostu chcesz osadzić dodatkowe informacje, które nie są częścią danych w komórkach. Krótko mówiąc, musisz **otworzyć plik XLSB**, **utworzyć własną właściwość**, a następnie **zapisać skoroszyt** bez uszkadzania formatu binarnego.
@@ -240,11 +236,4 @@ Gotowy na kolejny wyzwanie? Spróbuj wyliczyć wszystkie istniejące własne wł
 
 Jeśli ten samouczek okazał się przydatny, daj łapkę w górę, podziel się nim z kolegami lub zostaw komentarz poniżej z własnym przypadkiem użycia. Szczęśliwego kodowania i niech Twoje arkusze zawsze będą dobrze opisane!  
 
-
-
 ![Diagram showing the flow of opening an XLSB file, adding a custom property, and saving the workbook – how to save xlsb](https://example.com/images/save-xlsb-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

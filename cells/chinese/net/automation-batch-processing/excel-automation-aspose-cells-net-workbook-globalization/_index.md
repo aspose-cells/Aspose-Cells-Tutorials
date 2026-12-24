@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 实现 Excel 自动化：掌握工作簿操作和全球化
 
 ## 介绍
@@ -186,12 +179,3 @@ ws.Cells.SetColumnWidth(0, 40);
 - 支持： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 欢迎随意探索这些资源，如有需要，请联系我们获取支持。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

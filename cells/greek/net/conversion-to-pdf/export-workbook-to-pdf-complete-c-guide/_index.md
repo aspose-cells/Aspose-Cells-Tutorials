@@ -25,10 +25,6 @@ title: Εξαγωγή βιβλίου εργασίας σε PDF – Πλήρης 
 url: /el/net/conversion-to-pdf/export-workbook-to-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Φύλλου Εργασίας σε PDF – Πλήρης Οδηγός C#
 
 Η εξαγωγή φύλλου εργασίας σε PDF είναι μια συχνή απαίτηση όταν χρειάζεται να μοιραστείτε αναφορές με ενδιαφερόμενους που ενδέχεται να μην έχουν εγκατεστημένο το Excel. Σε αυτό το tutorial θα σας δείξουμε επίσης πώς να **εξάγετε διαγράμματα σε PowerPoint**, να αντιγράψετε ένα **φύλλο εργασίας PivotTable**, και να ενσωματώσετε γραμματοσειρές ώστε το PDF να φαίνεται ακριβώς όπως το σχέδιο στην οθόνη.  
@@ -223,8 +219,3 @@ reportWorkbook.Save(@"C:\Temp\CustomFontReport.pdf", pdfOpts);
 
 - **Δυναμικές Πηγές Δεδομένων** – Μάθετε πώς να τροφοδοτείτε JSON ή DataTable στα Smart Markers για αναφορές σε πραγματικό χρόνο.  
 - **Advanced PDF Styling** – Explore `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

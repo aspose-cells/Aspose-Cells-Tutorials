@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel PowerQuery képletek elérése és feldolgozása Aspose.Cells Java használatával
 
 Az adatkezelés és az analitika területén kulcsfontosságú az Excel-munkafüzetekből származó információk kinyerése. Az adatforrások egyre növekvő bonyolultságával a szakemberek gyakran küzdenek az Excel-fájlokba ágyazott PowerQuery-képletekkel. Ez az oktatóanyag végigvezeti Önt ezen képletek elérésén és feldolgozásán az Aspose.Cells for Java segítségével, amely egy hatékony könyvtár, amelyet az ilyen feladatok egyszerűsítésére terveztek.
@@ -170,11 +163,3 @@ Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) közösség
 - **Dokumentáció**Tudjon meg többet az Aspose.Cells funkcióiról itt: [reference.aspose.com](https://reference.aspose.com/cells/java/).
 - **Letöltés**Szerezd meg az Aspose.Cells legújabb verzióját innen: [releases.aspose.com](https://releases.aspose.com/cells/java/).
 - **Vásárlás**: Vásároljon licencet vagy kérjen próbaverziót a következő címen: [purchase.aspose.com](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

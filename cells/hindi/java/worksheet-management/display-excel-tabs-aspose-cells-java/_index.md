@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में Aspose.Cells के साथ Excel टैब दृश्यता प्रबंधित करें
 
 ## परिचय
@@ -145,12 +138,3 @@ System.out.println("Tabs are now displayed, please check the output file.");
 - [सहायता](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java के साथ एक्सेल टैब हेरफेर में महारत हासिल करने के लिए अपनी यात्रा शुरू करें, और अपने डेटा को प्रबंधित और प्रस्तुत करने का पूरा नियंत्रण रखें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

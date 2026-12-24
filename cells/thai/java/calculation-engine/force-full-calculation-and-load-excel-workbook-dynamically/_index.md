@@ -33,10 +33,6 @@ title: บังคับการคำนวณเต็มที่และ�
 url: /th/java/calculation-engine/force-full-calculation-and-load-excel-workbook-dynamically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บังคับการคำนวณเต็มและโหลดเวิร์กบุ๊ก Excel แบบไดนามิก
 
 หากคุณต้องการ **บังคับการคำนวณเต็ม** เมื่อทำงานกับไฟล์ Excel ใน C# คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าต้องทำอย่างไรด้วย Aspose.Cells ไม่ว่าหนังสือของคุณจะมีสูตรอาเรย์แบบไดนามิก ฟังก์ชันที่เปลี่ยนแปลงบ่อย หรือโลจิกแบบ VBA‑like การคำนวณใหม่เต็มรูปแบบจะรับประกันว่าทุกเซลล์จะแสดงข้อมูลล่าสุด
@@ -194,8 +190,3 @@ A1 after calculation: 42
 - [How to force formula calculation in Java with Aspose.Cells](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to force formula calculation and use lambda in Excel with C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: วิธีใช้ WRAPCOLS ใน C# – สร้างสมุด�
 url: /th/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ WRAPCOLS ใน C# – สร้าง Excel Workbook ด้วยฟังก์ชัน Wrap
 
 เคยสงสัย **how to use WRAPCOLS** เมื่อคุณทำอัตโนมัติ Excel ด้วย C# หรือไม่? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้องแปลงช่วงแนวนอนเป็นอาเรย์แนวตั้งโดยไม่ต้องเขียนโค้ดจำนวนมาก ข่าวดีคือ Aspose.Cells ทำให้เรื่องนี้ง่ายมาก
@@ -203,8 +199,3 @@ sheet["D1"].Formula = "WRAPROWS(A1:B1, 3)";
 * **Pro tip:** ห่อการสร้าง workbook ในบล็อก `using` หากคุณกำหนดเป้าหมาย .NET Core 3.1+ เพื่อให้แน่ใจว่าทรัพยากรถูกปล่อยอย่างรวดเร็ว.
 * **Watch out for:** การตั้งสูตรเดียวกันในช่วงใหญ่โดยไม่เรียก `CalculateFormula()` อาจทำให้เกิดคอขวดด้านประสิทธิภาพ. ควรประมวลผลสูตรเป็นชุดเมื่อเป็นไปได้.
 * **Tip:** หากคุณต้องการอ่านค่าที่คำนวณกลับในโค้ด, เรียก `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

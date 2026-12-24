@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rileva tipi di collegamento
 
 ## Introduzione
@@ -153,11 +147,3 @@ Puoi lavorare con tipi di documenti interni, esterni, di posta elettronica e per
 
 ### Dove posso ottenere supporto per Aspose.Cells?  
 Per supporto, consulta il forum Aspose [Qui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

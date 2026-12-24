@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bem채stra arbetsboksformatering i Excel med Aspose.Cells Java
 
 ## Introduktion
@@ -180,11 +173,3 @@ I den h채r handledningen har vi utforskat hur man anv채nder Aspose.Cells Java f�
 - **Gratis provperiod**: [Prova Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Tillf채llig licens**: [Skaffa en tillf채llig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose Support Community](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

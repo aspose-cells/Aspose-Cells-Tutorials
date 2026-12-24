@@ -30,10 +30,6 @@ title: สร้างหลายแผ่นงานใน Excel ด้วย
 url: /th/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างหลายชีตใน Excel ด้วย Java – คู่มือเต็มแบบใช้เทมเพลต
 
 เคยต้อง **สร้างหลายชีต** ในไฟล์ Excel จากแอปพลิเคชัน Java แต่ไม่แน่ใจว่าจะเริ่มต้นอย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว ไม่ว่าคุณจะกำลังสร้างเครื่องมือรายงาน, ยูทิลิตี้ส่งออกข้อมูล, หรือแค่ต้องการทำงานสเปรดชีตที่น่าเบื่อให้เป็นอัตโนมัติ การเชี่ยวชาญวิธี *export data to sheets* สามารถประหยัดเวลาหลายชั่วโมงจากการทำงานด้วยมือ
@@ -278,8 +274,3 @@ public class MultiSheetExporter {
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Export Excel Sheets to Images Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

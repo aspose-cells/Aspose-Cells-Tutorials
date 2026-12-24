@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 锁定 Excel 中的单元格
 学习如何使用 Aspose.Cells for Java 锁定 Excel 工作簿中的单元格，释放安全数据管理的潜力。本指南内容全面，涵盖从环境设置到单元格保护的所有内容。
 
@@ -161,12 +154,3 @@ A5：利用流特性并分块处理数据以有效管理内存使用情况。
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 使用 Aspose.Cells for Java 迈出数据管理之旅的下一步，立即开始实现这些强大的功能！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

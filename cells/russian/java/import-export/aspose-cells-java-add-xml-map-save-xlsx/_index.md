@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: добавление XML-карт и сохранение в формате XLSX
 
 В современном мире, где все основано на данных, эффективное управление и преобразование данных имеет решающее значение для предприятий любого размера. Независимо от того, являетесь ли вы предприятием, стремящимся оптимизировать свои операции, или разработчиком, работающим над сложными проектами по интеграции данных, овладение искусством программной обработки файлов Excel может значительно повысить производительность. Это руководство проведет вас через использование Aspose.Cells Java для добавления карт XML в рабочие книги и сохранения их в виде файлов XLSX, открывая мощные возможности обработки данных.
@@ -139,11 +132,3 @@ Workbook wb = new Workbook();
 - [Лицензия на покупку](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/java/)
 - [Информация о временной лицензии](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

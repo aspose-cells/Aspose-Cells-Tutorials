@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come trovare il nome dell'elemento radice di una mappa XML in Excel utilizzando Aspose.Cells per .NET
 
 Nell'attuale mondo basato sui dati, gestire e manipolare in modo efficiente i dati dei fogli di calcolo è fondamentale. Spesso è necessario lavorare con mappe XML all'interno di file Excel, magari per integrarle in altri sistemi o semplicemente analizzarne la struttura. Capire come estrarre dettagli specifici da queste mappe XML, come il nome dell'elemento radice, può far risparmiare tempo e migliorare i flussi di lavoro di elaborazione dei dati. Questa guida vi guiderà nell'utilizzo di Aspose.Cells per .NET per trovare il nome dell'elemento radice di una mappa XML all'interno di file Excel, un potente strumento che semplifica le attività complesse sui fogli di calcolo.
@@ -170,11 +163,3 @@ Hai imparato come trovare efficacemente il nome dell'elemento radice di una mapp
 - **Supporto**: Per assistenza, visita il [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Implementa questa soluzione nei tuoi progetti oggi stesso per sbloccare potenti funzionalità di gestione dei file Excel con Aspose.Cells per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

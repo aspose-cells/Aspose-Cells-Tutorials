@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # बल्क डेटा आयात एक्सेल
-
 
 इस व्यापक गाइड में, हम आपको शक्तिशाली Aspose.Cells for Java API का उपयोग करके Excel से बल्क डेटा आयात करने की प्रक्रिया से परिचित कराएँगे। चाहे आप एक बड़े डेटासेट के साथ काम कर रहे हों या बस अपने डेटा प्रोसेसिंग को सुव्यवस्थित करना चाहते हों, स्रोत कोड उदाहरणों के साथ यह चरण-दर-चरण ट्यूटोरियल आपको अपने लक्ष्यों को कुशलतापूर्वक प्राप्त करने में मदद करेगा।
 
@@ -101,11 +94,3 @@ Aspose.Cells for Java जटिल Excel फ़ाइलों को संभ�
 हां, कृपया लाइसेंसिंग और मूल्य निर्धारण के विवरण के लिए Aspose वेबसाइट पर लाइसेंसिंग जानकारी की समीक्षा करें।
 
 आगे की खोज करने और अपनी विशिष्ट आवश्यकताओं को पूरा करने के लिए कोड उदाहरणों को अनुकूलित करने के लिए स्वतंत्र महसूस करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

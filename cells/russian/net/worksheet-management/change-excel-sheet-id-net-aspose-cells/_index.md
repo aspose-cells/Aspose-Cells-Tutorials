@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как изменить идентификаторы листов Excel в .NET с помощью Aspose.Cells
 
 Программное управление файлами Excel имеет решающее значение в современных средах, ориентированных на данные. Изменение идентификаторов листов Excel может повысить согласованность в разных системах, что делает этот учебник необходимым для разработчиков, интегрирующих функциональность Excel в приложения или автоматизирующих отчеты. Здесь мы рассмотрим, как эффективно изменять идентификаторы листов Excel с помощью Aspose.Cells для .NET.
@@ -138,12 +131,3 @@ workbook.Save(outputDir + "outputSheetId.xlsx");
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/cells/net/)
 
 Благодаря этому всеобъемлющему руководству вы теперь сможете уверенно управлять идентификаторами листов Excel с помощью Aspose.Cells для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

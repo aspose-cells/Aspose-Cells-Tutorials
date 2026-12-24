@@ -31,10 +31,6 @@ title: Δημιουργία βιβλίου εργασίας master‑detail με
 url: /el/java/templates-reporting/create-master-detail-workbook-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία βιβλίου εργασίας master‑detail με Aspose.Cells (Java)
 
 Αν χρειάζεστε **να δημιουργήσετε βιβλίο εργασίας master‑detail** σε Java, βρίσκεστε στο σωστό μέρος. Είτε δημιουργείτε έναν πίνακα ελέγχου πωλήσεων, έναν δημιουργό τιμολογίων, ή οποιοδήποτε εργαλείο αναφοράς που απαιτεί προβολή master‑detail, αυτός ο οδηγός θα σας καθοδηγήσει σε όλη τη διαδικασία—χωρίς περιττές πληροφορίες, μόνο σταθερός, εκτελέσιμος κώδικας.
@@ -205,8 +201,3 @@ public class MasterDetailExample {
 - [Δημιουργία βιβλίου εργασίας Excel χρησιμοποιώντας Aspose.Cells σε Java: Οδηγός βήμα‑βήμα](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Κύρια διαχείριση αρχείων Excel με Aspose.Cells για Java | Οδηγός λειτουργιών βιβλίου εργασίας](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Πώς να δημιουργήσετε και να εξάγετε Excel σε HTML χρησιμοποιώντας Aspose.Cells Java | Οδηγός λειτουργιών βιβλίου εργασίας](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

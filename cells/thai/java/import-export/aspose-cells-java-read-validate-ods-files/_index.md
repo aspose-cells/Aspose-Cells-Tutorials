@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # บทช่วยสอน Java ของ Aspose.Cells: วิธีการอ่านและตรวจสอบไฟล์ ODS อย่างมีประสิทธิภาพ
 
 ในสภาพแวดล้อมทางธุรกิจที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การจัดการข้อมูลสเปรดชีตอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับการตัดสินใจและการรายงาน ไฟล์ OpenDocument Spreadsheet (ODS) อาจจัดการได้ยากหากไม่มีเครื่องมือที่เหมาะสม บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ Java เพื่ออ่านและตรวจสอบไฟล์ ODS ได้อย่างราบรื่น
@@ -192,11 +185,3 @@ if (cell.getValidation() != null) {
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose Cells ฟรี](https://releases.aspose.com/cells/java/)
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

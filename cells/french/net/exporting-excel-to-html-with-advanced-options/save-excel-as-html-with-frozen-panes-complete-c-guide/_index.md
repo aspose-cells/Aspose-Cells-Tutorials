@@ -24,10 +24,6 @@ title: Enregistrer Excel au format HTML avec des volets figés – Guide complet
 url: /fr/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer Excel en HTML – Guide complet C#
 
 Vous avez déjà eu besoin d'**enregistrer Excel en HTML** mais vous craigniez que les lignes ou colonnes figées disparaissent ? Vous n'êtes pas seul. Dans ce guide, nous allons parcourir **comment exporter Excel en HTML** tout en préservant ces panneaux de gel pratiques, en utilisant la populaire bibliothèque Aspose.Cells pour .NET.
@@ -246,8 +242,3 @@ class FullExportDemo
 ```
 
 Exécutez le programme (`dotnet run`) et vous obtiendrez
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

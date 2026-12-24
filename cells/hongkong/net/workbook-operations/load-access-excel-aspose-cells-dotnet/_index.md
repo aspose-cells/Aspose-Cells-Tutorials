@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 載入和存取 Excel 工作簿：完整指南
 
 在當今數據驅動的世界中，高效管理和處理 Excel 文件對於企業和開發人員都至關重要。如果您希望在 .NET 應用程式中自動載入並存取 Excel 工作簿，本指南將引導您使用 **Aspose.Cells for .NET** 來實現這一目標。您將學習如何從目錄載入 Excel 工作簿、存取其工作表以及擷取唯一識別碼。
@@ -161,11 +154,3 @@ Console.WriteLine("Unique Id： " + worksheet.UniqueId);
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 遵循本指南，您就能順利掌握資料處理專案中的 Aspose.Cells for .NET。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

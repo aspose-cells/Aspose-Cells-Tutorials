@@ -24,10 +24,6 @@ title: Tabelle in CSV exportieren in C# – Vollständige Anleitung
 url: /de/net/csv-file-handling/export-table-to-csv-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabelle nach CSV exportieren – Vollständiger Programmierleitfaden
 
 Haben Sie schon einmal **eine Tabelle nach CSV exportieren** müssen, wussten aber nicht, welche Optionen Sie setzen müssen? Sie sind nicht allein. In vielen realen Anwendungen ziehen Sie Daten aus einer strukturierten Tabelle und übergeben sie an ein anderes System, das nur reine Text‑CSV‑Dateien versteht.
@@ -209,8 +205,3 @@ Dieses Snippet zeigt den kompletten Rundweg: Excel → CSV → Excel, was für V
 | **Dateipfad nicht beschreibbar** | `UnauthorizedAccessException` wird geworfen. | Prüfen Sie, ob das Zielverzeichnis existiert und der Prozess Schreibrechte hat. |
 
 > **Denken Sie daran:** Der **Export‑Tabelle‑nach‑CSV**‑Vorgang ist I/O‑bound, nicht CPU‑bound.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

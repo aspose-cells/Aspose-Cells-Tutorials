@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ Excel पंक्ति विलोपन में महारत हासिल करना: एक व्यापक गाइड
 
 ## परिचय
@@ -180,11 +173,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 यह मार्गदर्शिका Java के लिए Aspose.Cells का उपयोग करके Excel में पंक्तियों को हटाने की संपूर्ण समझ प्रदान करती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: Criar arquivo FlatOPC a partir de uma pasta de trabalho do Excel – Guia
 url: /pt/java/excel-import-export/create-flatopc-file-from-excel-workbook-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Arquivo FlatOPC a partir de uma Pasta de Trabalho Excel – Tutorial Completo
 
 Já se perguntou como **criar um arquivo FlatOPC** diretamente a partir de uma pasta de trabalho Excel sem mexer manualmente com XML? Você não está sozinho. Em muitos cenários corporativos você precisa de uma representação flat OPC para controle de versão ou diff automatizado, e fazer isso manualmente é um incômodo.
@@ -307,8 +303,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como Criar e Salvar uma Pasta de Trabalho Excel como SVG usando Aspose.Cells para Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Como Criar e Salvar uma Pasta de Trabalho Excel como ODS Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Criar e Salvar Pasta de Trabalho Excel como PDF em ASP.NET Usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

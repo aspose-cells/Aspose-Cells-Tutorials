@@ -36,10 +36,6 @@ title: Exportar células selecionadas para CSV em Java – guia completo
 url: /pt/java/excel-import-export/export-selected-cells-to-csv-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar células selecionadas para CSV em Java – guia completo
 
 Se você precisa **exportar células selecionadas para CSV** de uma pasta de trabalho do Excel, este tutorial mostra uma solução pronta‑para‑usar. Ao final do guia você será capaz de **exportar intervalo do Excel para CSV** com precisão de dígitos personalizada, tornando a saída limpa para o processamento posterior.
@@ -199,8 +195,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Exportar Excel para CSV com linhas em branco usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Exportar Excel CSV linhas em branco Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Como exportar propriedades personalizadas do Excel para PDF usando Aspose.Cells para Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: บันทึก docx เป็น txt – แปลง Word เป็�
 url: /th/net/conversion-and-rendering/save-docx-as-txt-convert-word-to-txt-easily-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก docx เป็น txt – คู่มือเต็มสำหรับแปลง Word เป็น txt ด้วย C#
 
 เคยต้องการ **save docx as txt** แต่ไม่แน่ใจว่าจะใช้ API call ไหนไหม? คุณไม่ได้เป็นคนเดียว ในหลายโครงการเราต้องแปลงเอกสาร Word ที่มีรูปแบบเต็มเป็นไฟล์ plain‑text เพื่อการทำดัชนี, การบันทึก, หรือการแสดงผลอย่างง่าย และการทำอย่างถูกต้องจะช่วยประหยัดเวลาและหลีกเลี่ยงปัญหา  
@@ -226,8 +222,3 @@ class Program
 ไม่ว่าคุณจะต้องการการจัดรูปแบบตัวเลขแบบ scientific, การสนับสนุน Unicode, หรือการประมวลผลเป็นชุด รูปแบบข้างต้นครอบคลุมกรณีที่พบบ่อยที่สุด ต่อไปคุณอาจสำรวจการแปลงเป็นรูปแบบ plain‑text อื่น ๆ (เช่น CSV) หรือผสานตรรกะนี้เข้าไปในเว็บ API ที่ให้บริการเวอร์ชันข้อความของไฟล์ DOCX ที่อัปโหลด  
 
 มีเคล็ดลับหรือประสบการณ์ที่อยากแชร์ไหม? บางทีคุณอาจเจอฟีเจอร์ Word ที่แปลเป็น txt ไม่ราบรื่น—แสดงความคิดเห็นด้านล่าง แล้วเรามาช่วยกันแก้ไขกันเถอะ. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Hoe een werkmap opnieuw te berekenen in Python – Gids voor Excel‑auto
 url: /nl/python/formulas-and-functions/how-to-recalculate-workbook-in-python-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Workbook opnieuw te berekenen in Python – Excel Automatiseringsgids
 
 Heb je je ooit afgevraagd **how to recalculate workbook** nadat je een formule in een blad hebt geplaatst? Je bent niet de enige. In veel real‑world projecten duw je data vanuit Python, strooi je een chique MAP/LAMBDA‑combinatie in Excel, en sta je dan naar een verouderd blad te staren omdat de engine de berekeningsengine nooit heeft uitgevoerd.  
@@ -218,8 +214,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

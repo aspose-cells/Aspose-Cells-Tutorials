@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การนำตัวเลือก Fit to Pages ไปใช้งานในเวิร์กชีต
 
 ## การแนะนำ
@@ -86,12 +80,3 @@ Aspose.Cells คือไลบรารี .NET สำหรับจัดก�
 แน่นอน! คุณสามารถค้นหาตัวเลือกการซื้อได้ [ที่นี่](https://purchase-aspose.com/buy).
 ### ฉันควรทำอย่างไรหากพบปัญหาขณะใช้ Aspose.Cells?
 หากคุณต้องการความช่วยเหลือ คุณสามารถโพสต์คำถามของคุณได้ที่ Aspose [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

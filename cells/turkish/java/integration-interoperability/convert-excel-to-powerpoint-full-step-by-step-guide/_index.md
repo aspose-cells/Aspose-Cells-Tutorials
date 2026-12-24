@@ -66,10 +66,6 @@ title: Excel'i PowerPoint'e Dönüştür – Tam Adım Adım Kılavuz
 url: /tr/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i PowerPoint'e Dönüştür – Tam Adım‑Adım Kılavuz
 
 Her zaman **Excel'i PowerPoint'e dönüştür**menin, her grafiği manuel olarak kopyalamadan nasıl yapılacağını merak ettiniz mi? Tek başınıza değilsiniz—raporlama panoları veya otomatik sunum hatları oluşturan geliştiriciler bu sorunu sık sık yaşar. İyi haber şu ki, birkaç satır Java kodu sizin için bu işi halledebilir ve bir bütün çalışma kitabını saniyeler içinde şık bir PPTX dosyasına dönüştürebilir.
@@ -249,17 +245,10 @@ Bir sonraki meydan okumaya hazır mısınız? Bu dönüşümü **Aspose.Slides**
 
 Bu kılavuzu faydalı bulduysanız GitHub’da yıldız verin, bir meslektaşınızla paylaşın ya da kendi varyasyonlarınızı aşağıya yorum olarak bırakın. Mutlu kodlamalar!
 
-
 ## Sonra Ne Öğrenmelisiniz?
-
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan kaynaklardır. Her biri, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells in Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [Export Excel Charts to PDF Using Aspose.Cells for Java&#58; Custom Page Sizes Guide](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

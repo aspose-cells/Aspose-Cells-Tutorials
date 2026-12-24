@@ -61,10 +61,6 @@ title: 创建新Excel工作簿 – Unicode 与 XPS 导出指南
 url: /zh/net/xps-and-pdf-operations/create-new-excel-workbook-unicode-xps-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建新的 Excel 工作簿 – Unicode 与 XPS 导出指南
 
 是否曾想过如何 **create new excel workbook**（创建新的 Excel 工作簿），能够处理花哨字符并且仍然可以导出为 XPS 文件？你并不是唯一的。许多开发者在需要将 Unicode 字形——比如带有变体选择器的日文汉字——存入 Excel 单元格后，再将其作为高保真 XPS 文档导出时，常常碰壁。  
@@ -239,14 +235,8 @@ A: 影响很小。Aspose.Cells 高效处理字符串，但如果处理数百万�
 
 ![XPS 输出截图，显示特殊 Unicode 字符 – 创建新的 Excel 工作簿](/images/xps-unicode-output.png)
 
-
 ## 接下来你可以学习什么？
 
 - [如何使用 Aspose.Cells Java 创建并导出 Excel 为 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [在 ASP.NET 中使用 Aspose.Cells 创建并保存 Excel 工作簿为 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [使用 Aspose.Cells for Java 将 Excel 工作簿导出为图像：一步步指南](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

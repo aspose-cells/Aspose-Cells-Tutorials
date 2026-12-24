@@ -53,12 +53,6 @@ url: /ko/java/automation-batch-processing/excel-automation-aspose-cells-java-mas
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java로 Excel 워크북 만들기 – 전체 가이드
 
 ## 소개
@@ -243,12 +237,3 @@ A: 임시 평가 라이선스, 영구 라이선스, 구독 기반 모델 중 선
 - [Aspose.Cells Java로 워크북 셀 조작 마스터: Excel 자동화 완전 가이드](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)  
 - [Aspose.Cells Java로 Excel 워크북 스타일링 마스터: 개발자를 위한 종합 가이드](/cells/java/formatting/excel-workbook-styling-aspose-cells-java/)  
 - [Aspose.Cells Java용 Excel 자동화 및 배치 처리 튜토리얼](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

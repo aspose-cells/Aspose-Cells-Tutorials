@@ -24,10 +24,6 @@ title: 'Πώς να χρησιμοποιήσετε το WRAPCOLS: Δημιουρ
 url: /el/net/row-and-column-management/how-to-use-wrapcols-create-a-two-column-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε το WRAPCOLS: Δημιουργία Διάταξης Δύο Στηλών σε C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το WRAPCOLS** όταν χρειάζεστε μια γρήγορη προβολή δύο στηλών μέσα σε ένα φύλλο εργασίας τύπου Excel; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν προσπαθούν να χωρίσουν μια παραγόμενη λίστα σε τακτικές στήλες χωρίς να γράψουν βρόχο για κάθε κελί. Τα καλά νέα; Με τη συνάρτηση `WRAPCOLS` μπορείτε να τοποθετήσετε μια μοναδική φόρμουλα στο `A1` και να αφήσετε το Excel (ή μια συμβατή μηχανή) να κάνει το σκληρό έργο.
@@ -231,8 +227,3 @@ namespace WrapColsDemo
 - **Εξαγωγή σε CSV** μετά την κατασκευή της διάταξης, για επεξεργασία downstream.
 
 Δοκιμάστε το, τροποποιήστε τον αριθμό των στηλών και δείτε πόσο γρήγορα μπορείτε να δημιουργήσετε πρωτότυπα σύνθετων λογιστικών φύλλων. Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

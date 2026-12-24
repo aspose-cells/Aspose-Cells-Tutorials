@@ -14,12 +14,6 @@ url: /pt/java/charts-graphs/aspose-cells-java-excel-workbook-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automação de Excel Java: Crie Pastas de Trabalho e Gráficos usando Aspose
 
 ## Introdução
@@ -235,11 +229,3 @@ A: Sim – você pode criar ou preservar macros VBA em pastas de trabalho XLSM.
 **Última atualização:** 2026-04-11  
 **Testado com:** Aspose.Cells 25.3 (Java)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

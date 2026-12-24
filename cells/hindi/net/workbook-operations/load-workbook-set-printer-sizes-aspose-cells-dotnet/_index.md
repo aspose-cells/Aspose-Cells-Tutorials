@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel वर्कबुक कैसे लोड करें और प्रिंटर आकार कैसे सेट करें
 ## परिचय
 क्या आप एक्सेल डेटा से रिपोर्ट बनाना चाहते हैं और उन्हें सीधे अपने .NET एप्लीकेशन के भीतर विशिष्ट प्रिंटिंग आवश्यकताओं के लिए कस्टमाइज़ करना चाहते हैं? यह व्यापक गाइड आपको शक्तिशाली का उपयोग करने में मार्गदर्शन करेगी **.NET के लिए Aspose.Cells** लाइब्रेरी। आप सीखेंगे कि मेमोरी स्ट्रीम से वर्कबुक कैसे लोड करें, कस्टम प्रिंटर आकार जैसे A3 या A5 सेट करें, और उन्हें PDF प्रारूप में निर्यात करें - यह सब आपके विकास वातावरण को छोड़े बिना।
@@ -141,11 +134,3 @@ Aspose.Cells की क्षमताओं को और अधिक जा�
 - **सहयता मंच:** [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/cells/9)
 
 इस गाइड का पालन करके, आप अपने .NET अनुप्रयोगों में अनुकूलित सेटिंग्स के साथ एक्सेल डेटा को कुशलतापूर्वक प्रबंधित और प्रिंट करने के लिए Aspose.Cells की शक्ति का उपयोग कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

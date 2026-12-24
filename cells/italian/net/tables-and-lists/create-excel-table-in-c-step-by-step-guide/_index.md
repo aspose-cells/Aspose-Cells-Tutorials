@@ -24,10 +24,6 @@ title: Crea una tabella Excel in C# – Guida passo‑passo
 url: /it/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea una tabella Excel in C# – Guida passo‑passo
 
 Hai mai avuto bisogno di **create Excel table** programmaticamente usando C#? Creare una tabella Excel può essere un gioco da ragazzi quando conosci i passaggi giusti. In questo tutorial percorreremo un esempio completo e eseguibile che mostra **how to add table**, **define table range**, **hide table header**, e persino **disable table filter** – tutto senza uscire dal tuo IDE.
@@ -228,8 +224,3 @@ Abbiamo appena coperto tutto ciò di cui hai bisogno per **create Excel table** 
 Successivamente, potresti esplorare **how to add table** con dati dinamici, applicare stili personalizzati, o esportare lo stesso workbook in PDF. Ognuno di questi argomenti si basa sulla base che hai appena appreso, quindi sentiti libero di sperimentare e adattare lo snippet ai tuoi progetti.
 
 Hai un trucco da condividere? Lascia un commento qui sotto, e buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 将 Excel 渲染为 PDF 时忽略错误
 
 ## 介绍
@@ -175,11 +168,3 @@ wb.Save(outputDir + "outputErrorExcel2Pdf.pdf", opts);
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 按照本指南操作，您现在应该能够轻松地在项目中使用 Aspose.Cells for .NET 来优雅地处理 Excel 到 PDF 的转换。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

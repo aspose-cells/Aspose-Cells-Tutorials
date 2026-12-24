@@ -31,10 +31,6 @@ title: JavaでExcelの範囲を拡張する方法
 url: /ja/java/range-management/how-to-expand-range-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでExcelの範囲を拡張する方法
 
 JavaからExcelのワークシートで **範囲を拡張する方法** が必要な場合、このガイドは完全で実行可能なソリューションを提供します。IDEを離れることなく、Excel計算の自動化、JavaでExcelファイルの読み取り、そして `EXPAND` 関数の適用方法が分かります。
@@ -176,8 +172,3 @@ Javaで `EXPAND` 関数を使用し、ワークブックを読み込み、再計
 
 - [Java Excel処理でexpand関数を使用する方法](/cells/english/java/range-management/how-to-use-expand-function-in-java-excel-processing/)
 - [JavaでExpandを使用する – 完全なExcelガイド](/cells/english/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

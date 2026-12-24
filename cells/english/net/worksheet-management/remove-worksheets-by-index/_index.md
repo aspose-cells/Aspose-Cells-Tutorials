@@ -7,12 +7,6 @@ weight: 14
 url: /net/worksheet-management/remove-worksheets-by-index/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Worksheets by Index using Aspose.Cells
 
 ## Introduction
@@ -87,12 +81,3 @@ No, once a worksheet is removed, it’s permanently deleted from that workbook i
 Yes, Aspose.Cells can handle multiple file formats, including XLSX, CSV, and PDF.
 ### How do I get a temporary license for Aspose.Cells?  
 You can get a [temporary license](https://purchase.aspose.com/temporary-license/) for evaluation, which provides full functionality for a limited time.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

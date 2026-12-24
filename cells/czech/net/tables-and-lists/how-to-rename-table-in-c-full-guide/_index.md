@@ -47,10 +47,6 @@ title: Jak přejmenovat tabulku v C# – kompletní průvodce
 url: /cs/net/tables-and-lists/how-to-rename-table-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přejmenovat tabulku v C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak přejmenovat tabulku** v dokumentu Word při psaní automatizačního kódu v C#? Nejste jediní — vývojáři často narazí na situaci, kdy tabulka už má přiřazený název a API vyhodí výjimku. V tomto tutoriálu si ukážeme čistý, obranný způsob, jak tuto tabulku přejmenovat, **bezpečně nastavit název tabulky c#** a dokonce **při kolizi přiřadit jedinečný název tabulce**.
@@ -298,8 +294,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak sloučit a přejmenovat listy v Excelu pomocí Aspose.Cells pro .NET: krok za krokem](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Jak odstranit listy v Excelu podle názvu pomocí Aspose.Cells v .NET pro efektivní správu souborů](/cells/english/net/worksheet-management/remove-excel-worksheets-name-aspose-cells-dotnet/)
 - [Jak přizpůsobit název záložky jednoho listu v HTML pomocí Aspose.Cells pro .NET](/cells/english/net/worksheet-management/set-single-sheet-tab-name-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

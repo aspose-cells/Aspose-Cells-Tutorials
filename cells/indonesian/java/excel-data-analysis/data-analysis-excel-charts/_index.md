@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafik Excel Analisis Data
-
 
 ## Bevezetés
 
@@ -121,11 +114,3 @@ Aspose.Cells untuk Java mendukung berbagai jenis bagan, termasuk bagan batang, b
 ### Di mana saya dapat menemukan lebih banyak sumber daya dan tutorial tentang Aspose.Cells untuk Java?
 
 Untuk sumber daya dan tutorial lebih lanjut tentang Aspose.Cells untuk Java, kunjungi dokumentasi di [itt](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Steigern Sie die Excel-Leistung mit Aspose.Cells für .NET
 
 ## Einführung
@@ -150,12 +143,3 @@ Entdecken Sie mehr über die Möglichkeiten von Aspose.Cells, indem Sie in die u
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Entdecken Sie noch heute Aspose.Cells und revolutionieren Sie die Handhabung Ihrer Excel-Dateien in .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

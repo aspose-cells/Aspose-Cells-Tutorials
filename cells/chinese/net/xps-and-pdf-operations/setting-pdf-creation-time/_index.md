@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中设置 PDF 创建时间
 
 ## 介绍
@@ -82,11 +76,3 @@ Aspose.Cells 是一个强大的 .NET 库，允许开发人员创建、操作和�
 是的，您可以循环遍历文件列表并对每个文件应用相同的转换过程。
 ### 我可以在哪里获得 Aspose.Cells 的支持？
 您可以从 Aspose 社区获得支持 [支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Oldaltörések törlése Excelben az Aspose.Cells for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -149,11 +142,3 @@ Javasoljuk, hogy próbáld ki ezt a megoldást, és fedezd fel az Aspose.Cells k
 - **Támogatási fórum:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Az Aspose.Cells for .NET kihasználásával javíthatja Excel fájlkezelését és biztosíthatja a zökkenőmentes adatmegjelenítést projektjeiben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

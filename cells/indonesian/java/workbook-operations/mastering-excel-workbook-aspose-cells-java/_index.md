@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat dan Menata Buku Kerja Excel di Java dengan Aspose.Cells
 
 ## Bevezetés
@@ -254,12 +247,3 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mendalami fitur yang lebih ca
 - Kata kunci utama: "Aspose.Cells Java"
 - Kata kunci sekunder 1: "Pembuatan buku kerja Excel"
 - Kata kunci sekunder 2: "menata sel Excel dengan Java"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel megjelenítési tartományok elsajátítása Java-ban az Aspose.Cells használatával
 
 ## Bevezetés
@@ -198,11 +191,3 @@ További felfedezéshez érdemes lehet az Aspose.Cells fejlettebb funkcióinak m
 
 **4. kérdés: Mi van, ha az adatkészletem túl nagy a JVM memóriájához képest?**
 - Fontolja meg olyan technikák használatát, mint az adatok streamelése vagy a kód optimalizálása.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

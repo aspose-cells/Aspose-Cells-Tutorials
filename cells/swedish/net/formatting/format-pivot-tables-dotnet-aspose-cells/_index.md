@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra formatering av pivottabeller i .NET med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -161,12 +154,3 @@ Redo att omsätta detta i praktiken? Testa det och se hur det kan förvandla din
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att utnyttja Aspose.Cells kan du ta din .NET-applikations Excel-manipulationsfunktioner till nästa nivå. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートの改ページプレビュー
 
 ## 導入
@@ -47,7 +41,6 @@ using Aspose.Cells;
 ### 新しいC#ファイルを作成する
 
 Visual StudioまたはIDEを開き、まだ作成していない場合は新しいC#ファイルを作成してください。ここに実装コードを記述します。
-
 
 それでは、Excel ファイルで改ページプレビューを有効にするコードを段階的に説明してみましょう。
 
@@ -135,11 +128,3 @@ Aspose.Cells は、Microsoft Excel をインストールしなくても開発者
 
 ### 複数のワークシートに改ページプレビューを適用できますか?
 はい、ワークブックのワークシートをループし、各ワークシートに同じプロパティを個別に適用できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells'i Yönetin: Stil ve Pivot Tablo Özelleştirmesi
 ## giriiş
 Java kullanarak Excel elektronik tablolarındaki verilerle çalışırken, pivot tabloları biçimlendirmek ve özelleştirmek raporlarınızı sıradan olmaktan görsel olarak ilgi çekici hale getirebilir. Bu kılavuz, özel stiller oluşturmak ve bunları pivot tablolara uygulamak, okunabilirliği ve profesyonel görünümü geliştirmek için Aspose.Cells for Java'yı nasıl kullanacağınızı gösterecektir.
@@ -177,11 +170,3 @@ Bu kılavuzu takip ederek, Aspose.Cells for Java kullanarak Excel raporlarınız
 ## Kaynaklar
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/java/)
 - [Java için Aspose.Cells'i indirin](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

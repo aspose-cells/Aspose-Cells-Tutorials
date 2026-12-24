@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αντιγραφή ονομασμένων περιοχών σε C# χρησιμοποιώντας το Aspose.Cells: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -167,12 +160,3 @@ A5: Υλοποιήστε μπλοκ try-catch γύρω από τον κώδικ�
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Κοινότητας Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Cells και μεταμορφώστε τον τρόπο που διαχειρίζεστε δεδομένα Excel σε εφαρμογές .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

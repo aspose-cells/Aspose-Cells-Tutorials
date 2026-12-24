@@ -13,12 +13,6 @@ url: /zh-hant/java/charts-graphs/aspose-cells-java-excel-workbook-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Automation Java：使用 Aspose 建立活頁簿與圖表
 
 ## 介紹
@@ -234,11 +228,3 @@ A: 支援 – 您可以在 XLSM 活頁簿中建立或保留 VBA 巨集。
 **最後更新：** 2026-04-11  
 **測試環境：** Aspose.Cells 25.3 (Java)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

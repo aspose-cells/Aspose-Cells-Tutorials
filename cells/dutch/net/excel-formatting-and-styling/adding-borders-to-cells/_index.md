@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Randen toevoegen aan cellen in Excel
 
 ## Invoering
@@ -118,11 +112,3 @@ Voor ondersteuning kunt u terecht op Aspose.Cells [ondersteuningsforum](https://
 Ja, u kunt een tijdelijke vergunning aanvragen [hier](https://purchase.aspose.com/temporary-license/).
 ### Kan ik met Aspose.Cells meer dan alleen randen aanpassen?
 Absoluut! Je kunt celkleuren, lettertypen, formules en nog veel meer wijzigen. De mogelijkheden zijn eindeloos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

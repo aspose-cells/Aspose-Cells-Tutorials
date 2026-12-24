@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření mezisoučtů v Excelu
 
 ## Zavedení
@@ -90,11 +84,3 @@ Rozhodně! Aspose.Cells vám umožňuje provádět různé operace v Excelu, jak
 Můžeš [vyzkoušejte bezplatnou zkušební verzi](https://releases.aspose.com/) z Aspose.Cells, abyste si před rozhodnutím o koupi prohlédli jeho funkce.
 ### Jaké možnosti podpory jsou k dispozici?
 V případě jakýchkoli problémů můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) získat pomoc a sdílet poznatky s komunitou uživatelů a vývojářů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

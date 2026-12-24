@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ordinare i dati in una colonna con l'elenco di ordinamento personalizzato in Excel
 
 ## Introduzione
@@ -144,11 +138,3 @@ Assolutamente sì! Puoi acquistare una licenza temporanea se vuoi provare tutte 
 
 ### Posso scaricare esempi o documentazione per Aspose.Cells?
 Sì! Aspose fornisce un'ampia documentazione e progetti di esempio che possono essere di grande aiuto. Dai un'occhiata a [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

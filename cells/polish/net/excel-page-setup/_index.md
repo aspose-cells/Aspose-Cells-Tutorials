@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawienia strony w programie Excel
 
 ## Wstęp
@@ -60,7 +54,6 @@ Prawidłowe formatowanie dokumentów Excela może często stanowić różnicę m
 
 Mając tak wiele samouczków na wyciągnięcie ręki, opanowanie Aspose.Cells dla .NET nie musi być zniechęcającym zadaniem. Każdy przewodnik został zaprojektowany tak, aby zapewnić przejrzystość i praktyczne rozwiązania, które poprawią Twoje umiejętności zarządzania arkuszami kalkulacyjnymi. Od ustawień drukowania po wymiary stron, każdy samouczek przybliża Cię do stania się profesjonalistą w programie Excel. Czy jesteś gotowy, aby nadać swoim arkuszom kalkulacyjnym ulepszenie, na jakie zasługują? Zacznij eksplorować nasze samouczki już dziś i uwolnij potencjał zarządzania danymi! 
 
-
 ## Samouczki 
 | Tytuł | Opis |
 | --- | --- |
@@ -82,11 +75,3 @@ Mając tak wiele samouczków na wyciągnięcie ręki, opanowanie Aspose.Cells dl
 | [Ustaw jakość wydruku w programie Excel](./set-excel-print-quality/) Dowiedz się, jak ustawić jakość wydruku w programie Excel za pomocą Aspose.Cells dla .NET dzięki naszemu przewodnikowi krok po kroku. Proste techniki kodowania dla lepszych wyników drukowania. |  
 | [Ustaw tytuł wydruku w programie Excel](./set-excel-print-title/) | Naucz się efektywnie ustawiać tytuły wydruków w programie Excel za pomocą Aspose.Cells dla platformy .NET. Usprawnij proces drukowania dzięki naszemu przewodnikowi krok po kroku. |  
 | [Ustaw współczynnik skalowania programu Excel](./set-excel-scaling-factor/) | Naucz się łatwo manipulować plikami Excela i dostosowywać współczynnik skalowania przy użyciu Aspose.Cells dla .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

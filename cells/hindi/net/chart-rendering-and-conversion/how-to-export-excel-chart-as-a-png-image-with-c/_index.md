@@ -35,10 +35,6 @@ title: C# के साथ Excel चार्ट को PNG इमेज के 
 url: /hi/net/chart-rendering-and-conversion/how-to-export-excel-chart-as-a-png-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel चार्ट को PNG इमेज के रूप में C# के साथ एक्सपोर्ट कैसे करें
 
 यदि आपको **how to export Excel chart** को एक पोर्टेबल इमेज में बदलने की आवश्यकता है, तो यह गाइड एक पूर्ण, तैयार‑चलाने योग्य समाधान दिखाता है। Aspose.Cells का उपयोग करके आप केवल तीन पंक्तियों के कोड से **save Excel chart image** को PNG फ़ॉर्मेट में सहेज सकते हैं, और ट्यूटोरियल यह भी समझाता है कि कैसे **set image format png** और **save Excel picture file** को सुरक्षित रूप से किया जाए।
@@ -207,8 +203,3 @@ using (var ms = new MemoryStream())
 - [Aspose.Cells .NET का उपयोग करके Excel पाई चार्ट को इमेज में बदलें: चरण‑दर‑चरण गाइड](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
 - [चार्ट को PNG के रूप में एक्सपोर्ट करें – Aspose.Cells के साथ Excel को HTML में बदलने का पूर्ण गाइड](/cells/english/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
 - [Aspose.Cells .NET का उपयोग करके Excel सेल्स को इमेज में एक्सपोर्ट करें: चरण‑दर‑चरण गाइड](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

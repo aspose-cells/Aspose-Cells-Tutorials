@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aantal cellen in werkblad tellen
 
 ## Invoering
@@ -83,12 +77,3 @@ U kunt gebruik maken van de `CountLarge` eigenschap voor werkmappen met een celt
 U kunt meer ontdekken op de [Aspose-documentatiepagina](https://reference.aspose.com/cells/net/).
 ### Hoe krijg ik ondersteuning voor Aspose.Cells?
 U kunt hulp vinden op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

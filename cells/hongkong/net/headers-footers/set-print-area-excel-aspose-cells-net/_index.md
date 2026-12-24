@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 Excel 中設定列印區域
 
 ## 介紹
@@ -153,11 +146,3 @@ Aspose.Cells .NET 提供各種場景的多功能功能：
 - **支援論壇：** [Aspose 支援](https://forum.aspose.com/c/cells/9)
 
 透過利用 Aspose.Cells for .NET，您可以有效地管理 Excel 工作簿中的列印區域並增強文件處理工作流程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

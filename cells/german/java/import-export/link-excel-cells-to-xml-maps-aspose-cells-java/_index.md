@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So verknüpfen Sie Excel-Zellen mit XML-Maps mithilfe von Aspose.Cells Java
 
 ## Einführung
@@ -156,11 +149,3 @@ A5: Ja, nach dem Kauf einer Lizenz. Die kostenlose Testversion ermöglicht eine 
 - **Kostenlose Testversion:** [Laden Sie die kostenlose Version herunter](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz:** [Holen Sie sich Ihre temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

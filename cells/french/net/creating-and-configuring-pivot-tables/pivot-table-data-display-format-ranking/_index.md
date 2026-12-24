@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Classement des formats d'affichage des données du tableau croisé dynamique dans .NET
 
 ## Introduction
@@ -107,11 +101,3 @@ Oui, Aspose.Cells fournit des fonctionnalités robustes pour créer et gérer de
 Vous pouvez vous référer au document complet [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/) pour des conseils détaillés et des références API.
 ### Que faire si je rencontre des problèmes ?
 Si vous rencontrez des problèmes, n'hésitez pas à contacter la communauté et à nous soutenir sur le [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Komentar dengan Gambar di Excel
 
 ## Bevezetés
@@ -118,11 +112,3 @@ Aspose.Cells menawarkan uji coba gratis, tetapi untuk fungsionalitas penuh, Anda
 Ya, Anda dapat menyesuaikan font, ukuran, dan warna teks komentar, dan Anda juga dapat mengubah bentuk dan ukuran komentar itu sendiri.
 ### Hol találok további dokumentációt az Aspose.Cells-ről?
 Anda dapat menemukan dokumentasi lengkap di Aspose.Cells [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

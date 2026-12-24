@@ -47,10 +47,6 @@ title: Πώς να διαβάσετε ημερομηνίες Excel από κελ
 url: /el/java/cell-operations/get-datetime-from-cell-in-java-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να διαβάσετε ημερομηνίες Excel από κελιά σε Java χρησιμοποιώντας το Aspose.Cells
 
 Αν χρειάζεστε **πώς να διαβάσετε Excel** τιμές που αποθηκεύονται ως συμβολοσειρές ιαπωνικής εποχής, βρίσκεστε στο σωστό μέρος. Πολλά παλιά βιβλία εργασίας περιέχουν ημερομηνίες όπως “Reiwa 3/04/01”, και η εξαγωγή ενός κατάλληλου `java.time.LocalDateTime` μπορεί να μοιάζει με αποκρυπτογράφηση κώδικα. Το Aspose.Cells for Java καταλαβαίνει αυτές τις σημειώσεις εποχής, και επίσης σας επιτρέπει να **γράψετε τιμή σε excel** κελιά χωρίς να χάσετε τη μορφοποίηση. Σε αυτόν τον οδηγό θα βρείτε μια πλήρη, βήμα‑βήμα περιήγηση που μπορείτε να επικολλήσετε σε οποιοδήποτε έργο Maven σήμερα.
@@ -268,11 +264,3 @@ settings.setUseJapaneseEraCalendar(false);
 - [απόδοση aspose cells: Ανάκτηση δεδομένων κελιών Excel με Java](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [Αλλαγή του συστήματος ημερομηνιών 1904 στο Excel με Aspose.Cells for Java](/cells/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [Κατακτήστε τη διαχείριση αρχείων Java με Aspose.Cells: Ανάγνωση, γραφή & επεξεργασία δεδομένων αποδοτικά](/cells/java/workbook-operations/java-file-handling-aspose-cells-read-write-process/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

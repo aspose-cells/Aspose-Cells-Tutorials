@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Agregar y personalizar formas ovaladas en Excel con Aspose.Cells Java
 
 ## Introducción
@@ -179,11 +172,3 @@ A: Revise los patrones de uso de memoria y optimice su código para gestionar gr
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía, ya puedes mejorar tus hojas de cálculo de Excel con formas personalizadas usando Aspose.Cells para Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

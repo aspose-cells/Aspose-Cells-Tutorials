@@ -7,12 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-opmaakmethoden en -opties
 
 ## Invoering 
@@ -26,11 +20,3 @@ Een van de meest opvallende tools is de kopieermethode, die fantastisch is voor 
 ## Zelfstudies over Excel-opmaakmethoden en -opties
 ### [De kopieermethode programmatisch gebruiken in Excel](./using-copy-method/)
 Leer hoe u de kopieermethode in Aspose.Cells voor .NET gebruikt om Excel-bestanden efficiënt te bewerken. Inclusief stapsgewijze handleiding.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

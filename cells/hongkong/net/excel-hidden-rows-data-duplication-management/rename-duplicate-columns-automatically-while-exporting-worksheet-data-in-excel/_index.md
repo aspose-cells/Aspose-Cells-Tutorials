@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 匯出 Excel 資料時自動重新命名重複列
 
 ## 介紹
@@ -105,11 +99,3 @@ Aspose 提供免費試用版，您可以訪問 [這裡](https://releases.aspose.
 Aspose 社群論壇是故障排除和建議的絕佳資源： [Aspose 支援](https://forum。aspose.com/c/cells/9).
 ### Aspose.Cells 有臨時許可證嗎？
 是的！您可以申請臨時駕照 [這裡](https://purchase.aspose.com/temporary-license/) 不受限制地試用所有功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

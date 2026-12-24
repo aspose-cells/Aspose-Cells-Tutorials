@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells Java : styliser des feuilles Excel et ajouter des boutons radio
 
 ## Introduction
@@ -200,11 +193,3 @@ Dans ce tutoriel, nous avons découvert comment créer et styliser une feuille d
 
 ## Ressources
 - **Documentation**: Des guides complets et des références API sont disponibles à l'adresse [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

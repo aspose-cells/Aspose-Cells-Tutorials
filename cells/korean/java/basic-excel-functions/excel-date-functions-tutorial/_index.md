@@ -71,12 +71,6 @@ url: /ko/java/basic-excel-functions/excel-date-functions-tutorial/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 날짜 함수 튜토리얼
 
 이 포괄적인 튜토리얼에서는 **calculate date difference java**가 주요 주제입니다. Aspose.Cells for Java를 사용하여 Excel 날짜 함수를 활용하는 방법을 단계별로 살펴보겠습니다. 날짜 생성, 현재 날짜 가져오기, 차이 계산, 월 말일 찾기 등을 다룹니다. 보고 엔진을 다듬거나 스프레드시트를 자동화하든, 이러한 기술은 시간 절약과 오류 감소에 도움이 됩니다. 바로 시작해 보겠습니다!
@@ -262,20 +256,11 @@ A: 모든 기능은 **Aspose.Cells 23.9** 이후부터 제공되며, 최신 릴�
 **작성자:** Aspose  
 **관련 리소스:** API Reference [here](https://reference.aspose.com/cells/java/) | Download Free Trial [here](https://releases.aspose.com/cells/java/)
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Cells Java를 사용하여 Excel의 1904 날짜 시스템 마스터하기 - 효과적인 셀 작업](/cells/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [Excel에서 데이터 프레젠테이션 마스터하기: 숫자 및 사용자 정의 날짜 서식 - Aspose.Cells for Java](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Aspose.Cells Java용 Excel 수식 및 함수 튜토리얼](/cells/java/formulas-functions/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 // Create a date style

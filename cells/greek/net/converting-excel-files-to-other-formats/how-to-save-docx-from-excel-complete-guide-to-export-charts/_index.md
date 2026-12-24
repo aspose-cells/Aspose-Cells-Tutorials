@@ -24,10 +24,6 @@ title: Πώς να αποθηκεύσετε DOCX από το Excel – Πλήρ�
 url: /el/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε DOCX από το Excel – Πλήρης Οδηγός για Εξαγωγή Διαγραμμάτων σε Word
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε DOCX** απευθείας από ένα βιβλίο εργασίας Excel χωρίς χειροκίνητη αντιγραφή‑επικόλληση; Ίσως να δημιουργείτε μια μηχανή αναφορών και χρειάζεστε το διάγραμμα να εμφανίζεται αυτόματα σε ένα έγγραφο Word. Τα καλά νέα; Είναι παιχνιδάκι με τη σωστή βιβλιοθήκη. Σε αυτό το tutorial θα περάσουμε από τη μετατροπή ενός αρχείου `.xlsx` σε `.docx`, εξάγοντας ολόκληρο το βιβλίο εργασίας **και** τα διαγράμματά του σε Word—όλα σε λίγες γραμμές C#.
@@ -248,8 +244,3 @@ docxOptions.MemorySetting = MemorySetting.MemoryPreference; // uses disk cache
 Τώρα γνωρίζετε **πώς να αποθηκεύσετε DOCX** από ένα βιβλίο εργασίας Excel, πώς να **convert Excel to DOCX**, και πώς να **export chart to Word** χρησιμοποιώντας το Aspose.Cells για .NET. Τα βασικά βήματα—φόρτωση, διαμόρφωση, αποθήκευση—είναι απλά, αλλά αρκετά ευέλικτα για πραγματικές περιπτώσεις όπως η δημιουργία αναφορών έτοιμων για πελάτες ή η αυτοματοποίηση αγωγών εγγράφων.
 
 Έχετε περισσότερες ερωτήσεις; Ίσως χρειάζεστε να **export Excel workbook word** με προσαρμοσμένες κεφαλίδες, ή να θέλετε να μάθετε πώς να συγχωνεύετε πολλαπλά αρχεία DOCX μετά την εξαγωγή. Μη διστάσετε να εξερευνήσετε την τεκμηρίωση του Aspose ή να αφήσετε ένα σχόλιο παρακάτω. Καλή προγραμματιστική δουλειά, και απολαύστε τη μετατροπή των λογιστικών φύλλων σε επεξεργάσιμα έγγραφα Word χωρίς καμία χειροκίνητη προσπάθεια!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

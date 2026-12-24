@@ -24,10 +24,6 @@ title: Wie man einen Bereich mit Pivot‑Tabellen in C# kopiert – Komplettanle
 url: /de/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man einen Bereich mit Pivot‑Tabellen in C# kopiert – Komplettanleitung
 
 Haben Sie sich schon einmal gefragt, **wie man einen Bereich** kopiert, der eine Pivot‑Tabelle enthält, ohne die Verbindung zu den Quelldaten zu verlieren? Sie sind nicht allein. In vielen realen Projekten bin ich genau auf dieses Problem gestoßen – Excel‑Dateien kommen mit anspruchsvollen Pivot‑Tabellen, und die Anforderung ist, sie zu verschieben oder die Daten an anderer Stelle zu duplizieren.  
@@ -197,8 +193,3 @@ Probieren Sie es mit Ihren eigenen Dateien aus, passen Sie die Zieladresse an un
 ![Diagramm, das den Quellbereich A1:G20 zeigt, der im selben Arbeitsblatt nach A25 kopiert wird – wie man einen Bereich mit Pivot‑Tabellen kopiert](/images/how-to-copy-range-diagram.png "wie man einen Bereich mit Pivot‑Tabellen kopiert")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

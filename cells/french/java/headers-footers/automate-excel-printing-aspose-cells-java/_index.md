@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiser l'impression Excel en Java avec Aspose.Cells
 
 Exploitez la puissance d'Aspose.Cells pour Java pour automatiser vos tâches d'impression Excel en toute simplicité. Ce guide complet vous explique comment créer un classeur à partir d'un fichier Excel, accéder aux feuilles de calcul et imprimer des classeurs et des feuilles individuelles avec Aspose.Cells, une bibliothèque de pointe conçue pour gérer facilement les fichiers Excel.
@@ -211,11 +204,3 @@ Pour plus d’informations, visitez ces ressources utiles :
 - **Achat**: [Acheter Aspose.Cells](https://purchase.aspose.com/buy)
 - **Essai gratuit**: [Essayez Aspose.Cells gratuitement](https://releases.aspose.com/cells/java/)
 - **Permis temporaire**: [Demande de licence temporaire]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

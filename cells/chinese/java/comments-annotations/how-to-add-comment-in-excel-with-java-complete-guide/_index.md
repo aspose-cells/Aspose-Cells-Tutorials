@@ -50,10 +50,6 @@ title: 如何使用 Java 在 Excel 中添加批注 – 完整指南
 url: /zh/java/comments-annotations/how-to-add-comment-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 在 Excel 中添加批注 – 完整指南
 
 有没有想过 **如何以编程方式向 Excel 工作表添加批注**？也许你需要在每一行上标记一条备注，或者在自动生成的报告中必须包含审阅者的评语。无论是哪种情况，你来对地方了。在本教程中，我们将逐步演示 **如何使用标记（markers）**、生成 Excel 批注，最后 **保存带批注的 Excel**——全部使用简洁、可直接运行的 Java 代码。
@@ -245,7 +241,6 @@ try (Connection conn = DriverManager.getConnection(url, user, pass);
 
 有问题或想分享酷炫的使用案例吗？在下方留言，让我们继续交流。祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南所示技术密切相关，帮助你进一步掌握 API 功能并探索项目中的其他实现方式，每篇都包含完整可运行的代码示例和逐步解释。
@@ -253,8 +248,3 @@ try (Connection conn = DriverManager.getConnection(url, user, pass);
 - [使用 Aspose.Cells for Java 为 Excel 批注添加图片：完整指南](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [使用 Java 和 Aspose.Cells 在 Excel 中为图片添加签名行](/cells/english/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
 - [使用 Aspose.Cells for Java 在 Excel 中添加 HTML 富文本：完整指南](/cells/english/java/formatting/add-html-rich-text-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

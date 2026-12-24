@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة تحديث رسومات SmartArt في Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -175,11 +168,3 @@ A4: يعزز النص البديل إمكانية الوصول ويوفر الس
 - **شراء الترخيص**:فكر في شراء ترخيص للحصول على إمكانية الوصول الكامل إلى الميزات.
 - **نسخة تجريبية مجانية**:قم بتجربة Aspose.Cells من خلال النسخة التجريبية المجانية المتوفرة على موقعهم الإلكتروني.
 - **منتديات الدعم**:انضم إلى المناقشات واطلب المساعدة على [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

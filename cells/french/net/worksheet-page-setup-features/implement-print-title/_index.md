@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implémenter le titre imprimé dans la feuille de calcul
 
 ## Introduction
@@ -79,11 +73,3 @@ Vous pouvez consulter la documentation [ici](https://reference.aspose.com/cells/
 Vous pouvez le télécharger à partir de [ce lien](https://releases.aspose.com/cells/net/).
 ### Existe-t-il un moyen d’obtenir du support pour Aspose.Cells ?
 Oui, pour obtenir de l'aide, vous pouvez visiter le [Forum Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

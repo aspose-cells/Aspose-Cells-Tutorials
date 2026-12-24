@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java: Laddar och konverterar Excel-arbetsböcker till PDF
 
 ## Introduktion
@@ -172,11 +165,3 @@ A: Absolut! Du kan enkelt iterera över en samling Excel-filer, tillämpa samma 
 
 **F: Hur hanterar jag olika språkinställningar eller talformat när jag konverterar till PDF?**
 A: Aspose.Cells stöder olika språkinställningar, som du kan konfigurera under sparningen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

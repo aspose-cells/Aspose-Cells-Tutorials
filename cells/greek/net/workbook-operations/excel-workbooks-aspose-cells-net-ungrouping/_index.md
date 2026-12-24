@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κύρια βιβλία εργασίας Excel σε .NET: Άνοιγμα και κατάργηση ομαδοποίησης γραμμών και στηλών με το Aspose.Cells
 
 ## Εισαγωγή
@@ -145,11 +138,3 @@ workbook.Save(outputDir + "/output.xls");
 - [Δωρεάν Δοκιμαστική Λήψη](https://releases.aspose.com/cells/net/)
 - [Αίτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formater les plages dans Excel
 
 ## Introduction
@@ -200,11 +194,3 @@ Aspose.Cells est compatible avec .NET Framework 4.0 et versions ultérieures, y 
 
 ### Que dois-je faire si je rencontre des problèmes lors de l’utilisation d’Aspose.Cells ?
 Si vous rencontrez des difficultés, n'hésitez pas à visiter le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour l'aide de la communauté et des experts Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

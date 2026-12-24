@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Automation with Aspose.Cells Java: Load Workbooks and Retrieve Query Table Results
 
 ## Introduction
@@ -191,12 +184,3 @@ Ready to take the next step? Try implementing these solutions in your projects t
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embrace the power of automation with Aspose.Cells Java and transform how you interact with Excel files in your applications. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

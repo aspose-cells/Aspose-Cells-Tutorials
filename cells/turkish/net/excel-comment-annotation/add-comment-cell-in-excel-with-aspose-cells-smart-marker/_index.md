@@ -58,10 +58,6 @@ title: Aspose.Cells Smart Marker ile Excel'de Yorum Hücresi Ekle
 url: /tr/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Smart Marker ile Excel'de Yorum Hücresi Ekle
 
 Programatik olarak **yorum hücresi** içeriği eklemeniz gerektiğinde ve yorum metninin esnek olmasını nasıl sağlayacağınızı merak ettiğinizde yalnız değilsiniz—birçok geliştirici, inceleme notları veya denetim izleri gerektiren raporlar oluştururken bu sorunu yaşıyor. İyi haber, Aspose.Cells'in **Smart Marker** özelliği sayesinde **Excel yorumlarını** anında doldurmak çok kolay.
@@ -219,17 +215,10 @@ Veri nesnesini, yorum konumunu değiştirmeyi veya birden fazla Smart Marker zin
 
 Kodlamanın tadını çıkarın, ve elektronik tablolarınız her zaman bilgi dolu ve güzel olsun!
 
-
 ## Bir Sonraki Öğrenmeniz Gerekenler
-
 
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve bunları genişleten konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

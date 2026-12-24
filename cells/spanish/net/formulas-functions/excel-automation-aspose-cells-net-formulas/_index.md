@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la automatización de Excel: Creación y gestión de fórmulas con Aspose.Cells .NET
 
 ## Introducción
@@ -203,11 +196,3 @@ A estas alturas, ya deberías tener un conocimiento sólido de cómo crear libro
 - **Apoyo:** ¿Necesitas ayuda? Consulta la [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9). 
 
 Embárcate hoy en tu viaje de automatización de Excel con Aspose.Cells y transforma tu forma de manejar los datos de manera eficiente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

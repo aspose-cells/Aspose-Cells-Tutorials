@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel कार्यपुस्तिका बनाना और सहेजना
 
 डेटा प्रबंधन कार्यों से निपटने वाले डेवलपर्स के लिए एक्सेल वर्कबुक को प्रोग्रामेटिक रूप से बनाना और प्रबंधित करना महत्वपूर्ण है। **.NET के लिए Aspose.Cells** इस प्रक्रिया को सरल बनाता है, जिससे आप आसानी से कार्यपुस्तिकाओं के निर्माण और हेरफेर को स्वचालित कर सकते हैं। यह ट्यूटोरियल आपको एक नई कार्यपुस्तिका बनाने, लेबल नियंत्रण जोड़ने, गुणों को कॉन्फ़िगर करने और अपने दस्तावेज़ को कुशलतापूर्वक सहेजने के लिए Aspose.Cells का उपयोग करने के बारे में मार्गदर्शन करेगा।
@@ -161,11 +154,3 @@ Aspose.Cells के साथ काम करते समय इष्टत�
 - [निःशुल्क परीक्षण प्राप्त करें](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek beszúrása képjelölőkkel az Aspose.Cells fájlba
 
 ## Bevezetés
@@ -120,12 +114,3 @@ Belemerülhetsz a [Aspose.Cells dokumentáció](https://reference.aspose.com/cel
 Igen, termelési célú felhasználáshoz szüksége lesz engedélyre. Ideiglenes engedélyt szerezhet. [itt](https://purchase.aspose.com/temporary-license/).
 ### Hogyan kaphatok technikai támogatást az Aspose.Cells-hez?
 Technikai kérdésekkel kapcsolatban látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

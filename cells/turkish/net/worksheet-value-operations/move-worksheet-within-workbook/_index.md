@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Çalışma Kitabında Çalışma Sayfasını Taşıma
 
 ## giriiş
@@ -91,11 +85,3 @@ Evet, çalışma kitabındaki herhangi bir konuma dizini belirterek çalışma s
 Aspose.Cells, XLS, XLSX, CSV ve daha birçok Excel formatını destekler.
 ### Aspose.Cells'in ücretsiz bir versiyonu var mı?  
 Evet, Aspose.Cells satın almadan önce keşfedebileceğiniz ücretsiz bir deneme sürümü sunuyor. Kontrol edin [Ücretsiz deneme bağlantısı](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

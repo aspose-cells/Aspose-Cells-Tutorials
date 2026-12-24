@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm tiện ích mở rộng web vào sổ làm việc bằng Aspose.Cells
 
 ## Giới thiệu
@@ -98,12 +92,3 @@ Chắc chắn rồi! Bạn có thể thêm nhiều tiện ích mở rộng web b
 Bạn có thể tìm kiếm sự trợ giúp từ cộng đồng Aspose trên [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9).
 ### Tôi có thể tìm thêm tài liệu về Aspose.Cells ở đâu?
 Bạn có thể truy cập tài liệu đầy đủ của Aspose.Cells [đây](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Avskydda enkelt Excel-ark
 
 ## Introduktion
@@ -128,11 +122,3 @@ Ja, du kan ladda ner en gratis provversion av Aspose.Cells [här](https://releas
 
 ### Var kan jag hitta mer information om hur man använder Aspose.Cells?
 Du kan hänvisa till [dokumentation](https://reference.aspose.com/cells/net/) för detaljerade guider och API-referenser.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

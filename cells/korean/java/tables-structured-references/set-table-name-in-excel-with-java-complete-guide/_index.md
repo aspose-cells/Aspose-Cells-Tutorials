@@ -44,10 +44,6 @@ title: Java로 Excel에서 테이블 이름 설정 – 완전 가이드
 url: /ko/java/tables-structured-references/set-table-name-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 Excel에서 테이블 이름 설정 – 완전 가이드
 
 Java로 Excel 워크북에서 **테이블 이름을 설정**하고 싶으신가요? 바로 여기입니다. 보고 엔진을 구축하든, 깔끔한 스프레드시트가 필요하든, *테이블 생성 방법*과 *이름이 지정된 범위 추가* 방법을 알면 코드 유지 관리가 훨씬 쉬워집니다.
@@ -212,8 +208,3 @@ implementation 'com.aspose:aspose-cells:23.12:jdk17'
 - [Aspose.Cells Java에서 워크북 범위로 이름이 지정된 범위 구현하기 – Excel 데이터 관리 향상](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용해 Excel 리스트 객체에 주석 달기 – 단계별 가이드](/cells/english/java/comments-annotations/aspose-cells-java-set-comments-excel-list-objects/)
 - [Aspose.Cells for Java로 Excel 피벗 테이블 소스 업데이트하기 – 종합 가이드](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

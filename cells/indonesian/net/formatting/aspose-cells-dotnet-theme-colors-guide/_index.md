@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kuasai Warna Tema Aspose.Cells .NET: Panduan Lengkap untuk Penataan Gaya Excel
 
 ## Bevezetés
@@ -158,12 +151,3 @@ Jelajahi lebih jauh fitur-fitur Aspose.Cells dengan mempelajari dokumentasinya y
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Cobalah menerapkan teknik ini dalam proyek Anda berikutnya dan lihatlah perbedaan yang ditimbulkannya!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

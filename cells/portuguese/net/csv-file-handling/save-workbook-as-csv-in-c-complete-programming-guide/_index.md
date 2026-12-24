@@ -31,10 +31,6 @@ title: Salvar Pasta de Trabalho como CSV em C# – Guia Completo de Programaçã
 url: /pt/net/csv-file-handling/save-workbook-as-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Pasta de Trabalho como CSV em C# – Guia Completo de Programação
 
 Já se perguntou como **salvar pasta de trabalho como CSV** sem perder a preciosa precisão numérica? Você não está sozinho. Em muitos pipelines de relatórios, a necessidade de **exportar planilha para CSV** surge diariamente, e os desenvolvedores frequentemente lutam para manter as casas decimais intactas.  
@@ -290,7 +286,6 @@ Total,9876.54
 
 ## Conclusão
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -298,8 +293,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Save Workbook To Text Csv Format](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo abrir archivos TSV en .NET con Aspose.Cells: una guía completa
 
 ## Introducción
@@ -142,12 +135,3 @@ Ha aprendido a abrir y administrar archivos TSV con Aspose.Cells para .NET. Esta
 - **Licencia temporal**: [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/) 
 
 ¡Sumérgete en el mundo de la gestión de datos eficiente con Aspose.Cells para .NET y descubre nuevas posibilidades en tus proyectos!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

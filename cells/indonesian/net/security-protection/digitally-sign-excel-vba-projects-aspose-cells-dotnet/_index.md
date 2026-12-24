@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menandatangani Proyek Excel VBA Secara Digital Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap
 
 ## Bevezetés
@@ -184,12 +177,3 @@ Siap menerapkan solusi ini? Kunjungi sumber resmi di bawah ini untuk keterangan 
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://docs.aspose.com/cells/net/)
 - [Tinjauan Umum Tanda Tangan Digital](https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.x509certificates.x509certificate2?view=net-7.0)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

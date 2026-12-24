@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Omplacera Excel-diagram med Aspose.Cells Java
 
 ## Introduktion
@@ -174,11 +167,3 @@ I den här handledningen har vi gått igenom hur man flyttar diagram i en Excel-
 - **Dokumentation**Utforska djupgående guider på [Aspose-dokumentation](https://reference.aspose.com/cells/java/).
 - **Ladda ner**Få tillgång till de senaste versionerna från [Aspose-utgåvor](https://releases.aspose.com/cells/java/).
 - **Köp och gratis provperiod**Kom igång med en provperiod eller köp via [Asposes webbplats](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 목록 데이터 유효성 검사
-
 
 ## Excel에서 목록 데이터 유효성 검사 소개
 
@@ -136,11 +129,3 @@ Aspose.Cells for Java는 정수, 소수, 텍스트 길이, 날짜 범위, 사용
 ### Excel에서 오류 메시지의 모양을 사용자 지정할 수 있나요?
 
 네, 사용자가 잘못된 데이터를 입력할 때 표시되는 오류 메시지를 사용자 지정할 수 있습니다. Aspose.Cells for Java를 사용하면 사용자 지정 오류 메시지를 설정하여 사용자에게 명확한 지침을 제공할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

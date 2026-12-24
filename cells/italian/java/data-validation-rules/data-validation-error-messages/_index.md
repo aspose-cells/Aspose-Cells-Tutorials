@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Messaggi di errore di convalida dei dati
-
 
 ## Introduzione ai messaggi di errore di convalida dei dati: una guida completa
 
@@ -109,11 +102,3 @@ Sì, è possibile automatizzare il processo di generazione di messaggi di errore
 ### Come posso gestire in modo efficiente gli errori di convalida nella mia applicazione?
 
 È possibile rilevare errori di convalida e visualizzare messaggi di errore personalizzati per gli utenti, guidandoli nella correzione dei dati immessi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

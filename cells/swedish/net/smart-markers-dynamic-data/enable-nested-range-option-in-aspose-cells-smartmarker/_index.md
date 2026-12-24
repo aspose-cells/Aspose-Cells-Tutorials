@@ -32,10 +32,6 @@ title: Aktivera alternativet för nästlade områden i Aspose.Cells SmartMarker
 url: /sv/net/smart-markers-dynamic-data/enable-nested-range-option-in-aspose-cells-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktivera alternativet för nästlade områden i Aspose.Cells SmartMarker
 
 Har du någonsin funderat på hur man **aktiverar alternativet för nästlade områden** i Aspose.Cells SmartMarkerProcessor? Att aktivera den här funktionen låter dig arbeta med hierarkiska data som beställningar och radartiklar utan problem.  
@@ -246,8 +242,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger vidare på tek
 - [Hantera nästlade objekt med Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Fyll i Excel med nästlad data med Aspose.Cells för Java&#58; En omfattande guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Fyll i Excel med nästlad data Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

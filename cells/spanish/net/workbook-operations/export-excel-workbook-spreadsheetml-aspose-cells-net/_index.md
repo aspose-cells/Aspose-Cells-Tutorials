@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exportación de libros de Excel a SpreadsheetML mediante Aspose.Cells para .NET
 
 ## Introducción
@@ -143,11 +136,3 @@ Los problemas comunes incluyen rutas de archivo incorrectas y errores de permiso
 - **Apoyo**: [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Si tienes algún problema o alguna pregunta, no dudes en contactarnos en el foro de soporte. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

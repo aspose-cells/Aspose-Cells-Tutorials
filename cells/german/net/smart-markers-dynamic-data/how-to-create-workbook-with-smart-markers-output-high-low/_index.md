@@ -24,10 +24,6 @@ title: Wie man eine Arbeitsmappe mit intelligenten Markern erstellt – Ausgabe 
 url: /de/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-output-high-low/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine Arbeitsmappe mit Smart Markern erstellt – Ausgabe High Low
 
 Haben Sie sich jemals gefragt, **wie man eine Arbeitsmappe** erstellt, die automatisch entscheidet, ob ein Wert „High“ oder „Low“ ist? Vielleicht bauen Sie ein Finanz‑Dashboard und benötigen diese Logik direkt in der Excel‑Datei. In diesem Tutorial gehen wir genau darauf ein – wir verwenden Aspose.Cells Smart Markers, um **output high low** Werte auszugeben, **Excel programmgesteuert zu erstellen** und schließlich **save workbook xlsx** für die Verteilung.
@@ -183,8 +179,3 @@ Jetzt haben Sie ein solides, wiederverwendbares Muster für die dynamische Excel
 - **Add styling** – verwenden Sie `Style`‑Objekte, um „High“-Zellen rot und „Low“-Zellen grün zu färben.
 
 Fühlen Sie sich frei zu experimentieren, Dinge zu brechen und mit Fragen zurückzukommen. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

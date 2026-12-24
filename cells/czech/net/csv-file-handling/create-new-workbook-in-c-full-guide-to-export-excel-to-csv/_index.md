@@ -30,10 +30,6 @@ title: Vytvořte nový sešit v C# – Kompletní průvodce exportem Excelu do C
 url: /cs/net/csv-file-handling/create-new-workbook-in-c-full-guide-to-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření nového sešitu v C# – Kompletní průvodce exportem Excelu do CSV
 
 Už jste někdy potřebovali **create new workbook** v C#, ale nebyli jste si jisti, jak vložit malé číslo do buňky a poté jej exportovat jako čistý CSV? Nejste v tom sami – mnoho vývojářů narazí na tuto překážku, když poprvé pracují s automatizací Excelu a formáty výměny dat.
@@ -190,8 +186,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření Excel sešitu s grafy pomocí Aspose.Cells .NET \| Průvodce krok za krokem](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Vytvořit a uložit Excel sešit Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

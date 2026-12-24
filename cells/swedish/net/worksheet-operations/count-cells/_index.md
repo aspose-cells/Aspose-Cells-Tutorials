@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Räkna antalet celler i arbetsbladet
 
 ## Introduktion
@@ -83,12 +77,3 @@ Du kan använda `CountLarge` egenskap för arbetsböcker med cellantal som över
 Du kan utforska mer på [Aspose-dokumentationssida](https://reference.aspose.com/cells/net/).
 ### Hur får jag support för Aspose.Cells?
 Du kan hitta hjälp på [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-Arbeitsblätter mit Aspose.Cells Java ausblenden: Eine Schritt-für-Schritt-Anleitung
 
 Die Verwaltung von Tabellenkalkulationen ist in der heutigen datengetriebenen Arbeitswelt unerlässlich, egal ob Sie Büroleiter oder Softwareentwickler sind. Manchmal müssen bestimmte Informationen in einer Excel-Datei aus Sicherheits- oder Einfachheitsgründen ausgeblendet werden. Diese Anleitung führt Sie durch das Ausblenden von Arbeitsblättern in Excel-Dateien mit Aspose.Cells Java und bietet Ihnen leistungsstarke Tools und Techniken.
@@ -145,11 +138,3 @@ Sie haben nun gelernt, wie Sie Arbeitsblätter in Excel-Dateien mit Aspose.Cells
 - [Kostenlose Testversion](https://releases.aspose.com/cells/java/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

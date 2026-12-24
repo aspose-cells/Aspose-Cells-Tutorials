@@ -22,10 +22,6 @@ title: C#에서 피벗을 PNG로 내보내는 방법 – 단계별 가이드
 url: /ko/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 피벗을 PNG로 내보내는 방법 – 완전 튜토리얼
 
 Excel 시트에서 **피벗을 내보내는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다—개발자들은 보고서, 대시보드, 혹은 이메일 첨부 파일에 사용할 피벗 테이블의 빠른 시각화가 필요합니다. 좋은 소식은? Aspose.Cells를 사용하면 Excel 워크북을 로드하고, 첫 번째 피벗 테이블을 가져와 이미지로 변환한 뒤 **피벗 이미지 저장**을 몇 줄의 C# 코드만으로 할 수 있습니다.
@@ -238,8 +234,3 @@ Pivot exported successfully → YOUR_DIRECTORY\pivot.png
 ---
 
 ![피벗 내보내기 예시 출력](assets/pivot-export-example.png "피벗 내보내기 예시 출력")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

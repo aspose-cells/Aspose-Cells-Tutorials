@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение определения осей диаграммы с помощью Aspose.Cells .NET
 
 ## Введение
@@ -152,11 +145,3 @@ A: Рассмотрите возможность подачи заявки на 
 - **Поддерживать:** [Форумы Aspose](https://forum.aspose.com/c/cells/9)
 
 Удачного кодирования и управления диаграммами с помощью Aspose.Cells для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

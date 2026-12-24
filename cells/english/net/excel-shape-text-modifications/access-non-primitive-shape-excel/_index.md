@@ -7,12 +7,6 @@ weight: 19
 url: /net/excel-shape-text-modifications/access-non-primitive-shape-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Access Non-Primitive Shape in Excel
 
 ## Introduction
@@ -128,11 +122,3 @@ Yes, you can obtain a free trial from their website to explore its features [her
 Aspose.Cells provides powerful features to manipulate Excel spreadsheets programmatically without needing Excel installed on your machine.
 ### Where can I find support for Aspose.Cells?
 You can get help and support from the Aspose community forum [here](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

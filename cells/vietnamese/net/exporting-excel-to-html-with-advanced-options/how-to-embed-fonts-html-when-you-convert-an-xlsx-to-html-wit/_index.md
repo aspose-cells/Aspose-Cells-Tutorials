@@ -57,10 +57,6 @@ title: Cách nhúng phông chữ vào HTML khi chuyển đổi XLSX sang HTML b�
 url: /vi/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-html-when-you-convert-an-xlsx-to-html-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng phông chữ HTML khi chuyển đổi XLSX sang HTML bằng Aspose.Cells
 
 Nếu bạn cần **nhúng phông chữ HTML** trong quá trình **chuyển đổi Excel sang HTML**, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Bạn sẽ thấy cách **chuyển đổi xlsx sang html** và giữ mọi kiểu chữ tùy chỉnh hiển thị trong trình duyệt mà không cần các thủ thuật CSS bổ sung.
@@ -251,8 +247,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to Embed Fonts in HTML from Excel – Complete Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
 - [How to Embed Fonts in HTML from Excel – Full Guide](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
 - [Convert Excel to HTML Using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

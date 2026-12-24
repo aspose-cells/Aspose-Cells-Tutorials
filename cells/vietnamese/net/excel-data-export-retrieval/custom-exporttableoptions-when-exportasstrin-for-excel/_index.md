@@ -38,10 +38,6 @@ title: Tùy chỉnh ExportTableOptions khi ExportAsString cho Excel
 url: /vi/net/excel-data-export-retrieval/custom-exporttableoptions-when-exportasstrin-for-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom ExportTableOptions when ExportAsStrin – xuất Excel dưới dạng chuỗi trong C#
 
 Nếu bạn cần **Custom ExportTableOptions when ExportAsStrin** để lấy giá trị của mỗi ô dưới dạng chuỗi thuần, hướng dẫn này sẽ chỉ cho bạn cách thực hiện chính xác. Dù bạn đang xây dựng một pipeline nhập dữ liệu hay cần một bản xuất CSV sạch sẽ, bạn sẽ thấy tại sao việc cấu hình các tùy chọn như vậy tránh được những bất ngờ khi chuyển đổi kiểu dữ liệu.
@@ -138,8 +134,6 @@ Mỗi ô hiển thị `String` là kiểu của nó, xác nhận rằng **Custom
 
 Nếu mục tiêu cuối cùng của bạn là một tệp văn bản thuần, bạn có thể dễ dàng tuần tự hoá `DataTable` sang CSV:
 
-
-
 ## Bạn nên học gì tiếp theo?
 
 Những tutorial sau đây bao quát các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh, có thể chạy được cùng với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -147,8 +141,3 @@ Những tutorial sau đây bao quát các chủ đề liên quan chặt chẽ, x
 - [Xuất chuỗi HTML từ Excel sang DataTable bằng Aspose.Cells cho .NET: Hướng dẫn từng bước](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [Xuất thuộc tính tùy chỉnh Excel PDF bằng Aspose Cells Net](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java: Tùy chỉnh bộ lọc tải Excel xuất khẩu](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

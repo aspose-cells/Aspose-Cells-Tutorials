@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells .NET: Manipulacja plikami Excela oparta na strumieniu
 
 ## Wstęp
@@ -166,12 +159,3 @@ W kolejnych krokach rozważ eksplorację bardziej zaawansowanych funkcji Aspose.
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Mamy nadzieję, że ten samouczek umożliwił Ci wykorzystanie mocy Aspose.Cells w Twoich projektach związanych z Excelem. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # จัดการวัตถุที่ซ้อนกันด้วยมาร์กเกอร์อัจฉริยะ Aspose.Cells
 
 ## การแนะนำ
@@ -103,11 +97,3 @@ designer.Workbook.Save(dataDir + "output.xlsx");
 รู้สึกอิสระที่จะเข้าถึง [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) หากมีข้อสงสัยใดๆ
 ### ฉันสามารถจัดการโครงสร้างข้อมูลที่ซ้อนกันที่ซับซ้อนได้หรือไม่  
 แน่นอน! Aspose.Cells ได้รับการออกแบบมาเพื่อจัดการกับวัตถุที่ซ้อนกันแบบซับซ้อนอย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

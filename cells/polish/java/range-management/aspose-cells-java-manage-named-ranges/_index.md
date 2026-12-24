@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: Tworzenie i zarządzanie nazwanymi zakresami w plikach Excel
 
 ## Wstęp
@@ -214,12 +207,3 @@ Opanowałeś już tworzenie, kopiowanie i usuwanie nazwanych zakresów za pomoc�
 
 5. **Gdzie mogę znaleźć więcej materiałów lub pomoc społeczności?**
    - Odwiedź [Dokumentacja Aspose.Cells](https://docs.aspose.com/cells/java/) i dołącz do nich [fora społecznościowe](https://forum.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

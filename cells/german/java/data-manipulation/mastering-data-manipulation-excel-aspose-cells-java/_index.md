@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Datenmanipulation in Excel mit Aspose.Cells Java meistern
 
 ## Einführung
@@ -211,12 +204,3 @@ Um Ihr Wissen zu vertiefen, können Sie erweiterte Funktionen wie Diagrammerstel
 - **Kauf und Lizenzierung**: Erkunden Sie die Kaufoptionen und erhalten Sie eine temporäre Lizenz auf [Asposes Kaufseite](https://purchase.aspose.com/buy).
 
 Experimentieren Sie mit dem, was Sie heute gelernt haben, und zögern Sie nicht, sich an die [Aspose Support Forum](https://forum.aspose.com/c/cells/9) für Fragen oder Hilfe. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

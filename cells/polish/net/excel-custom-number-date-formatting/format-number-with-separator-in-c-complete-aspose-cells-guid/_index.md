@@ -24,10 +24,6 @@ title: Formatowanie liczb z separatorem w C# – Kompletny przewodnik Aspose.Cel
 url: /pl/net/excel-custom-number-date-formatting/format-number-with-separator-in-c-complete-aspose-cells-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatuj liczbę z separatorem w C# – Kompletny przewodnik Aspose.Cells
 
 Kiedykolwiek potrzebowałeś **formatować liczbę z separatorem** w arkuszu kalkulacyjnym, ale nie byłeś pewien, którego wywołania API użyć? Nie jesteś jedyny — programiści nieustannie zmagają się z separatorami tysięcy, miejscami dziesiętnymi i niestandardowymi wzorcami przy eksportowaniu danych.  
@@ -244,8 +240,3 @@ Następnie możesz zbadać:
 * Integrację sformatowanych ciągów znaków w raportach PDF przy użyciu Aspose.Words.
 
 Wypróbuj je, a szybko staniesz się osobą, do której zespół zwróci się po pomoc w formatowaniu arkuszy kalkulacyjnych. Szczęśliwego kodowania!   (Image: ![Screenshot showing formatted number with separator in Aspose.Cells](image-placeholder.png){alt="Sformatowana liczba z separatorem wyświetlona w wyniku Aspose.Cells"} )
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

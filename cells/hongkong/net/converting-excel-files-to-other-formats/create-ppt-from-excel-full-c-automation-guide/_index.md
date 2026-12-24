@@ -22,10 +22,6 @@ title: 從 Excel 建立 PPT – 完整 C# 自動化指南
 url: /zh-hant/net/converting-excel-files-to-other-formats/create-ppt-from-excel-full-c-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Excel 建立 PPT – 完整 C# 自動化教學
 
 有沒有想過 **從 Excel 建立 PPT** 而不必手動開啟 PowerPoint？你並不孤單。許多開發者需要即時將試算表轉換成投影片，無論是每週報告、銷售儀表板，或是自動化的電子報。好消息是，只要幾行 C# 程式碼，你就可以 **convert Excel to PPT**，甚至在更大的工作流程中 **automate Excel to PPT**。
@@ -267,8 +263,3 @@ A: Aspose.Cells 會讀取可見的資料與圖表，但會忽略 VBA 巨集。�
 
 **Q: 能否輸出 PowerPoint 97‑2003 (`.ppt`) 而非 `.pptx`？**  
 A: 可以，只要將 `SaveFormat` 列舉改為 `presentation.Save(output`（此處省略完整程式碼以示範概念）。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

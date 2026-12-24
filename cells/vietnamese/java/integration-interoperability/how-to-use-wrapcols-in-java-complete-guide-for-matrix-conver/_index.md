@@ -29,10 +29,6 @@ title: Cách sử dụng WRAPCOLS trong Java – Hướng dẫn đầy đủ v�
 url: /vi/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-for-matrix-conver/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Sử Dụng WRAPCOLS trong Java – Hướng Dẫn Toàn Diện cho Chuyển Đổi Ma Trận
 
 Bạn đã bao giờ tự hỏi **cách sử dụng WRAPCOLS** khi cần biến một danh sách giá trị phẳng thành một bảng gọn gàng chưa? Có thể bạn đã thử viết công thức bằng tay và gặp lỗi “#VALUE!” đáng sợ. Trong hướng dẫn này, chúng ta sẽ đi qua các bước chính xác để ghi công thức vào ô, buộc tính toán công thức, và cuối cùng đọc lại kết quả dạng chuỗi — tất cả đều dùng Aspose.Cells cho Java.
@@ -189,14 +185,8 @@ Chúc lập trình vui vẻ, và hy vọng các ma trận của bạn luôn “s
 
 ## Bạn Nên Học Gì Tiếp Theo?
 
-
 Các hướng dẫn sau đây đề cập đến các chủ đề liên quan chặt chẽ, giúp bạn mở rộng các kỹ thuật đã được trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để bạn làm chủ các tính năng API khác và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

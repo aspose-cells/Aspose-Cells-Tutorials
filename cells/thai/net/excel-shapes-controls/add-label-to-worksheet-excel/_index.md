@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มป้ายชื่อลงในเวิร์กชีตใน Excel
 
 ## การแนะนำ
@@ -104,11 +98,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีที่�
 ใช่ คุณสามารถปรับแต่งแบบอักษร ขนาดและสีของข้อความในฉลาก รวมไปถึงสไตล์พื้นหลังและขอบได้ด้วย
 ### ฉันจะจัดการข้อผิดพลาดเมื่อบันทึกสมุดงานอย่างไร
 ตรวจสอบให้แน่ใจว่าไดเร็กทอรีที่คุณบันทึกนั้นมีอยู่และคุณมีสิทธิ์ในการเขียน คุณยังสามารถจัดการข้อยกเว้นในโค้ดของคุณเพื่อตรวจจับปัญหาต่างๆ ได้ด้วย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

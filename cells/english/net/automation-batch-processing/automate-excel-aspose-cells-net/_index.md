@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automate Excel Tasks with Aspose.Cells for .NET: A Comprehensive Guide
 
 Are you looking to streamline your Excel operations using C#? Whether it's generating reports or processing large datasets, **Aspose.Cells for .NET** provides a powerful solution. This tutorial will guide you through workbook and worksheet manipulation and demonstrate how to use anonymous custom objects in your applications.
@@ -161,12 +154,3 @@ You've learned how to manipulate Excel files and use custom data sources with As
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Now that you're equipped with the knowledge to automate Excel tasks using Aspose.Cells for .NET, start building your applications and see how much time you can save!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

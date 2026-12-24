@@ -74,10 +74,6 @@ url: /th/java/advanced-excel-charts/trendline-analysis/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มเส้นแนวโน้มลงในแผนภูมิและส่งออกเป็นภาพ
 
 ในบทแนะนำนี้คุณจะได้เรียนรู้วิธี **เพิ่มเส้นแนวโน้มลงในแผนภูมิ**, แสดงค่าความสัมพันธ์ R‑squared, และส่งออกภาพเป็นไฟล์ PNG หรือ JPEG โดยใช้ Aspose.Cells for Java คุณจะเห็นว่าทำไมเส้นแนวโน้มจึงสำคัญ, วิธีเตรียม workbook, และขั้นตอนที่แน่นอนในการสร้างภาพความละเอียดสูงที่สามารถฝังลงในรายงาน, อีเมล หรือหน้าเว็บได้.
@@ -200,10 +196,3 @@ A: ใช่. คุณสามารถกำหนด DPI เมื่อเ�
 - [เพิ่มป้ายข้อมูลลงในแผนภูมิ Excel ด้วย Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [วิธีส่งออกแผนภูมิ Excel เป็น SVG ด้วย Aspose.Cells Java สำหรับกราฟิกเวกเตอร์ที่ปรับขนาดได้](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [ส่งออกแผนภูมิ Excel ไปเป็น PDF ด้วย Aspose.Cells for Java: คู่มือขนาดหน้ากำหนดเอง](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

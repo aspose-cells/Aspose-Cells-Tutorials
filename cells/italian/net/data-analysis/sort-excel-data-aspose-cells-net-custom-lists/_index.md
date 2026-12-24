@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titolo: Master Ordinamento dei dati Excel con elenchi personalizzati utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -193,11 +186,3 @@ Esplora ulteriori funzionalità di Aspose.Cells per migliorare le tue capacità 
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Inizia a implementare queste soluzioni oggi stesso e semplifica le tue attività di gestione dei dati Excel con Aspose.Cells per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

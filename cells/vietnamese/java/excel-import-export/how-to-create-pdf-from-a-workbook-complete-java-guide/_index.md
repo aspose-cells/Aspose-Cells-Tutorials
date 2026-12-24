@@ -21,10 +21,6 @@ title: Cách tạo PDF từ Workbook – Hướng dẫn Java toàn diện
 url: /vi/java/excel-import-export/how-to-create-pdf-from-a-workbook-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tạo PDF từ Workbook – Hướng Dẫn Java Toàn Diện
 
 Bạn đã bao giờ tự hỏi **cách tạo PDF** trực tiếp từ một workbook Excel mà không cần dùng các công cụ chuyển đổi bên thứ ba chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cần xuất PDF nhanh, xem trước HTML, hoặc các công thức mảng phức tạp—tất cả trong một lần.  
@@ -292,8 +288,3 @@ GridJs là một lưới JavaScript nhẹ mà Aspose có thể render thành HTM
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

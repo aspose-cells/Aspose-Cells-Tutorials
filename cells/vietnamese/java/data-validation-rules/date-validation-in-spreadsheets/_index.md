@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác thực ngày trong bảng tính
-
 
 ## Giới thiệu
 
@@ -115,11 +108,3 @@ Có, Aspose.Cells for Java cung cấp nhiều tính năng để làm việc vớ
 ### Tôi có thể tìm thêm tài nguyên và ví dụ về Aspose.Cells cho Java ở đâu?
 
 Bạn có thể tham khảo [Tài liệu tham khảo API Aspose.Cells cho Java](https://reference.aspose.com/cells/java/) để có tài liệu và ví dụ đầy đủ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

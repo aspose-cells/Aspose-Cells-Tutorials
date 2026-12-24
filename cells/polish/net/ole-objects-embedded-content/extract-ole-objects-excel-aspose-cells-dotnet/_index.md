@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wyodrębnianie obiektów OLE z pliku Excel przy użyciu Aspose.Cells .NET
 
 ## Wstęp
@@ -196,11 +189,3 @@ Aby lepiej poznać możliwości pakietu Aspose.Cells, warto poeksperymentować z
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, jesteś teraz wyposażony do obsługi obiektów osadzonych w plikach Excela z pewnością siebie, używając Aspose.Cells dla .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

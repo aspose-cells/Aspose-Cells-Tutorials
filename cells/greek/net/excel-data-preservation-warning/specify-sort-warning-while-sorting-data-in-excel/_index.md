@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθορισμός προειδοποίησης ταξινόμησης κατά την ταξινόμηση δεδομένων στο Excel
 
 ## Εισαγωγή
@@ -153,11 +147,3 @@ workbook.Save(dataDir + "outputSortAsNumber.xlsx");
 
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;  
 Μπορείτε να λάβετε βοήθεια στο [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Papierbreedte en -hoogte verkrijgen voor het afdrukken van werkbladen
 
 ## Invoering
@@ -91,12 +85,3 @@ Aspose.Cells biedt een proefversie aan waarmee u de functies kunt uitproberen. V
 Aspose.Cells ondersteunt verschillende papierformaten, waaronder A2, A3, A4, Letter en vele andere.
 ### Waar kan ik meer bronnen of ondersteuning voor Aspose.Cells vinden?
 Je kunt de [Aspose-forum](https://forum.aspose.com/c/cells/9) voor hulp van de gemeenschap en de [documentatie](https://reference.aspose.com/cells/net/) voor handleidingen en referentiemateriaal.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

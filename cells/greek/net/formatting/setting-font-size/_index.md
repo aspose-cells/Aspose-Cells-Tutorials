@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-  
 # Ορισμός μεγέθους γραμματοσειράς στο Excel χρησιμοποιώντας το Aspose.Cells
 
 Η ρύθμιση του μεγέθους γραμματοσειράς σε ένα αρχείο Excel είναι ζωτικής σημασίας για τη βελτίωση της αναγνωσιμότητας και την έμφαση σε βασικά σημεία δεδομένων. Με το Aspose.Cells για .NET, μπορείτε εύκολα να τροποποιήσετε το μέγεθος γραμματοσειράς οποιουδήποτε κελιού μέσω προγραμματισμού. Αυτό το σεμινάριο δείχνει πώς να δημιουργήσετε ένα νέο βιβλίο εργασίας Excel, να προσθέσετε ένα φύλλο εργασίας, να συμπληρώσετε ένα κελί με κείμενο, να αλλάξετε το μέγεθος γραμματοσειράς του και να αποθηκεύσετε το αρχείο σε μορφή Excel. Ακολουθώντας αυτόν τον οδηγό βήμα προς βήμα, θα κατακτήσετε τη διαδικασία προσαρμογής της εμφάνισης κειμένου σε αρχεία Excel χρησιμοποιώντας C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-size" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης
 
 Για να ξεκινήσετε με το Aspose.Cells για .NET, ακολουθήστε τα παρακάτω βήματα εγκατάστασης:  
@@ -47,11 +36,3 @@
 Για να αγοράσετε μια άδεια χρήσης, μεταβείτε στη διεύθυνση [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy).  
 Για πλήρη τεκμηρίωση, επισκεφθείτε την ιστοσελίδα [Τεκμηρίωση Aspose.Cells για .NET](https://docs.aspose.com/cells/net/).  
 Για να εξερευνήσετε την πλήρη αναφορά API, ανατρέξτε στο [Aspose.Cells για αναφορά API .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

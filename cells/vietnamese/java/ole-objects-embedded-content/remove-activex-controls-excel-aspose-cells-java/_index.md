@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xóa các điều khiển ActiveX khỏi sổ làm việc Excel bằng Aspose.Cells Java
 
 ## Giới thiệu
@@ -190,11 +183,3 @@ Tại sao phải chờ đợi? Hãy bắt đầu áp dụng những kỹ thuật
 - **Diễn đàn hỗ trợ:** [Cộng đồng hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình với Aspose.Cells Java ngay hôm nay và khai thác toàn bộ tiềm năng của việc thao tác với tệp Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

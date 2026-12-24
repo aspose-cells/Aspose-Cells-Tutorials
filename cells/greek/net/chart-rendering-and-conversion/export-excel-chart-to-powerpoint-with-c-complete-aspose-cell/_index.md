@@ -57,10 +57,6 @@ title: Εξαγωγή γραφήματος Excel σε PowerPoint με C# – π�
 url: /el/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή γραφήματος Excel σε PowerPoint με C# – πλήρης οδηγός Aspose.Cells
 
 Αν χρειάζεστε **εξαγωγή γραφήματος Excel σε PowerPoint**, αυτό το tutorial σας δείχνει πώς να το κάνετε με το Aspose.Cells και το Aspose.Slides σε C#. Θα λάβετε ένα πλήρως επεξεργάσιμο PPTX που διατηρεί τα δεδομένα και τα σχήματα του γραφήματος, καθιστώντας τη μετατροπή έτοιμη για περαιτέρω σχεδιαστική εργασία.
@@ -278,8 +274,3 @@ license.SetLicense("Aspose.Cells.lic");
 - [Πώς να Μετατρέψετε Excel σε PowerPoint Χρησιμοποιώντας Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Πώς να Εξάγετε Γραφήματα Excel σε PDF Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα-Βήμα](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Εξαγωγή Κελιών Excel σε Εικόνα Χρησιμοποιώντας Aspose.Cells .NET: Οδηγός Βήμα-Βήμα](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

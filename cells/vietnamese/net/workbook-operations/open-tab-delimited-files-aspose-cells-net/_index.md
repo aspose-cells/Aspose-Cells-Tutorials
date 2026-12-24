@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách mở các tệp được phân cách bằng dấu tab bằng Aspose.Cells cho .NET
 
 Việc mở các tệp được phân cách bằng tab một cách hiệu quả có thể là một thách thức, đặc biệt là khi xử lý các tập dữ liệu lớn hoặc các cấu hình cụ thể. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách sử dụng Aspose.Cells cho .NET để mở các tệp này một cách liền mạch trong các ứng dụng C# của bạn.
@@ -147,12 +140,3 @@ Khám phá thêm các tính năng của Aspose.Cells bằng cách tích hợp ch
 - **Dùng thử miễn phí & Giấy phép tạm thời**: [Dùng thử Aspose miễn phí](https://releases.aspose.com/cells/net/) | [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích trong việc giúp bạn bắt đầu sử dụng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

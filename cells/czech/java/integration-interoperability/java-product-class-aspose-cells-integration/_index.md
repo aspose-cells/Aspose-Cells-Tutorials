@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat produktovou třídu Java s integrací Aspose.Cells
 
 ## Zavedení
@@ -209,11 +202,3 @@ Jste připraveni zlepšit své dovednosti v integraci Javy a Excelu? Zkuste tyto
 
 **Otázka 4:** Jak mohu přizpůsobit výstup dat v Excelu pomocí Aspose.Cells?
 - **A4:** Použijte možnosti stylování buněk, které nabízí Aspose.Cells, k formátování čísel, textu a dalších prvků.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak odstranit prázdné sloupce v Excelu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -168,12 +161,3 @@ Pro podrobnější informace navštivte tyto zdroje:
 - **Bezplatná zkušební verze a dočasné licence**: [Získejte bezplatnou zkušební verzi nebo dočasnou licenci](https://releases.aspose.com/cells/net/)
 
 Prozkoumejte tyto zdroje, abyste si prohloubili znalosti o Aspose.Cells pro .NET a plně využili jeho možnosti. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

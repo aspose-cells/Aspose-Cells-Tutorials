@@ -31,10 +31,6 @@ title: Intégrer des polices dans XPS avec C# – Guide complet de programmation
 url: /fr/net/xps-and-pdf-operations/embed-fonts-in-xps-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incorporer des polices dans XPS avec C# – Guide complet de programmation
 
 Vous avez déjà eu besoin d'**incorporer des polices dans XPS** mais vous ne saviez pas quels indicateurs d'API activer ? Vous n'êtes pas le seul—de nombreux développeurs rencontrent ce problème lorsqu'ils exportent des PDF ou d'autres documents au format XPS. La bonne nouvelle ? Avec quelques lignes de C# et les bonnes options, vous pouvez verrouiller ces polices à l'intérieur du fichier XPS et garantir un rendu cohérent partout.
@@ -219,8 +215,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Exporter Excel vers XPS avec Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Comment extraire les polices des fichiers Excel à l'aide d'Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Rendre Excel en PNG, TIFF, PDF avec des polices personnalisées en .NET en utilisant Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

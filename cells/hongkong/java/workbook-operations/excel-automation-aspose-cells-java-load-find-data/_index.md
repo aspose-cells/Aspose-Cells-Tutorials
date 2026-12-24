@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 掌握 Excel 自動化：載入和尋找數據
 
 ## 介紹
@@ -162,12 +155,3 @@ Cell cell = cells.find("SH", null, findOptions); // 尋找以“es”結尾的�
 - [支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即使用 Aspose.Cells for Java 踏上高效能 Excel 自動化之旅！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

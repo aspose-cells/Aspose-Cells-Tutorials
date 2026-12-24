@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 保護 Excel 工作表中的特定儲存格
 
 ## 介紹
@@ -158,11 +152,3 @@ Aspose.Cells for .NET 是一個功能強大的函式庫，可使用 C# 以程式
 
 ### 在哪裡可以找到有關 Aspose.Cells 的更詳細文件？  
 您可以在文件中了解有關 Aspose.Cells for .NET 的更多信息 [這裡](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Jak generovat Excel ze šablony pomocí C# a Aspose.Cells
 url: /cs/net/templates-reporting/how-to-generate-excel-from-template-with-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování Excelu ze šablony v C# – kompletní krok‑za‑krokem průvodce
 
 Pokud potřebujete **generovat Excel ze šablony** v .NET projektu, tento tutoriál vám ukáže připravené řešení připravené k okamžitému spuštění. Pomocí Aspose.Cells Smart Markers můžete vyplnit předem navržený sešit daty master‑detail a vytvořit profesionální report, aniž byste museli psát jakékoli Excel‑specifické vzorce.
@@ -319,8 +315,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak generovat Excel report sloučením Excel šablony se Smart Markers](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/)
 - [Jak generovat Excel report v C# – kompletní průvodce s použitím SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
 - [Aspose Cells Smart Markers: Generování Excelu z modelu v C#](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

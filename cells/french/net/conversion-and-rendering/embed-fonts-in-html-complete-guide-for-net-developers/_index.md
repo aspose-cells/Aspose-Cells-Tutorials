@@ -55,10 +55,6 @@ title: Intégrer des polices dans HTML – Guide complet pour les développeurs 
 url: /fr/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-for-net-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # intégrer des polices dans html – Guide complet pour les développeurs .NET
 
 Vous êtes-vous déjà demandé comment **intégrer des polices dans html** afin que vos pages Web ressemblent exactement au document Word original ? Vous n'êtes pas le seul. Lorsque vous devez **convertir docx en html** pour un portail client ou une plateforme d’e‑learning, les polices manquantes sont les assassins silencieux de la fidélité du design.  
@@ -231,17 +227,10 @@ Prochaines étapes ? Essayez avec différents fichiers DOCX, expérimentez les
 
 Des questions, ou vous avez rencontré un bug étrange d’intégration de police ? Laissez un commentaire ci‑dessous, et résolvons le problème ensemble. Bon codage !
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et à explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Convertir efficacement Excel en HTML avec Aspose.Cells pour Java : Guide complet](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
 - [Convertir Excel en HTML avec une présentation améliorée grâce à Aspose.Cells en .NET](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
 - [Convertir Excel en HTML avec Aspose.Cells Java : Guide étape par étape](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

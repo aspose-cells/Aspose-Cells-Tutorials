@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Fő papírméret beállítása az Aspose.Cells Java-ban: Fejlécek és láblécek egyszerű konfigurálása
 
 ## Papírméret beállítása Aspose.Cells használatával Java-ban: Fejlesztői útmutató
@@ -222,11 +215,3 @@ Ezután fedezze fel az Aspose.Cells további funkcióit, vagy merüljön el a sp
 **További olvasmány:**
 - [Aspose.Cells dokumentáció](https://docs.aspose.com/cells/java/)
 - [Java programozási alapismeretek](https://docs.oracle.com/javase/tutorial/index.html)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

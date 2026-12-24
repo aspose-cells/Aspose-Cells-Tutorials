@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके VBA मैक्रोज़ के बिना Excel फ़ाइलें लोड करें | कार्यपुस्तिका संचालन गाइड
 
 ## परिचय
@@ -169,12 +162,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस:** [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/)
 
 समुदाय के साथ जुड़ें और समर्थन करें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) किसी भी प्रश्न के लिए या अपने अनुभव साझा करने के लिए। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

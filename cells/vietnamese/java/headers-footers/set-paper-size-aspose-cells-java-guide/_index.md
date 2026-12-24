@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thiết lập kích thước giấy chính trong Aspose.Cells Java: Cấu hình tiêu đề và chân trang dễ dàng
 
 ## Cách thiết lập kích thước giấy bằng Aspose.Cells Java: Hướng dẫn dành cho nhà phát triển
@@ -222,11 +215,3 @@ Tiếp theo, hãy khám phá thêm các tính năng của Aspose.Cells hoặc t�
 **Đọc thêm:**
 - [Tài liệu Aspose.Cells](https://docs.aspose.com/cells/java/)
 - [Cơ bản về lập trình Java](https://docs.oracle.com/javase/tutorial/index.html)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

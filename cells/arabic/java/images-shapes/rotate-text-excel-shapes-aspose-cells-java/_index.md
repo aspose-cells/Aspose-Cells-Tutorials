@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells في Java: تدوير النص مع الأشكال في Excel
 
 ## مقدمة
@@ -199,11 +192,3 @@ wb.save(outDir + "/outputRotateTextWithShapeInsideWorksheet.xlsx");
 - رخصة مؤقتة: [ترخيص Aspose](https://purchase.aspose.com/temporary-license/)
 
 جرّب هذه التقنيات، وخذ عمليات معالجة مستندات Excel الخاصة بك إلى المستوى التالي باستخدام Aspose.Cells لـ Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

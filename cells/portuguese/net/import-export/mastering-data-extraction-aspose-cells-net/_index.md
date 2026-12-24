@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a Extração de Dados: Usando Aspose.Cells para .NET para Recuperar Dados de Células do Excel
 
 ## Introdução
@@ -190,12 +183,3 @@ A: Visita [Documentação Aspose](https://reference.aspose.com/cells/net/) e seu
 - **Teste grátis**: [Testes gratuitos do Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licença Temporária**: [Adquirir Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

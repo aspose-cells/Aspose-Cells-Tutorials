@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells 中用於動態資料的智慧標記
 
 ## 介紹
@@ -27,7 +23,6 @@
 視覺效果為報告增添了活力！使用 Aspose.Cells，您可以使用圖像標記將圖像插入到 Excel 檔案中。了解如何將視覺效果直接整合到 Excel 單元格中，從而創建更具資訊量、更具視覺吸引力的報告，給受眾留下深刻印象。 [閱讀更多](./insert-images-smart-markers/)
 
 ### [How to create Excel from JSON data with Aspose.Cells and Smart Marker](./how-to-create-excel-from-json-data-with-aspose-cells-and-sma/)
-
 
 ### [在 Excel 中使用 C# 插入智慧標記佔位符](./insert-smart-marker-placeholder-in-excel-with-c/)
 說明如何在 C# 中使用 Aspose.Cells Smart Markers 在 Excel 中插入佔位符，以便後續資料填充。
@@ -125,11 +120,6 @@ Aspose.Cells Smart Markers 還支援匿名類型，無需預先定義結構即�
 說明如何在 C# 中使用 SmartMarkerOptions 的 ArrayAsSingle 設定，以正確處理 JSON 陣列資料。
 ### [使用智慧標記程式化建立 Excel 工作簿](./create-excel-workbook-programmatically-using-smart-markers/)
 ### [使用 C# 程式化建立 Excel 工作簿](./how-to-create-excel-workbook-programmatically-with-c/)
-
-
-
-
-
 
 ### [如何使用智慧標記合併 Excel 範本產生 Excel 報告](./how-to-generate-excel-report-by-merging-an-excel-template-wi/)
 本教學說明如何透過 Aspose.Cells Smart Markers 合併 Excel 範本，快速產生動態報表。
@@ -301,10 +291,3 @@ Aspose.Cells Smart Markers 還支援匿名類型，無需預先定義結構即�
 ### [如何重複工作表 – Excel 自動化完整指南](./how-to-repeat-worksheets-complete-guide-for-excel-automation/)
 學習使用 Aspose.Cells 在 Excel 中重複工作表，以自動化報表生成並提升效率。
 ### [如何使用智慧標記建立 Excel 工作簿以產生動態 Excel 報告](./how-to-create-excel-workbook-with-smart-markers-for-a-dynami/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Vytvořte Excel sešit s vzorci – Kompletní průvodce krok za krokem
 url: /cs/net/excel-formulas-and-calculation-options/create-excel-workbook-with-formulas-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu s formuláři – Kompletní průvodce
 
 Už jste se někdy zamýšleli, jak **vytvořit excel workbook** programově a mít vzorce aktivní při otevření souboru? Nejste v tom sami. Ať už budujete reportingový engine, generátor faktur nebo jen automatizujete denní výpis, schopnost nastavit cell formula, calculate pi formula a pak **export excel with formulas** vám ušetří hodiny ručního ladění.
@@ -229,7 +225,6 @@ Neváhejte experimentovat, lámat věci a pak se vrátit s vlastními úpravami.
 
 ![Ukázka vytvoření Excel sešitu](excel-workbook-example.png "Ukázka vytvoření Excel sešitu zobrazující vzorce v A1 a B1")
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -237,8 +232,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Automatizace Excelu s Aspose.Cells .NET: Ovládání sešitu a výpočtů vzorců](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Automatizace Excelu s Aspose.Cells .NET: Vytvoření sešitu a nastavení externích odkazů](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

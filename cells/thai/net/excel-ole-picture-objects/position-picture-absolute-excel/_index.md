@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รูปภาพตำแหน่ง (แบบสัมบูรณ์) ใน Excel
 
 ## การแนะนำ
@@ -95,11 +89,3 @@ Aspose.Cells เป็นผลิตภัณฑ์เชิงพาณิช�
 คุณสามารถสมัครใบอนุญาตชั่วคราวได้ผ่านทาง [หน้าใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) จัดทำโดย Aspose
 ### ฉันสามารถหาตัวอย่างและเอกสารเพิ่มเติมได้ที่ไหน
 การ [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/net/) มีทรัพยากรมากมาย รวมถึงตัวอย่างโค้ดและคุณลักษณะโดยละเอียดเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membaca Warna Efek Cahaya di Excel dengan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -158,11 +151,3 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mengintegrasikan fungsi ini k
 - **Ideiglenes engedély**: [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 
 Mulailah perjalanan Anda untuk menguasai otomatisasi Excel dengan Aspose.Cells Java hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

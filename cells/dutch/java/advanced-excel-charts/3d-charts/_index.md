@@ -61,10 +61,6 @@ url: /nl/java/advanced-excel-charts/3d-charts/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel-grafiek opslaan als afbeelding en 3D-taartgrafieken maken in Java
 
 ## Introductie tot 3D-grafieken
@@ -187,13 +183,6 @@ A: Ja. Gebruik `chart.toImage("chart.pdf", ImageFormat.getPdf())` of sla de voll
 - [aspose cells java – Excel‑grafiek maken met annotaties](/cells/java/advanced-excel-charts/chart-annotations/)
 - [Gegevenslabels toevoegen aan Excel‑grafiek met Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 
-
-
-
-
-
-
-
 ```java
 // Initialize Aspose.Cells license
 License license = new License();
@@ -238,10 +227,3 @@ chart.getChartTitle().setText("3D Bar Chart");
 ```java
 workbook.save("3D_Chart.xlsx");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -60,10 +60,6 @@ title: Hoe cellen tussen Excel-werkboeken te kopiëren in Java
 url: /nl/java/workbook-operations/how-to-copy-cells-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe cellen te kopiëren tussen Excel-werkboeken in Java
 
 Als je **cellen wilt kopiëren** van het ene Excel-werkboek naar het andere met Java, laat deze gids je een betrouwbare manier zien om dit te doen. Je leert hoe je **Excel-werkboek Java laadt**, een bereik dat een draaitabel kan bevatten kopieert, en uiteindelijk **werkboekbestand opslaat** met de gekopieerde gegevens.
@@ -278,8 +274,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Opslaan nieuw werkboek in Java – Kopieer bereik tussen werkboeken tutorial](/cells/english/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
 - [Hoe draaitabellen te kopiëren tussen Excel-werkboeken in Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
 - [Hoe bereik te kopiëren in Java – Kopieer draaitabel met Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

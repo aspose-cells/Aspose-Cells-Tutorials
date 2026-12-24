@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعدادات عرض Excel
 
 ## مقدمة
@@ -69,11 +63,3 @@
 | [معاينة فاصل الصفحة في ورقة العمل](./page-break-preview-of-worksheet/) | تعلم كيفية استخدام Aspose.Cells لـ .NET لتمكين معاينات فواصل الصفحات في أوراق عمل Excel من خلال برنامج تعليمي بسيط خطوة بخطوة. |  
 | [إزالة أجزاء من ورقة العمل](./remove-panes-of-worksheet/) |اكتشف كيفية إزالة الأجزاء بسهولة من ورقة عمل Excel باستخدام Aspose.Cells for .NET من خلال دليلنا خطوة بخطوة. |  
 | [تقسيم أجزاء ورقة العمل](./split-panes-of-worksheet/) | تعلّم كيفية تقسيم أجزاء ورقة العمل في Aspose.Cells لـ .NET من خلال دليلنا المفصل. حسّن تصفح ملفات Excel مع هذا البرنامج التعليمي السهل. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

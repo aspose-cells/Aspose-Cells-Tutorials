@@ -25,10 +25,6 @@ title: Come aggiornare la tabella pivot e inserire un'immagine in Excel – Guid
 url: /it/net/pivot-tables/how-to-refresh-pivot-and-insert-image-into-excel-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiornare una tabella pivot e inserire un'immagine in Excel – Guida completa
 
 Ti sei mai chiesto **come aggiornare una pivot** quando i dati di origine cambiano, e poi inserire un grafico o un'immagine della tabella appena aggiornata nello stesso foglio? Non sei il solo. In molti flussi di reporting i dati vivono in un database, la tabella pivot li estrae, e il file Excel finale deve mostrare i numeri più recenti come immagine—così gli utenti successivi non possono modificare accidentalmente la fonte.
@@ -237,8 +233,3 @@ Prossimi passi consigliati:
 Sentiti libero di sperimentare—sostituisci il PNG con un JPEG, cambia DPI, o aggiungi più immagini. L'idea di base rimane la stessa: mantieni i dati aggiornati, catturali come immagine e inseriscili dove serve.
 
 Buon coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

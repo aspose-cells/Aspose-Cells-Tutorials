@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트에 스레드 댓글 추가
 
 ## 소개
@@ -79,11 +73,3 @@ Aspose.Cells는 무료 체험판으로 사용해 볼 수 있지만, 프로덕션
 댓글을 추가한 후에는 댓글이 있는 셀 위에 마우스를 올리거나 댓글 창을 통해 댓글을 볼 수 있습니다.
 ### Aspose.Cells에 대한 자세한 정보는 어디에서 찾을 수 있나요?  
 참조할 수 있습니다 [Aspose.Cells 문서](https://reference.aspose.com/cells/net/) 더 많은 정보와 자세한 예를 보려면 클릭하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

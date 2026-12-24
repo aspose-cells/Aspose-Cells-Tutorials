@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan töltsünk be egy munkafüzetet adott CultureInfo számformátummal az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -167,11 +160,3 @@ Következő lépésként kísérletezzen különböző kultúrákkal, vagy fedez
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el utazását még ma az Aspose.Cells for .NET segítségével, és birkózzon meg magabiztosan a regionális formázási kihívásokkal!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

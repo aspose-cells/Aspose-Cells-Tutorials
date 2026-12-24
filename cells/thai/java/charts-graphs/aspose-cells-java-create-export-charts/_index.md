@@ -14,12 +14,6 @@ url: /th/java/charts-graphs/aspose-cells-java-create-export-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างแผนภูมิและส่งออกเป็นภาพใน Java ด้วย Aspose.Cells – คู่มือฉบับสมบูรณ์
 
 ## บทนำ
@@ -208,11 +202,3 @@ A: แน่นอน. คลาส `Chart` มีเมธอดเช่น `s
 - [ดาวน์โหลดรุ่นทดลองฟรี](https://releases.aspose.com/cells/java/)
 - [รับไลเซนส์ชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรัมสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

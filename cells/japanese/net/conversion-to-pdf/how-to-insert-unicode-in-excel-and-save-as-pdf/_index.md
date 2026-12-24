@@ -42,10 +42,6 @@ title: ExcelでUnicodeを挿入し、PDFとして保存する方法
 url: /ja/net/conversion-to-pdf/how-to-insert-unicode-in-excel-and-save-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ExcelでUnicodeを挿入してPDFとして保存する方法
 
 Excel のワークシートに **how to insert unicode** を挿入して文字化けしないか気になったことはありませんか？ 開発者は、絵文字や歴史的な字形などの珍しい文字を保存しようとすると壁にぶつかりがちです。 良いニュースは、数行の C# コードで **how to insert unicode** と **save excel as pdf** をシンプルなワークフローで実現できることです。
@@ -211,8 +207,3 @@ A: 再度 `PdfSaveOptions` を使用し、`PdfSaveOptions.Password = "yourPasswo
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

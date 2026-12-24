@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Применить коэффициент масштабирования к рабочему листу
 
 ## Введение
@@ -137,13 +131,3 @@ Aspose.Cells поддерживает множество форматов, вк�
 
 ### Где я могу найти дополнительную поддержку?  
 Вы можете найти поддержку на форуме Aspose. [здесь](https://forum.aspose.com/c/cells/9).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

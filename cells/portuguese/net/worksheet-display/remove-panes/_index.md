@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover painéis da planilha usando Aspose.Cells
 
 ## Introdução
@@ -79,11 +73,3 @@ Sim, percorrendo várias planilhas e aplicando o `RemoveSplit()` método, você 
 Você pode visitar o [Fórum de suporte do Aspose.Cells](https://forum.aspose.com/c/cells/9) para fazer perguntas e obter ajuda de especialistas.
 ### O Aspose.Cells funciona com o .NET Core?  
 Sim, o Aspose.Cells é compatível com o .NET Core e também com o .NET Framework, o que o torna versátil para diferentes configurações de projetos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

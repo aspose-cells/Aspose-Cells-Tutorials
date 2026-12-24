@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar Aspose.Cells smarta markörer med C# för dynamisk Excel-rapportering
 
 ## Introduktion
@@ -160,11 +153,3 @@ A5: Absolut. Du kan använda olika Aspose.Cells-funktioner för att utforma och 
 - **Stöd**: [Aspose Forum - Cellsektionen](https://forum.aspose.com/c/cells/9)
 
 Dyk ner i Aspose.Cells .NET och börja förändra hur du hanterar Excel-dokument idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Manage and Name TextBoxes in Excel Using Aspose.Cells for Java
 
 Managing text boxes effectively within your Excel workbooks can streamline data presentation and enhance user interaction. This tutorial will guide you through using Aspose.Cells for Java to manage and name text boxes, a powerful tool for automating Excel file manipulation.
@@ -198,11 +191,3 @@ As next steps, consider exploring other features of Aspose.Cells or integrating 
 
 **5. How do I resolve runtime errors related to missing dependencies?**
    - Double-check your project's build configuration (Maven/Gradle) to ensure all necessary Aspose.Cells dependencies are correctly included.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

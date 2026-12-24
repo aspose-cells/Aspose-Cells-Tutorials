@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में महारत हासिल करना: मेमोरी में कार्यपुस्तिका का कुशल प्रबंधन
 
 ## परिचय
@@ -188,11 +181,3 @@ license.setLicense("path/to/your/license/file.lic");
 - [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells डाउनलोड करें](https://releases.aspose.com/cells/java/)
 - [खरीद लाइसेंस](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

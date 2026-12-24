@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como ocultar linhas e colunas no Excel usando Aspose.Cells para Java
 
 No dinâmico mundo dos negócios, a gestão eficiente de planilhas é crucial. Seja gerando relatórios ou organizando dados, ocultar linhas ou colunas específicas pode melhorar significativamente a legibilidade e agilizar processos. Este guia completo explica como usar a biblioteca Aspose.Cells com Java para ocultar linhas e colunas em arquivos Excel sem problemas.
@@ -147,11 +140,3 @@ Você aprendeu a usar Aspose.Cells com Java para ocultar linhas e colunas espec�
 - [Compre uma licença ou obtenha uma avaliação gratuita](https://purchase.aspose.com/buy)
 
 Pronto para aprimorar seu gerenciamento de arquivos do Excel? Implemente essas soluções em seus projetos hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

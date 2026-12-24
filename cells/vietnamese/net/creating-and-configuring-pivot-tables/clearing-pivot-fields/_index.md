@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xóa các trường Pivot theo chương trình trong .NET
 
 ## Giới thiệu
@@ -156,11 +150,3 @@ Bạn có thể làm việc với nhiều định dạng Excel khác nhau như X
 
 ### Có cộng đồng nào giúp đỡ sử dụng Aspose.Cells không?
 Chắc chắn rồi! Có thể tìm thấy sự hỗ trợ của cộng đồng Aspose [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

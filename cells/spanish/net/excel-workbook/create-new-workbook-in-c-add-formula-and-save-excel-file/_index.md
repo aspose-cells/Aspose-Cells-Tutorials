@@ -24,10 +24,6 @@ title: Crear nuevo libro de trabajo en C# – Añadir fórmula y guardar archivo
 url: /es/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear nuevo libro de trabajo en C# – Añadir fórmula y guardar archivo Excel
 
 ¿Alguna vez te has preguntado cómo **crear nuevos objetos workbook** desde código sin abrir Excel? No eres el único. Muchos desarrolladores se quedan atascados cuando necesitan generar una hoja de cálculo al vuelo—quizá para un informe, una exportación o un volcado rápido de datos.  
@@ -230,8 +226,3 @@ Ahora sabes cómo **crear un nuevo workbook**, **añadir una fórmula a una celd
 ¿Qué sigue? Prueba a sustituir la matriz constante por una referencia a un rango, experimenta con diferentes dimensiones de `EXPAND`, o encadena múltiples fórmulas entre hojas. El mismo patrón funciona para gráficos, estilos e incluso tablas dinámicas—así que sigue explorando.
 
 Si encontraste algún problema, deja un comentario abajo. ¡Feliz codificación y disfruta del poder de Excel programático!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

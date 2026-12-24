@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopírování listů mezi sešity v Excelu
 
 ## Zavedení
@@ -39,7 +33,6 @@ using Aspose.Cells;
 ```
 
 Tento jednoduchý řádek kódu importuje knihovnu Aspose.Cells, která je vaší branou ke všem magiím Excelu, na kterých se chystáme pracovat.
-
 
 Nyní, když máte vše nastavené, pojďme si projít proces kopírování listů mezi sešity aplikace Excel. Každý krok je pro snadné pochopení rozdělen. Takže i když s Aspose.Cells teprve začínáte, budete s postupem schopni počítat.
 
@@ -127,11 +120,3 @@ Ano! Aspose.Cells plně podporuje kopírování pracovních listů, které obsah
 ### Jak zkopíruji list na konkrétní pozici v novém sešitu?
 
 Index, kam má být zkopírovaný list umístěn, můžete určit pomocí `Worksheets.AddCopy` metoda, která umožňuje větší kontrolu nad tím, kam list směřuje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

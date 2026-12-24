@@ -80,10 +80,6 @@ url: /ru/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Быстро настройте диаграмму Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -279,12 +275,3 @@ A: Убедитесь, что ваш `pom.xml` или `build.gradle` испол�
 - [Настройка подписей данных диаграммы Excel с помощью Aspose.Cells для Java: пошаговое руководство](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Освойте Excel с Aspose.Cells Java: создание рабочей книги и настройка диаграмм](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Создание динамических диаграмм Excel с Aspose.Cells Java: полное руководство для разработчиков](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

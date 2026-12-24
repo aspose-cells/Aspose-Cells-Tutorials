@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Şekle Ok Ucu Ekleme
 
 ## giriiş
@@ -127,11 +121,3 @@ Hayır, Aspose.Cells bağımsız bir kütüphanedir. Projenizde buna doğru şek
 Kesinlikle! Aspose.Cells dikdörtgenler, elipsler ve daha fazlası dahil olmak üzere çeşitli şekilleri destekler.
 ### Ek belgeleri nerede bulabilirim?
 .NET için Aspose.Cells'i kullanma hakkında kapsamlı belgeler bulabilirsiniz [Burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自訂資料透視表樣式
-
 
 資料透視表是用於匯總和分析電子表格中的資料的有力工具。使用 Aspose.Cells for Java API，您不僅可以建立資料透視表，還可以自訂其樣式，讓您的資料呈現更具視覺吸引力。在本逐步指南中，我們將向您展示如何透過原始程式碼範例實現這一點。
 
@@ -89,11 +82,3 @@ workbook.save("output.xlsx");
    您可以參考以下 API 文件： [Aspose.Cells for Java API參考](https://reference.aspose.com/cells/java/) 了解詳細資訊。
 
 現在您已經掌握了在 Aspose.Cells for Java 中建立和自訂資料透視表樣式的知識。進一步探索並使您的數據演示真正與眾不同！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

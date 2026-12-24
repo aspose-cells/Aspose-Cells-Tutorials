@@ -38,10 +38,6 @@ title: Nyomtatási terület beállítása és Excel munkalap PNG formátumba exp
 url: /hu/net/rendering-and-export/set-print-area-and-export-excel-sheet-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Set print area and export Excel sheet to PNG in C#
 
 Ha **set print area**-ra van szüksége, mielőtt egy Excel munkalapot PNG‑ként exportálna, ez az útmutató megmutatja, hogyan teheti. Egy teljes C# példát fog látni, amely beállítja a kép exportálási opciókat, módosítja a munkalap nyomtatási területét, és az eredményt képként menti.
@@ -204,8 +200,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan exportáljunk Excel-t PNG‑ként – teljes lépésről‑lépésre útmutató](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
 - [Hogyan exportáljunk Excel tartományt képként C#‑val és Aspose.Cells‑szel](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 - [excel munkalap png‑be – Pivot tábla exportálása PNG‑ként C#‑ban](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

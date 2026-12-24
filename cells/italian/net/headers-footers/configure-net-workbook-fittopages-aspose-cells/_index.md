@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come configurare e salvare una cartella di lavoro .NET per la stampa utilizzando Aspose.Cells: guida FitToPages
 
 ## Introduzione
@@ -179,11 +172,3 @@ A5: Il forum di supporto di Aspose è disponibile all'indirizzo [Forum Aspose](h
 - **Acquistare**: Per l'accesso completo, visita [Acquisto Aspose](https://purchase.aspose.com/buy).
 - **Prova gratuita e licenza temporanea**: Inizia con una prova o richiedi una licenza temporanea su [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Hai bisogno di aiuto? Unisciti alla discussione della community su [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

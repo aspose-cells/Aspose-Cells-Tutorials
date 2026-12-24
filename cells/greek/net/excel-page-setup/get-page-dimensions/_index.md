@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη διαστάσεων σελίδας
 
 ## Εισαγωγή
@@ -149,11 +143,3 @@ Console.WriteLine("GetPageDimensions executed successfully.\r\n");
 
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Μπορείτε να λάβετε βοήθεια επισκεπτόμενοι το φόρουμ υποστήριξης του Aspose: [Υποστήριξη Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

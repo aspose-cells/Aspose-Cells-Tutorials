@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel'de Java ve Aspose.Cells Kullanarak Bir Görüntüye İmza Satırı Nasıl Eklenir
 
 ## giriiş
@@ -175,12 +168,3 @@ Bu çözümleri uygulamaya çalışmanızı ve iş akışlarınızı nasıl kola
 - **Belgeler:** Ayrıntılı kılavuzları keşfedin [Aspose Referansı](https://reference.aspose.com/cells/java/).
 - **Kütüphaneyi İndirin:** En son sürümlere şuradan erişin: [Bültenler Sayfası](https://releases.aspose.com/cells/java/).
 - **Lisans Satın Al:** Ziyaret etmek [Aspose Hücreleri Satın Alın](https://purchase.aspose.com/buy) Kalıcı ehliyetinizi almak için.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

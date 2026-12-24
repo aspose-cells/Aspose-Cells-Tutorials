@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel में डिफ़ॉल्ट फ़ॉन्ट सेटिंग को HTML में रूपांतरित करने में महारत हासिल करें
 
 ## परिचय
@@ -182,11 +175,3 @@ cell.SetStyle(st);
 - **खरीदना**: [Aspose.Cells खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: [परीक्षण डाउनलोड](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस**: [लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

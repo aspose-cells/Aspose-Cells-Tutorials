@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel Dosya Yönetiminde Ustalaşma
 
 ## giriiş
@@ -236,11 +229,3 @@ Aspose.Cells'in daha fazla özelliğini keşfetmek için şuraya göz atın: [be
 
 1. **Büyük Excel dosyalarını nasıl idare edebilirim?**
    - Büyük veri kümelerini verimli bir şekilde yönetmek için toplu işleme ve asenkron yöntemleri kullanın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

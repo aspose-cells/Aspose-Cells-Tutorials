@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как задать тип формы меток данных в диаграммах с помощью Aspose.Cells .NET
 
 ## Введение
@@ -151,11 +144,3 @@ wb.Save(outputDir + "/outputSetShapeTypeOfDataLabelsOfChart.xlsx");
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии сегодня по адресу [Бесплатные пробные версии Aspose](https://releases.aspose.com/cells/net/).
 - **Временная лицензия**: Полностью оцените Aspose.Cells, приобретя временную лицензию у [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к обсуждениям или обратитесь за помощью в [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

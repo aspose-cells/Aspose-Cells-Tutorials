@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Uw Excel-werkmappen verbeteren met Aspose.Cells Java: een webextensie en taakvenster toevoegen
 
 ## Invoering
@@ -206,12 +199,3 @@ Controleer Aspose's [ondersteuningsforum](https://forum.aspose.com/c/cells/9) vo
 - **Gratis proefversie en tijdelijke licentie**: Evalueer en test met licenties die beschikbaar zijn op [Aspose-downloads](https://releases.aspose.com/cells/java/) En [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
 
 Met deze handleiding leert u hoe u krachtige webextensies en taakvensters kunt integreren in uw Excel-werkmappen, waardoor de functionaliteit wordt verbeterd en de workflow efficiënter wordt met Aspose.Cells voor Java.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda en palett med tillgängliga färger i Excel
 
 ## Introduktion
@@ -148,11 +142,3 @@ Visst! Du kan ändra `Style` objektets `BackgroundColor` egenskap för att ändr
 
 ### Var kan jag hitta fler exempel och dokumentation?
 Besök dokumentationen för Aspose.Cells för .NET ([https://reference.aspose.com/cells/net/](https://reference.aspose.com/cells/net/)) för omfattande information och kodexempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

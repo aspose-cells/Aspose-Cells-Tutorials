@@ -24,10 +24,6 @@ title: docx를 txt로 저장 – Aspose.Words로 Word를 쉽게 txt로 변환
 url: /ko/net/conversion-and-rendering/save-docx-as-txt-convert-word-to-txt-easily-with-aspose-word/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx를 txt로 저장 – C#로 Word를 txt로 변환하는 전체 가이드
 
 문서 **save docx as txt**가 필요했지만 어떤 API 호출을 사용해야 할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 프로젝트에서 풍부한 Word 문서를 인덱싱, 로깅 또는 간단한 표시를 위해 일반 텍스트 파일로 변환해야 하며, 올바른 방법으로 수행하면 시간과 골칫거리를 절약할 수 있습니다.  
@@ -226,8 +222,3 @@ class Program
 과학적 숫자 서식, Unicode 지원, 배치 처리 등 어떤 것이 필요하든 위 패턴이 가장 일반적인 시나리오를 포괄합니다. 다음 단계로는 CSV와 같은 다른 평문 형식으로 변환하거나, 업로드된 DOCX 파일의 텍스트 버전을 제공하는 웹 API에 이 로직을 통합하는 것을 고려해 볼 수 있습니다.
 
 공유하고 싶은 팁이 있나요? 텍스트로 깔끔하게 변환되지 않는 특이한 Word 기능을 만나셨다면 아래에 댓글을 남겨 주세요. 함께 문제를 해결해 봅시다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

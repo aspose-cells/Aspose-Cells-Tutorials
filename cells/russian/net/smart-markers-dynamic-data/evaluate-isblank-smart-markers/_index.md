@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Оценка IsBlank с помощью интеллектуальных маркеров в Aspose.Cells
 
 ## Введение
@@ -118,11 +112,3 @@ workbook.Save(outputDir + @"outputSampleIsBlank.xlsx");
 Пока доступна бесплатная пробная версия, для дальнейшего использования потребуется приобретенная лицензия. Более подробную информацию можно найти [здесь](https://purchase.aspose.com/buy).
 ### Где я могу получить поддержку по Aspose.Cells?
 Вы можете найти поддержку в [Форум Aspose](https://forum.aspose.com/c/cells/9) где активно работает сообщество и техническая поддержка.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

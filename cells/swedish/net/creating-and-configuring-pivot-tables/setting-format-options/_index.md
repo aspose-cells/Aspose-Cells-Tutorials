@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in formatalternativ för pivottabell i .NET
 
 ## Introduktion
@@ -112,11 +106,3 @@ Ja, Aspose.Cells låter dig skapa, modifiera och manipulera pivottabeller.
 Aspose.Cells är ett betalt bibliotek, men en gratis provversion finns tillgänglig.
 ### Var kan jag hitta mer dokumentation om Aspose.Cells?
 Kolla in [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/) för djupgående guider och exempel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

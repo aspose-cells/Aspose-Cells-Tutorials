@@ -54,10 +54,6 @@ title: Exporter Excel en HTML avec C# – Guide complet de programmation
 url: /fr/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exporter Excel vers HTML avec C# – Guide de programmation complet
 
 Vous êtes‑vous déjà demandé comment **exporter Excel vers HTML** sans vous arracher les cheveux à cause d'un formatage manquant ? Vous n'êtes pas le seul. Que vous construisiez un portail de reporting ou que vous ayez besoin d'un moyen rapide d'intégrer des données de feuille de calcul dans une page web, transformer un fichier `.xlsx` en HTML propre peut vraiment vous faire gagner du temps.
@@ -252,7 +248,6 @@ Si vous rencontrez des problèmes ou avez des idées d’améliorations, n’hé
 
 ---
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -260,8 +255,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Exporter Excel vers HTML avec Aspose.Cells pour .NET : Guide complet](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Comment exporter Excel vers HTML avec des lignes de grille en utilisant Aspose.Cells pour .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Exporter les propriétés du classeur et de la feuille Excel vers HTML avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

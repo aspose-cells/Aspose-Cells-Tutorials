@@ -5,12 +5,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel automatizálás és kötegelt feldolgozás
 
 ## Bevezetés
@@ -199,11 +193,3 @@ Kód oktatóanyag az Aspose.Cells Nethez
 
 ### [Könyvtárak beállítása és munkafüzetek létrehozása az Aspose.Cells .NET segítségével](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Kód oktatóanyag az Aspose.Cells Nethez
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

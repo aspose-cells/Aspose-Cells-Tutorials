@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء مخططات Excel وتخصيصها باستخدام Aspose.Cells لـ Java: دليل شامل
 
 ## مقدمة
@@ -225,11 +218,3 @@ A4: استخدم معرفات الأنماط المحددة مسبقًا أو ق
 
 **س5: ما هي بعض أفضل الممارسات لإدارة ملفات Excel الكبيرة باستخدام Aspose.Cells في Java؟**
 A5: تحسين نطاقات البيانات، وتقليل تعقيد المخططات، وإدارة الذاكرة بشكل فعال من خلال التخلص من الكائنات عند عدم الحاجة إليها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Come duplicare un foglio Excel e mantenere intatte le tabelle pivot in Ja
 url: /it/java/excel-pivot-tables/how-to-duplicate-an-excel-sheet-and-keep-pivot-tables-intact/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come duplicare un foglio Excel e mantenere intatte le tabelle pivot in Java
 
 Se hai bisogno di **duplicare un foglio Excel** mentre mantieni tutte le tabelle pivot attive, questa guida ti mostra esattamente come fare. Vedrai una soluzione concisa che copia un foglio, copia un intervallo specifico e persino copia una tabella pivot in un altro workbook—tutto in puro Java usando Aspose.Cells.
@@ -213,8 +209,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [How to duplicate worksheet and preserve pivot tables in Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
 - [How to Copy Pivot Table in Java – Complete Aspose.Cells Guide](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

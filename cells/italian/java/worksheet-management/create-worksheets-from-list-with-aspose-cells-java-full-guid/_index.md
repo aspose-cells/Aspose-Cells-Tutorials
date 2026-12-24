@@ -55,10 +55,6 @@ title: Crea fogli di lavoro da un elenco con Aspose.Cells Java – Guida complet
 url: /it/java/worksheet-management/create-worksheets-from-list-with-aspose-cells-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea fogli di lavoro da un elenco con Aspose.Cells Java – Guida completa
 
 Ti sei mai chiesto come **creare fogli di lavoro da un elenco** senza scrivere centinaia di righe di codice boilerplate? Non sei l'unico. Quando ti serve un foglio nuovo per ogni ordine, fattura o riga di dati, farlo manualmente è un incubo. La buona notizia? Aspose.Cells per Java lo rende un gioco da ragazzi, e puoi persino far sì che il motore **consenta nomi di foglio duplicati** quando la situazione lo richiede.
@@ -294,8 +290,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Crea un Workbook Excel usando Aspose.Cells in Java: Guida passo-passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Crea e Personalizza Workbook Excel usando Aspose.Cells Java: Guida passo-passo](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
 - [Nascondi Fogli di Lavoro Excel usando Aspose.Cells Java: Guida passo-passo](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

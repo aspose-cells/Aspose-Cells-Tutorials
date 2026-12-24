@@ -29,10 +29,6 @@ title: 피벗 테이블을 PNG로 내보내는 방법 – 완전한 Java 가이�
 url: /ko/java/excel-pivot-tables/how-to-export-pivot-table-as-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 피벗 테이블을 PNG로 내보내는 방법 – 완전한 Java 가이드
 
 Excel 워크북에서 피벗 데이터를 스타일을 잃지 않고 내보내는 방법이 궁금하셨나요? 보고서, 이메일 첨부 파일, 혹은 대시보드의 빠른 썸네일에 피벗 차트가 필요할 수도 있습니다. 이 튜토리얼에서는 Aspose.Cells for Java를 사용하여 **범위를 PNG로 저장**하는 정확한 단계들을 살펴보고, 각 라인이 왜 중요한지 설명합니다. 불필요한 내용은 없으며, 오늘 바로 복사‑붙여넣기 할 수 있는 실행 가능한 솔루션을 제공합니다.
@@ -201,8 +197,3 @@ public class ExportPivotAsPng {
 - [Aspose.Cells Java를 사용하여 Excel 워크시트를 PNG로 내보내는 방법](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용하여 Excel 워크북을 이미지로 내보내는 단계별 가이드](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Aspose.Cells for Java를 사용하여 Excel에서 피벗 테이블을 만드는 포괄적인 가이드](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

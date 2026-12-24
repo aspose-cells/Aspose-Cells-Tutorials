@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la gestione delle cartelle di lavoro di Excel con Aspose.Cells per .NET
 ## Una guida passo passo
 ### Introduzione
@@ -153,11 +146,3 @@ Pronti a portare le vostre competenze di gestione di Excel a un livello superior
 - **Acquista licenza:** [Acquista una licenza](https://purchase.aspose.com/buy)
 - **Prova gratuita e licenza temporanea:** [Inizia con Aspose.Cells](https://releases.aspose.com/cells/net/)
 Esplora queste risorse per approfondire la tua conoscenza di Aspose.Cells per .NET e migliorare le tue competenze di gestione delle cartelle di lavoro di Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

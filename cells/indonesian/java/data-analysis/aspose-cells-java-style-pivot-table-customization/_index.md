@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells untuk Java: Gaya dan Kustomisasi Tabel Pivot
 ## Bevezetés
 Saat bekerja dengan data dalam lembar kerja Excel menggunakan Java, penataan dan penyesuaian tabel pivot dapat mengubah laporan Anda dari yang biasa-biasa saja menjadi menarik secara visual. Panduan ini akan memandu Anda tentang cara memanfaatkan Aspose.Cells untuk Java untuk membuat gaya khusus dan menerapkannya ke tabel pivot, meningkatkan keterbacaan dan tampilan profesional.
@@ -177,11 +170,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara menyempurnakan laporan
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)
 - [Unduh Aspose.Cells untuk Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 활용한 디렉터리 및 Excel 관리 마스터하기
 
 ## 소개
@@ -180,11 +173,3 @@ Aspose.Cells for .NET을 사용하여 디렉터리 관리 및 Excel 파일 조�
 - **다운로드:** [.NET용 Aspose.Cells 가져오기](https://releases.aspose.com/cells/net/)
 - **구매 및 체험:** 구매 옵션을 살펴보거나 무료 평가판을 다운로드하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy)
 - **임시 면허:** 임시 면허 신청 [Aspose 사이트](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Crea una cartella di lavoro Excel con formule – Guida completa passo pa
 url: /it/net/excel-formulas-and-calculation-options/create-excel-workbook-with-formulas-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Cartella di Lavoro Excel con Formule – Guida Completa
 
 Ti sei mai chiesto come **creare una cartella di lavoro excel** programmaticamente e far sì che le formule rimangano attive quando apri il file? Non sei l'unico. Che tu stia costruendo un motore di reporting, un generatore di fatture, o semplicemente automatizzando un dump giornaliero, poter impostare una formula di cella, calcolare la formula pi, e poi **esportare excel con formule** ti fa risparmiare ore di aggiustamenti manuali.
@@ -229,7 +225,6 @@ Sentiti libero di sperimentare, rompere le cose, e poi tornare con le tue modifi
 
 ![Create Excel workbook example screenshot](excel-workbook-example.png "Create Excel workbook example showing formulas in A1 and B1")
 
-
 ## Cosa Dovresti Imparare Dopo?
 
 I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API e a esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -237,8 +232,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Automazione Excel con Aspose.Cells .NET: Dominare Cartelle di Lavoro e Calcoli di Formule](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Automazione Excel con Aspose.Cells .NET: Creare Cartella di Lavoro e Impostare Collegamenti Esterni](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Come Creare e Salvare una Cartella di Lavoro Excel come ODS Usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

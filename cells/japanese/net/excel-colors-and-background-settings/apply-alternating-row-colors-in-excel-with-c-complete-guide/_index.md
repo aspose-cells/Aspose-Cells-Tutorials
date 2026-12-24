@@ -54,10 +54,6 @@ title: C#でExcelの交互行カラーを適用する – 完全ガイド
 url: /ja/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel で交互行カラーを C# で適用する – 完全ガイド
 
 C# の `DataTable` を Excel にエクスポートするときに **交互行カラーを適用** したいことはありませんか？ 同じ悩みを持つ開発者は多く、手作業で Excel を整形せずにスプレッドシートをきれいに見せる方法が求められています。 良いニュースは、数行のコードでプログラム的に実現できることです。
@@ -299,8 +295,3 @@ class Program
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Apply Colors & Backgrounds in Excel using Aspose.Cells for .NET](/cells/english/net/formatting/colors-and-background/)
 - [Automate Excel Theme Colors Using Aspose.Cells .NET for Efficient Formatting](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

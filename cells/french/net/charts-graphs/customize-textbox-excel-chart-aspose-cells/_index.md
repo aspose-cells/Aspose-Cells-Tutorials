@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment personnaliser une zone de texte dans les graphiques Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -156,12 +149,3 @@ Pour une exploration plus approfondie :
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 En suivant ces étapes, vous serez sur la bonne voie pour utiliser efficacement Aspose.Cells pour .NET et enrichir vos présentations de graphiques Excel avec des zones de texte personnalisées. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

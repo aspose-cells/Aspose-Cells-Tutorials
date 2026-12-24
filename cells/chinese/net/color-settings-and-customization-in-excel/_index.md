@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 中的颜色设置和自定义
 
 ## 介绍
@@ -28,11 +22,3 @@ Excel 的一个迷人功能是条件格式。Excel 会根据您为数据设置�
 ## Excel 教程中的颜色设置和自定义
 ### [通过编程计算 MS Excel 选择的颜色](./compute-color-chosen-by-ms-excel/)
 了解如何使用 Aspose.Cells for .NET 计算 MS Excel 所选颜色。按照本分步指南，以编程方式访问 Excel 的条件格式颜色。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

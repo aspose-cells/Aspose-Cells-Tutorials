@@ -51,10 +51,6 @@ title: Array in Excel mit Java erweitern – Schritt‑für‑Schritt‑Anleitun
 url: /de/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Array in Excel mit Java erweitern – Vollständiger Programmierleitfaden
 
 Haben Sie sich jemals gefragt, wie man **array in Excel** erweitert, ohne die Zellen manuell zu ziehen? Sie sind nicht allein. Viele Entwickler stoßen auf ein Problem, wenn sie programmgesteuert einen dynamischen Bereich erzeugen müssen – besonders, da die neue Excel‑`EXPAND`‑Funktion noch frisch ist. In diesem Leitfaden zeigen wir Ihnen genau **wie man EXPAND verwendet**, die Formel in ein Arbeitsblatt einfügt und das Ergebnis in die gewünschten Zeilen ausbreitet. Am Ende können Sie **array in Zeilen erweitern** mit einer einzigen Zeile Java‑Code.
@@ -282,8 +278,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Zeilen in Excel‑Arbeitsmappen mit Aspose.Cells für Java einfügt](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [Wie man eine Spalte in Excel mit Aspose.Cells für Java einfügt – Ein umfassender Leitfaden](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
 - [Wie man Zellbereiche in Excel mit Aspose.Cells für Java auswählt (2023 Leitfaden)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

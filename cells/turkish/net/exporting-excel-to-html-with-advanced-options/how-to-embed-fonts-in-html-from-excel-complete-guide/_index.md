@@ -25,10 +25,6 @@ title: Excel'den HTML'ye Yazı Tipi Gömme – Tam Kılavuz
 url: /tr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den HTML'ye Yazı Tipi Gömme – Tam Kılavuz
 
 Hiç **yazı tiplerini nasıl gömeceğinizi** bir Excel çalışma kitabından oluşturulan HTML dosyasında merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, dışa aktarılan HTML'nin kendi makinesinde güzel göründüğünde, başka bir cihazda orijinal tipografiyi kaybetmesi sorunuyla karşılaşıyor. İyi haber? Çözüm Aspose.Cells ile oldukça basit ve yazı tiplerinizi doğrudan HTML çıktısına yerleştirebilirsiniz.
@@ -194,8 +190,3 @@ Bu rehberde **yazı tiplerini HTML'ye nasıl gömeceğinizi** Aspose.Cells kulla
 - **ASP.NET Core'da dinamik HTML üretimi** – dosya sistemine dokunmadan HTML'yi doğrudan tarayıcıya akıtın.
 
 Seçeneklerle denemeler yapın, bir sorunla karşılaşırsanız yorum bırakın ve kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

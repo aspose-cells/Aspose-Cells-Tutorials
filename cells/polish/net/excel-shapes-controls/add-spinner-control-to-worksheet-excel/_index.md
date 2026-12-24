@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj kontrolkę Spinner do arkusza kalkulacyjnego w programie Excel
 
 ## Wstęp
@@ -128,11 +122,3 @@ Aspose.Cells oferuje bezpłatną wersję próbną, ale do użytku produkcyjnego 
 Aby uzyskać pomoc, odwiedź stronę [Forum Aspose](https://forum.aspose.com/c/cells/9) gdzie możesz zadać pytania i znaleźć odpowiedzi.
 ### Czy można dodać wiele Spinnerów do tego samego arkusza kalkulacyjnego?
 Oczywiście! Możesz dodać tyle Spinnerów, ile potrzebujesz, wykonując te same kroki dla każdego elementu sterującego.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

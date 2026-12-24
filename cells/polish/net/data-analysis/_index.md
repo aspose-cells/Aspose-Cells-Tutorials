@@ -5,12 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analiza danych w programie Excel
 
 Analiza danych jest podstawą świadomego podejmowania decyzji, a Excel zapewnia solidne narzędzia do przekształcania surowych danych w znaczące spostrzeżenia. Aspose.Cells for .NET oferuje deweloperom kompleksowy zestaw interfejsów API do automatyzacji i ulepszania przepływów pracy analizy danych. Te samouczki nauczą Cię, jak korzystać z zaawansowanych funkcji, takich jak tabele przestawne, zaawansowane filtrowanie, sortowanie niestandardowe, zarządzanie scenariuszami i złożone techniki grupowania danych. Niezależnie od tego, czy pracujesz nad raportowaniem finansowym, analizą biznesową czy badaniami naukowymi, nauczysz się programowo wyodrębniać, manipulować i wizualizować dane z niespotykaną dotąd wydajnością i precyzją.    
@@ -145,13 +139,3 @@ Samouczek dotyczący kodu dla Aspose.Cells Net
 
 ### [Stylizowanie tabel przestawnych za pomocą Aspose.Cells dla .NET](./styling-pivot-tables-aspose-cells-dotnet)
 Samouczek dotyczący kodu dla Aspose.Cells Net
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

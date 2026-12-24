@@ -31,10 +31,6 @@ title: Crea cartella di lavoro master‑detail con Aspose.Cells (Java)
 url: /it/java/templates-reporting/create-master-detail-workbook-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un workbook master‑detail con Aspose.Cells (Java)
 
 Se devi **creare un workbook master‑detail** in Java, sei nel posto giusto. Che tu stia costruendo un cruscotto di vendite, un generatore di fatture o qualsiasi strumento di reporting che richieda una vista master‑detail, questa guida ti accompagnerà passo passo—senza fronzoli, solo codice solido e funzionante.
@@ -198,7 +194,6 @@ Prova ad ampliare questo esempio:
 
 I concetti di **master‑
 
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell’API e a esplorare approcci alternativi nei tuoi progetti.
@@ -206,8 +201,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Crea un workbook Excel usando Aspose.Cells in Java: Guida passo‑passo](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Manipolazione avanzata di file Excel con Aspose.Cells per Java | Guida alle operazioni su workbook](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Come creare ed esportare Excel in HTML usando Aspose.Cells Java | Guida alle operazioni su workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel File Manipulation with Aspose.Cells .NET
 
 ## Introduction
@@ -162,11 +155,3 @@ A5: Visit the [Aspose forum](https://forum.aspose.com/c/cells/9) for community s
 - **Purchase:** To buy a license, visit [Aspose Purchase Portal](https://purchase.aspose.com/buy)
 - **Free Trial:** Start with a free trial at [Aspose Free Trials](https://releases.aspose.com/cells/net/)
 - **Temporary License:** Obtain a temporary license from the [temporary license page](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

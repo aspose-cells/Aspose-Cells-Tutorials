@@ -57,12 +57,6 @@ url: /hu/java/charts-graphs/aspose-cells-java-load-customize-excel-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram exportálása PNG formátumba az Aspose.Cells Java használatával
 
 ## Bevezetés
@@ -255,19 +249,11 @@ Ezeknek a lépéseknek az elsajátításával megbízhatóan **export chart to P
 **Tesztelve ezzel:** Aspose.Cells 25.3 for Java  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan exportáljunk Excel diagramokat SVG formátumba az Aspose.Cells Java használatával a méretezhető vektorgrafikához](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Excel diagramok exportálása PDF‑be az Aspose.Cells for Java használatával: Egyedi oldalméretek útmutatója](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [Hogyan testreszabjuk az Excel diagramokat témaszínekkel az Aspose.Cells Java használatával](/cells/java/charts-graphs/customize-excel-charts-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```text
 // Direct answer (no code block needed here as per preservation rules)

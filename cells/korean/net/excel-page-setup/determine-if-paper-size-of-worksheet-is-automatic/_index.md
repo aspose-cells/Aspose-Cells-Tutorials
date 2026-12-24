@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트의 용지 크기가 자동인지 확인
 
 ## 소개
@@ -119,11 +113,3 @@ Aspose.Cells는 Excel을 설치하지 않고도 Excel 스프레드시트 파일�
 
 ### Aspose.Cells에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 포괄적인 문서와 튜토리얼을 찾을 수 있습니다. [여기](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

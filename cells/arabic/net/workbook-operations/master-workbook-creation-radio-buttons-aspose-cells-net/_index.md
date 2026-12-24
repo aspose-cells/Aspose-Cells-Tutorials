@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء مصنفات Excel مع أزرار الاختيار باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -199,11 +192,3 @@ excelbook.Save(outputDir + "RadioButtons.out.xls");
 لمزيد من المعلومات والموارد، قم بزيارة الروابط التالية:
 - [توثيق Aspose.Cells](https://reference.aspose.com/cells/net)
 - [مرجع واجهة برمجة التطبيقات Aspose.Cells .NET](https://apireference.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

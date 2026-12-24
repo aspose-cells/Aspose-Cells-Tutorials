@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel में डायरेक्टरी निर्माण और आकार स्टाइलिंग में महारत हासिल करना
 
 ## परिचय
@@ -222,11 +215,3 @@ Aspose.Cells के साथ इष्टतम प्रदर्शन के
 
 3. **क्या मैं Aspose.Cells में पूर्वनिर्धारित विकल्पों से परे डैश शैली को अनुकूलित कर सकता हूँ?**
    - हालांकि ठोस या धराशायी जैसी मानक शैलियाँ मौजूद हैं, लेकिन अनुकूलन के लिए अंतर्निहित विधियों के अलावा अतिरिक्त तर्क की आवश्यकता हो सकती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Java로 스타일이 적용된 Excel 워크북 만들기 – 완전 가�
 url: /ko/java/formatting/create-styled-excel-workbook-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 스타일이 적용된 Excel 워크북 만들기 – 완전 가이드
 
 Java에서 **create styled excel workbook**을(를) 만들어야 했지만 서식 세부 사항에 얽혀 힘들었던 적이 있나요? 당신만 그런 것이 아닙니다. 데이터베이스에서 데이터를 가져오든 보고서를 내보내든, 통화 기호, 날짜 형식, 굵은 헤더와 같은 올바른 모양을 맞추는 것이 번거롭게 느껴질 수 있습니다.  
@@ -255,8 +251,3 @@ Aspose.Cells는 수백만 행을 효율적으로 처리하지만, JVM 힙을 늘
 - [Aspose.Cells를 사용하여 Java에서 Excel 워크북 만들기&#58; 단계별 가이드](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java로 Excel 워크북 만들기 - 라벨 쉐이프 추가](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
 - [Aspose.Cells for Java를 사용하여 버튼이 있는 Excel 워크북 만들기&#58; 종합 가이드](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

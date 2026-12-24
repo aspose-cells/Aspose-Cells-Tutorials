@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Γραφήματα Excel Ανάλυσης Δεδομένων
-
 
 ## Εισαγωγή
 
@@ -121,11 +114,3 @@ workbook.save("data_analysis_report.xlsx", SaveFormat.XLSX);
 ### Πού μπορώ να βρω περισσότερους πόρους και εκπαιδευτικά βίντεο σχετικά με το Aspose.Cells για Java;
 
 Για περισσότερους πόρους και εκπαιδευτικά βίντεο σχετικά με το Aspose.Cells για Java, επισκεφθείτε την τεκμηρίωση στη διεύθυνση [εδώ](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Chuyển đổi bộ dữ liệu sang Excel và điền vào mẫu Excel
 url: /vi/net/templates-reporting/convert-dataset-to-excel-and-populate-an-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi dataset sang Excel và điền vào mẫu Excel
 
 Nếu bạn cần **chuyển đổi dataset sang Excel** và tự động điền vào một workbook hiện có, hướng dẫn này sẽ chỉ cho bạn cách thực hiện với Aspose.Cells cho .NET. Bạn sẽ học cách **tải mẫu Excel**, thay thế các smart marker bằng dữ liệu, và **tạo Excel từ mẫu** chỉ trong vài dòng mã.
@@ -204,7 +200,6 @@ Bằng cách nắm vững **chuyển đổi dataset sang Excel**, **điền mẫ
 
 ---
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -212,8 +207,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Thêm Comment Excel – Cách Điền Mẫu Excel bằng Smart Markers trong](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [Cách Tải Mẫu và Tạo Báo Cáo Excel với SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
 - [Hướng Dẫn Mẫu Excel và Báo Cáo cho Aspose.Cells Java](/cells/english/java/templates-reporting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

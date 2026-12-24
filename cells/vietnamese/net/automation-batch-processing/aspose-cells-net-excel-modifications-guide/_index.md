@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động hóa các sửa đổi Excel với Aspose.Cells trong .NET
 ## Giới thiệu
 Bạn có muốn hợp lý hóa quy trình làm việc của mình bằng cách tự động hóa các sửa đổi Excel bằng .NET không? Cho dù bạn là nhà phát triển đang làm việc trên các dự án tích hợp dữ liệu hay là người thường xuyên cập nhật bảng tính, việc thành thạo thao tác theo chương trình đối với các tệp Excel có thể cải thiện đáng kể năng suất. Hướng dẫn toàn diện này sẽ trình bày cách tải tệp Excel hiện có, chèn cột và lưu sổ làm việc đã cập nhật—tất cả đều bằng Aspose.Cells cho .NET.
@@ -140,11 +133,3 @@ Bạn đã sẵn sàng bắt đầu tự động hóa các tác vụ Excel của
 - [Dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Ủng hộ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

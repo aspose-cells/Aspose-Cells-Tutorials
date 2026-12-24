@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 開啟加密的Excel文件
 
 ## 介紹
@@ -87,11 +81,3 @@ Aspose.Cells 支援各種格式，包括 .xls、.xlsx、.xlsm 等。
 是的，Aspose.Cells 與 .NET Core 和 .NET Framework 相容。
 ### 如果遇到問題，我可以在哪裡獲得支援？
 您可以在 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)，用戶和開發人員都可以在這裡討論問題。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

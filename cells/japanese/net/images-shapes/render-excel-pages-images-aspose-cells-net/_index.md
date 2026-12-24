@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET で Excel ページを画像としてレンダリングする
 今日のデータドリブンな世界では、情報を視覚的に魅力的な方法で提示することが不可欠です。Excelシートを画像に変換すると、読みやすさとアクセシビリティが向上し、レポートやプレゼンテーションの共有に最適です。この包括的なガイドでは、強力な.NET向けAspose.Cellsライブラリを使用して、Excelファイルの特定のページを画像としてレンダリングする方法を説明します。
 
@@ -168,11 +161,3 @@ Aspose.Cells for .NET を活用して Excel シートを画像に変換する方
 - [無料トライアル](https://releases.aspose.com/cells/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

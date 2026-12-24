@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Intelligens jelölők az Aspose.Cells-ben dinamikus adatokhoz
 
 ## Bevezetés
@@ -195,10 +191,3 @@ Az általános listák rugalmassága lehetővé teszi a fejlesztők számára, h
 ### [Cara mengulang lembar kerja di Excel dengan SmartMarkerProcessor](./how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/)
 
 ### [Cara membuat Excel dari data JSON dengan Aspose.Cells dan Smart Marker](./how-to-create-excel-from-json-data-with-aspose-cells-and-sma/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

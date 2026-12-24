@@ -7,12 +7,6 @@
 "weight": 180
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đặt hệ số tỷ lệ Excel
 
 ## Giới thiệu
@@ -134,11 +128,3 @@ Tài liệu có thể được tìm thấy [đây](https://reference.aspose.com/
 
 ### Tôi có thể nhận được hỗ trợ kỹ thuật cho Aspose.Cells bằng cách nào?  
 Bạn có thể liên hệ để được hỗ trợ qua [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Δημιουργία Excel από JSON και μετατροπή JSON σ�
 url: /el/java/excel-import-export/create-excel-from-json-and-convert-json-to-excel-cell-with-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel από JSON και μετατροπή JSON σε κελί Excel με Aspose.Cells
 
 Αν χρειάζεστε **create Excel from JSON** σε μια εφαρμογή Java, αυτό το tutorial σας καθοδηγεί μέσα από τη διαδικασία. Θα δείτε πώς να **convert JSON to Excel cell** χρησιμοποιώντας τη λειτουργία Smart Marker του Aspose.Cells, καταλήγοντας με ένα έτοιμο προς χρήση workbook.
@@ -200,8 +196,3 @@ public class JsonSmartMarker {
 - [Efficiently Import JSON to Excel Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [Import JSON Data into Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Özel Boyutlu Tablo PDF'i Oluşturun: Adım Adım Kılavuz
 
 ## giriiş
@@ -138,11 +131,3 @@ Daha derine dalmaya hazır mısınız? Bu teknikleri bugün projelerinizde uygul
 - **Ücretsiz Deneme:** Özellikleri test etmek için ücretsiz denemeyle başlayın.
 - **Geçici Lisans:** Aspose.Cells'i tam olarak değerlendirmek için geçici erişime başvurun.
 - **Destek:** Herhangi bir sorunuz varsa, şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

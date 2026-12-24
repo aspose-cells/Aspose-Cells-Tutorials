@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dinamikus diagramok létrehozása .NET-ben az Aspose.Cells használatával
 
 ## Bevezetés
@@ -183,11 +176,3 @@ Győződjön meg arról, hogy rendelkezik írási jogosultságokkal a kimeneti k
 - [Aspose.Cells letöltése .NET-hez](https://releases.aspose.com/cells/net/)
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Kezdje ingyenes próbaverzióval](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

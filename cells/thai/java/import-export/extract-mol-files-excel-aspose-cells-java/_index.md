@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แยกไฟล์โมเลกุลที่ฝังตัวจาก Excel ด้วย Aspose.Cells สำหรับ Java
 
 ## การแนะนำ
@@ -168,11 +161,3 @@ index++; // เพิ่มดัชนีสำหรับวัตถุ OLE 
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจของคุณและเพิ่มศักยภาพของ Aspose.Cells สำหรับ Java ในโครงการของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

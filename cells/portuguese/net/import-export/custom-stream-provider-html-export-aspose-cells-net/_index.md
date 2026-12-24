@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como implementar um provedor de fluxo personalizado para exportação de HTML com Aspose.Cells .NET
 
 ## Introdução
@@ -197,12 +190,3 @@ Recomendamos que você tente implementar esta solução em seus projetos. Para q
 - **Teste gratuito:** [Comece a usar o Aspose.Cells - Teste grátis](https://releases.aspose.com/cells/net/)
 - **Licença temporária:** [Solicitar uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

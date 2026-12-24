@@ -63,10 +63,6 @@ title: Πώς να δημιουργήσετε PNG από περιοχή σε Jav
 url: /el/java/images-shapes/how-to-create-png-from-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε PNG από περιοχή σε Java με Aspose.Cells
 
 Αν χρειάζεστε **να δημιουργήσετε PNG από περιοχή** σε ένα βιβλίο εργασίας Excel, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε. Στο τέλος του οδηγού θα μπορείτε να **εξάγετε δεδομένα ως PNG**, να αποθηκεύσετε μια εικόνα περιοχής Excel και να επαναχρησιμοποιήσετε το αρχείο σε αναφορές ή ιστοσελίδες.
@@ -277,8 +273,3 @@ public class PivotRangeToPng {
 - [Πώς να εξάγετε ένα φύλλο εργασίας Excel σε PNG χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Μετατροπή Excel σε PNG χρησιμοποιώντας Aspose.Cells για Java: Οδηγός βήμα‑βήμα](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
 - [Δημιουργία Ενωμένης Περιοχής σε Excel χρησιμοποιώντας Aspose.Cells Java: Αναλυτικός Οδηγός](/cells/english/java/range-management/create-union-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

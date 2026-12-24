@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak přidat obrázek do grafu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -149,12 +142,3 @@ Připraveni to vyzkoušet? Ponořte se do toho [Dokumentace Aspose](https://refe
 - **Licence k zakoupení:** [Nákup Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasná licence:** [Bezplatné zkušební verze ke stažení](https://releases.aspose.com/cells/net/) a [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Podpora Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

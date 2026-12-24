@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando os recursos de impressão do Excel com Aspose.Cells .NET
 
 ## Introdução
@@ -236,11 +229,3 @@ Esses recursos de impressão são especialmente úteis em cenários como:
 4. **Material Educacional**: Produção de materiais impressos claros para uso educacional.
 
 Ao dominar esses recursos, você pode melhorar significativamente a qualidade e a eficácia das suas apresentações de documentos do Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

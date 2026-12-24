@@ -24,10 +24,6 @@ title: Créer un objet de données maître – Guide étape par étape pour gén
 url: /fr/net/smart-markers-dynamic-data/create-master-data-object-step-by-step-guide-to-generate-det/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un objet de données maître – Tutoriel complet
 
 Vous avez déjà eu besoin de **créer un objet de données maître** pour une feuille de calcul Excel mais vous ne saviez pas comment le lier à une feuille de détail SmartMarker ? Vous n'êtes pas seul. Dans de nombreux scénarios de reporting, l'objet maître alimente une feuille de détail dynamique, et obtenir le bon câblage peut ressembler à assembler un puzzle sans image.  
@@ -211,8 +207,3 @@ Vous savez maintenant comment **créer un objet de données maître** en C# et c
 - Exporter le classeur généré en PDF avec `workbook.SaveAsPdf(...)`
 
 N’hésitez pas à expérimenter, à casser des choses, puis à les remettre en place. C’est la façon la plus rapide de maîtriser l’automatisation des feuilles de calcul. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

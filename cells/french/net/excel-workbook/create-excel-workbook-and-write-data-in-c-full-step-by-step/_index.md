@@ -52,10 +52,6 @@ title: Créer un classeur Excel et écrire des données en C# – Guide complet 
 url: /fr/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur Excel et écrire des données en C# – Guide complet étape par étape
 
 Vous êtes-vous déjà demandé comment **créer un classeur Excel et écrire des données** sans ouvrir Excel vous‑même ? Vous n’êtes pas le seul — les développeurs ont constamment besoin de déposer du JSON, des journaux ou des résultats calculés directement dans une feuille de calcul. La bonne nouvelle ? En quelques lignes de C# vous pouvez générer un fichier Excel, placer un tableau JSON dans une seule cellule et enregistrer le fichier où vous le souhaitez.
@@ -264,8 +260,3 @@ Les tutoriels suivants abordent des sujets étroitement liés qui s’appuient s
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells Java: Cập nhật các ô Rich Text và cài đặt phông chữ
 
 ## Giới thiệu
@@ -201,12 +194,3 @@ A5: Tích hợp với các ứng dụng web dựa trên Java hoặc các tập l
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Hãy thử triển khai giải pháp này vào dự án Java tiếp theo của bạn và trải nghiệm sức mạnh của Aspose.Cells ngay nhé!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

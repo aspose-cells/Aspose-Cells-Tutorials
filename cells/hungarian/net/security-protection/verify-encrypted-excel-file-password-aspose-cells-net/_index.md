@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Titkosított Excel-fájl jelszavának ellenőrzése az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -201,11 +194,3 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki a megoldás megvalósít
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével most már felkészült leszel a titkosított Excel-fájlok kezelésére a .NET-alkalmazásaidban az Aspose.Cells használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

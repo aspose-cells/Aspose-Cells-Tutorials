@@ -7,12 +7,6 @@ weight: 12
 url: /net/excel-themes-and-formatting/utilizing-theme-colors/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilizing Theme Colors in Excel Programmatically
 
 ## Introduction
@@ -125,11 +119,3 @@ No, Aspose.Cells operates independently of Excel, allowing you to work with spre
 Yes, you can also set custom RGB or HEX colors, but using theme colors ensures compatibility with Excel’s predefined themes.
 ### How do I get a free trial of Aspose.Cells?
 You can get a free trial from the [Aspose.Cells free trial page](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

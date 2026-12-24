@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Quản lý Tệp Excel trong .NET với Aspose.Cells
 
 ## Giới thiệu
@@ -153,11 +146,3 @@ Hãy thử triển khai giải pháp này ngay hôm nay để xem nó đơn gi�
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí tại [Aspose phát hành](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: Nộp đơn xin cấp giấy phép tạm thời qua [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ và cộng đồng**:Tham gia thảo luận và nhận hỗ trợ tại [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

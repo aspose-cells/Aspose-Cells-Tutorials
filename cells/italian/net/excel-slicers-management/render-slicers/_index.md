@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sezionatori di rendering in Aspose.Cells .NET
 
 ## Introduzione
@@ -104,11 +98,3 @@ Sì! Puoi iniziare con una prova gratuita disponibile [Qui](https://releases.asp
 Sì, è possibile impostare l'area di stampa su un intervallo che include più slicer ed eseguirne il rendering insieme.
 ### Dove posso trovare supporto per Aspose.Cells?  
 Puoi ottenere supporto dalla comunità presso [Forum di Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

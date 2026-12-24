@@ -65,10 +65,6 @@ title: EXPAND 함수를 사용하여 C#에서 코탄젠트를 계산하는 방�
 url: /ko/net/formulas-functions/how-to-calculate-cotangent-in-c-using-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 EXPAND 함수를 사용하여 코탄젠트 계산하는 방법
 
 C#에서 .xlsx 파일에 **코탄젠트 계산 방법**이 필요하다면, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 제공합니다. **셀에 수식 추가** 방법을 보고, **EXPAND** 함수를 활용해 동적 배열을 생성하고, 마지막으로 **모든 수식 평가** 하여 워크북에 계산된 결과가 포함되도록 하는 방법을 보여줍니다.
@@ -241,8 +237,3 @@ Workbook saved to CotangentAndExpandDemo.xlsx
 - [C#와 Excel에서 코탄젠트 계산하기 – 단계별 가이드](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
 - [C#에서 수식 평가하기 – Aspose.Cells 완전 가이드](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
 - [C#와 Aspose.Cells로 배열 확장하기 – 단계별 가이드](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

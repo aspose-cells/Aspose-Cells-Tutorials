@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie dem Arbeitsblatt in Excel ein Rechtecksteuerelement hinzu
 
 ## Einführung
@@ -108,11 +102,3 @@ Ja, Aspose.Cells unterstützt .NET Core sowie .NET Framework und andere .NET-bas
 Ja, Sie können das Rechteck in bestimmten Zeilen und Spalten platzieren oder die `PlacementType` um zu steuern, wie es verankert ist.
 ### Gibt es eine kostenlose Testversion für Aspose.Cells?  
 Ja, Sie können eine [kostenlose Testversion](https://releases.aspose.com/) von der Website, um die Funktionen der Bibliothek vor dem Kauf zu testen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

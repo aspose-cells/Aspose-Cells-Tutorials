@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Protéger ou déprotéger le classeur partagé par mot de passe
 
 ## Introduction
@@ -126,11 +120,3 @@ Aspose.Cells prend principalement en charge .NET, mais propose également des bi
 
 ### Comment obtenir de l'aide pour Aspose.Cells ?
 Vous pouvez demander de l'aide via leur forum d'assistance : [Assistance Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

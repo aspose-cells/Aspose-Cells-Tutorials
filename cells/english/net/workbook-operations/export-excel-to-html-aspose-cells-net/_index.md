@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Export Excel to HTML Without Frame Scripts Using Aspose.Cells for .NET
 
 ## Introduction
@@ -165,12 +158,3 @@ Ready to try it out? Implement these steps in your project and see the differenc
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 With these resources, you're equipped to tackle any challenges and make the most of Aspose.Cells for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

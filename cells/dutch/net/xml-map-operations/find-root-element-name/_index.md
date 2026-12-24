@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vind de root-elementnaam van een XML-map met behulp van Aspose.Cells
 
 ## Invoering
@@ -79,11 +73,3 @@ Hoewel Aspose.Cells geen XML valideert aan de hand van een schema, ondersteunt h
 Nee, de naam van het rootelement wordt bepaald door het XML-schema en kan niet rechtstreeks via Aspose.Cells worden gewijzigd.
 ### Bestaat er een gratis versie van Aspose.Cells om te testen?
 Ja, Aspose biedt een [gratis proefperiode](https://releases.aspose.com/) zodat u Aspose.Cells kunt uitproberen voordat u een licentie koopt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

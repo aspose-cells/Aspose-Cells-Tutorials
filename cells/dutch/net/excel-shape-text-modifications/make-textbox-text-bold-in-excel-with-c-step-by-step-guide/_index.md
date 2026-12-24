@@ -23,10 +23,6 @@ title: Maak TextBox-tekst vet in Excel met C# – Stapsgewijze handleiding
 url: /nl/net/excel-shape-text-modifications/make-textbox-text-bold-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak TextBox-tekst vet in Excel met C# – Stapsgewijze gids
 
 Moet je **TextBox-tekst vet maken** in een Excel‑bestand met C#? In deze tutorial laten we je precies zien hoe je een *Excel‑werkmap laadt*, **de TextBox‑lettergrootte wijzigt**, en de vormtekst formatteert met Aspose.Cells.  
@@ -212,8 +208,3 @@ Wat nu? Probeer door elk werkblad te lopen om alle tekstvakken vet te maken, of 
 Heb je een eigen draai die je wilt delen, of een onverwachte fout tegengekomen? Laat een reactie achter, en laten we het gesprek voortzetten. Veel plezier met coderen! 
 
 ![make textbox text bold in Excel using C#](/images/make-textbox-text-bold-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

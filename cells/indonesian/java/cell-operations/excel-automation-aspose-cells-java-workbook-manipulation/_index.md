@@ -12,12 +12,6 @@ url: /id/java/cell-operations/excel-automation-aspose-cells-java-workbook-manipu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Temukan Sel Berdasarkan Nilai di Excel dengan Aspose.Cells Java: Pembuatan Workbook dan Manipulasi Sel Lanjutan
 
 ## Pendahuluan
@@ -254,11 +248,3 @@ A: Ya, lisensi komersial diperlukan untuk penerapan produksi. Percobaan gratis t
 **Terakhir Diperbarui:** 2026-03-20  
 **Diuji Dengan:** Aspose.Cells 25.3 (Java)  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

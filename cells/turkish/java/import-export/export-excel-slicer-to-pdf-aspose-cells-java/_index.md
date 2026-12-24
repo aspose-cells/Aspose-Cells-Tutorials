@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Slicer'ı Java için Aspose.Cells ile PDF'ye Aktarma
 
 ### giriiş
@@ -136,12 +129,3 @@ Bu kılavuzu takip ederek, Excel dilimleyici grafiklerini PDF'lere verimli bir �
 - **Destek**: Daha fazla yardım için şu adresi ziyaret edin: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Bu yönergeleri izleyerek ve Java için Aspose.Cells'i kullanarak Excel dilimleyicilerinizi verimli bir şekilde PDF'lere dönüştürmek için iyi bir donanıma sahip olursunuz. Bu çözümü bugün projelerinizde uygulamaya başlayın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

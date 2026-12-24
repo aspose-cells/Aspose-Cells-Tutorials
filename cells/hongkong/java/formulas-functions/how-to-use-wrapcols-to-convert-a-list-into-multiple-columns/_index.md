@@ -56,10 +56,6 @@ title: 如何使用 wrapcols 在 Java 中將列表轉換為多欄
 url: /zh-hant/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 wrapcols 將列表轉換為多列
 
 如果您需要在 Java 專案中 **how to use wrapcols**，本指南將向您展示具體步驟。您將學會如何設定公式、將列表轉換為多欄，以及在不手動複製貼上的情況下建立多欄佈局。
@@ -219,8 +215,3 @@ Item 3    Item 36    Item 69    Item 102
 - [如何在 Java 中使用 WRAPCOLS – 完整的 Excel 陣列公式指南](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [如何在 Java 中使用 WRAPCOLS – 完整的 Excel WRAPCOLS 範例](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
 - [如何在 Java 中使用 Reduce 於 Excel – Lambda 公式指南](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

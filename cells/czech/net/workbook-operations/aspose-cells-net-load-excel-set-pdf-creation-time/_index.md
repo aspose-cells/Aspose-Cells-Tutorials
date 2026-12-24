@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells: Načtení Excelu a nastavení času vytvoření PDF
 
 ## Zavedení
@@ -172,11 +165,3 @@ Prozkoumejte další funkce Aspose.Cells ponořením se do možností tvorby gra
 - **Nákup:** Získejte licenci prostřednictvím [Nákupní stránka Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasná licence:** Vyzkoušejte si Aspose.Cells zdarma na [Bezplatná zkušební verze Aspose](https://releases.aspose.com/cells/net/) a požádat o dočasnou licenci od [Stránka s dočasnou licencí Aspose](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** Připojte se ke komunitě na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

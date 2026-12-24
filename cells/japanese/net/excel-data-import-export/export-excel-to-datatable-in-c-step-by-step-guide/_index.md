@@ -20,10 +20,6 @@ title: C#でExcelをDataTableにエクスポートする – ステップバイ�
 url: /ja/net/excel-data-import-export/export-excel-to-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でExcelをDataTableにエクスポートする – ステップバイステップガイド
 
 Ever needed to **export Excel to DataTable** but weren’t sure which flags to flip? You’re not alone—many developers hit the same wall when they first try to pull spreadsheet data into a `DataTable`.  
@@ -233,8 +229,3 @@ class Program
 自由に試してみてください—例えば、より大きなシートをエクスポートしたり、ネットワーク共有から **how to export excel to datatable** と組み合わせたりできます。パターンは変わらず、コードは本番環境でも使用可能です。
 
 ![Excel → DataTable 変換フローの図 – export excel to datatable](https://example.com/placeholder.png "export excel to datatable diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

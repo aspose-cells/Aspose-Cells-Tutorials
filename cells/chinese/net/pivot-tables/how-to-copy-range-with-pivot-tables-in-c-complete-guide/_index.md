@@ -20,10 +20,6 @@ title: 如何在 C# 中复制带有数据透视表的范围 – 完整指南
 url: /zh/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中复制包含数据透视表的范围 – 完整指南
 
 有没有想过 **how to copy range** 包含数据透视表时不破坏与源数据的链接？你并不是唯一遇到这种情况的人。在许多真实项目中，我也碰到过同样的难题——Excel 文件中带有复杂的数据透视表，而需求是将它们重新定位或在其他位置复制数据。
@@ -193,8 +189,3 @@ sourceWorksheet.CopyRange("A1:G20", new WorksheetCopyOptions { CopyPivotTables =
 ![Diagram showing the source range A1:G20 being copied to A25 in the same worksheet – how to copy range with pivot tables](/images/how-to-copy-range-diagram.png "在同一工作表中将源范围 A1:G20 复制到 A25 – how to copy range with pivot tables")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

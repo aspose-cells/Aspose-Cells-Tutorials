@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS-re konvertálás .NET-ben
 
 ## Bevezetés
@@ -91,11 +85,3 @@ Igen, a kódot úgy is módosíthatod, hogy a könyvtárban több fájlon keresz
 Megadhatja a kívánt munkalap indexét a `SheetRender` objektum, ahogy a lépéseinkben látható.
 ### Hol találok több információt az Aspose.Cells-ről?
 Felfedezheted a [dokumentáció](https://reference.aspose.com/cells/net/) a könyvtárban elérhető további funkciókért és opciókért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

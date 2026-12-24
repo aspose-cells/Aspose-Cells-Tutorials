@@ -69,10 +69,6 @@ title: Ekspor Excel ke PowerPoint dengan grafik yang dapat diedit di C#
 url: /id/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-editable-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Excel ke PowerPoint dengan grafik yang dapat diedit di C#
 
 Mengekspor Excel ke PowerPoint dengan grafik yang dapat diedit adalah kebutuhan umum ketika Anda perlu menggunakan kembali visual spreadsheet dalam presentasi. Panduan ini menunjukkan cara **mengekspor Excel ke PowerPoint** sambil mempertahankan kemampuan mengedit grafik, menggunakan Aspose.Cells untuk .NET.
@@ -231,8 +227,3 @@ Silakan bereksperimen dengan berbagai tipe grafik, tambahkan label data, atau in
 Tutorial berikut mencakup topik yang sangat terkait dan membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap yang berfungsi dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [Cara Mengonversi Excel ke PowerPoint Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

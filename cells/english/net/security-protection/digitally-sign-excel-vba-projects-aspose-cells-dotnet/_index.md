@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Digitally Sign Excel VBA Projects Using Aspose.Cells for .NET: A Complete Guide
 
 ## Introduction
@@ -189,12 +182,3 @@ Ready to implement this solution? Head over to the official resources below for 
 ## Resources
 - [Aspose.Cells Documentation](https://docs.aspose.com/cells/net/)
 - [Digital Signature Overview](https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.x509certificates.x509certificate2?view=net-7.0)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

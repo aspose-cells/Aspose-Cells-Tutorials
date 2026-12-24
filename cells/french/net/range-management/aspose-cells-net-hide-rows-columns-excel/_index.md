@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment masquer des lignes et des colonnes dans Excel avec Aspose.Cells .NET
 
 Bienvenue dans ce guide complet sur l'utilisation d'Aspose.Cells pour .NET pour gérer la visibilité des lignes et des colonnes d'une feuille de calcul Excel. Si vous avez besoin d'un contrôle précis sur l'affichage de votre feuille de calcul, ce tutoriel est fait pour vous. Nous vous montrerons comment manipuler efficacement des fichiers Excel avec Aspose.Cells.
@@ -172,11 +165,3 @@ Prêt à passer à l'étape suivante ? Mettez en œuvre ces solutions dans vos 
 - [Essai gratuit](https://releases.aspose.com/cells/net/)
 - [Permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

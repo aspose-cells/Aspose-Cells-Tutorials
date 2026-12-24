@@ -12,12 +12,6 @@ url: /ar/java/cell-operations/excel-automation-aspose-cells-java-insert-multiple
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج عدة صفوف في Excel باستخدام Aspose.Cells للغة Java
 
 Excel هو أداة واسعة الاستخدام لمعالجة البيانات وتحليلها، لكن المهام اليدوية مثل **insert multiple rows Excel** قد تستغرق وقتًا طويلاً وتكون عرضة للأخطاء. يوضح هذا الدليل كيفية أتمتة هذه العملية بفعالية باستخدام **Aspose.Cells for Java**، مما يمنحك طريقة موثوقة للتعامل مع سيناريوهات **excel automation java**.
@@ -165,11 +159,3 @@ Programmatic row insertion shines in scenarios such as:
 - [تنزيلات التجربة المجانية](https://releases.aspose.com/cells/java/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم المجتمع](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

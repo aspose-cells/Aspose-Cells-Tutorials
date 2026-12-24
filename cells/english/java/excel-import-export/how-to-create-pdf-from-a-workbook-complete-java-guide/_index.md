@@ -21,10 +21,6 @@ title: How to Create PDF from a Workbook – Complete Java Guide
 url: /java/excel-import-export/how-to-create-pdf-from-a-workbook-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Create PDF from a Workbook – Complete Java Guide
 
 Ever wondered **how to create PDF** directly from an Excel workbook without juggling third‑party converters? You're not alone. Many developers hit a wall when they need a quick PDF export, an HTML preview, or fancy array formulas—all in one go.  
@@ -292,8 +288,3 @@ GridJs is a lightweight JavaScript grid that Aspose can render into HTML. Aligni
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

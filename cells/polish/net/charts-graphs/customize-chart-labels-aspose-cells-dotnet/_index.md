@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dostosowywanie etykiet wykresów programu Excel za pomocą Aspose.Cells dla .NET: kompletny przewodnik
 
 ## Wstęp
@@ -152,12 +145,3 @@ Następne kroki? Odkryj więcej tego, co oferuje Aspose.Cells, zagłębiając si
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/cells/net/)
 
 Zanurz się w świecie zautomatyzowanych rozwiązań Excela dzięki Aspose.Cells i już dziś zwiększ możliwości prezentacji danych!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

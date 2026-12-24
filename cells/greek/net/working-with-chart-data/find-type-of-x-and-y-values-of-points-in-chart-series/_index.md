@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εύρεση τύπων τιμών X και Y σημείων σε σειρά γραφημάτων
 
 ## Εισαγωγή
@@ -143,11 +137,3 @@ Console.WriteLine("FindTypeOfXandYValuesOfPointsInChartSeries executed successfu
 
 ### Υπάρχει διαθέσιμη κάποια προσωρινή άδεια χρήσης για το Aspose.Cells;
 Ναι, μπορείτε να ζητήσετε ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) να αξιολογήσουν ελεύθερα το προϊόν.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

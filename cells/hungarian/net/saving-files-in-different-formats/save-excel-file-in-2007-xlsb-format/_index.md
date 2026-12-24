@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel fájl mentése 2007 xlsb formátumban
 
 ## Bevezetés
@@ -75,11 +69,3 @@ Az xls formátum régebbi és a bináris fájlszerkezeten alapul, míg az xlsb e
 Licenc vásárlása közvetlenül a következő címen lehetséges: [Aspose vásárlási oldal](https://purchase.aspose.com/buy).
 ### Hogyan kérhetek támogatást az Aspose.Cells-szel kapcsolatos problémákkal kapcsolatban?
 Ha bármilyen problémába ütközik, vagy kérdése van, látogasson el a [támogató fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

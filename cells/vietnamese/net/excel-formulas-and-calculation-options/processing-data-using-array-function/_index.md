@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý dữ liệu bằng hàm mảng trong Excel
 
 ## Giới thiệu
@@ -120,11 +114,3 @@ Có, các lựa chọn thay thế bao gồm EPPlus và NPOI, nhưng Aspose.Cells
 Bạn có thể nhận được sự hỗ trợ từ diễn đàn Aspose [đây](https://forum.aspose.com/c/cells/9) để giải quyết sự cố hoặc thắc mắc cụ thể.
 ### Tôi có thể tìm tài liệu chi tiết ở đâu?
 Tài liệu chi tiết có sẵn [đây](https://reference.aspose.com/cells/net/) cho tất cả các tính năng và chức năng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

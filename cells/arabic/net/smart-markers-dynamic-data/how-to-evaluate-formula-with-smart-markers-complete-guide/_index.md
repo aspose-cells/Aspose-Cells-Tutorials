@@ -43,10 +43,6 @@ title: كيفية تقييم الصيغة باستخدام العلامات ال
 url: /ar/net/smart-markers-dynamic-data/how-to-evaluate-formula-with-smart-markers-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تقييم الصيغة باستخدام العلامات الذكية – دليل كامل
 
 هل تساءلت يومًا **كيفية تقييم الصيغة** داخل قالب Excel دون فتح الملف يدويًا؟ لست وحدك. في العديد من سيناريوهات التقارير نحتاج إلى أن تقوم الورقة الإلكترونية بحساب الأرقام مباشرة، وأسهل طريقة هي السماح لـ Aspose.Cells بمعالجة الحساب عبر العلامات الذكية.  
@@ -201,8 +197,3 @@ namespace SmartMarkerFormulaDemo
 - [كيفية تنفيذ العلامات الذكية Aspose.Cells في C# للتقارير الديناميكية في Excel](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [استخدام صيغ ديناميكية في العلامات الذكية Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
 - [تقييم IsBlank باستخدام العلامات الذكية في Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

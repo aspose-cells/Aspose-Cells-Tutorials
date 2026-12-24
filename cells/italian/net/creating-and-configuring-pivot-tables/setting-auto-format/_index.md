@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazione del formato automatico della tabella pivot a livello di programmazione in .NET
 
 ## Introduzione
@@ -99,11 +93,3 @@ Assolutamente! Puoi iniziare con una versione di prova gratuita disponibile [Qui
 Assicurarsi che la tabella pivot sia correttamente referenziata e che il tipo di formattazione automatica esista, altrimenti potrebbe tornare alle impostazioni predefinite.
 ### Posso automatizzare questo processo con attività pianificate?
 Sì! Incorporando questo codice in un'attività pianificata, è possibile automatizzare regolarmente la generazione e la formattazione dei report.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

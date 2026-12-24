@@ -68,10 +68,6 @@ title: Kopiera pivottabell till ny arbetsbok, exportera form till PowerPoint
 url: /sv/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera pivottabell till ny arbetsbok, exportera form till PowerPoint
 
 Om du behöver **copy pivot table to new workbook** medan du bevarar dess funktionalitet, visar den här guiden exakt hur du gör det med Aspose.Cells. Du får också se det snabbaste sättet att **export an editable shape to PowerPoint**, så att textrutan förblir redigerbar efter konverteringen.
@@ -233,8 +229,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger vidare p�
 - [Skapa ny arbetsbok – Hur man kopierar ett kalkylblad med en pivottabell](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Kopiera pivottabell och exportera Excel till PPTX med Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/)
 - [Skapa ny arbetsbok i C# – Kopiera pivottabell](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fonctions de consolidation par programmation dans .NET
 
 ## Introduction
@@ -99,11 +93,3 @@ Vous pouvez accéder à une documentation complète [ici](https://reference.aspo
 Absolument ! Vous pouvez demander de l'aide sur leur [forum d'assistance](https://forum.aspose.com/c/cells/9).
 ### Où puis-je acheter une licence pour Aspose.Cells ?
 Vous pouvez acheter une licence [ici](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

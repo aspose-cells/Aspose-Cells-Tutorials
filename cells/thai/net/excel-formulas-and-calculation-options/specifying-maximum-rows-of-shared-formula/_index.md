@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การระบุแถวสูงสุดของสูตรที่ใช้ร่วมกันใน Excel
 
 ## การแนะนำ
@@ -105,11 +99,3 @@ Aspose.Cells เสนอให้ทดลองใช้งานฟรี แ
 Aspose.Cells ช่วยให้การจัดการไฟล์ Excel ได้อย่างราบรื่น รวมถึงการสร้าง แก้ไข และแปลงไฟล์ โดยไม่จำเป็นต้องติดตั้ง Microsoft Excel
 ### ฉันสามารถหาเอกสารเพิ่มเติมสำหรับ Aspose.Cells ได้จากที่ใด
 คุณสามารถสำรวจเอกสารที่ครอบคลุมได้ [ที่นี่](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

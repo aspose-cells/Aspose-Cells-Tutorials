@@ -82,10 +82,6 @@ url: /hu/java/advanced-excel-charts/custom-chart-templates/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni diagram sablonok
 
 A mai adat‑vezérelt alkalmazásokban a **dinamikus diagramgenerálás** a kulcs ahhoz, hogy a nyers számokat lenyűgöző vizuális történetekké alakítsuk. A **aspose.cells bar chart example** pontosan megmutatja, hogyan automatizálhatja ezt a folyamatot Java‑ban. Az Aspose.Cells for Java egy teljes körű API‑t biztosít a diagram sablonok építéséhez, formázásához és újrahasználatához közvetlenül a kódból, lehetővé téve, hogy **generate Excel chart from data** menet közben bármilyen jelentési forgatókönyvhöz.
@@ -225,10 +221,3 @@ A **dinamikus diagramgenerálás** mesterségét az Aspose.Cells for Java‑val 
 - [Mesteri Excel az Aspose.Cells Java‑val: Munkafüzet létrehozása és diagram testreszabása](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [Dinamikus Excel diagramok létrehozása az Aspose.Cells Java‑val: Átfogó útmutató fejlesztőknek](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [aspose cells java – Excel diagram létrehozása megjegyzésekkel](/cells/java/advanced-excel-charts/chart-annotations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

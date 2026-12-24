@@ -30,10 +30,6 @@ title: Sao chép Bảng Pivot sang Trang Khác – Hướng dẫn C# đầy đ�
 url: /vi/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sao chép Bảng Pivot sang Trang Khác – Hướng Dẫn C# Đầy Đủ
 
 Bạn đã bao giờ cần **copy pivot table to another sheet** nhưng lo lắng sẽ mất các slicer, trường tính toán, hoặc định dạng? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp phải vấn đề này khi tự động hoá báo cáo Excel, và sự bực bội là thực tế. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp sạch sẽ, từ đầu đến cuối mà **preserves the pivot table** chính xác như nó xuất hiện.
@@ -197,8 +193,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Master Pivot Table Formatting in .NET Using Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
 - [Access Pivot Table External Data Sources in .NET using Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

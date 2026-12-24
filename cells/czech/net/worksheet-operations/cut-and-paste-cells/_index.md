@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyjmout a vložit buňky v pracovním listu
 
 ## Zavedení
@@ -94,11 +88,3 @@ Rozhodně! Aspose.Cells umožňuje snadnou manipulaci s rozsahy buněk, což usn
 Rozsáhlou dokumentaci najdete [zde](https://reference.aspose.com/cells/net/) pro další funkce a příklady.
 ### Jak mohu získat podporu, pokud narazím na problémy?  
 Pokud potřebujete pomoc, můžete se vždy obrátit na [Fórum Aspose](https://forum.aspose.com/c/cells/9) pro komunitní a odbornou pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

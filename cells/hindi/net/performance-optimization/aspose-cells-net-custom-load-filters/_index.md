@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # SEO-समृद्ध शीर्षक बनाएं:
 **Aspose.Cells .NET का उपयोग करके कस्टम फ़िल्टर के साथ कार्यपुस्तिका लोडिंग को अनुकूलित करें**
 
@@ -211,11 +204,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 इस गाइड का पालन करके, आप .NET के लिए Aspose.Cells का उपयोग करके Excel कार्यपुस्तिकाओं की कुशल और चयनात्मक लोडिंग को लागू करने के लिए अच्छी तरह से सुसज्जित हो जाएंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

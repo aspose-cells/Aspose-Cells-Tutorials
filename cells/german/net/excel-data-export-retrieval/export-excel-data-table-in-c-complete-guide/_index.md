@@ -23,10 +23,6 @@ title: Excel-Datentabelle in C# exportieren – Vollständige Anleitung
 url: /de/net/excel-data-export-retrieval/export-excel-data-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Daten-Tabelle exportieren – Vollständige C#‑Anleitung
 
 Möchten Sie **export excel data table** aus einer Arbeitsmappe in ein .NET `DataTable` exportieren? Dann sind Sie hier genau richtig – dieser Leitfaden zeigt Ihnen genau, wie Sie das tun, die Spaltenüberschriften beibehalten, Dezimalstellen begrenzen und nur die ersten 100 Zeilen abrufen.  
@@ -206,8 +202,3 @@ Führen Sie das Programm aus, und Sie sehen die ersten 100 Zeilen Ihres Blatts, 
 |-------|---------|
 | **Was ist, wenn mein Blatt zusammengeführte Zellen enthält?** | `ExportDataTable` flacht zusammengeführte Zellen ab, indem es den Wert der oberen‑linken Zelle übernimmt. Wenn Sie eine benutzerdefinierte Behandlung benötigen, heben Sie die Zusammenführung zuerst auf oder lesen Sie die rohen `Cell`‑Objekte. |
 | **Kann ich stattdessen in ein `DataSet` exportieren?** | Ja – verwenden Sie `ExportDataTable` |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

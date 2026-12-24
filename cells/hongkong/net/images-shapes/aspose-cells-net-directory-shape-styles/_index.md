@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握 Excel 中的目錄建立和形狀樣式
 
 ## 介紹
@@ -222,11 +215,3 @@ com.aspose.cells.Workbook.save(workbook, outputDir + "/book1.out.xls"); // 儲�
 
 3. **除了 Aspose.Cells 中的預設選項外，我還可以自訂破折號樣式嗎？**
    - 雖然有實線或虛線等標準樣式，但自訂可能需要內建方法以外的額外邏輯。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Cell Validation with Aspose.Cells Java
 
 ## Introduction
@@ -216,11 +209,3 @@ When working with large Excel files or complex validation rules, performance can
 - Optimize workbook loading and manipulation by limiting the number of cells processed at once.
 - Use efficient data structures to manage validation rules.
 - Profile your application to identify bottlenecks and optimize accordingly.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

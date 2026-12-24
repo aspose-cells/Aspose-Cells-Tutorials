@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formázási tartományok az Excelben
 
 ## Bevezetés
@@ -200,11 +194,3 @@ Az Aspose.Cells kompatibilis a .NET Framework 4.0-s és újabb verzióival, bele
 
 ### Mit tegyek, ha problémákba ütközöm az Aspose.Cells használata során?
 Ha bármilyen kihívással szembesülsz, nyugodtan látogass el a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) a közösség és az Aspose szakértőinek segítségét kérem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz współdzielony skoroszyt za pomocą Aspose.Cells
 
 ## Wstęp
@@ -89,11 +83,3 @@ Aspose.Cells oferuje bezpłatny okres próbny. Jednak dalsze korzystanie będzie
 Oczywiście! Aspose.Cells jest zaprojektowany do wydajnego obsługiwania dużych zestawów danych.
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?  
 Możesz uzyskać dostęp do forum wsparcia [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

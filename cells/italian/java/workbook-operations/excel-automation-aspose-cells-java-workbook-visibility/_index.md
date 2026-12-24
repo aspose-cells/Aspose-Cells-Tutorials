@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automazione di Excel con Aspose.Cells Java: creazione di cartelle di lavoro principali e visibilità di colonne/righe
 
 ## Introduzione
@@ -225,12 +218,3 @@ questo punto, dovresti avere una solida conoscenza di come creare e manipolare c
 - [Domanda di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 
 Ora che hai tutte le risorse e le conoscenze, inizia subito a ottimizzare i tuoi flussi di lavoro Excel con Aspose.Cells per Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

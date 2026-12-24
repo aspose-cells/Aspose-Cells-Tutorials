@@ -39,10 +39,6 @@ title: Arbeitsmappe als CSV speichern – Vollständiger Leitfaden zum Exportier
 url: /de/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsmappe als CSV speichern – Vollständige Anleitung zum Exportieren von Excel nach CSV mit kontrollierten Ziffern
 
 Haben Sie sich jemals gefragt, **wie man CSV**‑Ausgabe begrenzt, wenn Sie eine Excel‑Arbeitsmappe exportieren? Vielleicht haben Sie versucht, **Zahl in Zelle zu schreiben** und die resultierende CSV sieht unordentlich aus, mit einer Wand von Dezimalstellen, die Sie nicht benötigen. Die gute Nachricht ist, dass Sie mit Aspose.Cells **Arbeitsmappe als CSV speichern** können, während Sie die Anzahl signifikanter Stellen präzise steuern. In diesem Tutorial führen wir Sie durch jeden Schritt, von der Erstellung einer Arbeitsmappe bis zur Konfiguration von `CsvSaveOptions`, sodass die Datei genau die gewünschten Daten enthält.
@@ -204,8 +200,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hindi/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/spanish/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

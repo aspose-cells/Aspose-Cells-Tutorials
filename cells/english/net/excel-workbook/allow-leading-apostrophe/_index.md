@@ -7,12 +7,6 @@ weight: 60
 url: /net/excel-workbook/allow-leading-apostrophe/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Allow Leading Apostrophe
 
 ## Introduction
@@ -162,11 +156,3 @@ Aspose.Cells supports a variety of formats, such as XLS, XLSX, CSV, and many oth
 
 ### How do I purchase a license for Aspose.Cells?
 You can buy a license for Aspose.Cells directly from their purchase page [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

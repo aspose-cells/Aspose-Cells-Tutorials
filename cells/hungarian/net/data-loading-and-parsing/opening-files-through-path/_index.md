@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fájlok megnyitása elérési úton keresztül
 
 ## Bevezetés
@@ -86,11 +80,3 @@ Természetesen! Többet is létrehozhatsz `Workbook` objektumok különböző f�
 Az Aspose.Cells képes megnyitni az .xls, .xlsx, .csv és más Excel formátumokat.
 ### Hol találom az Aspose.Cells dokumentációját?
 Átfogó dokumentációt találhat [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

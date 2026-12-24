@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizuj historię dziennika rewizji w skoroszycie współdzielonym
 
 ## Wstęp
@@ -95,12 +89,3 @@ Tak! Możesz otrzymać bezpłatną wersję próbną, aby przetestować jej funkc
 Jeśli potrzebujesz pomocy, odwiedź [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Jak kupić Aspose.Cells?
 Możesz kupić bezpiecznie [Tutaj](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

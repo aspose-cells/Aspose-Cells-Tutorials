@@ -34,10 +34,6 @@ title: Como expandir a matriz no Excel e preencher um modelo
 url: /pt/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como expandir arrays no Excel e preencher um modelo
 
 Se você precisa **como expandir array** no Excel ao preencher um modelo pré‑desenhado, este guia mostra uma solução completa, de ponta a ponta. Usando a função `EXPAND` junto com os Smart Markers do Aspose.Cells, você pode transformar uma única referência de célula em um intervalo 5 × 5 e substituir automaticamente marcadores como `{IsActive}` por dados reais.
@@ -195,8 +191,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Exportar Dados para Excel: Preencher um Modelo a partir de um Array em C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Como criar array no Excel com C# – Guia passo a passo](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
 - [Processamento de Dados Usando Função Array no Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

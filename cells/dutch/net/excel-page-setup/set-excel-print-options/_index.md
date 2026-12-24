@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-afdrukopties instellen
 
 ## Invoering
@@ -164,11 +158,3 @@ Bezoek het Aspose-forum voor ondersteuning [hier](https://forum.aspose.com/c/cel
 
 ### Is Aspose.Cells geschikt voor grote Excel-bestanden?  
 Absoluut! Aspose.Cells is ontworpen om grote Excel-bestanden efficiënt te verwerken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Características de configuración de la página de la hoja de trabajo
 
 ## Introducción
@@ -82,11 +76,3 @@ Aprenda a configurar el área de impresión en una hoja de cálculo de Excel con
 Aprenda a implementar la calidad de impresión en hojas de cálculo en Aspose.Cells para .NET con esta guía fácil de seguir. Ideal para gestionar documentos de Excel de forma eficiente.
 ### [Implementar título de impresión en la hoja de trabajo](./implement-print-title/)
 Aprenda a implementar títulos de impresión en hojas de cálculo de Excel con Aspose.Cells para .NET usando este sencillo tutorial paso a paso.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

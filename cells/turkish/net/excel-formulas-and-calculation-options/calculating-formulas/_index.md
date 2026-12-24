@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Programatik Olarak Formül Hesaplama
 
 ## giriiş
@@ -118,11 +112,3 @@ Kesinlikle! Ücretsiz deneme alabilirsiniz [Burada](https://releases.aspose.com/
 Evet, Aspose.Cells mevcut Excel dosyalarını yüklemenize ve gerektiğinde değiştirmenize olanak tanır.
 ### Aspose.Cells for .NET hakkında daha fazla dokümanı nerede bulabilirim?
 Kapsamlı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

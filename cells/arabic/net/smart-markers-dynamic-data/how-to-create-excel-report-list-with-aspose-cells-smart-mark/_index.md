@@ -54,10 +54,6 @@ title: كيفية إنشاء قائمة تقرير إكسل باستخدام ا�
 url: /ar/net/smart-markers-dynamic-data/how-to-create-excel-report-list-with-aspose-cells-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء قائمة تقرير Excel باستخدام علامات Aspose.Cells الذكية
 
 إذا كنت بحاجة إلى **إنشاء قائمة تقرير Excel** من بيانات الطلبات المتداخلة، فإن هذا الدليل يقدم لك حلاً جاهزًا للتنفيذ. سترى كيف **تصدّر الطلبات إلى Excel** باستخدام علامات Aspose.Cells الذكية، بحيث ينتهي العملية بأكملها باستدعاء طريقة واحدة.
@@ -287,8 +283,3 @@ class Item
 - [إنشاء كائنات قائمة Excel باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [كيفية إنشاء وتنسيق جداول Excel باستخدام Aspose.Cells for .NET | دليل خطوة بخطوة](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [كيفية تصدير الصفوف المرئية في Excel باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: XLSX in PPTX konvertieren – Vollständiger Leitfaden zum Export bearbei
 url: /de/java/excel-import-export/convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX zu PPTX konvertieren – Komplettanleitung zum Export bearbeitbarer Formen
 
 Haben Sie sich schon einmal gefragt, wie man **XLSX zu PPTX** konvertiert, ohne dass Ihre schönen Diagramme und Grafiken zu flachen Bildern werden? Sie sind nicht allein. Viele Entwickler stoßen auf Probleme, wenn sie ein PowerPoint‑Deck benötigen, das dem Empfänger noch erlaubt, Formen zu bearbeiten, Textfelder zu skalieren oder Verbindungen anzupassen. Die gute Nachricht? Aspose macht das mühelos, und in diesem Tutorial zeigen wir Ihnen genau **wie man Formen exportiert** und **wie man Formen** während der Konvertierung editierbar hält.
@@ -253,14 +249,8 @@ Falls Sie auf Probleme stoßen, schauen Sie in die aktuelle Aspose‑Dokumentati
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungs‑Ansätze in Ihren Projekten erkunden können.
 
 - [Wie man Excel in PDF in Java mit Aspose.Cells konvertiert : Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [SmartArt in Gruppierungsformen in Java mit Aspose.Cells : Ein umfassender Leitfaden](/cells/english/java/images-shapes/convert-smartart-group-shapes-java/)
 - [Wie man Formen in Excel mit Aspose.Cells Java hinzufügt und stylt](/cells/english/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: كيفية كتابة لامدا في إكسل باستخدام بايث�
 url: /ar/python/import-and-export/how-to-write-lambda-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية كتابة لامدا في إكسل باستخدام بايثون – دليل خطوة بخطوة
 
 هل تساءلت يومًا **عن كيفية كتابة لامدا** في صيغة إكسل عندما تقوم بأتمتة الجداول من بايثون؟ لست وحدك. يواجه العديد من المطورين صعوبة في دمج قوة وظائف المصفوفات الديناميكية الجديدة في إكسل مع سير عمل مدفوع ببايثون. في هذا الدرس سنستعرض مثالًا كاملاً قابلاً للتنفيذ يوضح لك ذلك بالضبط — وسنلمس أيضًا **إنشاء مصنف إكسل بايثون**، **كيفية قراءة الخلايا**، والنمط المفيد **كيفية الاستخدام BYROW**.
@@ -215,8 +211,3 @@ Row averages: [20.0, 15.0, 12.0, 0.0, 200.0]
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

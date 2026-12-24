@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में इंडेंटेशन सेटिंग्स कॉन्फ़िगर करना
 
 ## परिचय
@@ -109,11 +103,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जो Microsoft Exc
 Aspose.Cells विभिन्न Excel प्रारूपों का समर्थन करता है, जिसमें Excel 97-2003 जैसे पुराने संस्करण भी शामिल हैं।
 ### मैं अधिक दस्तावेज कहां पा सकता हूं?
 आप यहां पर विस्तृत दस्तावेज पा सकते हैं [Aspose का संदर्भ पृष्ठ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

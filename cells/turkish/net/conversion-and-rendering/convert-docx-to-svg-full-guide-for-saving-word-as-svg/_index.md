@@ -54,10 +54,6 @@ title: docx'i svg'ye dönüştür – Word'ü SVG olarak kaydetme için tam rehb
 url: /tr/net/conversion-and-rendering/convert-docx-to-svg-full-guide-for-saving-word-as-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # docx'i svg'ye dönüştür – Tam Adım‑Adım Kılavuz
 
 Üçüncü‑taraf dönüştürücülerle uğraşmadan **docx'i svg'ye dönüştürmeyi** hiç merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, bir Word dosyasını web‑dostu grafikler için temiz, ölçeklenebilir bir SVG'ye dönüştürmek istiyor ve çözüm Aspose.Words for .NET ile aslında oldukça basit.
@@ -267,8 +263,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells for Java kullanarak Excel Çalışma Kitabını SVG Olarak Oluşturma ve Kaydetme](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Aspose.Cells in Java kullanarak Excel Grafiklerini SVG'ye Dönüştürme](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
 - [Aspose.Cells Java ile Excel Grafiklerini SVG Olarak Dışa Aktarma (Scalable Vector Graphics)](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

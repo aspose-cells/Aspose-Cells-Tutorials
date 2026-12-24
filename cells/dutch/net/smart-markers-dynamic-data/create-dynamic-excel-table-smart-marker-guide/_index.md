@@ -32,10 +32,6 @@ title: Maak een dynamische Excel‑tabel – Smart Marker‑gids
 url: /nl/net/smart-markers-dynamic-data/create-dynamic-excel-table-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamische Excel-tabel maken – Smart Marker-gids
 
 Heb je ooit moeten **dynamische excel-tabel maken** die automatisch uitbreidt voor elk record in je dataset? Je bent niet de enige. Of je nu een maandelijks verkoopdashboard bouwt of een klant‑specifiek factuurpakket, de mogelijkheid om **excel vanuit json te vullen** zonder eindeloze lussen te schrijven, kan uren besparen.
@@ -226,8 +222,3 @@ Volgende stappen? Probeer grafieken toe te voegen die naar de dynamische tabelle
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Create Dynamic Line Charts in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

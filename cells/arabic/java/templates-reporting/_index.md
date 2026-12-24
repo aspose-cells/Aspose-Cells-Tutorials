@@ -5,13 +5,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دروس قوالب Excel وإعداد التقارير لـ Aspose.Cells Java
 
 تعلم كيفية بناء حلول تقارير فعّالة باستخدام دروسنا التعليمية لقوالب Aspose.Cells بلغة جافا. توضح هذه الأدلة خطوة بخطوة كيفية إنشاء قوالب Excel واستخدامها، وتنفيذ ربط البيانات، وإنشاء تقارير ديناميكية، وإجراء عمليات دمج البريد برمجيًا. يتضمن كل درس أمثلة مفصلة لأكواد جافا لسيناريوهات إعداد التقارير الشائعة، مما يساعدك على بناء أنظمة مرنة لإنشاء المستندات تُنتج تقارير Excel متسقة واحترافية من بيانات تطبيقك.
@@ -22,7 +15,6 @@
 - التنفيذ خطوة بخطوة مع أمثلة التعليمات البرمجية الكاملة
 - أفضل الممارسات وتقنيات التحسين
 - حلول للتحديات الشائعة في القوالب والتقارير
-
 
 ## البرامج التعليمية المتاحة
 
@@ -75,12 +67,3 @@
 - [تنزيل Aspose.Cells لـ Java](https://releases.aspose.com/cells/java/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

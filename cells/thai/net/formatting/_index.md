@@ -5,13 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การจัดรูปแบบ Excel ด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -38,23 +31,6 @@
 - เพิ่มประสิทธิภาพการจัดรูปแบบเพื่อประสิทธิภาพที่ดีขึ้น
 
 ## บทช่วยสอนการจัดรูปแบบยอดนิยม
-
-{{< tutorial-card link="./adding-borders-to-range/" title="การเพิ่มเส้นขอบให้กับช่วงใน Excel โดยใช้ Aspose.Cells" imgSrc="./adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./colors-and-background/" title="ใช้สีและพื้นหลังใน Excel โดยใช้ Aspose.Cells" imgSrc="./colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./merging-cells/" title="การผสานเซลล์ใน Excel โดยใช้ Aspose.Cells สำหรับ .NET" imgSrc="./merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-color/" title="ตั้งค่าสีแบบอักษรในเซลล์ Excel โดยใช้ Aspose.Cells" imgSrc="./setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-name/" title="การตั้งชื่อฟอนต์ใน Excel โดยใช้ Aspose.Cells" imgSrc="./setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-size/" title="ตั้งค่าขนาดฟอนต์ใน Excel โดยใช้ Aspose.Cells" imgSrc="./setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./text-alignment-horizontal/" title="การจัดตำแหน่งข้อความแนวนอนใน Excel ด้วย Aspose.Cells" imgSrc="./text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./wrapping-text/" title="การห่อข้อความในเซลล์ Excel โดยใช้ Aspose.Cells" imgSrc="./wrapping-text/images/thumb.png" >}}
-
 
 ## บทช่วยสอนการจัดรูปแบบทั้งหมด
 
@@ -273,11 +249,3 @@
 
 ### [วิธีการห่อข้อความใน Excel โดยใช้ Aspose.Cells สำหรับ .NET | บทช่วยสอนการจัดรูปแบบ](./wrap-text-excel-aspose-cells-net)
 เรียนรู้วิธีการห่อข้อความในไฟล์ Excel โดยใช้ Aspose.Cells สำหรับ .NET รับประกันการจัดรูปแบบแบบมืออาชีพและการอ่านที่ดีขึ้นด้วยการทำให้เนื้อหาของเซลล์มองเห็นได้โดยไม่ขยายความกว้างของคอลัมน์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

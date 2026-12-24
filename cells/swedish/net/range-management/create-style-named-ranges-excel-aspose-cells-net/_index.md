@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar och formaterar namngivna områden i Excel med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -177,12 +170,3 @@ Du har nu bemästrat hur du skapar och formaterar namngivna områden i Excel med
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Vi hoppas att den här guiden hjälper dig att effektivt hantera och formatera dina Excel-data med Aspose.Cells .NET. Om du har några frågor är du välkommen att kontakta supportforumet eller utforska ytterligare dokumentation från Aspose. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

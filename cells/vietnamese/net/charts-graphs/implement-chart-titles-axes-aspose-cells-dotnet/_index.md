@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai tiêu đề biểu đồ và trục trong Excel bằng Aspose.Cells cho .NET
 
 Trong thế giới dữ liệu ngày nay, việc trực quan hóa thông tin hiệu quả là rất quan trọng trong nhiều ngành công nghiệp khác nhau. Việc tạo biểu đồ động truyền tải dữ liệu cần thiết và nâng cao khả năng hiểu biết có thể rất khó khăn nếu không có đúng công cụ. Hướng dẫn này tập trung vào việc sử dụng Aspose.Cells cho .NET để hợp lý hóa quy trình này bằng cách thêm và tùy chỉnh tiêu đề biểu đồ và trục trong biểu đồ Excel bằng C#. Bằng cách làm theo hướng dẫn này, bạn sẽ học cách tạo biểu đồ hấp dẫn trực quan để truyền đạt thông tin chi tiết về dữ liệu một cách hiệu quả.
@@ -172,12 +165,3 @@ Mặc dù Aspose.Cells hỗ trợ nhiều chuỗi, hiệu suất có thể thay 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách tận dụng các khả năng của Aspose.Cells cho .NET, bạn có thể nâng cao các dự án trực quan hóa dữ liệu của mình và đảm bảo chúng vừa mang tính thông tin vừa hấp dẫn về mặt trực quan. Chúc bạn lập trình vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

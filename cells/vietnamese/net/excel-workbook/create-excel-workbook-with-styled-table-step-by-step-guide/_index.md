@@ -23,10 +23,6 @@ title: Tạo Sổ làm việc Excel với Bảng Được Định dạng – Hư
 url: /vi/net/excel-workbook/create-excel-workbook-with-styled-table-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Excel – Hướng Dẫn Lập Trình Đầy Đủ
 
 Bạn đã bao giờ cần **create excel workbook** trông chuyên nghiệp ngay từ mã nguồn chưa? Có thể bạn đang lấy dữ liệu từ cơ sở dữ liệu, và muốn các ngày hiển thị đúng định dạng mà không phải chỉnh sửa trong Excel sau này. Đó là một vấn đề phổ biến—đặc biệt khi kết quả được gửi vào hộp thư của khách hàng và họ mong mọi thứ đã sẵn sàng để sử dụng.
@@ -261,8 +257,3 @@ workbook.CalculateFormula();
 Bạn giờ đã có một công thức hoàn chỉnh, từ đầu đến cuối để **create excel workbook**, **import datatable to excel**, **set column style**, **export data to excel**, và **format excel cells date**—tất cả trong chưa đầy một chục dòng code C#. Cách tiếp cận này nhanh, đáng tin cậy, và giữ mọi lo lắng về định dạng trong code, vì vậy bảng tính cuối cùng đã sẵn sàng cho người dùng kinh doanh ngay khi họ mở nó.
 
 Sẵn sàng cho thử thách tiếp theo? Hãy thử thêm định dạng có điều kiện, chèn biểu đồ, hoặc chuyển đổi the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

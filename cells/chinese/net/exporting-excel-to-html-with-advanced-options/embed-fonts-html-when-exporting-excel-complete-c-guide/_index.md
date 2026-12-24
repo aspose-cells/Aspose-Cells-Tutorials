@@ -23,10 +23,6 @@ title: 在导出 Excel 为 HTML 时嵌入字体 – 完整 C# 指南
 url: /zh/net/exporting-excel-to-html-with-advanced-options/embed-fonts-html-when-exporting-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 导出 Excel 时嵌入字体 HTML – 完整 C# 指南
 
 有没有需要在将 Excel 工作簿转换为网页时 **嵌入字体 HTML**？你并不孤单——许多开发者都会遇到这样的问题：生成的 HTML 在自己的机器上看起来不错，但在其他浏览器上却失去了精确的排版。好消息是，只需几行 C# 代码和 Aspose.Cells，你就可以 **导出 Excel HTML**，并将原始字体直接嵌入文件中。
@@ -190,8 +186,3 @@ namespace ExcelToHtmlWithEmbeddedFonts
 接下来可以做什么？尝试将多个工作表导出到同一个 HTML 页面，实验不同的图像处理选项（`HtmlSaveOptions.ImageFormat`），或将其与 PDF 转换结合，提供网页和打印两种格式。可能性无限，而你已经掌握了核心技术。
 
 祝编码愉快，如有任何问题，欢迎随时留言！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

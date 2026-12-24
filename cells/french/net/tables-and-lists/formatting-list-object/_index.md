@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formater un objet de liste dans Excel avec Aspose.Cells
 
 ## Introduction
@@ -113,11 +107,3 @@ Aspose.Cells propose une variété de `TableStyleType` Options de style pour les
 Absolument ! Vous pouvez définir des formules personnalisées à l'aide de `ListColumn.TotalsCalculation` propriété permettant d'appliquer des calculs spécifiques tels que la somme, la moyenne ou des formules personnalisées.
 ### Est-il possible d'automatiser des fichiers Excel sans Excel installé ?
 Oui, Aspose.Cells est une API autonome qui ne nécessite pas l’installation de Microsoft Excel sur le serveur ou la machine exécutant le code.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # C# में Aspose.Cells के लिए संस्करण परीक्षक कैसे लागू करें: एक व्यापक गाइड
 
 ## परिचय
@@ -147,11 +140,3 @@ namespace Aspose.Cells.Examples.CSharp.Introduction
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 इस व्यापक गाइड का पालन करके, आप अपनी परियोजनाओं में .NET के लिए Aspose.Cells को सहजता से एकीकृत कर सकते हैं और एक मजबूत प्रणाली बनाए रख सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

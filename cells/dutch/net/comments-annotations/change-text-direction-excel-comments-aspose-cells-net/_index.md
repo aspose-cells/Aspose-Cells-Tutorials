@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tekstrichting wijzigen in Excel-opmerkingen met Aspose.Cells .NET
 
 ## Invoering
@@ -170,12 +163,3 @@ Klaar om je Excel-aanpassingsvaardigheden naar een hoger niveau te tillen? Probe
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Duik vandaag nog in Aspose.Cells voor .NET en transformeer de manier waarop u met Excel-bestanden werkt!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

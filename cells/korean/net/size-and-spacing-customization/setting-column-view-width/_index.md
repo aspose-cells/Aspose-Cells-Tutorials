@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for .NET을 사용하여 열 보기 너비를 픽셀 단위로 설정
 
 ## 소개
@@ -85,11 +79,3 @@ Aspose.Cells를 다음에서 다운로드할 수 있습니다. [여기](https://
 물론입니다! Aspose.Cells 무료 체험판을 받아보세요. [여기](https://releases.aspose.com/).
 ### 도움이나 지원은 어디서 받을 수 있나요?
 지원에 대해서는 Aspose 포럼을 확인하세요. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

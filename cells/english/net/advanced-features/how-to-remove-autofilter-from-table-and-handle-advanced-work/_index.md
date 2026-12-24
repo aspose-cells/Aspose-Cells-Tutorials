@@ -29,10 +29,6 @@ title: How to remove autofilter from table and handle advanced workbook tasks in
 url: /net/advanced-features/how-to-remove-autofilter-from-table-and-handle-advanced-work/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to remove autofilter from table and handle advanced workbook tasks in C# using Aspose.Cells
 
 If you need to **remove autofilter from table** in an Excel file, this guide shows the exact steps using Aspose.Cells for .NET. You’ll also see how to **copy range to workbook**, **export charts to Powerpoint**, and **save workbook as pptx** while keeping shapes editable. The complete, runnable code is included so you can drop it into your project and see results immediately.
@@ -229,17 +225,10 @@ You now know how to **remove autofilter from table**, **copy range to workbook**
 
 Feel free to adapt the paths, worksheet indices, and JSON payloads to match your environment. Happy coding!
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to remove autofilter from table in Excel using Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
 - [How to copy range from Excel and export it to PowerPoint using Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
 - [How to Save PPTX from Excel – Complete Guide to Export Excel Sheet PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

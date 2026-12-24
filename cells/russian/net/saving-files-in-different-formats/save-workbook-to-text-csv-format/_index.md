@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить книгу в текстовом формате CSV
 
 ## Введение
@@ -111,11 +105,3 @@ Aspose.Cells позволяет сохранять данные в различ�
 Да, Aspose.Cells разработан для эффективной обработки больших файлов, но производительность может зависеть от системных ресурсов.
 ### Где я могу найти более подробную документацию?
 Вы можете найти подробную документацию и примеры на их [справочный сайт](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

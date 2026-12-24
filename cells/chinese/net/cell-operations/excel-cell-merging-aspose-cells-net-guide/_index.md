@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 合并 Excel 单元格：开发人员指南
 
 Excel 是数据管理和分析不可或缺的工具。合并单元格可以增强数据呈现效果，使其更具可读性和条理性。本指南将指导您使用 Aspose.Cells for .NET 合并 Excel 工作表中的单元格。Aspose.Cells for .NET 是一个功能强大的库，可简化电子表格的编程操作。
@@ -163,11 +156,3 @@ if (!isExists)
 - **支持论坛**：参与讨论并获得帮助 [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 准备好尝试了吗？立即下载 Aspose.Cells，开始以编程方式增强您的 Excel 文件！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

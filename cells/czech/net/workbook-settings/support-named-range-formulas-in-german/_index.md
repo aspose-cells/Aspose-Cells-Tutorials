@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podpora vzorců pojmenovaných rozsahů v německém národním prostředí
 
 ## Zavedení
@@ -81,11 +75,3 @@ Ano, Aspose.Cells pro .NET poskytuje metody pro převod vzorců mezi různými l
 Ano, Aspose.Cells pro .NET je výkonná knihovna, která umožňuje programově vytvářet, číst a upravovat soubory aplikace Excel. Můžete provádět širokou škálu operací, jako je vytváření pracovních listů, formátování buněk a používání vzorců a funkcí.
 ### Kde najdu další zdroje a podporu pro Aspose.Cells pro .NET?
 Dokumentaci k Aspose.Cells pro .NET naleznete na [Webové stránky s dokumentací Aspose](https://reference.aspose.com/cells/net/)Navíc si můžete stáhnout nejnovější verzi knihovny z [Stránka ke stažení Aspose.Cells pro .NET](https://releases.aspose.com/cells/net/)Pokud potřebujete další pomoc nebo máte jakékoli dotazy, můžete se obrátit na tým podpory Aspose prostřednictvím [Fórum Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

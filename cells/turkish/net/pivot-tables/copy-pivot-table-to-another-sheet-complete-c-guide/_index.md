@@ -30,10 +30,6 @@ title: Pivot Tablosunu Başka Bir Sayfaya Kopyala – Tam C# Rehberi
 url: /tr/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot Tablosunu Başka Bir Sayfaya Kopyalama – Tam C# Rehberi
 
 Hiç **pivot tablosunu başka bir sayfaya kopyalamak** zorunda kaldınız mı, ancak dilimleyicileri, hesaplanmış alanları veya biçimlendirmeyi kaybedeceğinizden endişe mi duydunuz? Yalnız değilsiniz. Birçok geliştirici, Excel raporlarını otomatikleştirirken bu sorunu yaşar ve hayal kırıklığı gerçek. Bu rehberde, **pivot tablosunu** tam olarak göründüğü gibi **koruyan** temiz, uçtan uca bir çözümü adım adım inceleyeceğiz.
@@ -197,8 +193,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells for .NET Kullanarak Pivot Tablo Kaynak Verisini Değiştirme | Veri Analizi Rehberi](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [.NET'te Aspose.Cells Kullanarak Pivot Tablo Biçimlendirmesinde Uzmanlaşma](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
 - [.NET'te Aspose.Cells Kullanarak Pivot Tablo Dış Veri Kaynaklarına Erişim](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

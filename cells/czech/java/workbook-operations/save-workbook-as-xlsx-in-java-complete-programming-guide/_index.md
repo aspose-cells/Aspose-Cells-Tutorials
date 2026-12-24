@@ -45,10 +45,6 @@ title: Uložení sešitu jako XLSX v Javě – Kompletní programovací průvodc
 url: /cs/java/workbook-operations/save-workbook-as-xlsx-in-java-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení sešitu jako XLSX v Javě – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **save workbook as XLSX** z Java aplikace, ale nevedeli ste, kde začít? Nejste sami – mnoho vývojářů narazí na stejnou překážku, když poprvé zkusí automatizovat Excelové reporty.  
@@ -257,8 +253,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/english/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

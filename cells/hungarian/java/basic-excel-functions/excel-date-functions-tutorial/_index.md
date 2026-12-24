@@ -73,12 +73,6 @@ url: /hu/java/basic-excel-functions/excel-date-functions-tutorial/
 weight: 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel dátumfüggvények oktatóanyaga
 
 Ebben az átfogó oktatóanyagban a **calculate date difference java** a fő fókuszunk. Végigvezetünk a Aspose.Cells for Java használatán az Excel dátumfüggvényekkel, a dátumok létrehozásától a jelenlegi nap lekérdezéséig, a különbségek kiszámításáig és a hónap végeinek megtalálásáig. Akár jelentéskészítő motorját finomítja, akár táblázatokat automatizál, ezek a technikák időt takarítanak meg és csökkentik a hibákat. Merüljünk el!
@@ -271,19 +265,11 @@ Ez az oktatóanyag mélyreható betekintést nyújtott az Excel dátumfüggvény
 **Szerző:** Aspose  
 **Kapcsolódó erőforrások:** API referencia [itt](https://reference.aspose.com/cells/java/) | Ingyenes próbaverzió letöltése [itt](https://releases.aspose.com/cells/java/)
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Az 1904-es dátumrendszer elsajátítása Excelben az Aspose.Cells Java segítségével a hatékony cellaműveletekhez](/cells/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [Adatmegjelenítés mesterfokon Excelben: Szám- és egyedi dátumformázás az Aspose.Cells for Java-val](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [Excel képletek és függvények oktatóanyagai az Aspose.Cells Java-hoz](/cells/java/formulas-functions/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 // Create a date style

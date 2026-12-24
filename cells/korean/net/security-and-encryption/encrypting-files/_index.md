@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 파일 암호화
 
 ## 소개
@@ -90,11 +84,3 @@ Aspose.Cells는 Excel 파일을 관리하고 처리하는 데 사용되는 강�
 지원은 Aspose 포럼을 통해 접근할 수 있습니다. [Aspose 지원](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells를 어떻게 구매하나요?
 라이센스는 다음에서 구매할 수 있습니다. [구매 페이지](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

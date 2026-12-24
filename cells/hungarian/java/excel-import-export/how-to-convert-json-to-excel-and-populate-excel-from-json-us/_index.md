@@ -61,10 +61,6 @@ title: JSON konvertálása Excelbe és Excel feltöltése JSON‑ból az Aspose.
 url: /hu/java/excel-import-export/how-to-convert-json-to-excel-and-populate-excel-from-json-us/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan konvertáljunk JSON‑t Excel‑be és töltsük fel az Excelt JSON‑ból az Aspose.Cells segítségével
 
 Ha **JSON‑t szeretne Excel‑be konvertálni**, ez az útmutató egy komplett, azonnal futtatható megoldást mutat be. Az első két mondat után megérti, hogyan **tölthet fel Excel‑t JSON‑ból** egyetlen smart‑marker kifejezéssel, és miért lényeges a `SmartMarkerOptions.setArrayAsSingle(true)` hívás a kívánt elrendezéshez.
@@ -190,17 +186,10 @@ Most már rendelkezik egy komplett, futtatható példával, amely **JSON‑t Exc
 
 Jó kódolást, és élvezze az Excel munkafolyamatok automatizálását Java‑val!
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket és lépésről‑lépésre magyarázatot tartalmaz, hogy segítsen elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket saját projektjeiben.
 
 - [Hatékony JSON importálás Excel‑be az Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [JSON adatok importálása Excel‑be Aspose.Cells Java-val: Átfogó útmutató](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [JSON importálása Excel‑be Aspose Cells Java](/cells/spanish/java/import-export/import-json-to-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

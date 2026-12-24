@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定圖表線
 
 ## 介紹
@@ -203,11 +197,3 @@ Aspose.Cells for .NET 是一個功能強大的程式庫，用於在 .NET 應用�
 
 ### 如何取得 Aspose.Cells 的臨時授權？  
 您可以申請 [臨時執照](https://purchase.aspose.com/temporary-license/) 透過 Aspose 網站。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Témaszínek alkalmazása diagramsorozatokban az Aspose.Cells for .NET használatával
 ## Bevezetés
 vizuálisan vonzó diagramok létrehozása elengedhetetlen a hatékony adatmegjelenítéshez, és a témaszínek alkalmazása jelentősen javíthatja az Excel vizuális megjelenését. Ha valaha is küzdött azzal, hogy a diagram esztétikáját egy vállalati vagy személyes színsémához igazítsa, ez az oktatóanyag segít leegyszerűsíteni a folyamatot az Aspose.Cells for .NET használatával.
@@ -131,11 +124,3 @@ A4: Győződjön meg arról, hogy a diagramsorozat indexe helyes, és hogy a kit
 - **Ingyenes próbaverzió**: [Kezdje ingyenes próbaverzióval](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Közösségi Fórum Támogatásért](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

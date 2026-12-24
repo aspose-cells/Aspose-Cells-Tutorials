@@ -5,13 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 進行儲存格操作
 
 ## 介紹
@@ -104,11 +97,3 @@
 
 ### [讀寫 Excel C# – 完整指南：讀取與寫入 Excel 儲存格](./read-write-excel-c-complete-guide-to-reading-and-writing-exc/)
 ### [如何在 C# 中寫入日期至 Excel – 完整程式設計指南](./how-to-write-date-excel-in-c-complete-programming-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

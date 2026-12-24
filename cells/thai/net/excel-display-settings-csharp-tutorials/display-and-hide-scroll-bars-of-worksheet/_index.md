@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแสดงและซ่อนแถบเลื่อนของแผ่นงาน
 
 ## การแนะนำ
@@ -48,7 +42,6 @@ using Aspose.Cells;
 
 นี่คือที่ที่คุณระบุเส้นทางไปยังไฟล์ Excel ที่คุณต้องการทำงานด้วย
 
-
 ```csharp
 string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 ## ขั้นตอนที่ 2: สร้างสตรีมไฟล์
 
 ที่นี่คุณสร้างสตรีมไฟล์เพื่ออ่านไฟล์ Excel
-
 
 ```csharp
 FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
@@ -70,7 +62,6 @@ FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
 
 ต่อไปคุณจะต้องสร้าง `Workbook` วัตถุซึ่งแสดงไฟล์ Excel ของคุณในโค้ด
 
-
 ```csharp
 Workbook workbook = new Workbook(fstream);
 ```
@@ -80,7 +71,6 @@ Workbook workbook = new Workbook(fstream);
 ## ขั้นตอนที่ 4: ซ่อนแถบเลื่อนแนวตั้ง
 
 ตอนนี้มาถึงส่วนสนุกแล้ว! คุณสามารถซ่อนแถบเลื่อนแนวตั้งเพื่อสร้างอินเทอร์เฟซที่สะอาดตายิ่งขึ้น
-
 
 ```csharp
 workbook.Settings.IsVScrollBarVisible = false;
@@ -92,7 +82,6 @@ workbook.Settings.IsVScrollBarVisible = false;
 
 เช่นเดียวกับการเลื่อนแนวตั้ง คุณสามารถซ่อนแถบเลื่อนแนวนอนได้ด้วย
 
-
 ```csharp
 workbook.Settings.IsHScrollBarVisible = false;
 ```
@@ -103,7 +92,6 @@ workbook.Settings.IsHScrollBarVisible = false;
 
 หลังจากเปลี่ยนการตั้งค่าการมองเห็นแล้ว คุณจะต้องบันทึกการเปลี่ยนแปลงของคุณ 
 
-
 ```csharp
 workbook.Save(dataDir + "output.xls");
 ```
@@ -113,7 +101,6 @@ workbook.Save(dataDir + "output.xls");
 ## ขั้นตอนที่ 7: ปิดสตรีมไฟล์
 
 สุดท้ายนี้ อย่าลืมปิดสตรีมไฟล์ของคุณเสมอเพื่อปลดปล่อยทรัพยากรระบบ
-
 
 ```csharp
 fstream.Close();
@@ -141,11 +128,3 @@ Aspose.Cells ไม่ฟรีทั้งหมด แต่คุณสาม
 
 ### จะเกิดอะไรขึ้นหากฉันประสบปัญหาขณะใช้ Aspose.Cells?  
 คุณสามารถขอความช่วยเหลือหรือรายงานปัญหาได้ในฟอรัมสนับสนุน Aspose [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

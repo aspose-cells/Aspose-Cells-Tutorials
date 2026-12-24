@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Учебники по C# для Excel
 
 ## Введение
@@ -40,11 +34,3 @@
 | [Получить лист Excel по имени C# Tutorial](./get-excel-worksheet-by-name-csharp-tutorial/) | Получайте доступ к рабочим листам Excel по имени в C# с пошаговыми инструкциями, используя Aspose.Cells для .NET для повышения эффективности кода. |  
 | [Создание нового листа в C# – Полное руководство по динамическим массивным формулам](./create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/) | Узнайте, как создать новый лист в Excel с помощью C# и применять динамические массивные формулы в Aspose.Cells. |  
 | [Создание листов из списка – Руководство по шаблону Excel на C#](./create-worksheets-from-list-c-excel-template-guide/) | Узнайте, как создавать листы Excel из списка данных с помощью шаблонов в C# и Aspose.Cells. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Hoe een werkmap opslaan als PDF met Aspose.Cells in C#
 url: /nl/net/conversion-to-pdf/how-to-save-workbook-as-pdf-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een werkmap op te slaan als PDF met Aspose.Cells in C#
 
 Als je snel **werkmap opslaan als PDF** wilt, laat deze tutorial je de exacte code en de reden achter elke stap zien. Of je nu een rapportageservice bouwt, een exportfunctie voor een webapp, of een geautomatiseerde batchtaak, je leert hoe je Excel betrouwbaar naar PDF kunt converteren met Aspose.Cells.
@@ -233,8 +229,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak en sla Excel-werkmap op als PDF in ASP.NET met Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel-werkmap opslaan als PDF met aangepaste lettertypen met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Werkmap opslaan als PDF in C# – Excel exporteren naar PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

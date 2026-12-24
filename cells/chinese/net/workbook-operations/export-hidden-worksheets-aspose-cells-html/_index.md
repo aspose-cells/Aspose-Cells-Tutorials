@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 将隐藏工作表导出为 HTML
 
 ## 介绍
@@ -164,11 +157,3 @@ A5：确保您的许可设置正确，并且在运行应用程序之前已应用
 - **免费试用：** [尝试 Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **临时执照：** [在此申请](https://purchase.aspose.com/temporary-license/)
 - **支持论坛：** [Aspose 社区支持](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

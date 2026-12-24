@@ -42,10 +42,6 @@ title: Java에서 Excel 워크북 만들기 – 완전 단계별 가이드
 url: /ko/java/workbook-operations/create-excel-workbook-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Excel 워크북 만들기 – Complete Step‑by‑Step Guide
 
 처음부터 **create Excel workbook**을 Java로 만들어야 할 때, 어디서 시작해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 복잡한 수식을 적용한 뒤 “셀 값 출력”이라는 첫 번째 요구사항에 부딪히곤 합니다. 이 튜토리얼에서는 실제 예제를 통해 **set Excel formula**, **array to range Excel**, 그리고 강력한 `WRAPROWS` 함수를 사용해 **output cell value**를 구현하는 방법을 단계별로 보여드립니다.
@@ -230,8 +226,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create Excel Workbook with Aspose.Cells Java - Complete Guide](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # خصائص المستند
 
 ## مقدمة
@@ -40,22 +36,8 @@
 ### [كيفية إضافة خصائص مخصصة إلى مصنف Excel](./how-to-add-custom-properties-to-an-excel-workbook/)
 تعلم خطوة بخطوة كيفية إضافة خصائص مخصصة إلى مصنف Excel باستخدام Aspose.Cells لـ .NET.
 
-
-
-
-
-
-
-
 ### [كيفية حفظ XLSB – إضافة خاصية مخصصة في C#](./how-to-save-xlsb-add-custom-property-in-c/)
 تعلم خطوة بخطوة حفظ ملفات XLSB وإضافة خصائص مخصصة عبر Aspose.Cells لـ .NET باستخدام C#.
-
-
-
-
-
-
-
 
 ### [كيفية حفظ ملف XLSB بخصائص مخصصة – دليل خطوة بخطوة بلغة C#](./how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
 تعلم حفظ ملفات XLSB مع خصائص مخصصة باستخدام Aspose.Cells لـ .NET في دليل C# مفصل.
@@ -70,10 +52,3 @@
 تعلم كيفية حفظ ملف XLSB وإضافة خصائص مستند مخصصة باستخدام Aspose.Cells في C#.
 ### [كيفية إدارة خصائص Excel المخصصة في C# – دليل خطوة بخطوة](./how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/)
 تعلم كيفية إدارة الخصائص المخصصة لملفات Excel باستخدام C# خطوة بخطوة مع Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

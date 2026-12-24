@@ -24,10 +24,6 @@ title: Hur man bäddar in teckensnitt i PDF – Spara arbetsbok som PDF i C#
 url: /sv/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in teckensnitt i PDF – Spara arbetsbok som PDF i C#
 
 Har du någonsin undrat **how to embed fonts** när du exporterar ett Excel‑kalkylblad till en PDF? Du är inte ensam. Många utvecklare får den fruktade varningen “missing font” efter att ha sparat en arbetsbok som PDF, bara för att upptäcka att den slutliga filen ser felaktig ut på en annan maskin.  
@@ -219,8 +215,3 @@ Spara detta som `Program.cs`, bygg projektet och kör det. PDF‑filen visas exa
 Vi har gått igenom **how to embed fonts** när du **save workbook as pdf** med Aspose.Cells, gått igenom varje kodrad och förklarat varför inbäddning är viktigt för ett pålitligt **convert excel to pdf**‑arbetsflöde. Du vet nu hur du **export spreadsheet to pdf**, verifierar inbäddningen och hanterar vanliga kantfall som anpassade teckensnitt eller stora arbetsböcker.  
 
 Nästa steg kan vara att utforska att lägga till sidhuvuden/sidfötter, skydda PDF‑filen med ett lösenord, eller batcha flera arbetsböcker i ett enda körning. Each
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

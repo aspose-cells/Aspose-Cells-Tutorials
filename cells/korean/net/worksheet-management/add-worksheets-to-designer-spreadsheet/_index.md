@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 Designer 스프레드시트에 워크시트 추가
 
 ## 소개
@@ -103,12 +97,3 @@ Aspose.Cells for .NET을 사용하여 Excel 파일에 워크시트를 프로그�
 물론입니다! 그냥 설정하세요 `Name` 의 재산 `Worksheet` 새로운 이름에 반대합니다.
 ### 5. Aspose.Cells를 사용하려면 Microsoft Excel이 설치되어 있어야 합니까?
 아니요, Aspose.Cells는 독립 실행형 라이브러리이므로 컴퓨터에 Excel을 설치할 필요가 없습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

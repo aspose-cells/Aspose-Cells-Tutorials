@@ -58,12 +58,6 @@ url: /pl/java/charts-graphs/aspose-cells-java-workbook-chart-customization/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie tworzenia skoroszytów i dostosowywania wykresów z Aspose.Cells Java
 
 ## Wprowadzenie
@@ -237,17 +231,8 @@ A: Oczywiście—obiekty wykresów udostępniają właściwości typu, stylu, pa
 **Testowano z:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Utwórz skoroszyt Excel z przyciskiem przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Zapisz plik Excel w Javie z Aspose.Cells – Opanowanie automatyzacji skoroszytów](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Utwórz skoroszyty i wykresy Excel z Aspose.Cells for Java: Kompletny przewodnik](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

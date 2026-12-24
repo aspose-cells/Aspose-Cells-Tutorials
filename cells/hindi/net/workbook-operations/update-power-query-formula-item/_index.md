@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कार्यपुस्तिका में पावर क्वेरी फ़ॉर्मूला आइटम अपडेट करें
 
 ## परिचय
@@ -90,12 +84,3 @@ Aspose.Cells निःशुल्क परीक्षण प्रदान �
 विस्तृत मार्गदर्शन और उदाहरणों के लिए दस्तावेज़ देखें। [प्रलेखन](https://reference.aspose.com/cells/net/).
 ### मैं Aspose.Cells से संबंधित बग या समस्याओं की रिपोर्ट कैसे करूँ?
 आप अपने सामने आने वाली किसी भी समस्या के संबंध में सहायता के लिए उनके समर्थित फोरम पर पहुंच सकते हैं।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cách tải Markdown vào Excel – Hướng dẫn C# đầy đủ
 url: /vi/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tải Markdown vào Excel – Hướng dẫn đầy đủ bằng C#
 
 Bạn đã bao giờ tự hỏi **cách tải markdown** và ngay lập tức chuyển nó thành một bảng Excel chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần chuyển các bảng markdown dạng tài liệu sang bảng tính để báo cáo hoặc phân tích dữ liệu.  
@@ -246,8 +242,3 @@ Tiếp theo, bạn có thể muốn:
 - **Xuất sang các định dạng khác** (CSV, PDF) bằng cùng các overload của `Workbook.Save`.
 
 Hãy thử nghiệm, và nếu gặp khó khăn, hãy để lại bình luận bên dưới. Chúc bạn lập trình vui vẻ và tận hưởng việc biến các bảng văn bản thuần thành các dashboard Excel chuyên nghiệp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

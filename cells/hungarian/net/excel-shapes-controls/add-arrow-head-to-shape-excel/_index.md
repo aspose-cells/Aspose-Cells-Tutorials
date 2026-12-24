@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nyílfej hozzáadása alakzathoz Excelben
 
 ## Bevezetés
@@ -127,11 +121,3 @@ Nem, az Aspose.Cells egy önálló függvénykönyvtár. Győződjön meg róla,
 Abszolút! Az Aspose.Cells különféle alakzatokat támogat, beleértve a téglalapokat, ellipsziseket és egyebeket.
 ### Hol találok további dokumentációt?
 Átfogó dokumentációt találhat az Aspose.Cells .NET-hez való használatáról [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

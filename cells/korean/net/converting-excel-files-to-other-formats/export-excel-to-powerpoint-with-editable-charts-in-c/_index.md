@@ -67,10 +67,6 @@ title: C#에서 편집 가능한 차트를 포함한 Excel을 PowerPoint로 내�
 url: /ko/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-editable-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 편집 가능한 차트가 포함된 Excel을 PowerPoint로 내보내기
 
 편집 가능한 차트가 포함된 Excel을 PowerPoint로 내보내는 것은 프레젠테이션에서 스프레드시트 시각 자료를 재사용해야 할 때 흔히 요구되는 작업입니다. 이 가이드는 Aspose.Cells for .NET을 사용하여 차트 편집 가능성을 유지하면서 **export Excel to PowerPoint** 하는 방법을 보여줍니다.
@@ -219,8 +215,3 @@ namespace ExcelToPowerPointDemo
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료에는 단계별 설명과 함께 완전한 코드 예제가 포함되어 있어 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움이 됩니다.
 
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

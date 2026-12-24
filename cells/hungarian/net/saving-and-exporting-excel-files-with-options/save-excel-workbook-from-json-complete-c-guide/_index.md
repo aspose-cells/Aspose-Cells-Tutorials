@@ -33,10 +33,6 @@ title: Excel munkafüzet mentése JSON-ból – Teljes C# útmutató
 url: /hu/net/saving-and-exporting-excel-files-with-options/save-excel-workbook-from-json-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet mentése JSON‑ból – Teljes C# útmutató
 
 Gondolkodtál már azon, hogyan **mentsd el az Excel munkafüzetet** miután egyesítetted a JSON adatokat? Nem vagy egyedül. Sok jelentéskészítési vagy adat‑export szituációban van egy JSON payload, **JSON‑t kell Excel‑be konvertálni**, és az utolsó lépés a munkalap lemezre írása.  
@@ -199,14 +195,8 @@ workbook.Save("report.pdf", SaveFormat.Pdf);
 
 ## Mit érdemes legközelebb megtanulni?
 
-
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [JSON adatok importálása Excelbe Aspose.Cells Java használatával: Átfogó útmutató](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Import Json Data Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Import Json Data Excel Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Átfogó útmutató: Adatmanipuláció az Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -226,11 +219,3 @@ Az Aspose.Cells képességeinek további felfedezéséhez vegye figyelembe a kö
 
 4. **Testreszabhatom a jelentéseim kimeneti formátumát?**
    - Abszolút! Az Aspose.Cells kiterjedt formázási lehetőségeket kínál a jelentések igény szerinti testreszabásához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

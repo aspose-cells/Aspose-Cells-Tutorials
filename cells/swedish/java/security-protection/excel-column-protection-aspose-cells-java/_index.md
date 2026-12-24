@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-kolumnskydd med Aspose.Cells för Java
 
 Frigör den fulla potentialen i dina Excel-arbetsböcker genom att bemästra kolumnskyddsfunktioner med Aspose.Cells för Java. Den här omfattande guiden guidar dig genom hur du låser och låser kolumner, samt skyddar hela kalkylblad.
@@ -223,11 +216,3 @@ Genom att behärska Aspose.Cells för Java har du lärt dig hur du låser upp oc
 - [Ladda ner senaste versionen](https://releases.aspose.com/cells/java/)
 - [Köp en licens](https://purchase.aspose.com/buy)
 - [Gratis provpaket](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

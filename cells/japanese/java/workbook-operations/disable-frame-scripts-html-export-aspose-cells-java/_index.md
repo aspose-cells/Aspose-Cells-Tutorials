@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java を使用して HTML エクスポート中にフレーム スクリプトとドキュメント プロパティを無効にする方法
 
 ## 導入
@@ -156,11 +149,3 @@ Aspose.Cellsのその他の機能については、 [公式文書](https://refer
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
 
 今すぐ Aspose.Cells を使い始め、Excel データをシームレスに処理して Java アプリケーションを強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

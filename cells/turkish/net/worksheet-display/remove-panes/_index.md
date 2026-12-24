@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Çalışma Sayfasından Bölmeleri Kaldırın
 
 ## giriiş
@@ -79,11 +73,3 @@ Evet, birden fazla çalışma sayfasında dolaşarak ve `RemoveSplit()` Bu yönt
 Ziyaret edebilirsiniz [Aspose.Cells destek forumu](https://forum.aspose.com/c/cells/9) Soru sormak ve uzmanlardan yardım almak için.
 ### Aspose.Cells .NET Core ile çalışıyor mu?  
 Evet, Aspose.Cells .NET Core ve .NET Framework ile uyumludur, bu da onu farklı proje kurulumları için çok yönlü hale getirir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

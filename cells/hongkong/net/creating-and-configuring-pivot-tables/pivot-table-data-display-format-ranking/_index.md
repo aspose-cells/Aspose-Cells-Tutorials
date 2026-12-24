@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET 中的資料透視表資料顯示格式排名
 
 ## 介紹
@@ -107,11 +101,3 @@ Aspose.Cells 是一個 .NET 函式庫，它讓開發人員無需 Microsoft Excel
 您可以參考 [Aspose.Cells 文檔](https://reference.aspose.com/cells/net/) 以獲得詳細的指導和 API 參考。
 ### 如果我遇到問題怎麼辦？
 如果您遇到任何問題，請隨時聯繫社區並獲得支持 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

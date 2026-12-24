@@ -78,10 +78,6 @@ title: Python का उपयोग करके Excel में समय अ�
 url: /hi/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में Python का उपयोग करके टाइम पीरियड कंडीशनल फॉर्मेटिंग कैसे लागू करें
 
 यदि आपको Excel फ़ाइल में **time period conditional formatting** चाहिए, तो यह ट्यूटोरियल आपको Python के साथ इसे कैसे करना है, बिल्कुल दिखाता है। आप एक पूर्ण, चलाने योग्य उदाहरण देखेंगे जो एक वर्कबुक बनाता है, कल की तिथियों को हाइलाइट करता है, और **save workbook as XLSX** केवल कुछ लाइनों के कोड में।
@@ -254,8 +250,3 @@ def apply_yesterday_highlight(worksheet, address):
 - [Master Conditional Formatting in Excel Using Aspose.Cells .NET : A Comprehensive Guide](/cells/english/net/formatting/mastering-aspose-cells-net-conditional-formatting/)
 - [Master Aspose.Cells .NET : Apply Conditional Formatting to Alternate Rows in Excel](/cells/english/net/formatting/aspose-cells-net-conditional-formatting-alternate-rows/)
 - [Master Conditional Formatting with Custom Fonts in Excel using Aspose.Cells for .NET and C#](/cells/english/net/formatting/conditional-formatting-custom-fonts-aspose-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

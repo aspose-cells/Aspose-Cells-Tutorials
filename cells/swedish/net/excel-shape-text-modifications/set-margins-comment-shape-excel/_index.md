@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställ in marginaler för kommentarer eller former i Excel
 
 ## Introduktion
@@ -114,11 +108,3 @@ Du kan köpa en Aspose.Cells-licens genom att besöka detta [köplänk](https://
 Absolut! Aspose.Cells integreras enkelt i .NET-projekt, och dess API är okomplicerat.
 ### Var kan jag hitta support för Aspose.Cells?
 Du kan få stöd via Aspose [forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

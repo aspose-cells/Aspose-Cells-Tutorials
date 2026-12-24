@@ -76,12 +76,6 @@ url: /sv/java/basic-excel-functions/how-to-use-excel-if-function/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beräkna betyg i Excel med IF‑funktionen i Aspose.Cells för Java
 
 ## Introduktion
@@ -204,12 +198,3 @@ A: Ja. Biblioteket erbjuder högpresterande formelberäkning, stöd för 50+ fil
 - [Behärska Excel‑tilläggsfunktioner med Aspose.Cells för Java](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
 - [Beräkna Excel‑formler Java: Optimera med Aspose.Cells](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Behärska datavisualisering i Excel: Nummer‑ och anpassad datumformatering med Aspose.Cells för Java](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

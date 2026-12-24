@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 将 DataTable 导入 Excel 工作表
 
 ## 介绍
@@ -184,12 +177,3 @@ workbook.Save(outputDir + "output.xls");
 - [免费试用和临时许可证](https://purchase.aspose.com/temporary-license/)
 
 如果您有任何疑问，请联系 [Aspose 支持论坛](https://forum.aspose.com/c/cells/9).祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

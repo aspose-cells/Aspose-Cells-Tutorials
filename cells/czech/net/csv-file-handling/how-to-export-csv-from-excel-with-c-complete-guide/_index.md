@@ -57,10 +57,6 @@ title: Jak exportovat CSV z Excelu pomocí C# – Kompletní průvodce
 url: /cs/net/csv-file-handling/how-to-export-csv-from-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat CSV z Excelu pomocí C# – Kompletní průvodce
 
 Už jste se někdy zamýšleli **jak exportovat csv** přímo z sešitu Excelu, aniž byste otevírali samotný Excel? Nejste v tom sami. V mnoha scénářích datových pipeline potřebujete **uložit sešit jako csv** rychle, zachovat číselnou přesnost a mít celý proces plně automatizovaný. Tento tutoriál vám přesně ukáže—jak exportovat CSV pomocí C#, nakonfigurovat export tak, aby **nastavil významné číslice**, a jak se vypořádat s drobnými problémy při převodu XLSX na CSV.
@@ -289,8 +285,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Export Excel to CSV with Blank Rows Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [How to Open and Cleanse CSV Files Using Aspose.Cells for .NET (Data Manipulation Tutorial)](/cells/english/net/data-manipulation/open-cleanse-csv-files-aspose-cells-dotnet/)
 - [Load CSV & Export to JSON Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

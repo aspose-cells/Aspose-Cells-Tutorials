@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट पर 3D प्रारूप लागू करें
 
 ## परिचय
@@ -220,11 +214,3 @@ Console.WriteLine("Applying3DFormat executed successfully.");
 
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?
 सहायता के लिए आप यहां जा सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) सामुदायिक सहायता और मदद के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

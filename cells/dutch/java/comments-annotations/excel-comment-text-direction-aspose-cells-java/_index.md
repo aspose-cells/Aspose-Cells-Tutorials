@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Leer de richting van commentaartekst in Excel kennen met Aspose.Cells voor Java
 
 Presentatie is essentieel bij gegevensbeheer. Het wijzigen van de tekstrichting in Excel-opmerkingen kan de leesbaarheid verbeteren en de duidelijkheid vergroten, ongeacht de taalachtergrond. Deze tutorial begeleidt je bij het gebruik van Aspose.Cells voor Java om de tekstrichting van opmerkingen aan te passen, met ondersteuning voor talen die van rechts naar links worden geschreven, zoals Arabisch of Hebreeuws.
@@ -154,12 +147,3 @@ Voor meer gedetailleerde informatie kunt u de officiële Aspose-documentatie raa
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met experimenteren met Aspose.Cells voor Java en transformeer de manier waarop u Excel-documenten in uw toepassingen verwerkt!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

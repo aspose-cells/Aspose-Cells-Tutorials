@@ -34,10 +34,6 @@ title: Export Excel as image with Java – complete guide
 url: /java/images-shapes/export-excel-as-image-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel as image with Java – complete guide
 
 If you need to **export Excel as image** in a Java application, this tutorial shows you a ready‑to‑run solution. You’ll see how to add picture to worksheet, configure the export options, and finally **save Excel as PNG file** with just a few lines of code.
@@ -184,17 +180,10 @@ These extensions build on the same `ImageOrPrintOptions` pattern, keeping the co
 
 You have learned how to **export Excel as image** with Java, how to **add picture to worksheet**, and how to **save Excel as PNG file** using Aspose.Cells. The full example demonstrates a reliable way to **save workbook as image**, handle resolution, and avoid common errors. Apply the pattern to automate reporting, generate thumbnails, or integrate spreadsheet visuals into any Java‑based workflow.
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Export Excel Workbook As Image Using Aspose Cells For Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

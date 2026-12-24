@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 在 Excel 中新增工作表：完整指南
 
 在當今數據驅動的世界中，以程式設計方式管理 Excel 電子表格對於開發人員來說至關重要。無論您是自動產生報表還是將電子表格功能整合到應用程式中，有效地處理 Excel 檔案都是關鍵。本教學將指導您使用 Aspose.Cells for Java 將工作表無縫添加到現有電子表格中。
@@ -191,11 +184,3 @@ A5：查看 [Aspose 文檔](https://reference.aspose.com/cells/java/) 並在其�
 - **免費試用**：立即開始免費試用 [Aspose 發布](https://releases。aspose.com/cells/java/).
 - **臨時執照**：取得臨時存取權限 [這裡](https://purchase。aspose.com/temporary-license/).
 - **支援論壇**：參與討論並獲得協助 [支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างเวิร์กบุ๊ก Excel ด้วย RadioButtons โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -199,11 +192,3 @@ A: ใช่ โปรดพิจารณาใช้รายการแบ�
 สำหรับข้อมูลเพิ่มเติมและทรัพยากร โปรดไปที่ลิงก์ต่อไปนี้:
 - [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/net)
 - [เอกสารอ้างอิง API ของ Aspose.Cells .NET](https://apireference.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

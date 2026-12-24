@@ -56,10 +56,6 @@ title: Come copiare una tabella pivot tra fogli di lavoro in Java
 url: /it/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come copiare una tabella pivot tra fogli di lavoro in Java
 
 Se hai bisogno di **come copiare una tabella pivot** da un foglio all'altro nello stesso workbook, questa guida fornisce una soluzione completa, pronta all'uso. Vedrai come copiare l'intervallo di origine che contiene la tabella pivot, preservarne la funzionalità e verificare il risultato—tutto usando Aspose.Cells per Java.
@@ -231,8 +227,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come copiare intervallo in Java – Copia Tabella Pivot con Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
 - [Come Copiare Tabella Pivot in Java – Guida Completa Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Copia Tabella Pivot Excel – Guida Passo‑Passo Usando Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

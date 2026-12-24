@@ -60,10 +60,6 @@ title: Как установить разделитель и сохранить 
 url: /ru/java/excel-import-export/how-to-set-delimiter-and-save-as-csv-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как установить разделитель и сохранить как CSV с Aspose.Cells
 
 Если вам нужно **how to set delimiter** при экспорте данных из книги Excel, это руководство покажет полное решение от начала до конца с использованием Aspose.Cells for Java. Вы узнаете, как настроить разделитель CSV, ограничить количество значимых цифр, экспортировать строку CSV и обновить формулы динамического массива после загрузки книги.
@@ -306,8 +302,3 @@ public class AsposeCsvFullDemo {
 - [Как загрузить и сохранить Excel как CSV с использованием Aspose.Cells для Java: Полное руководство](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Как загрузить CSV‑файл с использованием Aspose.Cells для Java: Полное руководство](/cells/english/java/workbook-operations/load-csv-aspose-cells-java-tutorial/)
 - [Как загружать CSV‑файлы с помощью пользовательских парсеров в Java с Aspose.Cells](/cells/english/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

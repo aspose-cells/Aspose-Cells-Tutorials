@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment sécuriser des classeurs Excel avec Aspose.Cells pour .NET : guide complet
 Exploitez la puissance de la sécurisation des classeurs Excel partagés en toute simplicité grâce à Aspose.Cells pour .NET. Dans ce guide, vous apprendrez à protéger et déprotéger les classeurs, à gérer les propriétés et à optimiser les performances.
 
@@ -148,11 +141,3 @@ Pour améliorer encore votre expertise :
 - **Télécharger:** Accédez aux dernières versions d'Aspose.Cells pour .NET [ici](https://releases.aspose.com/cells/net/).
 - **Licence d'achat :** Achetez une licence complète pour débloquer toutes les fonctionnalités sans limitations.
 - **Essai gratuit :** Commencez par l'essai gratuit pour évaluer les capacités d'Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

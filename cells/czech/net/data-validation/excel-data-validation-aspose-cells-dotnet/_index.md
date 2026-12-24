@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ověření dat v Excelu s Aspose.Cells pro .NET
 
 ## Zavedení
@@ -239,11 +232,3 @@ Doporučujeme vám vyzkoušet tyto techniky ve vašich projektech!
 
 2. **Lze validace aplikovat dynamicky na základě změn dat?**
    Ano, pro dynamické zpracování změn dat používejte obslužné rutiny událostí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

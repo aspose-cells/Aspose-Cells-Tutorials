@@ -21,10 +21,6 @@ title: 创建 Excel 工作簿——逐步指南：添加表格和命名规则
 url: /zh/net/excel-advanced-named-ranges/create-excel-workbook-step-by-step-guide-to-adding-tables-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Excel 工作簿 – 完整的 C# 表格和命名指南
 
 是否曾经需要以编程方式 **create excel workbook** 并且好奇为什么你的表格名称会突然与已命名范围冲突？你并不孤单。在许多自动化项目中，一旦尝试为表格提供友好的标识符，Excel 就会抛出 *named range error*，导致整个过程停滞。
@@ -184,8 +180,3 @@ System.ArgumentException: A name with the identifier "SalesData" already exists.
 ---
 
 *祝编码愉快，愿你的工作簿永不冲突！*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

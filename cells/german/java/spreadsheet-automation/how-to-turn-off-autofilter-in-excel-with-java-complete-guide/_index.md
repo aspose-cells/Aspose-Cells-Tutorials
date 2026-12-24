@@ -48,10 +48,6 @@ title: Wie man AutoFilter in Excel mit Java deaktiviert – Komplettanleitung
 url: /de/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man AutoFilter in Excel mit Java deaktiviert – Vollständige Anleitung
 
 Haben Sie sich schon einmal gefragt, **wie man AutoFilter in Excel ausschaltet**, wenn Sie Tabellenkalkulationen aus Java automatisieren? Vielleicht haben Sie eine Arbeitsmappe importiert und sehen den lästigen Filter‑Dropdown‑Button in jeder Tabelle, und Sie möchten das Blatt für Endbenutzer sauber halten. In diesem Tutorial zeigen wir genau das – das Entfernen des Filter‑Buttons aus einer Excel‑Tabelle und gleichzeitig die beste Methode, **Excel‑Arbeitsmappe mit Java zu laden**. Kein Schnickschnack, nur eine praktische, ausführbare Lösung.
@@ -254,17 +250,10 @@ Haben Sie weitere Fragen zur Excel‑Automatisierung oder möchten Sie wissen, w
 
 ![how to turn off autofilter in excel](/images/turn-off-autofilter.png "Illustration of an Excel sheet without filter buttons")
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

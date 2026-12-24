@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sửa đổi biểu đồ hình tròn
 
 ## Giới thiệu
@@ -183,11 +177,3 @@ Bạn có thể tìm thấy sự hỗ trợ trong diễn đàn Aspose, nơi các
 
 ### Tôi có cần cài đặt Microsoft Excel để sử dụng Aspose.Cells không?  
 Không, Aspose.Cells hoạt động độc lập với Microsoft Excel. Bạn không cần cài đặt nó trên hệ thống của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Kopiowanie tabeli przestawnej między skoroszytami – Przewodnik Java kr
 url: /pl/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiowanie tabeli przestawnej między skoroszytami – kompletny samouczek Java
 
 Czy kiedykolwiek potrzebowałeś **skopiować tabelę przestawną** z jednego skoroszytu do drugiego i zastanawiałeś się, dlaczego zwykłe triki kopiuj‑wklej psują układ? Nie jesteś sam. W wielu przepływach raportowania tabela przestawna znajduje się w pliku głównym, ale procesy downstream wymagają lekkiej kopii.
@@ -228,8 +224,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Manipulacja tabelą przestawną Excel przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [Jak zaktualizować źródło tabeli przestawnej Excel przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Automatyzacja stylizacji i zapisywania tabeli przestawnej Excel przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/data-analysis/excel-pivot-table-styling-saving-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

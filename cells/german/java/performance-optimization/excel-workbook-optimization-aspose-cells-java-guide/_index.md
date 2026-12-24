@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Meistern Sie die Excel-Arbeitsmappenoptimierung mit Aspose.Cells Java
 
 ## Einführung
@@ -190,12 +183,3 @@ Experimentieren Sie mit verschiedenen Funktionen von Aspose.Cells, wie z. B. Dia
 - **Kaufen oder kostenlos testen:** Erfahren Sie mehr über Kaufoptionen und kostenlose Testversionen unter [Aspose Kauf](https://purchase.aspose.com/buy) Und [Kostenlose Testversionen](https://releases.aspose.com/cells/java/)
 
 Dieser Leitfaden bietet eine solide Grundlage für die Optimierung Ihrer Excel-Arbeitsmappen mit Aspose.Cells in Java. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

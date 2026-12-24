@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Manuel Formül Hesaplamasıyla Excel'i Optimize Edin
 
 ## giriiş
@@ -155,11 +148,3 @@ Excel çalışma kitabınızın formül hesaplama modunu Aspose.Cells for .NET k
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu eğitim, Aspose.Cells kullanarak Excel çalışma kitaplarını optimize etmek için sağlam bir temel sağlamayı ve uygulamalarınızın performansını ve işlevselliğini artırmanızı sağlamayı amaçlamaktadır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

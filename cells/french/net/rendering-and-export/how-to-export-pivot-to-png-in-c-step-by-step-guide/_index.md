@@ -26,10 +26,6 @@ title: Comment exporter un tableau croisé dynamique en PNG en C# – Guide éta
 url: /fr/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment exporter un pivot en PNG en C# – Tutoriel complet
 
 Vous vous êtes déjà demandé **comment exporter un pivot** d’une feuille Excel sous forme d’un fichier PNG net ? Vous n'êtes pas le seul—les développeurs ont souvent besoin d’une visualisation rapide d’un tableau croisé dynamique pour des rapports, des tableaux de bord ou des pièces jointes d’e‑mail. Bonne nouvelle ? Avec Aspose.Cells, vous pouvez charger le classeur Excel, récupérer le premier tableau croisé dynamique, le transformer en image, et **enregistrer l’image du pivot** en quelques lignes de C#.
@@ -242,8 +238,3 @@ Essayez ces options et laissez les images parler dans votre prochain tableau de 
 ---
 
 ![how to export pivot example output](assets/pivot-export-example.png "how to export pivot example output")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

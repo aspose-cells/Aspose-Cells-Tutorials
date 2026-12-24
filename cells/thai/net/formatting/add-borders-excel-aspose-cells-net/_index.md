@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มเส้นขอบให้กับช่วง Excel โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -164,12 +157,3 @@ A5: ใช่ คุณสามารถใช้เวอร์ชันทด
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและใช้ประโยชน์จาก Aspose.Cells สำหรับ .NET อย่างเต็มที่ เขียนโค้ดอย่างมีความสุข!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

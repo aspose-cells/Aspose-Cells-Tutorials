@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasındaki Hücre Sayısını Say
 
 ## giriiş
@@ -83,12 +77,3 @@ Evet, değerlendirme amaçlı bir deneme sürümü kullanabilirsiniz. Şuradan k
 Daha fazlasını şu adreste keşfedebilirsiniz: [Aspose Belgeleme Sayfası](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells için desteği nasıl alabilirim?
 Yardımı şu adreste bulabilirsiniz: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

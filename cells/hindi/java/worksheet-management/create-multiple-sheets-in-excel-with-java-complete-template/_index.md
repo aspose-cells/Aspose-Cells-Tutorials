@@ -32,10 +32,6 @@ title: जावा के साथ एक्सेल में कई शी�
 url: /hi/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Multiple Sheets in Excel with Java – Complete Template‑Based Guide
 
 क्या आपको कभी **Java एप्लिकेशन** से Excel वर्कबुक में **कई शीट्स** बनानी पड़ी हों, लेकिन शुरू करने का तरीका न पता हो? आप अकेले नहीं हैं। चाहे आप रिपोर्टिंग इंजन बना रहे हों, डेटा‑एक्सपोर्ट यूटिलिटी, या सिर्फ़ एक थकाऊ स्प्रेडशीट कार्य को ऑटोमेट करना चाहते हों, *शीट्स में डेटा एक्सपोर्ट* करना सीखना आपके कई घंटे के मैन्युअल काम को बचा सकता है।
@@ -280,8 +276,3 @@ public class MultiSheetExporter {
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Export Excel Sheets to Images Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

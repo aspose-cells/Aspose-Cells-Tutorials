@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ปรับระดับการบีบอัดในเวิร์กบุ๊ก
 
 ## การแนะนำ
@@ -104,11 +98,3 @@ Aspose.Cells รองรับระดับการบีบอัดหล�
 ใช่! คุณสามารถทดลองใช้ Aspose.Cells ได้ฟรี [ที่นี่](https://releases-aspose.com/).
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน  
 หากมีคำถามหรือต้องการความช่วยเหลือใดๆ คุณสามารถเข้าไปที่ฟอรัมสนับสนุน Aspose ได้ [ที่นี่](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

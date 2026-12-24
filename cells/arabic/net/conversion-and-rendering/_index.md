@@ -7,10 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحويل والتقديم
 
 ## مقدمة
@@ -62,13 +58,6 @@
 ### [تضمين الخطوط في HTML – دليل كامل لمطوري .NET](./embed-fonts-in-html-complete-guide-for-net-developers/)
 تعلم كيفية تضمين الخطوط في ملفات HTML باستخدام Aspose.HTML لـ .NET لضمان عرض النصوص بشكل صحيح عبر المتصفحات.
 
-
-
-
-
-
-
-
 ### [ورقة Excel إلى PNG – تصدير جدول محوري كصورة PNG في C#](./excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
 تعلم كيفية تصدير جدول محوري من Excel كملف PNG باستخدام Aspose.Cells في C# بسهولة.
 
@@ -90,10 +79,3 @@
 تعلم كيفية استخراج الخطوط من مستند DOCX وتضمينها في ملفات HTML باستخدام Aspose.Words لضمان عرض النصوص بشكل صحيح.
 ### [كيفية تحويل JSON إلى Excel في C# باستخدام خلية مفصولة بفواصل واحدة](./how-to-convert-json-to-excel-in-c-with-a-single-comma-separa/)
 تعلم كيفية تحويل ملفات JSON إلى Excel في C# بخلية مفصولة بفواصل واحدة باستخدام Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

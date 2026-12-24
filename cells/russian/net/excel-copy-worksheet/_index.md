@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Копировать рабочий лист
 
 ## Введение
@@ -47,11 +41,3 @@ Aspose.Cells for .NET предлагает мощные функциональн
 | [Excel Копировать книгу в C# – Экспортировать таблицу в другой лист](./copy-workbook-in-c-export-table-to-another-worksheet/) | Узнайте, как в C# скопировать рабочую книгу и экспортировать таблицу в другой лист с помощью Aspose.Cells. |  
 | [Создать дублированные листы деталей в Excel с помощью C#](./create-duplicated-detail-sheets-in-excel-using-c/) | Узнайте, как создать дублированные листы деталей в Excel с помощью C# и Aspose.Cells. |  
 | [Копировать лист с сводной таблицей в C# с использованием Aspose.Cells](./copy-worksheet-with-pivot-in-c-using-aspose-cells/) | Узнайте, как копировать лист с сводной таблицей в Excel с помощью Aspose.Cells для .NET в C#. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

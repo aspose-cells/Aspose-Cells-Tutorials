@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestandsbeheer
 
 ## Invoering
@@ -36,11 +30,3 @@ Ontdek de kracht van bestandsopslag in .NET met Aspose.Cells. Leer hoe u moeitel
 Leer hoe u een Excel-bestand kunt opslaan in een stream met Aspose.Cells voor .NET met behulp van deze stapsgewijze handleiding vol voorbeelden.
 ### [Tekstbestand opslaan met aangepaste scheidingsteken](./file-saving-text-file-with-custom-separator/)
 Leer hoe u een tekstbestand opslaat met een aangepast scheidingsteken met Aspose.Cells voor .NET. Inclusief stapsgewijze handleiding en tips.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

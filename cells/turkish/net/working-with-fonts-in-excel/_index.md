@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Yazı Tipleriyle Çalışma
 
 ## giriiş
@@ -74,11 +68,3 @@ Aspose.Cells for .NET kullanarak bir Excel hücresindeki yazı tipini TextBox ko
 Aspose.Cells for .NET kullanarak C# ile Excel dışa aktarımlarına yazı tiplerini nasıl gömeceğinizi adım adım öğrenin.
 ### [Kalın Yazı Tipini Metin Kutusuna Uygulama – Adım Adım C# Rehberi](./apply-bold-font-to-a-textbox-step-by-step-c-guide/)
 Aspose.Cells for .NET ile C# kullanarak bir metin kutusuna kalın yazı tipi uygulamayı adım adım öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

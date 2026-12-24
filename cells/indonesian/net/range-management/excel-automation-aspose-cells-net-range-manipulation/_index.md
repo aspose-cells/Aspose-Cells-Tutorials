@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manipulasi Rentang Excel dengan Aspose.Cells .NET
 ## Bevezetés
 Manfaatkan kekuatan Microsoft Excel secara terprogram dalam aplikasi .NET Anda menggunakan Aspose.Cells for .NET—pustaka tangguh yang dirancang untuk menyederhanakan operasi Excel yang rumit. Baik Anda mengotomatiskan tugas pemrosesan data atau membangun alat pelaporan dinamis, memahami cara memanipulasi rentang Excel sangatlah penting.
@@ -149,11 +142,3 @@ Cobalah menerapkan solusi ini dalam proyek Anda hari ini! Untuk sumber daya dan 
 - **Pembelian dan Uji Coba Gratis**: [Beli dan Coba Aspose.Cells](https://purchase.aspose.com/buy)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

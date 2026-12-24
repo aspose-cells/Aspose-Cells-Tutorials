@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicazione della formattazione a una riga di Excel a livello di programmazione
 
 ## Introduzione
@@ -123,12 +117,3 @@ Assolutamente sì! Aspose.Cells supporta la formattazione condizionale, consente
 Sì, simile alle righe, puoi accedere alle colonne utilizzando `Columns` raccolta e applicare loro degli stili.
 ### Posso usare Aspose.Cells con le applicazioni .NET Core?  
 Sì, Aspose.Cells è completamente compatibile con .NET Core, consentendo di utilizzarlo su diverse piattaforme.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

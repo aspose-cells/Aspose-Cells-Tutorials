@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java oktatóanyag: Szövegdobozok hozzáadása és formázása Excelben
 
 Az adatkezelés területén az információk hatékony bemutatása kulcsfontosságú. Akár részletes jelentéseket, akár interaktív irányítópultokat készít, egy jól strukturált Excel-fájl mindent megváltoztathat. Ez az útmutató végigvezeti Önt a szövegdobozok hozzáadásán és formázásán az Aspose.Cells for Java használatával – ez egy hatékony könyvtár, amely zökkenőmentesen összekapcsolja alkalmazásait a Microsoft Excel-fájlokkal.
@@ -189,11 +182,3 @@ Próbálja ki ezeket a technikákat a projektjeiben még ma, és tapasztalja meg
 ## Erőforrás
 - [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/java/)
 - [Aspose.Cells letöltése Java-hoz](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

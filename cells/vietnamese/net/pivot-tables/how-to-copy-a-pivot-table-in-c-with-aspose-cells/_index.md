@@ -37,10 +37,6 @@ title: Cách sao chép bảng tổng hợp trong C# bằng Aspose.Cells
 url: /vi/net/pivot-tables/how-to-copy-a-pivot-table-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sao chép Pivot Table trong C# với Aspose.Cells
 
 Nếu bạn cần **sao chép một pivot table** từ một worksheet sang worksheet khác, việc học **cách sao chép pivot table** trong C# với Aspose.Cells có thể giúp bạn tiết kiệm hàng giờ công việc thủ công. Cách tiếp cận này cũng cho phép bạn **sao chép các hàng với định dạng**, giữ nguyên pivot cache, và thậm chí **xuất pivot table ra một workbook mới** khi bạn cần một tệp độc lập.
@@ -254,8 +250,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [How to copy range with pivot tables in C# – Complete Guide](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

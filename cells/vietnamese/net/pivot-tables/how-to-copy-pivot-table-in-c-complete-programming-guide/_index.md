@@ -68,10 +68,6 @@ title: Cách sao chép Pivot Table trong C# – Hướng dẫn lập trình toà
 url: /vi/net/pivot-tables/how-to-copy-pivot-table-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sao chép Pivot Table trong C# – Hướng dẫn lập trình toàn diện
 
 Bạn đã bao giờ tự hỏi **cách sao chép pivot table** từ một tệp Excel sang tệp khác mà không mất mô hình dữ liệu nền chưa? Bạn không phải là người duy nhất. Trong nhiều quy trình báo cáo, bạn cần sao chép một pivot table, gửi nó cho khách hàng, hoặc lưu trữ nó trong kho lưu—cơ bản là bất kỳ trường hợp nào mà cùng một phân tích tồn tại trong một workbook khác.  
@@ -255,7 +251,6 @@ Hãy thử nghiệm: thay đổi phạm vi, thêm slicer, hoặc kết hợp nhi
 
 *Happy coding! Nếu bạn gặp khó khăn hoặc có ý tưởng mở rộng, hãy để lại bình luận bên dưới. Hãy cùng nhau tiếp tục trao đổi.*
 
-
 ## What Should You Learn Next?
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên đều bao gồm mã mẫu đầy đủ và giải thích chi tiết từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -263,8 +258,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách thay đổi nguồn dữ liệu Pivot Table bằng Aspose.Cells cho .NET | Hướng dẫn phân tích dữ liệu](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Cách quản lý tính tương thích của Pivot Table Excel với Aspose.Cells cho .NET | Hướng dẫn phân tích dữ liệu](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [Tạo Pivot Table trong Excel bằng Aspose.Cells cho .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

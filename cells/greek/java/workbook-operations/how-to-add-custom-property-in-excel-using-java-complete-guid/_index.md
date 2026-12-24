@@ -67,10 +67,6 @@ title: Πώς να προσθέσετε προσαρμοσμένη ιδιότη�
 url: /el/java/workbook-operations/how-to-add-custom-property-in-excel-using-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Προσαρμοσμένη Ιδιότητα σε Excel Χρησιμοποιώντας Java – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να προσθέσετε προσαρμοσμένη ιδιότητα** σε ένα βιβλίο εργασίας Excel από τη Java; Ίσως να δημιουργείτε μια μηχανή αναφορών και χρειάζεται να επισημάνετε κάθε αρχείο με έναν αναγνωριστικό έργου, αριθμό έκδοσης ή οποιοδήποτε μεταδεδομένο που η επόμενη διαδικασία σας μπορεί να διαβάσει αργότερα. Τα καλά νέα; Είναι αρκετά απλό μόλις έχετε τη σωστή βιβλιοθήκη.
@@ -249,8 +245,3 @@ ProjectId = 12345
 - [Πώς να Εξάγετε Προσαρμοσμένες Ιδιότητες Excel σε PDF Χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Προσθήκη Προσαρμοσμένων Ιδιοτήτων Τύπου Περιεχομένου σε Βιβλία Εργασίας Excel Χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Αποτελεσματική Μετατροπή Excel σε PDF με Προσαρμοσμένες Μορφές Ημερομηνίας Χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

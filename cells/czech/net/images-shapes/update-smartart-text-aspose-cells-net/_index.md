@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak automatizovat aktualizaci textu SmartArt v sešitech aplikace Excel pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -165,12 +158,3 @@ Dalšími kroky jsou prozkoumání dalších funkcí Aspose.Cells a jejich integ
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Prozkoumejte tyto zdroje a prohloubete si znalosti o Aspose.Cells pro .NET ve svých projektech a jeho implementaci. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

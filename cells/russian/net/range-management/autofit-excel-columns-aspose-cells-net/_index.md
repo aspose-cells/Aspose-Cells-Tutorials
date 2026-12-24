@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как автоматически подогнать столбцы Excel с помощью Aspose.Cells для .NET
 ## Введение
 Устали вручную настраивать ширину столбцов в файлах Excel? Откройте для себя эффективное решение с помощью Aspose.Cells for .NET для автоматического размещения столбцов в определенном диапазоне. Это руководство оптимизирует ваш рабочий процесс, независимо от того, имеете ли вы дело с большими наборами данных или вам нужна точная настройка.
@@ -121,11 +114,3 @@ A5: Проверьте наличие распространенных ошиб�
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/cells/9)
 Воспользуйтесь возможностями автоматизации с Aspose.Cells для .NET и выведите управление файлами Excel на новый уровень!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

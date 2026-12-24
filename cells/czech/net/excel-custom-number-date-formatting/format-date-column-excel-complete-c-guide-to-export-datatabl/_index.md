@@ -55,10 +55,6 @@ title: Formátování sloupce s datem v Excelu – Kompletní C# průvodce expor
 url: /cs/net/excel-custom-number-date-formatting/format-date-column-excel-complete-c-guide-to-export-datatabl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formátování sloupce s datem v Excelu – Kompletní průvodce C# pro export DataTable
 
 Už jste někdy potřebovali **formátovat sloupec s datem v Excelu** při načítání dat z databáze, ale buňky stále ukazovaly surové časové značky? Nejste v tom sami. V mnoha podnikových aplikacích výchozí export vypíše hodnotu `DateTime` jako `2024‑03‑15 00:00:00` a nikdo takový nepořádek nechce.  
@@ -305,7 +301,6 @@ Co můžete zkusit dál?
 - **Podmíněné formátování** pro zvýraznění prodlevých dat.  
 - **
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
@@ -313,8 +308,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Export Excel Data to DataTable Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

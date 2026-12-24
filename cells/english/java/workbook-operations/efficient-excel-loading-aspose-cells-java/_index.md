@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Efficiently Load Excel Files without Charts Using Aspose.Cells for Java
 
 ## Introduction
@@ -160,12 +153,3 @@ Ready to get started? Try implementing this solution in your next Java project!
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embrace the power of Aspose.Cells for Java to streamline your Excel file processing tasks today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

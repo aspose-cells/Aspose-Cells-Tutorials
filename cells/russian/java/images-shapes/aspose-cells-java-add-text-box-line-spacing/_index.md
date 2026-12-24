@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Добавьте текстовое поле и установите межстрочный интервал в Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -280,12 +273,3 @@ public class ExcelDemo {
 - «Установить межстрочный интервал в Excel»
 - «Рабочая книга Excel со стилизованным текстом»
 - «Java и Aspose.Cells»
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

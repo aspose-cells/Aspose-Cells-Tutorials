@@ -31,10 +31,6 @@ title: Incrustar fuentes en XPS con C# – Guía completa de programación
 url: /es/net/xps-and-pdf-operations/embed-fonts-in-xps-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incrustar fuentes en XPS con C# – Guía completa de programación
 
 ¿Alguna vez necesitaste **incrustar fuentes en XPS** pero no estabas seguro de qué banderas de la API activar? No eres el único—muchos desarrolladores se encuentran con este obstáculo al exportar PDFs u otros documentos al formato XPS. ¿La buena noticia? Con unas pocas líneas de C# y las opciones correctas, puedes bloquear esas fuentes dentro del archivo XPS y garantizar una renderización consistente en cualquier lugar.
@@ -217,8 +213,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Exportar Excel a XPS con Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Cómo extraer fuentes de archivos Excel usando Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Renderizar Excel a PNG, TIFF, PDF con fuentes personalizadas en .NET usando Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

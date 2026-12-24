@@ -25,10 +25,6 @@ title: Wie man einen Excel‑Bericht in C# generiert – Vollständige Anleitung
 url: /de/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Excel‑Berichte in C# erstellt – Vollständige Anleitung mit SmartMarker
 
 Haben Sie sich jemals gefragt, **wie man Excel‑Berichte** in C# erzeugt, ohne endlosen Zell‑für‑Zell‑Code zu schreiben? Sie sind nicht allein. Die meisten Entwickler stoßen an ihre Grenzen, wenn sie einen professionellen, mehrseitigen Bericht benötigen, der Master‑Detail‑Beziehungen abbildet – denken Sie an Aufträge und Positionen – und dabei nicht jedes Mal das Rad neu erfinden wollen.
@@ -277,8 +273,3 @@ Als Nächstes könnten Sie:
 - **c# excel automation** Pipelines automatisieren, die Daten aus APIs oder Datenbanken ziehen.
 
 Probieren Sie es aus, passen Sie die Vorlage an und sehen Sie, wie schnell Sie rohe Daten in einen professionellen Excel‑Bericht verwandeln können. Fragen oder ein cooles Anwendungsbeispiel? Hinterlassen Sie einen Kommentar unten – happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

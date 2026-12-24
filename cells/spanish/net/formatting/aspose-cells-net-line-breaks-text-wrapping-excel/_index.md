@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementar saltos de línea y ajuste de texto en Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -163,11 +156,3 @@ Para explorar más, experimente con diferentes estilos y formatos disponibles en
 - **Licencia de compra:** Explora las opciones de licencia en sus [página de compra](https://purchase.aspose.com/buy).
 - **Prueba gratuita y licencia temporal:** Pruebe las funciones sin compromiso en [Sección de licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoyo:** Únase al foro de la comunidad para obtener asistencia y debates relacionados con Aspose.Cells en su [página del foro](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

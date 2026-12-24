@@ -50,10 +50,6 @@ title: Hoe lettertypen inbedden bij het converteren van Excel naar HTML – Comp
 url: /nl/java/excel-import-export/how-to-embed-fonts-when-converting-excel-to-html-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen inbedden bij het converteren van Excel naar HTML – Complete gids
 
 Heb je je ooit afgevraagd **hoe je lettertypen kunt inbedden** zodat je vanuit Excel afgeleide HTML er precies uitziet als de oorspronkelijke spreadsheet? Je bent niet de enige. Wanneer je een Excel‑bestand naar HTML converteert, laat het standaardgedrag vaak de aangepaste lettertypen vallen, waardoor je pagina er saai en niet overeenkomend uitziet. Het goede nieuws? Met een paar regels Java kun je die lettertypen behouden, waardoor de HTML‑output pixel‑perfect wordt.
@@ -208,8 +204,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe lettertypen laden en extraheren uit Excel‑bestanden met Aspose.Cells Java: Een complete gids](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Excel naar HTML converteren met Aspose.Cells Java: Een stap‑voor‑stap gids](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java: Hoe afbeeldingsvoorkeuren instellen voor HTML‑conversie van Excel‑bestanden](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

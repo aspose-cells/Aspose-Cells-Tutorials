@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trova il nome dell'elemento radice della mappa XML utilizzando Aspose.Cells
 
 ## Introduzione
@@ -79,11 +73,3 @@ Sebbene Aspose.Cells non convalidi l'XML rispetto a uno schema, supporta l'impor
 No, il nome dell'elemento radice è determinato dallo schema XML e non può essere modificato direttamente tramite Aspose.Cells.
 ### Esiste una versione gratuita di Aspose.Cells per i test?
 Sì, Aspose offre un [prova gratuita](https://releases.aspose.com/) per provare Aspose.Cells prima di acquistare una licenza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

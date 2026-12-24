@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSB文件的读写外部连接
 
 ## 介绍
@@ -131,11 +125,3 @@ XLSB 文件是一种二进制 Excel 文件，以二进制格式存储电子表�
 
 ### 我可以获得 Aspose.Cells 的临时许可证吗？  
 是的，Aspose 提供 [临时执照](https://purchase.aspose.com/temporary-license/) 适用于希望在购买前评估软件的用户。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

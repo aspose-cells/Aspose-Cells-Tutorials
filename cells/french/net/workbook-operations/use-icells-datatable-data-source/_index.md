@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utiliser ICellsDataTableDataSource pour Workbook Designer
 
 ## Introduction
@@ -141,11 +135,3 @@ Aspose.Cells propose un essai gratuit, mais l'accès complet nécessite une lice
 Absolument ! Remplissez simplement le `CustomerList` avec des entrées supplémentaires avant d'exécuter le programme.
 ### Où puis-je obtenir de l’aide si je suis bloqué ?  
 Aspose a un [forum d'assistance](https://forum.aspose.com/c/cells/9) où les utilisateurs peuvent poser des questions et obtenir de l'aide de la communauté et de l'équipe Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

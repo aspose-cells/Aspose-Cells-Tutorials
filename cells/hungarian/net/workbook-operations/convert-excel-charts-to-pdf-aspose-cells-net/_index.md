@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-diagramok konvertálása PDF-be az Aspose.Cells for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -190,12 +183,3 @@ Az útmutató követésével megtanultad, hogyan konvertálhatsz Excel-diagramok
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Az Aspose.Cells for .NET használatával zökkenőmentesen integrálhatja az Excel-adatokat alkalmazásaiba, és megoszthatja azokat univerzálisan elérhető formátumokban, például PDF-ben. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

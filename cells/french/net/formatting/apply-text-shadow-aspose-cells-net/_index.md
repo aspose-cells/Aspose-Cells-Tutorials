@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment appliquer une ombre au texte dans Excel avec Aspose.Cells .NET
 
 ## Introduction
@@ -142,11 +135,3 @@ A : Visite [Documentation Aspose](https://reference.aspose.com/cells/net/) pour 
 - **Essai gratuit**: Commencez par un essai gratuit pour évaluer Aspose.Cells.
 - **Permis temporaire**:Demandez-en un si vous avez besoin d'un accès étendu.
 - **Soutien**: Contactez-nous sur [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour obtenir de l'aide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

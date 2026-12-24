@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Pivot Tables in Java with Aspose.Cells
 
 ## Introduction
@@ -190,12 +183,3 @@ By mastering Aspose.Cells for Java, you can automate complex tasks involving piv
 - **Support:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you'll gain the skills needed to effectively use Aspose.Cells for Java in your data processing tasks. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

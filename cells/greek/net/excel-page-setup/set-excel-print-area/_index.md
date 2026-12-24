@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός περιοχής εκτύπωσης Excel
 
 ## Εισαγωγή
@@ -123,11 +117,3 @@ workbook.Save(dataDir + "SetPrintArea_out.xls");
 
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Για οποιαδήποτε απορία ή πρόβλημα, μπορείτε να επικοινωνήσετε στο [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

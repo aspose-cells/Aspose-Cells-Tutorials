@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření a formátování pojmenovaných oblastí v Excelu
 
 ## Zavedení
@@ -44,11 +38,3 @@ Abychom to shrnuli, Aspose.Cells pro .NET poskytuje výkonné nástroje pro efek
 Naučte se, jak snadno vytvořit pojmenovanou oblast buněk v Excelu pomocí Aspose.Cells pro .NET s tímto podrobným návodem. Zefektivněte správu dat.
 ### [Formátování rozsahů v Excelu](./format-ranges/)
 Zvládněte umění formátování rozsahů v Excelu pomocí Aspose.Cells pro .NET s naším komplexním podrobným návodem. Posuňte prezentaci dat na vyšší úroveň.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

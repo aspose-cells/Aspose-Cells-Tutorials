@@ -50,10 +50,6 @@ title: Docker-image bouwen en Docker-container uitvoeren – Complete gids
 url: /nl/python/import-and-export/build-docker-image-and-run-docker-container-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Docker‑image bouwen en Docker‑container uitvoeren – Complete gids
 
 Heb je je ooit afgevraagd hoe je een **build docker image** voor een eenvoudige webapp maakt en deze vervolgens zonder problemen aan de praat krijgt? Je bent niet de enige—veel ontwikkelaars lopen tegen dezelfde muur aan wanneer ze voor het eerst met containerisatie experimenteren. In deze tutorial lopen we het volledige proces door, van het schrijven van een Dockerfile tot het exposeren van de juiste poort en uiteindelijk het gebruik van `docker run` om die poort naar je host te mappen. Aan het einde weet je precies hoe je een **run docker container** met de juiste poortmapping uitvoert, en zie je waarom het exposeren van een poort in Docker belangrijk is.
@@ -277,7 +273,6 @@ Wat nu? Probeer de Flask‑app te vervangen door een Go‑binary, voeg omgevings
 
 Veel plezier met containeren
 
-
 ## Wat moet je hierna leren?
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat complete werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
@@ -285,8 +280,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Beheers afbeeldingsrendering in Excel met Aspose.Cells voor .NET: Een uitgebreide gids](/cells/english/net/images-shapes/master-image-rendering-excel-aspose-cells-net/)
 - [Hoe je een afbeelding toevoegt aan een diagram met Aspose.Cells voor .NET: Een stap‑voor‑stap‑gids](/cells/english/net/charts-graphs/add-image-chart-aspose-cells-dotnet/)
 - [Hoe je afbeeldings‑hyperlinks toevoegt in .NET‑werkboeken met Aspose.Cells voor verbeterde interactiviteit](/cells/english/net/images-shapes/adding-image-hyperlinks-net-workbooks-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

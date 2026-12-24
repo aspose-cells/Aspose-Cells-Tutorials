@@ -58,10 +58,6 @@ title: Как встроить шрифты в HTML при конвертаци�
 url: /ru/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-html-when-you-convert-an-xlsx-to-html-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как встроить шрифты в HTML при конвертации XLSX в HTML с помощью Aspose.Cells
 
 Если вам нужно **встроить шрифты в HTML** во время **конвертации Excel в HTML**, это руководство покажет точные шаги. Вы увидите, как **конвертировать xlsx в html** и сохранить каждый пользовательский шрифт видимым в браузере без дополнительных CSS‑трюков.
@@ -252,8 +248,3 @@ namespace ExcelToHtmlWithEmbeddedFonts
 - [How to Embed Fonts in HTML from Excel – Complete Guide](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/)
 - [How to Embed Fonts in HTML from Excel – Full Guide](/cells/english/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/)
 - [Convert Excel to HTML Using Aspose.Cells Java: A Step‑By‑Step Guide](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

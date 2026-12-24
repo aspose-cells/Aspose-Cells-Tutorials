@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Automation med Aspose.Cells Java: Läs in arbetsböcker och hämta frågetabellresultat
 
 ## Introduktion
@@ -186,12 +179,3 @@ Redo att ta nästa steg? Försök att implementera dessa lösningar i dina proje
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Omfamna kraften i automatisering med Aspose.Cells Java och förändra hur du interagerar med Excel-filer i dina applikationer. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

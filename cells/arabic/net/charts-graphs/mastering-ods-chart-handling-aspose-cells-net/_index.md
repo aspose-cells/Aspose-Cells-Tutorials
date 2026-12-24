@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع مخططات ODS باستخدام Aspose.Cells لـ .NET
 
 هل تواجه صعوبة في استخدام ملفات ODS ومخططاتها في .NET؟ سيرشدك هذا الدليل الشامل خلال تحميل ملف ODS، والوصول إلى مخططاته، واسترداد عناوين المخططات باستخدام Aspose.Cells لـ .NET. في النهاية، ستتقن إدارة مخططات ODS لتحسين مشاريع تصور البيانات الخاصة بك.
@@ -177,11 +170,3 @@ Console.WriteLine("Chart Subtitle: " + chartSubtitle);
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 استكشف هذه الموارد لتعزيز فهمك وقدراتك مع Aspose.Cells لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

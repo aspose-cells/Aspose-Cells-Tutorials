@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel 자동화 마스터하기: Aspose.Cells for .NET을 사용하여 Excel 통합 문서에 VBA 모듈 추가
 
 ## 소개
@@ -156,11 +149,3 @@ Aspose.Cells for .NET은 개발자가 Microsoft Office를 설치하지 않고도
 - **지원 포럼:** [Aspose 셀 지원](https://forum.aspose.com/c/cells/9)
 
 이 포괄적인 가이드를 통해 Aspose.Cells for .NET을 사용하여 Excel에서 VBA 모듈을 구현하는 데 필요한 모든 것을 갖추게 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

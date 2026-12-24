@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap áthelyezése a munkafüzeten belül az Aspose.Cells használatával
 
 ## Bevezetés
@@ -91,11 +85,3 @@ Igen, a munkalapot a munkafüzet bármely pozíciójába áthelyezheti az index 
 Az Aspose.Cells számos Excel formátumot támogat, beleértve az XLS, XLSX, CSV és még sok mást.
 ### Van az Aspose.Cells ingyenes verziója?  
 Igen, az Aspose.Cells ingyenes próbaverziót kínál, amelyet a vásárlás előtt kipróbálhat. Ellenőrizze a [Ingyenes próbaverzió linkje](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

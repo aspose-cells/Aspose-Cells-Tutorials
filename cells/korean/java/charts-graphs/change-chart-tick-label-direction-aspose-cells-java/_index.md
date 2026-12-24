@@ -74,10 +74,6 @@ url: /ko/java/charts-graphs/change-chart-tick-label-direction-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.Cells를 사용하여 차트 눈금 방향 변경하기
 
 ## 소개
@@ -283,11 +279,3 @@ workbook.save(outputDir + "outputChangeTickLabelDirection.xlsx");
 - [Aspose.Cells for Java를 사용한 Excel 차트 데이터 레이블 사용자 지정: 단계별 가이드](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
 - [Aspose.Cells Java 마스터: Excel 차트 커스터마이징 완전 가이드](/cells/java/charts-graphs/aspose-cells-java-excel-charts-customization/)
 - [Aspose.Cells Java로 Excel 차트 만들기 및 스타일링: 종합 가이드](/cells/java/charts-graphs/aspose-cells-java-excel-charts-creation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: Comment créer une liste de rapports Excel avec les marqueurs intelligent
 url: /fr/net/smart-markers-dynamic-data/how-to-create-excel-report-list-with-aspose-cells-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer une liste de rapports Excel avec les smart markers d'Aspose.Cells
 
 Si vous devez **créer une liste de rapports Excel** à partir de données de commandes imbriquées, ce tutoriel vous fournit une solution prête à l'emploi. Vous verrez comment **exporter des commandes vers Excel** en utilisant les smart markers d'Aspose.Cells, de sorte que le processus complet se termine par un seul appel de méthode.
@@ -289,8 +285,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Créer des objets de liste Excel avec Aspose.Cells .NET : Guide étape par étape](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Comment créer et styliser des tableaux Excel avec Aspose.Cells pour .NET | Guide étape par étape](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [Comment exporter les lignes Excel visibles avec Aspose.Cells pour .NET : Guide étape par étape](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

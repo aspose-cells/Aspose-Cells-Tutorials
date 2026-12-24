@@ -48,10 +48,6 @@ title: Cómo eliminar de forma segura una fila de tabla de Excel usando Aspose.C
 url: /es/java/tables-structured-references/how-to-delete-excel-table-row-safely-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo eliminar de forma segura una fila de tabla de Excel usando Aspose.Cells
 
 Si necesitas **cómo eliminar una fila de tabla de Excel** sin romper la estructura de la tabla, esta guía muestra un enfoque fiable con Aspose.Cells para Java. Verás un ejemplo completo y ejecutable que captura la excepción de seguridad y guarda el libro después del intento de eliminación.
@@ -286,8 +282,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo insertar y eliminar filas en Excel con Aspose.Cells para .NET: Guía completa](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Cómo eliminar filas en blanco en Excel usando Aspose.Cells .NET para limpieza de datos](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [Cómo eliminar una columna en Excel usando Aspose.Cells .NET en C# - Guía completa](/cells/english/net/worksheet-management/delete-column-aspose-cells-dotnet-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

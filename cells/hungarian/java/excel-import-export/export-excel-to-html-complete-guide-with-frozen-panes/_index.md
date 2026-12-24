@@ -51,10 +51,6 @@ title: Excel exportálása HTML-be – Teljes útmutató a rögzített panelekhe
 url: /hu/java/excel-import-export/export-excel-to-html-complete-guide-with-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel exportálása HTML‑re – Teljes útmutató rögzített ablaktöredékekkel
 
 Szükséged van **Excel exportálására HTML‑re**? Nem vagy egyedül, aki a tökéletes web‑kész táblázatot keresi. Ebben az útmutatóban végigvezetünk, hogyan **exportálhatod az Excelt HTML‑re** az Aspose.Cells for Java segítségével, és megmutatjuk, hogyan **mentheted el az Excelt HTML‑ként**, miközben a kényelmes rögzített ablaktöredékek megmaradnak.
@@ -204,7 +200,6 @@ Van kérdésed a export finomhangolásáról, vagy érdekel, hogyan exportálhat
 
 ---
 
-
 ## Mihez érdemes még tanulni?
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépés‑ről‑lépésre magyarázatokkal, hogy további API‑funkciókat saját projektjeidben is elsajátíthasd és alternatív megvalósítási módokat felfedezhess.
@@ -212,8 +207,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Export Excel to HTML Preserving Border Styles Using Aspose.Cells for Java](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-html-border-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

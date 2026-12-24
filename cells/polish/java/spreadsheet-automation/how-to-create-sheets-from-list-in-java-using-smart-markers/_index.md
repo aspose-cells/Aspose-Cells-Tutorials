@@ -57,10 +57,6 @@ title: Jak tworzyć arkusze z listy w Javie przy użyciu Smart Markers
 url: /pl/java/spreadsheet-automation/how-to-create-sheets-from-list-in-java-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak tworzyć arkusze z listy w Javie przy użyciu Smart Markers
 
 Jeśli potrzebujesz **tworzyć arkusze z listy** w aplikacji Java, ten przewodnik pokaże Ci kompletną, gotową do uruchomienia rozwiązanie. Korzystając z Aspose.Cells Smart Markers możesz **powtarzać szablony arkuszy** dla każdego obiektu w kolekcji, **zautomatyzować tworzenie arkuszy** oraz **wypełnić skoroszyt Excel** bez ręcznych pętli.
@@ -289,8 +285,3 @@ Poniższe tutoriale obejmują tematy ściśle powiązane, które rozwijają tech
 - [Create detail sheets in Java with Aspose.Cells smart markers](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
 - [Create Multiple Sheets in Excel with Java – Complete Template‑Based Guide](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
 - [Create Excel Workbook with Smart Markers – Java Guide](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

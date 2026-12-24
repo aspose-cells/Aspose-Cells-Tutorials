@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してワークシートのペインを分割する
 
 ## 導入
@@ -81,12 +75,3 @@ Excelのペイン分割は、特に大規模なデータセットを扱う際に
 はい、 `RemoveSplit()` ワークシートから分割ペインを削除する方法。
 ### Aspose.Cells を使用するにはライセンスが必要ですか?  
 はい、Aspose.Cellsは無料トライアルで試用できますが、無制限にアクセスするにはライセンスが必要です。一時ライセンスを取得できます。 [ここ](https://purchase。aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

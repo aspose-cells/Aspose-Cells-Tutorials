@@ -47,10 +47,6 @@ title: Jak wyłączyć AutoFilter w Excelu przy użyciu Javy – Kompletny przew
 url: /pl/java/spreadsheet-automation/how-to-turn-off-autofilter-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyłączyć AutoFilter w Excelu przy użyciu Javy – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak wyłączyć AutoFilter w Excelu**, gdy automatyzujesz arkusze kalkulacyjne z Javy? Być może zaimportowałeś skoroszyt, a na każdym tabeli widzisz uciążliwy przycisk rozwijania filtru i wolisz, aby arkusz wyglądał schludnie dla użytkowników końcowych. W tym samouczku przeprowadzimy Cię krok po kroku przez to — usunięcie przycisku filtru z tabeli Excel, a także pokażemy najlepszy sposób na **załadowanie skoroszytu Excel przy użyciu Javy**. Bez zbędnych wstępów, tylko praktyczne, gotowe rozwiązanie.
@@ -247,8 +243,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak efektywnie filtrować dane podczas ładowania skoroszytów Excel przy użyciu Aspose.Cells w Javie](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [Jak ładować pliki Excel bez wykresów przy użyciu Aspose.Cells dla Javy&#58; Kompletny przewodnik](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [Jak ładować i zapisywać Excel jako CSV przy użyciu Aspose.Cells dla Javy&#58; Kompletny przewodnik](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggabungkan Sel dan Memformat di Excel
 
 ## Bevezetés
@@ -95,11 +89,3 @@ Ya! Anda bisa mendapatkan uji coba gratis dari [itt](https://releases.aspose.com
 Anda dapat menemukan dukungan di Aspose [támogató fórum](https://forum.aspose.com/c/cells/9).
 ### Apakah ada lisensi sementara untuk Aspose.Cells?
 Ya, Anda bisa mendapatkan lisensi sementara [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

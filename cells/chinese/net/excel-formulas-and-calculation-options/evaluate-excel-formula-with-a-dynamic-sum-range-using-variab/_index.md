@@ -51,10 +51,6 @@ title: 使用变量评估动态求和范围的 Excel 公式
 url: /zh/net/excel-formulas-and-calculation-options/evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用变量的动态求和范围评估 Excel 公式
 
 如果您需要 **evaluate Excel formula** 能够适应变化数据的功能，本指南将向您展示如何使用 **dynamic sum range** 来实现。通过在公式中使用 **variables in the formula**，您可以 **automate sum formula** 的创建，而无需硬编码单元格地址，从而使电子表格更易维护，代码更具可重用性。
@@ -218,8 +214,3 @@ The dynamic sum of B2:B10 is 54
 - [Generate Excel File Java – Excel SUM Formula Guide](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
 - [How to create Excel workbook C# with a dynamic array formula](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [Create Excel Workbook with EXPAND Formula – Complete Guide](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

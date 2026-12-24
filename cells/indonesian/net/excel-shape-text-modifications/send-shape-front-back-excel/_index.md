@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kirim Bentuk Depan atau Belakang di Excel
 
 ## Bevezetés
@@ -117,11 +111,3 @@ Anda dapat memanipulasi berbagai bentuk seperti persegi panjang, lingkaran, gari
 Anda dapat mengunjungi forum komunitas mereka untuk dukungan atau pertanyaan apa pun [itt](https://forum.aspose.com/c/cells/9).
 ### Van ideiglenes licenc az Aspose.Cells-hez?  
 Ya, Anda dapat meminta lisensi sementara [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

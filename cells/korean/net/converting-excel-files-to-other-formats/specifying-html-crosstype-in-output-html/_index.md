@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 프로그래밍 방식으로 출력 HTML에 HTML CrossType 지정
 
 ## 소개
@@ -95,11 +89,3 @@ Visual Studio에서 NuGet 패키지 관리자를 통해 다음 명령을 실행�
 Aspose.Cells에서 포괄적인 문서를 찾을 수 있습니다. [여기](https://reference.aspose.com/cells/net/).
 ### HTML 파일을 저장하는 동안 오류가 발생하면 어떻게 해야 합니까?  
 디렉토리 경로가 올바른지, 그리고 출력 디렉토리에 대한 쓰기 권한이 있는지 확인하세요. 문제가 지속되면 Aspose 지원 포럼에서 도움을 받으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

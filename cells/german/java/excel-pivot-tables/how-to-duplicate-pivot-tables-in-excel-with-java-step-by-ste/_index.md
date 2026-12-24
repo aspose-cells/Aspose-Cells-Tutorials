@@ -64,10 +64,6 @@ title: Wie man Pivot‑Tabellen in Excel mit Java dupliziert – Schritt‑für�
 url: /de/java/excel-pivot-tables/how-to-duplicate-pivot-tables-in-excel-with-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Pivot-Tabellen in Excel mit Java dupliziert – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **Pivot‑Tabellen duplizieren** müssen in einer Excel-Arbeitsmappe, zeigt Ihnen dieses Tutorial eine vollständige, sofort ausführbare Lösung. Mit Aspose.Cells für Java können Sie eine Pivot-Tabelle zusammen mit ihren Quelldaten kopieren, indem Sie den zugrunde liegenden Bereich kopieren und das Ergebnis dann als neue Arbeitsmappe speichern.
@@ -271,7 +267,6 @@ public class DuplicatePivot {
             destSheet
 ```
 
-
 ## Was sollten Sie als Nächstes lernen?
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, zusätzliche API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
@@ -279,8 +274,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Pivot‑Tabelle in Java kopiert – Vollständige Aspose.Cells‑Anleitung](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Wie man Pivot‑Tabellen in Excel mit Aspose.Cells für Java erstellt: Ein umfassender Leitfaden](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Wie man die Quelle einer Excel‑Pivot‑Tabelle mit Aspose.Cells für Java aktualisiert: Ein umfassender Leitfaden](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

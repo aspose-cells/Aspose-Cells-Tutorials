@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till sidbrytningar i Excel med hjälp av Aspose.Cells för .NET
 
 den moderna datadrivna världen är det avgörande att hantera stora kalkylblad effektivt. Rapporter och dokument blir ofta komplexa, vilket gör sidbrytningar viktiga för att förbättra läsbarhet och organisation. Den här guiden visar hur du använder Aspose.Cells för .NET för att infoga horisontella och vertikala sidbrytningar i dina Excel-arbetsböcker, vilket effektiviserar ditt arbetsflöde och förbättrar datapresentationen.
@@ -177,11 +170,3 @@ Utforska vidare genom att experimentera med andra funktioner som erbjuds av Aspo
 - [Gratis provperiod](https://releases.aspose.com/cells/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

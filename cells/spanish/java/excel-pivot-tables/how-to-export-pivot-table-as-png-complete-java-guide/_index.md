@@ -30,10 +30,6 @@ title: Cómo exportar una tabla dinámica como PNG – Guía completa de Java
 url: /es/java/excel-pivot-tables/how-to-export-pivot-table-as-png-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo exportar una tabla dinámica como PNG – Guía completa de Java
 
 ¿Alguna vez te has preguntado **cómo exportar datos de tabla dinámica** de un libro de Excel sin perder su estilo? Tal vez necesites ese gráfico dinámico para un informe, un archivo adjunto de correo electrónico o una miniatura rápida en un panel. En este tutorial recorreremos los pasos exactos para **guardar un rango como PNG** usando Aspose.Cells para Java, y explicaremos por qué cada línea es importante. Sin rodeos, solo una solución ejecutable que puedes copiar‑pegar hoy.
@@ -202,8 +198,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo exportar una hoja de Excel a PNG usando Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Exportar libro de Excel como imagen usando Aspose.Cells para Java: Guía paso a paso](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Cómo crear tablas dinámicas en Excel usando Aspose.Cells para Java: Guía completa](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

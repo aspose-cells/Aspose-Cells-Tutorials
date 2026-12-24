@@ -21,10 +21,6 @@ title: フォント埋め込み方法 – HTML、XPS、OLEエクスポートの�
 url: /ja/java/ole-objects-embedded-content/how-to-embed-fonts-complete-guide-for-html-xps-and-ole-expor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # フォント埋め込み方法 – HTML、XPS、OLE エクスポートの完全ガイド
 
 Excel ワークブックをウェブページや印刷可能なドキュメントに変換するとき、**フォントを埋め込む方法**に悩んだことはありませんか？ あなただけではありません。出力は自分のマシンでは問題なく表示されても、別の環境では必要なフォントが無くて崩れることが多くの開発者の壁です。  
@@ -224,8 +220,3 @@ Smart Marker はデータソース（Map、JSON、DataTable）を Excel テン�
 1. Chrome/Firefox で `embeddedFonts.html` を開きます。テーブルは埋め込まれたフォント（例: Arial）で表示され、マシンにそのフォントがインストールされていなくても同じ見た目になります。  
 2. Windows XPS Viewer で `withVariations.xps` を開きます。👍 などの絵文字が正しく描画されます。  
 3. PowerPoint で `oleEditable.pptx` を開き、OLE シェイプをダブルクリックします；
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

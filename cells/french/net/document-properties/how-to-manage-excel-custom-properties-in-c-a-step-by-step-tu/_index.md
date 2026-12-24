@@ -59,10 +59,6 @@ title: Comment gérer les propriétés personnalisées d’Excel en C# – un tu
 url: /fr/net/document-properties/how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel sur les propriétés personnalisées Excel – guide complet pour les développeurs C#
 
 Si vous devez stocker des métadonnées telles que les noms des réviseurs, les numéros de version ou les identifiants de projet à l'intérieur d'un classeur Excel, ce **excel custom properties tutorial** vous montre exactement comment le faire avec C#. À la fin du guide, vous serez capable d'ajouter, de récupérer et de conserver des propriétés personnalisées dans un fichier *.xlsb* à l'aide de la bibliothèque Aspose.Cells.
@@ -259,8 +255,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Créer un classeur Excel – ajouter des propriétés personnalisées et enregistrer en XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Comment accéder aux propriétés de document personnalisées dans Excel en utilisant Aspose.Cells pour .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Maîtriser les propriétés personnalisées Excel avec Aspose.Cells .NET pour une gestion de données améliorée](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurieren der Einrückungseinstellungen in Excel
 
 ## Einführung
@@ -109,11 +103,3 @@ Sie können die kostenlose Testversion herunterladen von der [Aspose-Site](https
 Aspose.Cells unterstützt eine Vielzahl von Excel-Formaten, einschließlich älterer Versionen wie Excel 97-2003.
 ### Wo finde ich weitere Dokumentation?
 Eine umfassende Dokumentation finden Sie auf [Asposes Referenzseite](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

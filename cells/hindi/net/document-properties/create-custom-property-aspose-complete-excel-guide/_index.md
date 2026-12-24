@@ -48,10 +48,6 @@ title: Aspose के साथ कस्टम प्रॉपर्टी ब�
 url: /hi/net/document-properties/create-custom-property-aspose-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कस्टम प्रॉपर्टी Aspose बनाएं – पूर्ण Excel गाइड
 
 क्या आपने कभी सोचा है कि VBA में डुबकी लगाए बिना Excel वर्कबुक के लिए **create custom property aspose** कैसे बनाया जाए? आप अकेले नहीं हैं। कई रिपोर्टिंग परिदृश्यों में आपको शीट को *ReportId* या कुछ मेटाडेटा के साथ टैग करना पड़ता है जो फ़ाइल के अंदर ही रहता है। सौभाग्य से Aspose.Cells इसे बहुत आसान बनाता है, और इस ट्यूटोरियल में आप देखेंगे कि कैसे custom property excel जोड़ें, custom property value प्राप्त करें, और यहाँ तक कि कुछ ही C# लाइनों में read excel file aspose करें।
@@ -196,8 +192,3 @@ After reload – ReportId: 12345
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Excel Workbook Property Management Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

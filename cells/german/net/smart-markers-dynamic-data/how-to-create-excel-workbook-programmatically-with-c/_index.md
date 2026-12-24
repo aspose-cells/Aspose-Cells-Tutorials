@@ -34,10 +34,6 @@ title: Wie man ein Excel‑Arbeitsbuch programmgesteuert mit C# erstellt
 url: /de/net/smart-markers-dynamic-data/how-to-create-excel-workbook-programmatically-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Excel‑Arbeitsbuch programmgesteuert mit C# erstellt
 
 Wenn Sie **ein Excel‑Arbeitsbuch programmgesteuert erstellen** müssen, zeigt Ihnen dieses Tutorial eine komplette Lösung mit Aspose.Cells Smart Markers und einem JSON‑ähnlichen Datenobjekt. Sie sehen, wie man einen Marker einfügt, ein JSON‑Array bindet, die Marker verarbeitet und das Ergebnis speichert – alles in einer einzigen, ausführbaren C#‑Konsolenanwendung.
@@ -237,8 +233,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Create Excel workbook programmatically using Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Create Excel Workbook from JSON – Complete Aspose.Cells Guide](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [How to Create Workbook with Smart Markers – Aspose.Cells Guide](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

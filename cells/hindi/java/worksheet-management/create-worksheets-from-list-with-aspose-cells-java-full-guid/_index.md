@@ -55,10 +55,6 @@ title: Aspose.Cells Java के साथ सूची से वर्कशी
 url: /hi/java/worksheet-management/create-worksheets-from-list-with-aspose-cells-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java के साथ सूची से कार्यपत्रक बनाएं – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **सूची से कार्यपत्रक बनाएं** बिना सैकड़ों लाइनों के बायलरप्लेट लिखे? आप अकेले नहीं हैं। जब आपको प्रत्येक ऑर्डर, इनवॉइस या डेटा पंक्ति के लिए एक नया शीट चाहिए, तो मैन्युअल रूप से करना एक दुःस्वप्न है। अच्छी खबर? Aspose.Cells for Java इसे आसान बना देता है, और आप इंजन को **allow duplicate sheet names** सक्षम कर सकते हैं जब यह आपके परिदृश्य के अनुकूल हो।
@@ -294,8 +290,3 @@ public class DuplicateDetailSheetDemo {
 - [Aspose.Cells Java में Excel वर्कबुक बनाएं: चरण‑दर‑चरण गाइड](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java में Excel वर्कबुक को कस्टमाइज़ करें: चरण‑दर‑चरण गाइड](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
 - [Aspose.Cells Java में Excel कार्यपत्रकों को छुपाएँ: चरण‑दर‑चरण गाइड](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

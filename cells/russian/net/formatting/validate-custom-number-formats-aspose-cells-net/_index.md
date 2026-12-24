@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать и проверить пользовательские числовые форматы с помощью Aspose.Cells .NET
 
 ## Введение
@@ -184,12 +177,3 @@ cell.SetStyle(style);
 - **Форум поддержки**: [Поддержка сообщества Aspose](https://forum.aspose.com/c/cells/9) 
 
 Внедрение Aspose.Cells для .NET не только расширяет возможности обработки файлов Excel, но и обеспечивает надежную проверку пользовательских числовых форматов, что приводит к созданию более надежных приложений. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

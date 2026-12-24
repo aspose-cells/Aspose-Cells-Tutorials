@@ -7,12 +7,6 @@ weight: 19
 url: /net/row-and-column-management/delete-column-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete a Column in Aspose.Cells .NET
 
 ## Introduction
@@ -91,11 +85,3 @@ There’s no built-in undo function, but you can create a backup of the file bef
 Deleting a column shifts the remaining columns to the left, which may impact references or formulas.
 ### Is it possible to delete rows instead of columns?  
 Absolutely! Use `DeleteRow()` to remove rows in a similar way.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

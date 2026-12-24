@@ -22,10 +22,6 @@ title: Maak een nieuw werkboek in C# – Stapsgewijze gids
 url: /nl/net/workbook-operations/create-new-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een nieuwe werkmap in C# – Stapsgewijze gids
 
 Wil je **een nieuwe werkmap in C#** maken zonder je haar uit te trekken? In deze tutorial lopen we het hele proces door, van **een koprij toevoegen** tot **een foutmelding loggen** wanneer er iets misgaat. Of je nu een rapportage‑pipeline automatiseert of gewoon een snel spreadsheet nodig hebt voor een eenmalige taak, de onderstaande stappen brengen je er snel.
@@ -184,8 +180,3 @@ We hebben je net laten zien hoe je **een nieuwe werkmap** in C# maakt, **een kop
 Probeer de code uit, pas de kopnamen aan, of voeg meer bladen toe—wat ook maar bij jouw scenario past. Vervolgens kun je cellen opmaken, formules invoegen, of exporteren naar CSV. Deze onderwerpen bouwen natuurlijk voort op wat we hier hebben behandeld, dus voel je vrij om dieper te duiken.
 
 Heb je vragen over een specifieke bibliotheek of heb je hulp nodig bij het aanpassen hiervan aan .NET 6? Laat een reactie achter hieronder, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

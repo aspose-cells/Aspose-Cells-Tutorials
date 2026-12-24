@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi bảng tính Excel sang SVG bằng Aspose.Cells Java
 
 ## Giới thiệu
@@ -185,12 +178,3 @@ Hãy thử thực hiện các bước này với một sổ làm việc mẫu t�
    - Bên cạnh SVG, nó còn hỗ trợ nhiều định dạng hình ảnh khác như PNG, JPEG và PDF.
 5. **Làm thế nào để xử lý các tệp Excel lớn bằng cách sử dụng Java?**
    - Tối ưu hóa quản lý bộ nhớ và xem xét xử lý hàng loạt để xử lý hiệu quả các tệp lớn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

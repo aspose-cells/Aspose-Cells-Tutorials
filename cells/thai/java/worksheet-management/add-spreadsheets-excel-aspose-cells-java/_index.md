@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีเพิ่มเวิร์กชีตใน Excel โดยใช้ Aspose.Cells สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ในโลกปัจจุบันที่ข้อมูลเป็นปัจจัยสำคัญในการจัดการสเปรดชีต Excel ด้วยโปรแกรม ไม่ว่าคุณจะกำลังสร้างรายงานอัตโนมัติหรือผสานรวมฟังก์ชันการทำงานของสเปรดชีตเข้ากับแอปพลิเคชันของคุณ การจัดการไฟล์ Excel อย่างมีประสิทธิภาพถือเป็นปัจจัยสำคัญ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ Java เพื่อเพิ่มเวิร์กชีตลงในสเปรดชีตที่มีอยู่ได้อย่างราบรื่น
@@ -191,11 +184,3 @@ A5: ตรวจดู [เอกสารประกอบ Aspose](https://ref
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีได้ที่ [การเปิดตัว Aspose](https://releases-aspose.com/cells/java/).
 - **ใบอนุญาตชั่วคราว**: ขอการเข้าถึงชั่วคราวจาก [ที่นี่](https://purchase-aspose.com/temporary-license/).
 - **ฟอรั่มสนับสนุน**: เข้าร่วมการสนทนาและรับความช่วยเหลือเกี่ยวกับ [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

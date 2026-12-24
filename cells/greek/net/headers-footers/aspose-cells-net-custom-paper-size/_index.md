@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ορίσετε ένα προσαρμοσμένο μέγεθος χαρτιού στο Aspose.Cells .NET για απόδοση PDF
 ## Εισαγωγή
 Δυσκολεύεστε με τα προεπιλεγμένα μεγέθη χαρτιού κατά την απόδοση φύλλων εργασίας σε PDF χρησιμοποιώντας βιβλιοθήκες .NET; Με το Aspose.Cells για .NET, μπορείτε να προσαρμόσετε τις διαστάσεις του χαρτιού ώστε να ανταποκρίνονται σε συγκεκριμένες επιχειρηματικές ή εκτυπωτικές απαιτήσεις. Αυτό το σεμινάριο σας καθοδηγεί στον ορισμό ενός προσαρμοσμένου μεγέθους χαρτιού για την απόδοση φύλλου εργασίας.
@@ -144,11 +137,3 @@ wb.Save(outputDir + "outputCustomPaperSize.pdf");
 - **Προσωρινή Άδεια**: [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 Αποκτήστε τον έλεγχο της απόδοσης των εγγράφων σας με το Aspose.Cells και ξεκινήστε τη βελτιστοποίηση της ροής εργασίας σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

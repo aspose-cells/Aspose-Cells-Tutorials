@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल फ़ाइल हैंडलिंग
 
 ## परिचय
@@ -40,11 +34,3 @@
 इस चरण-दर-चरण मार्गदर्शिका में .NET के लिए Aspose.Cells का उपयोग करके Excel फ़ाइलों से केवल दृश्यमान शीट लोड करना सीखें।
 ### [C# में प्रोग्रामेटिक रूप से एक्सेल फ़ाइल बनाएं – ट्यूटोरियल](./create-excel-file-programmatically-in-c-tutorial/)
 .NET के लिए Aspose.Cells का उपयोग करके C# में प्रोग्रामेटिक रूप से एक्सेल फ़ाइल बनाना सीखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

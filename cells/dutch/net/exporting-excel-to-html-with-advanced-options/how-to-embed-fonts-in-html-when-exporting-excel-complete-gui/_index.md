@@ -27,10 +27,6 @@ title: Hoe lettertypen in HTML in te sluiten bij het exporteren van Excel – Co
 url: /nl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-exporting-excel-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen in HTML in te sluiten bij het exporteren van Excel – Complete gids
 
 Heb je je ooit afgevraagd **hoe lettertypen in HTML in te sluiten** terwijl je een Excel‑werkmap omzet naar een web‑klare pagina? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer de gegenereerde HTML er op hun eigen machine goed uitziet, maar in de browser wordt weergegeven met generieke fallback‑lettertypen. Het goede nieuws? Met een paar regels C# en de juiste opslaan‑opties kun je precies de typografie leveren die je in Excel hebt ontworpen.
@@ -196,8 +192,3 @@ A: Absoluut. Formules worden geëvalueerd voordat de HTML wordt gegenereerd, dus
 A: Ja. Stel `htmlOptions.ExportToSingleFile = false` in en Aspose.Cells maakt een map met aparte CSS‑ en lettertype‑bestanden, wat sommige teams verkiezen voor versiebeheer.
 
 **V: Wat als ik moet insluiten  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

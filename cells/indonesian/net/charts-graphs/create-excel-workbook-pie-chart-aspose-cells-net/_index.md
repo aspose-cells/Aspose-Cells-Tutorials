@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Membuat Buku Kerja Excel dengan Bagan Pai Menggunakan Aspose.Cells .NET
 
 ## Bevezetés
@@ -234,11 +227,3 @@ Membuat buku kerja Excel dengan diagram lingkaran menggunakan Aspose.Cells for .
 - "Aspose.Cells untuk .NET"
 - "Buat Buku Kerja Excel"
 - "Diagram Lingkaran Excel"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

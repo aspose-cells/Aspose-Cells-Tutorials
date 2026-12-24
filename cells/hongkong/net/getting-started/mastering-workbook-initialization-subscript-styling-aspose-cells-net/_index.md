@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握工作簿初始化和下標樣式
 
 在資料操作領域，以程式設計方式建立和設計 Excel 檔案可以簡化工作流程並提高生產力。對於在 .NET 生態系統中工作的開發人員，Aspose.Cells 提供了強大的解決方案來自動執行這些任務。本教學將指導您使用 Aspose.Cells for .NET 初始化工作簿並套用下標樣式。
@@ -173,11 +166,3 @@ workbook.Save(outputDir + "outputSettingSubscriptEffect.xlsx");
 - **支援論壇**： [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即開始在您的 .NET 應用程式中實施這些技術並增強您的 Excel 文件處理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lista hozzáadása a munkalaphoz az Excelben
 
 ## Bevezetés
@@ -115,11 +109,3 @@ A listát elérheti és eltávolíthatja a `Shapes` gyűjtemény felhasználás�
 Igen, egyszerűen változtasd meg a `LinkedCell` tulajdonságot bármely más cellába, ahol a kiválasztott értéket meg szeretné jeleníteni.
 ### Hogyan adhatok hozzá további elemeket a listához?  
 Egyszerűen frissítse a beviteli tartományt további értékek beszúrásával a megadott cellákba, és a lista automatikusan frissül.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

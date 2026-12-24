@@ -64,10 +64,6 @@ title: Sertakan Ekspor Rumus di Java – Konversi Sel Excel ke Teks
 url: /id/java/excel-import-export/include-formulas-export-in-java-convert-excel-cells-to-text/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sertakan Ekspor Rumus di Java – Mengonversi Sel Excel ke Teks
 
 Pernah membutuhkan **include formulas export** saat mengambil data dari workbook Excel? Mungkin Anda sedang membangun layanan pelaporan yang harus mempertahankan rumus asli sambil tetap memberikan teks yang rapi. Jika demikian, Anda berada di tempat yang tepat. Panduan ini akan memandu Anda mengonversi sel Excel menjadi teks biasa—*termasuk* rumus yang tertanam—menggunakan Aspose.Cells untuk Java.
@@ -276,8 +272,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Membuat dan Mengekspor Excel ke HTML Menggunakan Aspose.Cells Java \| Panduan Operasi Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Cara Mengonversi Excel ke PDF di Java Menggunakan Aspose.Cells: Panduan Langkah demi Langkah](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Ekspor Workbook Excel sebagai Gambar Menggunakan Aspose.Cells untuk Java: Panduan Langkah demi Langkah](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

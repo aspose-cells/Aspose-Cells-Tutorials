@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak HTML'de Tek Sayfa Sekme Adı Nasıl Özelleştirilir
 
 ## giriiş
@@ -149,12 +142,3 @@ A: Herhangi bir hata mesajı için konsol çıktısını ve günlükleri kontrol
 - **Destek:** [Aspose Forum Desteği](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzun faydalı olduğunu umuyoruz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

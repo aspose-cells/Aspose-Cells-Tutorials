@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Theo dõi các ô phụ thuộc trong Excel
 
 ## Giới thiệu
@@ -148,11 +142,3 @@ Chắc chắn rồi! Aspose.Cells được thiết kế để hoạt động hi�
 
 ### Tôi có thể mua Aspose.Cells không?
 Có! Bạn có thể mua Aspose.Cells thông qua [mua trang](https://purchase.aspose.com/buy) để có các tùy chọn cấp phép linh hoạt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

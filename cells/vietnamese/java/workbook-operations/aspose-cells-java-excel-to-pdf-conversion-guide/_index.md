@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells Java: Tải và chuyển đổi sổ làm việc Excel sang PDF
 
 ## Giới thiệu
@@ -172,11 +165,3 @@ A: Hoàn toàn có thể! Bạn có thể dễ dàng lặp lại một tập h�
 
 **H: Tôi phải xử lý các định dạng số hoặc ngôn ngữ khác nhau như thế nào khi chuyển đổi sang PDF?**
 A: Aspose.Cells hỗ trợ nhiều cài đặt ngôn ngữ khác nhau mà bạn có thể cấu hình trong quá trình lưu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

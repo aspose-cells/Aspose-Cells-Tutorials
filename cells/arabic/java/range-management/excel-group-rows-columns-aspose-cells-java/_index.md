@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تجميع وتخطيط صفوف وأعمدة Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -195,11 +188,3 @@ license.setLicense("path_to_license_file");
 
 ## موارد
 - **التوثيق**: [توثيق Aspose.Cells في Java](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

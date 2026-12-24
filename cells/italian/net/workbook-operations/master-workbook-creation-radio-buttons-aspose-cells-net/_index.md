@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare cartelle di lavoro Excel con pulsanti di opzione utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -199,11 +192,3 @@ R: Sì, puoi valutare l'utilizzo di elenchi a discesa o caselle di controllo a s
 Per ulteriori informazioni e risorse, visitare i seguenti link:
 - [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net)
 - [Riferimento API .NET di Aspose.Cells](https://apireference.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

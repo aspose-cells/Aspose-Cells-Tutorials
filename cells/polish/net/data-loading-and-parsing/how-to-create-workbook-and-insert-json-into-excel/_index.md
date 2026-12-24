@@ -24,10 +24,6 @@ title: Jak utworzyć skoroszyt i wstawić JSON do Excela
 url: /pl/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć skoroszyt i wstawić JSON do Excela
 
 Zastanawiałeś się kiedyś **jak utworzyć skoroszyt**, który już zawiera potrzebne dane, bez ręcznego kopiowania‑wklejania wierszy? Może masz ładunek JSON pochodzący z usługi webowej i chciałbyś zobaczyć go od razu w arkuszu Excela. W tym tutorialu przejdziemy krok po kroku przez to — **jak utworzyć skoroszyt**, załadować JSON do Excela i nawet dostosować opcje SmartMarker, aby tablice zachowywały się tak, jak tego oczekujesz.
@@ -210,8 +206,3 @@ Gotowy na kolejny wyzwanie? Spróbuj pobrać JSON z żywego endpointu REST, zdes
 Masz pytania lub ciekawy przypadek użycia, którym chciałbyś się podzielić? zostaw komentarz poniżej i kontynuujmy dyskusję. Szczęśliwego kodowania!  
 
 ![how to create workbook illustration](workbook-json.png){alt="przykład tworzenia skoroszytu"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

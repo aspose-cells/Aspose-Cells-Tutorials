@@ -51,10 +51,6 @@ title: Tutorial de Aspose Cells GridJs – Exportar datos de Excel a JSON con ca
 url: /es/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial de Aspose Cells GridJs – Exportar datos de Excel a JSON con carga diferida
 
 ¿Alguna vez te has preguntado cómo **exportar datos de Excel a JSON** desde una hoja de cálculo masiva sin colapsar el navegador? En este tutorial de Aspose Cells GridJs recorreremos una solución completa, lista para ejecutar, que te permite **exportar la hoja de cálculo a JSON** usando carga diferida, de modo que solo se obtengan las filas que necesitas bajo demanda.
@@ -264,8 +260,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Import JSON Data into Excel Using Aspose.Cells Java&#58; A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Load CSV & Export to JSON Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Export Excel Data Using Aspose.Cells .NET&#58; A Complete Guide for Seamless Data Export](/cells/english/net/import-export/export-excel-data-aspose-cells-net-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

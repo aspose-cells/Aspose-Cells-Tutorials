@@ -24,10 +24,6 @@ title: Crea cartella di lavoro Excel – Converti array in matrice con WRAPCOLS
 url: /it/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Cartella di Lavoro Excel – Converti Array in Matrice con WRAPCOLS
 
 Ti è mai capitato di **creare una cartella di lavoro Excel** da zero e di imbattersi improvvisamente in un ostacolo quando provi a rimodellare i dati? Non sei solo. Molti sviluppatori ricorrono a un semplice array, solo per scoprire che Excel si aspetta un intervallo 2‑D corretto.  
@@ -192,8 +188,3 @@ Queste estensioni mantengono intatta l'idea di base—**creare una cartella di l
 ---
 
 **In sintesi:** Ora hai un modo conciso e completamente funzionale per creare un file Excel, rimodellare dati piatti con `WRAPCOLS`, garantire che i valori siano calcolati e scrivere il risultato su disco. Prendi il codice, modifica l'array e lascia che il tuo prossimo compito di esportazione dati sia un gioco da ragazzi. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

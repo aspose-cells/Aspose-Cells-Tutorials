@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在工作簿中取代正規表示式
 
 ## 介紹
@@ -136,11 +130,3 @@ Aspose.Cells 是為.NET 建置的；但是，您可以透過 .NET Core 或 .NET 
 
 ### 在哪裡可以找到對 Aspose.Cells 的支援？
 您可以透過訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 尋求協助和解答問題。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera namngivna områden i Excel
 
 ## Introduktion
@@ -32,11 +26,3 @@ Det finns tillfällen då namngivna områden blir föråldrade eller helt enkelt
 Lär dig hur du kopierar namngivna områden i Excel med hjälp av Aspose.Cells för .NET med vår detaljerade steg-för-steg-guide. Perfekt för nybörjare.
 ### [Ta bort namngivet område i Excel](./remove-named-range/)
 Lär dig hur du tar bort namngivna områden i Excel med hjälp av Aspose.Cells för .NET med detaljerade steg-för-steg-instruktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

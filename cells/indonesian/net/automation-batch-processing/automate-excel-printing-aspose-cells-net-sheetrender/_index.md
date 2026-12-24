@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mencetak Lembar Excel Menggunakan Aspose.Cells.NET dan SheetRender
 
 ## Bevezetés
@@ -202,11 +195,3 @@ A5: Sementara `SheetRender` dirancang untuk lembar Excel, Anda dapat mencoba men
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Kami harap panduan ini bermanfaat bagi perjalanan Anda dengan Aspose.Cells untuk .NET. Selamat membuat kode dan mencetak!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta il numero della prima pagina del foglio di lavoro
 
 ## Introduzione
@@ -79,12 +73,3 @@ Sì, per la piena funzionalità in un ambiente di produzione, è necessaria una 
 Sì, Aspose.Cells consente di controllare varie proprietà del foglio di lavoro, come intestazioni, piè di pagina e margini.
 ### Dove posso trovare ulteriore documentazione su Aspose.Cells?  
 Per guide dettagliate e riferimenti API, visitare il [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

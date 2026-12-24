@@ -65,10 +65,6 @@ title: Excel'den PowerPoint'e Şekilleri Nasıl Dışa Aktarılır – Tam Rehbe
 url: /tr/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den PowerPoint'e Şekilleri Dışa Aktarma – Tam Kılavuz
 
 Hiç **şekilleri dışa aktarmanın** bir Excel dosyasından nasıl yapılacağını ve PowerPoint sunumunda düzenlenebilir kalmasını merak ettiniz mi? Tek başınıza değilsiniz. Raporlama hattı oluşturuyor olun ya da sadece bir elektronik tabloyu sunuma hızlıca dönüştürmeniz gerekiyor olsun, **çalışma sayfasını PowerPoint'e dönüştürme** yeteneği, şekil düzenlenebilirliğini kaybetmeden saatlerce manuel işi tasarruf ettirebilir.
@@ -274,8 +270,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells Java Kullanarak Bir Excel Çalışma Sayfasını PNG Olarak Dışa Aktarma](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Aspose.Cells for Java Kullanarak Excel Hücrelerini Görüntü Olarak Dışa Aktarma](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
 - [Aspose.Cells Java ile Ölçeklenebilir Vektör Grafikleri (SVG) Olarak Excel Grafiklerini Dışa Aktarma](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

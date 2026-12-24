@@ -78,10 +78,6 @@ title: Buat PowerPoint dari Excel – Panduan Java Lengkap
 url: /id/java/integration-interoperability/create-powerpoint-from-excel-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat PowerPoint dari Excel – Panduan Lengkap Java
 
 Pernah bertanya-tanya bagaimana cara **membuat PowerPoint dari Excel** tanpa membuka aplikasi secara manual? Anda tidak sendirian. Banyak dari kita perlu mengubah spreadsheet yang kaya data menjadi deck yang siap dipresentasikan, baik untuk tinjauan penjualan mingguan maupun pembaruan cepat kepada pemangku kepentingan. Kabar baiknya? Dengan beberapa baris kode Java Anda dapat mengotomatiskan seluruh proses—tanpa menyalin‑tempel, tanpa pemformatan manual.
@@ -285,17 +281,10 @@ Itulah solusi bersih end‑to‑end untuk **membuat PowerPoint dari Excel** meng
 
 Sekarang Anda dapat mengotomatiskan pembaruan deck mingguan, menghasilkan presentasi siap klien secara instan, atau mengintegrasikan konversi ini ke dalam pipeline pelaporan yang lebih besar. Ingin melangkah lebih jauh? Cobalah menambahkan judul slide khusus, menyematkan tautan hiper, atau menggabungkan output dengan Aspose.Sl
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda sendiri.
 
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

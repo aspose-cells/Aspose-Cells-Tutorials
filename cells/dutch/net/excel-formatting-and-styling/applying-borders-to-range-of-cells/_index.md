@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Randen toepassen op een celbereik in Excel
 
 ## Invoering
@@ -96,11 +90,3 @@ De documentatie vindt u hier [hier](https://reference.aspose.com/cells/net/).
 Aspose.Cells kan met verschillende Excel-indelingen werken, waaronder XLS, XLSX, ODS en meer.
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Cells-problemen?
 U kunt ondersteuning krijgen door de [Aspose-forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

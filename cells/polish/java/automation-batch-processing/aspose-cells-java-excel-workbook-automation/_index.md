@@ -66,12 +66,6 @@ url: /pl/java/automation-batch-processing/aspose-cells-java-excel-workbook-autom
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj indeks górny do komórki Excel – Zapisz plik Excel w Javie przy użyciu Aspose.Cells
 
 ## Wprowadzenie
@@ -262,17 +256,8 @@ Wykorzystaj te narzędzia, aby opanować projekty **tworzenia skoroszytu Excel w
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Automatyzacja Excel z Aspose.Cells dla Java: Przewodnik po skoroszycie i stylizacji komórek](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [Mistrzowska manipulacja komórkami skoroszytu z Aspose.Cells w Java: Kompletny przewodnik po automatyzacji Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Automatyzacja Excel i przetwarzanie wsadowe – samouczki dla Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

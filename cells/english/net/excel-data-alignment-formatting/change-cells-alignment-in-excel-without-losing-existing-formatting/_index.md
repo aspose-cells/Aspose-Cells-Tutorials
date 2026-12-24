@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-data-alignment-formatting/change-cells-alignment-in-excel-without-losing-existing-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change Excel Cells Alignment Without Losing Formatting
 
 ## Introduction
@@ -184,11 +178,3 @@ For any queries or support-related issues, visit the [support forum](https://for
 
 ### Can I apply multiple styles at once?
 Yes, you can create multiple Style objects and apply them sequentially or conditionally as required.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

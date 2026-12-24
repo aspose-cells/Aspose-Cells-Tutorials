@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm chữ ký số vào tệp Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -189,11 +182,3 @@ Bây giờ bạn đã biết cách thêm chữ ký số vào sổ làm việc Ex
 **Các bước tiếp theo:**
 - Thử nghiệm với các loại chứng chỉ khác nhau
 - Khám phá các tính năng bổ sung do Aspose.Cells cung cấp để thao tác bảng tính nâng cao hơn
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

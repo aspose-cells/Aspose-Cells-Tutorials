@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Belge Dönüştürme İlerlemesini Programatik Olarak İzleme
 
 ## giriiş
@@ -112,11 +106,3 @@ Evet, geri aramaları kullanarak sayfaların dönüştürme sırasında nasıl i
 Kesinlikle! Çalışma kitabını kaydederken çıktı dosyanız için herhangi bir ad belirtebilirsiniz.
 ### Aspose.Cells için desteği nereden bulabilirim?
 Destek almak için şu adresi ziyaret edebilirsiniz: [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

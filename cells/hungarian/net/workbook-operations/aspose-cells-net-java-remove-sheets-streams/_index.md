@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET elsajátítása: Excel fájlok kezelése és streamelése Java nyelven
 
 mai adatvezérelt világban az Excel-fájlok hatékony kezelése és manipulálása kulcsfontosságú készség a fejlesztők számára. Ez az oktatóanyag végigvezet az Aspose.Cells .NET használatán Excel-táblázatok Java-ban történő kezeléséhez, különös tekintettel a munkalapok index szerinti eltávolítására és a fájlfolyamok hatékony kezelésére.
@@ -168,11 +161,3 @@ Az Aspose.Cells .NET ezen funkcióinak elsajátításával Java nyelven fejleszt
 - **Vásárlás és ingyenes próbaverzió**: Fedezze fel a licencelési lehetőségeket, és kezdjen egy ingyenes próbaverzióval a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy)
 
 Emeld új szintre az Excel fájlkezelésedet az Aspose.Cells for .NET használatával Java alkalmazásaidban még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

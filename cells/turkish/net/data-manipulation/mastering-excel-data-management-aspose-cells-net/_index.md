@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel Veri Yönetiminde Ustalaşma: Geliştiriciler ve Analistler için Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -156,11 +149,3 @@ C5: Veritabanları, bulut hizmetleri ve diğer yazılım ekosistemleriyle kusurs
 - **Destek**: Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/cells/9) Toplum desteği için.
 
 Aspose.Cells ile yolculuğunuza bugün başlayın ve Excel verilerini .NET uygulamalarında işleme biçiminizi değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

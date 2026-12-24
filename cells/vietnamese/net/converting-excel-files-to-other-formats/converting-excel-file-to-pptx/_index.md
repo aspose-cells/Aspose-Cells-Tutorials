@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi tệp Excel sang PPTX theo chương trình trong .NET
 
 ## Giới thiệu
@@ -107,11 +101,3 @@ Bạn có thể chạy mã này mà không cần giấy phép, nhưng đầu ra 
 
 ### Có thể tự động chuyển đổi nhiều tập tin không?
 Có, bạn có thể tự động hóa quy trình này bằng cách lặp qua danh sách các tệp Excel và chuyển đổi chúng sang PPTX bằng các bước tương tự.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

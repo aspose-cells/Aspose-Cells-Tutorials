@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Védje meg a munkalap adott celláit az Aspose.Cells használatával
 
 ## Bevezetés
@@ -106,11 +100,3 @@ Igen, az Aspose.Cells lehetővé teszi teljes sorok vagy oszlopok zárolását a
 Munkalap védelmének feloldásához használja a `Unprotect()` metódust, opcionálisan megadva a jelszót, ha a védelem során be lett állítva.
 ### Használhatom az Aspose.Cells-t más Excel-manipulációkhoz, például képletek vagy diagramok hozzáadásához?
 Abszolút! Az Aspose.Cells egy robusztus függvénykönyvtár, amely lehetővé teszi az Excel-műveletek széles skálájának végrehajtását, beleértve a képletek hozzáadását, diagramok létrehozását és sok minden mást.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

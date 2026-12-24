@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatyzacja raportów programu Excel przy użyciu inteligentnych znaczników i Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -199,11 +192,3 @@ Opanowałeś używanie inteligentnych znaczników z niestandardowym źródłem d
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu przewodnikowi jesteś teraz wyposażony, aby wykorzystać pełen potencjał Aspose.Cells dla .NET w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

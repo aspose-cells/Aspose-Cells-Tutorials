@@ -52,10 +52,6 @@ title: C# を使用して Excel で重複した詳細シートを作成する
 url: /ja/net/excel-copy-worksheet/create-duplicated-detail-sheets-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# を使用して Excel で重複した詳細シートを作成する
 
 Excel ブックで **重複した詳細シートを作成** する必要がある場合、このガイドは全工程を順を追って説明します。**複数のワークシートを生成** し、マスタ‑詳細データセットから直接洗練された Excel レポートを作成する方法が分かります。
@@ -249,8 +245,6 @@ static void GenerateReport()
 
 ## Full source code (ready to copy)
 
-
-
 ## What Should You Learn Next?
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックをカバーしています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得したり、独自プロジェクトで代替実装アプローチを検討したりするのに役立ちます。
@@ -258,8 +252,3 @@ static void GenerateReport()
 - [シート名を自動的に付ける方法 – C# で複数シートを生成](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
 - [ワークシートの作成方法 – 動的 Excel 生成のステップバイステップガイド](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
 - [C# で Excel レポートを生成する方法 – SmartMarker を使用した完全ガイド](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

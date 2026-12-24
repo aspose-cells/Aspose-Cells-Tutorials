@@ -45,10 +45,6 @@ title: 如何在 C# 中使用 WRAPCOLS – 将数组重塑为矩阵
 url: /zh/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-c-reshape-arrays-to-matrices/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 WRAPCOLS – 将数组重塑为矩阵
 
 有没有想过 **如何使用 WRAPCOLS**，当你需要把一串平铺的数字列表转换成整齐的表格时？你并不孤单——许多开发者在尝试将一维列表转换为二维网格时会卡住，除非写大量循环代码。好消息是，WRAPCOLS 函数（有时称为 wrap columns 函数）可以在一行代码中完成繁重的工作，你可以直接在 C# 中将其写入 Excel 工作簿。
@@ -205,15 +201,8 @@ workbook.CalculateFormula();
 
 ## 完整可运行示例（复制粘贴即用）
 
-
-
 ## 相关教程
 
 - [How to Use Aspose.Cells for .NET to Show Cell Ranges as Data Labels in Charts](/cells/english/net/charts-graphs/aspose-cells-net-chart-customization-cell-ranges-data-labels/)
 - [How to Use Aspose.Cells for .NET to Group Rows and Columns in Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [How to Use Excel IF Function](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

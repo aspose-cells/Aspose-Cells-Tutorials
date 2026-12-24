@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Výukový program Aspose.Cells .NET: Jak vytvářet a upravovat sešity aplikace Excel
 
 ## Zavedení
@@ -175,11 +168,3 @@ Zvládnutím funkcí a technik popsaných v této příručce můžete efektivn�
 - [Možnosti bezplatné zkušební verze a dočasné licence](https://releases.aspose.com/cells/net/)
 
 S tímto průvodcem jste na dobré cestě k zvládnutí manipulace se soubory Excelu pomocí Aspose.Cells pro .NET. Přeji vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

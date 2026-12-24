@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 取消保护保护表
 
 ## 介绍
@@ -96,12 +90,3 @@ Aspose.Cells 不提供内置密码恢复功能。但是，您可以通过编程�
 如果密码不正确，则会引发异常，以防止未经授权的访问。请确保提供的密码与用于保护工作表的密码相匹配。
 ### Aspose.Cells 是否与不同的 Excel 文件格式兼容？  
 是的，Aspose.Cells 支持各种 Excel 格式，包括 XLSX、XLS 和 XLSM，让您可以灵活地处理不同类型的文件。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Comment exporter un PPTX depuis Excel – Guide complet Java
 url: /fr/java/excel-import-export/how-to-export-pptx-from-excel-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment exporter un PPTX depuis Excel – Guide complet Java
 
 Vous vous êtes déjà demandé **comment exporter pptx** directement depuis un classeur Excel sans perdre la possibilité de modifier ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent transformer des feuilles de calcul en diapositives de présentation à la volée, surtout lorsque les graphiques et les formes doivent rester modifiables. Dans ce tutoriel, nous allons parcourir une solution pratique utilisant Aspose.Cells et Aspose.Slides, en vous montrant exactement **comment exporter pptx** tout en préservant la mise en page originale.
@@ -260,8 +256,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Exporter la zone d’impression Excel vers HTML avec Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-print-area-html-aspose-cells-java/)
 - [Comment créer et exporter Excel vers HTML en utilisant Aspose.Cells Java | Guide des opérations de classeur](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Comment créer un graphique Excel avec ligne de tendance et l’exporter en image avec Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

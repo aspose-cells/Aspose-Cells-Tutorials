@@ -32,10 +32,6 @@ title: Vytvořte Excel sešit v Pythonu – krok za krokem průvodce s Aspose.Ce
 url: /cs/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu v Pythonu – Kompletní tutoriál Aspose.Cells
 
 Už jste se někdy zamysleli, jak napsat kód **create Excel workbook python**, který se cítí tak přirozeně jako psaní skriptu pro textový soubor? Nejste v tom sami. Ať už potřebujete generovat měsíční zprávy, vytvářet datově řízené dashboardy, nebo jen experimentovat s formuláři v tabulkách, zvládnutí tohoto úkolu vám ušetří hodiny ručního kopírování a vkládání.
@@ -191,7 +187,6 @@ Vyzkoušejte to — pohrňte se s vzorci, zaměňte vlastní data a nechte A
 
 ![create excel workbook python screenshot](image.png)
 
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
@@ -199,8 +194,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Jak vytvořit a sloučit Excel sešity pomocí Aspose.Cells pro Javu | Kompletní průvodce](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [Jak renderovat listy Excelu jako obrázky pomocí Aspose.Cells pro Javu (operace sešitu)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

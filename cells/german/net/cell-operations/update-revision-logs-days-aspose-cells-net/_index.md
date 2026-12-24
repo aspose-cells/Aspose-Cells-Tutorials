@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So aktualisieren Sie Tage, in denen der Verlauf von Revisionsprotokollen in freigegebenen Arbeitsmappen mit Aspose.Cells .NET erhalten bleibt
 
 ## Einführung
@@ -173,11 +166,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie Revisionsprotokolle in freigegebe
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser umfassenden Anleitung sind Sie bestens gerüstet, um Revisionsprotokolle in freigegebenen Arbeitsmappen mit Aspose.Cells für .NET effektiv zu verwalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

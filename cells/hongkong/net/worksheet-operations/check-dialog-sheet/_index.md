@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 檢查工作表是否為對話方塊工作表
 
 ## 介紹
@@ -133,12 +127,3 @@ Aspose.Cells for .NET 是一個功能強大的程式庫，用於在 .NET 應用�
 
 ### 我可以在哪裡獲得 Aspose.Cells 的支援？  
 您可以在 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

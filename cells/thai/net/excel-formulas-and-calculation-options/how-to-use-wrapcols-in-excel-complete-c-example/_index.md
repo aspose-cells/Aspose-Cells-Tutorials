@@ -49,10 +49,6 @@ title: วิธีใช้ WRAPCOLS ใน Excel – ตัวอย่าง 
 url: /th/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-in-excel-complete-c-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ WRAPCOLS ใน Excel – ตัวอย่าง C# ครบถ้วน
 
 เคยสงสัย **วิธีใช้ WRAPCOLS** เพื่อกระจายอาเรย์มิติเดียวลงในตารางของเซลล์หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนเจออุปสรรคเมื่อจำเป็นต้อง **สร้างแถวจากอาเรย์** โดยไม่ต้องเขียนลูปสำหรับแต่ละเซลล์  
@@ -183,8 +179,3 @@ C2 = 6
 - [เชี่ยวชาญ Aspose.Cells Java: วิธีขัดจังหวะการคำนวณสูตรใน Excel Workbook](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [วิธีส่งออกแถว Excel ที่มองเห็นได้โดยใช้ Aspose.Cells for .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
 - [วิธีสร้างและใช้ Union Ranges ใน Excel ด้วย Aspose.Cells .NET (คู่มือ C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

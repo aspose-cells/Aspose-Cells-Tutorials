@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creare una cartella di lavoro di Excel utilizzando Aspose.Cells in Java
 ## Una guida passo passo
 
@@ -197,12 +190,3 @@ Seguendo questa guida, ora disponi di una soluzione affidabile per creare e popo
 - "Aspose.Cells per Java"
 - "Automazione delle cartelle di lavoro di Excel"
 - "Integrazione Java Excel"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

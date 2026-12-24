@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir un tableau en plage dans Excel
 
 ## Introduction
@@ -75,12 +69,3 @@ Absolument ! Vous pouvez créer de nouveaux tableaux dans le fichier Excel mêm
 Vous trouverez une documentation complète et des exemples sur le [Page de documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Que faire si je rencontre un problème lors de l’utilisation d’Aspose.Cells ?
 Vous pouvez demander de l'aide en visitant le forum Aspose pour obtenir de l'aide et des informations. [ici](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

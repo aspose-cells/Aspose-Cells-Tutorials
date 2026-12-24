@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να χρησιμοποιήσετε το Autofilter Not Contains με το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -175,11 +168,3 @@ workbook.Save(outputDir + "outSourceSampleCountryNames.xlsx");
 - **Υποστήριξη**: Συμμετέχετε σε συζητήσεις και ζητήστε βοήθεια σχετικά με [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
 
 Ακολουθώντας αυτόν τον οδηγό, είστε πλέον εξοπλισμένοι για να βελτιώσετε τις εργασίες επεξεργασίας δεδομένων του Excel χρησιμοποιώντας το Aspose.Cells. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

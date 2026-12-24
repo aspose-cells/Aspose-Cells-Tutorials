@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobieranie i ustawianie kolorów motywu w programie Excel
 
 ## Wstęp
@@ -103,11 +97,3 @@ Tak, możesz manipulować kolorami motywu poszczególnych arkuszy w skoroszycie,
 Tak, jeśli chcesz powrócić do domyślnych kolorów motywu, możesz je pobrać i zresetować za pomocą tych samych metod GetThemeColor i SetThemeColor.
 ### Czy mogę zautomatyzować ten proces dla wielu skoroszytów?
 Oczywiście! Aspose.Cells pozwala programowo stosować zmiany motywu w wielu skoroszytach w procesie wsadowym.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

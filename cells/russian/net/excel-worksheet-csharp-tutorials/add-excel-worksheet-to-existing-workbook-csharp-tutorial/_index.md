@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление листа Excel в существующую книгу Учебник по C#
 
 ## Введение
@@ -152,11 +146,3 @@ Aspose.Cells предлагает пользователям бесплатну�
 
 ### Как получить временную лицензию для Aspose.Cells?
 Вы можете запросить временную лицензию на сайте Aspose. [здесь](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

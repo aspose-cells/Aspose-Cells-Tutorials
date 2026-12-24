@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap megjelenítése
 
 ## Bevezetés
@@ -80,11 +74,3 @@ Ebben az átfogó, lépésről lépésre haladó útmutatóban megtudhatja, hogy
 Tanuld meg, hogyan oszthatod fel a munkalappaneleket az Aspose.Cells for .NET használatával egy lépésről lépésre szóló útmutatóban. Tökéletes a jobb adatelemzéshez és a nézetek testreszabásához.
 ### [Nagyítási tényező alkalmazása a munkalapra](./apply-zoom-factor/)
 Tanulja meg az Excel-munkalapok nagyítási tényezőjének beállítását az Aspose.Cells for .NET segítségével. Lépésről lépésre útmutató a jobb olvashatóság és adatmegjelenítés érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

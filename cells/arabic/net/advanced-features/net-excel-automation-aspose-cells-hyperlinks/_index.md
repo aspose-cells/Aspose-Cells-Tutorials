@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان أتمتة .NET Excel: إضافة ارتباطات تشعبية باستخدام Aspose.Cells
 
 ## مقدمة
@@ -199,11 +192,3 @@ workbook.Save(outputDir + "outputAddingLinkToURL2.xlsx");
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 بفضل هذه الموارد، ستكون جاهزًا تمامًا للتعمق أكثر في أتمتة Excel باستخدام Aspose.Cells. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

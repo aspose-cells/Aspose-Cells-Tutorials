@@ -34,10 +34,6 @@ title: C# ile Excel Çalışma Kitabından İlk Tabloyu Al – Tam Rehber
 url: /tr/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabından İlk Tabloyu C# ile Almak – Tam Kılavuz
 
 C# içinde bir Excel çalışma kitabından **ilk tabloyu** almanız gerektiğinde, o sinir bozucu AutoFilter satırını nasıl kaldıracağınızdan emin olmadınız mı? Yalnız değilsiniz. Birçok geliştirici, raporlama veya veri‑göçü görevleri için elektronik tabloları içe aktarırken aynı engelle karşılaşıyor.  
@@ -300,8 +296,3 @@ If you found this guide helpful, give it a star, share it with teammates, or dro
 - [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [How to Implement Excel Autofilter 'EndsWith' Using Aspose.Cells for .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
 - [How to Use Autofilter Not Contains in Aspose.Cells .NET for Excel Data Analysis](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

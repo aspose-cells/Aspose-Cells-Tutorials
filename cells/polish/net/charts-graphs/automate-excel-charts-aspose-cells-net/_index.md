@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatyzacja wykresów Excela za pomocą Aspose.Cells .NET
 
 ## Opanowanie manipulacji wykresami w programie Excel z Aspose.Cells dla platformy .NET
@@ -173,11 +166,3 @@ A5: Ogranicz ładowanie danych, przetwarzaj tylko niezbędne elementy i efektywn
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Przeglądaj te zasoby, aby pogłębić swoją wiedzę na temat manipulacji w programie Excel za pomocą Aspose.Cells. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

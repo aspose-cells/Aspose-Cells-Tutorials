@@ -57,10 +57,6 @@ title: Terapkan Gaya Sel dengan Aspose.Cells – Impor DataTable dengan Pemforma
 url: /id/net/excel-formatting-and-styling/apply-cell-styles-with-aspose-cells-import-datatable-with-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Gaya Sel dengan Aspose.Cells – Impor DataTable dengan Pemformatan
 
 Pernah bertanya-tanya bagaimana cara **menerapkan gaya sel** ketika Anda mengambil `DataTable` ke dalam lembar Excel? Anda tidak sendirian. Dalam banyak skenario pelaporan Anda membutuhkan data yang terlihat bagus langsung dari awal—tanpa pemformatan manual nanti. Kabar baiknya, Aspose.Cells membuatnya mudah untuk **mengimpor dengan pemformatan** sehingga baris Anda dapat berwarna merah atau biru, tebal, atau apa saja yang Anda suka.
@@ -258,8 +254,3 @@ Tutorial berikut mencakup topik terkait erat yang membangun teknik yang ditunjuk
 - [Cara Mengimpor DataTable ke Excel Menggunakan Aspose.Cells untuk .NET (Panduan Langkah-demi-Langkah)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Cara Menetapkan Gaya Font di Excel Menggunakan Aspose.Cells untuk .NET (Panduan Langkah-demi-Langkah)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [Cara Menerapkan Bayangan Teks di Excel Menggunakan Aspose.Cells .NET: Panduan Langkah-demi-Langkah](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

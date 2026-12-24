@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان عمليات ملفات Excel في Java باستخدام Aspose.Cells
 
 ## مقدمة
@@ -188,11 +181,3 @@ public class ExcelOperations {
 - **التوثيق:** استكشف مراجع API التفصيلية في [توثيق Aspose.Cells في Java](https://reference.aspose.com/cells/java/).
 - **تحميل:** احصل على أحدث إصدار من Aspose.Cells لـ Java من [صفحة الإصدارات](https://releases.aspose.com/cells/java/).
 - **الشراء والترخيص:** للاستفسارات حول الشراء أو الترخيص، قم بزيارة [صفحة الشراء](https://purchase.aspose.com/buy) و [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

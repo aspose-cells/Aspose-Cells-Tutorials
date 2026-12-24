@@ -44,10 +44,6 @@ title: जावा एक्सेल वर्कबुक में SEQUENCE 
 url: /hi/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use SEQUENCE in Java Excel Workbook – Step‑by‑Step Guide
 
 क्या आपने कभी सोचा है **सेक्वेंस का उपयोग कैसे करें** ताकि लूप लिखे बिना कई सेल्स को भर सकें? आप अकेले नहीं हैं। आधुनिक Excel में `SEQUENCE` फ़ंक्शन संख्याओं की एक स्पिल‑रेंज बनाता है, और Java के साथ आप इस शक्ति को सीधे वर्कबुक में डाल सकते हैं।  
@@ -219,8 +215,3 @@ public class SequenceDemo {
 - [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Aspose.Cells Java&#58; How to Add XML Maps and Save as XLSX (2023 Guide)](/cells/english/java/import-export/aspose-cells-java-add-xml-map-save-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ekspor Excel ke HTML Menggunakan Aspose.Cells Java
 ## Operasi Buku Kerja
 
@@ -168,12 +161,3 @@ Untuk informasi lebih lanjut, lihat sumber daya berikut:
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 
 Sekarang setelah Anda memiliki semua informasi, saatnya untuk mempraktikkan keterampilan ini dan melihat bagaimana Aspose.Cells dapat mengubah kemampuan penanganan data Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

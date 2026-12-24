@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvořte zabezpečený PDF dokument s Aspose.Cells pro .NET
 ## Zavedení
 V digitální éře je ochrana citlivých informací prvořadá. Mnoho firem musí bezpečně distribuovat dokumenty, aby zabránily neoprávněnému přístupu a únikům dat. Tento tutoriál vás provede používáním Aspose.Cells pro .NET k vytváření zabezpečených dokumentů PDF s ochranou heslem, což umožňuje kontrolu nad tím, kdo si může vaše dokumenty prohlížet, upravovat nebo tisknout.
@@ -144,11 +137,3 @@ Dalšími kroky je prozkoumání dalších funkcí Aspose.Cells nebo jeho integr
 - **Nákup:** [Koupit předplatné Aspose.Cells](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze:** [Bezplatné zkušební verze Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

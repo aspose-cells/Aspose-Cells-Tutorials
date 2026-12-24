@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إدارة ملفات Excel باستخدام Aspose.Cells لـ .NET: دليل شامل
 
 تُعدّ إدارة ملفات Excel بكفاءة تحديًا شائعًا يواجهه المطورون الذين يعملون مع تطبيقات تعتمد على البيانات. مع الإمكانات القوية لـ **Aspose.Cells لـ .NET**يمكنك إنشاء مستندات Excel وتعديلها وحفظها بسلاسة في مشاريع C#. يرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لإدارة مصنفات Excel، وإضافة أجزاء XML مخصصة، وحفظ هذه الملفات بفعالية.
@@ -159,12 +152,3 @@ using Aspose.Cells;
 - **نسخة تجريبية مجانية وترخيص مؤقت**: [جرب الميزات](https://releases.aspose.com/cells/net/)
 
 باتباع هذا الدليل، ستكون جاهزًا لإدارة ملفات Excel بثقة باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

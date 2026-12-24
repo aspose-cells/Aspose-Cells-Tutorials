@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells Java για διαχείριση βιβλίων εργασίας Excel
 
 ## Πώς να εφαρμόσετε το Aspose.Cells Java για χειρισμό βιβλίου εργασίας Excel
@@ -161,11 +154,3 @@ workbook.save(outDir + "/COfAFormula_out.pdf", SaveFormat.PDF);
 - **Φόρουμ Υποστήριξης**: [Κοινότητα Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Τώρα, προχωρήστε και δοκιμάστε τις νέες σας δεξιότητες δημιουργώντας ή τροποποιώντας βιβλία εργασίας του Excel χρησιμοποιώντας το Aspose.Cells για Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

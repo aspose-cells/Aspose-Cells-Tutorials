@@ -21,10 +21,6 @@ title: C#でラムダ式をExcel数式と共に使用する方法 – 完全ガ�
 url: /ja/net/formulas-functions/how-to-use-lambda-in-c-with-excel-formulas-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# と Excel の数式で Lambda を使用する方法 – 完全ガイド
 
 C# から Excel を自動化するときに **lambda の使い方** を考えたことはありませんか？ あなただけではありません。多くの開発者が、Excel の新しい動的配列関数の力と C# の `LAMBDA` 機能を組み合わせる必要があるときに壁にぶつかります。良いニュースは、部品がどのように組み合わさるかが分かれば、実はかなりシンプルだということです。
@@ -246,8 +242,3 @@ Hyperbolic cotangent of 1: 1.31303528549933
 - **Edge case:** ワークブックに揮発性関数（例: `NOW()`）に依存する数式がある場合、すべての数式を設定した後に `workbook.Calculate()` を呼び出して、最新の状態にしてください。
 - **Performance note:** 大規模なスピルの場合、`EXPAND` 呼び出しでサイズを制限することを検討してください。そうしないと不要なメモリを確保してしまう可能性があります。
 - **互換性:** The `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

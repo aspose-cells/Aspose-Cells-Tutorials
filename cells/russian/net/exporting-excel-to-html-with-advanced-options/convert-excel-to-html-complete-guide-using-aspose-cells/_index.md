@@ -63,10 +63,6 @@ title: Конвертация Excel в HTML – полное руководст
 url: /ru/net/exporting-excel-to-html-with-advanced-options/convert-excel-to-html-complete-guide-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование Excel в HTML – Полное руководство с использованием Aspose.Cells
 
 Задумывались ли вы когда‑нибудь, как **преобразовать Excel в HTML** без потери внешнего вида вашей исходной таблицы? Вы не одиноки. Многие разработчики нуждаются в надёжном способе превратить электронные таблицы в готовые к веб‑использованию страницы, особенно когда требуется сохранить такие функции, как замороженные области.
@@ -275,8 +271,3 @@ A: Используйте `ExportCssSeparately = true` и `ExportImagesAsBase64 
 - [Как экспортировать Excel в HTML с линиями сетки с использованием Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Преобразовать Excel в HTML с подсказками с использованием Aspose.Cells for .NET&#58; Пошаговое руководство](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [Преобразовать HTML в Excel с помощью Aspose.Cells .NET&#58; Полное руководство](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

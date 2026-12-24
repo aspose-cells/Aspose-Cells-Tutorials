@@ -64,10 +64,6 @@ url: /zh/java/advanced-features/master-excel-data-connections-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for Java 自动刷新 Excel 数据
 
 ## 介绍
@@ -278,11 +274,3 @@ A: 评估版会在生成的文件中添加水印，且可能限制处理规模�
 - [Aspose.Cells Java：精通 Excel 工作簿连接以实现数据集成与分析](/cells/java/import-export/aspose-cells-java-excel-connections/)
 - [使用 Aspose.Cells Java 自动化 Excel 数据透视表进行数据分析](/cells/java/data-analysis/automate-excel-pivot-tables-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 更新 Excel 数据透视表源：全面指南](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

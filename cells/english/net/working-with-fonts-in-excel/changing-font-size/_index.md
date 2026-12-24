@@ -7,12 +7,6 @@ weight: 12
 url: /net/working-with-fonts-in-excel/changing-font-size/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Changing Font Size in Excel
 
 ## Introduction
@@ -123,11 +117,3 @@ Absolutely! You can find help and support on the [Aspose forum](https://forum.as
 You can save in various formats, including XLS, XLSX, CSV, and others.
 ### Where can I purchase Aspose.Cells?
 You can buy the license from the [purchase page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

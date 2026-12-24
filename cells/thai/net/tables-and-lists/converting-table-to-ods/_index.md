@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แปลงตารางเป็น ODS โดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -124,11 +118,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 
 ### ฉันสามารถแปลงรูปแบบไฟล์ประเภทใดได้บ้างโดยใช้ Aspose.Cells?
 ด้วย Aspose.Cells คุณสามารถแปลงระหว่างรูปแบบต่างๆ รวมถึง XLSX, XLS, ODS, CSV และอื่นๆ อีกมากมาย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

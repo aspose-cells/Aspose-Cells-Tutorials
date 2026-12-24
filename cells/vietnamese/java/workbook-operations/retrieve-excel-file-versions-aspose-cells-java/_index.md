@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách lấy phiên bản tệp Excel bằng Aspose.Cells cho Java: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -225,11 +218,3 @@ Bạn đã sẵn sàng triển khai giải pháp này vào dự án của mình 
    - Có, bạn có thể sử dụng `Workbook` với một `LoadOptions` đối tượng để chỉ định mật khẩu.
 3. **Một số lỗi thường gặp khi làm việc với các phiên bản Excel khác nhau là gì?**
    - Lưu ý sự khác biệt về thông số định dạng tệp giữa các phiên bản, chẳng hạn như xử lý các dự án VBA hoặc macro.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-afdrukopties beheersen met Aspose.Cells .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -215,11 +208,3 @@ A: Ja, ga eenvoudigweg naar het gewenste werkblad en pas de afdrukinstellingen t
 
 **V: Hoe werk ik met grote Excel-bestanden met Aspose.Cells?**
 A: Verdeel verwerkingstaken of vergroot de systeembronnen om grotere bestanden effectiever te beheren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

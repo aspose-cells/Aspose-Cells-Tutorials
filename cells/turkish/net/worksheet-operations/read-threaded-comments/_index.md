@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasındaki Konulu Yorumları Oku
 
 ## giriiş
@@ -92,12 +86,3 @@ Evet! Aspose.Cells'i ücretsiz deneyebilirsiniz. Denemeyi bulun [Burada](https:/
 Kesinlikle! Sorularınızı sorabilir ve yardım alabilirsiniz. [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells'i nereden satın alabilirim?
 Aspose.Cells satın almaya karar verirseniz, bunu yapabilirsiniz [Burada](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

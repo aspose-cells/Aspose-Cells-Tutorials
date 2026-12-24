@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine el formato de patrones personalizados en Aspose.Cells para .NET: Mejore los informes de Excel
 
 ## Introducción
@@ -172,12 +165,3 @@ Considere experimentar con otros formatos, explorar opciones de integración con
 - [Prueba gratuita y licencias temporales](https://releases.aspose.com/cells/net/)
 
 Esperamos que esta guía te ayude a usar Aspose.Cells para .NET eficazmente. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

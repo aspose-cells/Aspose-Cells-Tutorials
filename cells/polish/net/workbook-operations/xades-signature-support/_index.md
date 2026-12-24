@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa XAdESSignature w skoroszycie przy użyciu Aspose.Cells
 
 ## Wstęp
@@ -106,11 +100,3 @@ Tak, Aspose.Cells działa głównie z plikami Excel, ale obsługuje także inne 
 Oczywiście! Możesz otrzymać bezpłatną wersję próbną [Tutaj](https://releases.aspose.com/).
 ### Gdzie mogę znaleźć więcej przykładów i poradników?
 Więcej przykładów i szczegółową dokumentację można znaleźć na stronie [Strona internetowa Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

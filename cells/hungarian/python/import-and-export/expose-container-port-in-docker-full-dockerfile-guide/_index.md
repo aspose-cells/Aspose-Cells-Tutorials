@@ -60,10 +60,6 @@ title: Konténer portjának kinyitása Dockerben – Teljes Dockerfile útmutat�
 url: /hu/python/import-and-export/expose-container-port-in-docker-full-dockerfile-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konténer port kitettsége Dockerben – Teljes Dockerfile útmutató
 
 Valaha is elgondolkodtál, hogyan **expose container port**-ot állíts be, amikor egy Python API-t konténerizálsz? Nem vagy egyedül. A legtöbb fejlesztő ugyanarra a problémára bukkan: az alkalmazás helyben fut, de miután Dockerben van, a külvilág nem érheti el. Ebben az útmutatóban végigvezetünk egy teljes Dockerfile-on, amely nem csak **expose container port**-ot tartalmaz, hanem **set working directory docker**, **dockerfile copy app**, és **copy source into container** is – minden, amire szükséged van a **dockerize python api**-hoz gond nélkül.
@@ -294,8 +290,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Munkafüzeten belüli lapok másolása Aspose.Cells for .NET használatával – Lépésről‑lépésre útmutató](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Adatok másolása Excelben Aspose.Cells for .NET – Lépésről‑lépésre útmutató](/cells/english/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Hogyan importáljunk DataTable‑t Excelbe Aspose.Cells for .NET használatával (Lépésről‑lépésre útmutató)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

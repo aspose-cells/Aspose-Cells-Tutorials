@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel में कार्यपुस्तिका सत्यापन संशोधन में महारत हासिल करना
 
 ## परिचय
@@ -164,12 +157,3 @@ workbook.Save(outputDir + "ValidationsSample_out.xlsx");
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 .NET के लिए Aspose.Cells का लाभ उठाकर, आप अपने अनुप्रयोगों के भीतर सहज Excel फ़ाइल हेरफेर और सत्यापन प्रबंधन प्राप्त कर सकते हैं। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

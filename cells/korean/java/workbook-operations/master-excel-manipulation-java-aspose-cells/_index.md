@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Excel 조작 마스터하기: Aspose.Cells를 사용하여 도형 및 ActiveX 컨트롤 관리
 
 ## 소개
@@ -220,11 +213,3 @@ Aspose.Cells for Java를 사용하여 Excel 도형과 ActiveX 컨트롤을 처�
 - **지원 포럼**: [Aspose 지원 커뮤니티](https://forum.aspose.com/c/cells/9)
 
 지금 Aspose.Cells를 사용하여 Java로 Excel을 다루는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man tillämpar teman på Excel-diagram med Aspose.Cells .NET
 
 ## Introduktion
@@ -154,11 +147,3 @@ Börja implementera dessa tekniker idag!
 - **Ladda ner**Hämta den senaste versionen från [Aspose-utgåvor](https://releases.aspose.com/cells/net/).
 - **Köpa**Säkra en licens för fortsatt användning genom [Aspose-köp](https://purchase.aspose.com/buy).
 - **Gratis provperiod och tillfällig licens**Testa Aspose.Cells med en gratis provperiod eller tillfällig licens på [Aspose Gratis Provperiod](https://releases.aspose.com/cells/net/) och [Tillfällig licens](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

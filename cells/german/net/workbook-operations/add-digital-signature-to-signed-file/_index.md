@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Digitale Signatur zur signierten Excel-Datei hinzufügen
 
 ## Einführung
@@ -111,12 +105,3 @@ Auf jeden Fall! Sie können für Entwicklungs- und Testzwecke ein selbstsigniert
 Wenn Sie versuchen, einem Dokument, das noch nicht signiert ist, eine digitale Signatur hinzuzufügen, funktioniert dies problemlos, die Originalsignatur ist jedoch nicht vorhanden.
 ### Wo finde ich weitere Informationen zu Aspose.Cells?
 Sie können die [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/) für ausführliche Anleitungen und API-Referenzen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

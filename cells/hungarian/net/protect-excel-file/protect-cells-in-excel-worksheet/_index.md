@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellák védelme az Excel munkalapban
 
 ## Bevezetés
@@ -165,11 +159,3 @@ A dokumentáció megtalálható [itt](https://reference.aspose.com/cells/net/).
 
 ### Milyen fájlformátumokban menthetem el az Excel fájlokat?
 Az Aspose.Cells több formátumot is támogat, beleértve az XLSX, XLS, CSV és egyebeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

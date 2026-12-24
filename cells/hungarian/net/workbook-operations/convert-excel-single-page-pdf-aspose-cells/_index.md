@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel konvertálása egyoldalas PDF-be az Aspose.Cells for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -160,11 +153,3 @@ A következő lépések közé tartozik az Aspose.Cells egyéb funkcióinak felt
 - **Ingyenes próbaverzió**Tesztelje a funkciókat ingyenes próbaverzióval a következő címen: [Aspose letöltések](https://releases.aspose.com/cells/net/).
 - **Ideiglenes engedély**Szerezzen be egyet a teljes hozzáférésért a következő címen: [Aspose ideiglenes engedélyek](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Csatlakozz a közösséghez a következőn: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

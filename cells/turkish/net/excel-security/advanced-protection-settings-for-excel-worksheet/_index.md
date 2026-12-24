@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Sayfası İçin Gelişmiş Koruma Ayarları
 
 ## giriiş
@@ -166,11 +160,3 @@ Evet! Benzer koruma ayarlarını, aşağıdakileri yineleyerek birden fazla çal
 
 ### Aspose.Cells için bir destek forumu var mı?
 Kesinlikle! Topluluk desteği ve kaynaklarını şu adreste bulabilirsiniz: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

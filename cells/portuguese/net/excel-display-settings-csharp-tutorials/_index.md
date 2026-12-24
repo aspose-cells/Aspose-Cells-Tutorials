@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurações de exibição do Excel
 
 ## Introdução
@@ -69,11 +63,3 @@ Encontrar a abordagem que melhor funciona para você é fundamental. Mergulhe no
 | [Visualização de quebra de página da planilha](./page-break-preview-of-worksheet/) | Aprenda a usar o Aspose.Cells para .NET para habilitar visualizações de quebras de página em planilhas do Excel por meio de um tutorial passo a passo simples. |  
 | [Remover painéis da planilha](./remove-panes-of-worksheet/) Descubra como remover painéis de uma planilha do Excel sem esforço usando o Aspose.Cells para .NET com nosso guia passo a passo. |  
 | [Dividir painéis da planilha](./split-panes-of-worksheet/) | Aprenda a dividir painéis de planilhas no Aspose.Cells para .NET com nosso guia passo a passo. Melhore a navegação em arquivos do Excel com este tutorial fácil. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells für Java beherrschen: Zugriff auf PivotTable-Daten in Excel-Dateien
 
 ## Einführung
@@ -180,11 +173,3 @@ Entdecken Sie weitere Funktionen und Möglichkeiten von Aspose.Cells. Viel Spaß
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/cells/java/)
 
 Tauchen Sie tiefer in Aspose.Cells ein, erweitern Sie Ihre Java-Kenntnisse und revolutionieren Sie Ihre Interaktion mit Excel-Daten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

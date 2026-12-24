@@ -7,12 +7,6 @@ weight: 16
 url: /net/excel-formulas-and-calculation-options/processing-data-using-add-in-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Processing Data Using Add-In Function in Excel
 
 ## Introduction
@@ -115,11 +109,3 @@ Absolutely! You can get a free trial of Aspose.Cells [here](https://releases.asp
 You can find support for Aspose.Cells through their [support forum](https://forum.aspose.com/c/cells/9).
 ### Where can I buy Aspose.Cells?
 You can purchase Aspose.Cells directly from the website [here](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

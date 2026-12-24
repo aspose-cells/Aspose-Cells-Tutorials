@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Установка цвета вкладки рабочего листа Excel с помощью Aspose.Cells для Java: полное руководство
 
 ## Введение
@@ -164,12 +157,3 @@ workbook.save(outDir + "worksheettabcolor.xls");
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/cells/java/)
 
 Изучите эти ресурсы, чтобы углубить свои знания и расширить возможности манипуляций с файлами Excel с помощью Aspose.Cells для Java. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

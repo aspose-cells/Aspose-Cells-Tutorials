@@ -63,10 +63,6 @@ url: /zh/java/charts-graphs/excel-chart-manipulation-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 在 Java 中自动化 Excel 图表操作
 
 ## 介绍
@@ -259,11 +255,3 @@ A: 访问 [official documentation](https://reference.aspose.com/cells/java/) 和
 - [使用 Aspose.Cells Java 自动化 Excel 图表访问：一步步指南](/cells/java/charts-graphs/excel-charts-access-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 创建带趋势线的 Excel 图表并导出为图像](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [使用 Aspose.Cells Java 创建动态 Excel 图表：开发者全面指南](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υλοποίηση Ρυθμίσεων Προηγμένης Προστασίας με Παράδειγμα Κώδικα χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -137,12 +131,3 @@ fstream.Close();
 Το Aspose.Cells υποστηρίζει μια ποικιλία μορφών, όπως XLS, XLSX, CSV και άλλες.
 ### Πού μπορώ να βρω υποστήριξη για το Aspose.Cells;
 Μπορείτε να έχετε πρόσβαση σε υποστήριξη από την κοινότητα μέσω του [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

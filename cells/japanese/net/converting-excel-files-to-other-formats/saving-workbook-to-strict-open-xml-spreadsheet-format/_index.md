@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でワークブックを厳密な Open XML スプレッドシート形式で保存する
 
 ## 導入
@@ -94,11 +88,3 @@ Strict Open XML スプレッドシート形式は、Open XML 標準に厳密に�
 ご質問やサポートが必要な場合は、サポートフォーラムをご覧ください。 [ここ](https://forum。aspose.com/c/cells/9).
 ### ワークブックを異なる形式で保存できますか?
 もちろんです！Aspose.Cells を使用すると、ニーズに応じて、PDF、CSV などさまざまな形式でブックを保存できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

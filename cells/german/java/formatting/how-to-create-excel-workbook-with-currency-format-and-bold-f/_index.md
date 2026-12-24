@@ -62,10 +62,6 @@ title: Wie man in Java eine Excel-Arbeitsmappe mit Währungsformat und fetter Sc
 url: /de/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine Excel-Arbeitsmappe mit Währungsformat und fetter Schrift in Java erstellt
 
 Wenn Sie programmgesteuert **eine Excel-Arbeitsmappe erstellen** müssen, zeigt Ihnen diese Anleitung genau, wie es geht. Wir gehen Schritt für Schritt durch das Erstellen einer Arbeitsmappe, das Anwenden eines Währungsformats, das Hinzufügen einer fetten Schrift und die Nutzung der **how to import style**‑Funktion von Aspose.Cells, sodass jede importierte Zelle konsistent aussieht.
@@ -257,8 +253,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [How to Style Excel Cells and Add Hyperlinks Using Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

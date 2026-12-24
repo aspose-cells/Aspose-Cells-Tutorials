@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Baris Ringkasan di Bawah dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -80,12 +74,3 @@ Tentu saja! Anda dapat mengelompokkan baris sebanyak yang Anda perlukan. Sesuaik
 Mendukung berbagai format termasuk XLSX, XLS, CSV, dan banyak lagi.
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Cells?  
 Meglátogathatod a [dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatókért és API-referenciákért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

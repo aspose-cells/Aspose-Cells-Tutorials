@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till kalkylblad till ny Excel-fil med Aspose.Cells
 
 ## Introduktion
@@ -109,11 +103,3 @@ Ja, men testversionen har begränsningar. För full funktionalitet, ansök om en
 Använda `worksheet.Name = "New Name";` för att ge varje kalkylblad ett anpassat namn.
 ### 5. Var kan jag få support om jag stöter på problem?
 Vid eventuella problem, kolla in [Aspose.Cells supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

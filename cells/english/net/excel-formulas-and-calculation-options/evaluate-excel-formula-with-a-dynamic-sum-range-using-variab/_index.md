@@ -52,10 +52,6 @@ title: How to evaluate Excel formula with a dynamic sum range using variables
 url: /net/excel-formulas-and-calculation-options/evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Evaluate Excel formula with a dynamic sum range using variables
 
 If you need to **evaluate Excel formula** that adapts to changing data, this guide shows you how to do it with a **dynamic sum range**. By using **variables in the formula** you can **automate sum formula** creation without hard‑coding cell addresses, making your spreadsheets more maintainable and your code more reusable.
@@ -226,17 +222,10 @@ Feel free to experiment:
 
 * Change `StartRow` and `EndRow` to
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Generate Excel File Java – Excel SUM Formula Guide]({{< relref "/cells/english/java/basic-excel-functions/excel-sum-formula-guide/" >}})
-- [How to create Excel workbook C# with a dynamic array formula]({{< relref "/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/" >}})
-- [Create Excel Workbook with EXPAND Formula – Complete Guide]({{< relref "/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+- [Generate Excel File Java – Excel SUM Formula Guide](../../../cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
+- [How to create Excel workbook C# with a dynamic array formula](../../../cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
+- [Create Excel Workbook with EXPAND Formula – Complete Guide](../../../cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)

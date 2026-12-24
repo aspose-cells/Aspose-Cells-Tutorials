@@ -24,10 +24,6 @@ title: Nascondere le frecce di filtro in Excel con C# – Guida completa
 url: /it/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # nascondere le frecce di filtro excel – Guida completa
 
 Ti sei mai chiesto come **nascondere le frecce di filtro excel** senza dover cliccare manualmente su ogni colonna? Non sei l'unico—quelle piccole frecce a discesa possono risultare fastidiose quando incorpori un foglio di lavoro in un report o condividi un file con utenti non tecnici. La buona notizia è che puoi disattivarle programmaticamente con poche righe di C#.
@@ -243,8 +239,3 @@ Da qui potresti esplorare argomenti correlati come **load excel file c#** per l'
 Buon coding, e che i tuoi fogli di calcolo rimangano ordinati! 
 
 ![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -42,10 +42,6 @@ title: ExcelからPDFをエクスポートする方法 – ワークブックを
 url: /ja/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel から PDF をエクスポートする方法 – ワークブックを PDF として保存する完全ガイド
 
 サードパーティのオンラインツールを使わずに、**PDF にエクスポートする方法**を直接 Excel のワークブックから実行したいと思ったことはありませんか？ 多くの企業アプリでは、スプレッドシートをその場でプロフェッショナルな PDF に変換する必要があり、プログラムで行うことで手作業の手間が大幅に削減できます。
@@ -227,7 +223,6 @@ PDF successfully created at output/compatible.pdf
 
 *Happy coding! もし問題が発生したり、拡張アイデアがあれば下のコメント欄でぜひ共有してください。*
 
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示した手法を応用した関連トピックを扱っています。各リソースには、ステップバイステップの説明と完全なコード例が含まれているので、API の追加機能をマスターしたり、別の実装アプローチを自分のプロジェクトに取り入れたりする際に役立ちます。
@@ -235,8 +230,3 @@ PDF successfully created at output/compatible.pdf
 - [Aspose.Cells for .NET で Excel を PDF/A に変換する方法（包括的ガイド）](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET で Excel の特定ページだけを PDF として保存する方法](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET で Excel → PDF のファイルサイズを最適化する方法](/cells/english/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

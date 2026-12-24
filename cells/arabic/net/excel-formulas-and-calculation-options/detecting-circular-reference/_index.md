@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # اكتشاف المرجع الدائري في Excel برمجيًا
 
 ## مقدمة
@@ -125,11 +119,3 @@ public class CircularMonitor : AbstractCalculationMonitor
 نعم، يوفر Aspose.Cells نسخة تجريبية مجانية يمكنك استخدامها لاستكشاف ميزاته.
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Cells؟
 يمكنك زيارة [توثيق Aspose.Cells](https://reference.aspose.com/cells/net/) لمزيد من المعلومات والأمثلة التفصيلية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: ExcelをHTMLにエクスポートし、凍結ペインを保持する方�
 url: /ja/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-while-preserving-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を HTML にエクスポートし、フリーズペインを保持する方法
 
 Excel を HTML にエクスポートし、フリーズペインを表示したままにしたい場合、このガイドでその手順を正確に示します。Excel を HTML に変換し、ブックを HTML として保存し、追加のポストプロセッシングなしでフリーズペインを保持する方法を学びます。
@@ -183,8 +179,3 @@ class Program
 - [フリーズペイン付きで Excel を HTML に保存 – 完全 C# ガイド](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
 - [Excel を HTML にエクスポートする方法 – C# でフリーズペインを保持](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Excel を HTML にエクスポート – C# でフリーズ行を保持](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

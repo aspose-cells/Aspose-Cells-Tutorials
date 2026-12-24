@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्प्रेडशीट के टैब छिपाएँ
 
 ## परिचय
@@ -123,11 +117,3 @@ Aspose.Cells for .NET के साथ, आप एक्सेल फ़ाइ�
 
 ### क्या Aspose.Cells एक्सेल फाइलों को प्रोग्रामेटिक रूप से संचालित करने के लिए सबसे अच्छा उपकरण है?  
 Aspose.Cells .NET में Excel फ़ाइलों में हेरफेर करने के लिए सबसे शक्तिशाली लाइब्रेरी में से एक है। यह कई तरह की सुविधाएँ प्रदान करता है और मशीन पर Microsoft Excel इंस्टॉल किए बिना काम करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

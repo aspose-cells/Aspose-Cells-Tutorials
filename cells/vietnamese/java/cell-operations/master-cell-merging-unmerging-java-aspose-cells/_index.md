@@ -12,12 +12,6 @@ url: /vi/java/cell-operations/master-cell-merging-unmerging-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo tiêu đề hợp nhất trong Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -237,11 +231,3 @@ A: Sau khi hợp nhất, lấy ô trên cùng bên trái và sửa thuộc tính
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.Cells 25.3 (Java)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

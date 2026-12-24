@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere bordi a un intervallo di Excel utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -164,12 +157,3 @@ A5: Sì, puoi utilizzare la versione di prova per esplorare le funzionalità pri
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Esplora queste risorse per approfondire la tua conoscenza e sfruttare appieno la potenza di Aspose.Cells per .NET. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

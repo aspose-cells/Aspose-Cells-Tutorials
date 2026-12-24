@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bepalen of het papierformaat van het werkblad automatisch is
 
 ## Invoering
@@ -119,11 +113,3 @@ Zoals in de gids wordt getoond, kunt u de `IsAutomaticPaperSize` eigendom van de
 
 ### Waar kan ik meer informatie vinden over Aspose.Cells?
 U kunt uitgebreide documentatie en tutorials vinden [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: كيفية إنشاء دفتر عمل – خلفية زرقاء فاتح�
 url: /ar/net/excel-data-import-export/how-to-create-workbook-light-blue-background-data-import/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء دفتر عمل – خلفية زرقاء فاتحة، استيراد البيانات
 
 هل تساءلت يومًا **how to create workbook** في C# التي تبدو أكثر جاذبية مباشرةً من الصندوق؟ ربما سحبّت `DataTable` من قاعدة بيانات وتعبت من الخلايا البيضاء الافتراضية المملة. في هذا الدرس سنستعرض إنشاء دفتر عمل جديد، إضافة خلفية زرقاء فاتحة إلى عمود، واستيراد البيانات مع العناوين — كل ذلك باستخدام النمط الافتراضي الذي توفره Excel.
@@ -190,8 +186,3 @@ sheet.Cells.ImportDataTable(dataTable, false, 1, 0); // start at row 2 (index 1)
 ```
 
 ## مثال كامل يعمل (All
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

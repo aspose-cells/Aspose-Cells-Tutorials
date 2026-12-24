@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor Rentang Sel ke Gambar dengan Aspose.Cells
 
 ## Bevezetés
@@ -114,11 +108,3 @@ Meskipun Aspose.Cells cukup tangguh, rentang yang sangat besar dapat memengaruhi
 Tentu saja! Anda dapat mengintegrasikan kode ini ke dalam aplikasi atau skrip yang lebih besar untuk mengotomatiskan tugas Excel Anda.
 ### Di mana saya bisa mendapatkan dukungan tambahan?
 Untuk bantuan lebih lanjut, kunjungi [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

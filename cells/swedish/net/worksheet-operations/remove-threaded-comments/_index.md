@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort trådade kommentarer från arbetsbladet
 
 ## Introduktion
@@ -92,12 +86,3 @@ Aspose.Cells stöder trådade kommentarer och vanliga kommentarer i Excel.
 Ja, Aspose.Cells är kompatibel med alla versioner av Excel, inklusive äldre format som XLS och nyare XLSX.
 ### Stöder biblioteket multitrådning?
 Aspose.Cells är till stor del utformat för användning med en enda tråd; du kan dock implementera trådning i din applikationslogik om det behövs.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

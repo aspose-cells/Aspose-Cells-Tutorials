@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni címkék hozzáadása intelligens jelölőkkel az Aspose.Cells-ben
 
 ## Bevezetés
@@ -91,11 +85,3 @@ Az Aspose.Cells for .NET programot a Visual Studio NuGet csomagkezelőjével, va
 Igen, az Aspose.Cells for .NET kínál egy [ingyenes próba](https://releases.aspose.com/) amely lehetővé teszi a könyvtár funkcióinak és funkcióinak felmérését a vásárlás előtt.
 ### Hol találok további információt és támogatást az Aspose.Cells for .NET-hez?
 Megtalálhatja a [dokumentáció](https://reference.aspose.com/cells/net/) és [fórumtámogatás](https://forum.aspose.com/c/cells/9) az Aspose.Cells for .NET verzióhoz az Aspose weboldalán. Ezenkívül megvásárolhatja a [egy engedély](https://purchase.aspose.com/buy) vagy [ideiglenes engedélyt kérni](https://purchase.aspose.com/temporary-license/) ha egy kereskedelmi projektben kell használnod a könyvtárat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

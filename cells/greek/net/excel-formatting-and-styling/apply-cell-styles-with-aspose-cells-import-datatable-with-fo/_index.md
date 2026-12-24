@@ -57,10 +57,6 @@ title: Εφαρμόστε στυλ κελιών με το Aspose.Cells – Ει�
 url: /el/net/excel-formatting-and-styling/apply-cell-styles-with-aspose-cells-import-datatable-with-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή Στυλ Κελιών με Aspose.Cells – Εισαγωγή DataTable με Μορφοποίηση
 
 Έχετε αναρωτηθεί ποτέ πώς να **εφαρμόσετε στυλ κελιών** όταν μεταφέρετε ένα `DataTable` σε ένα φύλλο Excel; Δεν είστε μόνοι. Σε πολλά σενάρια αναφοράς χρειάζεστε τα δεδομένα να φαίνονται καλά αμέσως—χωρίς χειροκίνητη μορφοποίηση αργότερα. Τα καλά νέα είναι ότι το Aspose.Cells κάνει εύκολη τη **εισαγωγή με μορφοποίηση**, ώστε οι γραμμές σας να είναι κόκκινες ή μπλε, έντονες ή ό,τι θέλετε.
@@ -278,8 +274,3 @@ for (int i = 1; i <= dataTable.Rows.Count; i++) // start at 1 to skip header
 - [Πώς να Εισάγετε DataTable στο Excel Χρησιμοποιώντας Aspose.Cells για .NET (Βήμα‑Βήμα Οδηγός)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Πώς να Ορίσετε Στυλ Γραμματοσειράς στο Excel Χρησιμοποιώντας Aspose.Cells για .NET (Βήμα‑Βήμα Οδηγός)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [Πώς να Εφαρμόσετε Σκιά Κειμένου στο Excel Χρησιμοποιώντας Aspose.Cells .NET: Βήμα‑Βήμα Οδηγός](/cells/english/net/formatting/apply-text-shadow-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

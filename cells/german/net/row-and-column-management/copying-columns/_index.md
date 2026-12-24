@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopieren Sie Spalten mit Aspose.Cells für .NET
 
 ## Einführung
@@ -86,11 +80,3 @@ Nein, Aspose.Cells arbeitet unabhängig von Excel, Sie müssen Excel also nicht 
 Ja, durch das Laden separater Arbeitsmappen können Sie Daten problemlos vom Arbeitsblatt einer Arbeitsmappe in ein anderes kopieren.
 ### Wie erhalte ich Unterstützung, wenn Probleme auftreten?  
 Besuchen Sie die [Aspose.Cells Support-Forum](https://forum.aspose.com/c/cells/9) für Hilfe und Anleitung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

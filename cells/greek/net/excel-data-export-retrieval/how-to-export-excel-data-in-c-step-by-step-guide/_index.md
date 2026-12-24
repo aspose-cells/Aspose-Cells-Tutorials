@@ -26,10 +26,6 @@ title: Πώς να εξάγετε δεδομένα Excel σε C# – Οδηγό�
 url: /el/net/excel-data-export-retrieval/how-to-export-excel-data-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Εξάγετε Δεδομένα Excel σε C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ **πώς να εξάγετε excel** δεδομένα χωρίς να χάσετε την αρχική μορφοποίηση; Ίσως έχετε δοκιμάσει μια γρήγορη αντιγραφή‑επικόλληση και να καταλήξατε με ημερομηνίες που φαίνονται σαν “44728” ή χωρίς κεφαλίδες στηλών. Αυτό είναι εκνευριστικό, σωστά; Σε αυτό το tutorial θα δείτε έναν καθαρό, από‑αρχή‑μέχρι‑τέλος τρόπο για να διαβάσετε ένα φύλλο εργασίας Excel, να διατηρήσετε τη μορφή αριθμών, να εξάγετε με ονόματα στηλών, και ακόμη να επιλέξετε μόνο τις γραμμές που χρειάζεστε.
@@ -256,8 +252,3 @@ namespace ExcelExportDemo
 Έτοιμοι για την επόμενη πρόκληση; Δοκιμάστε να εξάγετε απευθείας σε CSV διατηρώντας τη μορφοποίηση αριθμών, ή σπρώξτε το `DataTable` σε ένα Entity Framework Core context για μαζικές εισαγωγές στη βάση δεδομένων. Και τα δύο σενάρια βασίζονται στα ίδια θεμέλια που καλύψαμε εδώ.
 
 Αν βρήκατε αυτόν τον οδηγό χρήσιμο
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover configurações de impressora existentes de planilhas
 
 ## Introdução
@@ -167,11 +161,3 @@ Você pode visitar o [Fórum Aspose](https://forum.aspose.com/c/cells/9) para ap
 
 ### Existe uma licença temporária disponível?  
 Com certeza! Você pode se candidatar a um [licença temporária](https://purchase.aspose.com/temporary-license/) para acessar todos os recursos sem limitações por tempo limitado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

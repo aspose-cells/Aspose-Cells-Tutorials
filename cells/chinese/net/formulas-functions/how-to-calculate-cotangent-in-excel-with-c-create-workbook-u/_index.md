@@ -20,10 +20,6 @@ title: 如何使用 C# 在 Excel 中计算余切 – 创建工作簿、使用 EX
 url: /zh/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 C# 计算余切 – 完整指南
 
 是否曾想过 **如何直接在 C# 生成的 Excel 文件中计算余切**？也许你在构建金融模型、科学报告，或只是想自动化一项枯燥的电子表格任务。好消息是——只需几行代码即可实现，无需手动公式，也不必复制粘贴。
@@ -206,8 +202,3 @@ workbook.Save(outputPath);
 下一步可以尝试将 `COT` 公式中的角度改为引用单元格（`=COT(PI()*A1/180)`），让用户自行输入度数。或者探索 `SIN`、`COS`、`ATAN2` 等其他数学函数——它们在生成的工作簿中同样适用。
 
 祝编码愉快，愿你的电子表格永远无错！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

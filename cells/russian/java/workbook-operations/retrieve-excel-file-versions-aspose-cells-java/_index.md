@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как получить версии файлов Excel с помощью Aspose.Cells для Java: руководство разработчика
 
 ## Введение
@@ -225,11 +218,3 @@ public class ExcelVersionDemo {
    - Да, вы можете использовать `Workbook` с `LoadOptions` объект для указания паролей.
 3. **Какие типичные ошибки возникают при работе с различными версиями Excel?**
    - Помните о различиях в спецификациях форматов файлов в разных версиях, например, при обработке проектов VBA или макросов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

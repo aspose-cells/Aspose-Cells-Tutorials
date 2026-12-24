@@ -52,10 +52,6 @@ title: C# का उपयोग करके Excel फ़ाइल में �
 url: /hi/net/worksheet-management/how-to-create-multiple-sheets-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# का उपयोग करके Excel फ़ाइल में कई शीट्स कैसे बनाएं
 
 यदि आपको C# से Excel वर्कबुक में **कई शीट्स** बनानी हैं, तो यह ट्यूटोरियल आपको एक तैयार‑से‑चलाने वाला समाधान देता है। गाइड के अंत तक आपके पास एक प्रोग्राम होगा जो एक मास्टर शीट जेनरेट करता है, स्मार्ट मार्कर्स के माध्यम से डिटेल शीट्स बनाता है, और परिणाम को **XLSX** फ़ाइल के रूप में सेव करता है—साथ ही **डुप्लिकेट शीट नामों** को सुरक्षित रूप से संभालता है।
@@ -248,8 +244,3 @@ namespace ExcelMultipleSheetsDemo
 - [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Create excel workbook and save it to file in C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

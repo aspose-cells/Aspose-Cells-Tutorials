@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gloei-effect van vorm in Excel lezen
 
 ## Invoering
@@ -91,11 +85,3 @@ Meer gedetailleerde documentatie is te vinden op de [Aspose referentiepagina](ht
 U kunt hulp zoeken op het Aspose-ondersteuningsforum [hier](https://forum.aspose.com/c/cells/9).
 ### Is er een manier om een tijdelijke licentie voor Aspose.Cells te verkrijgen?  
 Ja! U kunt een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

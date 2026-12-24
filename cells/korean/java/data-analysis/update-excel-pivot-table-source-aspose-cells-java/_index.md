@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel 피벗 테이블 소스를 업데이트하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -201,11 +194,3 @@ Aspose.Cells를 사용하여 피벗 테이블 소스 데이터를 변경하는 �
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이러한 리소스와 종합 가이드를 통해 이제 Java에서 Aspose.Cells를 사용하여 피벗 테이블 소스 데이터 변경 사항을 효과적으로 처리할 수 있게 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

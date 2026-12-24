@@ -25,10 +25,6 @@ title: Comment enregistrer un classeur en C# – Guide complet d’automatisatio
 url: /fr/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un classeur en C# – Guide complet d'automatisation Excel
 
 Vous vous êtes déjà demandé **how to save workbook** en C# après avoir traité des données ? Vous n'êtes pas seul. La plupart des développeurs se heurtent à un mur lorsque le rapport semble parfait à l'écran mais refuse de s'écrire sur le disque. Dans ce tutoriel, nous parcourrons un exemple complet qui non seulement vous montre **how to save workbook**, mais couvre également **how to load Excel**, **how to create sheet**, **how to reuse sheet**, et **how to generate report**—le tout avec Aspose.Cells.
@@ -191,8 +187,3 @@ Nous venons de couvrir **how to save workbook** en C# du début à la fin, en d�
 Prêt pour le prochain défi ? Essayez d’ajouter un graphique visualisant les quantités de commande, ou changez le format de sortie en CSV pour le traitement en aval. Les mêmes principes—chargement, traitement et sauvegarde—s’appliquent toujours, vous vous retrouverez donc à réutiliser ce modèle dans de nombreuses tâches de reporting.
 
 Si vous rencontrez un problème ou avez des idées d’extensions, n’hésitez pas à laisser un commentaire. Bon codage, et profitez de l’expérience fluide de pouvoir enfin **save workbook** exactement comme vous le souhaitez !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تشفير الملفات في .NET
 
 ## مقدمة
@@ -90,11 +84,3 @@ Aspose.Cells هي مكتبة .NET قوية تستخدم لإدارة ومعال�
 يمكن الوصول إلى الدعم من خلال منتدى Aspose على [دعم Aspose](https://forum.aspose.com/c/cells/9).
 ### كيف يمكنني شراء Aspose.Cells؟
 يمكنك شراء ترخيص من [صفحة الشراء](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

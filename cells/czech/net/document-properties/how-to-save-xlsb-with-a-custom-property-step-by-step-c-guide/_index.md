@@ -23,10 +23,6 @@ title: Jak uložit soubor XLSB s vlastní vlastností – krok za krokem v C#
 url: /cs/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit XLSB s vlastním vlastností – kompletní C# tutoriál
 
 Už jste se někdy zamysleli **jak uložit XLSB**, poté co jste k listu připojili nějaká metadata? Možná vytváříte finanční dashboard a potřebujete označit každý list jeho oddělením, nebo prostě chcete vložit další informace, které nejsou součástí buněčných dat. Stručně řečeno, potřebujete **otevřít soubor XLSB**, **vytvořit vlastní vlastnost** a pak **uložit sešit** bez poškození binárního formátu.
@@ -238,11 +234,4 @@ Jste připraveni na další výzvu? Zkuste vypsat všechny existující vlastní
 
 Pokud se vám tento tutoriál hodil, dejte mu palec nahoru, sdílejte ho s kolegy nebo zanechte komentář níže s vaším vlastním použitím. Šťastné programování a ať jsou vaše tabulky vždy dobře anotované!  
 
-
-
 ![Diagram ukazující tok otevření XLSB souboru, přidání vlastní vlastnosti a uložení sešitu – jak uložit xlsb](https://example.com/images/save-xlsb-flow.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'yı Kullanarak Excel'de Özel TOPLA Fonksiyonu: Hesaplamalarınızı Geliştirin
 
 ## giriiş
@@ -139,11 +132,3 @@ Aspose.Cells'in özelliklerini daha fazla keşfetmek için, diğer işlevlerle d
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bugün Aspose.Cells for Java'yı denemeye başlayın ve veri işleme görevlerinizde yeni potansiyellerin kilidini açın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

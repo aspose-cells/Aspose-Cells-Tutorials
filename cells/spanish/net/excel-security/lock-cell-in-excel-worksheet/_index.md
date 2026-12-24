@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bloquear celda en una hoja de cálculo de Excel
 
 ## Introducción
@@ -121,11 +115,3 @@ Si olvida la contraseña, no podrá desproteger la hoja de trabajo, por lo que e
 
 ### ¿Aspose.Cells es de uso gratuito?
 Aspose.Cells ofrece una prueba gratuita. Sin embargo, para un uso continuo, es necesario adquirir una licencia. Visite [Página de compra de Aspose](https://purchase.aspose.com/buy) Para más detalles.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

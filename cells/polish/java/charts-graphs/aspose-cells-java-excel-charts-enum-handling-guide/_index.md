@@ -12,12 +12,6 @@ url: /pl/java/charts-graphs/aspose-cells-java-excel-charts-enum-handling-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyświetlanie wersji Aspose Cells i obsługa enumów wykresów w Javie
 
 ## Wprowadzenie
@@ -246,11 +240,3 @@ O: Tak — wyodrębnij wartości serii za pomocą `chart.getNSeries().get(i).get
 **Ostatnia aktualizacja:** 2026-04-11  
 **Testowano z:** Aspose.Cells 25.3 dla Javy  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

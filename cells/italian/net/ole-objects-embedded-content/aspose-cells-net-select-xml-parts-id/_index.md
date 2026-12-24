@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells .NET: selezionare parti XML personalizzate in base all'ID
 
 ## Introduzione
@@ -200,11 +193,3 @@ Per ulteriori informazioni e supporto, prendi in considerazione queste risorse:
 - **Forum di supporto**: Unisciti alla conversazione su [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Intraprendi il tuo viaggio per padroneggiare Aspose.Cells per .NET e scopri nuove possibilità nella gestione dei dati di Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

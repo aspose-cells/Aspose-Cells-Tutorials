@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení čísla první stránky v Excelu
 
 ## Zavedení
@@ -125,11 +119,3 @@ S jakýmikoli dotazy týkajícími se podpory můžete navštívit [Fórum Aspos
 
 ### Mohu používat Aspose.Cells v cloudovém prostředí?
 Ano, Aspose.Cells lze integrovat do jakékoli .NET aplikace, včetně cloudových nastavení, pokud je podporováno .NET runtime.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

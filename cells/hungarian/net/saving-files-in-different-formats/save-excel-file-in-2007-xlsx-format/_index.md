@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel fájl mentése 2007 xlsx formátumban
 
 ## Bevezetés
@@ -67,11 +61,3 @@ Az Aspose.Cells dokumentációjában találhat példákat és részletes inform�
 Igen, az Aspose.Cells bármilyen .NET-kompatibilis környezetben használható, nem csak a Visual Studioban.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Közösségi támogatást igénybe vehet a következőn keresztül: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

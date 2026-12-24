@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zugriff auf Excel-Formen und -Beschriftungen
 
 ## Einführung
@@ -36,11 +30,3 @@ Der Mechanismus ist unkompliziert. Mit den richtigen Code-Snippets lernen Sie, d
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET auf OLE-Objektbeschriftungen in Excel zugreifen und diese ändern. Einfache Anleitung mit Codebeispielen.
 ### [Bestimmen Sie, ob die Form in Excel Smart Art ist](./determine-smart-art-shape-excel/)
 Erfahren Sie mit dieser Schritt-für-Schritt-Anleitung, wie Sie mit Aspose.Cells für .NET ganz einfach prüfen, ob eine Form in Excel Smart Art ist. Perfekt für die Automatisierung von Excel-Aufgaben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

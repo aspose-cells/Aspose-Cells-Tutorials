@@ -20,10 +20,6 @@ title: 创建 Excel 工作簿 – 添加自定义属性并保存为 XLSB
 url: /zh/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Excel 工作簿 – 添加自定义属性并保存为 XLSB
 
 是否曾需要以编程方式 **创建 Excel 工作簿**，同时保留一些元数据？也许你正在构建一个报告引擎，需要为每个文件标记报告 ID、作者姓名或版本号。在这种情况下，学习如何在 **设置工作表名称** 的同时 **添加自定义属性**，并最终 **保存为 XLSB**，可以为你省去大量手动后处理的工作。
@@ -236,8 +232,3 @@ namespace ExcelDemo
 ---  
 
 ![Create Excel workbook screenshot](image.png){alt="带有自定义属性的创建 Excel 工作簿"}  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

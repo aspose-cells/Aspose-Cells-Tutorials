@@ -42,10 +42,6 @@ title: Comment insérer des caractères spéciaux dans Excel – Guide étape pa
 url: /fr/net/conversion-and-rendering/how-to-insert-special-characters-in-excel-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment insérer des caractères spéciaux dans Excel – Tutoriel complet C#
 
 Vous vous êtes déjà demandé **comment insérer des caractères spéciaux dans Excel** sans copier‑coller depuis une page web ? Vous n'êtes pas le seul. Dans de nombreux scénarios de reporting, vous avez besoin d'une note de musique, d'un symbole de marque déposée, ou même d'un sélecteur de variante directement dans une cellule, puis vous pourriez vouloir partager cette feuille sous forme de graphique vectoriel.  
@@ -263,8 +259,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment créer et enregistrer un classeur Excel au format SVG avec Aspose.Cells pour Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Comment exporter des graphiques Excel au format SVG avec Aspose.Cells Java pour les graphiques vectoriels évolutifs](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Comment convertir des graphiques Excel en SVG avec Aspose.Cells en Java](/cells/english/java/charts-graphs/convert-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

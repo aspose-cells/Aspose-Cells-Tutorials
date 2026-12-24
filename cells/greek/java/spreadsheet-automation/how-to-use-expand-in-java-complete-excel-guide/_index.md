@@ -48,10 +48,6 @@ title: Πώς να χρησιμοποιήσετε το Expand στη Java – Π
 url: /el/java/spreadsheet-automation/how-to-use-expand-in-java-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε το Expand στη Java – Πλήρης Οδηγός Excel
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε το expand** όταν αυτοματοποιείτε το Excel με Java; Δεν είστε ο μόνος—οι προγραμματιστές ρωτούν συνεχώς πώς να επεκτείνουν έναν πίνακα σε σειρές χωρίς να γράφουν ατέλειωτους βρόχους. Τα καλά νέα είναι ότι μπορείτε να το κάνετε με έναν μόνο τύπο, και ο κώδικας Java για να εισάγετε αυτόν τον τύπο σε ένα βιβλίο εργασίας είναι εκπληκτικά σύντομος.
@@ -267,8 +263,3 @@ public class ExpandDemoFull {
 - [Πώς να Εισάγετε Γραμμές σε Βιβλία Εργασίας Excel Χρησιμοποιώντας Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [Πώς να Διαγράψετε Γραμμές σε Excel Χρησιμοποιώντας Aspose.Cells for Java | Οδηγός & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Πώς να Αποθηκεύσετε Αρχεία Excel σε Διάφορες Μορφές Χρησιμοποιώντας Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

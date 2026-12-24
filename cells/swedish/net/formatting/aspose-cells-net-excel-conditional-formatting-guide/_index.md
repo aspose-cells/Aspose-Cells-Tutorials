@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Aspose.Cells .NET för Excel villkorsstyrd formatering
 
 ## Introduktion
@@ -180,12 +173,3 @@ Grattis! Du har lärt dig hur du använder Aspose.Cells för .NET för att lägg
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Börja använda Aspose.Cells idag för att effektivisera dina processer för datahantering i Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

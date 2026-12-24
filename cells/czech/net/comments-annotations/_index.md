@@ -5,13 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Komentáře a anotace v Excelu v Aspose.Cells pro .NET
 
 Komentáře a anotace jsou zásadní pro spolupráci na dokumentech aplikace Excel, poskytují kontext, zpětnou vazbu a vysvětlení v tabulkách. Aspose.Cells pro .NET nabízí komplexní možnosti pro programově přidávat, upravovat a spravovat komentáře, což vývojářům umožňuje implementovat funkce pro kontrolu dokumentů a anotace v jejich aplikacích. Tyto tutoriály vás provedou prací s komentáři a vláknovými diskusemi v souborech aplikace Excel.
@@ -19,7 +12,6 @@ Komentáře a anotace jsou zásadní pro spolupráci na dokumentech aplikace Exc
 Naučíte se, jak vytvářet a formátovat komentáře k buňkám s vlastním textem, informacemi o autorovi a nastavením viditelnosti, jak pracovat s moderními vláknovými komentáři pro diskuse s více osobami, jak upravovat existující komentáře pro aktualizaci zpětné vazby a extrahovat informace z komentářů pro sledování recenzí. Tyto funkce anotací umožňují aplikacím implementovat pracovní postupy pro kontrolu dokumentů, sledovat změny, poskytovat kontextovou nápovědu a usnadňovat týmovou spolupráci v souborech Excel.
 
 Ať už vytváříte systémy pro spolupráci na dokumentech, implementujete procesy kontroly nebo přidáváte kontextové pokyny do tabulek, tyto tutoriály poskytují praktické příklady pro efektivní správu komentářů a anotací v Excelu ve vašich aplikacích .NET bez nutnosti použití Microsoft Excelu.
-
 
 ## Návody na komentáře a anotace
 ### [Přidávání komentářů do tabulek aplikace Excel pomocí Aspose.Cells .NET: Podrobný návod](./aspose-cells-net-add-comments-excel-tables)
@@ -54,13 +46,3 @@ Naučte se, jak efektivně číst vláknové komentáře z excelových souborů 
 
 ### [Odstranění komentářů s vlákny ze souborů aplikace Excel pomocí Aspose.Cells pro .NET](./remove-threaded-comments-aspose-cells-net)
 Naučte se, jak efektivně odstraňovat komentáře ve vláknech z excelových sešitů pomocí Aspose.Cells pro .NET. Tato příručka obsahuje tipy pro nastavení, implementaci a výkon.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

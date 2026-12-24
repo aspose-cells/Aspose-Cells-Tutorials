@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az összes oszlop szélességének beállítása az Aspose.Cells for .NET segítségével
 
 ## Bevezetés
@@ -89,11 +83,3 @@ Igen! Az Aspose.Cells több Excel fájlformátumot is támogat, beleértve az .x
 Természetesen! Az ingyenes próbaverziót itt tekintheti meg: [ezt a linket](https://releases.aspose.com/).
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Támogatásért fordulhatsz a következőhöz: [Aspose fórum](https://forum.aspose.com/c/cells/9), ahol egy segítőkész közösség és csapat készen áll a segítségnyújtásra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 인쇄 옵션 설정
 
 ## 소개
@@ -164,11 +158,3 @@ Aspose.Cells는 Excel 파일을 조작하고 관리할 수 있는 강력한 .NET
 
 ### Aspose.Cells는 대용량 Excel 파일에 적합합니까?  
 물론입니다! Aspose.Cells는 대용량 Excel 파일을 효율적으로 처리하도록 설계되었습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

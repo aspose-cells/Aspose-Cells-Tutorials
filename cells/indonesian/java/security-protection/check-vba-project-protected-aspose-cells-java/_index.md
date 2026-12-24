@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memeriksa apakah Proyek VBA Dilindungi di Excel Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -150,11 +143,3 @@ A5: Pantau penggunaan sumber daya secara ketat dan optimalkan kode Anda untuk me
 - **Ingyenes próbaverzió**:Coba fitur dengan uji coba gratis yang tersedia [itt](https://releases.aspose.com/cells/java/).
 - **Ideiglenes engedély**: Ideiglenes engedély igénylése a következőn keresztül: [ezt a linket](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Butuh bantuan? Hubungi kami melalui [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

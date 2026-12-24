@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatieren Sie Slicer in Aspose.Cells .NET
 
 ## Einführung
@@ -114,11 +108,3 @@ Sie können eine Lizenz erwerben [Hier](https://purchase.aspose.com/buy) oder ei
 Absolut! Slicer ermöglichen es Benutzern, Daten in Ihren Excel-Dateien interaktiv zu filtern und zu untersuchen.
 ### In welchen Formaten kann ich meine Arbeitsmappe speichern?  
 Aspose.Cells unterstützt verschiedene Formate wie unter anderem XLSX, XLS und CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

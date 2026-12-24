@@ -57,10 +57,6 @@ title: Aspose.Cells for Java का उपयोग करके कस्टम
 url: /hi/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java का उपयोग करके कस्टम प्रॉपर्टीज़ के साथ xlsb फ़ाइलें कैसे सहेजें
 
 यदि आपको अतिरिक्त मेटाडेटा को संरक्षित रखते हुए **how to save xlsb** जानना है, तो यह ट्यूटोरियल आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान देता है। आप सीखेंगे कि वर्कबुक कैसे बनाएं, एक कस्टम प्रॉपर्टी जोड़ें, और उस प्रॉपर्टी को इस प्रकार लिखें कि वह XLSB रूपांतरण में बनी रहे।  
@@ -270,8 +266,3 @@ Workbook saved successfully to output/WorkbookWithCustomProp.xlsb
 - [विभिन्न फ़ॉर्मैट में Excel फ़ाइलें सहेजना Aspose.Cells Java का उपयोग करके](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Java में Aspose.Cells का उपयोग करके Excel वर्कबुक सहेजना](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [कस्टम प्रॉपर्टी के साथ XLSB सहेजना – चरण‑दर‑चरण C# गाइड](/cells/english/net/document-properties/how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

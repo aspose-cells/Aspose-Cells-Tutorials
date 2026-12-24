@@ -23,10 +23,6 @@ title: Hoe XLSB opslaan in C# – Stapsgewijze handleiding
 url: /nl/net/saving-files-in-different-formats/how-to-save-xlsb-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe XLSB opslaan in C# – Complete Programmeertutorial
 
 Heb je je ooit afgevraagd **hoe je XLSB kunt opslaan in C#** zonder te worstelen met low‑level bestandsstreams? Je bent niet de enige. In veel bedrijfsapps hebben we een compact binair werkboek nodig, en de snelste manier is om een bibliotheek het zware werk te laten doen.
@@ -159,8 +155,3 @@ We hebben alles behandeld wat je moet weten over **hoe je XLSB opslaat in C#**: 
 Volgende stappen? Probeer meer werkbladen toe te voegen, cellen te vullen met data, of experimenteer met andere eigenschapstypen (datum, getal, Boolean). Je kunt ook **write Excel C#** technieken verkennen voor grafieken, formules, of wachtwoordbeveiliging – allemaal gebouwd op hetzelfde `Workbook`‑object dat we hier hebben gebruikt.
 
 Heb je meer vragen over Excel‑automatisering, of wil je zien hoe je afbeeldingen in een XLSB kunt embedden? Laat een reactie achter, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Ustalaşma: Sürümü Görüntüleme ve Paylaşılan Bir Çalışma Kitabı Oluşturma
 
 Java uygulamalarınızda Excel dosyalarının tüm gücünden yararlanmak mı istiyorsunuz? Kütüphane sürümlerini takip etmekte veya paylaşılan çalışma kitaplarını verimli bir şekilde yönetmekte zorluk mu çekiyorsunuz? Bu eğitim, hem sürümünü görüntülemek hem de paylaşılan bir çalışma kitabı oluşturmak için Aspose.Cells for Java'yı kullanmanızda size rehberlik edecek ve bu güçlü araçtan tam olarak yararlanabilmenizi sağlayacaktır.
@@ -175,11 +168,3 @@ A: Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk des
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 
 Bu kılavuzu takip ederek artık projelerinizde Aspose.Cells for Java'yı verimli bir şekilde entegre edip kullanabilecek donanıma sahipsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Selectievakje toevoegen aan werkblad in Excel
 
 ## Invoering
@@ -109,11 +103,3 @@ Hoewel u de proefversie gratis kunt gebruiken, is een betaalde licentie vereist 
 De volledige documentatie is beschikbaar [hier](https://reference.aspose.com/cells/net/).
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Cells?
 Als u vragen heeft of hulp nodig heeft, kunt u het Aspose-ondersteuningsforum bezoeken [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

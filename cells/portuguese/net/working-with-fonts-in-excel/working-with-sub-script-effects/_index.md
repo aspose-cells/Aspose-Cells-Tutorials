@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trabalhando com efeitos de subscrito no Excel
 
 ## Introdução
@@ -108,11 +102,3 @@ O Aspose.Cells oferece um teste gratuito, mas para uso prolongado, você precisa
 Você pode encontrar assistência e fazer perguntas no [Fórum de suporte Aspose](https://forum.aspose.com/c/cells/9).
 ### Como obtenho uma licença temporária para o Aspose.Cells?
 Você pode solicitar uma licença temporária através do [Página de licença temporária](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

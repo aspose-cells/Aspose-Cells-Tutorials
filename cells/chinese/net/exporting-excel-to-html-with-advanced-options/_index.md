@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用高级选项将 Excel 导出为 HTML
 
 ## 介绍
@@ -58,7 +52,6 @@ HTML 导出过程中，一个经常被忽视的方面是自闭合标签的管理
 ## 设置单页选项卡名称
 
 最后，我们来谈谈那些影响重大的小细节。在 HTML 导出过程中，能够设置单个工作表标签名称，可以让用户更清晰地了解与 HTML 报表的交互。这个小调整可以提高导航的准确性，尤其是在处理包含多个工作表的复杂报表时。毕竟，谁不喜欢井井有条呢？ [了解如何简化标签页](./setting-single-sheet-tab-name/).
-
 
 ## 使用高级选项教程将 Excel 导出为 HTML
 ### [将 Excel 导出为 HTML 时排除未使用的样式](./excluding-unused-styles/)
@@ -133,11 +126,3 @@ HTML 导出过程中，一个经常被忽视的方面是自闭合标签的管理
 ### [在 C# 中将 Excel 转换为 HTML – 完整指南](./convert-excel-to-html-complete-guide-using-aspose-cells/)
 通过本完整指南，了解如何使用 Aspose.Cells for .NET 将 Excel 文件全面转换为 HTML，涵盖所有关键步骤和最佳实践。
 ### [如何在 C# 中将 Excel 转换为完整格式的 HTML](./how-to-convert-excel-to-html-with-full-formatting-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

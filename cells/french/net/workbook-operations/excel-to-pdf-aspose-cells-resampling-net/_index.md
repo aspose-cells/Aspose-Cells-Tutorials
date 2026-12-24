@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir des fichiers Excel en PDF avec rééchantillonnage d'image à l'aide d'Aspose.Cells pour .NET
 
 ## Introduction
@@ -150,12 +143,3 @@ En suivant ce tutoriel, vous avez appris à convertir des fichiers Excel en PDF 
 - **Forum d'assistance :** [Assistance communautaire Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Grâce à ce guide, vous serez parfaitement équipé pour convertir des fichiers Excel en PDF avec Aspose.Cells pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

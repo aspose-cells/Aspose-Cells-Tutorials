@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az alakzat Smart Art-jának meghatározása Excelben
 
 ## Bevezetés
@@ -96,11 +90,3 @@ Bár elérhető próbaverzió, az Aspose.Cells egy fizetős könyvtár. A teljes
 Segítségért fordulhatsz a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
 ### Hol találok további dokumentációt az Aspose.Cells-hez?
 Átfogó dokumentáció áll rendelkezésre [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

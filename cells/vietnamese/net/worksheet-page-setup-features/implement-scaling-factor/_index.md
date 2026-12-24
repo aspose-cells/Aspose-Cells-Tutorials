@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Triển khai Hệ số tỷ lệ trong Bảng tính
 
 ## Giới thiệu
@@ -29,7 +23,6 @@ Trước khi bắt đầu, hãy đảm bảo bạn đã đáp ứng các yêu c�
 - Giấy phép: Để có đầy đủ khả năng, hãy lấy một [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/) hoặc xem xét việc mua một [giấy phép đầy đủ](https://purchase.aspose.com/buy).
 
 Đảm bảo bạn đã cài đặt Aspose.Cells cho .NET. Khi mọi thứ đã sẵn sàng, hãy nhập các không gian tên cần thiết.
-
 
 ## Nhập gói
 
@@ -52,9 +45,7 @@ Mỗi dự án cần có một nơi để lưu trữ tệp đã tạo. Bắt đ�
 string dataDir = "Your Document Directory";
 ```
 
-
 Dòng này khởi tạo đường dẫn đến thư mục nơi tệp đầu ra sẽ được lưu. Thay thế `"Your Document Directory"` với đường dẫn thực tế mà bạn muốn tệp Excel chuyển đến. Đơn giản phải không? Hãy chuyển sang bước tiếp theo.
-
 
 ## Bước 2: Khởi tạo đối tượng Workbook
 
@@ -65,9 +56,7 @@ Dòng này khởi tạo đường dẫn đến thư mục nơi tệp đầu ra s
 Workbook workbook = new Workbook();
 ```
 
-
 Ở đây, chúng ta đang khởi tạo một cái mới `Workbook` đối tượng. Hãy nghĩ về một sổ làm việc như một tệp Excel toàn bộ có thể chứa nhiều trang tính. Hiện tại, nó trống nhưng đã sẵn sàng để chúng ta thực hiện sửa đổi.
-
 
 ## Bước 3: Truy cập vào trang tính đầu tiên
 
@@ -78,9 +67,7 @@ Sau khi bạn thiết lập sổ làm việc, hãy truy cập vào trang tính �
 Worksheet worksheet = workbook.Worksheets[0];
 ```
 
-
 `Worksheets[0]` được sử dụng ở đây để lấy trang tính đầu tiên. Nếu bạn đã quen làm việc với Excel, hãy nghĩ về điều này như việc chỉ cần chọn trang tính đầu tiên trong sổ làm việc của bạn. Chúng tôi giữ mọi thứ đơn giản bằng cách làm việc với trang tính đầu tiên.
-
 
 ## Bước 4: Thiết lập Hệ số tỷ lệ cho Bảng tính
 
@@ -91,9 +78,7 @@ Bây giờ đến phần cốt lõi của hướng dẫn: thiết lập hệ s�
 worksheet.PageSetup.Zoom = 100;
 ```
 
-
 Trong dòng này, chúng tôi áp dụng hệ số tỷ lệ 100%, nghĩa là bảng tính sẽ hiển thị ở kích thước thực tế. Bạn có thể thay đổi giá trị này để phù hợp với nhu cầu của mình, chẳng hạn như đặt thành 50 để xem nhỏ hơn hoặc 150 để phóng to. Điều này đặc biệt tiện dụng để sắp xếp dữ liệu trên một trang hoặc điều chỉnh cho các thiết bị khác nhau.
-
 
 ## Bước 5: Lưu sổ làm việc với Hệ số tỷ lệ được áp dụng
 
@@ -104,9 +89,7 @@ Cuối cùng, đã đến lúc lưu sổ làm việc. Khi đã lưu, bảng tín
 workbook.Save(dataDir + "ScalingFactor_out.xls");
 ```
 
-
 Ở đây, chúng ta đang lưu sổ làm việc với tên tệp `ScalingFactor_out.xls`. Tệp này sẽ chứa bảng tính của bạn với hệ số tỷ lệ được áp dụng. Hãy đảm bảo đường dẫn đã chỉ định của bạn (trong `dataDir`) là chính xác, do đó bạn sẽ không gặp bất kỳ vấn đề nào khi tìm tệp.
-
 
 ## Phần kết luận
 
@@ -128,11 +111,3 @@ Không, việc thiết lập hệ số tỷ lệ chỉ thay đổi kích thướ
 
 ### Tôi có cần giấy phép để sử dụng Aspose.Cells cho tính năng tỷ lệ kích thước của .NET không?  
 Bạn có thể thử nó với một [dùng thử miễn phí](https://releases.aspose.com/), nhưng để có đầy đủ chức năng, một [tạm thời](https://purchase.aspose.com/temporary-license/) hoặc khuyến khích sử dụng bản quyền trả phí.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

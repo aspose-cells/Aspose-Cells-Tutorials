@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 优化 Excel 渲染
 
 ## 介绍
@@ -220,12 +213,3 @@ public class RenderToImage {
 - 免费试用： [免费试用链接](https://releases.aspose.com/cells/java/)
 - 临时执照： [临时许可证页面](https://purchase.aspose.com/temporary-license/)
 - 支持： [Aspose.Cells 论坛](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

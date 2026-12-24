@@ -25,10 +25,6 @@ title: Applica colori alternati alle righe in C# – Guida passo passo
 url: /it/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicare colori di riga alternati in C# – Tutorial completo
 
 Hai mai dovuto **applicare colori di riga alternati** a un foglio di lavoro basato su dati ma non sapevi da dove cominciare? Non sei l’unico — la maggior parte degli sviluppatori si imbatte in questo ostacolo al primo tentativo di rendere le tabelle più amichevoli. La buona notizia? In poche righe di C# puoi **impostare il colore di sfondo della riga**, aggiungere un **leggero sfondo giallo**, e ottenere una griglia rifinita che migliora immediatamente la leggibilità.
@@ -246,8 +242,3 @@ R: Sì. Se la tua libreria supporta regole condizionali, puoi tradurre la stessa
 
 **D: E se devo **colorare le righe alternatamente** in una tabella PDF invece che in un foglio Excel?**  
 R: La maggior parte dei generatori di tabelle PDF (ad es. iTextSharp, PdfSharp) ti permette di impostare un `BackgroundColor` per riga. Si applica lo stesso calcolo modulo—
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

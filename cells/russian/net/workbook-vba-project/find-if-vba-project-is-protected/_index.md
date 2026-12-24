@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Узнайте, защищен ли проект VBA с помощью Aspose.Cells
 
 ## Введение
@@ -81,11 +75,3 @@ Aspose.Cells — это мощная библиотека .NET, предназн
 Aspose.Cells предлагает бесплатную пробную версию, но для долгосрочного использования необходимо приобрести лицензию. Вы можете ознакомиться с [варианты ценообразования здесь](https://purchase.aspose.com/buy).
 ### Где я могу найти дополнительную поддержку?  
 Вы можете обратиться в сообщество поддержки Aspose.Cells [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

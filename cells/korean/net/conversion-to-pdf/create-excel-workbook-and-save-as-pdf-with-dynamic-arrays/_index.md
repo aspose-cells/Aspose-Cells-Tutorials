@@ -34,10 +34,6 @@ title: 동적 배열을 사용하여 Excel 워크북을 만들고 PDF로 저장
 url: /ko/net/conversion-to-pdf/create-excel-workbook-and-save-as-pdf-with-dynamic-arrays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 동적 배열을 사용하여 Excel 워크북을 만들고 PDF로 저장하기
 
 프로그래밍 방식으로 **Excel 워크북을 생성**하고 **워크북을 PDF로 저장**해야 하는 경우, 이 가이드는 C#에서 완전한 엔드‑투‑엔드 솔루션을 보여줍니다. 또한 VBA 없이 배열을 생성하는 최신 방법인 **EXPAND 함수**를 사용하여 **동적 배열 결과를 스필**하는 방법도 확인할 수 있습니다.  
@@ -206,17 +202,10 @@ PDF 버전은 워크시트 상태가 스마트 마커 처리 전에 저장되었
 
 **Summary** – 이 튜토리얼에서는 **Excel 워크북을 생성**, **EXPAND 함수를 사용해 동적 배열을 스필**, **중첩 데이터 소스를 활용하는 스마트 마커**를 삽입하고, 마지막으로 **고급 글꼴 기능을 보존하면서 워크북을 PDF로 저장**하는 전체 과정을 보여주었습니다. 완전한 실행 가능한 예제는 어떤 C# 프로젝트에도 복사해 넣어 사용할 수 있으며, 필요에 따라 자체 데이터 구조에 맞게 조정하면 됩니다. 즐거운 코딩 되세요!
 
-
 ## What Should You Learn Next?
-
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 관련 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

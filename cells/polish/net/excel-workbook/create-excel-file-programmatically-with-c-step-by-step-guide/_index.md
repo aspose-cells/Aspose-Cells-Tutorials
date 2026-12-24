@@ -22,10 +22,6 @@ title: Tworzenie pliku Excel programowo w C# – Przewodnik krok po kroku
 url: /pl/net/excel-workbook/create-excel-file-programmatically-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel File Programmatically with C# – Full Tutorial
 
 Czy kiedykolwiek potrzebowałeś **create Excel file programmatically**, ale nie wiedziałeś od czego zacząć? Nie jesteś sam. Niezależnie od tego, czy budujesz silnik raportowania, eksportujesz dane z interfejsu web API, czy po prostu automatyzujesz codzienny arkusz kalkulacyjny, opanowanie tego zadania może zaoszczędzić Ci godziny ręcznej pracy.
@@ -211,8 +207,3 @@ Teraz wiesz, jak **create Excel file programmatically** w C#, jak **add text exc
 Śmiało eksperymentuj — zamień ciąg znaków, zmień adres komórki lub wypróbuj inny format zapisu (CSV, PDF, itp.). Podstawowy wzorzec pozostaje taki sam, a z Aspose.Cells masz potężny zestaw narzędzi pod ręką.
 
 Miłego kodowania i niech Twoje arkusze zawsze pozostają uporządkowane!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

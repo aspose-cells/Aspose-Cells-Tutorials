@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menerapkan Font Kustom di Aspose.Cells untuk Java: Memastikan Rendering Buku Kerja yang Konsisten
 
 ## Bevezetés
@@ -200,11 +193,3 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dalam proyek Anda. Ji
 
 4. **Bagaimana cara memperbarui Aspose.Cells di Maven?**
    - Ubah nomor versi di `pom.xml` file ke rilis terbaru dan menyegarkan dependensi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

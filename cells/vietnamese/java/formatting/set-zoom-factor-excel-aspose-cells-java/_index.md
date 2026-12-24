@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thiết lập hệ số thu phóng của trang tính bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -146,12 +139,3 @@ Các bước tiếp theo có thể bao gồm khám phá các thao tác Excel ph�
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt tay vào cải thiện khả năng xử lý tệp Excel của bạn ngay hôm nay bằng cách tận dụng các tính năng mạnh mẽ của Aspose.Cells for Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

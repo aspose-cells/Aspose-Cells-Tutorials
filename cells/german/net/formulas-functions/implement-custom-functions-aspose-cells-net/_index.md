@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie benutzerdefinierte Funktionen in Aspose.Cells für .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -192,11 +185,3 @@ A: Benutzerdefinierte Funktionen, die mit Aspose.Cells erstellt werden, sind spe
 
 **F: Was ist, wenn meine benutzerdefinierte Funktion auf externe Datenquellen zugreifen muss?**
 A: Stellen Sie sicher, dass Ihre Logik potenzielle Latenzen und Fehlerbehandlungen beim Zugriff auf diese Quellen berücksichtigt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

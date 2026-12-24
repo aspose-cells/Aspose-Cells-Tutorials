@@ -7,12 +7,6 @@
 "weight": 150
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta le opzioni di stampa di Excel
 
 ## Introduzione
@@ -164,11 +158,3 @@ Visita il forum Aspose per supporto [Qui](https://forum.aspose.com/c/cells/9).
 
 ### Aspose.Cells è adatto per file Excel di grandi dimensioni?  
 Assolutamente! Aspose.Cells è progettato per gestire in modo efficiente file Excel di grandi dimensioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

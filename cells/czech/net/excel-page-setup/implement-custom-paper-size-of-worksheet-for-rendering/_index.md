@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementace vlastní velikosti papíru pracovního listu pro vykreslování
 
 ## Zavedení
@@ -145,11 +139,3 @@ Můžete se s námi spojit prostřednictvím fóra podpory Aspose. [zde](https:/
 
 ### Mohu si pomocí Aspose.Cells přizpůsobit další aspekty listu?
 Rozhodně! Aspose.Cells nabízí robustní sadu funkcí pro úpravu pracovních listů, včetně stylů, vzorců a mnoha dalších.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

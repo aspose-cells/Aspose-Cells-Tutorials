@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel でグラフを作成する方法: 開発者ガイド
 
 ## 導入
@@ -236,11 +229,3 @@ Aspose.Cells for .NET を使用して Excel でグラフを作成、設定、保
    - はい、縦棒グラフ、折れ線グラフ、円グラフなど、さまざまな種類のグラフをサポートしています。
 4. **Aspose.Cells ではどのようなプログラミング言語を使用できますか?**
    - 主に C# と VB.NET をサポートしていますが、Java、Python、その他の言語用の API も提供しています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

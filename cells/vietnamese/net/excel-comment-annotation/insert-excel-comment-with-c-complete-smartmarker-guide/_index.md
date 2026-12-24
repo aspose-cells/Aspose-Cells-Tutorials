@@ -49,10 +49,6 @@ title: Chèn bình luận Excel bằng C# – Hướng dẫn SmartMarker hoàn c
 url: /vi/net/excel-comment-annotation/insert-excel-comment-with-c-complete-smartmarker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn bình luận Excel bằng C# – Hướng dẫn SmartMarker hoàn chỉnh
 
 Bạn đã bao giờ tự hỏi làm thế nào để **insert excel comment** mà không cần mở tệp thủ công chưa? Bạn không phải là người duy nhất; nhiều nhà phát triển gặp khó khăn khi cần tự động thêm ghi chú vào bảng tính. Tin tốt là gì? Với Aspose.Cells SmartMarker, bạn có thể **add comment to excel** chỉ với vài dòng mã.
@@ -262,8 +258,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Thêm hình ảnh vào bình luận Excel với Aspose.Cells cho Java: Hướng dẫn đầy đủ](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Thêm hình ảnh bình luận Excel Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Thêm hình ảnh bình luận Excel Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

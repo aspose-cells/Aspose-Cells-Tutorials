@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 통합 문서를 여러 형식으로 저장: 포괄적인 가이드
 ## 소개
 Excel 통합 문서를 PDF, HTML 또는 이전 버전의 Excel 형식으로 변환하는 데 어려움을 겪고 계신가요? 오늘날처럼 상호 연결된 시스템에서는 효율적인 워크플로를 위해 원활한 파일 변환이 필수적입니다. 이 포괄적인 가이드에서는 이러한 작업을 손쉽게 처리할 수 있도록 설계된 강력한 라이브러리인 Aspose.Cells for .NET의 사용법을 보여줍니다.
@@ -180,11 +173,3 @@ Aspose.Cells를 사용하는 동안 성능을 최적화하려면:
 - **다운로드:** [Aspose.Cells 출시](https://releases.aspose.com/cells/net/)
 - **구입:** [Aspose.Cells 구매](https://purchase.aspose.com/buy)
 - **무료 체험:** [Aspose.Cells 무료 체험판을 받아보세요](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

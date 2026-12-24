@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrement de fichiers dans différents formats
 
 ## Introduction
@@ -66,11 +60,3 @@ Apprenez à enregistrer facilement des fichiers XLS avec Aspose.Cells pour .NET.
 Découvrez comment enregistrer des fichiers XLSX avec Aspose.Cells pour .NET grâce à ce guide étape par étape. Simplifiez la gestion de vos fichiers Excel en toute simplicité.
 ### [Comment réaliser un tutoriel OPC plat avec Aspose.Cells en C#](./how-to-complete-a-flat-opc-tutorial-with-aspose-cells-in-c/)
 Apprenez à créer un fichier OPC plat avec Aspose.Cells en C# grâce à ce guide détaillé.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

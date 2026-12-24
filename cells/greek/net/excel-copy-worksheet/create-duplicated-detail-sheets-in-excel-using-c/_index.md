@@ -55,10 +55,6 @@ title: Δημιουργία αντιγραμμένων φύλλων λεπτομ
 url: /el/net/excel-copy-worksheet/create-duplicated-detail-sheets-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία διπλών φύλλων λεπτομερειών στο Excel με C#
 
 Αν χρειάζεστε **να δημιουργήσετε διπλά φύλλα λεπτομερειών** σε ένα βιβλίο εργασίας του Excel, αυτός ο οδηγός σας καθοδηγεί βήμα προς βήμα στη διαδικασία. Θα δείτε πώς να **δημιουργήσετε πολλαπλά φύλλα εργασίας** από ένα σύνολο δεδομένων master‑detail και να παράγετε μια επαγγελματική αναφορά Excel απευθείας από πίνακες.
@@ -307,7 +303,6 @@ namespace ExcelDetailSheetsDemo
             processor.Options.KeepTemplate
 ```
 
-
 ## Τι Θα Μάθετε Στη Σειρά;
 
 Οι παρακάτω οδηγοί καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάζονται σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στην υλοποίηση των δικών σας έργων.
@@ -315,8 +310,3 @@ namespace ExcelDetailSheetsDemo
 - [How to Name Sheets Automatically – Generate Multiple Sheets in C#](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
 - [How to Create Worksheets – Step‑by‑Step Guide for Dynamic Excel Generation](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
 - [How to Generate Excel Report in C# – Full Guide Using SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Pivot Table Formatting in .NET using Aspose.Cells
 
 ## Introduction
@@ -166,12 +159,3 @@ Ready to put this into practice? Give it a try and see how it can transform your
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 By leveraging Aspose.Cells, you can take your .NET application's Excel manipulation capabilities to the next level. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

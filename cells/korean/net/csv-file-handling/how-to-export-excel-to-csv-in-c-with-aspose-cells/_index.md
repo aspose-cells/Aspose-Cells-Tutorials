@@ -33,10 +33,6 @@ title: Aspose.Cells를 사용하여 C#에서 Excel을 CSV로 내보내는 방법
 url: /ko/net/csv-file-handling/how-to-export-excel-to-csv-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel을 CSV로 내보내기 – 완전한 프로그래밍 가이드
 
 C#에서 **Excel을 CSV로 내보내기**가 필요하다면, 이 가이드는 바로 실행할 수 있는 솔루션을 보여줍니다. XLSX 워크북을 로드하고, 특정 범위를 선택한 뒤, 결과 CSV 문자열을 디스크에 기록하는 방법을 Aspose.Cells를 사용해 확인할 수 있습니다. 동일한 단계는 “write CSV file C#” 및 “convert XLSX to CSV C#”와 같은 질문에도 답변합니다.
@@ -247,8 +243,3 @@ C#에서 **Excel을 CSV로 내보내기** 위한 완전하고 프로덕션 수�
 - [Blank 행이 있는 Excel을 CSV로 내보내기 (Aspose.Cells for .NET 사용)](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [C#에서 Excel을 CSV로 저장 – Xlsx를 CSV로 내보내는 완전 가이드](/cells/english/net/csv-file-handling/save-excel-as-csv-in-c-complete-guide-to-export-xlsx-to-csv/)
 - [Aspose.Cells .NET 로 Excel을 CSV로 변환하기: 완전 가이드](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

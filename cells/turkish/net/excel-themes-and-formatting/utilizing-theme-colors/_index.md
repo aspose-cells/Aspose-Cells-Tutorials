@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Tema Renklerini Programatik Olarak Kullanma
 
 ## giriiş
@@ -125,11 +119,3 @@ Hayır, Aspose.Cells Excel'den bağımsız olarak çalışır ve Microsoft Excel
 Evet, özel RGB veya HEX renkleri de ayarlayabilirsiniz, ancak tema renklerini kullanmak Excel'in önceden tanımlanmış temalarıyla uyumluluğu garanti eder.
 ### Aspose.Cells'in ücretsiz deneme sürümünü nasıl edinebilirim?
 Ücretsiz deneme sürümünü şuradan alabilirsiniz: [Aspose.Cells ücretsiz deneme sayfası](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

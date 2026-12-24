@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración del formato automático de la tabla dinámica mediante programación en .NET
 
 ## Introducción
@@ -99,11 +93,3 @@ Sí, puede recorrer varios objetos de tabla dinámica dentro de su libro de trab
 Asegúrese de que la tabla dinámica esté referenciada correctamente y que exista el tipo de formato automático; de lo contrario, podría volver a la configuración predeterminada.
 ### ¿Puedo automatizar este proceso con tareas programadas?
 ¡Sí! Al incorporar este código en una tarea programada, puedes automatizar la generación y el formato de informes periódicamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

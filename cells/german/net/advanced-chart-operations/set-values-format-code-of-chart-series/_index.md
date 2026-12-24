@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werteformatcode der Diagrammreihe festlegen
 
 ## Einführung
@@ -157,11 +151,3 @@ Sie können auf die [Aspose.Cells-Dokumentation](https://reference.aspose.com/ce
 
 ### Welche Formate werden beim Speichern von Excel-Dateien unterstützt?
 Aspose.Cells unterstützt eine Vielzahl von Formaten, darunter XLSX, XLS, CSV, PDF und mehr.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

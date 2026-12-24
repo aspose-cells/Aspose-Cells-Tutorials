@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 將 Excel 中的 Office 外掛程式渲染為 PDF
 
 ## 介紹
@@ -80,11 +74,3 @@ Office 外掛程式可讓開發人員建立可與電子表格互動的自訂應�
 檢查是否可以匯入 Aspose.Cells 命名空間而不會出現錯誤。您也可以參考 [文件](https://reference.aspose.com/cells/net/) 了解更多詳情。
 ### 在哪裡可以找到對 Aspose.Cells 的支援？
 您可以從 Aspose 社群和支援論壇獲得幫助 [這裡](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

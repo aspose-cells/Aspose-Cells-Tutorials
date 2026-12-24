@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установка ширины столбца в пикселях с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -85,11 +79,3 @@ Aspose.Cells — это библиотека .NET, которая позволя
 Конечно! Вы можете получить бесплатную пробную версию Aspose.Cells [здесь](https://releases.aspose.com/).
 ### Где я могу найти помощь или поддержку?
 Для получения поддержки посетите форум Aspose. [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

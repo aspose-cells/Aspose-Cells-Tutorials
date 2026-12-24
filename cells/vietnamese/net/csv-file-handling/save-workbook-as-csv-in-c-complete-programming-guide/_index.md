@@ -30,10 +30,6 @@ title: Lưu Workbook dưới dạng CSV trong C# – Hướng dẫn lập trình
 url: /vi/net/csv-file-handling/save-workbook-as-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu Workbook dưới dạng CSV trong C# – Hướng dẫn lập trình toàn diện
 
 Bạn đã bao giờ tự hỏi làm thế nào để **save workbook as CSV** mà không mất độ chính xác số quý giá? Bạn không phải là người duy nhất. Trong nhiều quy trình báo cáo, nhu cầu **export worksheet to CSV** xuất hiện hàng ngày, và các nhà phát triển thường phải vội vã để giữ nguyên các chữ số thập phân.  
@@ -287,7 +283,6 @@ Total,9876.54
 
 ## Kết luận
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
 
 Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật được trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
@@ -295,8 +290,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Save Workbook To Text Csv Format](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

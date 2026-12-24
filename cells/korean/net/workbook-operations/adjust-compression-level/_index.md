@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 통합 문서에서 압축 수준 조정
 
 ## 소개
@@ -104,11 +98,3 @@ Aspose.Cells는 레벨 1(가장 낮은 압축률)부터 레벨 9(가장 높은 �
 네! Aspose.Cells 무료 체험판을 이용해 보세요. [여기](https://releases.aspose.com/).
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?  
 문의사항이나 지원이 필요하시면 Aspose 지원 포럼을 방문하세요. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

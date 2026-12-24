@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام طريقة النسخ برمجيًا في Excel
 
 ## مقدمة
@@ -114,11 +108,3 @@ Aspose.Cells for .NET هي مكتبة تسمح للمطورين بإنشاء م�
 يمكنك طلب المساعدة من خلال منتدى دعم Aspose الموجود [هنا](https://forum.aspose.com/c/cells/9).
 ### أين يمكنني تنزيل مكتبة Aspose.Cells؟
 يمكنك تنزيل المكتبة من صفحة الإصدارات [هنا](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

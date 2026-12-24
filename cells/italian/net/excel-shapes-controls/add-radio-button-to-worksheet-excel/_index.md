@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi pulsante di scelta al foglio di lavoro in Excel
 
 ## Introduzione
@@ -141,11 +135,3 @@ La cella collegata (ad esempio, A1) mostrerà l'indice del pulsante di opzione s
 No, non c'è un limite massimo al numero di pulsanti di opzione che puoi aggiungere. Tuttavia, è bene mantenere l'interfaccia intuitiva.
 ### Posso usare Aspose.Cells con altri linguaggi di programmazione?  
 Sì, Aspose.Cells supporta diversi linguaggi di programmazione, incluso Java. Ma questo tutorial si concentra specificamente su .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

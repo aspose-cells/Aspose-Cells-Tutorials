@@ -55,10 +55,6 @@ title: วิธีสร้างแผ่นงานใน Java โดยใ�
 url: /th/java/templates-reporting/how-to-generate-worksheets-in-java-using-smartmarkerprocesso/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง worksheets ใน Java ด้วย SmartMarkerProcessor
 
 หากคุณต้องการ **how to generate worksheets** ในไฟล์ Excel คำแนะนำนี้จะแสดงวิธีแก้ปัญหาที่สมบูรณ์และพร้อมใช้งาน ตั้งแต่ประโยคแรกสองประโยคคุณจะเข้าใจวิธีสร้าง worksheets และ dynamic excel sheets จากคอลเลกชันของอ็อบเจ็กต์ และคุณจะได้ตัวอย่างโค้ดที่ทำงานซึ่งอัตโนมัติการสร้าง excel ด้วยการเรียกเมธอดเดียว
@@ -245,8 +241,3 @@ placeholder `${department}` จะถูกดึงจากแต่ละอ�
 - [วิธีสร้างชื่อชีทแบบไดนามิกใน Excel ด้วย Java](/cells/english/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/)
 - [วิธีสร้าง Excel จากเทมเพลตและสร้างชีทซ้ำ](/cells/english/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/)
 - [วิธีสร้างรายงานด้วย Excel Smart Markers – คู่มือ Java ฉบับเต็ม](/cells/english/java/templates-reporting/how-to-generate-report-with-excel-smart-markers-full-java-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Microsoft-themakleur toepassen in grafiekreeksen
 
 ## Invoering
@@ -176,11 +170,3 @@ U kunt de Aspose.Cells-documentatie raadplegen [hier](https://reference.aspose.c
 
 ### Is er ondersteuning beschikbaar als ik problemen ondervind?
 Ja! Je kunt het Aspose-forum bezoeken [hier](https://forum.aspose.com/c/cells/9) voor ondersteuning vanuit de community en om hulp te krijgen bij uw vragen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

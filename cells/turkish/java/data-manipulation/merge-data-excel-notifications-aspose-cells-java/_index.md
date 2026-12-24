@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Verileri Bildirimlerle Birleştirmek için Aspose.Cells Java Nasıl Uygulanır
 
 ## giriiş
@@ -221,12 +214,3 @@ public class GetNotificationsWhileMergingData {
 ## Çözüm
 
 Bu kılavuzu takip ederek, gerçek zamanlı bildirimler alırken verileri Excel şablonlarına birleştirmek için Aspose.Cells for Java'yı etkili bir şekilde nasıl kullanacağınızı öğrendiniz. Bu işlevsellik, her adımda denetim gerektiren dinamik içerik güncellemeleri gerektiren senaryolarda paha biçilmezdir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

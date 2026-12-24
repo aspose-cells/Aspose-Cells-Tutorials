@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestione delle affettatrici Excel
 
 ## Introduzione
@@ -51,11 +45,3 @@ Scopri come rimuovere facilmente i filtri dai file Excel utilizzando Aspose.Cell
 Padroneggia l'uso degli slicer di rendering con Aspose.Cells per .NET. Segui la nostra guida dettagliata e crea presentazioni Excel visivamente accattivanti senza sforzo.
 ### [Aggiorna gli slicer in Aspose.Cells .NET](./update-slicers/)
 Scopri come aggiornare i filtri dati in Excel utilizzando Aspose.Cells per .NET con questa guida dettagliata e migliora le tue competenze di analisi dei dati.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение настроек печати Excel с помощью Aspose.Cells Java
 
 ## Введение
@@ -183,11 +176,3 @@ workbook.save(outDir + "HandlingPrintErrors_andPageOrder_out.xls");
    - Проверьте настройки печати, такие как размер страницы, ориентация и поля, чтобы убедиться, что они соответствуют вашим ожиданиям.
 4. **Подходит ли Aspose.Cells для крупномасштабной обработки Excel?**
    - Конечно! Он разработан для эффективной обработки больших наборов данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

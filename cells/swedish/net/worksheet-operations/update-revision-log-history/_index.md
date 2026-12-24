@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uppdatera revisionslogghistorik i delad arbetsbok
 
 ## Introduktion
@@ -95,12 +89,3 @@ Ja! Du kan få en gratis testversion för att testa dess funktioner. Kolla in de
 Om du behöver hjälp, besök [Aspose.Cells-forumet](https://forum.aspose.com/c/cells/9).
 ### Hur köper jag Aspose.Cells?
 Du kan köpa den säkert [här](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

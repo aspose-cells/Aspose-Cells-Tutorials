@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java'da Aspose.Cells Sürümü Nasıl Alınır: Adım Adım Kılavuz
 
 ## giriiş
@@ -148,12 +141,3 @@ Artık bir Java uygulamasında Aspose.Cells kütüphanesinin sürümünü nasıl
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzun faydalı olduğunu umuyoruz. Daha fazla bilgi ve yardım için destek forumları aracılığıyla bize ulaşmaktan veya Aspose'un web sitesinde bulunan diğer belgeleri incelemekten çekinmeyin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

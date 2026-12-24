@@ -46,10 +46,6 @@ title: C#로 Excel 워크북 만들기 – EXPAND 사용 완전 가이드
 url: /ko/net/excel-workbook/create-excel-workbook-with-c-complete-guide-to-using-expand/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 Excel 워크북 만들기 – EXPAND 사용 완전 가이드
 
 Ever wondered how to **create excel workbook** from scratch using C#? In this tutorial we'll show you exactly that, plus **how to use expand** to build a **dynamic array formula**. We'll also cover **write excel file** steps and **add sample data** so you can see the result instantly.  
@@ -197,8 +193,3 @@ Excel에서 파일을 열면 수식이 지정한 대로 스필된 범위를 정�
 - [Excel 자동화: Aspose.Cells for .NET를 사용해 워크북 만들기 및 ListBox 추가](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Aspose.Cells for .NET를 사용해 Excel에서 체크박스 만들기 | 데이터 검증 튜토리얼](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose.Cells .NET를 사용해 Excel에서 워크북 범위 지정된 이름 범위 만들기](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

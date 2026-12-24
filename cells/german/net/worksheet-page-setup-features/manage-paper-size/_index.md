@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Papiergröße des Arbeitsblatts verwalten
 
 ## Einführung
@@ -82,12 +76,3 @@ Einfach ersetzen `.Save(dataDir + "ManagePaperSize_out.xls")` mit `.Save(dataDir
 Ja, Aspose.Cells ermöglicht Ihnen die Anpassung vieler Einstellungen wie Ausrichtung, Skalierung, Ränder und Kopf-/Fußzeilen durch `worksheet.PageSetup`.
 ### Wie erhalte ich eine kostenlose Testversion von Aspose.Cells?
 Sie können eine kostenlose Testversion herunterladen von der [Aspose.Cells-Downloadseite](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

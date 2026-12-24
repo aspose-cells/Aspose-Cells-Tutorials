@@ -52,10 +52,6 @@ title: วิธีฝังฟอนต์ใน PDF ด้วย C# – คู
 url: /th/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังฟอนต์ใน PDF ด้วย C# – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีฝังฟอนต์ใน PDF** เมื่อส่งออกเวิร์กบุ๊ก Excel จาก C# หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอ ปัญหาอักขระหาย, การเปลี่ยนฟอนต์โดยอัตโนมัติที่ไม่คาดคิด, และคำเตือน “ไม่พบฟอนต์” ที่น่ากลัว สามารถทำให้รายงานที่ดูดีกลายเป็นความยุ่งยาก  
@@ -277,8 +273,3 @@ class Program
 - [บันทึกเวิร์กบุ๊ก Excel เป็น PDF พร้อมฟอนต์กำหนดเองโดยใช้ Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [วิธีส่งออกแผนภูมิ Excel เป็น PDF ด้วย Aspose.Cells for .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [บันทึกเวิร์กบุ๊ก Excel PDF ฟอนต์กำหนดเอง Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

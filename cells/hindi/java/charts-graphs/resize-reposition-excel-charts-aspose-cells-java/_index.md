@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java के लिए Aspose.Cells के साथ Excel चार्ट का आकार बदलें और पुनः स्थिति निर्धारित करें
 ## जावा के लिए Aspose.Cells का उपयोग करके Excel चार्ट को कैसे लोड करें, आकार बदलें और पुनः स्थितिबद्ध करें
 ### परिचय
@@ -148,11 +141,3 @@ workbook.save(outDir + "RepositionChart_out.xls");
 - **खरीदना**: लाइसेंस खरीदने के लिए, यहां जाएं [खरीद पृष्ठ](https://purchase.aspose.com/buy).
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: एक निःशुल्क परीक्षण डाउनलोड करके या उनके संबंधित लिंक पर एक अस्थायी लाइसेंस प्राप्त करके Aspose.Cells को आज़माएं।
 जावा के लिए Aspose.Cells के साथ एक्सेल फाइलों में चार्ट हेरफेर में महारत हासिल करने के लिए इन संसाधनों में गोता लगाएँ। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

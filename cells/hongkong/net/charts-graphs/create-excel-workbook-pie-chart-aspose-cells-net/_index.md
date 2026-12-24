@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 建立帶有圓餅圖的 Excel 工作簿
 
 ## 介紹
@@ -234,11 +227,3 @@ workbook.Save(outputDir + "outputHowToCreatePieChart.xlsx");
 - “Aspose.Cells for .NET”
 - “建立 Excel 工作簿”
 - “Excel 圓餅圖”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

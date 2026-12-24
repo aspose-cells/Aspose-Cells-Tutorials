@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So verbessern Sie Ihr Excel-Erlebnis: XML lesen und Ribbons anpassen mit Aspose.Cells .NET
 
 In der heutigen datengetriebenen Welt bedeutet maximale Produktivität oft die Anpassung Ihrer Tools an spezifische Arbeitsabläufe. Hier kommt die automatisierte Anpassung des Excel-Menübands mithilfe von XML-Dateien ins Spiel. Mit Aspose.Cells für .NET können Sie XML-Konfigurationen mühelos lesen und auf Ihre Excel-Arbeitsmappen anwenden. Das verändert Ihre Interaktion mit Tabellenkalkulationen.
@@ -178,11 +171,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie XML-Dateien lesen und Excel-Menü
 - [Support-Foren](https://forum.aspose.com/c/cells/9)
 
 Mit diesem Tutorial sind Sie nun in der Lage, Ihre Excel-Anwendungen mit Aspose.Cells für .NET zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

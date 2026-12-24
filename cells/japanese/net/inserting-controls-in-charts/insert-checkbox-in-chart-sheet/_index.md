@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # チャートシートにチェックボックスを挿入する
 
 ## 導入
@@ -149,11 +143,3 @@ Aspose.Cellsは以下から購入できます。 [購入リンク](https://purch
 
 ### 問題が発生した場合、どうすればサポートを受けることができますか?  
 Asposeは、質問をしたり解決策を見つけたりできるサポートフォーラムを提供しています。 [サポートページ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

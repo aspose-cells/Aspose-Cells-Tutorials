@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ställa in teckensnitt programmatiskt i Excel
 
 ## Introduktion
@@ -114,11 +108,3 @@ Aspose.Cells är en kommersiell produkt, men du kan prova den gratis med en begr
 Ja! Du kan ställa in formateringen för en hel rad eller kolumn baserat på en specifik cells värde med hjälp av villkorsstyrd formatering.
 ### Var kan jag hitta mer information om Aspose.Cells?  
 Du hittar omfattande dokumentation och resurser på [Dokumentationssida för Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 .NET 中的 Excel 工作表管理
 
 有效管理 Excel 工作表可以改變您處理大型資料集或複雜業務流程的方法。本綜合指南將向您展示如何使用 Aspose.Cells for .NET 輕鬆開啟、存取、移動和儲存 Excel 檔案。無論是自動化報告還是整合資料工作流程，掌握這些技能都會簡化您的工作流程。
@@ -151,11 +144,3 @@ wb.Save(OutputDir + "MoveWorksheet_out.xls");
 - [臨時許可證詳情](https://purchase.aspose.com/temporary-license/)
 
 準備好開始了嗎？在您的專案中實施這些技術並體驗自動化 Excel 管理的強大功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

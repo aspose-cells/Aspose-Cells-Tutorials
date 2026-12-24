@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a criação de pastas de trabalho e a implementação de tabelas dinâmicas usando Aspose.Cells para Java
 
 ## Introdução
@@ -176,11 +169,3 @@ Como próximos passos, explore outras funcionalidades do Aspose.Cells, como a cr
 ## Recursos
 - **Documentação:** [Documentação Java do Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Transferências:** Obtenha a versão mais recente do Aspose.Cells para Java no site oficial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

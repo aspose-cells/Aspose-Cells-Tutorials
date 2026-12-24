@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie obiektów listy programu Excel za pomocą Aspose.Cells .NET
 
 Tworzenie dynamicznych i interaktywnych arkuszy kalkulacyjnych programu Excel jest niezbędne do efektywnej analizy danych, raportowania i zadań automatyzacji. Dzięki Aspose.Cells dla .NET możesz programowo dodawać obiekty listy, takie jak tabele z sumami i filtrami, do plików programu Excel. Ten przewodnik krok po kroku pokaże Ci, jak używać Aspose.Cells do tworzenia i manipulowania obiektami listy w programie Excel.
@@ -167,12 +160,3 @@ W tym samouczku dowiedziałeś się, jak tworzyć i konfigurować obiekty listy 
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/cells/net/)
 
 Przeglądaj te zasoby, aby jeszcze bardziej poszerzyć swoje zrozumienie i możliwości Aspose.Cells. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

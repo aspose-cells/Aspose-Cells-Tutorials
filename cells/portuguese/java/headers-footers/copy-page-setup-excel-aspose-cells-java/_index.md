@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Copiar configurações de página entre planilhas no Excel usando Aspose.Cells Java
 
 ## Introdução
@@ -179,11 +172,3 @@ Como próximos passos, considere explorar outros recursos do Aspose.Cells, como 
 - **Teste gratuito:** [Comece com um teste gratuito](https://releases.aspose.com/cells/java/)
 - **Licença temporária:** [Solicitar temporariamente](https://purchase.aspose.com/temporary-license/)
 - **Fórum de suporte:** [Suporte à Comunidade Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

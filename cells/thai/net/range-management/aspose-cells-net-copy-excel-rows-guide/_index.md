@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้การคัดลอกแถว Excel ด้วย Aspose.Cells สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -170,11 +163,3 @@ workbook.Save(outputDir + "/outputCopyingSingleRow.xlsx");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 ด้วยทรัพยากรเหล่านี้และขั้นตอนที่อธิบายไว้ข้างต้น คุณพร้อมที่จะใช้ประโยชน์จาก Aspose.Cells สำหรับ .NET เพื่อปรับปรุงงานการทำงานอัตโนมัติของ Excel ของคุณแล้ว!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

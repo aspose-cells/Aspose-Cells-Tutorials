@@ -7,12 +7,6 @@ weight: 25
 url: /net/worksheet-security/lock-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lock Cells in Worksheet using Aspose.Cells
 
 ## Introduction
@@ -31,7 +25,6 @@ Install-Package Aspose.Cells
 2. Development Environment: This tutorial assumes you are using a .NET development environment (like Visual Studio). Make sure it's set up and ready to run C# code.
 
 3. License Setup (Optional): Although Aspose.Cells can be used with a free trial, you’ll need a license for full functionality. You can get a [temporary license here](https://purchase.aspose.com/temporary-license/) if you want to test the complete feature set.
-
 
 ## Import Packages
 
@@ -116,11 +109,9 @@ This code:
 - Saves the workbook, with the locked cells, to a new file named `output.xlsx` in the specified directory.
 - If you want to overwrite the original file, you can use the original file name instead.
 
-
 ## Conclusion
 
 And that’s it! You’ve successfully locked specific cells in a worksheet using Aspose.Cells for .NET. By following these steps, you can protect important data within your Excel files, ensuring only the cells you choose are editable. Aspose.Cells makes it easy to add this functionality with minimal code, making your documents more secure and professional.
-
 
 ## FAQ's
 
@@ -138,12 +129,3 @@ You can set `IsLocked` to `false` on the cell’s style to unlock it, and then r
 
 ### Is it possible to password-protect the worksheet?
 Yes, Aspose.Cells allows you to add a password when you protect the worksheet, adding an extra layer of security.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

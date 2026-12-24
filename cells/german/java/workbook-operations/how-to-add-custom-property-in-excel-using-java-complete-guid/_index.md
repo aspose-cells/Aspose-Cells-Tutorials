@@ -65,10 +65,6 @@ title: Wie man benutzerdefinierte Eigenschaften in Excel mit Java hinzufügt –
 url: /de/java/workbook-operations/how-to-add-custom-property-in-excel-using-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man benutzerdefinierte Eigenschaften in Excel mit Java hinzufügt – Komplettanleitung
 
 Haben Sie sich jemals gefragt, **wie man benutzerdefinierte Eigenschaften** zu einer Excel‑Arbeitsmappe aus Java hinzufügt? Vielleicht bauen Sie eine Reporting‑Engine und müssen jede Datei mit einer Projektkennung, Versionsnummer oder anderen Metadaten versehen, die Ihr nachgelagerter Prozess später lesen kann. Die gute Nachricht? Es ist ziemlich einfach, sobald Sie die richtige Bibliothek zur Hand haben.
@@ -247,8 +243,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man benutzerdefinierte Excel‑Eigenschaften in PDF exportiert mit Aspose.Cells für Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Benutzerdefinierte Content‑Type‑Eigenschaften zu Excel‑Arbeitsmappen hinzufügen mit Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Effizientes Konvertieren von Excel zu PDF mit benutzerdefinierten Datumsformaten mit Aspose.Cells für Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

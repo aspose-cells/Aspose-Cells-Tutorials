@@ -23,10 +23,6 @@ title: Xuất bảng sang CSV – Hướng dẫn C# toàn diện với định d
 url: /vi/net/csv-file-handling/export-table-to-csv-complete-c-guide-with-custom-number-form/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Bảng ra CSV – Hướng Dẫn C# Đầy Đủ với Định Dạng Số Tùy Chỉnh
 
 Bạn đã bao giờ cần **export table to CSV** nhưng không chắc làm sao để các số vẫn trông gọn gàng? Bạn không phải là người duy nhất. Trong nhiều trường hợp xuất dữ liệu, bạn muốn các số được định dạng đẹp mắt, CSV được ghi vào đĩa, và workbook luôn đồng bộ với bất kỳ công thức nào. Bài hướng dẫn này sẽ chỉ cho bạn **cách export table to CSV**, **cách đặt định dạng số tùy chỉnh**, **cách ghi CSV vào tệp**, và **cách bật tính toán tự động** để mọi thứ luôn cập nhật.
@@ -268,8 +264,3 @@ class Program
 ## Tổng Kết
 
 Chúng ta đã tìm hiểu cách **export table to csv** đồng thời giữ **định dạng số tùy chỉnh**, cách **write csv to file**, và cách **enable automatic calculation** để workbook luôn đồng bộ. Ngoài ra, chúng ta còn demo nhanh việc parse một ngày thời kỳ Nhật Bản.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

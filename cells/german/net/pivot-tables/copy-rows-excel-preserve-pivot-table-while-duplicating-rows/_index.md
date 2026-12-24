@@ -24,10 +24,6 @@ title: Zeilen in Excel kopieren – Pivot‑Tabelle beim Duplizieren von Zeilen 
 url: /de/net/pivot-tables/copy-rows-excel-preserve-pivot-table-while-duplicating-rows/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # copy rows excel – Pivot-Tabelle erhalten beim Duplizieren von Zeilen
 
 Haben Sie jemals **copy rows excel** benötigt, während Sie die Pivot-Tabelle intakt halten? In diesem Tutorial führen wir Sie durch eine vollständige, ausführbare Lösung, die Ihnen zeigt, **how to copy rows**, das **preserve pivot table**‑Verhalten aufrechtzuerhalten und sogar **duplicate rows with pivot** über Arbeitsblätter hinweg mit Aspose.Cells für .NET zu duplizieren.
@@ -196,8 +192,3 @@ Bereit für die nächste Herausforderung? Versuchen Sie, den Code zu erweitern z
 Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar oder kontaktieren Sie mich auf GitHub. Viel Spaß beim Coden und genießen Sie die Zeit, die Sie gespart haben, indem Sie Excel nicht mehr manuell herumziehen!
 
 <img src="copy-rows-excel.png" alt="Diagramm zum Kopieren von Zeilen in Excel" style="max-width:100%; height:auto;" />
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: Simpan Workbook Excel dan Tambahkan Rentang Bernama – Panduan Lengkap C
 url: /id/net/excel-advanced-named-ranges/save-excel-workbook-and-add-named-range-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Workbook Excel dan Tambahkan Named Range – Panduan Lengkap C#
 
 Pernah perlu **menyimpan workbook Excel** setelah menambahkan beberapa nama khusus di sekitar lembar? Anda tidak sendirian. Dalam banyak alat pelaporan atau aplikasi berbasis data kami sering membuat named range, kemudian merujuknya dalam rumus, dan akhirnya menyimpan perubahan kembali ke disk.  
@@ -209,8 +205,3 @@ Tutorial berikut membahas topik terkait yang membangun teknik yang ditunjukkan d
 - [Buat Simpan Workbook Excel Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Buat Simpan Workbook Excel PDF Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

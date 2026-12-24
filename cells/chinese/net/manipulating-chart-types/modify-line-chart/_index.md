@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 修改折线图
 
 ## 介绍
@@ -166,11 +160,3 @@ Console.WriteLine("ModifyLineChart executed successfully.");
 
 ### 如果我在使用 Aspose.Cells 时遇到问题怎么办？
 请务必在 Aspose 支持论坛寻求帮助 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

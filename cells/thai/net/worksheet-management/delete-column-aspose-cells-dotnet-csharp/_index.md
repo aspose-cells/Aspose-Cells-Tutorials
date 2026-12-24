@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการลบคอลัมน์โดยใช้ Aspose.Cells .NET ใน C#
 
 ในการจัดการข้อมูล การอัปเดตและจัดการไฟล์ Excel ด้วยโปรแกรมมักมีความจำเป็น การลบคอลัมน์ออกจากเวิร์กชีตตามข้อกำหนดที่เปลี่ยนแปลงไปหรือรายการที่มีข้อผิดพลาดเป็นงานทั่วไป คู่มือนี้จะช่วยให้คุณลบคอลัมน์ได้อย่างราบรื่นโดยใช้ Aspose.Cells สำหรับ .NET ในแอปพลิเคชัน C# ของคุณ
@@ -173,12 +166,3 @@ namespace Aspose.Cells.Examples.CSharp.RowsColumns.InsertingAndDeleting
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 การใช้ Aspose.Cells สำหรับ .NET ช่วยให้คุณจัดการไฟล์ Excel ในแอปพลิเคชัน C# ของคุณได้อย่างมีประสิทธิภาพและง่ายดายและแม่นยำ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

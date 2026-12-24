@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET onder de knie krijgen: werkmappen laden zonder grafiekgegevens
 
 In de huidige datagedreven wereld is het efficiënt beheren van Excel-werkmappen cruciaal voor bedrijven die hun dataverwerkingsworkflows willen stroomlijnen. Het laden van grote Excel-bestanden kan echter soms resource-intensief en onnodig zijn, vooral wanneer u niet elk element van de werkmap nodig hebt, zoals grafieken. Deze tutorial begeleidt u bij het gebruik van Aspose.Cells voor .NET om Excel-werkmappen te laden zonder grafiekgegevens te gebruiken – een functie die de prestaties en efficiëntie aanzienlijk verbetert.
@@ -165,11 +158,3 @@ Klaar om het uit te proberen? Implementeer deze oplossing en zie hoe het uw data
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Voer deze stappen uit om de gegevensverwerkingsmogelijkheden van uw toepassing te verbeteren met Aspose.Cells voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

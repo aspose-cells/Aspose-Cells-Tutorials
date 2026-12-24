@@ -33,10 +33,6 @@ title: كيفية توسيع المصفوفة في إكسل وتعبئة قال�
 url: /ar/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية توسيع المصفوفة في Excel وتعبئة قالب
 
 إذا كنت بحاجة إلى **how to expand array** في Excel أثناء تعبئة قالب مُصمم مسبقًا، يوضح لك هذا الدليل حلاً كاملاً من البداية إلى النهاية. باستخدام دالة `EXPAND` مع Smart Markers من Aspose.Cells، يمكنك تحويل مرجع خلية واحدة إلى نطاق 5 × 5 وتبديل العلامات مثل `{IsActive}` بالبيانات الحية تلقائيًا.
@@ -194,8 +190,3 @@ Workbook saved successfully.
 - [Export Data to Excel: Populate a Template from an Array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [How to create array in Excel with C# – Step-by-Step Guide](/cells/english/net/data-manipulation/how-to-create-array-in-excel-with-c-step-by-step-guide/)
 - [Processing Data Using Array Function in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Accedi alle informazioni sull'estensione Web
 
 ## Introduzione
@@ -131,11 +125,3 @@ Aspose.Cells supporta diversi linguaggi, tra cui C#, VB.NET e ASP.NET.
 
 ### Posso provare Aspose.Cells gratuitamente?
 Assolutamente! Puoi ottenere una prova gratuita visitando [questo collegamento](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

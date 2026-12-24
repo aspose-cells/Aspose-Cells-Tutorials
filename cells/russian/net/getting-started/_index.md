@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Начало работы с Aspose.Cells для .NET
 
 ## Введение
@@ -65,12 +58,3 @@ Aspose.Cells для .NET предоставляет комплексные во�
 
 ### [Настройка каталогов и создание рабочих книг с помощью Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Узнайте, как правильно структурировать каталоги проектов и создавать рабочие книги Excel программным способом с помощью Aspose.Cells для .NET. В этом руководстве демонстрируются лучшие практики организации файлов и управления рабочими книгами в приложениях .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

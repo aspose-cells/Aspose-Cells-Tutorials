@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkbladen toevoegen aan een nieuw Excel-bestand met Aspose.Cells
 
 ## Invoering
@@ -109,11 +103,3 @@ Ja, maar de proefversie heeft beperkingen. Voor volledige functionaliteit kunt u
 Gebruik `worksheet.Name = "New Name";` om elk werkblad een eigen naam te geven.
 ### 5. Waar kan ik ondersteuning krijgen als ik problemen ondervind?
 Voor eventuele problemen, kijk op de [Aspose.Cells ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

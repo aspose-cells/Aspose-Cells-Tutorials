@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して Excel セル内のテキストを折り返す 
 
 Excelのセル内でテキストを折り返すことで、列幅を広げることなく、長いテキスト入力全体を表示できます。Aspose.Cells for .NETを使用すると、Excelワークシート内の任意のセルにプログラムでテキストの折り返しを適用できます。このチュートリアルでは、新しいExcelブックの作成、ワークシートの追加、セルへのテキストの挿入、そしてテキストの折り返しの有効化の手順を説明します。これらの手順に従うことで、C#アプリケーションでExcelドキュメントを効率的に書式設定できます。  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/wrapping-text" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順:  
 Aspose.Cells for .NET を使用するには、次の手順に従います。  
 
@@ -44,11 +33,3 @@ Aspose.Cells for .NET を使用するには、次の手順に従います。
 ライセンスを購入するには、 [Aspose 購入ページ](https://purchase。aspose.com/buy).  
 完全なドキュメントについては、 [Aspose.Cells for .NET ドキュメント](https://docs。aspose.com/cells/net/).  
 完全なAPIリファレンスについては、 [Aspose.Cells for .NET API リファレンス](https://reference。aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

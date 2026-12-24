@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Diagramtengely-feliratok olvasása az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -164,11 +157,3 @@ További felfedezéshez érdemes lehet az Aspose.Cells fejlettebb funkcióinak m
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Indulj el az Aspose.Cells-szel még ma, és fedezd fel az Excel fájlkezelésben rejlő lehetőségeket .NET-ben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

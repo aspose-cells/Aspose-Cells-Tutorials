@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία σελιδοδείκτη PDF για φύλλο γραφήματος στο Aspose.Cells
 
 ## Εισαγωγή
@@ -126,11 +120,3 @@ Console.WriteLine("CreatePdfBookmarkEntryForChartSheet executed successfully.");
 Απολύτως! Μπορείτε να δημιουργήσετε σελιδοδείκτες για όσα φύλλα θέλετε ακολουθώντας μια παρόμοια δομή στον κώδικα.
 ### Πού μπορώ να βρω περισσότερη βοήθεια;
 Μπορείτε να δείτε το [Φόρουμ υποστήριξης κοινότητας Aspose](https://forum.aspose.com/c/cells/9) για τυχόν προβλήματα ή απορίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

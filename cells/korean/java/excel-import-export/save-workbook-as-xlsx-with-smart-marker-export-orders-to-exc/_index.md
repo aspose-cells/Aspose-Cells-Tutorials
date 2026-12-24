@@ -49,10 +49,6 @@ title: 스마트 마커로 워크북을 XLSX 형식으로 저장 – 주문을 �
 url: /ko/java/excel-import-export/save-workbook-as-xlsx-with-smart-marker-export-orders-to-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Workbook as XLSX with Smart Marker – Export Orders to Excel
 
 워크북을 **xlsx** 형식으로 **저장**해야 하는데 주문 컬렉션을 깔끔한 Excel 시트로 변환하는 방법을 몰라 고민한 적 있나요? 여러분만 그런 것이 아닙니다. 많은 보고 시나리오에서 데이터는 객체에 존재하고, 행과 열을 직접 손으로 만들지 않고도 다듬어진 스프레드시트를 원합니다.  
@@ -322,8 +318,3 @@ public class ExportOrders {
 - [Aspose.Cells를 사용한 Java Excel 워크북 만들기: 단계별 가이드](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells for Java로 Excel 워크북 저장 – 완전 가이드](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Aspose.Cells for Java를 이용해 Excel을 CSV로 로드·저장하는 방법: 종합 가이드](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

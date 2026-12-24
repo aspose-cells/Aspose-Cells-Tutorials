@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So kombinieren Sie Excel-Tabellen mit Aspose.Cells für .NET zu einer einzigen Textdatei
 
 ## Einführung
@@ -188,12 +181,3 @@ Weitere Informationen und Ressourcen:
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Experimentieren Sie mit diesen Tools und Techniken, um die Excel-Datenverwaltung in .NET-Anwendungen zu meistern!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

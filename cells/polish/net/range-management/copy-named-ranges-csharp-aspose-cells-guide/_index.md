@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kopiowanie nazwanych zakresów w C# przy użyciu Aspose.Cells: przewodnik krok po kroku
 
 ## Wstęp
@@ -167,12 +160,3 @@ A5: Zaimplementuj w kodzie bloki try-catch, aby sprawnie zarządzać wyjątkami.
 - **Forum wsparcia**: [Wsparcie społeczności Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells i zmień sposób zarządzania danymi programu Excel w aplikacjach .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

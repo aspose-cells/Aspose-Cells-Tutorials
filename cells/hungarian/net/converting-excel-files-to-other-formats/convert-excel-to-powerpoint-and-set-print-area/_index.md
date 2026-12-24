@@ -37,10 +37,6 @@ title: Excel konvertálása PowerPointba és a nyomtatási terület beállítás
 url: /hu/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel konvertálása PowerPointba és nyomtatási terület beállítása
 
 Ha **convert Excel to PowerPoint**-ra van szükséged, ez az útmutató pontosan megmutatja, hogyan csináld C#-ban. Ha először definiálsz egy nyomtatási területet, akkor szabályozhatod, mely cellák jelennek meg az egyes diákon, és a végső PPTX fájl megfelel a tervezett elrendezésnek. A megoldás emellett választ ad a “how to export Excel” és a “how to set print area” kérdésekre is ugyanazzal a kódbázissal.
@@ -247,8 +243,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area in Excel and Export to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

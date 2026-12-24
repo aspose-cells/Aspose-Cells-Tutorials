@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#-zelfstudie voor het verwijderen van een Excel-werkblad op naam
 
 ## Invoering
@@ -117,11 +111,3 @@ Nadat een werkblad is verwijderd en de wijzigingen zijn opgeslagen, kunt u het n
 
 ### Waar kan ik meer informatie over Aspose.Cells vinden?
 U kunt de uitgebreide [documentatie](https://reference.aspose.com/cells/net/) beschikbaar om meer functies en functionaliteiten te ontdekken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Insertar filas en Excel con C# – Guía paso a paso
 url: /es/net/row-and-column-management/insert-rows-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar filas en Excel con C# – Guía paso a paso
 
 ¿Alguna vez necesitaste **insertar filas en Excel** pero no sabías por dónde empezar? No eres el único—la mayoría de los desarrolladores se topan con ese obstáculo cuando automatizan hojas de cálculo por primera vez. La buena noticia es que con unas pocas líneas de C# puedes insertar filas en cualquier posición, insertar filas en bloque y hasta agregar 500 filas de una sola vez sin afectar el rendimiento.
@@ -199,8 +195,3 @@ Pruébalo—modifica las variables `startRow` y `rowsToInsert`, experimenta con 
 Si tienes curiosidad sobre temas relacionados, revisa tutoriales sobre **cómo insertar columnas**, **aplicar formato condicional mediante código**, o **exportar datos de Excel a JSON**. Cada uno se basa en los mismos principios que acabas de dominar.
 
 ¡Feliz codificación, y que tus hojas de cálculo se mantengan ordenadas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wyodrębnianie punktów połączeń kształtów za pomocą Aspose.Cells dla .NET
 ## Wstęp
 świecie automatyzacji programu Excel wyodrębnianie punktów połączeń kształtów jest kluczowym zadaniem dla programistów pracujących nad złożonymi diagramami i schematami blokowymi. Ten samouczek wykorzystuje potężną bibliotekę Aspose.Cells for .NET, aby wydajnie pobierać te punkty za pomocą języka C#. Niezależnie od tego, czy automatyzujesz raporty, czy tworzysz narzędzia do wizualizacji danych, zrozumienie, jak uzyskać dostęp do punktów połączeń kształtów, może znacznie zwiększyć funkcjonalność Twojej aplikacji.
@@ -118,11 +111,3 @@ Nauczyłeś się, jak wyodrębniać punkty połączeń kształtów za pomocą As
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

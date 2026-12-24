@@ -45,10 +45,6 @@ title: Hoe PDF exporteren vanuit Excel – Complete gids om werkmap op te slaan 
 url: /nl/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PDF te exporteren vanuit Excel – Complete gids om werkmap op te slaan als PDF
 
 Heb je je ooit afgevraagd **hoe PDF te exporteren** direct vanuit een Excel-werkmap zonder derde‑partij online tools te gebruiken? Je bent niet de enige. In veel bedrijfsapplicaties moet je een spreadsheet omzetten naar een professioneel ogende PDF on‑the‑fly, en dit programmatically doen bespaart enorm veel handmatig werk.
@@ -235,8 +231,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel te converteren naar PDF/A met Aspose.Cells voor .NET (Uitgebreide gids)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Hoe specifieke pagina's van een Excel‑bestand op te slaan als PDF met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Hoe de bestandsgrootte van Excel‑naar‑PDF te optimaliseren met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

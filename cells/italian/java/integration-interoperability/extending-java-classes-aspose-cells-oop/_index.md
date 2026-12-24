@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'estensione delle classi Java con Aspose.Cells
 ## Introduzione
 Quando si gestiscono dati complessi, organizzare le strutture in modo efficiente è fondamentale. Questo tutorial illustra come estendere le classi utilizzando la programmazione orientata agli oggetti (OOP) in Java, concentrandosi su `Person` classe all'interno delle applicazioni che utilizzano **Aspose.Cells per Java**Combinando i principi della OOP con Aspose.Cells, è possibile gestire e manipolare i dati in modo efficace.
@@ -143,11 +136,3 @@ A5: È possibile iniziare con una prova gratuita, ma per un uso commerciale è n
 - **Prova gratuita**: [Inizia con la prova gratuita](https://releases.aspose.com/cells/java/)
 - **Licenza temporanea**: [Richiedi la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

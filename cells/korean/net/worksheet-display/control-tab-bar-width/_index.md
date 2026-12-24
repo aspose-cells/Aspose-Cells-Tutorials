@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 워크시트의 탭 막대 너비 제어
 
 ## 소개
@@ -86,12 +80,3 @@ Aspose.Cells는 주로 .NET 언어를 대상으로 하지만 Java, Python 및 �
 환경 `ShowTabs` false로 설정하면 통합 문서의 모든 시트 탭이 숨겨지므로 필요하지 않은 경우 시각적 레이아웃을 향상시킬 수 있습니다.
 ### Aspose.Cells에 대한 기술 지원을 받으려면 어떻게 해야 하나요?
 방문을 통해 지원을 요청할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 16
 url: /net/worksheet-value-operations/remove-specific-page-break/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remove Specific Page Break from Worksheet using Aspose.Cells
 
 ## Introduction
@@ -81,11 +75,3 @@ Currently, Aspose.Cells is available for .NET, Java, and several other languages
 Yes! You can download a free trial version from the [Aspose.Cells Release Page](https://releases.aspose.com/cells/net/).
 ### How do I get support if I encounter an issue?
 You can reach out to the [Aspose Support Forum](https://forum.aspose.com/c/cells/9) for help with any queries or issues.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

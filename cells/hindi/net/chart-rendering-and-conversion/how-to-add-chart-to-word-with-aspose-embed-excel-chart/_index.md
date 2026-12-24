@@ -64,10 +64,6 @@ title: Aspose के साथ Word में चार्ट कैसे ज�
 url: /hi/net/chart-rendering-and-conversion/how-to-add-chart-to-word-with-aspose-embed-excel-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose के साथ Word में चार्ट कैसे जोड़ें – Excel चार्ट एम्बेड करें
 
 यदि आपको जल्दी से **add chart to Word** करने की आवश्यकता है, तो यह ट्यूटोरियल आपको एक पूर्ण, तैयार‑से‑चलाने वाला समाधान देता है। आप देखेंगे कि कैसे Excel चार्ट को Word फ़ाइल में एम्बेड किया जाता है, Excel से Word में चार्ट को एक्सपोर्ट किया जाता है, और अंत में केवल कुछ ही C# लाइनों के साथ **save chart Word document** किया जाता है।
@@ -268,8 +264,3 @@ class AddChartToWord
 - [Excel से DOCX कैसे सहेजें – चार्ट्स को Word में एक्सपोर्ट करने के लिए पूर्ण गाइड](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
 - [Aspose.Cells .NET का उपयोग करके पाई चार्ट के साथ Excel वर्कबुक बनाएं - व्यापक गाइड](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [Aspose.Cells .NET का उपयोग करके Excel में बबल चार्ट बनाएं&#58; चरण‑दर‑चरण गाइड](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 取得工作表的紙張寬度和高度
 
 ## 介紹
@@ -114,11 +108,3 @@ Aspose.Cells 提供使用以下選項設定自訂紙張尺寸 `PageSetup` 班級
 
 ### 在哪裡可以找到更多範例？
 這 [Aspose.Cells 文檔](https://reference.aspose.com/cells/net/) 提供了豐富的範例和教程。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

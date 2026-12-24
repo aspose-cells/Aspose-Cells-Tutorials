@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa och spara Excel-filer med Aspose.Cells
 Den här handledningen visar hur man använder Aspose.Cells för .NET för att skapa en ny Excel-fil programmatiskt. Du lär dig att kontrollera om det finns en katalog, instansiera ett Workbook-objekt, lägga till ett kalkylblad, infoga en bild i en specifik cell och spara filen till önskad sökväg. Följ det enkla kodavsnittet som medföljer för att komma igång med att förbättra dina Excel-automatiseringsuppgifter.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/adding-pictures" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar
 1. Installera Aspose.Cells: Se till att du har Aspose.Cells-biblioteket installerat. Du kan göra detta med hjälp av NuGet Package Manager genom att köra:
    ```
@@ -35,11 +24,3 @@ För en gratis provperiod, besök [Aspose Gratis Provperiod](https://releases.as
 För att köpa en licens, gå till [Aspose köpsida](https://purchase.aspose.com/buy).  
 För fullständig dokumentation, besök [Aspose.Cells för .NET-dokumentation](https://docs.aspose.com/cells/net/).  
 För att utforska hela API-referensen, kolla in [Aspose.Cells för .NET API-referens](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

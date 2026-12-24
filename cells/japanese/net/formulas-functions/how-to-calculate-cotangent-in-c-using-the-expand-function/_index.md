@@ -63,10 +63,6 @@ title: C#でEXPAND関数を使用して余接を計算する方法
 url: /ja/net/formulas-functions/how-to-calculate-cotangent-in-c-using-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でEXPAND関数を使用して余接（cotangent）を計算する方法
 
 C#から.xlsxファイルで**余接（cotangent）を計算**する必要がある場合、このガイドは完全な、すぐに実行できるソリューションを提供します。**セルに数式を追加**する方法、**EXPAND**関数を活用して動的配列を生成する方法、そして最終的に**すべての数式を評価**してワークブックに計算結果を格納する方法が分かります。
@@ -236,8 +232,3 @@ Workbook saved to CotangentAndExpandDemo.xlsx
 - [How to Calculate Cotangent in Excel with C# – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
 - [How to Evaluate Formulas in C# – Complete Aspose.Cells Guide](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
 - [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

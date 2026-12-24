@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Doorhalen van tekst in Excel toepassen met Aspose.Cells .NET met C#
 
 ## Invoering
@@ -168,11 +161,3 @@ A: Bezoek de [Aspose-forum](https://forum.aspose.com/c/cells/9) om uw gedachten 
 - **Gratis proefperiode**: Probeer Aspose.Cells met hun gratis proefversie beschikbaar [hier](https://releases.aspose.com/cells/net/).
 - **Tijdelijke licentie**: Vraag een tijdelijke vergunning aan via de [tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Voor vragen kunt u terecht op de [ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

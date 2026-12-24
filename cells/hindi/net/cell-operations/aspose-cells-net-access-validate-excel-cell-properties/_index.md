@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel में सेल गुणों तक कैसे पहुँचें और उन्हें मान्य करें
 
 ## परिचय
@@ -168,11 +161,3 @@ Aspose.Cells के साथ इष्टतम .NET प्रदर्शन �
 - [सामुदायिक सहायता मंच](https://forum.aspose.com/c/cells/9)
 
 यदि आपको और सहायता की आवश्यकता हो तो कृपया दस्तावेज़ या सामुदायिक फ़ोरम में जाएँ। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

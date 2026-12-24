@@ -52,10 +52,6 @@ title: Aspose.Cells के साथ C# में पिवट टेबल क�
 url: /hi/net/pivot-tables/copy-pivot-table-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.Cells के साथ पिवट टेबल कॉपी करें – पूर्ण गाइड
 
 यदि आपको C# का उपयोग करके Excel वर्कबुक में किसी पिवट टेबल को एक स्थान से दूसरे स्थान पर **कॉपी** करना है, तो यह ट्यूटोरियल आपको दिखाएगा कि कैसे। आप एक संक्षिप्त, एंड‑टू‑एंड समाधान देखेंगे जो वर्कबुक को लोड करता है, पिवट टेबल को डुप्लिकेट करता है, और हर फ़ॉर्मेटिंग विवरण को बरकरार रखता है।
@@ -206,8 +202,3 @@ class CopyPivotTableDemo
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Efficiently Change Excel Pivot Table Layouts Using Aspose.Cells for .NET](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

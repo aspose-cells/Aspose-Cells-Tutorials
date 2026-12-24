@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar painéis congelados na planilha
 
 ## Introdução
@@ -102,11 +96,3 @@ Com certeza! Basta ligar para o `FreezePanes` método novamente com novos parâm
 Sim, os painéis congelados serão preservados na maioria dos formatos do Excel (por exemplo, XLS, XLSX) suportados pelo Aspose.Cells.
 ### Posso descongelar os painéis?
 Para remover os painéis congelados, basta ligar `UnfreezePanes()` na planilha.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

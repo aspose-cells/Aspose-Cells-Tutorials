@@ -22,10 +22,6 @@ title: Použít vlastní číselný formát při exportu tabulky v C# – průvo
 url: /cs/net/excel-custom-number-date-formatting/apply-custom-number-format-in-c-spreadsheet-export-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití vlastního formátu čísel v exportu tabulky v C# – Kompletní tutoriál
 
 Už jste někdy potřebovali **aplikovat vlastní formát čísel** na buňku a poté získat ten formátovaný řetězec z tabulky? Nejste sami. Mnoho vývojářů narazí na problém, když zjistí, že místo hezkého, lokalizovaného řetězce se vrací surová hodnota. V tomto průvodci vám ukážeme přesně, jak formátovat čísla v buňkách tabulky a jak exportovat hodnotu buňky jako formátovaný řetězec pomocí populární knihovny pro tabulky v C#.
@@ -206,8 +202,3 @@ Nyní víte, jak **aplikovat vlastní formát čísel** na buňku v tabulce, **f
 Jste připraveni na další výzvu? Zkuste kombinovat tuto techniku s **formátováním číselné buňky** pro data, měnové symboly nebo podmíněné formátování. Nebo prozkoumejte export více buněk jako CSV při zachování vlastního formátu každé buňky. Možnosti jsou neomezené a s těmito základy máte pevný základ.
 
 Šťastné programování a nezapomeňte experimentovat – někdy se nejlepší odpovědi objeví, když trochu pozměníte formátovací řetězec!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

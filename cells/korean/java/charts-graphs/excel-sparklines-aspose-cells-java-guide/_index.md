@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 Excel 스파크라인 마스터하기
 Aspose.Cells for Java를 사용하여 스파크라인을 손쉽게 만들고 관리하여 Excel 데이터의 잠재력을 최대한 활용하세요. 이 종합 가이드는 통합 문서를 읽고, 수정하고, 저장하는 동시에 동적 시각화를 추가하여 데이터 인사이트를 향상시키는 방법을 안내합니다.
 
@@ -164,11 +157,3 @@ Java용 Aspose.Cells를 시스템에 통합하면 다양한 산업 분야에서 
 - 무료 체험: [Aspose Cells를 사용해 보세요](https://releases.aspose.com/cells/java/)
 - 임시 면허: [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 - 지원하다: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

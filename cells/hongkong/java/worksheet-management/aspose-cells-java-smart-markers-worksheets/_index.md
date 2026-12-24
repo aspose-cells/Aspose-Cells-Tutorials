@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：利用智慧標記取得工作表中的動態數據
 
 歡迎閱讀如何利用 Aspose.Cells for Java 的強大功能來實現智慧標記和無縫存取工作表的權威指南。在本教學中，我們將探討如何使用 Aspose.Cells 的強大功能自動產生包含動態資料的 Excel 檔案。
@@ -204,11 +197,3 @@ A5：訪問 [Aspose 文檔](https://reference.aspose.com/cells/java/) 以獲得�
 - **免費試用**： [試用版下載](https://releases.aspose.com/cells/java/)
 - **臨時執照**： [取得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

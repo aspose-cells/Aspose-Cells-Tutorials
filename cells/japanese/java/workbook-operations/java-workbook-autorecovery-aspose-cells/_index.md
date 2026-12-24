@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java ワークブックの自動回復: Aspose.Cells で Excel ファイルを管理する
 
 **導入**
@@ -180,11 +173,3 @@ Excel ファイルを管理する準備はできましたか? 次のプロジェ
 - **無料トライアル**30日間のフル機能トライアルから始めましょう [Aspose 無料トライアル](https://releases。aspose.com/cells/java/).
 - **一時ライセンス**評価用に1つ入手 [ここ](https://purchase。aspose.com/temporary-license/).
 - **サポート**議論に参加して助けを求める [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

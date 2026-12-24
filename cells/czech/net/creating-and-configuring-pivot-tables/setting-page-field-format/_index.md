@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení formátu polí stránky programově v .NET
 
 ## Zavedení
@@ -116,11 +110,3 @@ Ano, Aspose.Cells je samostatná knihovna, která nevyžaduje instalaci aplikace
 Podrobnou podporu a fóra naleznete na adrese [Podpora Aspose](https://forum.aspose.com/c/cells/9).
 ### Jak mohu získat dočasnou licenci?
 Dočasnou licenci můžete získat od [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

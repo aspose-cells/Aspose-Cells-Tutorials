@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkbladbeveiligingsinstellingen implementeren in .NET met behulp van Aspose.Cells
 ## Invoering
 Het beheren van gevoelige gegevens in spreadsheets is cruciaal om onbedoelde wijzigingen of verwijderingen te voorkomen. Deze uitgebreide handleiding laat u zien hoe u **Aspose.Cells voor .NET** om uw Excel-sheets effectief te beveiligen, zodat alleen geautoriseerde gebruikers wijzigingen kunnen aanbrengen en specifieke acties mogelijk zijn.
@@ -137,11 +130,3 @@ A5: Implementeer try-catch-blokken rondom bestandsbewerkingen om uitzonderingen 
 - [Gratis proeftoegang](https://releases.aspose.com/cells/net/)
 - [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

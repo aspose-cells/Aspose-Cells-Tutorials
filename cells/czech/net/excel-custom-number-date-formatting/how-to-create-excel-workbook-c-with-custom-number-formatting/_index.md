@@ -53,10 +53,6 @@ title: Jak vytvořit Excel sešit v C# s vlastním formátováním čísel
 url: /cs/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-c-with-custom-number-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit Excel sešit C# s vlastním formátováním čísel
 
 Pokud potřebujete **vytvořit Excel sešit C#**, který zobrazuje čísla přesně tak, jak chcete, tento průvodce vám ukáže, jak to provést v několika jasných krocích. Naučíte se použít vlastní formát čísel, nastavit počet desetinných míst buňky a nakonec **uložit sešit jako xlsx** pro další využití.
@@ -280,8 +276,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Excel sešit C# – Použít formát měny a importovat DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [Vytvořit Excel sešit C# – Průvodce krok za krokem s podmíněným formátováním](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
 - [Vytvořit Excel sešit C# – Přidat komentář a uložit jako XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

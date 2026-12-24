@@ -63,10 +63,6 @@ title: Criar Nova Pasta de Trabalho do Excel – Guia de Exportação Unicode e 
 url: /pt/net/xps-and-pdf-operations/create-new-excel-workbook-unicode-xps-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Nova Pasta de Trabalho Excel – Guia de Unicode e Exportação XPS
 
 Já se perguntou como **criar nova pasta de trabalho excel** que possa lidar com caracteres especiais e ainda ser imprimível como um arquivo XPS? Você não está sozinho. Muitos desenvolvedores encontram dificuldades quando precisam armazenar um glifo Unicode — como um kanji japonês com um seletor de variação — dentro de uma célula do Excel, e depois exportá‑lo como um documento XPS de alta fidelidade.  
@@ -241,14 +237,8 @@ Tem alguma pergunta ou caso de uso interessante? Deixe um comentário abaixo, e 
 
 ![Captura de tela da saída XPS mostrando o caractere Unicode especial – criar nova pasta de trabalho excel](/images/xps-unicode-output.png)
 
-
 ## O que Você Deve Aprender a Seguir?
 
 - [Como Criar e Exportar Excel para HTML Usando Aspose.Cells Java \| Guia de Operações de Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Criar e Salvar Pasta de Trabalho Excel como PDF em ASP.NET Usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Exportar Pasta de Trabalho Excel como Imagem Usando Aspose.Cells para Java: Um Guia Passo a Passo](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

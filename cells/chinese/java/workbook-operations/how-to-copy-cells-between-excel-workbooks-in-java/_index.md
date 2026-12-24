@@ -56,10 +56,6 @@ title: 如何在 Java 中在 Excel 工作簿之间复制单元格
 url: /zh/java/workbook-operations/how-to-copy-cells-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中在 Excel 工作簿之间复制单元格
 
 如果您需要使用 Java 将一个 Excel 工作簿中的 **复制单元格** 到另一个工作簿，本指南将向您展示一种可靠的方法。您将学习如何 **load Excel workbook Java**、复制可能包含数据透视表的范围，最后 **save workbook file** 带有复制的数据。
@@ -274,8 +270,3 @@ destWb.save("dest.pdf");
 - [Save New Workbook in Java – Copy Range Between Workbooks Tutorial](/cells/english/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
 - [How to copy pivot tables between Excel workbooks in Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
 - [How to copy range in Java – Copy Pivot Table with Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

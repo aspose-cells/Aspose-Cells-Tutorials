@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ekstrak File Molekul Tertanam dari Excel dengan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -168,11 +161,3 @@ Cobalah menerapkan fitur ekstraksi ini hari ini, dan tingkatkan keterampilan man
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda dan memaksimalkan potensi Aspose.Cells untuk Java dalam proyek Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

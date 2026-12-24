@@ -51,10 +51,6 @@ title: 在网格中更改文本框字体 – 完整的逐步指南
 url: /zh/net/working-with-fonts-in-spreadsheets/change-textbox-font-in-a-grid-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在网格中更改文本框字体 – 完整分步指南
 
 是否曾经需要 **更改网格内文本框的字体**，却不确定该修改哪个属性？你并不孤单——大多数开发者在构建可编辑表格或仪表盘时都会遇到这个问题。在本教程中，我们将逐步演示如何更改文本框字体、以编程方式设置其颜色，甚至逐单元格调整字体大小。
@@ -281,7 +277,6 @@ textbox.font = original; // revert
 
 还有其他样式挑战吗？留下评论，让我们一起解决。祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在已有技巧之上进一步掌握 API 功能并探索替代实现方式。
@@ -289,8 +284,3 @@ textbox.font = original; // revert
 - [How to Change Font Color in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

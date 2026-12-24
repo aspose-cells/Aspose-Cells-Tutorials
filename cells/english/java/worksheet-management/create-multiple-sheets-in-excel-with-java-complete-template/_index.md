@@ -31,10 +31,6 @@ title: Create Multiple Sheets in Excel with Java – Complete Template‑Based G
 url: /java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Multiple Sheets in Excel with Java – Complete Template‑Based Guide
 
 Ever needed to **create multiple sheets** in an Excel workbook from a Java application but weren’t sure where to start? You’re not alone. Whether you’re building a reporting engine, a data‑export utility, or just trying to automate a tedious spreadsheet task, mastering how to *export data to sheets* can save you hours of manual work.
@@ -272,17 +268,10 @@ Ready for the next step? Try adding conditional formatting, embedding charts, or
 
 If you hit any snags, drop a comment below or explore Aspose.Cells’ extensive documentation. Happy coding, and enjoy automating those spreadsheets!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Export Excel Sheets to Images Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

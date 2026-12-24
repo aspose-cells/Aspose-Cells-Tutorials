@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में अंतर्निहित फ़ंक्शन का उपयोग करके डेटा प्रोसेस करना
 
 ## परिचय
@@ -115,11 +109,3 @@ workbook.Save(dataDir + "output.xls");
 नहीं, Aspose.Cells Microsoft Excel से स्वतंत्र रूप से संचालित होता है।
 ### मैं Aspose.Cells से संबंधित प्रश्न का समर्थन कैसे कर सकता हूं?
 आप अपने प्रश्न पोस्ट कर सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET에서 여러 행 삭제
 
 ## 소개
@@ -98,11 +92,3 @@ fstream.Close();
 네, 상업적 용도로는 유효한 라이선스가 필요합니다. 라이선스를 구매하거나 사용해 보세요. [임시 면허](https://purchase.aspose.com/temporary-license/) 도서관을 평가하는 경우.
 ### 실수로 잘못된 행을 제거한 경우 삭제를 취소하려면 어떻게 해야 합니까?  
 Aspose.Cells에는 실행 취소 기능이 내장되어 있지 않습니다. 수정하기 전에 원본 파일을 백업해 두는 것이 좋습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

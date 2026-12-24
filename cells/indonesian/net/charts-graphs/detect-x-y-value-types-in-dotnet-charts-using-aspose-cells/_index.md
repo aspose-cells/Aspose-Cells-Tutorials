@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mendeteksi Tipe Nilai X & Y dalam Bagan .NET Menggunakan Aspose.Cells: Panduan Lengkap
 ## Bevezetés
 Memahami sifat pasti titik data bagan Anda sangat penting dalam visualisasi data. Baik Anda seorang analis bisnis atau pengembang, mengetahui apakah nilai X dan Y bagan Anda adalah tanggal, kategori, atau angka dapat memengaruhi proses analisis dan pengambilan keputusan. Panduan ini memandu Anda menggunakan Aspose.Cells for .NET untuk mengidentifikasi jenis nilai ini dalam bagan Excel secara efisien.
@@ -121,11 +114,3 @@ Látogatás [Forum dukungan Aspose](https://forum.aspose.com/c/cells/9) untuk me
 - **Licencek vásárlása**:Pelajari lebih lanjut tentang pembelian lisensi atau mendapatkan uji coba gratis di [Aspose vásárlás](https://purchase.aspose.com/buy)
 - **Dukungan dan Forum**: Akses dukungan komunitas dan forum untuk bantuan tambahan.
 Dengan sumber daya ini, Anda siap untuk meningkatkan kemampuan visualisasi data Anda menggunakan Aspose.Cells dalam aplikasi .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

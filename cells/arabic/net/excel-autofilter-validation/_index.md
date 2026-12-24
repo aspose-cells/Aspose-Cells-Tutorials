@@ -7,10 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التصفية التلقائية والتحقق من الصحة في Excel
 
 ## مقدمة
@@ -56,10 +52,3 @@
 تعلم إضافة جدول إلى ملف Excel باستخدام C#، مسح الفلتر التلقائي، وحفظ الملف بنجاح.
 ### [إزالة التصفية التلقائية من Excel باستخدام C# – دليل كامل](./remove-autofilter-from-excel-in-c-complete-guide/)
 اكتشف كيفية إزالة التصفية التلقائية من ملفات Excel باستخدام C# مع Aspose.Cells في دليل شامل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

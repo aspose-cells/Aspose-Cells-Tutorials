@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ドイツ語ロケールで名前付き範囲数式をサポート
 
 ## 導入
@@ -81,11 +75,3 @@ Excelの名前付き範囲を使用すると、セルまたはセル範囲にわ
 はい、Aspose.Cells for .NET は、Excel ファイルをプログラムで作成、読み込み、変更できる強力なライブラリです。ワークシートの作成、セルの書式設定、数式や関数の適用など、幅広い操作を実行できます。
 ### Aspose.Cells for .NET に関するその他のリソースやサポートはどこで入手できますか?
 Aspose.Cells for .NETのドキュメントは以下からご覧いただけます。 [Aspose ドキュメント ウェブサイト](https://reference.aspose.com/cells/net/)さらに、ライブラリの最新バージョンは、 [Aspose.Cells for .NET のダウンロード ページ](https://releases.aspose.com/cells/net/)さらにサポートが必要な場合やご質問がある場合は、Asposeサポートチームまでお問い合わせください。 [Aspose.Cells フォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

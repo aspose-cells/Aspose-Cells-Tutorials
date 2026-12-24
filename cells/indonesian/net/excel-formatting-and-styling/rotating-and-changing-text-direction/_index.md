@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memutar dan Mengubah Arah Teks di Excel
 
 ## Bevezetés
@@ -127,11 +121,3 @@ Aspose.Cells mendukung berbagai format seperti XLSX, CSV, dan PDF.
 Hanya pustaka Aspose.Cells yang perlu ditambahkan ke proyek Anda.
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Cells?  
 Ellenőrizheti a [dokumentáció](https://reference.aspose.com/cells/net/) átfogó útmutatókért és API-referenciákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

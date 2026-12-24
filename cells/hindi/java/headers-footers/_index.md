@@ -5,13 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के लिए Excel हेडर और फूटर ट्यूटोरियल
 
 जावा में हेडर और फ़ुटर के लिए हमारे विस्तृत Aspose.Cells ट्यूटोरियल के साथ मास्टर पेज लेआउट और प्रिंट सेटिंग। ये व्यावहारिक गाइड पेज ओरिएंटेशन, मार्जिन, स्केलिंग विकल्प और कस्टम हेडर और फ़ुटर को कॉन्फ़िगर करके पेशेवर प्रिंट-तैयार एक्सेल दस्तावेज़ बनाने का तरीका प्रदर्शित करते हैं। प्रत्येक ट्यूटोरियल में कार्यशील जावा कोड उदाहरण शामिल हैं जो दिखाते हैं कि कई वर्कशीट में सुसंगत पेजिनेशन और लेआउट को कैसे लागू किया जाए, यह सुनिश्चित करते हुए कि आपकी स्प्रेडशीट स्क्रीन और प्रिंट दोनों पर सही दिखती है।
@@ -22,7 +15,6 @@
 - संपूर्ण कोड उदाहरणों के साथ चरण-दर-चरण कार्यान्वयन
 - सर्वोत्तम अभ्यास और अनुकूलन तकनीकें
 - हेडर और फ़ुटर में आम चुनौतियों का समाधान
-
 
 ## उपलब्ध ट्यूटोरियल
 
@@ -92,8 +84,6 @@ Aspose.Cells Java का उपयोग करके अपनी Excel फ़�
 ### [Aspose.Cells Java में मास्टर पेपर साइज़ सेटअप: हेडर और फ़ुटर आसानी से कॉन्फ़िगर करें](./set-paper-size-aspose-cells-java-guide/)
 Aspose.Cells for Java का उपयोग करके A4, A3, A2, और Letter जैसे पेपर साइज़ सेट करना और प्राप्त करना सीखें। यह गाइड सेटअप से लेकर उन्नत कॉन्फ़िगरेशन तक सब कुछ कवर करती है।
 
-
-
 ## अतिरिक्त संसाधन
 
 - [Aspose.Cells for Java दस्तावेज़ीकरण](https://docs.aspose.com/cells/java/)
@@ -101,12 +91,3 @@ Aspose.Cells for Java का उपयोग करके A4, A3, A2, और Let
 - [Java के लिए Aspose.Cells डाउनलोड करें](https://releases.aspose.com/cells/java/)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel में एकाधिक पंक्तियाँ हटाएँ
 
 ## परिचय
@@ -139,11 +132,3 @@ fstream.Close();
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 आज ही इस समाधान को लागू करें और देखें कि कैसे Aspose.Cells for .NET आपकी Excel डेटा हैंडलिंग क्षमताओं को बढ़ा सकता है!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

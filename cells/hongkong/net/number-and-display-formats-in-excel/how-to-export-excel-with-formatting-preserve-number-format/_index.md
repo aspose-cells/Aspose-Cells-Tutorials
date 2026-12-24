@@ -21,10 +21,6 @@ title: 如何匯出帶格式的 Excel — 保留數字格式
 url: /zh-hant/net/number-and-display-formats-in-excel/how-to-export-excel-with-formatting-preserve-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何匯出 Excel 並保留格式 – 保持數字格式
 
 有沒有想過 **如何匯出 Excel** 資料，同時讓每個儲存格的外觀完全如同在工作簿中看到的樣子？也許你需要把報告寄給客戶、填充資料格控制項，或只是把值存入資料庫。最常見的痛點是數字格式會遺失，或公式會變成純文字。
@@ -244,8 +240,3 @@ Press any key to exit...
 歡迎自行嘗試不同的格式（貨幣、百分比）與更大的資料區塊。若遇到任何異常，請回顧 **常見陷阱** 表格 ─ 它涵蓋了在 **匯出 Excel 並保留格式** 時最常見的問題。
 
 祝程式開發順利，願你的匯出試算表永遠保持與原始檔案同樣的精緻度！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

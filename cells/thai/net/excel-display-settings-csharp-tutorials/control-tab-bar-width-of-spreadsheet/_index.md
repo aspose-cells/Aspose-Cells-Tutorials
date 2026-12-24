@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ความกว้างของแถบแท็บควบคุมของสเปรดชีต
 
 ## การแนะนำ
@@ -115,11 +109,3 @@ workbook.Save(dataDir + "output.xls");
 
 ### Aspose.Cells รองรับตัวเลือกการปรับแต่งอื่น ๆ สำหรับแท็บหรือไม่
 ใช่ คุณยังสามารถควบคุมสีแท็บ การมองเห็น และตัวเลือกการแสดงผลอื่นๆ ได้โดยใช้ Aspose.Cells สำหรับ .NET อีกด้วย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

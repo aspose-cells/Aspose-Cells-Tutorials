@@ -69,10 +69,6 @@ title: Aspose.Cells के साथ Excel वर्कबुक से PDF क�
 url: /hi/net/conversion-to-pdf/how-to-save-pdf-from-an-excel-workbook-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel वर्कबुक से PDF कैसे सहेजें Aspose.Cells
 
 यदि आपको **PDF कैसे सहेजें** की आवश्यकता है, तो यह गाइड Aspose.Cells for .NET का उपयोग करके एक प्रोडक्शन‑रेडी वर्कफ़्लो दिखाता है। आप सीखेंगे कि कैसे रेंज को डायनामिक रूप से विस्तारित किया जाए, सहेजते समय Unicode फ़ॉन्ट वैरिएशन सिलेक्टर्स को संरक्षित किया जाए, एक Markdown दस्तावेज़ को सीधे वर्कशीट में इम्पोर्ट किया जाए, और कंडीशनल एक्सप्रेशन्स के साथ Smart Marker लॉजिक लागू किया जाए।
@@ -277,8 +273,3 @@ class Program
 - [Aspose.Cells for .NET का उपयोग करके Excel फ़ाइल के विशिष्ट पृष्ठों को PDF के रूप में सहेजना](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET का उपयोग करके कस्टम फ़ॉन्ट्स के साथ Excel वर्कबुक को PDF में सहेजना](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Excel से PDF एक्सपोर्ट करना – वर्कबुक को PDF में सहेजने की पूरी गाइड](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

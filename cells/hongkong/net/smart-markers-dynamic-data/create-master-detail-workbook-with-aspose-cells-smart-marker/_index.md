@@ -26,10 +26,6 @@ title: 使用 Aspose.Cells 智慧標記建立主從工作簿
 url: /zh-hant/net/smart-markers-dynamic-data/create-master-detail-workbook-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells Smart Marker 建立主從工作簿
 
 是否曾需要 **建立主從工作簿**，卻在必須為每筆資料列複製工作表時卡住了？你並非唯一遇到此問題的人。在許多報表情境下，你往往需要編寫重複的 VBA 或手動複製貼上，這既容易出錯又耗時。  
@@ -261,7 +257,6 @@ namespace MasterDetailDemo
 
 ## 小結
 
-
 ## 接下來該學什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，建立在所示技巧之上。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在專案中探索替代實作方式。
@@ -269,8 +264,3 @@ namespace MasterDetailDemo
 - [使用 Aspose.Cells 在 Java 中建立 Excel 工作簿：逐步指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 進行 Excel 檔案操作大師級指南 \| 工作簿操作手冊](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [使用 Aspose.Cells Java 進行 Excel 自動化：主工作簿建立與欄列可見性](/cells/english/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

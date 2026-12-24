@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java 的 Excel 工作簿管理
 
 ## 如何實作 Aspose.Cells Java 來操作 Excel 工作簿
@@ -161,11 +154,3 @@ Aspose.Cells for Java 與資料庫和 Web 服務完美集成，增強了其在�
 - **支援論壇**： [Aspose 支持社區](https://forum.aspose.com/c/cells/9)
 
 現在，繼續使用 Aspose.Cells for Java 建立或修改 Excel 工作簿來測試您的新技能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: Rozšíření pole v Excelu pomocí Javy – krok za krokem
 url: /cs/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozšíření pole v Excelu pomocí Javy – Kompletní programovací průvodce
 
 Už jste se někdy zamysleli, jak **expand array in Excel** bez ručního tahání buněk? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují programově vygenerovat dynamický rozsah – zejména když je nová funkce Excel `EXPAND` ještě čerstvá. V tomto průvodci vám přesně ukážeme **how to use EXPAND**, vložíme vzorec do listu a necháme výsledek rozlévat do požadovaných řádků. Na konci budete schopni **expand array to rows** v jedné řádce Java kódu.
@@ -277,8 +273,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vložit řádky do Excel sešitů pomocí Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [Jak vložit sloupec v Excelu pomocí Aspose.Cells for Java – komplexní průvodce](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
 - [Jak vybrat rozsahy buněk v Excelu pomocí Aspose.Cells for Java (průvodce 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

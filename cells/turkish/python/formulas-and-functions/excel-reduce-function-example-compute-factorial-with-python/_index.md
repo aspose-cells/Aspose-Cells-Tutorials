@@ -31,10 +31,6 @@ title: 'Excel REDUCE Fonksiyonu Örneği: Python ile Faktöriyel Hesaplama'
 url: /tr/python/formulas-and-functions/excel-reduce-function-example-compute-factorial-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel REDUCE Fonksiyon Örneği: Python ile Faktöriyel Hesaplama
 
 Hiç **Excel REDUCE function example**'ı VBA makrolarıyla uğraşmadan temiz bir şekilde elde etmeyi merak ettiniz mi? Yalnız değilsiniz. Bu rehberde REDUCE fonksiyonunu SEQUENCE fonksiyonu ile birlikte kullanarak bir faktöriyel hesaplamayı adım adım göstereceğiz — tüm bunlar bir Python betiği aracılığıyla bir Excel çalışma kitabıyla iletişim kurarak.
@@ -157,8 +153,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Excel IF Fonksiyonunu Nasıl Kullanılır](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Excel IF Fonksiyonunu Nasıl Kullanılır](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Excel IF Fonksiyonunu Nasıl Kullanılır](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

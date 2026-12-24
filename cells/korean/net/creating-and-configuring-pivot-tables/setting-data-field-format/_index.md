@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 프로그래밍 방식으로 데이터 필드 형식 설정
 
 ## 소개
@@ -119,11 +113,3 @@ XLS, XLSX, CSV 등 다양한 형식을 지원합니다.
 몇 가지 옵션이 있습니다! 라이선스를 구매하실 수 있습니다. [구매 페이지](https://purchase.aspose.com/buy). 또는, [임시 면허](https://purchase.aspose.com/temporary-license/) 도 이용 가능합니다.
 ### 문제가 있을 경우 어디에서 지원을 받을 수 있나요?
 당신은 그들의 지원을 찾을 수 있습니다 [지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

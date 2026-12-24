@@ -47,10 +47,6 @@ title: Jak używać WRAPCOLS w Javie – Kompletny przewodnik po formułach tabl
 url: /pl/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać WRAPCOLS w Javie – Kompletny przewodnik po formułach tablicowych w Excelu
 
 Zastanawiałeś się kiedyś **jak używać WRAPCOLS**, gdy automatyzujesz arkusze kalkulacyjne z poziomu Javy? Nie jesteś sam. Niezależnie od tego, czy zamieniasz płaską listę wartości w schludną tabelę 3‑kolumnową, czy po prostu potrzebujesz szybkiego sposobu na przekształcenie danych, funkcja WRAPCOLS jest prawdziwym ratunkiem.  
@@ -229,8 +225,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Aspose.Cells for Java&#58; How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [How to Apply Styles to Excel Cells Using Aspose.Cells for Java - Complete Guide](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

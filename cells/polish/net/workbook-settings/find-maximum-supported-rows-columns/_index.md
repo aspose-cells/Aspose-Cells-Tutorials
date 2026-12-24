@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Znajdź maksymalną liczbę wierszy i kolumn obsługiwanych przez formaty XLS i XLSX
 
 ## Wstęp
@@ -86,12 +80,3 @@ Maksymalna liczba wierszy obsługiwana przez format XLSX (Excel 2007 i nowsze) w
 Maksymalna liczba kolumn obsługiwana przez format XLSX (Excel 2007 i nowsze) wynosi 16 384.
 ### Czy mogę używać biblioteki Aspose.Cells for .NET do pracy z innymi formatami plików Excel?
 Tak, biblioteka Aspose.Cells for .NET obsługuje szeroki zakres formatów plików Excel, w tym XLS, XLSX, ODS i inne. Możesz eksplorować [dokumentacja](https://reference.aspose.com/cells/net/) aby dowiedzieć się więcej o dostępnych funkcjach i funkcjonalnościach.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

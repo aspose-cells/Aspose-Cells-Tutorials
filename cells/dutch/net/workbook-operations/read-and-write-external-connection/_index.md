@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lezen en schrijven van externe verbinding van XLSB-bestand
 
 ## Invoering
@@ -131,11 +125,3 @@ Ja! Je kunt meedoen met de [Aspose.Cells Ondersteuningsforum](https://forum.aspo
 
 ### Kan ik een tijdelijke licentie voor Aspose.Cells krijgen?  
 Ja, Aspose biedt een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/) voor gebruikers die de software willen evalueren voordat ze deze kopen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

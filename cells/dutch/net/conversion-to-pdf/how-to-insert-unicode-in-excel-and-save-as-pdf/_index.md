@@ -45,10 +45,6 @@ title: Hoe Unicode in Excel invoegen en opslaan als PDF
 url: /nl/net/conversion-to-pdf/how-to-insert-unicode-in-excel-and-save-as-pdf/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Unicode in Excel Invoegen en Opslaan als PDF
 
 Heb je je ooit afgevraagd **hoe unicode in te voegen** in een Excel-werkblad zonder dat de tekst onleesbaar wordt? Je bent niet de enige—ontwikkelaars lopen vaak tegen een muur aan wanneer ze zeldzame tekens zoals emoji's of historische glyphs moeten opslaan. Het goede nieuws? Met een paar regels C# kun je zowel **hoe unicode in te voegen** als vervolgens **excel opslaan als pdf** in één schone workflow.
@@ -216,8 +212,3 @@ Probeer het, pas de lettergrootte aan, voeg een afbeelding toe, en zie je PDF to
 - [Maak en Sla Excel-werkmap op als PDF in ASP.NET met Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel-werkmap opslaan als PDF met aangepaste fonts met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Hoe Excel-grafieken exporteren naar PDF met Aspose.Cells voor .NET&#58; Een stapsgewijze gids](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

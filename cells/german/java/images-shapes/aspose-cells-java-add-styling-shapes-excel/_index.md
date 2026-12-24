@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.Cells Java Formen in Excel hinzu und formatieren sie
 
 ## Einführung
@@ -176,11 +169,3 @@ Experimentieren Sie mit verschiedenen Formtypen und Stilen oder integrieren Sie 
 - **Herunterladen:** Zugriff auf Aspose.Cells-Releases von [Hier](https://releases.aspose.com/cells/java/).
 - **Kaufen:** Um alle Funktionen nutzen zu können, sollten Sie eine Lizenz erwerben [Hier](https://purchase.aspose.com/buy).
 - **Unterstützung:** Suchen Sie Hilfe auf der [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

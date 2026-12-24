@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment fusionner et renommer des feuilles Excel avec Aspose.Cells pour .NET : guide étape par étape
 
 ## Introduction
@@ -176,11 +169,3 @@ Prêt à vous lancer ? Implémentez cette solution dans votre prochain projet e
 - **Essai gratuit et licence temporaire**:Accédez à des essais gratuits et demandez des licences temporaires pour tester sur leurs pages respectives.
 
 En suivant ce tutoriel, vous serez désormais en mesure de gérer facilement des opérations complexes sur des fichiers Excel grâce à Aspose.Cells pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

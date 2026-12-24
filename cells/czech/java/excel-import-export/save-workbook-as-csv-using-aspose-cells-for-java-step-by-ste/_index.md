@@ -34,10 +34,6 @@ title: Uložení sešitu jako CSV pomocí Aspose.Cells pro Java – krok za krok
 url: /cs/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení sešitu jako CSV pomocí Aspose.Cells pro Java – krok za krokem průvodce
 
 Pokud potřebujete **save workbook as CSV** rychle a spolehlivě, tento tutoriál vás provede kompletním procesem s Aspose.Cells pro Java. Ať už budujete datový pipeline, generujete reporty pro downstream systémy, nebo jednoduše potřebujete přenosnou textovou reprezentaci Excel souboru, naučíte se jak **export Excel to CSV**, vynutit, aby každá buňka byla považována za řetězec, a dokonce aplikovat vlastní transformace jako převod hodnot na velká písmena.
@@ -231,8 +227,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak načíst a uložit Excel jako CSV pomocí Aspose.Cells pro Java: komplexní průvodce](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Oříznout a uložit Excel soubory jako CSV pomocí Aspose.Cells v Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Jak uložit Excel sešit v Java pomocí Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

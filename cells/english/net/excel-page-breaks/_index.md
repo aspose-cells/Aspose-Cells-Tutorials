@@ -7,12 +7,6 @@ weight: 16
 url: /net/excel-page-breaks/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Page Breaks
 
 ## Introduction
@@ -35,11 +29,3 @@ What if you only want to remove certain page breaks? That’s where our tutorial
 | [Excel Add Page Breaks](./excel-add-page-breaks/) | Learn how to easily add page breaks in Excel using Aspose.Cells for .NET in this step-by-step guide. Streamline your spreadsheets. |  
 | [Excel Clear All Page Breaks](./excel-clear-all-page-breaks/) | Discover a simple guide to clear all page breaks in Excel using Aspose.Cells for .NET. Follow our step-by-step tutorial for swift results. |  
 | [Excel Remove Specific Page Break](./excel-remove-specific-page-break/) | Easily learn how to remove specific page breaks from Excel files using Aspose.Cells for .NET in this comprehensive, step-by-step guide. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

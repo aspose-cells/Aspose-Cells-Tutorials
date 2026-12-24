@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnij osadzony plik Mol
 
 ## Wstęp
@@ -68,7 +62,6 @@ string outputDir = "Your Document Directory";
 ```
 
 Spowoduje to zainicjowanie skoroszytu przy użyciu pliku Excel zawierającego osadzone pliki MOL.
-
 
 Podzielmy proces ekstrakcji na łatwe do wykonania kroki.
 
@@ -147,11 +140,3 @@ Chociaż pokazaliśmy na przykładzie programu Visual Studio, do uruchomienia pr
 
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?  
 Możesz uzyskać dostęp [Fora wsparcia Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania wskazówek i rozwiązania problemów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

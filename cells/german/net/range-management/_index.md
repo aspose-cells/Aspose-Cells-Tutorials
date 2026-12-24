@@ -5,13 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bereichsverwaltung mit Aspose.Cells für .NET
 
 ## Einführung
@@ -168,11 +161,3 @@ Verwalten Sie, was Benutzer sehen können:
 - **Bearbeitungsbereiche zulassen**: Definieren Sie bestimmte bearbeitbare Bereiche in geschützten Arbeitsblättern
 
 Durch die Beherrschung dieser erweiterten Bereichsverwaltungstechniken können Sie effizientere Excel-Automatisierungslösungen erstellen, die mit logischen Datengruppen statt mit einzelnen Zellen arbeiten, wodurch die Codekomplexität reduziert und die Leistung verbessert wird.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

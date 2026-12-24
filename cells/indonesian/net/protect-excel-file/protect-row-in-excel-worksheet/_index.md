@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lindungi Baris Dalam Lembar Kerja Excel
 
 ## Bevezetés
@@ -142,11 +136,3 @@ Tentu saja! Aspose.Cells dapat mengonversi dan menyimpan buku kerja ke dalam ber
 
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Meglátogathatod a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) untuk bantuan dan panduan komunitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Jak exportovat grafy – kompletní průvodce PowerPoint C#
 url: /cs/net/chart-rendering-and-conversion/how-to-export-charts-complete-powerpoint-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat grafy – Kompletní průvodce PowerPoint C# 
 
 Už jste se někdy zamýšleli **jak exportovat grafy** z PowerPoint prezentace, aniž byste přišli o možnost je později upravovat? Nejste v tom sami. V mnoha reportovacích řetězcích jsou data grafu uložena přímo v souboru PPTX a jakmile soubor předáte dál, příjemce často potřebuje upravit hodnotu nebo změnit popisek. Dobrou zprávou je, že s několika řádky C# můžete zachovat editovatelnost a zároveň exportovat vložené OLE objekty.
@@ -230,8 +226,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak exportovat Excel grafy do PDF pomocí Aspose.Cells pro .NET: krok za krokem](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Jak převést Excel grafy do SVG pomocí Aspose.Cells pro .NET (průvodce krok za krokem)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [Jak použít motivy na Excel grafy pomocí Aspose.Cells .NET: průvodce krok za krokem](/cells/english/net/charts-graphs/apply-themes-charts-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

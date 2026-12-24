@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET में पिवट तालिका में आइटमों को रिफ्रेश और गणना करें
 
 ## परिचय
@@ -86,11 +80,3 @@ Aspose.Cells for .NET एक मजबूत लाइब्रेरी है 
 Aspose.Cells विभिन्न प्रारूपों का समर्थन करता है, जिसमें XLSX, XLS, CSV, PDF, आदि शामिल हैं।
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त करूं?
 आप Aspose.Cells के लिए उपलब्ध सामुदायिक मंचों में सहायता ले सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

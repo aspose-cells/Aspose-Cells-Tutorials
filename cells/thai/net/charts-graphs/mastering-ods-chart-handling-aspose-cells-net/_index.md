@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การเรียนรู้การจัดการแผนภูมิ ODS ด้วย Aspose.Cells สำหรับ .NET
 
 คุณกำลังประสบปัญหาในการจัดการไฟล์ ODS และแผนภูมิใน .NET หรือไม่ คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับการโหลดไฟล์ ODS การเข้าถึงแผนภูมิ และการดึงคำบรรยายแผนภูมิโดยใช้ Aspose.Cells สำหรับ .NET เมื่ออ่านจบ คุณจะเชี่ยวชาญในการจัดการแผนภูมิ ODS เพื่อปรับปรุงโครงการแสดงภาพข้อมูลของคุณ
@@ -177,11 +170,3 @@ Console.WriteLine("Chart Subtitle: " + chartSubtitle);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและความสามารถของคุณด้วย Aspose.Cells สำหรับ .NET สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

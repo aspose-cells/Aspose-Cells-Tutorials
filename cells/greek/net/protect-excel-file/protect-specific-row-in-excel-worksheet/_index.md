@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προστασία συγκεκριμένης γραμμής σε φύλλο εργασίας Excel
 
 ## Εισαγωγή
@@ -158,11 +152,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 
 ### Πού μπορώ να λάβω υποστήριξη για το Aspose.Cells;  
 Για οποιαδήποτε ερώτηση ή υποστήριξη, μπορείτε να επισκεφθείτε την [Φόρουμ υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ url: /ar/java/advanced-features/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تجميد الألواح في Excel Java – دروس متقدمة Aspose.Cells
 
 إذا كنت تبني حلول جداول بيانات متطورة باستخدام **Aspose.Cells for Java**، فإن إتقان ميزات مثل **freeze panes**—ومعرفة **how to freeze panes**—يمكن أن يحسن بشكل كبير تجربة المستخدم النهائي. يجمع هذا المركز جميع دروس Excel المتقدمة التي تحتاجها لإنشاء دفاتر عمل تفاعلية مدفوعة بالبيانات—من المقاطع (slicers) والروابط التشعبية إلى اتصالات البيانات الخارجية، وبالطبع تجميد الألواح في Excel باستخدام Java.
@@ -102,11 +96,3 @@ weight: 18
 **آخر تحديث:** 2026-02-14  
 **تم الاختبار مع:** Aspose.Cells for Java (latest)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

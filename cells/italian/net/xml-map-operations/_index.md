@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operazioni di mappa XML
 
 ## Introduzione
@@ -38,11 +32,3 @@ Con questa guida dettagliata puoi trovare e visualizzare facilmente il nome dell
 Scopri come ottenere il percorso XML da una tabella di oggetti elenco in Excel utilizzando Aspose.Cells per .NET. Guida dettagliata per sviluppatori .NET.
 ### [Interroga le aree delle celle mappate sul percorso della mappa XML utilizzando Aspose.Cells](./query-cell-areas-mapped-to-xml-map-path/)
 Scopri come interrogare aree di celle mappate in XML in Excel utilizzando Aspose.Cells per .NET. Questa guida dettagliata ti aiuta a estrarre dati XML strutturati in modo semplice.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

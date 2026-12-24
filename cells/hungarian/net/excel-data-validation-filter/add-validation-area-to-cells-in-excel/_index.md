@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Érvényesítési terület hozzáadása cellákhoz Excelben
 
 ## Bevezetés
@@ -134,11 +128,3 @@ Az Aspose különféle programozási nyelvekhez kínál könyvtárakat, beleért
 
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Segítséget kérhetsz rajtuk keresztül [támogató fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

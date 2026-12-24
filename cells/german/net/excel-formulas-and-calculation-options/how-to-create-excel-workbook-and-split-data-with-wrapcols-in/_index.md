@@ -57,10 +57,6 @@ title: Wie man eine Excel‑Arbeitsmappe erstellt und Daten mit WRAPCOLS in C# a
 url: /de/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine Excel‑Arbeitsmappe erstellt und Daten mit WRAPCOLS in C# aufteilt
 
 Wenn Sie programmgesteuert **eine Excel‑Arbeitsmappe erstellen** müssen, zeigt Ihnen dieser Leitfaden genau, wie Sie das tun und wie Sie **Array‑Daten** mithilfe der `WRAPCOLS`‑Funktion über Spalten verteilen. Sie erhalten ein vollständiges, ausführbares Beispiel, das eine `.xlsx`‑Datei erzeugt, in der die Daten auf drei Spalten verteilt sind.
@@ -257,8 +253,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Create Excel Workbook – Convert Array to Matrix with WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
 - [Create Excel Workbook C# – Step‑by‑Step Guide](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

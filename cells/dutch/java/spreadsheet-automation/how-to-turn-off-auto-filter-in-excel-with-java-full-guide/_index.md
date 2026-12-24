@@ -57,10 +57,6 @@ title: Hoe AutoFilter in Excel uitschakelen met Java – Volledige gids
 url: /nl/java/spreadsheet-automation/how-to-turn-off-auto-filter-in-excel-with-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Auto Filter in Excel Uitzetten met Java – Volledige Gids
 
 Heb je je ooit afgevraagd **hoe je auto filter** in een Excel-werkmap kunt uitschakelen zonder het bestand handmatig te openen? Je bent niet de enige. In veel automatiserings‑pipelines moeten we *auto filter excel* rijen verwijderen, vervolgkeuzepijlen opruimen, of gewoon een schone kopie van een rapport leveren. Het goede nieuws? Met een paar regels Java kun je het filter op elke tabel uitschakelen, en het resultaat is een nette spreadsheet klaar voor distributie.
@@ -239,17 +235,10 @@ Dat is alles! Je weet nu **hoe je auto filter in Excel uitschakelt**, hoe je **a
 
 Happy coding!
 
-
 ## Wat je hierna zou moeten leren
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Hoe lege cellen filteren in Excel met Aspose.Cells voor Java: een volledige gids](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
 - [Hoe efficiënt data filteren tijdens het laden van Excel‑werkboeken met Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [Alle verborgen rij‑indices ophalen na het vernieuwen van auto filter in Excel](/cells/english/net/excel-hidden-rows-data-duplication-management/get-all-hidden-row-indices-after-refreshing-auto-filter-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

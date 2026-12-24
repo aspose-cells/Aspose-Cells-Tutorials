@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells में अंतर्निहित संख्या प्रारूपों में महारत हासिल करना
 
 आज की डेटा-संचालित दुनिया में, डेवलपर्स के लिए प्रोग्रामेटिक रूप से एक्सेल फाइल बनाना और प्रबंधित करना एक महत्वपूर्ण कौशल है। यदि आपको C# का उपयोग करके एक्सेल फ़ाइल में संख्याओं को फ़ॉर्मेट करने का काम सौंपा गया है, तो .NET के लिए Aspose.Cells के साथ बिल्ट-इन नंबर फ़ॉर्मेट को लागू करने पर यह व्यापक गाइड आपके लिए एकदम सही समाधान है। यह ट्यूटोरियल आपको संख्यात्मक डिस्प्ले को कस्टमाइज़ करने के लिए Aspose.Cells को सेट अप करने और उसका उपयोग करने के बारे में बताएगा, जिससे यह सुनिश्चित होगा कि आपका डेटा प्रेजेंटेशन सटीक और दिखने में आकर्षक दोनों है।
@@ -175,11 +168,3 @@ workbook.Save("path/to/your/book1.out.xls", SaveFormat.Excel97To2003);
 - **मुफ्त परीक्षण**: निःशुल्क परीक्षण के साथ आरंभ करें [Aspose डाउनलोड](https://releases.aspose.com/cells/net/).
 - **अस्थायी लाइसेंस**: पूर्ण-सुविधा मूल्यांकन के लिए अस्थायी लाइसेंस प्राप्त करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: पर सहायता प्राप्त करें [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

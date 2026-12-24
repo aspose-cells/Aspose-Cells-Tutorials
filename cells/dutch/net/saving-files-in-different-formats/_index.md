@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestanden opslaan in verschillende formaten
 
 ## Invoering
@@ -66,11 +60,3 @@ Ontdek hoe u XLSX-bestanden kunt opslaan met Aspose.Cells voor .NET met deze sta
 Leer hoe u XLSB-bestanden in C# opslaat met Aspose.Cells voor .NET. Volg de stapsgewijze instructies voor eenvoudige implementatie.
 ### [Hoe een flat OPC-tutorial te voltooien met Aspose.Cells in C#](./how-to-complete-a-flat-opc-tutorial-with-aspose-cells-in-c/)
 Leer hoe u een flat OPC-bestand maakt en opslaat met Aspose.Cells in C# via een duidelijke stap‑voor‑stap gids.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

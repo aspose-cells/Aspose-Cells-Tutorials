@@ -22,10 +22,6 @@ title: HTML में फ़ॉन्ट एम्बेड करने का 
 url: /hi/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML में फ़ॉन्ट एम्बेड कैसे करें – पूर्ण C# गाइड
 
 क्या आपने कभी **HTML में फ़ॉन्ट एम्बेड कैसे करें** जब आप Excel वर्कबुक एक्सपोर्ट कर रहे हों, इस बारे में सोचा है? आप अकेले नहीं हैं। कई डेवलपर्स को यह समस्या आती है कि जेनरेट किया गया HTML उनके मशीन पर ठीक दिखता है, लेकिन दूसरे डिवाइस पर टाइपोग्राफी खो जाती है। अच्छी खबर? Aspose.Cells for .NET के साथ आप फ़ॉन्ट फ़ाइलों को सीधे HTML आउटपुट में एम्बेड कर सकते हैं—अब कोई मिसिंग ग्लिफ़ नहीं रहेगा।
@@ -212,8 +208,3 @@ Aspose.Cells केवल उन फ़ॉन्ट्स को एम्बे
 अगला कदम? एम्बेडेड फ़ॉन्ट को अपने ब्रांड‑स्पेसिफिक टाइपफ़ेस से बदलें, या `Subset` एम्बेडिंग मोड आज़माएँ ताकि आपका HTML हल्का रहे। वही पैटर्न PDFs, इमेजेज, और यहाँ तक कि CSV एक्सपोर्ट्स के लिए भी काम करता है—बस `SaveOptions` क्लास बदलें।
 
 फ़ॉन्ट एम्बेड, फ़ॉर्मूला हैंडलिंग, या प्रिंट एरिया ट्रिक्स के बारे में और सवाल हैं? नीचे कमेंट करें या Aspose कम्युनिटी फ़ोरम पर पिंग करें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

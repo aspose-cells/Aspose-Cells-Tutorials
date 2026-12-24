@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analisis Data Lanjutan Excel
-
 
 ## Bevezetés
 
@@ -208,11 +201,3 @@ Ya, Anda dapat mengotomatiskan tugas Excel, termasuk menjalankan makro, mengguna
 ### Format apa yang dapat saya ekspor hasil analisis saya?
 
 Aspose.Cells untuk Java mendukung ekspor hasil analisis ke berbagai format, termasuk PDF dan CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

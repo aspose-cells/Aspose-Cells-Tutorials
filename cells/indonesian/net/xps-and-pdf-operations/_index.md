@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XPS és PDF műveletek
 
 ## Bevezetés
@@ -55,11 +49,3 @@ Pelajari cara mengonversi file Excel ke format XPS menggunakan C# dengan contoh 
 Pelajari cara mengaktifkan font agar tampil dengan benar saat mengonversi file Excel ke XPS menggunakan Aspose.Cells.
 ### [Cara mengonversi Excel ke XPS di C# menggunakan Aspose.Cells](./how-to-convert-excel-to-xps-in-c-using-aspose-cells/)
 Pelajari cara mengonversi file Excel ke format XPS menggunakan C# dan Aspose.Cells dengan contoh kode lengkap.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

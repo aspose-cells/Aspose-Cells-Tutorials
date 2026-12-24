@@ -13,12 +13,6 @@ url: /it/java/advanced-features/update-slicers-java-excel-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come salvare un file Excel con Java e aggiornare i filtri usando Aspose.Cells per Java
 
 ## Introduzione
@@ -250,11 +244,3 @@ R: Abilita `WorkbookSettings.setMemorySetting(MemorySetting.MEMORY_PREFERENCE)` 
 **Ultimo aggiornamento:** 2026-02-27  
 **Testato con:** Aspose.Cells for Java 25.3  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

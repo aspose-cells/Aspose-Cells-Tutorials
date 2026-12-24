@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Τίτλος: Υλοποίηση μιας προσαρμοσμένης μηχανής υπολογισμού στο Aspose.Cells Java: Βελτιώστε τη λειτουργικότητα SUM
 
 ## Εισαγωγή
@@ -219,11 +212,3 @@ public class CustomCalculationEngineDemo {
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Τώρα που έχετε κατακτήσει την υλοποίηση μιας προσαρμοσμένης μηχανής υπολογισμών στο Aspose.Cells Java, δοκιμάστε τις δεξιότητές σας και ξεκινήστε να βελτιστοποιείτε τα υπολογιστικά σας φύλλα όπως ποτέ άλλοτε!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

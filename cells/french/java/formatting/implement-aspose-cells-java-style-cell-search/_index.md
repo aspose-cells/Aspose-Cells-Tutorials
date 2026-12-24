@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implémentation d'Aspose.Cells pour Java : maîtriser la recherche de cellules basée sur le style dans Excel
 
 ## Introduction
@@ -191,12 +184,3 @@ A4 : Assurez-vous que les styles de cellule correspondent parfaitement et que l
 A5 : Utilisez le `save()` méthode sur un `Workbook` objet, spécifiant le chemin de sortie.
 
 Pour plus de ressources, vous pouvez visiter [Documentation officielle d'Aspose](https://reference.aspose.com/cells/java/), ou si vous avez des questions spécifiques, contactez-les [forum d'assistance](https://forum.aspose.com/c/cells/9)Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

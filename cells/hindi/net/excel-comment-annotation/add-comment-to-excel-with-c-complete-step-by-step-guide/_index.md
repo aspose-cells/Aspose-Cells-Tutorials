@@ -62,10 +62,6 @@ title: C# के साथ Excel में टिप्पणी जोड़े
 url: /hi/net/excel-comment-annotation/add-comment-to-excel-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ Excel में टिप्पणी जोड़ें – पूर्ण चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि C# एप्लिकेशन से फ़ाइल को मैन्युअली खोले बिना **Excel में टिप्पणी जोड़ना** कैसे संभव है? आप अकेले नहीं हैं। कई डेवलपर्स को प्रोग्रामेटिकली **सेल में टिप्पणी लिखना** आवश्यक होता है—चाहे वह ऑडिट ट्रेल्स, रिव्यूअर नोट्स, या डायनेमिक रिपोर्ट्स के लिए हो। इस ट्यूटोरियल में हम Aspose.Cells के Smart Marker फीचर का उपयोग करके एक साफ़, एंड‑टू‑एंड समाधान दिखाएंगे, और प्रत्येक चरण के “क्यों” को भी समझाएंगे ताकि आप इस पैटर्न को अपने प्रोजेक्ट्स में अनुकूलित कर सकें।
@@ -328,8 +324,3 @@ A: व्यावहारिक रूप से, Excel टिप्पणि�
 - [Add a Comment with Image in Excel](/cells/english/net/excel-comment-annotation/add-comment-with-image-excel/)
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Comment With Image Excel](/cells/german/net/excel-comment-annotation/add-comment-with-image-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

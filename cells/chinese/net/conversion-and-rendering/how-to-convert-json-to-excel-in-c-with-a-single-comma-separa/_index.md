@@ -47,10 +47,6 @@ title: 如何在 C# 中将 JSON 转换为 Excel，并使用单个逗号分隔的
 url: /zh/net/conversion-and-rendering/how-to-convert-json-to-excel-in-c-with-a-single-comma-separa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中将 JSON 转换为 Excel，并在单个逗号分隔的单元格中显示
 
 如果您需要在 C# 项目中 **convert JSON to Excel**，本指南提供了一个完整、可直接运行的解决方案。您将学习如何 **load JSON file C#**、**deserialize JSON string array**，以及 **save JSON as Excel**，其中整个数组会显示为 **comma separated Excel cell**。该方法使用 Aspose.Cells 的 Smart Marker 功能，消除了手动循环，使代码简洁。
@@ -253,8 +249,3 @@ class Program
 - [json data to excel – Full Guide to Convert JSON Array Excel](/cells/english/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
 - [Convert JSON to Excel with C# – Step‑by‑Step Guide](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
 - [Create Excel Workbook C# – Insert JSON and Save as XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

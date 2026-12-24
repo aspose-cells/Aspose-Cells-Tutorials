@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells Java: Verificando Versões e Carregando Mapas XML
 
 ## Introdução
@@ -215,11 +208,3 @@ R2: Certifique-se de que o caminho do arquivo esteja correto e que o esquema XML
 
 **P3: Posso usar o Aspose.Cells sem uma licença para ambientes de produção?**
 R3: Uma licença temporária ou adquirida é essencial para remover limitações de avaliação em ambientes de produção.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

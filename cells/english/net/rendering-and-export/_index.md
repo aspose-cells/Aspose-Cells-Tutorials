@@ -7,12 +7,6 @@ weight: 20
 url: /net/rendering-and-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendering and Export
 
 ## Introduction
@@ -72,11 +66,3 @@ Learn how to generate a PNG image of an Excel pivot table using Aspose.Cells for
 Learn how to define a print area in Excel and export it as a PNG image using Aspose.Cells for .NET.
 ### [Set print area and export Excel sheet to PNG in C#](./set-print-area-and-export-excel-sheet-to-png-in-c/)
 Learn how to define a print area and export an Excel worksheet as a PNG image using Aspose.Cells for .NET in C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

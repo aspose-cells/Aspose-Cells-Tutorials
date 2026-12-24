@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Другие параметры печати на рабочем листе
 
 ## Введение
@@ -112,11 +106,3 @@ Aspose.Cells — мощная библиотека для программног
 Вы можете получить временную лицензию в Aspose [Страница временной лицензии](https://purchase.aspose.com/temporary-license/).
 ### Где я могу найти поддержку Aspose.Cells?  
 Вы можете получить помощь от сообщества Aspose на их сайте [Форум поддержки](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

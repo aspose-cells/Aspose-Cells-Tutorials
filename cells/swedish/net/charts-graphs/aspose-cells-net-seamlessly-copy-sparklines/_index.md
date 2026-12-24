@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man kopierar miniatyrdiagram i Excel med Aspose.Cells .NET: En omfattande guide för C#-utvecklare
 ### Diagram och grafer
 
@@ -160,11 +153,3 @@ Utforska andra funktioner i Aspose.Cells, som diagrammanipulation eller avancera
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa med Aspose.Cells .NET idag och höj dina möjligheter att hantera Excel-filer till nästa nivå!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

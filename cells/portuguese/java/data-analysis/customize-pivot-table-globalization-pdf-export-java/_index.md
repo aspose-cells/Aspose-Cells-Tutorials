@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Personalize a globalização da tabela dinâmica e a exportação de PDF em Java com Aspose.Cells
 
 ## Introdução
@@ -188,12 +181,3 @@ Pronto para implementar essas soluções? Comece testando um projeto simples hoj
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Dê o próximo passo na sua jornada de gerenciamento de dados com o Aspose.Cells para Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

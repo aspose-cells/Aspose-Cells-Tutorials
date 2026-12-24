@@ -22,10 +22,6 @@ title: Skapa huvudblad i C# – Komplett Aspose.Cells-guide
 url: /sv/net/excel-workbook/create-master-sheet-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa huvudblad i C# – Komplett Aspose.Cells‑guide
 
 Har du någonsin behövt **skapa huvudblad** i en Excel‑fil men varit osäker på hur du ska hantera en massa detaljblad som delar samma basnamn? Du är inte ensam. I många rapporteringsscenario slutar du med dussintals detaljflikar, och standardbeteendet i de flesta bibliotek är att kasta ett undantag när två blad skulle få samma namn.  
@@ -244,8 +240,3 @@ Absolut. `Save`‑metoden skriver Open XML‑paketet som Excel förväntar sig. 
 | Testa med olika datamängder innan du kör i produktionsmiljö. | |
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

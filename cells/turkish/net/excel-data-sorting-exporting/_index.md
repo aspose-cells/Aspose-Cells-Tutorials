@@ -7,12 +7,6 @@
 "weight": 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Veri Sıralama ve Dışa Aktarma
 
 ## giriiş
@@ -36,11 +30,3 @@ Bizim [Excel'de Özel Sıralama Listesiyle Sütundaki Verileri Sıralama öğret
 Bu kapsamlı eğitimde, Aspose.Cells for .NET ile özel sıralama listesi kullanarak Excel'de verileri nasıl sıralayacağınızı öğrenin.
 ### [Excel'deki Hücrelerin HTML Dize Değerini DataTable'a Aktarma](./export-html-string-value-of-cells-to-datatable-in-excel/)
 Basit adım adım bir eğitimde, Aspose.Cells for .NET kullanarak Excel hücrelerindeki HTML dize değerlerini bir DataTable'a nasıl aktaracağınızı öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

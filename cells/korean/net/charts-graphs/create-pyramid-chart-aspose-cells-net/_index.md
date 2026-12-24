@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 피라미드 차트 만들기: 단계별 가이드
 
 ## 소개
@@ -181,11 +174,3 @@ try-catch 블록을 사용하여 오류를 자연스럽게 관리하고 애플�
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 Aspose.Cells for .NET으로 여정을 시작하고 Excel에서 데이터 시각화를 처리하는 방식을 혁신해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

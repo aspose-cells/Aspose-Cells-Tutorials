@@ -28,10 +28,6 @@ title: 为 GridJs 添加自定义右键菜单 – 完整指南
 url: /zh/python/formulas-and-functions/add-custom-context-menu-to-gridjs-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 为 GridJs 添加自定义右键菜单 – 完整指南
 
 想要 **为 GridJs 组件添加自定义右键菜单** 吗？在本教程中我们将一步步演示如何实现，并展示如何使用 **download CSV file blob** 将 **grid 导出为 CSV**。无论你是在构建快速的管理面板还是完整的报表仪表盘，一个右键菜单让用户能够将数据导出为 CSV，都能显著提升工作效率。
@@ -274,7 +270,6 @@ def index():
     <head>
 ```
 
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南紧密相关的主题，基于本教程展示的技术进行扩展。每篇资源都提供完整的代码示例和逐步说明，帮助你掌握更多 API 功能，并在自己的项目中探索替代实现方案。
@@ -282,8 +277,3 @@ def index():
 - [加载 CSV 文件的自定义解析器（Aspose Cells Java）](/cells/hindi/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
 - [CSV 导出 Java 代码](/cells/hindi/java/excel-import-export/csv-export-java-code/)
 - [导出 Excel CSV 空行（Aspose Cells .NET）](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

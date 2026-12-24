@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Hücre Rengine Göre Sıralama Nasıl Uygulanır
 
 ## giriiş
@@ -165,11 +158,3 @@ Denemeye hazır mısınız? Bu çözümü bugün projelerinize uygulayın!
 - **Geçici Lisans:** Uzun süreli test ve geliştirme için geçici bir lisans alın.
 
 Bu kaynakları kullanarak, Aspose.Cells for .NET'i kullanmaya başlamak için ihtiyacınız olan her şeye sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

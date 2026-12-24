@@ -36,10 +36,6 @@ title: Cách áp dụng định dạng số tùy chỉnh trong Excel bằng Java
 url: /vi/java/formatting/how-to-apply-a-custom-number-format-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách áp dụng định dạng số tùy chỉnh trong Excel bằng Java
 
 Nếu bạn cần **định dạng số tùy chỉnh** cho một cột trong bảng tính Excel, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng Java. Dù bạn đang tạo báo cáo tài chính hay xuất dữ liệu kế toán, việc định dạng cột đầu tiên dưới dạng tiền tệ sẽ giúp kết quả ngay lập tức dễ đọc.
@@ -273,8 +269,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Đặt Định dạng Số Excel trong Java – Hướng dẫn đầy đủ](/cells/english/java/formatting/set-number-format-excel-in-java-complete-guide/)
 - [Áp dụng Định dạng Số Excel trong Java – Hướng dẫn đầy đủ Aspose.Cells](/cells/english/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/)
 - [Cách tạo workbook Excel với định dạng tiền tệ và phông chữ đậm trong Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

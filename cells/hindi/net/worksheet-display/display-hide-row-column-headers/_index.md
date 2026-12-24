@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट में पंक्ति और स्तंभ शीर्षलेख प्रदर्शित करें या छिपाएँ
 
 ## परिचय
@@ -140,11 +134,3 @@ Aspose.Cells एक सशुल्क लाइब्रेरी है, ल�
 
 ### यदि मुझे कोई समस्या या बग का सामना करना पड़े तो क्या होगा?
 यदि आप Aspose.Cells का उपयोग करते समय किसी भी समस्या का सामना करते हैं, तो आप उनकी समर्पित सेवा से मदद मांग सकते हैं। [सहयता मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Forçar cálculo completo e carregar a pasta de trabalho do Excel dinamic
 url: /pt/java/calculation-engine/force-full-calculation-and-load-excel-workbook-dynamically/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Forçar cálculo completo e carregar a pasta de trabalho do Excel dinamicamente
 
 Se você precisar **forçar cálculo completo** ao trabalhar com arquivos Excel em C#, este guia mostra exatamente como fazer isso com Aspose.Cells. Seja a sua pasta de trabalho contendo fórmulas de matriz dinâmica, funções voláteis ou lógica personalizada semelhante a VBA, um recálculo completo garante que cada célula reflita os dados mais recentes.
@@ -197,8 +193,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to force formula calculation in Java with Aspose.Cells](/cells/english/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to force formula calculation and use lambda in Excel with C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

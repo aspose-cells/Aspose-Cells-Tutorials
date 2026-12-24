@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как загрузить HTML в Excel с помощью Aspose.Cells для .NET: руководство по точной настройке
 
 ## Введение
@@ -167,12 +160,3 @@ HtmlLoadOptions loadOptions = new HtmlLoadOptions(LoadFormat.Html);
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Теперь, когда вы вооружены знаниями, попробуйте внедрить эти решения в свои проекты и ощутите беспроблемное преобразование HTML в Excel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

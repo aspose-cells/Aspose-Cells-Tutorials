@@ -48,10 +48,6 @@ title: Excel-werkboek maken met Python – Gids voor voorwaardelijke opmaak
 url: /nl/python/formatting/create-excel-workbook-python-conditional-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkmap maken met Python – Gids voor voorwaardelijke opmaak
 
 Heb je je ooit afgevraagd hoe je **een Excel-werkmap met Python** vanaf nul kunt maken en er een gepolijste uitstraling aan kunt geven zonder de UI te openen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze **de achtergrondkleur van een cel moeten instellen** of datum‑gebaseerde stijlen programmatisch moeten toepassen.  
@@ -265,8 +261,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

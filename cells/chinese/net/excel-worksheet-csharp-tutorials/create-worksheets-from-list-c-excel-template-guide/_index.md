@@ -41,10 +41,6 @@ title: 从列表创建工作表 – C# Excel 模板指南
 url: /zh/net/excel-worksheet-csharp-tutorials/create-worksheets-from-list-c-excel-template-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从列表创建工作表 – C# Excel 模板指南
 
 是否曾经需要 **从列表创建工作表**，但不确定如何将一个简单的集合转换为完整的 Excel 文件？你并不孤单。在许多报告或人力资源场景中，你会从单一模板开始，提供一个部门列表，并期望为每个条目生成一个全新的工作表——全部无需手动复制工作表。
@@ -252,8 +248,3 @@ A: 能。Aspose.Cells 是跨平台的，只需确保已安装本机依赖（纯 
 - [使用 Aspose.Cells .NET 创建 Excel 列表对象：一步步指南](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 合并 Excel 工作表：完整指南](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 解锁和保护 Excel 工作表](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Úprava nastavení formátu sloupce
 
 ## Zavedení
@@ -127,11 +121,3 @@ Nejnovější verzi si můžete stáhnout z [zde](https://releases.aspose.com/ce
 Ano, Aspose.Cells pro .NET podporuje .NET Framework i .NET Core.
 ### Mohu si Aspose.Cells před zakoupením vyzkoušet?  
 Ano, můžete získat [bezplatná zkušební verze](https://releases.aspose.com/) nebo požádejte o [dočasná licence](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

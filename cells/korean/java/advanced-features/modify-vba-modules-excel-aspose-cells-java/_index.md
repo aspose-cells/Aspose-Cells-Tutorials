@@ -11,12 +11,6 @@ url: /ko/java/advanced-features/modify-vba-modules-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java를 사용하여 Excel 워크북에서 VBA 모듈 로드 및 수정 방법
 
 ## 소개
@@ -211,14 +205,6 @@ workbook.save(outDir + "/MVBAorMacroCode_out.xlsm");
 - [무료 체험 버전](https://releases.aspose.com/cells/java/)
 - [임시 라이선스 요청](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

@@ -23,10 +23,6 @@ title: Simpan Excel sebagai txt – Panduan Lengkap C# untuk Mengekspor Angka de
 url: /id/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Simpan Excel sebagai txt – Panduan Lengkap C# untuk Mengekspor Angka dengan Digit Signifikan
 
 Pernah perlu **save Excel as txt** tetapi khawatir angka-angka akan kehilangan presisinya? Anda tidak sendirian. Banyak pengembang menemui kendala ketika mencoba mengekspor Excel ke txt dan berakhir dengan terlalu banyak angka desimal atau hasil yang dibulatkan berantakan.  
@@ -260,8 +256,3 @@ Silakan tinggalkan komentar jika Anda mengalami kendala, atau bagikan bagaimana 
 
 *Image: Sebuah tangkapan layar file `Numbers.txt` yang dihasilkan menampilkan nilai yang dibulatkan.*  
 *Alt text: “File Numbers.txt menampilkan 12350, 0.0001235, dan -98800 setelah menyimpan Excel sebagai txt dengan 4 digit signifikan.”*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

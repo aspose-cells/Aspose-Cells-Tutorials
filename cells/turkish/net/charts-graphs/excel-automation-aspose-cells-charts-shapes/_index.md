@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Otomasyonunda Ustalaşma: Aspose.Cells for .NET kullanarak Excel Çalışma Kitaplarında Grafikler ve Şekiller Oluşturma
 
 ## giriiş
@@ -171,12 +164,3 @@ Bu eğitimde, Aspose.Cells for .NET kullanarak Excel çalışma kitabı oluştur
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek artık Aspose.Cells for .NET kullanarak gelişmiş Excel çalışma kitapları oluşturmak için donanımlısınız. Otomasyon yeteneklerinizi bugün keşfetmeye ve genişletmeye başlayın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: टेबल से ऑटोफ़िल्टर कैसे हटा
 url: /hi/net/advanced-features/how-to-remove-autofilter-from-table-and-handle-advanced-work/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेबल से ऑटोफ़िल्टर हटाने और C# में उन्नत वर्कबुक कार्यों को संभालने का तरीका
 
 यदि आपको Excel फ़ाइल में **टेबल से ऑटोफ़िल्टर हटाने** की आवश्यकता है, तो यह गाइड Aspose.Cells for .NET का उपयोग करके सटीक चरण दिखाता है। आप यह भी देखेंगे कि **रेंज को वर्कबुक में कॉपी कैसे करें**, **चार्ट को PowerPoint में निर्यात करें**, और **वर्कबुक को pptx के रूप में सहेजें** जबकि शैप्स को संपादन योग्य रखें। पूर्ण, चलाने योग्य कोड शामिल है ताकि आप इसे अपने प्रोजेक्ट में डालें और तुरंत परिणाम देखें।
@@ -243,8 +239,3 @@ smartWb.Save("YOUR_DIRECTORY/SmartMarkerResult.xlsx");
 - [Excel में Java का उपयोग करके टेबल से ऑटोफ़िल्टर हटाने का तरीका](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
 - [Java का उपयोग करके Excel से रेंज कॉपी करके PowerPoint में निर्यात करने का तरीका](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
 - [Excel से PPTX सहेजें – Excel शीट को PowerPoint में निर्यात करने के लिए पूर्ण गाइड](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

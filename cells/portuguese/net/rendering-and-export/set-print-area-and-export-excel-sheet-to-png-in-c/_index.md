@@ -37,10 +37,6 @@ title: Definir área de impressão e exportar planilha do Excel para PNG em C#
 url: /pt/net/rendering-and-export/set-print-area-and-export-excel-sheet-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir área de impressão e exportar planilha Excel para PNG em C#
 
 Se você precisar **definir a área de impressão** antes de exportar uma planilha Excel para PNG, este guia mostra como fazer. Você verá um exemplo completo em C# que configura as opções de exportação de imagem, ajusta a área de impressão da planilha e salva o resultado como uma imagem.
@@ -203,8 +199,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Como exportar Excel para PNG – guia completo passo a passo](/cells/english/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/)
 - [Como exportar intervalo do Excel como imagem com C# e Aspose.Cells](/cells/english/net/image-and-chart-operations/how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 - [planilha Excel para PNG – Exportar uma Tabela Dinâmica como PNG em C#](/cells/english/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -16,12 +16,6 @@ url: /tr/java/advanced-features/aspose-cells-java-excel-db-connections/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java ile Dinamik Excel Gösterge Tablosu için Excel DB Bağlantılarını Yönetme
 
 Günümüzün veri odaklı uygulamalarında **Excel DB bağlantılarını yönetmek** kritik bir beceridir, özellikle **dinamik excel gösterge tablosu** oluşturmak ve bu tabloyu canlı veritabanlarından otomatik olarak yenilemek istediğinizde. Bu öğreticide, Aspose.Cells for Java kullanarak **excel veri bağlantılarını listeleme**, **db bağlantı ayrıntılarını alma** ve **excel db bağlantı** parametrelerini **değiştirme** konularını adım adım gösteriyoruz, böylece gösterge tablolarınız manuel müdahale olmadan güncel kalır.
@@ -206,11 +200,3 @@ C: `dbConn.setCommand("NEW SQL QUERY")` kullanın ve ardından değişikliği uy
 **Son Güncelleme:** 2026-03-17  
 **Test Edilen Versiyon:** Aspose.Cells for Java 25.3  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

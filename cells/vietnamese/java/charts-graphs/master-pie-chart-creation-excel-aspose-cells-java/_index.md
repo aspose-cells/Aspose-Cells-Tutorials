@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo biểu đồ hình tròn trong Excel bằng Aspose.Cells cho Java
 ## Giới thiệu
 Tạo biểu đồ hình tròn hấp dẫn và nhiều thông tin trong Excel có thể chuyển đổi dữ liệu thô thành thông tin chi tiết mạnh mẽ, cho phép bạn đưa ra quyết định kinh doanh sáng suốt một cách nhanh chóng. Bạn đang gặp khó khăn với các tính năng tích hợp của Microsoft Excel hoặc đang tìm kiếm giải pháp có thể mở rộng tích hợp liền mạch với các ứng dụng Java của mình? Aspose.Cells for Java ở đây để giúp bạn.
@@ -178,11 +171,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo, cấu 
    - Chắc chắn rồi! Bạn có thể tạo biểu đồ thanh, biểu đồ đường và nhiều hơn nữa bằng cách điều chỉnh `ChartType`.
 3. **Làm thế nào để xử lý các tập dữ liệu lớn trong Excel bằng Java?**
    - Sử dụng các kỹ thuật tải dữ liệu hiệu quả và cân nhắc phát trực tuyến đối với các tệp rất lớn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

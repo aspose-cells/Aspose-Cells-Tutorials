@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # สร้างแผนภูมิ Excel อัตโนมัติด้วย Aspose.Cells .NET
 
 ## การเรียนรู้การจัดการแผนภูมิใน Excel ด้วย Aspose.Cells สำหรับ .NET
@@ -173,11 +166,3 @@ A5: จำกัดการโหลดข้อมูล ประมวลผ
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
 
 สำรวจทรัพยากรเหล่านี้เพื่อทำความเข้าใจการจัดการ Excel ด้วย Aspose.Cells ให้ลึกซึ้งยิ่งขึ้น สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

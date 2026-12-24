@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 Excel에서 셀 잠금
 Aspose.Cells for Java를 사용하여 Excel 통합 문서의 셀을 잠그는 방법을 배우고 안전한 데이터 관리의 잠재력을 최대한 활용하세요. 이 포괄적인 가이드는 환경 설정부터 셀 보호 구현까지 모든 것을 다룹니다.
 
@@ -161,12 +154,3 @@ A5: 스트리밍 기능을 활용하고 데이터를 청크로 처리하여 메�
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java를 사용하여 데이터 관리 여정의 다음 단계를 밟고 오늘부터 이 강력한 기능들을 구현해보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

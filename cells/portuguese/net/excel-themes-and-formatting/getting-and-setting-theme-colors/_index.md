@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtendo e definindo cores de tema no Excel
 
 ## Introdução
@@ -103,11 +97,3 @@ Sim, você pode manipular as cores do tema de planilhas individuais dentro da pa
 Sim, se você quiser reverter para as cores padrão do tema, você pode recuperá-las e redefini-las usando os mesmos métodos GetThemeColor e SetThemeColor.
 ### Posso automatizar esse processo para várias pastas de trabalho?
 Com certeza! O Aspose.Cells permite que você aplique alterações de tema programaticamente em várias pastas de trabalho em um processo em lote.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

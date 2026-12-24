@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Excel sormagasság-beállításának automatizálása az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -189,11 +182,3 @@ Készen állsz kipróbálni? Alkalmazd a ma tanultakat a következő projektedbe
 - **Vásárlási lehetőségek**A licencelési részletek itt találhatók: [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió**Teszteld az Aspose.Cells-t az ingyenes próbaverzióval [itt](https://releases.aspose.com/cells/java/).
 - **Támogatási fórumok**: Csatlakozz a beszélgetésekhez és tegyél fel kérdéseket a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

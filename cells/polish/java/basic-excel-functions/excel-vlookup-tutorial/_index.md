@@ -61,12 +61,6 @@ url: /pl/java/basic-excel-functions/excel-vlookup-tutorial/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wykonać VLOOKUP przy użyciu Aspose.Cells dla Javy
 
 ## Wprowadzenie
@@ -191,17 +185,8 @@ A: Chociaż VLOOKUP zwraca pierwsze dopasowanie, możesz połączyć `CellsHelpe
 **Testowano z:** Aspose.Cells for Java 23.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Powiązane samouczki
 
 - [Jak pobrać dane z komórek Excel przy użyciu Aspose.Cells Java: Kompletny przewodnik](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [Automatyzacja sortowania danych w Excelu w Javie przy użyciu Aspose.Cells: Kompletny przewodnik](/cells/java/data-analysis/excel-data-sorting-aspose-cells-java/)
 - [Wyodrębnianie URL z Excela przy użyciu Aspose.Cells for Java – Ładowanie połączeń danych](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

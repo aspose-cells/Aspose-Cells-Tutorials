@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 Excel 파일 작업 마스터하기
 
 오늘날의 데이터 중심 환경에서 Excel 파일을 효율적으로 관리하고 분석하는 것은 다양한 분야의 기업에 매우 중요합니다. 재무 분석가, 비즈니스 인텔리전스 전문가, 또는 데이터를 꼼꼼하게 정리하는 것을 좋아하는 사람 등 복잡한 Excel 파일을 처리하는 것은 어려울 수 있습니다. 이 종합 가이드에서는 Java에서 Aspose.Cells를 사용하여 Excel 통합 문서를 손쉽게 로드하고 명명된 범위 내의 참조 영역에 액세스하는 방법을 설명합니다.
@@ -193,11 +186,3 @@ Aspose.Cells를 시작하려면 다음 초기화 단계를 따르세요.
 
 ## 자원
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Excel を PowerPoint にエクスポートする方法 – ステップ�
 url: /ja/java/excel-import-export/how-to-export-excel-to-powerpoint-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を PowerPoint にエクスポートする方法 – ステップバイステップ ガイド
 
 If you need to **how to export Excel** into an editable PowerPoint presentation, this guide provides the complete solution. You’ll see how to convert Excel to PPTX, set the print area, and generate a slide deck that you can edit directly in PowerPoint.
@@ -203,8 +199,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells for .NET を使用した Excel の印刷領域設定方法](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用した Excel から PowerPoint への変換：完全ガイド](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [C# でピボットテーブルをコピーする方法 – Excel を PPTX に変換、範囲コピー、テキストボックス作成](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

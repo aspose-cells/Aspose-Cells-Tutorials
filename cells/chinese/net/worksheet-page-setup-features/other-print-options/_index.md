@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 工作表中的其他打印选项
 
 ## 介绍
@@ -112,11 +106,3 @@ Aspose.Cells 是一个功能强大的库，用于在 .NET 应用程序中以编�
 您可以从 Aspose 获取临时许可证 [临时许可证页面](https://purchase。aspose.com/temporary-license/).
 ### 在哪里可以找到对 Aspose.Cells 的支持？  
 您可以从 Aspose 社区获得帮助 [支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

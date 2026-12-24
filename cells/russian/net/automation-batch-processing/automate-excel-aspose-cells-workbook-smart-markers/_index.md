@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизируйте рабочие книги Excel с помощью Aspose.Cells .NET: используйте интеллектуальные маркеры для эффективной обработки данных
 ## Введение
 Устали от ручных, повторяющихся задач Excel? Оптимизируйте свой рабочий процесс с помощью Aspose.Cells для .NET. Это руководство проведет вас через настройку и автоматизацию рабочих книг с использованием интеллектуальных маркеров для экономии времени и сокращения количества ошибок.
@@ -142,11 +135,3 @@ A5: Несмотря на универсальность, он может име
 - **Бесплатная пробная версия**: [Начните с бесплатной версии](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

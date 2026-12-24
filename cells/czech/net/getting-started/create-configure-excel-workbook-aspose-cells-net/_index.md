@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit a nakonfigurovat sešit aplikace Excel pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -158,12 +151,3 @@ Naučili jste se, jak vytvořit a konfigurovat sešit aplikace Excel pomocí Asp
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Začněte implementovat tato řešení ve svých projektech a využijte Aspose.Cells pro .NET k zefektivnění úkolů správy souborů v Excelu!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

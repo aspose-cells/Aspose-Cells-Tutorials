@@ -5,13 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pokročilé funkce Excelu v Aspose.Cells pro .NET
 
 Pokud základní manipulace s tabulkami nestačí, Aspose.Cells pro .NET nabízí komplexní podporu pro nejsofistikovanější funkce Excelu. Tyto tutoriály zkoumají pokročilé funkce, které transformují standardní sešity na výkonné obchodní nástroje s vylepšenou interaktivitou, datovou konektivitou a možnostmi automatizace. Naučte se, jak implementovat profesionální řešení pro Excel, která využívají plný potenciál tabulkové platformy od společnosti Microsoft.
@@ -19,7 +12,6 @@ Pokud základní manipulace s tabulkami nestačí, Aspose.Cells pro .NET nabíz�
 Objevíte techniky pro práci s průřezy pro vytváření interaktivních datových dashboardů, správu hypertextových odkazů pro lepší navigaci, práci s externími připojeními pro udržování živých datových kanálů, manipulaci s makry VBA pro automatizaci a implementaci vlastních funkcí pro rozšíření výpočetních možností. Tyto pokročilé funkce vám umožní vytvářet sofistikovanější řešení v Excelu, která lépe řeší složité obchodní požadavky a očekávání uživatelů.
 
 Ať už potřebujete vylepšit filtrování dat pomocí sliceru, udržovat vztahy mezi dokumenty pomocí hypertextových odkazů, automatizovat úlohy pomocí kódu VBA nebo rozšířit funkce Excelu o vlastní implementace, tyto tutoriály vám poskytnou potřebné pokyny k programovému zvládnutí těchto pokročilých funkcí s Aspose.Cells pro .NET.
-
 
 ## Návody k pokročilým funkcím
 
@@ -112,11 +104,3 @@ Naučte se, jak programově aktualizovat položky průřezu v Excelu pomocí Asp
 
 ### [Jak odstranit automatický filtr z tabulky a řešit pokročilé úkoly sešitu v C#](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
 Naučte se, jak pomocí Aspose.Cells pro .NET odebrat automatický filtr a provádět pokročilé operace se sešitem v C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte automatizaci Excelu v Javě pomocí Aspose.Cells: Kompletní průvodce
 
 ## Zavedení
@@ -225,11 +218,3 @@ tomto tutoriálu jste se naučili, jak využít Aspose.Cells pro Javu k programo
 ## Zdroje
 - [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/java)
 - [Aspose.Cells pro repozitář GitHub pro Javu](https://github.com/aspose-cells/Aspose.Cells-for-Java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

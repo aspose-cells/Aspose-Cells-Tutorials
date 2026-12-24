@@ -64,10 +64,6 @@ title: Cómo agregar una propiedad personalizada en Excel usando Java – Guía 
 url: /es/java/workbook-operations/how-to-add-custom-property-in-excel-using-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar una propiedad personalizada en Excel usando Java – Guía completa
 
 ¿Alguna vez te has preguntado **how to add custom property** a un libro de Excel desde Java? Tal vez estés construyendo un motor de informes y necesites etiquetar cada archivo con un identificador de proyecto, número de versión o cualquier metadato que tu proceso posterior pueda leer más tarde. ¿La buena noticia? Es bastante sencillo una vez que tienes la biblioteca adecuada.
@@ -239,7 +235,6 @@ Si encontraste útil esta guía, considera darle una estrella al repositorio don
 
 ![Diagrama que muestra cómo agregar una propiedad personalizada a un libro de Excel usando Java](/images/add-custom-property-diagram.png "Diagrama de ejemplo de cómo agregar una propiedad personalizada")
 
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que se basan en las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -247,8 +242,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo exportar propiedades personalizadas de Excel a PDF usando Aspose.Cells para Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Agregar propiedades de tipo de contenido personalizado a libros de Excel usando Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Convertir eficientemente Excel a PDF con formatos de fecha personalizados usando Aspose.Cells para Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

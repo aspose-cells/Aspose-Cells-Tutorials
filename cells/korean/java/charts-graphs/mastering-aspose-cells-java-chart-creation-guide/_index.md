@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells: 차트 만들기 및 서식 지정에 대한 포괄적인 가이드
 
 ## 소개
@@ -243,12 +236,3 @@ public class SavingTheWorkbook {
 
 ## 결론
 이제 Java용 Aspose.Cells 설정, Excel 통합 문서 생성 및 조작, 셀에 데이터 입력, 차트 추가, 차트 시리즈 구성, 플롯 영역 및 범례 서식 지정, 통합 문서 저장 방법을 알아보았습니다. 이러한 기술은 Java 애플리케이션에서 동적이고 유익한 시각화를 효율적으로 생성하는 데 도움이 될 것입니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

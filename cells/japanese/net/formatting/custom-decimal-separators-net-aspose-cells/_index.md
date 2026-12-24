@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells を使用して .NET Excel でカスタム小数点とグループ区切り記号をマスターする
 
 ## 導入
@@ -148,11 +141,3 @@ Aspose.Cells for .NET を使用して小数点とグループ区切りをカス�
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/cells/net/)
 
 この包括的なガイドを活用すれば、Aspose.Cells for .NET を使用して Excel ファイル内の小数点とグループ区切りを効果的にカスタマイズし、データ管理機能を強化できるようになります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

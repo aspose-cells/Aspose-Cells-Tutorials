@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить тип формы меток данных диаграммы
 
 ## Введение
@@ -162,11 +156,3 @@ Aspose.Cells — это коммерческий продукт, но он пр�
 
 ### Где я могу получить помощь, если у меня возникнут проблемы с Aspose.Cells?  
 Если у вас возникнут какие-либо проблемы, их [форум поддержки](https://forum.aspose.com/c/cells/9) отличный ресурс для получения помощи от экспертов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

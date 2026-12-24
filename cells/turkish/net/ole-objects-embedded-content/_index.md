@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET'te Excel OLE Nesneleri ve Gömülü İçerik
 
 OLE (Nesne Bağlama ve Gömme) nesneleri ve gömülü içerikle çalışmak, zengin ve etkileşimli Excel belgeleri oluşturmak için olmazsa olmazdır. Aspose.Cells for .NET, bu öğeleri hassasiyet ve esneklikle programatik olarak yönetmek için güçlü yetenekler sunar. Bu eğitimler, çeşitli dosya türlerini gömme, OLE nesnelerini çıkarma, özel XML parçalarını yönetme ve Excel çalışma kitaplarınızda ActiveX denetimlerini yönetme konusunda size rehberlik edecektir.
@@ -19,7 +12,6 @@ OLE (Nesne Bağlama ve Gömme) nesneleri ve gömülü içerikle çalışmak, zen
 OLE teknolojisi, orijinal işlevlerini korurken ses dosyaları, belgeler veya uygulamalar gibi çeşitli içerik türlerini doğrudan elektronik tablolarınıza dahil etmenizi sağlar. Bu tekniklerde ustalaşarak daha dinamik ve etkileşimli Excel belgeleri oluşturacak, veri sunumunu iyileştirecek ve belge iş akışlarını kolaylaştıracaksınız. WAV dosyalarını gömmeniz, gömülü nesneleri çıkarmanız veya özel XML parçalarını düzenlemeniz gerekip gerekmediğine bakılmaksızın, .NET için Aspose.Cells, Microsoft Excel kurulumu gerektirmeden bu süreçleri otomatikleştirmek için kapsamlı çözümler sunar.
 
 .NET uygulamalarınızda OLE nesneleri, gömülü içerikler, bağlantılı dosyalar ve eklerle sorunsuz bir şekilde nasıl çalışacağınızı öğrenmek için bu adım adım eğitimleri izleyin.
-
 
 ## OLE Nesneleri ve Gömülü İçerik Eğitimleri
 
@@ -55,13 +47,3 @@ Aspose.Cells for .NET kullanarak Excel'den ActiveX denetimlerini kolayca nasıl 
 
 ### [Excel'de ActiveX ComboBox'ı Aspose.Cells for .NET Kullanarak Güncelleyin - Adım Adım Kılavuz](./update-active-x-combobox-aspose-cells-dotnet)
 Bu kapsamlı kılavuzla Excel'de Aspose.Cells for .NET kullanarak bir ActiveX ComboBox denetimini nasıl güncelleyeceğinizi öğrenin. Dinamik veri çözümlerine ihtiyaç duyan geliştiriciler için idealdir.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

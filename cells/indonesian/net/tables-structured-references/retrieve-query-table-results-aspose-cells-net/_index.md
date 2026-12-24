@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lekérdezési tábla eredményeinek lekérése az Aspose.Cells for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -161,11 +154,3 @@ Készen állsz a tanultak alkalmazására? Próbálj meg létrehozni egy kisebb 
 - **Ideiglenes engedélykérelem**Ideiglenes jogosítvány igénylése a következő címen: [Aspose ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/)
 
 Indulj el az Aspose.Cells .NET-tel, és fedezd fel az Excel adatkezelés új lehetőségeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

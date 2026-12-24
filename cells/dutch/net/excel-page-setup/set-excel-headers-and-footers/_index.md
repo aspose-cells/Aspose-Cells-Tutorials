@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-kopteksten en -voetteksten instellen
 
 ## Invoering
@@ -167,11 +161,3 @@ U kunt de gedetailleerde documentatie bekijken op [Aspose.Cells-documentatie](ht
 
 ### Hoe krijg ik ondersteuning voor Aspose.Cells?
 Voor ondersteuning, bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

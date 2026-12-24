@@ -33,10 +33,6 @@ title: Tworzenie wielu arkuszy w Excelu za pomocą Javy – Kompletny przewodnik
 url: /pl/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie wielu arkuszy w Excelu przy użyciu Javy – Kompletny przewodnik oparty na szablonie
 
 Czy kiedykolwiek potrzebowałeś **utworzyć wiele arkuszy** w skoroszycie Excel z aplikacji Java, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam. Niezależnie od tego, czy tworzysz silnik raportowania, narzędzie do eksportu danych, czy po prostu starasz się zautomatyzować żmudne zadanie w arkuszu kalkulacyjnym, opanowanie sposobu *eksportowania danych do arkuszy* może zaoszczędzić Ci godziny ręcznej pracy.
@@ -281,8 +277,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz i uzyskaj dostęp do arkuszy Excel, dodaj zakładki PDF przy użyciu Aspose.Cells for Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Eksportuj arkusze Excel do obrazów przy użyciu Aspose.Cells for Java – Kompletny przewodnik](/cells/english/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
 - [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java \| Przewodnik po operacjach skoroszytu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

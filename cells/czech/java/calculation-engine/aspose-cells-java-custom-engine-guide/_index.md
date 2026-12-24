@@ -76,12 +76,6 @@ url: /cs/java/calculation-engine/aspose-cells-java-custom-engine-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ovládání Aspose.Cells pro Java: implementace vlastního výpočetního enginu
 
 ## Úvod
@@ -294,17 +288,8 @@ A: Vložte logovací výpisy (např. pomocí `java.util.logging`) do metody `cal
 **Testováno s:** Aspose.Cells pro Java 25.3  
 **Autor:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Vlastní funkce SUM v Excelu pomocí Aspose.Cells Java&#58; Vylepšete své výpočty](/cells/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [Jak vytvořit a formátovat buňky v Excelu pomocí Aspose.Cells pro Java&#58; Průvodce krok za krokem](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Implementace vlastních fontů v Aspose.Cells pro Java&#58; Komplexní průvodce pro konzistentní vykreslování sešitu](/cells/java/formatting/custom-fonts-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

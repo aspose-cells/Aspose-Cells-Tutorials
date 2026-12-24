@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البحث عن اسم العنصر الجذر لخريطة XML باستخدام Aspose.Cells
 
 ## مقدمة
@@ -79,11 +73,3 @@ Root Element Name Of XML Map: [Root Element Name]
 لا، يتم تحديد اسم العنصر الجذر بواسطة مخطط XML ولا يمكن تعديله مباشرة من خلال Aspose.Cells.
 ### هل هناك نسخة مجانية من Aspose.Cells للاختبار؟
 نعم، تقدم Aspose [نسخة تجريبية مجانية](https://releases.aspose.com/) لتتمكن من تجربة Aspose.Cells قبل شراء الترخيص.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

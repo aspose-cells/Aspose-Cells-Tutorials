@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod tabulky na rozsah v Excelu
 
 ## Zavedení
@@ -75,12 +69,3 @@ Rozhodně! V souboru Excelu můžete vytvářet nové tabulky i po převodu stá
 Komplexní dokumentaci a příklady naleznete na [Stránka s dokumentací k Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Co když narazím na problém při používání Aspose.Cells?
 Podporu a informace můžete získat na fóru Aspose. [zde](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

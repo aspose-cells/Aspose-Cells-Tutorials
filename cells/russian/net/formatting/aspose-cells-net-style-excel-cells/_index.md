@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Легкое оформление ячеек Excel с помощью Aspose.Cells .NET: полное руководство для разработчиков C#
 
 Узнайте, как оптимизировать процесс стилизации ячеек Excel с помощью Aspose.Cells для .NET, улучшив как внешний вид, так и функциональность ваших электронных таблиц.
@@ -190,11 +183,3 @@ workbook.Save(outputDir + "/outputSetBorderAroundEachCell.xlsx");
 - **Поддерживать**: Взаимодействуйте с сообществом или обратитесь за помощью на форум Aspose. 
 
 Начните преобразовывать свои файлы Excel уже сегодня с помощью Aspose.Cells для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: 'Как использовать Aspose.Cells: добавить поль�
 url: /ru/java/spreadsheet-automation/how-to-use-aspose-cells-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать Aspose.Cells – Добавить пользовательское свойство и сохранить XLSB
 
 Вы когда‑нибудь задумывались **как использовать Aspose.Cells**, как добавить немного метаданных в ваши таблицы и затем отправить их в виде компактного бинарного файла? Вы не одиноки. Во многих корпоративных сценариях нам нужно пометить рабочую книгу идентификатором проекта, а затем передать её системе downstream, которая понимает только формат XLSB.  
@@ -212,8 +208,3 @@ ProjectId read from file: 12345
 - [Как создать и сохранить Excel Workbook в формате SVG с помощью Aspose.Cells для Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Как создать и экспортировать Excel в HTML с использованием Aspose.Cells Java \| Руководство по операциям с Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Как сохранить Excel Workbook в Java с использованием Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

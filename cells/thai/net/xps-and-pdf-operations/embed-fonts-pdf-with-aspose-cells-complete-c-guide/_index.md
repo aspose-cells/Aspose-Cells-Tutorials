@@ -30,10 +30,6 @@ title: ฝังฟอนต์ใน PDF ด้วย Aspose.Cells – คู�
 url: /th/net/xps-and-pdf-operations/embed-fonts-pdf-with-aspose-cells-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฝังฟอนต์ใน PDF ด้วย Aspose.Cells – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **ฝังฟอนต์ใน PDF** ทำอย่างไรเมื่อคุณกำลังแปลงเวิร์กบุ๊ก Excel ด้วย Aspose.Cells? คุณไม่ได้อยู่คนเดียว—นักพัฒนาหลายคนเจอปัญหาเมื่อ PDF ที่สร้างออกมาดูผิดพลาดบนเครื่องที่ไม่ได้ติดตั้งฟอนต์ต้นฉบับ  
@@ -229,8 +225,3 @@ workbook.Worksheets[0].Cells.CopyRows(sourceRow: 0, destinationRow: 0, totalRows
 - [บันทึก Excel Workbook เป็น PDF พร้อมฟอนต์กำหนดเองโดยใช้ Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [วิธีส่งออกแผนภูมิ Excel เป็น PDF ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนโดยละเอียด](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [วิธีส่งออก Excel Slicers เป็น PDF ด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

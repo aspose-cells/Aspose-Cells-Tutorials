@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Specifieke cellen in een Excel-werkblad beveiligen
 
 ## Invoering
@@ -158,11 +152,3 @@ U kunt uw Excel-bestand in verschillende formaten opslaan, waaronder XLSX, XLS, 
 
 ### Waar kan ik meer gedetailleerde documentatie over Aspose.Cells vinden?  
 Meer informatie over Aspose.Cells voor .NET vindt u in de documentatie [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Vytvořte šablonu slev v C# – krok za krokem
 url: /cs/net/smart-markers-dynamic-data/create-discount-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření šablony slev – Kompletní průvodce v C#
 
 Už jste někdy potřebovali **create discount template** pro prodejní zprávu, ale nebyli jste si jisti, jak automaticky vložit čísla do tabulky? Nejste v tom sami. V tomto tutoriálu vám přesně ukážeme, jak **create discount template**, poté **apply discount in spreadsheet** buňky, **inject data into template** a dokonce **define variable prefix** pro vaše smart markery — vše pomocí čistého C# kódu.
@@ -230,8 +226,3 @@ Připraveni na další úroveň? Vyzkoušejte:
 Tyto rozšíření zachovávají základní myšlenku a zároveň rozšiřují užitečnost vaší šablony slev.
 
 Máte otázky nebo zajímavý případ použití? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Hogyan másolhatunk tartományt a CopyOptions segítségével az Aspose.C
 url: /hu/net/range-management/how-to-copy-range-using-copyoptions-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan másolhatunk tartományt a CopyOptions használatával az Aspose.Cells-ben
 
 Ha **copy range using CopyOptions**-t szeretne használni az Aspose.Cells-ben, ez az útmutató pontosan megmutatja, hogyan másolhat meg egy cellatömböt, miközben minden formázás és beágyazott kimutatás érintetlen marad. Sok fejlesztőnek nehézségei vannak a stílus megőrzésével a munkalapok közötti adatmozgatás során, és a `CopyOptions` osztály megoldja ezt a problémát extra kézi lépések nélkül.
@@ -268,8 +264,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

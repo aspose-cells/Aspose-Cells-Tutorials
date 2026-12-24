@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriál pro přidání nového listu v Excelu C#
 
 ## Zavedení
@@ -134,11 +128,3 @@ Rozhodně! Pomocí funkcí knihovny můžete na pracovní listy aplikovat styly,
 
 ### Kde najdu více informací a podporu?  
 Můžete prozkoumat [dokumentace](https://reference.aspose.com/cells/net/) pro podrobné návody a připojte se k podpoře komunity [forum](https://forum.aspose.com/c/cells/9). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

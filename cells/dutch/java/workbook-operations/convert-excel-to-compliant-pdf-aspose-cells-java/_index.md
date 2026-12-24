@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converteer Excel naar compatibele PDF met Aspose.Cells in Java
 
 ## Invoering
@@ -197,11 +190,3 @@ Klaar om wat je hebt geleerd in de praktijk te brengen? Probeer deze oplossing v
 
 5. **Waar kan ik meer informatie vinden over de verschillende PDF/A-standaarden?**
    - Je kunt de [Internationale Organisatie voor Standaardisatie (ISO)](https://www.iso.org/standards.html) website voor gedetailleerde documentatie over verschillende PDF/A-nalevingsniveaus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

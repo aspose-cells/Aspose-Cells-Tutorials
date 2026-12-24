@@ -23,10 +23,6 @@ title: Criar Pasta de Trabalho do Excel – Converter Array em Matriz com WRAPCO
 url: /pt/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel – Converter Array em Matriz com WRAPCOLS
 
 Já precisou **criar uma pasta de trabalho Excel** do zero e de repente encontrou um obstáculo ao tentar remodelar os dados? Você não está sozinho. Muitos desenvolvedores recorrem a um array simples, apenas para descobrir que o Excel espera um intervalo 2‑D adequado.  
@@ -191,8 +187,3 @@ Essas extensões mantêm a ideia central—**criar pasta de trabalho Excel**, **
 ---
 
 **Conclusão:** Você agora tem um método conciso e totalmente funcional para gerar um arquivo Excel, remodelar dados planos com `WRAPCOLS`, garantir que os valores sejam calculados e gravar o resultado no disco. Pegue o código, ajuste o array e deixe sua próxima tarefa de exportação de dados ser moleza. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

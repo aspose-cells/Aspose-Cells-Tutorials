@@ -23,10 +23,6 @@ title: Como criar uma pasta de trabalho e converter string para data em C#
 url: /pt/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar workbook e converter string para data em C#
 
 Já se perguntou **como criar workbook** que transforma um texto simples como `"R3-04-01"` em um valor real de `DateTime`? Você não é o único — muitos desenvolvedores enfrentam esse problema ao extrair dados de sistemas legados ou entrada de usuário. A boa notícia? Com algumas linhas de C# e Aspose.Cells você pode fazer isso rapidamente, sem necessidade de análise manual.
@@ -186,8 +182,3 @@ A partir daqui, você pode estender a lógica para colunas inteiras, importar da
 Pronto para avançar? Experimente aplicar um formato numérico personalizado (`Number = 22`) para exibir datas como `yyyy-mm-dd`, ou explore as utilidades `DateTimeConversion` do Aspose.Cells para cenários mais complexos.
 
 Feliz codificação! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

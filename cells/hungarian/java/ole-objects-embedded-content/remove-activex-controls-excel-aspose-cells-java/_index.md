@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ActiveX-vezérlők eltávolítása az Excel-munkafüzetekből az Aspose.Cells Java használatával
 
 ## Bevezetés
@@ -190,11 +183,3 @@ Mire várnál? Kezdd el alkalmazni ezeket a technikákat a projektjeidben még m
 - **Támogatási fórum:** [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
 
 Kezdje el utazását még ma az Aspose.Cells Java segítségével, és aknázza ki az Excel fájlkezelésben rejlő összes lehetőséget!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

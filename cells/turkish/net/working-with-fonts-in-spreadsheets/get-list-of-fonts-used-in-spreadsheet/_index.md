@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-Tabloda Kullanılan Yazı Tiplerinin Listesini Alın
 
 ## giriiş
@@ -75,12 +69,3 @@ Evet, ücretsiz deneme sürümünü şu adresten alabilirsiniz: [indirme bağlan
 Yardıma ihtiyacınız varsa, [Aspose destek forumu](https://forum.aspose.com/c/cells/9) harika bir kaynaktır.
 ### Aspose.Cells .NET Core ile uyumlu mu?
 Evet, Aspose.Cells .NET Core projeleriyle de uyumludur.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحسين مخططات Excel الخطية باستخدام Aspose.Cells لـ .NET
 
 يشتهر برنامج Excel بقدراته القوية على تصور البيانات، وخاصةً من خلال أدوات الرسوم البيانية التي يستخدمها المحترفون يوميًا. ولمن يرغب في إدارة هذه الرسوم البيانية وتخصيصها برمجيًا ضمن تطبيقات .NET، يوفر Aspose.Cells for .NET مرونة وتحكمًا لا مثيل لهما. يستكشف هذا الدليل الشامل كيفية تحسين الرسوم البيانية الخطية في ملفات Excel باستخدام Aspose.Cells for .NET.
@@ -141,11 +134,3 @@ workbook.Save("outputModifyLineChart.xlsx");
 - **تنزيل Aspose.Cells**:احصل على أحدث إصدار من [صفحة الإصدارات](https://releases.aspose.com/cells/net/).
 - **شراء الترخيص**:للحصول على إمكانية الوصول الكامل إلى الميزات، قم بشراء ترخيص من خلال [شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية وترخيص مؤقت**:اختبر الميزات باستخدام نسخة تجريبية مجانية أو احصل على ترخيص مؤقت من [تجارب أسبوزي](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

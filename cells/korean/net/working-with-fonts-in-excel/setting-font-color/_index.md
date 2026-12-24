@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 글꼴 색상 설정
 
 ## 소개
@@ -122,11 +116,3 @@ Aspose.Cells는 Excel 스프레드시트를 프로그래밍 방식으로 만들�
 이 문서에는 풍부한 예제와 가이드가 포함되어 있습니다. 확인해 보세요. [여기](https://reference.aspose.com/cells/net/).
 ### 지원이 필요하면 어떻게 해야 하나요?  
 문제가 발생하면 다음을 방문할 수 있습니다. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 도움이 필요하면.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

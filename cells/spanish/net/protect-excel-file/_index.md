@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteger archivo de Excel
 
 ## Introducción
@@ -45,8 +39,6 @@ Una de las mejores maneras de comprender cualquier tecnología es profundizar y 
 
 En resumen, el mundo de Aspose.Cells para .NET es rico y variado, repleto de posibilidades para optimizar tus tareas relacionadas con Excel. Con nuestros completos tutoriales, encontrarás todo lo necesario para mejorar tus habilidades, automatizar procesos y garantizar la seguridad de tus datos. ¿A qué esperas? ¡Sumérgete en nuestros recursos, explora cada tutorial y transforma tu forma de trabajar con Excel hoy mismo! Si te pica la curiosidad, no olvides... [leer más](./protect-excel-worksheet/) sobre funcionalidades específicas para mejorar aún más sus conocimientos.
 
-
-
 ## Tutoriales 
 | Título | Descripción |
 | --- | --- |
@@ -59,11 +51,3 @@ En resumen, el mundo de Aspose.Cells para .NET es rico y variado, repleto de pos
 | [Proteger celdas específicas en una hoja de cálculo de Excel](./protect-specific-cells-in-a-excel-worksheet/) | Aprenda a proteger celdas específicas en una hoja de cálculo de Excel usando Aspose.Cells para .NET con este tutorial paso a paso. |  
 | [Proteger una columna específica en una hoja de cálculo de Excel](./protect-specific-column-in-excel-worksheet/) | Aprenda a proteger columnas específicas en Excel usando Aspose.Cells para .NET de manera efectiva, garantizando que sus datos permanezcan seguros e inmutables. |  
 | [Proteger una fila específica en una hoja de cálculo de Excel](./protect-specific-row-in-excel-worksheet/) Aprenda a proteger filas específicas en hojas de cálculo de Excel con Aspose.Cells para .NET. Una guía paso a paso diseñada para desarrolladores.  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

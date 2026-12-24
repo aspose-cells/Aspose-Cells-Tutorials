@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 원본에서 대상 워크시트로 페이지 설정 복사
 
 ## 소개
@@ -92,11 +86,3 @@ Aspose.Cells는 Excel 파일을 관리하기 위한 강력한 .NET 라이브러�
 예, Aspose.Cells의 전체 기능을 테스트하려면 신청할 수 있습니다. [임시 면허](https://purchase.aspose.com/temporary-license/) 제한된 시간 동안 도서관을 이용합니다.
 ### 페이지 설정 옵션을 사용자 정의할 수 있나요?
 물론입니다! Aspose.Cells는 여백, 머리글, 바닥글 등 페이지 설정을 사용자 정의할 수 있는 다양한 옵션을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

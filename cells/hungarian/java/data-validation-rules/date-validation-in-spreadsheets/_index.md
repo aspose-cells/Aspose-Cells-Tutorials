@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dátumérvényesítés táblázatokban
-
 
 ## Bevezetés
 
@@ -115,11 +108,3 @@ Igen, az Aspose.Cells for Java számos funkciót kínál az Excel-fájlokkal val
 ### Hol találok további forrásokat és példákat az Aspose.Cells for Java-hoz?
 
 Hivatkozhat a [Aspose.Cells Java API-referenciához](https://reference.aspose.com/cells/java/) átfogó dokumentációért és példákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

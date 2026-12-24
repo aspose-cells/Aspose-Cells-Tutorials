@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET Kullanarak Excel Temalarını Özelleştirin: Programcılar İçin Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -156,11 +149,3 @@ Bu öğreticiyi takip ederek, Aspose.Cells for .NET kullanarak Excel temaların�
 - **Ücretsiz Deneme:** Özellikleri değerlendirmek için bir denemeyle başlayın [Aspose Ücretsiz Deneme](https://releases.aspose.com/cells/net/)
 
 Aspose.Cells for .NET kullanarak Excel'de özel temalar uygulamak, veri sunumunuzu dönüştürebilir. Deneyin ve projelerinizdeki farkı görün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

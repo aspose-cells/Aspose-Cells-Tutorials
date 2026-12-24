@@ -21,10 +21,6 @@ title: สร้าง Excel Workbook ด้วย C# – เพิ่มคุ�
 url: /th/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook ด้วย C# – เพิ่ม Custom Property และบันทึกเป็น XLSB
 
 ต้อง **สร้าง Excel workbook C#** และฝังเมตาดาต้าพิเศษบางอย่างหรือไม่? ในบทความนี้เราจะอธิบายขั้นตอนการเพิ่ม custom property, **บันทึก workbook เป็น XLSB**, และต่อมาจะ **ดึงค่าของ custom property** ออกมา—ทั้งหมดด้วยโค้ดสั้น ๆ ที่พร้อมรัน  
@@ -196,8 +192,3 @@ namespace ExcelCustomPropDemo
 ปรับแต่งตัวอย่างตามต้องการ, แทน ID ตัวเลขด้วย GUID, หรือทดลองฟอร์แมตไฟล์อื่น ๆ API ใช้งานง่าย; พลังจริงมาจากการใช้เมตาดาต้าซ่อนนี้ในตรรกะธุรกิจของคุณ
 
 Happy coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel कार्यपुस्तिकाओं को कुशलतापूर्वक स्वचालित करें
 
 ## परिचय
@@ -200,11 +193,3 @@ A5: अन्वेषण करें [Aspose का दस्तावेज�
 - **सहयता मंच**: [Aspose समुदाय फोरम में शामिल हों](https://forum.aspose.com/c/cells/9)
 
 .NET के लिए Aspose.Cells के साथ अपनी यात्रा शुरू करें और आज ही अपनी Excel स्वचालन क्षमताओं को बढ़ाएं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

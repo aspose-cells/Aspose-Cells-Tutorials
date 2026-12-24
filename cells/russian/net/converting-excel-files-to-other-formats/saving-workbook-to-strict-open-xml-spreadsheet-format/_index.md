@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение рабочей книги в строгом формате электронной таблицы Open XML в .NET
 
 ## Введение
@@ -94,11 +88,3 @@ Console.WriteLine("SaveWorkbookToStrictOpenXMLSpreadsheetFormat executed success
 Если у вас есть вопросы или вам нужна помощь, вы можете посетить форум поддержки. [здесь](https://forum.aspose.com/c/cells/9).
 ### Могу ли я сохранить рабочую книгу в разных форматах?
 Конечно! Aspose.Cells позволяет вам сохранять вашу рабочую книгу в различных форматах, таких как PDF, CSV и других, в зависимости от ваших потребностей.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

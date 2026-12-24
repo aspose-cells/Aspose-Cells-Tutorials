@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo một sổ làm việc Excel bằng Aspose.Cells trong Java
 ## Hướng dẫn từng bước
 
@@ -197,12 +190,3 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có giải ph
 - "Aspose.Cells dành cho Java"
 - "Tự động hóa sổ làm việc Excel"
 - "Tích hợp Java Excel"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

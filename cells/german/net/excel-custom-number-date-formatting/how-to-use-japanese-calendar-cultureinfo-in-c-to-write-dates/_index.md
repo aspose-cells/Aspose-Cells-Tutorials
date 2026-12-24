@@ -38,10 +38,6 @@ title: Wie man das japanische Kalender‑CultureInfo in C# verwendet, um Daten i
 url: /de/net/excel-custom-number-date-formatting/how-to-use-japanese-calendar-cultureinfo-in-c-to-write-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man die japanische Kalender‑CultureInfo in C# verwendet, um Daten in Excel zu schreiben
 
 Wenn Sie **die japanische Kalender‑CultureInfo** bei der Arbeit mit Datumsangaben in C# benötigen, zeigt Ihnen diese Anleitung genau, wie das geht. Sie lernen, einen Datums‑String zu parsen, der einen japanischen Ära‑Namen enthält (z. B. *Reiwa 2/5/1*), und anschließend das resultierende `DateTime` in die erste Zelle eines Excel‑Arbeitsblatts mit der NPOI‑Bibliothek zu schreiben.
@@ -273,14 +269,8 @@ Experimentieren Sie gern mit verschiedenen Ära‑Strings, größeren Datensätz
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Excel‑Arbeitsmappe mit japanischen Kalenderdaten erstellen – Vollständige Anleitung](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/)
 - [Japanische Ära‑Datumsangaben in Excel parsen – Vollständige Anleitung für C#‑Entwickler](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
 - [Wie man eine Excel‑Arbeitsmappe erstellt und japanische Daten in C# parst](/cells/english/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

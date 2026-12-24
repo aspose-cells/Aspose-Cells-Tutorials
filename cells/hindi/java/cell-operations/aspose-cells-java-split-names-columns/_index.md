@@ -13,12 +13,6 @@ url: /hi/java/cell-operations/aspose-cells-java-split-names-columns/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # **aspose cells java** में महारत: नामों को कॉलम में विभाजित करना
 
 हमारे व्यापक **aspose cells java** ट्यूटोरियल में आपका स्वागत है। इस गाइड में आप सीखेंगे **नामों को कैसे विभाजित करें** जो एक ही Excel कॉलम में संग्रहीत हैं, और उन्हें दो अलग-अलग कॉलम—पहला नाम और अंतिम नाम—में बदलें, शक्तिशाली टेक्स्ट‑टू‑कॉलम्स फीचर का उपयोग करके। चाहे आप संपर्क सूची को साफ़ कर रहे हों, CRM इम्पोर्ट के लिए डेटा तैयार कर रहे हों, या बस स्प्रेडशीट को पुनर्संरचना करने का तेज़ तरीका चाहिए, यह ट्यूटोरियल आपको दिखाएगा कि परिवर्तन के बाद **workbook xlsx को कैसे सहेजें**।
@@ -171,14 +165,6 @@ wb.save(outDir + "outputTextToColumns.xlsx");
 - **अस्थायी लाइसेंस**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 कोडिंग का आनंद लें, और अपने प्रोजेक्ट्स में **aspose cells java** की पूरी शक्ति का उपयोग करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

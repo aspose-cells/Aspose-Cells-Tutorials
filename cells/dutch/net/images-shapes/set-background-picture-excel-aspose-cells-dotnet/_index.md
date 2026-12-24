@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een achtergrondafbeelding instellen in een Excel-sheet met Aspose.Cells .NET
 
 ## Invoering
@@ -196,11 +189,3 @@ Voor meer informatie en bronnen over Aspose.Cells voor .NET:
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Deze uitgebreide handleiding helpt je bij het succesvol implementeren van de functie voor het instellen van een achtergrondafbeelding in een Excel-sheet met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

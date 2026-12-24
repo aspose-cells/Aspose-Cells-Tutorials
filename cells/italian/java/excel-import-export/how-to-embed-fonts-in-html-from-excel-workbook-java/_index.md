@@ -55,10 +55,6 @@ title: Come incorporare i font in HTML da una cartella di lavoro Excel – Java
 url: /it/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-workbook-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come incorporare i font in HTML da una cartella di lavoro Excel – Java
 
 Ti sei mai chiesto **come incorporare i font** in HTML quando converti una cartella di lavoro Excel con Java? Non sei l’unico: molti sviluppatori incontrano problemi quando l’HTML generato ricade su font generici, rovinando il design che hanno curato con attenzione in Excel.  
@@ -197,8 +193,6 @@ Ora il passo **load excel workbook java** funge anche da garanzia che **enable f
 
 Di seguito trovi una classe Java completa, autonoma, che puoi compilare ed eseguire. Dimostra **come incorporare i font**, **enable font embedding**, **embed fonts html**, **convert workbook html** e **load excel workbook java**—tutto in un unico posto.
 
-
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑a‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci alternativi nei tuoi progetti.
@@ -206,8 +200,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java&#58; A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Convert Excel to HTML Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [How to Export Excel Data to HTML5 Using Aspose.Cells Java](/cells/english/java/import-export/aspose-cells-java-export-excel-html5/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

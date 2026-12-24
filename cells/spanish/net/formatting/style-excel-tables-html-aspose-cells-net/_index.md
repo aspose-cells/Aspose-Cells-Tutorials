@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo aplicar estilo a tablas de Excel en HTML usando Aspose.Cells .NET
 
 ## Introducción
@@ -133,11 +126,3 @@ Este tutorial le mostró cómo usar Aspose.Cells para .NET para aplicar estilos 
 - Prueba gratuita: [Pruebe Aspose Cells](https://releases.aspose.com/cells/net/)
 - Licencia temporal: [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - Apoyo: [Foro de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

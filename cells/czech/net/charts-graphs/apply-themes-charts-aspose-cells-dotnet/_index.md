@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak aplikovat motivy na grafy v Excelu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -154,11 +147,3 @@ Začněte tyto techniky implementovat ještě dnes!
 - **Stáhnout**Získejte nejnovější verzi z [Aspose Releases](https://releases.aspose.com/cells/net/).
 - **Nákup**Zajistěte si licenci pro další používání prostřednictvím [Nákup Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze a dočasná licence**Vyzkoušejte si Aspose.Cells s bezplatnou zkušební verzí nebo dočasnou licencí na [Bezplatná zkušební verze Aspose](https://releases.aspose.com/cells/net/) a [Dočasná licence](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

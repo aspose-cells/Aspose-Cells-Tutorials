@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как применить тень текста в Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -142,11 +135,3 @@ A: Да, для коммерческого использования требу
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии, чтобы оценить Aspose.Cells.
 - **Временная лицензия**: Запросите, если вам нужен расширенный доступ.
 - **Поддерживать**: Обратитесь к нам [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) за помощь.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

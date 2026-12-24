@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงเวิร์กชีตเป็น SVG ใน .NET
 
 ## การแนะนำ
@@ -133,11 +127,3 @@ SVG (Scalable Vector Graphics) เป็นรูปแบบที่ใช้�
 
 ### ฉันสามารถปรับแต่งเอาท์พุต SVG ได้หรือไม่
 ใช่ คุณสามารถปรับแต่งได้ `ImageOrPrintOptions` เพื่อปรับแต่งด้านต่างๆ ของเอาต์พุต SVG เช่น ความละเอียดและการปรับขนาด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Skapa Excel‑arbetsbok i C# – Steg‑för‑steg‑guide för att skri
 url: /sv/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa Excel-arbetsbok C# – Skriva datum & spara som XLSX
 
 Har du någonsin behövt **create Excel workbook C#** från början och varit osäker på hur du får ett korrekt datumvärde i en cell? Du är inte ensam. I många affärsprogram är det första du gör att generera ett kalkylblad, och i det ögonblick du försöker infoga ett datum i japansk era kastar API:t ett problem.  
@@ -235,8 +231,3 @@ Vi har gått igenom ett komplett **create Excel workbook C#**‑scenario: initie
 Klar för nästa steg? Prova att exportera en hel datatabell, lägga till formler eller generera diagram – allt med samma Aspose.Cells‑API. Om du stöter på problem är communityn kring Aspose aktiv, och den officiella dokumentationen ger djupare insikter i styling, pivottabeller och mer.
 
 Lycka till med kodandet, och må dina kalkylblad alltid öppnas utan en enda “We found a problem”-varning! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

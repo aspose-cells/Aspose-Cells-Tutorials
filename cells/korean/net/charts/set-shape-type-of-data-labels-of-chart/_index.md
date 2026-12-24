@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 Excel에서 차트 데이터 레이블 모양 수정
 이 튜토리얼에서는 Aspose.Cells for .NET을 사용하여 Excel 차트에서 데이터 레이블의 모양 유형을 수정하는 방법을 살펴보겠습니다. 차트의 데이터 레이블은 시각화를 개선하는 데 도움이 되며, 모양을 변경하면 가독성을 향상시킬 수 있습니다. 이 예제에서는 기존 Excel 차트에 액세스하고, 계열 데이터 레이블을 가져오고, 모양 유형을 말풍선 타원(쐐기 모양 설명선)으로 변경하는 방법을 보여줍니다. 몇 줄의 C# 코드만으로 Excel 차트의 시각적 효과를 효율적으로 향상시킬 수 있습니다.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/set-shape-type-of-data-labels-of-chart" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 설치 지침:  
 
 프로젝트에서 Aspose.Cells for .NET을 사용하려면 다음 단계를 따르세요.  
@@ -51,11 +40,3 @@
 라이센스를 구매하려면 다음으로 이동하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy).  
 전체 문서는 다음을 방문하세요. [.NET용 Aspose.Cells 문서](https://docs.aspose.com/cells/net/).  
 전체 API 참조를 살펴보려면 다음을 확인하세요. [.NET API 참조용 Aspose.Cells](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

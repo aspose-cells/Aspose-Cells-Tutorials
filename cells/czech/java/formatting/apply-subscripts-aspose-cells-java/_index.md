@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Použití dolních indexů v Excelu pomocí Aspose.Cells pro Javu
 
 V dnešním světě založeném na datech je jasné a přesné prezentování informací klíčové. Jednou z běžných výzev, kterým vývojáři čelí při automatizaci úloh v Excelu, je programově aplikovat speciální formátování textu, jako jsou dolní nebo horní indexy, v buňkách. Tato komplexní příručka vám ukáže, jak používat knihovnu Aspose.Cells v Javě k snadnému aplikování formátování dolních indexů.
@@ -148,11 +141,3 @@ Další kroky zahrnují prozkoumání dalších možností formátování textu,
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Experimentujte s Aspose.Cells pro Javu a zpřístupněte si výkonné možnosti automatizace v Excelu. Neváhejte si prohlédnout jeho komplexní dokumentaci, kde najdete další informace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

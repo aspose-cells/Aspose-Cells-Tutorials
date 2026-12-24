@@ -76,12 +76,6 @@ url: /vi/java/calculation-engine/aspose-cells-java-custom-engine-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thành thạo Aspose.Cells cho Java: triển khai một engine tính toán tùy chỉnh
 
 ## Giới thiệu
@@ -294,17 +288,8 @@ A: Chèn các câu lệnh ghi log (ví dụ, sử dụng `java.util.logging`) tr
 **Kiểm tra với:** Aspose.Cells cho Java 25.3  
 **Tác giả:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Hàm SUM tùy chỉnh trong Excel sử dụng Aspose.Cells Java: Nâng cao tính toán của bạn](/cells/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [Cách tạo & định dạng ô Excel bằng Aspose.Cells cho Java: Hướng dẫn từng bước](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Triển khai phông chữ tùy chỉnh trong Aspose.Cells cho Java: Hướng dẫn toàn diện về việc hiển thị workbook nhất quán](/cells/java/formatting/custom-fonts-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Filtern Sie definierte Namen beim Laden der Arbeitsmappe
 
 ## Einführung
@@ -89,12 +83,3 @@ Absolut! Aspose.Cells eignet sich hervorragend zum programmgesteuerten Erstellen
 Ja! Sie können Aspose.Cells kostenlos testen. Die Testversion ist verfügbar. [Hier](https://releases.aspose.com/).
 ### Wo finde ich Unterstützung für Aspose.Cells?  
 Im Aspose-Forum finden Sie Unterstützung und können sich mit der Community austauschen. [Hier](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: जावा में एक्सेल में नंबर फ़�
 url: /hi/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # जावा में Excel नंबर फ़ॉर्मेट लागू करें – पूर्ण Aspose.Cells गाइड
 
 क्या आपने कभी सोचा है कि **apply number format excel** को सीधे जावा कोड से कैसे लागू किया जाए? शायद आप वित्तीय रिपोर्ट बना रहे हैं या बिना Excel खोले किसी राशि के कॉलम को जल्दी से स्टाइल करना चाहते हैं। अच्छी खबर? Aspose.Cells के साथ आप इसे कुछ ही लाइनों में कर सकते हैं, और साथ ही आप **apply currency style excel**, **create excel workbook java**, और **import datatable to excel** को एक ही साफ़ रूटीन में सीखेंगे।
@@ -196,8 +192,3 @@ A: हाँ। सिर्फ `workbook.save("MyFile.xls")` में फ़�
 - [How to Apply Styles to Excel Cells Using Aspose.Cells for Java - Complete Guide](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
 - [Merge Cells & Apply Styles in Excel using Aspose.Cells for Java - A Complete Guide](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
 - [Aspose.Cells for Java&#58; How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /ar/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إدارة الروابط التشعبية في Excel باستخدام aspose cells java
 
 ## مقدمة
@@ -262,11 +258,3 @@ workbook.save(outputDir + "HyperlinksSample_out.xlsx");
 - [كيفية إضافة رابط تشعبي في Excel باستخدام Aspose.Cells for Java – دليل خطوة بخطوة](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [كيفية العثور على الروابط الخارجية المخفية في دفاتر Excel باستخدام Aspose.Cells for Java](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
 - [معالجة ملفات Excel الكبيرة بكفاءة في Java باستخدام Aspose.Cells](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

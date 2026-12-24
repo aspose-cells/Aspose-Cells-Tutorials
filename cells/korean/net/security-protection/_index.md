@@ -5,13 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET의 Excel 보안 및 보호
 
 민감한 스프레드시트 데이터 보안은 많은 비즈니스 애플리케이션에서 매우 중요한 요구 사항입니다. Aspose.Cells for .NET은 Excel 문서를 무단 액세스 및 수정으로부터 보호하는 다양한 보안 조치를 구현하는 강력한 기능을 제공합니다. 이 튜토리얼에서는 스프레드시트 콘텐츠를 보호하는 동시에 권한이 있는 사용자에게 적절한 액세스를 제공하는 포괄적인 보안 솔루션을 프로그래밍 방식으로 적용하는 방법을 보여줍니다.
@@ -19,7 +12,6 @@
 강력한 암호로 통합 문서를 암호화하고, 인증 및 무결성 확인을 위한 디지털 서명을 적용하고, 구조 변경을 방지하기 위한 워크시트 보호 기능을 구현하고, 특정 셀은 잠그고 다른 셀은 편집 가능하게 설정하고, VBA 프로젝트를 변조로부터 보호하고, 문서 권한을 관리하는 방법을 배우게 됩니다. 이러한 보안 기능을 통해 애플리케이션은 규정 준수 요건을 충족하고, 지적 재산을 보호하고, Excel 문서를 공유할 때 데이터 기밀성을 유지할 수 있습니다.
 
 재무 스프레드시트를 보호하거나, 보고서 템플릿을 보호하거나, 역할 기반 액세스 제어를 구현하거나, 문서의 진위성을 보장해야 하는 경우, 이 튜토리얼은 .NET 애플리케이션에서 Excel 보안 조치를 효과적으로 구현하기 위한 실용적인 지침을 제공합니다.
-
 
 ## 보안 및 보호 튜토리얼
 
@@ -130,13 +122,3 @@ Aspose.Cells Net에 대한 코드 튜토리얼
 
 ### [Aspose.Cells for .NET을 사용하여 워크시트 암호 확인 및 보호](./verify-password-protection-aspose-cells-net)
 Aspose.Cells for .NET을 사용하여 Excel 워크시트의 암호 보호를 확인하는 방법을 알아보세요. 이 가이드에서는 설정, 구현 및 문제 해결에 대해 다룹니다.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

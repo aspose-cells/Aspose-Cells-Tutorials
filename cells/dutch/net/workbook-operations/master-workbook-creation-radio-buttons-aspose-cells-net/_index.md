@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-werkmappen met keuzerondjes maken met Aspose.Cells .NET
 
 ## Invoering
@@ -199,11 +192,3 @@ A: Ja, overweeg het gebruik van vervolgkeuzelijsten of selectievakjes, afhankeli
 Voor meer informatie en bronnen kunt u de volgende links bezoeken:
 - [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net)
 - [Aspose.Cells .NET API-referentie](https://apireference.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

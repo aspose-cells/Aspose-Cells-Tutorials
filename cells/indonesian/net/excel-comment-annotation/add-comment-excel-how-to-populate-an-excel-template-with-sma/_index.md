@@ -27,10 +27,6 @@ title: Menambahkan Komentar Excel – Cara Mengisi Template Excel dengan Smart M
 url: /id/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Comment Excel – Panduan Lengkap Mengisi Template Excel dengan C#
 
 Pernah perlu **menambahkan komentar Excel** secara dinamis tetapi tidak yakin bagaimana menyisipkan teks khusus ke dalam lembar kerja yang sudah dirancang? Anda tidak sendirian. Dalam banyak alur kerja pelaporan atau QA, solusi termudah adalah menaruh komentar ke sel tanpa membuka Excel secara manual.  
@@ -217,8 +213,3 @@ Kami baru saja menelusuri cara konkret untuk **menambahkan komentar Excel** seca
 Apa selanjutnya? Cobalah menggabungkan beberapa marker—komentar, nilai sel, gambar—ke dalam satu template, atau integrasikan rutinitas ini ke layanan latar belakang yang menghasilkan laporan QA harian. Pola ini dapat diskalakan, dan prinsip yang sama berlaku tidak peduli seberapa kompleks workbook Anda.
 
 Punya skenario yang belum tercakup di sini? Tinggalkan komentar, dan kami akan membahasnya bersama. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

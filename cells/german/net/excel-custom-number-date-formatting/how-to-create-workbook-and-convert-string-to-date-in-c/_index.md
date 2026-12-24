@@ -26,10 +26,6 @@ title: Wie man ein Arbeitsbuch erstellt und einen String in ein Datum konvertier
 url: /de/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Workbook erstellt und einen String in ein Datum konvertiert in C#
 
 Haben Sie sich jemals gefragt, **wie man ein Workbook erstellt**, das einen Klartext wie `"R3-04-01"` in einen echten `DateTime`‑Wert umwandelt? Sie sind nicht allein – viele Entwickler stoßen auf dieses Problem, wenn sie Daten aus Altsystemen oder Benutzereingaben übernehmen. Die gute Nachricht? Mit ein paar Zeilen C# und Aspose.Cells können Sie das im Handumdrehen erledigen, ohne manuelles Parsen.
@@ -189,8 +185,3 @@ Ab hier können Sie die Logik auf ganze Spalten ausweiten, CSV‑Daten importier
 Bereit, den nächsten Schritt zu gehen? Versuchen Sie, ein benutzerdefiniertes Zahlenformat (`Number = 22`) anzuwenden, um Daten als `yyyy-mm-dd` anzuzeigen, oder erkunden Sie die `DateTimeConversion`‑Utilities von Aspose.Cells für komplexere Szenarien.
 
 Viel Spaß beim Coden! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

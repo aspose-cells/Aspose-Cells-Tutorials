@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Farben und Hintergrundeinstellungen
 
 ## Einführung
@@ -44,11 +38,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET abwechselnde Spaltenfarben in E
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET abwechselnde Zeilenfarben in C#-Arbeitsblättern automatisch anwenden, um die Lesbarkeit zu erhöhen.
 ### [Alternierende Zeilenfarben in Excel mit C# – Komplettanleitung](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET und C# abwechselnde Zeilenfarben automatisch zuweisen, um Tabellen übersichtlicher zu gestalten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

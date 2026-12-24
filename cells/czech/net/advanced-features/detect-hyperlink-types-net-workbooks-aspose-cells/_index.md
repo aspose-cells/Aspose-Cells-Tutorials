@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Detekce a správa typů hypertextových odkazů v sešitech aplikace Excel v .NET pomocí Aspose.Cells
 
 ## Zavedení
@@ -164,12 +157,3 @@ A5: Použijte `LinkType` vlastnost pro rozlišení a odpovídající zpracován�
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells ještě dnes a transformujte způsob, jakým pracujete se soubory Excel v .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

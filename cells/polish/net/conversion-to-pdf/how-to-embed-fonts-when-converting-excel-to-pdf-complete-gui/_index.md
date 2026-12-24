@@ -25,10 +25,6 @@ title: Jak osadzić czcionki przy konwertowaniu Excela do PDF – Kompletny prze
 url: /pl/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak osadzić czcionki przy konwersji Excel do PDF – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak osadzić czcionki**, aby konwersja z Excela do PDF wyglądała identycznie na każdym komputerze? Nie jesteś sam. Brakujące czcionki to ciche winowajcy, które zamieniają perfekcyjnie sformatowany arkusz w nieczytelny bałagan po otwarciu w przeglądarce PDF.  
@@ -223,8 +219,3 @@ Wypróbuj: spróbuj osadzić własną firmową czcionkę, eksperymentuj z osadza
 - Zainteresuj się **zgodnością z PDF/A**, jeśli potrzebujesz archiwalnych PDF‑ów.  
 
 Masz więcej pytań lub trudny przypadek brzegowy? zostaw komentarz poniżej i powodzenia w kodowaniu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

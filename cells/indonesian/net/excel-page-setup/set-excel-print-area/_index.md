@@ -7,12 +7,6 @@
 "weight": 140
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Area Cetak Excel
 
 ## Bevezetés
@@ -123,11 +117,3 @@ Dokumentasi lengkap tersedia di [Situs dokumentasi Aspose.Cells](https://referen
 
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Untuk pertanyaan atau masalah apa pun, Anda dapat menghubungi kami di [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

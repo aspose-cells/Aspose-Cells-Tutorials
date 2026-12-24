@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kontrollera om ett cellvärde har ett specifikt anpassat talformat
 
 ## Introduktion
@@ -147,11 +141,3 @@ Aspose.Cells stöder främst .NET-språk som C# och VB.NET.
 
 ### Hur kan jag rapportera ett problem eller få support?
 Du kan ställa frågor eller rapportera problem på [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

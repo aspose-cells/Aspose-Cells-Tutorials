@@ -49,10 +49,6 @@ title: Utwórz skoroszyt Excel z formułami – pełny przewodnik krok po kroku
 url: /pl/net/excel-formulas-and-calculation-options/create-excel-workbook-with-formulas-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel z formułami – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś, jak **create excel workbook** programowo i sprawić, by formuły pozostały aktywne po otwarciu pliku? Nie jesteś jedyny. Niezależnie od tego, czy budujesz silnik raportowy, generator faktur, czy po prostu automatyzujesz codzienny zrzut danych, możliwość ustawienia formuły w komórce, obliczenia formuły pi i następnie **export excel with formulas** oszczędza godziny ręcznej edycji.
@@ -239,8 +235,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Automatyzacja Excel z Aspose.Cells .NET: Opanowanie skoroszytu i obliczeń formuł](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Automatyzacja Excel z Aspose.Cells .NET: Tworzenie skoroszytu i ustawianie linków zewnętrznych](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: 在 C# 中將 XLSX 另存為 PDF – 完整指南（含 PDF/A‑1b）
 url: /zh-hant/net/conversion-to-pdf/save-xlsx-as-pdf-in-c-complete-guide-with-pdf-a-1b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 XLSX 另存為 PDF – 完整指南（含 PDF/A‑1b）
 
 有沒有遇過需要 **save XLSX as PDF** 但不確定該選擇哪個 API？你並不孤單。無論是建立報表引擎或是為 SaaS 應用程式開發匯出功能，可靠地 **convert Excel to PDF** 是每位 C# 開發者必備的技能。
@@ -266,8 +262,3 @@ workbook.Save(@"C:\Data\advanced_out.pdf", advancedOptions);
 - [在 ASP.NET 中使用 Aspose.Cells 建立並儲存 Excel 工作簿為 PDF](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [在 Aspnet 中使用 Aspose Cells 建立儲存 Excel 工作簿 PDF](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [在 Aspnet 中使用 Aspose Cells 建立儲存 Excel 工作簿 PDF](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: 使用 Aspose.Cells 在 Java 中读取 Excel 日期 – 完整指南
 url: /zh/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中使用 Aspose.Cells 从 Excel 读取日期 – 完整指南
 
 如果您需要从包含日本元号字符串的 Excel 工作表 **read date from Excel**，那么您来对地方了。在许多遗留的会计或政府电子表格中，日期存储为 “令和3年5月10日”，将其转换为标准的公历 `LocalDateTime` 可能会出错。本教程将逐步展示如何启用支持元号的解析、读取单元格值，以及使用 Aspose.Cells for Java **extract datetime from Excel**。
@@ -276,11 +272,3 @@ A: 需要，合法的 Aspose.Cells 许可证可去除评估限制并提供完整
 - [在 Java 中完整指南：从 Excel 解析日本元号日期](/cells/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/)
 - [使用 Aspose.Cells 读取 Excel 文件 Java – 完整指南](/cells/java/automation-batch-processing/aspose-cells-java-excel-manipulation/)
 - [使用 Aspose.Cells for Java 保存 Excel 工作簿 – 完整指南](/cells/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

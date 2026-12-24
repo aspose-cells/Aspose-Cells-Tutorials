@@ -55,10 +55,6 @@ title: Εναλλασσόμενα Χρώματα Γραμμών σε Φύλλα 
 url: /el/net/excel-colors-and-background-settings/alternating-row-colors-in-c-worksheets-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εναλλασσόμενα Χρώματα Γραμμών σε Φύλλα Εργασίας C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να κάνετε την εξαγωγή Excel σας να φαίνεται επαγγελματική χρησιμοποιώντας **εναλλασσόμενα χρώματα γραμμών**; Δεν είστε μόνοι—οι προγραμματιστές ζητούν συνεχώς πώς να *προσθέσουν χρώμα φόντου* σε γραμμές χωρίς να γράψουν εκατομμύρια γραμμές κώδικα.  
@@ -226,8 +222,3 @@ for (int row = 0; row < dataTable.Rows.Count + 1; row++) // +1 for header
 - [Ορισμός Ύψους Γραμμής σε Φύλλο Εργασίας με Aspose.Cells για .NET](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
 - [Μετατροπή Ονομάτων Κελιών Excel σε Δείκτες Γραμμής και Στήλης Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
 - [Ορισμός Χρωμάτων Καρτέλας Φύλλου Εργασίας στο Excel Χρησιμοποιώντας Aspose.Cells .NET - Ένας Πλήρης Οδηγός](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Create Excel workbook programmatically using Smart Markers
 url: /net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel workbook programmatically using Smart Markers
 
 If you need to **create Excel workbook programmatically**, this guide shows you exactly how to do it with Aspose.Cells .NET. You’ll also discover **how to create multiple detail sheets** from a single data source and finally **save workbook as xlsx file** without any manual steps.  
@@ -242,17 +238,10 @@ You now know **how to create Excel workbook programmatically**, how to **create 
 
 Feel free to experiment with different naming schemes, styling, or additional worksheets—your new programmatic Excel generation skills are ready for production use. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Excel Workbook C# – Add Comment & Save as XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Create Excel Workbook C# – Insert JSON and Save as XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

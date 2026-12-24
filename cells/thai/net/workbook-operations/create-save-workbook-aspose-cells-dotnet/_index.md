@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การสร้างและบันทึกสมุดงาน Excel ด้วย Aspose.Cells สำหรับ .NET
 
 การสร้างและจัดการเวิร์กบุ๊ก Excel ด้วยโปรแกรมเป็นสิ่งสำคัญสำหรับนักพัฒนาที่จัดการกับงานการจัดการข้อมูล **Aspose.Cells สำหรับ .NET** ปรับปรุงกระบวนการนี้ให้คล่องตัวขึ้น ช่วยให้คุณสามารถสร้างและจัดการเวิร์กบุ๊กโดยอัตโนมัติได้อย่างง่ายดาย บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells เพื่อสร้างเวิร์กบุ๊กใหม่ เพิ่มตัวควบคุมป้ายกำกับ กำหนดค่าคุณสมบัติ และบันทึกเอกสารของคุณอย่างมีประสิทธิภาพ
@@ -161,11 +154,3 @@ workbook.Save(System.IO.Path.Combine(SourceDir, "book1.xlsx"));
 - [รับทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Шифрование ODS-файлов в .NET
 
 ## Введение
@@ -114,11 +108,3 @@ encryptedWorkbook.Save(dataDir + "DencryptedBook1.out.ods");
 Да, для коммерческого использования требуется лицензия, но вы можете изучить доступные варианты бесплатной пробной версии.
 ### Где я могу узнать больше о возможностях Aspose.Cells?
 Вы можете ознакомиться с обширным [документация](https://reference.aspose.com/cells/net/) для получения более подробной информации о функциях и возможностях.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

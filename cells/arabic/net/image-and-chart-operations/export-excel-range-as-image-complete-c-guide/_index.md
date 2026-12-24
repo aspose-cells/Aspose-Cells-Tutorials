@@ -55,10 +55,6 @@ title: تصدير نطاق إكسل كصورة – دليل C# الكامل
 url: /ar/net/image-and-chart-operations/export-excel-range-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير نطاق إكسل كصورة – دليل C# كامل
 
 هل احتجت يومًا إلى **export Excel range as image** لكن لم تكن متأكدًا من أي استدعاء API تستخدمه؟ لست وحدك. سواء كنت تبني لوحة تقارير أو تحتاج إلى لقطة من جدول محوري لعرض PowerPoint، تحويل مجموعة خلايا إلى PNG هو حيلة مفيدة.
@@ -306,8 +302,3 @@ Worksheet exported to: YOUR_DIRECTORY/FullSheet.png
 - [تصدير خلايا إكسل إلى صورة باستخدام Aspose.Cells .NET: دليل خطوة بخطوة](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [تصدير مصنف إكسل كصورة باستخدام Aspose.Cells للـ Java: دليل خطوة بخطوة](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [تصدير مصنف إكسل كصورة باستخدام Aspose Cells للـ Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してワークブック内のデータをコピーする
 
 ## 導入
@@ -80,11 +74,3 @@ Aspose.Cells は 1 回の呼び出しで複数のシートのコピーをサポ�
 その `AddCopy` この方法では、すべてのコンテンツと書式が保持されるため、コピーされたシートは元のシートとまったく同じように見えます。
 ### シートを別のブックにコピーしたい場合はどうすればよいでしょうか?
 使用することができます `Copy` 別のワークブックへの参照を持つメソッド、例: `sheets。Add().Copy(wb.Worksheets["Sheet1"]);`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

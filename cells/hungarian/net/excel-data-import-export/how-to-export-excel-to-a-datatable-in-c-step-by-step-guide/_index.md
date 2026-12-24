@@ -25,10 +25,6 @@ title: Hogyan exportáljuk az Excelt egy DataTable-be C#-ban – Lépésről‑l
 url: /hu/net/excel-data-import-export/how-to-export-excel-to-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk Excel-t DataTable-be C#-ban – Lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan exportáljunk Excel** adatokat egy `DataTable`-be anélkül, hogy elveszítenénk a formázást? Nem vagy egyedül – a fejlesztőknek folyamatosan szükségük van egy táblázat szeletének memóriába töltésére jelentéskészítés, validáció vagy tömeges beszúrási műveletek céljából. A jó hír? Néhány C# sorral exportálhatsz egy pontos tartományt (például *A1:F11*), kényszerítheted, hogy minden cellát karakterláncként kezeljen, és még egy egyéni számformátumot is alkalmazhatsz.
@@ -272,8 +268,3 @@ Nyugodtan kísérletezz: változtasd meg a tartományt, állítsd át az `Export
 - **Cellák formázása exportáláskor** – fedezd fel tovább az `ExportTableOptions`-t dátumformátumok, egyéni kultúra beállítások és egyéb lehetőségek tekintetében.
 
 Van kérdésed vagy más felhasználási eseted? Írj egy megjegyzést, és tartsuk a beszélgetést folytonosnak. Boldog kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

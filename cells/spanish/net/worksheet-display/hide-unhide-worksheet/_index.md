@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ocultar y mostrar hojas de cálculo con Aspose.Cells
 
 ## Introducción
@@ -93,11 +87,3 @@ Aspose.Cells para .NET es una biblioteca diseñada para facilitar la manipulaci�
 Puedes simplemente comprobarlo `IsVisible` propiedad de una hoja de cálculo. Si devuelve `false`, la hoja de cálculo está oculta.
 ### ¿Dónde puedo obtener ayuda para los problemas con Aspose.Cells?
 Para cualquier duda o consulta, podéis visitar la [Foro de soporte de Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

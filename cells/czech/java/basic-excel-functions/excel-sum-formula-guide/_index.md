@@ -53,12 +53,6 @@ url: /cs/java/basic-excel-functions/excel-sum-formula-guide/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování souboru Excel v Javě – Průvodce funkcí SUM
 
 ## Úvod
@@ -227,12 +221,3 @@ A: Kompletní dokumentaci a další zdroje pro Aspose.Cells pro Javu najdete na 
 - [Jak automatizovat Excel pomocí Aspose.Cells pro Javu – Kompletní průvodce](/cells/java/automation-batch-processing/aspose-cells-java-excel-automation-tutorial/)
 - [Mistrovství stylování buněk Excel v Javě s Aspose.Cells&#58; Kompletní průvodce](/cells/java/formatting/mastering-cell-styling-aspose-cells-java/)
 - [Mistrovství dynamických listů Excel v Javě s Aspose.Cells&#58; Kompletní průvodce](/cells/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

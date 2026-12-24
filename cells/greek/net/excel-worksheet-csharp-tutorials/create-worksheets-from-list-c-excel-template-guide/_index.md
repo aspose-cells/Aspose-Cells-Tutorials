@@ -44,10 +44,6 @@ title: Δημιουργία φύλλων εργασίας από λίστα – 
 url: /el/net/excel-worksheet-csharp-tutorials/create-worksheets-from-list-c-excel-template-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία φύλλων εργασίας από λίστα – Οδηγός προτύπου Excel C#
 
 Ποτέ χρειάστηκε να **δημιουργήσετε φύλλα εργασίας από λίστα** αλλά δεν ήσασταν σίγουροι πώς να μετατρέψετε μια απλή συλλογή σε ένα πλήρες αρχείο Excel; Δεν είστε μόνοι. Σε πολλές περιπτώσεις αναφορών ή HR ξεκινάτε με ένα μόνο πρότυπο, το τροφοδοτείτε με μια λίστα τμημάτων και περιμένετε ένα νέο φύλλο εργασίας για κάθε καταχώρηση — χωρίς να αντιγράφετε τα φύλλα χειροκίνητα.
@@ -279,8 +275,3 @@ A: Ναι. Το Aspose.Cells είναι cross‑platform· απλώς βεβαι
 - [Create Excel List Objects Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [How to Merge Worksheets in Excel Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
 - [How to Unlock and Protect Excel Worksheets Using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

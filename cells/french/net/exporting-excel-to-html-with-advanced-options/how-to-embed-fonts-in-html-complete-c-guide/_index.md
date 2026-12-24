@@ -24,10 +24,6 @@ title: Comment intégrer des polices dans HTML – Guide complet C#
 url: /fr/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment intégrer des polices dans HTML – Guide complet C#
 
 Vous vous êtes déjà demandé **comment intégrer des polices dans HTML** lors de l'exportation d'un classeur Excel ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un problème lorsque le HTML généré a l'air correct sur leur machine mais perd sa typographie sur un autre appareil. La bonne nouvelle ? Avec Aspose.Cells pour .NET, vous pouvez intégrer les fichiers de police exacts directement dans la sortie HTML—plus de glyphes manquants.
@@ -218,8 +214,3 @@ Nous avons couvert **comment intégrer des polices dans HTML** avec Aspose.Cells
 Prêt pour l'étape suivante ? Essayez de remplacer la police intégrée par une police personnalisée propre à votre marque, ou expérimentez le mode d'intégration `Subset` pour garder votre HTML léger. Le même schéma fonctionne pour les PDF, les images, et même les exportations CSV—il suffit de changer la classe `SaveOptions`.
 
 Vous avez d'autres questions sur l'intégration des polices, la gestion des formules ou les astuces de zone d'impression ? Laissez un commentaire ci‑dessous ou contactez‑moi sur les forums de la communauté Aspose. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

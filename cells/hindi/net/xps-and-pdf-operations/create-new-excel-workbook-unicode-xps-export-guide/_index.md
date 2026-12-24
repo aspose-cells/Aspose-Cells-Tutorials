@@ -62,10 +62,6 @@ title: नया एक्सेल वर्कबुक बनाएं – �
 url: /hi/net/xps-and-pdf-operations/create-new-excel-workbook-unicode-xps-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # नया Excel वर्कबुक बनाएं – Unicode & XPS एक्सपोर्ट गाइड
 
 क्या आपने कभी सोचा है कि **नया Excel वर्कबुक** कैसे बनाया जाए जो विशेष अक्षरों को संभाल सके और फिर भी XPS फ़ाइल के रूप में प्रिंट किया जा सके? आप अकेले नहीं हैं। कई डेवलपर्स को तब रुकावट आती है जब उन्हें Excel सेल में Unicode glyph—जैसे कि एक जापानी कंजी के साथ variation selector—सहेजना होता है, और फिर उसे उच्च‑गुणवत्ता वाले XPS दस्तावेज़ के रूप में निर्यात करना होता है।  
@@ -240,14 +236,8 @@ XPS फ़ाइल खोलने पर **A1** में विशेष अ�
 
 ![XPS आउटपुट का स्क्रीनशॉट जिसमें विशेष Unicode अक्षर – नया Excel वर्कबुक दिख रहा है](/images/xps-unicode-output.png)
 
-
 ## आगे आप क्या सीखें?
 
 - [Aspose.Cells Java के साथ Excel को HTML में बनाना और एक्सपोर्ट करना | वर्कबुक ऑपरेशन्स गाइड](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [ASP.NET में Aspose.Cells का उपयोग करके Excel वर्कबुक को PDF में सेव करना](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose.Cells for Java के साथ Excel वर्कबुक को इमेज में एक्सपोर्ट करना: स्टेप‑बाय‑स्टेप गाइड](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คิวรีพื้นที่เซลล์ที่แมปกับเส้นทางแผนที่ XML โดยใช้ Aspose.Cells
 
 ## การแนะนำ
@@ -104,11 +98,3 @@ for (int i = 0; i < ret.Count; i++)
 แน่นอน! คุณสามารถดึงข้อมูลที่สอบถามออกมาและเขียนลงในไฟล์ Excel อื่นหรือรูปแบบอื่น ๆ ที่รองรับโดย Aspose.Cells ได้
 ### สามารถค้นหาแผนที่ XML ในรูปแบบอื่นนอกเหนือจาก Excel (.xlsx) ได้หรือไม่  
 ไฟล์ .xlsx รองรับการแมป XML สำหรับรูปแบบอื่น ฟังก์ชันการทำงานอาจจำกัดหรือไม่รองรับ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

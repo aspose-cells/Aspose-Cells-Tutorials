@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # الوصول إلى خلايا Excel حسب فهرس الصف والعمود باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -150,11 +143,3 @@ A3: تحقق دائمًا من مؤشرات الخلايا مقابل أبعاد
 - **نسخة تجريبية مجانية**:ابدأ بالنسخة التجريبية من [قسم التنزيلات](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**:تقدم بطلب للحصول عليه [هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم**:انضم إلى المجتمع أو اطرح الأسئلة على [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

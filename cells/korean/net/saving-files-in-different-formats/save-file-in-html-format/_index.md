@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 형식으로 파일 저장
 
 ## 소개
@@ -85,11 +79,3 @@ Aspose.Cells를 사용하면 PDF, HTML, CSV 등 다양한 형식으로 파일을
 물론입니다! 다음에서 도움을 받으실 수 있습니다. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
 ### 임시면허는 어떻게 받을 수 있나요?
 다음 링크를 통해 임시 면허를 요청할 수 있습니다. [임시 면허](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

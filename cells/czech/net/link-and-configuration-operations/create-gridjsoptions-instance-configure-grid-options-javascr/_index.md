@@ -54,10 +54,6 @@ title: Vytvořit instanci GridJsOptions – Konfigurace možností mřížky v J
 url: /cs/net/link-and-configuration-operations/create-gridjsoptions-instance-configure-grid-options-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření instance GridJsOptions – Konfigurace možností mřížky v JavaScriptu
 
 Už jste se někdy zamýšleli, jak **vytvořit instanci GridJsOptions** bez zbytečného prohledávání roztříštěné dokumentace? Nejste v tom sami. Když potřebujete na webové stránce elegantní, řaditelnou tabulku, zvládnutí toho, jak konfigurovat možnosti mřížky v JavaScriptu, je prvním krokem k vylepšenému UI.
@@ -260,8 +256,3 @@ Máte případ, o kterém si nejste jisti? Zanechte komentář a podíváme se n
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step‑By‑Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

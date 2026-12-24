@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية استرداد إصدارات ملفات Excel باستخدام Aspose.Cells لـ Java: دليل المطور
 
 ## مقدمة
@@ -225,11 +218,3 @@ public class ExcelVersionDemo {
    - نعم يمكنك استخدام `Workbook` مع `LoadOptions` كائن لتحديد كلمات المرور.
 3. **ما هي بعض الأخطاء الشائعة عند العمل مع إصدارات Excel المختلفة؟**
    - كن على دراية بالاختلافات في مواصفات تنسيق الملف عبر الإصدارات، مثل التعامل مع مشروعات VBA أو وحدات الماكرو.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como aplicar listras diagonais invertidas no Excel usando Aspose.Cells para .NET
 
 ## Introdução
@@ -164,11 +157,3 @@ Seguindo este guia, você aprendeu a utilizar o Aspose.Cells para aplicar listra
 - **Teste grátis**: [Obtenha uma versão de teste gratuita](https://releases.aspose.com/cells/net/)
 - **Licença Temporária**: [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: Junte-se ao [Fóruns Aspose](https://forum.aspose.com/c/cells/9) para assistência e discussões.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

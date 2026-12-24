@@ -44,10 +44,6 @@ title: Crear libro de Excel en Java – Guía completa paso a paso
 url: /es/java/workbook-operations/create-excel-workbook-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un libro de Excel en Java – Guía completa paso a paso
 
 ¿Alguna vez necesitaste **crear un libro de Excel** desde cero en Java pero no sabías por dónde empezar? No estás solo. Muchos desarrolladores se quedan atascados cuando el primer requisito es “obtener el valor de la celda” después de aplicar una fórmula compleja. En este tutorial recorreremos un ejemplo del mundo real que muestra exactamente cómo **establecer una fórmula de Excel**, convertir un **array a rango de Excel**, y finalmente **obtener el valor de la celda** usando la poderosa función `WRAPROWS`.
@@ -232,8 +228,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Create Excel Workbook with Aspose.Cells Java - Complete Guide](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

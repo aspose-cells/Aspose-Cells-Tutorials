@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Praca z właściwościami typu zawartości skoroszytu
 
 ## Wstęp
@@ -85,11 +79,3 @@ Możesz kupić Aspose.Cells odwiedzając stronę [link do zakupu tutaj](https://
 Oczywiście! Możesz sprawdzić bezpłatną wersję próbną z [ten link](https://releases.aspose.com/).
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?
 W przypadku pytań dotyczących pomocy technicznej możesz skontaktować się z nami za pośrednictwem [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

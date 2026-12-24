@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cancella le interruzioni di pagina in Excel utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -194,11 +187,3 @@ In questa guida abbiamo spiegato come eliminare le interruzioni di pagina orizzo
 **Prossimi passi:**
 - Per mettere in pratica queste tecniche, sperimentate diversi fogli di lavoro e cartelle di lavoro.
 - Esplora le funzionalità aggiuntive di Aspose.Cells per Java per migliorare ulteriormente le tue capacità di gestione dei documenti Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

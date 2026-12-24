@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 중첩 피벗 테이블 새로 고침 및 계산에 대한 포괄적인 가이드
 
 ## 소개
@@ -201,11 +194,3 @@ Java에서 Aspose.Cells를 최적으로 사용하려면:
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/cells/9)
 
 이 포괄적인 가이드를 따라 하면 Aspose.Cells for Java를 사용하여 복잡한 Excel 데이터 관리 작업을 처리하는 데 필요한 역량을 갖추게 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

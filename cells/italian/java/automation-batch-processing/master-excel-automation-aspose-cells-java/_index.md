@@ -68,12 +68,6 @@ url: /it/java/automation-batch-processing/master-excel-automation-aspose-cells-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea cartella di lavoro Excel Java – File di grandi dimensioni con Aspose.Cells
 
 In questo tutorial imparerai a **creare excel workbook java** gestendo in modo efficiente fogli di calcolo massivi. Gestire i file Excel programmaticamente può essere una sfida, soprattutto quando è necessario **gestire file Excel di grandi dimensioni**. Con lo strumento giusto—**Aspose.Cells per Java**—puoi automatizzare la creazione, la modifica e la protezione delle cartelle di lavoro con fiducia. Vedremo come creare una cartella di lavoro Excel, generare un file vuoto e proteggerlo con una password, tenendo sempre presente le prestazioni per grandi dataset.
@@ -247,17 +241,8 @@ R: Esplora la documentazione ufficiale di [Aspose.Cells documentation](https://r
 **Testato con:** Aspose.Cells per Java 25.3  
 **Autore:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial correlati
 
 - [Gestione efficiente di file Excel di grandi dimensioni in Java con Aspose.Cells](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
 - [Gestione avanzata delle cartelle di lavoro in Aspose.Cells per Java&#58; Gestisci versioni e formati Excel in modo efficiente](/cells/java/workbook-operations/aspose-cells-java-workbook-management-guide/)
 - [Automazione Excel con Aspose.Cells Java&#58; Gestione delle proprietà della cartella di lavoro e salvataggio efficiente dei file](/cells/java/workbook-operations/excel-automation-aspose-cells-manage-properties-save-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

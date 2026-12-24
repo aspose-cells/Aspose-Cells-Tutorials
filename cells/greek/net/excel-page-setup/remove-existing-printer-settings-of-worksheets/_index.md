@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κατάργηση υπαρχουσών ρυθμίσεων εκτυπωτή από φύλλα εργασίας
 
 ## Εισαγωγή
@@ -167,11 +161,3 @@ wb.Save(outputDir + "outputRemoveExistingPrinterSettingsOfWorksheets.xlsx");
 
 ### Υπάρχει διαθέσιμη προσωρινή άδεια;  
 Απολύτως! Μπορείτε να υποβάλετε αίτηση για ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) για πρόσβαση σε όλες τις λειτουργίες χωρίς περιορισμούς για περιορισμένο χρονικό διάστημα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konfiguracja głównego rozmiaru papieru w Aspose.Cells Java: łatwa konfiguracja nagłówków i stopek
 
 ## Jak ustawić rozmiar papieru za pomocą Aspose.Cells Java: Podręcznik programisty
@@ -222,11 +215,3 @@ Następnie zapoznaj się z dodatkowymi funkcjami Aspose.Cells lub przejdź do za
 **Dalsza lektura:**
 - [Dokumentacja Aspose.Cells](https://docs.aspose.com/cells/java/)
 - [Podstawy programowania w Javie](https://docs.oracle.com/javase/tutorial/index.html)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

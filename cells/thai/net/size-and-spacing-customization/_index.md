@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การปรับแต่งขนาดและระยะห่าง
 
 ## การแนะนำ
@@ -62,11 +56,3 @@ Aspose.Cells สำหรับ .NET นำเสนอชุดเครื่�
 เรียนรู้วิธีตั้งค่าความกว้างของคอลัมน์ในไฟล์ Excel โดยใช้ไลบรารี Aspose.Cells สำหรับ .NET ปฏิบัติตามคำแนะนำทีละขั้นตอนของเราเพื่อรวมฟังก์ชันนี้ลงในแอปพลิเคชันของคุณได้อย่างง่ายดาย
 ### [กำหนดความกว้างของคอลัมน์ทั้งหมดด้วย Aspose.Cells สำหรับ .NET](./setting-width-of-all-columns/)
 เรียนรู้วิธีการตั้งค่าความกว้างของคอลัมน์ทั้งหมดในแผ่นงาน Excel โดยใช้ Aspose.Cells สำหรับ .NET ด้วยบทช่วยสอนทีละขั้นตอนของเรา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

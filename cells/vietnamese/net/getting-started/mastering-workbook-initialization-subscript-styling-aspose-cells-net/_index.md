@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc khởi tạo sổ làm việc và định dạng chỉ số dưới với Aspose.Cells .NET
 
 Trong lĩnh vực thao tác dữ liệu, việc tạo và định dạng tệp Excel theo chương trình có thể hợp lý hóa quy trình làm việc và nâng cao năng suất. Đối với các nhà phát triển làm việc trong hệ sinh thái .NET, Aspose.Cells cung cấp giải pháp mạnh mẽ để tự động hóa các tác vụ này. Hướng dẫn này sẽ hướng dẫn bạn cách khởi tạo sổ làm việc và áp dụng định dạng chỉ số dưới bằng Aspose.Cells cho .NET.
@@ -173,11 +166,3 @@ Bạn đã học cách khởi tạo sổ làm việc và áp dụng kiểu chỉ
 - **Diễn đàn hỗ trợ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu triển khai các kỹ thuật này vào ứng dụng .NET của bạn và nâng cao khả năng xử lý tệp Excel ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 在 Excel 中自动执行条件格式
 
 ## 介绍
@@ -182,11 +175,3 @@ Aspose.Cells for Java 可用于各种场景：
 - 免费试用： [免费试用 Aspose](https://releases.aspose.com/cells/java/)
 - 临时执照： [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - 支持： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

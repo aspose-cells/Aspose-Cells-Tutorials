@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells Java: definizione dello stile nei fogli Excel e aggiunta di pulsanti di scelta
 
 ## Introduzione
@@ -200,11 +193,3 @@ In questo tutorial, abbiamo esplorato come creare e formattare un foglio di lavo
 
 ## Risorse
 - **Documentazione**: Guide complete e riferimenti API possono essere trovati su [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách mở khóa và bảo vệ các hàng trang tính trong Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -180,11 +173,3 @@ A5: Bản dùng thử miễn phí cho phép truy cập đầy đủ nhưng thêm
 - **Tải về**: Phiên bản mới nhất từ [Trang tải xuống của Aspose](https://releases.aspose.com/cells/java/).
 - **Mua**: Mua giấy phép trực tiếp thông qua [Cổng mua hàng của Aspose](https://purchase.aspose.com/buy) để truy cập không bị gián đoạn.
 - **Ủng hộ**: Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) nếu có bất kỳ câu hỏi nào.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 차트에 제목과 축 설정
 
 ## 소개
@@ -221,11 +215,3 @@ Aspose.Cells는 .NET 애플리케이션에서 Excel 스프레드시트를 만들
 
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?
 커뮤니티 지원을 받을 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

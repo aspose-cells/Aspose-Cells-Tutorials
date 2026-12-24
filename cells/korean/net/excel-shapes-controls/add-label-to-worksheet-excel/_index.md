@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 워크시트에 레이블 추가
 
 ## 소개
@@ -104,11 +98,3 @@ Aspose.Cells for .NET은 개발자가 Excel을 설치하지 않고도 Excel 파�
 네, 라벨 텍스트의 글꼴, 크기, 색상은 물론 배경과 테두리 스타일까지 사용자 지정할 수 있습니다.
 ### 통합 문서를 저장할 때 오류를 어떻게 처리합니까?
 저장할 디렉터리가 있는지, 그리고 쓰기 권한이 있는지 확인하세요. 코드에서 예외를 처리하여 문제를 파악할 수도 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

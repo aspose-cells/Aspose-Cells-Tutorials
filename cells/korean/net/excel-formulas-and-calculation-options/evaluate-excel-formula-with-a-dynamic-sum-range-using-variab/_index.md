@@ -53,10 +53,6 @@ title: 변수를 사용한 동적 합계 범위로 Excel 수식 평가
 url: /ko/net/excel-formulas-and-calculation-options/evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 변수와 동적 합계 범위를 사용하여 Excel 수식 평가하기
 
 변동하는 데이터에 맞게 **evaluate Excel formula**를 수행해야 한다면, 이 가이드는 **dynamic sum range**를 사용하여 수행하는 방법을 보여줍니다. 수식에 **variables in the formula**를 사용하면 셀 주소를 하드코딩하지 않고 **automate sum formula**를 생성할 수 있어 스프레드시트를 더 유지보수하기 쉽고 코드를 재사용하기 좋게 만들 수 있습니다.
@@ -234,8 +230,3 @@ Excel에서 `DynamicSum_Evaluated.xlsx`를 엽니다. 다음과 같이 표시됩
 - [Excel 파일 생성 Java – Excel SUM 수식 가이드](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
 - [동적 배열 수식으로 Excel 워크북 C# 만들기](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [EXPAND 수식으로 Excel 워크북 만들기 – 완전 가이드](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

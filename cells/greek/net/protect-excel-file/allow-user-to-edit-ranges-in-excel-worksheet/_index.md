@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Να επιτρέπεται στον χρήστη να επεξεργάζεται εύρη σε φύλλο εργασίας Excel
 
 ## Εισαγωγή
@@ -150,11 +144,3 @@ book.Save(dataDir + "protectedrange.out.xls");
 
 ### Πού μπορώ να βρω περισσότερες πληροφορίες για το Aspose.Cells;
 Μπορείτε να ελέγξετε το [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/) για λεπτομερείς οδηγούς και αναφορές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

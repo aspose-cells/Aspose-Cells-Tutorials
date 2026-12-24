@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق مما إذا كانت قيمة الخلية موجودة في تنسيق رقم مخصص محدد
 
 ## مقدمة
@@ -147,11 +141,3 @@ Aspose.Cells هي مكتبة .NET مصممة لإنشاء ملفات Excel وم�
 
 ### كيف يمكنني الإبلاغ عن مشكلة أو الحصول على الدعم؟
 يمكنك طرح الأسئلة أو الإبلاغ عن المشكلات على [منتدى Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

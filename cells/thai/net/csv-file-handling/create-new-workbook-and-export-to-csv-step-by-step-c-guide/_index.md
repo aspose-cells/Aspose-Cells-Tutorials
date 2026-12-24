@@ -23,10 +23,6 @@ title: สร้างเวิร์กบุ๊กใหม่และส่�
 url: /th/net/csv-file-handling/create-new-workbook-and-export-to-csv-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Workbook ใหม่และส่งออกเป็น CSV – คำแนะนำ C# ฉบับสมบูรณ์
 
 เคยต้อง **create new workbook** ใน C# แล้วสงสัยว่า *how to export CSV* โดยไม่สูญเสียความแม่นยำหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอเรื่องนี้ ในหลายโครงการ data‑pipeline ขั้นตอนสุดท้ายคือไฟล์ CSV ที่สะอาด และการจัดรูปแบบให้ถูกต้องอาจเป็นเรื่องยุ่งยาก  
@@ -211,8 +207,3 @@ namespace CsvExportDemo
 ลองทดลองไอเดียเหล่านี้ได้ตามสบาย และแสดงความคิดเห็นหากเจออุปสรรค ขอให้สนุกกับการเขียนโค้ด และขอให้การส่งออก CSV ของคุณรักษาจำนวนหลักสำคัญที่ถูกต้องเสมอ! 
 
 ![Illustration of a C# workbook being saved as a CSV file – create new workbook](/images/create-new-workbook-csv.png "create new workbook illustration")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

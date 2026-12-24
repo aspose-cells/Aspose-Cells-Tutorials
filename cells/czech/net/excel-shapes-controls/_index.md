@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tvary a ovládací prvky v Excelu
 
 ## Zavedení
@@ -50,7 +44,6 @@ Představte si typickou excelovou tabulku. Je funkční, ale pravděpodobně tro
 S Aspose.Cells toho můžete dělat mnohem víc než jen základní zadávání dat. Chcete přidat [Skupinové pole](./add-group-box-to-worksheet-excel/) udržovat související kontroly pohromadě nebo [Zaškrtávací políčko](./add-checkbox-to-worksheet-excel/) označit úkoly jako hotové? Je to jen pár řádků kódu daleko. A pokud potřebujete vytvořit interaktivní formuláře, [Přepínač](./add-radio-button-to-worksheet-excel/) Tento tutoriál vám ukáže, jak bez problémů přidat možnosti s jednou volbou.
 
 ## Zjednodušení interakce složitých dat
-
 
 Ten/Ta/To [Posuvník](./add-scroll-bar-to-worksheet-excel/) Funkce je ideální pro velké datové sady, kde uživatelé potřebují rychle navigovat, aniž by ztratili přehled o své poloze. A s podrobnými návody ke každému ovládacímu prvku, od základních tvarů jako [Šipky](./add-arrow-head-to-shape-excel/) na složité objekty, jako je [Ovládací prvky obdélníku](./add-rectangle-control-to-worksheet-excel/), naučíte se, jak vylepšit všechny aspekty vašich excelových souborů.
 
@@ -97,11 +90,3 @@ Naučte se, jak přidat ovládací prvek obdélník do listu aplikace Excel pomo
 V tomto komplexním tutoriálu se naučíte přidávat a upravovat ovládací prvky čar v listech aplikace Excel pomocí Aspose.Cells pro .NET.
 ### [Přidání ovládání oblouku s body připojení](./add-arc-control-with-connection-points/)
 V tomto podrobném návodu se dozvíte, jak přidat ovládací prvky oblouku s body připojení pomocí Aspose.Cells pro .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

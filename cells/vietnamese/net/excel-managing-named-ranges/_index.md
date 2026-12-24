@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý các phạm vi được đặt tên trong Excel
 
 ## Giới thiệu
@@ -32,11 +26,3 @@ Có những lúc các phạm vi được đặt tên trở nên lỗi thời ho�
 Tìm hiểu cách sao chép các phạm vi được đặt tên trong Excel bằng Aspose.Cells cho .NET với hướng dẫn từng bước chi tiết của chúng tôi. Hoàn hảo cho người mới bắt đầu.
 ### [Xóa Name Range trong Excel](./remove-named-range/)
 Tìm hiểu cách xóa các phạm vi được đặt tên trong Excel bằng Aspose.Cells cho .NET với hướng dẫn từng bước chi tiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 10
 url: /net/xps-and-pdf-operations/converting-to-xps/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converting to XPS in .NET
 
 ## Introduction
@@ -91,11 +85,3 @@ Yes, you can adapt the code to loop through multiple files in the directory and 
 You can specify the index of the sheet you want in the `SheetRender` object as shown in our steps.
 ### Where can I find more information about Aspose.Cells?
 You can explore the [documentation](https://reference.aspose.com/cells/net/) for more advanced features and options available with the library.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

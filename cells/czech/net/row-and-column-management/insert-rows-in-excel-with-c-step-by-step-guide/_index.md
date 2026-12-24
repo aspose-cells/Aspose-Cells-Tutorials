@@ -22,10 +22,6 @@ title: Vkládání řádků v Excelu pomocí C# – průvodce krok za krokem
 url: /cs/net/row-and-column-management/insert-rows-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vkládání řádků v Excelu pomocí C# – krok za krokem
 
 Už jste někdy potřebovali **vložit řádky v Excelu**, ale nevedeli jste, kde začít? Nejste v tom sami – většina vývojářů narazí na tuto překážku, když poprvé automatizují tabulky. Dobrou zprávou je, že s několika řádky C# můžete vložit řádky na libovolnou pozici, hromadně vložit řádky a dokonce přidat 500 řádků najednou bez dopadu na výkon.
@@ -197,8 +193,3 @@ Vyzkoušejte to – upravte proměnné `startRow` a `rowsToInsert`, experimentuj
 Pokud vás zajímají související témata, podívejte se na tutoriály o **jak vložit sloupce**, **aplikovat podmíněné formátování pomocí kódu**, nebo **exportovat data z Excelu do JSON**. Každý staví na stejných principech, které jste právě zvládli.  
 
 Šťastné programování a ať jsou vaše tabulky vždy přehledné!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

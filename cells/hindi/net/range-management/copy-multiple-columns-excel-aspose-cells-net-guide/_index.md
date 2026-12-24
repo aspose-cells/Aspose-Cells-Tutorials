@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel में एकाधिक कॉलम की प्रतिलिपि बनाना
 
 ## परिचय
@@ -166,12 +159,3 @@ Aspose.Cells द्वारा प्रदान की जाने वाल
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 अपनी समझ को गहरा करने और .NET के लिए Aspose.Cells के साथ अपने अनुप्रयोगों को बेहतर बनाने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

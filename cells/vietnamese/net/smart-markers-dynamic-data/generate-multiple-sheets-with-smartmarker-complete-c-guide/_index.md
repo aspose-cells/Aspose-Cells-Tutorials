@@ -46,10 +46,6 @@ title: Tạo Nhiều Sheet với SmartMarker – Hướng Dẫn C# Đầy Đủ
 url: /vi/net/smart-markers-dynamic-data/generate-multiple-sheets-with-smartmarker-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Nhiều Sheet với SmartMarker – Hướng Dẫn Đầy Đủ C#
 
 Bạn đã bao giờ cần **tạo nhiều sheet** từ một mẫu duy nhất nhưng không chắc làm sao để quá trình thực sự linh hoạt? Bạn không cô đơn—nhiều nhà phát triển gặp phải rào cản này khi làm việc với tự động hoá Excel. May mắn là engine **SmartMarker** của Aspose.Cells giúp **tạo các sheet động** một cách dễ dàng, mà không cần viết bất kỳ mã vòng lặp cấp thấp nào.
@@ -250,17 +246,10 @@ Nếu gặp khó khăn, để lại bình luận bên dưới hoặc tham khảo
 
 ![Sơ đồ mô tả luồng từ mảng dữ liệu → Xử lý SmartMarker → nhiều worksheet](/images/generate-multiple-sheets-diagram.png "tạo nhiều sheet bằng SmartMarker")
 
-
 ## Bạn Nên Học Gì Tiếp Theo?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích chi tiết từng bước, giúp bạn nắm vững các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Combine Excel Sheets into a Single Text File Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
 - [Convert Excel Sheets to PDFs Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

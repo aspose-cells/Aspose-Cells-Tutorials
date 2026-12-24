@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel'de 3B Efektler Nasıl Uygulanır
 
 ## giriiş
@@ -191,11 +184,3 @@ Denemeye hazır mısınız? Aspose.Cells'in en son sürümünü indirin ve Excel
 - **Destek Forumu**: [Aspose Destek Topluluğu](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı kılavuzu takip ederek, Aspose.Cells for .NET'i kullanarak Excel'de 3B efektleri uygulamak için gereken donanıma sahip olacak, verilerinizin sunumunu ve görselleştirme yeteneklerinizi geliştireceksiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

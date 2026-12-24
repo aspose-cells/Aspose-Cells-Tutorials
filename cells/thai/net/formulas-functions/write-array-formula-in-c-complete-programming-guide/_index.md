@@ -45,10 +45,6 @@ title: เขียนสูตรอาเรย์ใน C# – คู่ม�
 url: /th/net/formulas-functions/write-array-formula-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เขียนสูตรอาเรย์ใน C# – คู่มือการเขียนโปรแกรมฉบับสมบูรณ์
 
 เคยต้อง **เขียนสูตรอาเรย์** ใน C# แต่ไม่แน่ใจว่าจะทำให้ Excel แสดงรายการที่จัดเรียงอย่างสวยงามได้อย่างไรหรือไม่? คุณไม่ได้อยู่คนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อต้อง *สร้างผลลัพธ์อาเรย์ Excel* โดยไม่เปิด UI ในบทเรียนนี้เราจะพาคุณผ่านตัวอย่างสั้น ๆ ที่ครบวงจรซึ่ง **เขียนสูตรอาเรย์**, **คำนวณเซลล์ Excel**, และ **จัดรายการเป็นคอลัมน์** เพื่อ **สร้างอาเรย์ 2‑คอลัมน์** ที่คุณสามารถบันทึกและตรวจสอบได้
@@ -224,8 +220,3 @@ range.Calculate();
 - [Master Excel Array Formulas with Aspose.Cells Java: Streamline Calculations and Formatting](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Create Excel List Objects Using Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Import Multi Dimensional Array Excel Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

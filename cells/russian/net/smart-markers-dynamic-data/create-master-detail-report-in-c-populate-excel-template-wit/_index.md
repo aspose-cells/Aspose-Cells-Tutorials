@@ -25,10 +25,6 @@ title: Создание отчёта master‑detail в C# – Заполнен�
 url: /ru/net/smart-markers-dynamic-data/create-master-detail-report-in-c-populate-excel-template-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание master‑detail отчёта в C# – Заполнение шаблона Excel с помощью SmartMarker
 
 Когда‑нибудь вам нужно было **создать master detail report** в C#, но вы не знали, как поместить данные в файл Excel? Вы не одиноки. В этом руководстве мы пошагово пройдём процесс **заполнения шаблона Excel**, **слияния данных в Excel** и **загрузки книги Excel C#‑стилем**, чтобы вы получили готовый master‑detail отчёт, готовый к распространению.
@@ -271,8 +267,3 @@ namespace MasterDetailReportDemo
 ## Заключение
 
 Теперь вы знаете **как создать master detail report** в C# с использованием Aspose.Cells SmartMarker, от построения источника данных до **загрузки книги Excel C#**, **заполнения шаблона Excel**, и наконец
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

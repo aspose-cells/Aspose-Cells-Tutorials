@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 Excel에서 텍스트 상자 관리 및 이름 지정
 
 Excel 통합 문서에서 텍스트 상자를 효과적으로 관리하면 데이터 표시를 간소화하고 사용자 상호 작용을 향상시킬 수 있습니다. 이 튜토리얼에서는 Aspose.Cells for Java를 사용하여 Excel 파일 조작을 자동화하는 강력한 도구인 텍스트 상자를 관리하고 이름을 지정하는 방법을 안내합니다.
@@ -193,11 +186,3 @@ Aspose.Cells를 사용하여 대규모 통합 문서에서 텍스트 상자를 �
 
 **5. 종속성 누락과 관련된 런타임 오류는 어떻게 해결하나요?**
    - 프로젝트의 빌드 구성(Maven/Gradle)을 다시 한 번 확인하여 모든 필수 Aspose.Cells 종속성이 올바르게 포함되어 있는지 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

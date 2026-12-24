@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csak látható munkalapok betöltése Excel fájlból
 
 ## Bevezetés
@@ -111,12 +105,3 @@ Igen, megteheted [töltsön le egy ingyenes próbaverziót](https://releases.asp
 A [dokumentáció](https://reference.aspose.com/cells/net/) átfogó tájékoztatást nyújt minden funkcióról.
 ### Hogyan vásárolhatom meg az Aspose.Cells-t?
 Könnyen megteheted [Aspose.Cells vásárlás](https://purchase.aspose.com/buy) a vásárlási oldalukról.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

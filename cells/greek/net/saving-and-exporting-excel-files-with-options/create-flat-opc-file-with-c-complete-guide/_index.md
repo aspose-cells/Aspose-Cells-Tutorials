@@ -46,10 +46,6 @@ title: Δημιουργία επίπεδου αρχείου OPC με C# – Πλ
 url: /el/net/saving-and-exporting-excel-files-with-options/create-flat-opc-file-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία flat OPC αρχείου με C# – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε flat OPC αρχείο** χωρίς να παλεύετε με το XML χειροκίνητα; Δεν είστε μόνοι. Είτε χρειάζεστε μια ελαφριά αναπαράσταση ενός βιβλίου εργασίας Excel για έλεγχο εκδόσεων, αυτοματοποιημένες δοκιμές, ή απλώς για περιέργεια, η μορφή Flat OPC είναι ένα χρήσιμο εργαλείο.  
@@ -245,8 +241,3 @@ class Program
 - [Δημιουργία και αποθήκευση αρχείου Excel Aspose Cells .NET](/cells/german/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Création et sauvegarde de fichier Excel Aspose Cells .NET](/cells/french/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Creación y guardado de archivo Excel Aspose Cells .NET](/cells/spanish/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

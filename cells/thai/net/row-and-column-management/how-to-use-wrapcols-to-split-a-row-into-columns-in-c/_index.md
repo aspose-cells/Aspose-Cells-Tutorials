@@ -50,10 +50,6 @@ title: วิธีใช้ WRAPCOLS เพื่อแยกแถวเป็
 url: /th/net/row-and-column-management/how-to-use-wrapcols-to-split-a-row-into-columns-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ WRAPCOLS เพื่อแยกแถวเป็นคอลัมน์ใน C#
 
 หากคุณต้องการ **how to use WRAPCOLS** ในโครงการ C# นี้ คู่มือนี้จะแสดงวิธีแก้ไขที่สมบูรณ์และสามารถรันได้ คุณจะได้เห็นวิธีแยกแถวเป็นคอลัมน์, ทำงานอัตโนมัติกับ Excel workbook, เรียกการคำนวณสูตร Excel, และสุดท้ายบันทึกไฟล์ Excel แบบ C#
@@ -241,8 +237,3 @@ class WrapColsDemo
 - [วิธีใช้ wrapcols ใน C# – คู่มือเต็มกับ Excel WRAPROWS & การคำนวณสูตรใหม่](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [วิธีใช้ WRAPCOLS – คู่มือครบสำหรับการทำอัตโนมัติ Excel ด้วย C#](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
 - [วิธีใช้ WRAPCOLS ใน C# – ปรับรูปแบบอาเรย์เป็นเมทริกซ์ใน Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

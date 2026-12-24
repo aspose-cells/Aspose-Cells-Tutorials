@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ανακτήσετε την έκδοση Aspose.Cells σε Java: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -148,12 +141,3 @@ public class FeatureCheckVersion {
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
 
 Ελπίζουμε ότι αυτός ο οδηγός ήταν χρήσιμος. Για περισσότερες πληροφορίες και βοήθεια, μη διστάσετε να επικοινωνήσετε μέσω των φόρουμ υποστήριξης ή να εξερευνήσετε περαιτέρω τεκμηρίωση που είναι διαθέσιμη στον ιστότοπο της Aspose. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

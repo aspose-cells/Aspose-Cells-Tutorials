@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Draaitabellen opslaan met aangepaste sortering en verbergen in .NET
 
 ## Invoering
@@ -116,11 +110,3 @@ U kunt een tijdelijke vergunning aanvragen via de [tijdelijke licentiepagina](ht
 Voor vragen of problemen kunt u terecht op de [Aspose-forum](https://forum.aspose.com/c/cells/9), waar u ondersteuning krijgt van de community en het Aspose-team.
 ### Is er een gratis proefversie beschikbaar voor Aspose.Cells?
 Ja! U kunt een gratis proefversie van Aspose.Cells downloaden om de functies te testen voordat u tot aankoop overgaat. Bezoek de [gratis proefpagina](https://releases.aspose.com/) om te beginnen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

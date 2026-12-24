@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crie e formate gráficos 3D no Excel usando Aspose.Cells 
 
 Aspose.Cells para .NET é uma biblioteca poderosa que permite aos desenvolvedores criar, manipular e formatar arquivos do Excel programaticamente. Este exemplo demonstra como criar uma nova pasta de trabalho do Excel, inserir dados em uma planilha, adicionar um gráfico e aplicar formatação 3D à série de gráficos. Seguindo este guia, você aprenderá a configurar dados de categoria, configurar propriedades de gráfico e aprimorar a visualização com efeitos 3D usando C#.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/applying-3d-format" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instruções de instalação  
 Para usar o Aspose.Cells para .NET, siga estas etapas:  
 
@@ -47,11 +36,3 @@ Para usar o Aspose.Cells para .NET, siga estas etapas:
      using System;
      using System.Drawing;
      ```  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

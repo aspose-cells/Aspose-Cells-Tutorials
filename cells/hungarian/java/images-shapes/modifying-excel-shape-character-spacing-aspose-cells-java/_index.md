@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Karakterközök elsajátítása Excel alakzatokban az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -180,11 +173,3 @@ Próbáld ki ezeket a technikákat a mai projektjeidben is!
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Lépj tovább az Aspose.Cells for Java elsajátításában, és tárd fel az Excel fájlkezelés új lehetőségeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

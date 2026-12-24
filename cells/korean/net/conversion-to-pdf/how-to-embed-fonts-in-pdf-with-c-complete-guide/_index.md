@@ -52,10 +52,6 @@ title: C#로 PDF에 폰트 삽입하는 방법 – 완전 가이드
 url: /ko/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용한 PDF에 글꼴 삽입 방법 – 완전 가이드
 
 C#에서 Excel 워크북을 내보낼 때 **PDF에 글꼴을 삽입하는 방법**이 궁금하셨나요? 당신만 그런 것이 아닙니다. 글리프가 누락되거나 예상치 못한 대체 글꼴이 사용되고, “글꼴을 찾을 수 없습니다”라는 경고가 나타나면 깔끔한 보고서가 엉망이 될 수 있습니다.  
@@ -280,8 +276,3 @@ Aspose.Cells를 사용해 **PDF에 글꼴을 삽입하는 방법**을 마스터�
 - [Aspose.Cells for .NET을 사용해 사용자 정의 글꼴로 Excel 워크북을 PDF로 저장하기](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용해 Excel 차트를 PDF로 내보내는 단계별 가이드](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Excel 워크북 PDF 사용자 정의 글꼴 저장 (Aspose Cells .NET)](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

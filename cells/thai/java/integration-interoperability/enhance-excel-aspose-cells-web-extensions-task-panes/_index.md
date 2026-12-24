@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีเพิ่มประสิทธิภาพเวิร์กบุ๊ก Excel ของคุณด้วย Aspose.Cells Java: การเพิ่มส่วนขยายเว็บและบานหน้าต่างงาน
 
 ## การแนะนำ
@@ -206,12 +199,3 @@ workbook.save(outDir + "AddWebExtension_Out.xlsx");
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:ประเมินและทดสอบด้วยใบอนุญาตที่มีอยู่บน [ดาวน์โหลด Aspose](https://releases.aspose.com/cells/java/) และ [ใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 
 คู่มือนี้ช่วยให้คุณสามารถรวมส่วนขยายเว็บอันทรงพลังและบานหน้าต่างงานลงในเวิร์กบุ๊ก Excel ของคุณได้ โดยเพิ่มประสิทธิภาพการใช้งานและประสิทธิภาพของเวิร์กโฟลว์ด้วยการใช้ Aspose.Cells สำหรับ Java
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

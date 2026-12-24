@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak změnit směr popisků zaškrtávacích políček grafu v Aspose.Cells pro .NET
 
 ## Zavedení
@@ -181,11 +174,3 @@ Pro další zkoumání zvažte hlouběji se ponořit do dalších funkcí pro p�
 - **Fórum podpory:** [Podpora Aspose](https://forum.aspose.com/c/cells/9)
 
 Díky tomuto tutoriálu jste nyní vybaveni k vylepšení svých grafů pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

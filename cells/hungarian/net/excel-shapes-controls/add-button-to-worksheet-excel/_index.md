@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gomb hozzáadása a munkalaphoz az Excelben
 
 ## Bevezetés
@@ -123,11 +117,3 @@ Használd a `PlacementType.Move` tulajdonság, amely lehetővé teszi a gomb cel
 Természetesen! Annyi gombot adhatsz hozzá, amennyire szükséged van, ha meghívod a `AddButton` módszert többször.
 ### Testreszabhatom a gomb megjelenését?
 Igen, számos tulajdonságot módosíthat, beleértve a háttérszínt, a szegély stílusát és egyebeket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

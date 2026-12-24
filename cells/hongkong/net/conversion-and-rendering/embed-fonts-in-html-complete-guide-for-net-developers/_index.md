@@ -52,10 +52,6 @@ title: 在 HTML 中嵌入字型 – .NET 開發者完整指南
 url: /zh-hant/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-for-net-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts in html – .NET 開發人員完整指南
 
 有沒有想過如何 **embed fonts in html**，讓你的網頁看起來與原始 Word 文件完全相同？你並不是唯一有此疑問的人。當你需要為客戶入口網站或 e‑learning 平台 **convert docx to html** 時，缺少字型是設計一致性的隱形殺手。
@@ -229,8 +225,3 @@ Aspose.Words 會遵守字型檔內的授權標記。如果字型被標記為「n
 - [使用 Aspose.Cells for Java 高效將 Excel 轉換為 HTML：完整指南](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
 - [使用 Aspose.Cells in .NET 將 Excel 轉換為 HTML 並提升呈現效果](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
 - [使用 Aspose.Cells Java 將 Excel 轉換為 HTML：逐步指南](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

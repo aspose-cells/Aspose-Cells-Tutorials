@@ -33,10 +33,6 @@ title: Jak programově vytvořit sešit Excelu v C#
 url: /cs/net/smart-markers-dynamic-data/how-to-create-excel-workbook-programmatically-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit Excel sešit programově pomocí C#
 
 Pokud potřebujete **vytvořit Excel sešit programově**, tento tutoriál vám ukáže kompletní řešení pomocí smart markerů Aspose.Cells a datového objektu ve stylu JSON. Uvidíte, jak vložit marker, svázat JSON pole, zpracovat markery a uložit výsledek – vše v jedné spustitelné C# konzolové aplikaci.
@@ -232,8 +228,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit Excel sešit programově pomocí Smart Markers](/cells/english/net/smart-markers-dynamic-data/create-excel-workbook-programmatically-using-smart-markers/)
 - [Vytvořit Excel sešit z JSON – Kompletní průvodce Aspose.Cells](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [Jak vytvořit sešit pomocí Smart Markers – Průvodce Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

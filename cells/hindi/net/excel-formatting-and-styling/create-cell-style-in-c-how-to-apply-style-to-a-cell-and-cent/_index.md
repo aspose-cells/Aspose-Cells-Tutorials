@@ -26,10 +26,6 @@ title: C# में सेल स्टाइल बनाएं – सेल �
 url: /hi/net/excel-formatting-and-styling/create-cell-style-in-c-how-to-apply-style-to-a-cell-and-cent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में सेल स्टाइल बनाएं – स्टाइल लागू करने और टेक्स्ट सेंटर करने की पूरी गाइड
 
 क्या आपको कभी **create cell style** Excel वर्कशीट में बनाना पड़ा लेकिन शुरू कहाँ से करें, समझ नहीं आया? आप अकेले नहीं हैं। कई ऑटोमेशन प्रोजेक्ट्स में, **apply style to cell** ऑब्जेक्ट्स की क्षमता एक साधारण स्प्रेडशीट और एक पॉलिश्ड रिपोर्ट के बीच का अंतर बनाती है।  
@@ -248,8 +244,3 @@ class Program
 याद रखें, स्टाइलिंग केवल सौंदर्य नहीं, बल्कि पठनीयता भी है। प्रयोग करें, दोहराएँ, और जल्द ही आपके स्प्रेडशीट्स आपके कोड जितने ही प्रोफ़ेशनल दिखेंगे।
 
 *Happy coding!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

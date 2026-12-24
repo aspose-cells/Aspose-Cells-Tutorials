@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何在 Aspose.Cells .NET 中设置自定义纸张尺寸以进行 PDF 渲染
 ## 介绍
 使用 .NET 库将工作表渲染为 PDF 时，您是否为默认纸张大小而苦恼？使用 Aspose.Cells for .NET，您可以自定义纸张尺寸，以满足特定的业务或打印需求。本教程将指导您设置用于工作表渲染的自定义纸张大小。
@@ -144,11 +137,3 @@ wb.Save(outputDir + "outputCustomPaperSize.pdf");
 - **临时执照**： [在此请求](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 使用 Aspose.Cells 控制您的文档渲染并立即开始优化您的工作流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

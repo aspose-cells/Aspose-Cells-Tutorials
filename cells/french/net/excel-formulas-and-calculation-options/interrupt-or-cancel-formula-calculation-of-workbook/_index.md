@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Interrompre ou annuler le calcul de la formule du classeur
 
 ## Introduction
@@ -89,12 +83,3 @@ Absolument pas ! Aspose.Cells fournit une excellente documentation et des exemp
 Oui ! Vous pouvez appliquer diverses logiques et calculs en fonction des besoins de votre application, y compris des conditions d'interruption des calculs, comme indiqué dans ce tutoriel.
 ### Où puis-je trouver du support pour Aspose.Cells ?
 Vous pouvez obtenir de l'aide via le forum Aspose [ici](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

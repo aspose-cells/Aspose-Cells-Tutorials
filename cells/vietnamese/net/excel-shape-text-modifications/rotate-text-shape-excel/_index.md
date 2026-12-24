@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xoay Văn bản có Hình dạng trong Excel
 
 ## Giới thiệu
@@ -116,11 +110,3 @@ Có, chức năng này có thể được áp dụng cho các định dạng cũ
 Bạn có thể khám phá toàn diện [tài liệu](https://reference.aspose.com/cells/net/) để có thêm thông tin chi tiết.
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Cells?
 Bạn có thể yêu cầu hỗ trợ bằng cách truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: GridJs'e Özel Bağlam Menüsü Ekle – Tam Python Rehberi
 url: /tr/python/integration-and-interoperability/add-custom-context-menu-to-gridjs-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJs'e Özel Bağlam Menüsü Ekle – Tam Python Rehberi
 
 Hiç **özel bağlam menüsü eklemek** öğelerini GridJs tablosuna eklemeyi merak ettiniz mi? Yalnız değilsiniz. Birçok veri‑ağır uygulamada, kullanıcıların satırları işaretlemesini, öğeleri incelendi olarak işaretlemesini veya sunucu‑tarafı bir eylemi başlatmasını sağlayan sağ‑tık menüsüne ihtiyacınız olur—ızgaradan çıkmadan.  
@@ -289,7 +285,6 @@ def index():
 def command(name):
 ```
 
-
 ## Sonra Ne Öğrenmelisiniz?
 
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanıza ve kendi projelerinizde alternatif uygulama yaklaşımlarını keşfetmenize yardımcı olacak adım adım açıklamalarla tam çalışan kod örnekleri içerir.
@@ -297,8 +292,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells Java Kullanarak Excel Çalışma Kitaplarına Özel İçerik Türü Özellikleri Ekleme](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Workbook'a ID ile Özel XML Bölümleri Ekleme](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java Özel Yükleme Filtreleri Excel Dışa Aktarma](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

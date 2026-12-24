@@ -67,10 +67,6 @@ title: Экспорт Excel в PowerPoint с помощью Aspose.Cells – п
 url: /ru/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-aspose-cells-complete-progra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт Excel в PowerPoint с помощью Aspose.Cells – полное руководство по программированию
 
 Если вам необходимо **программно экспортировать Excel в PowerPoint**, это руководство покажет, как сделать это с помощью Aspose.Cells для .NET. Вы также узнаете, как **вычислять формулы Excel в коде**, копировать сводные таблицы без потери определений и использовать новую функцию Office‑365 EXPAND для динамических массивов.
@@ -225,8 +221,3 @@ workbook.Save("YOUR_DIRECTORY/result.xlsx");
 - [Автоматизация экспорта данных Excel с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
 - [Как экспортировать диаграммы Excel в PDF с помощью Aspose.Cells для .NET: пошаговое руководство](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Экспорт ячеек Excel в изображение с помощью Aspose.Cells .NET: пошаговое руководство](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: GridJsでスペルチェックを有効にし、Excel JSONをエクスポ
 url: /ja/python/import-and-export/enable-spell-check-export-excel-json-with-gridjs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spell Check を有効化し、GridJs で Excel JSON をエクスポート
 
 Ever needed to **enable spell check** in a web‑based spreadsheet UI and wondered how to get the data out as JSON at the same time? You're not alone. Many developers hit the same wall when they try to **export Excel JSON** from a workbook while keeping advanced features like formula validation alive.
@@ -314,8 +310,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Excel を JSON にエクスポート](/cells/english/java/excel-import-export/export-excel-to-json/)
 - [Aspose.Cells Java を使用して JSON データを Excel にインポートする包括的ガイド](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Aspose.Cells を使用した Java で Excel ワークブックをロードしながらデータを効率的にフィルタリングする方法](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

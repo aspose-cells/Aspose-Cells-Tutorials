@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как экспортировать данные именованного диапазона с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -164,11 +157,3 @@ var dataTable = range.ExportDataTable(options);
 - [Купить лицензию](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия и временные лицензии](https://releases.aspose.com/cells/net/)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

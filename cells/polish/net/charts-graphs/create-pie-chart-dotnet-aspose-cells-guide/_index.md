@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak utworzyć wykres kołowy w .NET przy użyciu Aspose.Cells: przewodnik krok po kroku
 
 ## Wstęp
@@ -264,11 +257,3 @@ Gotowy, aby przenieść swoje umiejętności wizualizacji danych na wyższy pozi
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, jesteś teraz wyposażony w narzędzia do tworzenia atrakcyjnych wizualnie wykresów kołowych w aplikacjach .NET przy użyciu Aspose.Cells. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

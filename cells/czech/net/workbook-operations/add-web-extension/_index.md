@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání webového rozšíření do sešitu pomocí Aspose.Cells
 
 ## Zavedení
@@ -98,12 +92,3 @@ Rozhodně! Více webových rozšíření můžete přidat opakováním kroků pr
 Pomoc můžete vyhledat v komunitě Aspose na jejich [fórum podpory](https://forum.aspose.com/c/cells/9).
 ### Kde najdu další dokumentaci k Aspose.Cells?
 Úplnou dokumentaci k Aspose.Cells si můžete prohlédnout zde. [zde](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

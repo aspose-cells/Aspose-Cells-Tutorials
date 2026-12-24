@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lägga till rader i Excel med hjälp av Aspose.Cells Java
 
 ## Introduktion
@@ -190,11 +183,3 @@ Redo att omsätta dessa kunskaper i praktiken? Börja med att experimentera med 
 - **Stöd:** [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9)
 
 Den här omfattande guiden syftar till att utrusta dig med den kunskap och de verktyg som krävs för att effektivt använda Aspose.Cells Java för att förbättra dina Excel-dokument. Börja implementera dessa tekniker idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel het eerste paginanummer van het werkblad in
 
 ## Invoering
@@ -79,12 +73,3 @@ Ja, voor volledige functionaliteit in een productieomgeving heb je een licentie 
 Ja, met Aspose.Cells kunt u verschillende werkbladeigenschappen beheren, zoals kopteksten, voetteksten en marges.
 ### Waar kan ik meer documentatie over Aspose.Cells vinden?  
 Voor gedetailleerde handleidingen en API-referenties, bezoek de [Aspose.Cells-documentatie](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

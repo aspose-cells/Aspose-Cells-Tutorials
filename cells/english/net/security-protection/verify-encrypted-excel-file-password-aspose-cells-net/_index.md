@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Verify the Password of an Encrypted Excel File Using Aspose.Cells .NET
 
 ## Introduction
@@ -208,11 +201,3 @@ Ready to dive deeper? Try implementing the solution and explore the vast capabil
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 By following this guide, you should now be well-equipped to handle encrypted Excel files within your .NET applications using Aspose.Cells. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

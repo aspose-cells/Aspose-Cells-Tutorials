@@ -25,10 +25,6 @@ title: Μορφοποίηση ημερομηνίας ISO από το Excel – �
 url: /el/net/excel-custom-number-date-formatting/format-date-iso-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # μορφοποίηση ημερομηνίας iso από το Excel – Πλήρης Οδηγός C#
 
 Έχετε χρειαστεί ποτέ να **format date iso** όταν εξάγετε ημερομηνίες από ένα φύλλο Excel; Ίσως διαχειρίζεστε ημερομηνίες ιαπωνικής εποχής, ή απλώς θέλετε μια καθαρή συμβολοσειρά `yyyy‑MM‑dd` για ένα payload API. Σε αυτό το tutorial θα δείτε ακριβώς πώς να **read Excel datetime** κελιά, **extract datetime Excel** τιμές, και να τις μετατρέψετε σε μορφή ISO‑8601 — χωρίς εικασίες.
@@ -196,8 +192,3 @@ else
 Τι επόμενα βήματα; Δοκιμάστε να κάνετε βρόχο σε ολόκληρη μια στήλη ημερομηνιών, να γράψετε τα αποτελέσματα ISO πίσω σε νέο φύλλο, ή να τα στείλετε απευθείας σε payload JSON για μια web υπηρεσία. Αν σας ενδιαφέρουν άλλα ημερολογιακά συστήματα (Εβραϊκό, Ισλαμικό), το Aspose.Cells και το `CultureInfo` του .NET κάνουν αυτά τα πειράματα εξίσου εύκολα.
 
 Έχετε ερωτήσεις ή μια δύσκολη μορφή ημερομηνίας που δεν μπορείτε να λύσετε; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

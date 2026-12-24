@@ -46,10 +46,6 @@ title: Guardar libro de trabajo como XPS en C# – Guía paso a paso
 url: /es/net/xps-and-pdf-operations/save-workbook-as-xps-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar Libro de Trabajo como XPS en C# – Guía de Programación Completa
 
 ¿Alguna vez intentaste **guardar libro de trabajo como XPS** y te encontraste con un muro porque la documentación era vaga? No eres el único. Ya sea que necesites una versión imprimible en XPS de un informe financiero o simplemente estés experimentando con formatos basados en vectores, convertir un libro de Excel en un documento XPS es sorprendentemente sencillo—una vez que conoces las llamadas a la API correctas.
@@ -257,8 +253,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Export Excel to XPS with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-xps/)
 - [Export Excel Xps Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Export Excel Xps Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

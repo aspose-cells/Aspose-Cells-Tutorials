@@ -67,10 +67,6 @@ title: 데이터로 Excel 템플릿 채우기 – 템플릿에서 Excel 보고�
 url: /ko/java/templates-reporting/populate-excel-template-with-data-create-excel-report-from-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 템플릿에 데이터 채우기 – 템플릿에서 Excel 보고서 만들기
 
 Excel 템플릿에 **데이터를 채워야** 했지만 어떤 라이브러리가 무거운 작업을 처리할 수 있을지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 월간 대시보드, 청구서 또는 데이터 기반 스프레드시트를 만들 때, 수작업으로 처리하면 금세 악몽이 됩니다.  
@@ -303,8 +299,3 @@ Smart Markers는 셀 서식을 그대로 따릅니다. 템플릿에서 셀을 *�
 - [Aspose.Cells for Java를 사용한 중첩 데이터로 Excel 채우기: 종합 가이드](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용한 Excel에서 XML 데이터 내보내기: 단계별 가이드](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용한 Excel 셀 생성 및 서식 지정: 단계별 가이드](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

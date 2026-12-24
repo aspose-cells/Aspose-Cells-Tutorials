@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkafüzet VBA projekt
 
 ## Bevezetés
@@ -44,11 +38,3 @@ Tanuld meg, hogyan másolhatsz hatékonyan VBA makró felhasználói űrlap-terv
 Tanuld meg, hogyan ellenőrizheted a VBA projekt védelmi állapotát Excelben az Aspose.Cells for .NET használatával, a létrehozástól az ellenőrzésig. Egyszerű útmutató kódpéldákkal.
 ### [Jelszóval védje az Excel munkafüzet VBA projektjét az Aspose.Cells használatával](./password-protect-vba-project/)
 Védje jelszóval VBA-projektjét Excelben könnyedén az Aspose.Cells for .NET segítségével. Kövesse ezt a lépésről lépésre szóló útmutatót a fokozott biztonság érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

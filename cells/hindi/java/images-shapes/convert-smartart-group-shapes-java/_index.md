@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells में महारत हासिल करना: स्मार्टआर्ट को समूह आकृतियों में परिवर्तित करना
 
 ## परिचय
@@ -222,11 +215,3 @@ Aspose.Cells for Java आपके Excel स्वचालन कार्य�
 - स्थिरता और गति सुनिश्चित करने के लिए विभिन्न वातावरणों में प्रदर्शन का परीक्षण करें।
 
 इस गाइड का पालन करके, आप Aspose.Cells के साथ जावा का उपयोग करके Excel में SmartArt ग्राफ़िक्स को प्रभावी ढंग से प्रबंधित और परिवर्तित कर सकते हैं। यह कौशल Excel दस्तावेज़ों के भीतर जटिल कार्यों को स्वचालित करने की आपकी क्षमता को महत्वपूर्ण रूप से बढ़ाएगा।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

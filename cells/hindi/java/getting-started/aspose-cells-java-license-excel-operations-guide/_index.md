@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में Aspose.Cells को लागू करें: लाइसेंस सेटअप और एक्सेल ऑपरेशन गाइड
 
 ## परिचय
@@ -217,11 +210,3 @@ Java में Aspose.Cells का उपयोग करते समय इष
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 इस गाइड का पालन करके, आप मजबूत एक्सेल स्वचालन के लिए अपने जावा अनुप्रयोगों में Aspose.Cells का लाभ उठाने के लिए अच्छी तरह से सुसज्जित होंगे।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

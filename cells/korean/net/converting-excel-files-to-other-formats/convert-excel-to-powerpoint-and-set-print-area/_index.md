@@ -35,10 +35,6 @@ title: Excel을 PowerPoint로 변환하고 인쇄 영역을 설정
 url: /ko/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 PowerPoint로 변환하고 인쇄 영역 설정
 
 Excel을 PowerPoint로 **변환**해야 하는 경우, 이 가이드는 C#에서 정확히 수행하는 방법을 보여줍니다. 먼저 인쇄 영역을 정의하면 각 슬라이드에 표시되는 셀을 제어할 수 있으며, 최종 PPTX 파일이 레이아웃 기대치와 일치합니다. 이 솔루션은 동일한 코드 베이스를 사용하여 “Excel 내보내기 방법” 및 “인쇄 영역 설정 방법”에 대한 답변도 제공합니다.
@@ -245,8 +241,3 @@ PowerPoint에서 파일을 열어 레이아웃이 정의한 인쇄 영역과 일
 - [Aspose.Cells for .NET를 사용하여 Excel에서 인쇄 영역 설정 방법](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Excel에서 인쇄 영역 설정 및 PowerPoint로 내보내기 – 단계별 가이드](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Excel 인쇄 영역 설정 Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

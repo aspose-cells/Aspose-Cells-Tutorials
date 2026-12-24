@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells .NET：为动态 Excel 报告实现智能标记和自定义标签
 
 ## 介绍
@@ -188,12 +181,3 @@ Aspose.Cells 可以与各种系统（例如 CRM 或 ERP 平台）集成，以无
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 准备好迈出下一步了吗？立即深入了解 Aspose.Cells for .NET，开始改变您的 Excel 报表生成方式！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

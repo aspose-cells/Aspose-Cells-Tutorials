@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Έλεγχος συντελεστή ζουμ του φύλλου εργασίας
 
 ## Εισαγωγή
@@ -160,11 +154,3 @@ fstream.Close();
 
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Υποστήριξη διατίθεται από το φόρουμ της κοινότητας [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: मार्कडाउन को एक्सेल में कैस
 url: /hi/net/conversion-and-rendering/how-to-convert-markdown-to-excel-and-use-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # मार्कडाउन को एक्सेल में बदलने और एक्सपैंड फ़ंक्शन का उपयोग करने का तरीका
 
 यदि आपको **मार्कडाउन को एक्सेल में बदलना** है, तो यह गाइड Aspose.Cells for .NET का उपयोग करके एक पूर्ण, चलाने योग्य समाधान दिखाता है। साथ ही आप देखेंगे कि **एक्सेल में एक्सपैंड फ़ंक्शन का उपयोग** कैसे किया जाता है ताकि VBA के बिना डायनेमिक एरेज जेनरेट किए जा सकें। दोनों कार्य सामान्य हैं जब आप रिपोर्टिंग पाइपलाइन बनाते हैं जो हल्के मार्कडाउन दस्तावेज़ से शुरू होकर समृद्ध एक्सेल वर्कबुक पर समाप्त होती है।
@@ -242,8 +238,3 @@ namespace AsposeCellsDemo
 - [How to use Aspose.Cells ImportFromMarkdown to create Excel from Markdown in C# – step‑by‑step guide](/cells/english/net/conversion-and-rendering/how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
 - [Convert Markdown to Excel – Complete Guide Using Aspose.Cells](/cells/english/java/excel-import-export/convert-markdown-to-excel-complete-guide-using-aspose-cells/)
 - [How to Load Markdown and Convert It to Excel – Step‑by‑Step Guide](/cells/english/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

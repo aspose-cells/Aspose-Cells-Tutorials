@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как визуализировать таблицы Excel в виде изображений с помощью Aspose.Cells для Java
 ## Введение
 Вы испытываете трудности с визуализацией данных Excel в приложениях Java? Это руководство научит вас, как визуализировать листы Excel в изображения с помощью мощной библиотеки Aspose.Cells for Java. Независимо от того, являетесь ли вы разработчиком, улучшающим функциональность отчетов, или хотите легко интегрировать визуальные элементы Excel, это руководство проведет вас через каждый шаг.
@@ -145,11 +138,3 @@ ImageSaver.saveImage(image, "/RWToGraphicContext_out.png");
 - **Бесплатная пробная версия:** [Бесплатные пробные версии Aspose](https://releases.aspose.com/cells/java/)
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 Используя эти инструменты и советы, вы будете на пути к освоению рендеринга таблиц Excel на Java с помощью Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

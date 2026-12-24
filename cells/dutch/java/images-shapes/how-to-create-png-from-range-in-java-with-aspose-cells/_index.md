@@ -62,10 +62,6 @@ title: Hoe PNG te maken van een bereik in Java met Aspose.Cells
 url: /nl/java/images-shapes/how-to-create-png-from-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe PNG te maken van een bereik in Java met Aspose.Cells
 
 Als u **PNG van een bereik wilt maken** in een Excel-werkmap, laat deze tutorial u precies zien hoe u dit doet. Aan het einde van de gids kunt u **gegevens exporteren als PNG**, een Excel‑bereikafbeelding opslaan en het bestand hergebruiken in rapporten of webpagina's.
@@ -276,8 +272,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Excel-werkblad exporteren naar PNG met Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Excel naar PNG converteren met Aspose.Cells voor Java: Een stapsgewijze gids](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
 - [Een Union‑bereik maken in Excel met Aspose.Cells Java: Een uitgebreide gids](/cells/english/java/range-management/create-union-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

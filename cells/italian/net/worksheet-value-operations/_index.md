@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operazioni sui valori del foglio di lavoro
 
 ## Introduzione
@@ -48,11 +42,3 @@ Scopri come copiare fogli di lavoro tra cartelle di lavoro Excel utilizzando Asp
 Impara a spostare i fogli di lavoro nelle cartelle di lavoro di Excel utilizzando Aspose.Cells per .NET con questo tutorial passo passo. Migliora la gestione dei file di Excel.
 ### [Rimuovi un'interruzione di pagina specifica dal foglio di lavoro utilizzando Aspose.Cells](./remove-specific-page-break/)
 Scopri come rimuovere interruzioni di pagina specifiche nei fogli di lavoro di Excel utilizzando Aspose.Cells per .NET con questa guida dettagliata passo dopo passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πράξεις τιμών φύλλου εργασίας
 
 ## Εισαγωγή
@@ -48,11 +42,3 @@
 Μάθετε να μετακινείτε φύλλα εργασίας σε βιβλία εργασίας του Excel χρησιμοποιώντας το Aspose.Cells για .NET με αυτό το βήμα προς βήμα εκπαιδευτικό βίντεο. Βελτιώστε τη διαχείριση αρχείων Excel.
 ### [Κατάργηση συγκεκριμένης αλλαγής σελίδας από το φύλλο εργασίας χρησιμοποιώντας το Aspose.Cells](./remove-specific-page-break/)
 Μάθετε να καταργείτε συγκεκριμένες αλλαγές σελίδας σε φύλλα εργασίας του Excel χρησιμοποιώντας το Aspose.Cells για .NET με αυτόν τον λεπτομερή οδηγό βήμα προς βήμα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

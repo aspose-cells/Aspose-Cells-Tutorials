@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kafelkowanie obrazu jako tekstury w kształcie w programie Excel
 
 ## Wstęp
@@ -92,11 +86,3 @@ Oczywiście! Możesz powtórzyć kroki, aby zastosować różne tekstury do ró�
 Jeśli masz jakiekolwiek problemy lub wątpliwości, możesz zwrócić się o pomoc na forum wsparcia Aspose.
 ### Gdzie mogę nabyć licencję na Aspose.Cells?
 Licencję można kupić bezpośrednio u [Strona zakupu Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

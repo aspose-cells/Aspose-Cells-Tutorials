@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gérer les objets imbriqués avec des marqueurs intelligents Aspose.Cells
 
 ## Introduction
@@ -103,11 +97,3 @@ Vous pouvez essayer un [essai gratuit ici](https://releases.aspose.com/) avant d
 N'hésitez pas à accéder au [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour toute question.
 ### Puis-je gérer des structures de données imbriquées complexes ?  
 Absolument ! Aspose.Cells est conçu pour gérer efficacement les objets imbriqués complexes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

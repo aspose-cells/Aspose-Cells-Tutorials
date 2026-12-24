@@ -25,10 +25,6 @@ title: Ανάγνωση και Εγγραφή Excel C# – Πλήρης Οδηγ
 url: /el/net/cell-operations/read-write-excel-c-complete-guide-to-reading-and-writing-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διάβασμα και Εγγραφή Excel C# – Πλήρης Οδηγός για την Ανάγνωση και Γραφή Κελιών Excel
 
 Ποτέ προσπαθήσατε να **read write Excel C#** και βρεθήκατε με μια ακατανόητη εξαίρεση ή μια λανθασμένη ημερομηνία; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν προβλήματα όταν πρέπει να εξάγουν μια ημερομηνία ιαπωνικής εποχής από ένα φύλλο εργασίας και στη συνέχεια να αποθηκεύσουν ένα σωστό `DateTime` πίσω στο ίδιο κελί.
@@ -240,8 +236,3 @@ Conversion complete – saved as EraDates_Converted.xlsx
 Τι ακολουθεί; Δοκιμάστε να επεκτείνετε το σενάριο ώστε να επεξεργάζεται ολόκληρη στήλη ημερομηνιών εποχής, ή εξερευνήστε τις πλούσιες επιλογές μορφοποίησης του Aspose.Cells για να διακοσμήσετε τα κελιά εξόδου. Μπορείτε επίσης να πειραματιστείτε με άλλες βιβλιοθήκες όπως EPPlus ή ClosedXML—η πλειονότητα της λογικής παραμένει η ίδια, μόνο οι κλήσεις API διαφέρουν.
 
 Έχετε ερωτήσεις ή ένα δύσκολο σενάριο Excel; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

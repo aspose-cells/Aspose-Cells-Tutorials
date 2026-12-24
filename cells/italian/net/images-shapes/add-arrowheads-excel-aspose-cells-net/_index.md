@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiungere punte di freccia in Excel con Aspose.Cells per .NET: una guida passo passo
 
 ## Introduzione
@@ -192,11 +185,3 @@ Prossimi passi? Sperimentare diverse configurazioni di linea e integrare queste 
 - **Acquista licenza**: Acquisisci la tua licenza completa per uso commerciale [Qui](https://purchase.aspose.com/buy).
 - **Prova gratuita**: Scarica una versione temporanea per testare le funzionalità su [Prova gratuita di Aspose](https://releases.aspose.com/cells/net/).
 - **Supporto**: Per domande, unisciti al forum della community Aspose all'indirizzo [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

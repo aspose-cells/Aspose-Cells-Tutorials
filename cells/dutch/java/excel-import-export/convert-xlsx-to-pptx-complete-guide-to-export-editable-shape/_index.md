@@ -63,10 +63,6 @@ title: XLSX naar PPTX converteren – Complete gids voor het exporteren van bewe
 url: /nl/java/excel-import-export/convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX naar PPTX converteren – Complete gids voor het exporteren van bewerkbare vormen
 
 Heb je je ooit afgevraagd hoe je **XLSX naar PPTX** kunt **converteren** zonder je mooie grafieken en diagrammen om te zetten in platte afbeeldingen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze een PowerPoint‑presentatie nodig hebben waarin de ontvanger vormen kan aanpassen, tekstvakken kan vergroten of connectoren kan verplaatsen. Het goede nieuws? Aspose maakt dit moeiteloos, en in deze tutorial laten we je precies zien **hoe je vormen exporteert** en **hoe je vormen bewerkbaar houdt** tijdens de conversie.
@@ -258,8 +254,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel naar PDF te converteren in Java met Aspose.Cells: Een stapsgewijze gids](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [SmartArt naar groepsvormen converteren in Java met Aspose.Cells: Een uitgebreide gids](/cells/english/java/images-shapes/convert-smartart-group-shapes-java/)
 - [Hoe vormen toe te voegen en te stijlen in Excel met Aspose.Cells Java](/cells/english/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

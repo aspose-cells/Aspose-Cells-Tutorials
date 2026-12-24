@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Přizpůsobení globalizace kontingenčních tabulek a exportu PDF v Javě pomocí Aspose.Cells
 
 ## Zavedení
@@ -188,12 +181,3 @@ Jste připraveni implementovat tato řešení? Začněte tím, že si ještě dn
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Udělejte další krok ve své cestě správy dat s Aspose.Cells pro Javu!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

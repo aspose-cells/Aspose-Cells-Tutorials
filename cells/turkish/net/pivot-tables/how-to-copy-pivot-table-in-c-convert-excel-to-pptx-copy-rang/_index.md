@@ -26,10 +26,6 @@ title: C#'da Pivot Tablosunu Kopyalama – Excel'i PPTX'e Dönüştürme, Aralı
 url: /tr/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Pivot Tablosunu Nasıl Kopyalarsınız – Tam Excel to PPTX Kılavuzu
 
 Bir çalışma kitabından diğerine pivot tablosunu kopyalamak, Excel‑tabanlı raporları otomatikleştirirken sık sorulan bir sorudur. Bu öğreticide **Aspose.Cells for .NET** kullanarak üç gerçek dünya senaryosunu adım adım inceleyeceğiz: bir pivot‑tablo aralığını kopyalama, bir çalışma sayfasını düzenlenebilir bir metin kutusuna sahip bir PPTX dosyasına dışa aktarma ve Smart Markers aracılığıyla bir JSON dizisini tek bir hücreye doldurma.  
@@ -229,8 +225,3 @@ A: Evet. Her çalışma sayfası üzerinde döngü kurun, aynı `ImageOrPrintOpt
 
 **Q: JSON dizim iç içe nesneler içerirse ne olur?**  
 A: `ArrayAsSingle = false` ayarlayın ve üzerinde yineleme yapan özel bir şablon kullanın
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -30,10 +30,6 @@ title: 載入 JSON 檔案 Java – 完整指南：將 JSON 轉換為 Excel
 url: /zh-hant/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 載入 JSON 檔案 Java – 完整指南：將 JSON 轉換為 Excel
 
 曾經需要 **load JSON file Java** 並神奇地在試算表中看到那些資料嗎？在許多專案——報表儀表板、資料遷移工具或簡單的管理腳本中，你會希望有一鍵就能把 JSON 轉換成整齊的 Excel 檔案。  
@@ -232,8 +228,3 @@ public class JsonToExcelDemo {
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Import Json Data Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Import Json Data Excel Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

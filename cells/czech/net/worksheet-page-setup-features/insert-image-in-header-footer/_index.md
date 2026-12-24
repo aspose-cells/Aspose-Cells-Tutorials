@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložit obrázek do záhlaví a zápatí pracovního listu
 
 ## Zavedení
@@ -106,11 +100,3 @@ Do funkcí a funkcí Aspose.Cells se můžete ponořit hlouběji na webových st
 Ano, pokud máte běhové prostředí .NET, můžete Aspose.Cells používat v jakémkoli vývojovém prostředí kompatibilním s .NET.
 ### Co mám dělat, když narazím na problémy?
 Pokud narazíte na nějaké problémy nebo potřebujete podporu, podívejte se na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) za pomoc od komunity a vývojářů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

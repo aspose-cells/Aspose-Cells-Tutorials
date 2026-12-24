@@ -49,10 +49,6 @@ title: Hogyan bővítsük a tömböt Excelben az Aspose.Cells segítségével
 url: /hu/net/calculation-engine/how-to-expand-array-in-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan bővítsünk tömböt Excelben az Aspose.Cells segítségével
 
 Ha **hogyan bővítsünk tömböt** egy Excel munkalapon C#‑ból, ez a tutorial pontos lépéseket mutat. Létrehozunk egy Excel munkafüzetet, dinamikus tömbfüggvényeket használunk, mint a `EXPAND` és a `REDUCE`, alkalmazunk egy **lambda** akumulátort, és végül **írjuk ki az Excel fájlt** a lemezre. A megközelítés az Aspose.Cells 23.10 vagy újabb verzióval működik, és nem igényel manuális Excel telepítést.
@@ -188,17 +184,10 @@ Most már tudod, **hogyan bővítsünk tömböt** Excelben az Aspose.Cells segí
 - Kombináld több `LAMBDA` kifejezést, hogy újrahasználható felhasználó‑definiált függvényeket hozz létre.  
 - Integráld a munkafüzet-generálást ASP.NET Core API‑kba, hogy helyben, kérésre készülő jelentéseket állíts elő.
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat és lépésről‑lépésre magyarázatokat tartalmaz, hogy könnyedén elsajátíthasd az API további funkcióit, és alternatív megvalósítási módokat fedezhess fel saját projektjeidben.
 
 - [How to create Excel workbook C# with a dynamic array formula](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [How to expand array in Excel and populate a template](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
 - [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Ορισμός προσαρμοσμένου διαχωριστή κελι
 url: /el/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός Προσαρμοσμένου Διαχωριστικού Κελιών – Εξαγωγή Πίνακα Excel σε TXT
 
 Ο ορισμός προσαρμοσμένου διαχωριστικού κελιών είναι η μυστική σάλτσα που χρειάζεστε όταν θέλετε μια τακτοποιημένη εξαγωγή κειμένου από ένα φύλλο Excel. Αναρωτηθήκατε ποτέ πώς να **export excel table to txt** χωρίς να καταλήξετε σε ένα μπερδεμένο μίγμα από κόμματα και αλλαγές γραμμής; Σε αυτό το tutorial θα περάσουμε από όλη τη διαδικασία χρησιμοποιώντας το Aspose.Cells for Java, από τη φόρτωση ενός βιβλίου εργασίας μέχρι το **save worksheet as txt file** με έναν διαχωριστή της επιλογής σας.
@@ -176,8 +172,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel Text Custom Separator Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel Text Custom Separator Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

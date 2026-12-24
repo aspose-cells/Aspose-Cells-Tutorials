@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come aggiornare gli oggetti OLE in Excel utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -168,11 +161,3 @@ Pronti a mettere in pratica questa soluzione? Provate a implementarla nel vostro
 - **Supporto**: [Forum della comunità Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida, sarai pronto a gestire e aggiornare in modo efficiente gli oggetti OLE nelle tue cartelle di lavoro Excel. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

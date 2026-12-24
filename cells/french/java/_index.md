@@ -49,10 +49,6 @@ url: /fr/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment fusionner des fichiers Excel avec Aspose.Cells pour Java
 
 Aspose.Cells for Java vous permet de **comment fusionner des fichiers Excel** rapidement et de manière fiable, sans nécessiter l'installation de Microsoft Excel. Dans ce guide, vous apprendrez comment configurer la bibliothèque, créer de nouveaux classeurs, ajouter des données, appliquer du formatage, et utiliser l’API intégrée `Workbook.merge` pour combiner plusieurs fichiers en une seule feuille de calcul prête à être publiée.
@@ -211,10 +207,3 @@ R : Créez un objet `Validation`, définissez son `Type`, son `Operator` et le
 - [Créer et accéder aux feuilles Excel, ajouter des signets PDF avec Aspose.Cells pour Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Maîtriser la manipulation des cellules de classeur avec Aspose.Cells en Java : guide complet de l’automatisation Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Maîtriser Aspose.Cells Java : instanciation de classeurs et utilisation des Smart Markers pour la manipulation de données](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

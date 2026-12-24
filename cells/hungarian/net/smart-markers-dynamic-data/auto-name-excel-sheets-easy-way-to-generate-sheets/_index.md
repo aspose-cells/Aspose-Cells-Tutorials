@@ -23,10 +23,6 @@ title: Automatikus Excel lapok elnevezése – Egyszerű mód a lapok létrehoz�
 url: /hu/net/smart-markers-dynamic-data/auto-name-excel-sheets-easy-way-to-generate-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkalapok automatikus elnevezése – Teljes C# útmutató
 
 Gondolkodtál már azon, hogyan **automatikusan elnevezheted az Excel munkalapokat** anélkül, hogy egy ciklust írnál, amely kézzel átnevezi az egyes füleket? Nem vagy egyedül. Sok jelentéskészítő projektben a munkalapok száma futásidőben nő, és a nevek rendezett tartása problémát jelent. A jó hír? Az Aspose.Cells **SmartMarkers** segítségével a könyvtár elvégezheti az elnevezést helyetted, és még **hogyan generálj munkalapokat** is lehetővé tesz valós időben.
@@ -253,8 +249,3 @@ Futtasd a programot, nyisd meg a keletkezett *AutoNamedSheets.xlsx* fájlt, és 
 Most már tudod, **hogyan automatikusan elnevezd az Excel munkalapokat** az Aspose.Cells SmartMarkers segítségével, és láttad, hogyan generálj **dinamikusan munkalapokat** C#‑ban. A lényeg egyszerű: állítsd be a `SmartMarkerOptions.DetailSheetNewName`‑t, adj át egy gyűjteményt, és hagyd, hogy a könyvtár végezze a többit. Ez a megközelítés megszünteti a felesleges ciklusokat, garantálja az egyedi neveket, és könnyedén skálázható.
 
 Készen állsz a következő lépésre? Próbáld ki a adatforrást egy `Data
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

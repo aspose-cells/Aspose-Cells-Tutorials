@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 將 Excel 切片器匯出為 PDF
 
 ### 介紹
@@ -136,12 +129,3 @@ public class ExportSlicerToPDF {
 - **支援**：如需進一步幫助，請訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9)
 
 透過遵循這些指南並利用 Aspose.Cells for Java，您可以有效地將 Excel 切片器轉換為 PDF。立即開始在您的專案中實施此解決方案！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

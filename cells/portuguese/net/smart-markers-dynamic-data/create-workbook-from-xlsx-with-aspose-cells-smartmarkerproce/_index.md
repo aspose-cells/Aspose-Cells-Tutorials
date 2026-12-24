@@ -43,10 +43,6 @@ title: Criar Pasta de Trabalho a partir de XLSX com o SmartMarkerProcessor do As
 url: /pt/net/smart-markers-dynamic-data/create-workbook-from-xlsx-with-aspose-cells-smartmarkerproce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Workbook a partir de XLSX com Aspose.Cells SmartMarkerProcessor
 
 Já precisou **criar workbook a partir de XLSX** mas não sabia por qual chamada de API começar? Você não está sozinho—a maioria dos desenvolvedores encontra essa barreira ao passar de uma simples leitura de arquivo para um motor de templates completo.  
@@ -213,8 +209,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como Criar e Salvar um Workbook Excel como ODS Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Como Criar Intervalos Nomeados com Escopo de Workbook no Excel Usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Automação Excel: Criar um Workbook e Adicionar um ListBox Usando Aspose.Cells para .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

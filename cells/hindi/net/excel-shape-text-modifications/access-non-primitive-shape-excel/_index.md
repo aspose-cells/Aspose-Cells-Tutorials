@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में गैर-आदिम आकार तक पहुँचें
 
 ## परिचय
@@ -128,11 +122,3 @@ foreach (ShapePathPoint pathPoint in segmentPoints)
 Aspose.Cells आपके मशीन पर Excel स्थापित किए बिना प्रोग्रामेटिक रूप से Excel स्प्रेडशीट में हेरफेर करने के लिए शक्तिशाली सुविधाएँ प्रदान करता है।
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?
 आप Aspose समुदाय मंच से सहायता और समर्थन प्राप्त कर सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

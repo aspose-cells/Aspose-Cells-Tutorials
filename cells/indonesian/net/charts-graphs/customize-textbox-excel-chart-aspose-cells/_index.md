@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menyesuaikan Kotak Teks di Bagan Excel Menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -156,12 +149,3 @@ További kutatáshoz:
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Dengan menerapkan langkah-langkah ini, Anda akan dapat menggunakan Aspose.Cells for .NET secara efektif untuk menyempurnakan presentasi bagan Excel Anda dengan kontrol kotak teks yang disesuaikan. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

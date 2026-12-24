@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء بيانات XML واستيرادها في Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -171,12 +164,3 @@ workbook.save(dataDir + "/ImportedXMLData.xlsx");
 - قم بزيارة [وثائق Aspose](https://reference.aspose.com/cells/java/) للحصول على أدلة شاملة ومراجع API.
 
 انغمس في إنشاء تطبيقات Excel القوية مع **Aspose.Cells لـ Java** اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

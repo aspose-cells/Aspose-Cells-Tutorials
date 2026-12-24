@@ -33,10 +33,6 @@ title: Python'da Özel Bağlam Menüsü Ekle – Tam Rehber
 url: /tr/python/integration-and-interoperability/add-custom-context-menu-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Özel Bağlam Menüsü Ekle – Tam Kılavuz
 
 Python'dan hizmet verdiğiniz bir elektronik tablo ızgarasına **özel bağlam menüsü** öğeleri eklemeyi hiç merak ettiniz mi? Belki bir kullanıcının bir hücreye sağ‑tıkladığında ortaya çıkan, hücreye bir değer yazan ve ardından güncellenmiş çalışma kitabını kaydeden hızlı bir “Mark as Reviewed” düğmesine ihtiyacınız var—bütün bunlar web UI'dan çıkmadan.
@@ -271,8 +267,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Excel'de Hücre Değeri veya Aralığının Tek Tırnak Önekini Koru](/cells/english/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Excel'de Hücre Değeri veya Aralığının Tek Tırnak Önekini Koru](/cells/german/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
 - [Excel'de Hücre Değeri veya Aralığının Tek Tırnak Önekini Koru](/cells/french/net/excel-data-preservation-warning/preserve-single-quote-prefix-of-cell-value-or-range-in-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

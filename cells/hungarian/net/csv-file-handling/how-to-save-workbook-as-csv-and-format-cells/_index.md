@@ -63,10 +63,6 @@ title: Munkafüzet mentése CSV-ként és cellák formázása
 url: /hu/net/csv-file-handling/how-to-save-workbook-as-csv-and-format-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a munkafüzetet CSV-ként és formázza a cellákat
 
 Ha **save workbook as CSV**-t kell elvégeznie a numerikus pontosság megőrzése mellett, ez az útmutató pontosan megmutatja, hogyan. Bemutatjuk azt is, hogyan **prepend apostrophe to cell** értékekhez, és hogyan **set CultureInfo ja-JP** a japán korszak dátumokhoz, mindezt az Aspose.Cells .NET segítségével.
@@ -269,8 +265,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 
 - [Hogyan mentse a munkafüzetet CSV-be pontos formázással az Aspose.Cells használatával](/cells/english/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/)
 - [Hogyan exportálja az Excel munkafüzetet CSV-be az Aspose.Cells segítségével C#-ban](/cells/english/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

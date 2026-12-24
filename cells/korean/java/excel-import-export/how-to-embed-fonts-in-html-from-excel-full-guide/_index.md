@@ -45,10 +45,6 @@ title: Excel에서 HTML에 폰트 삽입하는 방법 – 전체 가이드
 url: /ko/java/excel-import-export/how-to-embed-fonts-in-html-from-excel-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 HTML에 글꼴을 삽입하는 방법 – 전체 가이드
 
 스프레드시트를 웹 페이지로 공유해야 할 때 **글꼴을 삽입하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. Excel 워크북을 HTML로 내보낼 때 기본 동작은 원래 글꼴을 제거하고, 원본과 전혀 다른 일반 시스템 글꼴로 표시됩니다.  
@@ -214,8 +210,3 @@ public class ExcelToHtmlWithFonts {
 - [Aspose.Cells Java를 사용해 Excel 파일에서 글꼴을 로드하고 추출하는 방법: 완전 가이드](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [Aspose.Cells Java를 사용해 Excel을 HTML로 내보내기: 단계별 가이드](/cells/english/java/workbook-operations/export-excel-html-aspose-cells-java/)
 - [Aspose.Cells for Java를 사용해 HTML 내보내기에서 프레임 스크립트와 문서 속성을 비활성화하는 방법](/cells/english/java/workbook-operations/disable-frame-scripts-html-export-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

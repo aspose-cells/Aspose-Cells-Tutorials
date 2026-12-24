@@ -52,10 +52,6 @@ title: 如何使用 C# 删除 Excel 表中的行
 url: /zh/net/row-and-column-management/how-to-delete-rows-from-excel-table-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 C# 删除 Excel 表格中的行
 
 如果您需要使用 C# 删除 Excel 表格中的行，本指南将向您展示具体操作方法。您还将看到如何在不影响其他数据的情况下删除 Excel 工作表中的多行。
@@ -218,7 +214,6 @@ class SheetRowDeletion
 
 祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术密切相关的主题，帮助您进一步掌握 API 功能并探索项目中的替代实现方式，每篇资源均提供完整的可运行代码示例和逐步说明。
@@ -226,8 +221,3 @@ class SheetRowDeletion
 - [如何在 C# 中删除 Excel 行 – 保护表格标题](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [使用 Aspose.Cells 删除 Excel 表格中的行并保留…](/cells/english/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
 - [加载 Excel 文件 C# – 如何删除行并移除特定行](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

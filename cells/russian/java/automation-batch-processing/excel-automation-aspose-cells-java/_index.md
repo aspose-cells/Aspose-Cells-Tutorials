@@ -84,12 +84,6 @@ url: /ru/java/automation-batch-processing/excel-automation-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение автоматизации Excel: создание рабочей книги Excel и добавление диаграмм с помощью Aspose.Cells Java
 
 ## Введение
@@ -336,11 +330,3 @@ A: Приобретите бессрочную лицензию, подписк�
 - [Создать рабочую книгу и добавить диаграммы с Aspose.Cells для Java: Полное руководство](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Aspose.Cells Java: Создание и сохранение Excel‑книг — пошаговое руководство](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Автоматизация Excel и пакетная обработка — руководства для Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

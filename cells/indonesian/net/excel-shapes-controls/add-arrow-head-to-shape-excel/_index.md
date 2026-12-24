@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Kepala Panah ke Bentuk di Excel
 
 ## Bevezetés
@@ -127,11 +121,3 @@ Tidak, Aspose.Cells adalah pustaka mandiri. Pastikan Anda merujuknya dengan bena
 Tentu saja! Aspose.Cells mendukung berbagai bentuk, termasuk persegi panjang, elips, dan banyak lagi.
 ### Di mana saya dapat menemukan dokumentasi tambahan?
 Anda dapat menemukan dokumentasi lengkap tentang penggunaan Aspose.Cells untuk .NET [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Resimli Yorum Ekle
 
 ## giriiş
@@ -118,11 +112,3 @@ Aspose.Cells ücretsiz deneme sürümü sunuyor, ancak tüm işlevlerden yararla
 Evet, yorum metninin yazı tipini, boyutunu ve rengini özelleştirebilir, ayrıca yorumun şeklini ve boyutunu da değiştirebilirsiniz.
 ### Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?
 Aspose.Cells'te kapsamlı belgeler bulabilirsiniz [Burada](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

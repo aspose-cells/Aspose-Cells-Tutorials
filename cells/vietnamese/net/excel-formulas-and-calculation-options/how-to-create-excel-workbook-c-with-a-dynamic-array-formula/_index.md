@@ -49,10 +49,6 @@ title: Cách tạo workbook Excel bằng C# với công thức mảng động
 url: /vi/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo workbook Excel bằng C# với công thức mảng động
 
 Nếu bạn cần **create Excel workbook C#** một cách lập trình, hướng dẫn này sẽ chỉ cho bạn cách thực hiện bằng Aspose.Cells. Bạn cũng sẽ nhận được một **dynamic array formula example** minh họa cách tốt nhất để **write Excel formula C#** cho các hàm Excel hiện đại như `SORT`.
@@ -276,8 +272,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Tạo Workbook Mới trong C# – Thêm Công Thức và Lưu File Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Tự Động Hóa Excel với Aspose.Cells .NET: Thành Thạo Tính Toán Workbook & Công Thức](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Tạo Workbook Excel C# – Hướng Dẫn Đầy Đủ với Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

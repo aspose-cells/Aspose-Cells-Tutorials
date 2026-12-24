@@ -30,10 +30,6 @@ title: GridJs में कस्टम कॉन्टेक्स्ट मे
 url: /hi/python/integration-and-interoperability/add-custom-context-menu-to-gridjs-complete-python-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ग्रिडजेएस में कस्टम कॉन्टेक्स्ट मेनू जोड़ें – पूर्ण पायथन गाइड
 
 क्या आपने कभी सोचा है कि Excel वर्कबुक द्वारा समर्थित GridJs तालिका में **कस्टम कॉन्टेक्स्ट मेनू** आइटम कैसे जोड़ें? आप अकेले नहीं हैं। कई डेटा‑भारी एप्लिकेशनों में आपको राइट‑क्लिक मेनू की जरूरत होती है जिससे उपयोगकर्ता पंक्तियों को फ़्लैग कर सकें, आइटम को Reviewed के रूप में चिह्नित कर सकें, या सर्वर‑साइड कार्रवाई शुरू कर सकें—बिना ग्रिड छोड़े।  
@@ -288,7 +284,6 @@ def index():
 def command(name):
 ```
 
-
 ## What Should You Learn Next?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन अप्रोच को एक्सप्लोर कर सकें।
@@ -296,8 +291,3 @@ def command(name):
 - [Aspose.Cells Java का उपयोग करके Excel वर्कबुक में कस्टम कंटेंट टाइप प्रॉपर्टीज़ जोड़ें](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [वर्कबुक में ID के साथ कस्टम XML पार्ट्स जोड़ें](/cells/english/net/workbook-operations/add-custom-xml-parts-with-id/)
 - [Aspose Cells Java कस्टम लोड फ़िल्टर Excel एक्सपोर्ट](/cells/hindi/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw wysokość wiersza w programie Excel za pomocą Aspose.Cells
 
 ## Wstęp
@@ -95,11 +89,3 @@ Aspose.Cells obsługuje wiele formatów, takich jak XLSX, XLS, CSV i inne.
 Oczywiście! Aspose.Cells jest zaprojektowany do obsługi wielu aplikacji, w tym przetwarzania po stronie serwera.
 ### Gdzie mogę znaleźć więcej dokumentacji?
 Możesz sprawdzić szczegółową dokumentację Aspose.Cells [Tutaj](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

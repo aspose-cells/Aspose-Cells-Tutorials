@@ -48,10 +48,6 @@ title: Java を使って Excel から PowerPoint にシェイプをエクスポ�
 url: /ja/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel から PowerPoint へシェイプをエクスポートする方法（Java 使用）
 
 Excel のブックから PowerPoint のスライドへ **シェイプをエクスポート** する必要がある場合、このガイドで正確な手順を示します。**Excel チャート** オブジェクトを **PowerPoint のシェイプ** に変換し、最終的に正しいエクスポートオプションで **シェイプ PPTX を保存** する方法が分かります。
@@ -223,8 +219,3 @@ Microsoft PowerPoint で `shape.pptx` を開きます。元の Excel チャー�
 - [Java で ShapeExportOptions を使用してシェイプをエクスポートする方法](/cells/english/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
 - [Aspose.Cells を使用して Java で Excel シートを PowerPoint にエクスポートする方法](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
 - [Excel から PowerPoint へチャートをエクスポートする方法 – 完全な Java ガイド](/cells/english/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

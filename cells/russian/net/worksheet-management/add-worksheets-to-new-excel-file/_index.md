@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить рабочие листы в новый файл Excel с помощью Aspose.Cells
 
 ## Введение
@@ -109,11 +103,3 @@ Aspose.Cells для .NET — это мощная библиотека, позв�
 Использовать `worksheet.Name = "New Name";` чтобы дать каждому рабочему листу индивидуальное имя.
 ### 5. Где я могу получить поддержку, если у меня возникнут проблемы?
 По любым вопросам смотрите [Форум поддержки Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

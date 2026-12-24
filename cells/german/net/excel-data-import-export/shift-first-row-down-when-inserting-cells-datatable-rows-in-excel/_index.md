@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verschieben Sie die erste Zeile nach unten, wenn Sie DataTable-Zeilen in Excel einfügen
 
 ## Einführung
@@ -182,11 +176,3 @@ Sie können eine Vielzahl von Excel-Dateiformaten erstellen, darunter XLSX, XLS,
 
 ### Wo erhalte ich Support für Aspose.Cells?
 Sie können Fragen stellen oder Hilfe finden im [Aspose-Foren](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

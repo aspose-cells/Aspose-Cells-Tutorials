@@ -27,10 +27,6 @@ title: Jak zkopírovat kontingenční tabulku v C# – převést Excel na PPTX, 
 url: /cs/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zkopírovat kontingenční tabulku v C# – Kompletní průvodce převodem Excel do PPTX
 
 Jak zkopírovat kontingenční tabulku z jednoho sešitu do druhého je častá otázka při automatizaci reportů založených na Excelu. V tomto tutoriálu projdeme tři reálné scénáře s využitím **Aspose.Cells for .NET**: kopírování rozsahu s kontingenční tabulkou, export listu do souboru PPTX s editovatelným textovým polem a naplnění jedné buňky JSON polem pomocí Smart Markers.
@@ -246,8 +242,3 @@ A: Ano. Procházejte každý list, zavolejte `Save` se stejnými `ImageOrPrintOp
 
 **Q: Co když moje JSON pole obsahuje vnořené objekty?**  
 A: Nastavte `ArrayAsSingle = false` a použijte vlastní šablonu, která iteruje přes
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

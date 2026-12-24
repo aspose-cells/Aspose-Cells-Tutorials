@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET によるファイル形式検出の習得
 
 ## 導入
@@ -189,11 +182,3 @@ Aspose.Cells for .NET を使って様々なドキュメント形式を検出す�
 - [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/)
 - [Aspose.Cells for .NET をダウンロード](https://releases.aspose.com/cells/net/)
 - [ライセンスを購入](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

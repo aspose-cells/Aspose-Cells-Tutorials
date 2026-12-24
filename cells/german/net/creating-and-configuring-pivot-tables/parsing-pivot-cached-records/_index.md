@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analysieren von zwischengespeicherten Pivot-Datensätzen beim Laden einer Excel-Datei in .NET
 
 ## Einführung
@@ -131,11 +125,3 @@ Ja! Aspose bietet eine [kostenlose Testversion](https://releases.aspose.com/) da
 Eine ausführliche Dokumentation finden Sie [Hier](https://reference.aspose.com/cells/net/).
 ### Wie erhalte ich Support für Aspose.Cells?
 Für Unterstützung können Sie das Aspose-Forum besuchen. [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

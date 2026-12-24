@@ -78,10 +78,6 @@ url: /fr/java/charts-graphs/customize-excel-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment personnaliser les graphiques Excel avec les couleurs de thème à l'aide d'Aspose.Cells Java
 
 ## Introduction
@@ -278,11 +274,3 @@ R7 : Oui — accédez au titre du graphique via `chart.getTitle()` et définisse
 - [Comment appliquer des thèmes aux séries de graphiques dans Excel en utilisant Aspose.Cells Java](/cells/java/formatting/apply-themes-chart-series-aspose-cells-java/)
 - [Comment changer les couleurs de thème Excel en utilisant Aspose.Cells pour Java : guide complet](/cells/java/formatting/change-excel-theme-colors-aspose-cells-java/)
 - [Maîtriser Excel avec Aspose.Cells Java : création de classeur et personnalisation de graphiques](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

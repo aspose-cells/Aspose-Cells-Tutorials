@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ความคิดเห็นและคำอธิบายประกอบของ Excel
 
 ## การแนะนำ
@@ -46,16 +42,10 @@
 ### [เพิ่มความคิดเห็นใน Excel ด้วย C# – คู่มือขั้นตอนเต็ม](./add-comment-to-excel-with-c-complete-step-by-step-guide/)
 เรียนรู้วิธีเพิ่มความคิดเห็นใน Excel ด้วย C# โดยใช้ Aspose.Cells สำหรับ .NET ด้วยคำแนะนำทีละขั้นตอน
 
-
-
-
 ### [แทรกความคิดเห็นใน Excel ด้วย C# – คู่มือทีละขั้นตอน](./insert-comment-into-excel-with-c-step-by-step-guide/)
 คำแนะนำทีละขั้นตอนในการแทรกความคิดเห็นในไฟล์ Excel ด้วย C# โดยใช้ Aspose.Cells
 ### [วิธีเพิ่มความคิดเห็นใน Excel โดยใช้ Smart Markers ของ Aspose.Cells](./how-to-add-comment-to-excel-using-aspose-cells-smart-markers/)
 เรียนรู้วิธีเพิ่มความคิดเห็นในไฟล์ Excel ด้วย Smart Markers ของ Aspose.Cells อย่างง่ายและรวดเร็ว
-
-
-
 
 ### [สร้าง Excel Workbook C# – เพิ่มความคิดเห็นและบันทึกเป็น XLSX](./create-excel-workbook-c-add-comment-save-as-xlsx/)
 เรียนรู้วิธีสร้างไฟล์ Excel ด้วย C# เพิ่มความคิดเห็นและบันทึกเป็น XLSX ด้วย Aspose.Cells
@@ -72,10 +62,3 @@
 เรียนรู้วิธีแทรกความคิดเห็นในไฟล์ Excel ด้วย Aspose.Cells สำหรับ .NET อย่างง่ายดายและรวดเร็ว
 ### [วิธีแทรกความคิดเห็นใน Excel โดยใช้ Aspose.Cells Smart Markers](./how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
 เรียนรู้วิธีแทรกคอมเมนต์ในไฟล์ Excel ด้วย Smart Markers ของ Aspose.Cells อย่างง่าย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Vytvořit Excel z JSON a převést JSON do buňky Excelu pomocí Aspose.C
 url: /cs/java/excel-import-export/create-excel-from-json-and-convert-json-to-excel-cell-with-a/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excelu z JSON a převod JSON do buňky Excelu pomocí Aspose.Cells
 
 Pokud potřebujete **vytvořit Excel z JSON** v Java aplikaci, tento tutoriál vás provede kompletním procesem. Uvidíte, jak **převést JSON do buňky Excelu** pomocí funkce Smart Marker v Aspose.Cells, a získáte připravený sešit.
@@ -197,8 +193,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Efektivní import JSON do Excelu pomocí Aspose.Cells pro Java&#58; Kompletní průvodce](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [Import dat JSON do Excelu pomocí Aspose.Cells Java&#58; Kompletní průvodce](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Jak vytvořit a formátovat buňky Excelu pomocí Aspose.Cells pro Java&#58; Průvodce krok za krokem](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

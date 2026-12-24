@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange sorteringsvarning vid sortering av data i Excel
 
 ## Introduktion
@@ -153,11 +147,3 @@ Absolut! Du kan kolla in den kostnadsfria provperioden [här](https://releases.a
 
 ### Hur kan jag få support för Aspose.Cells?  
 Du kan få hjälp på [Aspose supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

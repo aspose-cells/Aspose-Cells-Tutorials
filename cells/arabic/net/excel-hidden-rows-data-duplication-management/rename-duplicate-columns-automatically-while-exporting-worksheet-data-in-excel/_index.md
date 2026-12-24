@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعادة تسمية الأعمدة المكررة تلقائيًا عند تصدير بيانات Excel
 
 ## مقدمة
@@ -105,11 +99,3 @@ Aspose.Cells هي مكتبة قوية لـ .NET تسمح للمطورين بإن
 منتدى مجتمع Aspose هو مورد رائع لاستكشاف الأخطاء وإصلاحها والحصول على النصائح: [دعم Aspose](https://forum.aspose.com/c/cells/9).
 ### هل هناك ترخيص مؤقت متاح لـ Aspose.Cells؟
 نعم! يمكنك التقدم بطلب للحصول على رخصة مؤقتة [هنا](https://purchase.aspose.com/temporary-license/) لتجربة كافة الميزات دون قيود.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

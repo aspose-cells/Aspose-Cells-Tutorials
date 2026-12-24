@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставить объект OLE в Excel
 
 ## Введение
@@ -132,11 +126,3 @@ workbook.Save(dataDir + "output.out.xls");
 Aspose.Cells for .NET в первую очередь разработан для платформы .NET. Однако функциональность может различаться в зависимости от среды Windows, Mac или облака.
 ### Как я могу получить помощь, если у меня возникнут проблемы?
 Вы можете получить поддержку через [Форум Aspose](https://forum.aspose.com/c/cells/9) где разработчики делятся идеями и решениями.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

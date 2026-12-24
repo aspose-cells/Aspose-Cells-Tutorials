@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skydda hela kalkylbladet med lösenord med Aspose.Cells
 
 ## Introduktion
@@ -112,11 +106,3 @@ Du kan begränsa åtgärder som att ändra strukturen, formatera celler eller ti
 Absolut! Du kan enkelt ringa `Unprotect` metoden på arbetsbladet när du vill häva skyddet.
 ### Kan jag testa Aspose.Cells innan jag köper?
 Ja! Aspose.Cells erbjuder en [gratis provperiod](https://releases.aspose.com/) så att du kan utforska dess möjligheter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

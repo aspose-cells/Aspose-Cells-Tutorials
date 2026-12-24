@@ -22,10 +22,6 @@ title: Auto Name Excel Sheets – Easy Way to Generate Sheets
 url: /net/smart-markers-dynamic-data/auto-name-excel-sheets-easy-way-to-generate-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Auto Name Excel Sheets – Complete C# Tutorial
 
 Ever wondered how to **auto name excel sheets** without writing a loop that manually renames each tab? You're not the only one. In many reporting projects the sheet count grows at runtime, and keeping the names tidy becomes a pain point. The good news? With Aspose.Cells’ **SmartMarkers** you can let the library handle the naming for you, and it even lets you **how to generate sheets** on the fly.
@@ -254,8 +250,3 @@ Run the program, open the resulting *AutoNamedSheets.xlsx*, and you’ll see the
 You now know **how to auto name excel sheets** using Aspose.Cells SmartMarkers, and you’ve also seen a solid pattern for **how to generate sheets** dynamically in C#. The core idea is simple: configure `SmartMarkerOptions.DetailSheetNewName`, feed a collection, and let the library do the rest. This approach eliminates boilerplate loops, guarantees unique names, and scales gracefully.
 
 Ready for the next step? Try swapping the data source for a `Data
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

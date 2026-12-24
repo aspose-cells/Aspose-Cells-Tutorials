@@ -49,10 +49,6 @@ title: Membuat Workbook Excel C# – Panduan Lengkap Membaca Tanggal dari Sel
 url: /id/net/data-loading-and-parsing/create-excel-workbook-c-full-guide-to-read-dates-from-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Excel Workbook C# – Panduan Lengkap Membaca Tanggal dari Sel
 
 Pernah membutuhkan untuk **create Excel workbook C#** tetapi tidak yakin bagaimana cara mengambil tanggal kembali dari sebuah sel? Anda bukan satu-satunya. Baik Anda sedang mengimpor data lama, membangun alat pelaporan, atau sekadar mengotomatisasi spreadsheet, menangani tanggal dengan benar dapat menjadi sakit kepala—terutama ketika sumbernya menggunakan kalender non‑Gregorian.
@@ -276,8 +272,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Master Excel Manipulation with Aspose.Cells for Java: Workbook Operations and Cell Styling Tutorial](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Excel Operations Aspose Cells Java Workbook Cell Iteration](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Excel Operations Aspose Cells Java Workbook Loading Cell Counting](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

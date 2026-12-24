@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xóa các cột trống trong Excel bằng Aspose.Cells Java
 
 Trong môi trường dữ liệu ngày nay, việc quản lý bảng tính hiệu quả là rất quan trọng đối với cả doanh nghiệp và nhà phát triển. Dọn dẹp dữ liệu bằng cách xóa các cột trống không cần thiết có thể cải thiện đáng kể tổ chức tệp Excel của bạn. Hướng dẫn toàn diện này sẽ chỉ cho bạn cách sử dụng Aspose.Cells với Java để loại bỏ các khoảng trống không sử dụng này một cách liền mạch.
@@ -161,12 +154,3 @@ Tối ưu hóa hiệu suất là điều quan trọng khi xử lý các tệp Ex
 - **Mua và cấp phép:** Tìm hiểu thêm về các tùy chọn mua hàng tại [Mua Aspose](https://purchase.aspose.com/buy) hoặc xin giấy phép tạm thời từ [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Dùng thử miễn phí:** Bắt đầu với bản dùng thử miễn phí để kiểm tra các tính năng từ [Trang phát hành](https://releases.aspose.com/cells/java/)
 - **Ủng hộ:** Tham gia hỗ trợ cộng đồng trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

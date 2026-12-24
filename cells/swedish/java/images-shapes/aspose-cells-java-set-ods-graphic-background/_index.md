@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ställ in grafiska bakgrunder i ODS-filer med Aspose.Cells Java
 
 ## Introduktion
@@ -192,11 +185,3 @@ A5: Den kostnadsfria provperioden inkluderar utvärderingsvattenstämplar och an
 - **Supportforum:** [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Börja skapa visuellt fantastiska ODS-filer med Aspose.Cells idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

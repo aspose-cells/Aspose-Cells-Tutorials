@@ -60,10 +60,6 @@ title: Cara menyalin rentang di Java dengan Aspose.Cells
 url: /id/java/range-management/how-to-copy-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyalin rentang di Java dengan Aspose.Cells
 
 Jika Anda perlu **menyalin rentang** di Java, Aspose.Cells membuat tugas ini menjadi sederhana. Baik Anda memindahkan blok sel biasa atau tabel pivot lengkap, perpustakaan ini menangani operasi penyalinan sambil mempertahankan formula, gaya, dan cache pivot. Dalam panduan ini Anda akan belajar untuk **menyalin tabel pivot**, **menggandakan tabel pivot**, dan bahkan **mengekspor tabel pivot** ke workbook baru dengan format lengkap.
@@ -270,8 +266,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Memperbarui Sumber Tabel Pivot Excel dengan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Optimalkan Pemuatan Tabel Pivot di Java menggunakan Aspose.Cells – Panduan Komprehensif](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [Cara Menyalin Tabel Pivot di C# – Konversi Excel ke PPTX, Salin Rentang & Buat Kotak Teks](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

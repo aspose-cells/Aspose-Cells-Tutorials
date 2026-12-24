@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してインデックスでワークシートを削除する
 
 ## 導入
@@ -87,12 +81,3 @@ fstream.Close();
 はい、Aspose.Cells は XLSX、CSV、PDF など複数のファイル形式を処理できます。
 ### Aspose.Cells の一時ライセンスを取得するにはどうすればよいですか?  
 あなたは [一時ライセンス](https://purchase.aspose.com/temporary-license/) 評価用で、限られた期間に限りフル機能が提供されます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

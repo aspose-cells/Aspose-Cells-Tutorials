@@ -24,10 +24,6 @@ title: Áp dụng phông chữ in đậm cho ô nhập liệu – Hướng dẫn
 url: /vi/net/working-with-fonts-in-excel/apply-bold-font-to-a-textbox-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng phông chữ đậm cho một Textbox – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **apply bold font** cho một textbox nhưng không chắc bắt đầu từ đâu? Bạn không phải là người duy nhất. Trong nhiều framework UI, API cảm giác hơi rải rác, và từ “bold” có thể ẩn sau các thuộc tính như `Bold`, `Weight`, hoặc thậm chí một enum `FontStyle` riêng.  
@@ -233,8 +229,3 @@ Sẵn sàng cho thử thách tiếp theo? Hãy thử kết hợp kỹ thuật n�
 Thử nghiệm, lặp lại, và để UI của bạn nói to hơn với văn bản đậm ở những nơi quan trọng. Chúc lập trình vui vẻ!  
 
 ![Ảnh chụp màn hình của một cửa sổ hiển thị textbox “Note” đậm – ví dụ apply bold font example](https://example.com/images/bold-font-textbox.png "ví dụ apply bold font")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

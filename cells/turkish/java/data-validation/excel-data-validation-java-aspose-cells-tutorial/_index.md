@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Kullanarak Java'da Excel Veri Doğrulamada Ustalaşın
 
 ## giriiş
@@ -195,11 +188,3 @@ A5: Ayrık kullanın `Validation` Belirli kurallara ve aralıklara göre uyarlan
 - **Destek Forumu**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kaynakları keşfetmekten çekinmeyin ve bugün Aspose.Cells for Java'yı kullanmaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

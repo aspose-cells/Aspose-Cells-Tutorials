@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 공유 통합 문서 암호 보호 또는 보호 해제
 
 ## 소개
@@ -87,11 +81,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 제한 없이 계속 사용
 더 많은 예와 자세한 문서는 다음에서 찾을 수 있습니다. [Aspose.Cells 문서 페이지](https://reference.aspose.com/cells/net/).
 ### 지원 문제가 발생하면 어떻게 해야 하나요?
 어떤 어려움에 직면하게 되면 언제든지 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9) 지역사회 지원을 위해.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

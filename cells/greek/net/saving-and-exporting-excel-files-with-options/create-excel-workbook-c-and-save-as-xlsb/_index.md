@@ -52,10 +52,6 @@ title: Δημιουργία βιβλίου εργασίας Excel με C# και
 url: /el/net/saving-and-exporting-excel-files-with-options/create-excel-workbook-c-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία βιβλίου εργασίας Excel C# και αποθήκευση ως XLSB
 
 Αν χρειάζεστε **να δημιουργήσετε βιβλίο εργασίας Excel C#** για μια ρουτίνα αναφορών, πιθανότατα θέλετε επίσης το αρχείο να διατηρεί επιπλέον μεταδεδομένα, όπως ο ιδιοκτήτης της αναφοράς. Αυτό το tutorial σας δείχνει πώς να **ορίσετε προσαρμοσμένη ιδιότητα φύλλου** και στη συνέχεια **να αποθηκεύσετε το βιβλίο εργασίας ως XLSB** σε μια ενιαία, επαναλήψιμη ροή εργασίας.
@@ -223,8 +219,3 @@ namespace ExcelAutomation
 - [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [How to create Excel workbook C# with custom formatting and save as XLSX](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

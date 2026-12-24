@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer une ligne avec un graphique de marqueurs de données
 
 ## Introduction
@@ -204,11 +198,3 @@ Oui, vous pouvez exporter des graphiques directement sous forme d'images à l'ai
 
 ### Aspose.Cells prend-il en charge les graphiques 3D ?  
 Oui, Aspose.Cells prend en charge une large gamme de types de graphiques, y compris les graphiques 3D.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

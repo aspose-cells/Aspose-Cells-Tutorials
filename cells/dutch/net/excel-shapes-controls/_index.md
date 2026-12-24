@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-vormen en -besturingselementen
 
 ## Invoering
@@ -50,7 +44,6 @@ Stel je een typische Excel-spreadsheet voor. Het is functioneel, maar waarschijn
 Met Aspose.Cells kunt u veel meer doen dan alleen basisgegevens invoeren. Wilt u een [Groepsbox](./add-group-box-to-worksheet-excel/) om gerelateerde controles bij elkaar te houden of een [Selectievakje](./add-checkbox-to-worksheet-excel/) om taken als voltooid te markeren? Het is allemaal slechts een paar regels code verwijderd. En als je interactieve formulieren moet maken, [Keuzerondje](./add-radio-button-to-worksheet-excel/) In deze tutorial ziet u hoe u naadloos opties met één keuze kunt toevoegen.
 
 ## Complexe data-interactie vereenvoudigen
-
 
 De [Schuifbalk](./add-scroll-bar-to-worksheet-excel/) Deze functie is perfect voor grote datasets, waar gebruikers snel moeten navigeren zonder hun positie te verliezen. En met gedetailleerde tutorials over elk element, van basisvormen zoals [Pijlen](./add-arrow-head-to-shape-excel/) tot complexe objecten zoals [Rechthoekige bedieningselementen](./add-rectangle-control-to-worksheet-excel/)leert u hoe u elk aspect van uw Excel-bestanden kunt verbeteren.
 
@@ -97,11 +90,3 @@ Ontdek hoe u een rechthoekbesturingselement toevoegt aan een Excel-werkblad met 
 Leer in deze uitgebreide tutorial hoe u lijnbesturingselementen in Excel-werkbladen kunt toevoegen en aanpassen met Aspose.Cells voor .NET.
 ### [Voeg boogcontrole toe met verbindingspunten](./add-arc-control-with-connection-points/)
 Ontdek in deze gedetailleerde handleiding hoe u boogbesturingselementen met verbindingspunten toevoegt met behulp van Aspose.Cells voor .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

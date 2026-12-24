@@ -57,10 +57,6 @@ title: Cách tạo sheet từ danh sách trong Java bằng Smart Markers
 url: /vi/java/spreadsheet-automation/how-to-create-sheets-from-list-in-java-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo các sheet từ danh sách trong Java bằng Smart Markers
 
 Nếu bạn cần **tạo các sheet từ danh sách** trong một ứng dụng Java, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh, sẵn sàng chạy. Bằng cách sử dụng Aspose.Cells Smart Markers, bạn có thể **lặp lại mẫu sheet** cho mỗi đối tượng trong một bộ sưu tập, **tự động tạo sheet**, và **điền dữ liệu vào Excel workbook** mà không cần vòng lặp thủ công.
@@ -287,8 +283,3 @@ Các tutorial sau đây bao gồm các chủ đề liên quan chặt chẽ, xây
 - [Tạo sheet chi tiết trong Java với Aspose.Cells smart markers](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
 - [Tạo nhiều Sheet trong Excel với Java – Hướng dẫn dựa trên mẫu hoàn chỉnh](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
 - [Tạo Excel Workbook với Smart Markers – Hướng dẫn Java](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

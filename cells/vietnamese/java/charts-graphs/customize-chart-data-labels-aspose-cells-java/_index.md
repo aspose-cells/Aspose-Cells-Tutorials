@@ -71,10 +71,6 @@ url: /vi/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thành thạo tùy chỉnh biểu đồ trong Java với Aspose.Cells: thay đổi hình dạng nhãn dữ liệu
 
 ## Giới thiệu
@@ -227,8 +223,6 @@ A: Lặp qua `ws.getCharts()` và áp dụng logic `setShapeType` tương tự c
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-
-
 ```java
 Workbook wb = new Workbook("YOUR_DATA_DIRECTORY/sampleSetShapeTypeOfDataLabelsOfChart.xlsx");
 ```
@@ -249,11 +243,3 @@ wb.save("YOUR_OUTPUT_DIRECTORY/outputSetShapeTypeOfDataLabelsOfChart.xlsx");
 - [Sửa đổi nhãn dữ liệu biểu đồ Excel bằng Aspose.Cells Java](/cells/java/charts-graphs/modify-excel-chart-data-labels-aspose-cells-java/)
 - [Cách thay đổi kích thước nhãn trong biểu đồ Excel với Aspose.Cells cho Java](/cells/java/charts-graphs/aspose-cells-java-auto-resize-chart-data-labels/)
 - [Thêm nhãn vào biểu đồ Excel với Aspose Cells cho Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

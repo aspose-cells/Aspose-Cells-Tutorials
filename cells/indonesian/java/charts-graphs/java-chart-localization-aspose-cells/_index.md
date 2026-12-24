@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Judul: Menerapkan Lokalisasi Bagan Kustom di Java dengan Aspose.Cells
 
 ## Bevezetés
@@ -196,11 +189,3 @@ Jelajahi opsi penyesuaian lebih lanjut dan pertimbangkan untuk mengintegrasikan 
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda untuk melokalkan bagan secara efektif dengan Aspose.Cells, yang akan meningkatkan jangkauan dan dampak aplikasi Java Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

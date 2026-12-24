@@ -5,13 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # دروس صور وأشكال Excel لـ Aspose.Cells Java
 
 توضح لك دروسنا التعليمية للصور والأشكال كيفية تحسين جداول بيانات Excel بعناصر مرئية باستخدام Aspose.Cells في Java. تشرح هذه الأدلة العملية كيفية إدراج الصور وتنسيقها، وإنشاء أشكال مخصصة، وتنفيذ المخططات، وإدارة الكائنات الرسومية داخل أوراق العمل. يتضمن كل درس أمثلة مفصلة لأكواد Java البرمجية لحالات تحسين مرئية شائعة، مما يساعدك على بناء تطبيقات جداول بيانات أكثر جاذبية تجمع البيانات مع العناصر الرسومية بفعالية.
@@ -22,7 +15,6 @@
 - التنفيذ خطوة بخطوة مع أمثلة التعليمات البرمجية الكاملة
 - أفضل الممارسات وتقنيات التحسين
 - حلول للتحديات الشائعة في الصور والأشكال
-
 
 ## البرامج التعليمية المتاحة
 
@@ -145,12 +137,3 @@
 - [تنزيل Aspose.Cells لـ Java](https://releases.aspose.com/cells/java/)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

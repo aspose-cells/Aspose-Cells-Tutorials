@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficiënte rij- en kolomgroepering in Excel in Java met Aspose.Cells
 
 ## Invoering
@@ -181,12 +174,3 @@ In deze tutorial hebben we de stappen doorlopen voor het groeperen en verbergen 
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ga op reis met Aspose.Cells voor Java en transformeer de manier waarop u Excel-gegevens in uw toepassingen beheert!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

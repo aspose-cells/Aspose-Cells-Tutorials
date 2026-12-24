@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial em C# para excluir planilha do Excel por índice
 
 ## Introdução
@@ -135,11 +129,3 @@ Se você não salvou a pasta de trabalho após excluí-la, basta reabrir o arqui
 
 ### Onde posso encontrar documentação mais detalhada sobre o Aspose.Cells?
 Você pode verificar a documentação [aqui](https://reference.aspose.com/cells/net/) para guias abrangentes e recursos adicionais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

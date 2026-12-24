@@ -22,10 +22,6 @@ title: Excel을 HTML로 내보내는 방법 – 단계별 가이드
 url: /ko/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 HTML로 내보내는 방법 – 완전 C# 튜토리얼
 
 브라우저에서 Excel이 설치되지 않아도 파일을 볼 수 있게 **Excel을 내보내는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 비기술적인 이해관계자와 스프레드시트를 공유해야 할 때 벽에 부딪히곤 합니다. 특히 큰 워크북이나 고정 창(frozen panes)이 있는 경우 Excel의 일반 “HTML로 저장” 옵션은 충분하지 않습니다.
@@ -233,8 +229,3 @@ Aspose.Cells를 이용해 Excel을 깔끔한 브라우저‑준비 HTML 파일�
 한 번 직접 실행해 보고, 몇 가지를 깨뜨린 뒤 옵션을 조정해 보세요. 실험할수록 Aspose.Cells API가 얼마나 유연한지 체감하게 될 것입니다.
 
 Happy coding! 🎉
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

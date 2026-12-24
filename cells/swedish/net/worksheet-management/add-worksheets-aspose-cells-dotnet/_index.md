@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man lägger till kalkylblad i en befintlig Excel-fil med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -150,11 +143,3 @@ den här guiden har du lärt dig hur du använder Aspose.Cells för .NET för at
 - [Gratis provversion nedladdning](https://releases.aspose.com/cells/net/)
 - [Information om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

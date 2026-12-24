@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизация Excel с помощью Aspose.Cells Java: создание основных рабочих книг и видимость столбцов/строк
 
 ## Введение
@@ -225,12 +218,3 @@ System.out.println("2nd row set as the first visible row!");
 - [Заявление на временную лицензию](https://purchase.aspose.com/temporary-license/)
 
 Теперь, когда у вас есть все ресурсы и знания, приступайте к оптимизации рабочих процессов Excel с помощью Aspose.Cells для Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

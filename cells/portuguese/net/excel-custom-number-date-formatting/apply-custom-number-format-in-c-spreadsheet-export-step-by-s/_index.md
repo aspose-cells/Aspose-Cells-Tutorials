@@ -25,10 +25,6 @@ title: Aplicar Formato de Número Personalizado na Exportação de Planilha em C
 url: /pt/net/excel-custom-number-date-formatting/apply-custom-number-format-in-c-spreadsheet-export-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar Formato Numérico Personalizado na Exportação de Planilha em C# – Tutorial Completo
 
 Já precisou **aplicar formato numérico personalizado** a uma célula e depois extrair essa string formatada de uma planilha? Você não está sozinho. Muitos desenvolvedores se deparam com a situação de que o valor bruto é retornado em vez da string bonita e sensível à localidade que esperam. Neste guia, mostraremos exatamente como formatar números em células de planilha e como exportar o valor da célula como uma string formatada usando uma biblioteca popular de planilhas em C#.
@@ -209,8 +205,3 @@ Agora você sabe como **aplicar formato numérico personalizado** a uma célula 
 Pronto para o próximo desafio? Experimente combinar esta técnica com **como formatar célula numérica** para datas, símbolos de moeda ou formatação condicional. Ou explore a exportação de múltiplas células como CSV mantendo o formato personalizado de cada célula. O céu é o limite, e com esses fundamentos você tem uma base sólida.
 
 Feliz codificação, e não se esqueça de experimentar — às vezes as melhores respostas surgem quando você ajusta a string de formato um pouquinho!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

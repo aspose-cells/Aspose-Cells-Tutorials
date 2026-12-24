@@ -56,10 +56,6 @@ title: Hogyan ágyazzunk be betűtípusokat az Excel HTML-be mentésekor – tel
 url: /hu/java/excel-import-export/how-to-embed-fonts-when-saving-excel-as-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be betűtípusokat az Excel HTML‑ként mentésekor – teljes útmutató
 
 Ha **betűtípusok beágyazására** van szüksége az Excel munkafüzet HTML‑ként exportálása során, ez az útmutató pontos lépéseket mutat. A betűtípusok beágyazása garantálja, hogy a generált HTML‑fájl ugyanazt a tipográfiát jelenítse meg, mint az eredeti munkafüzet, még olyan rendszereken is, ahol a szükséges betűkészletek hiányoznak. Emellett megtanulja, hogyan **engedélyezze a betűtípusok beágyazását** az Aspose.Cells for Java segítségével, ami egy megbízható módja a **Excel HTML mentésének** teljes vizuális hűséggel.
@@ -220,8 +216,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to embed fonts when saving Excel to HTML with Aspose.Cells for C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 - [How to use wrapcols and embed fonts saving Excel to HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 - [How to embed fonts in HTML when saving a workbook](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

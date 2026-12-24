@@ -49,10 +49,6 @@ title: C#에서 Excel 배열 수식 적용 – 완전 가이드
 url: /ko/net/excel-formulas-and-calculation-options/apply-array-formula-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel 배열 수식 적용하기 – 완전 프로그래밍 튜토리얼
 
 Excel에서 **배열 수식 적용**이 필요했지만 C# 코드에서 어떻게 하는지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 `EXPAND`나 `COT`와 같은 동적 배열 수식을 포함한 스프레드시트를 생성하려고 할 때 난관에 부딪히곤 합니다.  
@@ -248,7 +244,6 @@ for (int i = 0; i < values.Length; i++)
 
 행복한 코딩 되세요! 🚀
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하여 관련 주제를 깊이 있게 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 제공하므로, 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
@@ -256,8 +251,3 @@ for (int i = 0; i < values.Length; i++)
 - [Aspose Cells .NET으로 Excel 파일 생성 및 저장](./cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET을 사용해 Excel 파일의 특정 페이지를 PDF로 저장하는 방법](./cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용해 Excel 워크북을 ODS 형식으로 생성 및 저장하는 방법](./cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

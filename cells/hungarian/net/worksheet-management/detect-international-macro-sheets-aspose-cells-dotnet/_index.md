@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nemzetközi makrólapok észlelése az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -184,12 +177,3 @@ További információkért és forrásokért tekintse meg a következő weboldal
 - [Támogatási és közösségi fórum](https://forum.aspose.com/c/cells/9)
 
 Ezt az átfogó útmutatót követve felkészülhetsz arra, hogy a nemzetközi makrólap-észlelést az Aspose.Cells használatával megvalósítsd .NET alkalmazásaidban. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

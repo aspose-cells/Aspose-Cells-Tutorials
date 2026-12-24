@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como alterar IDs de planilhas do Excel no .NET usando Aspose.Cells
 
 Gerenciar arquivos do Excel programaticamente é crucial nos ambientes centrados em dados atuais. Alterar os IDs de planilhas do Excel pode melhorar a consistência entre os sistemas, tornando este tutorial essencial para desenvolvedores que integram funcionalidades do Excel a aplicativos ou automatizam relatórios. Aqui, exploraremos como alterar os IDs de planilhas do Excel de forma eficiente usando o Aspose.Cells para .NET.
@@ -138,12 +131,3 @@ Pronto para dar o próximo passo? Implemente essas técnicas em seus aplicativos
 - [Teste gratuito e licença temporária](https://releases.aspose.com/cells/net/)
 
 Com este guia completo, você agora está preparado para gerenciar IDs de planilhas do Excel com confiança usando o Aspose.Cells para .NET. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

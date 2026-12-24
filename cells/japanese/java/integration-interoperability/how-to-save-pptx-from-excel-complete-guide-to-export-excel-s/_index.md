@@ -44,10 +44,6 @@ title: ExcelからPPTXを保存する方法 – ExcelシートをPowerPointに�
 url: /ja/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel から PPTX を保存する方法 – Excel シートを PowerPoint にエクスポートする完全ガイド
 
 Excel ブックから **pptx を直接保存** する方法を探したことはありませんか？ コピー＆ペーストの手間に悩まされている開発者は多いです。データが豊富なスプレッドシートをプレゼンテーション用のデッキに変換しなければならないとき、手作業はすぐに時間の浪費になります。
@@ -269,7 +265,6 @@ Aspose.Cells for Java を使用して Excel ブックから **pptx を保存** �
 
 ---
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示したテクニックを基にした、密接に関連するトピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能をマスターしたり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
@@ -277,8 +272,3 @@ Aspose.Cells for Java を使用して Excel ブックから **pptx を保存** �
 - [Aspose.Cells for .NET を使用して Excel を PowerPoint に変換する方法&#58; 完全ガイド](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Aspose.Cells Java で Excel ファイルをさまざまな形式に保存する方法](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Aspose.Cells を使用して Java で Excel を PDF に変換する方法&#58; ステップバイステップガイド](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

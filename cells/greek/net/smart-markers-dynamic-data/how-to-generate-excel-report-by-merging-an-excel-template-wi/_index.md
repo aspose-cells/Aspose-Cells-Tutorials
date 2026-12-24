@@ -81,10 +81,6 @@ title: Πώς να δημιουργήσετε αναφορά Excel συγχων�
 url: /el/net/smart-markers-dynamic-data/how-to-generate-excel-report-by-merging-an-excel-template-wi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε αναφορά Excel συγχωνεύοντας ένα πρότυπο Excel με Smart Markers
 
 Αν χρειάζεστε **να δημιουργήσετε αναφορά Excel** από ένα επαναχρησιμοποιήσιμο βιβλίο εργασίας, τα Smart Markers σας επιτρέπουν να συγχωνεύετε δεδομένα γρήγορα και αξιόπιστα. Χρησιμοποιώντας μια προσέγγιση **συγχώνευσης προτύπου Excel**, διατηρείτε τη διάταξη ξεχωριστά από τη λογική της επιχείρησης, και το ίδιο πρότυπο μπορεί να εξυπηρετήσει δεκάδες αναφορές.
@@ -264,8 +260,3 @@ namespace ExcelReportDemo
 - [Aspose Cells Smart Markers: Load Excel Template & Generate Excel from Template](/cells/english/java/templates-reporting/aspose-cells-smart-markers-load-excel-template-generate-exce/)
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Aspose Cells Smart Markers: Generate Excel from Model in C#](/cells/english/net/smart-markers-dynamic-data/aspose-cells-smart-markers-generate-excel-from-model-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

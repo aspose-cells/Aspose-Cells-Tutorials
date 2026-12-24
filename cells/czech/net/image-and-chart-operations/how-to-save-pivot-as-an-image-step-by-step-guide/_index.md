@@ -22,10 +22,6 @@ title: Jak uložit kontingenční tabulku jako obrázek – krok za krokem prův
 url: /cs/net/image-and-chart-operations/how-to-save-pivot-as-an-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit kontingenční tabulku jako obrázek – Kompletní tutoriál v C#
 
 Už jste se někdy zamysleli, **jak uložit kontingenční tabulku** přímo z listu Excelu, aniž byste soubor otevírali ručně? Nejste v tom sami. V mnoha reportovacích řetězcích je kontingenční tabulka konečnou vizualizací a další krok – vložení do PDF, poslání e‑mailem nebo umístění na dashboard – vyžaduje statický obrázek. Dobrá zpráva? Pouhými několika voláními API můžete **jak uložit kontingenční tabulku** bez jakékoli UI interakce.
@@ -250,8 +246,3 @@ Další kroky? Zkuste vložit vygenerovaný PNG do PDF pomocí Aspose.PDF, nebo 
 Máte otázky ohledně okrajových případů, licencování nebo výkonu? Zanechte komentář níže a šťastné programování! 
 
 ![jak uložit kontingenční tabulku](/images/pivot-save-example.png "jak uložit kontingenční tabulku")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

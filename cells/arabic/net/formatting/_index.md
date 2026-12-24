@@ -5,13 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تنسيق Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -38,23 +31,6 @@
 - تحسين التنسيق للحصول على أداء أفضل
 
 ## دروس التنسيق الشائعة
-
-{{< tutorial-card link="./adding-borders-to-range/" title="إضافة حدود إلى نطاق في Excel باستخدام Aspose.Cells" imgSrc="./adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./colors-and-background/" title="تطبيق الألوان والخلفيات في Excel باستخدام Aspose.Cells" imgSrc="./colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./merging-cells/" title="دمج الخلايا في Excel باستخدام Aspose.Cells لـ .NET" imgSrc="./merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-color/" title="تعيين لون الخط في خلايا Excel باستخدام Aspose.Cells" imgSrc="./setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-name/" title="تعيين اسم الخط في Excel باستخدام Aspose.Cells" imgSrc="./setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-size/" title="تعيين حجم الخط في Excel باستخدام Aspose.Cells" imgSrc="./setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./text-alignment-horizontal/" title="محاذاة النص أفقيًا في Excel باستخدام Aspose.Cells" imgSrc="./text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./wrapping-text/" title="التفاف النص في خلايا Excel باستخدام Aspose.Cells" imgSrc="./wrapping-text/images/thumb.png" >}}
-
 
 ## جميع دروس التنسيق
 
@@ -273,11 +249,3 @@
 
 ### [كيفية لفّ النص في Excel باستخدام Aspose.Cells لـ .NET | دروس التنسيق](./wrap-text-excel-aspose-cells-net)
 تعرف على كيفية لف النص في ملفات Excel باستخدام Aspose.Cells لـ .NET، مما يضمن تنسيقًا احترافيًا وإمكانية قراءة محسنة من خلال إبقاء محتوى الخلية مرئيًا دون توسيع عرض الأعمدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,10 +63,6 @@ title: 如何使用 EXPAND 函数在 C# 中计算余切
 url: /zh/net/formulas-functions/how-to-calculate-cotangent-in-c-using-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 EXPAND 函数计算余切
 
 如果你需要在 C# 中 **计算余切** 并将结果写入 .xlsx 文件，本指南提供了完整、可直接运行的解决方案。你将看到如何 **向单元格添加公式**，利用 **EXPAND** 函数生成动态数组，最后 **评估所有公式**，使工作簿中保存计算后的结果。
@@ -232,7 +228,6 @@ Workbook saved to CotangentAndExpandDemo.xlsx
 
 欢迎尝试其他数学函数（`SIN`、`COS`、`TAN`、`COT`），并将它们与 `EXPAND` 结合，构建强大的基于电子表格的计算器。祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程与本指南紧密相关，帮助你进一步掌握相关技术。每篇资源都包含完整的可运行代码示例和逐步说明，帮助你在项目中灵活运用更多 API 功能或探索替代实现方案。
@@ -240,8 +235,3 @@ Workbook saved to CotangentAndExpandDemo.xlsx
 - [How to Calculate Cotangent in Excel with C# – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
 - [How to Evaluate Formulas in C# – Complete Aspose.Cells Guide](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
 - [How to Expand Array in C# with Aspose.Cells – Step‑by‑Step Guide](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

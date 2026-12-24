@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otomatisasi Lembar Kerja
-
 
 Temukan kekuatan Aspose.Cells untuk Java dalam Tutorial Otomatisasi Spreadsheet kami. Pelajari cara menyederhanakan tugas data, memanipulasi spreadsheet, dan membuat laporan dengan mudah.
 
@@ -77,11 +70,3 @@ Pelajari cara menghapus autofilter pada file Excel menggunakan Aspose.Cells untu
 ### [Cara Menggunakan Aspose.Cells: Tambahkan Properti Kustom & Simpan XLSB](./how-to-use-aspose-cells-add-custom-property-save-xlsb/)
 Pelajari cara menambahkan properti kustom ke file XLSB dan menyimpannya menggunakan Aspose.Cells untuk Java.
 ### [Cara Membuat Sheet dari Daftar di Java menggunakan Smart Markers](./how-to-create-sheets-from-list-in-java-using-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

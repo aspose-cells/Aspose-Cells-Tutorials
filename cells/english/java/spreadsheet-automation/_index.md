@@ -7,14 +7,7 @@ weight: 19
 url: /java/spreadsheet-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spreadsheet Automation
-
 
 Discover the power of Aspose.Cells for Java in our Spreadsheet Automation Tutorials. Learn to streamline data tasks, manipulate spreadsheets, and generate reports effortlessly.
 
@@ -77,11 +70,3 @@ Learn how to programmatically remove Autofilter from an Excel table using Aspose
 ### [How to Use Aspose.Cells: Add Custom Property & Save XLSB](./how-to-use-aspose-cells-add-custom-property-save-xlsb/)
 Learn how to add custom properties to a workbook and save it as XLSB using Aspose.Cells for Java.
 ### [How to create sheets from list in Java using Smart Markers](./how-to-create-sheets-from-list-in-java-using-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 11
 url: /net/workbook-operations/add-custom-xml-parts-with-id/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Custom XML Parts with ID to Workbook
 
 ## Introduction
@@ -113,12 +107,3 @@ Absolutely! You can add as many custom XML parts as you need, and each can be as
 If you don’t know the IDs, you can loop through the `CustomXmlParts` collection to see the available parts and their IDs, making it easier to identify and access them.
 ### Where can I find more resources or support for Aspose.Cells?  
 You can check out the [documentation](https://reference.aspose.com/cells/net/) for detailed guidance, or visit the [support forum](https://forum.aspose.com/c/cells/9) for community help.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

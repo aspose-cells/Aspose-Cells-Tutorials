@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートにページに合わせて調整するオプションを実装する
 
 ## 導入
@@ -86,12 +80,3 @@ Aspose.Cells は、Excel ファイルの操作を処理するための .NET ラ�
 はい！購入オプションは [ここ](https://purchase。aspose.com/buy).
 ### Aspose.Cells の使用中に問題が発生した場合はどうすればよいですか?
 サポートが必要な場合は、Asposeに質問を投稿してください。 [サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

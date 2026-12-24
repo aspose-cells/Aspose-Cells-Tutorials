@@ -66,10 +66,6 @@ title: Exportera Excel till PowerPoint med Aspose.Cells – komplett programmeri
 url: /sv/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-aspose-cells-complete-progra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportera Excel till PowerPoint med Aspose.Cells – komplett programmeringsguide
 
 Om du behöver **exportera Excel till PowerPoint** programatiskt visar den här guiden exakt hur du gör det med Aspose.Cells för .NET. Du kommer också att lära dig hur du **beräknar Excel-formler i kod**, kopierar pivottabeller utan att förlora definitioner och använder den nya Office‑365 EXPAND‑funktionen för dynamiska matriser.
@@ -217,7 +213,6 @@ Känn dig fri att experimentera med olika områden, utforska andra Office‑365�
 
 ---
 
-
 ## Vad bör du lära dig härnäst?
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
@@ -225,8 +220,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Automatisera export av Excel-data med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/automation-batch-processing/automate-excel-data-export-aspose-cells-net/)
 - [Hur du exporterar Excel-diagram till PDF med Aspose.Cells för .NET: En steg‑för‑steg‑guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Exportera Excel-celler till bild med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

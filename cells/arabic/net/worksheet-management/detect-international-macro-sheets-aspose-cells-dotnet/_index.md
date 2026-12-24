@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية اكتشاف أوراق الماكرو الدولية باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -184,12 +177,3 @@ Console.WriteLine("Sheet Type: " + sheetType);
 - [منتدى الدعم والمجتمع](https://forum.aspose.com/c/cells/9)
 
 باتباع هذا الدليل الشامل، ستكون جاهزًا تمامًا لتطبيق كشف جداول البيانات الكبيرة الدولية في تطبيقات .NET الخاصة بك باستخدام Aspose.Cells. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

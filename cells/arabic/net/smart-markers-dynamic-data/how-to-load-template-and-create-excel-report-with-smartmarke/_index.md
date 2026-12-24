@@ -22,10 +22,6 @@ title: كيفية تحميل القالب وإنشاء تقرير إكسل با�
 url: /ar/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحميل القالب وإنشاء تقرير Excel باستخدام SmartMarker
 
 هل تساءلت يومًا **how to load template** وكيفية تحويله إلى تقرير Excel مصقول في بضع أسطر فقط من C#؟ لست الوحيد—العديد من المطورين يواجهون هذه المشكلة عندما يحاولون أول مرة أتمتة التقارير. الخبر السار هو أنه باستخدام Aspose.Cells SmartMarker يمكنك **process excel template** للملفات، وإعادة تسمية الأوراق تلقائيًا عند الحاجة، وإنتاج مصنف نهائي دون الحاجة لفتح Excel.
@@ -243,8 +239,3 @@ class ExcelReportGenerator
 هل لديك أسئلة، أو لاحظت حالة حافة معقدة؟ اترك تعليقًا أدناه—لنبقِ الحوار مستمرًا. برمجة سعيدة! 
 
 ![كيفية تحميل القالب في Excel باستخدام SmartMarker](/images/how-to-load-template-excel.png "كيفية تحميل القالب")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

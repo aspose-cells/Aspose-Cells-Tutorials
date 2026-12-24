@@ -25,10 +25,6 @@ title: Δημιουργία στυλ κελιού σε C# – Πώς να εφα
 url: /el/net/excel-formatting-and-styling/create-cell-style-in-c-how-to-apply-style-to-a-cell-and-cent/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία στυλ κελιού σε C# – Πλήρης Οδηγός για Εφαρμογή Στυλ και Στοίχιση Κειμένου στο Κέντρο
 
 Έχετε ποτέ χρειαστεί να **create cell style** σε ένα φύλλο εργασίας Excel αλλά δεν ήξερατε από πού να ξεκινήσετε; Δεν είστε μόνοι. Σε πολλά έργα αυτοματοποίησης, η δυνατότητα **apply style to cell** αντικειμένων είναι η διαφορά μεταξύ ενός απλού λογιστικού φύλλου και μιας επαγγελματικής αναφοράς.  
@@ -245,8 +241,3 @@ class Program
 Θυμηθείτε, η μορφοποίηση αφορά τόσο την αναγνωσιμότητα όσο και την αισθητική. Πειραματιστείτε, επαναλάβετε, και σύντομα τα λογιστικά σας φύλλα θα φαίνονται τόσο επαγγελματικά όσο και ο κώδικάς σας.
 
 *Καλό κώδικα!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

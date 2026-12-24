@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bekerja dengan Rentang Bernama di Excel
 
 ## Bevezetés
@@ -38,11 +32,3 @@ Manfaatkan kekuatan Excel dengan mengakses rentang bernama dengan panduan mudah 
 Pelajari cara mengakses rentang bernama tertentu di Excel menggunakan Aspose.Cells untuk .NET dengan tutorial langkah demi langkah yang komprehensif dan contoh kode ini.
 ### [Mendefinisikan rentang bernama di Excel dengan C# – buat workbook](./define-named-range-in-excel-with-c-create-workbook/)
 Pelajari cara membuat workbook dan mendefinisikan rentang bernama di Excel menggunakan C# dengan Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

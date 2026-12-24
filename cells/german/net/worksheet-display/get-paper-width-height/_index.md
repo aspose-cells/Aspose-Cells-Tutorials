@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ermitteln der Papierbreite und -höhe für den Arbeitsblattdruck
 
 ## Einführung
@@ -91,12 +85,3 @@ Aspose.Cells bietet eine Testversion an, mit der Sie die Funktionen erkunden kö
 Aspose.Cells unterstützt verschiedene Papierformate, darunter A2, A3, A4, Letter und viele andere.
 ### Wo finde ich weitere Ressourcen oder Support für Aspose.Cells?
 Sie können die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für die Hilfe der Gemeinschaft und die [Dokumentation](https://reference.aspose.com/cells/net/) für Tutorials und Referenzmaterialien.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

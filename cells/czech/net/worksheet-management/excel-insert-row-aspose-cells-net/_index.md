@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vložení řádku do Excelu pomocí Aspose.Cells .NET: Komplexní průvodce pro vývojáře v C#
 ## Zavedení
 Hledáte způsob, jak automatizovat správu souborů v Excelu pomocí C#? Aspose.Cells for .NET je výkonná knihovna, která tyto úkoly zjednodušuje tím, že nabízí komplexní funkce. Tato příručka vás provede vkládáním řádků do listu Excelu pomocí Aspose.Cells for .NET.
@@ -119,11 +112,3 @@ Nyní jste se naučili, jak efektivně vkládat řádky do listu aplikace Excel 
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu k zvládnutí práce s Excelem s Aspose.Cells pro .NET ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

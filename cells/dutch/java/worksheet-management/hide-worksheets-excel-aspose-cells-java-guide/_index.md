@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-werkbladen verbergen met Aspose.Cells Java: een stapsgewijze handleiding
 
 Het beheren van spreadsheets is essentieel in de huidige datagedreven omgeving, of u nu officemanager of softwareontwikkelaar bent. Soms moet bepaalde informatie in een Excel-bestand verborgen worden om veiligheids- of gebruiksgemakredenen. Deze handleiding begeleidt u bij het verbergen van werkbladen in Excel-bestanden met behulp van Aspose.Cells Java, waarmee u krachtige tools en technieken krijgt.
@@ -145,11 +138,3 @@ Je hebt nu geleerd hoe je werkbladen in Excel-bestanden kunt verbergen met Aspos
 - [Gratis proefperiode](https://releases.aspose.com/cells/java/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

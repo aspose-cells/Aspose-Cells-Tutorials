@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Převod souborů Excelu do interaktivního HTML s popisky pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -149,11 +142,3 @@ Zkuste implementovat toto řešení ve svých projektech a uvidíte, jak proměn
 - **Bezplatná zkušební verze**Otestujte funkce s omezenými možnostmi na [Aspose Trials](https://releases.aspose.com/cells/net/).
 - **Žádost o dočasnou licenci**: Požádejte o dočasný přístup k plným funkcím.
 - **Fórum podpory**Zapojte se do diskusí a získejte pomoc od komunity na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

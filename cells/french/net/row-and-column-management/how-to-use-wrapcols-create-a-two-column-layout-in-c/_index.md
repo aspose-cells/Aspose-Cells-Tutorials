@@ -24,10 +24,6 @@ title: 'Comment utiliser WRAPCOLS : créer une mise en page à deux colonnes en
 url: /fr/net/row-and-column-management/how-to-use-wrapcols-create-a-two-column-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser WRAPCOLS : créer une mise en page à deux colonnes en C#
 
 Vous vous êtes déjà demandé **comment utiliser WRAPCOLS** lorsque vous avez besoin d’une vue à deux colonnes rapide dans une feuille de calcul de type Excel ? Vous n’êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu’ils essaient de diviser une liste générée en colonnes nettes sans écrire une boucle pour chaque cellule. La bonne nouvelle ? Avec la fonction `WRAPCOLS` vous pouvez déposer une seule formule dans `A1` et laisser Excel (ou un moteur compatible) faire le travail lourd.
@@ -231,8 +227,3 @@ Ensuite, vous pourriez explorer :
 - **Exporter en CSV** après la construction de la mise en page, pour un traitement en aval.
 
 Essayez, modifiez le nombre de colonnes, et voyez à quel point il est rapide de prototyper des feuilles de calcul complexes. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

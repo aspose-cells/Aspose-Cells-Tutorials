@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 获取页面尺寸
 
 ## 介绍
@@ -149,11 +143,3 @@ Aspose.Cells 是一个 .NET 库，用于创建、操作和转换 Excel 文件，
 
 ### 我如何获得 Aspose.Cells 的支持？
 您可以通过访问 Aspose 支持论坛获得帮助： [Aspose.Cells 支持](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

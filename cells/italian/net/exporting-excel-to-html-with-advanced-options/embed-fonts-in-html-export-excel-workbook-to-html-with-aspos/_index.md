@@ -31,10 +31,6 @@ title: Incorpora i caratteri in HTML – Esporta cartella di lavoro Excel in HTM
 url: /it/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incorporare i Font in HTML – Esportare una Cartella di Lavoro Excel in HTML con Aspose.Cells
 
 Ti sei mai chiesto come **incorporare i font in HTML** quando esporti un foglio Excel? Non sei il solo. Molti sviluppatori si trovano di fronte a un ostacolo quando l'HTML generato mostra un generico sans‑serif invece dello stile originale di Excel. La buona notizia? Con un paio di righe di codice puoi **salvare la cartella di lavoro come HTML** e mantenere intatti tutti i font.
@@ -182,8 +178,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Come Creare ed Esportare Excel in HTML Usando Aspose.Cells Java \| Guida alle Operazioni sul Workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Imposta il Font Predefinito nella Conversione da Excel a HTML con Aspose.Cells per .NET \| Guida alle Operazioni sul Workbook](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Come Esportare Excel in HTML con Griglie Usando Aspose.Cells per .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

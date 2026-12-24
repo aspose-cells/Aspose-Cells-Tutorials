@@ -53,10 +53,6 @@ title: เปลี่ยนฟอนต์ของกล่องข้อค�
 url: /th/net/working-with-fonts-in-spreadsheets/change-textbox-font-in-a-grid-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปลี่ยนฟอนต์ของ Textbox ใน Grid – คู่มือขั้นตอนเต็ม
 
 เคยต้อง **change textbox font** ภายใน data grid แต่ไม่แน่ใจว่าจะปรับ property ไหนหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาส่วนใหญ่มักเจอปัญหานี้เมื่อต้องสร้างตารางที่แก้ไขได้หรือแดชบอร์ด ในบทแนะนำนี้เราจะพาคุณผ่านขั้นตอนทั้งหมดเพื่อเปลี่ยนฟอนต์ของ textbox, ตั้งค่าสีโดยโปรแกรม, และแม้กระทั่งปรับขนาดฟอนต์ในแต่ละเซลล์
@@ -290,8 +286,3 @@ The following tutorials cover closely related topics that build on the technique
 - [วิธีเปลี่ยนสีฟอนต์ใน Excel ด้วย Aspose.Cells for Java: คู่มือฉบับสมบูรณ์](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

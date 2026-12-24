@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Otevírání souborů CSV
 
 ## Zavedení
@@ -76,11 +70,3 @@ Není nutná žádná další instalace softwaru, ale vývojové prostředí .NE
 Můžete si prohlédnout jejich [fórum podpory](https://forum.aspose.com/c/cells/9) pro pomoc nebo pro spojení s ostatními uživateli. Je to skvělá komunita, jejíž součástí je!
 ### Kde si mohu koupit Aspose.Cells, pokud se ho rozhodnu používat?
 Chcete-li zakoupit Aspose.Cells, jednoduše navštivte [tento odkaz](https://purchase.aspose.com/buy) pro různé možnosti licencování.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -47,10 +47,6 @@ title: JavaでExcelの配列を拡張する – ステップバイステップ�
 url: /ja/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでExcelの配列を拡張する – 完全プログラミングガイド
 
 手動でセルをドラッグせずに **expand array in Excel** できたらと思ったことはありませんか？ あなたは一人ではありません。多くの開発者が、動的な範囲をプログラムで生成しようとしたときに壁にぶつかります—特に新しい Excel の `EXPAND` 関数がまだ新しい場合は尚更です。このガイドでは、**how to use EXPAND** の具体的な方法、ワークシートへの数式の挿入方法、そして結果を目的の行にスピルさせる方法を示します。最後まで読むと、Java のコード一行で **expand array to rows** ができるようになります。
@@ -278,8 +274,3 @@ Java で **expand array in Excel** する方法、`EXPAND` の使い方、**set 
 - [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [How to Insert a Column in Excel Using Aspose.Cells for Java - A Comprehensive Guide](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
 - [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Java로 Excel에 주석 추가하는 방법 – 완전 가이드
 url: /ko/java/comments-annotations/how-to-add-comment-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java로 Excel에 주석 추가하기 – 완전 가이드
 
 프로그래밍 방식으로 Excel 시트에 **주석을 추가하는 방법**이 궁금하셨나요? 각 행에 메모를 붙여야 할 수도 있고, 검토자의 의견을 포함해야 하는 보고서를 자동화하고 있을 수도 있습니다. 어떤 경우든, 여기서 정답을 찾으실 수 있습니다. 이번 튜토리얼에서는 **마커 사용 방법**, Excel 주석 생성, 그리고 **주석이 포함된 Excel 저장**까지 정확한 단계를 깔끔하고 실행 가능한 Java 코드와 함께 살펴보겠습니다.
@@ -235,8 +231,3 @@ Java를 사용해 Excel 워크북에 **주석을 추가하는 방법**에 대해
 - [Aspose.Cells for Java로 Excel 주석에 이미지 추가하기: 완전 가이드](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Java와 Aspose.Cells를 사용해 Excel 이미지에 서명 라인 추가하기](/cells/english/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
 - [Aspose.Cells for Java로 Excel에 HTML‑리치 텍스트 추가하기: 완전 가이드](/cells/english/java/formatting/add-html-rich-text-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

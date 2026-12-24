@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel से एम्बेडेड मॉलिक्यूल फ़ाइलें कैसे निकालें
 
 ## परिचय
@@ -171,12 +164,3 @@ Aspose व्यापक दस्तावेज और एक सहायक
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 हमें उम्मीद है कि यह गाइड मददगार रही होगी। समाधान को लागू करने का प्रयास करें और .NET के लिए Aspose.Cells का उपयोग करके अपनी डेटा प्रोसेसिंग क्षमताओं को बढ़ाने के लिए आगे की खोज करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

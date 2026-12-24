@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Marcatori intelligenti in Aspose.Cells per dati dinamici
 
 ## Introduzione
@@ -106,10 +100,3 @@ Converti dati JSON in file XLSX con SmartMarker in C#. Guida passo‑passo per g
 ### [Come creare Excel da dati JSON con Aspose.Cells e Smart Marker](./how-to-create-excel-from-json-data-with-aspose-cells-and-sma/)
 Scopri come generare file Excel da dati JSON utilizzando Aspose.Cells e Smart Marker in .NET.
 ### [Come collegare i fogli in Excel con SmartMarker – Guida passo‑passo](./how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

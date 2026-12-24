@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에서 XML 데이터 만들기 및 가져오기
 
 ## 소개
@@ -171,12 +164,3 @@ Aspose.Cells를 사용한 Java 메모리 관리에 대한 추가 팁은 다음�
 - 방문하세요 [Aspose 문서](https://reference.aspose.com/cells/java/) 포괄적인 가이드와 API 참조를 확인하세요.
 
 강력한 Excel 애플리케이션을 만드는 방법을 알아보세요. **자바용 Aspose.Cells** 오늘!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tính toán công thức trong Excel theo chương trình
 
 ## Giới thiệu
@@ -118,11 +112,3 @@ Chắc chắn rồi! Bạn có thể dùng thử miễn phí [đây](https://rel
 Có, Aspose.Cells cho phép bạn tải các tệp Excel hiện có và chỉnh sửa chúng khi cần.
 ### Tôi có thể tìm thêm tài liệu về Aspose.Cells cho .NET ở đâu?
 Bạn có thể tìm thấy tài liệu toàn diện [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

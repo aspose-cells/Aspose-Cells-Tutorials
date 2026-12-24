@@ -31,10 +31,6 @@ title: Vytvořte podmíněné formátování v Excelu pomocí Aspose.Cells – k
 url: /cs/net/excel-conditional-formatting/create-conditional-formatting-in-excel-with-aspose-cells-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření podmíněného formátování v Excelu pomocí Aspose.Cells – krok za krokem
 
 Už jste se někdy zamýšleli, jak **vytvořit podmíněné formátování** v souboru Excel, aniž byste otevírali uživatelské rozhraní? Nejste v tom sami. Mnoho vývojářů potřebuje **vytvořit excel workbook** soubory za běhu a provedení toho programově ušetří hodiny ruční práce. V tomto tutoriálu vám ukážeme přesně, jak **vytvořit podmíněné formátování**, stylovat buňky a dokonce ohodnotit nejvyšší hodnoty – vše pomocí výkonné knihovny Aspose.Cells pro .NET.
@@ -249,8 +245,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Automate Excel Conditional Formatting Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java&#58; A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

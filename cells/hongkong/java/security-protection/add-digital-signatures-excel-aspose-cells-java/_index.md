@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 為 Excel 檔案新增數位簽名
 
 ## 介紹
@@ -189,11 +182,3 @@ workbook.dispose();
 **後續步驟：**
 - 嘗試不同類型的證書
 - 探索 Aspose.Cells 提供的更多功能，以實現更高級的電子表格操作
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

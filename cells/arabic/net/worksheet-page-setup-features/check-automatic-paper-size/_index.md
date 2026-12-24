@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق مما إذا كان حجم ورقة العمل تلقائيًا
 
 ## مقدمة
@@ -94,11 +88,3 @@ Aspose.Cells هي مكتبة قوية مصممة للتعامل مع تنسيق�
 يمكنك العمل مع تنسيقات Excel المختلفة، بما في ذلك XLS، وXLSX، وCSV، وغيرها الكثير.
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟
 يمكنك العثور على منتديات الدعم والموارد [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

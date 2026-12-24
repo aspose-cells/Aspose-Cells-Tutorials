@@ -76,12 +76,6 @@ url: /sv/java/calculation-engine/aspose-cells-java-custom-engine-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mästra Aspose.Cells för Java: implementera en anpassad beräkningsmotor
 
 ## Introduktion
@@ -294,17 +288,8 @@ A: Infoga loggutskrifter (t.ex. med `java.util.logging`) i `calculate`. Loggutda
 **Testat med:** Aspose.Cells för Java 25.3  
 **Författare:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Anpassad SUM-funktion i Excel med Aspose.Cells Java&#58; Förbättra dina beräkningar](/cells/java/formulas-functions/custom-sum-function-excel-aspose-cells-java/)
 - [Hur man skapar och formaterar Excel‑celler med Aspose.Cells för Java&#58; En steg‑för‑steg‑guide](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Implementering av anpassade teckensnitt i Aspose.Cells för Java&#58; En omfattande guide för konsekvent arbetsboksrendering](/cells/java/formatting/custom-fonts-aspose-cells-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

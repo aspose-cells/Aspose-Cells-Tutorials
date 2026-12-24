@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel 데이터 유효성 검사 목록을 만드는 방법
 
 ## 소개
@@ -203,11 +196,3 @@ Aspose.Cells를 사용하여 최적의 성능을 얻으려면:
 - **구입:** 라이센스를 얻으세요 [Aspose 구매 포털](https://purchase.aspose.com/buy).
 - **무료 체험:** Aspose 사이트에서 무료 체험판을 통해 기능을 테스트해 보세요.
 - **임시 면허:** 확장 평가를 위한 임시 라이센스를 요청하세요. [라이센스 페이지](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

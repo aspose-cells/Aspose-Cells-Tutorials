@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kustomisasi Bagan Excel di Java Menggunakan Aspose.Cells
 Bagan Excel sangat penting untuk visualisasi data yang efektif. Tutorial ini akan memandu Anda dalam menyesuaikan bagan Excel menggunakan **Aspose.Cells untuk Java**, dengan fokus pada penonaktifan pembungkusan teks untuk meningkatkan kejelasan label data.
 
@@ -152,11 +145,3 @@ Uji coba gratis mencakup tanda air pada berkas keluaran dan batasan jumlah sel y
 - **Támogatási fórumok**: [Aspose.Cells támogatás](https://forum.aspose.com/c/cells/9)
 
 Mulailah perjalanan Anda untuk menguasai kustomisasi bagan Excel dengan Aspose.Cells untuk Java dan tingkatkan cara Anda menyajikan data. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

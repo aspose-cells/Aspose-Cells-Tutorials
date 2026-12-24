@@ -39,10 +39,6 @@ title: Come abilitare GridJS in un flusso di lavoro Java Excel e servire i file 
 url: /it/java/integration-interoperability/how-to-enable-gridjs-in-a-java-excel-workflow-and-serve-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come abilitare GridJS in un flusso di lavoro Java Excel e servire i file per il web
 
 Se hai bisogno di **how to enable GridJS** per un foglio di calcolo che verrà visualizzato in un browser, questa guida ti mostra esattamente come fare. Imparerai a **load Excel workbook Java**, attivare il flag collaborativo di GridJS e **save Excel for web** in un formato che GridJS può consumare immediatamente.
@@ -209,8 +205,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come creare ed esportare Excel in HTML usando Aspose.Cells Java \| Guida alle operazioni sul workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Come salvare file Excel in vari formati usando Aspose.Cells Java](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [Come caricare e salvare Excel come CSV usando Aspose.Cells per Java&#58; Guida completa](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

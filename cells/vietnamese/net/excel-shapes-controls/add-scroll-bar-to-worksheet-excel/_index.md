@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm thanh cuộn vào trang tính trong Excel
 
 ## Giới thiệu
@@ -147,11 +141,3 @@ Bạn có thể sử dụng các phương pháp tương tự như được hiể
 Aspose.Cells chủ yếu hỗ trợ các ngôn ngữ .NET, bao gồm C# và VB.NET.
 ### Tôi có thể tìm sự trợ giúp ở đâu nếu gặp vấn đề?
 Bạn có thể tìm kiếm sự giúp đỡ trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) nếu bạn có bất kỳ câu hỏi hoặc thắc mắc nào.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان أتمتة مصنفات Excel باستخدام Aspose.Cells .NET: دليل شامل
 
 ## مقدمة
@@ -181,11 +174,3 @@ Cell foundCell = worksheet.Cells.Find(20, null, options); // ابحث عن ال�
 أ3: الاستخدام `FindOptions` مع `LookInType = LookInType.OriginalValues` خيار لتحديد القيم استنادًا إلى محتواها الأصلي.
 **س4: ما هي بعض أفضل الممارسات لتحسين الأداء عند العمل مع ملفات Excel كبيرة الحجم؟**
 أ4: استخدام تقنيات إدارة الذاكرة الفعالة، وتقليل عمليات إعادة الحسابات غير الضرورية، والاستفادة من أساليب Aspose.Cells للتعامل مع البيانات الضخمة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

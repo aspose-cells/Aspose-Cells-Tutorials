@@ -56,10 +56,6 @@ title: Изменить шрифт текстового поля в сетке �
 url: /ru/net/working-with-fonts-in-spreadsheets/change-textbox-font-in-a-grid-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение шрифта текстового поля в сетке — Полное пошаговое руководство
 
 Когда‑нибудь вам нужно было **change textbox font** внутри сетки данных, но вы не знали, какое свойство изменить? Вы не одиноки — большинство разработчиков сталкиваются с этой проблемой при создании редактируемых таблиц или панелей управления. В этом руководстве мы подробно покажем, как **change textbox font**, задать его цвет программно и даже изменить размер шрифта по ячейкам.
@@ -297,8 +293,3 @@ textbox.font = original; // revert
 - [How to Change Font Color in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

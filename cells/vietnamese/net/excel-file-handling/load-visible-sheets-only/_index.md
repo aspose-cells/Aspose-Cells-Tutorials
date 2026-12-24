@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉ tải các trang tính có thể nhìn thấy từ tệp Excel
 
 ## Giới thiệu
@@ -111,12 +105,3 @@ Vâng, bạn có thể [tải xuống bản dùng thử miễn phí](https://rel
 Các [tài liệu](https://reference.aspose.com/cells/net/) cung cấp thông tin toàn diện về tất cả các tính năng.
 ### Làm thế nào để tôi mua Aspose.Cells?
 Bạn có thể dễ dàng [mua Aspose.Cells](https://purchase.aspose.com/buy) từ trang mua hàng của họ.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells में प्रोपेगेटिंग फ़ार्मुलों के साथ एक्सेल फ़ार्मुलों को स्वचालित करें
 
 ## परिचय
@@ -208,11 +201,3 @@ Aspose.Cells द्वारा प्रदान की जाने वाल
 ## अक्सर पूछे जाने वाले प्रश्न अनुभाग
 1. **एक्सेल में प्रोपेगेटिंग फॉर्मूला क्या है?**
    जैसे ही नई डेटा पंक्तियां जोड़ी जाती हैं, प्रसारित सूत्र स्वचालित रूप से अपडेट हो जाता है, जिससे बिना किसी मैन्युअल हस्तक्षेप के निरंतर सटीकता सुनिश्चित होती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

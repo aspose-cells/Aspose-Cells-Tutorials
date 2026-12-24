@@ -22,10 +22,6 @@ title: Crea oggetto Master Data – Guida passo passo per generare il foglio di 
 url: /it/net/smart-markers-dynamic-data/create-master-data-object-step-by-step-guide-to-generate-det/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea oggetto dati master – Tutorial completo
 
 Hai mai avuto bisogno di **create master data object** per un foglio di lavoro Excel ma non eri sicuro di come collegarlo a un foglio di dettaglio SmartMarker? Non sei solo. In molti scenari di reporting l'oggetto master guida un foglio di dettaglio dinamico, e impostare correttamente il collegamento può sembrare assemblare un puzzle senza immagine.  
@@ -209,8 +205,3 @@ Da qui potresti esplorare:
 - Esportare il workbook generato in PDF con `workbook.SaveAsPdf(...)`
 
 Sentiti libero di sperimentare, rompere le cose e poi rimetterle insieme. È il modo più veloce per padroneggiare l'automazione dei fogli di lavoro. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

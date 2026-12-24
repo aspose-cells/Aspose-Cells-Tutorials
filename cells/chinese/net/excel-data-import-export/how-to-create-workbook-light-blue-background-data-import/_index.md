@@ -20,10 +20,6 @@ title: 如何创建工作簿 – 浅蓝色背景，数据导入
 url: /zh/net/excel-data-import-export/how-to-create-workbook-light-blue-background-data-import/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何创建工作簿 – 浅蓝背景，导入数据
 
 是否曾想过 **如何创建工作簿**（Workbook）在 C# 中看起来更美观一点？也许你已经从数据库中取出了 `DataTable`，但对单调的默认白色单元格感到厌倦。在本教程中，我们将演示如何创建一个新工作簿、为某列添加浅蓝背景，并在使用 Excel 默认样式的同时导入带标题的数据。
@@ -189,8 +185,3 @@ sheet.Cells.ImportDataTable(dataTable, false, 1, 0); // start at row 2 (index 1)
 ```
 
 ## 完整示例（全部代码）
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

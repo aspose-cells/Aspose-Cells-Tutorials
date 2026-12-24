@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java를 사용하여 Aspose.Cells에서 사용자 정의 피벗 테이블 정렬 구현
 
 ## 소개
@@ -184,11 +177,3 @@ Aspose.Cells를 사용할 때 최적의 성능을 보장하려면:
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 지금 Aspose.Cells를 탐색하고 Java로 데이터 조작 능력을 향상시켜 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

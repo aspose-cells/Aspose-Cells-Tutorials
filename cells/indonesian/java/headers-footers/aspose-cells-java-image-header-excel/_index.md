@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menambahkan Header Gambar di Excel Menggunakan Aspose.Cells untuk Java (Header & Footer)
 
 ## Bevezetés
@@ -163,11 +156,3 @@ Untuk bacaan lebih lanjut dan dukungan, kunjungi [Az Aspose dokumentációja](ht
 - Ingyenes próbaverzió: [Unduhan Gratis](https://releases.aspose.com/cells/java/)
 - Ideiglenes engedély: [Akuisisi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - Támogatási fórum: [Komunitas Sel Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

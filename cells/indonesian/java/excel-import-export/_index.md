@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impor Ekspor Excel
-
 
 ## Pengantar Impor dan Ekspor Excel dengan Aspose.Cells untuk Java:
 
@@ -274,11 +267,3 @@ Pelajari cara menyematkan font saat menyimpan file Excel sebagai HTML menggunaka
 
 ### [Cara mengekspor txt dari Excel menggunakan Java dan Aspose.Cells](./how-to-export-txt-from-excel-using-java-and-aspose-cells/)
 Pelajari cara mengekspor data Excel ke file txt menggunakan Java dan Aspose.Cells dengan contoh kode langkah demi langkah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

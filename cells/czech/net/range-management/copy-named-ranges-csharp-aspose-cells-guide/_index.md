@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kopírování pojmenovaných oblastí v C# pomocí Aspose.Cells: Podrobný návod
 
 ## Zavedení
@@ -167,12 +160,3 @@ A5: Implementujte bloky try-catch kolem kódu pro elegantní správu výjimek.
 - **Fórum podpory**: [Podpora komunity Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells a transformujte způsob, jakým spravujete data Excelu v aplikacích .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

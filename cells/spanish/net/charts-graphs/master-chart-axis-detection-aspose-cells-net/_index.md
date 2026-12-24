@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la detección de ejes de gráficos con Aspose.Cells .NET
 
 ## Introducción
@@ -152,11 +145,3 @@ R: Considere solicitar una licencia temporal o renovar la existente a través de
 - **Apoyo:** [Foros de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Feliz codificación y gestión de gráficos con Aspose.Cells para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

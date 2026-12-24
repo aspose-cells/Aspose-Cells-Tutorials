@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 修改 Excel 中形状文本的对齐方式
 
 本教程演示如何使用 Aspose.Cells for .NET 修改 Excel 工作表中形状内的文本对齐方式。利用 Aspose.Cells 的强大功能，您可以防止文本随形状旋转，并自定义文本对齐属性。本示例将指导您加载 Excel 文件、访问工作表、修改形状内的文本以及保存更新的工作簿。无论您是要自动化报表、创建模板还是自定义 Excel 视觉效果，本分步指南都能让您轻松上手。  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/rotate-text-with-shape-inside-worksheet" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明：  
 
 要在您的项目中使用 Aspose.Cells for .NET，请按照以下步骤操作：  
@@ -46,11 +35,3 @@
 要购买许可证，请访问 [Aspose 购买页面](https://purchase。aspose.com/buy).  
 如需完整文档，请访问 [Aspose.Cells for .NET文档](https://docs。aspose.com/cells/net/).  
 要探索完整的 API 参考，请查看 [Aspose.Cells for .NET API参考](https://reference。aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

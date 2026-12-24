@@ -58,10 +58,6 @@ title: वर्ड टेबल की पंक्तियों को ह�
 url: /hi/net/tables-and-lists/delete-rows-word-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Word तालिका की पंक्तियों को हटाना – पूर्ण C# गाइड
 
 क्या आपको **delete rows word table** करने की ज़रूरत पड़ी है लेकिन शुरुआत नहीं पता थी? आप अकेले नहीं हैं; कई डेवलपर्स को जनरेटेड रिपोर्ट्स को साफ़ करने या डेटा‑ड्रिवन टेबल्स को ट्रिम करने के दौरान यही समस्या आती है। अच्छी खबर? कुछ ही लाइनों के C# और Aspose.Words के साथ आप आसानी से अनचाही पंक्तियों को हटा सकते हैं, चाहे वह एक ही पंक्ति हो या कई पंक्तियों का बैच। इस गाइड में हम *how to delete rows* को समझेंगे और साथ ही **delete multiple rows word** को एक साथ करने का तरीका भी बताएँगे।
@@ -237,8 +233,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel részösszeg és számítás
 
 ## Bevezetés
@@ -34,11 +28,3 @@ Elgondolkodtál már azon, hogy honnan veszi az adatot ez a bosszantó képlet? 
 Tanuld meg, hogyan hozhatsz létre részösszegeket Excelben az Aspose.Cells for .NET használatával ezzel az egyszerű, lépésről lépésre haladó oktatóanyaggal.
 ### [Előzmények nyomon követése Excelben](./tracing-precedents-in-excel/)
 Tanuld meg, hogyan követhetsz előzményeket Excelben az Aspose.Cells for .NET segítségével! Fedezz fel lépésről lépésre szóló kódoktatóanyagokat, amelyek fejlesztik táblázatkezelési készségeidet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

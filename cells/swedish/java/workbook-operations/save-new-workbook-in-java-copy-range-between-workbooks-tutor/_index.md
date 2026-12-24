@@ -36,10 +36,6 @@ title: Spara ny arbetsbok i Java – Kopiera område mellan arbetsböcker handle
 url: /sv/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Spara ny arbetsbok i Java – Kopiera område mellan arbetsböcker – Handledning
 
 Har du någonsin behövt **save new workbook** efter att ha flyttat data från en Excel‑fil till en annan, men varit osäker på hur du behåller den ursprungliga formateringen? Du är inte ensam. I många företagsapplikationer måste vi **transfer Excel range** från en mall till en användargenererad fil, och tricket är att se till att formateringen överlever resan.
@@ -211,8 +207,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [Hur man implementerar ett namngivet område med arbetsboksscope i Aspose.Cells Java för förbättrad Excel‑datamanagement](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Spara Excel‑arbetsbok med Aspose.Cells för Java – Komplett guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Spara Excel‑fil Java med Aspose.Cells – Mästra arbetsboksautomatisering](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

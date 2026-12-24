@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mostrar y ocultar líneas de cuadrícula de la hoja de cálculo
 
 ## Introducción
@@ -142,11 +136,3 @@ Necesitaría utilizar una biblioteca de interoperabilidad de Excel, pero Aspose.
 
 ### ¿Qué formatos de archivos admite Aspose.Cells?  
 Aspose.Cells admite una amplia gama de formatos, incluidos `.xls`, `.xlsx`, `.csv`, `.pdf`, y mucho más.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

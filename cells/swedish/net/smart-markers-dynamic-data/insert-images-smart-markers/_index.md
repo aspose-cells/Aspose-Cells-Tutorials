@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga bilder med bildmarkörer i Aspose.Cells
 
 ## Introduktion
@@ -120,12 +114,3 @@ Du kan dyka in i [Aspose.Cells-dokumentation](https://reference.aspose.com/cells
 Ja, för produktionsbruk behöver du en licens. Du kan få en tillfällig licens. [här](https://purchase.aspose.com/temporary-license/).
 ### Hur får jag teknisk support för Aspose.Cells?
 För tekniska frågor kan du besöka [Aspose Supportforum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

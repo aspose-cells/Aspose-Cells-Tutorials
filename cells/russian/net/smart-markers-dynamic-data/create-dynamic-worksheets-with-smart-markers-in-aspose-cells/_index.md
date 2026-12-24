@@ -20,10 +20,6 @@ title: Создавайте динамические листы с умными 
 url: /ru/net/smart-markers-dynamic-data/create-dynamic-worksheets-with-smart-markers-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание динамических листов с помощью Smart Markers в Aspose.Cells
 
 Когда‑нибудь задумывались, как **создавать динамические листы**, которые автоматически расширяются в зависимости от ваших данных? Возможно, вы смотрели на статический шаблон Excel и думали: «Должен быть более умный способ». Хорошая новость — вы можете **создавать динамические листы** в один клик, используя **smart markers aspose.cells**.  
@@ -241,8 +237,3 @@ namespace ExcelDynamicDemo
 Теперь у вас есть проверенный, сквозной рецепт для **создания динамических листов** с помощью smart markers в Aspose.Cells. Подготовив источник данных, загрузив шаблон с маркерами, настроив `SmartMarkerOptions` и вызвав процессор, вы позволяете библиотеке выполнить всю тяжёлую работу.  
 
 Отсюда
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importa dati in Excel con formattazione personalizzata del modello numerico DB
 
 ## Introduzione
@@ -170,11 +164,3 @@ Aspose.Cells supporta vari formati, tra cui XLSX, XLS, CSV, PDF e molti altri.
 
 ### Dove posso trovare ulteriore supporto?  
 Se hai bisogno di assistenza, visita il loro [forum di supporto](https://forum.aspose.com/c/cells/9) per ricevere aiuto dalla comunità e dagli esperti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

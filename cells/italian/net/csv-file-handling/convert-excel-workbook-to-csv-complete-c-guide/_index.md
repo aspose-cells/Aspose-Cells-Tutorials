@@ -45,10 +45,6 @@ title: Converti cartella di lavoro Excel in CSV – Guida completa C#
 url: /it/net/csv-file-handling/convert-excel-workbook-to-csv-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Converti Cartella di Lavoro Excel in CSV – Guida Completa C#
 
 Ti sei mai chiesto come **convertire una cartella di lavoro Excel in CSV** senza perdere la precisione di cui hai bisogno? Non sei l'unico. Molti sviluppatori si trovano in difficoltà quando provano a *scrivere dati Excel in un file CSV* e finiscono con numeri distorti o delimitatori rotti.
@@ -239,8 +235,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Converti Excel in CSV usando Aspose.Cells .NET: Guida Completa](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Come Convertire File Excel in MHTML Usando Aspose.Cells per .NET: Guida Passo‑Passo](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
 - [Come Convertire Fogli Excel in Immagini Usando Aspose.Cells .NET (Guida Passo‑Passo)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

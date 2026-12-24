@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer fondo de color en archivo ODS
 
 ## Introducción
@@ -105,11 +99,3 @@ Puedes descargarlo desde [Página de descarga de Aspose.Cells](https://releases.
 ¡Por supuesto! Puedes obtener una prueba gratuita de Aspose.Cells desde [Página de prueba de Aspose.Cells](https://releases.aspose.com/).
 ### ¿Qué tipos de archivos puedo crear con Aspose.Cells?
 Puede crear varios formatos de hojas de cálculo, incluidos XLSX, XLS, ODS y muchos más.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

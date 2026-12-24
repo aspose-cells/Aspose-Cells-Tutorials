@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como inserir e preencher linhas no Excel com Aspose.Cells .NET: um guia completo
 
 ## Introdução
@@ -175,12 +168,3 @@ Seguindo este guia, você aprendeu a manipular arquivos do Excel com eficiência
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Mergulhe no Aspose.Cells para .NET e libere todo o potencial da manipulação de arquivos do Excel em seus projetos!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

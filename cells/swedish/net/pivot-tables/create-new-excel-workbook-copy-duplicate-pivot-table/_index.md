@@ -25,10 +25,6 @@ title: Skapa ny Excel‑arbetsbok – Kopiera & duplicera pivottabell
 url: /sv/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ny Excel-arbetsbok – Kopiera & duplicera pivottabell
 
 Har du någonsin behövt **skapa ny Excel-arbetsbok** som behåller en komplex pivottabell från en befintlig fil? Du är inte ensam—många utvecklare stöter på detta hinder när de automatiserar rapporteringspipelines. Den goda nyheten är att med några rader C# och Aspose.Cells‑biblioteket kan du **hur man kopierar pivottabell** snabbt, **duplicera pivottabell**, och **spara arbetsbok som ny** utan att öppna Excel manuellt.
@@ -200,8 +196,3 @@ Nästa steg kan vara att utforska:
 * Exportera arbetsboken till PDF eller CSV för downstream‑system.
 
 Prova, justera intervallet och låt automatiseringen ta bort det tråkiga arbetet i din rapporteringsprocess. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni indirizzo, conteggio celle e offset per l'intero intervallo di Excel
 
 ## Introduzione
@@ -130,11 +124,3 @@ Sì, esistono librerie alternative, come EPPlus e ClosedXML, ma Aspose.Cells off
 Puoi controllare il [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) per guide dettagliate e riferimenti API.
 ### Come posso ottenere supporto per Aspose.Cells?  
 Per supporto e domande, visita il [Forum di Aspose](https://forum.aspose.com/c/cells/9) dove puoi trovare aiuto dalla community e dal team di supporto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

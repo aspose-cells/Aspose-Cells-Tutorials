@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwersja tabel Excela na zakresy przy użyciu Aspose.Cells dla .NET: kompleksowy przewodnik
 
 **Odkryj moc manipulacji danymi: opanuj konwersję tabel w programie Excel za pomocą Aspose.Cells dla platformy .NET**
@@ -192,12 +185,3 @@ Poznaj dodatkowe funkcje pakietu Aspose.Cells, zagłębiając się w dokumentacj
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Ten kompleksowy przewodnik powinien wyposażyć Cię w wiedzę, aby skutecznie wdrażać konwersje tabel Excela. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: Cách xuất biểu đồ Excel thành ảnh PNG bằng C#
 url: /vi/net/chart-rendering-and-conversion/how-to-export-excel-chart-as-a-png-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất biểu đồ Excel thành ảnh PNG bằng C#
 
 Nếu bạn cần **cách xuất biểu đồ Excel** ra một ảnh di động, hướng dẫn này cung cấp giải pháp hoàn chỉnh, sẵn sàng chạy. Sử dụng Aspose.Cells, bạn có thể **lưu ảnh biểu đồ Excel** ở định dạng PNG chỉ với ba dòng mã, và bài hướng dẫn cũng giải thích cách **đặt định dạng ảnh png** và **lưu tệp ảnh Excel** một cách an toàn.
@@ -210,8 +206,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Convert Excel Pie Chart to Image Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
 - [Export Chart as PNG – Complete Guide to Convert Excel to HTML with Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
 - [Export Excel Cells to Image Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

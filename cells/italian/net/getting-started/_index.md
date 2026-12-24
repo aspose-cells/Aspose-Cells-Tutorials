@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Introduzione ad Aspose.Cells per .NET
 
 ## Introduzione
@@ -65,12 +58,3 @@ Scopri tecniche specializzate per inizializzare le cartelle di lavoro di Excel e
 
 ### [Imposta directory e crea cartelle di lavoro con Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Scopri come strutturare correttamente le directory dei tuoi progetti e creare cartelle di lavoro Excel a livello di codice utilizzando Aspose.Cells per .NET. Questo tutorial illustra le migliori pratiche per l'organizzazione dei file e la gestione delle cartelle di lavoro nelle applicazioni .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

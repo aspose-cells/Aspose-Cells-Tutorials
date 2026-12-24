@@ -64,10 +64,6 @@ title: ExcelからPowerPointへ図形をエクスポートする方法 – 完�
 url: /ja/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel から PowerPoint へシェイプをエクスポートする方法 – 完全ガイド
 
 Excel ファイルから **シェイプをエクスポート** し、PowerPoint のスライドで編集可能なままにしたいと考えたことはありませんか？ あなただけではありません。レポート パイプラインを構築している場合でも、スプレッドシートをプレゼンテーションに素早く変換したいだけの場合でも、**worksheet を PowerPoint に変換** してシェイプの編集可能性を失わないことは、手作業の時間を何時間も節約できます。
@@ -273,8 +269,3 @@ Exported worksheet with editable shapes.
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [How to Export Excel Cells as Images Using Aspose.Cells for Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

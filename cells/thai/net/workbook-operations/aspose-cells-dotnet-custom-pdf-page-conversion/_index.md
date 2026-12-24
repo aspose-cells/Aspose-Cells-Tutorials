@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การแปลงหน้า PDF แบบกำหนดเองด้วย Aspose.Cells สำหรับ .NET
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมนี้เกี่ยวกับการใช้ Aspose.Cells สำหรับ .NET เพื่อเรียกใช้ฟังก์ชันการแปลงหน้า PDF แบบกำหนดเอง บทช่วยสอนนี้เหมาะอย่างยิ่งสำหรับผู้ที่ต้องการความแม่นยำในการแปลงเอกสาร Excel เป็น PDF โดยเฉพาะอย่างยิ่งเมื่อเลือกรวมหรือแยกหน้าต่างๆ บทช่วยสอนนี้จะช่วยให้คุณแปลงหน้าเฉพาะจากเวิร์กบุ๊ก Excel เป็นไฟล์ PDF โดยใช้คุณสมบัติอันแข็งแกร่งของ Aspose.Cells
@@ -157,12 +150,3 @@ workbook.Save("output-file-path.pdf", pdfSaveOptions);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 พร้อมที่จะนำทักษะใหม่ของคุณไปใช้หรือยัง เริ่มต้นด้วยการนำคู่มือนี้ไปใช้ในโครงการถัดไปของคุณ และสำรวจศักยภาพทั้งหมดของ Aspose.Cells สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

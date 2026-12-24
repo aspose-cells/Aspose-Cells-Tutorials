@@ -44,10 +44,6 @@ title: ExcelからPowerPointへチャートをエクスポートする方法 ―
 url: /ja/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel から PowerPoint へチャートをエクスポートする方法 – 完全な Java ガイド
 
 Excel のブックから PowerPoint のスライドへ **チャートをエクスポート** したいと思ったことはありませんか？ あなただけではありません—開発者はデータ駆動型のスプレッドシートを、手動のコピー＆ペーストという悪夢なしにプレゼンテーション用デッキに変換する必要があります。このチュートリアルでは、**スプレッドシートを PowerPoint に変換** し、PPTX として保存し、さらにチャートの取り扱いをその場で微調整できる、クリーンでプログラム的なソリューションをご紹介します。
@@ -258,8 +254,3 @@ Java を使って Excel から PowerPoint へ **チャートをエクスポー�
 - [How to Create and Export Charts in Java Using Aspose.Cells&#58; A Complete Guide](/cells/english/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Export Excel Charts to PDF Using Aspose.Cells for Java&#58; Custom Page Sizes Guide](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

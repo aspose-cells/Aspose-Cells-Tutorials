@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Fórmulas y funciones de Excel con Aspose.Cells para .NET
 
 ## Introducción
@@ -174,11 +167,3 @@ Para una implementación de fórmula robusta:
 4. **Documentación**: Mantener una documentación clara de estructuras de fórmulas complejas
 
 Al dominar estas capacidades de fórmula con Aspose.Cells para .NET, puede crear motores de cálculo sofisticados en sus hojas de cálculo que brindan resultados precisos y dinámicos sin necesidad de instalar Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der Excel-Zellenformatierung mit Aspose.Cells für Java
 ## Einführung
 Sie haben Probleme mit der Formatierung von Excel-Zellen in Java? Präzise Zellformatierung ist entscheidend für die Berichterstellung oder die programmgesteuerte Datenverarbeitung. Dieses Tutorial führt Sie durch die Formatierung von Zellen in Excel-Dateien mit Aspose.Cells für Java, einer leistungsstarken Bibliothek für solche Aufgaben.
@@ -142,11 +135,3 @@ Bereit, Ihre Excel-Tabellen zu gestalten? Probieren Sie es aus und entdecken Sie
 - [Lizenz erwerben](https://purchase.aspose.com/buy)
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/cells/java/)
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

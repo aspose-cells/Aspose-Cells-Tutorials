@@ -23,10 +23,6 @@ title: Vernieuw Excel-draaitabel in C# – Exporteren als PNG-afbeelding
 url: /nl/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-pivot tabel vernieuwen in C# – Exporteren als PNG‑afbeelding
 
 Heb je ooit een **Excel‑pivot tabel moeten vernieuwen** vanuit een C#‑applicatie en deze vervolgens omzetten naar een afbeelding? Je bent niet de enige die zich daarover buigt. In deze tutorial lopen we stap voor stap door hoe je **Excel‑pivot tabel vernieuwt**, **Excel‑werkmap laadt in C#**, en uiteindelijk **pivot exporteert als afbeelding**—alles in een nette, uitvoerbare snippet.
@@ -227,8 +223,3 @@ Vervolgens kun je **export pivot as image** in andere formaten (PDF, SVG) verken
 Experimenteer, breek dingen en stel vragen in de reacties—happy coding! 
 
 ![Refresh Excel pivot table screenshot](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Fedezze fel a maximális sorok és oszlopok számát az Excelben az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -172,11 +165,3 @@ Bár az Aspose.Cells rendkívül hatékony, a rendkívül nagy adathalmazok tov�
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)
 - **Letöltés:** [Szerezd meg a legújabb kiadást](https://releases.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

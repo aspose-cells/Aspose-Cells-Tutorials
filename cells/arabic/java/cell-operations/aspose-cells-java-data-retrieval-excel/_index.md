@@ -12,12 +12,6 @@ url: /ar/java/cell-operations/aspose-cells-java-data-retrieval-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أداء Aspose Cells: استرجاع بيانات خلايا Excel باستخدام Java
 
 ## المقدمة
@@ -231,11 +225,3 @@ switch (cell.getType()) {
 **آخر تحديث:** 2026-03-07  
 **تم الاختبار مع:** Aspose.Cells 25.3  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как выбрать диапазоны ячеек в Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -148,11 +141,3 @@ Aspose.Cells легко интегрируется с различными фр�
 - **Форум поддержки:** [Поддержка Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Освойте работу с Excel с помощью Aspose.Cells для Java и раскройте весь потенциал своих приложений, управляемых данными!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

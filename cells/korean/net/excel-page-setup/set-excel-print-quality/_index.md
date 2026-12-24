@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 인쇄 품질 설정
 
 ## 소개
@@ -117,11 +111,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 장기간 사용하려면 �
 
 ### Aspose.Cells에 대한 더 많은 자료는 어디에서 찾을 수 있나요?  
 문서를 탐색할 수 있습니다 [여기](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

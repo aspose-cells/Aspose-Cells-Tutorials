@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การลดขนาดข้อความให้พอดีกับขนาดเซลล์ใน Excel
 
 ## การแนะนำ
@@ -112,11 +106,3 @@ Aspose.Cells เป็นไลบรารี .NET อันทรงพลั�
 คุณสามารถเข้าถึงการสนับสนุนได้ผ่านทาง [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/cells/9).
 ### ฉันสามารถซื้อใบอนุญาตชั่วคราวสำหรับ Aspose.Cells ได้หรือไม่  
 ใช่ คุณสามารถรับได้ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) หากคุณต้องการใช้เกินช่วงทดลองใช้งาน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Táblázat hozzáadása Excelhez C#-val – Automatikus szűrő törlése
 url: /hu/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázat hozzáadása Excelhez C#‑val – AutoFilter törlése és fájl mentése
 
 Valaha is elgondolkodtál **hogyan adjunk hozzá táblázatot az Excelhez** C#‑ban anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. A legtöbb fejlesztő elakad, amikor strukturált táblát próbál létrehozni, rá AutoFilter‑t helyez, majd később rájön, hogy a mentés előtt törölnie kell a szűrőt. Ebben az útmutatóban végigvezetünk a teljes folyamaton – táblázat hozzáadása Excelhez, **excel autofilter példa c#** alkalmazása, a szűrő törlése, és végül **save excel file c#** maradék nélkül.
@@ -262,8 +258,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Implement AutoFilter in Excel using Aspose.Cells for .NET (Data Analysis Guide)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [How to Add Slicers to Excel Tables Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/advanced-features/add-slicers-excel-aspose-cells-net/)
 - [How to Add Borders to Excel Cells Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

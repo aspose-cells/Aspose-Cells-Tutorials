@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Renk Ayarları ve Özelleştirme
 
 ## giriiş
@@ -28,11 +22,3 @@ Excel'in büyüleyici özelliklerinden biri koşullu biçimlendirmedir. Excel, v
 ## Excel Eğitimlerinde Renk Ayarları ve Özelleştirme
 ### [MS Excel Programlama ile Seçilen Rengi Hesapla](./compute-color-chosen-by-ms-excel/)
 MS Excel tarafından seçilen rengin Aspose.Cells for .NET kullanılarak nasıl hesaplanacağını öğrenin. Excel'in koşullu biçimlendirme rengine programlı olarak erişmek için bu adım adım kılavuzu izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extrakce OLE objektů z Excelu pomocí Aspose.Cells v Javě
 
 ### Zavedení
@@ -214,12 +207,3 @@ A5: Navštivte [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/j
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto průvodce budete dobře vybaveni k využití síly Aspose.Cells v Javě pro extrakci objektů OLE a vylepšení vašich pracovních postupů zpracování dat. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

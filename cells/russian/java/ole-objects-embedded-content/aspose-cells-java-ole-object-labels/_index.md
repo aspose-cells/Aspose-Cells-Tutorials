@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Изменение и проверка меток объектов OLE в Excel с помощью Aspose.Cells Java
 
 ## Введение
@@ -239,11 +232,3 @@ Aspose.Cells для Java — это не просто изменение мет�
 ## Заключение
 
 Следуя этому руководству, вы узнали, как изменять и проверять метки объектов OLE с помощью Aspose.Cells для Java. Эти навыки помогут вам эффективнее управлять файлами Excel в различных профессиональных сценариях. Для дальнейшего изучения рассмотрите возможность погружения в другие функции Aspose.Cells, чтобы раскрыть еще больший потенциал в задачах управления данными.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

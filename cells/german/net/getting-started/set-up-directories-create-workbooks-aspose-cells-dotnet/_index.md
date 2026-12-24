@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So richten Sie Verzeichnisse ein und erstellen Arbeitsmappen mit Aspose.Cells .NET
 
 In der modernen Softwareentwicklung sind die effiziente Verwaltung von Dateiverzeichnissen und die Automatisierung der Excel-Arbeitsmappenerstellung unverzichtbare Fähigkeiten für Datenverarbeitungsaufgaben. Dieses Tutorial führt Sie durch die programmgesteuerte Erstellung von Verzeichnissen und die Verwendung von Aspose.Cells für .NET zum Erstellen und Bearbeiten von Excel-Arbeitsmappen ohne Microsoft Office-Installation.
@@ -244,11 +237,3 @@ Erkunden Sie diese Ressourcen, um Ihr Wissen zu vertiefen:
 - **Kostenlose Testversion**: [Kostenlose Testversion von Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose-Unterstützung](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

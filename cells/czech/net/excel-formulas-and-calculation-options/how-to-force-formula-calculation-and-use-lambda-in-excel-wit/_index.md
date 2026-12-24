@@ -53,10 +53,6 @@ title: Jak vynutit výpočet vzorců a použít lambda v Excelu s C#
 url: /cs/net/excel-formulas-and-calculation-options/how-to-force-formula-calculation-and-use-lambda-in-excel-wit/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vynutit výpočet vzorce a použít lambda v Excelu s C#
 
 Pokud potřebujete **vynutit výpočet vzorce** v sešitu Excel z C#, tento průvodce vám ukáže kompletní, spustitelné řešení. Na konci tutoriálu také budete vědět, jak **generovat spill range Excel**, **použít lambda v Excelu** a pracovat s **dynamic array functions C#** pomocí knihovny Aspose.Cells.
@@ -205,8 +201,3 @@ Nyní máte pevný základ pro tvorbu pokročilé automatizace tabulek, která v
 * [Vynutit výpočet vzorce v C# – Kompletní průvodce automatizací Excelu](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 * [Implementace vlastního výpočetního enginu pomocí Aspose.Cells pro .NET \| Vylepšení vzorců Excelu](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
 * [Optimalizace Excel sešitů nastavením manuálního výpočtu vzorců v Aspose.Cells pro .NET](/cells/english/net/performance-optimization/optimize-excel-manual-formula-calculation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

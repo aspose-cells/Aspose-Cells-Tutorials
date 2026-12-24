@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać znaki wodne w programie Excel za pomocą Aspose.Cells .NET
 
 dzisiejszym cyfrowym świecie ochrona poufnych danych jest kluczowa podczas udostępniania dokumentów, takich jak arkusze kalkulacyjne. Dodawanie znaków wodnych — subtelnej, ale silnej wskazówki wizualnej — może wskazywać na poufność lub własność. Ten kompleksowy przewodnik przeprowadzi Cię przez korzystanie z Aspose.Cells dla .NET w celu dodawania i dostosowywania efektów tekstowych znaków wodnych w arkuszach Excela.
@@ -171,12 +164,3 @@ Odkryj więcej opcji dostosowywania w [Dokumentacja Aspose.Cells](https://refere
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Teraz, gdy posiadasz już tę wiedzę, czas zastosować te techniki w praktyce i skutecznie zabezpieczyć swoje dokumenty Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Как создать рабочую книгу Excel и разобрат
 url: /ru/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-and-parse-japanese-dates-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать книгу Excel и разобрать японские даты в C#
 
 Если вам нужно **создать книгу Excel** с нуля, это руководство покажет, как это сделать. Вы узнаете, как **установить значение ячейки** строкой даты в японской эре, **применить пользовательский формат**, который понимает эру, и, наконец, **прочитать ячейку с датой**, чтобы получить .NET `DateTime`. Полный пример работает с последней версией Aspose.Cells для .NET, поэтому вы можете скопировать‑вставить код в любой проект C#.
@@ -196,8 +192,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create Excel Workbook in C# – Apply Custom Number Format](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/)
 - [Create Excel Workbook with Custom Format – C# Guide](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-with-custom-format-c-guide/)
 - [Excel Automation with Aspose.Cells .NET: Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

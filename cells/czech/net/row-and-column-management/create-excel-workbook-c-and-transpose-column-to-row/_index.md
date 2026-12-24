@@ -34,10 +34,6 @@ title: Vytvořit Excel sešit v C# a transponovat sloupec na řádek
 url: /cs/net/row-and-column-management/create-excel-workbook-c-and-transpose-column-to-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu C# a transpozice sloupce na řádek
 
 Pokud potřebujete **create excel workbook c#** a okamžitě převést vertikální seznam na horizontální řádek, tento tutoriál vám přesně ukáže, jak na to. Uvidíte kompletní, připravený příklad, který používá Aspose.Cells, vynutí výpočet vzorce a ponechá sešit nastavený na automatický výpočet budoucích změn.
@@ -231,8 +227,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořit nový sešit v C# – Přidat vzorec a uložit Excel soubor](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Mistrovství v stylování řádků a sloupců v Excelu s Aspose.Cells .NET&#58; Komplexní průvodce pro vývojáře](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
 - [Vytvořit Excel sešit s koláčovým grafem pomocí Aspose.Cells .NET – Komplexní průvodce](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

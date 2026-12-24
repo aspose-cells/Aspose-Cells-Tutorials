@@ -67,10 +67,6 @@ title: Popola il modello Excel con i dati – Crea un report Excel dal modello
 url: /it/java/templates-reporting/populate-excel-template-with-data-create-excel-report-from-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Popolare un modello Excel con dati – Creare un report Excel dal modello
 
 Hai mai dovuto **popolare un modello Excel con dati** ma non sapevi quale libreria potesse gestire il lavoro pesante? Non sei l'unico. Quando crei dashboard mensili, fatture o qualsiasi tipo di foglio di calcolo basato sui dati, farlo manualmente diventa rapidamente un incubo.  
@@ -296,17 +292,10 @@ Da qui puoi:
 
 Provalo, modifica i marker e osserva il tuo flusso di reporting ridursi drasticamente. Hai domande o uno scenario di marker complesso? Lascia un commento qui sotto—buona programmazione!
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo‑per‑passo per aiutarti a padroneggiare funzionalità API aggiuntive ed esplorare approcci di implementazione alternativi nei tuoi progetti.
 
 - [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Export XML Data from Excel using Aspose.Cells in Java: Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Créer un classeur à partir d’un modèle en C# – Guide étape par é
 url: /fr/net/templates-reporting/create-workbook-from-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un classeur à partir d'un modèle en C# – Guide complet de programmation
 
 Vous avez déjà eu besoin de **créer un classeur à partir d'un modèle** sans savoir par où commencer ? Peut‑être que vous avez une feuille de calcul vierge, une facture pré‑formatée ou un dump de données que vous voulez réutiliser encore et encore. Dans ce tutoriel, nous allons parcourir exactement cela : comment générer un nouveau fichier Excel à partir d’un modèle existant, copier une plage à la manière d’Excel, enregistrer le résultat au format XLSX, et même l’exporter en PDF—tout cela avec Aspose.Cells en C#.
@@ -195,8 +191,3 @@ Ensuite, vous pourriez explorer :
 - **Streaming de gros classeurs** pour éviter une consommation mémoire élevée (`Workbook.LoadOptions` avec `MemoryOptimization`)
 
 N’hésitez pas à expérimenter ces idées et à partager vos retours avec la communauté. Bon codage, et que vos feuilles de calcul restent toujours impeccables !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

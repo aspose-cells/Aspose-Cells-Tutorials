@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Calculate Page Setup Scaling Factor with Aspose.Cells .NET
 
 ## Introduction
@@ -168,11 +161,3 @@ Try implementing the solution yourself and see how it improves your document pre
 - **Free Trial**: Start with a free trial at [Aspose Releases](https://releases.aspose.com/cells/net/).
 - **Temporary License**: Obtain a temporary license for extended testing from [Aspose Temporary License](https://purchase.aspose.com/temporary-license/).
 - **Support**: Join the community and get support at [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: วิธีใช้ WRAPCOLS – คู่มือฉบับสม�
 url: /th/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ WRAPCOLS – คู่มือฉบับสมบูรณ์สำหรับการทำงานอัตโนมัติของ Excel ด้วย C#
 
 เคยสงสัย **how to use WRAPCOLS** หรือไม่เมื่อคุณต้องการแปลงรายการแบนให้เป็นตารางเรียบร้อยภายในไฟล์ Excel ที่สร้างจาก C#? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะสร้างเครื่องมือรายงาน, ส่งออกผลสำรวจ, หรือแค่เล่นกับข้อมูล, ฟังก์ชัน WRAPCOLS สามารถปรับรูปแบบอาร์เรย์ให้เป็นจำนวนคอลัมน์ที่คุณระบุได้ทันที.
@@ -322,8 +318,3 @@ namespace WrapColsDemo
 - [Aspose.Cells .NET: วิธีสร้างและจัดรูปแบบ Workbook Excel ด้วยโปรแกรม](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
 - [วิธีสร้างและบันทึก Excel Workbook เป็น ODS ด้วย Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [วิธีสร้าง Named Ranges ระดับ Workbook ใน Excel ด้วย Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

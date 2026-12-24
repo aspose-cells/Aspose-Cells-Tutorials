@@ -21,10 +21,6 @@ title: Aspose.Cells'ta Akıllı İşaretçilerle Dinamik Çalışma Sayfaları O
 url: /tr/net/smart-markers-dynamic-data/create-dynamic-worksheets-with-smart-markers-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'ta Akıllı İşaretçilerle Dinamik Çalışma Sayfaları Oluşturma
 
 Verilerinize göre otomatik olarak genişleyen **dinamik çalışma sayfaları oluşturma** nasıl mümkün olduğunu hiç merak ettiniz mi? Belki statik bir Excel şablonuna bakıp, “Daha akıllı bir yol olmalı” diye düşündünüz. İyi haber şu ki, **smart markers aspose.cells**'i kullanarak **dinamik çalışma sayfaları oluşturma** bir anda mümkün.
@@ -242,8 +238,3 @@ Bu programı çalıştırdığınızda `Output\DynamicReport.xlsx` dosyası, kay
 Artık Aspose.Cells'ın akıllı işaretçileriyle **dinamik çalışma sayfaları oluşturma** için sağlam, uçtan uca bir tarifiniz var. Bir veri kaynağı hazırlayarak, işaretçi‑zengin bir şablon yükleyerek, `SmartMarkerOptions`'ı ayarlayarak ve işlemciyi çalıştırarak, kütüphanenin tüm ağır işleri halletmesini sağlarsınız.  
 
 From here
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

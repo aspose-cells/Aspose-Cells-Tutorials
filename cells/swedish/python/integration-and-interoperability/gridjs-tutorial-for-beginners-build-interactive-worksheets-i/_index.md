@@ -32,10 +32,6 @@ title: gridjs-handledning för nybörjare – Skapa interaktiva arbetsblad i Pyt
 url: /sv/python/integration-and-interoperability/gridjs-tutorial-for-beginners-build-interactive-worksheets-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # gridjs-handledning för nybörjare – Bygg interaktiva kalkylblad i Python
 
 Har du någonsin undrat hur du kan förvandla ett enkelt Excel‑likt kalkylblad till ett elegant, webb‑klart rutnät utan att skriva en enda rad JavaScript? **gridjs tutorial for beginners** har svaret. I den här guiden skapar vi en `GridJs`‑instans, kopplar ett kalkylblad, aktiverar den praktiska formelförklaringsfunktionen, finjusterar tooltip‑fördröjningen och hämtar slutligen klient‑sidans konfigurations‑JSON för felsökning eller inbäddning.
@@ -245,8 +241,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Visa formel Aspose Cells Java‑handledning](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
 - [Hur man tar bort rader i Excel med Aspose.Cells för Java \| Guide & Handledning](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [Hur man skapar kryssrutor i Excel med Aspose.Cells för .NET \| Datavaliderings‑handledning](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-werkmappen optimaliseren met Aspose.Cells .NET: stijlen beheren en HTML-export
 
 ## Invoering
@@ -206,11 +199,3 @@ A: Absoluut. De veelzijdigheid ervan maakt integratie in diverse geautomatiseerd
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met het optimaliseren van uw Excel-bestanden met Aspose.Cells voor .NET en verbeter uw mogelijkheden voor gegevensbeheer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

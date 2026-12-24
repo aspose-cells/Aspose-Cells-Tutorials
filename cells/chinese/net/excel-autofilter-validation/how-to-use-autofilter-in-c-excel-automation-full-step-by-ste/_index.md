@@ -65,10 +65,6 @@ title: 如何在 C# Excel 自动化中使用 AutoFilter – 完整分步指南
 url: /zh/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# Excel 自动化中使用 AutoFilter – 完整指南
 
 有没有想过在使用 C# 代码生成 Excel 文件时**如何使用 AutoFilter**？你并不孤单——许多开发者在需要隐藏不符合特定条件的行时都会遇到这个难题。  
@@ -292,8 +288,3 @@ A: 完全可以。使用 `worksheet.AutoFilter.Range = "A1:C5";` 然后 `workshe
 - [如何在 .NET 中使用 Aspose.Cells 实现 Excel AutoFilter（数据分析指南）](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [如何在 Aspose.Cells .NET 中使用 Autofilter Not Contains 进行 Excel 数据分析](/cells/english/net/data-analysis/master-autofilter-not-contains-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 实现 Excel Autofilter ‘EndsWith’](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: เปิดใช้งานตัวเลือกช่วงซ้�
 url: /th/net/smart-markers-dynamic-data/enable-nested-range-option-in-aspose-cells-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เปิดใช้งานตัวเลือกช่วงซ้อนกันใน Aspose.Cells SmartMarker
 
 เคยสงสัยหรือไม่ว่าจะ **เปิดใช้งานตัวเลือกช่วงซ้อนกัน** ใน Aspose.Cells SmartMarkerProcessor อย่างไร? การเปิดใช้งานฟีเจอร์นี้ทำให้คุณสามารถทำงานกับข้อมูลเชิงลำดับขั้นเช่นคำสั่งซื้อและรายการสินค้ารายการย่อยได้โดยไม่มีอุปสรรค.  
@@ -245,8 +241,3 @@ class Program
 - [จัดการอ็อบเจ็กต์ซ้อนกันด้วย Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [เติมข้อมูล Excel ด้วยข้อมูลซ้อนกันโดยใช้ Aspose.Cells for Java: คู่มือครบวงจร](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [เติมข้อมูล Excel ซ้อนกัน Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

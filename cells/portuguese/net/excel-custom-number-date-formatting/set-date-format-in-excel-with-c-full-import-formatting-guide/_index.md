@@ -64,10 +64,6 @@ title: Defina o formato de data no Excel com C# – Guia completo de formataçã
 url: /pt/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definir formato de data no Excel com C# – Guia Completo de Formatação de Importação
 
 Já precisou **definir o formato de data** em uma planilha Excel gerada a partir de código C#, mas também queria que a coluna tivesse um fundo ou cor de texto personalizados? Você não está sozinho. Em muitos cenários de relatórios você obtém um `DataTable` de um banco de dados, o coloca em uma planilha e então corre para fazer as datas aparecerem corretamente e as colunas se destacarem com as cores certas.
@@ -271,8 +267,6 @@ Em seguida, ajuste o estilo para exibir um formato personalizado que mostre “N
 
 Abaixo está o programa completo, pronto para copiar e colar. Execute‑o como um aplicativo de console e você obterá um arquivo Excel bem formatado.
 
-
-
 ## O que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam nas técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos e funcionais com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
@@ -280,8 +274,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que se baseiam na
 - [Definir Cor da Fonte em Células do Excel usando Aspose.Cells para .NET](/cells/english/net/formatting/setting-font-color/)
 - [Definir Cor da Fonte no Excel .NET com Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
 - [Definir Larguras de Colunas do Excel em Pixels Usando Aspose.Cells para .NET | Guia Passo a Passo](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

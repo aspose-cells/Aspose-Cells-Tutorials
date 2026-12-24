@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение операций с рабочей книгой с помощью Aspose.Cells в Java
 
 ## Введение
@@ -161,12 +154,3 @@ String refersTo = namedRange.getRefersTo();
 - [Информация о бесплатной пробной версии и временной лицензии](https://releases.aspose.com/cells/java/)
 
 Это всеобъемлющее руководство призвано предоставить вам необходимые инструменты и знания для улучшения ваших приложений Java с помощью Aspose.Cells. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

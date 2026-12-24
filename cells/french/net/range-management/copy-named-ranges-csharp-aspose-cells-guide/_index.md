@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Copier des plages nommées en C# avec Aspose.Cells : guide étape par étape
 
 ## Introduction
@@ -167,12 +160,3 @@ A5 : Implémentez des blocs try-catch autour de votre code pour gérer les exce
 - **Forum d'assistance**: [Assistance communautaire Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Lancez-vous dans votre voyage avec Aspose.Cells et transformez la façon dont vous gérez les données Excel dans les applications .NET !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

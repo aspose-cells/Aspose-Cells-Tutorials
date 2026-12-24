@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tri personnalisé dans les tableaux croisés dynamiques avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -165,11 +158,3 @@ Pour des informations et une documentation plus détaillées sur Aspose.Cells :
 - **Permis temporaire**: Obtenez une licence temporaire pour déverrouiller toutes les fonctionnalités à des fins d'évaluation à partir de [Page de licence temporaire Aspose](https://purchase.aspose.com/temporary-license/)
 
 Plongez dans Aspose.Cells .NET et révolutionnez vos compétences en manipulation de données Excel dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

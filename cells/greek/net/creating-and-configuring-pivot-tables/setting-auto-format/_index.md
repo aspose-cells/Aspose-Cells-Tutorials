@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ρύθμιση αυτόματης μορφοποίησης του Συγκεντρωτικού Πίνακα μέσω προγραμματισμού στο .NET
 
 ## Εισαγωγή
@@ -99,11 +93,3 @@ workbook.Save(dataDir + "output.xls");
 Βεβαιωθείτε ότι ο συγκεντρωτικός πίνακας αναφέρεται σωστά και ότι υπάρχει ο τύπος αυτόματης μορφοποίησης—διαφορετικά, ενδέχεται να επανέλθει στις προεπιλεγμένες ρυθμίσεις.
 ### Μπορώ να αυτοματοποιήσω αυτήν τη διαδικασία με προγραμματισμένες εργασίες;
 Ναι! Ενσωματώνοντας αυτόν τον κώδικα σε μια προγραμματισμένη εργασία, μπορείτε να αυτοματοποιήσετε την τακτική δημιουργία και μορφοποίηση αναφορών.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

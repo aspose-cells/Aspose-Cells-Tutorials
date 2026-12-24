@@ -36,10 +36,6 @@ title: Comment supprimer une ligne entière dans un fichier Excel en C#
 url: /fr/net/row-and-column-management/how-to-delete-entire-row-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer une ligne entière dans un fichier Excel avec C#
 
 Si vous devez **supprimer une ligne entière** dans un classeur Excel, ce guide vous montre exactement comment le faire avec C#. Que vous nettoyiez des données importées ou que vous construisiez un outil de reporting, les étapes ci‑dessous vous permettent de supprimer une ligne par son indice et d’enregistrer le résultat sans perdre les autres données.
@@ -217,8 +213,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment supprimer une ligne Excel avec Aspose.Cells .NET : guide complet](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Aspose Cells Supprimer des lignes – Protéger la ligne d’en‑tête dans Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Gestion efficace des lignes dans Excel avec Aspose.Cells pour Java : insérer et supprimer des lignes](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

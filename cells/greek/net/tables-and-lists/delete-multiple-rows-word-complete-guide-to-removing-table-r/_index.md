@@ -32,10 +32,6 @@ title: Διαγραφή Πολλαπλών Γραμμών στο Word – Πλή
 url: /el/net/tables-and-lists/delete-multiple-rows-word-complete-guide-to-removing-table-r/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαγραφή Πολλαπλών Γραμμών Word – Πλήρης Οδηγός για την Αφαίρεση Γραμμών Πίνακα
 
 Έχετε χρειαστεί ποτέ να **διαγράψετε πολλαπλές γραμμές word** σε έγγραφα αλλά δεν ήξερες ποια κλήση API να χρησιμοποιήσεις; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν προσπαθούν να μειώσουν έναν πίνακα διατηρώντας το κεφαλίδα άθικτη.  
@@ -207,8 +203,3 @@ class Program
 - [Πώς να Εισάγετε και Διαγράψετε Γραμμές σε Excel με Aspose.Cells for .NET: Ένας Πλήρης Οδηγός](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Διαγραφή Πολλαπλών Γραμμών σε Excel με Aspose.Cells .NET: Ένας Πλήρης Οδηγός για τη Διαχείριση Δεδομένων](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Διαγραφή Πολλαπλών Γραμμών σε Aspose.Cells .NET](/cells/english/net/row-and-column-management/delete-multiple-rows-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

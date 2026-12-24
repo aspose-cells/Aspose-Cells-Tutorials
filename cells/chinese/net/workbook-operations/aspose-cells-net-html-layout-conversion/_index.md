@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握 HTML 到 Excel 的转换
 
 ## 介绍
@@ -172,11 +165,3 @@ wb.Save(outputDir + "outputDivTagsLayout.xlsx", Aspose.Cells.SaveFormat.Xlsx);
 如需进一步帮助，请考虑访问 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9). 
 
 尝试在您的下一个项目中实施这些技术，以亲身体验 Aspose.Cells for .NET 的全部功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

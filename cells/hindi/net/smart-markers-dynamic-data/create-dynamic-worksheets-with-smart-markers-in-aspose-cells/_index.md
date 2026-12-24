@@ -20,10 +20,6 @@ title: Aspose.Cells में स्मार्ट मार्कर्स क
 url: /hi/net/smart-markers-dynamic-data/create-dynamic-worksheets-with-smart-markers-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells में स्मार्ट मार्कर्स के साथ डायनेमिक वर्कशीट बनाएं
 
 क्या आपने कभी सोचा है कि **डायनेमिक वर्कशीट** कैसे बनाएं जो आपके डेटा के आधार पर स्वचालित रूप से विस्तारित हो? शायद आप एक स्थिर Excel टेम्पलेट को देखते हुए सोच रहे थे, “कोई smarter तरीका होना चाहिए।” अच्छी खबर यह है कि आप **स्मार्ट मार्कर्स aspose.cells** का उपयोग करके एक झटके में **डायनेमिक वर्कशीट** बना सकते हैं।  
@@ -241,8 +237,3 @@ namespace ExcelDynamicDemo
 अब आपके पास Aspose.Cells के स्मार्ट मार्कर्स के साथ **डायनेमिक वर्कशीट** बनाने का एक ठोस, एंड‑टू‑एंड रेसिपी है। डेटा स्रोत तैयार करके, मार्कर‑रिच टेम्पलेट लोड करके, `SmartMarkerOptions` को ट्यून करके, और प्रोसेसर को इनवोक करके, आप लाइब्रेरी को सभी भारी काम करने देते हैं।  
 
 From here
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

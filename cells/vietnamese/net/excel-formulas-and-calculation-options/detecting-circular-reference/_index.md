@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phát hiện tham chiếu vòng tròn trong Excel theo chương trình
 
 ## Giới thiệu
@@ -125,11 +119,3 @@ Bạn cần cài đặt Visual Studio, .NET Framework và thư viện Aspose.Cel
 Có, Aspose.Cells cung cấp bản dùng thử miễn phí mà bạn có thể sử dụng để khám phá các tính năng của nó.
 ### Tôi có thể tìm thêm thông tin về Aspose.Cells ở đâu?
 Bạn có thể ghé thăm [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để biết thông tin chi tiết và ví dụ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

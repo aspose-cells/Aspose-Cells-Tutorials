@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aktualizace objektu OLE v Excelu
 
 ## Zavedení
@@ -76,11 +70,3 @@ Ano, jakékoli IDE, které podporuje C# a .NET frameworky, bude fungovat dobře,
 Aspose.Cells není zdarma, ale je k dispozici bezplatná zkušební verze. Můžete si ji stáhnout. [zde](https://releases.aspose.com/).
 ### Kde mohu získat podporu pro Aspose.Cells?
 Fórum podpory Aspose je vynikajícím zdrojem pro jakékoli dotazy nebo řešení problémů, se kterými byste mohli potřebovat pomoc ([Fórum podpory](https://forum.aspose.com/c/cells/9)).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

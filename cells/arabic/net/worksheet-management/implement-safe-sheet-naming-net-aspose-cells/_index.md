@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ تسمية ورقة آمنة في .NET باستخدام Aspose.Cells
 
 ## مقدمة
@@ -146,11 +139,3 @@ A5: تنفيذ منطق إضافي لإضافة معرفات فريدة للأس
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 قم بتنفيذ هذا الحل في مشروعك التالي واستكشف الإمكانات الكاملة لـ Aspose.Cells لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 如何将 Excel 导出为 HTML – 步骤指南
 url: /zh/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 Excel 导出为 HTML – 完整 C# 教程
 
 是否曾想过 **如何导出 Excel** 文件，使其在没有安装 Excel 的浏览器中也能查看？你并不孤单。许多开发者在需要与非技术利益相关者共享电子表格时会遇到障碍，而 Excel 中常用的 “另存为 HTML” 选项在处理大型工作簿或冻结窗格时根本不够用。
@@ -233,8 +229,3 @@ new Workbook(@"C:\input.xlsx")
 动手试一试，敢于打破常规，然后回来微调选项。实验得越多，你就会越体会到 Aspose.Cells API 的强大灵活。
 
 祝编码愉快！ 🎉
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

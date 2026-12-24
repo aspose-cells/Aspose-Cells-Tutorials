@@ -36,10 +36,6 @@ title: Enregistrer le classeur au format CSV avec Aspose.Cells pour Java – gui
 url: /fr/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un classeur au format CSV avec Aspose.Cells pour Java – guide étape par étape
 
 Si vous devez **enregistrer un classeur au format CSV** rapidement et de manière fiable, ce tutoriel vous guide à travers le processus complet avec Aspose.Cells pour Java. Que vous construisiez un pipeline de données, génériez des rapports pour des systèmes en aval, ou ayez simplement besoin d’une représentation texte portable d’un fichier Excel, vous apprendrez comment **exporter Excel en CSV**, forcer chaque cellule à être traitée comme une chaîne, et même appliquer des transformations personnalisées telles que la mise en majuscules des valeurs.
@@ -231,8 +227,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment charger et enregistrer Excel au format CSV avec Aspose.Cells pour Java : guide complet](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Rogner et enregistrer des fichiers Excel au format CSV avec Aspose.Cells en Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Comment enregistrer un classeur Excel en Java avec Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

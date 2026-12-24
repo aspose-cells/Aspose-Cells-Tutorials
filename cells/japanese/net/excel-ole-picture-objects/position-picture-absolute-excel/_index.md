@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで画像の位置（絶対）を指定する
 
 ## 導入
@@ -95,11 +89,3 @@ Aspose.Cellsは商用製品ですが、無料トライアルで始めること�
 一時ライセンスの申請は、 [一時ライセンスページ](https://purchase.aspose.com/temporary-license/) Aspose により提供されます。
 ### さらに詳しい例やドキュメントはどこで見つかりますか?
 その [Aspose.Cells ドキュメント](https://reference.aspose.com/cells/net/) コード例やより詳細な機能を含む広範なリソースが含まれています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

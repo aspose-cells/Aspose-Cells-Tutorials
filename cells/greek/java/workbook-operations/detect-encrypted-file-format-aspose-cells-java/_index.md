@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εντοπίσετε τη μορφή αρχείου κρυπτογραφημένων αρχείων χρησιμοποιώντας το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -201,11 +194,3 @@ public class Main {
 - **Προσωρινή Άδεια:** [Λήψη προσωρινής άδειας](https://purchase.aspose.com/temporary-license/)
 
 Ακολουθώντας αυτόν τον οδηγό, είστε πλέον εξοπλισμένοι για να εφαρμόσετε την ανίχνευση μορφής αρχείου για κρυπτογραφημένα αρχεία χρησιμοποιώντας το Aspose.Cells σε Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

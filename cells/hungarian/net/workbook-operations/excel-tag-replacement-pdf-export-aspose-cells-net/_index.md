@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Munkafüzet-manipuláció elsajátítása az Aspose.Cells for .NET segítségével: Excel-címkék cseréje és PDF-exportálás
 
 ## Bevezetés
@@ -203,12 +196,3 @@ Az Aspose.Cells további megismeréséhez:
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/cells/9) 
 
 Kezdje el utazását még ma az Aspose.Cells for .NET segítségével, és oldja fel az Excel hatékony kezelési lehetőségeit alkalmazásaiban!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

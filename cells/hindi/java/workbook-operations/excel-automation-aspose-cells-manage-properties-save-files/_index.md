@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java के साथ Excel स्वचालन में महारत हासिल करना: गुण प्रबंधित करना और फ़ाइलें सहेजना
 
 ## परिचय
@@ -206,12 +199,3 @@ A5: विजिट करें [Aspose का दस्तावेज़ी�
 - **सहयता मंच**: [समुदाय में शामिल हों](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java के साथ अपनी यात्रा शुरू करें और Excel स्वचालन में नई संभावनाओं को अनलॉक करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

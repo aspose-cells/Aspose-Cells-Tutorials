@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai công thức phạm vi được đặt tên trong .NET bằng cách sử dụng Aspose.Cells
 
 ## Giới thiệu
@@ -174,12 +167,3 @@ Bây giờ bạn đã học cách triển khai các công thức phạm vi đư�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Nâng cao khả năng tự động hóa Excel của bạn bằng cách triển khai các công thức phạm vi được đặt tên với Aspose.Cells cho .NET ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Grafieken uit Excel-werkmappen filteren met Aspose.Cells .NET voor verbeterde gegevensverwerking
 
 ## Invoering
@@ -165,11 +158,3 @@ Bezoek regelmatig de [Aspose-documentatie](https://reference.aspose.com/cells/ne
 - **Documentatie:** Ontdek gidsen op [Aspose-documentatie](https://reference.aspose.com/cells/net/).
 - **Downloaden:** Download de nieuwste versie van Aspose.Cells van [Aspose-releases](https://releases.aspose.com/cells/net/).
 - **Aankoop & proefperiode:** Overweeg een aankoop of gratis proefperiode via [Aspose Aankoop](https://purchase.aspose.com/buy) En [Gratis proefperiode](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Belge Özelliklerinin Değerine Erişim
 
 ## giriiş
@@ -91,11 +85,3 @@ Evet, belge özellik koleksiyonunu kullanarak hem özel hem de gömülü özelli
 Belge özellikleri dize, sayı, tarih ve Boolean gibi çeşitli türlerde olabilir.
 ### Aspose.Cells için ücretsiz deneme sürümü var mı?
 Kesinlikle! Ücretsiz deneme seçeneğini şu adreste bulabilirsiniz: [bu bağlantı](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

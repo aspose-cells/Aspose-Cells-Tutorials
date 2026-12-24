@@ -35,10 +35,6 @@ title: Excel munkafüzet létrehozása Python dátum feltételes formázással
 url: /hu/python/formatting/create-excel-workbook-python-date-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása Pythonban dátum alapú feltételes formázással
 
 Ha szükséged van **create Excel workbook Python**-ra és automatikusan ki szeretnéd emelni az adott dátumnak megfelelő cellákat, ez a tutorial pontosan megmutatja, hogyan. Megtanulod, hogyan alkalmazz **conditional formatting based on date**-t, hogy a tegnapi dátumok rózsaszínre világítsanak, az Aspose.Cells könyvtár használatával.
@@ -245,7 +241,6 @@ A szkript futtatása egy Excel fájlt hoz létre, ahol a „Yesterday” cella a
 
 Most már tudod, hogyan kell **create Excel workbook Python** objektumokat létrehozni, **date‑based conditional formatting**-ot definiálni
 
-
 ## Mit érdemes legközelebb megtanulni?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében a saját projektjeidben.
@@ -253,8 +248,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Excel munkafüzet létrehozása Aspose.Cells használatával Java-ban: lépésről‑lépésre útmutató](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Excel munkafüzet létrehozása diagramokkal Aspose.Cells .NET használatával | lépésről‑lépésre útmutató](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Excel automatizálás: munkafüzet létrehozása és ListBox hozzáadása Aspose.Cells for .NET használatával](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

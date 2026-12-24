@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zugriff auf Excel-Zellen nach Zeilen- und Spaltenindex mit Aspose.Cells für .NET
 
 ## Einführung
@@ -150,11 +143,3 @@ A5: Es unterstützt eine Vielzahl von Formaten, darunter XLS, XLSX, CSV und mehr
 - **Kostenlose Testversion**: Starten Sie mit der Testversion von [Downloadbereich](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: Bewerben Sie sich dafür [Hier](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: Treten Sie der Community bei oder stellen Sie Fragen unter [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

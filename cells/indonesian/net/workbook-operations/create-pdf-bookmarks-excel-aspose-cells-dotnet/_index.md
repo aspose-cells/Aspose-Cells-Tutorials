@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PDF könyvjelzők létrehozása Excelben az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -215,11 +208,3 @@ Fontolja meg ezt egy lépéssel továbbvitelét más rendszerekkel való integr�
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Tekintse meg ezeket az anyagokat, hogy mélyebben megismerkedhessen az Aspose.Cells for .NET képességeivel, és fejlessze dokumentumkezelési megoldásait. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить цветной фон в файле ODS
 
 ## Введение
@@ -105,11 +99,3 @@ Aspose.Cells — это библиотека .NET, предназначенна�
 Конечно! Вы можете получить бесплатную пробную версию Aspose.Cells из [Пробная страница Aspose.Cells](https://releases.aspose.com/).
 ### Какие типы файлов можно создавать с помощью Aspose.Cells?
 Вы можете создавать различные форматы электронных таблиц, включая XLSX, XLS, ODS и многие другие.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

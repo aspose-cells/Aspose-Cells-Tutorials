@@ -30,10 +30,6 @@ title: Crea una nuova cartella di lavoro in Java – Guida passo passo
 url: /it/java/workbook-operations/create-new-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea Nuova Cartella di Lavoro in Java – Guida Completa di Programmazione
 
 Ti sei mai chiesto come **creare una nuova cartella di lavoro** in Java senza impazzire con i flussi di file a basso livello? Non sei solo. Che tu stia costruendo un motore di reporting o abbia bisogno di generare un file Excel specifico per un progetto, la capacità di creare programmaticamente una cartella di lavoro Excel è una competenza indispensabile.  
@@ -206,8 +202,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come Creare ed Esportare Excel in HTML Usando Aspose.Cells Java | Guida alle Operazioni su Cartelle di Lavoro](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Come Creare e Salvare una Cartella di Lavoro Excel come SVG usando Aspose.Cells per Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Crea e Salva Cartella di Lavoro Excel Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: 如何在 Java 中使用 Aspose.Cells 複製範圍
 url: /zh-hant/java/range-management/how-to-copy-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Cells 複製範圍
 
 如果您需要 **how to copy range**，Aspose.Cells 讓此任務變得簡單。無論是搬移一般的儲存格區塊或是完整功能的 pivot table，該函式庫都會在保留公式、樣式與 pivot cache 的同時處理複製操作。在本指南中，您將學會 **copy pivot table**、**duplicate pivot table**，以及甚至 **export pivot table** 到新活頁簿，且保留完整格式。
@@ -266,8 +262,3 @@ public class CopyRangeDemo {
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Optimize Pivot Table Loading in Java using Aspose.Cells – A Comprehensive Guide](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

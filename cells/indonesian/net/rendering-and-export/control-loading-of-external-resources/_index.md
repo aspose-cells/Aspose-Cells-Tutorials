@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengontrol Sumber Daya Eksternal di Excel ke PDF di Aspose.Cells
 
 ## Bevezetés
@@ -115,11 +109,3 @@ Ya! Anda bisa mendapatkan uji coba gratis dengan mengunjungi [Halaman uji coba g
 Untuk pertanyaan terkait dukungan, Anda dapat mengunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/cells/9).
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?  
 Ideiglenes jogosítványt lehet igényelni [itt](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

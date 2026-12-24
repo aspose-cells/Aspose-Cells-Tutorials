@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल वर्कशीट के लिए उन्नत सुरक्षा सेटिंग्स
 
 ## परिचय
@@ -166,11 +160,3 @@ Aspose.Cells एक शक्तिशाली लाइब्रेरी ह�
 
 ### क्या Aspose.Cells के लिए कोई सहायता मंच है?
 बिल्कुल! आप समुदाय का समर्थन और संसाधन यहाँ पा सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

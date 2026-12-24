@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αυτόματη προσαρμογή στηλών και γραμμών κατά τη φόρτωση HTML σε βιβλίο εργασίας
 
 ## Εισαγωγή
@@ -88,11 +82,3 @@ wb.Save(dataDir + "outputWith_AutoFitColsAndRows.xlsx");
 Ναι, το Aspose.Cells για .NET υποστηρίζει το .NET Framework 4.0 και νεότερες εκδόσεις.
 ### Μπορώ να φορτώσω άλλους τύπους περιεχομένου εκτός από HTML στο Excel χρησιμοποιώντας το Aspose.Cells;
 Ναι, το Aspose.Cells υποστηρίζει τη φόρτωση διαφόρων μορφών όπως CSV, JSON και XML στο Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

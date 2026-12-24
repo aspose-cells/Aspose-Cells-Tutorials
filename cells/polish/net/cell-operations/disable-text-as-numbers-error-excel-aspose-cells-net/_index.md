@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wyłącz sprawdzanie błędu „Tekst jako liczby” w programie Excel przy użyciu Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -175,12 +168,3 @@ A5: Odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) o pomoc
 - **Bezpłatna wersja próbna**:Wypróbuj to z [Bezpłatna licencja próbna](https://releases.aspose.com/cells/net/)
 
 Zacznij już dziś wdrażać Aspose.Cells dla .NET, aby usprawnić zadania automatyzacji w programie Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

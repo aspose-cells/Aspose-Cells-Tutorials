@@ -23,10 +23,6 @@ title: 从 JSON 创建 Excel 工作簿 – 完整的 Aspose.Cells 指南
 url: /zh/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从 JSON 创建 Excel 工作簿 – 完整 Aspose.Cells 指南
 
 是否曾经需要 **从一段 JSON 创建 Excel 工作簿**，却不知从何入手？你并不孤单。许多开发者在手握 JSON 数据并需要一份整洁的电子表格用于报表或数据交换时，都会遇到同样的难题。
@@ -251,8 +247,3 @@ workbook.Worksheets[0].Cells["A1"].SetStyle(style);
 如果有任何疑问或遇到问题，欢迎在下方留言。祝编码愉快，尽情将 JSON 变成精美的电子表格吧！
 
 ![Create Excel workbook with JSON data](/images/create-excel-workbook-json.png "Illustration of a JSON array being transformed into an Excel sheet")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

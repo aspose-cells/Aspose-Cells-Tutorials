@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod do XPS v .NET
 
 ## Zavedení
@@ -91,11 +85,3 @@ Ano, kód můžete upravit tak, aby procházel více soubory v adresáři a pro 
 Můžete zadat index požadovaného listu v `SheetRender` objekt, jak je znázorněno v našich krocích.
 ### Kde najdu více informací o Aspose.Cells?
 Můžete prozkoumat [dokumentace](https://reference.aspose.com/cells/net/) pro pokročilejší funkce a možnosti dostupné v knihovně.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

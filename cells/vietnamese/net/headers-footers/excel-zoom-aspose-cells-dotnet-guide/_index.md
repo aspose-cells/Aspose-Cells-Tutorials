@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ việc điều chỉnh thu phóng bảng tính Excel bằng Aspose.Cells cho .NET
 
 Bạn có muốn cải thiện bài thuyết trình tệp Excel của mình bằng cách điều chỉnh độ thu phóng của bảng tính không? Hướng dẫn này sẽ chỉ cho bạn cách dễ dàng sửa đổi hệ số thu phóng của bảng tính bằng thư viện Aspose.Cells mạnh mẽ trong môi trường .NET, giúp dữ liệu của bạn dễ truy cập hơn và hấp dẫn hơn về mặt hình ảnh.
@@ -159,11 +152,3 @@ A5: Mức thu phóng thường nằm trong khoảng từ 10% đến 400%. Hãy �
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

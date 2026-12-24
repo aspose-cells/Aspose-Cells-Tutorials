@@ -5,12 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dataanalys i Excel
 
 Dataanalys är hörnstenen i välgrundat beslutsfattande, och Excel erbjuder robusta verktyg för att omvandla rådata till meningsfulla insikter. Aspose.Cells för .NET erbjuder utvecklare en omfattande uppsättning API:er för att automatisera och förbättra arbetsflöden för dataanalys. Dessa handledningar lär dig hur du utnyttjar avancerade funktioner som pivottabeller, sofistikerad filtrering, anpassad sortering, scenariohantering och komplexa datagrupperingstekniker. Oavsett om du arbetar med finansiell rapportering, business intelligence eller vetenskaplig forskning, lär du dig hur du programmatiskt extraherar, manipulerar och visualiserar data med oöverträffad effektivitet och precision.    
@@ -145,13 +139,3 @@ En kodhandledning för Aspose.Cells Net
 
 ### [Styla pivottabeller med Aspose.Cells för .NET](./styling-pivot-tables-aspose-cells-dotnet)
 En kodhandledning för Aspose.Cells Net
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

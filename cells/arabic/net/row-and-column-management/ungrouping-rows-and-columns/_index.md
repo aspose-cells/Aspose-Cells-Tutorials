@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فك تجميع الصفوف والأعمدة في Excel باستخدام Aspose.Cells
 
 ## مقدمة
@@ -102,11 +96,3 @@ Aspose.Cells هي مكتبة قوية للعمل مع ملفات Excel في تط
 يمكنك العثور على الدعم من خلال زيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)حيث يمكنك طرح الأسئلة والعثور على الحلول.
 ### هل يمكنني استخدام Aspose.Cells بدون ترخيص؟
 نعم، يمكنك استخدام Aspose.Cells مجانًا مع بعض القيود، ويمكنك البدء بـ [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) للحصول على الوظائف الكاملة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

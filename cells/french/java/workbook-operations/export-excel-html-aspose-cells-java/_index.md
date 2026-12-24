@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exporter Excel au format HTML à l'aide d'Aspose.Cells Java
 ## Opérations du classeur
 
@@ -168,12 +161,3 @@ Pour plus d’informations, consultez ces ressources :
 - **Permis temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 
 Maintenant que vous disposez de toutes les informations, il est temps de mettre ces compétences en pratique et de voir comment Aspose.Cells peut transformer vos capacités de traitement de données !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

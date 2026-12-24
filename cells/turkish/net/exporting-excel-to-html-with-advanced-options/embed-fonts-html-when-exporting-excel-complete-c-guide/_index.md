@@ -25,10 +25,6 @@ title: Excel dışa aktarılırken HTML'ye fontları gömme – Tam C# rehberi
 url: /tr/net/exporting-excel-to-html-with-advanced-options/embed-fonts-html-when-exporting-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts html when exporting Excel – Tam C# rehberi
 
 Bir Excel çalışma kitabını web‑hazır bir sayfaya dönüştürürken **embed fonts html**'e ihtiyaç duydunuz mu? Yalnız değilsiniz—birçok geliştirici, oluşturulan HTML'in kendi makinesinde güzel göründüğünü ancak başka bir tarayıcıda tam tipografiyi kaybettiğini fark eder. İyi haber? Birkaç C# satırı ve Aspose.Cells ile **export excel html**'i, orijinal fontları dosyanın içinde taşıyan şekilde oluşturabilirsiniz.
@@ -192,8 +188,3 @@ Artık Aspose.Cells kullanarak **embed fonts html** gerçekleştirirken **export
 Sırada ne var? Birden fazla çalışma sayfasını tek bir HTML sayfasına dışa aktarmayı deneyin, farklı görüntü işleme seçenekleri (`HtmlSaveOptions.ImageFormat`) ile deney yapın veya bunu bir PDF dönüşümüyle birleştirerek hem web hem de baskı formatları sunun. Gökyüzü sınırdır ve artık temel tekniği elinizde bulunduruyorsunuz.
 
 Kodlamaktan keyif alın ve herhangi bir sorunla karşılaşırsanız yorum bırakmaktan çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la gestione delle cartelle di lavoro in Aspose.Cells per Java
 ## Introduzione
 Desideri gestire in modo efficiente le versioni e i formati delle cartelle di lavoro di Excel nelle tue applicazioni Java? Questa guida ti aiuterà a recuperare le informazioni sulla versione, configurare la conformità Open XML e aggiungere dati in modo semplice utilizzando la potente libreria Aspose.Cells. Che tu sia uno sviluppatore esperto o alle prime armi con Excel basato su Java, questo tutorial ti fornirà le competenze essenziali per una gestione efficace dei documenti.
@@ -172,12 +165,3 @@ A5: Visita la documentazione ufficiale su [Documentazione di Aspose](https://ref
 ## Risorse
 - **Documentazione**: Esplora guide complete e riferimenti API su [Documentazione di Aspose](https://reference.aspose.com/cells/java/).
 - **Scaricamento**: Accedi all'ultima versione di Aspose.Cells per Java da [Pagina dei download](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

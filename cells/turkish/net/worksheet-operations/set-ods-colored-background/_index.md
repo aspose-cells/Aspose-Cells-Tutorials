@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS Dosyasında Renkli Arka Plan Ayarla
 
 ## giriiş
@@ -105,11 +99,3 @@ Bunu şuradan indirebilirsiniz: [Aspose.Cells indirme sayfası](https://releases
 Kesinlikle! Aspose.Cells'in ücretsiz deneme sürümünü şuradan edinebilirsiniz: [Aspose.Cells deneme sayfası](https://releases.aspose.com/).
 ### Aspose.Cells ile hangi tür dosyalar oluşturabilirim?
 XLSX, XLS, ODS ve daha birçok format dahil olmak üzere çeşitli elektronik tablo formatları oluşturabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

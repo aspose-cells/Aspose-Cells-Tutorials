@@ -26,10 +26,6 @@ title: Jak uložit sešit v C# – Kompletní průvodce odstraňováním filtrů
 url: /cs/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-guide-to-clearing-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit sešit v C# – Kompletní průvodce odstraňováním filtrů a exportem Excelu
 
 Už jste se někdy zamýšleli **jak uložit sešit** poté, co jste odstranili ty otravných šipek filtrů? Nejste v tom sami. Mnoho vývojářů narazí na problém, když potřebují programově odstranit filtr, načíst Excel soubor v C# a pak změny uložit bez ztráty dat. Dobrá zpráva? Je to celkem jednoduché, jakmile znáte správné kroky.
@@ -226,8 +222,3 @@ Vyzkoušejte to, upravte cesty a experimentujte s dalšími tabulkami nebo listy
 Máte otázky nebo složitý Excel scénář? Zanechte komentář níže a pojďme to společně vyřešit. Šťastné kódování!  
 
 ![Diagram zobrazující načítání sešitu, vymazání filtrů a proces ukládání – jak uložit sešit](/images/save-workbook-flow.png "jak uložit sešit")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

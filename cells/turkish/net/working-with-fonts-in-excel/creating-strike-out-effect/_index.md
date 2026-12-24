@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Metinde Üstü Çizili Efekt Oluşturma
 
 ## giriiş
@@ -125,11 +119,3 @@ Aspose.Cells için bir lisansı web siteleri üzerinden satın alabilirsiniz [As
 Evet, burada bol miktarda örnek ve kod parçacığı bulabilirsiniz. [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells için desteği nereden alabilirim?
 Topluluk desteği ve yardımı alabilirsiniz [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

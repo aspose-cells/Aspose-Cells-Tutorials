@@ -63,10 +63,6 @@ title: जावा में एक्सेल वर्कबुक्स क
 url: /hi/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel कार्यपुस्तिकाओं के बीच Java में पिवट टेबल्स को कैसे कॉपी करें
 
 यदि आपको एक Excel फ़ाइल से दूसरी में **how to copy pivot** टेबल्स कॉपी करने की आवश्यकता है, तो यह गाइड आपको एक तैयार‑से‑चलाने वाला समाधान देता है। पहले दो वाक्यों के अंत तक आप ठीक-ठीक जान जाएंगे कि कौन से API कॉल्स पिवट परिभाषा को डेटा रेंज कॉपी करते समय संरक्षित रखते हैं।
@@ -259,8 +255,3 @@ for (int i = 0; i < srcWb.getWorksheets().getCount(); i++) {
 - [Aspose.Cells for Java का उपयोग करके Excel में पिवट टेबल्स बनाना: एक व्यापक गाइड](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Aspose.Cells Java का उपयोग करके Excel में कई कॉलम कॉपी करना: एक पूर्ण गाइड](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Aspose.Cells for Java का उपयोग करके Excel में शीट्स के बीच इमेज कॉपी करना: एक व्यापक गाइड](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

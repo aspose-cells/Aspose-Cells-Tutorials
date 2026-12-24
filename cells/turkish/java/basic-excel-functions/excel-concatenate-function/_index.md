@@ -87,12 +87,6 @@ url: /tr/java/basic-excel-functions/excel-concatenate-function/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Metin Dizelerini Aspose.Cells for Java ile Birleştirme
 
 Bu öğreticide, güçlü **Aspose.Cells for Java** kütüphanesini kullanarak **Excel'de metin dizelerini birleştirmeyi** öğreneceksiniz. Java'da bir Excel çalışma kitabı oluşturmayı, bir `CONCATENATE` formülü yazmayı, işlevi uygulamayı, formülleri yeniden hesaplamayı ve sonunda dosyayı kaydetmeyi adım adım göstereceğiz. Sonunda, Excel metnini manipüle etmesi gereken herhangi bir Java projesine ekleyebileceğiniz yeniden kullanılabilir bir kod parçacığına sahip olacaksınız.
@@ -213,11 +207,3 @@ worksheet.getCells().get("D1").putValue(concatenatedText);
 - [Aspose.Cells Java için Excel Formülleri ve Fonksiyonları Eğitimleri](/cells/java/formulas-functions/)
 - [Excel Formüllerini Java'da Hesapla: Aspose.Cells ile Optimize Edin](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Aspose.Cells ile Java'da Excel Çalışma Kitabı Oluşturma: Adım Adım Kılavuz](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

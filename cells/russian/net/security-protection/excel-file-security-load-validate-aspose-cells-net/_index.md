@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Безопасность файлов Excel: загрузка и проверка паролей с помощью Aspose.Cells для .NET
 ## Введение
 В сегодняшней среде, управляемой данными, защита конфиденциальной информации имеет решающее значение. Независимо от того, управляете ли вы финансовыми отчетами или конфиденциальными проектными документами, защита ваших файлов Excel от несанкционированного доступа имеет первостепенное значение. Это руководство проведет вас через загрузку зашифрованных рабочих книг Excel и проверку паролей с помощью Aspose.Cells для .NET для беспрепятственного повышения безопасности.
@@ -122,11 +115,3 @@ bool isCorrectPassword2 = workbook.Settings.WriteProtection.ValidatePassword("56
 - **Бесплатная пробная версия**: [Попробуйте Aspose.Cells бесплатно](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

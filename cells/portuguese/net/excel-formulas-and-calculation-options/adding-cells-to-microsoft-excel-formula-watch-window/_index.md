@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionando células à janela de observação de fórmulas do Microsoft Excel
 
 ## Introdução
@@ -156,12 +150,3 @@ Você pode encontrar documentação detalhada em Aspose.Cells [aqui](https://ref
 
 ### Como posso relatar problemas ou buscar suporte para o Aspose.Cells?  
 Você pode obter ajuda da comunidade Aspose em seu [Fórum de suporte](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة Excel باستخدام Aspose.Cells .NET: إتقان عمليات المصنف والعولمة
 
 ## مقدمة
@@ -186,12 +179,3 @@ ws.Cells.SetColumnWidth(0, 40);
 - يدعم: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 لا تتردد في استكشاف هذه الموارد وطلب الدعم عند الحاجة. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

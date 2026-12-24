@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te HTML için Görüntü Tercihlerini Ayarlama
 
 ## giriiş
@@ -159,11 +153,3 @@ Aspose.Cells, PNG, JPEG ve BMP dahil olmak üzere birden fazla resim biçimini d
 ### Aspose.Cells için desteği nasıl alabilirim?
 
 Destek için şu adresi ziyaret edebilirsiniz: [Aspose forumu](https://forum.aspose.com/c/cells/9) Topluluk ve destek ekiplerinin size yardımcı olabileceği yer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

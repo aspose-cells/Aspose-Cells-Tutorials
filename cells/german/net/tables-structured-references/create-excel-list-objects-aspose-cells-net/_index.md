@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie Excel-Listenobjekte mit Aspose.Cells .NET
 
 Die Erstellung dynamischer und interaktiver Excel-Arbeitsblätter ist für effektive Datenanalysen, Berichte und Automatisierungsaufgaben unerlässlich. Mit Aspose.Cells für .NET können Sie Listenobjekte wie Tabellen mit Summen und Filtern programmgesteuert und effizient zu Ihren Excel-Dateien hinzufügen. Diese Schritt-für-Schritt-Anleitung zeigt Ihnen, wie Sie mit Aspose.Cells Listenobjekte in Excel erstellen und bearbeiten.
@@ -167,12 +160,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie Excel-Listenobjekte mit Aspose.Cel
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/cells/net/)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis und Ihre Fähigkeiten mit Aspose.Cells weiter zu verbessern. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

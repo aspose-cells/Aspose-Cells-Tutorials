@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java ile Excel'de Özel Sayı Ayırıcılarında Ustalaşın
 ## giriiş
 Excel dosyalarında büyük veri kümeleriyle çalışırken, özellikle sayıları biçimlendirirken netliği korumak önemlidir. Varsayılan ayarlar genellikle ondalık ayırıcı olarak virgül ve binler için nokta kullanır, bu da farklı biçimlere alışkın uluslararası kullanıcıları şaşırtabilir. Java için Aspose.Cells kullanarak özel sayı ayırıcılarında ustalaşarak, Excel dosyalarınızı çeşitli bölgesel standartları sorunsuz bir şekilde karşılayacak şekilde uyarlayabilirsiniz.
@@ -125,12 +118,3 @@ Daha fazla bilgi için şu kaynakları inceleyebilirsiniz:
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Topluluk Desteği](https://forum.aspose.com/c/cells/9)
 Bu eğitim, Excel tabanlı uygulamalarınızı özel sayı biçimlendirmesiyle geliştirmenize olanak tanır ve verilerin her kitle için en açık ve en alakalı şekilde sunulmasını sağlar. Bugün denemeye başlayın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

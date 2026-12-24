@@ -35,10 +35,6 @@ title: Как создать книгу XLSB в Java — пошаговое ру
 url: /ru/java/workbook-operations/how-to-create-xlsb-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создать рабочую книгу XLSB в Java – пошаговое руководство
 
 Если вам нужно **создать рабочую книгу XLSB в Java**, этот учебник покажет точные шаги, как сделать это с помощью Aspose.Cells. Вы также узнаете, как **сохранить рабочую книгу как XLSB**, добавив пользовательские свойства листа, чтобы файл был готов к дальнейшей обработке или отчётности.
@@ -189,8 +185,3 @@ Workbook saved successfully at /path/to/your/directory/CustomProps.xlsb
 - [Как сохранять файлы xlsb с пользовательскими свойствами, используя Aspose.Cells для Java](/cells/english/java/workbook-operations/how-to-save-xlsb-files-with-custom-properties-using-aspose-c/)
 - [Создать новую рабочую книгу Aspose – добавить пользовательское свойство Excel и сохранить как XLSB](/cells/english/java/spreadsheet-automation/create-new-workbook-aspose-add-custom-property-excel-and-sav/)
 - [Создать рабочую книгу Excel в Java с использованием Aspose.Cells – Полное руководство](/cells/english/java/automation-batch-processing/automate-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

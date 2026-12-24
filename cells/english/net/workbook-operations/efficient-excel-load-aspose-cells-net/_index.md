@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Load Excel Files Efficiently Using Aspose.Cells in .NET
 
 Excel files can be massive, containing a wide array of data types and formatting options that slow down loading times. With **Aspose.Cells for .NET**, you can overcome this by selectively loading only the necessary parts of your file, such as specific sheets or cell data. This tutorial guides you through using LoadFilter options to optimize your Excel file handling in .NET applications.
@@ -158,11 +151,3 @@ Visit the [temporary license page](https://purchase.aspose.com/temporary-license
 - **Purchase License**: Explore purchasing options on the [Aspose Purchase page](https://purchase.aspose.com/buy).
 - **Free Trial**: Try out Aspose.Cells features using their free trial at [Aspose Releases](https://releases.aspose.com/cells/net/).
 - **Support**: For any questions, visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

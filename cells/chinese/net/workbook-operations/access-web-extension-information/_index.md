@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 访问 Excel Web 扩展信息
 
 ## 介绍
@@ -102,11 +96,3 @@ Aspose.Cells 是一个 .NET 库，它不需要 Microsoft Excel 就可以方便�
 您可以探索 [文档](https://reference.aspose.com/cells/net/) 以获取详细的指南和资源。
 ### Aspose.Cells 有免费试用版吗？
 是的！您可以免费试用 [这里](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

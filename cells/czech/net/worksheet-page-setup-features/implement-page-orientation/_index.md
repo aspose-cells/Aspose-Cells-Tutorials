@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementace orientace stránky v pracovním listu
 
 ## Zavedení
@@ -83,12 +77,3 @@ Aspose.Cells podporuje více verzí .NET, včetně .NET Framework, .NET Core a .
 Pro podporu můžete navštívit [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9) kde vám komunita a tým mohou pomoci.
 ### Kde najdu kompletní dokumentaci?
 Komplexní dokumentaci k Aspose.Cells naleznete zde. [zde](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

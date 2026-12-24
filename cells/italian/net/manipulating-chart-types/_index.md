@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipolazione dei tipi di grafico
 
 ## Introduzione
@@ -55,11 +49,3 @@ Impara ad applicare i colori del tema Microsoft nelle serie di grafici utilizzan
 Scopri come modificare i grafici a linee in Excel utilizzando Aspose.Cells per .NET con questa guida dettagliata e passo dopo passo.
 ### [Modifica grafico a torta](./modify-pie-chart/)
 Sfrutta la potenza di Aspose.Cells per .NET per modificare i tuoi grafici a torta di Excel senza sforzo. Segui questo tutorial per una guida passo passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

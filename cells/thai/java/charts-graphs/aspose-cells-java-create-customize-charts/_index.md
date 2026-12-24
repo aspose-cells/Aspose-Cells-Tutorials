@@ -14,12 +14,6 @@ url: /th/java/charts-graphs/aspose-cells-java-create-customize-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแผนภูมิคอลัมน์ด้วย Aspose.Cells Java
 
 ในแอปพลิเคชันที่ขับเคลื่อนด้วยข้อมูลในปัจจุบัน, **การสร้างแผนภูมิคอลัมน์** อย่างรวดเร็วและโดยโปรแกรมสามารถเปลี่ยนตัวเลขดิบให้เป็นข้อมูลเชิงภาพที่ชัดเจน ไม่ว่าคุณจะสร้างแดชบอร์ดรายงาน, เครื่องมือวิเคราะห์, หรือฟีเจอร์ส่งออกแบบง่าย, Aspose.Cells for Java มอบ API ที่ไหลลื่นเพื่อ **create chart java** โปรเจกต์โดยไม่ต้องจัดการกับ UI ของ Excel ในบทแนะนำนี้คุณจะได้เรียนรู้วิธีตั้งค่าห้องสมุด, **populate Excel cells**, เพิ่ม **chart sheet**, ปรับแต่ง **chart title**, และสุดท้าย **export workbook excel** ไปยังไฟล์
@@ -243,11 +237,3 @@ A: เติมเซลล์โดยใช้ `cells.importArray()` และ
 - [ทดลองใช้ฟรี](https://releases.aspose.com/cells/java/)  
 - [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)  
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

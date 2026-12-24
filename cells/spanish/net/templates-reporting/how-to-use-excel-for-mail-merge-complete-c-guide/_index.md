@@ -33,10 +33,6 @@ title: Cómo usar Excel para combinación de correspondencia – Guía completa 
 url: /es/net/templates-reporting/how-to-use-excel-for-mail-merge-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar Excel para combinación de correspondencia – Guía completa en C#
 
 ¿Alguna vez te has preguntado **cómo usar Excel para combinación de correspondencia** sin abrir Excel manualmente cada vez? No eres el único. En muchos paneles corporativos necesitamos volcar datos en una hoja de cálculo pre‑formateada y luego enviar el resultado a un cliente o a un sistema de informes. ¿La buena noticia? Con unas pocas líneas de C# puedes convertir un libro vacío en una plantilla de combinación de correspondencia totalmente funcional y dejar que el motor haga el trabajo pesado.
@@ -261,8 +257,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo acceder a una celda de Excel por nombre usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [Cómo agregar bordes a celdas de Excel usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
 - [Cómo agregar saltos de página en Excel usando Aspose.Cells para .NET - Guía completa](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

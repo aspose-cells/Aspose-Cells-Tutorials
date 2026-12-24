@@ -25,10 +25,6 @@ title: Creare una cartella di lavoro Excel in C# – Guida passo passo con forma
 url: /it/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea un workbook Excel C# – Tutorial di programmazione completo
 
 Hai mai avuto bisogno di **create excel workbook c#** al volo ma non sapevi da dove cominciare? Non sei l'unico—molti sviluppatori si trovano di fronte a questo ostacolo quando automatizzano per la prima volta i report. In questa guida ti mostreremo esattamente come **create excel workbook c#** con Aspose.Cells, applicare la formattazione condizionale, importare un datatable in Excel e infine salvare il workbook come xlsx.  
@@ -219,8 +215,3 @@ Sentiti libero di sperimentare con regole condizionali diverse, colori, o anche 
 ---
 
 *Pronto a provarlo da solo? Prendi il codice, eseguilo e apri il file generato `SmartMarkersConditional.xlsx`. Se incontri problemi, lascia un commento qui sotto—buon coding!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

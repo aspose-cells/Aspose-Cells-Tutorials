@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bloquear células no Excel usando Aspose.Cells para Java
 Libere o potencial do gerenciamento seguro de dados aprendendo a bloquear células em uma pasta de trabalho do Excel usando o Aspose.Cells para Java. Este guia abrangente aborda tudo, desde a configuração do seu ambiente até a implementação da proteção de células.
 
@@ -161,12 +154,3 @@ A5: Utilize recursos de streaming e processe dados em blocos para gerenciar o us
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Dê o próximo passo em sua jornada de gerenciamento de dados com o Aspose.Cells para Java e comece a implementar esses recursos poderosos hoje mesmo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

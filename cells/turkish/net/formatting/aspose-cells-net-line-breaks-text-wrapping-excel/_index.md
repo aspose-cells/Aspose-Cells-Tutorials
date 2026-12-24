@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells'i Kullanarak Excel'de Satır Sonlarını ve Metin Kaydırma'yı Uygulama
 
 ## giriiş
@@ -163,11 +156,3 @@ Daha fazla keşif için Aspose.Cells'te bulunan farklı stilleri ve formatları 
 - **Lisans Satın Al:** Lisanslama seçeneklerini keşfedin [satın alma sayfası](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans:** Taahhüt olmaksızın özellikleri deneyin [Aspose'nin geçici lisans bölümü](https://purchase.aspose.com/temporary-license/).
 - **Destek:** Aspose.Cells ile ilgili destek ve tartışmalar için topluluk forumuna katılın [forum sayfası](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

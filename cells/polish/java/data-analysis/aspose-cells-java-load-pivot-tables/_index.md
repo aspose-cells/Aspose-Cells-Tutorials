@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: Efektywne ładowanie i dostęp do tabel przestawnych w programie Excel
 
 ## Wstęp
@@ -199,11 +192,3 @@ A1: W przypadku dużych plików należy rozważyć optymalizację wykorzystania 
 
 **P2: Czy mogę używać Aspose.Cells for Java z usługami w chmurze?**
 A2: Tak, Aspose.Cells można zintegrować z aplikacjami hostowanymi na różnych platformach chmurowych.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

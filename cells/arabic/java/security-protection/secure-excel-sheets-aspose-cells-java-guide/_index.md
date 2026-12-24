@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تأمين جداول بيانات Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -173,12 +166,3 @@ excel.save(outDir + "/AdvancedProtection_out.xls");
 للحصول على دعم إضافي، انضم إلى [منتدى مجتمع Aspose](https://forum.aspose.com/c/cells/9) للتواصل مع المستخدمين والخبراء الآخرين.
 
 ابدأ رحلتك لتأمين مصنفات Excel الخاصة بك اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

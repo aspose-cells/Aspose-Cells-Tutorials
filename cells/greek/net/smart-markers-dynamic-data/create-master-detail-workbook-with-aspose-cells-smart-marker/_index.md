@@ -29,10 +29,6 @@ title: Δημιουργία βιβλίου εργασίας Master‑Detail με
 url: /el/net/smart-markers-dynamic-data/create-master-detail-workbook-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Βιβλίου Εργασίας Master‑Detail με το Aspose.Cells Smart Marker
 
 Έχετε ποτέ χρειαστεί να **δημιουργήσετε βιβλίο εργασίας master‑detail** αλλά νιώσατε κολλημένοι στο σημείο όπου πρέπει να αντιγράψετε φύλλα για κάθε γραμμή δεδομένων; Δεν είστε οι μόνοι. Σε πολλές περιπτώσεις αναφοράς καταλήγετε να γράφετε επαναλαμβανόμενο VBA ή χειροκίνητο copy‑paste, κάτι που είναι επιρρεπές σε σφάλματα και χρονοβόρο.  
@@ -264,7 +260,6 @@ namespace MasterDetailDemo
 
 ## Wrapping Up
 
-
 ## What Should You Learn Next?
 
 Τα παρακάτω tutorials καλύπτουν στενά σχετικούς θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
@@ -272,8 +267,3 @@ namespace MasterDetailDemo
 - [Δημιουργία Βιβλίου Εργασίας Excel χρησιμοποιώντας το Aspose.Cells σε Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Κύρια Διαχείριση Αρχείου Excel με το Aspose.Cells για Java | Οδηγός Λειτουργιών Βιβλίου Εργασίας](/cells/english/java/workbook-operations/master-excel-manipulation-aspose-cells-java/)
 - [Αυτοματοποίηση Excel με το Aspose.Cells Java: Δημιουργία Κύριου Βιβλίου Εργασίας και Ορατότητα Στηλών/Γραμμών](/cells/english/java/workbook-operations/excel-automation-aspose-cells-java-workbook-visibility/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

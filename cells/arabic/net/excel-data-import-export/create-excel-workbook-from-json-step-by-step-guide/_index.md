@@ -23,10 +23,6 @@ title: إنشاء دفتر عمل إكسل من JSON – دليل خطوة بخ�
 url: /ar/net/excel-data-import-export/create-excel-workbook-from-json-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel من JSON – دليل C# كامل
 
 هل احتجت يومًا إلى **إنشاء مصنف Excel** من حمولة JSON لكنك لم تكن متأكدًا من أين تبدأ؟ أنت لست وحدك؛ العديد من المطورين يواجهون هذه المشكلة عندما يحاولون تحويل بيانات API إلى جدول بيانات مرتب. الأخبار السارة؟ باستخدام بضع أسطر من C# و Aspose.Cells يمكنك **export json to xlsx**، **generate excel from json**، و **populate excel from json** دون الحاجة إلى محولات من طرف ثالث.
@@ -238,8 +234,3 @@ chart.Title.Text = "Scores by Name";
 ما الخطوات التالية؟ جرّب استبدال JSON الثابت بنداء API، أضف تنسيقًا شرطيًا بناءً على النتائج، أو أنشئ أوراقًا متعددة لمجالات بيانات مختلفة. النمط نفسه يعمل مع CSV، XML، أو حتى نتائج قاعدة البيانات—فقط غير سلسلة المصدر واضبط رمز SmartMarker.
 
 برمجة سعيدة، ولتظل جداولك دائمًا مرتبة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

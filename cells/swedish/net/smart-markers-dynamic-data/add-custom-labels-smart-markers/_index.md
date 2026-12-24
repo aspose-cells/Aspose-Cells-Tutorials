@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till anpassade etiketter med smarta markörer i Aspose.Cells
 
 ## Introduktion
@@ -91,11 +85,3 @@ Du kan installera Aspose.Cells för .NET med hjälp av pakethanteraren NuGet i V
 Ja, Aspose.Cells för .NET erbjuder en [gratis provperiod](https://releases.aspose.com/) som låter dig utvärdera bibliotekets funktioner och funktionalitet innan du gör ett köp.
 ### Var kan jag hitta mer information och support för Aspose.Cells för .NET?
 Du kan hitta [dokumentation](https://reference.aspose.com/cells/net/) och [forumsupport](https://forum.aspose.com/c/cells/9) för Aspose.Cells för .NET på Asposes webbplats. Dessutom kan du köpa [en licens](https://purchase.aspose.com/buy) eller [begära en tillfällig licens](https://purchase.aspose.com/temporary-license/) om du behöver använda biblioteket i ett kommersiellt projekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

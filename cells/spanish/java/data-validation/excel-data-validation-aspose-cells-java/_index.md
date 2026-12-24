@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo crear una lista de validación de datos de Excel con Aspose.Cells para Java
 
 ## Introducción
@@ -203,11 +196,3 @@ Esta guía le ha enseñado a crear una lista de validación de datos en una hoja
 - **Compra:** Obtener una licencia a través de [Portal de compras de Aspose](https://purchase.aspose.com/buy).
 - **Prueba gratuita:** Pruebe las funciones con una prueba gratuita en el sitio de Aspose.
 - **Licencia temporal:** Solicitar una licencia temporal para evaluación extendida en el [Página de licencia](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

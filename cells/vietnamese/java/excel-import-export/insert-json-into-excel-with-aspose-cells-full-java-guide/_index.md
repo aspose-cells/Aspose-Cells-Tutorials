@@ -35,10 +35,6 @@ title: Chèn JSON vào Excel bằng Aspose Cells – Hướng dẫn Java đầy 
 url: /vi/java/excel-import-export/insert-json-into-excel-with-aspose-cells-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chèn JSON vào Excel – Hướng dẫn Java đầy đủ với Aspose.Cells
 
 Bạn đã bao giờ tự hỏi làm thế nào để **chèn JSON vào Excel** mà không cần viết trình phân tích CSV hay sao chép ô thủ công? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi họ cần lấy một payload JSON—ví dụ một danh sách người dùng—và đổ thẳng vào một bảng tính được định dạng đẹp mắt. Tin tốt? Với Aspose.Cells cho Java và một tính năng thông minh gọi là *smart markers*, toàn bộ quá trình chỉ mất vài dòng mã.
@@ -213,8 +209,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Nhập Dữ liệu JSON vào Excel bằng Aspose.Cells Java: Hướng dẫn Toàn diện](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Nhập JSON vào Excel hiệu quả bằng Aspose.Cells cho Java: Hướng dẫn Toàn diện](/cells/english/java/import-export/import-json-to-excel-aspose-cells-java/)
 - [Cách chèn hàng vào Workbook Excel bằng Aspose.Cells cho Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C#로 Excel에 유니코드 쓰는 방법 – 완전 단계별 가이드
 url: /ko/net/xps-and-pdf-operations/how-to-write-unicode-in-excel-with-c-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#으로 Excel에 유니코드 쓰는 방법 – 완전 단계별 가이드
 
 Excel 워크시트에 유니코드를 어떻게 쓰는지 고민해 본 적 있나요? 머리카락을 뽑을 필요는 없습니다. 당신만 그런 것이 아닙니다. 개발자들은 스프레드시트에 이모지, 특수 기호, 혹은 언어별 문자를 자주 넣어야 하는데, 일반적인 `Cell.Value = "😀"` 트릭은 인코딩 불일치 때문에 종종 실패합니다.  
@@ -202,8 +198,3 @@ worksheet.Cells["A1"].SetStyle(style);
 다른 유니코드 기호, 폰트 처리, 배치 변환 등에 대한 질문이 있나요? 아래에 댓글을 남겨 주세요. 즐거운 코딩 되세요! 
 
 ![how to write unicode in Excel using C#](/images/unicode-excel-csharp.png "Screenshot of Excel with Unicode emoji in cell A1")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

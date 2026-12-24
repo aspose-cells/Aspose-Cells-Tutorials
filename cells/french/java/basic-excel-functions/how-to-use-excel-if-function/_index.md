@@ -77,12 +77,6 @@ url: /fr/java/basic-excel-functions/how-to-use-excel-if-function/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Calculer les notes Excel avec la fonction IF dans Aspose.Cells pour Java
 
 ## Introduction
@@ -200,11 +194,3 @@ R : Oui. La bibliothèque offre un calcul de formules haute performance, prend
 - [Maîtriser les fonctions d’add‑in Excel avec Aspose.Cells pour Java](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
 - [Calculer les formules Excel Java : optimiser avec Aspose.Cells](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Maîtriser la présentation des données dans Excel : formatage des nombres et des dates personnalisées avec Aspose.Cells pour Java](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

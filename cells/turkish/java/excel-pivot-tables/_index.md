@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Pivot Tabloları
 
 Excel Pivot Tabloları, veri analizi ve raporlama için güçlü araçlardır. Java için Aspose.Cells ile bunların tüm potansiyelini açığa çıkarabilir ve bir Pivot Tablo uzmanı olabilirsiniz. Bu eğitimde, sizi temel kavramlar ve işlemler konusunda yönlendireceğiz.
@@ -94,11 +88,3 @@ Aspose.Cells for Java kullanarak bir pivot tabloyu yeni bir çalışma kitabına
 Aspose.Cells for Java kullanarak bir pivot tabloyu kopyalamayı adım adım öğrenin.
 ### [Aspose.Cells Java ile Pivot Tabloları Kopyalama](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
 Aspose.Cells for Java kullanarak pivot tabloları nasıl kopyalayacağınızı adım adım öğrenin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

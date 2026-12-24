@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells के साथ जावा में एनकैप्सुलेटेड डेटा ऑब्जेक्ट्स को लागू करना
 
 ## परिचय
@@ -219,11 +212,3 @@ Aspose.Cells और एनकैप्सुलेटेड डेटा ऑब�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 अधिक जानकारी और सहायता के लिए कृपया इन संसाधनों का अवलोकन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

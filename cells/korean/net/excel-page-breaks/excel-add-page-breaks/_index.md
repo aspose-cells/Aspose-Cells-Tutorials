@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 페이지 나누기 추가
 
 ## 소개
@@ -127,11 +121,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 장기 프로젝트의 경�
 ### Aspose 지원을 위한 커뮤니티가 있나요?
 
 물론입니다! Aspose 커뮤니티 포럼에서 지원과 토론을 이용하실 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

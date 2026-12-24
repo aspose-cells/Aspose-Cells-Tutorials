@@ -51,10 +51,6 @@ title: C#でExcelの列の背景を設定する – 完全ガイド
 url: /ja/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で Excel の列の背景色を設定する – 完全ガイド
 
 C# から Excel ワークシートの **列の背景色を設定** したいけど、どこから始めればいいかわからないことはありませんか？同じ壁にぶつかる開発者は多いです。良いニュースは、数行のコードで **特定の列にスタイルを適用** し、**Excel 列の背景色** を変更し、さらに **DataTable を Excel にインポート** できることです。
@@ -273,8 +269,3 @@ C# で Excel の **列の背景色を設定** する方法を示しました。�
 - [Aspose.Cells .NET を使用したピクセル単位での Excel 列幅設定方法 | 開発者向けガイド](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
 - [Aspose.Cells for .NET で Excel の列幅を設定する完全ガイド](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用したピクセル単位での Excel 列幅設定 | ステップバイステップガイド](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

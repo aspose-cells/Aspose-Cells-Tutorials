@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在 Excel 中添加分页符
 
 在现代数据驱动的世界中，高效管理大型电子表格至关重要。报告和文档通常非常复杂，因此分页符对于增强可读性和组织性至关重要。本指南将向您展示如何使用 Aspose.Cells for .NET 在 Excel 工作簿中插入水平和垂直分页符，从而简化工作流程并改善数据呈现。
@@ -177,11 +170,3 @@ workbook.Save(outputFilePath);
 - [免费试用](https://releases.aspose.com/cells/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

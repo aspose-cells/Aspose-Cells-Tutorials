@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie tworzenia wykresów w .NET z Aspose.Cells: kompleksowy przewodnik
 
 ## Wstęp
@@ -210,11 +203,3 @@ Następne kroki obejmują eksplorację bardziej zaawansowanych funkcji, takich j
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Dzięki temu kompleksowemu przewodnikowi możesz udoskonalić swoje aplikacje oparte na Excelu dzięki potężnym możliwościom tworzenia wykresów przy użyciu Aspose.Cells. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

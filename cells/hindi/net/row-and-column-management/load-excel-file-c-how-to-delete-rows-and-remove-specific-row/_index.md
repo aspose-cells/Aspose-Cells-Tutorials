@@ -25,10 +25,6 @@ title: Excel फ़ाइल लोड करें C# – पंक्तिय
 url: /hi/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel फ़ाइल C# लोड करना – पंक्तियों को हटाना और विशिष्ट पंक्तियों को हटाना
 
 क्या आपको कभी **load Excel file C#** करने की ज़रूरत पड़ी है और फिर उन पंक्तियों को हटाना पड़ा है जिनकी आपको ज़रूरत नहीं है? शायद आप डेटा डंप को साफ़ कर रहे हैं, या आपके पास एक टेम्पलेट है जहाँ कुछ पंक्तियों को क्लाइंट को वर्कबुक भेजने से पहले हटाना आवश्यक है। किसी भी तरह, समस्या वही है: आपके पास डिस्क पर एक `.xlsx` फ़ाइल है, आप इसे .NET में खोलना चाहते हैं, और आपको **पंक्तियों को हटाना** है बिना किसी छिपी हुई टेबल या लिस्ट ऑब्जेक्ट को बिगाड़े।
@@ -198,8 +194,3 @@ namespace ExcelRowDeletionDemo
 इसे वास्तविक डेटा सेट पर आज़माएँ—शायद एक बिक्री रिपोर्ट को साफ़ करें या टेम्प्लेट से परीक्षण पंक्तियों को हटाएँ। एक बार जब आप सहज हो जाएँ, तो शर्तीय हटाने और टेबल‑सजग ऑपरेशन्स के साथ प्रयोग करें। API इतना मजबूत है कि यह सरल स्क्रिप्ट्स और एंटरप्राइज़‑ग्रेड बैच प्रोसेसर दोनों के लिए उपयुक्त है।
 
 कोडिंग का आनंद लें, और यदि आपको कोई समस्या आती है तो टिप्पणी छोड़ने में संकोच न करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

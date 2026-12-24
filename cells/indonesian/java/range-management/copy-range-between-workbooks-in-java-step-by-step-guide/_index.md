@@ -37,10 +37,6 @@ title: Menyalin rentang antar buku kerja di Java – panduan langkah demi langka
 url: /id/java/range-management/copy-range-between-workbooks-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyalin rentang antar workbook di Java – panduan langkah demi langkah
 
 Jika Anda perlu **menyalin rentang antar workbook** di Java, Aspose.Cells menyediakan API yang bersih yang menangani objek kompleks seperti tabel pivot dan gambar. Tutorial ini menunjukkan cara **menyalin workbook tabel pivot**, **mengekspor gambar ke PowerPoint**, dan **menghapus AutoFilter dari tabel Excel** sambil menjaga kode tetap mudah dibaca dan dipelihara.
@@ -224,8 +220,3 @@ Tutorial berikut mencakup topik terkait yang erat yang membangun pada teknik yan
 - [Menyalin Gambar Antara Lembar di Excel Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Menyalin Pengaturan Penataan Halaman Antara Lembar Kerja di Excel Menggunakan Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
 - [Menyalin Lembar Kerja Excel Antara Workbook](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

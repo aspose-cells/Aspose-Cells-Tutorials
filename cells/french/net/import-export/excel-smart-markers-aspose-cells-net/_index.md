@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implémentation de marqueurs intelligents Excel avec Aspose.Cells pour .NET
 
 Découvrez comment initialiser facilement un nouveau classeur Excel et traiter les marqueurs intelligents avec Aspose.Cells pour .NET. Ce tutoriel vous guidera dans la configuration, la saisie des données et l'enregistrement des fichiers Excel traités.
@@ -182,11 +175,3 @@ Prêt à automatiser vos tâches Excel ? Implémentez Aspose.Cells dans vos pro
 - [Téléchargement d'essai gratuit](https://releases.aspose.com/cells/net/)
 - [Informations sur les licences temporaires](https://purchase.aspose.com/temporary-license/)
 - [Forum de soutien communautaire](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

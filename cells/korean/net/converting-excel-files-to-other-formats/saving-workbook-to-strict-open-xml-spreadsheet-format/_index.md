@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 통합 문서를 엄격한 Open XML 스프레드시트 형식으로 저장
 
 ## 소개
@@ -94,11 +88,3 @@ Strict Open XML 스프레드시트 형식은 Open XML 표준을 엄격히 준수
 질문이 있거나 도움이 필요하면 지원 포럼을 방문하세요. [여기](https://forum.aspose.com/c/cells/9).
 ### 통합 문서를 다른 형식으로 저장할 수 있나요?
 물론입니다! Aspose.Cells를 사용하면 필요에 따라 PDF, CSV 등 다양한 형식으로 통합 문서를 저장할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

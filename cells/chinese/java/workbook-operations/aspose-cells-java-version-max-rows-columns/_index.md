@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java：检查版本和Excel限制
 
 ## 介绍
@@ -185,12 +178,3 @@ XLS 文件最多支持 65,536 行和 256 列，而 XLSX 支持的行数更多。
 ## 资源
 - **文档**： [Aspose Cells for Java 参考](https://reference.aspose.com/cells/java/)
 - **下载**： [Aspose Cells 发布](https://releases.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

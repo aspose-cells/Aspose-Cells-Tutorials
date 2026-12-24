@@ -32,10 +32,6 @@ title: Tải tệp JSON bằng Java – Hướng dẫn toàn diện chuyển JSO
 url: /vi/java/excel-import-export/load-json-file-java-full-guide-to-convert-json-to-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải tệp JSON trong Java – Hướng dẫn đầy đủ chuyển JSON sang Excel
 
 Bạn đã bao giờ cần **load JSON file Java** và muốn xem dữ liệu đó ngay trong một bảng tính? Trong nhiều dự án—bảng điều khiển báo cáo, công cụ di chuyển dữ liệu, hoặc các script quản trị đơn giản—bạn sẽ mong muốn có một cách nhấp chuột để biến JSON thành một tệp Excel gọn gàng.  
@@ -227,17 +223,10 @@ Chúng ta đã đi qua toàn bộ quy trình **load JSON file Java**, **write JS
 
 Hãy thử với bộ dữ liệu của riêng bạn, tinh chỉnh các mẫu Smart Marker, và xem bạn có thể biến JSON thô thành các bảng tính chuyên nghiệp nhanh như thế nào. Nếu gặp khó khăn, hãy để lại bình luận bên dưới—chúc bạn lập trình vui vẻ!
 
-
 ## What Should You Learn Next?
-
 
 Các tutorial sau đây đề cập đến các chủ đề liên quan chặt chẽ, xây dựng trên các kỹ thuật đã trình bày trong hướng dẫn này. Mỗi tài nguyên bao gồm các ví dụ mã hoàn chỉnh với giải thích từng bước để giúp bạn làm chủ các tính năng API bổ sung và khám phá các cách triển khai thay thế trong dự án của mình.
 
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Import Json Data Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Import Json Data Excel Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

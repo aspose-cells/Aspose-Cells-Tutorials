@@ -34,10 +34,6 @@ title: how to delete rows in Excel with C# – protect table header
 url: /net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # how to delete rows in Excel with C# – protect table header
 
 If you need to know **how to delete rows** in an Excel worksheet using C#, this guide shows you a safe approach that protects the table header. You’ll also see how to **read excel file c#** without pulling the header into your data set, effectively **skip header rows** when processing the sheet.
@@ -234,17 +230,10 @@ class ExcelRowDeletion
         Console.WriteLine("Remaining rows after deletion:");
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Protect Rows in Excel Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

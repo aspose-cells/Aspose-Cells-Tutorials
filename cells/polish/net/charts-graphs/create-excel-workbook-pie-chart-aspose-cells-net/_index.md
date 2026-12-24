@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Utwórz skoroszyt programu Excel z wykresem kołowym przy użyciu Aspose.Cells .NET
 
 ## Wstęp
@@ -234,11 +227,3 @@ Tworzenie skoroszytów programu Excel z wykresami kołowymi przy użyciu Aspose.
 - „Aspose.Cells dla .NET”
 - „Utwórz skoroszyt programu Excel”
 - „Wykres kołowy programu Excel”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

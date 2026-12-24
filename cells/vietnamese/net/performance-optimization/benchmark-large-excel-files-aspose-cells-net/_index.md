@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Đánh giá chuẩn tải tệp Excel lớn bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -192,12 +185,3 @@ Khám phá các tính năng bổ sung của Aspose.Cells để nâng cao hơn n�
 - **Diễn đàn hỗ trợ:** [Truy cập Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bây giờ bạn đã có đủ kiến thức để đánh giá chuẩn các tệp Excel lớn bằng Aspose.Cells cho .NET, hãy dùng thử và xem nó có thể hợp lý hóa các tác vụ xử lý dữ liệu của bạn như thế nào!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 中的智能标记评估 IsBlank
 
 ## 介绍
@@ -118,11 +112,3 @@ workbook.Save(outputDir + @"outputSampleIsBlank.xlsx");
 虽然有免费试用，但继续使用需要购买许可证。更多详情请见 [这里](https://purchase。aspose.com/buy).
 ### 我可以在哪里获得 Aspose.Cells 的支持？
 您可以在 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 社区和技术支持都很活跃。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

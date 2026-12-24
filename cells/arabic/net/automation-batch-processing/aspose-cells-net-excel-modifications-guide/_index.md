@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة تعديلات Excel باستخدام Aspose.Cells في .NET
 ## مقدمة
 هل ترغب في تبسيط سير عملك من خلال أتمتة تعديلات Excel باستخدام .NET؟ سواء كنت مطورًا تعمل على مشاريع دمج بيانات أو شخصًا يُحدّث جداول البيانات باستمرار، فإن إتقان التعامل البرمجي مع ملفات Excel يُحسّن الإنتاجية بشكل كبير. سيوضح هذا الدليل الشامل كيفية تحميل ملف Excel موجود، وإدراج أعمدة، وحفظ المصنف المُحدّث - كل ذلك باستخدام Aspose.Cells لـ .NET.
@@ -140,11 +133,3 @@ workbook.Save(outputFile);
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [يدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

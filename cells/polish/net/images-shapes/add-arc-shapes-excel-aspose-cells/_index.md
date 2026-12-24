@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak dodać kształty łuków w programie Excel za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -193,12 +186,3 @@ W celu dalszego zgłębiania tej funkcjonalności, należy rozważyć integracj�
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Przenieś automatyzację programu Excel na wyższy poziom, eksperymentując z tymi zaawansowanymi funkcjami w `Aspose.Cells for .NET`!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,10 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel megjegyzések és jegyzetek
 
 ## Bevezetés
@@ -46,13 +42,6 @@ Tanulja meg, hogyan adhat megjegyzést egy Excel cellához az Aspose.Cells C# k�
 ### [Megjegyzés hozzáadása Excelhez C#-val – Teljes lépésről‑lépésre útmutató](./add-comment-to-excel-with-c-complete-step-by-step-guide/)
 Tanulja meg, hogyan adjon megjegyzést Excel fájlokhoz C#-ban az Aspose.Cells for .NET segítségével, részletes útmutatóval.
 
-
-
-
-
-
-
-
 ### [Excel munkafüzet létrehozása C# – Megjegyzés hozzáadása és mentés XLSX formátumban](./create-excel-workbook-c-add-comment-save-as-xlsx/)
 Tanuld meg, hogyan hozhatsz létre Excel munkafüzetet C#-ban, adj hozzá megjegyzést, és mentsd el XLSX formátumban az Aspose.Cells for .NET segítségével.
 
@@ -73,10 +62,3 @@ Fedezze fel, hogyan szúrhat be Excel megjegyzéseket C#-ban a SmartMarker segí
 Tanuld meg, hogyan szúrj be megjegyzést Excelben az Aspose.Cells for .NET segítségével, lépésről lépésre útmutató.
 ### [Excel megjegyzés beszúrása Aspose.Cells Smart Marker használatával](./how-to-insert-excel-comment-using-aspose-cells-smart-markers/)
 Fedezze fel, hogyan szúrhat be Excel megjegyzést az Aspose.Cells Smart Marker segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

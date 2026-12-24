@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Excel Çalışma Kitabının VBA Projesini Parola ile Koruyun
 
 ## giriiş
@@ -76,12 +70,3 @@ Evet, birden fazla çalışma kitabı arasında geçiş yapabilir ve her birine 
 Evet, VBA projesinin korumasını şu şekilde kaldırabilirsiniz: `Unprotect` Doğru şifreyi girerek yöntemi kullanabilirsiniz.
 ### Şifre koruması tüm Excel sürümlerinde çalışıyor mu?
 Evet, Excel dosyası uygun bir formatta (.xlsm) olduğu sürece parola koruması farklı Excel sürümlerinde çalışmalıdır.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

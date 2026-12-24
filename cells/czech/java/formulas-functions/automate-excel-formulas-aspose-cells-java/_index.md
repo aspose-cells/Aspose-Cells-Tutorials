@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizujte vzorce v Excelu pomocí šíření vzorců v Aspose.Cells pro Javu
 
 ## Zavedení
@@ -208,11 +201,3 @@ Neváhejte experimentovat a prozkoumat rozsáhlé možnosti, které Aspose.Cells
 ## Sekce Často kladených otázek
 1. **Co je to propagační vzorec v Excelu?**
    Propagační vzorec se automaticky aktualizuje s přidáváním nových datových řádků, což zajišťuje nepřetržitou přesnost bez nutnosti ručního zásahu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

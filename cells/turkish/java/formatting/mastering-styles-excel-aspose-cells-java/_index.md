@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java ile Excel Dosyalarındaki Stilleri Yönetme
 ## giriiş
 Java kullanarak Excel dosyalarınızın görsel çekiciliğini artırmak mı istiyorsunuz? İster geliştirici ister yönetici olun, programatik olarak stiller oluşturmak ve özelleştirmek oyunun kurallarını değiştirebilir. Bu eğitim, Excel dosyalarıyla çalışmayı basitleştiren güçlü bir kitaplık olan Aspose.Cells for Java'daki CellsFactory sınıfını kullanarak bir stil nesnesi oluşturmanız konusunda size rehberlik edecektir.
@@ -133,11 +126,3 @@ Sonraki adımlar arasında Aspose.Cells'in diğer özelliklerini keşfetmek veya
 - [Ücretsiz Deneme](https://releases.aspose.com/cells/java/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में उप-योग बनाएँ
 
 ## परिचय
@@ -90,11 +84,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 तुम कर सकते हो [निःशुल्क परीक्षण का प्रयास करें](https://releases.aspose.com/) खरीदने का निर्णय लेने से पहले Aspose.Cells की विशेषताओं का पता लगाएं।
 ### कौन से समर्थन विकल्प उपलब्ध हैं?
 किसी भी समस्या के लिए आप यहां जा सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) सहायता प्राप्त करने और उपयोगकर्ताओं और डेवलपर्स के समुदाय के साथ अंतर्दृष्टि साझा करने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

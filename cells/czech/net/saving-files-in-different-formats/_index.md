@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukládání souborů v různých formátech
 
 ## Zavedení
@@ -66,11 +60,3 @@ Naučte se, jak snadno ukládat soubory XLS pomocí Aspose.Cells pro .NET. Podro
 Zjistěte, jak ukládat soubory XLSX pomocí Aspose.Cells pro .NET s tímto podrobným návodem. Zjednodušte si správu Excelu bez námahy.
 ### [Jak dokončit tutoriál flat OPC pomocí Aspose.Cells v C#](./how-to-complete-a-flat-opc-tutorial-with-aspose-cells-in-c/)
 Naučte se, jak dokončit flat OPC tutoriál pomocí Aspose.Cells v C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

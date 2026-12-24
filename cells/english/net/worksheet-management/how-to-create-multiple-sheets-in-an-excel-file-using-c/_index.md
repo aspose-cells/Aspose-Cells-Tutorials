@@ -51,10 +51,6 @@ title: Create multiple sheets in an Excel file using Aspose.Cells for C#
 url: /net/worksheet-management/how-to-create-multiple-sheets-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create multiple sheets in an Excel file using C#
 
 If you need to **create multiple sheets** in an Excel workbook from C#, this tutorial gives you a ready‑to‑run solution. By the end of the guide you will have a program that generates a master sheet, creates detail sheets via smart markers, and saves the result as an **XLSX** file—while safely handling **duplicate sheet names**.
@@ -240,17 +236,10 @@ You now know how to **create multiple sheets** in an Excel workbook using C#, ho
 
 Feel free to experiment with different data sources (JSON, XML, or a database) and adapt the smart marker syntax to suit your reporting needs. Happy coding!
 
-
 ## What should you learn next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
-- [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX]({{< relref "/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/" >}})
-- [Create New Workbook in C# – Add Formula and Save Excel File]({{< relref "/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/" >}})
-- [Create excel workbook and save it to file in C#]({{< relref "/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/" >}})
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}
+- [Create Excel Workbook C# – Step‑by‑Step Guide to Write Dates & Save as XLSX](../../../cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
+- [Create New Workbook in C# – Add Formula and Save Excel File](../../../cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
+- [Create excel workbook and save it to file in C#](../../../cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)

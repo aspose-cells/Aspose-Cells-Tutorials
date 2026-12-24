@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells في Java: الوصول إلى بيانات جدول البيانات المحوري في ملفات Excel
 
 ## مقدمة
@@ -180,11 +173,3 @@ String type = pivotTable.getExternalConnectionDataSource().getType();
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/cells/java/)
 
 تعمق أكثر في Aspose.Cells، وقم بتوسيع مهاراتك في Java، وأحدث ثورة في كيفية تفاعلك مع بيانات Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

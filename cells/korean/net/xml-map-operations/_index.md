@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XML 맵 작업
 
 ## 소개
@@ -38,11 +32,3 @@ Excel 활용 능력을 한 단계 끌어올릴 준비가 되셨나요? Excel에�
 Aspose.Cells for .NET을 사용하여 Excel의 목록 개체 테이블에서 XML 경로를 가져오는 방법을 알아보세요. .NET 개발자를 위한 단계별 가이드입니다.
 ### [Aspose.Cells를 사용하여 XML 맵 경로에 매핑된 쿼리 셀 영역](./query-cell-areas-mapped-to-xml-map-path/)
 Aspose.Cells for .NET을 사용하여 Excel에서 XML로 매핑된 셀 영역을 쿼리하는 방법을 알아보세요. 이 단계별 가이드는 구조화된 XML 데이터를 원활하게 추출하는 데 도움이 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel automatizálás Java-ban: Munkafüzetek betöltése és megosztott képletek alkalmazása az Aspose.Cells segítségével
 
 ## Bevezetés
@@ -171,12 +164,3 @@ Készen állsz arra, hogy ezeket a készségeket a gyakorlatban is alkalmazd? Al
 - **Támogatási fórum:** [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
 
 Kezdje el az Excel automatizálás elsajátításának útját az Aspose.Cells Java segítségével, és alakítsa át az adatkezelés módját!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

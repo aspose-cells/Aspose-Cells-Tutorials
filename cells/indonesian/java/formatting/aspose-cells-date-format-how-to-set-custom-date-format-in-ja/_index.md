@@ -62,10 +62,6 @@ title: 'Format Tanggal Aspose Cells: Cara Mengatur Format Tanggal Kustom di Java
 url: /id/java/formatting/aspose-cells-date-format-how-to-set-custom-date-format-in-ja/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Panduan Lengkap Aspose Cells Format Tanggal – Java
 
 Pernah bertanya-tanya bagaimana cara mengatur format tanggal khusus di Aspose Cells untuk Java? Anda tidak sendirian. Baik Anda membuat laporan untuk klien Jepang atau hanya membutuhkan gaya tanggal yang konsisten di seluruh workbook, menguasai **aspose cells date format** sangat penting.
@@ -318,8 +314,3 @@ Tutorial berikut membahas topik terkait yang memperluas teknik yang ditunjukkan 
 - [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
 - [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

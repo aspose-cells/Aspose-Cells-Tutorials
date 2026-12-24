@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการเข้ารหัสสมุดงาน
-
 
 ## บทนำสู่วิธีการเข้ารหัสสมุดงาน
 
@@ -104,11 +97,3 @@ Aspose.Cells สำหรับ Java ใช้อัลกอริธึมก�
 ### Aspose.Cells สำหรับ Java รองรับการเข้ารหัสสำหรับรูปแบบไฟล์อื่นหรือไม่
 
 Aspose.Cells สำหรับ Java มุ่งเน้นไปที่เวิร์กบุ๊ก Excel เป็นหลัก แต่ก็อาจรองรับการเข้ารหัสสำหรับรูปแบบไฟล์อื่นด้วยเช่นกัน ตรวจสอบเอกสารประกอบเพื่อดูรายละเอียดเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

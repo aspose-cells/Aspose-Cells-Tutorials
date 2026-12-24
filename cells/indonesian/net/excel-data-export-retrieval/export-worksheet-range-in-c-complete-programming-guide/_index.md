@@ -23,10 +23,6 @@ title: Ekspor rentang lembar kerja di C# – Panduan Pemrograman Lengkap
 url: /id/net/excel-data-export-retrieval/export-worksheet-range-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekspor rentang lembar kerja di C# – Panduan Pemrograman Lengkap
 
 Pernahkah Anda perlu **export worksheet range** tetapi output default tidak sesuai dengan yang Anda inginkan? Anda bukan satu-satunya—banyak pengembang mengalami hal yang sama ketika mencoba mengambil sekumpulan sel ke dalam file CSV atau JSON. Kabar baiknya? Dengan beberapa baris C# Anda tidak hanya dapat **export excel range** tetapi juga **customize cell export** agar cocok dengan format downstream apa pun.
@@ -179,8 +175,3 @@ Kami telah membahas **how to export worksheet range** dengan kontrol penuh atas 
 Langkah selanjutnya? Coba ganti pembungkus tanda kurung dengan format yang ramah JSON, atau bereksperimen dengan logika kondisional yang melewatkan baris tersembunyi. Anda juga dapat menjelajahi ekspor langsung ke `MemoryStream` untuk respons web‑API—tanpa file sementara.
 
 Jika Anda telah mengikuti langkah‑langkah ini, kini Anda memiliki pola yang solid dan dapat digunakan kembali untuk mengekspor rentang lembar kerja apa pun persis seperti yang Anda perlukan. Selamat coding, dan jangan ragu meninggalkan komentar jika Anda menemui kendala!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

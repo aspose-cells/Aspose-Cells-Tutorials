@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 在 Excel 中新增複選框：綜合指南
 
 ## 介紹
@@ -223,11 +216,3 @@ public class Main {
 
 **Q4：如何管理共用工作簿中的複選框？**
 - 確保適當的權限並考慮鎖定特定儲存格以防止在共用環境中使用核取方塊時發生意外變更。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

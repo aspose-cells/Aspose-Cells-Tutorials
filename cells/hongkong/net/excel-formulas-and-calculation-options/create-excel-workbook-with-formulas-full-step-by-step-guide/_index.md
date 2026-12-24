@@ -45,10 +45,6 @@ title: 建立含公式的 Excel 工作簿 – 完整逐步指南
 url: /zh-hant/net/excel-formulas-and-calculation-options/create-excel-workbook-with-formulas-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立含公式的 Excel 活頁簿 – 完整指南
 
 有沒有想過要 **create excel workbook** 程式化產生，且在開啟檔案時公式仍然保持活躍？你並不是唯一有此需求的人。無論是建置報表引擎、發票產生器，或只是自動化每日匯出，只要能設定儲存格公式、計算 π 公式，然後 **export excel with formulas**，就能省下大量手動調整的時間。
@@ -228,7 +224,6 @@ namespace ExcelFormulaDemo
 
 ![Create Excel workbook example screenshot](excel-workbook-example.png "Create Excel workbook example showing formulas in A1 and B1")
 
-
 ## 接下來可以學什麼？
 
 以下教學與本篇內容密切相關，能進一步深化技巧。每篇皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，或探索其他實作方式。
@@ -236,8 +231,3 @@ namespace ExcelFormulaDemo
 - [Excel Automation with Aspose.Cells .NET&#58; Mastering Workbook & Formula Calculations](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

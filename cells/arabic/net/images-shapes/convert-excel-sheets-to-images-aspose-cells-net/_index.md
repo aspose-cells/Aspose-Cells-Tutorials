@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل جداول بيانات Excel إلى صور باستخدام Aspose.Cells .NET: دليل شامل
 
 ## مقدمة
@@ -192,11 +185,3 @@ bitmap.Save(outputDir + "outputConvertWorksheettoImageFile.jpg");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) 
 
 يوفر هذا الدليل شرحًا شاملاً لتحويل أوراق عمل Excel إلى صور باستخدام Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

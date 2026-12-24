@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 檢索工作表唯一 ID
 
 ## 介紹
@@ -185,12 +178,3 @@ A5：它提供強大的功能，包括跨平台支援和廣泛的文檔，使其
 - **支援論壇**： [Aspose 細胞論壇](https://forum.aspose.com/c/cells/9)
 
 立即開始利用 Aspose.Cells for Java 來增強您的 Excel 資料處理能力！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

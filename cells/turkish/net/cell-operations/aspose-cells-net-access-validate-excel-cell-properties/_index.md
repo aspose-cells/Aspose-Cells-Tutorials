@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel'de Hücre Özelliklerine Nasıl Erişilir ve Bunlar Nasıl Doğrulanır
 
 ## giriiş
@@ -168,11 +161,3 @@ A: Evet, yeni bir hesap oluşturabilir ve uygulayabilirsiniz. `Validation` nesne
 - [Topluluk Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Daha fazla yardıma ihtiyacınız olursa dokümantasyona veya topluluk forumlarına göz atmaktan çekinmeyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

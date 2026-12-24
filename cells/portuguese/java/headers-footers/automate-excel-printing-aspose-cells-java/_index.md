@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatize a impressão do Excel em Java usando Aspose.Cells
 
 Desbloqueie o poder do Aspose.Cells para Java para automatizar suas tarefas de impressão do Excel sem esforço. Este guia completo o guiará pela criação de uma pasta de trabalho a partir de um arquivo do Excel, acessando planilhas e imprimindo pastas de trabalho e planilhas individuais usando o Aspose.Cells — uma biblioteca de ponta projetada para lidar com arquivos do Excel com facilidade.
@@ -211,11 +204,3 @@ Para mais informações, visite estes recursos úteis:
 - **Comprar**: [Compre Aspose.Cells](https://purchase.aspose.com/buy)
 - **Teste grátis**: [Experimente o Aspose.Cells gratuitamente](https://releases.aspose.com/cells/java/)
 - **Licença Temporária**: [Solicitar licença temporária]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

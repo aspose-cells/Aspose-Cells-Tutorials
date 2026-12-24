@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق التعليقات - الخط واللون والمحاذاة
 
 ## مقدمة
@@ -137,11 +131,3 @@ Aspose.Cells هي مكتبة قوية لـ .NET تسمح للمطورين بال
 نعم، يمكنك التنقل عبر نطاق من الخلايا وإضافة تعليقات برمجيًا باستخدام نهج مماثل موضح في هذا البرنامج التعليمي.
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟
 للحصول على الدعم، يمكنك زيارة منتدى Aspose [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

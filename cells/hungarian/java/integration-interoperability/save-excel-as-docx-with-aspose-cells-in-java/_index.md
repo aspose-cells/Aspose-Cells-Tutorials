@@ -49,10 +49,6 @@ title: Excel mentése DOCX formátumba az Aspose.Cells használatával Java-ban
 url: /hu/java/integration-interoperability/save-excel-as-docx-with-aspose-cells-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel mentése DOCX formátumban az Aspose.Cells segítségével Java-ban
 
 Ha gyorsan **Excel-t szeretne DOCX formátumban menteni**, az Aspose.Cells egyszerűvé teszi a konverziót. Ez az útmutató pontosan megmutatja, hogyan **konvertálhatja az Excelt Word-be** (DOCX) Java-ban, így beágyazhatja a táblázatokat Word jelentésekbe, vagy megoszthatja őket olyan felhasználókkal, akik csak a Word-öt telepítették.
@@ -195,8 +191,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan konvertáljunk Excel fájlokat DOCX formátumba Aspose.Cells .NET számára C#-ban](/cells/english/net/workbook-operations/convert-excel-to-docx-aspose-csharp/)
 - [Hogyan konvertáljunk Excelt PDF-be Java-ban az Aspose.Cells segítségével: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Diagram exportálása docx-be Excelből az Aspose.Cells Java verzióval](/cells/english/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

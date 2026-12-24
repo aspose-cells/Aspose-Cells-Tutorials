@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applicazione di diversi stili di carattere in Excel
 
 ## Introduzione
@@ -123,11 +117,3 @@ Aspose.Cells offre una prova gratuita. Per un utilizzo prolungato, è necessario
 Aspose.Cells supporta vari formati, tra cui XLSX, XLS, CSV e altri.
 ### Dove posso trovare supporto per Aspose.Cells?  
 Puoi cercare aiuto su [Forum di Aspose](https://forum.aspose.com/c/cells/9) per qualsiasi domanda relativa alla biblioteca.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

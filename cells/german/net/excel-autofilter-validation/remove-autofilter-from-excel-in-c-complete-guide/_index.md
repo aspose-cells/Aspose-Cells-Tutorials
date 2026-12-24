@@ -52,10 +52,6 @@ title: Autofilter aus Excel in C# entfernen – vollständige Anleitung
 url: /de/net/excel-autofilter-validation/remove-autofilter-from-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Entfernen des Autofilters aus Excel in C# – vollständige Anleitung
 
 Wenn Sie **den Autofilter aus Excel** beim programmgesteuerten Verarbeiten von Dateien entfernen müssen, zeigt Ihnen diese Anleitung genau, wie das geht. Sie lernen den schnellsten Weg, den Excel‑Filter auszuschalten, den Excel‑Tabellenfilter zu löschen und den Autofilter einer Excel‑Tabelle zu entfernen – mit der Aspose.Cells‑Bibliothek.
@@ -240,17 +236,10 @@ Als Nächstes könnten Sie verwandte Themen erkunden, wie **Formatieren von Exce
 
 Experimentieren Sie gern mit mehreren Tabellen, großen Workbooks oder unterschiedlichen Dateiformaten – Ihre neue Fähigkeit macht die Excel‑Automatisierung reibungsloser und vorhersehbarer. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Codebeispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren eigenen Projekten zu erkunden.
 
 - [Filter‑UI in Excel mit C# entfernen – AutoFilter‑Button entfernen](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [Wie man AutoFilter in Excel mit Aspose.Cells für .NET implementiert (Datenanalyse‑Leitfaden)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Wie man den Excel‑Autofilter „EndsWith“ mit Aspose.Cells für .NET implementiert](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

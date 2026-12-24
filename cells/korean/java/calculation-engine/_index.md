@@ -7,12 +7,6 @@ url: /ko/java/calculation-engine/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells 사용 방법 – Java용 Excel 엔진 튜토리얼
 
 Java 애플리케이션에서 Excel 워크북을 읽고, 쓰고, 처리해야 할 경우 **Aspose Cells 사용 방법**은 초기에 마주하게 되는 질문입니다. Aspose.Cells for Java는 복잡한 수식을 평가하고, 사용자 정의 함수를 처리하며, 재계산 동작을 세밀하게 제어할 수 있는 강력한 계산 엔진을 제공합니다. 이 가이드에서는 가장 많이 사용되는 시나리오를 단계별로 살펴보고, 준비된 예제를 찾는 위치를 안내하며, 계산 엔진이 신뢰할 수 있는 Excel 자동화의 핵심인 이유를 설명합니다.
@@ -101,11 +95,3 @@ A: 기본적으로 워크북의 로케일을 사용하지만, `WorkbookSettings.
 **마지막 업데이트:** 2026-01-27  
 **테스트 환경:** Aspose.Cells for Java 24.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengatur Jenis Bentuk Label Data Bagan
 
 ## Bevezetés
@@ -162,11 +156,3 @@ Aspose.Cells adalah produk komersial, tetapi mereka menawarkan uji coba gratis, 
 
 ### Di mana saya bisa mendapatkan bantuan jika saya menghadapi masalah dengan Aspose.Cells?  
 Jika Anda mengalami masalah apa pun, [támogató fórum](https://forum.aspose.com/c/cells/9) adalah sumber yang bagus untuk mendapatkan bantuan dari para ahli.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

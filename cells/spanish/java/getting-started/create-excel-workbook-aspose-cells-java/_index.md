@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Crear un libro de Excel usando Aspose.Cells en Java
 ## Una guía paso a paso
 
@@ -197,12 +190,3 @@ Siguiendo esta guía, ahora cuenta con una solución robusta para crear y rellen
 - Aspose.Cells para Java
 - Automatización de libros de Excel
 - Integración con Java y Excel
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wykryć format pliku zaszyfrowanych plików za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -201,11 +194,3 @@ Kolejne kroki obejmują eksperymentowanie z różnymi typami plików, integrowan
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 
 Postępując zgodnie z tym przewodnikiem, jesteś teraz wyposażony do implementacji wykrywania formatu pliku dla zaszyfrowanych plików przy użyciu Aspose.Cells w Javie. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

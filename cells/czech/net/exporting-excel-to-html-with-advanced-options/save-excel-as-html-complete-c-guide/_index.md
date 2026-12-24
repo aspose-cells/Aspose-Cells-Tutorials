@@ -23,10 +23,6 @@ title: Uložte Excel jako HTML – kompletní průvodce C#
 url: /cs/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení Excelu jako HTML – Kompletní C# průvodce
 
 Už jste někdy potřebovali **uložit Excel jako HTML**, ale nebyli jste si jisti, kterou API zvolit? Nejste v tom sami. Mnoho vývojářů se dívá na soubor `.xlsx`, přemýšlí, jak jej zpřístupnit na webu, a pak zjistí, že běžný dialog „Uložit jako“ není v bezhlavé službě k dispozici.  
@@ -243,8 +239,3 @@ Nyní máte spolehlivý **save Excel as HTML** recept, který funguje pro jednos
 Klidně experimentujte s možnostmi – například vypněte vložené obrázky a servírujte je samostatně, nebo upravte CSS tak, aby ladilo s tématem vašeho webu. Pokud narazíte na potíže, dokumentace Aspose.Cells a komunitní fóra jsou vynikající zdroje.
 
 Šťastné kódování a užijte si převod tabulek na elegantní webové stránky!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

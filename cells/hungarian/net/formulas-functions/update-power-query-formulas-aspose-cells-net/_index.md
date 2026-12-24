@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Power Query képletek frissítése Excelben az Aspose.Cells .NET használatával
 
 ### Bevezetés
@@ -189,11 +182,3 @@ Próbáld ki ezeket a technikákat a projektjeidben, hogy egyszerűsítsd az Exc
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Az oktatóanyag követésével most már képes leszel kihasználni az Aspose.Cells for .NET erejét a Power Query képletek frissítésében. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

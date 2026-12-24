@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalap másolása egyik munkafüzetből a másikba az Aspose.Cells használatával
 
 ## Bevezetés
@@ -120,12 +114,3 @@ Használhatod a `Cells` tulajdonsággal bármely munkalapon belüli adott cellá
 Egyéni kóddal cellánként másolhatja az értékeket, ha inkább ki szeretné hagyni a formázást.
 ### Kipróbálhatom ezt a funkciót licenc nélkül?  
 Igen, az Aspose kínál egy [ingyenes próba](https://releases.aspose.com/) hogy korlátlanul felfedezhesd a funkcióit.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

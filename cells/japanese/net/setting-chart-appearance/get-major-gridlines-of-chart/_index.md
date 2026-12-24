@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # チャートの主要なグリッド線を取得する
 
 ## 導入
@@ -173,11 +167,3 @@ Aspose.Cells for .NET は、Excel スプレッドシートを操作するため�
 
 ### Aspose.Cells の無料トライアルはありますか?
 はい！こちらからダウンロードしてお試しいただけます。 [ここ](https://releases。aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

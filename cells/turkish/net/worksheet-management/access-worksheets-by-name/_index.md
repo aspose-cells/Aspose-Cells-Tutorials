@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Çalışma Sayfalarına Adına Göre Erişim
 
 ## giriiş
@@ -82,12 +76,3 @@ Birini kullan `foreach` yineleme yapmak için döngü `workbook.Worksheets` ve h
 Kesinlikle! Aspose.Cells .NET Core, .NET Framework ve .NET Standard'ı destekler.
 ### Aspose.Cells ile hücre biçimlendirmesini düzenleyebilir miyim?
 Evet, Aspose.Cells, yazı tipi stili, renk, kenarlıklar ve daha fazlası dahil olmak üzere hücre biçimlendirme için kapsamlı seçenekler sunar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

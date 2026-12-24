@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách lưu các trang cụ thể của tệp Excel dưới dạng PDF bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -183,11 +176,3 @@ Sẵn sàng áp dụng những kỹ năng này vào thực tế? Hãy thử tri�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hướng dẫn toàn diện này đã hướng dẫn bạn quy trình chuyển đổi các trang cụ thể từ tài liệu Excel sang PDF bằng Aspose.Cells cho .NET. Bây giờ, hãy tiếp tục và triển khai các kỹ năng này vào dự án của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

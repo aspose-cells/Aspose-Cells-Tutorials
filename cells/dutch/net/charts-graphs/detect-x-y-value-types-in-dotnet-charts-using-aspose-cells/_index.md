@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # X- en Y-waardetypen detecteren in .NET-grafieken met Aspose.Cells: een uitgebreide handleiding
 ## Invoering
 Inzicht in de exacte aard van de datapunten in uw grafiek is cruciaal bij datavisualisatie. Of u nu businessanalist of ontwikkelaar bent, weten of de X- en Y-waarden van uw grafiek datums, categorieën of getallen zijn, kan van invloed zijn op analyse- en besluitvormingsprocessen. Deze handleiding begeleidt u bij het gebruik van Aspose.Cells voor .NET om deze waardetypen efficiënt te identificeren in Excel-grafieken.
@@ -121,11 +114,3 @@ Bezoek [Aspose's ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor h
 - **Licenties kopen**: Meer informatie over het aanschaffen van een licentie of het verkrijgen van een gratis proefversie vindt u op [Aspose Aankoop](https://purchase.aspose.com/buy)
 - **Ondersteuning en forums**: Krijg toegang tot communityondersteuning en forums voor extra hulp.
 Met deze bronnen bent u klaar om uw datavisualisatiemogelijkheden te verbeteren met Aspose.Cells in .NET-toepassingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

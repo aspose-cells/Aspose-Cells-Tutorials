@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Excel'de Hücreleri Kilitleme ve Sayfaları Koruma
 
 ## giriiş
@@ -147,11 +140,3 @@ Bu eğitimde, .NET için Aspose.Cells kullanarak Excel dosyalarındaki tek tek h
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu özellikleri bugün uygulayın ve Aspose.Cells for .NET'i kullanarak Excel çalışma kitaplarınızın güvenliğini artırın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

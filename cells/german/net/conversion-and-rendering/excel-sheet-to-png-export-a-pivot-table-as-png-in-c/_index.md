@@ -24,10 +24,6 @@ title: Excel-Tabelle zu PNG – Pivot‑Tabelle als PNG in C# exportieren
 url: /de/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel‑Tabelle zu PNG – Pivot‑Tabelle als PNG in C# exportieren
 
 Haben Sie jemals eine **excel sheet to png** erstellen müssen, waren sich aber nicht sicher, wie Sie nur das Pivot‑Diagramm erfassen? Sie sind nicht allein. In vielen Reporting‑Pipelines ist die Visualisierung eines Pivots der Star, und das Exportieren als PNG ermöglicht das Einbetten in E‑Mails, Dashboards oder Dokumentationen, ohne die gesamte Arbeitsmappe mitzunehmen.
@@ -224,8 +220,3 @@ Was kommt als Nächstes? Tauschen Sie das PNG gegen ein hochauflösendes PDF (`I
 Haben Sie eine eigene Variante, die Sie teilen möchten? Hinterlassen Sie einen Kommentar oder starten Sie das nächste Tutorial, in dem wir **export worksheet to image** für komplette Blatt‑Snapshots, inklusive Diagrammen und bedingter Formatierung, untersuchen. Happy coding!  
 
 <img src="pivot.png" alt="Beispiel für Excel‑Tabelle zu PNG‑Export einer Pivot‑Tabelle">
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

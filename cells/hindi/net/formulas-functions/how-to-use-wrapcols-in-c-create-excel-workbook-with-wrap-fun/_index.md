@@ -23,10 +23,6 @@ title: C# में WRAPCOLS का उपयोग कैसे करें �
 url: /hi/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में WRAPCOLS को कैसे उपयोग करें – Wrap Functions के साथ Excel Workbook बनाएं
 
 क्या आपने कभी **WRAPCOLS का उपयोग कैसे करें** जब आप C# के साथ Excel को ऑटोमेट कर रहे हैं? आप अकेले नहीं हैं—कई डेवलपर्स को एक क्षैतिज रेंज को लंबवत एरे में बदलने के लिए बहुत सारा कोड लिखे बिना समस्या आती है। अच्छी खबर यह है कि Aspose.Cells इसे बहुत आसान बना देता है।
@@ -206,8 +202,3 @@ sheet["D1"].Formula = "WRAPROWS(A1:B1, 3)";
 * **प्रो टिप:** यदि आप .NET Core 3.1+ को टार्गेट कर रहे हैं तो वर्कबुक निर्माण को `using` ब्लॉक में रखें ताकि सभी संसाधन तुरंत रिलीज़ हो जाएँ।
 * **ध्यान रखें:** बड़े रेंज में समान फ़ॉर्मूला सेट करने पर `CalculateFormula()` को कॉल किए बिना प्रदर्शन बाधा उत्पन्न हो सकती है। संभव हो तो फ़ॉर्मूला को बैच‑प्रोसेस करें।
 * **Tip:** If you need to read back the calculated values in code, call `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

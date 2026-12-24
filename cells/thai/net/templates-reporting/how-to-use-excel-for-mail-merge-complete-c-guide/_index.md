@@ -30,10 +30,6 @@ title: วิธีใช้ Excel สำหรับการรวมจดห
 url: /th/net/templates-reporting/how-to-use-excel-for-mail-merge-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีใช้ Excel สำหรับ Mail Merge – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีใช้ Excel สำหรับ mail merge** โดยไม่ต้องเปิด Excel ด้วยตนเองทุกครั้งหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายแดชบอร์ดขององค์กร เราต้องใส่ข้อมูลลงในสเปรดชีตที่จัดรูปแบบไว้ล่วงหน้า แล้วส่งผลลัพธ์ไปยังลูกค้าหรือระบบรายงาน ข่าวดีคือ? ด้วยไม่กี่บรรทัดของ C# คุณสามารถเปลี่ยนเวิร์กบุ๊กเปล่าให้เป็นเทมเพลต mail‑merge ที่ครบถ้วนและให้เอนจินทำงานหนักแทน
@@ -258,8 +254,3 @@ template.Save("YOUR_DIRECTORY/merged_result.xlsx");
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [How to Add Borders to Excel Cells Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
 - [How to Add Page Breaks in Excel Using Aspose.Cells for .NET - A Comprehensive Guide](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

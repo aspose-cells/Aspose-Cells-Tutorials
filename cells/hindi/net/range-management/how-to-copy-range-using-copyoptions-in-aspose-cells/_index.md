@@ -57,10 +57,6 @@ title: Aspose.Cells में CopyOptions का उपयोग करके �
 url: /hi/net/range-management/how-to-copy-range-using-copyoptions-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CopyOptions का उपयोग करके Aspose.Cells में रेंज कॉपी कैसे करें
 
 यदि आपको Aspose.Cells में **CopyOptions का उपयोग करके रेंज कॉपी** करनी है, तो यह गाइड आपको दिखाता है कि कैसे सेल्स के एक ब्लॉक को डुप्लिकेट किया जाए जबकि सभी फ़ॉर्मेटिंग और एम्बेडेड पिवट टेबल्स को बरकरार रखा जाए। कई डेवलपर्स को वर्कशीट्स के बीच डेटा मूव करते समय स्टाइल को संरक्षित करने में समस्या होती है, और `CopyOptions` क्लास इस समस्या को अतिरिक्त मैनुअल कदमों के बिना हल करती है।
@@ -266,8 +262,3 @@ target.Save("target.xlsx");
 - [Excel Aspose Cells .NET रेंज डेटा कॉपी](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells .NET रेंज डेटा कॉपी](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells .NET रेंज डेटा कॉपी](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc Hiệu ứng phát sáng của hình dạng trong Excel
 
 ## Giới thiệu
@@ -91,11 +85,3 @@ Tài liệu chi tiết hơn có thể được tìm thấy trên [Trang tham kh�
 Bạn có thể tìm kiếm sự trợ giúp trên diễn đàn hỗ trợ Aspose [đây](https://forum.aspose.com/c/cells/9).
 ### Có cách nào để có được giấy phép tạm thời cho Aspose.Cells không?  
 Có! Bạn có thể xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

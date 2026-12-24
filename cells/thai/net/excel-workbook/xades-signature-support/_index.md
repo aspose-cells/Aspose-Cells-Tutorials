@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสนับสนุนลายเซ็น Xades
 
 ## การแนะนำ
@@ -131,11 +125,3 @@ Aspose.Cells รองรับ .NET framework หลายเวอร์ชั
 
 ### ฉันจะได้รับการสนับสนุนได้ที่ไหนหากประสบปัญหา?
 คุณสามารถเยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) สำหรับการสนับสนุนและช่วยเหลือชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

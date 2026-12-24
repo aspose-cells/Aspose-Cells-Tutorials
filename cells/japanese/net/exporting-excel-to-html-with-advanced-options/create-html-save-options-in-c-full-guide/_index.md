@@ -52,10 +52,6 @@ title: C#でHTML保存オプションを作成する – 完全ガイド
 url: /ja/net/exporting-excel-to-html-with-advanced-options/create-html-save-options-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で HTML 保存オプションを作成する – 完全チュートリアル
 
 Excel で見たままのフォントを保持した **HTML 保存オプション** を作りたいと思ったことはありませんか？同じ悩みを抱える開発者は多いです。エクスポートした HTML がカスタムフォントを失い、ページが味気なくなることがあります。朗報です！数行の C# コードで **HTML にすべてのフォントを埋め込み**、**ブックを HTML として保存** できるようになります。
@@ -228,8 +224,3 @@ Directory.CreateDirectory(Path.GetDirectoryName(outputPath));
 - [Html Save Options でテーブル要素のスタイルにプレフィックスを付ける](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
 - [Aspose.Cells for .NET の Excel‑HTML 変換でデフォルトフォントを設定する | Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用して Excel ブックとワークシートのプロパティを HTML にエクスポート](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

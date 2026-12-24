@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bản xem trước khi in của Workbook sử dụng Aspose.Cells
 
 ## Giới thiệu
@@ -93,11 +87,3 @@ Có, bạn có thể bắt đầu với bản dùng thử miễn phí có sẵn 
 Không, Aspose.Cells hoạt động độc lập và không yêu cầu Excel.
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?
 Hỗ trợ có sẵn trên [diễn đàn](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

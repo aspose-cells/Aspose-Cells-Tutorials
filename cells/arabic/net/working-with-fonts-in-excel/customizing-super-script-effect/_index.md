@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص تأثير Super Script على النص في Excel
 
 ## مقدمة
@@ -112,12 +106,3 @@ Aspose.Cells هي مكتبة قوية تسمح للمطورين بإنشاء م�
 يمكنك المشاركة في منتدى المجتمع للحصول على المساعدة [هنا](https://forum.aspose.com/c/cells/9).
 ### أين يمكنني تنزيل Aspose.Cells؟
 يمكنك تنزيله بسهولة من الموقع [هنا](https://releases.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

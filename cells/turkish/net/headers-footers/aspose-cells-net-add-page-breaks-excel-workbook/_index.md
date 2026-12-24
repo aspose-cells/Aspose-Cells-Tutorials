@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel'de Sayfa Sonları Nasıl Eklenir
 
 Modern veri odaklı dünyada, büyük elektronik tabloları etkin bir şekilde yönetmek hayati önem taşır. Raporlar ve belgeler genellikle karmaşık hale gelir ve bu da okunabilirliği ve organizasyonu geliştirmek için sayfa sonlarını gerekli kılar. Bu kılavuz, Excel çalışma kitaplarınıza yatay ve dikey sayfa sonları eklemek için Aspose.Cells for .NET'i nasıl kullanacağınızı gösterecek, iş akışınızı kolaylaştıracak ve veri sunumunuzu iyileştirecektir.
@@ -177,11 +170,3 @@ Aspose.Cells tarafından sunulan grafik düzenleme veya karmaşık formül hesap
 - [Ücretsiz Deneme](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

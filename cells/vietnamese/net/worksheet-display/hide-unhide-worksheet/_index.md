@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ẩn, Hiện bảng tính bằng Aspose.Cells
 
 ## Giới thiệu
@@ -93,11 +87,3 @@ Hoàn toàn có thể! Bạn có thể triển khai logic C# để xác định 
 Bạn có thể chỉ cần kiểm tra `IsVisible` thuộc tính của một bảng tính. Nếu nó trả về `false`, bảng tính đã bị ẩn.
 ### Tôi có thể nhận hỗ trợ cho các vấn đề về Aspose.Cells ở đâu?
 Đối với bất kỳ vấn đề hoặc câu hỏi nào, bạn có thể truy cập [Diễn đàn hỗ trợ Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

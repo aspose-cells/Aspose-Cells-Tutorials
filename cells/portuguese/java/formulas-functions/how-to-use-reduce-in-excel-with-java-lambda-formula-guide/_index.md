@@ -49,10 +49,6 @@ title: Como usar Reduce no Excel com Java – Guia de Fórmula Lambda
 url: /pt/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Usar Reduce no Excel com Java – Guia de Fórmula Lambda
 
 Já se perguntou **como usar reduce** no Excel ao escrever código Java? Você não está sozinho. Muitos desenvolvedores se deparam com dificuldades ao tentar combinar as novas funções de array dinâmico do Excel com automação baseada em Java, e a resposta não é tão enigmática quanto parece à primeira vista.
@@ -243,7 +239,6 @@ Sim, você pode definir funções LAMBDA nomeadas via a coleção `Names` da pas
 
 Se você direcionar o Excel 2019 ou anterior, o motor retornará `#NAME?`. Nesses casos
 
-
 ## O Que Você Deve Aprender a Seguir?
 
 Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens alternativas de implementação em seus próprios projetos.
@@ -251,8 +246,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Mastering Aspose.Cells Java: How to Interrupt Formula Calculation in Excel Workbooks](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

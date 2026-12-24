@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-sidinställningar
 
 ## Introduktion
@@ -60,7 +54,6 @@ Att formatera dina Excel-dokument korrekt kan ofta vara skillnaden mellan en pro
 
 Med så många handledningar nära till hands behöver det inte vara en skrämmande uppgift att bemästra Aspose.Cells för .NET. Varje guide är utformad för att ge tydlighet och praktiska lösningar som förbättrar dina kunskaper i kalkylbladshantering. Från utskriftsinställningar till siddimensioner tar varje handledning dig närmare att bli ett Excel-proffs. Så är du redo att ge dina kalkylblad den uppgradering de förtjänar? Börja utforska våra handledningar idag och lås upp potentialen i din datahantering! 
 
-
 ## Handledningar 
 | Titel | Beskrivning |
 | --- | --- |
@@ -82,11 +75,3 @@ Med så många handledningar nära till hands behöver det inte vara en skrämma
 | [Ställ in utskriftskvalitet i Excel](./set-excel-print-quality/) Lär dig hur du ställer in utskriftskvaliteten i Excel med Aspose.Cells för .NET med vår steg-för-steg-guide. Enkla kodningstekniker för bättre utskriftsresultat. |  
 | [Ange Excel-utskriftstitel](./set-excel-print-title/) | Lär dig att effektivt ställa in utskriftstitlar i Excel med Aspose.Cells för .NET. Effektivisera din utskriftsprocess med vår steg-för-steg-guide. |  
 | [Ställ in Excel-skalningsfaktor](./set-excel-scaling-factor/) | Lär dig att enkelt manipulera Excel-filer och anpassa skalningsfaktorn med Aspose.Cells för .NET. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

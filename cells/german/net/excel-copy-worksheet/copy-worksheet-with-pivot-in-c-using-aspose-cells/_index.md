@@ -49,10 +49,6 @@ title: Arbeitsblatt mit Pivot in C# mit Aspose.Cells kopieren
 url: /de/net/excel-copy-worksheet/copy-worksheet-with-pivot-in-c-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsblatt mit Pivot in C# mit Aspose.Cells kopieren
 
 Wenn Sie ein **Arbeitsblatt mit Pivot** von einer Excel-Datei in eine andere kopieren müssen, bietet dieser Leitfaden eine vollständige Lösung. Sie sehen, wie Sie **Pivot in neue Arbeitsmappe kopieren**, die Quelldatei laden und alle Pivot-Daten erhalten, ohne sie manuell neu zu erstellen.
@@ -243,8 +239,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Neues Excel‑Arbeitsbuch erstellen – Kopieren & Duplizieren von Pivot‑Tabellen](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Arbeitsblatt von einer Arbeitsmappe in eine andere mit Aspose.Cells kopieren](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Wie man Pivot‑Tabelle in C# kopiert – Excel nach PPTX konvertieren, Bereich kopieren & Textfeld erstellen](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

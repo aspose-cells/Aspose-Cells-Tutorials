@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # أتمتة Excel باستخدام Aspose.Cells .NET: تعيين الصيغ في النطاقات
 
 ## مقدمة
@@ -181,12 +174,3 @@ A3: احذر من الأسماء المتداخلة والمراجع الخلو�
 - **يدعم**:احصل على المساعدة في منتدى Aspose
 
 قم بتنفيذ هذا الحل واكتشف كيف يمكن لـ Aspose.Cells تحويل مهام معالجة البيانات الخاصة بك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

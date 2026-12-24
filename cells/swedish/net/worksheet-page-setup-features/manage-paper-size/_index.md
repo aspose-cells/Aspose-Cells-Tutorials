@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hantera pappersstorlek för kalkylblad
 
 ## Introduktion
@@ -82,12 +76,3 @@ Bara byt ut `.Save(dataDir + "ManagePaperSize_out.xls")` med `.Save(dataDir + "M
 Ja, Aspose.Cells låter dig justera många inställningar som orientering, skalning, marginaler och sidhuvud/sidfot. `worksheet.PageSetup`.
 ### Hur får jag en gratis provversion av Aspose.Cells?
 Du kan ladda ner en gratis testversion från [Aspose.Cells nedladdningssida](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

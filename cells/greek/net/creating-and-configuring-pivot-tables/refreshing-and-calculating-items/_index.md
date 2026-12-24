@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανανέωση και Υπολογισμός Στοιχείων σε Συγκεντρωτικό Πίνακα στο .NET
 
 ## Εισαγωγή
@@ -86,11 +80,3 @@ wb.Save(dataDir + "RefreshAndCalculateItems_out.pdf", SaveFormat.Pdf);
 Το Aspose.Cells υποστηρίζει διάφορες μορφές, όπως XLSX, XLS, CSV, PDF και άλλες.
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Μπορείτε να ζητήσετε βοήθεια στα φόρουμ κοινότητας που είναι διαθέσιμα για το Aspose.Cells [εδώ](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

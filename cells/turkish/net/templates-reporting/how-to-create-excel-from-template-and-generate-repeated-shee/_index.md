@@ -36,10 +36,6 @@ title: Şablondan Excel oluşturma ve yinelenen sayfalar üretme
 url: /tr/net/templates-reporting/how-to-create-excel-from-template-and-generate-repeated-shee/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Şablondan Excel oluşturma ve tekrarlanan sayfalar oluşturma
 
 Eğer **create Excel from template** ve bir `DataSet` içindeki her satır için bir çalışma sayfasını otomatik olarak çoğaltmanız gerekiyorsa, bu öğretici tam olarak nasıl yapılacağını gösterir. Aspose.Cells’ın akıllı işaretçilerini kullanarak **export dataset to sheets** yapabilir, çalışma sayfasını tekrarlayabilir ve kendi döngü kodunuzu yazmadan **multiple worksheets** içeren bir çalışma kitabı elde edebilirsiniz.
@@ -228,8 +224,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose.Cells Java: Create and Save Excel Workbooks - A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Create and Customize Excel Workbooks Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

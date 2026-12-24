@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafik Türlerini Düzenleme
 
 ## giriiş
@@ -55,11 +49,3 @@ Bu adım adım kılavuzla Aspose.Cells for .NET kullanarak Excel'de piramit graf
 Bu ayrıntılı, adım adım kılavuzla Aspose.Cells for .NET'i kullanarak Excel'de çizgi grafiklerini nasıl değiştireceğinizi öğrenin.
 ### [Pasta Grafiğini Değiştir](./modify-pie-chart/)
 Excel pasta grafiklerinizi zahmetsizce değiştirmek için Aspose.Cells for .NET'in gücünü açığa çıkarın. Adım adım rehberlik için bu öğreticiyi izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

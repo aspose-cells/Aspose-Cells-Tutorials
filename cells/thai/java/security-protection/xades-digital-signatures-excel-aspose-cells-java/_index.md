@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การนำลายเซ็นดิจิทัล XAdES ไปใช้ใน Excel โดยใช้ Aspose.Cells สำหรับ Java
 
 ในยุคดิจิทัลทุกวันนี้ การรับรองความถูกต้องและความสมบูรณ์ของเอกสารถือเป็นสิ่งสำคัญ ไม่ว่าคุณจะเป็นนักพัฒนาหรือองค์กรที่จัดการกับข้อมูลที่ละเอียดอ่อน การเพิ่มลายเซ็นดิจิทัลจะช่วยเพิ่มระดับความปลอดภัยอีกชั้นหนึ่งได้ คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับการนำลายเซ็นดิจิทัล XAdES (ลายเซ็นอิเล็กทรอนิกส์ขั้นสูงของ XML) ไปใช้กับไฟล์ Excel โดยใช้ Aspose.Cells สำหรับ Java
@@ -179,12 +172,3 @@ workbook.save(outputDir + "XAdESSignatureSupport_out.xlsx");
 - ใบอนุญาตชั่วคราว: [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 เมื่อปฏิบัติตามคำแนะนำที่ครอบคลุมนี้ คุณก็จะได้รับความรู้ในการเพิ่มความปลอดภัยและความน่าเชื่อถือของแอปพลิเคชัน Java โดยใช้ลายเซ็นดิจิทัลในไฟล์ Excel ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

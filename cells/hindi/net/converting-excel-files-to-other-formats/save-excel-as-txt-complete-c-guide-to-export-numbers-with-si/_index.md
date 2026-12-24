@@ -25,10 +25,6 @@ title: Excel को txt के रूप में सहेजें – मह
 url: /hi/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को txt के रूप में सहेजें – महत्वपूर्ण अंकों के साथ संख्याओं को निर्यात करने के लिए पूर्ण C# गाइड
 
 क्या आपको कभी **Excel को txt के रूप में सहेजने** की ज़रूरत पड़ी है लेकिन संख्याओं की सटीकता खोने की चिंता रही है? आप अकेले नहीं हैं। कई डेवलपर्स को Excel को txt में निर्यात करने पर या तो बहुत अधिक दशमलव स्थान या गोलाई की गड़बड़ी का सामना करना पड़ता है।  
@@ -262,8 +258,3 @@ class Program
 
 *Image: एक स्क्रीनशॉट जिसमें जनरेटेड `Numbers.txt` फ़ाइल दिख रही है और राउंडेड वैल्यूज़ दिखाए गए हैं।*  
 *Alt text: “Numbers.txt फ़ाइल में 12350, 0.0001235, और -98800 दिख रहे हैं, जो 4 महत्वपूर्ण अंकों के साथ Excel को txt में सहेजने के बाद हैं।”*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

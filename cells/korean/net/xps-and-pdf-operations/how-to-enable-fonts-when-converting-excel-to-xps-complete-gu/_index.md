@@ -50,10 +50,6 @@ title: Excel을 XPS로 변환할 때 글꼴을 활성화하는 방법 – 완전
 url: /ko/net/xps-and-pdf-operations/how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 XPS로 변환할 때 글꼴을 활성화하는 방법 – 완전 가이드
 
 Excel‑to‑XPS 변환이 원본 워크북과 정확히 동일하게 보이도록 **글꼴을 활성화하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 결과 XPS 파일에서 사용자 정의 글꼴 변형이 사라져 문서가 흐릿해지는 문제에 직면합니다.
@@ -193,8 +189,3 @@ CI 파이프라인의 일부로 이 검증을 실행하면 **글꼴을 활성화
 - [Aspose.Cells for .NET을 사용하여 Excel에서 글꼴 스타일 설정하기 (단계별 가이드)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [Aspose.Cells for .NET을 사용하여 Excel 파일에서 글꼴 추출하기](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Aspose.Cells .NET을 사용하여 Excel 시트를 이미지로 변환하기 (단계별 가이드)]( /cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Set Chart Legend Text in Aspose.Cells Java
 ## Charts & Graphs
 
@@ -155,11 +148,3 @@ By now, you should be comfortable customizing chart legends using Aspose.Cells f
 - **Purchase**: Buy a license for production use at [Aspose Purchase](https://purchase.aspose.com/buy).
 - **Free Trial & Temporary License**: Evaluate features with a free trial or temporary license.
 - **Support**: For help, visit the [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

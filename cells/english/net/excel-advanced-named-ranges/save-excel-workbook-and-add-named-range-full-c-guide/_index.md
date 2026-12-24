@@ -29,10 +29,6 @@ title: Save Excel Workbook and Add Named Range – Full C# Guide
 url: /net/excel-advanced-named-ranges/save-excel-workbook-and-add-named-range-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save Excel Workbook and Add Named Range – Full C# Guide
 
 Ever needed to **save Excel workbook** after sprinkling a few custom names around the sheet? You're not alone. In many reporting tools or data‑driven apps we end up creating a named range, then referencing it in formulas, and finally persisting the changes back to disk.  
@@ -201,17 +197,10 @@ Give it a spin, tweak the reference, or feed the name into a pivot table—your 
 
 *Ready to automate your Excel reports? Drop a comment, share your tweaks, or fork the repo on GitHub. Happy coding!*
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

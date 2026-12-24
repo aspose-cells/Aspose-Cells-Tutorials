@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: إضافة خرائط XML وحفظها بتنسيق XLSX
 
 في عالمنا اليوم الذي يعتمد على البيانات، تُعدّ إدارة البيانات وتحويلها بكفاءة أمرًا بالغ الأهمية للشركات بمختلف أحجامها. سواءً كنتَ شركةً تسعى لتبسيط عملياتها أو مطورًا يعمل على مشاريع تكامل بيانات معقدة، فإن إتقان فن التعامل مع ملفات Excel برمجيًا يُحسّن الإنتاجية بشكل كبير. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells Java لإضافة خرائط XML إلى المصنفات وحفظها كملفات XLSX، مما يُتيح لك إمكانيات معالجة بيانات فعّالة.
@@ -139,11 +132,3 @@ Workbook wb = new Workbook();
 - [شراء الترخيص](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/java/)
 - [معلومات الترخيص المؤقت](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

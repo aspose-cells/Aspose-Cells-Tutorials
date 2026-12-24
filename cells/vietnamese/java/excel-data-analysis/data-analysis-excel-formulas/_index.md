@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Công thức Excel Phân tích dữ liệu
-
 
 ## Giới thiệu về Aspose.Cells cho Java
 
@@ -117,11 +110,3 @@ Có, Aspose.Cells hỗ trợ các công thức Excel bằng nhiều ngôn ngữ 
 ### Tôi có thể tìm thêm hướng dẫn và tài nguyên về Aspose.Cells cho Java ở đâu?
 
 Bạn có thể khám phá thêm các hướng dẫn và tài liệu về Aspose.Cells cho Java tại [Tài liệu tham khảo Java API Aspose.Cells](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

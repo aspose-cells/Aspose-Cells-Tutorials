@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان عرض البيانات في Excel: تطبيق تنسيقات الأرقام والتاريخ المخصصة باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -174,11 +167,3 @@ worksheet.getCells().getColumns().get(0).applyStyle(style, flag);
 - [الوصول إلى النسخة التجريبية المجانية](https://releases.aspose.com/cells/java/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

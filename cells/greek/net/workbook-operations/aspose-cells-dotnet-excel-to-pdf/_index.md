@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells για .NET: Μετατροπή αρχείων Excel σε PDF
 
 ## Εισαγωγή
@@ -169,11 +162,3 @@ string outputFilePath = OutputDirPlaceholder + "outputFile.pdf";
 - **Λήψη**Αποκτήστε την τελευταία έκδοση του Aspose.Cells από [σελίδα κυκλοφοριών τους](https://releases.aspose.com/cells/net/).
 - **Αγορά**Αποκτήστε μια άδεια χρήσης για να ξεκλειδώσετε όλες τις λειτουργίες μέσω [Σελίδα αγορών της Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή**: Ξεκινήστε τη δοκιμή με το [δωρεάν δοκιμαστική λήψη](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Importowanie niestandardowych obiektów do Excela przy użyciu Aspose.Cel
 url: /pl/java/excel-import-export/import-custom-objects-into-excel-with-aspose-cells-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Importowanie niestandardowych obiektów do Excela przy użyciu Aspose.Cells – przewodnik Java
 
 Jeśli potrzebujesz **importować niestandardowe obiekty** do arkusza Excel, ten przewodnik przeprowadzi Cię przez cały proces przy użyciu Aspose.Cells for Java. Zobaczysz, jak **importować dane do Excela**, zastosować pogrubiony styl nagłówka i wygenerować gotowy do udostępnienia plik `.xlsx`.
@@ -194,8 +190,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Importowanie niestandardowych obiektów do scalonych komórek Excela przy użyciu Aspose.Cells for Java: Kompletny przewodnik](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
 - [Importowanie danych ArrayList do Excela przy użyciu Aspose.Cells for Java](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
 - [Tutoriale dotyczące importu i eksportu danych Excel dla Aspose.Cells Java](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

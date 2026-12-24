@@ -22,10 +22,6 @@ title: Tạo bảng từ phạm vi trong C# – Hướng dẫn đầy đủ Aspo
 url: /vi/net/tables-and-lists/create-table-from-range-in-c-complete-aspose-cells-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Bảng Từ Dải Ô trong C# – Hướng Dẫn Đầy Đủ Aspose.Cells
 
 Bạn đã bao giờ cần **tạo bảng từ dải ô** trong C# nhưng không chắc làm sao biến một khối dữ liệu đơn giản thành một bảng Excel đầy đủ tính năng? Bạn không phải là người duy nhất. Dù bạn đang tự động hoá báo cáo, tạo bảng điểm, hay chỉ đơn giản là làm sạch dữ liệu cho việc phân tích sau này, việc nắm vững thủ thuật này có thể giúp bạn tiết kiệm rất nhiều công việc thủ công.
@@ -223,8 +219,3 @@ Tiếp theo, bạn có thể khám phá:
 Hãy thử nghiệm với các bộ dữ liệu, style bảng, hoặc thậm chí nhiều worksheet. API đủ linh hoạt để xử lý mọi thứ từ bảng điểm nhỏ tới sổ cái tài chính khổng lồ.
 
 Có câu hỏi hoặc gặp khó khăn? Để lại bình luận bên dưới hoặc nhắn tin cho tôi trên GitHub. Chúc bạn lập trình vui vẻ và tận hưởng việc biến các dải dữ liệu thô thành các bảng Excel chuyên nghiệp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie einen benannten Bereich mit Arbeitsmappenbereich mit Aspose.Cells Java
 
 ## Einführung
@@ -149,11 +142,3 @@ A4: Verwenden Sie Tools zur Abhängigkeitsverwaltung wie Maven oder Gradle, wie 
 A5: Stellen Sie sicher, dass die Bereichsnamen in der gesamten Arbeitsmappe eindeutig und gültig sind, um Konflikte zu vermeiden.
 
 Weitere Informationen finden Sie in den verfügbaren Ressourcen unter [Aspose Downloads](https://releases.aspose.com/cells/java/) und erwägen Sie den Erwerb einer temporären Lizenz für den Zugriff auf alle Funktionen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

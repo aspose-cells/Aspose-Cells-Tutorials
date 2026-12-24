@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar el tipo de subrayado de fuente en Excel
 
 ## Introducción
@@ -124,11 +118,3 @@ Puede instalarlo a través del Administrador de paquetes NuGet en Visual Studio 
 Aspose.Cells admite varios formatos, incluidos XLS, XLSX, CSV y muchos más.
 ### ¿Dónde puedo encontrar ayuda o soporte para Aspose.Cells?
 Puede acceder al soporte de la comunidad y a los foros en el sitio web de Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

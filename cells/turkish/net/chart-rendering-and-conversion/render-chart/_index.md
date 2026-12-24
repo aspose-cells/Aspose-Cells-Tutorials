@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafik Oluştur
 
 ## giriiş
@@ -40,7 +34,6 @@ using Aspose.Cells.Rendering;
 ```
 
 Bu ad alanları, Aspose.Cells kütüphanesinin sunduğu işlevselliğe erişmenizi sağlayarak grafiklerinizi sorunsuz bir şekilde oluşturmanıza ve düzenlemenize olanak tanır.
-
 
 Artık ön koşulları ve içe aktarmaları ele aldığımıza göre, bir grafiğin işlenmesinin inceliklerine dalalım! Bunu net, yönetilebilir adımlara böleceğiz.
 
@@ -187,11 +180,3 @@ Topluluk desteği ve kaynaklarını şu adreste bulabilirsiniz: [Aspose Destek F
 
 ### Aspose.Cells'i kullanmak için lisansa ihtiyacım var mı?
 Evet, deneme süresinin ötesinde sürekli kullanım için bir lisans gereklidir, ancak geçici bir lisans için başvuruda bulunabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل ملف Excel إلى PPTX برمجيًا في .NET
 
 ## مقدمة
@@ -107,11 +101,3 @@ Console.WriteLine("ConvertExcelFileToPptx executed successfully.");
 
 ### هل من الممكن أتمتة عملية التحويل لملفات متعددة؟
 نعم، يمكنك أتمتة هذه العملية من خلال المرور عبر قائمة ملفات Excel وتحويلها إلى PPTX باستخدام نفس الخطوات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

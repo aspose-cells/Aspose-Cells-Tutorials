@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # برنامج تعليمي: إتقان استخدام Aspose.Cells في Java لتحديد الخلايا في نطاق مُسمّى
 
 ## مقدمة
@@ -198,11 +191,3 @@ public class IdentifyRangeCells {
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك مع Aspose.Cells وقم بترقية تطبيقات Java الخاصة بك إلى مستويات جديدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

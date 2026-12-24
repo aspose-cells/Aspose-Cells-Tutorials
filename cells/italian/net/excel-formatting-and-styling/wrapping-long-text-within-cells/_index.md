@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come mandare a capo il testo lungo all'interno delle celle in Excel
 
 ## Introduzione
@@ -109,11 +103,3 @@ Assolutamente! Puoi scorrere l'intervallo di celle desiderato e applicare lo sti
 Aspose.Cells supporta vari formati, tra cui XLSX, CSV e PDF, tra gli altri.
 ### Dove posso trovare la documentazione dettagliata su Aspose.Cells?  
 Dai un'occhiata al [documentazione](https://reference.aspose.com/cells/net/) per maggiori informazioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट में थ्रेडेड टिप्पणियाँ जोड़ें
 
 ## परिचय
@@ -79,11 +73,3 @@ Console.WriteLine("AddThreadedComments executed successfully."); // पुष्
 टिप्पणियाँ जोड़ने के बाद, आप उन्हें उस सेल पर माउस घुमाकर देख सकते हैं जहाँ टिप्पणी रखी गई है या टिप्पणी फलक के माध्यम से देख सकते हैं।
 ### मैं Aspose.Cells के बारे में अधिक जानकारी कहां पा सकता हूं?  
 आप इसका संदर्भ ले सकते हैं [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/) अधिक जानकारी और विस्तृत उदाहरण के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

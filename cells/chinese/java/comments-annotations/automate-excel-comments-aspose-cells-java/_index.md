@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 自动执行 Excel 注释
 
 ## 介绍
@@ -194,11 +187,3 @@ Aspose.Cells for Java 的功能远不止添加注释。以下是一些实际应�
 - **支持**： [Aspose 论坛寻求帮助](https://forum.aspose.com/c/cells/9)
 
 立即踏上掌握 Aspose.Cells for Java 的旅程，轻松简化您的 Excel 工作流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Satır ve Sütun Dizinine Göre Excel Hücrelerine Erişim
 
 ## giriiş
@@ -150,11 +143,3 @@ A5: XLS, XLSX, CSV ve daha fazlası dahil olmak üzere çok çeşitli formatlar�
 - **Ücretsiz Deneme**: Deneme sürümüyle başlayın [İndirmeler Bölümü](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: Başvur [Burada](https://purchase.aspose.com/temporary-license/)
 - **Destek**: Topluluğa katılın veya şu adreste soru sorun: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

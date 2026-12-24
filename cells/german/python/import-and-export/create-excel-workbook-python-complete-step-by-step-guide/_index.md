@@ -55,10 +55,6 @@ title: Excel-Arbeitsmappe mit Python erstellen – Vollständige Schritt‑für�
 url: /de/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel‑Arbeitsmappe mit Python erstellen – Vollständige Schritt‑für‑Schritt‑Anleitung
 
 Möchten Sie **Excel‑Arbeitsmappe mit Python** erstellen? In diesem Tutorial führen wir Sie durch den Aufbau einer Arbeitsmappe von Grund auf, **fügen einer Zelle eine Formel hinzu**, **verketten einen Bereich mit Kommas**, **berechnen Arbeitsmappen‑Formeln** und schließlich **lesen den Zellenwert mit Python**.  
@@ -250,8 +246,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel Automation: Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

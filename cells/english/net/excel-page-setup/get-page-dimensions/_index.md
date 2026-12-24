@@ -7,12 +7,6 @@ weight: 40
 url: /net/excel-page-setup/get-page-dimensions/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get Page Dimensions
 
 ## Introduction
@@ -149,11 +143,3 @@ Yes! You can get a free trial version from: [Aspose.Cells Free Trial](https://re
 
 ### How can I get support for Aspose.Cells?
 You can get help by visiting the Aspose support forum: [Aspose.Cells Support](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

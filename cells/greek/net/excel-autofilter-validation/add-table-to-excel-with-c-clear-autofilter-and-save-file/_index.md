@@ -50,10 +50,6 @@ title: Προσθήκη Πίνακα στο Excel με C# – Καθαρισμό
 url: /el/net/excel-autofilter-validation/add-table-to-excel-with-c-clear-autofilter-and-save-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη Πίνακα στο Excel με C# – Καθαρισμός Autofilter και Αποθήκευση Αρχείου
 
 Έχετε αναρωτηθεί ποτέ **πώς να προσθέσετε πίνακα στο Excel** χρησιμοποιώντας C# χωρίς να τσακίζετε τα μαλλιά σας; Δεν είστε ο μόνος. Οι περισσότεροι προγραμματιστές αντιμετωπίζουν πρόβλημα όταν προσπαθούν να δημιουργήσουν έναν δομημένο πίνακα, να προσθέσουν ένα AutoFilter, και μετά να συνειδητοποιήσουν ότι πρέπει να αφαιρέσουν το φίλτρο πριν την αποθήκευση. Σε αυτό το tutorial θα περάσουμε από όλη τη διαδικασία — προσθήκη πίνακα στο Excel, εφαρμογή ενός **excel autofilter example c#**, καθαρισμός του φίλτρου, και τέλος **save excel file c#** χωρίς υπολείμματα.
@@ -263,8 +259,3 @@ namespace ExcelTableDemo
 - [Πώς να Εφαρμόσετε AutoFilter στο Excel χρησιμοποιώντας Aspose.Cells για .NET (Οδηγός Ανάλυσης Δεδομένων)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Πώς να Προσθέσετε Slicers σε Πίνακες Excel Χρησιμοποιώντας Aspose.Cells για .NET: Ένας Πλήρης Οδηγός](/cells/english/net/advanced-features/add-slicers-excel-aspose-cells-net/)
 - [Πώς να Προσθέσετε Περιγράμματα σε Κελιά Excel Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

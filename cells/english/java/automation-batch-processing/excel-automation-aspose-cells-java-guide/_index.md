@@ -52,12 +52,6 @@ schemas:
       new chart types, and expanded format support.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automate Excel with Java Using Aspose.Cells: Complete Guide
 
 Automating Excel with Java can dramatically speed up data‑driven workflows, eliminate manual errors, and let you integrate spreadsheet processing directly into your backend services. In this comprehensive tutorial you’ll **create an Excel workbook**, **modify an Excel chart**, **save the workbook**, and learn best practices for handling **large Excel files** efficiently—all with Aspose.Cells for Java.
@@ -257,17 +251,8 @@ A: Loop through your file collection, instantiate a `Workbook` for each, apply c
 **Q: What version of Aspose.Cells should I use?**  
 A: Use the latest stable release to benefit from performance enhancements, new chart types, and expanded format support.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [Excel Automation with Aspose.Cells Java&#58; Create and Modify Workbooks Effortlessly](/cells/java/workbook-operations/excel-automation-aspose-cells-java-create-modify-workbooks/)
 - [Optimize Excel Workbooks in Java using Aspose.Cells&#58; A Performance Guide](/cells/java/performance-optimization/optimize-excel-workbooks-java-aspose-cells-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xóa các điều khiển ActiveX khỏi Excel bằng Aspose.Cells .NET
 
 ## Cách xóa các điều khiển ActiveX bằng Aspose.Cells cho .NET
@@ -157,11 +150,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách xóa
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Khám phá các tài nguyên này để biết thêm thông tin chi tiết và hỗ trợ. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ title: 將 Word 文件儲存為 PDF – 完整 C# 指南
 url: /zh-hant/net/conversion-to-pdf/save-word-document-as-pdf-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Word 文件另存為 PDF – 完整 C# 指南
 
 有沒有想過 **在不開啟 Microsoft Word 的情況下將 Word 文件另存為 PDF**？你並不是唯一有此需求的人。在許多自動化流程中，需要一種可靠、無介面的方式把 `.docx` 轉成 PDF，而在 C# 中，只要使用正確的函式庫，這個動作其實相當簡單。
@@ -321,8 +317,3 @@ namespace WordToPdfDemo
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validation des données de liste dans Excel
-
 
 ## Introduction à la validation des données de liste dans Excel
 
@@ -136,11 +129,3 @@ Oui, Aspose.Cells pour Java est polyvalent et peut gérer des scénarios de vali
 ### Puis-je personnaliser l’apparence des messages d’erreur dans Excel ?
 
 Oui, vous pouvez personnaliser les messages d'erreur affichés lorsque les utilisateurs saisissent des données non valides. Aspose.Cells pour Java vous permet de définir des messages d'erreur personnalisés pour fournir des instructions claires aux utilisateurs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

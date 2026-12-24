@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # फ़ाइल रखरखाव
 
 ## परिचय
@@ -36,11 +30,3 @@ Aspose.Cells का उपयोग करके .NET में फ़ाइल 
 उदाहरणों से भरपूर इस चरण-दर-चरण मार्गदर्शिका के साथ जानें कि .NET के लिए Aspose.Cells का उपयोग करके Excel फ़ाइल को स्ट्रीम में कैसे सहेजा जाए।
 ### [कस्टम विभाजक के साथ टेक्स्ट फ़ाइल सहेजना](./file-saving-text-file-with-custom-separator/)
 जानें कि .NET के लिए Aspose.Cells का उपयोग करके कस्टम विभाजक के साथ टेक्स्ट फ़ाइल को कैसे सहेजा जाए। चरण-दर-चरण मार्गदर्शिका और सुझाव शामिल हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

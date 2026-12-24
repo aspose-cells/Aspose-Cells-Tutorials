@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot Table Sắp xếp tùy chỉnh theo chương trình trong .NET
 
 ## Giới thiệu
@@ -136,11 +130,3 @@ Vâng! Bạn có thể dùng thử miễn phí bằng cách truy cập [Liên k�
 Chắc chắn rồi! Bạn có thể thêm và sắp xếp nhiều trường dựa trên yêu cầu của mình.
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?
 Cộng đồng này khá năng động và bạn có thể đặt câu hỏi trên diễn đàn của họ [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء مخططات بيانية في Excel باستخدام Aspose.Cells لـ .NET: دليل المطور
 
 ## مقدمة
@@ -236,11 +229,3 @@ workbook.Save(outputDir + "outputSettingCategoryData.xlsx");
    - نعم، فهو يدعم مجموعة واسعة من أنواع المخططات بما في ذلك المخططات العمودية والخطية والدائرية والمزيد.
 4. **ما هي لغات البرمجة التي يمكن استخدامها مع Aspose.Cells؟**
    - إنه يدعم بشكل أساسي C# وVB.NET ولكنه يوفر أيضًا واجهات برمجة التطبيقات لـJava وPython ولغات أخرى.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

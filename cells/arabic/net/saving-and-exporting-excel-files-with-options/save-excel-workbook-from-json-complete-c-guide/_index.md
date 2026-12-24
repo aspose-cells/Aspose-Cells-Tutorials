@@ -31,10 +31,6 @@ title: حفظ مصنف Excel من JSON – دليل C# الكامل
 url: /ar/net/saving-and-exporting-excel-files-with-options/save-excel-workbook-from-json-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ مصنف Excel من JSON – دليل C# الكامل
 
 هل تساءلت يومًا كيف **حفظ مصنف Excel** بعد دمج بيانات JSON فيه؟ لست الوحيد. في العديد من سيناريوهات التقارير أو تصدير البيانات لديك حمولة JSON، وتحتاج إلى **تحويل JSON إلى Excel**، والخطوة الأخيرة هي حفظ تلك الورقة على القرص.  
@@ -187,7 +183,6 @@ workbook.Save("report.pdf", SaveFormat.Pdf);
 
 > **لماذا الصيغة مهمة؟** بعض الأدوات اللاحقة (مثل Power BI) تتوقع CSV، بينما أخرى (مثل الفرق القانونية) قد تطلب PDF. نفس استدعاء **save Excel workbook** يمكن أن يلبي جميعها بتغيير سطر واحد.
 
-
 ## ما الذي يجب أن تتعلمه لاحقًا؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شيفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -195,8 +190,3 @@ workbook.Save("report.pdf", SaveFormat.Pdf);
 - [استيراد بيانات JSON إلى Excel باستخدام Aspose.Cells Java: دليل شامل](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [استيراد بيانات Json إلى Excel Aspose Cells Java](/cells/german/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [استيراد بيانات Json إلى Excel Aspose Cells Java](/cells/french/java/import-export/import-json-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

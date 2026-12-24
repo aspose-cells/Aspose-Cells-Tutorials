@@ -7,12 +7,6 @@ weight: 160
 url: /net/excel-workbook/update-power-query-formula-item/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Update Power Query Formula Item
 
 ## Introduction
@@ -131,11 +125,3 @@ Yes, you can download a free trial version from the [Aspose Cells release page](
 
 ### How can I get support for Aspose.Cells?
 You can access support through the [Aspose forum](https://forum.aspose.com/c/cells/9), where you can ask questions and find answers from the community and Aspose team.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

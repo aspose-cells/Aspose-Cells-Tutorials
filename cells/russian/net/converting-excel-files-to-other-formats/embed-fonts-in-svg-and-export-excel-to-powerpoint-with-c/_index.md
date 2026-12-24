@@ -49,10 +49,6 @@ title: Встраивание шрифтов в SVG и экспорт Excel в P
 url: /ru/net/converting-excel-files-to-other-formats/embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Встраивание шрифтов в SVG и экспорт Excel в PowerPoint с C#
 
 Если вам нужно **встраивать шрифты в SVG** при работе с файлами Excel в C#, это руководство покажет полное решение от начала до конца. Вы также узнаете, как **экспортировать Excel в PowerPoint**, **сохранять книгу в SVG** и **заполнять Excel из JSON** с помощью Aspose.Cells for .NET.
@@ -230,8 +226,6 @@ Smart Marker сканирует шаблон в поиске заполните�
 
 Ниже приведено минимальное консольное приложение, демонстрирующее все четыре сценария в одном исполняемом файле. Вы можете запустить его после настройки путей к файлам.
 
-
-
 ## Что следует изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, которые развивают техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и изучить альтернативные подходы к реализации в ваших проектах.
@@ -239,8 +233,3 @@ Smart Marker сканирует шаблон в поиске заполните�
 - [Как встраивать шрифты в SVG при конвертации файлов Excel в SVG и PowerPoint](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 - [Сохранить книгу Excel в PDF с пользовательскими шрифтами с помощью Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Встраивание шрифтов в HTML – экспорт книги Excel в HTML с Aspose.Cells](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

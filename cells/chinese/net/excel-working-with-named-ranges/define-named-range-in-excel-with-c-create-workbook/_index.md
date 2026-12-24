@@ -34,10 +34,6 @@ title: 使用 C# 在 Excel 中定义命名范围 – 创建工作簿
 url: /zh/net/excel-working-with-named-ranges/define-named-range-in-excel-with-c-create-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中定义 Excel 命名范围 – 创建工作簿
 
 如果您需要从 C# 代码 **define named range in Excel**，本教程将准确演示如何操作。您还将看到如何 **add a table to a worksheet**，以 **programmatically** 的方式创建工作簿，最后 **save workbook to file** 而无需离开 IDE。
@@ -222,8 +218,3 @@ class Program
 - [在 Excel 中创建单元格命名范围](/cells/english/net/excel-creating-formatting-named-ranges/create-named-range-of-cells/)
 - [如何在 .NET 中使用 Aspose.Cells 实现 Excel 命名范围公式](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [如何使用 Aspose.Cells .NET 在 Excel 中创建工作簿范围的命名范围](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

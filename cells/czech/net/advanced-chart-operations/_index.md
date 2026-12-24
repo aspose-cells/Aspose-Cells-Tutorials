@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pokročilé operace s grafy
 
 ## Zavedení
@@ -75,11 +69,3 @@ Naučte se, jak nastavit data grafu pomocí Aspose.Cells pro .NET, a to prostře
 Naučte se, jak nastavit formát kódu hodnot pro řadu grafů v Aspose.Cells pro .NET s tímto podrobným návodem krok za krokem. Ideální pro začátečníky.
 ### [Používání miniaturních grafů](./using-sparklines/)
 Naučte se, jak efektivně používat minigrafy v Excelu s Aspose.Cells pro .NET. Součástí je podrobný návod pro hladký průběh práce.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

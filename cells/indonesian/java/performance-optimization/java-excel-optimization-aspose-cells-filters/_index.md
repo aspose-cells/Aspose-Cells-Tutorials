@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalkan Pemuatan Java Excel dengan Aspose.Cells: Terapkan Filter Lembar Kerja Kustom untuk Peningkatan Kinerja
 
 ## Bevezetés
@@ -190,11 +183,3 @@ Siap untuk meningkatkan keterampilan pemrosesan Java dan Excel Anda ke tingkat b
 - **Ingyenes próbaverzió:** Mulailah dengan uji coba gratis dari [Aspose kiadási oldala](https://releases.aspose.com/cells/java/).
 - **Ideiglenes engedély:** Dapatkan lisensi sementara untuk pengujian di [Portal Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/).
 - **Támogatás:** Dapatkan bantuan dan diskusikan masalah di [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

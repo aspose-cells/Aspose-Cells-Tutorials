@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất tệp Mol nhúng từ sổ làm việc
 
 ## Giới thiệu
@@ -99,11 +93,3 @@ Có, miễn là định dạng tệp đó được Aspose.Cells hỗ trợ.
 Chắc chắn rồi! Bạn có thể tự động hóa quy trình này bằng cách đặt mã vào tác vụ đã lên lịch hoặc tập lệnh.
 ### Tôi có thể tìm thêm tài liệu về Aspose.Cells ở đâu?
 Bạn có thể kiểm tra [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để biết thêm chi tiết và ví dụ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

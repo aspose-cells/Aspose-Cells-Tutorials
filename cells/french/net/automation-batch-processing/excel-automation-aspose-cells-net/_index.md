@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisation Excel avec Aspose.Cells .NET : création d'un classeur et définition de liens externes
 
 ## Introduction
@@ -232,12 +225,3 @@ Assurez-vous que tous les chemins et noms de feuilles sont corrects et vérifiez
 Explorez ces ressources pour approfondir votre compréhension des fonctionnalités d'Aspose.Cells. Pour obtenir de l'aide, rejoignez le [Forum Aspose](https://forum.aspose.com/c/cells/9) et connectez-vous avec d'autres utilisateurs et experts.
 
 Avec ce guide complet, vous êtes bien équipé pour exploiter Aspose.Cells pour .NET dans vos projets d'automatisation Excel !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

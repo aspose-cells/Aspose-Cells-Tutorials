@@ -31,10 +31,6 @@ title: Hoe Excel naar SVG te exporteren – Stapsgewijze Java‑gids
 url: /nl/java/excel-import-export/how-to-export-excel-to-svg-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel naar SVG te exporteren – Complete Java‑tutorial
 
 Heb je je ooit afgevraagd **hoe je Excel naar SVG kunt exporteren** zonder die mooie lettertypevariaties te verliezen? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer de gegenereerde SVG er saai uitziet omdat de lettertypen niet waren ingesloten.  
@@ -237,8 +233,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Export Excel Charts Svg Aspose Cells Java](/cells/german/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Export Excel Charts Svg Aspose Cells Java](/cells/french/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

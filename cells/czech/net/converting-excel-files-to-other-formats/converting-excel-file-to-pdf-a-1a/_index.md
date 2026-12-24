@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programový převod souboru Excel do PDF (A-1a) v .NET
 
 ## Zavedení
@@ -85,11 +79,3 @@ Aspose.Cells je placená knihovna, ale můžete si ji vyzkoušet s [bezplatná z
 Kromě PDF/A-1a podporuje Aspose.Cells také PDF/A-1b, což je další standard pro archivaci dokumentů, i když méně přísný než A-1a.
 ### Potřebuji pro použití Aspose.Cells nainstalovaný Microsoft Excel?
 Ne, nemusíte mít nainstalovaný Excel. Aspose.Cells je samostatná knihovna .NET, která se pro manipulaci s Excelovými soubory ani jejich převod nespoléhá na Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -73,10 +73,6 @@ title: Come copiare una tabella pivot preservando i fogli di lavoro
 url: /it/net/pivot-tables/how-to-copy-pivot-table-while-preserving-worksheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come copiare una tabella pivot preservando i fogli di lavoro
 
 Se hai bisogno di **come copiare una tabella pivot** da una cartella di lavoro all'altra senza perdere la cache pivot sottostante, questa guida fornisce una soluzione pronta all'uso. Vedrai anche come **copiare un foglio di lavoro con pivot** e come **salvare una cartella di lavoro come pptx** mantenendo intatti i riquadri di testo modificabili. Tutti gli esempi utilizzano l'ultima versione di Aspose.Cells per .NET, così potrai inserire il codice in qualsiasi progetto C# e vedere risultati immediati.
@@ -329,8 +325,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step‑By‑Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

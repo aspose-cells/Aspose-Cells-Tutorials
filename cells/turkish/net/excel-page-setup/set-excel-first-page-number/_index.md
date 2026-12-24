@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel İlk Sayfa Numarasını Ayarla
 
 ## giriiş
@@ -125,11 +119,3 @@ Destekle ilgili herhangi bir sorunuz varsa şu adresi ziyaret edebilirsiniz: [As
 
 ### Aspose.Cells'i bulut ortamında kullanabilir miyim?
 Evet, Aspose.Cells, .NET çalışma zamanı desteklendiği sürece bulut tabanlı kurulumlar da dahil olmak üzere herhangi bir .NET uygulamasına entegre edilebilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

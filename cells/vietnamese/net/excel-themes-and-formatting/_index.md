@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chủ đề và định dạng Excel
 
 ## Giới thiệu
@@ -38,11 +32,3 @@ Tìm hiểu cách tùy chỉnh chủ đề Excel theo chương trình bằng Asp
 Tìm hiểu cách lấy và đặt màu chủ đề trong Excel bằng Aspose.Cells cho .NET với hướng dẫn dễ làm theo này. Bao gồm hướng dẫn từng bước đầy đủ và ví dụ về mã.
 ### [Sử dụng màu chủ đề trong Excel theo chương trình](./utilizing-theme-colors/)
 Tìm hiểu cách áp dụng màu chủ đề trong Excel theo chương trình bằng Aspose.Cells cho .NET. Làm theo hướng dẫn chi tiết của chúng tôi với các ví dụ về mã và hướng dẫn từng bước.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

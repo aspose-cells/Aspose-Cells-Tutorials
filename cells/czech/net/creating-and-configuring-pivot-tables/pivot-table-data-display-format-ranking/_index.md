@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hodnocení formátu zobrazení dat kontingenční tabulky v .NET
 
 ## Zavedení
@@ -107,11 +101,3 @@ Ano, Aspose.Cells poskytuje robustní funkce pro programově vytvářet a spravo
 Můžete se odvolat na komplexní [Dokumentace k Aspose.Cells](https://reference.aspose.com/cells/net/) pro podrobné pokyny a reference API.
 ### Co když narazím na problémy?
 Pokud narazíte na jakékoli problémy, neváhejte se obrátit na komunitu a podporu na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

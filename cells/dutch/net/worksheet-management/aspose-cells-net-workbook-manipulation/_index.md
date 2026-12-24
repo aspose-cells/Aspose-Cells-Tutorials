@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkboek- en werkbladmanipulatie onder de knie krijgen met Aspose.Cells voor .NET
 
 Verwerk Excel-werkmappen efficiënt in uw .NET-applicaties met de krachtige Aspose.Cells-bibliotheek. Deze uitgebreide handleiding begeleidt u bij het maken van nieuwe werkmappen, het openen van werkbladen, het beheren van celbereiken, het invoegen van waarden, het toepassen van tekstomloop, het automatisch aanpassen van rijen en het opslaan van werkmappen.
@@ -192,11 +185,3 @@ Aspose.Cells ondersteunt verschillende spreadsheetformaten, zoals CSV, ODS, enzo
 - **Gratis proefperiode:** [Ontvang een gratis proefperiode](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie:** [Een tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose.Cells Community Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

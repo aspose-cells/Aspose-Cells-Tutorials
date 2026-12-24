@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como implementar avisos de substituição de fonte usando Aspose.Cells para .NET
 
 ## Introdução
@@ -159,12 +152,3 @@ Pronto para começar? Experimente implementar esta solução no seu próximo pro
 - **Teste gratuito:** Explore recursos com um [teste gratuito](https://releases.aspose.com/cells/net/)
 - **Licença temporária:** Obter um [licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de suporte:** Obtenha assistência no [Fórum Aspose](https://forum.aspose.com/c/cells/) para obter ajuda e discussões adicionais.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

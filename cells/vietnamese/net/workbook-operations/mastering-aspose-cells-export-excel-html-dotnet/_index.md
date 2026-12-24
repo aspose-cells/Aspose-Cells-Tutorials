@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xuất Excel sang HTML trong .NET với Aspose.Cells: Hướng dẫn từng bước
 
 Trong lĩnh vực quản lý dữ liệu, việc chuyển đổi các tệp Excel phức tạp thành các định dạng có thể truy cập như HTML có thể cải thiện đáng kể khả năng truy cập và khả năng sử dụng. Cho dù bạn là nhà phát triển tích hợp các chức năng Excel vào các ứng dụng .NET của mình hay là quản trị viên hướng đến trình bày dữ liệu đa nền tảng liền mạch, Aspose.Cells for .NET đều cung cấp các giải pháp mạnh mẽ. Hướng dẫn toàn diện này sẽ hướng dẫn bạn thiết lập giấy phép Aspose.Cells và xuất các bảng tính Excel sang HTML một cách dễ dàng.
@@ -214,12 +207,3 @@ Bước tiếp theo, hãy khám phá thêm các chức năng như xuất định
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình làm chủ khả năng thao tác dữ liệu Excel với Aspose.Cells cho .NET ngay hôm nay!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

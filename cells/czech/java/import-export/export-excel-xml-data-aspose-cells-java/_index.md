@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak exportovat XML data z Excelu pomocí Aspose.Cells v Javě
 
 ## Zavedení
@@ -153,11 +146,3 @@ Zvažte prozkoumání dalších funkcí, jako je čtení, úprava nebo ukládán
 - **Nákup**Získejte komerční licenci prostřednictvím [Nákup Aspose](https://purchase.aspose.com/buy) pro plný přístup k produktu.
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí a otestujte si funkce na [Bezplatné zkušební verze Aspose](https://releases.aspose.com/cells/java/).
 - **Dočasná licence**Získejte dočasnou licenci od [Dočasné licence Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

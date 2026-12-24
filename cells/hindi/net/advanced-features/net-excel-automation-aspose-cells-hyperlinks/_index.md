@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET Excel स्वचालन में महारत हासिल करना: Aspose.Cells के साथ हाइपरलिंक जोड़ना
 
 ## परिचय
@@ -199,11 +192,3 @@ Aspose.Cells की अन्य कार्यक्षमताओं का 
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 इन संसाधनों के साथ, आप Aspose.Cells के साथ एक्सेल ऑटोमेशन में गहराई से गोता लगाने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

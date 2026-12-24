@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء صف ملخص على اليمين باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -94,11 +88,3 @@ Aspose.Cells for .NET هي مكتبة قوية تسمح للمطورين بإن�
 يمكنك الحصول على الدعم من خلال زيارة [منتدى دعم Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### هل يمكنني إنشاء مخططات بيانية باستخدام Aspose.Cells؟
 بالتأكيد! يدعم Aspose.Cells إنشاء مجموعة واسعة من المخططات البيانية، مما يتيح لك عرض بياناتك بفعالية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

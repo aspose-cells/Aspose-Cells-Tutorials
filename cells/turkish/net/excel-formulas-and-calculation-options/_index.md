@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Formülleri ve Hesaplama Seçenekleri
 
 ## giriiş
@@ -104,11 +98,3 @@ Bu adım adım kılavuzda Aspose.Cells for .NET kullanarak C# ile EXPAND fonksiy
 Aspose.Cells for .NET kullanarak C# ile dinamik dizi formülü içeren bir Excel çalışma kitabı oluşturmayı adım adım öğrenin.
 ### [C# ile Excel çalışma kitabı oluşturma ve formüller ayarlama](./how-to-create-excel-workbook-in-c-and-set-formulas/)
 ### [Değişkenler Kullanarak Dinamik Toplam Aralığıyla Excel Formülünü Değerlendirme](./evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

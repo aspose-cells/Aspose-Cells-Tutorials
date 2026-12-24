@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートにスケーリング係数を実装する
 
 ## 導入
@@ -29,7 +23,6 @@ Excelワークシートを1ページにきれいに収まるようにカスタ�
 - ライセンス: フル機能を利用するには、 [Aspose 一時ライセンス](https://purchase.aspose.com/temporary-license/) または購入を検討してください [フルライセンス](https://purchase。aspose.com/buy).
 
 Aspose.Cells for .NET がインストールされていることを確認してください。準備が整ったら、必要な名前空間をインポートしましょう。
-
 
 ## パッケージのインポート
 
@@ -52,9 +45,7 @@ using System;
 string dataDir = "Your Document Directory";
 ```
 
-
 この行は、出力ファイルが保存されるフォルダへのパスを初期化します。 `"Your Document Directory"` Excelファイルの保存先となる実際のパスを入力します。簡単ですよね？次のステップに進みましょう。
-
 
 ## ステップ2: ワークブックオブジェクトのインスタンス化
 
@@ -65,9 +56,7 @@ Excelファイルで作業を開始するには、 `Workbook` クラス。この
 Workbook workbook = new Workbook();
 ```
 
-
 ここでは新しい `Workbook` オブジェクトです。ワークブックは、複数のワークシートを含むことができるExcelファイル全体と考えてください。今は空ですが、変更を加える準備ができています。
-
 
 ## ステップ3: 最初のワークシートにアクセスする
 
@@ -78,9 +67,7 @@ Workbook workbook = new Workbook();
 Worksheet worksheet = workbook.Worksheets[0];
 ```
 
-
 `Worksheets[0]` ここで最初のワークシートを取得するために使用されています。Excelの操作に慣れている方は、ワークブックの最初のシートを選択するだけだと考えてください。ここでは分かりやすくするために、最初のシートだけを操作します。
-
 
 ## ステップ4: ワークシートのスケール係数を設定する
 
@@ -91,9 +78,7 @@ Worksheet worksheet = workbook.Worksheets[0];
 worksheet.PageSetup.Zoom = 100;
 ```
 
-
 この行では、スケール係数を100%に設定しています。つまり、ワークシートは実際のサイズで表示されます。この値は、必要に応じて変更できます。例えば、小さく表示したい場合は50、大きく表示したい場合は150に設定してください。これは、データを1ページに収めたり、異なるデバイスに合わせて調整したりする場合などに特に便利です。
-
 
 ## ステップ5: スケール係数を適用したワークブックを保存する
 
@@ -104,9 +89,7 @@ worksheet.PageSetup.Zoom = 100;
 workbook.Save(dataDir + "ScalingFactor_out.xls");
 ```
 
-
 ここでは、ワークブックをファイル名で保存しています `ScalingFactor_out.xls`このファイルには、スケール係数が適用されたワークシートが含まれます。指定したパス（ `dataDir`) が正しいので、ファイルを見つける際に問題が発生することはありません。
-
 
 ## 結論
 
@@ -128,11 +111,3 @@ workbook.Save(dataDir + "ScalingFactor_out.xls");
 
 ### Aspose.Cells for .NET のスケーリング係数機能を使用するにはライセンスが必要ですか?  
 試してみることができます [無料トライアル](https://releases.aspose.com/)ただし、完全な機能を実現するには、 [一時的](https://purchase.aspose.com/temporary-license/) または有料ライセンスをお勧めします。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

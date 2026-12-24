@@ -22,10 +22,6 @@ title: สร้างสมุดงานใหม่และส่งออ�
 url: /th/net/excel-data-export-retrieval/create-new-workbook-and-export-excel-to-txt-with-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Workbook ใหม่ – ส่งออก Excel เป็น TXT ด้วยการจัดรูปแบบตัวเลขที่แม่นยำ
 
 เคยสงสัยไหมว่า **create new workbook** objects ใน C# และจะ dump พวกมันลงไฟล์ plain‑text ทันที? คุณไม่ได้เป็นคนเดียว ในหลายสถานการณ์ของ data‑pipeline เราต้อง **export Excel to TXT** พร้อมกับทำให้ตัวเลขอ่านง่าย ซึ่งหมายถึงการจำกัดจำนวนหลักที่ปรากฏหลังจุดทศนิยม  
@@ -198,8 +194,3 @@ class Program
 อย่าลังเลที่จะทดลอง—เปลี่ยนค่า `SignificantDigits`, เพิ่ม sheet เพิ่มเติม, หรือสลับรูปแบบการส่งออก หากเจอปัญหา ให้ตรวจสอบเอกสาร Aspose.Cells หรือแสดงความคิดเห็นด้านล่าง. ขอให้สนุกกับการเขียนโค้ด!
 
 ![ตัวอย่างการสร้าง workbook ใหม่](/images/create-new-workbook.png "ภาพหน้าจอแสดง IDE ของ C# พร้อมโค้ดการสร้าง workbook ใหม่")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

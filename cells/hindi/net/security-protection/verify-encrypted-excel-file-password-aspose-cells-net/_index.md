@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके एन्क्रिप्टेड Excel फ़ाइल का पासवर्ड कैसे सत्यापित करें
 
 ## परिचय
@@ -201,11 +194,3 @@ finally
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 इस गाइड का पालन करके, अब आप Aspose.Cells का उपयोग करके अपने .NET अनुप्रयोगों में एन्क्रिप्टेड एक्सेल फ़ाइलों को संभालने के लिए अच्छी तरह से सुसज्जित हो जाएंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

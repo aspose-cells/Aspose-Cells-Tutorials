@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So implementieren Sie Aspose.Cells Java: Überprüfen Sie den VBA-Projektschutz
 
 ## Einführung
@@ -175,11 +168,3 @@ Handeln Sie jetzt und versuchen Sie, diese Lösung in Ihren Projekten zu impleme
 - **Unterstützung:** [Forum-Support](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich mit Aspose.Cells auf Ihre Reise und schöpfen Sie das volle Potenzial der Excel-Verarbeitung in Java aus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

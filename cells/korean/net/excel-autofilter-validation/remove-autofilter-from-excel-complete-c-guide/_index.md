@@ -22,10 +22,6 @@ title: Excel에서 자동 필터 제거 – 완전한 C# 가이드
 url: /ko/net/excel-autofilter-validation/remove-autofilter-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 AutoFilter 제거 – 완전 C# 가이드
 
 Excel에서 **remove AutoFilter from Excel**를 제거해야 할 때가 있었지만, 실제로 이를 비활성화하는 API 호출이 무엇인지 몰랐나요? 당신만 그런 것이 아닙니다. 많은 보고 파이프라인에서 필터 UI가 다운스트림 처리에 방해가 되므로, 이를 깨끗이 제거하는 것이 일반적인 요구사항입니다. 이 튜토리얼에서는 **how to delete AutoFilter**, **turn off AutoFilter Excel** 스타일 필터를 해제하는 방법 및 **clear Excel table filter**를 완전히 제거하는 방법을 보여주는 간결하고 프로덕션 준비된 솔루션을 단계별로 안내합니다.
@@ -222,8 +218,3 @@ class RemoveAutoFilterDemo
 ---
 
 ![Screenshot showing an Excel sheet without any filter dropdowns – remove autofilter from excel](/images/remove-autofilter-excel.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

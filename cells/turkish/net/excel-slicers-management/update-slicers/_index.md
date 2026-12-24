@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET'te Dilimleyicileri Güncelleyin
 
 ## giriiş
@@ -111,11 +105,3 @@ Kesinlikle! Döngüye girebilirsin `Slicers` birden fazla dilimleyicide yapılan
 Evet, topluluk aracılığıyla destek bulabilir ve toplulukla bağlantı kurabilirsiniz. [Aspose forumu](https://forum.aspose.com/c/cells/9).
 ### Çalışma kitabımı hangi formatlarda kaydedebilirim?
 Aspose.Cells XLS, XLSX, CSV ve daha fazlası dahil olmak üzere çeşitli formatları destekler!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

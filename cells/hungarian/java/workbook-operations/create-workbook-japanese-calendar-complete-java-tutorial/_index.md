@@ -32,10 +32,6 @@ title: Munkafüzet létrehozása Japán naptár – Teljes Java oktatóanyag
 url: /hu/java/workbook-operations/create-workbook-japanese-calendar-complete-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Workbook japán naptár létrehozása – Teljes Java útmutató
 
 Valaha is elgondolkodtál, hogyan lehet **create workbook japanese calendar** bejegyzéseket létrehozni anélkül, hogy a helyi beállítások trükkjeibe ütköznél? Nem vagy egyedül. Amikor olyan dátumokat kell tárolni, mint a *Reiwa 3/05/01* egy Excel fájlban, a szokásos gregoriánus feldolgozás egyszerűen nem elegendő.  
@@ -188,8 +184,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Excel munkafüzet létrehozása Aspose.Cells használatával Java-ban: Lépésről‑lépésre útmutató](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose Cells Java Display Version – Közös munkafüzet létrehozása](/cells/english/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/)
 - [Excel munkafüzet létrehozása gombbal az Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

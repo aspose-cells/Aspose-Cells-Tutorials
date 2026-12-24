@@ -65,10 +65,6 @@ title: 워크북을 XLSX로 저장 – JSON에서 XLSX 생성
 url: /ko/java/excel-import-export/save-workbook-as-xlsx-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크북을 XLSX로 저장 – JSON에서 XLSX 생성
 
 JSON 데이터만 가지고 **save workbook as xlsx**가 필요했던 적이 있나요? 이런 상황은 혼자만 겪는 것이 아닙니다. API 응답을 가져오든, 설정 파일을 읽든, 혹은 데이터 기반 Excel 보고서를 실험하든, JSON을 깔끔한 스프레드시트로 변환하는 요구는 흔합니다.
@@ -239,8 +235,3 @@ A: `SmartMarkerProcessor.setCustomFieldNames` 메서드를 사용해 JSON 키를
 - [Aspose.Cells for .NET을 사용하여 XLSX 파일 저장하기: 단계별 가이드](/cells/english/net/workbook-operations/save-xlsx-files-aspose-cells-dotnet/)
 - [Aspose.Cells를 이용한 Java Excel 워크북 저장](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
 - [Aspose.Cells for Java를 사용해 Excel 워크북을 SVG로 생성 및 저장](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

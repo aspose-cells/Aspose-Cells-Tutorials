@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come copiare fogli all'interno di una cartella di lavoro utilizzando Aspose.Cells per .NET
 ## Introduzione
 Desideri automatizzare e semplificare le operazioni di Excel in C#? Che si tratti di gestire grandi set di dati o di automatizzare report, la possibilità di copiare fogli all'interno di una cartella di lavoro può migliorare significativamente la produttività. Questa funzionalità è fondamentale quando è necessario replicare e organizzare i dati senza dover modificare manualmente i fogli di calcolo. In questa guida, esploreremo come Aspose.Cells per .NET consenta di copiare fogli in modo efficiente tramite codice.
@@ -127,11 +120,3 @@ In questo tutorial, hai imparato a utilizzare Aspose.Cells per .NET per copiare 
 - **Acquisto e prova gratuita**Inizia con una prova o acquista una licenza su [Acquisto Aspose](https://purchase.aspose.com/buy) E [Prove gratuite](https://releases.aspose.com/cells/net/).
 - **Supporto**: Unisciti alla comunità su [Forum Aspose](https://forum.aspose.com/c/cells/9) per qualsiasi domanda.
 Intraprendi oggi stesso il tuo viaggio per semplificare le operazioni di Excel con Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

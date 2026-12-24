@@ -21,10 +21,6 @@ title: ดึงวันที่จาก Excel และแสดงผลว
 url: /th/net/data-loading-and-parsing/extract-date-from-excel-and-output-date-yyyy-mm-dd-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ดึงวันที่จาก Excel – วิธีแสดงวันที่ในรูปแบบ yyyy‑mm‑dd ตามมาตรฐาน ISO
 
 เคยต้องการ **extract date from Excel** แต่ไม่แน่ใจว่าจะจัดการกับวันที่ตามยุคจักรพรรดิญี่ปุ่นหรือจะได้สตริง `yyyy‑mm‑dd` ที่สะอาดหรือไม่? คุณไม่ได้อยู่คนเดียว ในหลายโครงการย้ายข้อมูล เวิร์กบุ๊กต้นทางเก็บวันที่โดยใช้ปฏิทินจักรพรรดิญี่ปุ่น และระบบปลายทางคาดหวังวันที่ตามมาตรฐาน ISO เช่น `2024-04-01`.  
@@ -221,8 +217,3 @@ Below is a quick diagram illustrating the data flow—from Excel cell to ISO str
 เราได้ครอบคลุมทุกอย่างที่คุณต้องการเพื่อ **extract date from Excel**, จัดการค่าตามยุคญี่ปุ่น, และ **output date yyyy‑mm‑dd** ให้สอดคล้องกับ **display date iso format** ที่ API สมัยใหม่ต้องการ โซลูชันเป็นอิสระ ทำงานกับ .NET เวอร์ชันใดก็ได้ที่รองรับ Aspose.Cells และสามารถขยายไปยังปฏิทินอื่นได้ด้วยการเปลี่ยนบรรทัดเดียว.
 
 มีปฏิทินอื่นในใจหรือไม่? หรือคุณกำลังดึงวันที่จากหลายคอลัมน์? ปรับ `ExtractIsoDate` helper ตามต้องการหรือแสดงความคิดเห็นด้านล่างได้เลย. ขอให้เขียนโค้ดอย่างสนุกและวันที่ของคุณอยู่ในสภาพ ISO ที่สมบูรณ์เสมอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

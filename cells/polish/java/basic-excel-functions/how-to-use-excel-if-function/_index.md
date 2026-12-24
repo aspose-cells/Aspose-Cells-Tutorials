@@ -76,12 +76,6 @@ url: /pl/java/basic-excel-functions/how-to-use-excel-if-function/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obliczanie ocen w Excelu przy użyciu funkcji IF w Aspose.Cells dla Javy
 
 ## Wprowadzenie
@@ -206,12 +200,3 @@ O: Tak. Biblioteka oferuje wysokowydajne obliczanie formuł, obsługuje ponad 50
 - [Opanuj funkcje dodatków Excel z Aspose.Cells dla Java](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
 - [Obliczanie formuł Excel w Javie: optymalizacja z Aspose.Cells](/cells/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Opanowanie prezentacji danych w Excelu: formatowanie liczb i niestandardowych dat z Aspose.Cells dla Java](/cells/java/formatting/aspose-cells-java-data-formatting-excel/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

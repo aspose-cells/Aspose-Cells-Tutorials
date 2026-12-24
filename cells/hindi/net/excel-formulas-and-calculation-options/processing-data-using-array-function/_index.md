@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में ऐरे फ़ंक्शन का उपयोग करके डेटा प्रोसेसिंग
 
 ## परिचय
@@ -120,11 +114,3 @@ Aspose.Cells .NET अनुप्रयोगों में Excel फ़ाइ
 आप Aspose फ़ोरम से सहायता प्राप्त कर सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9) किसी भी समस्या निवारण या विशिष्ट प्रश्नों के लिए।
 ### मैं विस्तृत दस्तावेज कहां पा सकता हूं?
 विस्तृत दस्तावेज उपलब्ध है [यहाँ](https://reference.aspose.com/cells/net/) सभी सुविधाओं और कार्यात्मकताओं के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

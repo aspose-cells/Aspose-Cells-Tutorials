@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a instanciação de pasta de trabalho e o gerenciamento de hiperlinks com Aspose.Cells .NET
 
 No mundo atual, movido a dados, gerenciar e manipular arquivos do Excel programaticamente de forma eficiente é um divisor de águas para empresas e desenvolvedores. Com o poder do Aspose.Cells para .NET, você pode agilizar essas tarefas sem esforço. Este guia completo o guiará pela criação de pastas de trabalho, obtenção de referências de planilhas, adição de hiperlinks e salvamento do seu trabalho usando o Aspose.Cells. Ao final deste tutorial, você terá dominado recursos essenciais que aprimoram suas capacidades de manipulação de arquivos do Excel.
@@ -167,11 +160,3 @@ Explore funcionalidades mais avançadas no [Documentação do Aspose.Cells](http
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 
 Embarque em sua jornada com o Aspose.Cells para .NET hoje mesmo e libere todo o potencial da automação de arquivos do Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

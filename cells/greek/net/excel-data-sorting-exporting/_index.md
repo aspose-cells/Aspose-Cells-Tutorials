@@ -7,12 +7,6 @@
 "weight": 38
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ταξινόμηση και εξαγωγή δεδομένων Excel
 
 ## Εισαγωγή
@@ -36,11 +30,3 @@
 Μάθετε πώς να ταξινομείτε δεδομένα στο Excel χρησιμοποιώντας μια προσαρμοσμένη λίστα ταξινόμησης με το Aspose.Cells για .NET σε αυτό το ολοκληρωμένο σεμινάριο.
 ### [Εξαγωγή τιμής συμβολοσειράς HTML κελιών σε πίνακα δεδομένων στο Excel](./export-html-string-value-of-cells-to-datatable-in-excel/)
 Μάθετε πώς να εξάγετε τιμές συμβολοσειρών HTML από κελιά του Excel σε έναν Πίνακα Δεδομένων χρησιμοποιώντας το Aspose.Cells για .NET σε ένα απλό βήμα προς βήμα σεμινάριο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

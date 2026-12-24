@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลงตาราง Excel เป็นช่วงโดยใช้ Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 **ปลดล็อกพลังการจัดการข้อมูล: เรียนรู้การแปลงตาราง Excel ด้วย Aspose.Cells สำหรับ .NET**
@@ -192,12 +185,3 @@ Console.WriteLine("Output Directory: " + outputDir);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 คู่มือที่ครอบคลุมนี้ควรช่วยให้คุณมีความรู้ในการใช้การแปลงตาราง Excel ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

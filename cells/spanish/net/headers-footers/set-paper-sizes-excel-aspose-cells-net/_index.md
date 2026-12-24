@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo configurar y personalizar tamaños de papel en Excel usando Aspose.Cells .NET
 
 En el panorama digital actual, personalizar el diseño de impresión es esencial para documentos profesionales como informes, facturas o presentaciones con gran cantidad de datos. Este tutorial le mostrará cómo configurar y personalizar tamaños de papel en Excel con Aspose.Cells para .NET, una potente biblioteca para la gestión de hojas de cálculo.
@@ -202,11 +195,3 @@ En este tutorial, aprendió a configurar y mostrar varios tamaños de papel en E
 - **Prueba gratuita**: [Pruebe Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licencia temporal**: [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Soporte comunitario de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

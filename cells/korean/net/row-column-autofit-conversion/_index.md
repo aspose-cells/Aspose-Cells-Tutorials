@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 행 및 열 자동 맞춤
 
 ## 소개
@@ -50,11 +44,3 @@ Aspose.Cells for .NET을 사용하여 Excel에서 행과 열을 자동으로 맞
 Aspose.Cells for .NET을 사용하여 병합된 셀의 행을 자동으로 맞추는 방법을 효과적으로 알아보고 Excel 자동화 기술을 향상시키세요.
 ### [Aspose.Cells .NET에서 텍스트를 열로 변환](./convert-text-to-columns/)
 이 자세한 단계별 튜토리얼을 통해 Aspose.Cells for .NET을 사용하여 텍스트를 열로 손쉽게 변환하는 방법을 알아보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

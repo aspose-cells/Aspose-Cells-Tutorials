@@ -36,10 +36,6 @@ title: Aspose.Cells ile Excel'e Özel Nesneleri Aktarın – Java Rehberi
 url: /tr/java/excel-import-export/import-custom-objects-into-excel-with-aspose-cells-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells – Java rehberi ile Excel'e özel nesneleri içe aktar
 
 Eğer bir Excel çalışma sayfasına **özel nesneleri içe aktarmanız** gerekiyorsa, bu rehber Aspose.Cells for Java kullanarak sürecin tamamını adım adım gösterir. **Verileri Excel'e içe aktarmayı**, kalın bir başlık stili uygulamayı ve paylaşılmaya hazır bir `.xlsx` dosyası oluşturmayı göreceksiniz.
@@ -193,8 +189,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells for Java ile Birleştirilmiş Excel Hücrelerine Özel Nesneleri İçe Aktarma: Kapsamlı Rehber](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
 - [Aspose.Cells for Java ile ArrayList Verilerini Excel'e İçe Aktarma](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
 - [Aspose.Cells Java için Excel Veri İçe/Dışa Aktarım Öğreticileri](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

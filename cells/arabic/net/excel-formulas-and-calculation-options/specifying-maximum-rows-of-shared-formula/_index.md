@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد الحد الأقصى لعدد صفوف الصيغة المشتركة في Excel
 
 ## مقدمة
@@ -105,11 +99,3 @@ Console.WriteLine("SpecifyMaximumRowsOfSharedFormula executed successfully.");
 يتيح لك Aspose.Cells التعامل بسلاسة مع ملفات Excel، بما في ذلك إنشاء الملفات وتعديلها وتحويلها دون الحاجة إلى تثبيت Microsoft Excel.
 ### أين يمكنني العثور على مزيد من الوثائق الخاصة بـ Aspose.Cells؟
 يمكنك استكشاف الوثائق الشاملة [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

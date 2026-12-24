@@ -57,10 +57,6 @@ title: Parse DateTime with Japanese Emperor Reign using Aspose.Cells
 url: /net/excel-custom-number-date-formatting/parse-datetime-with-japanese-emperor-reign-using-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parse DateTime with Japanese Emperor Reign using Aspose.Cells
 
 If you need to **parse DateTime with Japanese Emperor Reign** in a .NET application, this guide shows you exactly how to do it with Aspose.Cells. By enabling the Japanese era calendar, writing an era‑based string, and reading the resulting `DateTime` value, you get reliable, culture‑aware dates without manual string manipulation.
@@ -247,17 +243,10 @@ This approach eliminates manual parsing logic, respects official era boundaries,
 
 Feel free to experiment with different era strings, handle invalid input, and integrate the solution into larger data‑import pipelines. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Parse Japanese Era Dates in Excel – Full Guide for C# Developers](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
 - [How to Parse Japanese Dates in C# – Complete Guide](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
 - [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

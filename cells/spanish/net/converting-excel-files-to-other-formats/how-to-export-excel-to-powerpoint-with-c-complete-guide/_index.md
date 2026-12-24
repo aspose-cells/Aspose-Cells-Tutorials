@@ -25,10 +25,6 @@ title: Cómo exportar Excel a PowerPoint con C# – Guía completa
 url: /es/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo exportar Excel a PowerPoint con C# – Guía completa
 
 **How to export Excel** a una presentación de PowerPoint es una solicitud frecuente cuando los equipos necesitan paneles visuales en lugar de hojas de cálculo crudas. ¿Alguna vez has mirado una hoja enorme y pensado, “Ojalá esto fuera solo una diapositiva”? No estás solo. En este tutorial recorreremos una solución limpia en C# que **convert Excel to PPTX**, te permite **set print area Excel**, y muestra cómo **create PowerPoint from Excel** sin salir de tu IDE.
@@ -212,8 +208,3 @@ public class ExcelToPowerPoint
 ## Conclusión
 
 Ahora tienes un patrón fiable y listo para producción para **how to export Excel** datos en una diapositiva de PowerPoint usando C#. Al dominar el flujo de trabajo **convert excel to pptx**, **set print area excel**, y **create powerpoint from excel**
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

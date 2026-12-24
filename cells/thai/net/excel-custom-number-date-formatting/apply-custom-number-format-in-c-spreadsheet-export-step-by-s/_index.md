@@ -21,10 +21,6 @@ title: ใช้รูปแบบตัวเลขแบบกำหนดเ�
 url: /th/net/excel-custom-number-date-formatting/apply-custom-number-format-in-c-spreadsheet-export-step-by-s/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใช้รูปแบบตัวเลขแบบกำหนดเองใน C# Spreadsheet Export – บทเรียนเต็ม
 
 เคยต้อง **ใช้รูปแบบตัวเลขแบบกำหนดเอง** กับเซลล์แล้วดึงสตริงที่จัดรูปแบบแล้วออกจากสเปรดชีตหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหาเมื่อค่าดิบออกมาแทนที่จะเป็นสตริงที่สวยงามและรองรับภาษาท้องถิ่นที่คาดหวังไว้ ในคู่มือนี้เราจะสาธิตวิธีการจัดรูปแบบตัวเลขในเซลล์สเปรดชีตและวิธีการส่งออกค่าของเซลล์เป็นสตริงที่จัดรูปแบบแล้วโดยใช้ไลบรารีสเปรดชีต C# ที่เป็นที่นิยม
@@ -205,8 +201,3 @@ worksheet.Calculate();   // forces evaluation
 พร้อมรับความท้าทายต่อไปหรือยัง? ลองผสมเทคนิคนี้กับ **how to format numeric cell** สำหรับวันที่, สัญลักษณ์สกุลเงิน, หรือ conditional formatting หรือสำรวจการส่งออกหลายเซลล์เป็น CSV พร้อมรักษารูปแบบกำหนดเองของแต่ละเซลล์ ไม่ว่าคุณจะทำอะไรพื้นฐานเหล่านี้จะเป็นฐานที่มั่นคง
 
 ขอให้เขียนโค้ดสนุกและอย่าลืมทดลอง—บางครั้งคำตอบที่ดีที่สุดจะปรากฏเมื่อคุณปรับสตริงรูปแบบเพียงเล็กน้อย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

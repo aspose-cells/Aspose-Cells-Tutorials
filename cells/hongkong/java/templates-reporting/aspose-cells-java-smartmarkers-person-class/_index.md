@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：使用 Person 類別實作動態 Excel 報表的智慧標記
 
 ## 介紹
@@ -200,12 +193,3 @@ Aspose.Cells可以整合到各種場景中：
 - [支援](https://forum.aspose.com/c/cells/9)
 
 採取下一步行動，立即開始在您的專案中實施 Aspose.Cells！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

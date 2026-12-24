@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Läs in och analysera Excel-diagram med Aspose.Cells för .NET
 
 ## Introduktion
@@ -169,11 +162,3 @@ Utforska vidare genom att integrera Aspose.Cells med andra system eller fördjup
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa mot att bemästra Excel-datamanipulation med Aspose.Cells för .NET och lås upp nya möjligheter inom dataanalys och rapportering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

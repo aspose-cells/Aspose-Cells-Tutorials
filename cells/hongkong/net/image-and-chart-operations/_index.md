@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 圖像和圖表操作
 
 ## 介紹
@@ -48,11 +42,3 @@
 透過本逐步指南了解如何使用 Aspose.Cells 在 .NET 中將 Excel 範圍匯出為圖像。
 ### [如何使用 Aspose.Cells 在 C# 中將樞紐分析表匯出為圖像](./how-to-export-pivot-tables-as-images-using-aspose-cells-in-c/)
 透過本指南了解如何使用 Aspose.Cells 在 C# 中將樞紐分析表匯出為高品質圖像。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

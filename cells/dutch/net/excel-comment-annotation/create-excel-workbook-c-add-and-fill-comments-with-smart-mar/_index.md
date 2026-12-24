@@ -23,10 +23,6 @@ title: Excel-werkmap maken C# – Opmerkingen toevoegen en invullen met slimme m
 url: /nl/net/excel-comment-annotation/create-excel-workbook-c-add-and-fill-comments-with-smart-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkmap maken met C# – Commentaar toevoegen en vullen met Smart Markers
 
 Heb je ooit **een Excel-werkmap met C# moeten maken** en je afgevraagd hoe je een commentaar kunt invoegen dat zichzelf automatisch bijwerkt? Je bent niet de enige. In veel rapportagescenario's wil je een celcommentaar dat zegt *“Created by Alice on 2024‑07‑15”* zonder elke keer de naam of datum hard te coderen.  
@@ -243,8 +239,3 @@ Experimenteer met de fragmenten, wissel de gegevensbron uit, en je beheerst snel
 We hebben zojuist het volledige proces doorlopen van **excel-werkmap maken met C#**, **commentaar toevoegen aan Excel**, en **commentaar vullen in Excel** met Smart Markers. De oplossing is compact, herbruikbaar en klaar voor productie.  
 
 Probeer het, pas de placeholders aan, en laat de bibliotheek het zware werk doen. Als je ergens vastloopt, laat dan een reactie achter — happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

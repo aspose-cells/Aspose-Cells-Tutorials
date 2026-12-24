@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 ODS 파일에 피벗 테이블 만들기: 단계별 가이드
 
 ## 소개
@@ -175,12 +168,3 @@ Aspose.Cells를 사용하여 ODS 피벗 테이블을 만드는 것이 유익한 
 - [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이제 도구와 지식을 갖추었으니 오늘부터 Aspose.Cells for .NET을 사용하여 ODS 파일에서 동적 피벗 테이블을 만들어 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

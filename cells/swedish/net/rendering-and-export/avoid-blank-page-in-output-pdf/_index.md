@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Undvik tom sida i utdata-PDF i Aspose.Cells
 
 ## Introduktion
@@ -90,11 +84,3 @@ Ja, Aspose.Cells är utformat för att hantera stora arbetsböcker effektivt uta
 Du kan ladda ner den från [webbplats](https://releases.aspose.com/cells/net/).
 ### Hur använder jag Aspose.Cells i mitt projekt?
 Efter nedladdningen kan du inkludera Aspose.Cells i ditt projekt via NuGet Package Manager eller genom att lägga till referenser direkt till DLL-filerna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

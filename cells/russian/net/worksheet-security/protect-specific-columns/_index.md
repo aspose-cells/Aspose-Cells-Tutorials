@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Защитите определенные столбцы на рабочем листе с помощью Aspose.Cells
 
 ## Введение
@@ -109,12 +103,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 Да, вы можете пройтись по диапазону ячеек или столбцов и разблокировать их аналогично тому, как мы разблокировали все столбцы на рабочем листе.
 ### Можно ли применить разные настройки защиты к разным столбцам?
 Да, вы можете применять разные настройки защиты к разным столбцам или ячейкам, используя комбинацию стилей и флагов защиты.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

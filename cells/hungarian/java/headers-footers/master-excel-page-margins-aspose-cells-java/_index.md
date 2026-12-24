@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan állítsunk be Excel oldalmargókat az Aspose.Cells használatával Java-ban?
 
 ## Bevezetés
@@ -173,11 +166,3 @@ Ez az útmutató felvértezi Önt az Excel oldalmargóinak programozott beállí
    - Átfogó funkcionalitást kínál nagy teljesítménnyel és különféle Excel formátumok támogatásával, így sokoldalúan használható a különböző igényekhez.
 5. **Hogyan oldhatom meg a projektemben hiányzó függőségekkel kapcsolatos hibákat?**
    - Győződj meg róla, hogy a build konfigurációd (Maven vagy Gradle) tartalmazza az Aspose.Cells megfelelő függőségi bejegyzését.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

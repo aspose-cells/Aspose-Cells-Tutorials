@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells 中用于动态数据的智能标记
 
 ## 介绍
@@ -187,13 +183,6 @@ Aspose.Cells 智能标记器还支持匿名类型，无需预定义结构即可�
 
 ### [使用 SmartMarkerProcessor 在 Excel 中重复工作表](./how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/)
 学习使用 SmartMarkerProcessor 在 Excel 中重复工作表，实现高效的报表自动化。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ### [在 Aspose.Cells 中使用智能标记添加自定义标签](./add-custom-labels-smart-markers/)
 解锁 Aspose.Cells for .NET 的强大功能，为您的 Excel 文档添加自定义标签和智能标记。按照本分步教程，创建动态且美观的报表。

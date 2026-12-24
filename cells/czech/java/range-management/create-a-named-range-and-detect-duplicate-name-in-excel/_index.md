@@ -35,10 +35,6 @@ title: Vytvořte pojmenovaný rozsah a detekujte duplicitní název v Excelu
 url: /cs/java/range-management/create-a-named-range-and-detect-duplicate-name-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte pojmenovaný rozsah a detekujte duplicitní název v Excelu
 
 Pokud potřebujete **vytvořit pojmenovaný rozsah** v sešitu Excel a chcete se vyhnout kolizím názvů, tento návod vám ukáže přesně, jak to provést pomocí Aspose.Cells pro Java. Naučíte se **přidat pojmenovaný rozsah**, **vytvořit Excel tabulku**, **nastavit název tabulky** a **detekovat chyby duplicitního názvu** v jediném, samostatném příkladu.
@@ -213,17 +209,10 @@ Nyní víte, jak **vytvořit pojmenovaný rozsah**, **přidat pojmenovaný rozsa
 
 Šťastné programování!
 
-
 ## Co se naučíte dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným krok‑za‑krokem vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní přístupy ve vlastních projektech.
 
 - [Vytvořit stylovaný pojmenovaný rozsah Excel Aspose Cells Java](/cells/hindi/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Vytvořit stylovaný pojmenovaný rozsah Excel Aspose Cells Java](/cells/german/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
 - [Vytvořit stylovaný pojmenovaný rozsah Excel Aspose Cells Java](/cells/french/java/tables-structured-references/create-style-named-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

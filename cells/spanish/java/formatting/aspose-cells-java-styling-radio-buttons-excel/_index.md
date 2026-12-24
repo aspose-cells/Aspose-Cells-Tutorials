@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells Java: Cómo aplicar estilos a hojas de Excel y añadir botones de opción
 
 ## Introducción
@@ -200,11 +193,3 @@ En este tutorial, exploramos cómo crear y aplicar estilo a una hoja de cálculo
 
 ## Recursos
 - **Documentación**:Puede encontrar guías completas y referencias de API en [Documentación de Aspose.Cells](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

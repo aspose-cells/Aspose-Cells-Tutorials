@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ingesloten molecuulbestanden uit Excel extraheren met Aspose.Cells voor Java
 
 ## Invoering
@@ -168,11 +161,3 @@ Probeer deze extractiefunctie vandaag nog uit en til uw vaardigheden op het gebi
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Verken deze bronnen om uw begrip te verdiepen en het potentieel van Aspose.Cells voor Java in uw projecten te maximaliseren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

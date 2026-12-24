@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng các ký tự đã chọn trong Excel
 
 ## Giới thiệu
@@ -96,11 +90,3 @@ Có, Aspose.Cells tương thích với .NET Core, khiến nó trở nên linh ho
 Bạn có thể kiểm tra [Tài liệu](https://reference.aspose.com/cells/net/) để biết thêm ví dụ và hướng dẫn chi tiết hơn.
 ### Làm thế nào tôi có thể nhận được giấy phép tạm thời cho Aspose.Cells?
 Bạn có thể xin được giấy phép tạm thời thông qua điều này [Liên kết giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

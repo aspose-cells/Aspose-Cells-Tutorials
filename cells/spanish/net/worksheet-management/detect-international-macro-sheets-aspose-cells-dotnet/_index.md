@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo detectar hojas de macros internacionales con Aspose.Cells para .NET
 
 ## Introducción
@@ -184,12 +177,3 @@ Para obtener más información y recursos, consulte:
 - [Foro de soporte y comunidad](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía completa, estará bien preparado para implementar la detección de hojas de macros internacionales en sus aplicaciones .NET con Aspose.Cells. ¡Que disfrute programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

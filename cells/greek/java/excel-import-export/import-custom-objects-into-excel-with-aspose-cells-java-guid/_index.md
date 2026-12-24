@@ -37,10 +37,6 @@ title: Εισαγωγή προσαρμοσμένων αντικειμένων σ
 url: /el/java/excel-import-export/import-custom-objects-into-excel-with-aspose-cells-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή προσαρμοσμένων αντικειμένων στο Excel με Aspose.Cells – Οδηγός Java
 
 Αν χρειάζεται να **εισάγετε προσαρμοσμένα αντικείμενα** σε ένα φύλλο εργασίας Excel, αυτός ο οδηγός σας καθοδηγεί βήμα‑βήμα στη διαδικασία χρησιμοποιώντας το Aspose.Cells for Java. Θα δείτε πώς να **εισάγετε δεδομένα στο Excel**, να εφαρμόσετε έντονο στυλ κεφαλίδας και να δημιουργήσετε ένα έτοιμο‑για‑κοινή χρήση αρχείο `.xlsx`.
@@ -194,8 +190,3 @@ System.out.println("Workbook saved to: " + outputPath);
 - [Εισαγωγή προσαρμοσμένων αντικειμένων σε συγχωνευμένα κελιά Excel χρησιμοποιώντας Aspose.Cells for Java: Αναλυτικός Οδηγός](/cells/english/java/range-management/import-custom-objects-merged-cells-java-aspose-cells/)
 - [Εισαγωγή δεδομένων ArrayList σε Excel με Aspose.Cells for Java](/cells/english/java/import-export/import-arraylist-data-excel-aspose-cells-java/)
 - [Tutorials για εισαγωγή και εξαγωγή δεδομένων Excel με Aspose.Cells Java](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

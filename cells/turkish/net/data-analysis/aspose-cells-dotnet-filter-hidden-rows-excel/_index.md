@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET'te Ustalaşma: Gizli Satır Endekslerini Filtreleme ve Alma
 
 Günümüzün veri odaklı dünyasında, Excel dosyalarıyla verimli bir şekilde çalışmak hem işletmeler hem de geliştiriciler için hayati önem taşır. İster raporları otomatikleştirin ister veri kümelerini analiz edin, Excel elektronik tablolarını programatik olarak düzenleme yeteneği sayısız saat kazandırabilir. Bu eğitim, filtreleri uygulamak ve gizli satır dizinlerini verimli bir şekilde almak için Aspose.Cells .NET'i kullanmanızda size rehberlik edecektir.
@@ -172,11 +165,3 @@ Daha ileri gitmeye hazır mısınız? Aspose.Cells'in daha fazla özelliğini ke
 - **Satın Alma ve Deneme**: Lisanslama için ziyaret edin [Aspose Satın Alma](https://purchase.aspose.com/buy) ve bir tane ile deneyin [Ücretsiz Deneme Lisansı](https://releases.aspose.com/cells/net/)
 
 Aspose.Cells for .NET kullanarak Excel veri manipülasyonunda ustalaşma yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

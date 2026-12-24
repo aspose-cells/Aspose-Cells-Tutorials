@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vyhledávání a správa buněk vzorců v Excelu pomocí Aspose.Cells pro .NET
 
 Vítejte v našem komplexním průvodci používáním knihovny Aspose.Cells pro .NET. Objevte, jak vám tato výkonná knihovna může pomoci programově manipulovat s excelovými soubory, zejména při práci s velkými datovými sadami a složitými vzorci.
@@ -119,11 +112,3 @@ Pro další zkoumání:
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/) 
 
 Začněte zefektivňovat práci s excelovými soubory s Aspose.Cells pro .NET ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

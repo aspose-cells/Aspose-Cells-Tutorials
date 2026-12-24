@@ -32,10 +32,6 @@ title: Criar Pasta de Trabalho Excel em Python com Aspose.Cells
 url: /pt/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel Python com Aspose.Cells
 
 Já se perguntou como **criar pasta de trabalho Excel python** sem ter que lidar com objetos COM ou truques de CSV? Você não está sozinho. Em muitos projetos intensivos em dados você precisa de uma forma limpa e programática de gerar uma planilha, inserir linhas de números e deixar o Excel fazer o trabalho pesado — como somar colunas com uma única fórmula.  
@@ -203,8 +199,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que ampliam as
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Create Excel Workbook with Pie Chart Using Aspose.Cells .NET - Comprehensive Guide](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [How to Create and Merge Excel Workbooks Using Aspose.Cells for Java | Complete Guide](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

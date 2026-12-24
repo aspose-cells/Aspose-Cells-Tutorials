@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل ملفات Excel وحفظها باستخدام الخيارات
 
 ## مقدمة
@@ -36,11 +30,3 @@
 تعلم كيفية إنشاء مصنف جديد في C# وتحميل ملف Excel باستخدام التقويم الياباني باستخدام Aspose.Cells.
 ### [قراءة ملف Excel C# – كيفية تحميل مصنف Excel C# بفعالية](./read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 تعلم كيفية قراءة ملفات Excel وتحميل المصنفات في C# بأداء عالي باستخدام Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

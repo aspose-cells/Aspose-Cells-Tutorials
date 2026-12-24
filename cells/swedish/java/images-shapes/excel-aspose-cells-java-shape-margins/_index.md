@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man justerar formmarginaler i Excel med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -209,12 +202,3 @@ Som nästa steg, överväg att utforska mer avancerade funktioner i Aspose.Cells
 - **Dokumentation**Utforska detaljerade guider på [Aspose.Cells Java-dokumentation](https://reference.aspose.com/cells/java/)
 - **Ladda ner**Hämta de senaste versionerna från [Aspose-utgåvor](https://releases.aspose.com/cells/java/)
 - **Köpa**För att köpa en licens, besök Asposes officiella webbplats.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

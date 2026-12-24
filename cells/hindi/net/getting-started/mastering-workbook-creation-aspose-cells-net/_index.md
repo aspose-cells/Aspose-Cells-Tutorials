@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ कार्यपुस्तिका निर्माण और स्टाइलिंग में महारत हासिल करें
 
 ## परिचय
@@ -234,11 +227,3 @@ workbook.Save(outputDir + "outputCopyRangeWithStyle.xlsx");
 - **डाउनलोड करना**: नवीनतम संस्करण तक पहुंचें [एस्पोज रिलीज](https://releases.aspose.com/cells/net/).
 - **खरीद और परीक्षण लाइसेंस**: खरीद विकल्प और परीक्षण लाइसेंस का पता लगाएं [Aspose खरीद](https://purchase.aspose.com/buy) और [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) पृष्ठ.
 - **सहयता मंच**: चर्चा में शामिल हों या प्रश्न पूछें [Aspose समर्थन समुदाय](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

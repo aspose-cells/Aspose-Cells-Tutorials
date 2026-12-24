@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel में छवियाँ जोड़ें और स्थान निर्धारित करें: एक व्यापक मार्गदर्शिका
 
 **परिचय**
@@ -148,11 +141,3 @@ Aspose.Cells के साथ काम करते समय, इष्टत�
    - सत्यापित करें कि आउटपुट निर्देशिका पथ सही है और उसमें लेखन अनुमति है।
 5. **क्या मैं प्रोग्रामेटिक रूप से किसी छवि का आकार बदल सकता हूँ?**
    - हाँ, जैसे गुणों का उपयोग करें `picture.WidthScale` और `picture.HeightScale`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

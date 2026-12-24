@@ -7,12 +7,6 @@ weight: 17
 url: /net/excel-formulas-and-calculation-options/processing-data-using-array-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Processing Data Using Array Function in Excel
 
 ## Introduction
@@ -120,11 +114,3 @@ Yes, alternatives include EPPlus and NPOI, but Aspose.Cells is known for its ext
 You can get support from the Aspose forum [here](https://forum.aspose.com/c/cells/9) for any troubleshooting or specific queries.
 ### Where can I find detailed documentation?
 Detailed documentation is available [here](https://reference.aspose.com/cells/net/) for all features and functionalities.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

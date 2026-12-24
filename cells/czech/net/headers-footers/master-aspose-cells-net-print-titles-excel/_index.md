@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells .NET: Automatizace tisku nadpisů v pracovních listech aplikace Excel
 
 ## Zavedení
@@ -168,12 +161,3 @@ Nyní jste zvládli nastavení titulků pro tisk v excelových listech pomocí A
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Nyní, když máte potřebné znalosti, proč tuto funkci neimplementovat a neukázat, jak může transformovat vaši správu dokumentů v Excelu? Hodně štěstí při programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

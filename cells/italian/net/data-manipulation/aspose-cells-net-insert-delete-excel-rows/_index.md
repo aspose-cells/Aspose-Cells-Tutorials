@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells .NET: inserire ed eliminare righe di Excel in modo efficiente
 
 ## Introduzione
@@ -167,11 +160,3 @@ Per approfondire ulteriormente, valuta la possibilità di approfondire altre fun
 - **Acquista licenza:** Per uso commerciale, valutare l'acquisto di una licenza [Qui](https://purchase.aspose.com/buy).
 - **Prova gratuita e licenza temporanea:** Inizia con una prova gratuita o richiedi una licenza temporanea [Qui](https://releases.aspose.com/cells/net/) E [Qui](https://purchase.aspose.com/temporary-license/), rispettivamente.
 - **Supporto:** Per assistenza, visita il forum Aspose all'indirizzo [Supporto Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

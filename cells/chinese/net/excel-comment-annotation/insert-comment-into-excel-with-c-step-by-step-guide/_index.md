@@ -73,10 +73,6 @@ title: 使用 C# 向 Excel 插入批注 – 步骤指南
 url: /zh/net/excel-comment-annotation/insert-comment-into-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中向 Excel 插入批注 – 步骤指南
 
 如果您需要从 C# 应用程序 **insert comment into Excel**，本指南将为您展示一个完整、可直接运行的解决方案。通过使用可复用的工作簿模板，您可以 **populate Excel template** 单元格、使用智能标记添加批注，最后以 **save Excel file C#**‑style 保存 Excel 文件，而无需手动编辑。
@@ -298,8 +294,3 @@ using (var stream = new FileStream(outputPath, FileMode.Create, FileAccess.Write
 - [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [How to Insert Images into Excel using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [How to Insert a Linked Picture in Excel Using Aspose.Cells .NET](/cells/english/net/images-shapes/insert-linked-picture-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

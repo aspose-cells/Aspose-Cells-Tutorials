@@ -25,10 +25,6 @@ title: Εξαγωγή Excel σε HTML – Διατήρηση Παγωμένων 
 url: /el/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Excel σε HTML – Διατήρηση Παγωμένων Γραμμών σε C#
 
 Έχετε ποτέ χρειαστεί να **export Excel to HTML** και αναρωτηθήκατε αν οι παγωμένες γραμμές που περάσατε ώρες να ρυθμίσετε θα παραμείνουν μετά τη μετατροπή; Δεν είστε μόνοι. Σε πολλά dashboards αναφοράς οι πιο πάνω γραμμές παραμένουν καρφιτσωμένες ενώ οι χρήστες κάνουν scroll, και η απώλεια αυτής της διάταξης στην προβολή HTML είναι ένα πραγματικό πρόβλημα.  
@@ -203,8 +199,3 @@ namespace ExcelToHtmlExport
 Από εδώ μπορείτε να εξερευνήσετε περαιτέρω—ίσως να επεξεργαστείτε κατά παρτίδες ολόκληρο φάκελο, να ενσωματώσετε το δικό σας CSS, ή να ενσωματώσετε το HTML σε μια μεγαλύτερη πύλη αναφορών. Το ίδιο μοτίβο λειτουργεί για **save workbook as html** σε οποιοδήποτε έργο .NET, είτε στοχεύετε σε επιτραπέζιο εργαλείο είτε σε υπηρεσία cloud.
 
 Έχετε ερωτήσεις σχετικά με τη διαχείριση γραφημάτων, εικόνων, ή την προστασία ευαίσθητων δεδομένων κατά την εξαγωγή; Αφήστε ένα σχόλιο ή δείτε τα σχετικά tutorials μας για **convert xlsx to html** με προσαρμοσμένο στυλ και **export excel with freeze** για βιβλία εργασίας πολλαπλών φύλλων. Καλή προγραμματιστική, και απολαύστε τη ομαλή μετάβαση από το Excel στο web!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

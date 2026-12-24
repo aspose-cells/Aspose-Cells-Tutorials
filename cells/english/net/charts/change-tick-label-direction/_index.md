@@ -7,23 +7,12 @@ keywords: [Aspose.Cells for .NET, change tick label direction, Excel chart label
 url: /net/charts/change-tick-label-direction/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Change Chart Tick Label Direction in Excel using Aspose.Cells 
 
 This example demonstrates how to modify the direction of chart tick labels in an Excel worksheet using Aspose.Cells for .NET. By adjusting the text direction of the category axis tick labels, you can enhance the readability of chart data. The code loads an existing Excel workbook, accesses the first worksheet, retrieves the chart, sets the tick label direction to horizontal, and then saves the modified workbook. This approach ensures precise control over chart label orientation in your .NET applications. 
  
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/change-tick-label-direction" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installation Instructions  
 To run this example, follow these steps:  
 
@@ -47,11 +36,3 @@ For a free trial, visit [Aspose Free Trial](https://releases.aspose.com/).
 To purchase a license, go to [Aspose Purchase Page](https://purchase.aspose.com/buy).  
 For complete documentation, visit [Aspose.Cells for .NET Documentation](https://docs.aspose.com/cells/net/).  
 To explore the full API reference, check out [Aspose.Cells for .NET API Reference](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

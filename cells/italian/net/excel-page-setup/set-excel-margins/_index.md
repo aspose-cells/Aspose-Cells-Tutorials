@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imposta margini Excel
 
 ## Introduzione
@@ -147,11 +141,3 @@ Purtroppo, le impostazioni dei margini si applicano generalmente all'intero fogl
 
 ### In quali formati posso salvare il mio file Excel?
 Aspose.Cells supporta vari formati, tra cui XLS, XLSX, CSV e PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

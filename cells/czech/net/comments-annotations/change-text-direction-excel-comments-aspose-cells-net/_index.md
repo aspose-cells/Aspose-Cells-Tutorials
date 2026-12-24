@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Změna směru textu v komentářích v Excelu pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -170,12 +163,3 @@ Jste připraveni posunout své dovednosti v oblasti úprav Excelu dále? Zkuste 
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Ponořte se do Aspose.Cells pro .NET a transformujte způsob, jakým pracujete se soubory Excelu ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

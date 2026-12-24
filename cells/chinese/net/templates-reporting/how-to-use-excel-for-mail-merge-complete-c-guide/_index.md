@@ -28,10 +28,6 @@ title: 如何使用 Excel 进行邮件合并 – 完整 C# 指南
 url: /zh/net/templates-reporting/how-to-use-excel-for-mail-merge-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Excel 进行邮件合并 – 完整 C# 指南
 
 是否曾想过 **如何使用 Excel 进行邮件合并** 而不必每次手动打开 Excel？你并不是唯一有此需求的人。在许多企业仪表盘中，我们需要将数据填入预先格式化的电子表格，然后将结果发送给客户或报告系统。好消息是，只需几行 C# 代码，你就可以把一个空工作簿变成功能完整的邮件合并模板，让引擎完成繁重的工作。
@@ -256,8 +252,3 @@ template.Save("YOUR_DIRECTORY/merged_result.xlsx");
 - [如何使用 Aspose.Cells for .NET 按名称访问 Excel 单元格：一步步指南](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [如何使用 Aspose.Cells for .NET 为 Excel 单元格添加边框：一步步指南](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
 - [如何使用 Aspose.Cells for .NET 在 Excel 中添加分页符：完整指南](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

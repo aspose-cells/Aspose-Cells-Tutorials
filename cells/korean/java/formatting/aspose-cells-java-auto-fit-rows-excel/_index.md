@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells를 사용하여 Excel에서 행 자동 맞춤
 
 데이터 관리 영역에서는 정보를 깔끔하게 표현하는 것이 매우 중요합니다. 이 가이드에서는 Excel 파일에서 행을 자동으로 맞추는 방법을 보여줍니다. **자바용 Aspose.Cells**데이터세트를 더 읽기 쉽게 만들어줍니다.
@@ -162,12 +155,3 @@ Aspose.Cells에 대해 더 자세히 알아보려면:
 - **지원 포럼**: [Aspose 커뮤니티 지원](https://forum.aspose.com/c/cells/9)
 
 이 자료들을 활용하면 Aspose.Cells for Java의 기능을 더욱 심층적으로 살펴보고 특정 요구 사항에 맞게 적용할 수 있습니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

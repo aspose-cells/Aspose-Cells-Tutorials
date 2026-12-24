@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sor törlése az Aspose.Cells .NET-ben
 
 ## Bevezetés
@@ -87,12 +81,3 @@ Használat `worksheet.Cells.DeleteColumn(columnIndex)` ahol `columnIndex` az osz
 Teljesen. Feltételes utasításokkal azonosíthatja és törölheti a sorokat adott cellákban lévő adatok vagy értékek alapján.
 ### Hogyan szerezhetem meg ingyen az Aspose.Cells-t?  
 Az Aspose.Cells-t ingyenesen kipróbálhatod, ha beszerzel egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) vagy letöltve a [ingyenes próbaverzió](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

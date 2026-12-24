@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bevezető aposztróf engedélyezése
 
 ## Bevezetés
@@ -162,11 +156,3 @@ Az Aspose.Cells számos formátumot támogat, például XLS, XLSX, CSV és sok m
 
 ### Hogyan vásárolhatok licencet az Aspose.Cells-hez?
 Az Aspose.Cells licencét közvetlenül a vásárlási oldalukról vásárolhatja meg. [itt](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Agregar menú contextual personalizado a GridJs – Guía completa
 url: /es/python/formulas-and-functions/add-custom-context-menu-to-gridjs-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Añadir menú contextual personalizado a GridJs – Guía completa
 
 ¿Quieres **añadir un menú contextual personalizado** a un componente GridJs? En este tutorial te guiaremos paso a paso y te mostraremos cómo **exportar la cuadrícula a CSV** usando un **blob de archivo CSV para descargar**. Ya sea que estés construyendo un panel de administración rápido o un completo panel de informes, un menú de clic derecho que permita a los usuarios extraer datos como CSV puede ser un gran impulso de productividad.
@@ -278,17 +274,10 @@ def index():
     <head>
 ```
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y funcionales con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Cargar archivos CSV con analizadores personalizados Aspose Cells Java](/cells/hindi/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
 - [Exportar CSV código Java](/cells/hindi/java/excel-import-export/csv-export-java-code/)
 - [Exportar Excel CSV filas en blanco Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

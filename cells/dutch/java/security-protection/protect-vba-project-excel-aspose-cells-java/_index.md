@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe Aspose.Cells Java te implementeren: VBA-projectbeveiliging controleren
 
 ## Invoering
@@ -175,11 +168,3 @@ Onderneem nu actie en implementeer deze oplossing in uw projecten!
 - **Steun:** [Forumondersteuning](https://forum.aspose.com/c/cells/9)
 
 Ga op reis met Aspose.Cells en ontgrendel het volledige potentieel van Excel-verwerking in Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

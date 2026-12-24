@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트 창 고정
 
 ## 소개
@@ -146,11 +140,3 @@ Aspose.Cells는 무료 체험판을 제공하지만, 장기 사용을 위해서�
 
 ### 다른 플랫폼에서도 Aspose.Cells를 사용할 수 있나요?
 Aspose.Cells for .NET은 .NET Framework, .NET Core, .NET Standard와 함께 작동하도록 설계되어 다양한 애플리케이션에 다양하게 활용할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

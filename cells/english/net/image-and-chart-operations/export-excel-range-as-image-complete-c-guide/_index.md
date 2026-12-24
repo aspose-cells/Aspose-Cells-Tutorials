@@ -55,10 +55,6 @@ title: Export Excel Range as Image – Complete C# Guide
 url: /net/image-and-chart-operations/export-excel-range-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel Range as Image – Complete C# Guide
 
 Ever needed to **export Excel range as image** but weren’t sure which API call to use? You’re not alone. Whether you’re building a reporting dashboard or need a snapshot of a pivot table for a PowerPoint slide, turning a cell block into a PNG is a handy trick.
@@ -299,17 +295,10 @@ Next, you might want to:
 
 Feel free to adapt the snippet to your own workflow—whether you’re feeding images into a web API, embedding them in emails, or generating printable reports. Happy coding, and let the images speak for your Excel data!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Export Excel Cells to Image Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Export Excel Workbook As Image Using Aspose Cells For Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

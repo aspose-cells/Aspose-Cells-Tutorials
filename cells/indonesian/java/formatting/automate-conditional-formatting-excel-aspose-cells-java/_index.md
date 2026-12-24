@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otomatiskan Pemformatan Bersyarat di Excel dengan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -182,11 +175,3 @@ Langkah selanjutnya termasuk bereksperimen dengan berbagai jenis kondisi dan men
 - Uji coba gratis: [Próbálja ki az Aspose-t ingyen](https://releases.aspose.com/cells/java/)
 - Lisensi sementara: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - Támogatás: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

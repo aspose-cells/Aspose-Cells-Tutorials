@@ -25,10 +25,6 @@ title: Format Angka Kustom Excel di C# – Panduan Lengkap
 url: /id/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Format Angka Kustom Excel – Tutorial C# Full‑Stack
 
 Pernah bertanya-tanya bagaimana cara menerapkan gaya **custom number format excel** langsung dari C#? Mungkin Anda pernah mencoba mengekspor DataTable ke spreadsheet hanya untuk melihat angka biasa, tanpa warna, dan tanpa format mata uang. Itu adalah masalah umum—terutama ketika Anda membutuhkan laporan yang rapi untuk para pemangku kepentingan.
@@ -290,8 +286,3 @@ Ya—panggil `worksheet.AutoFitColumns();` setelah impor. Ini melakukan perhitun
 ## Kesimpulan
 
 Kami telah membahas semua yang Anda perlukan untuk **custom number format excel** file dari C#: mengambil data dari `DataTable`, **import datatable to excel**, menerapkan **set column background color**, menggunakan **format column as currency**, dan akhirnya **save workbook as x
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

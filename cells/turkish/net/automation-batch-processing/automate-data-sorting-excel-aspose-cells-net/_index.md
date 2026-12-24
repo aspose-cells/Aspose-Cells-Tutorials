@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel'de Veri Sıralamada Ustalaşma
 
 ## giriiş
@@ -177,11 +170,3 @@ Sıralamadan sonra Aspose.Cells'i kullanın `FormatCondition` Kriterlerinize gö
 - **Destek Forumu:** [Aspose Topluluk Desteği](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, Excel ile ilgili projelerinizde Aspose.Cells for .NET'in tüm potansiyelinden yararlanmak için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

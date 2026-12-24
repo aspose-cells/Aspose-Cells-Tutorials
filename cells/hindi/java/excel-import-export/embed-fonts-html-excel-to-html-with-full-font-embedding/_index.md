@@ -61,10 +61,6 @@ title: फ़ॉन्ट एम्बेड करें HTML – एक्स�
 url: /hi/java/excel-import-export/embed-fonts-html-excel-to-html-with-full-font-embedding/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Embed Fonts HTML – Excel वर्कबुक को HTML में बदलने की पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **embed fonts HTML** कैसे करें ताकि आपका Excel शीट ब्राउज़र में बिल्कुल वही दिखे? आप अकेले नहीं हैं। जब आप Excel से HTML जनरेट करते हैं बिना फ़ॉन्ट एम्बेड किए, तो परिणाम अक्सर खुरदुरा दिखता है, विशेषकर यदि मूल वर्कबुक कस्टम या नॉन‑सिस्टम फ़ॉन्ट्स का उपयोग करती है।  
@@ -265,8 +261,3 @@ A: प्रतिबंधित फ़ॉन्ट को एम्बेड �
 - [Convert Excel to HTML Using Aspose.Cells Java : A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
 - [Aspose.Cells Java : How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells Java : A Comprehensive Guide](/cells/english/java/workbook-operations/excel-to-html-conversion-with-tooltips-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,12 +34,6 @@ url: /id/java/advanced-features/mastering-aspose-cells-java-freeze-panes-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Aspose.Cells untuk Membekukan Panel di Excel (Java)
 
 ## Pendahuluan
@@ -187,12 +181,3 @@ Dengan mengikuti tutorial ini, Anda kini mengetahui **how to use aspose** untuk 
 - [Menguasai Operasi Workbook di Java: Memuat File Excel dan Mengelola Named Ranges dengan Aspose.Cells](/cells/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/)
 - [Simpan File Excel Java dengan Aspose.Cells – Menguasai Otomasi Workbook](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
 - [Ekstrak URL dari Excel dengan Aspose.Cells untuk Java – Memuat Koneksi Data](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

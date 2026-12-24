@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Sắp xếp dữ liệu kép hiệu quả trong Excel bằng Aspose.Cells cho Java: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -192,12 +185,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách triển khai chức
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Thông tin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

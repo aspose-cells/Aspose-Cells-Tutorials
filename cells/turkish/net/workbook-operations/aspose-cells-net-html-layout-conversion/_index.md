@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile HTML'den Excel'e Dönüşümde Ustalaşma
 
 ## giriiş
@@ -172,11 +165,3 @@ A: Şunlardan emin olun: `AutoFitRows` Ve `AutoFitColumns` çalışma kitabını
 Daha fazla yardım için şu adresi ziyaret etmeyi düşünebilirsiniz: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9). 
 
 Bir sonraki projenizde bu teknikleri uygulayarak Aspose.Cells for .NET'in tüm yeteneklerini ilk elden deneyimleyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

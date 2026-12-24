@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Lege kolommen in Excel verwijderen met Aspose.Cells Java
 
 In de huidige datagedreven omgeving is het efficiënt beheren van spreadsheets cruciaal voor zowel bedrijven als ontwikkelaars. Het opschonen van gegevens door onnodige lege kolommen te verwijderen, kan de organisatie van uw Excel-bestanden aanzienlijk verbeteren. Deze uitgebreide handleiding laat zien hoe u Aspose.Cells met Java kunt gebruiken om deze ongebruikte ruimte naadloos te verwijderen.
@@ -161,12 +154,3 @@ zou nu een goed begrip moeten hebben van hoe u Aspose.Cells voor Java kunt gebru
 - **Aankoop en licentie:** Meer informatie over aankoopopties vindt u op [Aspose Aankoop](https://purchase.aspose.com/buy) of een tijdelijke vergunning verkrijgen van [Tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/).
 - **Gratis proefperiode:** Begin met een gratis proefperiode om functies van de [Releases-pagina](https://releases.aspose.com/cells/java/)
 - **Steun:** Betrek de gemeenschap bij de ondersteuning van [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

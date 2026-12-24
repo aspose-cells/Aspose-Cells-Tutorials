@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में टेक्स्ट के लिए ओरिएंटेशन सेटिंग्स को अनुकूलित करना
 
 ## परिचय
@@ -159,11 +153,3 @@ Aspose.Cells for .NET एक मजबूत लाइब्रेरी है 
 
 ### Aspose.Cells के लिए अस्थायी लाइसेंस कैसे प्राप्त करें?
 आप Aspose खरीद पृष्ठ पर एक अस्थायी लाइसेंस का अनुरोध कर सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

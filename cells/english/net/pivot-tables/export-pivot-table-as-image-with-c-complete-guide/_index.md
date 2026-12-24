@@ -59,10 +59,6 @@ title: Export Pivot Table as Image with C# – Complete Guide
 url: /net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Pivot Table as Image with C# – Complete Guide
 
 Ever wondered how to **export pivot table as image** directly from an Excel workbook without taking a screenshot? You're not the only one. In many reporting scenarios—think automated dashboards or email attachments—having a crisp picture of a pivot table is way more convenient than a raw `.xlsx` file.  
@@ -256,14 +252,8 @@ Next steps? Try experimenting with other formats (JPEG, BMP), increase the DPI f
 
 Got more questions or a tricky scenario? Drop a comment below, and happy coding!
 
-
 ## Related Tutorials
 
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [How to Change Pivot Table Source Data Using Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Master Pivot Table Formatting in .NET Using Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

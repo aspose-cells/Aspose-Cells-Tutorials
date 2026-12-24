@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إدارة ظهور علامات تبويب Excel باستخدام Aspose.Cells في Java
 
 ## مقدمة
@@ -145,12 +138,3 @@ System.out.println("Tabs are now displayed, please check the output file.");
 - [يدعم](https://forum.aspose.com/c/cells/9)
 
 ابدأ رحلتك لإتقان التعامل مع علامات التبويب في Excel باستخدام Aspose.Cells for Java، وتحكم بشكل كامل في كيفية إدارة بياناتك وتقديمها!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

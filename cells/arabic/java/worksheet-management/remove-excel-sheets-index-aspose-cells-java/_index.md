@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إزالة جداول بيانات Excel بكفاءة عن طريق الفهرس باستخدام Aspose.Cells لـ Java
 ## مقدمة
 قد يكون من الصعب إدارة مصنفات Excel برمجيًا، خاصةً عند الحاجة إلى إزالة أوراق العمل غير الضرورية بكفاءة. يوضح هذا البرنامج التعليمي كيفية استخدام **Aspose.Cells لـ Java** لإزالة أوراق العمل حسب فهرسها بسرعة وفعالية.
@@ -135,11 +128,3 @@ fstream.close();
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [دعم مجتمع Aspose](https://forum.aspose.com/c/cells/9)
 نأمل أن يُمكّنك هذا البرنامج التعليمي من الاستفادة القصوى من إمكانات Aspose.Cells لجافا في مهام إدارة البيانات. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

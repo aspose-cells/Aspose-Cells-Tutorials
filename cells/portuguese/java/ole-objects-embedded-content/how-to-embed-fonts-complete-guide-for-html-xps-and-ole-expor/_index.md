@@ -24,10 +24,6 @@ title: Como Incorporar Fontes – Guia Completo para Exportação em HTML, XPS e
 url: /pt/java/ole-objects-embedded-content/how-to-embed-fonts-complete-guide-for-html-xps-and-ole-expor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Incorporar Fontes – Guia Completo para HTML, XPS e Exportação OLE
 
 Já se perguntou **como incorporar fontes** ao transformar uma pasta de trabalho do Excel em uma página da web ou em um documento imprimível? Você não está sozinho. Muitos desenvolvedores se deparam com um obstáculo quando a saída parece correta na sua máquina, mas falha em outra porque as fontes necessárias estão ausentes.  
@@ -227,8 +223,3 @@ Uma nova pasta de trabalho (`smartMarkerResult.xlsx`) onde os marcadores de posi
 1. Abra `embeddedFonts.html` no Chrome/Firefox. A tabela deve ser exibida usando a fonte incorporada (por exemplo, Arial) mesmo que essa fonte não esteja instalada na máquina.  
 2. Abra `withVariations.xps` no Visualizador XPS do Windows. Emojis como 👍 devem ser renderizados corretamente.  
 3. Abra `oleEditable.pptx` no PowerPoint. Clique duas vezes na forma OLE;
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

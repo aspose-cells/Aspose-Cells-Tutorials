@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Απόδοση σελίδων Excel ως εικόνες με το Aspose.Cells για .NET
 Στον σημερινό κόσμο που βασίζεται στα δεδομένα, η παρουσίαση πληροφοριών με έναν οπτικά ελκυστικό τρόπο είναι ζωτικής σημασίας. Η μετατροπή φύλλων Excel σε εικόνες βελτιώνει την αναγνωσιμότητα και την προσβασιμότητα, καθιστώντας τα ιδανικά για την κοινή χρήση αναφορών ή παρουσιάσεων. Αυτός ο περιεκτικός οδηγός θα σας δείξει πώς να αποδώσετε συγκεκριμένες σελίδες ενός αρχείου Excel ως εικόνες χρησιμοποιώντας την ισχυρή βιβλιοθήκη Aspose.Cells για .NET.
 
@@ -168,11 +161,3 @@ for (int i = opts.PageIndex; i < opts.PageIndex + opts.PageCount; i++)
 - [Δωρεάν δοκιμή](https://releases.aspose.com/cells/net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,10 +71,6 @@ title: ExcelをHTMLにエクスポート – ウィンドウ枠の固定を保�
 url: /ja/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-complete-guide-for-preserving-frozen-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を HTML にエクスポート – 凍結ペインを保持する完全ガイド
 
 Excel を **HTML にエクスポート** したいけれど、凍結された行がブラウザで消えてしまうのが心配…という方は多いでしょう。多くのレポートダッシュボードでは、最上部のヘッダー行がスクロールしても常に表示されており、この動作が失われると UI が壊れたように感じられます。朗報です！数行の C# コードで **xlsx を HTML に変換** し、凍結ペインを保持したまま、クリーンなブラウザ対応ファイルを作成できます。
@@ -320,8 +316,3 @@ A: 多くのブラウザの印刷スタイルは `<thead>` の固定表示を無
 - [Export Excel to HTML in .NET with Aspose.Cells: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [How to Export Similar Border Styles from Excel to HTML using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

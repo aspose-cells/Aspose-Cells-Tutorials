@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как открыть книгу Excel из потока с помощью Aspose.Cells Java
 
 **Введение**
@@ -171,11 +164,3 @@ String outDir = "YOUR_OUTPUT_DIRECTORY";
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Следуя этому подробному руководству, вы будете полностью готовы использовать Aspose.Cells для Java в своих проектах, повышая как функциональность, так и эффективность.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

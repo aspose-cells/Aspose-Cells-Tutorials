@@ -32,10 +32,6 @@ title: Cara Menggunakan Excel untuk Mail Merge – Panduan Lengkap C#
 url: /id/net/templates-reporting/how-to-use-excel-for-mail-merge-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan Excel untuk Mail Merge – Panduan Lengkap C#
 
 Pernah bertanya-tanya **cara menggunakan Excel untuk mail merge** tanpa harus membuka Excel secara manual setiap kali? Anda tidak sendirian. Pada banyak dasbor korporat kami perlu menyebarkan data ke dalam spreadsheet yang telah diformat sebelumnya, lalu mengirimkan hasilnya ke klien atau sistem pelaporan. Kabar baiknya? Dengan beberapa baris C# Anda dapat mengubah workbook kosong menjadi templat mail‑merge yang lengkap dan membiarkan mesin melakukan pekerjaan berat.
@@ -260,8 +256,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [How to Add Borders to Excel Cells Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
 - [How to Add Page Breaks in Excel Using Aspose.Cells for .NET - A Comprehensive Guide](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

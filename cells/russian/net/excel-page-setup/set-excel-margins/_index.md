@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить поля Excel
 
 ## Введение
@@ -147,11 +141,3 @@ Aspose.Cells — это библиотека .NET, которая позволя
 
 ### В каких форматах я могу сохранить файл Excel?
 Aspose.Cells поддерживает различные форматы, включая XLS, XLSX, CSV и PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

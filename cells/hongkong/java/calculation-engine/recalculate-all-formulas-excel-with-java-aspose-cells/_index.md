@@ -56,10 +56,6 @@ title: 使用 Java Aspose.Cells 重新計算 Excel 中的所有公式
 url: /zh-hant/java/calculation-engine/recalculate-all-formulas-excel-with-java-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java Aspose.Cells 重新計算 Excel 中的所有公式
 
 如果您需要在工作簿中更改資料後 **重新計算 Excel 中的所有公式**，本指南將向您展示如何在 Java 中完成此操作。只需使用 Aspose.Cells 載入 Excel 檔案、呼叫單一方法，然後儲存結果，即可在數秒內刷新動態陣列及所有相關計算。
@@ -258,8 +254,3 @@ public class ExcelFormulaRefresher {
 - [Calculate Excel Formulas Java: Optimize with Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Excel Automation in Java: Load Workbooks & Apply Shared Formulas with Aspose.Cells](/cells/english/java/formulas-functions/excel-automation-aspose-cells-java-load-formulas/)
 - [Detect and Find Formulas in Excel Using Aspose.Cells for Java](/cells/english/java/formulas-functions/detect-formulas-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Pengaturan Printer yang Ada pada Lembar Kerja
 
 ## Bevezetés
@@ -167,11 +161,3 @@ Meglátogathatod a [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk duk
 
 ### Van ideiglenes jogosítvány?  
 Tentu saja! Anda dapat mengajukan permohonan [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) untuk mengakses semua fitur tanpa batasan selama waktu terbatas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

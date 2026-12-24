@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vyplňování textur dlaždic v Excelu pomocí Aspose.Cells pro .NET
   
 Tento příklad ukazuje, jak efektivně použít Aspose.Cells pro .NET k načtení souboru aplikace Excel, přístupu ke konkrétnímu listu a úpravě výplně tvaru tak, aby zahrnovala texturu dlaždic. Dodržováním tohoto podrobného návodu mohou vývojáři rychle pochopit, jak programově manipulovat s obsahem aplikace Excel a vylepšit své aplikace pokročilými funkcemi. Konečný výstup je uložen do adresáře dle vašeho výběru, což ukazuje sílu Aspose.Cells při práci s excelovými soubory.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/tile-picture-as-texture-inside-shape" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 1. Ujistěte se, že máte na svém počítači nastavené prostředí .NET.
 2. Stáhněte a nainstalujte knihovnu Aspose.Cells z oficiálních webových stránek Aspose nebo pomocí Správce balíčků NuGet:
@@ -37,11 +26,3 @@ Tento příklad ukazuje, jak efektivně použít Aspose.Cells pro .NET k načten
 Chcete-li zakoupit licenci, přejděte na [Nákupní stránka Aspose](https://purchase.aspose.com/buy).  
 Úplnou dokumentaci naleznete na [Dokumentace k Aspose.Cells pro .NET](https://docs.aspose.com/cells/net/).  
 Chcete-li si prohlédnout kompletní referenci API, podívejte se na [Referenční příručka k Aspose.Cells pro .NET API](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

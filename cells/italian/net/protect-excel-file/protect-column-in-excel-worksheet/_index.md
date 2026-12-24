@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteggi colonna nel foglio di lavoro Excel
 
 ## Introduzione
@@ -181,11 +175,3 @@ Se dimentichi la password di protezione, potresti non essere in grado di acceder
 
 ### Dove posso trovare ulteriore documentazione su Aspose.Cells?
 Puoi trovare una documentazione completa su Aspose.Cells per .NET [Qui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

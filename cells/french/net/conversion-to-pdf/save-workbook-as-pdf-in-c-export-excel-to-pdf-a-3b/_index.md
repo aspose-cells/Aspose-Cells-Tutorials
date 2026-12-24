@@ -24,10 +24,6 @@ title: Enregistrer le classeur au format PDF en C# – Exporter Excel vers PDF/A
 url: /fr/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le classeur au format PDF en C# – Exporter Excel vers PDF/A‑3b
 
 Besoin d'**enregistrer le classeur au format PDF** depuis une application C# ? Vous êtes au bon endroit. Que vous construisiez un moteur de reporting, un système de facturation, ou que vous ayez simplement besoin d'une méthode rapide pour transformer un fichier `.xlsx` en un PDF soigné, ce tutoriel vous guide à travers l'ensemble du processus.
@@ -238,8 +234,3 @@ class PdfAExportDemo
 ## Conclusion
 
 Nous venons de démontrer comment **save workbook as PDF** avec C#, couvrant tout, du flux de base **convert xlsx to pdf** au scénario plus avancé **embed XMP metadata pdf** pour la conformité PDF/A‑3b.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

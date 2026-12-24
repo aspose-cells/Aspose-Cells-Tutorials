@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här inaktiverar du textbrytning i Excel-diagramdataetiketter med Aspose.Cells för .NET
 
 ## Introduktion
@@ -141,11 +134,3 @@ Utforska vidare med [Aspose.Cells-dokumentation](https://reference.aspose.com/ce
 - **Gratis provperiod:** [Aspose-celler Gratis nedladdningar](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens:** [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

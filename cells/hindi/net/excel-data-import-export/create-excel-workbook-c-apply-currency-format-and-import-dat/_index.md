@@ -24,10 +24,6 @@ title: C# में Excel वर्कबुक बनाएं – मुद्
 url: /hi/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel वर्कबुक C# बनाएं – मुद्रा फ़ॉर्मेट लागू करें और DataTable आयात करें
 
 क्या आपको कभी **create Excel workbook C#** बनाना पड़ा है जो पहले से ही एक परिष्कृत रिपोर्ट जैसा दिखे? शायद आप डेटाबेस से बिक्री आंकड़े निकाल रहे हैं और चाहते हैं कि कीमत वाला कॉलम डॉलर में दिखे बिना Excel को मैन्युअल रूप से एडजस्ट किए। यह परिचित लग रहा है? आप अकेले नहीं हैं—ज्यादातर डेवलपर्स को पहली बार Excel एक्सपोर्ट ऑटोमेट करते समय यही समस्या आती है।
@@ -276,8 +272,3 @@ class Program
 इनका प्रयोग करें, और आप अपनी टीम में Excel रिपोर्टिंग के लिए go‑to व्यक्ति बन जाएंगे। कोई ट्विस्ट शेयर करना चाहते हैं? नीचे कमेंट करें—हैप्पी कोडिंग!  
 
 ![create excel workbook c# screenshot](image.png "create excel workbook c#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

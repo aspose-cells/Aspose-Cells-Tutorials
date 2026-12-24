@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحقق من صحة البيانات لأغراض الأمان
-
 
 ## مقدمة
 
@@ -154,11 +147,3 @@ workbook.protect(ProtectionType.ALL);
 ### ما هي بعض تقنيات التحقق من صحة البيانات المتقدمة؟
 
 تتضمن التقنيات المتقدمة قوائم منسدلة متتالية واستخدام الصيغ للتحقق.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

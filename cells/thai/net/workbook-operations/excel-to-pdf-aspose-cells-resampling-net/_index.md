@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลงไฟล์ Excel เป็น PDF ด้วยการสุ่มตัวอย่างภาพโดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -150,12 +143,3 @@ workbook.save(outputPath, pdfSaveOptions);
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนชุมชน Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 คู่มือนี้จะช่วยให้คุณพร้อมรับมือกับการแปลง Excel เป็น PDF ด้วย Aspose.Cells สำหรับ .NET สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

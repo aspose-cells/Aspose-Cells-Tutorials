@@ -60,10 +60,6 @@ title: Cómo crear un libro de Excel con formato de moneda y fuente en negrita e
 url: /es/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un libro de Excel con formato de moneda y fuente en negrita en Java
 
 Si necesitas **crear un libro de Excel** programáticamente, esta guía te muestra exactamente cómo. Recorreremos la creación de un libro, la aplicación de un formato de moneda, la adición de una fuente en negrita y el uso de la función **how to import style** de Aspose.Cells para que cada celda importada tenga un aspecto consistente.
@@ -255,8 +251,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Cómo crear y formatear celdas de Excel usando Aspose.Cells para Java: Guía paso a paso](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Cómo dar estilo a celdas de Excel y añadir hipervínculos usando Aspose.Cells para Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

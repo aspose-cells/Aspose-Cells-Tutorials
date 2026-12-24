@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Festlegen der PDF-Erstellungszeit in .NET
 
 ## Einführung
@@ -82,11 +76,3 @@ Sie können verschiedene PDF-Eigenschaften festlegen, indem Sie `PdfSaveOptions`
 Ja, Sie können eine Liste von Dateien durchlaufen und auf jede Datei denselben Konvertierungsprozess anwenden.
 ### Wo erhalte ich Support für Aspose.Cells?
 Sie können Unterstützung von der Aspose-Community erhalten auf deren [Support-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

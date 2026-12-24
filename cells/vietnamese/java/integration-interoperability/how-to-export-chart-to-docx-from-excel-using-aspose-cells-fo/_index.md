@@ -36,10 +36,6 @@ title: Cách xuất biểu đồ sang file docx từ Excel bằng Aspose.Cells c
 url: /vi/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất biểu đồ sang docx từ một workbook Excel bằng Java
 
 Nếu bạn cần **export chart to docx** trực tiếp từ tệp Excel, hướng dẫn này sẽ cho bạn một giải pháp sẵn sàng chạy. Khi kết thúc hướng dẫn, bạn cũng sẽ biết cách **convert Excel workbook to docx** trong khi giữ nguyên biểu đồ có thể chỉnh sửa, vì vậy tài liệu Word kết quả có thể được sửa đổi mà không mất độ chính xác.
@@ -207,8 +203,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Automate Excel Chart Access Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/charts-graphs/excel-charts-access-aspose-cells-java/)
 - [Customize Excel Chart Data Labels Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

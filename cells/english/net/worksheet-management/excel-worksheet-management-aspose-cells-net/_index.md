@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Excel Worksheet Management in .NET with Aspose.Cells
 
 Efficiently managing Excel worksheets can transform your approach when dealing with large datasets or complex business processes. This comprehensive guide will show you how to use Aspose.Cells for .NET to open, access, move, and save Excel files effortlessly. Whether automating reports or integrating data workflows, mastering these skills will streamline your workflow.
@@ -156,11 +149,3 @@ Explore these resources to expand your knowledge and capabilities:
 - [Temporary License Details](https://purchase.aspose.com/temporary-license/)
 
 Ready to get started? Implement these techniques in your projects and experience the power of automated Excel management.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

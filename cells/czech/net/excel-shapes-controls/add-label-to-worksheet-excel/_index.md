@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání popisku do pracovního listu v Excelu
 
 ## Zavedení
@@ -104,11 +98,3 @@ Ano, i když si můžete Aspose.Cells vyzkoušet zdarma s určitými omezeními,
 Ano, můžete si přizpůsobit písmo, velikost a barvu textu štítku, stejně jako styly pozadí a ohraničení.
 ### Jak mám ošetřit chyby při ukládání sešitu?
 Ujistěte se, že adresář, do kterého ukládáte data, existuje a že máte oprávnění k zápisu. V kódu můžete také ošetřit výjimky, abyste zachytili případné problémy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

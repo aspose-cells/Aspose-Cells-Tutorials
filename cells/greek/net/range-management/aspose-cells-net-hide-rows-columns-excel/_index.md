@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να αποκρύψετε γραμμές και στήλες στο Excel χρησιμοποιώντας το Aspose.Cells .NET
 
 Καλώς ορίσατε σε αυτόν τον ολοκληρωμένο οδηγό σχετικά με τη χρήση του Aspose.Cells για .NET για τη διαχείριση της ορατότητας γραμμών και στηλών σε ένα φύλλο εργασίας του Excel. Εάν χρειάζεστε ακριβή έλεγχο της εμφάνισης του υπολογιστικού σας φύλλου, αυτό το σεμινάριο είναι ιδανικό για εσάς. Θα σας δείξουμε πώς να χειρίζεστε αποτελεσματικά αρχεία Excel με το Aspose.Cells.
@@ -172,11 +165,3 @@ using (FileStream fstream = new FileStream(SourceDir + "/book1.xls", FileMode.Op
 - [Δωρεάν δοκιμή](https://releases.aspose.com/cells/net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

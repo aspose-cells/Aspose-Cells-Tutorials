@@ -62,10 +62,6 @@ title: Πώς να χρησιμοποιήσετε το wrapcols για να με
 url: /el/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε το wrapcols για να μετατρέψετε μια λίστα σε πολλαπλές στήλες σε Java
 
 Αν χρειάζεστε **how to use wrapcols** σε ένα έργο Java, αυτός ο οδηγός σας δείχνει τα ακριβή βήματα. Θα μάθετε πώς να ορίσετε τον τύπο, να μετατρέψετε μια λίστα σε στήλες και να δημιουργήσετε μια πολυ‑στήλη διάταξη χωρίς χειροκίνητη αντιγραφή‑επικόλληση.
@@ -227,8 +223,3 @@ Item 3    Item 36    Item 69    Item 102
 - [How to Use WRAPCOLS in Java – Complete Guide to Excel Array Formulas](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [How to Use WRAPCOLS in Java – Complete Excel WRAPCOLS Example](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
 - [How to Use Reduce in Excel with Java – Lambda Formula Guide](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Python에서 조건부 서식을 사용하여 Excel 워크북 만들기
 url: /ko/python/formatting/create-excel-workbook-in-python-with-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python에서 조건부 서식으로 Excel 워크북 만들기
 
 보고 작업을 위해 **create Excel workbook python**이 필요하다면, 이 가이드는 워크북을 생성하고 어제 날짜를 강조하는 조건부 서식 규칙을 적용하는 방법을 보여줍니다. 정확한 코드와 각 줄이 존재하는 이유, 그리고 다른 날짜 범위에 솔루션을 적용하는 방법을 확인할 수 있습니다.
@@ -225,8 +221,6 @@ print(f"Workbook saved to {output_path}")
 
 Excel을 열지 않고 서식을 확인하려면, 저장 후 셀의 스타일을 검사할 수 있습니다.
 
-
-
 ## 다음에 배워야 할 내용은?
 
 다음 튜토리얼은 이 가이드에서 시연한 기술을 기반으로 하는 밀접한 관련 주제를 다룹니다. 각 자료는 단계별 설명과 함께 완전한 동작 코드 예제를 포함하여 추가 API 기능을 마스터하고 프로젝트에서 대체 구현 방식을 탐색하는 데 도움을 줍니다.
@@ -234,8 +228,3 @@ Excel을 열지 않고 서식을 확인하려면, 저장 후 셀의 스타일을
 - [Excel Automation&#58; Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Excel Automation Create Workbook Add Listbox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

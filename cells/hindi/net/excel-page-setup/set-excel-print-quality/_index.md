@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल प्रिंट गुणवत्ता सेट करें
 
 ## परिचय
@@ -117,11 +111,3 @@ Aspose.Cells निःशुल्क परीक्षण प्रदान �
 
 ### मैं Aspose.Cells पर और अधिक संसाधन कहां पा सकता हूं?  
 आप दस्तावेज़ देख सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

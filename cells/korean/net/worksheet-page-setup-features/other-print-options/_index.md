@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트의 기타 인쇄 옵션
 
 ## 소개
@@ -112,11 +106,3 @@ Aspose.Cells는 .NET 애플리케이션에서 Excel 파일을 프로그래밍 �
 Aspose에서 임시 라이센스를 얻을 수 있습니다. [임시 면허 페이지](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?  
 Aspose 커뮤니티에서 도움을 받을 수 있습니다. [지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

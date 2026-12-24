@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Динамические отчеты Excel
-
 
 Динамические отчеты Excel — это мощный способ представления данных, которые могут адаптироваться и обновляться по мере изменения данных. В этом руководстве мы рассмотрим, как создавать динамические отчеты Excel с помощью API Aspose.Cells for Java. 
 
@@ -88,7 +81,6 @@ worksheet.calculateFormula(true);
 
 Теперь у вас есть основа для создания динамических отчетов, адаптированных под ваши конкретные потребности. Экспериментируйте с различными функциями, и вы будете на пути к созданию мощных отчетов Excel на основе данных.
 
-
 ## Часто задаваемые вопросы
 
 ### 1. В чем преимущество использования Aspose.Cells для Java?
@@ -110,12 +102,3 @@ Aspose.Cells for Java предоставляет полный набор фун�
 ### 5. Могу ли я экспортировать динамические отчеты в другие форматы?
 
 Да, Aspose.Cells для Java позволяет экспортировать динамические отчеты Excel в различные форматы, включая PDF, HTML и другие, для удобства обмена и распространения.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

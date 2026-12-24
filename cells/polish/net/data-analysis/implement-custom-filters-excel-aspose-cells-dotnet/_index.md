@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementacja niestandardowych filtrów w programie Excel przy użyciu Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -165,11 +158,3 @@ A5: Filtrowanie dużych zestawów danych może być zasobochłonne. Optymalizuj,
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij już dziś przygodę z automatyzacją programu Excel dzięki Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

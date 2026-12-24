@@ -36,10 +36,6 @@ title: Salva la cartella di lavoro come CSV con Aspose.Cells per Java – guida 
 url: /it/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva cartella di lavoro come CSV usando Aspose.Cells per Java – guida passo‑passo
 
 Se hai bisogno di **salvare una cartella di lavoro come CSV** in modo rapido e affidabile, questo tutorial ti guida attraverso l'intero processo con Aspose.Cells per Java. Che tu stia costruendo una pipeline di dati, generando report per sistemi a valle, o semplicemente abbia bisogno di una rappresentazione testuale portabile di un file Excel, imparerai come **esportare Excel in CSV**, forzare ogni cella a essere trattata come stringa, e persino applicare trasformazioni personalizzate come la conversione dei valori in maiuscolo.
@@ -231,8 +227,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come caricare e salvare Excel come CSV usando Aspose.Cells per Java: Guida completa](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Ritaglia e salva file Excel come CSV usando Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [Come salvare una cartella di lavoro Excel in Java usando Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

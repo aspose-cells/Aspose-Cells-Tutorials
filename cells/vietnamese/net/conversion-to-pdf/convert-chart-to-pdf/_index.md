@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chuyển đổi biểu đồ sang PDF trong .NET
 
 ## Giới thiệu
@@ -104,11 +98,3 @@ Nếu bạn gặp bất kỳ vấn đề nào, bạn có thể truy cập [Diễ
 Có, ngoài XLS/XLSX, Aspose.Cells còn hỗ trợ nhiều định dạng khác, bao gồm CSV, PDF, HTML, v.v.
 ### Tôi có thể mua giấy phép cho Aspose.Cells không?
 Chắc chắn rồi! Bạn có thể [mua giấy phép](https://purchase.aspose.com/buy) trên trang web Aspose để biết thêm thông tin về phiên bản đầy đủ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

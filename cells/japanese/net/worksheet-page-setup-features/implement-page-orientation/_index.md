@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートにページの向きを実装する
 
 ## 導入
@@ -83,12 +77,3 @@ Aspose.Cells は、.NET Framework、.NET Core、.NET Standard など、複数の
 サポートについては、 [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9) コミュニティとチームがあなたを支援できる場所です。
 ### 完全なドキュメントはどこにありますか?
 Aspose.Cellsの包括的なドキュメントは以下からご覧いただけます。 [ここ](https://reference。aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

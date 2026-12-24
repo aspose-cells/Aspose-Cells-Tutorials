@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gelişmiş Veri İşleme için Aspose.Cells .NET Kullanarak Excel Çalışma Kitaplarından Grafikleri Filtreleme
 
 ## giriiş
@@ -165,11 +158,3 @@ Düzenli olarak ziyaret edin [Aspose belgeleri](https://reference.aspose.com/cel
 - **Belgeler:** Rehberleri keşfedin [Aspose Belgeleri](https://reference.aspose.com/cells/net/).
 - **İndirmek:** En son Aspose.Cells sürümünü şu adresten edinin: [Aspose Sürümleri](https://releases.aspose.com/cells/net/).
 - **Satın Alma ve Deneme:** Satın alma veya ücretsiz denemeyi şu şekilde düşünün: [Aspose Satın Alma](https://purchase.aspose.com/buy) Ve [Ücretsiz Deneme](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

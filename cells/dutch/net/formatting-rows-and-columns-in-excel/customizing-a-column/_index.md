@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # De opmaakinstellingen van een kolom aanpassen
 
 ## Invoering
@@ -127,11 +121,3 @@ U kunt de nieuwste versie downloaden van [hier](https://releases.aspose.com/cell
 Ja, Aspose.Cells voor .NET ondersteunt zowel .NET Framework als .NET Core.
 ### Kan ik Aspose.Cells uitproberen voordat ik het koop?  
 Ja, je kunt een [gratis proefperiode](https://releases.aspose.com/) of vraag een [tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

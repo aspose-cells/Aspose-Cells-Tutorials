@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Képek és képletek hozzáadása Excel-munkafüzetekhez
 
 ## Bevezetés
@@ -301,11 +294,3 @@ workbook.save(outDir + "IPCellReference_out.xlsx");
 
 - A kód egyszerű és moduláris felépítésének köszönhetően könnyen karbantartható.
 - Rendszeresen frissítse az Aspose.Cells-t a legújabb funkciók és teljesítménybeli fejlesztések kihasználása érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

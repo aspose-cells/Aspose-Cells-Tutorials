@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Het uiterlijk van de grafiek instellen
 
 ## Invoering
@@ -51,11 +45,3 @@ Leer hoe u grafieklijnen in Excel kunt aanpassen met Aspose.Cells voor .NET met 
 ### [Titels en assen in grafiek instellen](./set-titles-and-axes-in-chart/)
 Leer hoe u titels en assen in diagrammen instelt met Aspose.Cells voor .NET met behulp van deze stapsgewijze handleiding, compleet met codevoorbeelden en tips.
 ### [Grafieken behouden – grafiekopmaak behouden in PowerPoint C#](./how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

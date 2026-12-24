@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te Çalışma Kitabını Kesin Açık XML Elektronik Tablo Biçimine Kaydetme
 
 ## giriiş
@@ -94,11 +88,3 @@ Ayrıntılı kılavuzlar ve API referansları için belgeleri kontrol edebilirsi
 Sorularınız varsa veya yardıma ihtiyacınız varsa, destek forumunu ziyaret edebilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
 ### Çalışma kitabını farklı formatlarda kaydedebilir miyim?
 Kesinlikle! Aspose.Cells, ihtiyaçlarınıza bağlı olarak çalışma kitabınızı PDF, CSV ve daha fazlası gibi çeşitli formatlarda kaydetmenize olanak tanır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

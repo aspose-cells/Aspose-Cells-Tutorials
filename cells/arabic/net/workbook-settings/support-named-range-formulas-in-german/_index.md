@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دعم صيغ النطاقات المسماة باللغة الألمانية
 
 ## مقدمة
@@ -81,11 +75,3 @@ Console.WriteLine("SupportNamedRangeFormulasInGermanLocale executed successfully
 نعم، Aspose.Cells لـ .NET مكتبة فعّالة تُمكّنك من إنشاء ملفات Excel وقراءتها وتعديلها برمجيًا. تُتيح لك هذه المكتبة إجراء مجموعة واسعة من العمليات، مثل إنشاء جداول البيانات، وتنسيق الخلايا، وتطبيق الصيغ والوظائف.
 ### أين يمكنني العثور على المزيد من الموارد والدعم لـ Aspose.Cells لـ .NET؟
 يمكنك العثور على وثائق Aspose.Cells لـ .NET على [موقع توثيق Aspose](https://reference.aspose.com/cells/net/)بالإضافة إلى ذلك، يمكنك تنزيل أحدث إصدار من المكتبة من [صفحة تنزيل Aspose.Cells لـ .NET](https://releases.aspose.com/cells/net/)إذا كنت بحاجة إلى مزيد من المساعدة أو لديك أي أسئلة، يمكنك التواصل مع فريق دعم Aspose من خلال [منتدى Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

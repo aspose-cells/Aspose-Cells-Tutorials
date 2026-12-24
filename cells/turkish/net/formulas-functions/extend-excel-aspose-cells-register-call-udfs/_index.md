@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel'i Aspose.Cells ile Genişletin: .NET'te Kullanıcı Tanımlı Fonksiyonları (UDF'ler) Kaydedin ve Çağırın
 
 ## giriiş
@@ -148,12 +141,3 @@ Artık eklentilerden UDF'leri kaydetmek ve çağırmak için Aspose.Cells'i kull
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kapsamlı kılavuzu takip ederek, Aspose.Cells for .NET kullanarak Excel çalışma kitaplarında UDF'lerin gücünden yararlanmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

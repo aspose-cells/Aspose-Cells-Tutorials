@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中建立文字刪除線效果
 
 ## 介紹
@@ -125,11 +119,3 @@ Aspose.Cells 是一個功能強大的程式庫，用於在 .NET 應用程式中�
 是的，你可以在 [Aspose.Cells文檔](https://reference。aspose.com/cells/net/).
 ### 我可以在哪裡獲得 Aspose.Cells 的支援？
 您可以從 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

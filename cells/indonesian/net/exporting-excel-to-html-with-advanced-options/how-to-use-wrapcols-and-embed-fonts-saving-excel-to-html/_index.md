@@ -36,10 +36,6 @@ title: Cara menggunakan wrapcols dan menyematkan font saat menyimpan Excel ke HT
 url: /id/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menggunakan wrapcols dan menyematkan font saat menyimpan Excel ke HTML
 
 Jika Anda perlu **how to use wrapcols** dalam formula Aspose.Cells, panduan ini menunjukkan langkah‑langkah tepatnya. Anda juga akan belajar cara **embed fonts in HTML** dan **save Excel as HTML** sehingga outputnya terlihat identik di semua browser.  
@@ -144,8 +140,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Menggunakan WRAPCOLS di C# – Membuat Workbook Excel dengan Fungsi Wrap](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Cara Menyematkan Font di HTML – Mengonversi Excel ke HTML dengan C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
 - [Cara Mengonversi File Excel ke HTML Menggunakan Aspose.Cells untuk .NET: Menyembunyikan Konten yang Tertindih](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

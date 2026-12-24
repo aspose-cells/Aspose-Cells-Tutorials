@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 3D formátum alkalmazása diagramra
 
 ## Bevezetés
@@ -220,11 +214,3 @@ Igen, különféle effektusokat, például árnyékokat, színátmeneteket és k
 
 ### Hol találok támogatást az Aspose.Cells-hez?
 Támogatásért látogassa meg a következőt: [Aspose Fórum](https://forum.aspose.com/c/cells/9) közösségi segítségért és támogatásért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

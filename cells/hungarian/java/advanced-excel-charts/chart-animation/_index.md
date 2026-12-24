@@ -69,12 +69,6 @@ url: /hu/java/advanced-excel-charts/chart-animation/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan animáljunk diagramot Java-ban
 
 Látványos vizualizációk létrehozása egy statikus táblázatot átalakíthat egy meggyőző történetté. Ebben az útmutatóban megtanulja, hogyan **how to animate chart** az Aspose.Cells for Java API-val, és pontosan láthatja, hogyan **add animation Excel chart** elemeket, amelyek életre keltik az adatait. Végigvezetünk minden lépésen, a projekt beállításától az animált munkafüzet mentéséig, így magabiztosan integrálhat animált diagramokat jelentésekbe, műszerfalakba vagy prezentációkba.
@@ -186,17 +180,8 @@ Az alábbi lépéseket követve most már tudja, hogyan **animate chart** és **
 **Tesztelve:** Aspose.Cells for Java 24.12  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Adatcímkék hozzáadása Excel diagramhoz Aspose.Cells Java-val](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Dinamikus diagramok létrehozása okos jelölőkkel az Aspose.Cells for Java-ban | Lépésről‑lépésre útmutató](/cells/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Dinamikus Excel diagramok létrehozása Aspose.Cells Java-val: Átfogó útmutató fejlesztőknek](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

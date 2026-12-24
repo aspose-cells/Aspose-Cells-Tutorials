@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ταξινόμηση δεδομένων σε στήλη με προσαρμοσμένη λίστα ταξινόμησης στο Excel
 
 ## Εισαγωγή
@@ -144,11 +138,3 @@ Console.WriteLine("SortDataInColumnWithCustomSortList executed successfully.\r\n
 
 ### Μπορώ να κατεβάσω παραδείγματα ή τεκμηρίωση για το Aspose.Cells;
 Ναι! Το Aspose παρέχει εκτενή τεκμηρίωση και δείγματα έργων που μπορούν να σας βοηθήσουν πολύ. Δείτε το [Τεκμηρίωση Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

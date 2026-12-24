@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Draaitabellen maken in .NET met Aspose.Cells: een uitgebreide handleiding
 
 ## Invoering
@@ -173,12 +166,3 @@ Voor verdere verkenning en ondersteuning:
 - [Community Ondersteuningsforum](https://forum.aspose.com/c/cells/9) 
 
 Maak gebruik van deze bronnen om uw begrip te verdiepen en uw toepassingen met Aspose.Cells te verbeteren. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

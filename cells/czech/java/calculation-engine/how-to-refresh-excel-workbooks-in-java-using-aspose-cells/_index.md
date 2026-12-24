@@ -57,10 +57,6 @@ title: Jak obnovit sešity Excel v Javě pomocí Aspose.Cells
 url: /cs/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obnovit sešity Excel v Javě pomocí Aspose.Cells
 
 Pokud potřebujete **jak obnovit Excel** soubory programově, tento průvodce vám přesně ukáže, jak na to pomocí Javy a Aspose.Cells. Na konci tutoriálu budete vědět, jak načíst sešit Excel, spustit úplnou přepočet vzorců a uložit obnovený výsledek – vše během několika stručných kroků.
@@ -221,8 +217,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Open an Excel File Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

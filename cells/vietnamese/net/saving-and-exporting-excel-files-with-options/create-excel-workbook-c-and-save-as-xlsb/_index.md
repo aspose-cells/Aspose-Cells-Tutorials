@@ -51,10 +51,6 @@ title: Tạo sổ làm việc Excel bằng C# và lưu dưới dạng XLSB
 url: /vi/net/saving-and-exporting-excel-files-with-options/create-excel-workbook-c-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo workbook Excel C# và lưu dưới dạng XLSB
 
 Nếu bạn cần **create Excel workbook C#** cho một quy trình báo cáo, bạn có thể cũng muốn tệp giữ các siêu dữ liệu bổ sung như người sở hữu báo cáo. Hướng dẫn này cho bạn cách **set worksheet custom property** và sau đó **save workbook as XLSB** trong một quy trình làm việc duy nhất, có thể tái tạo.
@@ -220,8 +216,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo Excel Workbook C# – Thêm Thuộc tính Tùy chỉnh & Lưu XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [Tạo Excel Workbook – Thêm Thuộc tính Tùy chỉnh và Lưu dưới dạng XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Cách tạo Excel workbook C# với định dạng tùy chỉnh và lưu dưới dạng XLSX](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

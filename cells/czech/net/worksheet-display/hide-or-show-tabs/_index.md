@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skrýt nebo zobrazit záložky v pracovním listu pomocí Aspose.Cells
 
 ## Zavedení
@@ -129,11 +123,3 @@ Rozhodně! Můžete získat přístup k [bezplatná zkušební verze](https://re
 
 ### Jak mohu získat podporu, pokud narazím na problémy?
 Pomoc můžete vyhledat na specializovaném fóru podpory, které najdete [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

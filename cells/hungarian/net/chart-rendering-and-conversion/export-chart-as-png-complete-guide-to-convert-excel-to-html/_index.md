@@ -58,10 +58,6 @@ title: Diagram exportálása PNG‑ként – Teljes útmutató az Excel HTML‑r
 url: /hu/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Chart as PNG – Teljes útmutató az Excel HTML‑re konvertálásához az Aspose.Cells segítségével
 
 Gondoltad már, hogyan **export chart as PNG** közvetlenül egy Excel munkafüzetből, miközben az egész lapot tiszta, reszponzív HTML‑vé alakítod? Nem vagy egyedül. Sok fejlesztő akad el, amikor web‑kész jelentésre van szüksége, amely diagramokat mutat különálló képfájlok kezelése nélkül. A jó hír, hogy az Aspose.Cells ezt könnyedén megoldja.
@@ -312,8 +308,3 @@ A következő bemutatók szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Export Excel to HTML Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Export Excel to HTML Without Frame Scripts Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

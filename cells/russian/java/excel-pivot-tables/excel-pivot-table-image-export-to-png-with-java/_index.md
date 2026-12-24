@@ -30,10 +30,6 @@ title: 'Изображение сводной таблицы Excel: экспор
 url: /ru/java/excel-pivot-tables/excel-pivot-table-image-export-to-png-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel pivot table image – Экспорт сводной таблицы в PNG на Java
 
 Когда‑нибудь вам нужно было превратить **excel pivot table image** в готовый к совместному использованию PNG, но вы не знали, с чего начать? Вы не одиноки. Во многих конвейерах отчетности сводная таблица — звезда, однако остальная команда хочет лишь статическое изображение. Хорошая новость? С несколькими строками Java и Aspose.Cells вы можете **set image format png** и получить именно то, что нужно.
@@ -241,8 +237,3 @@ public class PivotTableToPng {
 - [Экспорт рабочей книги Excel в изображение с помощью Aspose.Cells for Java&#58; Пошаговое руководство](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Как обновить источник сводной таблицы Excel с помощью Aspose.Cells for Java&#58; Полное руководство](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Как создать диаграмму Excel с линией тренда и экспортировать в изображение с помощью Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

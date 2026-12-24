@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak upravit kód VBA v Excelu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -180,12 +173,3 @@ Dodržování tohoto návodu vám umožní kontrolovat podpisy VBA v souborech E
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 těmito zdroji jste dobře vybaveni k tomu, abyste mohli začít využívat sílu Aspose.Cells ve svých .NET aplikacích. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

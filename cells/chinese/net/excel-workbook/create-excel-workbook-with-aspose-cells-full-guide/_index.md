@@ -29,10 +29,6 @@ title: 使用 Aspose.Cells 创建 Excel 工作簿 – 完整指南
 url: /zh/net/excel-workbook/create-excel-workbook-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Excel 工作簿 – 完整 Aspose.Cells 教程
 
 有没有尝试过以编程方式 **create excel workbook**，结果输出看起来很普通，或者 PDF 丢失了字体？你并不是唯一遇到这种情况的人。在许多实际项目中——比如月度销售报告或自动化财务仪表板——你需要一个精美的电子表格 **以及** 一个符合公司品牌的 PDF。  
@@ -232,8 +228,3 @@ PDF/A‑1b 规范要求嵌入所有字体。将 `EmbedStandardWindowsFonts = tru
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

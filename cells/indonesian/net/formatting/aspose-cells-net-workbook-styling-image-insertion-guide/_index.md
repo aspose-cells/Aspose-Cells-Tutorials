@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Otomatiskan Excel dengan Aspose.Cells: Penataan Buku Kerja & Penyisipan Gambar
 
 ## Menguasai Aspose.Cells .NET: Panduan Lengkap untuk Penataan Buku Kerja dan Penyisipan Gambar
@@ -198,11 +191,3 @@ Sekarang, Anda seharusnya sudah cukup siap untuk menginisialisasi buku kerja, me
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Sekarang, lanjutkan dan implementasikan solusi Anda menggunakan Aspose.Cells untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

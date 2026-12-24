@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodaj pole grupy do arkusza kalkulacyjnego w programie Excel
 
 ## Wstęp
@@ -151,11 +145,3 @@ Oczywiście! Aspose.Cells oferuje rozbudowane opcje stylizowania kształtów, w 
 Tak! Możesz wypróbować za darmo odwiedzając [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/).
 ### Gdzie mogę znaleźć więcej materiałów lub pomoc dotyczącą Aspose.Cells?
 Ten [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) jest doskonałym miejscem, w którym można szukać pomocy i dzielić się wiedzą ze społecznością.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come leggere il colore dell'effetto bagliore in Excel con Aspose.Cells per Java
 
 ## Introduzione
@@ -158,11 +151,3 @@ Per approfondire ulteriormente, valuta la possibilità di integrare questa funzi
 - **Licenza temporanea**: [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 
 Intraprendi oggi stesso il tuo viaggio per padroneggiare l'automazione di Excel con Aspose.Cells Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

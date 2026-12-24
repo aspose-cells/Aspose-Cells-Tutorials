@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Άθροιση τιμών με ονομασμένα εύρη στο Aspose.Cells Java: Ένα ολοκληρωμένο σεμινάριο
 
 ## Εισαγωγή
@@ -179,11 +172,3 @@ book.save(dataDir + "NamedRangeToSumValues_out.xlsx");
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
 
 Αυτό το σεμινάριο σάς προσφέρει μια ολοκληρωμένη κατανόηση της υλοποίησης επώνυμων περιοχών και συναρτήσεων αθροίσματος χρησιμοποιώντας το Aspose.Cells για Java. Δοκιμάστε το για να αξιοποιήσετε πλήρως τις δυνατότητες του αυτοματισμού του Excel στις εφαρμογές σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 从工作表中删除窗格
 
 ## 介绍
@@ -79,11 +73,3 @@ Aspose.Cells 支持多种格式，包括 XLS、XLSX、CSV、PDF 等。查看 [�
 您可以访问 [Aspose.Cells 支持论坛](https://forum.aspose.com/c/cells/9) 提出问题并获得专家的帮助。
 ### Aspose.Cells 可以与 .NET Core 一起使用吗？  
 是的，Aspose.Cells 与 .NET Core 以及 .NET Framework 兼容，使其适用于不同的项目设置。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

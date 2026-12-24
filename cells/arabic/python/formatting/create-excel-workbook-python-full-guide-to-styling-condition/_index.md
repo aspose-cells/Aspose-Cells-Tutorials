@@ -53,10 +53,6 @@ title: إنشاء مصنف إكسل باستخدام بايثون – دليل �
 url: /ar/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel باستخدام Python – دليل كامل لتنسيق الخلايا والأنماط الشرطية
 
 هل تساءلت يومًا كيف **create Excel workbook Python** من الصفر دون فتح Excel بنفسك؟ لست وحدك. يحتاج العديد من المطورين إلى توليد تقارير، لوحات تحكم، أو حتى سجلات بيانات بسيطة في الوقت الفعلي، والقيام بذلك برمجيًا يوفر ساعات من العمل اليدوي.
@@ -341,7 +337,6 @@ class ConditionalFormatting:
     def get_cell_area_by_name(name:
 ```
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة كود كاملة مع شروحات خطوة‑بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -349,8 +344,3 @@ class ConditionalFormatting:
 - [أتمتة Excel باستخدام Aspose.Cells .NET: إنشاء مصنف وتعيين روابط خارجية](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [إتقان تنسيق خلايا Excel وإدارة المصنفات باستخدام Aspose.Cells لـ .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [أتمتة Excel: إنشاء مصنف وإضافة ListBox باستخدام Aspose.Cells لـ .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

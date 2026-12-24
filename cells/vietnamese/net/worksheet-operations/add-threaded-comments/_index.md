@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm chú thích có luồng vào bảng tính
 
 ## Giới thiệu
@@ -79,11 +73,3 @@ Trong khi bạn có thể dùng thử Aspose.Cells với bản dùng thử miễ
 Sau khi thêm bình luận, bạn có thể xem chúng bằng cách di chuột qua ô có bình luận hoặc thông qua ngăn bình luận.
 ### Tôi có thể tìm thêm thông tin về Aspose.Cells ở đâu?  
 Bạn có thể tham khảo [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/) để biết thêm thông tin và ví dụ chi tiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

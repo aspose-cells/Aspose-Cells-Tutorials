@@ -32,10 +32,6 @@ title: Maak Excel‑werkmap met Python – Stapsgewijze gids met Aspose.Cells
 url: /nl/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkmap maken met Python – Complete Aspose.Cells‑tutorial
 
 Heb je je ooit afgevraagd hoe je **excel workbook python**‑code kunt schrijven die net zo natuurlijk aanvoelt als een script voor een tekstbestand? Je bent niet de enige. Of je nu maandelijkse rapporten moet genereren, data‑gedreven dashboards wilt maken, of gewoon wilt experimenteren met spreadsheet‑formules, het beheersen van deze taak bespaart je uren handmatig knippen‑en‑plakken.
@@ -193,17 +189,10 @@ Probeer het — pas de formules aan, vervang ze door je eigen data, en laat 
 
 ![create excel workbook python screenshot](image.png)
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Maak een Excel-werkmap met Aspose.Cells in Java: Een stapsgewijze gids](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Hoe Excel-werkmappen maken en samenvoegen met Aspose.Cells voor Java | Complete gids](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
 - [Hoe Excel-bladen renderen als afbeeldingen met Aspose.Cells voor Java (Workbook Operations)](/cells/english/java/workbook-operations/render-excel-sheets-images-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

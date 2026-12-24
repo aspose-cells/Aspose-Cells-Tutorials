@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Căn chỉnh và định dạng dữ liệu Excel
 
 ## Giới thiệu
@@ -40,11 +34,3 @@ Tìm hiểu cách thay đổi căn chỉnh ô Excel mà không làm mất địn
 
 ### [Cách bọc văn bản trong Excel: Bọc văn bản trong ô, Tự động điều chỉnh & Lưu](./how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/)
 Hướng dẫn chi tiết cách bọc văn bản trong ô Excel, tự động điều chỉnh kích thước cột và lưu tệp bằng Aspose.Cells for .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

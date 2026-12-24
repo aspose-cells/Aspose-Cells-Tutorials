@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar varias filas en Aspose.Cells .NET
 
 ## Introducción
@@ -86,11 +80,3 @@ Aspose.Cells es un producto comercial, pero puedes probarlo gratis con una versi
 Puede adquirir una licencia en [Página de compra](https://purchase.aspose.com/buy) o solicitar una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
 ### ¿Dónde puedo encontrar más información y apoyo?
 Puede encontrar documentación detallada [aquí](https://reference.aspose.com/cells/net/) y hacer preguntas en el foro de soporte [aquí](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

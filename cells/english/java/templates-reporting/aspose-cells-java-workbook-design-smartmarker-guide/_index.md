@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Workbook Design and SmartMarker Processing with Aspose.Cells Java
 
 Welcome to the definitive guide on leveraging Aspose.Cells for Java to design workbooks and process smart markers efficiently! If you're looking to streamline Excel automation tasks, especially when dealing with data-driven reports, this tutorial will walk you through everything you need. By the end of this journey, you'll be adept at creating dynamic Excel reports using SmartMarker technology.
@@ -207,11 +200,3 @@ Next steps include experimenting with more complex templates or integrating thes
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Embrace the power of Aspose.Cells for Java and transform your data processing tasks with ease!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

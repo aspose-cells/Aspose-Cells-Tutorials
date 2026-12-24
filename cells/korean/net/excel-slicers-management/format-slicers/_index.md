@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET의 포맷 슬라이서
 
 ## 소개
@@ -114,11 +108,3 @@ Aspose.Cells는 개발자가 Excel 파일을 프로그래밍 방식으로 관리
 물론입니다! 슬라이서를 사용하면 Excel 파일 내에서 데이터를 대화형으로 필터링하고 탐색할 수 있습니다.
 ### 통합 문서를 어떤 형식으로 저장할 수 있나요?  
 Aspose.Cells는 XLSX, XLS, CSV 등 다양한 형식을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

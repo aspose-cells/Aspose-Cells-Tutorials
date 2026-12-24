@@ -58,10 +58,6 @@ title: บันทึกเวิร์กบุ๊กเป็น CSV – ค�
 url: /th/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Workbook เป็น CSV – คู่มือฉบับสมบูรณ์สำหรับการส่งออก Excel เป็น CSV ด้วย C#
 
 เคยสงสัยไหมว่า **บันทึก workbook เป็น CSV** อย่างไรโดยไม่สูญเสียความแม่นยำ? บางครั้งคุณอาจลองลากไฟล์ Excel ไปยังโปรแกรมแก้ไขข้อความแล้วได้ตัวเลขที่บิดเบี้ยว ความหงุดหงิดนี้เป็นเรื่องจริง โดยเฉพาะเมื่อคุณต้องการให้การแสดงผลแบบ scientific notation คงอยู่สำหรับการวิเคราะห์ต่อไป ในบทแนะนำนี้เราจะเดินผ่านขั้นตอนที่แน่นอนเพื่อ **export Excel to CSV** ด้วย C# ตั้งค่าการส่งออกเพื่อให้ตัวเลขคงความแม่นยำห้าหลักสำคัญ และตอบคำถาม “วิธีบันทึก Excel เป็น CSV” อย่างถาวร
@@ -266,7 +262,6 @@ using (var ms = new MemoryStream())
 
 ![บันทึก workbook เป็น csv illustration](https://example.com/images/save-workbook-as-csv.png "บันทึก workbook เป็น csv")
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณ
@@ -274,8 +269,3 @@ using (var ms = new MemoryStream())
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

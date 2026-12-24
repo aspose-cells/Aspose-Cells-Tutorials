@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar y acceder a cuadros de texto en Excel usando Aspose.Cells .NET
 
 ## Introducción
@@ -193,11 +186,3 @@ Experimente integrando estas técnicas en sus proyectos o explore más funciones
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Con esta guía completa, estarás bien preparado para empezar a agregar y administrar cuadros de texto en tus libros de Excel con Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menampilkan Baris dan Kolom di Aspose.Cells .NET
 
 ## Bevezetés
@@ -108,11 +102,3 @@ Tentu saja! Anda dapat mengunduh versi uji coba gratis dari [Aspose weboldal](ht
 Anda dapat menampilkan beberapa baris dalam satu loop, dengan menentukan tinggi yang berbeda sesuai kebutuhan. Ingatlah untuk menyesuaikan indeks baris dalam loop Anda.
 ### Apa yang harus saya lakukan jika saya menemui kesalahan saat bekerja dengan file Excel?  
 Jika Anda mengalami masalah, periksa pesan kesalahan untuk mendapatkan petunjuk. Anda juga dapat mencari bantuan dari forum dukungan Aspose untuk mengatasi masalah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

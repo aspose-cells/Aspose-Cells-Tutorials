@@ -19,10 +19,6 @@ title: C#でExcelブックを作成 – カスタムプロパティを追加しX
 url: /ja/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブック C# の作成 – カスタム プロパティの追加と XLSB での保存
 
 **Excel workbook C#** を作成し、カスタム メタデータを埋め込む必要がありますか？このガイドでは、カスタム プロパティの追加、**ワークブックを XLSB として保存**、そして後で **カスタム プロパティの値を取得**する手順を、簡潔で実行可能なコードとともに解説します。  
@@ -194,8 +190,3 @@ A: 保存前に `CustomProperties.Remove("ProjectId")` を呼び出してくだ�
 例を自由に変更したり、数値 ID を GUID に置き換えたり、別のファイル形式で実験したりしてみてください。API はシンプルですが、ビジネス ロジックで隠しメタデータをどう活用するかが本当の力です。
 
 コーディングを楽しんでください！ 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuń istniejące ustawienia drukarki z arkuszy kalkulacyjnych
 
 ## Wstęp
@@ -114,11 +108,3 @@ Tak! Jak pokazaliśmy w samouczku, możesz przejść przez każdy arkusz roboczy
 Nie, usunięcie ustawień drukarki nie ma wpływu na faktyczne dane w arkuszach kalkulacyjnych.
 ### Gdzie mogę znaleźć pomoc dotyczącą Aspose.Cells?
 Wsparcie społeczności i zasoby można znaleźć na stronie [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

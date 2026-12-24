@@ -60,10 +60,6 @@ title: Aspose.CellsでExcelをテキストとして保存する方法 – ステ
 url: /ja/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して Excel をテキストとして保存する方法 – ステップバイステップ ガイド
 
 Excel を **テキストとしてすばやく保存** したい場合、このチュートリアルでは C# と Aspose.Cells を使った具体的な手順を示します。**Excel を txt に変換** する方法、数値の精度制御、一般的なエッジケースの処理を、単一の実行可能サンプルで確認できます。
@@ -269,8 +265,3 @@ Happy coding!
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel as txt – Complete C# Guide to Export Numbers with Significant Digits](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

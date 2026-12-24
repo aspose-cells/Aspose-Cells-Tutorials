@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz fragmentator dla tabeli Excel w Aspose.Cells .NET
 
 ## Wstęp
@@ -106,11 +100,3 @@ Aspose.Cells oferuje bezpłatną wersję próbną, ale do pełnego wykorzystania
   
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?
 Pomoc możesz uzyskać za pośrednictwem dedykowanego forum wsparcia dostępnego [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

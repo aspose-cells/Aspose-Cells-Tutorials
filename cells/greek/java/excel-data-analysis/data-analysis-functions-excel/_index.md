@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συναρτήσεις Ανάλυσης Δεδομένων Excel
-
 
 ## Εισαγωγή στις συναρτήσεις ανάλυσης δεδομένων στο Excel χρησιμοποιώντας το Aspose.Cells για Java
 
@@ -115,11 +108,3 @@ worksheet.getAutoFilter().filter(1, "Filter Condition 2");
 ### Πού μπορώ να βρω πιο προηγμένα παραδείγματα και πόρους;
 
 Για πιο προχωρημένα παραδείγματα, εκπαιδευτικά βίντεο και πόρους σχετικά με το Aspose.Cells για Java, επισκεφθείτε τη διεύθυνση [Aspose.Cells για τεκμηρίωση Java](https://reference.aspose.com/cells/java/)Θα βρείτε πληθώρα πληροφοριών που θα σας βοηθήσουν να κατανοήσετε την ανάλυση δεδομένων Excel με το Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

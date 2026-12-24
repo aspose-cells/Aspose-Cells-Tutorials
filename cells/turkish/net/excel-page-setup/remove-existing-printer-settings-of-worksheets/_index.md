@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfalarının Mevcut Yazıcı Ayarlarını Kaldır
 
 ## giriiş
@@ -167,11 +161,3 @@ Ziyaret edebilirsiniz [Aspose forumu](https://forum.aspose.com/c/cells/9) Toplul
 
 ### Geçici lisans var mı?  
 Kesinlikle! Bir başvuruda bulunabilirsiniz [geçici lisans](https://purchase.aspose.com/temporary-license/) Sınırlı bir süre boyunca tüm özelliklere sınırsız erişim sağlamak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

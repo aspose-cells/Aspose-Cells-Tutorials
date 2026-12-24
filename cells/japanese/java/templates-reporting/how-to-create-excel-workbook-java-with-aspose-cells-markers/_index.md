@@ -68,10 +68,6 @@ title: Aspose.Cells のマーカーを使用して Java で Excel ワークブ�
 url: /ja/java/templates-reporting/how-to-create-excel-workbook-java-with-aspose-cells-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で Aspose.Cells スマートマーカーを使用して Excel ワークブックを作成する方法
 
 JSON 配列を 1 つのセルに書き込む **Excel workbook Java** コードが必要な場合、このチュートリアルで手順をすべて解説します。Aspose.Cells のスマートマーカーを使えば、配列全体を 1 つの値として扱えるため、手動でループしたりセルごとに書き込む必要がなくなります。
@@ -231,8 +227,3 @@ workbook.save("JsonSingleValue.xlsx");
 - [Aspose.Cells Java を使用して Excel を HTML にエクスポートする方法 | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells for Java で Excel ワークブックを画像としてエクスポートするステップバイステップ ガイド](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Aspose.Cells for Java を使用して Excel ワークブックを SVG として作成・保存する方法](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

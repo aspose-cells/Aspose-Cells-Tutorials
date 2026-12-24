@@ -23,10 +23,6 @@ title: Δημιουργία βιβλίου εργασίας με άδεια – 
 url: /el/java/getting-started/create-licensed-workbook-full-aspose-cells-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Licensed Workbook – Πλήρης Οδηγός Aspose.Cells για Java
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε licensed workbook** χωρίς να αντιμετωπίσετε σφάλματα αδειοδότησης; Δεν είστε οι μόνοι—πολλοί προγραμματιστές συναντούν αυτό το εμπόδιο όταν χρησιμοποιούν για πρώτη φορά το Aspose.Cells. Τα καλά νέα; Η λύση είναι απλή, και αυτός ο οδηγός θα σας καθοδηγήσει βήμα‑βήμα.
@@ -215,8 +211,3 @@ public class LicenseChecker {
 - Εργασία με μεγάλα σύνολα δεδομένων – χρησιμοποιήστε το `WorkbookDesigner` για δημιουργία προτύπων.
 
 Πειραματιστείτε ελεύθερα, και αν αντιμετωπίσετε δυσκολίες, αφήστε ένα σχόλιο παρακάτω. Καλό κώδικα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

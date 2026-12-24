@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rendi le pagine di Excel come immagini con Aspose.Cells per .NET
 Nell'attuale mondo basato sui dati, presentare le informazioni in modo visivamente accattivante è fondamentale. Convertire i fogli Excel in immagini migliora la leggibilità e l'accessibilità, rendendolo ideale per la condivisione di report o presentazioni. Questa guida completa vi mostrerà come visualizzare pagine specifiche di un file Excel come immagini utilizzando la potente libreria Aspose.Cells per .NET.
 
@@ -168,11 +161,3 @@ Pronti a iniziare? Implementate questi passaggi e scoprite come possono semplifi
 - [Prova gratuita](https://releases.aspose.com/cells/net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

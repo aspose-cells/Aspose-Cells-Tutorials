@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar marcador PDF para planilha de gráfico no Aspose.Cells
 
 ## Introdução
@@ -126,11 +120,3 @@ Embora o Aspose.Cells ofereça um teste gratuito, uma licença paga é necessár
 Com certeza! Você pode criar marcadores para quantas planilhas quiser seguindo uma estrutura semelhante no código.
 ### Onde posso encontrar mais ajuda?
 Você pode conferir o [Fórum de suporte da comunidade Aspose](https://forum.aspose.com/c/cells/9) para quaisquer problemas ou dúvidas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Dấu trang PDF với Điểm đến được Đặt tên trong Aspose.Cells
 
 ## Giới thiệu
@@ -117,11 +111,3 @@ Bạn có thể mua giấy phép trực tiếp từ họ [trang mua hàng](https
 Nó có thể hoạt động với nhiều định dạng khác nhau, bao gồm XLSX, XLS, CSV, PDF và nhiều định dạng khác.
 ### Tôi có thể nhận trợ giúp ở đâu nếu gặp vấn đề?
 Bạn có thể tìm thấy sự hỗ trợ trong [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

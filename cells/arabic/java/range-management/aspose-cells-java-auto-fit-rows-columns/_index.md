@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ضبط الصفوف والأعمدة تلقائيًا في Excel باستخدام Aspose.Cells Java: إدارة سلسة للمصنفات
 
 ## مقدمة
@@ -170,12 +163,3 @@ workbook.save(outDir + "AutoFitRowsandColumns_out.xls");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 بفضل هذه الأدوات والمعرفة، ستكون جاهزًا تمامًا لتحسين مشاريعك المتعلقة بـ Excel باستخدام Aspose.Cells Java. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

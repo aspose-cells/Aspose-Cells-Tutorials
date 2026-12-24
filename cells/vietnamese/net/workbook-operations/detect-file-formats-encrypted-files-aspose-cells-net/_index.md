@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách phát hiện định dạng tệp của tệp Excel được mã hóa bằng Aspose.Cells cho .NET
 ## Giới thiệu
 Trong thế giới dữ liệu ngày nay, xử lý an toàn các tệp được mã hóa là một thách thức phổ biến mà các nhà phát triển và chuyên gia CNTT phải đối mặt. Cho dù đảm bảo thông tin nhạy cảm vẫn được bảo mật hay xác minh định dạng của tài liệu được mã hóa để tương thích với phần mềm khác, những tác vụ này có thể phức tạp. Aspose.Cells for .NET đơn giản hóa các quy trình này.
@@ -146,11 +139,3 @@ Chúng tôi đã khám phá cách phát hiện định dạng của các tệp E
 - [Dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

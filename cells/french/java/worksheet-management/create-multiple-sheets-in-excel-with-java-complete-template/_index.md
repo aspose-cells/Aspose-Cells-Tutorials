@@ -33,10 +33,6 @@ title: Créer plusieurs feuilles dans Excel avec Java – Guide complet basé su
 url: /fr/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer plusieurs feuilles dans Excel avec Java – Guide complet basé sur un modèle
 
 Vous avez déjà eu besoin de **créer plusieurs feuilles** dans un classeur Excel depuis une application Java mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul. Que vous construisiez un moteur de reporting, un utilitaire d'exportation de données, ou que vous cherchiez simplement à automatiser une tâche fastidieuse sur une feuille de calcul, maîtriser comment *exporter des données vers des feuilles* peut vous faire gagner des heures de travail manuel.
@@ -281,8 +277,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Créer et accéder aux feuilles Excel, ajouter des signets PDF avec Aspose.Cells pour Java](/cells/english/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Exporter les feuilles Excel en images avec Aspose.Cells pour Java – Guide complet](/cells/english/java/workbook-operations/export-excel-sheets-images-aspose-cells-java/)
 - [Comment créer et exporter Excel en HTML avec Aspose.Cells Java | Guide des opérations de classeur](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

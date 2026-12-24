@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Çalışma Kitabında Regex Değiştirme
 
 ## giriiş
@@ -136,11 +130,3 @@ Aspose.Cells .NET için oluşturulmuştur; ancak .NET uygulamalarını .NET Core
 
 ### Aspose.Cells için desteği nereden bulabilirim?
 Destek almak için şu adresi ziyaret edebilirsiniz: [Aspose Forum](https://forum.aspose.com/c/cells/9) yardım ve sorularınız için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

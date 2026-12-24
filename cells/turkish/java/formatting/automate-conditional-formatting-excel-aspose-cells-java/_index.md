@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java ile Excel'de Koşullu Biçimlendirmeyi Otomatikleştirin
 
 ## giriiş
@@ -182,11 +175,3 @@ Sonraki adımlar arasında farklı koşul tiplerini denemek ve Aspose.Cells küt
 - Ücretsiz deneme: [Aspose'u Ücretsiz Deneyin](https://releases.aspose.com/cells/java/)
 - Geçici lisans: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - Destek: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

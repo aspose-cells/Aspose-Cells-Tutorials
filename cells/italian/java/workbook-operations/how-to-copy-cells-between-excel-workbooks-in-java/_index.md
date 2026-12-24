@@ -60,10 +60,6 @@ title: Come copiare le celle tra cartelle di lavoro Excel in Java
 url: /it/java/workbook-operations/how-to-copy-cells-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come copiare celle tra cartelle di lavoro Excel in Java
 
 Se devi **copiare celle** da una cartella di lavoro Excel a un'altra usando Java, questa guida ti mostra un modo affidabile per farlo. Imparerai come **caricare una cartella di lavoro Excel con Java**, copiare un intervallo che può contenere una tabella pivot e, infine, **salvare il file della cartella di lavoro** con i dati copiati.
@@ -271,17 +267,10 @@ Ora sai **come copiare celle** tra cartelle di lavoro Excel in Java, come **copi
 
 * Usa **copy range between workbooks** per unire più report in
 
-
 ## Cosa dovresti imparare dopo?
-
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi con spiegazioni passo‑passo per aiutarti a padroneggiare funzionalità aggiuntive dell’API e a esplorare approcci alternativi nei tuoi progetti.
 
 - [Save New Workbook in Java – Copy Range Between Workbooks Tutorial](/cells/english/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
 - [How to copy pivot tables between Excel workbooks in Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
 - [How to copy range in Java – Copy Pivot Table with Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

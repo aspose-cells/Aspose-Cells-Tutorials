@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเรนเดอร์และการส่งออก
 
 ## การแนะนำ
@@ -72,11 +66,3 @@ Aspose.Cells สำหรับ .NET เป็นเครื่องมือ�
 เรียนรู้วิธีกำหนดพื้นที่พิมพ์ใน Excel แล้วส่งออกเป็นไฟล์ PNG ด้วย Aspose.Cells สำหรับ .NET
 ### [กำหนดพื้นที่พิมพ์และส่งออกแผ่นงาน Excel เป็น PNG ด้วย C#](./set-print-area-and-export-excel-sheet-to-png-in-c/)
 เรียนรู้วิธีตั้งพื้นที่พิมพ์และส่งออกแผ่นงาน Excel เป็นไฟล์ PNG ด้วย Aspose.Cells สำหรับ .NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: วิธีคำนวณโคแทนเจนต์ใน Excel –
 url: /th/java/formulas-functions/how-to-calculate-cotangent-in-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคำนวณโคแทนเจนต์ใน Excel – คู่มือฉบับสมบูรณ์
 
 เคยสงสัย **วิธีคำนวณโคแทนเจนต์ใน Excel** โดยไม่ต้องดึงเครื่องคิดเลขวิทยาศาสตร์ออกมาหรือไม่? คุณไม่ได้เป็นคนเดียว ไม่ว่าคุณจะกำลังสร้างโมเดลการเงิน, แผ่นงานฟิสิกส์, หรือแค่ชอบเล่นกับตรีโกณมิติ การเชี่ยวชาญฟังก์ชันโคแทนเจนต์ใน Excel สามารถช่วยคุณประหยัดเวลาได้มาก
@@ -225,8 +221,6 @@ cells.get("C1").setFormula("=COT(RADIANS(30))"); // cot(30°) ≈ 1.732
 
 ด้านล่างเป็น **ไฟล์ซอร์สทั้งหมด** ที่คุณสามารถคัดลอก‑วางลงใน IDE ของคุณ ไม่มีการพึ่งพาแบบซ่อนอยู่ ทุกอย่างที่ต้องการอยู่ที่นี่แล้ว
 
-
-
 ## สิ่งที่คุณควรเรียนต่อไป?
 
 บทเรียนต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมตัวอย่างโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยคุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโครงการของคุณ
@@ -234,8 +228,3 @@ cells.get("C1").setFormula("=COT(RADIANS(30))"); // cot(30°) ≈ 1.732
 - [วิธีใช้ฟังก์ชัน IF ของ Excel](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [วิธีตั้งค่าเวอร์ชันเอกสาร Excel ด้วย Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [วิธีตั้งค่าภาษาในไฟล์ Excel ด้วย Aspose.Cells .NET สำหรับการสนับสนุนหลายภาษา](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

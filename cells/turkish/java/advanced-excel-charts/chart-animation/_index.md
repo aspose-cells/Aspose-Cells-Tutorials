@@ -69,12 +69,6 @@ url: /tr/java/advanced-excel-charts/chart-animation/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Grafik Nasıl Canlandırılır
 
 Göz alıcı görselleştirmeler oluşturmak, statik bir elektronik tabloyu etkileyici bir hikayeye dönüştürebilir. Bu öğreticide Aspose.Cells for Java API'sı ile **grafiği nasıl canlandırılır** öğrenecek ve verilerinizi hayata geçiren **Excel grafiğine animasyon ekleme** öğelerini tam olarak nasıl ekleyeceğinizi göreceksiniz. Projeyi kurmaktan animasyonlu çalışma kitabını kaydetmeye kadar her adımı adım adım göstereceğiz, böylece animasyonlu grafikleri raporlarınıza, kontrol panellerinize veya sunumlarınıza güvenle entegre edebilirsiniz.
@@ -187,16 +181,8 @@ Bu adımları izleyerek artık Aspose.Cells kullanarak **grafiği canlandırma**
 **Test Edilen:** Aspose.Cells for Java 24.12  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Cells Java ile Excel Grafiğine Veri Etiketleri Ekle](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Aspose.Cells for Java'da Akıllı İşaretçilerle Dinamik Grafikler Oluştur | Adım‑Adım Kılavuz](/cells/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Aspose.Cells Java ile Dinamik Excel Grafikler Oluştur: Geliştiriciler İçin Kapsamlı Rehber](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

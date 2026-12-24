@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Agregar mapas XML y guardar como XLSX
 
 En el mundo actual, impulsado por los datos, la gestión y transformación eficiente de estos es crucial para empresas de todos los tamaños. Tanto si se trata de una empresa que busca optimizar sus operaciones como de un desarrollador que trabaja en proyectos sofisticados de integración de datos, dominar la manipulación programática de archivos de Excel puede mejorar significativamente la productividad. Este tutorial le guiará en el uso de Aspose.Cells Java para agregar mapas XML a libros de trabajo y guardarlos como archivos XLSX, lo que le permitirá acceder a potentes capacidades de procesamiento de datos.
@@ -139,11 +132,3 @@ Ya domina las funciones clave de Aspose.Cells Java, desde la inicialización de 
 - [Licencia de compra](https://purchase.aspose.com/buy)
 - [Prueba gratuita](https://releases.aspose.com/cells/java/)
 - [Información sobre la licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

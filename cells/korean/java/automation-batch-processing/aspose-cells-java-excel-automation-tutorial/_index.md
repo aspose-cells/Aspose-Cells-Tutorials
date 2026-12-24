@@ -57,12 +57,6 @@ url: /ko/java/automation-batch-processing/aspose-cells-java-excel-automation-tut
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 Java 생성 – Aspose.Cells for Java로 Excel 자동화하는 방법
 
 **소개**
@@ -285,17 +279,8 @@ A: 전체 참조 가이드와 추가 코드 샘플을 위해 [Aspose.Cells for J
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Cells for Java를 사용하여 Excel 셀 생성 및 포맷하기: 단계별 가이드](/cells/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Aspose.Cells Java를 사용하여 Excel을 HTML로 생성 및 내보내기 | 워크북 작업 가이드](/cells/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells for Java를 사용하여 Excel에서 행 삭제하기 | 가이드 및 튜토리얼](/cells/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

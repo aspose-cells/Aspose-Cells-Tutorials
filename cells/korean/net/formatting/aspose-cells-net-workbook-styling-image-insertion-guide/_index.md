@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용한 Excel 자동화: 통합 문서 스타일 지정 및 이미지 삽입
 
 ## Aspose.Cells .NET 마스터하기: 통합 문서 스타일링 및 그림 삽입을 위한 종합 가이드
@@ -198,11 +191,3 @@ workbook.Save(outputDir + "/AddPictureToCell.xlsx");
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/cells/9)
 
 이제 Aspose.Cells for .NET을 사용하여 솔루션을 구현해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

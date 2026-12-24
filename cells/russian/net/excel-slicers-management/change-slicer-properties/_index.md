@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изменение свойств среза в Aspose.Cells .NET
 
 ## Введение
@@ -167,11 +161,3 @@ Aspose.Cells — мощная библиотека для управления �
 
 ### Могу ли я использовать Aspose.Cells для создания диаграмм?
 Да! Aspose.Cells имеет обширные возможности для создания и управления диаграммами, а также срезы и таблицы данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

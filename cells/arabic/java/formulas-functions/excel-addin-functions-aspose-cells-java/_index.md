@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تسجيل وظيفة إضافية في Excel باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -210,11 +203,3 @@ workbook.save(outDir + "/test_udf.xlsx", com.aspose.cells.SaveFormat.XLSX);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 انطلق في رحلتك للاستفادة القصوى من إمكانيات وظائف Excel في Java مع Aspose.Cells. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

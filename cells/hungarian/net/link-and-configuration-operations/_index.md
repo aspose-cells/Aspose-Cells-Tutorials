@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Összekapcsolási és konfigurációs műveletek
 
 ## Bevezetés
@@ -31,11 +25,3 @@ Ismerje meg, hogyan csatolhat dokumentumtulajdonságokat tartalomhoz az Excelben
 
 ### [GridJsOptions példány létrehozása – Grid opciók konfigurálása JavaScriptben](./create-gridjsoptions-instance-configure-grid-options-javascr/)
 Ismerje meg, hogyan hozhat létre GridJsOptions példányt és konfigurálhatja a Grid opciókat JavaScriptben az Aspose.Cells használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

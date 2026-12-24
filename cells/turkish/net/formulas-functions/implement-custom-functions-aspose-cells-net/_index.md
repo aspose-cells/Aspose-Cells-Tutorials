@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells'te Özel Fonksiyonlar Nasıl Uygulanır: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -192,11 +185,3 @@ A: Aspose.Cells ile oluşturulan özel işlevler, kütüphanenin Excel dosyalar�
 
 **S: Özel fonksiyonumun harici veri kaynaklarına erişmesi gerekirse ne olur?**
 A: Mantığınızın bu kaynaklara erişirken olası gecikmeleri ve hata işlemelerini hesaba kattığından emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

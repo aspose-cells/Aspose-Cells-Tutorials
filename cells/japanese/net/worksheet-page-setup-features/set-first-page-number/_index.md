@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートの最初のページ番号を設定する
 
 ## 導入
@@ -79,12 +73,3 @@ Aspose.Cells for .NET を使って Excel ワークシートの最初のページ
 はい、Aspose.Cells を使用すると、ヘッダー、フッター、余白などのさまざまなワークシート プロパティを制御できます。
 ### Aspose.Cells に関する詳細なドキュメントはどこで入手できますか?  
 詳細なガイドとAPIリファレンスについては、 [Aspose.Cells ドキュメント](https://reference。aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

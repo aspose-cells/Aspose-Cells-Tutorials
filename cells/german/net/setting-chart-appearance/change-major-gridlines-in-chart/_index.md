@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändern der Hauptgitternetzlinien im Diagramm
 
 ## Einführung
@@ -199,11 +193,3 @@ Aspose.Cells unterstützt mehrere Dateiformate, darunter XLSX, XLS, CSV und ande
 
 ### Wo finde ich Dokumentation für Aspose.Cells?  
 Eine ausführliche Dokumentation finden Sie unter [Aspose.Cells-Dokumentation](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

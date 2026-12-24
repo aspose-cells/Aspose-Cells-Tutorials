@@ -32,10 +32,6 @@ title: C#로 Excel을 PowerPoint로 변환하기 – 완전 가이드
 url: /ko/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel을 PowerPoint로 변환하기 – 완전 가이드
 
 Ever needed to **convert Excel to PowerPoint** but weren’t sure where to start? You’re not alone—many developers hit the same wall when they want to turn a spreadsheet into a slide deck without manually copying data.  
@@ -277,8 +273,3 @@ Got questions about **create powerpoint from excel
 - [Aspose.Cells for .NET를 사용하여 Excel을 PowerPoint로 변환하는 방법: 완전 가이드](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Excel을 PowerPoint로 변환 Aspose Cells .NET](/cells/german/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Excel을 PowerPoint로 변환 Aspose Cells .NET](/cells/french/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

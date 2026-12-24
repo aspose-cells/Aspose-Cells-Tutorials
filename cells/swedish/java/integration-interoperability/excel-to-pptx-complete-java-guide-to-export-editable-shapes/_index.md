@@ -55,10 +55,6 @@ title: 'excel till pptx: Komplett Java‑guide för att exportera redigerbara fo
 url: /sv/java/integration-interoperability/excel-to-pptx-complete-java-guide-to-export-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel to pptx: Komplett Java‑guide för att exportera redigerbara former
 
 Har du någonsin undrat hur man **excel to pptx** utan att förlora möjligheten att redigera textrutor senare? Kanske har du byggt en rapportarbetsbok i Excel, lagt till några diagram, och nu behöver du dessa visualiseringar i en PowerPoint‑presentation som ditt team kan justera i farten. Den goda nyheten? Du kan göra det programatiskt med Aspose Cells och Aspose Slides, och du behåller redigerbara textrutor, konverterar diagram till former och till och med bäddar in bilder pptx på vägen.
@@ -223,8 +219,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man konverterar Excel till PowerPoint med Aspose.Cells för .NET: En komplett guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Hur man lägger till och får åtkomst till textrutor i Excel med Aspose.Cells .NET | Steg‑för‑steg‑guide](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [Hur man konverterar Excel‑ark till bilder med Aspose.Cells .NET (Steg‑för‑steg‑guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

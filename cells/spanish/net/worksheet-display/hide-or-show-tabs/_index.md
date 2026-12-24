@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ocultar o mostrar pestañas en la hoja de cálculo usando Aspose.Cells
 
 ## Introducción
@@ -129,11 +123,3 @@ Puede explorar más funciones en el [documentación](https://reference.aspose.co
 
 ### ¿Cómo puedo obtener ayuda si tengo problemas?
 Puede buscar ayuda en el foro de soporte dedicado que se encuentra [aquí](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

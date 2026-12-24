@@ -32,10 +32,6 @@ title: Ενεργοποίηση ορθογραφικού ελέγχου & εξα
 url: /el/python/import-and-export/enable-spell-check-export-excel-json-with-gridjs/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενεργοποίηση Ορθογραφικού Ελέγχου & Εξαγωγή Excel JSON με GridJs
 
 Ποτέ δεν χρειάστηκε να **ενεργοποιήσετε ορθογραφικό έλεγχο** σε μια διεπαφή υπολογιστικού φύλλου βασισμένη στο web και να σκεφτείτε πώς να εξάγετε τα δεδομένα ως JSON ταυτόχρονα; Δεν είστε μόνοι. Πολλοί προγραμματιστές αντιμετωπίζουν το ίδιο πρόβλημα όταν προσπαθούν να **εξάγουν Excel JSON** από ένα βιβλίο εργασίας διατηρώντας ταυτόχρονα προηγμένες λειτουργίες όπως η επικύρωση τύπων.
@@ -270,8 +266,3 @@ python export_gridjs.py
 - [Εξαγωγή Excel σε JSON](/cells/english/java/excel-import-export/export-excel-to-json/)
 - [Εισαγωγή Δεδομένων JSON στο Excel Χρησιμοποιώντας Aspose.Cells Java: Ένας Πλήρης Οδηγός](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Πώς να Φιλτράρετε Αποτελεσματικά Δεδομένα Κατά τη Φόρτωση Βιβλίων Excel Χρησιμοποιώντας Aspose.Cells σε Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automate Excel with Aspose.Cells: Workbook Styling & Image Insertion
 
 ## Mastering Aspose.Cells .NET: A Comprehensive Guide for Workbook Styling and Picture Insertion
@@ -203,11 +196,3 @@ By now, you should be well-equipped to initialize workbooks, style cells, and in
 - **Support Forum**: [Aspose Support](https://forum.aspose.com/c/cells/9)
 
 Now, go ahead and implement your solution using Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

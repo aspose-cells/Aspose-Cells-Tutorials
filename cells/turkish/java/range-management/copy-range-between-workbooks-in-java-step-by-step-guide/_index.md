@@ -37,10 +37,6 @@ title: Java'da çalışma kitapları arasında aralık kopyalama – adım adım
 url: /tr/java/range-management/copy-range-between-workbooks-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Çalışma Kitapları Arasında Aralık Kopyalama – adım adım kılavuz
 
 Java’da **copy range between workbooks** işlemini yapmanız gerekiyorsa, Aspose.Cells karmaşık nesneler (pivot tablolar ve resimler gibi) ile başa çıkabilen temiz bir API sunar. Bu öğreticide **copy pivot table workbook**, **export picture to PowerPoint** ve **remove AutoFilter from Excel table** nasıl yapılır gösterilir ve kodun okunması ve bakımı kolay tutulur.
@@ -222,8 +218,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells for Java Kullanarak Excel’de Sayfalar Arası Görüntü Kopyalama: Kapsamlı Kılavuz](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Aspose.Cells Java Kullanarak Excel’de Çalışma Sayfaları Arasında Sayfa Ayarı Kopyalama](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
 - [Excel Çalışma Kitapları Arasında Çalışma Sayfalarını Kopyalama](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

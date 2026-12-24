@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel'e HTML Zengin Metin Ekleme
 
 ## giriiş
@@ -204,11 +197,3 @@ Aspose.Cells'in sunduklarını keşfetmeye devam etmek için, grafik manipülasy
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzla artık Aspose.Cells for .NET kullanarak Excel dosyalarınızı geliştirmek için donanımlısınız. Olasılıkları keşfedin ve bugün daha dinamik ve görsel olarak çekici belgeler oluşturun!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

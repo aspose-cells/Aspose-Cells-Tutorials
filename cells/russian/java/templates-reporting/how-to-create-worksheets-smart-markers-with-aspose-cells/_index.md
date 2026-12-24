@@ -69,10 +69,6 @@ title: Как создать умные маркеры листов с Aspose.Ce
 url: /ru/java/templates-reporting/how-to-create-worksheets-smart-markers-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как создавать умные маркеры листов в Aspose.Cells
 
 Если вам нужно **создавать умные маркеры листов** в Java‑книге, это руководство покажет точные шаги для выполнения этой задачи с помощью Aspose.Cells. Вы увидите, как настроить `SmartMarkerOptions`, чтобы каждый лист деталей получал уникальное, предсказуемое имя.
@@ -255,8 +251,3 @@ public class DuplicateDetailSheetNames {
 - [Освоение Aspose.Cells Java: использование умных маркеров для динамических данных в листах](/cells/english/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
 - [Создание динамических диаграмм с умными маркерами в Aspose.Cells для Java | Пошаговое руководство](/cells/english/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Aspose Cells Java: умные маркеры листов](/cells/german/java/worksheet-management/aspose-cells-java-smart-markers-worksheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

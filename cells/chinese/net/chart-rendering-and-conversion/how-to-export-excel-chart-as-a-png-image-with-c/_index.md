@@ -33,10 +33,6 @@ title: 如何使用 C# 将 Excel 图表导出为 PNG 图像
 url: /zh/net/chart-rendering-and-conversion/how-to-export-excel-chart-as-a-png-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 将 Excel 图表导出为 PNG 图像
 
 如果您需要将 **Excel 图表导出** 为可移植的图像，本指南提供了完整、可直接运行的解决方案。使用 Aspose.Cells，您只需三行代码即可 **保存 Excel 图表图像** 为 PNG 格式，教程还会说明如何 **设置图像格式为 png** 并安全地 **保存 Excel 图片文件**。
@@ -209,8 +205,3 @@ using (var ms = new MemoryStream())
 - [使用 Aspose.Cells .NET 将 Excel 饼图转换为图像：一步步指南](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
 - [将图表导出为 PNG – 使用 Aspose.Cells 将 Excel 转换为 HTML 的完整指南](/cells/english/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
 - [使用 Aspose.Cells .NET 将 Excel 单元格导出为图像：一步步指南](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

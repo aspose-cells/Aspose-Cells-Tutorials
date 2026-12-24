@@ -24,10 +24,6 @@ title: Criar planilha a partir de modelo em C# – Guia passo a passo
 url: /pt/net/templates-reporting/create-workbook-from-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar workbook a partir de modelo em C# – Guia de Programação Completo
 
 Já precisou **criar workbook a partir de modelo** mas não sabia por onde começar? Talvez você tenha uma planilha em branco, uma fatura pré‑formatada ou um despejo de dados que deseja reutilizar várias vezes. Neste tutorial vamos percorrer exatamente isso—como gerar um novo arquivo Excel a partir de um modelo existente, copiar um intervalo no estilo Excel, salvar o resultado como um arquivo XLSX e até exportá‑lo para PDF—tudo com Aspose.Cells em C#.
@@ -195,8 +191,3 @@ Em seguida, você pode explorar:
 - **Transmissão de workbooks grandes** para evitar alto consumo de memória (`Workbook.LoadOptions` com `MemoryOptimization`)
 
 Sinta‑se à vontade para experimentar essas ideias e informe à comunidade como funcionou para você. Feliz codificação, e que suas planilhas estejam sempre organizadas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

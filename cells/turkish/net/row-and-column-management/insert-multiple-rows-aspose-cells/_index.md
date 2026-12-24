@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET'te Birden Fazla Satır Ekleme
 
 ## giriiş
@@ -86,11 +80,3 @@ Aspose.Cells ticari bir üründür, ancak deneme sürümü mevcut olduğundan ü
 Lisansı şuradan satın alabilirsiniz: [Sayfayı satın al](https://purchase.aspose.com/buy) veya geçici bir lisans talep edin [Burada](https://purchase.aspose.com/temporary-license/).
 ### Daha fazla bilgi ve desteği nereden bulabilirim?
 Ayrıntılı dokümanları bulabilirsiniz [Burada](https://reference.aspose.com/cells/net/) ve destek forumunda sorular sorun [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

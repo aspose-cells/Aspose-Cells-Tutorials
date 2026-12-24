@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj motywy w wykresie
 
 ## Wstęp
@@ -170,11 +164,3 @@ Oczywiście! Możesz przejść przez `worksheet.Charts` i stosuj motywy według 
 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?
 Możesz uzyskać wsparcie i nawiązać kontakt ze społecznością użytkowników [Tutaj](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

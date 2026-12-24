@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ sổ làm việc Excel với Aspose.Cells .NET
 ## Cách tạo và quản lý sổ làm việc Excel bằng Aspose.Cells .NET
 ### Giới thiệu
@@ -147,12 +140,3 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy thử triển khai các gi�
    - Bên cạnh XLSX, nó còn hỗ trợ nhiều định dạng khác bao gồm CSV, PDF, v.v., mang lại sự linh hoạt trong các tùy chọn đầu ra.
 5. **Làm thế nào để khắc phục sự cố liên quan đến công thức không tính toán chính xác?**
    - Đảm bảo tất cả các tài liệu tham khảo là chính xác, sử dụng `book.CalculateFormula()` để buộc tính toán lại và kiểm tra lỗi trong cú pháp công thức.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

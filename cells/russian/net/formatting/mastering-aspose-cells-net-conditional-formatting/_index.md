@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освойте условное форматирование в Excel с помощью Aspose.Cells .NET
 ## Введение
 Хотите визуально выделить критические точки данных в таблицах Excel с помощью C#? Это всеобъемлющее руководство покажет вам, как без усилий применять динамическое условное форматирование с помощью Aspose.Cells для .NET. Используя его мощные возможности, вы можете реализовать настраиваемые форматы, которые улучшают как анализ данных, так и их представление.
@@ -156,11 +149,3 @@ Aspose.Cells для .NET — это библиотека, которая поз�
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/cells/9)
 Следуя этому руководству, вы будете хорошо подготовлены к использованию всего потенциала Aspose.Cells for .NET в своих проектах Excel. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

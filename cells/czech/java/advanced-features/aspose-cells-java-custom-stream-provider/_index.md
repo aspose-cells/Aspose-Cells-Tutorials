@@ -73,10 +73,6 @@ url: /cs/java/advanced-features/aspose-cells-java-custom-stream-provider/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Excelu na PNG v Javě s vlastním poskytovatelem proudu
 
 V moderních aplikacích řízených daty je konverze **excel to png java** běžnou požadavkem pro generování web‑přátelských snímků tabulek. Ať už potřebujete vložit obrázek listu do dashboardu, odeslat statickou zprávu e‑mailem nebo archivovat vizuální záznam, Aspose.Cells pro Java proces zjednodušuje. Tento tutoriál vám ukáže, jak implementovat vlastní poskytovatel proudu, aby byly propojené obrázky načítány z libovolného zdroje – souborového systému, databáze nebo cloudového úložiště – při exportu sešitu jako vysoce kvalitního PNG.
@@ -208,14 +204,6 @@ Pokud potřebujete další pomoc, navštivte [Aspose support forum](https://foru
 **Testováno s:** Aspose.Cells 25.3 (Java)  
 **Autor:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import java.io.File;
 import java.io.FileInputStream;
@@ -279,11 +267,3 @@ public class ControlExternalResourcesUsingWorkbookSetting {
 - [Aspose.Cells Java: Jak inicializovat vlastní poskytovatel proudu pro efektivní správu souborů](/cells/java/import-export/aspose-cells-java-stream-provider-initialization/)
 - [Aspose.Cells Java: Implementace vlastních filtrů načítání a export Excel listů jako obrázků](/cells/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
 - [Optimalizace načítání Java Excel s Aspose.Cells: Implementace vlastních filtrů listů pro vyšší výkon](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

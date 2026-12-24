@@ -49,10 +49,6 @@ title: 載入 Excel 範本於 C# – 快速產生多個工作表
 url: /zh-hant/net/smart-markers-dynamic-data/load-excel-template-in-c-generate-multiple-sheets-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中載入 Excel 範本 – 快速產生多個工作表
 
 有沒有想過如何在 C# 中 **load excel template**，並立即產生一個工作簿，為每位員工、客戶或交易建立一個工作表？你並不是唯一有此需求的人。在許多報表情境下，你會先使用一個排版精美的範本，接著需要 **fill excel with data** 並 **generate multiple sheets**，而不必手動寫迴圈去複製工作表。
@@ -209,8 +205,6 @@ Sheet1 (3)   → Carol Lee    | HR      | 63000
 
 ## 完整範例（可直接複製貼上）
 
-
-
 ## 接下來可以學習什麼？
 
 以下教學涵蓋與本指南緊密相關的主題，並在此基礎上延伸技術。每個資源皆提供完整可執行的程式碼範例與逐步說明，協助你精通更多 API 功能，並在自己的專案中探索其他實作方式。
@@ -218,8 +212,3 @@ Sheet1 (3)   → Carol Lee    | HR      | 63000
 - [如何合併與重新命名 Excel 工作表（使用 Aspose.Cells for .NET）：逐步指南](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [如何將 Excel 工作表轉換為圖像（使用 Aspose.Cells .NET）：逐步指南](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
 - [如何使用 Aspose.Cells for .NET 匯入 XML 資料至 Excel：逐步指南](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

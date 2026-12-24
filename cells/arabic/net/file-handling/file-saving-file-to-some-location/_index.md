@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ الملف في مكان ما
 
 ## مقدمة
@@ -111,12 +105,3 @@ Aspose.Cells هي مكتبة قوية تسمح بإنشاء ملفات Excel و�
 بالتأكيد! يمكنك الحصول على المساعدة على [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).
 ### أين يمكنني شراء Aspose.Cells؟
 يمكنك شراء تراخيص Aspose.Cells [هنا](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

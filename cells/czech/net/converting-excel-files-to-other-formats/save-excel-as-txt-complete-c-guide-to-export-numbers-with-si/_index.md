@@ -23,10 +23,6 @@ title: Uložení Excelu jako txt – Kompletní C# průvodce exportem čísel se
 url: /cs/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit Excel jako txt – Kompletní C# průvodce exportem čísel s významnými číslicemi
 
 Už jste někdy potřebovali **save Excel as txt**, ale obávali se, že čísla ztratí svou přesnost? Nejste v tom sami. Mnoho vývojářů narazí na problém, když se snaží exportovat Excel do txt a skončí buď s příliš mnoha desetinnými místy, nebo s zaokrouhleným nepořádkem.  
@@ -256,8 +252,3 @@ Neváhejte zanechat komentář, pokud narazíte na potíže, nebo se podělit, j
 
 *Obrázek: Screenshot vygenerovaného souboru `Numbers.txt` zobrazujícího zaokrouhlené hodnoty.*  
 *Alt text: „Soubor Numbers.txt zobrazující 12350, 0.0001235 a -98800 po uložení Excelu jako txt se 4 významnými číslicemi.“*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

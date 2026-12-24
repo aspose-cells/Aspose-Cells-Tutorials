@@ -59,10 +59,6 @@ title: Hoe een Excel-werkboek te maken met valutavormaat en vet lettertype in Ja
 url: /nl/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een Excel-werkmap te maken met valutavormaat en vet lettertype in Java
 
 Als je **een Excel-werkmap** programmatisch moet maken, laat deze gids je precies zien hoe. We lopen stap voor stap door het bouwen van een werkmap, het toepassen van een valutavormaat, het toevoegen van een vet lettertype, en het gebruiken van de **how to import style**‑functie van Aspose.Cells zodat elke geïmporteerde cel er consistent uitziet.
@@ -254,8 +250,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Een Excel-werkmap maken met Aspose.Cells in Java: Een stapsgewijze handleiding](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Hoe Excel‑cellen maken & opmaken met Aspose.Cells voor Java: Een stapsgewijze handleiding](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Hoe Excel‑cellen stijlen en hyperlinks toevoegen met Aspose.Cells voor Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

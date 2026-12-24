@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatyczne dopasowanie kolumny do określonego zakresu Aspose.Cells .NET
 
 ## Wstęp
@@ -105,12 +99,3 @@ Możesz używać Aspose.Cells za darmo w okresie próbnym, ale do użytku produk
 Dobrą praktyką jest umieszczanie kodu w blokach try-catch, aby obsłużyć wszelkie wyjątki, które mogą wystąpić podczas pracy ze strumieniami plików lub operacjami w programie Excel.
 ### Gdzie mogę szukać pomocy, jeśli napotkam problemy?
 Aspose ma rozbudowane forum wsparcia. Możesz je odwiedzić w celu rozwiązywania problemów i zapytań [Tutaj](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

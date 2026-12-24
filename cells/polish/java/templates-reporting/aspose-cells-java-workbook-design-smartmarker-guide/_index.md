@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie projektowania skoroszytów i przetwarzania SmartMarker za pomocą Aspose.Cells Java
 
 Witamy w ostatecznym przewodniku na temat wykorzystania Aspose.Cells for Java do projektowania skoroszytów i wydajnego przetwarzania inteligentnych znaczników! Jeśli chcesz usprawnić zadania automatyzacji programu Excel, zwłaszcza w przypadku raportów opartych na danych, ten samouczek przeprowadzi Cię przez wszystko, czego potrzebujesz. Pod koniec tej podróży będziesz biegły w tworzeniu dynamicznych raportów programu Excel przy użyciu technologii SmartMarker.
@@ -202,11 +195,3 @@ Następne kroki obejmują eksperymentowanie z bardziej złożonymi szablonami lu
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 
 Wykorzystaj potencjał pakietu Aspose.Cells for Java i z łatwością przekształć swoje zadania związane z przetwarzaniem danych!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

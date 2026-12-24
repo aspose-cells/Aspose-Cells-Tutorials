@@ -65,10 +65,6 @@ title: Ustaw format daty w Excelu za pomocą C# – Kompletny przewodnik formato
 url: /pl/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw format daty w Excelu przy użyciu C# – Kompletny przewodnik po formatowaniu importu
 
 Kiedykolwiek potrzebowałeś **ustawić format daty** w arkuszu Excel generowanym z kodu C#, a jednocześnie chciałeś, aby kolumna miała własne tło lub kolor tekstu? Nie jesteś sam. W wielu scenariuszach raportowania pobierasz `DataTable` z bazy danych, wkładasz go do arkusza i potem walczysz, aby daty wyglądały prawidłowo, a kolumny przyciągały uwagę odpowiednimi kolorami.  
@@ -274,8 +270,6 @@ Następnie dostosuj styl, aby wyświetlał własny format pokazujący „N/A” 
 
 Poniżej znajduje się kompletny, gotowy do skopiowania program. Uruchom go jako aplikację konsolową, a otrzymasz ładnie sformatowany plik Excel.
 
-
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletny kod oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkryć alternatywne podejścia w własnych projektach.
@@ -283,8 +277,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Ustaw kolor czcionki w komórkach Excel przy użyciu Aspose.Cells dla .NET](/cells/english/net/formatting/setting-font-color/)
 - [Ustaw kolor czcionki w .NET Excel z Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
 - [Ustaw szerokość kolumn Excel w pikselach przy użyciu Aspose.Cells dla .NET | Przewodnik krok po kroku](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

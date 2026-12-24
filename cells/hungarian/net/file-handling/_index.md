@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fájlkezelés
 
 ## Bevezetés
@@ -36,11 +30,3 @@ Engedd szabadjára a fájlmentés erejét .NET-ben az Aspose.Cells segítségév
 Tanuld meg, hogyan menthetsz Excel-fájlt egy adatfolyamba az Aspose.Cells for .NET használatával ebből a lépésről lépésre szóló, példákkal teli útmutatóból.
 ### [Szövegfájl mentése egyéni elválasztóval](./file-saving-text-file-with-custom-separator/)
 Tanuld meg, hogyan menthetsz el egy szövegfájlt egyéni elválasztóval az Aspose.Cells for .NET használatával. Lépésről lépésre útmutató és tippek is mellékelve.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

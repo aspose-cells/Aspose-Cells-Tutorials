@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δυνατότητες διαμόρφωσης σελίδας φύλλου εργασίας
 
 ## Εισαγωγή
@@ -82,11 +76,3 @@
 Μάθετε πώς να εφαρμόζετε την ποιότητα εκτύπωσης για φύλλα εργασίας στο Aspose.Cells για .NET σε αυτόν τον εύχρηστο οδηγό. Ιδανικό για την αποτελεσματική διαχείριση εγγράφων Excel.
 ### [Εφαρμογή Εκτύπωσης Τίτλου σε Φύλλο Εργασίας](./implement-print-title/)
 Μάθετε πώς να υλοποιείτε τίτλους εκτύπωσης σε φύλλα εργασίας του Excel με το Aspose.Cells για .NET χρησιμοποιώντας αυτό το απλό βήμα προς βήμα σεμινάριο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

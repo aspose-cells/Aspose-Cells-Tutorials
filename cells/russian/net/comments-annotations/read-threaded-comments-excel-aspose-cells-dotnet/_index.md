@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Чтение связанных комментариев в Excel с помощью Aspose.Cells .NET
 
 ## Введение
@@ -141,12 +134,3 @@ foreach (ThreadedComment comment in threadedComments)
 - **Поддерживать:** Посетите [Форум Aspose](https://forum.aspose.com/c/cells/9) для поддержки сообщества.
 
 Благодаря этому всеобъемлющему руководству вы теперь готовы улучшить свои возможности обработки Excel с помощью Aspose.Cells для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

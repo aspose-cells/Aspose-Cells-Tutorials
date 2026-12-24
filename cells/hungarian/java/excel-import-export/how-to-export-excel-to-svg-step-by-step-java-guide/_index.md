@@ -32,10 +32,6 @@ title: Hogyan exportáljuk az Excelt SVG‑be – Lépésről‑lépésre Java �
 url: /hu/java/excel-import-export/how-to-export-excel-to-svg-step-by-step-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk Excel-t SVG-be – Teljes Java útmutató
 
 Gondolkodtál már azon, **hogyan exportáljunk Excel-t SVG-be** anélkül, hogy elveszítenénk a különleges betűvariációkat? Nem vagy egyedül. Sok fejlesztő akad el, amikor a generált SVG unalmasnak tűnik, mert a betűtípusok nincsenek beágyazva.  
@@ -240,8 +236,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan exportáljunk Excel diagramokat SVG-be az Aspose.Cells Java használatával a skálázható vektorgrafikához](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Excel diagramok exportálása SVG‑ként Aspose Cells Java](/cells/german/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Excel diagramok exportálása SVG‑ként Aspose Cells Java](/cells/french/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

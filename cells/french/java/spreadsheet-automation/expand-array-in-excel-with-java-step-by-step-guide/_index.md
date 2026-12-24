@@ -51,10 +51,6 @@ title: Étendre un tableau dans Excel avec Java – Guide étape par étape
 url: /fr/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Étendre un tableau dans Excel avec Java – Guide complet de programmation
 
 Vous vous êtes déjà demandé comment **expand array in Excel** sans faire glisser les cellules manuellement ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent générer de manière programmatique une plage dynamique—surtout lorsque la nouvelle fonction Excel `EXPAND` est encore récente. Dans ce guide, nous vous montrerons exactement **how to use EXPAND**, insérer la formule dans une feuille de calcul, et faire déborder le résultat dans les lignes que vous souhaitez. À la fin, vous pourrez **expand array to rows** en une seule ligne de code Java.
@@ -278,8 +274,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment insérer des lignes dans des classeurs Excel avec Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [Comment insérer une colonne dans Excel avec Aspose.Cells for Java – Guide complet](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
 - [Comment sélectionner des plages de cellules dans Excel avec Aspose.Cells for Java (Guide 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

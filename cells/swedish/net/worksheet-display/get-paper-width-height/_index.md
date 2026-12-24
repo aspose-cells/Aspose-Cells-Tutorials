@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta pappersbredd och höjd för kalkylbladsutskrift
 
 ## Introduktion
@@ -91,12 +85,3 @@ Aspose.Cells erbjuder en testversion som du kan använda för att utforska dess 
 Aspose.Cells stöder olika pappersstorlekar, inklusive A2, A3, A4, Letter och många andra.
 ### Var kan jag hitta fler resurser eller support för Aspose.Cells?
 Du kan kontrollera [Aspose-forumet](https://forum.aspose.com/c/cells/9) för samhällshjälp och [dokumentation](https://reference.aspose.com/cells/net/) för handledningar och referensmaterial.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

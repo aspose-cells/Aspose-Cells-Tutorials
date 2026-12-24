@@ -25,10 +25,6 @@ title: C#'ta Excel'den PDF Oluşturma – Adım Adım Rehber
 url: /tr/net/conversion-to-pdf/create-pdf-from-excel-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den PDF Oluşturma C# – Tam Programlama Öğreticisi
 
 Hiç **Excel'den PDF oluşturma** ihtiyacı duydunuz mu ama hangi kütüphaneyi ya da ayarları seçeceğinizi bilemediniz mi? Yalnız değilsiniz. Birçok ofis‑otomasyon projesinde patron tek tıkla dışa aktarım ister ve geliştirici güvenilir bir çözüm aramak için dökümantasyonlarda dolaşır.  
@@ -216,8 +212,3 @@ Daha ileri gitmek isterseniz şunları düşünebilirsiniz:
 * **PDF birleştirme** – Dönüştürmeden sonra birden çok PDF'i **Aspose.Pdf** ile tek bir raporda birleştirin.
 
 Gelişmiş `PdfSaveOptions` ile denemeler yapmaktan çekinmeyin veya bir sorunla karşılaşırsanız yorum bırakın. Kodlamanın tadını çıkarın ve elektronik tabloları şık PDF'lere dönüştürmenin basitliğinin keyfini çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

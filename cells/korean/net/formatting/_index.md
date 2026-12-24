@@ -5,13 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용한 Excel 서식 지정
 
 ## 소개
@@ -38,23 +31,6 @@ Aspose.Cells for .NET을 사용하여 서식을 익히면 조직의 브랜딩 �
 - 더 나은 성능을 위해 서식을 최적화하세요
 
 ## 인기 있는 서식 튜토리얼
-
-{{< tutorial-card link="./adding-borders-to-range/" title="Aspose.Cells를 사용하여 Excel 범위에 테두리 추가" imgSrc="./adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./colors-and-background/" title="Aspose.Cells를 사용하여 Excel에 색상 및 배경 적용" imgSrc="./colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./merging-cells/" title="Aspose.Cells for .NET을 사용하여 Excel에서 셀 병합" imgSrc="./merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-color/" title="Aspose.Cells를 사용하여 Excel 셀의 글꼴 색상 설정" imgSrc="./setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-name/" title="Aspose.Cells를 사용하여 Excel에서 글꼴 이름 설정" imgSrc="./setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-size/" title="Aspose.Cells를 사용하여 Excel에서 글꼴 크기 설정" imgSrc="./setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./text-alignment-horizontal/" title="Aspose.Cells를 사용한 Excel의 가로 텍스트 정렬" imgSrc="./text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./wrapping-text/" title="Aspose.Cells를 사용하여 Excel 셀의 텍스트 줄바꿈" imgSrc="./wrapping-text/images/thumb.png" >}}
-
 
 ## 모든 서식 튜토리얼
 
@@ -273,11 +249,3 @@ Aspose.Cells for .NET을 사용하여 사용자 지정 숫자 형식을 구현�
 
 ### [Aspose.Cells for .NET을 사용하여 Excel에서 텍스트 줄바꿈하는 방법 | 서식 튜토리얼](./wrap-text-excel-aspose-cells-net)
 Aspose.Cells for .NET을 사용하여 Excel 파일의 텍스트를 래핑하는 방법을 알아보세요. 열 너비를 확장하지 않고도 셀 내용이 보이도록 하여 전문적인 서식을 적용하고 가독성을 향상할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

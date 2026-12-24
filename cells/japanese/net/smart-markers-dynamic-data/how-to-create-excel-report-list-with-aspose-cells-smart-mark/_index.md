@@ -53,10 +53,6 @@ title: Aspose.Cells スマートマーカーを使用して Excel レポート�
 url: /ja/net/smart-markers-dynamic-data/how-to-create-excel-report-list-with-aspose-cells-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells スマートマーカーを使用した Excel レポートリストの作成方法
 
 入れ子になった注文データから **create excel report list** を作成する必要がある場合、このチュートリアルはすぐに実行できるソリューションを提供します。Aspose.Cells のスマートマーカーを活用して **export orders to excel** をエクスポートする方法を示すので、全工程が単一のメソッド呼び出しで完了します。
@@ -286,8 +282,3 @@ class Item
 - [Aspose.Cells .NET を使用した Excel リストオブジェクトの作成：ステップバイステップガイド](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Aspose.Cells for .NET を使用した Excel テーブルの作成とスタイル設定方法 | ステップバイステップガイド](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [Aspose.Cells for .NET を使用した表示行のエクスポート方法：ステップバイステップガイド](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

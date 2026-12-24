@@ -36,10 +36,6 @@ title: คัดลอกช่วงข้อมูลระหว่างเ�
 url: /th/java/range-management/copy-range-between-workbooks-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอกช่วงระหว่างเวิร์กบุ๊กใน Java – คู่มือแบบขั้นตอนต่อขั้นตอน
 
 หากคุณต้องการ **คัดลอกช่วงระหว่างเวิร์กบุ๊ก** ใน Java, Aspose.Cells มี API ที่สะอาดและจัดการกับวัตถุซับซ้อนเช่น pivot tables และรูปภาพ บทแนะนำนี้แสดงวิธี **คัดลอกเวิร์กบุ๊กของ pivot table**, **ส่งออกรูปภาพไปยัง PowerPoint**, และ **ลบ AutoFilter จากตาราง Excel** พร้อมให้โค้ดอ่านง่ายและบำรุงรักษาได้ง่าย
@@ -223,8 +219,3 @@ Aspose.Cells สามารถทำเครื่องหมายรูป�
 - [Copy Images Between Sheets in Excel Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
 - [Copy Page Setup Settings Between Worksheets in Excel Using Aspose.Cells Java](/cells/english/java/headers-footers/copy-page-setup-excel-aspose-cells-java/)
 - [Excel Copy Worksheets Between Workbooks](/cells/english/net/excel-copy-worksheet/excel-copy-worksheets-between-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

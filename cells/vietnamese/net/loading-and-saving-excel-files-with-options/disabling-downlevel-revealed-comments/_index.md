@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tắt chế độ Downlevel Revealed Comments khi lưu vào HTML
 
 ## Giới thiệu
@@ -87,11 +81,3 @@ Bạn có thể dễ dàng nộp đơn xin cấp giấy phép tạm thời bằn
 Không, việc vô hiệu hóa các bình luận được tiết lộ ở cấp độ thấp không ảnh hưởng đến giao diện trực quan của đầu ra HTML. Nó chỉ ngăn chặn việc tiết lộ thông tin bổ sung dành cho các trình duyệt cũ hơn.
 ### Tôi có thể lưu bảng tính ở định dạng khác ngoài HTML không?
 Có, Aspose.Cells hỗ trợ nhiều định dạng đầu ra như PDF, CSV và TXT. Bạn có thể khám phá thêm các tùy chọn trong [tài liệu](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

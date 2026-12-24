@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ασφάλεια φύλλου εργασίας
 
 ## Εισαγωγή
@@ -61,11 +55,3 @@
 Μάθετε πώς να εφαρμόζετε ρυθμίσεις προστασίας προηγμένων φύλλων εργασίας στο Excel χρησιμοποιώντας το Aspose.Cells για .NET σε αυτόν τον ολοκληρωμένο οδηγό βήμα προς βήμα.
 ### [Καθορισμός Συγγραφέα κατά την Εγγραφή Προστασίας Βιβλίου Εργασίας χρησιμοποιώντας το Aspose.Cells](./specify-author-write-protect-workbook/)
 Μάθετε πώς να καθορίζετε έναν συντάκτη κατά την προστασία εγγραφής ενός βιβλίου εργασίας Excel χρησιμοποιώντας το Aspose.Cells για .NET σε αυτό το βήμα προς βήμα εκπαιδευτικό βίντεο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

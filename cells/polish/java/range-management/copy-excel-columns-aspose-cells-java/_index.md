@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak skutecznie kopiować kolumny programu Excel za pomocą Aspose.Cells dla języka Java
 
 ## Wstęp
@@ -176,12 +169,3 @@ Ten samouczek poprowadził Cię przez automatyzację kopiowania kolumn w program
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, powinieneś być dobrze wyposażony do implementacji kopiowania kolumn w Excelu przy użyciu Aspose.Cells dla Java. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

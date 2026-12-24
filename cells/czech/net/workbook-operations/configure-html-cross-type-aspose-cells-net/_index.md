@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nakonfigurovat nastavení křížového typování HTML v Aspose.Cells .NET pro převod z Excelu do HTML
 
 ## Zavedení
@@ -192,12 +185,3 @@ Nyní máte solidní znalosti o konfiguraci nastavení křížového typování 
 
 - **Dokumentace:** [Dokumentace k Aspose.Cells .NET](https://reference.aspose.com/cells/net/)
 - **Stáhnout:** [Získejte Aspose.Cells pro .NET](https:
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

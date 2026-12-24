@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells .NET 中插入多行
 
 ## 介绍
@@ -86,11 +80,3 @@ Aspose.Cells 是一款商业产品，但您可以免费试用试用版 [这里](
 您可以从 [购买页面](https://purchase.aspose.com/buy) 或申请临时执照 [这里](https://purchase。aspose.com/temporary-license/).
 ### 我可以在哪里找到更多信息和支持？
 您可以找到详细的文档 [这里](https://reference.aspose.com/cells/net/) 并在支持论坛中提问 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

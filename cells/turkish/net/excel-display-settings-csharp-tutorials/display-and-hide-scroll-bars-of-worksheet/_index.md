@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasının Kaydırma Çubuklarını Göster ve Gizle
 
 ## giriiş
@@ -48,7 +42,6 @@ using Aspose.Cells;
 
 Burada çalışmak istediğiniz Excel dosyasının yolunu belirtiyorsunuz.
 
-
 ```csharp
 string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
@@ -58,7 +51,6 @@ Yer değiştirmek `YOUR DOCUMENT DIRECTORY` Excel dosyanızın saklandığı ger
 ## Adım 2: Bir Dosya Akışı Oluşturun
 
 Burada Excel dosyasını okumak için bir dosya akışı oluşturuyorsunuz.
-
 
 ```csharp
 FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
@@ -70,7 +62,6 @@ The `FileStream` sınıfı, dosyalardan okumanızı ve dosyalara yazmanızı sa�
 
 Daha sonra, bir tane oluşturmanız gerekiyor `Workbook` Kodda Excel dosyanızı temsil eden nesne.
 
-
 ```csharp
 Workbook workbook = new Workbook(fstream);
 ```
@@ -80,7 +71,6 @@ Bu `Workbook` nesne artık Excel dosyanızdaki tüm verileri ve ayarları tutar 
 ## Adım 4: Dikey Kaydırma Çubuğunu Gizle
 
 Şimdi eğlenceli kısma geliyoruz! Daha temiz bir arayüz oluşturmak için dikey kaydırma çubuğunu gizleyebilirsiniz.
-
 
 ```csharp
 workbook.Settings.IsVScrollBarVisible = false;
@@ -92,7 +82,6 @@ Ayarlayarak `IsVScrollBarVisible` ile `false`, dikey kaydırma çubuğu görün�
 
 Dikey kaydırmada olduğu gibi yatay kaydırma çubuğunu da gizleyebilirsiniz.
 
-
 ```csharp
 workbook.Settings.IsHScrollBarVisible = false;
 ```
@@ -103,7 +92,6 @@ Burada yatay kaydırma çubuğunu da görünmez hale getiriyoruz. Bu size çalı
 
 Görünürlük ayarlarını değiştirdikten sonra değişikliklerinizi kaydetmeniz gerekmektedir. 
 
-
 ```csharp
 workbook.Save(dataDir + "output.xls");
 ```
@@ -113,7 +101,6 @@ Bu kod, değiştirilen çalışma kitabını yeni bir ad altında kaydeder (`out
 ## Adım 7: Dosya Akışını Kapatın
 
 Son olarak, sistem kaynaklarını serbest bırakmak için dosya akışlarınızı kapatmayı unutmayın.
-
 
 ```csharp
 fstream.Close();
@@ -141,11 +128,3 @@ Kontrol et [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) Ek 
 
 ### Aspose.Cells kullanırken sorunlarla karşılaşırsam ne olur?  
 Aspose destek forumunda yardım arayabilir veya sorunları bildirebilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

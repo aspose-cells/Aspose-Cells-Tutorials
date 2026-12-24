@@ -34,10 +34,6 @@ title: วิธีสร้างไฟล์ Excel จากข้อมูล
 url: /th/net/smart-markers-dynamic-data/how-to-create-excel-from-json-data-with-aspose-cells-and-sma/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างไฟล์ Excel จากข้อมูล JSON ด้วย Aspose.Cells และ Smart Marker
 
 หากคุณต้อง **สร้าง Excel จากข้อมูล JSON** ในแอปพลิเคชัน .NET นี้ จะเป็นตัวอย่างโซลูชันที่สมบูรณ์และพร้อมใช้งานในสภาพแวดล้อมการผลิต คุณจะได้เห็นวิธีฝังอาร์เรย์ JSON ลงในเซลล์เดียว ใช้ฟีเจอร์ **Smart Marker** ของ **Aspose.Cells** และสร้างเวิร์กบุ๊กขั้นสุดท้ายโดยไม่ต้องเขียนโค้ดเซลล์‑ต่อ‑เซลล์ด้วยตนเอง
@@ -211,8 +207,3 @@ JSON จะปรากฏเป็นสตริงในเซลล์ **A1*
 - [Import JSON Data into Excel Using Aspose.Cells Java: A Comprehensive Guide](/cells/english/java/import-export/import-json-data-excel-aspose-cells-java/)
 - [Aspose Cells GridJs tutorial – Export Excel data to JSON with lazy loading](/cells/english/python/import-and-export/aspose-cells-gridjs-tutorial-export-excel-data-to-json-with/)
 - [Crear Excel a partir de JSON con Smart Marker de Aspose.Cells](/cells/spanish/net/smart-markers-dynamic-data/create-excel-from-json-with-aspose-cells-smart-marker/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

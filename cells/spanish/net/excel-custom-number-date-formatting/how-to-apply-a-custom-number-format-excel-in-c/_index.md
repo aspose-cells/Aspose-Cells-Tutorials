@@ -51,10 +51,6 @@ title: Cómo aplicar un formato numérico personalizado en Excel con C#
 url: /es/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo aplicar un custom number format excel en C#
 
 Si necesitas un **custom number format excel** que muestre un número específico de dígitos significativos, esta guía te muestra exactamente cómo hacerlo en C#. Verás cómo establecer dígitos significativos, crear un libro de Excel y guardar el libro como un archivo XLSX, todo con unas pocas líneas de código.
@@ -208,8 +204,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Formato de número personalizado en Excel con C# – Guía completa](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
 - [Crear libro de Excel C# – Limitar dígitos significativos en Excel](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
 - [Cómo aplicar formato de número en Excel con Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

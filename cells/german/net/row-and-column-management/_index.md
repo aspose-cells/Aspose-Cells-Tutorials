@@ -7,10 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeilen- und Spaltenverwaltung
 
 ## Einführung
@@ -110,10 +106,3 @@ Erfahren Sie, wie Sie mit Aspose.Cells für .NET WRAPCOLS in C# nutzen und die A
 
 ### [Zellen in Excel nach oben verschieben mit C# – Komplettanleitung](./shift-cells-up-in-excel-with-c-complete-guide/)
 Erfahren Sie, wie Sie mit Aspose.Cells für .NET Zellen in Excel nach oben verschieben. Schritt‑für‑Schritt‑Anleitung für C#‑Entwickler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

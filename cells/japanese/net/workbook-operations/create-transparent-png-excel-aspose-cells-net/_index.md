@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して Excel から透明な PNG 画像を作成する
 
 今日のデータドリブンな世界では、情報を視覚的に提示することが効果的なコミュニケーションに不可欠です。ExcelシートをWebページやプレゼンテーションにシームレスに統合できる画像に変換したいというニーズはよくあります。このチュートリアルでは、Aspose.Cells for .NETを使用してExcelスプレッドシートを透明なPNG画像に変換する方法を説明します。
@@ -144,11 +137,3 @@ Aspose.Cells .NETを使用してExcelから透明なPNG画像を作成する方�
 - **無料トライアル**： [Aspose.Cells 無料トライアル](https://releases.aspose.com/cells/net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Sposta le celle verso l'alto in Excel con C# – Guida completa
 url: /it/net/row-and-column-management/shift-cells-up-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sposta le Celle Verso l'Alto in Excel con C# – Guida Completa
 
 Ti sei mai chiesto come **spostare le celle verso l'alto** dopo aver eliminato righe in un file Excel? Non sei l'unico. Che tu stia pulendo dati importati o riducendo un enorme report, la capacità di rimuovere le prime righe senza rompere una tabella è una competenza indispensabile per qualsiasi sviluppatore C#.
@@ -244,8 +240,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che ampliano le te
 - [Elimina più righe in Excel con Aspose.Cells .NET: Guida completa per la manipolazione dei dati](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Come inserire ed eliminare righe in Excel con Aspose.Cells per .NET: Guida completa](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Come eliminare righe vuote in Excel usando Aspose.Cells .NET per la pulizia dei dati](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

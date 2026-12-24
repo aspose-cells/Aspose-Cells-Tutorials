@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memanipulasi Jenis Bagan
 
 ## Bevezetés
@@ -55,11 +49,3 @@ Pelajari cara menerapkan warna tema Microsoft dalam rangkaian bagan menggunakan 
 Pelajari cara memodifikasi diagram garis di Excel menggunakan Aspose.Cells untuk .NET dengan panduan langkah demi langkah terperinci ini.
 ### [Ubah Diagram Lingkaran](./modify-pie-chart/)
 Manfaatkan kekuatan Aspose.Cells for .NET untuk memodifikasi diagram pai Excel Anda dengan mudah. Ikuti tutorial ini untuk panduan langkah demi langkah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

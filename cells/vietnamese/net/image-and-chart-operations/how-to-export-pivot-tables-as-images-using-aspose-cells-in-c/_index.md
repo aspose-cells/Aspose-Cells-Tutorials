@@ -60,10 +60,6 @@ title: Cách xuất bảng pivot thành hình ảnh bằng Aspose.Cells trong C#
 url: /vi/net/image-and-chart-operations/how-to-export-pivot-tables-as-images-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất bảng tổng hợp (pivot) dưới dạng hình ảnh bằng Aspose.Cells trong C#
 
 Nếu bạn cần **cách xuất pivot** dữ liệu thành một hình ảnh có thể di động, Aspose.Cells giúp quá trình này trở nên đơn giản. Hướng dẫn này chỉ cho bạn cách xuất bảng tổng hợp dưới dạng tệp PNG, để bạn có thể nhúng chúng vào báo cáo, email hoặc tài liệu mà không cần Excel trên máy đích.
@@ -212,8 +208,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [how to export pivot to png in C# – Step‑by‑Step Guide](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
 - [Export Pivot Table as Image with C# – Complete Guide](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
 - [Refresh Excel Pivot Table in C# – Export as PNG Image](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Πώς να χρησιμοποιήσετε το Lambda στη C# με τ�
 url: /el/net/formulas-functions/how-to-use-lambda-in-c-with-excel-formulas-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Χρησιμοποιήσετε Lambda σε C# με Τύπους Excel – Πλήρης Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να χρησιμοποιήσετε lambda** όταν αυτοματοποιείτε το Excel από C#; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν δυσκολίες όταν πρέπει να συνδυάσουν τη δύναμη των νέων δυναμικών συναρτήσεων πίνακα του Excel με τη δυνατότητα `LAMBDA` του C#. Τα καλά νέα; Είναι στην πραγματικότητα αρκετά απλό μόλις δείτε πώς ταιριάζουν τα κομμάτια.
@@ -250,8 +246,3 @@ Hyperbolic cotangent of 1: 1.31303528549933
 - **Edge case:** Όταν το workbook περιέχει τύπους που εξαρτώνται από εθελοντικές συναρτήσεις (π.χ., `NOW()`), καλέστε `workbook.Calculate()` μετά τον ορισμό όλων των τύπων για να διασφαλίσετε ότι όλα είναι ενημερωμένα.
 - **Performance note:** Για τεράστιες «spills», σκεφτείτε να περιορίσετε το μέγεθος στην κλήση `EXPAND`; διαφορετικά μπορεί να δεσμευτεί περισσότερη μνήμη από ό,τι χρειάζεται.
 - **Compatibility:** The `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

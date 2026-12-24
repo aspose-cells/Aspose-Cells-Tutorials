@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment afficher des lignes et des colonnes dans Excel avec Aspose.Cells Java : guide étape par étape
 
 ## Introduction
@@ -230,12 +223,3 @@ Les prochaines étapes incluent l’exploration de davantage de fonctionnalités
 
 **Q5 : Comment puis-je résoudre les problèmes courants lorsque je travaille avec Aspose.Cells ?**
 - Reportez-vous à leur [documentation](https://reference.aspose.com/cells/java) et des forums communautaires pour le soutien.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

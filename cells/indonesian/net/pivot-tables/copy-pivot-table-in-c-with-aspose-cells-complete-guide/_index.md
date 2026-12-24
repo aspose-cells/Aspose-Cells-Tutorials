@@ -52,10 +52,6 @@ title: Menyalin tabel pivot di C# dengan Aspose.Cells – panduan lengkap
 url: /id/net/pivot-tables/copy-pivot-table-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salin tabel pivot di C# dengan Aspose.Cells – panduan lengkap
 
 Jika Anda perlu **menyalin tabel pivot** dari satu lokasi ke lokasi lain dalam workbook Excel menggunakan C#, tutorial ini menunjukkan caranya. Anda akan melihat solusi singkat, menyeluruh yang memuat workbook, menduplikasi tabel pivot, dan mempertahankan setiap detail format.
@@ -206,8 +202,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Efficiently Change Excel Pivot Table Layouts Using Aspose.Cells for .NET](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

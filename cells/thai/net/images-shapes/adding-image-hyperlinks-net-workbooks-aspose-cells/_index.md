@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเพิ่มไฮเปอร์ลิงก์รูปภาพในสมุดงาน .NET โดยใช้ Aspose.Cells เพื่อการโต้ตอบที่ดีขึ้น
 
 ## การแนะนำ
@@ -216,12 +209,3 @@ public static void InitializeWorkbook()
 - **ฟอรั่มการสนับสนุน:** [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/cells/9)
 
 คู่มือฉบับสมบูรณ์นี้จะให้เครื่องมือที่จำเป็นแก่คุณเพื่อใช้ Aspose.Cells สำหรับ .NET ในแอปพลิเคชันของคุณได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

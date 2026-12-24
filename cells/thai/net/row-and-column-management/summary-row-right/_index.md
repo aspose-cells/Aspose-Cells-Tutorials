@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้างแถวสรุปทางขวาด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -94,11 +88,3 @@ Aspose.Cells สามารถทำงานกับรูปแบบ Excel 
 คุณสามารถรับการสนับสนุนได้โดยการเยี่ยมชม [ฟอรั่มสนับสนุน Aspose.Cells](https://forum-aspose.com/c/cells/9).
 ### ฉันสามารถสร้างแผนภูมิด้วย Aspose.Cells ได้หรือไม่
 แน่นอน! Aspose.Cells รองรับการสร้างแผนภูมิหลากหลายรูปแบบ ช่วยให้คุณแสดงข้อมูลได้อย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

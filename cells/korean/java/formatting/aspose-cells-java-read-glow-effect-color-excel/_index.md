@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for Java를 사용하여 Excel에서 글로우 효과 색상을 읽는 방법
 
 ## 소개
@@ -158,11 +151,3 @@ Aspose.Cells for Java를 사용하여 Excel 파일 내 도형의 글로우 효�
 - **임시 면허**: [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 
 지금 당장 Aspose.Cells Java를 사용하여 Excel 자동화를 마스터하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

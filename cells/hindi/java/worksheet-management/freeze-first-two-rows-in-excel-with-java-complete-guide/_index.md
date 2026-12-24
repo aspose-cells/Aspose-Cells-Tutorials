@@ -36,10 +36,6 @@ title: जावा के साथ एक्सेल में पहली �
 url: /hi/java/worksheet-management/freeze-first-two-rows-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में पहली दो पंक्तियों को फ्रीज़ करें Java के साथ – पूर्ण गाइड
 
 क्या आपको कभी प्रोग्रामेटिकली रिपोर्ट बनाते समय Excel शीट में **पहली दो पंक्तियों को फ्रीज़** करने की जरूरत पड़ी है? आप अकेले नहीं हैं—हेडर पंक्ति को स्क्रॉल करके खो देना अधिक निराशाजनक कुछ नहीं है। अच्छी खबर यह है कि Aspose.Cells for Java के साथ आप उन शीर्ष पंक्तियों को लॉक कर सकते हैं और यहां तक कि **वर्कबुक को HTML के रूप में सहेज** सकते हैं ताकि फ्रीज़्ड स्थिति वेब व्यू में बनी रहे।
@@ -221,8 +217,3 @@ public class HtmlFreezeTopRows {
 - [How to Freeze Panes in Excel using Java – Aspose.Cells](/cells/english/java/advanced-features/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Convert Excel to HTML Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

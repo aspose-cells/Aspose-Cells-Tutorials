@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การใช้ Aspose.Cells .NET สำหรับการจัดการเวิร์กบุ๊กและไดเรกทอรี Excel
 
 ## การแนะนำ
@@ -194,12 +187,3 @@ A5: รับใบอนุญาตของคุณผ่านการท�
 สำหรับข้อมูลเพิ่มเติมโปรดดูที่ [ทรัพยากร Aspose.Cells](https://reference-aspose.com/cells/net/). 
 
 สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

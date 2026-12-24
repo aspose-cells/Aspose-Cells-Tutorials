@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách triển khai bộ lọc tự động Excel "EndsWith" bằng Aspose.Cells cho .NET
 
 Trong thế giới dữ liệu ngày nay, việc lọc và quản lý hiệu quả các tập dữ liệu lớn là rất quan trọng đối với cả doanh nghiệp và nhà phát triển. Cho dù bạn đang làm việc trên báo cáo tài chính hay phân tích bán hàng, việc có đúng công cụ có thể hợp lý hóa quy trình làm việc của bạn một cách đáng kể. Một tính năng mạnh mẽ trong lĩnh vực này là chức năng Excel Autofilter, cho phép người dùng lọc dữ liệu dựa trên các tiêu chí cụ thể một cách liền mạch. Trong hướng dẫn này, chúng ta sẽ đi sâu vào cách bạn có thể triển khai bộ lọc "EndsWith" bằng Aspose.Cells for .NET—một thư viện mạnh mẽ giúp đơn giản hóa việc làm việc với các tệp Excel theo chương trình.
@@ -156,11 +149,3 @@ Bước tiếp theo là thử nghiệm với các tiêu chí lọc khác nhau ho
 - **Dùng thử miễn phí**: Bắt đầu với phiên bản miễn phí từ [Aspose phát hành](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: Nộp đơn xin quyền truy cập đầy đủ tính năng thông qua giấy phép tạm thời tại [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**:Tham gia cộng đồng và đặt câu hỏi trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

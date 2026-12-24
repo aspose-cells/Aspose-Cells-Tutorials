@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 建立具有單選按鈕的 Excel 工作簿
 
 ## 介紹
@@ -199,11 +192,3 @@ excelbook.Save(outputDir + "RadioButtons.out.xls");
 欲了解更多資訊和資源，請造訪以下連結：
 - [Aspose.Cells文檔](https://reference.aspose.com/cells/net)
 - [Aspose.Cells .NET API參考](https://apireference.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

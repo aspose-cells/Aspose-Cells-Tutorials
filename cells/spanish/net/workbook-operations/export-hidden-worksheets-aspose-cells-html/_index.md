@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exportación de hojas de cálculo ocultas a HTML con Aspose.Cells para .NET
 
 ## Introducción
@@ -164,11 +157,3 @@ A5: Asegúrese de que la configuración de su licencia sea correcta y de que hay
 - **Prueba gratuita:** [Pruebe Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licencia temporal:** [Aplicar aquí](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** [Soporte comunitario de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

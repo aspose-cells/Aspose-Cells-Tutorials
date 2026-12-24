@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أمان ورقة العمل
 
 ## مقدمة
@@ -77,11 +71,3 @@
 تعرف على كيفية تحديد مؤلف أثناء حماية مصنف Excel باستخدام Aspose.Cells لـ .NET في هذا البرنامج التعليمي خطوة بخطوة.
 ### [إضافة كلمة مرور إلى Excel – دليل شامل لحماية الورقة](./add-password-to-excel-complete-sheet-protection-guide/)
 تعرف على كيفية إضافة كلمة مرور لحماية كامل ورقة العمل في Excel باستخدام Aspose.Cells لـ .NET خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

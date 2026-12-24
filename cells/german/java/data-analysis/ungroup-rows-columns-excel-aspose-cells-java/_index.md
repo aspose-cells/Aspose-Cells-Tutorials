@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So heben Sie die Gruppierung von Zeilen und Spalten in Excel mit Aspose.Cells Java auf
 
 ## Einführung
@@ -166,12 +159,3 @@ Um die Funktionen von Aspose.Cells weiter zu erkunden oder erweiterte Funktionen
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/cells/java/)
 
 Kontaktieren Sie uns gerne über [Aspose Forum](https://forum.aspose.com/c/cells/9) Wenn Sie weitere Fragen haben oder Unterstützung benötigen, starten Sie noch heute mit der Implementierung dieser Lösungen und optimieren Sie Ihr Excel-Datenmanagement mit Aspose.Cells Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

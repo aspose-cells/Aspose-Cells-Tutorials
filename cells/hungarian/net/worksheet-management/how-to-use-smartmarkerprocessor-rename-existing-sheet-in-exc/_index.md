@@ -47,10 +47,6 @@ title: A SmartMarkerProcessor használata – Létező munkalap átnevezése Exc
 url: /hu/net/worksheet-management/how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk a SmartMarkerProcessor‑t – Létező munkalap átnevezése Excelben
 
 Gondolkodtál már azon, **hogyan használjuk a SmartMarkerProcessor‑t** egy létező munkalap átnevezésére, miközben adatokat töltünk fel? Nem vagy egyedül. Sok fejlesztő akad el, amikor a sablon már tartalmaz egy „Detail” munkalapot, és a SmartMarker motor megpróbál egy újat létrehozni ugyanazzal a névvel. A jó hír? Néhány kódsorral **automatizálhatod az Excel munkalap átnevezését** anélkül, hogy megszakítanád a munkafolyamatot.
@@ -285,14 +281,8 @@ Kísérletezz bátran – talán létrehozol egy „Report_2024_Q1” lapot, ame
 
 Boldog kódolást, és legyenek mindig rendezettek az Excel fájljaid!
 
-
 ## Mit érdemes legközelebb megtanulni?
 
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Change Excel Sheet IDs in .NET Using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/change-excel-sheet-id-net-aspose-cells/)
 - [How to Use Aspose.Cells for .NET to Group Rows and Columns in Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

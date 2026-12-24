@@ -22,10 +22,6 @@ title: Přepočítat všechny vzorce v C# – Obnovit Excel
 url: /cs/net/excel-formulas-and-calculation-options/recalculate-all-formulas-in-c-refresh-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přepočítat všechny vzorce v C# – Obnovit Excel
 
 Už jste se někdy zamýšleli, jak **přepočítat všechny vzorce** v sešitu Excelu, aniž byste ho museli ručně otevřít? Nejste v tom sami — vývojáři neustále potřebují způsob, jak udržet dynamické pole a další výpočty aktuální přímo z kódu. V tomto tutoriálu vás provedeme přesně tím: načtením souboru Excel, vynucením úplného obnovení vzorců a následným uložením nebo opětovným otevřením sešitu.  
@@ -244,8 +240,3 @@ Máte scénář, který zde není pokryt? Zanechte komentář nebo mě kontaktuj
 <img src="placeholder.png" alt="Přepočítat všechny vzorce v sešitu Excel pomocí C#" style="display:none;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Yeni çalışma kitabı oluştur – Excel'i tam hassasiyetle TXT'ye dı�
 url: /tr/net/converting-excel-files-to-other-formats/create-new-workbook-export-excel-to-txt-with-full-precision/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yeni çalışma kitabı oluştur – Excel'i Tam Hassasiyetle TXT'ye Dışa Aktar
 
 Hiç C#'ta **create new workbook** yapıp bazı verileri düz metin dosyasına dökmek zorunda kaldınız mı? Belki eski bir sistemden rapor çekiyorsunuz ve aşağı akış aracı yalnızca `.txt` beslemesi kabul ediyor. İyi haber? Sayısal hassasiyeti feda etmenize gerek yok ve kesinlikle CSV dizelerini elle oluşturmanız da gerekmiyor.
@@ -201,8 +197,3 @@ Bunların her biri aynı `Workbook` → `Worksheet` → `TxtSaveOptions` desenin
 Eğer bu adımları izlediyseniz, artık **create new workbook** nasıl yapılacağını, nasıl doldurulacağını ve **save worksheet as txt** yaparken ihtiyacınız olan her ondalık basamağın korunacağını tam olarak biliyorsunuz. Bu küçük bir kod parçası, ancak eski veri hatları düz metin girdileri istediğinde şaşırtıcı derecede yaygın bir sorunu çözüyor.
 
 Bir deneyin, seçenekleri ayarlayın ve verinin tam istediğiniz gibi akmasını sağlayın. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

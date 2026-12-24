@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkboek- en draaitabelmanipulatie onder de knie krijgen met Aspose.Cells Java
 
 ## Invoering
@@ -208,12 +201,3 @@ Klaar om dieper te duiken? Bezoek de [Aspose-documentatie](https://reference.asp
    - Absoluut! Het integreert goed in verschillende Java-omgevingen en -frameworks.
 
 Ontdek meer op [Officiële bronnen van Aspose](https://releases.aspose.com/cells/java/) en als je hulp nodig hebt, aarzel dan niet om de community om hulp te vragen. [ondersteuningsforum](https://forum.aspose.com/c/cells/9)Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

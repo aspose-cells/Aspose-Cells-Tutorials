@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Export Excel Cells as Images Using Aspose.Cells for Java
 
 ## Introduction
@@ -214,12 +207,3 @@ For further exploration, consider diving deeper into Aspose.Cells' rich feature 
 - **Support**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Explore these resources to enhance your understanding and implementation of Aspose.Cells for Java. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

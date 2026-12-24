@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Функции анализа данных Excel
-
 
 ## Введение в функции анализа данных в Excel с использованием Aspose.Cells для Java
 
@@ -115,11 +108,3 @@ worksheet.getAutoFilter().filter(1, "Filter Condition 2");
 ### Где я могу найти более продвинутые примеры и ресурсы?
 
 Для получения более подробных примеров, руководств и ресурсов по Aspose.Cells для Java посетите сайт [Документация по Aspose.Cells для Java](https://reference.aspose.com/cells/java/). Вы найдете массу информации, которая поможет вам освоить анализ данных Excel с помощью Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

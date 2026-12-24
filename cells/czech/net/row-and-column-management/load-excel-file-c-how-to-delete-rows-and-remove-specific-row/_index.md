@@ -24,10 +24,6 @@ title: Načíst Excel soubor v C# – Jak smazat řádky a odstranit konkrétní
 url: /cs/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení Excel souboru C# – Jak smazat řádky a odstranit konkrétní řádky
 
 Už jste někdy potřebovali **load Excel file C#** a pak odstranit řádky, které nepotřebujete? Možná čistíte výpis dat, nebo máte šablonu, kde musí některé řádky zmizet, než pošlete sešit klientovi. V každém případě je problém stejný: máte `.xlsx` soubor na disku, chcete jej otevřít v .NET a potřebujete **delete rows** bez poškození skrytých tabulek nebo objektů seznamu.
@@ -201,8 +197,3 @@ Prošli jsme praktickým scénářem **load excel file c#**, ukázali **how to d
 Vyzkoušejte to na reálných datech—například vyčistěte prodejní zprávu nebo odstraňte testovací řádky ze šablony. Jakmile budete mít jistotu, experimentujte s podmíněným mazáním a operacemi uvědomujícími si tabulky. API je dostatečně robustní jak pro jednoduché skripty, tak pro podnikovou dávkovou zpracování.
 
 Šťastné kódování a neváhejte zanechat komentář, pokud narazíte na nějaké potíže!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

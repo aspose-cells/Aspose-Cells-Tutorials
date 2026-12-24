@@ -59,10 +59,6 @@ title: C# में Aspose.Cells का उपयोग करके पिव�
 url: /hi/net/pivot-tables/how-to-move-pivot-table-to-another-sheet-in-c-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Aspose.Cells का उपयोग करके पिवट टेबल को दूसरी शीट में कैसे ले जाएँ
 
 यदि आपको .xlsx फ़ाइल में **pivot table को दूसरी शीट में ले जाना** है, तो यह गाइड आपको सटीक चरण दिखाएगा। आप यह भी सीखेंगे कि Aspose.Cells के साथ **load Excel workbook C#** कैसे किया जाता है, संबंधित पिवट टेबल को कॉपी किया जाता है, और परिणाम को बिना किसी डेटा कनेक्शन को खोए कैसे सहेजा जाता है।
@@ -285,8 +281,3 @@ sourceSheet.CopyRows(0, 40, pivotRange, true, destSheet, destStartRow);
 - [Copy Pivot Table to Another Sheet – Complete C# Guide](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
 - [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

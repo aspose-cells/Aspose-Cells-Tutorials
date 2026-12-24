@@ -57,10 +57,6 @@ title: 如何在 C# 中使用 Aspose.Cells 將樞紐分析表匯出為圖片
 url: /zh-hant/net/image-and-chart-operations/how-to-export-pivot-tables-as-images-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 在 C# 中將樞紐分析表匯出為圖片
 
 如果您需要 **將樞紐分析資料匯出** 為可攜式圖片，Aspose.Cells 讓這個過程變得簡單直觀。本教學將示範如何將樞紐分析表匯出為 PNG 檔案，讓您可以在報告、電子郵件或文件中嵌入，而不需要在目標機器上安裝 Excel。
@@ -209,8 +205,3 @@ class PivotExportDemo
 - [how to export pivot to png in C# – Step‑by‑Step Guide](/cells/english/net/rendering-and-export/how-to-export-pivot-to-png-in-c-step-by-step-guide/)
 - [Export Pivot Table as Image with C# – Complete Guide](/cells/english/net/pivot-tables/export-pivot-table-as-image-with-c-complete-guide/)
 - [Refresh Excel Pivot Table in C# – Export as PNG Image](/cells/english/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

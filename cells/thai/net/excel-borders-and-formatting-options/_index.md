@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตัวเลือกเส้นขอบและการจัดรูปแบบของ Excel
 
 ## การแนะนำ
@@ -38,11 +32,3 @@
 เรียนรู้วิธีการตั้งค่าแบบอักษรใน Excel โดยใช้ Aspose.Cells สำหรับ .NET ปรับปรุงสเปรดชีตของคุณด้วยแบบอักษรที่มีสไตล์
 ### [การกำหนดรูปแบบตามโปรแกรมใน Excel](./setting-pattern/)
 เรียนรู้วิธีการตั้งค่ารูปแบบโดยโปรแกรมใน Excel โดยใช้ Aspose.Cells สำหรับ .NET ด้วยบทช่วยสอนทีละขั้นตอนนี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

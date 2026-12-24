@@ -22,10 +22,6 @@ title: 'Come usare WRAPCOLS: creare un layout a due colonne in C#'
 url: /it/net/row-and-column-management/how-to-use-wrapcols-create-a-two-column-layout-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come usare WRAPCOLS: creare un layout a due colonne in C#
 
 Ti sei mai chiesto **come usare WRAPCOLS** quando hai bisogno di una visualizzazione rapida a due colonne all'interno di un foglio di lavoro in stile Excel? Non sei solo. Molti sviluppatori si trovano in difficoltà quando cercano di suddividere un elenco generato in colonne ordinate senza scrivere un ciclo per ogni cella. La buona notizia? Con la funzione `WRAPCOLS` puoi inserire una singola formula in `A1` e lasciare che Excel (o un motore compatibile) faccia il lavoro pesante.
@@ -213,8 +209,3 @@ Successivamente, potresti esplorare:
 - **Esportare in CSV** dopo aver costruito il layout, per l'elaborazione a valle.
 
 Provalo, modifica il conteggio delle colonne e scopri quanto rapidamente puoi prototipare fogli di calcolo complessi. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -40,10 +40,6 @@ title: Crea una cartella di lavoro Excel con proprietà personalizzate in Java �
 url: /it/java/workbook-operations/create-excel-workbook-with-custom-properties-in-java-step-by/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea cartella di lavoro Excel con proprietà personalizzate in Java – guida passo‑passo
 
 Se hai bisogno di **creare una cartella di lavoro Excel** programmaticamente, questo tutorial ti mostra esattamente come fare. Vedrai come aggiungere una proprietà personalizzata, ad esempio un autore, salvare il file come cartella di lavoro XLSB e verificare che la proprietà persista.  
@@ -242,8 +238,3 @@ I tutorial seguenti coprono argomenti strettamente correlati che si basano sulle
 - [Create Excel Workbook and Add Labels with Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Add Worksheets in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

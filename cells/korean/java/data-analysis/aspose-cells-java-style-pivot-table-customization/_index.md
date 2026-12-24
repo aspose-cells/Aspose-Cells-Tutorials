@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java용 Aspose.Cells 마스터하기: 스타일 및 피벗 테이블 사용자 지정
 ## 소개
 Java를 사용하여 Excel 스프레드시트에서 데이터 작업을 할 때, 피벗 테이블의 스타일을 지정하고 사용자 지정하면 평범한 보고서를 시각적으로 매력적인 보고서로 바꿀 수 있습니다. 이 가이드에서는 Aspose.Cells for Java를 활용하여 사용자 지정 스타일을 만들고 피벗 테이블에 적용하여 가독성과 전문적인 디자인을 향상시키는 방법을 안내합니다.
@@ -177,11 +170,3 @@ wb.save(outDir + "/ModifyPivotTableQuickStyle_out.xlsx");
 ## 자원
 - [Aspose.Cells 문서](https://reference.aspose.com/cells/java/)
 - [Java용 Aspose.Cells 다운로드](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

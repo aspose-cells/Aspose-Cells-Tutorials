@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 自動更新 Excel 中的 SmartArt 圖形
 
 ## 介紹
@@ -175,11 +168,3 @@ A5：參觀 [Aspose 的文檔](https://reference.aspose.com/cells/java/) 或他�
 - **購買許可證**：考慮購買許可證以獲得全部功能存取權限。
 - **免費試用**：在其網站上免費試用 Aspose.Cells。
 - **支援論壇**：加入討論並尋求協助 [Aspose 支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

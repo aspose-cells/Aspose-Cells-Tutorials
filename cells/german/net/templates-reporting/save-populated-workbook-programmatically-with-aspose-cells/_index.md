@@ -52,10 +52,6 @@ title: Speichern einer befüllten Arbeitsmappe programmgesteuert mit Aspose.Cell
 url: /de/net/templates-reporting/save-populated-workbook-programmatically-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsmappe programmgesteuert speichern – Vollständiger C# Leitfaden
 
 Haben Sie sich jemals gefragt, wie man **Arbeitsmappe programmgesteuert speichert** ohne Excel manuell zu öffnen? Sie sind nicht der Einzige – viele Entwickler benötigen eine zuverlässige Methode, um **Excel-Berichte aus Vorlagen zu erstellen** für Rechnungen, Dashboards oder Prüfprotokolle.  
@@ -273,8 +269,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Excel‑Arbeitsbuch als ODS mit Aspose.Cells für .NET erstellt und speichert](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel‑Arbeitsbuch in ASP.NET als PDF erstellen und speichern mit Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel‑Arbeitsbuch als PDF mit benutzerdefinierten Schriften speichern using Aspose.Cells für .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

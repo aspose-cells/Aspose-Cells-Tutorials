@@ -47,10 +47,6 @@ title: Buat Buku Kerja Excel dengan Rumus – Panduan Langkah demi Langkah Lengk
 url: /id/net/excel-formulas-and-calculation-options/create-excel-workbook-with-formulas-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Workbook Excel dengan Formula – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana **membuat workbook excel** secara programatis dan menjaga formula tetap aktif saat Anda membuka file? Anda tidak sendirian. Baik Anda membangun mesin pelaporan, generator faktur, atau sekadar mengotomatiskan dump harian, kemampuan untuk mengatur formula sel, menghitung formula pi, dan kemudian **mengekspor excel dengan formula** menghemat berjam‑jam penyesuaian manual.
@@ -230,17 +226,10 @@ Jangan ragu bereksperimen, memecahkan sesuatu, dan kembali dengan modifikasi And
 
 ![Contoh pembuatan workbook Excel](excel-workbook-example.png "Contoh pembuatan workbook Excel yang menampilkan formula di A1 dan B1")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Otomatisasi Excel dengan Aspose.Cells .NET&#58; Menguasai Workbook & Perhitungan Formula](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Otomatisasi Excel dengan Aspose.Cells .NET&#58; Membuat Workbook & Menetapkan Tautan Eksternal](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser le style et l'alignement des cellules dans Excel avec Aspose.Cells Java
 
 ## Introduction
@@ -197,11 +190,3 @@ Prêt à améliorer vos flux de travail Excel ? Essayez ces techniques et déco
 - **Essai gratuit**: [Essayez Aspose gratuitement](https://releases.aspose.com/cells/java/)
 - **Permis temporaire**: [Obtenir une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forums de soutien**: [Communauté de soutien Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

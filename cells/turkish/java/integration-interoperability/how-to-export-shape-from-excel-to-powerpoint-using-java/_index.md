@@ -51,10 +51,6 @@ title: Java kullanarak Excel'den PowerPoint'e şekil nasıl dışa aktarılır
 url: /tr/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den PowerPoint'e Şekil Aktarma Java ile
 
 Eğer bir Excel çalışma kitabından bir PowerPoint slaytına **şekil nasıl dışa aktarılır** ihtiyacınız varsa, bu kılavuz size tam adımları gösterir. **Excel chart** nesnelerini nasıl **PowerPoint'e şekil** haline getireceğinizi ve sonunda doğru dışa aktarma seçenekleriyle **shape PPTX kaydet** işlemini göreceksiniz.
@@ -230,8 +226,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Java'da ShapeExportOptions ile şekil dışa aktarma](/cells/english/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
 - [Aspose.Cells ile Java'da Excel sayfasını PowerPoint'e dışa aktarma](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
 - [Excel'den PowerPoint'e Grafik Dışa Aktarma – Tam Java Rehberi](/cells/english/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

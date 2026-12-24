@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 查詢對應到 Xml 地圖路徑的儲存格區域
 
 ## 介紹
@@ -104,11 +98,3 @@ for (int i = 0; i < ret.Count; i++)
 絕對地！您可以提取查詢的資料並將其寫入另一個 Excel 檔案或 Aspose.Cells 支援的任何其他格式。
 ### 是否可以查詢 Excel（.xlsx）以外格式的 XML 地圖？  
 .xlsx 檔案支援 XML 映射。對於其他格式，功能可能受到限製或不受支援。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

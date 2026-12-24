@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xử lý cảnh báo Excel trong .NET với Aspose.Cells Callbacks
 
 ## Giới thiệu
@@ -179,12 +172,3 @@ Sẵn sàng cải thiện ứng dụng của bạn? Hãy tìm hiểu sâu hơn v
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách tận dụng Aspose.Cells cho .NET, bạn có thể cải thiện đáng kể khả năng xử lý tệp Excel của mình với khả năng quản lý cảnh báo hiệu quả. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dodawanie wierszy w programie Excel za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -190,11 +183,3 @@ Gotowy, aby wykorzystać tę wiedzę w praktyce? Zacznij od eksperymentowania z 
 - **Wsparcie:** [Forum Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Ten kompleksowy przewodnik ma na celu wyposażenie Cię w wiedzę i narzędzia niezbędne do efektywnego używania Aspose.Cells Java w celu ulepszenia Twoich dokumentów Excel. Zacznij wdrażać te techniki już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

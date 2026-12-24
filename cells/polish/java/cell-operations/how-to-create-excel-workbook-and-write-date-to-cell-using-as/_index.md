@@ -37,10 +37,6 @@ title: Jak utworzyć skoroszyt Excel i zapisać datę w komórce przy użyciu As
 url: /pl/java/cell-operations/how-to-create-excel-workbook-and-write-date-to-cell-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć skoroszyt Excel i zapisać datę w komórce przy użyciu Aspose.Cells w Javie
 
 Jeśli potrzebujesz **utworzyć skoroszyt Excel** programowo, ten samouczek pokaże Ci dokładnie, jak to zrobić. Zobaczysz kompletny przykład w Javie, który parsuje datę w japońskim erze i zapisuje wynikową wartość `DateTime` do komórki arkusza. Po zakończeniu przewodnika będziesz w stanie powielić rozwiązanie w dowolnym projekcie Java wykorzystującym Aspose.Cells.
@@ -213,8 +209,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Utwórz skoroszyt Excel przy użyciu Aspose.Cells w Javie: przewodnik krok po kroku](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Jak utworzyć skoroszyt Excel z datami w japońskiej erze w Javie](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
 - [Jak tworzyć i formatować komórki Excel przy użyciu Aspose.Cells dla Java: przewodnik krok po kroku](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υλοποίηση προεπισκόπησης αλλαγής σελίδας σε φύλλο εργασίας
 
 ## Εισαγωγή
@@ -97,11 +91,3 @@ fstream.Close();
 Ναι, το Aspose.Cells είναι συμβατό με το .NET Framework και το .NET Core, γεγονός που το καθιστά ευέλικτο για διάφορες εφαρμογές .NET.
 ### Πώς μπορώ να λάβω υποστήριξη σε περίπτωση που αντιμετωπίσω προβλήματα;  
 Η Aspose παρέχει [φόρουμ υποστήριξης](https://forum.aspose.com/c/cells/9) όπου μπορείτε να λάβετε βοήθεια για οποιοδήποτε πρόβλημα ή ερώτηση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Πώς να δημιουργήσετε δυναμικά ονόματα φ
 url: /el/java/worksheet-management/how-to-generate-dynamic-sheet-names-in-excel-with-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε δυναμικά ονόματα φύλλων στο Excel με Java
 
 Αν χρειάζεστε **δυναμικά ονόματα φύλλων** όταν συμπληρώνετε ένα πρότυπο Excel σε Java, αυτός ο οδηγός σας καθοδηγεί μέσα από τη διαδικασία. Θα δείτε πώς να *δημιουργήσετε πολλαπλά φύλλα* από μια συλλογή δεδομένων, και πώς κάθε φύλλο λαμβάνει αυτόματα ένα μοναδικό όνομα. Στο τέλος θα έχετε ένα εκτελέσιμο παράδειγμα που δημιουργεί φύλλα από δεδομένα και αποθηκεύει το αποτέλεσμα με την επιθυμητή συμβατότητα ονοματοδοσίας.
@@ -217,8 +213,3 @@ public class DynamicSheetNamesExample {
 - [Κατακτήστε τα Δυναμικά Φύλλα Excel σε Java με Aspose.Cells: Ένας Πλήρης Οδηγός](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Οδηγός Δυναμικών Φύλλων Excel Aspose Cells Java](/cells/german/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Οδηγός Δυναμικών Φύλλων Excel Aspose Cells Java](/cells/french/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Βελτιστοποίηση Συγκεντρωτικού Πίνακα με Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -158,11 +151,3 @@ Console.WriteLine("Pivot table options set successfully.");
 - **Αγορά**: Αποκτήστε την άδειά σας μέσω [Πύλη αγορών Aspose](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**Ξεκινήστε με μια δωρεάν δοκιμή ή ζητήστε μια προσωρινή άδεια χρήσης στους αντίστοιχους συνδέσμους τους.
 - **Υποστήριξη**: Για οποιαδήποτε απορία, επισκεφθείτε την [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

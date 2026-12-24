@@ -5,12 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الجداول والمراجع المنظمة في Excel
 
 الجداول والمراجع المنظمة هي ميزات فعّالة في برنامج Excel، تُحوّل البيانات الخام إلى معلومات منظمة وديناميكية وسهلة الإدارة. يُمكّن Aspose.Cells for .NET المطورين من أتمتة عمليات الجداول المعقدة، وإنشاء نطاقات مُسمّاة ديناميكية، وتطبيق استراتيجيات مُتطورة لإدارة البيانات. ستُرشدك هذه الدروس التعليمية إلى كيفية الاستفادة من المراجع المنظمة لتحسين سير عمل تحليل البيانات وإعداد التقارير وذكاء الأعمال. تعلّم كيفية إنشاء جداول Excel وتصميمها ومعالجتها برمجيًا، وتنفيذ نطاقات بيانات مُخصصة، والاستفادة القصوى من إمكانيات تنظيم البيانات في Excel بأقل جهد برمجي.    
@@ -40,13 +34,3 @@
 
 ### [كيفية استرداد نتائج جدول الاستعلام باستخدام Aspose.Cells لـ .NET: دليل شامل](./retrieve-query-table-results-aspose-cells-net)
 تعرف على كيفية استرداد نتائج جدول الاستعلام بكفاءة من ملفات Excel باستخدام Aspose.Cells for .NET باستخدام هذا الدليل الشامل.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gestion des avertissements Excel dans .NET avec les rappels Aspose.Cells
 
 ## Introduction
@@ -179,12 +172,3 @@ Prêt à améliorer votre application ? Explorez la documentation d'Aspose.Cell
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 En exploitant Aspose.Cells pour .NET, vous pouvez améliorer considérablement la gestion de vos fichiers Excel grâce à une gestion efficace des avertissements. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

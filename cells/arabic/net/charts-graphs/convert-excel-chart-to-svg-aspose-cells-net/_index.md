@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحويل مخططات Excel إلى SVG باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -167,12 +160,3 @@ chart.ToImage(outputDir + "/outputConvertChartToSvgImage.svg", opts);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ بتحويل مخططات Excel الخاصة بك إلى SVG اليوم وخذ مهاراتك في تصور البيانات إلى المستوى التالي!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

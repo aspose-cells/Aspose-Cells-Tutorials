@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportowanie Excela do PDF
-
 
 W tym kompleksowym przewodniku przeprowadzimy Cię przez proces eksportowania pliku Excel do dokumentu PDF przy użyciu biblioteki Aspose.Cells for Java. Ta biblioteka umożliwia programistom Java pracę z plikami Excel programowo i zapewnia solidne wsparcie dla różnych formatów plików, w tym PDF. Postępując zgodnie z tymi szczegółowymi krokami, zdobędziesz głębokie zrozumienie, jak płynnie konwertować pliki Excel do formatu PDF.
 
@@ -108,11 +101,3 @@ Chociaż Aspose.Cells jest zoptymalizowany pod kątem wydajnej obsługi dużych 
 P5: Gdzie mogę znaleźć więcej dokumentacji i przykładów dla Aspose.Cells?
 
 Zapoznaj się z dokumentacją API Aspose.Cells na stronie [https://reference.aspose.com/cells/java/](https://reference.aspose.com/cells/java/) gdzie znajdziesz kompleksową dokumentację i bogactwo przykładów, które pozwolą Ci poszerzyć swoją wiedzę.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

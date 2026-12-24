@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ डेटा सत्यापन
 
 ## परिचय
@@ -136,11 +129,3 @@ Excel कई प्रकार के डेटा सत्यापन प्
 4. **दस्तावेज़ सत्यापन नियम**: क्रियान्वित सत्यापन का स्पष्ट दस्तावेज़ीकरण रखें
 
 .NET के लिए Aspose.Cells के साथ इन डेटा सत्यापन तकनीकों में महारत हासिल करके, आप Excel स्प्रेडशीट बना सकते हैं जो उपयोगकर्ताओं को सटीक डेटा प्रविष्टि की ओर मार्गदर्शन करती है, त्रुटियों को रोकती है, और उच्च डेटा गुणवत्ता बनाए रखती है - सभी प्रोग्रामेटिक रूप से Excel स्थापना की आवश्यकता के बिना।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

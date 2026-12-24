@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在图表工作表中插入复选框
 
 ## 介绍
@@ -149,11 +143,3 @@ Aspose.Cells 是一个功能强大的库，用于在 .NET 应用程序中创建�
 
 ### 如果遇到问题，如何获得支持？  
 Aspose 提供了一个支持论坛，您可以在其中提问并找到解决方案。查看他们的 [支持页面](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

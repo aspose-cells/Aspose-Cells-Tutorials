@@ -40,10 +40,6 @@ title: XLSX를 PNG로 변환하는 방법 – 완전한 C# 가이드
 url: /ko/net/conversion-and-rendering/how-to-convert-xlsx-to-png-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX를 PNG로 변환하는 방법 – 완전한 C# 가이드
 
 Excel을 직접 열지 않고 **how to convert xlsx to png**가 궁금하셨나요? 여러분만 그런 것이 아닙니다. 보고서 생성기, 대시보드, 자동 이메일 등 많은 프로젝트에서 스프레드시트 범위의 스냅샷이 필요하며, 이를 프로그래밍 방식으로 처리하면 시간을 크게 절약할 수 있습니다.
@@ -259,8 +255,3 @@ C#에서 **how to convert xlsx to png**를 수행하는 데 필요한 모든 과
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step-by-Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

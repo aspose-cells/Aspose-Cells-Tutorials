@@ -24,10 +24,6 @@ title: Arbeitsmappe in C# als PDF speichern – Excel nach PDF/A‑3b exportiere
 url: /de/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsmappe als PDF in C# speichern – Excel nach PDF/A‑3b exportieren
 
 Möchten Sie **Arbeitsmappe als PDF** aus einer C#‑Anwendung speichern? Dann sind Sie hier genau richtig. Egal, ob Sie eine Reporting‑Engine, ein Rechnungsstellungssystem bauen oder einfach schnell eine `.xlsx`‑Datei in ein professionelles PDF verwandeln wollen – dieses Tutorial führt Sie durch den gesamten Prozess.
@@ -240,8 +236,3 @@ class PdfAExportDemo
 ## Fazit
 
 Wir haben gerade gezeigt, wie man mit C# **Arbeitsmappe als PDF** speichert, und dabei alles von dem grundlegenden **convert xlsx to pdf**‑Ablauf bis hin zum fortgeschritteneren **embed XMP metadata pdf**‑Szenario für PDF/A‑3b‑Konformität abgedeckt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Excel Sayfalarını Görüntülere Dönüştürme
 
 ## giriiş
@@ -173,12 +166,3 @@ Sonraki adımlar arasında bu yeteneklerin daha büyük uygulamalara entegre edi
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Excel verilerinizi bugünden itibaren görsel olarak oluşturmaya başlayın ve içgörülerinizi paylaşmak ve sunmak için yeni olanakların kilidini açın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

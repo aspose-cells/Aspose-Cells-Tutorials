@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionar quebras de página no Excel
 
 ## Introdução
@@ -127,11 +121,3 @@ Você pode salvar arquivos em formatos como .xls, .xlsx, .csv e vários outros, 
 ### Existe uma comunidade de suporte ao Aspose?
 
 Com certeza! Você pode acessar o fórum da comunidade Aspose para suporte e discussões. [aqui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

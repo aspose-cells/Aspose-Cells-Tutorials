@@ -12,12 +12,6 @@ url: /cs/java/advanced-features/update-slicers-java-excel-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit soubor Excel v Javě a aktualizovat řezače pomocí Aspose.Cells pro Java
 
 ## Úvod
@@ -243,11 +237,3 @@ Optimalizace výkonu je kritická při práci s velkými soubory nebo složitým
 **Poslední aktualizace:** 2026-02-27  
 **Testováno s:** Aspose.Cells for Java 25.3  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

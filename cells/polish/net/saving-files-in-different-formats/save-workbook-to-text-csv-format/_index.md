@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapisz skoroszyt w formacie tekstowym CSV
 
 ## Wstęp
@@ -111,11 +105,3 @@ Aspose.Cells pozwala na zapisywanie w wielu formatach, w tym XLSX, PDF i innych.
 Tak, Aspose.Cells został zaprojektowany do wydajnej obsługi dużych plików, ale wydajność może zależeć od zasobów systemowych.
 ### Gdzie mogę znaleźć bardziej szczegółową dokumentację?
 Pełną dokumentację i przykłady można znaleźć na ich stronie [miejsce odniesienia](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

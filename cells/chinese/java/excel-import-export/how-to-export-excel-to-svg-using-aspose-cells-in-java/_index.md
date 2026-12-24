@@ -48,10 +48,6 @@ title: 如何使用 Aspose.Cells 在 Java 中将 Excel 导出为 SVG
 url: /zh/java/excel-import-export/how-to-export-excel-to-svg-using-aspose-cells-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells for Java 将 Excel 导出为 SVG
 
 如果您需要 **将 Excel 导出为 SVG**，本指南将向您展示如何使用 Aspose.Cells for Java 完成此操作。您将学习如何 **将 Excel 保存为 SVG**，并仅用几行代码生成高质量的 **矢量图像**。
@@ -217,8 +213,3 @@ if (content.contains("<svg")) {
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Export Excel to SVG – Step‑by‑Step Java Guide](/cells/english/java/excel-import-export/how-to-export-excel-to-svg-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

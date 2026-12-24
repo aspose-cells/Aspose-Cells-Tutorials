@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lavorare con gli effetti di pedice in Excel
 
 ## Introduzione
@@ -108,11 +102,3 @@ Aspose.Cells offre una prova gratuita, ma per un utilizzo prolungato è necessar
 Puoi trovare assistenza e porre domande su [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9).
 ### Come posso ottenere una licenza temporanea per Aspose.Cells?
 È possibile richiedere una licenza temporanea tramite [Pagina della licenza temporanea](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

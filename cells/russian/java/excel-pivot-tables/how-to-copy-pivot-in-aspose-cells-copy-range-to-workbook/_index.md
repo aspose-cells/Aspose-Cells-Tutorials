@@ -60,10 +60,6 @@ title: Как скопировать сводную таблицу в Aspose.Cel
 url: /ru/java/excel-pivot-tables/how-to-copy-pivot-in-aspose-cells-copy-range-to-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как скопировать сводную таблицу в Aspose.Cells – копировать диапазон в книгу
 
 Если вам нужно **скопировать сводную таблицу** в файле Excel с помощью Aspose.Cells, это руководство покажет точный процесс. К концу урока вы сможете **скопировать диапазон в книгу**, сохранив определение сводной таблицы.
@@ -209,8 +205,3 @@ Aspose.Cells перезапишет целевые ячейки. Чтобы из
 - [Как создать сводные таблицы в Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Как обновить источник данных сводной таблицы Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Как реализовать срезы в сводных таблицах с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: 시트를 자동으로 이름 지정하는 방법 – C#에서 다중 시
 url: /ko/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 시트를 자동으로 이름 지정하기 – C#에서 다중 시트 생성
 
 Excel 워크북에서 **시트 이름을 지정**하는 방법을 매번 “이름 바꾸기”를 클릭하지 않고도 궁금하셨나요? 여러분만 그런 것이 아닙니다. 많은 보고 시나리오에서 수십 개의 상세 시트에 체계적인 이름이 필요하지만, 수작업으로 처리하기는 악몽과 같습니다.  
@@ -236,8 +232,3 @@ class Program
 다음 단계는 무엇인가요? 데이터 소스를 데이터베이스 쿼리로 교체해 보거나, 사용자 정의 접미사 형식을 실험하거나, 여러 SmartMarker 그룹을 연결해 완전한 보고 엔진을 구축해 보세요. 라이브러리가 반복적인 명명 작업을 처리하게 하면 가능성은 무한합니다.
 
 이 가이드가 도움이 되었다면 GitHub에 별을 달고, 팀원과 공유하거나, 아래 댓글에 여러분만의 명명 팁을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

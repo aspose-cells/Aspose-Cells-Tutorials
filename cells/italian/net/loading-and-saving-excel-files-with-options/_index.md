@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Caricamento e salvataggio di file Excel con opzioni
 
 ## Introduzione
@@ -36,11 +30,3 @@ Scopri come disattivare i commenti rivelati di livello inferiore quando salvi un
 Scopri come creare una nuova cartella di lavoro in C# e caricare un file Excel con il calendario giapponese usando Aspose.Cells per .NET.
 ### [Leggi file Excel C# – Come caricare efficientemente una cartella di lavoro Excel in C#](./read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 Scopri come caricare rapidamente un file Excel in C# usando Aspose.Cells per .NET con esempi pratici e consigli di ottimizzazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

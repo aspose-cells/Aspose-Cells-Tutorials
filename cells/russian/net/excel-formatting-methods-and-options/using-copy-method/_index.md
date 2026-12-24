@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Использование метода копирования программным способом в Excel
 
 ## Введение
@@ -114,11 +108,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 Вы можете обратиться за помощью через форум поддержки Aspose, расположенный [здесь](https://forum.aspose.com/c/cells/9).
 ### Где можно скачать библиотеку Aspose.Cells?
 Вы можете скачать библиотеку со страницы релизов [здесь](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

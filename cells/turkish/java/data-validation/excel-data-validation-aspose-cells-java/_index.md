@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak Excel Veri Doğrulama Listesi Nasıl Oluşturulur
 
 ## giriiş
@@ -203,11 +196,3 @@ Bu kılavuz, Aspose.Cells for Java kullanarak bir Excel sayfasında Veri Doğrul
 - **Satın almak:** Lisansı şu şekilde edinin: [Aspose Satın Alma Portalı](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme:** Aspose'un sitesinde ücretsiz denemeyle özellikleri test edin.
 - **Geçici Lisans:** Genişletilmiş değerlendirme için geçici bir lisans talep edin [Lisans Sayfası](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

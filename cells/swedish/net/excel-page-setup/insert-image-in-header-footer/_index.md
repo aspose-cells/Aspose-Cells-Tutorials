@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga bild i sidhuvudsfot
 
 ## Introduktion
@@ -157,11 +151,3 @@ Se till att bildens sökväg är korrekt och att filen finns. Kontrollera även 
 
 ### Var kan jag hitta ytterligare dokumentation för Aspose.Cells?
 Du kan hitta detaljerad dokumentation [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

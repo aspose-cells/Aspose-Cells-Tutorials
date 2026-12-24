@@ -26,10 +26,6 @@ title: Hogyan másoljuk a pivot táblát C#-ban – Excel konvertálása PPTX-be
 url: /hu/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan másoljuk a Pivot táblát C#‑ban – Teljes Excel‑ről PPTX‑re útmutató
 
 Az, hogy hogyan másolhatunk pivot táblát egy munkafüzetből a másikba, gyakori kérdés, amikor Excel‑alapú jelentéseket automatizálunk. Ebben az útmutatóban három valós példán keresztül mutatjuk be a **Aspose.Cells for .NET** használatát: pivot‑tábla tartomány másolása, munkalap exportálása PPTX fájlba szerkeszthető szövegdobozzal, és egyetlen cella feltöltése JSON tömbbel a Smart Markers segítségével.  
@@ -243,8 +239,3 @@ V: Igen. Iterálj végig minden munkalapon, hívd meg a `Save`‑et ugyanazzal a
 
 **K: Mi van, ha a JSON tömböm beágyazott objektumokat tartalmaz?**  
 V: Állítsd `ArrayAsSingle = false`‑ra, és használj egy egyedi sablont, amely iterál…
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

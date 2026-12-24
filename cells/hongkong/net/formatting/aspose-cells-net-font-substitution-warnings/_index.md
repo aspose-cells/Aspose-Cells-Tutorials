@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 實作字型替換警語
 
 ## 介紹
@@ -159,12 +152,3 @@ public static class ConvertWorkbookToPdfWithWarnings
 - **免費試用：** 探索功能 [免費試用](https://releases.aspose.com/cells/net/)
 - **臨時執照：** 獲得 [臨時執照](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** 獲取協助 [Aspose 論壇](https://forum.aspose.com/c/cells/) 以獲得額外的幫助和討論。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

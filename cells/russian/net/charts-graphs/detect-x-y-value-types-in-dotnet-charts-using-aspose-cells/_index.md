@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Определение типов значений X и Y в диаграммах .NET с помощью Aspose.Cells: подробное руководство
 ## Введение
 Понимание точной природы точек данных вашей диаграммы имеет решающее значение для визуализации данных. Независимо от того, являетесь ли вы бизнес-аналитиком или разработчиком, знание того, являются ли значения X и Y вашей диаграммы датами, категориями или числами, может повлиять на процессы анализа и принятия решений. Это руководство проведет вас через использование Aspose.Cells для .NET для эффективного определения этих типов значений в диаграммах Excel.
@@ -121,11 +114,3 @@ Console.WriteLine("FindTypeOfXandYValuesOfPointsInChartSeries executed successfu
 - **Лицензии на покупку**: Узнайте больше о покупке лицензии или получении бесплатной пробной версии на сайте [Покупка Aspose](https://purchase.aspose.com/buy)
 - **Поддержка и форумы**: Получите дополнительную помощь, обратившись на форумы и в службу поддержки сообщества.
 Благодаря этим ресурсам вы сможете расширить возможности визуализации данных с помощью Aspose.Cells в приложениях .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw numer pierwszej strony programu Excel
 
 ## Wstęp
@@ -125,11 +119,3 @@ W przypadku pytań dotyczących wsparcia możesz odwiedzić stronę [Forum Aspos
 
 ### Czy mogę używać Aspose.Cells w środowisku chmurowym?
 Tak, Aspose.Cells można zintegrować z dowolną aplikacją .NET, w tym z aplikacjami opartymi na chmurze, pod warunkiem że obsługuje ona środowisko uruchomieniowe .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

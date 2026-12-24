@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 创建并设置 Excel 工作簿的样式
 ## 介绍
 在数据管理领域，创建外观精美、结构良好的电子表格至关重要。无论您是构建自动化报告系统的开发人员，还是只想通过编程方式增强 Excel 工作簿，Aspose.Cells for Java 都能为您提供高效的解决方案。本指南将指导您使用 Aspose.Cells 创建工作簿、设置单元格样式，以及使用高级自定义选项将文档保存为 PDF。
@@ -145,11 +138,3 @@ workbook.save(outDir + "/CFOnSUCharacters2_out.pdf", opts);
 - [免费试用](https://releases.aspose.com/cells/java/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

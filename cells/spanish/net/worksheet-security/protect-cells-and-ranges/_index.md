@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteger celdas y rangos en una hoja de cálculo usando Aspose.Cells
 
 ## Introducción
@@ -104,11 +98,3 @@ Para proteger toda la hoja, simplemente utilice el `Protect()` método con o sin
 ¡Por supuesto! Puedes agregar tantos rangos editables como necesites llamando `allowRanges.Add()` varias veces.
 ### ¿Qué otras características de seguridad ofrece Aspose.Cells?
 Aspose.Cells admite varias funciones de seguridad, como el cifrado de libros de trabajo, la configuración de contraseñas de archivos y la protección de celdas y hojas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí Aspose.Cells v Javě: Stylování buněk a přidávání ovládacích prvků ComboBox
 ## Zavedení
 Máte potíže s automatizací úloh v Excelu nebo s vylepšením funkcí tabulek pomocí Javy? **Aspose.Cells pro Javu** umožňuje programově vytvářet, upravovat a spravovat listy aplikace Excel. Tento tutoriál vás provede základními funkcemi, jako je stylování buněk a přidávání ovládacích prvků pole se seznamem v listu aplikace Excel pomocí Aspose.Cells pro Javu.
@@ -136,11 +129,3 @@ Zkuste implementovat tato řešení ve svých projektech a uvidíte, jak mohou t
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells pro Javu a odemkněte plný potenciál automatizace Excelu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

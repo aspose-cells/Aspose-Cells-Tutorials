@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí tvorby a stylování sešitů pomocí Aspose.Cells .NET
 
 Chcete využít plný potenciál manipulace s tabulkami ve vašich .NET aplikacích? Aspose.Cells pro .NET nabízí výkonné řešení, které umožňuje vývojářům programově vytvářet, upravovat a stylizovat sešity aplikace Excel. Tento tutoriál vás provede inicializací nového sešitu, přístupem k listům, vytvářením pojmenovaných oblastí, používáním stylů a uložením vašeho mistrovského díla – to vše pomocí Aspose.Cells. Po dokončení této příručky budete zběhlí v používání těchto funkcí pro různé aplikace.
@@ -171,11 +164,3 @@ Jste připraveni jít dál? Ponořte se do toho [Dokumentace společnosti Aspose
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu můžete bez problémů integrovat Aspose.Cells do svých .NET projektů a vylepšit své schopnosti manipulace s Excelem. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ एक कस्टम आकार चार्ट पीडीएफ बनाएं: चरण-दर-चरण गाइड
 
 ## परिचय
@@ -138,11 +131,3 @@ Aspose.Cells विभिन्न व्यावहारिक अनुप�
 - **मुफ्त परीक्षण:** सुविधाओं का परीक्षण करने के लिए निःशुल्क परीक्षण से शुरुआत करें।
 - **अस्थायी लाइसेंस:** Aspose.Cells का पूर्ण मूल्यांकन करने के लिए अस्थायी पहुँच के लिए आवेदन करें।
 - **सहायता:** किसी भी प्रश्न के लिए, पर जाएँ [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

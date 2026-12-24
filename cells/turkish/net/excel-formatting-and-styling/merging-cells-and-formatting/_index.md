@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Hücreleri Birleştirme ve Biçimlendirme
 
 ## giriiş
@@ -95,11 +89,3 @@ Evet! Ücretsiz deneme sürümünü şuradan alabilirsiniz: [Burada](https://rel
 Aspose'da destek bulabilirsiniz [destek forumu](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells için geçici bir lisans var mı?
 Evet, geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

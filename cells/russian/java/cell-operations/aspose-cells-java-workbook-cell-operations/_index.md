@@ -13,12 +13,6 @@ url: /ru/java/cell-operations/aspose-cells-java-workbook-cell-operations/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертация CSV в Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -212,11 +206,3 @@ A: Конечно. После вставки сырых данных вы мож
 **Last Updated:** 2026-03-09  
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

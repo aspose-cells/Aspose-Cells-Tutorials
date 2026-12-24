@@ -21,10 +21,6 @@ title: 建立 Excel 工作簿 C# – 從 JSON 產生 XLSX
 url: /zh-hant/net/excel-workbook/create-excel-workbook-c-generate-xlsx-from-json/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 活頁簿 C# – 從 JSON 產生 XLSX
 
 是否曾經需要 **create excel workbook c#** 從 JSON 資料，卻覺得流程笨拙？你並不孤單。在本教學中，我們將一步步示範一個乾淨、端對端的解決方案，**generates excel from json**，只需幾行程式碼即可 **save workbook as xlsx**。
@@ -205,8 +201,3 @@ Aspose.Cells 會有效率地串流資料，但若負載極大，建議分頁處�
 接下來，可嘗試加入標頭列、套用儲存格樣式，或載入預先設計好的範本，使輸出更具專業感。亦可透過提供多個陣列的 JSON 物件，為每張工作表匯出資料，完美支援 **convert json to spreadsheet** 的主從關係情境。
 
 歡迎自行調整程式碼、測試更大資料集，並分享你的成果。祝開發順利，玩得開心，將 JSON 轉換成精美的 Excel 活頁簿吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

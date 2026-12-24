@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ورقة طباعة مع الإعدادات الإضافية
 
 ## مقدمة
@@ -97,11 +91,3 @@ Aspose.Cells عبارة عن مكتبة غنية بالمميزات تتيح ل�
 يمكنك ضبط إعدادات الطباعة والخيارات من خلال `ImageOrPrintOptions` و `PrinterSettings` الفصول الدراسية وفقا لمتطلباتك.
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟  
 يمكنك طلب المساعدة من مجتمع Aspose من خلال زيارة موقعهم [منتدى الدعم](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

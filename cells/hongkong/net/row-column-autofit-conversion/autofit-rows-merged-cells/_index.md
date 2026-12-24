@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 合併儲存格的自動調整行 Aspose.Cells .NET
 
 ## 介紹
@@ -146,11 +140,3 @@ Aspose.Cells 是一個功能強大的 .NET 程式庫，可讓您以程式設計�
 Aspose.Cells 主要為 .NET 設計，也可與其他 .NET 相容語言（如 C# 和 VB.NET）一起使用。
 ### 在哪裡可以找到對 Aspose.Cells 的支援？
 您可以在 Aspose 論壇上找到幫助和資源 [這裡](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

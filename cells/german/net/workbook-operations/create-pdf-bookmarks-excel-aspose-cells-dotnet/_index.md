@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen Sie PDF-Lesezeichen in Excel mit Aspose.Cells für .NET
 
 ## Einführung
@@ -215,11 +208,3 @@ Gehen Sie noch einen Schritt weiter, indem Sie andere Systeme integrieren oder d
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Entdecken Sie diese Ressourcen, um tiefer in die Funktionen von Aspose.Cells für .NET einzutauchen und Ihre Dokumentenverwaltungslösungen zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man hämtar Aspose.Cells-versionen i Java: En steg-för-steg-guide
 
 ## Introduktion
@@ -148,12 +141,3 @@ Du har nu lärt dig hur du kontrollerar versionen av Aspose.Cells-biblioteket i 
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Vi hoppas att den här guiden har varit till hjälp. För mer information och hjälp, tveka inte att kontakta oss via supportforumen eller utforska ytterligare dokumentation som finns tillgänglig på Asposes webbplats. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

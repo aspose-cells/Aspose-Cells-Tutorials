@@ -62,10 +62,6 @@ title: Lägg till kommentar i Excel med C# – Komplett steg‑för‑steg‑gui
 url: /sv/net/excel-comment-annotation/add-comment-to-excel-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till kommentar i Excel med C# – Komplett steg‑för‑steg‑guide
 
 Har du någonsin undrat hur man **lägger till kommentar i Excel** från en C#‑applikation utan att öppna filen manuellt? Du är inte ensam. Många utvecklare behöver **skriva kommentar till cell** programatiskt—oavsett om det är för revisionsspår, granskarnoter eller dynamiska rapporter. I den här handledningen går vi igenom en ren, end‑to‑end‑lösning som använder Aspose.Cells Smart Marker‑funktion, och vi täcker också “varför” bakom varje steg så att du kan anpassa mönstret till dina egna projekt.
@@ -310,8 +306,3 @@ Vi har gått igenom hur man **lägger till kommentar i Excel** med C#, demonstre
 - [Lägg till en kommentar med bild i Excel](/cells/english/net/excel-comment-annotation/add-comment-with-image-excel/)
 - [Lägg till bild i Excel‑kommentar med Aspose.Cells för Java: En komplett guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Lägg till kommentar med bild Excel](/cells/german/net/excel-comment-annotation/add-comment-with-image-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

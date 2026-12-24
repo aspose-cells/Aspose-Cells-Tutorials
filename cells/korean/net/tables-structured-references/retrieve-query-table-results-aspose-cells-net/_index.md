@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 쿼리 테이블 결과를 검색하는 방법: 단계별 가이드
 
 ## 소개
@@ -161,11 +154,3 @@ Aspose.Cells를 사용할 때 최적의 성능을 보장하려면:
 - **임시 면허 신청**: 임시면허 신청 [Aspose 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Cells .NET으로 여정을 시작하고 Excel 데이터 조작의 새로운 가능성을 열어보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

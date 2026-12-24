@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعامل مع عناصر التحكم في مربع النص في Excel
 
 ## مقدمة
@@ -100,11 +94,3 @@ workbook.Save(dataDir + "output.out.xls");
 نعم، ستحتاج إلى شراء ترخيص، ولكن Aspose تقدم أيضًا [نسخة تجريبية مجانية](https://releases.aspose.com/).
 ### هل يمكنني استخدام Aspose.Cells مع لغات برمجة أخرى إلى جانب C#؟
 نعم، يمكن استخدام Aspose.Cells مع أي لغة تدعم .NET، مثل VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

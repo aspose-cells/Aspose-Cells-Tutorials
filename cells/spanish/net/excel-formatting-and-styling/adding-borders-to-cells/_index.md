@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar bordes a celdas en Excel
 
 ## Introducción
@@ -118,11 +112,3 @@ Para obtener ayuda, puede visitar Aspose.Cells [foro de soporte](https://forum.a
 Sí, puedes solicitar una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
 ### ¿Puedo personalizar más que solo los bordes usando Aspose.Cells?
 ¡Por supuesto! Puedes cambiar los colores de las celdas, las fuentes, las fórmulas y mucho más. Las posibilidades son infinitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

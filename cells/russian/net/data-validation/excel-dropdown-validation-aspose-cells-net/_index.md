@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение проверки раскрывающихся списков Excel с помощью Aspose.Cells .NET
 
 В мире принятия решений на основе данных обеспечение целостности данных имеет решающее значение. Одной из распространенных проблем, с которой сталкиваются разработчики, является управление и проверка ввода данных пользователем в таблицах Excel. Это руководство проведет вас через использование Aspose.Cells для .NET для эффективной проверки проверки в раскрывающихся списках Excel, что повысит надежность ваших приложений.
@@ -182,11 +175,3 @@ foreach (var name in cellNames)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Используя Aspose.Cells для .NET, вы можете обеспечить надежную проверку раскрывающихся списков Excel, поддерживая высокое качество данных и производительность приложений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

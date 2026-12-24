@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีโหลดไฟล์ CSV โดยใช้ตัวแยกวิเคราะห์แบบกำหนดเองใน Java ด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -242,12 +235,3 @@
 
 5. **ฉันสามารถขอความช่วยเหลือได้ที่ไหนหากประสบปัญหา?**
    - เยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.com/) เพื่อขอความช่วยเหลือจากผู้เชี่ยวชาญในชุมชน
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

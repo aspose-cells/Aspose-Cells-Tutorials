@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser Aspose.Cells Java : gestion efficace des commentaires Excel
 
 ## Introduction
@@ -172,11 +165,3 @@ Ce tutoriel a exploré l'utilisation d'Aspose.Cells pour Java pour gérer effica
    - Oui, en utilisant des méthodes comme `addThreadedComment(String cellName, String text)` sur le `CommentCollection`.
 5. **Comment gérer efficacement les gros classeurs ?**
    - Chargez uniquement les feuilles nécessaires et optimisez l'utilisation de la mémoire en traitant les données par blocs.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

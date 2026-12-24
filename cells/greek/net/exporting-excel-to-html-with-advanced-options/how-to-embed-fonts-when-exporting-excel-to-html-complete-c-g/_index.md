@@ -53,10 +53,6 @@ title: Πώς να ενσωματώσετε γραμματοσειρές κατ�
 url: /el/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-exporting-excel-to-html-complete-c-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενσωματώσετε γραμματοσειρές κατά την εξαγωγή Excel σε HTML – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να ενσωματώσετε γραμματοσειρές** στο HTML που δημιουργείτε από ένα βιβλίο εργασίας Excel; Ίσως να δημιουργείτε μια πύλη αναφορών και χρειάζεστε οι εξαγόμενοι πίνακες να φαίνονται ακριβώς όπως στο αρχικό φύλλο εργασίας — μέχρι και τις προσαρμοσμένες γραμματοσειρές. Σε αυτόν τον οδηγό θα περάσουμε από όλη τη διαδικασία, από τη φόρτωση ενός αρχείου `.xlsx` μέχρι την αποθήκευση του ως σελίδα HTML με όλες τις γραμματοσειρές ενσωματωμένες. Χωρίς εξωτερικά κόλπα CSS, χωρίς ελλιπείς χαρακτήρες.
@@ -225,8 +221,3 @@ public class ExcelExportController : ControllerBase
 - [Πώς να Εξάγετε Excel σε HTML με Γραμμές Πλέγματος Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Πώς να Εξάγετε Παρόμοιες Στυλ Περιγράμματος από Excel σε HTML χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
 - [Μετατροπή Excel σε HTML με Tooltips Χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑βήμα](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

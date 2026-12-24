@@ -22,10 +22,6 @@ title: SmartMarker로 JSON 변수 교체하는 방법 – 완전 가이드
 url: /ko/net/smart-markers-dynamic-data/how-to-substitute-variables-in-json-with-smartmarker-complet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON에서 SmartMarker를 사용하여 변수 대체하는 방법 – 완전 가이드
 
 JSON 페이로드 안에서 **변수 대체 방법**을 직접 파서를 작성하지 않고도 할 수 있는지 궁금하셨나요? 당신만 그런 것이 아닙니다. 청구서, 가격 엔진, 동적 설정 파일과 같은 다양한 통합 시나리오에서는 런타임 값을 주입하고, 간단한 조건문을 적용하며, 때로는 빠른 곱셈까지 해야 합니다. 이 튜토리얼에서는 SmartMarker 라이브러리를 사용해 **변수 대체 방법**을 정확히 보여드리며, JSON을 깔끔하고 읽기 쉽게 유지하는 방법을 알려드립니다.
@@ -247,8 +243,3 @@ Generated JSON:
 - Handlebars.NET 등 다른 템플릿 라이브러리를 비교해 보고, 더 풍부한 구문이 필요할 경우 검토합니다.
 
 궁금한 점이나 해결하고 싶은 특정 사용 사례가 있나요? 아래에 댓글을 남겨 주세요. 함께 문제를 해결해 봅시다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

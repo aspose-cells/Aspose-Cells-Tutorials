@@ -53,10 +53,6 @@ title: วิธีคัดลอกช่วงใน Java – คัดลอ
 url: /th/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคัดลอกช่วงใน Java – คัดลอก Pivot Table ด้วย Aspose.Cells
 
 เคยสงสัย **วิธีคัดลอกช่วง** จากเวิร์กบุ๊ก Excel หนึ่งไปยังอีกเวิร์กบุ๊กหนึ่งโดยไม่ทำให้โครงสร้างของ Pivot Table เสียหายหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ ในหลาย ๆ กระบวนการรายงาน การต้อง *ทำสำเนาช่วง Excel* พร้อมกับรักษาโลจิกของ Pivot เป็นปัญหาประจำวัน โชคดีที่ Aspose.Cells for Java ทำให้เรื่องนี้ง่ายขึ้นมาก และในบทเรียนนี้เราจะเดินผ่านตัวอย่างที่ทำงานได้เต็มรูปแบบ ซึ่งจะแสดงให้คุณเห็นวิธี **โหลดเวิร์กบุ๊ก Excel**, คัดลอก Pivot Table, และบันทึกผลลัพธ์
@@ -257,8 +253,3 @@ public class CopyPivotDemo {
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [How to Copy Multiple Columns in Excel Using Aspose.Cells Java: A Complete Guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

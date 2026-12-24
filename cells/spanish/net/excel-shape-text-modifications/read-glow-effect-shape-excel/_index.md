@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leer Efecto de brillo de forma en Excel
 
 ## Introducción
@@ -91,11 +85,3 @@ Se puede encontrar documentación más detallada en [Página de referencia de As
 Puede buscar ayuda en el foro de soporte de Aspose [aquí](https://forum.aspose.com/c/cells/9).
 ### ¿Hay alguna forma de obtener una licencia temporal para Aspose.Cells?  
 ¡Sí! Puedes obtener una licencia temporal. [aquí](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

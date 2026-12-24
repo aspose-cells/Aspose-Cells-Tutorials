@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la conversione di pagine PDF personalizzate con Aspose.Cells per .NET
 
 Benvenuti a questa guida completa sull'utilizzo di Aspose.Cells per .NET per eseguire callback di conversione di pagine PDF personalizzate. Perfetto per chi necessita di precisione nella conversione di documenti Excel in PDF, soprattutto quando si includono o escludono pagine in modo selettivo, questo tutorial vi permetterà di convertire pagine specifiche da una cartella di lavoro Excel in un file PDF utilizzando le solide funzionalità di Aspose.Cells.
@@ -157,12 +150,3 @@ Per migliorare ulteriormente le tue applicazioni, sperimenta altre funzionalità
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Pronto a mettere in pratica le tue nuove competenze? Inizia implementando questa guida nel tuo prossimo progetto ed esplora appieno il potenziale di Aspose.Cells per .NET. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

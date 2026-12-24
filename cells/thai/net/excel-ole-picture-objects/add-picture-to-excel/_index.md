@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มรูปภาพลงในแผ่นงาน Excel
 
 ## การแนะนำ
@@ -94,11 +88,3 @@ workbook.Save(dataDir + "output.xls"); // บันทึกลงในได�
 ตรวจสอบให้แน่ใจว่าเส้นทางของรูปภาพถูกต้องและไฟล์รูปภาพอยู่ในไดเร็กทอรีที่ระบุ
 ### ฉันสามารถวางรูปภาพทับหลายเซลล์ได้ไหม
 ใช่! คุณสามารถวางตำแหน่งรูปภาพให้ครอบคลุมหลายเซลล์ได้โดยระบุดัชนีแถวและคอลัมน์ที่ต้องการ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

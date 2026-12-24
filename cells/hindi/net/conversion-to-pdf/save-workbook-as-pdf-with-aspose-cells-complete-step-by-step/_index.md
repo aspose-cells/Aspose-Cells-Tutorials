@@ -24,10 +24,6 @@ title: Aspose.Cells के साथ वर्कबुक को PDF के र
 url: /hi/net/conversion-to-pdf/save-workbook-as-pdf-with-aspose-cells-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Save workbook as pdf – Complete Step‑by‑Step Guide
 
 क्या आपको कभी **save workbook as pdf** करना पड़ा लेकिन यह नहीं पता था कि कौन‑सी लाइब्रेरी आपके नंबरों को सही रखेगी? आप अकेले नहीं हैं। कई प्रोजेक्ट्स में हमें Excel डेटा को एक पॉलिश्ड PDF में बदलना पड़ता है, और सही तरीका अपनाने से डिबगिंग में घंटों की बचत होती है।  
@@ -241,8 +237,3 @@ class Program
 ![save workbook as pdf screenshot](/images/save-workbook-as-pdf.png){alt="जेनरेटेड PDF फ़ाइल दिखाते हुए save workbook as pdf उदाहरण"}
 
 *हैप्पी कोडिंग! अगर आपको कोई दिक्कत आती है, तो नीचे कमेंट करें और हम साथ में ट्रबलशूट करेंगे।*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

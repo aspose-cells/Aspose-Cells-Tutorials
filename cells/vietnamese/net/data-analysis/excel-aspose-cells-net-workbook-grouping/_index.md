@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ nhóm và tóm tắt sổ làm việc trong Excel với Aspose.Cells .NET
 
 Excel là một công cụ không thể thiếu để phân tích dữ liệu, nhưng việc quản lý các tập dữ liệu lớn có thể là một thách thức. Với Aspose.Cells for .NET, bạn có thể dễ dàng khởi tạo sổ làm việc, nhóm các hàng hoặc cột, đặt các cột tóm tắt và lưu tệp của mình một cách hiệu quả. Hướng dẫn này sẽ hướng dẫn bạn qua các tính năng này để nâng cao khả năng quản lý tệp Excel của bạn.
@@ -193,11 +186,3 @@ Bạn đã sẵn sàng nâng cao kỹ năng Excel của mình chưa? Hãy thử 
 ---
 
 Bằng cách làm theo hướng dẫn này, bạn đang trên đường thành thạo việc thao tác với tệp Excel bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

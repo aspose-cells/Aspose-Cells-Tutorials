@@ -23,10 +23,6 @@ title: Excel을 HTML로 저장 – 완전 C# 가이드
 url: /ko/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 HTML로 저장 – 완전한 C# 가이드
 
 Excel을 **HTML로 저장**해야 할 때, 어떤 API를 선택해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 `.xlsx` 파일을 바라보며 웹에 어떻게 노출시킬지 고민하고, 무인 서비스에서는 일반적인 “다른 이름으로 저장” 대화상자가 옵션이 아니라는 것을 알게 됩니다.  
@@ -243,8 +239,3 @@ namespace ExcelToHtmlDemo
 옵션을 자유롭게 실험해 보세요—예를 들어 삽입된 이미지를 끄고 별도로 제공하거나 CSS를 조정해 사이트 테마에 맞출 수 있습니다. 문제가 발생하면 Aspose.Cells 문서와 커뮤니티 포럼이 훌륭한 자료가 됩니다.
 
 행복한 코딩 되시고, 스프레드시트를 세련된 웹 페이지로 변환하는 즐거움을 누리세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

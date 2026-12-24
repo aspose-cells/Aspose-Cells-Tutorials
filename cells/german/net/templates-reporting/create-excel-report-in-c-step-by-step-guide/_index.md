@@ -24,10 +24,6 @@ title: Excel-Bericht in C# erstellen – Schritt‑für‑Schritt‑Anleitung
 url: /de/net/templates-reporting/create-excel-report-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel‑Bericht in C# erstellen – Schritt‑für‑Schritt‑Anleitung
 
 Need to **create excel report** from live data? You’re not the only one scratching your head over that. In this tutorial we’ll walk through **how to populate excel** using a SmartMarker‑enabled template, then **export data to excel** as a polished workbook you can hand to stakeholders.  
@@ -229,8 +225,3 @@ Sie haben nun eine vollständige, copy‑and‑paste‑bereite Anleitung, um **c
 Probieren Sie es aus, passen Sie die Datenquelle an und beobachten Sie, wie der Bericht in Sekunden neu generiert wird. Als Nächstes könnten Sie Diagramme, bedingte Formatierung oder sogar das direkte Erzeugen von PDFs aus dem Arbeitsbuch erkunden – alles natürliche Erweiterungen der gerade erlernten Konzepte.
 
 Haben Sie Fragen oder ein kniffliges Szenario? Hinterlassen Sie unten einen Kommentar, und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

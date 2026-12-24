@@ -8,12 +8,6 @@ url: /fr/java/calculation-engine/
 weight: 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser Aspose Cells – Tutoriels du moteur Excel pour Java
 
 Si vous développez des applications Java qui doivent lire, écrire ou traiter des classeurs Excel, **how to use Aspose Cells** est une question que vous rencontrerez rapidement. Aspose.Cells for Java fournit un moteur de calcul puissant capable d’évaluer des formules complexes, de gérer des fonctions personnalisées et de vous offrir un contrôle fin sur le comportement de recalcul. Dans ce guide, nous parcourrons les scénarios les plus courants, vous indiquerons où trouver des exemples prêts à l’emploi et expliquerons pourquoi le moteur de calcul est une pierre angulaire pour une automatisation fiable d’Excel.
@@ -109,11 +103,3 @@ R : Par défaut il utilise la locale du classeur ; vous pouvez la remplacer 
 **Dernière mise à jour :** 2026-01-27  
 **Testé avec :** Aspose.Cells for Java 24.12  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

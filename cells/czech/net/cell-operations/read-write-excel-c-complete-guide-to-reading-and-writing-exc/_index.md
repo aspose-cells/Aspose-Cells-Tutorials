@@ -24,10 +24,6 @@ title: Čtení a zápis Excelu v C# – Kompletní průvodce čtením a zápisem
 url: /cs/net/cell-operations/read-write-excel-c-complete-guide-to-reading-and-writing-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Čtení a zápis Excel C# – Kompletní průvodce čtením a zápisem buněk v Excelu
 
 Už jste někdy zkusili **read write Excel C#** a skončili s kryptickou výjimkou nebo nesprávným datem? Nejste v tom sami. Mnoho vývojářů narazí, když potřebují vytáhnout japonské datum éry z listu a poté uložit správný `DateTime` zpět do stejné buňky.  
@@ -239,8 +235,3 @@ Právě jste si osvojili **read write Excel C#** tím, že jste se naučili **re
 Co dál? Zkuste rozšířit skript tak, aby zpracovával celý sloupec dat éry, nebo prozkoumejte bohaté možnosti formátování v Aspose.Cells pro stylizaci výstupních buněk. Můžete také experimentovat s dalšími knihovnami jako EPPlus nebo ClosedXML – většina logiky zůstává stejná, liší se jen volání API.  
 
 Máte otázky nebo obtížnou Excel situaci? Zanechte komentář níže a šťastné kódování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

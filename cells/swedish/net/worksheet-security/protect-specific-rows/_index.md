@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skydda specifika rader i kalkylblad med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -119,11 +113,3 @@ Du kan låsa upp specifika celler genom att komma åt deras stil och ställa in 
 Ja, du kan skydda hela kalkylbladet genom att skydda alla celler och lämna inga celler olåsta.
 ### Hur kan jag avskydda ett kalkylblad?  
 Du kan ta bort skyddet genom att ringa `Unprotect` metoden på kalkylbladet och ange skyddslösenordet (om ett sådant har angetts).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

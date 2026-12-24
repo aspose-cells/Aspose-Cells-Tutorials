@@ -22,10 +22,6 @@ title: C#에서 피벗 테이블 만드는 방법 – Aspose.Cells를 활용한 
 url: /ko/net/creating-and-configuring-pivot-tables/how-to-create-pivot-in-c-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 피벗 테이블 만들기 – 완전한 Aspose.Cells 튜토리얼
 
 COM interop과 씨름하지 않고 C#에서 **피벗 테이블을 만드는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 데이터 기반 애플리케이션에서 원시 판매 데이터를 깔끔한 요약으로 빠르게 전환해야 하는데, Aspose.Cells가 이를 손쉽게 해줍니다.  
@@ -247,8 +243,3 @@ class PivotRefreshTutorial
 ## Wrapping Up
 
 우리는 **how to create pivot** 테이블을 프로그래밍 방식으로 만드는 방법, **add data**, **enable refresh**, 그리고 Aspose.Cells를 사용해 **save workbook as xlsx** 하는 방법을 모두 다뤘습니다. The code
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

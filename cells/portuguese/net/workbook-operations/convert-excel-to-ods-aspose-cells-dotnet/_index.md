@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como converter tabelas do Excel para o formato ODS usando Aspose.Cells para .NET
 
 ## Introdução
@@ -161,12 +154,3 @@ Para mais informações e ferramentas relacionadas a este tutorial:
 - **Licença temporária:** [Solicite aqui](https://purchase.aspose.com/temporary-license/)
 
 Seguindo este guia, você estará preparado para lidar com conversões de Excel para ODS com eficiência em seus aplicativos .NET usando Aspose.Cells. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

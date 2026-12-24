@@ -66,10 +66,6 @@ title: Cara Menyalin Tabel Pivot di Java – Panduan Lengkap Aspose.Cells
 url: /id/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyalin Tabel Pivot di Java – Panduan Lengkap Aspose.Cells
 
 Pernah bertanya-tanya **bagaimana cara menyalin tabel pivot** dari satu workbook Excel ke workbook lain menggunakan Java? Kabar baiknya, Aspose.Cells memudahkan **menyalin rentang antar workbook** sambil mempertahankan setiap detail pivot.  
@@ -270,8 +266,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Memperbarui Sumber Tabel Pivot Excel dengan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Cara Membuat Tabel Pivot di Excel Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Cara Menerapkan Slicer pada Tabel Pivot Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

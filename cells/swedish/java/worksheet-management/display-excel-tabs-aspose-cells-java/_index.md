@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hantera synligheten för Excel-flikar med Aspose.Cells i Java
 
 ## Introduktion
@@ -145,12 +138,3 @@ Du har lärt dig hur du manipulerar synligheten av Excel-flikarna med hjälp av 
 - [Stöd](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa mot att bemästra manipulation av Excel-flikarna med Aspose.Cells för Java och ta full kontroll över hur du hanterar och presenterar dina data!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

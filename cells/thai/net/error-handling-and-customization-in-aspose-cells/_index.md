@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการข้อผิดพลาดและการปรับแต่งใน Aspose.Cells
 
 ## การแนะนำ
@@ -36,11 +30,3 @@
 เรียนรู้วิธีการแปลงไฟล์ Office add-in ใน Excel เป็น PDF โดยใช้ Aspose.Cells สำหรับ .NET ปฏิบัติตามบทช่วยสอนทีละขั้นตอนของเราเพื่อการแปลงเอกสารอย่างมีประสิทธิภาพ
 ### [ละเว้นข้อผิดพลาดในการเรนเดอร์ Excel เป็น PDF ด้วย Aspose.Cells](./ignore-errors-while-rendering/)
 แปลง Excel เป็น PDF ได้อย่างง่ายดายใน C# โดยใช้ Aspose.Cells โดยไม่ต้องคำนึงถึงข้อผิดพลาดในการแปลง และปรับปรุงเวิร์กโฟลว์ของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

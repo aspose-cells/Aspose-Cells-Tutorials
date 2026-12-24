@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 為 Excel 圖表新增藝術字浮水印：逐步指南
 
 ## 介紹
@@ -191,11 +184,3 @@ using Aspose.Cells.Drawing;
 - [免費試用和臨時許可證信息](https://releases.aspose.com/cells/net/)
 
 透過遵循本指南，您現在應該對如何利用 Aspose.Cells 使用 .NET 在 Excel 圖表中添加藝術字水印有深入的了解。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

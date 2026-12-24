@@ -30,10 +30,6 @@ title: كيفية إعادة تسمية ورقة العمل في C# – دليل
 url: /ar/net/worksheet-operations/how-to-rename-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إعادة تسمية ورقة العمل في C# – دليل شامل
 
 هل تساءلت يومًا **عن طريقة إعادة تسمية ورقة العمل** برمجياً دون فتح Excel؟ لست وحدك. يحتاج الكثير من المطورين إلى إنشاء تقارير في الوقت الفعلي، وأول سؤال يطرحهون هو كيفية إعادة تسمية ورقة العمل إلى اسم ذو معنى مثل “Report”. في هذا الدليل سنستعرض مثالًا كاملاً قابلاً للتنفيذ يوضح لك كيفية إعادة تسمية ورقة العمل، بالإضافة إلى بعض الحيل الإضافية مثل إنشاء مصنف Excel، تعيين اسم ورقة العمل، وحتى إنشاء ورقة تقرير يمكن إعادة استخدامها لاحقًا.
@@ -227,8 +223,3 @@ namespace WorksheetDemo
 - [كيفية تقسيم أجزاء ورقة العمل في Excel باستخدام Aspose.Cells .NET لتحليل بيانات محسّن](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [تعيين ألوان تبويب ورقة العمل في Excel باستخدام Aspose.Cells .NET - دليل شامل](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
 - [كيفية فحص حماية كلمة مرور ورقة العمل في Excel باستخدام Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

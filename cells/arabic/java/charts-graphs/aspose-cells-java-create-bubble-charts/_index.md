@@ -11,12 +11,6 @@ url: /ar/java/charts-graphs/aspose-cells-java-create-bubble-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء مخطط: مخطط فقاعة Excel باستخدام Aspose.Cells Java
 
 Enhance your Excel reports with dynamic bubble charts using Aspose.Cells for Java. In this tutorial, you'll learn **how to create chart** objects that visualize data as bubble charts, making your presentations more insightful and interactive. We'll walk through every step—from setting up the development environment to configuring the chart data and finally saving the workbook.
@@ -197,11 +191,3 @@ workbook.save(dataDir + "/HToCrBChart_out.xls", SaveFormat.EXCEL_97_TO_2003);
 **آخر تحديث:** 2026-04-02  
 **تم الاختبار مع:** Aspose.Cells 25.3 for Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

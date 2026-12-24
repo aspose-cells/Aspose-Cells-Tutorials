@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Aspose.Cells Java: Mengatur Lebar Kolom dalam Piksel
 
 ## Bevezetés
@@ -177,12 +170,3 @@ Siap menerapkan teknik ini? Terjunlah ke dalam proyek Anda dengan percaya diri!
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Manfaatkan kekuatan Aspose.Cells untuk Java dan ubah penanganan dokumen Excel Anda hari ini!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

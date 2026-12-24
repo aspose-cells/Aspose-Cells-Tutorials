@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でツールチップ付きの Excel ファイルを HTML に変換する
 
 ## 導入
@@ -111,7 +105,6 @@ workbook.Save(outputDir + "AddTooltipToHtmlSample_out.html", options);
 ### 複数のシートを含む Excel ファイルを 1 つの HTML ファイルに変換することは可能ですか?
 はい！Aspose.Cells では、変換時に複数のシートをどのように処理するかを制御できます。すべてのシートを個別の HTML ページとしてエクスポートすることも、1 つのファイルに結合することもできます。
 
-
 ### HTML でツールチップの外観をカスタマイズできますか?
 Aspose.Cells は基本的なツールヒントを追加しますが、変換後に HTML ファイルで CSS と JavaScript を使用してさらにスタイルを設定できます。
 
@@ -120,11 +113,3 @@ Aspose.Cellsは、以下のExcel形式を幅広くサポートしています。
 
 ### Aspose.Cells を無料で試すことはできますか?
 はい、Asposeは [無料トライアル](https://releases.aspose.com/) すべての製品について詳細な説明が用意されているので、購入する前にすべての機能を調べることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

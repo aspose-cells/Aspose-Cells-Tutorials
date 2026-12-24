@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-display-settings-csharp-tutorials/control-tab-bar-width-of-spreadsheet/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Control Tab Bar Width Of Spreadsheet
 
 ## Introduction
@@ -115,11 +109,3 @@ Simply reset `workbook.Settings.SheetTabBarWidth` to its default value (which is
 
 ### Does Aspose.Cells support other customization options for the tabs?
 Yes, you can also control the tab color, visibility, and other display options using Aspose.Cells for .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

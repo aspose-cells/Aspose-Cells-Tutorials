@@ -34,10 +34,6 @@ title: Como forçar o cálculo de fórmulas em Java com Aspose.Cells
 url: /pt/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como forçar o cálculo de fórmulas em Java com Aspose.Cells
 
 Se você precisa **forçar o cálculo de fórmulas** em uma pasta de trabalho Java, este guia mostra exatamente como fazer. Você aprenderá a **definir fórmula de célula**, invocar a função **EXPAND** e **escrever arquivo Excel Java** usando Aspose.Cells em apenas alguns passos.
@@ -179,8 +175,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que se baseiam n
 - [Domine Aspose Cells Java Interrupção de Cálculo de Fórmula da Pasta de Trabalho](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Forçar Cálculo de Fórmula em C# – Guia Completo de Automação Excel](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Implementar um Motor de Cálculo Personalizado Usando Aspose.Cells para .NET | Aprimoramento de Fórmula Excel](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

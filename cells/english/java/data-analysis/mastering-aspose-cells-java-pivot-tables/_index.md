@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Aspose.Cells Java for Optimizing Pivot Tables
 
 In the modern data-driven landscape, effective data management is essential. Whether you're a data analyst or software developer, mastering pivot tables can transform raw data into actionable insights swiftly. This tutorial guides you through optimizing pivot tables using Aspose.Cells library in Java, focusing on refreshing and sorting features.
@@ -199,11 +192,3 @@ Ready to try it out? Implement these solutions and take control of your Excel da
 - **Purchase:** For full access, purchase a license at [Aspose's purchase page](https://purchase.aspose.com/buy).
 - **Free Trial:** Test features with a free trial available at [Aspose's trials](https://releases.aspose.com/cells/java/).
 - **Temporary License:** Explore all capabilities by obtaining a temporary license from [Aspose](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells في Java: تصميم جداول بيانات Excel وإضافة أزرار الاختيار
 
 ## مقدمة
@@ -200,11 +193,3 @@ public class SaveWorkbookWithControls {
 
 ## موارد
 - **التوثيق**:يمكن العثور على الأدلة الشاملة ومراجع واجهة برمجة التطبيقات على [توثيق Aspose.Cells](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Az Excel mentése HTML‑ként – Teljes útmutató az Excel‑fájlok e
 url: /hu/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-full-guide-to-exporting-and-converting-ex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel mentése HTML‑ként – Teljes C# Exportálási Bemutató
 
 Próbált már **Excel-t HTML‑ként menteni**, és egy kusza, beágyazott stílusokkal teli oldalt kapott? Nem egyedül van ezzel. Sok projektben – gondoljunk jelentés‑dashboardokra vagy web‑alapú adatmegjelenítőkra – az **Excel exportálása HTML‑be** mindennapi fájdalomforrás. A jó hír? Néhány C# sorral és a megfelelő könyvtárral tisztán **konvertálhatja az Excelt HTML‑be**, megőrizve a layoutot, a rögzített panelek (fagyasztott sorok) és még a képleteket is.
@@ -239,17 +235,10 @@ Mi a következő? Próbálja meg több munkalapot egyetlen HTML fájlba exportá
 
 Ha bármilyen nehézségbe ütközik, nyugodtan hagyjon megjegyzést, vagy ossza meg saját finomhangolásait. Jó kódolást, és élvezze a táblázatok webes megjelenítését!
 
-
 ## Mit érdemes még megtanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódnak a jelen cikkben bemutatott technikákhoz, és további API‑funkciók elsajátítását, valamint alternatív megvalósítási megközelítéseket kínálnak a saját projektjeiben.
 
 - [Export Excel to HTML Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

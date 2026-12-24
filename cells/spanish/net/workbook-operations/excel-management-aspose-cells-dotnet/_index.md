@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la gestión de archivos de Excel en .NET con Aspose.Cells
 
 ## Introducción
@@ -153,11 +146,3 @@ En este tutorial, aprendiste a abrir y modificar archivos de Excel con Aspose.Ce
 - **Prueba gratuita**:Empiece con una prueba gratuita en [Lanzamientos de Aspose](https://releases.aspose.com/cells/net/)
 - **Licencia temporal**:Solicitar una licencia temporal a través de [Licencia temporal de Aspose](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte y comunidad**:Únase a las discusiones y obtenga apoyo en el [Foro de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

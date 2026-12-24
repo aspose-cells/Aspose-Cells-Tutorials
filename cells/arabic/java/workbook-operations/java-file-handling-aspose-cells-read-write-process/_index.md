@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع ملفات جافا باستخدام Aspose.Cells: قراءة البيانات وكتابتها ومعالجتها بكفاءة
 
 ## مقدمة
@@ -191,11 +184,3 @@ license.setLicense("path_to_your_license_file");
 - **منتدى الدعم**: [مجتمع دعم Aspose](https://forum.aspose.com/c/cells/9) 
 
 باتباع هذا الدليل الشامل، ستكون على الطريق الصحيح لإتقان التعامل مع الملفات بلغة جافا باستخدام Aspose.Cells. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Создать экземпляр GridJsOptions – Настроит�
 url: /ru/net/link-and-configuration-operations/create-gridjsoptions-instance-configure-grid-options-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание экземпляра GridJsOptions – Настройка параметров сетки JavaScript
 
 Когда‑нибудь задумывались, как **create GridJsOptions instance** без бесконечного поиска по разрозненной документации? Вы не одиноки. Когда вам нужна гладкая, сортируемая таблица на веб‑странице, освоение того, как **configure grid options JavaScript**, — первый шаг к полированному UI.
@@ -258,8 +254,3 @@ grid.render(document.getElementById("grid-wrapper"));
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step‑By‑Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

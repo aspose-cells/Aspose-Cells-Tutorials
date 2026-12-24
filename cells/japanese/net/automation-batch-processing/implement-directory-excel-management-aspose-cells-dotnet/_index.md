@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET でディレクトリと Excel 管理をマスターする
 
 ## 導入
@@ -180,11 +173,3 @@ Aspose.Cells for .NET のディレクトリ管理と Excel ファイル操作を
 - **ダウンロード：** [Aspose.Cells for .NET を入手する](https://releases.aspose.com/cells/net/)
 - **購入と試用:** 購入オプションを調べるか、無料トライアルをダウンロードしてください。 [Aspose 購入ページ](https://purchase.aspose.com/buy)
 - **一時ライセンス:** 臨時免許を申請する [Asposeのサイト](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

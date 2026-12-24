@@ -24,10 +24,6 @@ title: Cara Membuat Workbook di C# – Panduan Langkah demi Langkah
 url: /id/net/excel-workbook/how-to-create-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Workbook di C# – Tutorial Pemrograman Lengkap
 
 Pernah bertanya-tanya **how to create workbook** di C# tanpa menghabiskan berjam-jam mencari contoh? Anda tidak sendirian. Dalam banyak proyek—baik Anda membangun mesin pelaporan, generator faktur, atau alat ekspor data—kemampuan untuk membuat file Excel secara instan merupakan peningkatan produktivitas yang nyata.
@@ -257,8 +253,3 @@ Loop manual mengharuskan Anda membuat lembar, menyalin gaya, dan mengelola indek
 * **Pro tip:** Gunakan nama lembar yang bermakna (`Detail_${MasterId}`) untuk memudahkan navigasi bagi pengguna akhir.  
 * **Watch out for:** Nama lembar duplikat ketika dua baris master memiliki ID yang sama. Pastikan kunci master Anda benar‑benar unik.  
 * **Performance tip:** Jika Anda menghasilkan ribuan baris, panggil `Workbook.BeginUpdate()` sebelum memproses dan `Workbook.EndUpdate
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

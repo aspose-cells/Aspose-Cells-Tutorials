@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ottimizzare le operazioni di Excel in .NET con Aspose.Cells: Padroneggiare le formule condivise
 
 ## Introduzione
@@ -169,12 +162,3 @@ Padroneggiando le formule condivise in Aspose.Cells per .NET, potenzierai le tue
 - Forum di supporto: [Supporto alla comunità Aspose](https://forum.aspose.com/c/cells/9)
 
 Inizia a implementare queste tecniche nel tuo prossimo progetto per scoprire come Aspose.Cells può migliorare le tue capacità di elaborazione dati!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

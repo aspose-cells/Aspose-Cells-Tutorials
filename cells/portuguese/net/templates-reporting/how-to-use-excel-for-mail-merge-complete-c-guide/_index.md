@@ -30,10 +30,6 @@ title: Como usar o Excel para mala direta – Guia completo em C#
 url: /pt/net/templates-reporting/how-to-use-excel-for-mail-merge-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Usar o Excel para Mala Direta – Guia Completo em C#
 
 Já se perguntou **como usar o Excel para mala direta** sem abrir o Excel manualmente a cada vez? Você não está sozinho. Em muitos painéis corporativos precisamos espalhar dados em uma planilha pré‑formatada e, em seguida, enviar o resultado para um cliente ou um sistema de relatórios. A boa notícia? Com algumas linhas de C# você pode transformar uma pasta de trabalho vazia em um modelo de mala‑direta completo e deixar o motor fazer o trabalho pesado.
@@ -258,8 +254,3 @@ Os tutoriais a seguir cobrem tópicos intimamente relacionados que ampliam as t�
 - [Como Acessar uma Célula do Excel por Nome Usando Aspose.Cells for .NET: Um Guia Passo a Passo](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [Como Adicionar Bordas a Células do Excel Usando Aspose.Cells for .NET: Um Guia Passo a Passo](/cells/english/net/formatting/add-borders-excel-cells-aspose-cells-dotnet/)
 - [Como Adicionar Quebras de Página no Excel Usando Aspose.Cells for .NET – Um Guia Abrangente](/cells/english/net/headers-footers/aspose-cells-net-add-page-breaks-excel-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

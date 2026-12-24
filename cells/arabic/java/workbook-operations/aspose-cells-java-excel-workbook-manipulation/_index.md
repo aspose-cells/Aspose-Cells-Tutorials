@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان استخدام Aspose.Cells في إدارة المصنفات باستخدام Java لبرنامج Excel
 
 ## كيفية تنفيذ Aspose.Cells ومعالجة مصنفات Java لـ Excel
@@ -161,11 +154,3 @@ workbook.save(outDir + "/COfAFormula_out.pdf", SaveFormat.PDF);
 - **منتدى الدعم**: [مجتمع دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 الآن، اذهب للأمام واختبر مهاراتك الجديدة عن طريق إنشاء مصنفات Excel أو تعديلها باستخدام Aspose.Cells for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

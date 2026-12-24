@@ -57,10 +57,6 @@ title: C# ile Excel Çalışma Kitabı Oluşturma – Hücrelere Dizi Ekleme Tam
 url: /tr/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabı Oluşturma C# – Hücrelere Dizi Ekleme Tam Kılavuzu
 
 Hiç **create excel workbook c#** yapmak zorunda kaldınız mı ama bir dizi tümünü tek bir Excel hücresine nasıl alacağınızdan emin değildiniz? Yalnız değilsiniz. Birçok raporlama senaryosunda değer listesine sahipsiniz—örneğin ürün kodları veya etiketler—ve bunların bir hücre içinde `A, B, C` şeklinde görünmesini, satırlara yayılmasını istemezsiniz. İyi haber, Aspose.Cells’ın SmartMarker motorunun bunu çok kolaylaştırması.
@@ -258,8 +254,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanarak yakı
 - [Aspose.Cells for .NET kullanarak ODS olarak Excel Çalışma Kitabı Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells kullanarak ASP.NET'te Excel Çalışma Kitabını PDF olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose Cells .NET ile Excel Çalışma Kitabı Oluşturma ve Kaydetme](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

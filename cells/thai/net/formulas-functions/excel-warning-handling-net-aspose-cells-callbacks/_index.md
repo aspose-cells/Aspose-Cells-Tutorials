@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การจัดการคำเตือนของ Excel ใน .NET ด้วยคอลแบ็ก Aspose.Cells
 
 ## การแนะนำ
@@ -179,12 +172,3 @@ book.Save(OutputDir + "/outputDuplicateDefinedName.xlsx");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 การใช้ประโยชน์จาก Aspose.Cells สำหรับ .NET จะช่วยปรับปรุงความสามารถในการจัดการไฟล์ Excel ของคุณให้ดีขึ้นอย่างมากด้วยการจัดการคำเตือนที่มีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

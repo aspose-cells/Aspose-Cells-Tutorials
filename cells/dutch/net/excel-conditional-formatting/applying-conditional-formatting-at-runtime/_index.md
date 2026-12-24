@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Voorwaardelijke opmaak toepassen tijdens runtime in Excel
 
 ## Invoering
@@ -159,12 +153,3 @@ U kunt ondersteuning krijgen door de [Aspose-ondersteuningsforum](https://forum.
 
 ### Heb ik een licentie nodig om Aspose.Cells te gebruiken?
 Ja, voor commercieel gebruik is een licentie vereist, maar u kunt een tijdelijke licentie aanvragen [hier](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

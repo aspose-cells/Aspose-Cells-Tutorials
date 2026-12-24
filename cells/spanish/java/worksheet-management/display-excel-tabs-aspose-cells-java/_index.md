@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Administrar la visibilidad de las pestañas de Excel con Aspose.Cells en Java
 
 ## Introducción
@@ -145,12 +138,3 @@ Has aprendido a manipular la visibilidad de las pestañas de Excel con Aspose.Ce
 - [Apoyo](https://forum.aspose.com/c/cells/9)
 
 Embárcate en tu viaje para dominar la manipulación de pestañas de Excel con Aspose.Cells para Java y toma el control total de cómo administras y presentas tus datos.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

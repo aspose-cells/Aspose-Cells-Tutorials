@@ -43,10 +43,6 @@ url: /ja/java/advanced-excel-charts/chart-annotations/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # チャート注釈
 
 ## Aspose.Cells for Java を使用したチャート注釈の紹介
@@ -193,11 +189,3 @@ You can find more tutorials and documentation on Aspose.Cells for Java at [Aspos
 - [Aspose.Cells for Java でワークブック作成とチャート追加: 包括的ガイド](/cells/java/charts-graphs/create-workbook-add-charts-aspose-cells-java/)
 - [Aspose.Cells Java を使用した Excel チャートへのテキストボックス追加](/cells/java/charts-graphs/add-textbox-excel-chart-aspose-cells-java/)
 - [Aspose.Cells for Java を使用した Excel チャート データラベルのカスタマイズ: ステップバイステップガイド](/cells/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

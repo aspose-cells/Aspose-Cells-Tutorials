@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تنفيذ صيغ Excel الديناميكية ومربعات التحرير والسرد باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -173,12 +166,3 @@ chart.NSeries.CategoryData = "=$D$15:$I$15";
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 يُمكّنك هذا الدليل من إنشاء تقارير إكسل ديناميكية وتفاعلية بسهولة. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

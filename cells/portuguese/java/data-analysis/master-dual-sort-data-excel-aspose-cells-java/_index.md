@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Classificação dupla eficiente de dados no Excel usando Aspose.Cells para Java: um guia passo a passo
 
 ## Introdução
@@ -192,12 +185,3 @@ Para explorar mais a fundo os recursos do Aspose.Cells, considere consultar sua 
 - [Downloads de teste gratuitos](https://releases.aspose.com/cells/java/)
 - [Informações sobre licença temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

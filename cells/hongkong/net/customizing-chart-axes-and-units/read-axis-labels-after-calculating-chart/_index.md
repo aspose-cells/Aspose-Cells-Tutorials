@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 計算圖表後讀取軸標籤
 
 ## 介紹
@@ -153,11 +147,3 @@ Aspose.Cells 是一個用於在 .NET 中操作 Excel 檔案的強大函式庫。
 
 ### 我可以獲得臨時執照嗎？
 是的！ Aspose 提供臨時許可證，您可以向 [此連結](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

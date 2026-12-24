@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak upravit šířku panelu karet v Excelu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -186,11 +179,3 @@ Doporučujeme vám implementovat tato řešení do vašich vlastních projektů 
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Doufáme, že vám tento návod pomohl s úpravou šířky panelu záložek v Excelu pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

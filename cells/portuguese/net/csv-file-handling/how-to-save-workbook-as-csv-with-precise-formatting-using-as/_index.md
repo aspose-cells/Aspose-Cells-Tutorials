@@ -36,10 +36,6 @@ title: Como salvar a pasta de trabalho como CSV com formatação precisa usando 
 url: /pt/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como salvar uma pasta de trabalho como CSV com formatação precisa usando Aspose.Cells
 
 Se você precisa **salvar pasta de trabalho como CSV** preservando apenas um número específico de dígitos significativos, este guia mostra exatamente como fazer. Você aprenderá a configurar **opções de exportação CSV**, definir a contagem de **dígitos significativos** e gerar um arquivo CSV numérico limpo em apenas algumas linhas de C#.
@@ -221,8 +217,3 @@ Os tutoriais a seguir abordam tópicos estreitamente relacionados que se baseiam
 - [Salvar Pasta de Trabalho no Formato CSV de Texto](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Como Carregar e Salvar Excel como CSV Usando Aspose.Cells para Java: Um Guia Abrangente](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Cortar e Salvar Arquivos Excel como CSV Usando Aspose.Cells em Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

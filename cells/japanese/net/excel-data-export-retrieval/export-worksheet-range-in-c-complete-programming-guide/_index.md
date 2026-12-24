@@ -20,10 +20,6 @@ title: C#でワークシートの範囲をエクスポート – 完全プログ
 url: /ja/net/excel-data-export-retrieval/export-worksheet-range-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でワークシート範囲をエクスポートする – 完全プログラミングガイド
 
 デフォルトの出力が期待通りでない、**export worksheet range** が必要になったことはありませんか？ あなただけではありません—多くの開発者がセルのブロックを CSV や JSON ファイルに書き出そうとしたときに同じ壁にぶつかります。 良いニュースは、数行の C# で **export excel range** ができるだけでなく、**customize cell export** で下流フォーマットに合わせてセルの書き出しをカスタマイズできることです。
@@ -179,8 +175,3 @@ exportOptions.CsvSeparator = '\t'; // Tab‑delimited
 次のステップは、角括弧ラッパーを JSON 向けの形式に置き換えてみる、または非表示行をスキップする条件ロジックを試すことです。 Web API のレスポンス用に `MemoryStream` へ直接エクスポートすれば、一時ファイルを作成する必要もありません。
 
 この手順に従っていただければ、任意のワークシート範囲を必要な形でエクスポートする堅牢で再利用可能なパターンが手に入ります。 コーディングを楽しんで、問題があれば遠慮なくコメントを残してください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

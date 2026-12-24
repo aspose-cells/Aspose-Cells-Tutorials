@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment supprimer une ligne Excel avec Aspose.Cells .NET : guide complet
 
 ## Introduction
@@ -194,11 +187,3 @@ Pour explorer davantage les fonctionnalités d'Aspose.Cells, pensez à vous plon
 - **Télécharger**: Obtenez la dernière version à partir de [Page des communiqués](https://releases.aspose.com/cells/net/).
 - **Achat et licence**: Visite [Page d'achat d'Aspose](https://purchase.aspose.com/buy) pour plus d'informations.
 - **Essai gratuit et licence temporaire**Commencez par un essai gratuit ou obtenez une licence temporaire sur [Page de licence temporaire](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

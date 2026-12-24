@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagrammlinien festlegen
 
 ## Einführung
@@ -203,11 +197,3 @@ Ja, Aspose unterstützt verschiedene Diagrammtypen, darunter Linien-, Kreis- und
 
 ### Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?  
 Sie können sich bewerben für [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) über die Aspose-Website.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

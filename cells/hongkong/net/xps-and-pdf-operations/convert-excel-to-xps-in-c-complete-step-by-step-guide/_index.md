@@ -48,10 +48,6 @@ title: 在 C# 中將 Excel 轉換為 XPS – 完整逐步指南
 url: /zh-hant/net/xps-and-pdf-operations/convert-excel-to-xps-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Excel to XPS in C# – 完整步驟指南
 
 是否曾需要 **在 C# 中將 Excel 轉換為 XPS**，卻不知從何下手？你並不孤單。無論是建立報表引擎、為合規需求保存試算表，或只是想要一個可列印的快照，將 `.xlsx` 轉成 `.xps` 檔案都是一個實用技巧。
@@ -208,7 +204,6 @@ A: 雖然 PDF 已成主流，XPS 仍在部分企業檔案保存流程與 Windows
 
 *祝編程愉快！如果遇到任何問題，歡迎在下方留言或查閱 Aspose.Cells 官方文件以深入了解。*
 
-
 ## 接下來你可以學什麼？
 
 以下教學與本指南的技巧密切相關，提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能或探索替代實作方式。
@@ -216,8 +211,3 @@ A: 雖然 PDF 已成主流，XPS 仍在部分企業檔案保存流程與 Windows
 - [How to Convert Excel Sheets to XPS Format Using Aspose.Cells Java](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
 - [Convert Excel to XPS Format Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-xps-aspose-cells-java/)
 - [Convert Excel to XPS Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-to-xps-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

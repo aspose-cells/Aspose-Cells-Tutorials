@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए Aspose.Cells के साथ इंडेक्स द्वारा एक्सेल शीट्स को कुशलतापूर्वक हटाना
 ## परिचय
 एक्सेल वर्कबुक को प्रोग्रामेटिक रूप से प्रबंधित करना चुनौतीपूर्ण हो सकता है, खासकर तब जब आपको अनावश्यक शीट को कुशलतापूर्वक हटाने की आवश्यकता हो। यह ट्यूटोरियल दर्शाता है कि इसका उपयोग कैसे करें **जावा के लिए Aspose.Cells** कार्यपत्रकों को उनकी अनुक्रमणिका के अनुसार शीघ्रतापूर्वक और प्रभावी ढंग से हटाने के लिए।
@@ -135,11 +128,3 @@ A: Aspose.Cells विभिन्न एक्सेल प्रारूप�
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose सामुदायिक समर्थन](https://forum.aspose.com/c/cells/9)
 हमें उम्मीद है कि यह ट्यूटोरियल आपको अपने डेटा प्रबंधन कार्यों में Aspose.Cells for Java की पूरी क्षमता का उपयोग करने में सक्षम बनाएगा। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

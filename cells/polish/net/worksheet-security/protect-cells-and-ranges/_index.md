@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chroń komórki i zakresy w arkuszu kalkulacyjnym za pomocą Aspose.Cells
 
 ## Wstęp
@@ -104,11 +98,3 @@ Aby zabezpieczyć cały arkusz, wystarczy użyć `Protect()` metoda z hasłem lu
 Oczywiście! Możesz dodać tyle edytowalnych zakresów, ile potrzebujesz, dzwoniąc `allowRanges.Add()` wiele razy.
 ### Jakie inne funkcje bezpieczeństwa oferuje Aspose.Cells?
 Aspose.Cells obsługuje różne funkcje bezpieczeństwa, takie jak szyfrowanie skoroszytów, ustawianie haseł do plików oraz ochrona komórek i arkuszy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

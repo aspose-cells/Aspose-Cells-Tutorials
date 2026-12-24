@@ -13,12 +13,6 @@ url: /ko/java/cell-operations/aspose-cells-java-split-names-columns/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 마스터링 **aspose cells java**: 이름을 열로 분할하기
 
 우리의 포괄적인 **aspose cells java** 튜토리얼에 오신 것을 환영합니다. 이 가이드에서는 단일 Excel 열에 저장된 **이름을 분할**하여 이름과 성 두 개의 별도 열로 만드는 방법을 강력한 텍스트‑투‑컬럼 기능을 사용해 배우게 됩니다. 연락처 목록을 정리하거나, CRM 가져오기를 위해 데이터를 준비하거나, 스프레드시트를 빠르게 재구성해야 할 때, 이 튜토리얼은 변환 후 **save workbook xlsx** 하는 정확한 방법을 보여줍니다.
@@ -171,14 +165,6 @@ A: XLSX, XLS, CSV 등 다양한 Excel 파일 형식을 지원합니다.
 - **Temporary License**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 행복한 코딩 되시길 바라며, 프로젝트에서 **aspose cells java**의 전체 기능을 마음껏 활용해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

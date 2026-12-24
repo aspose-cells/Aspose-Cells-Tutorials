@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulowanie kontrolkami TextBox w programie Excel
 
 ## Wstęp
@@ -100,11 +94,3 @@ Tak, Aspose.Cells pozwala na dodawanie nowych pól tekstowych za pomocą `AddTex
 Tak, musisz kupić licencję, ale Aspose oferuje również [bezpłatny okres próbny](https://releases.aspose.com/).
 ### Czy mogę używać Aspose.Cells z innymi językami programowania oprócz C#?
 Tak, Aspose.Cells można używać z dowolnym językiem obsługiwanym przez platformę .NET, np. VB.NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τους Συγκεντρωτικούς Πίνακες σε Java με το Aspose.Cells
 **Δημιουργία και τροποποίηση Συγκεντρωτικών Πινάκων χρησιμοποιώντας το Aspose.Cells για Java**
 
@@ -172,11 +165,3 @@ workbook.save(outDir + "ConsolidationFunctions_out.xlsx");
 - **Λήψη:** [Απελευθερώσεις Aspose Cells](https://releases.aspose.com/cells/java/)
 - **Αγορά & Δοκιμή:** [Αγορά Aspose & Δωρεάν Δοκιμή](https://purchase.aspose.com/buy)
 - **Προσωρινή Άδεια:** [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

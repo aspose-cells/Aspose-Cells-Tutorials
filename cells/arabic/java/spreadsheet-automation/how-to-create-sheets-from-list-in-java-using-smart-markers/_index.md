@@ -55,10 +55,6 @@ title: كيفية إنشاء أوراق من قائمة في جافا باستخ
 url: /ar/java/spreadsheet-automation/how-to-create-sheets-from-list-in-java-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء أوراق من قائمة في Java باستخدام Smart Markers
 
 إذا كنت بحاجة إلى **إنشاء أوراق من قائمة** في تطبيق Java، فإن هذا الدليل يوضح لك حلاً كاملاً وجاهزًا للتنفيذ. باستخدام Aspose.Cells Smart Markers يمكنك **تكرار قالب الورقة** لكل كائن في مجموعة، **أتمتة إنشاء الأوراق**، و**ملء دفتر Excel** دون الحاجة إلى حلقات يدوية.
@@ -285,8 +281,3 @@ wb.getSettings().setMemorySetting(MemorySetting.MEMORY_PREFERENCE);
 - [إنشاء أوراق تفصيلية في Java باستخدام Aspose.Cells smart markers](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
 - [إنشاء أوراق متعددة في Excel باستخدام Java – دليل كامل قائم على القالب](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
 - [إنشاء دفتر Excel باستخدام Smart Markers – دليل Java](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

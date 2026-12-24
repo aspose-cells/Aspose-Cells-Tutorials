@@ -49,10 +49,6 @@ title: Lưu XLSX thành PDF trong C# – Hướng dẫn đầy đủ với PDF/A
 url: /vi/net/conversion-to-pdf/save-xlsx-as-pdf-in-c-complete-guide-with-pdf-a-1b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu XLSX thành PDF trong C# – Hướng dẫn đầy đủ với PDF/A‑1b
 
 Bạn đã bao giờ cần **save XLSX as PDF** nhưng không chắc nên chọn API nào? Bạn không phải là người duy nhất. Dù bạn đang xây dựng một engine báo cáo hay một tính năng xuất dữ liệu cho ứng dụng SaaS, khả năng **convert Excel to PDF** một cách đáng tin cậy là kỹ năng không thể thiếu đối với bất kỳ lập trình viên C# nào.
@@ -264,8 +260,3 @@ Các tutorial sau đây bao phủ các chủ đề liên quan chặt chẽ, xây
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

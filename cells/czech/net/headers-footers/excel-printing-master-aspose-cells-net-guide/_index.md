@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí tisku v Excelu s Aspose.Cells pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -171,11 +164,3 @@ Nyní máte dovednosti tisknout konkrétní stránky z excelových sešitů a pr
 - **Nákup**Získejte licenci prostřednictvím [Nákupní portál Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze**Vyzkoušejte si funkce s bezplatnou zkušební verzí dostupnou na jejich [stránka ke stažení](https://releases.aspose.com/cells/net/).
 - **Dočasná licence**Požádejte o jeden prostřednictvím [stránka s dočasnými licencemi](https://purchase.aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

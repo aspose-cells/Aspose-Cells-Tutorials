@@ -42,10 +42,6 @@ title: Excelテーブルから行を削除する – 完全なC#ガイド
 url: /ja/net/row-and-column-management/delete-rows-from-excel-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelテーブルから行を削除する – 完全なC#ガイド
 
 .NETプロジェクトで **Excelテーブルから行を削除** する必要がある場合、このチュートリアルでは信頼できる方法を示します。インポートされたデータのクリーンアップやレポートの削減を行う際に、APIが誤って削除しないように自動的に **protect header row excel** を保護しながら、データ行を削除する方法が分かります。
@@ -211,8 +207,3 @@ Deletion prevented: Cannot delete the header row of a table.
 - [Excel で複数行を削除する Aspose.Cells .NET 完全ガイド（データ操作編）](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [Aspose.Cells for .NET で行を挿入・削除する完全ガイド](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Aspose.Cells .NET を使用した Excel の空白行削除（データクリーンアップ）](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

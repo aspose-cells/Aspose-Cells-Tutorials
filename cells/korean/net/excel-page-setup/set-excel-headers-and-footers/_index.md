@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 머리글 및 바닥글 설정
 
 ## 소개
@@ -167,11 +161,3 @@ Aspose.Cells는 Excel 파일을 프로그래밍 방식으로 만들고, 조작�
 
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?
 지원을 받으려면 다음을 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

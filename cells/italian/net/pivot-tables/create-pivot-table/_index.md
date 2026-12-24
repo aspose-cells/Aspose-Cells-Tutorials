@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare una tabella pivot in Excel utilizzando Aspose.Cells
 
 Creare tabelle pivot in Excel a livello di codice non è mai stato così facile! Con Aspose.Cells per .NET, puoi generare una cartella di lavoro Excel, aggiungere dati strutturati e creare una tabella pivot per l'analisi dinamica dei dati. Questo tutorial ti guiderà nell'inizializzazione di una cartella di lavoro, nel popolamento dei dati, nell'inserimento di una tabella pivot e nella configurazione della sua struttura, il tutto in C#. Che tu stia automatizzando report o analizzando dati di vendita, questo esempio ti aiuterà a semplificare il processo in modo efficiente.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/pivot-tables/create-pivot-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Istruzioni per l'installazione
 Per utilizzare Aspose.Cells per .NET nel tuo progetto, segui questi passaggi:  
 
@@ -52,11 +41,3 @@ Per utilizzare Aspose.Cells per .NET nel tuo progetto, segui questi passaggi:
 Per acquistare una licenza, vai a [Pagina di acquisto Aspose](https://purchase.aspose.com/buy).  
 Per la documentazione completa, visitare [Documentazione di Aspose.Cells per .NET](https://docs.aspose.com/cells/net/).  
 Per esplorare il riferimento API completo, consulta [Riferimento API Aspose.Cells per .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

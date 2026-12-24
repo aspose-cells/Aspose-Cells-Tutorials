@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan alkalmazzunk szövegárnyékolást Excelben az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -142,11 +135,3 @@ V: Látogatás [Aspose dokumentáció](https://reference.aspose.com/cells/net/) 
 - **Ingyenes próbaverzió**Kezdje az Aspose.Cells ingyenes próbaverziójával.
 - **Ideiglenes engedély**: Igényeljen egyet, ha hosszabb hozzáférésre van szüksége.
 - **Támogatás**: Lépjen kapcsolatba a következővel: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

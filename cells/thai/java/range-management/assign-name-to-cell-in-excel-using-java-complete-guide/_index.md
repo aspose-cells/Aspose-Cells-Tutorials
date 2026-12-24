@@ -44,10 +44,6 @@ title: กำหนดชื่อให้เซลล์ใน Excel ด้ว
 url: /th/java/range-management/assign-name-to-cell-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดชื่อให้เซลล์ใน Excel ด้วย Java – คู่มือฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **กำหนดชื่อให้เซลล์** ในแผ่นงาน Excel โดยไม่ต้องเปิด UI? คุณไม่ได้เป็นคนเดียวที่ต้องการวิธีโปรแกรมเมติกเพื่อแท็กเซลล์เดียวเพื่อให้สูตรและโค้ดอื่น ๆ สามารถอ้างอิงด้วยตัวระบุที่เป็นมิตร ในบทแนะนำนี้เราจะพาคุณผ่านโซลูชัน Java ที่สะอาด ที่ไม่เพียงแต่กำหนดชื่อให้เซลล์เท่านั้น แต่ยังแสดงวิธี **เพิ่ม named range Excel**, **สร้าง named cell**, และสุดท้าย **บันทึก workbook เป็น XLSX** อีกด้วย
@@ -210,7 +206,6 @@ public class NamedCellDemo {
 
 ในคู่มือนี้เรา
 
-
 ## คุณควรเรียนรู้อะไรต่อไป?
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายขั้นตอนเพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจวิธีการทำงานทางเลือกในโปรเจกต์ของคุณเอง
@@ -218,8 +213,3 @@ public class NamedCellDemo {
 - [วิธีแปลงชื่อเซลล์ Excel เป็นดัชนีโดยใช้ Aspose.Cells สำหรับ Java: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [เชี่ยวชาญการจัดการเซลล์ใน Workbook ด้วย Aspose.Cells ใน Java: คู่มือครบถ้วนสำหรับการอัตโนมัติ Excel](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [การวนซ้ำ Workbook และเซลล์ Excel ด้วย Aspose.Cells Java: คู่มือสำหรับนักพัฒนา](/cells/english/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

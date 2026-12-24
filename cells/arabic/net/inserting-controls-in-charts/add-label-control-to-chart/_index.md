@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة عنصر التحكم بالتسمية إلى الرسم البياني
 
 ## مقدمة
@@ -167,11 +161,3 @@ Aspose.Cells هو منتج مدفوع؛ ومع ذلك، يمكنك البدء ب
 
 ### أين يمكنني العثور على المزيد من الوثائق التفصيلية لـ Aspose.Cells؟
 تحقق من [التوثيق](https://reference.aspose.com/cells/net/) للحصول على أدلة شاملة ومراجع API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

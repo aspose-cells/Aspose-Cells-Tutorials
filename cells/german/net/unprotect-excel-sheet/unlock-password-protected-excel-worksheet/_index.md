@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Entsperren Sie das passwortgeschützte Excel-Arbeitsblatt
 
 ## Einführung
@@ -154,11 +148,3 @@ Sie können es über NuGet installieren oder direkt herunterladen von [Hier](htt
 
 ### Wo erhalte ich Support für Aspose.Cells?  
 Community-gestützten Support finden Sie auf der [Aspose-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells का उपयोग करके वर्कशीट से विशिष्ट पृष्ठ विराम हटाएं
 
 ## परिचय
@@ -81,11 +75,3 @@ workbook.Save(dataDir + "RemoveSpecificPageBreak_out.xls");
 हाँ! आप यहाँ से निःशुल्क परीक्षण संस्करण डाउनलोड कर सकते हैं [Aspose.Cells रिलीज़ पेज](https://releases.aspose.com/cells/net/).
 ### यदि मुझे कोई समस्या आती है तो मैं सहायता कैसे प्राप्त कर सकता हूँ?
 आप संपर्क कर सकते हैं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) किसी भी प्रश्न या समस्या के लिए सहायता हेतु संपर्क करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

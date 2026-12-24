@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggia la manipolazione multi-riga in Excel usando Aspose.Cells Java
 
 ## Introduzione
@@ -195,11 +188,3 @@ A5: Salva e apri la cartella di lavoro in Excel per ispezionare visivamente le m
 - **Supporto**: Per qualsiasi problema, contattaci tramite [Forum di Aspose](https://forum.aspose.com/c/cells/9).
 
 Esplora queste risorse per approfondire la tua comprensione e le tue capacità con Aspose.Cells per Java. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Πώς να ενσωματώσετε τις γραμματοσειρές 
 url: /el/net/conversion-to-pdf/how-to-embed-fonts-when-exporting-excel-to-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενσωματώσετε γραμματοσειρές κατά την εξαγωγή Excel σε PDF με C#
 
 Αν χρειάζεστε **πώς να ενσωματώσετε γραμματοσειρές** κατά την εξαγωγή ενός βιβλίου εργασίας Excel σε PDF, αυτός ο οδηγός δείχνει τη πλήρη διαδικασία. Θα μάθετε να **εξάγετε Excel σε PDF** με ενσωματωμένες γραμματοσειρές ώστε το παραγόμενο αρχείο να εμφανίζεται σωστά σε οποιαδήποτε συσκευή.
@@ -192,8 +188,3 @@ workbook.Save(@"C:\Data\output.pdf", pdfOptions);
 - [Πώς να ενσωματώσετε γραμματοσειρές κατά τη μετατροπή Excel σε PDF – Πλήρης Οδηγός](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
 - [Πώς να ενσωματώσετε γραμματοσειρές κατά τη μετατροπή Excel σε PDF – Οδηγός βήμα‑βήμα](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
 - [Πώς να εξάγετε PDF από Excel – Πλήρης Οδηγός για την αποθήκευση βιβλίου εργασίας ως PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

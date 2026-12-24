@@ -35,10 +35,6 @@ title: Cara menyimpan Excel sebagai PowerPoint menggunakan C# dan Aspose.Cells
 url: /id/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyimpan Excel sebagai PowerPoint menggunakan C# dan Aspose.Cells
 
 Jika Anda perlu **menyimpan Excel sebagai PowerPoint** dalam proyek .NET, panduan ini menunjukkan solusi lengkap yang siap dijalankan. Anda akan melihat cara memuat workbook XLSX, membuat setiap textbox pada lembar dapat diedit, dan mengekspor hasilnya ke file PPTX—semua dengan hanya beberapa baris C#.
@@ -209,8 +205,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik
 - [Cara Mengonversi Excel ke PowerPoint Menggunakan Aspose.Cells untuk .NET: Panduan Lengkap](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Cara Menyalin Pivot Table di C# – Mengonversi Excel ke PPTX, Menyalin Rentang & Membuat Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Cara Menyimpan File Excel dalam Berbagai Format Menggunakan Aspose.Cells .NET (Panduan 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zadání polí vzorců při importu dat do excelového listu
 
 ## Zavedení
@@ -186,12 +180,3 @@ Další příklady a dokumentaci naleznete na [Stránka s dokumentací k Aspose]
 
 ### Co když se při používání Aspose setkám s problémy?
 Pomoc můžete vyhledat na fóru podpory Aspose. [zde](https://forum.aspose.com/c/cells/9).
- 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

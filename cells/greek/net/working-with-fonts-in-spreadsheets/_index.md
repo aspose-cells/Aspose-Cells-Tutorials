@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εργασία με γραμματοσειρές σε υπολογιστικά φύλλα
 
 ## Εισαγωγή
@@ -40,11 +34,3 @@
 Μάθετε πώς να καθορίζετε προσαρμοσμένες γραμματοσειρές για την απόδοση βιβλίων εργασίας χρησιμοποιώντας το Aspose.Cells για .NET. Ένας οδηγός βήμα προς βήμα για να εξασφαλίσετε τέλεια έξοδο PDF.
 ### [Αλλαγή γραμματοσειράς πλαισίου κειμένου σε πλέγμα – Πλήρης οδηγός βήμα προς βήμα](./change-textbox-font-in-a-grid-complete-step-by-step-guide/)
 Μάθετε πώς να αλλάζετε τη γραμματοσειρά ενός πλαισίου κειμένου σε πλέγμα χρησιμοποιώντας το Aspose.Cells για .NET, βήμα προς βήμα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

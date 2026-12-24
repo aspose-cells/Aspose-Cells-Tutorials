@@ -54,10 +54,6 @@ title: Formatar Coluna de Data no Excel – Guia Completo em C# para Exportar Da
 url: /pt/net/excel-custom-number-date-formatting/format-date-column-excel-complete-c-guide-to-export-datatabl/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatar Coluna de Data no Excel – Guia Completo em C# para Exportar DataTable
 
 Já precisou de **format date column Excel** ao extrair dados de um banco de dados, mas as células continuavam exibindo timestamps brutos? Você não está sozinho. Em muitos aplicativos empresariais a exportação padrão despeja um valor `DateTime` como `2024‑03‑15 00:00:00` e ninguém quer essa bagunça.  
@@ -295,8 +291,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Como Importar DataTable para Excel Usando Aspose.Cells para .NET (Guia Passo a Passo)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Exportar Dados do Excel para DataTable Usando Aspose.Cells para .NET: Um Guia Completo](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Exportar Strings HTML do Excel para DataTable usando Aspose.Cells para .NET: Um Guia Passo a Passo](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Hur man skapar hierarki med SmartMarker – Steg‑för‑steg‑guide
 url: /sv/net/smart-markers-dynamic-data/how-to-create-hierarchy-with-smartmarker-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar hierarki med SmartMarker – Komplett guide
 
 Har du någonsin undrat **hur man skapar hierarki** i en SmartMarker-mall utan att rycka upp håret? Du är inte ensam. I många rapporteringsscenarier behöver du ett förälder‑barn‑förhållande – tänk avdelningar och personerna som arbetar i dem. Den goda nyheten är att SmartMarker gör det till en barnlek när du känner till rätt steg.
@@ -227,8 +223,3 @@ Redo för nästa utmaning? Prova att byta de anonyma typerna mot starkt typade P
 ![How to create hierarchy diagram](image.png){alt="Diagram som visar hur man skapar hierarki med avdelning‑anställd‑relation"}
 
 *Lycklig kodning! Om du stöter på problem, lämna en kommentar nedan—jag hjälper gärna till.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

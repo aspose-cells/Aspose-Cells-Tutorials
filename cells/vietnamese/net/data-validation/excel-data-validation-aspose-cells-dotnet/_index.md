@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xác thực dữ liệu trong Excel với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -239,11 +232,3 @@ Chúng tôi khuyến khích bạn thử những kỹ thuật này vào dự án 
 
 2. **Có thể áp dụng xác thực một cách linh hoạt dựa trên những thay đổi dữ liệu không?**
    Có, hãy sử dụng trình xử lý sự kiện để xử lý thay đổi dữ liệu động.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

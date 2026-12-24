@@ -34,10 +34,6 @@ title: วิธีส่งออก Excel เป็นไฟล์ TXT ด้�
 url: /th/java/excel-import-export/how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งออก Excel เป็น TXT ด้วย Aspose.Cells และควบคุมความแม่นยำของทศนิยม
 
 หากคุณต้องการ **ส่งออก Excel เป็น TXT** และต้องการให้ผลลัพธ์รักษาจำนวนตำแหน่งทศนิยมที่กำหนดไว้ คู่มือนี้จะให้วิธีแก้ไขที่ครบถ้วน คุณจะได้เห็นวิธีจำกัดตำแหน่งทศนิยม, เก็บหลักสำคัญ, และ **บันทึกเวิร์กบุ๊กเป็น TXT** ด้วยไลบรารี Aspose.Cells สำหรับ Java
@@ -183,8 +179,3 @@ public class ExportExcelToTxtDemo {
 - [วิธีสร้างและส่งออก Excel เป็น HTML ด้วย Aspose.Cells Java | คู่มือการทำงานกับเวิร์กบุ๊ก](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [บันทึก Excel เป็น Text – คู่มือ C# ฉบับสมบูรณ์สำหรับการส่งออก Excel เป็น TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [ส่งออกเวิร์กบุ๊ก Excel เป็นภาพด้วย Aspose.Cells for Java&#58; คู่มือขั้นตอนเต็ม](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

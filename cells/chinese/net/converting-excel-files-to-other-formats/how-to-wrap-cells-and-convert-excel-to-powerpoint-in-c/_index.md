@@ -33,10 +33,6 @@ title: 如何在 C# 中对单元格进行自动换行并将 Excel 转换为 Powe
 url: /zh/net/converting-excel-files-to-other-formats/how-to-wrap-cells-and-convert-excel-to-powerpoint-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中换行单元格并将 Excel 转换为 PowerPoint
 
 如果你需要 **如何换行单元格** 并将该工作表转换为 PowerPoint 演示文稿，本指南提供了一个完整、可直接运行的解决方案。阅读前两句话后，你将明确哪些 API 调用实现换行，哪个方法将文件保存为 PPTX。
@@ -186,7 +182,6 @@ dotnet run
 
 欢迎尝试不同的列数、源范围，甚至在同一个 PPTX 中混合图表和表格。祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在项目中进一步掌握 API 功能并探索替代实现方式。
@@ -194,8 +189,3 @@ dotnet run
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Wrap Text in Excel Using Aspose.Cells for .NET | Formatting Tutorial](/cells/english/net/formatting/wrap-text-excel-aspose-cells-net/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إنشاء مصنفات Excel وإدارتها باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -191,11 +184,3 @@ workbook.Save(outputDir + "/ScalingFactor_out.xls");
 - **نسخة تجريبية مجانية**:اختبار الميزات من خلال نسخة تجريبية مجانية في [تنزيل النسخة التجريبية](https://releases.aspose.com/cells/net/).
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت من [هنا](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى المناقشات واطلب المساعدة بشأن [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

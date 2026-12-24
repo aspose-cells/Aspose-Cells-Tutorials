@@ -22,10 +22,6 @@ title: كيفية إنشاء جدول محوري في C# – دليل كامل �
 url: /ar/net/creating-and-configuring-pivot-tables/how-to-create-pivot-in-c-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء Pivot في C# – دليل Aspose.Cells الكامل
 
 هل تساءلت يومًا **كيف تنشئ Pivot** في C# دون التعامل مع COM interop؟ لست وحدك. في العديد من التطبيقات المعتمدة على البيانات نحتاج إلى طريقة سريعة لتحويل أرقام المبيعات الخام إلى ملخص منظم، وAspose.Cells يجعل ذلك سهلًا للغاية.  
@@ -247,8 +243,3 @@ class PivotRefreshTutorial
 ## الخلاصة
 
 غطّينا **كيفية إنشاء جداول Pivot** برمجيًا، وكيفية **إضافة البيانات**، وكيفية **تمكين التحديث**، وأخيرًا كيفية **حفظ المصنف كملف xlsx** باستخدام Aspose.Cells. الكود
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

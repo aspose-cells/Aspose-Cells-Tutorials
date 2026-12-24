@@ -23,10 +23,6 @@ title: Tworzenie skoroszytu Excel w C# – Przewodnik krok po kroku
 url: /pl/net/excel-workbook/create-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel w C# – Przewodnik krok po kroku
 
 Czy kiedykolwiek potrzebowałeś **utworzyć skoroszyt Excel** w C# dla narzędzia raportującego, ale nie wiedziałeś od czego zacząć? Nie jesteś sam — wielu programistów napotyka tę samą przeszkodę, gdy po raz pierwszy próbują automatyzować arkusze kalkulacyjne. Dobrą wiadomością jest to, że kilkoma liniami kodu możesz utworzyć skoroszyt, kontrolować wyświetlanie liczb, zapisać wartość do komórki i zapisać plik na dysku.  
@@ -196,8 +192,3 @@ Teraz wiesz, jak **create Excel workbook** w C#, kontrolować precyzję wyświet
 Gotowy na kolejny krok? Spróbuj zamienić zależność Aspose.Cells na EPPlus i zobacz, jak różni się API, lub poeksperymentuj ze stylizacją (czcionki, kolory), aby wygenerowane arkusze wyglądały jak gotowe do produkcji. Świat **c# generate excel file** jest ogromny, a Ty właśnie wykonałeś pierwszy, najważniejszy krok.
 
 Miłego kodowania i niech Twoje arkusze zawsze pozostają idealnie precyzyjne!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

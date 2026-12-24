@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Tabel Pivot di .NET dengan Aspose.Cells: Panduan Lengkap
 
 Mengelola kumpulan data kompleks dan kebutuhan pelaporan dinamis di Excel dapat menjadi tantangan, terutama saat bekerja dengan tabel pivot. Namun, Aspose.Cells untuk .NET menawarkan fitur-fitur canggih untuk menyederhanakan tugas-tugas ini. Dalam panduan komprehensif ini, Anda akan mempelajari cara memuat file Excel, mengakses dan mengonfigurasi properti tabel pivot, mengatur halaman filter laporan berdasarkan indeks dan nama, serta menyimpan perubahan Anda secara efisien menggunakan Aspose.Cells.
@@ -151,11 +144,3 @@ A: Ya, Aspose.Cells mendukung berbagai format seperti CSV, ODS, dan banyak lagi.
 - [Ingyenes próbaverziók letöltése](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

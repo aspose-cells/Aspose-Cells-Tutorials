@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells 在 .NET 工作簿中新增圖片超連結以增強互動性
 
 ## 介紹
@@ -216,12 +209,3 @@ public static void InitializeWorkbook()
 - **支援論壇：** [Aspose 社群論壇](https://forum.aspose.com/c/cells/9)
 
 本綜合指南為您提供在應用程式中有效使用 Aspose.Cells for .NET 所需的工具。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

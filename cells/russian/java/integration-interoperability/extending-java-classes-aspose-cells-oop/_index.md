@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение расширения классов Java с помощью Aspose.Cells
 ## Введение
 При работе со сложными данными эффективная организация структур имеет решающее значение. В этом руководстве демонстрируется расширение классов с использованием объектно-ориентированного программирования (ООП) в Java, с упором на `Person` класс в приложениях, использующих **Aspose.Cells для Java**Объединив принципы ООП с Aspose.Cells, вы сможете эффективно управлять данными и манипулировать ими.
@@ -143,11 +136,3 @@ A5: Вы можете начать с бесплатной пробной вер
 - **Бесплатная пробная версия**: [Начните с бесплатной пробной версии](https://releases.aspose.com/cells/java/)
 - **Временная лицензия**: [Подать заявку на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

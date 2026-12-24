@@ -55,10 +55,6 @@ title: Změna písma textového pole v mřížce – kompletní průvodce krok z
 url: /cs/net/working-with-fonts-in-spreadsheets/change-textbox-font-in-a-grid-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Změna písma textboxu v mřížce – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **změnit písmo textboxu** uvnitř datové mřížky, ale nebyli jste si jisti, kterou vlastnost upravit? Nejste sami – většina vývojářů narazí na tento problém při tvorbě editovatelných tabulek nebo dashboardů. V tomto tutoriálu vás provedeme přesně tím, jak změnit písmo textboxu, nastavit jeho barvu programově a dokonce upravit velikost písma buňku po buňce.
@@ -292,8 +288,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak změnit barvu písma v Excelu pomocí Aspose.Cells pro Java: Kompletní průvodce](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Změna barvy písma Aspose Cells Java tutoriál](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Změna barvy písma Aspose Cells Java tutoriál](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

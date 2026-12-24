@@ -36,10 +36,6 @@ title: Come usare wrapcols e incorporare i font salvando Excel in HTML
 url: /it/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come usare wrapcols e incorporare i font salvando Excel in HTML
 
 Se hai bisogno di **come usare wrapcols** in una formula Aspose.Cells, questa guida ti mostra i passaggi esatti. Imparerai anche come **incorporare i font in HTML** e **salvare Excel come HTML** in modo che l'output abbia lo stesso aspetto su tutti i browser.  
@@ -137,7 +133,6 @@ Quando `EmbedFonts` è `true`, Aspose.Cells converte ogni font TrueType/OpenType
 
 > **Caso limite:** Se la cartella di lavoro di origine fa riferimento a un font non installato sul server, Aspose.Cells ricadrà su un font predefinito e genererà un avviso. Assicurati che i font richiesti siano disponibili
 
-
 ## Cosa dovresti imparare dopo?
 
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e funzionanti con spiegazioni passo passo per aiutarti a padroneggiare funzionalità aggiuntive dell'API ed esplorare approcci di implementazione alternativi nei tuoi progetti.
@@ -145,8 +140,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come usare WRAPCOLS in C# – Creare una cartella di lavoro Excel con funzioni di avvolgimento](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Come incorporare i font in HTML – Convertire Excel in HTML con C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
 - [Come convertire file Excel in HTML usando Aspose.Cells per .NET: Nascondere contenuti sovrapposti](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

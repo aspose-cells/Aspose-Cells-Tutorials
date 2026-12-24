@@ -48,10 +48,6 @@ title: Hogyan hozzunk létre tömböt Excelben C#‑val – Lépésről lépésr
 url: /hu/net/excel-formulas-and-calculation-options/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre tömböt Excelben C#‑val – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan hozzunk létre tömböt** egy Excel munkalapon anélkül, hogy megnyitnád a felhasználói felületet? Nem vagy egyedül – a fejlesztők folyamatosan azt kérdezik, *hogyan hozzunk létre tömböt* programozottan, amikor nagy mennyiségű adat, sablonos jelentések vagy dinamikus irányítópultok kellenek. A jó hír? Néhány C# sorral létrehozhatsz egy munkafüzetet, beírhatsz egy képletet, amely tömbbé terjeszkedik, újraszámolhatod, és elmentheted a fájlt – mindezt anélkül, hogy kézzel megnyitnád az Excelt.
@@ -228,8 +224,3 @@ Nyugodtan kísérletezz, finomítsd a képletet, vagy integráld ezt a kódrész
 - [Hogyan hozzunk létre munkafüzet szintű névvel ellátott tartományokat Excelben Aspose.Cells .NET használatával](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Hogyan hozzunk létre és formázzunk névvel ellátott tartományokat Excelben Aspose.Cells .NET használatával | Lépésről‑lépésre útmutató](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
 - [Hogyan hozzunk létre és használjunk unió tartományokat Excelben Aspose.Cells .NET‑tel (C# útmutató)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ title: 如何在 C# 中使用 Aspose.Cells 鎖定 Excel 標題列
 url: /zh-hant/net/worksheet-security/how-to-lock-excel-header-row-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用 Aspose.Cells 鎖定 Excel 標題列
 
 如果您需要 **鎖定 Excel 標題列** 以防使用者編輯欄位標題，本指南將向您展示具體步驟。您將了解如何保護表格的標題、驗證保護，以及 **儲存受保護的活頁簿** 而無需額外設定。
@@ -202,8 +198,3 @@ foreach (Table tbl in ws.Tables)
 - [Aspose Cells 刪除列 – 在 Excel 中保護標題列](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [如何使用 C# 刪除 Excel 列 – 保護表格標題](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [如何使用 Aspose.Cells for .NET 鎖定儲存格與保護 Excel 工作表](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

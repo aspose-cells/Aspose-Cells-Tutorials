@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Grafikus hátterek beállítása ODS fájlokban az Aspose.Cells Java használatával
 
 ## Bevezetés
@@ -192,11 +185,3 @@ V5: Az ingyenes próbaverzió értékelési vízjeleket és használati korláto
 - **Támogatási fórum:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdj el vizuálisan lenyűgöző ODS fájlokat készíteni az Aspose.Cells segítségével még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

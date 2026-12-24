@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение вставки строк и столбцов в .NET с помощью Aspose.Cells для управления данными Excel
 
 Испытываете трудности с эффективным управлением данными Excel в своих приложениях .NET? Узнайте, как легко вставлять строки и столбцы с помощью Aspose.Cells для .NET. В этом руководстве рассматриваются такие расширенные параметры, как `PasteOptions` для оптимальной обработки данных.
@@ -169,11 +162,3 @@ destination.Cells.CopyRows(source.Cells, 0, 0, source.Cells.MaxDisplayRange.RowC
 - **Покупка**: Купить лицензию через [Покупка Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: Загрузите и протестируйте функции на [Бесплатная пробная версия](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: Получить для расширенного тестирования от [Страница временной лицензии](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

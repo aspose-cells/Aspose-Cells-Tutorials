@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe kopieer je een enkele rij in Excel met Aspose.Cells voor Java?
 
 ## Invoering
@@ -170,11 +163,3 @@ A5: Grote bestanden en complexe bewerkingen kunnen het geheugengebruik verhogen.
 - **Ondersteuningsforum**: [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9)
 
 Verken deze bronnen om uw begrip van Aspose.Cells voor Java te verdiepen en het volledige potentieel van Excel-manipulatie in uw toepassingen te benutten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

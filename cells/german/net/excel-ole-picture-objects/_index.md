@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel OLE- und Bildobjekte
 
 ## Einführung
@@ -46,11 +40,3 @@ Erfahren Sie in diesem umfassenden Schritt-für-Schritt-Tutorial, wie Sie Bilder
 Erfahren Sie, wie Sie Bilder in Excel mit Aspose.Cells für .NET proportional positionieren. Gestalten Sie Ihre Tabellen optisch ansprechender.
 ### [Referenzbildzelle in Excel](./reference-picture-cell-excel/)
 Erfahren Sie in diesem Schritt-für-Schritt-Tutorial, wie Sie mit Aspose.Cells für .NET auf eine Bildzelle in Excel verweisen. Optimieren Sie Ihre Tabellenkalkulationen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

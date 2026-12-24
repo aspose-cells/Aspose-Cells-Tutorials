@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αποτελεσματική αντιγραφή μίας στήλης στο Excel χρησιμοποιώντας το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -144,12 +137,3 @@ workbook.save(outDir + "CSingleColumn_out.xlsx");
 - Προσωρινή Άδεια: [Αίτημα εδώ](https://purchase.aspose.com/temporary-license/)
 
 Βυθιστείτε στον κόσμο του προγραμματιστικού αυτοματισμού του Excel με το Aspose.Cells Java και βελτιστοποιήστε τις εργασίες διαχείρισης δεδομένων σας όπως ποτέ άλλοτε!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

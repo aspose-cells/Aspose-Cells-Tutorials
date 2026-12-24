@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dividir painéis em planilhas usando Aspose.Cells
 
 ## Introdução
@@ -81,12 +75,3 @@ Com certeza! Ao definir células ativas diferentes, você pode criar divisões v
 Sim, use o `RemoveSplit()` método para remover os painéis divididos da sua planilha.
 ### Preciso de uma licença para usar o Aspose.Cells?  
 Sim, embora você possa experimentar o Aspose.Cells gratuitamente, é necessária uma licença para acesso irrestrito. Você pode obter uma licença temporária [aqui](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

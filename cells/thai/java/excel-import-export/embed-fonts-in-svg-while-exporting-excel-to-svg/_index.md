@@ -51,10 +51,6 @@ title: ฝังฟอนต์ใน SVG ขณะส่งออก Excel เ�
 url: /th/java/excel-import-export/embed-fonts-in-svg-while-exporting-excel-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฝังฟอนต์ใน SVG ขณะส่งออก Excel เป็น SVG
 
 หากคุณต้องการ **ฝังฟอนต์ใน SVG ขณะส่งออก Excel เป็น SVG** คำแนะนำนี้จะแสดงวิธีทำอย่างละเอียดด้วย Aspose.Cells for Java เราจะอธิบายวิธี **กำหนดพื้นที่พิมพ์**, **ตั้งค่าตัวเลือกการพิมพ์**, และ **ใช้ฟังก์ชัน WRAPCOLS** เพื่อจัดรูปแบบข้อมูลโดยไม่สูญเสียเลย์เอาต์
@@ -223,8 +219,3 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area Excel Aspose Cells Net](/cells/french/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

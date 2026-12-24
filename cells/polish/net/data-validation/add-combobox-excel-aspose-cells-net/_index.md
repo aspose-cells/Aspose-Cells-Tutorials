@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kompleksowy przewodnik dodawania kontrolki ComboBox w .NET przy użyciu Aspose.Cells
 
 ### Wstęp
@@ -183,11 +176,3 @@ Gotowy wdrożyć te rozwiązania w swoich projektach? Zanurz się w dostarczonyc
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Ten kompleksowy przewodnik powinien wyposażyć Cię w wiedzę i narzędzia do efektywnego wdrażania kontrolek ComboBox w Twoich aplikacjach .NET przy użyciu Aspose.Cells. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

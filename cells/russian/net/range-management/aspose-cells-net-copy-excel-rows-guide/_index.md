@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать копирование строки Excel с помощью Aspose.Cells для .NET: пошаговое руководство
 
 ## Введение
@@ -170,11 +163,3 @@ workbook.Save(outputDir + "/outputCopyingSingleRow.xlsx");
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Благодаря этим ресурсам и шагам, описанным выше, вы полностью готовы использовать Aspose.Cells для .NET для улучшения задач автоматизации Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

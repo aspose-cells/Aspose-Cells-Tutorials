@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中複製命名範圍
 
 ## 介紹
@@ -121,11 +115,3 @@ Aspose.Cells 為各種語言提供不同的版本，包括 Java 和 Python。
 您可以訪問 [Aspose 支援論壇](https://forum.aspose.com/c/cells/9) 尋求協助或提出問題。
 ### 在哪裡可以找到該文件？
 這 [Aspose.Cells文檔](https://reference.aspose.com/cells/net/) 提供所有可用類別和方法的全面資訊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

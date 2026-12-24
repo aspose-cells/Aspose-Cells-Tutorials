@@ -52,10 +52,6 @@ title: Odstranění automatického filtru z Excelu v C# – kompletní průvodce
 url: /cs/net/excel-autofilter-validation/remove-autofilter-from-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrání automatického filtru z Excelu v C# – kompletní průvodce
 
 Pokud potřebujete **odebrat automatický filtr z Excelu** při programovém zpracování souborů, tento průvodce vám přesně ukáže, jak na to. Naučíte se nejrychlejší způsob, jak vypnout filtr v Excelu, smazat filtr tabulky v Excelu a vymazat automatický filtr tabulky v Excelu pomocí knihovny Aspose.Cells.
@@ -245,8 +241,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vymazání UI filtru v Excelu s C# – Odstranit tlačítko AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [Jak implementovat AutoFilter v Excelu pomocí Aspose.Cells pro .NET (průvodce analýzou dat)](/cells/english/net/data-analysis/implement-autofilter-excel-aspose-cells-dotnet/)
 - [Jak implementovat Excel Autofilter 'EndsWith' pomocí Aspose.Cells pro .NET](/cells/english/net/data-analysis/implement-autofilter-endswith-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

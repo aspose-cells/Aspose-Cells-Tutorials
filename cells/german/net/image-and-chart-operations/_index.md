@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild- und Diagrammoperationen
 
 ## Einführung
@@ -48,11 +42,3 @@ Erfahren Sie, wie Sie ein Excel-Arbeitsblatt mit Aspose.Cells in C# in ein Bild 
 Erfahren Sie, wie Sie Excel-Arbeitsblätter mit Aspose.Cells in hochqualitative PNG‑Bilder exportieren – komplett erklärt.
 ### [Wie man einen Excel‑Bereich als Bild mit C# und Aspose.Cells exportiert](./how-to-export-excel-range-as-image-with-c-and-aspose-cells/)
 Erfahren Sie, wie Sie mit Aspose.Cells in C# einen Excel‑Bereich in ein Bild exportieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

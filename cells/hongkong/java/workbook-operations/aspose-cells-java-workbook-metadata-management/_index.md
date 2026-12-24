@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 Java 中的工作簿元資料管理
 
 ## 介紹
@@ -179,11 +172,3 @@ A5：參觀 [Aspose 的支援論壇](https://forum.aspose.com/c/cells/9) 尋求�
 - **免費試用：** 從免費試用開始測試 Aspose.Cells 的功能。
 - **臨時執照：** 申請臨時許可證以進行深入評估。
 - **支持：** 透過以下方式獲得社群和專業支持 [Aspose 論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

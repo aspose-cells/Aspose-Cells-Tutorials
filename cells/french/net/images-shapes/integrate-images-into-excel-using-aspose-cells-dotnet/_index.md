@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment intégrer des images dans Excel avec Aspose.Cells pour .NET : guide étape par étape
 
 ## Introduction
@@ -204,12 +197,3 @@ A5 : Les formats d’image courants tels que JPEG, PNG et BMP peuvent être tra
 - **Forum d'assistance**: [Soutien communautaire Aspose](https://forum.aspose.com/c/cells/9)
 
 En explorant ces ressources, vous pourrez approfondir votre compréhension et améliorer vos implémentations avec Aspose.Cells pour .NET. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

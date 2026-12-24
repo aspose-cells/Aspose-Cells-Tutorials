@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Werkmap-XML-onderdelen beheren met Aspose.Cells voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -202,11 +195,3 @@ Ontdek het verder door deze technieken te integreren in grotere toepassingen of 
 - **Aankoop en licenties**: Ontdek de mogelijkheden om een tijdelijke licentie te kopen of te verkrijgen op [Aspose Aankoop](https://purchase.aspose.com/buy) En [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
 
 Begin vandaag nog met Aspose.Cells voor Java en transformeer de manier waarop u Excel-werkmappen in uw toepassingen verwerkt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как реализовать пользовательские функции в Aspose.Cells для .NET: подробное руководство
 
 ## Введение
@@ -192,11 +185,3 @@ A: Пользовательские функции, созданные с пом
 
 **В: Что делать, если моей пользовательской функции требуется доступ к внешним источникам данных?**
 A: Убедитесь, что ваша логика учитывает потенциальную задержку и обработку ошибок при доступе к этим источникам.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

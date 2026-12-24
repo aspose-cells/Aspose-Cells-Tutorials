@@ -73,10 +73,6 @@ title: Cách xuất Excel sang PPTX với các hình dạng có thể chỉnh s�
 url: /vi/java/excel-import-export/how-to-export-excel-to-pptx-with-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất Excel sang PPTX với các hình dạng có thể chỉnh sửa
 
 Nếu bạn cần **how to export Excel** tệp tin sang PowerPoint trong khi giữ nguyên các hộp văn bản và hình dạng có thể chỉnh sửa, hướng dẫn này sẽ đưa bạn qua toàn bộ quá trình. Bạn cũng sẽ học cách **set print area** cho một slide tập trung và cách **convert Excel chart** các đối tượng sao cho chúng vẫn có thể chỉnh sửa hoàn toàn sau khi xuất.
@@ -237,8 +233,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách đặt vùng in excel và xuất sang PowerPoint](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
 - [Chuyển đổi Excel sang PowerPoint và đặt vùng in](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
 - [Đặt vùng in trong Excel và xuất sang PowerPoint – Hướng dẫn từng bước](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

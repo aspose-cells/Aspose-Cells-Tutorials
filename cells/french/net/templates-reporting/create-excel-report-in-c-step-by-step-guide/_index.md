@@ -23,10 +23,6 @@ title: Créer un rapport Excel en C# – Guide étape par étape
 url: /fr/net/templates-reporting/create-excel-report-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un rapport Excel en C# – Guide étape par étape
 
 Besoin de **créer un rapport Excel** à partir de données en direct ? Vous n'êtes pas le seul à vous creuser la tête à ce sujet. Dans ce tutoriel, nous allons parcourir **comment remplir Excel** à l'aide d'un modèle compatible SmartMarker, puis **exporter des données vers Excel** sous la forme d'un classeur soigné que vous pourrez remettre aux parties prenantes.  
@@ -232,8 +228,3 @@ Vous avez maintenant un guide complet, prêt à copier‑coller, pour **créer u
 Essayez-le, modifiez la source de données, et voyez le rapport se régénérer en quelques secondes. Ensuite, vous pourriez explorer l’ajout de graphiques, le formatage conditionnel, ou même la génération de PDF directement depuis le classeur — chacun étant une extension naturelle des concepts que vous venez de maîtriser.
 
 Des questions ou un scénario compliqué ? Laissez un commentaire ci‑dessous, et bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Tạo tệp Excel bằng lập trình C# – Hướng dẫn từng bướ
 url: /vi/net/excel-workbook/create-excel-file-programmatically-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo File Excel Bằng C# – Hướng Dẫn Toàn Diện
 
 Bạn đã bao giờ cần **tạo file Excel bằng chương trình** nhưng không biết bắt đầu từ đâu? Bạn không đơn độc. Dù bạn đang xây dựng một engine báo cáo, xuất dữ liệu từ một web API, hay chỉ tự động hoá một bảng tính hàng ngày, việc thành thạo nhiệm vụ này có thể tiết kiệm cho bạn hàng giờ làm thủ công.
@@ -211,8 +207,3 @@ Bạn đã biết cách **tạo file Excel bằng chương trình** trong C#, c�
 Hãy thoải mái thử nghiệm—đổi chuỗi, thay đổi địa chỉ ô, hoặc thử định dạng lưu khác (CSV, PDF, …). Mẫu cơ bản vẫn không thay đổi, và với Aspose.Cells bạn có một bộ công cụ mạnh mẽ trong tay.
 
 Chúc lập trình vui vẻ, và hy vọng các bảng tính của bạn luôn gọn gàng!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

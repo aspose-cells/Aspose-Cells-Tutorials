@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kopieren von Bildern zwischen Blättern in Excel mit Aspose.Cells für Java
 
 ## Einführung
@@ -203,11 +196,3 @@ Um Ihr Verständnis zu vertiefen, erkunden Sie weitere Funktionen von Aspose.Cel
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Durch die Erkundung dieser Ressourcen können Sie tiefer in Aspose.Cells für Java eintauchen und Ihre Excel-Automatisierungsfunktionen verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

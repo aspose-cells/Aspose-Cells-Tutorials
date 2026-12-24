@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Werkbladen kopiëren tussen werkmappen
 
 ## Invoering
@@ -39,7 +33,6 @@ using Aspose.Cells;
 ```
 
 Met deze eenvoudige regel code importeert u de Aspose.Cells-bibliotheek. Dit is uw toegangspoort tot alle Excel-magie waar we zo meteen mee aan de slag gaan.
-
 
 Nu je alles hebt ingesteld, gaan we het proces van het kopiëren van werkbladen tussen Excel-werkmappen doorlopen. Elke stap is voor een eenvoudig begrip opgesplitst. Dus zelfs als je Aspose.Cells nog niet kent, kun je het proces volgen.
 
@@ -127,11 +120,3 @@ Ja! Aspose.Cells ondersteunt volledig het kopiëren van werkbladen met grafieken
 ### Hoe kopieer ik een werkblad naar een specifieke positie in de nieuwe werkmap?
 
 U kunt de index opgeven waar het gekopieerde werkblad moet worden geplaatst met behulp van de `Worksheets.AddCopy` methode, waardoor u meer controle hebt over waar het vel naartoe gaat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

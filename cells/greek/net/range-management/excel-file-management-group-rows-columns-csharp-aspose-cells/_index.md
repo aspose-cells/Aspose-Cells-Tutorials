@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Χειρισμός αρχείων Master Excel με Aspose.Cells .NET: Ομαδοποίηση γραμμών και στηλών
 
 ## Εισαγωγή
@@ -194,11 +187,3 @@ using (FileStream fstream = new FileStream(SourceDir + "/book1.xls", FileMode.Op
 - **Υποστήριξη**Γίνετε μέλος του φόρουμ της κοινότητας Aspose για βοήθεια.
 
 Είστε έτοιμοι να αναβαθμίσετε τις δεξιότητές σας στη διαχείριση αρχείων Excel; Ξεκινήστε να εφαρμόζετε αυτές τις ισχυρές λειτουργίες με το Aspose.Cells σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

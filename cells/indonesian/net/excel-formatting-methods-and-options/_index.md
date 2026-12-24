@@ -7,12 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Metode dan Opsi Pemformatan Excel
 
 ## Bevezetés 
@@ -26,11 +20,3 @@ Salah satu alat yang menonjol adalah metode copy, yang fantastis untuk menduplik
 ## Tutorial Metode dan Opsi Pemformatan Excel
 ### [Menggunakan Metode Salin Secara Terprogram di Excel](./using-copy-method/)
 Pelajari cara menggunakan metode copy di Aspose.Cells for .NET untuk memanipulasi file Excel secara efisien. Panduan langkah demi langkah disertakan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

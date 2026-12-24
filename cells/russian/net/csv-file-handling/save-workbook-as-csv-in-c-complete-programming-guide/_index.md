@@ -31,10 +31,6 @@ title: Сохранить рабочую книгу в CSV в C# – Полно
 url: /ru/net/csv-file-handling/save-workbook-as-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить книгу в CSV в C# – Полное руководство по программированию
 
 Когда‑то задумывались, как **сохранить книгу в CSV** без потери точности чисел? Вы не одиноки. Во многих конвейерах отчетности ежедневно возникает необходимость **экспортировать лист в CSV**, и разработчики часто спешат, пытаясь сохранить десятичные знаки.  
@@ -304,17 +300,10 @@ Total,9876.54
 
 ## Заключение
 
-
 ## Что следует изучить дальше?
-
 
 Следующие руководства охватывают близкие темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Save Workbook To Text Csv Format](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

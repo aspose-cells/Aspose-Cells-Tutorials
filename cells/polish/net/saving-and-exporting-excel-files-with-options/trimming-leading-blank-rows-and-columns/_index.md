@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przycinanie wiodących pustych wierszy i kolumn podczas eksportowania
 
 ## Wstęp
@@ -89,11 +83,3 @@ Można eksportować do różnych formatów, w tym CSV, XLSX, PDF i innych.
 Możesz zapoznać się z różnymi samouczkami i dokumentacją na temat [Strona dokumentacji Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Co powinienem zrobić, jeśli mam problemy z Aspose.Cells?
 Możesz szukać wsparcia i porad u [Forum Aspose](https://forum.aspose.com/c/cells/9) aby uzyskać pomoc od społeczności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

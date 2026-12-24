@@ -5,13 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 匯入和匯出 Excel 數據
 
 Excel 與其他系統之間的無縫資料交換對於現代商業應用至關重要。 Aspose.Cells for .NET 提供了一個全面的功能，可以從各種來源將資料匯入 Excel，並將 Excel 內容匯出為不同的格式。這些教學將引導您實現強大的資料交換解決方案，將您的電子表格與資料庫、Web 服務和其他資料儲存庫連接起來。
@@ -19,7 +12,6 @@ Excel 與其他系統之間的無縫資料交換對於現代商業應用至關�
 您將發現將資料庫、XML、JSON、陣列、DataTables 和自訂物件中的資料匯入 Excel 工作簿的技術，同時保留格式並套用業務規則。在匯出方面，學習將 Excel 資料提取為 DataTables、HTML、影像、CSV 和其他格式，並精確控制轉換過程。這些匯入/匯出操作可以客製化，以維護資料完整性、應用轉換以及處理合併儲存格或格式化內容等特殊情況。
 
 無論您是建立資料整合管道、報告系統還是資料轉換實用程序，這些教程都為常見的 Excel 資料交換場景提供了實用的解決方案，幫助您創建更多功能的 .NET 應用程序，以便與更廣泛的資料生態系統無縫連接。
-
 
 ## 導入和導出教程
 
@@ -145,13 +137,3 @@ Aspose.Cells Net 代碼教程
 
 ### [使用 Aspose.Cells for .NET 在 Excel 中檢索 Web 資料：逐步指南](./retrieve-web-data-excel-aspose-cells-net)
 透過本綜合指南了解如何使用 Aspose.Cells for .NET 將 Web 資料整合到您的 Excel 電子表格中。透過自動化資料匯入來簡化您的工作流程。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

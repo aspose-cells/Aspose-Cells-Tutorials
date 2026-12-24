@@ -24,10 +24,6 @@ title: JSON'dan Excel Çalışma Kitabını Kaydet – Tam Rehber
 url: /tr/net/templates-reporting/save-excel-workbook-from-json-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JSON'dan Excel Çalışma Kitabı Kaydetme – Tam Kılavuz
 
 Dinamik JSON verileriyle yönlendirilen bir **Excel çalışma kitabını** kaydetmeniz hiç gerekti mi? Tek başınıza değilsiniz. Birçok raporlama senaryosunda veriler bir web hizmetinde bulunur, ancak iş kullanıcıları hâlâ şablon düzeni ve her kayıt için ayrı bir detay sayfası içeren şık bir Excel dosyası ister.
@@ -229,8 +225,3 @@ Sorularınız mı var ya da kendi varyasyonlarınızı paylaşmak mı istiyorsun
 ![JSON → Processor → Numbered Sheets (save excel workbook) gösteren SmartMarker iş akışı diyagramı](image-placeholder.png){alt="save excel workbook örneği"}
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

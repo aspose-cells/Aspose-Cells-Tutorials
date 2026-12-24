@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aangepast sorteren in draaitabellen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -165,11 +158,3 @@ Voor meer gedetailleerde informatie en documentatie over Aspose.Cells:
 - **Tijdelijke licentie**: Ontvang een tijdelijke licentie om de volledige functies te ontgrendelen voor evaluatie. [Aspose Tijdelijke Licentiepagina](https://purchase.aspose.com/temporary-license/)
 
 Duik vandaag nog in Aspose.Cells .NET en verbeter uw vaardigheden op het gebied van Excel-gegevensmanipulatie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

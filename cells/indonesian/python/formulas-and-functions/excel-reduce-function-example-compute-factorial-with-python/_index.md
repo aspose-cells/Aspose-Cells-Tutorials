@@ -31,10 +31,6 @@ title: 'Contoh Fungsi REDUCE di Excel: Menghitung Faktorial dengan Python'
 url: /id/python/formulas-and-functions/excel-reduce-function-example-compute-factorial-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Contoh Fungsi Excel REDUCE: Menghitung Faktorial dengan Python
 
 Pernah bertanya-tanya bagaimana cara mendapatkan **contoh fungsi Excel REDUCE** yang bersih tanpa harus berurusan dengan makro VBA? Anda tidak sendirian. Dalam panduan ini kami akan menjelaskan cara menggunakan fungsi REDUCE bersama dengan fungsi SEQUENCE untuk menghitung faktorial—semua dari skrip Python yang berinteraksi dengan workbook Excel.
@@ -156,8 +152,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Menggunakan Fungsi IF Excel](/cells/english/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Cara Menggunakan Fungsi IF Excel](/cells/german/java/basic-excel-functions/how-to-use-excel-if-function/)
 - [Cara Menggunakan Fungsi IF Excel](/cells/french/java/basic-excel-functions/how-to-use-excel-if-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

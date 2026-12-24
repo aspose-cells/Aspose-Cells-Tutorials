@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementera Aspose.Cells för Java: Bemästra stilbaserad cellsökning i Excel
 
 ## Introduktion
@@ -191,12 +184,3 @@ A4: Se till att cellformaten matchar exakt och att kalkylbladet är korrekt ladd
 A5: Använd `save()` metod på en `Workbook` objekt, som anger utdatavägen.
 
 För ytterligare resurser kan du besöka [Asposes officiella dokumentation](https://reference.aspose.com/cells/java/), eller om du har specifika frågor, kontakta deras [supportforum](https://forum.aspose.com/c/cells/9)Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

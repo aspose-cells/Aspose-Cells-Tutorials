@@ -34,10 +34,6 @@ title: Πώς να μορφοποιήσετε το Excel – Εισαγωγή Da
 url: /el/java/excel-import-export/how-to-style-excel-import-datatable-with-custom-formatting-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να μορφοποιήσετε το Excel – Εισαγωγή DataTable με προσαρμοσμένη μορφοποίηση σε Java
 
 Έχετε αναρωτηθεί ποτέ **πώς να μορφοποιήσετε το Excel** φύλλα προγραμματιστικά χωρίς να ανοίξετε το αρχείο χειροκίνητα; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται να δημιουργούν αναφορές όπου η πρώτη στήλη είναι έντονη, η δεύτερη εμφανίζει ημερομηνίες, και οι υπόλοιπες ακολουθούν καθαρή διάταξη. Σε αυτόν τον οδηγό θα περάσουμε από ένα πλήρες, εκτελέσιμο παράδειγμα που **εισάγει ένα DataTable στο Excel**, εφαρμόζει έντονη κεφαλίδα, μορφοποιεί μια στήλη ημερομηνίας και τελικά **εξάγει το DataTable σε XLSX**.  
@@ -223,8 +219,3 @@ System.out.println("Header bold? " + isBold);
 - [Πώς να Δημιουργήσετε & Μορφοποιήσετε Κελιά Excel Χρησιμοποιώντας Aspose.Cells for Java: Οδηγός Βήμα‑Βήμα](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Πώς να Στυλιζάτε Κελιά Excel και να Προσθέσετε Υπερσυνδέσμους Χρησιμοποιώντας Aspose.Cells for Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
 - [Aspose.Cells for Java: Πώς να Δημιουργήσετε και να Μορφοποιήσετε Βιβλία Εργασίας Excel Αποτελεσματικά](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

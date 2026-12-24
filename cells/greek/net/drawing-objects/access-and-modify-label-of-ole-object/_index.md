@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τροποποίηση ετικετών αντικειμένων Ole στο Excel χρησιμοποιώντας το Aspose.Cells
 
 Αυτό το παράδειγμα δείχνει πώς να αποκτήσετε πρόσβαση και να τροποποιήσετε την ετικέτα ενός αντικειμένου Ole μέσα σε ένα αρχείο Excel χρησιμοποιώντας τη βιβλιοθήκη Aspose.Cells για .NET. Ακολουθώντας τα παρεχόμενα τμήματα κώδικα, οι προγραμματιστές μπορούν εύκολα να χειριστούν αντικείμενα Ole, να ενημερώσουν τις ετικέτες τους και να αποθηκεύσουν τις αλλαγές αποτελεσματικά. Αυτή η δυνατότητα είναι απαραίτητη για τη δυναμική βελτίωση των αρχείων Excel σε εφαρμογές.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/access-and-modify-label-of-ole-object" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Οδηγίες εγκατάστασης
 1. Εγκατάσταση Aspose.Cells για .NET: Χρησιμοποιήστε το NuGet Package Manager για να εγκαταστήσετε τη βιβλιοθήκη Aspose.Cells στο έργο σας.
    ```
@@ -40,11 +29,3 @@
 Για να αγοράσετε μια άδεια χρήσης, μεταβείτε στη διεύθυνση [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy).  
 Για πλήρη τεκμηρίωση, επισκεφθείτε την ιστοσελίδα [Τεκμηρίωση Aspose.Cells για .NET](https://docs.aspose.com/cells/net/).  
 Για να εξερευνήσετε την πλήρη αναφορά API, ανατρέξτε στο [Aspose.Cells για αναφορά API .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

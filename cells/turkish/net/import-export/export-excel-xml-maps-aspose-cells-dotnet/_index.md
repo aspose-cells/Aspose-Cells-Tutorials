@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel XML Haritalarını Dışa Aktarma
 ## Aspose.Cells for .NET ile Excel XML Haritalarını Verimli Şekilde Nasıl Dışa Aktarabilirsiniz
 
@@ -124,12 +117,3 @@ C: Aspose.Cells tarafından belirlenmiş belirli bir sınır yoktur, ancak perfo
 - **Destek Forumu:** [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu eğitimin projelerinizde Aspose.Cells for .NET'in gücünden yararlanmanıza yardımcı olmasını umuyoruz. Herhangi bir sorunuz varsa veya daha fazla yardıma ihtiyacınız varsa bizimle iletişime geçmekten çekinmeyin!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

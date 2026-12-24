@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bỏ bảo vệ trang tính được bảo vệ bằng mật khẩu bằng Aspose.Cells
 
 ## Giới thiệu
@@ -93,11 +87,3 @@ Chắc chắn rồi, việc không bảo vệ bảng tính của bạn bằng m�
 Bạn có thể khám phá đầy đủ [Tài liệu ở đây](https://reference.aspose.com/cells/net/).
 ### Tôi có thể mua Aspose.Cells như thế nào?
 Bạn có thể mua Aspose.Cells trực tiếp tại [liên kết mua hàng này](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: Java’da Pivot Tablosunu Kopyalama – Aspose.Cells Kullanarak Adım Ad�
 url: /tr/java/excel-pivot-tables/copy-pivot-table-in-java-step-by-step-guide-using-aspose-cel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java’da Pivot Tablosu Kopyalama – Aspose.Cells Kullanarak Adım Adım Rehber
 
 Java’da bir çalışma sayfasından diğerine **pivot tablo kopyalamak** istiyorsanız, bu rehber Aspose.Cells ile bunu tam olarak nasıl yapacağınızı gösterir. Raporları programlı olarak oluşturuyor ya da bir veri taşıma aracı inşa ediyor olun, pivot tablonun tanımını ve verilerini koruyan tam, çalıştırılabilir bir örnek göreceksiniz.
@@ -202,8 +198,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Cells for Java ile Excel Pivot Tablo Kaynağını Güncelleme: Kapsamlı Rehber](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Excel Pivot Tablo Manipülasyonu Aspose Cells Java](/cells/hongkong/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
 - [Yeni Excel Çalışma Kitabı Oluştur – Pivot Tablo Kopyala & Çoğalt](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

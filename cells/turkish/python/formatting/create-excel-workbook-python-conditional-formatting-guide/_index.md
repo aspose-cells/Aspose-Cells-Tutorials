@@ -49,10 +49,6 @@ title: Python ile Excel Çalışma Kitabı Oluşturma – Koşullu Biçimlendirm
 url: /tr/python/formatting/create-excel-workbook-python-conditional-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabı Python – Koşullu Biçimlendirme Rehberi
 
 Hiç **create Excel workbook Python**'ı sıfırdan nasıl oluşturup UI'yi açmadan şık bir görünüme kavuşturabileceğinizi merak ettiniz mi? Yalnız değilsiniz. Birçok geliştirici, **set cell background color**'ı ayarlamaları veya tarih‑tabanlı stilleri programlı olarak uygulamaları gerektiğinde bir engelle karşılaşıyor.  
@@ -261,14 +257,8 @@ Bir sonraki adım için hazır mısınız? “Yesterday” kuralını “Last We
 
 ## Sonra Ne Öğrenmelisiniz?
 
-
 Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakından ilgili konuları kapsar. Her kaynak, ek API özelliklerini ustalaşmanız ve projelerinizde alternatif uygulama yaklaşımlarını keşfetmeniz için adım‑adım açıklamalı tam çalışan kod örnekleri içerir.
 
 - [Aspose.Cells for .NET ile Excel Hücre Biçimlendirme ve Çalışma Kitabı Yönetimini Ustalaştırın](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitabını ODS Olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells .NET Kullanarak Excel'de Çalışma Kitabı Kapsamlı Adlandırılmış Aralıklar Oluşturma](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

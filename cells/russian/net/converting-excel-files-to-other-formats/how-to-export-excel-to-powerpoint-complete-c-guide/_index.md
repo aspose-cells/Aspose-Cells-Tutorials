@@ -67,10 +67,6 @@ title: Как экспортировать Excel в PowerPoint — полное 
 url: /ru/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать Excel в PowerPoint – Полное руководство на C#
 
 Когда‑нибудь задавались вопросом, **как экспортировать Excel** данные напрямую в презентацию PowerPoint без потери форматирования? Вы не одиноки. Во многих конвейерах отчетности узким местом является перенос графиков и таблиц из рабочей книги Excel в стильную презентацию. Хорошие новости? Всего лишь несколькими строками C# вы можете **convert Excel to PowerPoint**, создать полностью редактируемый PPTX и даже сохранить точность графиков.
@@ -276,8 +272,3 @@ presentation.SlideSize.Size = SlideSizeType.Widescreen;
 - [Как конвертировать Excel в PowerPoint с помощью Aspose.Cells для .NET&#58; Полное руководство](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Как экспортировать графики Excel в PDF с помощью Aspose.Cells для .NET&#58; Пошаговое руководство](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Как экспортировать Excel в HTML с сеткой ячеек с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementación de la ordenación personalizada de tablas dinámicas en Aspose.Cells con Java
 
 ## Introducción
@@ -184,11 +177,3 @@ Para obtener más información y ayuda, consulte estos recursos:
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 ¡Comience a explorar Aspose.Cells hoy y mejore sus capacidades de manipulación de datos con Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

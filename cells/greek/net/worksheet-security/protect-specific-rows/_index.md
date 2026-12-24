@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προστασία συγκεκριμένων γραμμών σε φύλλο εργασίας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -119,11 +113,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 Ναι, μπορείτε να προστατεύσετε ολόκληρο το φύλλο εργασίας εφαρμόζοντας προστασία σε όλα τα κελιά και αφήνοντας κανένα κελί ξεκλείδωτο.
 ### Πώς μπορώ να καταργήσω την προστασία ενός φύλλου εργασίας;  
 Μπορείτε να καταργήσετε την προστασία καλώντας το `Unprotect` τη μέθοδο στο φύλλο εργασίας και παρέχοντας τον κωδικό πρόσβασης προστασίας (εάν είχε οριστεί).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

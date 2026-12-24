@@ -7,12 +7,6 @@ weight: 23
 url: /net/row-and-column-management/insert-row-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insert a Row in Aspose.Cells .NET
 
 ## Introduction
@@ -94,11 +88,3 @@ Aspose.Cells supports various Excel file formats, including XLS, XLSX, CSV, and 
 Aspose.Cells offers a free trial, but for production use, a license is required. You can obtain one [here](https://purchase.aspose.com/buy).
 ### Where can I find support for Aspose.Cells?
 You can get support and ask questions in the [Aspose.Cells forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

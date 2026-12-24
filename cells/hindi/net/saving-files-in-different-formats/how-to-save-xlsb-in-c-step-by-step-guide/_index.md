@@ -22,10 +22,6 @@ title: C# में XLSB कैसे सहेजें – चरण‑दर�
 url: /hi/net/saving-files-in-different-formats/how-to-save-xlsb-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में XLSB कैसे सहेजें – पूर्ण प्रोग्रामिंग ट्यूटोरियल
 
 क्या आप कभी **C# में XLSB कैसे सहेजें** के बारे में सोचते रहे हैं बिना लो‑लेवल फ़ाइल स्ट्रीम्स से जूझे? आप अकेले नहीं हैं। कई कॉर्पोरेट ऐप्स में हमें एक कॉम्पैक्ट बाइनरी वर्कबुक चाहिए, और सबसे तेज़ तरीका है कि एक लाइब्रेरी को यह काम करने दें।
@@ -158,8 +154,3 @@ namespace XlsbDemo
 अगले कदम? अधिक वर्कशीट्स जोड़ें, सेल्स को डेटा से भरें, या अन्य प्रॉपर्टी प्रकारों (तारीख, संख्या, Boolean) के साथ प्रयोग करें। आप **write Excel C#** तकनीकों को चार्ट्स, फ़ॉर्मूले, या पासवर्ड प्रोटेक्शन के लिए भी एक्सप्लोर कर सकते हैं—सब कुछ उसी `Workbook` ऑब्जेक्ट पर आधारित है जिसका हमने यहाँ उपयोग किया।
 
 Excel ऑटोमेशन के बारे में और प्रश्न हैं, या देखना चाहते हैं कि XLSB में इमेजेज़ कैसे एम्बेड करें? टिप्पणी छोड़ें, और कोडिंग का आनंद लें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

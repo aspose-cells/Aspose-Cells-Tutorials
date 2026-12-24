@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में विभिन्न फ़ॉन्ट शैलियाँ लागू करना
 
 ## परिचय
@@ -123,11 +117,3 @@ Aspose.Cells निःशुल्क परीक्षण प्रदान �
 Aspose.Cells विभिन्न प्रारूपों का समर्थन करता है, जिसमें XLSX, XLS, CSV, आदि शामिल हैं।
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?  
 आप यहां पर सहायता ले सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) पुस्तकालय से संबंधित किसी भी प्रश्न के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

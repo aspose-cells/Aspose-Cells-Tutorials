@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzászólások menetének szerkesztése a munkalapon
 
 ## Bevezetés
@@ -103,12 +97,3 @@ Ingyenes próbaverzióval kezdheted [itt](https://releases.aspose.com/), de hoss
 A teljes dokumentációhoz hozzáférhet [itt](https://reference.aspose.com/cells/net/).
 ### Mi van, ha problémákba ütközöm az Aspose.Cells használata közben?
 Bármilyen kérdés vagy segítség esetén látogassa meg a támogatási fórumot [itt](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

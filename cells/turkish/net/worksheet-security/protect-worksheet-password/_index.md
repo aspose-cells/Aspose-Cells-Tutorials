@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'i kullanarak tüm çalışma sayfasını parola ile koruyun
 
 ## giriiş
@@ -112,11 +106,3 @@ Yapıyı değiştirme, hücreleri biçimlendirme veya hatta belirli aralıkları
 Kesinlikle! Kolayca arayabilirsiniz `Unprotect` Korumayı kaldırmak istediğinizde çalışma sayfasındaki yöntemi kullanın.
 ### Aspose.Cells'i satın almadan önce test edebilir miyim?
 Evet! Aspose.Cells bir [ücretsiz deneme](https://releases.aspose.com/) Böylece onun yeteneklerini keşfedebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

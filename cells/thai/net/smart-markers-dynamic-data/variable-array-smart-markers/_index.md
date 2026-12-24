@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การนำตัวแปรอาร์เรย์ไปใช้งานด้วย Smart Markers Aspose.Cells
 
 ## การแนะนำ
@@ -94,12 +88,3 @@ Aspose.Cells คือไลบรารี .NET ที่ช่วยให้�
 คุณสามารถหาการสนับสนุนได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)ซึ่งชุมชนและเจ้าหน้าที่สามารถช่วยเหลือคุณเกี่ยวกับข้อสงสัยของคุณได้
 ### มีรุ่นทดลองใช้งานฟรีสำหรับ Aspose.Cells หรือไม่  
 ใช่ คุณสามารถทดลองใช้ Aspose.Cells ได้ฟรีโดยดาวน์โหลดเวอร์ชันทดลองใช้! [ดาวน์โหลดได้ที่นี่](https://releases-aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके दृश्यमान Excel पंक्तियों को कैसे निर्यात करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -151,11 +144,3 @@ Aspose.Cells का उपयोग करते समय इष्टतम �
 - **मुफ्त परीक्षण**: निःशुल्क परीक्षण के साथ शुरुआत करें [यहाँ](https://releases.aspose.com/cells/net/).
 - **अस्थायी लाइसेंस**बिना किसी प्रतिबंध के उन्नत क्षमताओं का परीक्षण करने के लिए आवेदन करें।
 - **सहायता**किसी भी प्रश्न के लिए, आधिकारिक सहायता फ़ोरम के माध्यम से संपर्क करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

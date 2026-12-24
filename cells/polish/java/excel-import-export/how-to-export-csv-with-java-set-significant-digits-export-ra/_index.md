@@ -23,10 +23,6 @@ title: Jak eksportować CSV w Javie – Ustaw znaczące cyfry i zakres eksportu 
 url: /pl/java/excel-import-export/how-to-export-csv-with-java-set-significant-digits-export-ra/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować CSV w Javie – Ustaw znaczące cyfry i zakres eksportu do CSV
 
 Zastanawiałeś się kiedyś **jak wyeksportować csv** z skoroszytu Java bez utraty precyzji numerycznej? Być może próbowałeś szybkiego `toString()` i skończyło się na bałaganie z błędami zaokrągleń. To częsty problem, szczególnie gdy musisz **ustawić znaczące cyfry** dla danych finansowych lub wyników naukowych.  
@@ -260,8 +256,3 @@ Znajdziesz również `output/pivot.png` (jeśli tabela przestawna istniała) ora
 
 - **Co zrobić, jeśli mój arkusz używa innej lokalizacji dla liczb?**  
   Ustaw `exportOptions.setCultureInfo(new CultureInfo("fr-FR"))` przed eksportem; spowoduje to zamianę
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تصدير شرائح Excel إلى PDF باستخدام Aspose.Cells لـ .NET
 ## مقدمة
 هل تواجه صعوبة في تصدير شرائح Excel إلى صيغة PDF بكفاءة؟ سيساعدك هذا الدليل! باستخدام مكتبة Aspose.Cells في .NET، أصبح تصدير شرائح Excel إلى PDF سهلاً للغاية. في هذا البرنامج التعليمي، سنستكشف كيفية استخدام Aspose.Cells لـ .NET لتبسيط عملية تحويل مستنداتك.
@@ -100,11 +93,3 @@ workbook.Save(OutputDir + "SampleSlicerChart.pdf", SaveFormat.Pdf);
 - **نسخة تجريبية مجانية**: [جرب Aspose.Cells مجانًا](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

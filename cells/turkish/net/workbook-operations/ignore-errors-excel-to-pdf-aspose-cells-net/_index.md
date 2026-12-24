@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel'i PDF'ye Dönüştürürken Hataları Nasıl Göz Ardı Edebilirsiniz
 
 ## giriiş
@@ -175,11 +168,3 @@ Bir sonraki adım olarak, uygulamalarınızı daha da geliştirmek için Aspose.
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek artık projelerinizde Excel'den PDF'e dönüşümleri zarif bir şekilde halletmek için Aspose.Cells for .NET'i rahatça uygulayabiliyor olmalısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

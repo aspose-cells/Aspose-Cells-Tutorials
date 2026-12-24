@@ -74,10 +74,6 @@ url: /ar/java/advanced-excel-charts/trendline-analysis/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة خط الاتجاه إلى المخطط وتصديره كصورة
 
 في هذا البرنامج التعليمي ستتعلم كيفية **إضافة خط الاتجاه إلى المخطط**، وعرض قيمة R‑squared، وتصدير الصورة إلى ملف PNG أو JPEG باستخدام Aspose.Cells for Java. سترى لماذا خطوط الاتجاه مهمة، وكيفية إعداد دفتر العمل، والخطوات الدقيقة لإنشاء صورة عالية الدقة يمكن تضمينها في التقارير أو رسائل البريد الإلكتروني أو صفحات الويب.
@@ -200,11 +196,3 @@ workbook.save("output.xlsx");
 - [إضافة تسميات البيانات إلى مخطط Excel باستخدام Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [كيفية تصدير مخططات Excel كملفات SVG باستخدام Aspose.Cells Java للرسومات المتجهة القابلة للتوسع](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [تصدير مخططات Excel إلى PDF باستخدام Aspose.Cells for Java: دليل أحجام الصفحات المخصصة](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Pythonでブックを再計算する方法 – Excel自動化ガイド
 url: /ja/python/formulas-and-functions/how-to-recalculate-workbook-in-python-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pythonでブックを再計算する方法 – Excel自動化ガイド
 
 シートに数式を入れた後、**how to recalculate workbook**（ブックを再計算する方法）を考えたことはありませんか？ あなただけではありません。実際のプロジェクトでは、Pythonからデータをプッシュし、Excelに派手な MAP/LAMBDA コンボを散りばめ、計算エンジンが実行されないまま古いシートを見つめることがよくあります。  
@@ -217,8 +213,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

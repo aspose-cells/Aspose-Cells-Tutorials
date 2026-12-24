@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء شرائح في جداول البيانات المحورية باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -195,12 +188,3 @@ wb.Save(outputDir + "outputCreateSlicerToPivotTable.xlsb", SaveFormat.Xlsb);
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 بالاستفادة من هذه الموارد، يمكنك تعزيز مهاراتك في استخدام Aspose.Cells لمعالجة بيانات Excel الديناميكية. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

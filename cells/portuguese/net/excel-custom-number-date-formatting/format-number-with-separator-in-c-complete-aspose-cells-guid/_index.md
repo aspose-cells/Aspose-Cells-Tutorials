@@ -24,10 +24,6 @@ title: Formatar número com separador em C# – Guia completo do Aspose.Cells
 url: /pt/net/excel-custom-number-date-formatting/format-number-with-separator-in-c-complete-aspose-cells-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formatar Número com Separador em C# – Guia Completo do Aspose.Cells
 
 Já precisou **formatar número com separador** em uma planilha, mas não sabia qual chamada de API usar? Você não está sozinho—os desenvolvedores constantemente lidam com separadores de milhar, casas decimais e padrões personalizados ao exportar dados.  
@@ -244,8 +240,3 @@ Em seguida, você pode explorar:
 * Integrar as strings formatadas em relatórios PDF com Aspose.Words.
 
 Experimente isso, e você rapidamente se tornará a pessoa de referência para formatação de planilhas em sua equipe. Feliz codificação! (Imagem: ![Captura de tela mostrando número formatado com separador no Aspose.Cells](image-placeholder.png){alt="Número formatado com separador exibido na saída do Aspose.Cells"} )
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

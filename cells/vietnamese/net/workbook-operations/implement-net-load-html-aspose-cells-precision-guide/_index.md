@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tải HTML vào Excel bằng Aspose.Cells cho .NET: Hướng dẫn cấu hình chính xác
 
 ## Giới thiệu
@@ -167,12 +160,3 @@ Trong hướng dẫn này, bạn đã học cách tải tệp HTML chính xác b
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bây giờ bạn đã có kiến thức, hãy thử triển khai các giải pháp này vào dự án của mình và trải nghiệm chuyển đổi HTML sang Excel liền mạch.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

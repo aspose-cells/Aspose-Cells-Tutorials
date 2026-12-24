@@ -50,10 +50,6 @@ title: Wstaw komentarz w Excelu za pomocą C# – Kompletny przewodnik po SmartM
 url: /pl/net/excel-comment-annotation/insert-excel-comment-with-c-complete-smartmarker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstaw komentarz do Excela w C# – Kompletny przewodnik po SmartMarker
 
 Zastanawiałeś się kiedyś, jak **wstawić komentarz do Excela** bez ręcznego otwierania pliku? Nie jesteś sam; wielu programistów napotyka ten problem, gdy muszą automatycznie rozsypać notatki po arkuszu kalkulacyjnym. Dobra wiadomość? Dzięki Aspose.Cells SmartMarker możesz **dodać komentarz do pliku Excel** w zaledwie kilku linijkach kodu.
@@ -265,8 +261,3 @@ Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają t
 - [Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Add Image Excel Comment Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

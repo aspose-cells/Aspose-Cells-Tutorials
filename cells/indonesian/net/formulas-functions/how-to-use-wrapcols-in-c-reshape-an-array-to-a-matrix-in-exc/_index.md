@@ -50,10 +50,6 @@ title: Cara Menggunakan WRAPCOLS di C# – Mengubah Array Menjadi Matriks di Exc
 url: /id/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menggunakan WRAPCOLS di C# – Mengubah Array menjadi Matriks di Excel
 
 Pernah bertanya-tanya **bagaimana cara menggunakan WRAPCOLS** untuk mengubah daftar angka datar menjadi tabel rapi di dalam Excel? Anda tidak sendirian. Baik Anda sedang membangun alat pelaporan atau sekadar bermain dengan data, mengubah bentuk array menjadi matriks dapat menghemat banyak penyalinan‑tempel manual.
@@ -282,8 +278,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Cara Memuat File Excel Secara Efisien Menggunakan Aspose.Cells di .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [Cara Memuat dan Memodifikasi File Excel Menggunakan Aspose.Cells untuk .NET: Panduan Komprehensif](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
 - [Cara Menetapkan Bahasa pada File Excel Menggunakan Aspose.Cells .NET untuk Dukungan Multibahasa](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

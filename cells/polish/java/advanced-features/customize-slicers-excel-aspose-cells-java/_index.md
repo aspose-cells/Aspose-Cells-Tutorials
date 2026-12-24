@@ -80,10 +80,6 @@ url: /pl/java/advanced-features/customize-slicers-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Opanowanie dostosowywania wycinków Excel przy użyciu Aspose.Cells dla Javy
 
 ## Wprowadzenie
@@ -326,10 +322,3 @@ Rozpocznij swoją podróż w opanowaniu dostosowywania wycinków Excel przy uży
 - [Zapisz plik Excel Java i zaktualizuj wycinki przy użyciu Aspose.Cells dla Javy](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Jak odświeżyć skoroszyty Excel w Javie przy użyciu Aspose Cells](/cells/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/)
 - [Jak używać Aspose.Cells dla Javy – Dodaj przycisk do Excela](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

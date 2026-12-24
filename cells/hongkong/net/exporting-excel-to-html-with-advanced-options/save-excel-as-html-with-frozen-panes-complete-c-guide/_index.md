@@ -21,10 +21,6 @@ title: 將 Excel 另存為帶凍結窗格的 HTML – 完整 C# 指南
 url: /zh-hant/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 將 Excel 儲存為 HTML – 完整 C# 指南
 
 有沒有曾經需要 **將 Excel 儲存為 HTML**，卻擔心凍結的列或欄會消失？你並不孤單。在本指南中，我們將示範如何 **匯出 Excel 為 HTML** 同時保留這些便利的凍結窗格，使用廣受歡迎的 Aspose.Cells .NET 函式庫。
@@ -243,8 +239,3 @@ class FullExportDemo
 ```
 
 執行程式（`dotnet run`）後，你將得到
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

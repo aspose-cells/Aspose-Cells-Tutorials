@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyesuaikan Pengaturan Format Kolom
 
 ## Bevezetés
@@ -127,11 +121,3 @@ Anda dapat mengunduh versi terbaru dari [itt](https://releases.aspose.com/cells/
 Ya, Aspose.Cells untuk .NET mendukung .NET Framework dan .NET Core.
 ### Bisakah saya mencoba Aspose.Cells sebelum membeli?  
 Igen, kaphatsz egy [ingyenes próba](https://releases.aspose.com/) vagy kérjen egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programové použití metody kopírování v Excelu
 
 ## Zavedení
@@ -114,11 +108,3 @@ Aspose.Cells nabízí bezplatnou zkušební verzi, ale pro další používání
 Pomoc můžete vyhledat na fóru podpory Aspose, které najdete [zde](https://forum.aspose.com/c/cells/9).
 ### Kde si mohu stáhnout knihovnu Aspose.Cells?
 Knihovnu si můžete stáhnout ze stránky s vydáními [zde](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

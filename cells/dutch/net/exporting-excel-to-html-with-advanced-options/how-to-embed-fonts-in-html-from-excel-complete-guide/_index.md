@@ -25,10 +25,6 @@ title: Hoe lettertypen in HTML vanuit Excel insluiten – Complete gids
 url: /nl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-from-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen in HTML vanuit Excel in te sluiten – Complete gids
 
 Heb je je ooit afgevraagd **hoe je lettertypen kunt insluiten** in een HTML‑bestand dat is gegenereerd vanuit een Excel‑werkmap? Je bent niet de enige. Veel ontwikkelaars lopen tegen een probleem aan wanneer de geëxporteerde HTML er op hun eigen computer goed uitziet, maar de oorspronkelijke typografie verliest op een ander apparaat. Het goede nieuws? De oplossing is vrij eenvoudig met Aspose.Cells, en je kunt je lettertypen direct in de HTML‑output opnemen.
@@ -196,8 +192,3 @@ In deze gids hebben we behandeld **hoe je lettertypen kunt insluiten** in HTML w
 - **Dynamische HTML‑generatie in ASP.NET Core** – stream de HTML direct naar de browser zonder het bestandssysteem aan te raken.
 
 Experimenteer gerust met de opties, laat een reactie achter als je ergens tegenaan loopt, en happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

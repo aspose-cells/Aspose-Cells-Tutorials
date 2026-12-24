@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض الصفحات المتسلسلة في Aspose.Cells
 
 ## مقدمة
@@ -105,11 +99,3 @@ Console.WriteLine("RenderLimitedNoOfSequentialPages executed successfully.\r\n")
 نعم، `ImageOrPrintOptions` يسمح بتعيين DPI للدقة المخصصة باستخدام `HorizontalResolution` و `VerticalResolution`.
 ### ماذا لو كنت بحاجة إلى عرض جزء فقط من الصفحة؟  
 يمكنك استخدام `PrintArea` الممتلكات في `PageSetup` لتحديد مناطق محددة على ورقة العمل لعرضها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

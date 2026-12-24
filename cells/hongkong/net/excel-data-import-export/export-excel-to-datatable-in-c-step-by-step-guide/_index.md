@@ -20,10 +20,6 @@ title: 在 C# 中將 Excel 匯出至 DataTable – 步驟教學
 url: /zh-hant/net/excel-data-import-export/export-excel-to-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中將 Excel 匯出至 DataTable – 步驟指南
 
 曾經需要 **export Excel to DataTable**，卻不確定要設定哪些旗標嗎？你並不孤單——許多開發者在首次嘗試將試算表資料拉入 `DataTable` 時，都會碰到同樣的障礙。  
@@ -253,8 +249,3 @@ class Program
 ---
 
 ![Diagram of Excel → DataTable conversion flow – export excel to datatable](https://example.com/placeholder.png "export excel to datatable diagram")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

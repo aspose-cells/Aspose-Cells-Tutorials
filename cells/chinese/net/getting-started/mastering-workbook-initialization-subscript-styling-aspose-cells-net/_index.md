@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 掌握工作簿初始化和下标样式
 
 在数据操作领域，以编程方式创建和设置 Excel 文件的样式可以简化工作流程并提高生产力。对于在 .NET 生态系统中工作的开发人员，Aspose.Cells 提供了一个强大的解决方案来自动化这些任务。本教程将指导您使用 Aspose.Cells for .NET 初始化工作簿并应用下标样式。
@@ -173,11 +166,3 @@ workbook.Save(outputDir + "outputSettingSubscriptEffect.xlsx");
 - **支持论坛**： [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 立即开始在您的 .NET 应用程序中实施这些技术并增强您的 Excel 文件处理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

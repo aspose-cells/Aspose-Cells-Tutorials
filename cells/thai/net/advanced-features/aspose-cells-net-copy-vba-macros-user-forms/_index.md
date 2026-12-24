@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการคัดลอก VBA Macros และแบบฟอร์มผู้ใช้โดยใช้ Aspose.Cells .NET
 
 ในโลกปัจจุบันที่ขับเคลื่อนด้วยข้อมูล การทำให้งานใน Excel เป็นแบบอัตโนมัติโดยใช้แมโคร VBA สามารถเพิ่มประสิทธิภาพการทำงานได้อย่างมาก บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells .NET เพื่อคัดลอกแมโคร VBA และแบบฟอร์มผู้ใช้ระหว่างไฟล์ Excel ได้อย่างง่ายดาย
@@ -201,11 +194,3 @@ Console.WriteLine("Workbook saved successfully.");
 - [ดาวน์โหลดทดลองใช้งานฟรี](https://releases.aspose.com/cells/net/)
 - [ใบสมัครใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

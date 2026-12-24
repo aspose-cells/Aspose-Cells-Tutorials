@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट में प्रमुख ग्रिडलाइन बदलें
 
 ## परिचय
@@ -199,11 +193,3 @@ Aspose.Cells XLSX, XLS, CSV और अन्य सहित कई फ़ाइ
 
 ### मैं Aspose.Cells के लिए दस्तावेज़ कहां पा सकता हूं?  
 आप विस्तृत दस्तावेज़ यहाँ देख सकते हैं [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

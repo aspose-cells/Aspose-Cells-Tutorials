@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalapok másolása két munkafüzet között az Aspose.Cells használatával
 
 ## Bevezetés
@@ -92,11 +86,3 @@ Igen, másolhat egy munkalapot egy meglévő munkafüzetbe a célmunkafüzetben 
 Természetesen! Másolás után használd `destinationWorkbook.Worksheets[0].Name = "NewSheetName";` a munkalap átnevezéséhez.
 ### Szükségem van licencre az Aspose.Cells használatához?  
 Kipróbálhatod az Aspose.Cells-t egy [ingyenes ideiglenes engedély](https://purchase.aspose.com/temporary-license/) vagy vásároljon teljes licencet a korlátlan hozzáférés érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,12 +36,6 @@ url: /hu/java/automation-batch-processing/create-excel-workbook-button-aspose-ce
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose.Cells for Java‑t – Gomb hozzáadása az Excelhez
 
 ## Bevezetés
@@ -217,16 +211,8 @@ String dataDir = "YOUR_DATA_DIRECTORY"; // Replace with actual directory path.
 workbook.save(dataDir + "/AddingButtonControl_out.xls", SaveFormat.AUTO);
 ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan hozzunk létre Excel munkafüzetet az Aspose.Cells for Java‑val – Címke alakzat hozzáadása](/cells/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
 - [Excel munkafüzet létrehozása Aspose.Cells használatával Java‑ban: Lépésről‑lépésre útmutató](/cells/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Hogyan adjunk hozzá jelölőnégyzetet az Excelben az Aspose.Cells for Java‑val: Lépésről‑lépésre útmutató](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

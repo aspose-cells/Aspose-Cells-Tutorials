@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Управление и наименование текстовых полей в Excel с помощью Aspose.Cells для Java
 
 Эффективное управление текстовыми полями в ваших книгах Excel может оптимизировать представление данных и улучшить взаимодействие с пользователем. Это руководство проведет вас через использование Aspose.Cells для Java для управления и именования текстовых полей, мощного инструмента для автоматизации манипуляций с файлами Excel.
@@ -193,11 +186,3 @@ public class InitializeAsposeCells {
 
 **5. Как устранить ошибки времени выполнения, связанные с отсутствием зависимостей?**
    - Еще раз проверьте конфигурацию сборки вашего проекта (Maven/Gradle), чтобы убедиться, что все необходимые зависимости Aspose.Cells включены правильно.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

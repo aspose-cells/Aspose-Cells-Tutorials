@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo implementar el filtro automático "Comienza con" usando Aspose.Cells Java
 
 ## Introducción
@@ -187,11 +180,3 @@ Para obtener información más detallada y recursos adicionales:
 - **Apoyo:** [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Con esta guía, estarás bien preparado para empezar a usar Aspose.Cells en tus aplicaciones Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

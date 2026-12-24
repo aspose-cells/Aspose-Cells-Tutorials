@@ -31,10 +31,6 @@ title: كيفية حساب قاطع الزاوية في إكسل باستخدا�
 url: /ar/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حساب cotangent في Excel باستخدام C# – دليل كامل
 
 هل تساءلت يومًا **كيف تحسب cotangent** داخل ورقة Excel من كود C#؟ لست وحدك—المطورون الذين يبنون أدوات تقارير أو حاسبات علمية يواجهون هذه المشكلة كثيرًا. في هذا الدرس سنستعرض مثالًا عمليًا لا يوضح فقط حساب cotangent بل يُظهر أيضًا **إنشاء مصنف Excel**، **تعيين صيغة الخلية**، **كتابة صيغة مصفوفة**، وأخيرًا **استخراج قيمة الخلية**—كل ذلك باستخدام Aspose.Cells.
@@ -177,7 +173,6 @@ Cotangent of π/4: 1
 
 ---
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -185,8 +180,3 @@ Cotangent of π/4: 1
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [How to Adjust Excel Cell Size in Pixels Using Aspose.Cells for .NET](/cells/english/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

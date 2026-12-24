@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Excel Pivot tábla forrásának frissítése az Aspose.Cells for Java segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -201,11 +194,3 @@ Ebben az útmutatóban megtanultad, hogyan módosíthatod egy pivottábla forrá
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ezekkel az anyagokkal és ezzel az átfogó útmutatóval most már képes leszel hatékonyan kezelni a pivot tábla forrásadatainak változásait az Aspose.Cells használatával Java nyelven. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

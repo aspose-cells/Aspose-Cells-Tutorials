@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ màu chủ đề tùy chỉnh trong Aspose.Cells Java: Hướng dẫn toàn diện
 ## Giới thiệu
 Bạn có muốn nâng cao tính hấp dẫn trực quan của báo cáo Excel bằng cách triển khai màu chủ đề tùy chỉnh không? Với Aspose.Cells for Java, việc tạo một lược đồ màu được cá nhân hóa vừa đơn giản vừa hiệu quả. Hướng dẫn này sẽ hướng dẫn bạn thiết lập và áp dụng màu chủ đề tùy chỉnh theo chương trình bằng Java. Bằng cách làm theo quy trình từng bước này, bạn sẽ học cách nâng cao chất lượng thẩm mỹ của bảng tính một cách dễ dàng.
@@ -133,11 +126,3 @@ Trong hướng dẫn này, bạn đã học cách triển khai màu chủ đề 
 - Mua Giấy phép: [Trang mua hàng](https://purchase.aspose.com/buy)
 - Dùng thử miễn phí: [Dùng thử Aspose miễn phí](https://releases.aspose.com/cells/java/)
 - Giấy phép tạm thời: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

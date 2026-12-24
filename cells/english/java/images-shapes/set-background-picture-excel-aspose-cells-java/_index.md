@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Set a Background Picture in Excel Using Aspose.Cells Java
 
 ## Introduction
@@ -168,12 +161,3 @@ In this tutorial, we've explored how to set a background picture for an Excel wo
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9) 
 
 Dive into Aspose.Cells Java and unlock powerful spreadsheet manipulation capabilities today!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

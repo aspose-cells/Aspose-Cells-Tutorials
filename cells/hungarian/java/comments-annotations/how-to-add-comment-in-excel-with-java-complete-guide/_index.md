@@ -54,10 +54,6 @@ title: Hogyan adjunk megjegyzést az Excelben Java-val – Teljes útmutató
 url: /hu/java/comments-annotations/how-to-add-comment-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk megjegyzést Excelhez Java-val – Teljes útmutató
 
 Gondolkodtál már azon, **hogyan adjunk megjegyzést** egy Excel munkalaphoz programozott módon? Lehet, hogy minden sorra szeretnél egy megjegyzést helyezni, vagy egy jelentést automatizálsz, amelynek tartalmaznia kell a felülvizsgáló megjegyzéseit. Bármi is legyen az ok, jó helyen jársz. Ebben a bemutatóban lépésről‑lépésre végigvezetünk a **hogyan használjunk marker‑eket**, egy Excel megjegyzés generálása, és végül a **Excel mentése megjegyzésekkel** folyamatán – mind tiszta, futtatható Java kóddal.
@@ -256,8 +252,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a b
 - [Kép hozzáadása Excel megjegyzéshez Aspose.Cells for Java: Teljes útmutató](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Aláírásvonal hozzáadása képre Excelben Java és Aspose.Cells használatával](/cells/english/java/security-protection/add-signature-line-image-excel-java-aspose-cells/)
 - [HTML‑gazdag szöveg hozzáadása Excelhez Aspose.Cells for Java használatával: Teljes útmutató](/cells/english/java/formatting/add-html-rich-text-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

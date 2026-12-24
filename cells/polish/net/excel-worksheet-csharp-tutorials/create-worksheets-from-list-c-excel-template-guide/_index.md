@@ -43,10 +43,6 @@ title: Tworzenie arkuszy z listy – przewodnik po szablonie Excel w C#
 url: /pl/net/excel-worksheet-csharp-tutorials/create-worksheets-from-list-c-excel-template-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz arkusze z listy – przewodnik po szablonie Excel w C#
 
 Kiedykolwiek potrzebowałeś **create worksheets from list**, ale nie wiedziałeś, jak zamienić prostą kolekcję w w pełni funkcjonalny plik Excel? Nie jesteś sam. W wielu scenariuszach raportowania lub HR zaczynasz od jednego szablonu, podajesz mu listę działów i oczekujesz nowego arkusza dla każdego wpisu — bez ręcznego kopiowania arkuszy.
@@ -252,8 +248,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Utwórz obiekty listy Excel przy użyciu Aspose.Cells .NET: przewodnik krok po kroku](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Jak scalić arkusze w Excelu przy użyciu Aspose.Cells dla .NET: kompleksowy przewodnik](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
 - [Jak odblokować i zabezpieczyć arkusze Excel przy użyciu Aspose.Cells dla .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

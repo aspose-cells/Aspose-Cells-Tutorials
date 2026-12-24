@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengaturan Kategori Data
 
 ## Bevezetés
@@ -190,11 +184,3 @@ Anda dapat menambahkan bagan dengan membuat objek bagan baru dan menautkannya ke
 
 ### Hol találok további példákat az Aspose.Cells használatára?
 Anda dapat menjelajahi lebih banyak contoh dan dokumentasi terperinci di [Aspose.Cells dokumentációs oldal](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

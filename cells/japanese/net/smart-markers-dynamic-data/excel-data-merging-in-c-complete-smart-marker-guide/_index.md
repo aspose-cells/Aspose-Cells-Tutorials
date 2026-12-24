@@ -65,10 +65,6 @@ title: C# における Excel データ統合 – 完全スマートマーカー�
 url: /ja/net/smart-markers-dynamic-data/excel-data-merging-in-c-complete-smart-marker-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# における Excel データマージ – 完全な Smart Marker ガイド
 
 面倒なループを書かずに C# で **Excel データマージ** を実行したことがありますか？ あなただけではありません—開発者は常に「ネストされたコレクションを単一のワークブックにマージし、かつ詳細シートをきれいに保つにはどうすればいいですか？」と質問します。 良いニュースは、Aspose.Cells の **Smart Marker** エンジンがそれらすべてを処理してくれることで、このガイドでは正確な手順を案内します。
@@ -273,8 +269,3 @@ namespace ExcelDataMergingDemo
 - [Aspose.Cells for Java を使用したネストされたデータで Excel を埋め込む：包括的ガイド](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Aspose.Cells Java：データ統合と分析のための Excel ワークブック接続のマスタリング](/cells/english/java/import-export/aspose-cells-java-excel-connections/)
 - [Aspose.Cells Java でワークブック スコープの名前付き範囲を実装して Excel データ管理を強化する方法](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

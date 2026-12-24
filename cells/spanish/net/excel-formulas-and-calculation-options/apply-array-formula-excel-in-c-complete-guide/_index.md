@@ -51,10 +51,6 @@ title: Aplicar fórmula de matriz de Excel en C# – Guía completa
 url: /es/net/excel-formulas-and-calculation-options/apply-array-formula-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar fórmula de matriz Excel en C# – Tutorial de programación completo
 
 ¿Alguna vez necesitaste **apply array formula excel** pero no estabas seguro de cómo hacerlo desde código C#? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando intentan generar una hoja de cálculo que contiene fórmulas de matriz dinámicas como `EXPAND` o `COT`.  
@@ -252,17 +248,10 @@ Siéntete libre de experimentar—cambia `EXPAND` por `SEQUENCE`, prueba derrame
 
 ¡Feliz codificación! 🚀
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar características adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Create Save Excel File Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

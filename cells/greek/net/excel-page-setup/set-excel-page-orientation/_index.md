@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός προσανατολισμού σελίδας Excel
 
 ## Εισαγωγή
@@ -115,11 +109,3 @@ workbook.Save(dataDir + "PageOrientation_out.xls");
 
 ### Μπορεί το Aspose.Cells να χειριστεί μεγάλα αρχεία Excel;
 Ναι, το Aspose.Cells είναι βελτιστοποιημένο για τη διαχείριση μεγάλων αρχείων και μπορεί να εκτελέσει διάφορες λειτουργίες αποτελεσματικά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

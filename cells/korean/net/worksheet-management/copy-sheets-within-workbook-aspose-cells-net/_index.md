@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 통합 문서 내에서 시트를 복사하는 방법
 ## 소개
 C#에서 Excel 작업을 자동화하고 간소화하고 싶으신가요? 대용량 데이터 세트를 관리하든 보고서를 자동화하든, 통합 문서 내에서 시트를 복사하는 기능은 생산성을 크게 향상시킬 수 있습니다. 스프레드시트를 직접 편집하지 않고도 데이터를 복제하고 정리해야 할 때 이 기능은 매우 중요합니다. 이 가이드에서는 Aspose.Cells for .NET을 사용하여 효율적인 코드 기반 시트 복사를 구현하는 방법을 살펴보겠습니다.
@@ -127,11 +120,3 @@ Aspose.Cells를 사용할 때 애플리케이션의 성능을 최적화하는 �
 - **구매 및 무료 체험**체험판으로 시작하거나 라이선스를 구매하세요 [Aspose 구매](https://purchase.aspose.com/buy) 그리고 [무료 체험판](https://releases.aspose.com/cells/net/).
 - **지원하다**: 커뮤니티에 가입하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 문의사항이 있으시면.
 지금 Aspose.Cells를 사용하여 Excel 작업을 간소화하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

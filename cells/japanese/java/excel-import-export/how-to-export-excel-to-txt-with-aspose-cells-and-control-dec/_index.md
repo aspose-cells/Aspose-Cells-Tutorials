@@ -33,10 +33,6 @@ title: Aspose.Cells を使用して Excel を TXT にエクスポートし、小
 url: /ja/java/excel-import-export/how-to-export-excel-to-txt-with-aspose-cells-and-control-dec/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して Excel を TXT にエクスポートし、小数点以下の精度を制御する方法
 
 **Excel を TXT にエクスポート** し、出力が特定の小数点以下桁数を保持するようにしたい場合、本ガイドが完全なソリューションを提供します。小数点以下桁数の制限、 有効数字の保持、 そして Aspose.Cells for Java を使用した **ワークブックの TXT 形式での保存** 方法を確認できます。
@@ -182,8 +178,3 @@ Aspose.Cells for Java を使用して **Excel を TXT にエクスポート** �
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Save Excel as Text – Complete C# Guide to Export Excel to TXT](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

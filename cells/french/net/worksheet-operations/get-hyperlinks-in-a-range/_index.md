@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir des hyperliens dans une plage dans .NET
 
 ## Introduction
@@ -113,11 +107,3 @@ La version d'essai peut comporter certaines limitations de fonctionnalités, tel
 Des connaissances de base en programmation en C# ou .NET sont recommandées pour utiliser efficacement la bibliothèque.
 ### Comment puis-je obtenir de l'aide si j'ai des problèmes avec Aspose.Cells ?
 Vous pouvez accéder au forum d'assistance [ici](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

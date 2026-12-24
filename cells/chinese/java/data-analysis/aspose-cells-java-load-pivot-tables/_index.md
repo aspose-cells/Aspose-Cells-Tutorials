@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：高效加载和访问 Excel 中的数据透视表
 
 ## 介绍
@@ -199,11 +192,3 @@ A1：对于大文件，请考虑通过仅加载工作簿的必要部分来优化
 
 **问题2：我可以将 Aspose.Cells for Java 与云服务一起使用吗？**
 A2：是的，Aspose.Cells 可以集成到托管在各种云平台上的应用程序中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

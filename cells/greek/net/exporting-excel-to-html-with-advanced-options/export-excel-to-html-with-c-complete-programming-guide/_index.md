@@ -54,10 +54,6 @@ title: Εξαγωγή Excel σε HTML με C# – Πλήρης Οδηγός Πρ
 url: /el/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Excel σε HTML με C# – Πλήρης Οδηγός Προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ πώς να **εξάγετε Excel σε HTML** χωρίς να τσακίζετε τα μαλλιά σας εξαιτίας του ελλιπούς μορφοποίησης; Δεν είστε ο μόνος. Είτε δημιουργείτε μια πύλη αναφορών είτε χρειάζεστε έναν γρήγορο τρόπο να ενσωματώσετε δεδομένα υπολογιστικού φύλλου σε μια ιστοσελίδα, η μετατροπή ενός αρχείου `.xlsx` σε καθαρό HTML μπορεί να είναι πραγματικός εξοικονομητής χρόνου.
@@ -259,8 +255,3 @@ namespace ExcelToHtmlDemo
 - [Εξαγωγή Excel σε HTML Χρησιμοποιώντας Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Πώς να Εξάγετε Excel σε HTML με Γραμμές Πλέγματος Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Εξαγωγή Ιδιοτήτων Workbook και Worksheet του Excel σε HTML Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

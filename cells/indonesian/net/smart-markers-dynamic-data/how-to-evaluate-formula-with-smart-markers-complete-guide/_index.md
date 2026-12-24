@@ -44,10 +44,6 @@ title: Cara Mengevaluasi Rumus dengan Smart Markers – Panduan Lengkap
 url: /id/net/smart-markers-dynamic-data/how-to-evaluate-formula-with-smart-markers-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengevaluasi Formula dengan Smart Markers – Panduan Lengkap
 
 Pernah bertanya-tanya **bagaimana cara mengevaluasi formula** di dalam template Excel tanpa harus membuka file secara manual? Anda tidak sendirian. Dalam banyak skenario pelaporan, kami perlu spreadsheet menghitung angka secara langsung, dan cara termudah adalah membiarkan Aspose.Cells menangani perhitungan melalui smart markers.  
@@ -204,8 +200,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Cara Mengimplementasikan Aspose.Cells Smart Markers dalam C# untuk Pelaporan Excel Dinamis](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
 - [Gunakan Formula Dinamis dalam Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/dynamic-formulas-smart-markers/)
 - [Evaluasi IsBlank dengan Smart Markers di Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/evaluate-isblank-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

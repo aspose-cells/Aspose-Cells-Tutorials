@@ -48,10 +48,6 @@ title: Hogyan olvassuk be az Excel dátumokat a cellákból Java-ban az Aspose.C
 url: /hu/java/cell-operations/get-datetime-from-cell-in-java-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk be az Excel dátumokat cellákból Java-ban az Aspose.Cells segítségével
 
 Ha **how to read Excel** értékeket kell olvasni, amelyek japán korszak karakterláncokként vannak tárolva, jó helyen vagy. Sok régi munkafüzet tartalmaz dátumokat, például „Reiwa 3/04/01”, és egy megfelelő `java.time.LocalDateTime` kinyerése olyan, mintha egy kódot fejtenénk meg. Az Aspose.Cells for Java érti ezeket a korszak jelöléseket, és lehetővé teszi, hogy **write value to excel** cellákat formázás elvesztése nélkül írj. Ebben az útmutatóban egy teljes, lépésről‑lépésre bemutatót kapsz, amelyet ma beilleszthetsz bármely Maven projektbe.
@@ -267,10 +263,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [aspose cells teljesítmény: Excel cellaadatok lekérése Java-val](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [Excel 1904-es dátumrendszer módosítása Aspose.Cells for Java segítségével](/cells/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [Java fájlkezelés mestersége az Aspose.Cells segítségével: adat olvasása, írása és hatékony feldolgozása](/cells/java/workbook-operations/java-file-handling-aspose-cells-read-write-process/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

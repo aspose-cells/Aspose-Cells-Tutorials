@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dynamic Excel Workbooks with Aspose.Cells .NET
 
 ## Introduction
@@ -187,11 +180,3 @@ This tutorial provided a comprehensive guide on creating dynamic workbooks with 
    - A powerful library that enables developers to work with Excel spreadsheets in a .NET environment, offering features like workbook creation, data manipulation, and formula calculations.
 2. **How do I install Aspose.Cells for .NET?**
    - Use the .NET CLI or Package Manager Console commands provided above.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

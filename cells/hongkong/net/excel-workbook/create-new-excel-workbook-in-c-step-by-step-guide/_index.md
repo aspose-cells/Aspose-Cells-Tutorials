@@ -20,10 +20,6 @@ title: 在 C# 中建立新的 Excel 活頁簿 – 逐步指南
 url: /zh-hant/net/excel-workbook/create-new-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立新的 Excel 工作簿 – 完整程式指南
 
 是否曾需要從程式碼 **create new Excel workbook**，卻不知從何開始？你並不孤單；許多開發者在自動化報告或建構資料管線時都會碰到這個問題。在本教學中，我們將完整示範如何 create new Excel workbook、寫入幾個有趣的公式，然後 **save workbook to file** 以供日後檢查。  
@@ -192,8 +188,3 @@ worksheet.Cells["F1"].Formula = "=EXPAND(D1:D10,4,4)";
 ---
 
 *祝編程愉快！如果遇到任何問題，歡迎在下方留言或在 Twitter 上私訊我 @YourHandle。我很樂意協助。*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

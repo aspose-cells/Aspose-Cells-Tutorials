@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách điều chỉnh lề hình dạng trong Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -209,12 +202,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao hơn
 - **Tài liệu**: Khám phá hướng dẫn chi tiết tại [Tài liệu Java Aspose.Cells](https://reference.aspose.com/cells/java/)
 - **Tải về**: Nhận phiên bản mới nhất từ [Aspose phát hành](https://releases.aspose.com/cells/java/)
 - **Mua**: Để mua giấy phép, hãy truy cập trang web chính thức của Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

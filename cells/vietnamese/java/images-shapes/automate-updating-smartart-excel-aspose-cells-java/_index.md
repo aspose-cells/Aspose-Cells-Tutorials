@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động cập nhật đồ họa SmartArt trong Excel với Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -175,11 +168,3 @@ A5: Ghé thăm [Tài liệu của Aspose](https://reference.aspose.com/cells/jav
 - **Mua giấy phép**: Hãy cân nhắc việc mua giấy phép để có quyền truy cập đầy đủ vào các tính năng.
 - **Dùng thử miễn phí**: Hãy dùng thử Aspose.Cells với bản dùng thử miễn phí có sẵn trên trang web của họ.
 - **Diễn đàn hỗ trợ**: Tham gia thảo luận và tìm kiếm sự trợ giúp tại [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

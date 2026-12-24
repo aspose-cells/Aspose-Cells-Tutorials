@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exportar Excel para HTML preservando estilos de borda usando Aspose.Cells para Java
 
 ## Introdução
@@ -208,11 +201,3 @@ Pronto para se aprofundar? Experimente implementar essas soluções em seus proj
 - **Documentação**: Explore guias detalhados em [Site de referência da Aspose](https://reference.aspose.com/cells/java/).
 - **Download**: Obtenha a versão mais recente em [Lançamentos Aspose](https://releases.aspose.com/cells/java/).
 - **Comprar**: Compre uma licença em [Página de compra da Aspose](https://purchase.aspose.com/temporary-license/) para uso a longo prazo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -49,10 +49,6 @@ title: Hogyan exportáljunk diagramokat az Excelből a Wordbe – Java útmutat�
 url: /hu/java/integration-interoperability/how-to-export-charts-from-excel-to-word-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk diagramokat Excelből Word-be – Java útmutató
 
 Gondolkodtál már azon, **hogyan exportáljunk diagramokat** egy Excel fájlból közvetlenül egy Word dokumentumba? Nem vagy egyedül. Akár egy értékesítési prezentációt, egy technikai jelentést vagy egy osztálytermi anyagot készítesz, a csinos Excel diagramok Word-be való áthelyezése olyan nehézkes lehet, mint a fogak kihúzása.  
@@ -220,8 +216,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan exportáljunk Excel diagramokat SVG‑ként Aspose.Cells Java használatával a méretezhető vektorgrafikához](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Excel diagramok exportálása PDF‑be Aspose.Cells for Java használatával: Egyedi oldalméretek útmutatója](/cells/english/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [Hogyan exportáljunk egy Excel munkalapot PNG‑be Aspose.Cells Java használatával](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

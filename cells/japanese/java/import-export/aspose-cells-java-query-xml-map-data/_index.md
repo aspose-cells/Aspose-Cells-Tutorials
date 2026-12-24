@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java をマスターする: Excel で XML マップ データをクエリおよび操作する
 
 ## 導入
@@ -149,11 +142,3 @@ ExcelでXMLマップデータをクエリするためのAspose.Cellsライブラ
 - **サポートフォーラム**： [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 このチュートリアルに従うことで、Excelファイル内のXMLマップデータをクエリする際にAspose.Cells for Javaのパワーを活用できるようになります。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

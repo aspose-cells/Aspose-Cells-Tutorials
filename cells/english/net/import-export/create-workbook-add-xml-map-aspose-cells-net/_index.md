@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Create a Workbook and Add an XML Map Inside It Using Aspose.Cells .NET
 
 ## Introduction
@@ -192,11 +185,3 @@ By following this tutorial, you've learned how to create a new Excel workbook us
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 By utilizing these resources, you can further explore the functionalities of Aspose.Cells and enhance your data management capabilities in .NET applications.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

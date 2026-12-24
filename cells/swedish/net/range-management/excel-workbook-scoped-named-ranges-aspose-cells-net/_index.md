@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar namngivna områden med arbetsboksbeteckning i Excel med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -161,11 +154,3 @@ För vidare utforskning kan du överväga att integrera Aspose.Cells med andra .
 - **Gratis provperiod**: [Tillfällig licens](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**: [Ansök här](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

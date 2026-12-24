@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية فتح ملفات TSV باستخدام Aspose.Cells لـ Java (دليل خطوة بخطوة)
 
 ## مقدمة
@@ -158,11 +151,3 @@ System.out.println("Cell Name: " + cell.getName() + " Value: " + cell.getStringV
 - [الوصول إلى النسخة التجريبية المجانية](https://releases.aspose.com/cells/java/)
 - [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

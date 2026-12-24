@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vylepšit práci s Excelem: Čtení XML a přizpůsobení pásů karet pomocí Aspose.Cells .NET
 
 V dnešním světě založeném na datech maximalizace produktivity často znamená přizpůsobení nástrojů specifickým pracovním postupům. A právě zde se projevuje síla automatizace přizpůsobení pásu karet v Excelu pomocí souborů XML. S Aspose.Cells pro .NET můžete bez námahy číst konfigurace XML a aplikovat je na sešity Excelu, čímž transformujete způsob, jakým pracujete s tabulkami.
@@ -178,11 +171,3 @@ Dodržováním tohoto návodu jste se naučili, jak číst soubory XML a upravov
 - [Fóra podpory](https://forum.aspose.com/c/cells/9)
 
 Díky tomuto tutoriálu jste nyní vybaveni k vylepšení svých aplikací Excel pomocí Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyéni XML-alkatrészek hozzáadása azonosítókkal a munkafüzethez
 
 ## Bevezetés
@@ -113,12 +107,3 @@ Természetesen! Annyi egyéni XML-részt adhatsz hozzá, amennyire szükséged v
 Ha nem ismeri az azonosítókat, végigmehet a `CustomXmlParts` gyűjteményben megtekintheti a rendelkezésre álló alkatrészeket és azok azonosítóit, így könnyebben azonosíthatja és elérheti őket.
 ### Hol találok további forrásokat vagy támogatást az Aspose.Cells-hez?  
 Megnézheted a [dokumentáció](https://reference.aspose.com/cells/net/) részletes útmutatásért, vagy látogassa meg a [támogató fórum](https://forum.aspose.com/c/cells/9) közösségi segítségért.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

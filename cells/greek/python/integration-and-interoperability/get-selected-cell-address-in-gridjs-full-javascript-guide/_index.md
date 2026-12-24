@@ -29,10 +29,6 @@ title: Αποκτήστε τη Διεύθυνση του Επιλεγμένου 
 url: /el/python/integration-and-interoperability/get-selected-cell-address-in-gridjs-full-javascript-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη Διεύθυνσης Επιλεγμένου Κελιού – Πλήρες Tutorial GridJs JavaScript
 
 Ποτέ χρειάστηκε να **λάβετε τη διεύθυνση του επιλεγμένου κελιού** από έναν πίνακα GridJs αλλά δεν ήξερες ποια κλήση API να χρησιμοποιήσεις; Δεν είσαι μόνος. Σε πολλά admin panels, οι χρήστες κάνουν κλικ σε ένα κελί, επεξεργάζονται μια τιμή σε ένα modal, και περιμένουν η grid να αντικατοπτρίζει την αλλαγή αμέσως. Αυτό το tutorial δείχνει ακριβώς πώς να ανακτήσετε αυτή τη διεύθυνση, να διαβάσετε τη νέα τιμή από ένα πεδίο εισαγωγής, και **να ενημερώσετε την τιμή του κελιού της grid** χωρίς επαναφόρτωση σελίδας.
@@ -291,7 +287,6 @@ document.getElementById('cancelBtn').addEventListener('click', () => {
         document.getElementById('editModal').classList
 ```
 
-
 ## Τι Θα Μάθετε Στη Σύντομη Επόμενη;
 
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη λειτουργικό κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κυριαρχήσετε επιπλέον δυνατότητες API και να εξερευνήσετε εναλλακτικές προσεγγίσεις στα δικά σας projects.
@@ -299,8 +294,3 @@ document.getElementById('cancelBtn').addEventListener('click', () => {
 - [Λήψη Διεύθυνσης, Αριθμού Κελιών και Μετατόπισης για Ολόκληρο το Εύρος Excel](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Λήψη Διεύθυνσης, Αριθμού Κελιών και Μετατόπισης για Ολόκληρο το Εύρος Excel](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Λήψη Διεύθυνσης, Αριθμού Κελιών και Μετατόπισης για Ολόκληρο το Εύρος Excel](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

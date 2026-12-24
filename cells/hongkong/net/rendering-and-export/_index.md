@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 渲染和匯出
 
 ## 介紹
@@ -72,11 +66,3 @@ Aspose.Cells 的突出特點之一是能夠新增 PDF 書籤，直接從 Excel �
 透過本逐步指南，學習如何在 C# 中使用 Aspose.Cells for .NET 將樞紐分析表匯出為 PNG 圖像。
 ### [如何在 Excel 中設定列印區域並匯出 PNG](./how-to-set-print-area-in-excel-and-export-png/)
 了解如何在 Excel 中設定列印區域，並將工作表匯出為 PNG 圖像。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

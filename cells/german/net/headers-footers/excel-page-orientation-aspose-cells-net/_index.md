@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So legen Sie die Seitenausrichtung in Excel mit Aspose.Cells für .NET fest
 
 ## Einführung
@@ -184,11 +177,3 @@ Weitere Informationen zur Verwendung von Aspose.Cells für .NET:
 - [Kaufoptionen](https://purchase.aspose.com/buy)
 - [Kostenloser Testzugang](https://releases.aspose.com/cells/net/)
 - [Informationen zur temporären Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 35
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عمليات الصورة والمخططات
 
 ## مقدمة
@@ -48,11 +42,3 @@
 تعلم كيفية تصدير نطاق محدد من ملف Excel كصورة باستخدام C# ومكتبة Aspose.Cells بسهولة.
 ### [كيفية تصدير جداول Pivot كصور باستخدام Aspose.Cells في C#](./how-to-export-pivot-tables-as-images-using-aspose-cells-in-c/)
 تعرف على طريقة تصدير جداول Pivot إلى صور في C# باستخدام Aspose.Cells خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

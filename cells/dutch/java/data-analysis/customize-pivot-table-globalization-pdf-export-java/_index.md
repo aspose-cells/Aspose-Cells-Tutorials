@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Pas draaitabelglobalisatie en PDF-export in Java aan met Aspose.Cells
 
 ## Invoering
@@ -188,12 +181,3 @@ Klaar om deze oplossingen te implementeren? Probeer vandaag nog een eenvoudig pr
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Zet de volgende stap in uw gegevensbeheer met Aspose.Cells voor Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

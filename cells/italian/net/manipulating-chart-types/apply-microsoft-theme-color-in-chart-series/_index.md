@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applica il colore del tema Microsoft nella serie di grafici
 
 ## Introduzione
@@ -176,11 +170,3 @@ Puoi esplorare la documentazione di Aspose.Cells [Qui](https://reference.aspose.
 
 ### C'è supporto disponibile se riscontro problemi?
 Sì! Puoi visitare il forum di Aspose [Qui](https://forum.aspose.com/c/cells/9) per ricevere supporto dalla comunità e aiuto con le tue domande.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

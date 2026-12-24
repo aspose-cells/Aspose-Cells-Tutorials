@@ -67,10 +67,6 @@ title: Comment calculer la cotangente en C# en utilisant la fonction EXPAND
 url: /fr/net/formulas-functions/how-to-calculate-cotangent-in-c-using-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment calculer la cotangente en C# en utilisant la fonction EXPAND
 
 Si vous avez besoin de **comment calculer la cotangente** dans un fichier .xlsx depuis C#, ce guide vous fournit une solution complète, prête à l’emploi. Vous verrez comment **ajouter une formule à une cellule**, exploiter la fonction **EXPAND** pour générer des tableaux dynamiques, et enfin **évaluer toutes les formules** afin que le classeur contienne les résultats calculés.
@@ -238,14 +234,8 @@ N’hésitez pas à expérimenter avec d’autres fonctions mathématiques (`SIN
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Comment calculer la cotangente dans Excel avec C# – Guide pas à pas](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
 - [Comment évaluer des formules en C# – Guide complet Aspose.Cells](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
 - [Comment développer un tableau en C# avec Aspose.Cells – Guide pas à pas](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java をマスターする: 動的な Excel レポート用の Person クラスを使用した SmartMarker の実装
 
 ## 導入
@@ -200,12 +193,3 @@ Aspose.Cells はさまざまなシナリオに統合できます。
 - [サポート](https://forum.aspose.com/c/cells/9)
 
 次のステップに進み、今すぐプロジェクトに Aspose.Cells を実装し始めましょう。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

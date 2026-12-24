@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remover planilhas por índice usando Aspose.Cells
 
 ## Introdução
@@ -87,12 +81,3 @@ Não, depois que uma planilha é removida, ela é excluída permanentemente da i
 Sim, o Aspose.Cells pode manipular vários formatos de arquivo, incluindo XLSX, CSV e PDF.
 ### Como obtenho uma licença temporária para o Aspose.Cells?  
 Você pode obter um [licença temporária](https://purchase.aspose.com/temporary-license/) para avaliação, que fornece funcionalidade completa por um tempo limitado.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

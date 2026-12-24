@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So rufen Sie Excel-Dateiversionen mit Aspose.Cells für Java ab: Ein Entwicklerhandbuch
 
 ## Einführung
@@ -225,11 +218,3 @@ Sind Sie bereit, diese Lösung in Ihren Projekten zu implementieren? Probieren S
    - Ja, Sie können `Workbook` mit einem `LoadOptions` Objekt zum Angeben von Passwörtern.
 3. **Welche häufigen Fehler gibt es bei der Arbeit mit verschiedenen Excel-Versionen?**
    - Beachten Sie, dass es zwischen den Versionen Unterschiede in den Dateiformatspezifikationen gibt, beispielsweise bei der Handhabung von VBA-Projekten oder Makros.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

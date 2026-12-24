@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 지정된 범위의 셀 식별
 
 ## 소개
@@ -135,11 +129,3 @@ Aspose.Cells for .NET은 개발자가 Excel 파일을 프로그래밍 방식으�
 
 ### Aspose.Cells에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 확인하세요 [Aspose.Cells 문서](https://reference.aspose.com/cells/net/) 포괄적인 가이드와 API 참조를 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

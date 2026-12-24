@@ -32,10 +32,6 @@ title: C#でExcelテーブルの行を削除し、名前を変更する方法
 url: /ja/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でExcelテーブルの行を削除し、名前を変更する方法
 
 C#で作業中に **Excelテーブルから行を削除** する必要がある場合、このガイドでは必要な手順を正確に示します。**C#でExcelブックをロード** し、テーブルから特定の行を削除し、そして **Excelテーブルの名前を更新** してファイルの一貫性を保つ方法が分かります。
@@ -246,8 +242,3 @@ using (Workbook wb = new Workbook(inputPath))
 - [C#でExcelのテーブル名を変更する方法 – ステップバイステップガイド](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
 - [C#でExcelテーブルを作成する – ステップバイステップガイド](/cells/english/net/tables-and-lists/create-excel-table-in-c-step-by-step-guide/)
 - [C#でExcelブックから最初のテーブルを取得する – 完全ガイド](/cells/english/net/excel-autofilter-validation/get-first-table-from-excel-workbook-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

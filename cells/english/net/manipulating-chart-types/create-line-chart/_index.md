@@ -7,12 +7,6 @@ weight: 11
 url: /net/manipulating-chart-types/create-line-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Line Chart
 
 ## Introduction
@@ -164,11 +158,3 @@ Absolutely! You can find answers and ask questions on the [Aspose.Cells forum](h
 
 ### How do I buy a license?  
 Licenses can be purchased easily through the [purchase page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

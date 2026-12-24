@@ -26,10 +26,6 @@ title: Wie man PDF-Optionen in C# festlegt – Excel nach PDF mit voller Kontrol
 url: /de/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man PDF-Optionen in C# festlegt – Excel nach PDF exportieren
 
 Haben Sie sich jemals gefragt, **wie man PDF**-Parameter einstellt, wenn Sie ein Excel-Arbeitsbuch aus C# exportieren müssen? Sie sind nicht der Einzige. Viele Entwickler stoßen auf Probleme, wenn die Standard-PDF-Ausgabe zwar gut aussieht, aber bei Compliance‑Prüfungen durchfällt oder Formatierungsnuancen fehlen.
@@ -277,8 +273,3 @@ Als Nächstes könnten Sie erkunden:
 - Automatisieren von Batch‑Konvertierungen für ganze Ordner mit Excel‑Dateien
 
 Probieren Sie die Optionen gern aus und teilen Sie uns in den Kommentaren mit, welche Variante Ihnen am meisten Zeit gespart hat. Viel Spaß beim Coden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: كيفية استخدام WRAPCOLS في جافا – دليل شامل ل
 url: /ar/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-for-matrix-conver/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام WRAPCOLS في Java – دليل كامل لتحويل المصفوفة
 
 هل تساءلت يومًا **how to use WRAPCOLS** عندما تحتاج إلى تحويل قائمة مسطحة من القيم إلى جدول منظم؟ ربما حاولت كتابة الصيغة يدويًا وتعثرت بخطأ “#VALUE!” المخيف. في هذا الدرس سنستعرض الخطوات الدقيقة لكتابة الصيغة في خلية، **force formula calculation** بشكل موثوق، و**read string from cell** دون تخمين. لا أدوات خارجية، لا حيل نسخ‑لصق—فقط Java نظيفة وقابلة للترجمة.
@@ -192,8 +188,3 @@ System.out.println(sheet.getCells().get("C1").getStringValue());
 - [كيفية تحويل أسماء خلايا Excel إلى مؤشرات باستخدام Aspose.Cells for Java: دليل خطوة بخطوة](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [كيفية تحديد نطاقات الخلايا في Excel باستخدام Aspose.Cells for Java (دليل 2023)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 - [كيفية تعيين خلية نشطة في Excel باستخدام Aspose.Cells for Java: دليل كامل](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

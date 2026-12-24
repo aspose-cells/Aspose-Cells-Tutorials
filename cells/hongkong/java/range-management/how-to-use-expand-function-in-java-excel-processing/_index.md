@@ -32,10 +32,6 @@ title: 如何在 Java Excel 處理中使用 expand 函數
 url: /zh-hant/java/range-management/how-to-use-expand-function-in-java-excel-processing/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java Excel 處理中使用 EXPAND 函數
 
 如果您在 Java 中處理 Excel 檔案時需要 **如何使用 EXPAND 函數**，本教學將一步步示範。完成本教學後，您將能在 Java 專案中讀寫 Excel 檔案，並使用 `EXPAND` 公式動態展開儲存格範圍。
@@ -217,7 +213,6 @@ public class ExpandFunctionDemo {
 
 *祝開發順利！*
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南的技巧密切相關，提供完整可執行的程式碼範例與逐步說明，協助您掌握更多 API 功能並探索其他實作方式。
@@ -225,8 +220,3 @@ public class ExpandFunctionDemo {
 - [How to Use SEQUENCE in Java Excel Workbook – Step‑by‑Step Guide](/cells/english/java/formulas-functions/how-to-use-sequence-in-java-excel-workbook-step-by-step-guid/)
 - [How to Use WRAPCOLS in Java – Complete Excel WRAPCOLS Example](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
 - [How to Use Reduce in Excel with Java – Lambda Formula Guide](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

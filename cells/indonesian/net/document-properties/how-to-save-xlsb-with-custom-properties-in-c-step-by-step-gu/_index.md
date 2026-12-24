@@ -24,10 +24,6 @@ title: Cara Menyimpan XLSB dengan Properti Kustom di C# – Panduan Langkah demi
 url: /id/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyimpan XLSB dengan Properti Kustom di C# – Panduan Langkah‑ demi‑ Langkah
 
 Pernah bertanya-tanya **bagaimana cara menyimpan XLSB** sambil mempertahankan metadata tambahan yang terlampir pada lembar kerja? Anda tidak sendirian. Dalam banyak skenario perusahaan Anda memerlukan file Excel biner yang tetap membawa pasangan kunci/nilai Anda sendiri—misalnya ID kontrak, flag pemrosesan, atau tag versi.  
@@ -226,8 +222,3 @@ Dari sini Anda mungkin ingin mengeksplor:
 Cobalah ide‑ide tersebut, dan Anda akan segera menjadi orang yang diandalkan untuk otomasi Excel di tim Anda. Ada pertanyaan atau skenario rumit? Tinggalkan komentar di bawah, dan selamat coding!  
 
 ![Cara menyimpan XLSB dengan properti kustom](/images/how-to-save-xlsb.png)   <!-- Image alt includes primary keyword -->
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

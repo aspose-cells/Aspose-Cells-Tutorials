@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak exportovat Excel do HTML se škálovatelnými sloupci pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -209,11 +202,3 @@ Pro další průzkum a dokumentaci navštivte [Dokumentace k Aspose.Cells pro Ja
 - **Podpora**https://forum.aspose.com/c/cells/9
 
 Vydejte se na cestu k zvládnutí manipulace s excelovými soubory s Aspose.Cells pro Javu a vylepšete prezentaci dat ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

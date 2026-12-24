@@ -62,10 +62,6 @@ url: /ar/java/advanced-features/excel-external-links-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحديث الروابط الخارجية في Excel باستخدام Aspose.Cells for Java
 
 ## مقدمة
@@ -232,10 +228,3 @@ wb.setAbsolutePath(remotePath);
 - [كيفية العثور على الروابط الخارجية المخفية في دفاتر Excel باستخدام Aspose.Cells for Java](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
 - [تعديل اتصالات بيانات Excel باستخدام Aspose.Cells for Java – دليل خطوة بخطوة](/cells/java/advanced-features/master-excel-data-connections-aspose-cells-java/)
 - [كيفية تحديث مصدر جدول Pivot في Excel باستخدام Aspose.Cells for Java: دليل شامل](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

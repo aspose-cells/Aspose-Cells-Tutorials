@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come gestire le parti XML della cartella di lavoro con Aspose.Cells per Java: una guida completa
 
 ## Introduzione
@@ -202,11 +195,3 @@ Padroneggiare la gestione delle parti XML delle cartelle di lavoro con Aspose.Ce
 - **Acquisto e licenza**: Esplora le opzioni per acquistare o ottenere una licenza temporanea su [Acquisto Aspose](https://purchase.aspose.com/buy) E [Licenza temporanea](https://purchase.aspose.com/temporary-license/).
 
 Intraprendi oggi stesso il tuo viaggio con Aspose.Cells per Java e trasforma il modo in cui gestisci le cartelle di lavoro di Excel nelle tue applicazioni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

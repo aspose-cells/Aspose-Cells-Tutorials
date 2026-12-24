@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Draaitabellen in Java onder de knie krijgen met Aspose.Cells
 
 ## Invoering
@@ -185,12 +178,3 @@ Door Aspose.Cells voor Java onder de knie te krijgen, kunt u complexe taken met 
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, krijgt u de vaardigheden die nodig zijn om Aspose.Cells voor Java effectief te gebruiken bij uw gegevensverwerkingstaken. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

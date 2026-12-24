@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как создавать и оформлять файлы Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -201,11 +194,3 @@ if (!isExists)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Это руководство дает надежную основу для создания и стилизации файлов Excel с использованием Aspose.Cells в .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

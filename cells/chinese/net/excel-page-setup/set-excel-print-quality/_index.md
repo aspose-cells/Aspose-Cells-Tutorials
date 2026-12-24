@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置 Excel 打印质量
 
 ## 介绍
@@ -117,11 +111,3 @@ Aspose.Cells 提供免费试用，但您需要购买许可证才能长期使用�
 
 ### 在哪里可以找到有关 Aspose.Cells 的更多资源？  
 您可以浏览文档 [这里](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

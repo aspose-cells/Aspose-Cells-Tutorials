@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट का आकार और स्थिति बदलें
 
 ## परिचय
@@ -139,11 +133,3 @@ Aspose.Cells for .NET एक शक्तिशाली लाइब्रे�
 
 ### क्या कोई अस्थायी लाइसेंस उपलब्ध है?  
 हां, आप छोटी अवधि के लिए Aspose.Cells का मूल्यांकन करने के लिए एक अस्थायी लाइसेंस प्राप्त कर सकते हैं, जो उपलब्ध है [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

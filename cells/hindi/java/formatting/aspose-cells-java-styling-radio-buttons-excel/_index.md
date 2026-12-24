@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में महारत हासिल करना: एक्सेल शीट को स्टाइल करना और रेडियो बटन जोड़ना
 
 ## परिचय
@@ -200,11 +193,3 @@ Java के लिए Aspose.Cells के साथ काम करते स�
 
 ## संसाधन
 - **प्रलेखन**: व्यापक गाइड और एपीआई संदर्भ यहां पाए जा सकते हैं [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

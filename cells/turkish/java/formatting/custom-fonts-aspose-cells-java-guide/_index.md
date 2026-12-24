@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells'de Özel Yazı Tiplerinin Uygulanması: Tutarlı Çalışma Kitabı Oluşturulmasının Sağlanması
 
 ## giriiş
@@ -200,11 +193,3 @@ Bu çözümleri projelerinizde uygulamaya çalışmanızı öneririz. Herhangi b
 
 4. **Maven'da Aspose.Cells'i nasıl güncellerim?**
    - Sürüm numaranızı değiştirin `pom.xml` dosyayı en son sürüme güncelleyin ve bağımlılıkları yenileyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

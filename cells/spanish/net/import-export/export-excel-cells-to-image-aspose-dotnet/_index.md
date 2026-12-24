@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exportar celdas de Excel a imagen con Aspose.Cells .NET
 
 ## Cómo exportar un rango de celdas de una hoja de cálculo de Excel a una imagen usando Aspose.Cells .NET
@@ -194,12 +187,3 @@ Explora el [Documentación de Aspose](https://reference.aspose.com/cells/net/) p
 - **Apoyo**: [Foros de Aspose](https://forum.aspose.com/c/cells/9)
 
 Al dominar esta técnica, estarás preparado para gestionar tareas especializadas de exportación de datos de Excel con facilidad y precisión. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

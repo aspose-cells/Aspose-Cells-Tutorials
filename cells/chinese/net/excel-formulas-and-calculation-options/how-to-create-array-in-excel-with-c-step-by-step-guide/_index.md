@@ -46,10 +46,6 @@ title: 如何使用 C# 在 Excel 中创建数组 – 步骤指南
 url: /zh/net/excel-formulas-and-calculation-options/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Excel 中使用 C# 创建数组 – 完整指南
 
 是否曾想过 **如何在 Excel 表格中创建数组** 而不打开 UI？你并不是唯一有此疑问的开发者——在需要批量数据、模板化报表或动态仪表盘时，大家经常会问 *如何以编程方式创建数组*。好消息是，只需几行 C# 代码，你就可以创建工作簿、写入会展开为数组的公式、重新计算并保存文件——全程无需手动操作 Excel。
@@ -223,14 +219,8 @@ class Program
 
 欢迎随意实验、修改公式，或将此代码片段集成到更大的报表引擎中。如果遇到问题或有改进想法，欢迎在下方留言。祝编码愉快！
 
-
 ## 接下来该学习什么？
 
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [How to Create and Style Named Ranges in Excel Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
 - [How to Create and Use Union Ranges in Excel with Aspose.Cells .NET (C# Guide)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

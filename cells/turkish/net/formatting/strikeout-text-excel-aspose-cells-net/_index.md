@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile C# kullanarak Excel'de Üstü Çizili Metin Nasıl Uygulanır
 
 ## giriiş
@@ -168,11 +161,3 @@ A: Ziyaret edin [Aspose forumu](https://forum.aspose.com/c/cells/9) Düşüncele
 - **Ücretsiz Deneme**: Ücretsiz deneme sürümüyle Aspose.Cells'i deneyin [Burada](https://releases.aspose.com/cells/net/).
 - **Geçici Lisans**: Geçici lisans için başvuruda bulunun [geçici lisans sayfası](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Herhangi bir sorunuz varsa şuraya gidin: [destek forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

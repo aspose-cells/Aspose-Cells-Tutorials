@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 將 Excel 轉換為 HTML 並隱藏註釋
 
 ## 介紹
@@ -159,12 +152,3 @@ wb.save(outDir + "/outputDisableDownlevelRevealedComments_true.html", opts);
 - **下載**：從取得最新版本 [發布頁面](https://releases.aspose.com/cells/java/)
 - **購買和試用**：了解定價並取得試用許可證 [Aspose 的購買頁面](https://purchase.aspose.com/buy) 或者 [臨時執照](https://purchase。aspose.com/temporary-license/).
 - **支援**：加入討論 [Aspose 論壇](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

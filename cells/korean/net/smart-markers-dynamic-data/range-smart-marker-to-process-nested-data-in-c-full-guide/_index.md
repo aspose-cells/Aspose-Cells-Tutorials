@@ -69,10 +69,6 @@ title: C#에서 중첩 데이터를 처리하기 위한 Range 스마트 마커 �
 url: /ko/net/smart-markers-dynamic-data/range-smart-marker-to-process-nested-data-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 중첩 데이터를 처리하기 위한 Range 스마트 마커 – 전체 튜토리얼  
 
 끝없는 루프를 작성하지 않고 **range smart marker to process nested data**가 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 주문과 라인 아이템 같은 계층 구조 객체를 Excel 템플릿에 반영하려 할 때 벽에 부딪힙니다.  
@@ -288,7 +284,6 @@ class Program
 
 행복한 코딩 되시길 바라며, Excel 자동화가 깔끔하고 강력하게 유지되길 바랍니다!  
 
-
 ## What Should You Learn Next?
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하여 밀접하게 연관된 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함하고 있어 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.  
@@ -296,8 +291,3 @@ class Program
 - [Aspose.Cells .NET로 Excel 워크북 자동화: 효율적인 데이터 처리를 위한 스마트 마커 활용](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)  
 - [스마트 마커로 중첩 객체 처리하기 Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)  
 - [Aspose.Cells .NET 스마트 마커와 DataTable 통합 마스터하기 – Excel에서 효율적인 데이터 관리](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

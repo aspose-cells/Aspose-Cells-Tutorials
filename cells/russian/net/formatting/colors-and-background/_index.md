@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-  
 # Применение цветов и фонов в Excel с помощью Aspose.Cells
   
 Aspose.Cells для .NET позволяет разработчикам программно форматировать рабочие листы Excel, применяя цвета и стили фона к ячейкам. В этом примере показано, как создать рабочую книгу Excel, добавить рабочий лист, настроить стили ячеек с различными цветами переднего плана и фона и сохранить файл в формате Excel 97-2003. Используя Aspose.Cells, разработчики могут легко улучшить эстетику электронных таблиц и улучшить читаемость данных.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/colors-and-background" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Инструкция по установке  
 Чтобы начать работу с Aspose.Cells для .NET, выполните следующие действия:  
 
@@ -48,11 +37,3 @@ Aspose.Cells для .NET позволяет разработчикам прог�
 Чтобы приобрести лицензию, перейдите по ссылке [Страница покупки Aspose](https://purchase.aspose.com/buy).  
 Для получения полной документации посетите [Документация Aspose.Cells для .NET](https://docs.aspose.com/cells/net/).  
 Чтобы изучить полный справочник API, посетите [Справочник API Aspose.Cells для .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить линии диаграммы
 
 ## Введение
@@ -203,11 +197,3 @@ Aspose.Cells для .NET — мощная библиотека для работ
 
 ### Как получить временную лицензию для Aspose.Cells?  
 Вы можете подать заявку на [временная лицензия](https://purchase.aspose.com/temporary-license/) через веб-сайт Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

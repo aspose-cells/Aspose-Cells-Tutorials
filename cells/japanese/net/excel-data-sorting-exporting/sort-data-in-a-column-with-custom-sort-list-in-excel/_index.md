@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel のカスタム並べ替えリストを使用して列のデータを並べ替える
 
 ## 導入
@@ -144,11 +138,3 @@ Aspose.Cells for .NET は、Excel ファイルの作成、編集、変換など�
 
 ### Aspose.Cells の例やドキュメントをダウンロードできますか?
 はい！Asposeは豊富なドキュメントとサンプルプロジェクトを提供しており、非常に役立ちます。 [Aspose.Cells ドキュメント](https://reference。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellák egyesítése Excelben az Aspose.Cells for .NET használatával
   
 Az Aspose.Cells for .NET egy hatékony függvénytár az Excel-fájlok programozott kezeléséhez. Ebben az oktatóanyagban megtudhatod, hogyan egyesíthetsz cellákat egy Excel-munkalapon C# használatával. Először létrehozunk egy új munkafüzetet, megnyitunk egy munkalapot, és egyesítünk bizonyos cellákat a dokumentum hatékony formázása érdekében. Ez a lépésről lépésre haladó útmutató segít egyszerűsíteni a táblázatkezelést az Aspose.Cells for .NET segítségével.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/merging-cells" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások  
 Az Aspose.Cells for .NET használatához a projektben kövesse az alábbi lépéseket:  
 
@@ -49,11 +38,3 @@ Az Aspose.Cells for .NET használatához a projektben kövesse az alábbi lépé
 Licenc vásárlásához látogasson el a következő oldalra: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).  
 A teljes dokumentációért látogasson el a következő oldalra: [Aspose.Cells .NET dokumentációhoz](https://docs.aspose.com/cells/net/).  
 A teljes API-referencia megtekintéséhez tekintse meg a következőt: [Aspose.Cells .NET API-referencia](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

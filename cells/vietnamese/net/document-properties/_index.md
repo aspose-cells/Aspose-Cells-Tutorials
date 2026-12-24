@@ -7,10 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thuộc tính tài liệu
 
 ## Giới thiệu
@@ -40,22 +36,8 @@ Hướng dẫn chi tiết cách lưu tệp XLSB kèm thuộc tính tùy chỉnh 
 ### [Cách thêm thuộc tính tùy chỉnh vào workbook Excel](./how-to-add-custom-properties-to-an-excel-workbook/)
 Hướng dẫn chi tiết cách thêm các thuộc tính tùy chỉnh vào workbook Excel bằng Aspose.Cells cho .NET.
 
-
-
-
-
-
-
-
 ### [Cách lưu XLSB – Thêm thuộc tính tùy chỉnh trong C#](./how-to-save-xlsb-add-custom-property-in-c/)
 Tìm hiểu cách lưu tệp XLSB và thêm thuộc tính tùy chỉnh trong C# bằng Aspose.Cells cho .NET.
-
-
-
-
-
-
-
 
 ### [Cách Lưu XLSB với Thuộc Tính Tùy Chỉnh – Hướng Dẫn Bước‑Bước C#](./how-to-save-xlsb-with-a-custom-property-step-by-step-c-guide/)
 Hướng dẫn chi tiết cách lưu tệp XLSB và thêm thuộc tính tùy chỉnh bằng Aspose.Cells cho .NET trong C#.
@@ -71,10 +53,3 @@ Tìm hiểu cách tạo thuộc tính tùy chỉnh trong Excel bằng Aspose.Cel
 Hướng dẫn lưu tệp XLSB và chèn các thuộc tính tài liệu tùy chỉnh bằng Aspose.Cells cho .NET trong C#.
 ### [Cách quản lý thuộc tính tùy chỉnh Excel trong C# – hướng dẫn từng bước](./how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/)
 Hướng dẫn chi tiết cách quản lý các thuộc tính tùy chỉnh trong tệp Excel bằng C# và Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

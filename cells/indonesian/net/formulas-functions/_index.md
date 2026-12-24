@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rumus & Fungsi Excel dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -179,11 +172,3 @@ Untuk implementasi formula yang kuat:
 4. **Dokumentáció**: Pertahankan dokumentasi yang jelas dari struktur rumus yang kompleks
 
 Dengan menguasai kemampuan rumus ini dengan Aspose.Cells untuk .NET, Anda dapat membuat mesin perhitungan canggih dalam lembar kerja Anda yang memberikan hasil akurat dan dinamis tanpa memerlukan instalasi Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

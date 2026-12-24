@@ -35,10 +35,6 @@ title: Cách thêm màu cột xen kẽ trong Excel bằng C#
 url: /vi/net/excel-colors-and-background-settings/how-to-add-alternating-column-colors-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm màu nền cột xen kẽ trong Excel bằng C#
 
 Nếu bạn cần **alternating column colors excel** trong một báo cáo được tạo từ ứng dụng của mình, hướng dẫn này sẽ cho bạn một giải pháp hoàn chỉnh. Bạn sẽ thấy cách tạo tệp Excel từ một `DataTable`, đặt màu nền ô theo kiểu C#, và nhập datatable vào excel trong khi áp dụng một kiểu riêng cho mỗi cột.
@@ -251,8 +247,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Đặt Nền Cột trong Excel bằng C# – Hướng Dẫn Đầy Đủ](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
 - [Thêm màu nền excel – Kiểu Hàng Xen Kẽ trong C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
 - [Tạo Workbook C# – Nhập DataTable vào Excel với Styles](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

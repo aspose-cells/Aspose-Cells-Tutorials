@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用してデザイナー スプレッドシートにワークシートを追加する
 
 ## 導入
@@ -103,12 +97,3 @@ Aspose.Cells for .NET を使ってプログラム的に Excel ファイルにワ
 もちろんです！ `Name` の財産 `Worksheet` 新しい名前に反対します。
 ### 5. Aspose.Cells を使用するには Microsoft Excel をインストールする必要がありますか?
 いいえ、Aspose.Cells はスタンドアロン ライブラリなので、マシンに Excel をインストールする必要はありません。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

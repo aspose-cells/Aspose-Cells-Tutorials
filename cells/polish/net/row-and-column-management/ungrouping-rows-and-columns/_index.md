@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozgrupuj wiersze i kolumny w programie Excel za pomocą Aspose.Cells
 
 ## Wstęp
@@ -102,11 +96,3 @@ Po zapisaniu pliku Excel nie można przywrócić poprzedniego stanu, chyba że w
 Wsparcie można uzyskać odwiedzając stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9), gdzie możesz zadawać pytania i znajdować rozwiązania.
 ### Czy mogę używać Aspose.Cells bez licencji?
 Tak, możesz używać Aspose.Cells bezpłatnie, z pewnymi ograniczeniami, i możesz zacząć od [licencja tymczasowa](https://purchase.aspose.com/temporary-license/) dla pełnej funkcjonalności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

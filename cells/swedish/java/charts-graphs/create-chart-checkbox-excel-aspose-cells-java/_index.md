@@ -48,10 +48,6 @@ url: /sv/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar interaktivt Excel-diagram med kryssrutor
 
 ## Introduktion
@@ -345,12 +341,3 @@ A: Praktiskt sett kan du lägga till dussintals; prestandan förblir stabil upp 
 - [Hur man lägger till en kryssruta i Excel med Aspose.Cells för Java: Steg‑för‑steg‑guide](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
 - [Skapa dynamiska Excel-diagram med Aspose.Cells Java: En omfattande guide för utvecklare](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [Lägg till datalabels i Excel-diagram med Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

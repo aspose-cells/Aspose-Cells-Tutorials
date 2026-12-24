@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 내보내기에서 단일 시트 탭 이름 설정
 
 ## 소개
@@ -115,11 +109,3 @@ Aspose.Cells for .NET은 개발자가 Microsoft Excel을 설치하지 않고도 
 그만큼 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 질문을 하고 해결책을 찾을 수 있는 커뮤니티 지원을 제공합니다.
 ### HTML 내보내기에서 숨겨진 시트를 관리할 수 있나요?  
 물론입니다! 설정하여 `options.ExportHiddenWorksheet = true;`숨겨진 시트도 내보내기에 포함됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

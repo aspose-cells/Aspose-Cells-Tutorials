@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells voor Java: uitgebreide handleiding voor het maken en opmaken van grafieken
 
 ## Invoering
@@ -243,12 +236,3 @@ public class SavingTheWorkbook {
 
 ## Conclusie
 Je hebt nu geleerd hoe je Aspose.Cells voor Java instelt, Excel-werkmappen maakt en bewerkt, gegevens in cellen invoert, grafieken toevoegt, grafiekreeksen configureert, plotgebieden en legenda's opmaakt en je werkmap opslaat. Deze vaardigheden helpen je om efficiënt dynamische en informatieve visualisaties te genereren in je Java-applicaties.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 折れ線グラフを変更する
 
 ## 導入
@@ -166,11 +160,3 @@ Aspose.Cells for .NET を使って折れ線グラフを編集するのは、必�
 
 ### Aspose.Cells の使用中に問題が発生した場合はどうすればよいですか?
 Asposeサポートフォーラムで必ずサポートを受けてください。 [ここ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

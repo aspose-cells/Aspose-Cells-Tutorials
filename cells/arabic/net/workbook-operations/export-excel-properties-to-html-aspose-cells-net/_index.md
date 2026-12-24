@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تصدير خصائص مصنفات وأوراق عمل Excel إلى HTML باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -176,12 +169,3 @@ Console.WriteLine("ExportDocumentWorkbookAndWorksheetPropertiesInHTML executed s
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 باستخدام Aspose.Cells لـ .NET، ستتمكن من تصدير ملفات Excel إلى HTML بدقة وكفاءة. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel Glow effektek elsajátítása az Aspose.Cells .NET segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -175,12 +168,3 @@ További kutatáshoz érdemes lehet mélyebben belemerülni az Aspose kiterjedt 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ezzel az útmutatóval minden szükséges eszközzel felvértezve fejlesztheted Excel-fájljaidat az Aspose.Cells for .NET használatával. Jó programozást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

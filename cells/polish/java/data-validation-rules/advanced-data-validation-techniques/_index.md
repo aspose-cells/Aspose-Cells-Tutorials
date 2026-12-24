@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaawansowane techniki walidacji danych
-
 
 ## Wstęp
 
@@ -111,11 +104,3 @@ Tak, można zdefiniować listy rozwijane z predefiniowanymi opcjami sprawdzania 
 ### Gdzie mogę znaleźć więcej dokumentacji na temat Aspose.Cells dla Java?
 
 Szczegółową dokumentację i odniesienia można znaleźć na stronie [Aspose.Cells dla API Java Odwołania](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

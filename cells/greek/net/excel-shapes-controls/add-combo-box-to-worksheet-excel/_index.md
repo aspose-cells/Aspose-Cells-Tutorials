@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη συνδυαστικού πλαισίου σε φύλλο εργασίας στο Excel
 
 ## Εισαγωγή
@@ -146,11 +140,3 @@ workbook.Save(dataDir + "book1.out.xls");
 Όχι, δεν υπάρχει αυστηρό όριο. Μπορείτε να προσθέσετε όσα συνδυαστικά πλαίσια απαιτεί το έργο σας.
 ### Πώς μπορώ να λάβω υποστήριξη για το Aspose.Cells;
 Μπορείτε να λάβετε υποστήριξη από το [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

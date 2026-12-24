@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية فتح صفوف ورقة العمل وحمايتها في Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -180,11 +173,3 @@ wb.save(outDir + "ProtectedWorksheet_out.xls");
 - **تحميل**:أحدث إصدار من [صفحة تنزيل Aspose](https://releases.aspose.com/cells/java/).
 - **شراء**: شراء الترخيص مباشرة من خلال [بوابة شراء Aspose](https://purchase.aspose.com/buy) للوصول دون انقطاع.
 - **يدعم**: قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) لأي استفسار.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

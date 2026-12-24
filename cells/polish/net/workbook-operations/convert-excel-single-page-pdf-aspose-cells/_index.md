@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwersja pliku Excel do jednostronicowego pliku PDF przy użyciu Aspose.Cells dla platformy .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -160,11 +153,3 @@ Kolejne kroki obejmują eksplorację innych funkcji Aspose.Cells lub integrację
 - **Bezpłatna wersja próbna**:Wypróbuj funkcje za pomocą bezpłatnej wersji próbnej na [Pobieranie Aspose](https://releases.aspose.com/cells/net/).
 - **Licencja tymczasowa**:Uzyskaj jeden, aby uzyskać pełny dostęp na [Licencje tymczasowe Aspose](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Dołącz do społeczności na [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

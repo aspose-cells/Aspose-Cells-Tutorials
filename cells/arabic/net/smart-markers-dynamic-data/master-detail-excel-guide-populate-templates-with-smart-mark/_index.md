@@ -72,10 +72,6 @@ title: دليل إكسل للماستر‑ديتييل – تعبئة القوا
 url: /ar/net/smart-markers-dynamic-data/master-detail-excel-guide-populate-templates-with-smart-mark/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # master detail excel – ملء قالب Excel باستخدام العلامات الذكية
 
 هل تساءلت يومًا كيف تقوم بتقارير **master detail excel** دون الغرق في النسخ‑اللصق اليدوي؟ لست وحدك. في العديد من الشركات الحاجة إلى إنشاء تقرير رئيس‑تفصيل—مثل الفواتير مع بنودها أو كتالوج منتجات مع المواصفات—هي مهمة يومية. الخبر السار؟ ببضع أسطر من C# يمكنك **populate excel template** تلقائيًا، لتترك للعلامات الذكية (Smart Markers) العبء الثقيل.
@@ -246,8 +242,3 @@ class Program
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Master Dynamic Excel Reporting: Smart Markers & Charts with Aspose.Cells for .NET](/cells/english/net/templates-reporting/dynamic-excel-reports-aspose-cells-net/)
 - [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

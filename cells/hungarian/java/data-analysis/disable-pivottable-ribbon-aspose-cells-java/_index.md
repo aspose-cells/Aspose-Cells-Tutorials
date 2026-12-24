@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan lehet letiltani a PivotTable menüszalagot Excelben az Aspose.Cells for Java segítségével?
 
 A mai adatvezérelt környezetben elengedhetetlen a nagy adathalmazok kezelése és elemzése. Ez gyakran magában foglalja a kimutatásokat tartalmazó Excel-fájlok használatát – ezek hatékony eszközök az összetett információk összefoglalására. Előfordulhatnak azonban olyan esetek, amikor érdemes lehet egyszerűsíteni az Excel felületét a kimutatásmenü letiltásával az Aspose.Cells for Java segítségével. Ez az oktatóanyag végigvezeti Önt ennek elérésén.
@@ -163,12 +156,3 @@ A5: Látogatás [Az Aspose hivatalos dokumentációja](https://reference.aspose.
 - **Ingyenes próbaverzió:** [Aspose Cells ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély:** [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórumok:** [Kérdések feltevése az Aspose fórumon](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

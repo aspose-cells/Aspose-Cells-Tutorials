@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Klipp ut och klistra in celler i arbetsbladet
 
 ## Introduktion
@@ -94,11 +88,3 @@ Absolut! Med Aspose.Cells kan du enkelt manipulera områden, vilket gör det enk
 Du kan hitta omfattande dokumentation [här](https://reference.aspose.com/cells/net/) för ytterligare funktioner och exempel.
 ### Hur kan jag få support om jag stöter på problem?  
 Om du behöver hjälp kan du alltid kontakta [Aspose-forumet](https://forum.aspose.com/c/cells/9) för samhälls- och experthjälp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

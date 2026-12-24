@@ -43,10 +43,6 @@ title: วิธีส่งออก PDF จาก Excel – คู่มือ
 url: /th/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการส่งออก PDF จาก Excel – คู่มือครบถ้วนสำหรับบันทึก Workbook เป็น PDF
 
 เคยสงสัย **วิธีส่งออก PDF** โดยตรงจากไฟล์ Excel โดยไม่ต้องใช้เครื่องมือออนไลน์ของบุคคลที่สามหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายแอปพลิเคชันองค์กรคุณต้องแปลงสเปรดชีตให้เป็น PDF ที่ดูเป็นมืออาชีพแบบทันที และการทำแบบโปรแกรมเมติกจะช่วยลดความพยายามที่ต้องทำด้วยตนเองได้มาก
@@ -235,8 +231,3 @@ PDF successfully created at output/compatible.pdf
 - [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [How to Optimize Excel to PDF File Size Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

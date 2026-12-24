@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifiera internationellt makroark i arbetsboken
 
 ## Introduktion
@@ -84,11 +78,3 @@ Ja, du kan hitta den fullständiga dokumentationen för Aspose.Cells [här](http
 Aspose.Cells stöder olika Excel-format, inklusive `.xls`, `.xlsx`, `.xlsm`, `.csv`, och mer.
 ### Var kan jag få support för Aspose.Cells?
 Du kan få support via Aspose-forumet [här](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

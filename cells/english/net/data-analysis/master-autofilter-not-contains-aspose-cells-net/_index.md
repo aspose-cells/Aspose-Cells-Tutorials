@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Use Autofilter Not Contains with Aspose.Cells .NET
 
 ## Introduction
@@ -180,11 +173,3 @@ A: Yes, Aspose.Cells supports conditional formatting that can be applied post-fi
 - **Support**: Join discussions and seek help on the [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
 
 By following this guide, you're now equipped to enhance your Excel data processing tasks using Aspose.Cells. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

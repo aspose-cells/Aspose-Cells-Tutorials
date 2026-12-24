@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้ Aspose.Cells .NET: การจัดการและการสตรีมไฟล์ Excel ใน Java
 
 ในโลกปัจจุบันที่ข้อมูลเป็นปัจจัยสำคัญในการจัดการและแก้ไขไฟล์ Excel อย่างมีประสิทธิภาพ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells .NET ในการจัดการแผ่นงาน Excel ด้วย Java โดยเน้นที่การลบแผ่นงานตามดัชนีและการจัดการสตรีมไฟล์อย่างมีประสิทธิภาพ
@@ -168,11 +161,3 @@ fstream.close();
 - **สั่งซื้อและทดลองใช้ฟรี**:สำรวจตัวเลือกใบอนุญาตและเริ่มต้นด้วยการทดลองใช้ฟรีที่ [การซื้อ Aspose](https://purchase.aspose.com/buy)
 
 ยกระดับการจัดการไฟล์ Excel ของคุณโดยใช้ประโยชน์จาก Aspose.Cells สำหรับ .NET ในแอปพลิเคชัน Java ของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

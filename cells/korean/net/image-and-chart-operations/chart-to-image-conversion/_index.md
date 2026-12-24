@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 차트를 이미지로 변환
 
 ## 소개
@@ -127,11 +121,3 @@ System.Console.WriteLine("Image generated successfully.");
 네, 통합 문서 내에서 여러 차트를 반복하고 몇 줄의 코드만으로 이를 모두 이미지로 변환할 수 있습니다.
 ### 변환할 수 있는 차트의 수에 제한이 있나요?
 Aspose.Cells에는 본질적인 제한이 없지만, 대량의 데이터를 처리하는 것은 시스템의 메모리와 성능에 따라 달라질 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

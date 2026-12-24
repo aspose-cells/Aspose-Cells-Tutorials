@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan lehet megakadályozni a rejtett munkalapok exportálását az Aspose.Cells Java használatával?
 
 A mai adatvezérelt világban az Excel-fájlok hatékony, programozott kezelése kulcsfontosságú a vállalkozások és a fejlesztők számára. Ez az oktatóanyag bemutatja az Aspose.Cells for Java használatát, hogy megakadályozza a rejtett munkalapok exportálását egy Excel-fájlból, biztosítva a tiszta kimenetet.
@@ -177,11 +170,3 @@ A5: Teljesen egyetértek. Az Aspose.Cells hatékonyan kezeli és exportálja a b
 - **Dokumentáció**Részletes útmutatók itt: [Aspose dokumentáció](https://reference.aspose.com/cells/java/).
 - **Letöltés**Szerezd meg az Aspose.Cells legújabb verzióját innen: [Kiadások](https://releases.aspose.com/cells/java/).
 - **Vásárlás**A teljes hozzáférés érdekében érdemes lehet licencet vásárolni a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

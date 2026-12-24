@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ hoặc bỏ bảo vệ sổ làm việc được chia sẻ bằng mật khẩu
 
 ## Giới thiệu
@@ -126,11 +120,3 @@ Aspose.Cells chủ yếu hỗ trợ .NET, nhưng họ cũng có thư viện cho 
 
 ### Làm thế nào để tôi nhận được hỗ trợ cho Aspose.Cells?
 Bạn có thể liên hệ để được trợ giúp thông qua diễn đàn hỗ trợ của họ: [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

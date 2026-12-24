@@ -19,10 +19,6 @@ title: 自动化发票生成——C# 中的动态工作表命名与重复
 url: /zh/net/smart-markers-dynamic-data/automate-invoice-generation-dynamic-worksheet-naming-repeati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自动化发票生成 – 动态工作表命名与重复（C#）
 
 有没有想过如何 **自动化发票生成**，而不必为每个订单手动复制工作表？你并不孤单。许多开发者在需要为每张发票创建单独工作表且工作表名称要反映订单号时会遇到难题。在本教程中，我们将使用 SmartMarker 的 `SmartMarkerProcessor` 来解决该问题，并向你展示 **如何动态命名工作表**，同时讲解 **如何为每条记录重复工作表**。完成后，你将拥有一个可直接运行的 C# 示例，它会生成一个工作簿，每张发票都位于自己命名合理的标签页中。
@@ -287,8 +283,3 @@ namespace InvoiceAutomation
 我们已经通过 SmartMarker 的 **重复工作表** 功能和巧妙的命名模式，实现了 **自动化发票生成**。本教程涵盖了 **如何命名工作表**、演示了 **如何为每个订单重复工作表**，并展示了保持工作簿整洁可搜索的 **动态工作表命名**。从获取数据、搭建模板、配置 `SmartMarkerOptions` 到处理边缘情况，你现在拥有一个完整、可运行的解决方案。接下来，可以尝试添加明细表、应用条件格式，或将相同数据导出为 PDF，构建全自动的计费流水线。
 
 准备好升级了吗？探索相关主题，如 “使用 Aspose.Cells 批量导出 Excel”、 “工作表的 PDF 转换”、 “从 C# 直接邮件发送生成的发票”。无限可能，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

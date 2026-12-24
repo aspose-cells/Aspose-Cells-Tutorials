@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Getallenspreadsheets programmatisch lezen in .NET
 
 ## Invoering
@@ -89,11 +83,3 @@ Aspose.Cells biedt een gratis proefperiode aan, maar voor uitgebreid gebruik heb
 Zorg ervoor dat u de juiste laadopties gebruikt en dat het bestandspad correct is. Ga voor meer ondersteuning naar de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
 ### Hoe kan ik een tijdelijke licentie voor Aspose.Cells krijgen?  
 U kunt een tijdelijke vergunning aanvragen [hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

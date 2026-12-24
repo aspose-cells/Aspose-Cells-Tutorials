@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a criação de pastas de trabalho e consolidação de tabelas dinâmicas com Aspose.Cells .NET para análise de dados
 
 Libere o potencial do Aspose.Cells .NET criando pastas de trabalho a partir de arquivos Excel existentes e aplicando funções de consolidação poderosas, como Average e DistinctCount. Este guia completo o guiará por cada etapa, aprimorando suas habilidades de manipulação de dados em um ambiente .NET.
@@ -196,11 +189,3 @@ Pronto para levar sua automação do Excel para o próximo nível? Experimente i
 - **Download:** [Lançamentos do Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Comprar uma licença:** [Compre Aspose.Cells](https://purchase.aspose.com/buy)
 - **Teste gratuito e licença temporária:** [Teste gratuito do Aspose](https://releases.aspose.com/cells/net/), [Licença Temporária](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

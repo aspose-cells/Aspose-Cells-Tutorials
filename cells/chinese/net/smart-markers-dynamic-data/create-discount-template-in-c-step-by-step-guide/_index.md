@@ -19,10 +19,6 @@ title: 在 C# 中创建折扣模板 – 步骤指南
 url: /zh/net/smart-markers-dynamic-data/create-discount-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建折扣模板 – 完整 C# 演练
 
 是否曾经需要为销售报告 **创建折扣模板**，却不确定如何自动将数字填入电子表格？你并不孤单。在本教程中，我们将准确演示如何 **创建折扣模板**，随后 **在电子表格中应用折扣**，**向模板注入数据**，甚至 **为智能标记定义变量前缀**——全部使用简洁的 C# 代码。
@@ -228,8 +224,3 @@ class Program
 这些扩展保持核心思路不变，同时提升折扣模板的实用价值。
 
 有问题或想分享酷炫用例？在下方留言，祝编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

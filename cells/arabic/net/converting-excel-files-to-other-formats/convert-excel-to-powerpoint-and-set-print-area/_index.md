@@ -35,10 +35,6 @@ title: تحويل Excel إلى PowerPoint وتحديد منطقة الطباعة
 url: /ar/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل Excel إلى PowerPoint وتحديد منطقة الطباعة
 
 إذا كنت بحاجة إلى **convert Excel to PowerPoint**، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك في C#. من خلال تعريف منطقة طباعة أولاً، يمكنك التحكم في الخلايا التي تظهر على كل شريحة، ويتطابق ملف PPTX النهائي مع توقعات التخطيط الخاصة بك. كما أن الحل يجيب على “how to export Excel” و “how to set print area” باستخدام نفس قاعدة الشيفرة.
@@ -243,8 +239,3 @@ Running the program produces a PowerPoint file (`output.pptx`) that contains:
 - [كيفية تعيين منطقة طباعة في Excel باستخدام Aspose.Cells لـ .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [تعيين منطقة طباعة في Excel وتصدير إلى PowerPoint – دليل خطوة بخطوة](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [تعيين منطقة طباعة Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

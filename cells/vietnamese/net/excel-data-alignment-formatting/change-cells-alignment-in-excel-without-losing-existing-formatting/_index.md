@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi căn chỉnh ô Excel mà không làm mất định dạng
 
 ## Giới thiệu
@@ -184,11 +178,3 @@ Aspose.Cells chủ yếu hỗ trợ .NET, Java và một số ngôn ngữ khác 
 
 ### Tôi có thể áp dụng nhiều kiểu cùng một lúc không?
 Có, bạn có thể tạo nhiều đối tượng Style và áp dụng chúng theo trình tự hoặc có điều kiện tùy theo yêu cầu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

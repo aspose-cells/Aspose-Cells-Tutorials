@@ -48,10 +48,6 @@ title: วิธีล็อกแถวหัวตารางใน Excel ด
 url: /th/net/worksheet-security/how-to-lock-excel-header-row-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีล็อกแถวหัวเรื่องของ Excel ด้วย Aspose.Cells ใน C#
 
 หากคุณต้องการ **ล็อกแถวหัวเรื่องของ Excel** เพื่อให้ผู้ใช้ไม่สามารถแก้ไขชื่อคอลัมน์ได้ คู่มือนี้จะแสดงขั้นตอนที่แน่นอน คุณจะได้เห็นวิธีปกป้องหัวของตาราง, ตรวจสอบการปกป้อง, และ **บันทึกเวิร์กบุ๊กที่ถูกปกป้อง** โดยไม่ต้องตั้งค่าเพิ่มเติม
@@ -204,8 +200,3 @@ foreach (Table tbl in ws.Tables)
 - [Aspose Cells Delete Rows – ปกป้องแถวหัวเรื่องใน Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [วิธีลบแถวใน Excel ด้วย C# – ปกป้องหัวตาราง](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [วิธีล็อกเซลล์และปกป้องชีตใน Excel ด้วย Aspose.Cells for .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

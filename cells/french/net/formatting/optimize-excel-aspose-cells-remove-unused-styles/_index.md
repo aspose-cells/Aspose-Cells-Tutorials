@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimisez vos classeurs Excel avec Aspose.Cells : supprimez les styles inutilisés
 
 ## Introduction
@@ -162,11 +155,3 @@ Visitez le [documentation officielle](https://reference.aspose.com/cells/net/) e
 - **Essai gratuit**: [Commencer](https://releases.aspose.com/cells/net/)
 - **Permis temporaire**: [Postulez ici](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Poser des questions](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

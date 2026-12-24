@@ -33,10 +33,6 @@ title: Tạo Workbook Excel trong C# – Áp dụng Định dạng Số Tùy ch�
 url: /vi/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Workbook Excel trong C# – Áp Dụng Định Dạng Số Tùy Chỉnh
 
 Tạo workbook Excel trong C# dễ hơn bạn nghĩ. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn cách áp dụng định dạng số tùy chỉnh, định dạng một ô ở dạng khoa học, thiết lập kiểu ô bằng mã, và cuối cùng lưu workbook thành file xlsx.
@@ -227,14 +223,8 @@ Chúng ta vừa **create excel workbook** từ đầu, **apply custom number for
 - **Nhiều sheet:** Dùng `workbook.Worksheets.Add("Summary")` để xây dựng dashboard.  
 - **Styling nâng cao:** Viền, định dạng có điều kiện, và xác thực dữ liệu
 
-
 ## Các Tutorial Liên Quan
 
 - [Cách Tạo và Lưu Workbook Excel dưới dạng ODS bằng Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Tạo và Lưu Workbook Excel Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Tạo và Lưu Workbook Excel PDF Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

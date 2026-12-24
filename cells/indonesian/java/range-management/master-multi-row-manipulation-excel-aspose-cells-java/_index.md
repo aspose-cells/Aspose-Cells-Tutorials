@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manipulasi Multi-Baris di Excel Menggunakan Aspose.Cells Java
 
 ## Bevezetés
@@ -195,11 +188,3 @@ A5: Simpan dan buka buku kerja Anda di Excel untuk memeriksa perubahan secara vi
 - **Támogatás**:Untuk masalah apa pun, hubungi melalui [Aspose fórum](https://forum.aspose.com/c/cells/9).
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman dan kemampuan Anda dengan Aspose.Cells untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

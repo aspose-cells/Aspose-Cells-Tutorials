@@ -47,10 +47,6 @@ title: How to Use SmartMarkerProcessor for Dynamic Sheet Naming
 url: /java/worksheet-management/how-to-use-smartmarkerprocessor-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use SmartMarkerProcessor for Dynamic Sheet Naming
 
 Ever wondered **how to use SmartMarkerProcessor** when you need to spit out a bunch of detail sheets from a template? You're not the only one—developers constantly hit the wall trying to keep sheet names tidy while the data churns out dozens of rows. The good news? With a few lines of Java you can let SmartMarkerProcessor handle the heavy lifting and give each generated worksheet a meaningful name automatically.
@@ -223,17 +219,10 @@ Next steps? Try adding charts, conditional formatting, or even protecting the ge
 
 Feel free to experiment—swap out the naming pattern, play with different data structures, or integrate this snippet into a larger reporting pipeline. Happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
 - [How to Use Aspose to Manage Excel Hyperlinks in Java](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

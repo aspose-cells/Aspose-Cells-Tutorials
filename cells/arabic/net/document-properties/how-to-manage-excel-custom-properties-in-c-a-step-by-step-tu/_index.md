@@ -56,10 +56,6 @@ title: كيفية إدارة الخصائص المخصصة في Excel باستخ
 url: /ar/net/document-properties/how-to-manage-excel-custom-properties-in-c-a-step-by-step-tu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل خصائص Excel المخصصة – دليل كامل لمطوري C#
 
 إذا كنت بحاجة إلى تخزين بيانات وصفية مثل أسماء المراجعين، أرقام الإصدارات، أو معرفات المشروع داخل مصنف Excel، فإن **excel custom properties tutorial** يوضح لك بالضبط كيفية القيام بذلك باستخدام C#. بنهاية الدليل ستكون قادرًا على إضافة، استرجاع، وحفظ الخصائص المخصصة في ملف *.xlsb* باستخدام مكتبة Aspose.Cells.
@@ -258,8 +254,3 @@ namespace ExcelCustomPropertiesDemo
 - [Create Excel Workbook – Add Custom Properties and Save as XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [How to Access Custom Document Properties in Excel Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
 - [Master Excel Custom Properties Using Aspose.Cells .NET for Enhanced Data Management](/cells/english/net/data-manipulation/excel-custom-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

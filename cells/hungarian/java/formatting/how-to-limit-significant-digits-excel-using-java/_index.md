@@ -37,10 +37,6 @@ title: Hogyan korlátozhatók a jelentős számjegyek az Excelben Java használa
 url: /hu/java/formatting/how-to-limit-significant-digits-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan korlátozzuk a jelentős számjegyeket Excelben Java használatával
 
 Ha nagy adatkészlethez **limit significant digits excel**-t kell alkalmazni, ez az útmutató egy teljes megoldást mutat be. Megmutatjuk, hogyan kerekítheti a számokat egy rögzített számú jelentős számjegyre, hogyan tarthatja rendezettnek a munkalapokat, és hogyan kerülheti el a későbbi számítási hibákat.
@@ -236,8 +232,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Open an Excel File Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [How to Add Worksheets in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

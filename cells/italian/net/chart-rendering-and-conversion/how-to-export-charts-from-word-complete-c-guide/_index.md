@@ -23,10 +23,6 @@ title: Come esportare grafici da Word – Guida completa C#
 url: /it/net/chart-rendering-and-conversion/how-to-export-charts-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come esportare i grafici da Word – Guida completa C#
 
 Hai mai avuto bisogno di **come esportare i grafici** da un documento Word ma non sapevi da dove cominciare? Non sei solo; molti sviluppatori incontrano questo ostacolo quando automatizzano i report. In questo tutorial percorreremo una soluzione pratica, end‑to‑end, che non solo ti mostra **come esportare i grafici**, ma spiega anche **come includere i grafici** nel file esportato. Alla fine sarai in grado di esportare i grafici da Word con poche righe di C#.
@@ -157,8 +153,3 @@ Abbiamo appena coperto **come esportare i grafici** da un documento Word usando 
 Cosa fare dopo? Prova a estrarre solo i grafici selezionati, convertirli in PNG per l'uso web, o automatizzare un processo batch che attraversa una cartella di file Word ed esporta i loro grafici in un unico passaggio. Ognuna di queste estensioni si basa sulla tecnica fondamentale che hai appena appreso.
 
 Sentiti libero di lasciare un commento se incontri problemi, o condividi come hai adattato questo modello ai tuoi progetti. Buona programmazione, e che i tuoi grafici vengano sempre renderizzati perfettamente!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

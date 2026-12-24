@@ -20,10 +20,6 @@ title: 如何在 C# 中複製 Pivot – 完整逐步指南
 url: /zh-hant/net/pivot-tables/how-to-duplicate-pivot-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中複製樞紐分析表 – 完整逐步指南
 
 有沒有想過如何以程式方式**複製樞紐分析表**，而不必在 Excel 中手動拖曳？你並不是唯一有此需求的人。在許多報表流程中，需要在全新的一組列上使用相同的樞紐分析表布局，手動操作既浪費時間。  
@@ -197,8 +193,3 @@ worksheet.Cells.CopyRows(sourceStart, sourceEnd, destStart, new CopyOptions { Co
 - 將程式碼整合至 ASP.NET Core API，讓使用者上傳檔案後即時取得複製樞紐分析表的版本。
 
 祝程式開發順利，願你的 Excel 自動化永遠順暢！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να επικυρώσετε κωδικούς πρόσβασης Excel χρησιμοποιώντας Aspose.Cells σε Java
 
 **Ξεκλειδώστε τη δύναμη της ασφάλειας του Excel: Κατακτήστε το Aspose.Cells Java**
@@ -183,11 +176,3 @@ A5: Επισκεφθείτε το [Τεκμηρίωση Aspose.Cells](https://re
 - **Υποστήριξη**: https://forum.aspose.com/c/cells/9
 
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας και να βελτιώσετε την εφαρμογή του Aspose.Cells σε έργα Java. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

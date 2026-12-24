@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 存取和修改 OLE 物件的標籤
 
 ## 介紹
@@ -142,12 +135,3 @@ Console.WriteLine("Ole Object Label - After: " + oleObject.Label);
 - **支援論壇**： [Aspose 支援](https://forum.aspose.com/c/cells/9)
 
 立即開始實施這些技術，以透過 Aspose.Cells for .NET 釋放 Excel 自動化的全部潛力！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

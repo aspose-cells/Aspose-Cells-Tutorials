@@ -65,12 +65,6 @@ url: /ru/java/advanced-excel-charts/data-labeling/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание PDF из рабочей книги Excel и добавление меток с Aspose.Cells для Java
 
 В этом руководстве вы узнаете **как программно создавать PDF из файлов Excel** с помощью Aspose.Cells для Java. Мы пройдем процесс создания новой рабочей книги Excel, добавления строки заголовка, маркировки столбцов, вставки изображений и, наконец, экспорта листа в PDF‑документ. Правильная маркировка превращает сырые числа в осмысленную информацию, делая ваши таблицы легче читаемыми, анализируемыми и удобными для совместного использования со стейкхолдерами.
@@ -250,12 +244,3 @@ workbook.save("labeled_data.pdf");
 - [Create & Access Excel Sheets, Add PDF Bookmarks Using Aspose.Cells for Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Save Excel File Java with Aspose.Cells – Mastering Workbook Automation](/cells/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Tasarımcı E-Tablosuna Çalışma Sayfaları Ekleyin
 
 ## giriiş
@@ -103,12 +97,3 @@ Evet, konumunu kullanarak belirtebilirsiniz. `Insert` yöntem yerine `Add()`.
 Kesinlikle! Sadece şunu ayarlayın `Name` mülkiyeti `Worksheet` yeni isme itiraz ediyorum.
 ### 5. Aspose.Cells'in Microsoft Excel'in kurulu olması gerekiyor mu?
 Hayır, Aspose.Cells bağımsız bir kütüphanedir, dolayısıyla bilgisayarınıza Excel'in kurulu olmasına gerek yoktur.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -45,10 +45,6 @@ title: Tắt Autofilter trong Excel bằng Java – Hướng dẫn từng bướ
 url: /vi/java/spreadsheet-automation/disable-autofilter-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vô hiệu hóa Autofilter trong Excel bằng Java – Hướng dẫn từng bước
 
 Nếu bạn cần **disable autofilter in Excel** bằng Java, bạn đã đến đúng nơi. Cho dù bạn đang dọn dẹp một báo cáo để phân phối hoặc chỉ muốn giao diện người dùng sạch hơn cho người cuối, việc tắt các menu thả xuống của bộ lọc là một thay đổi nhỏ nhưng mang lại sự khác biệt lớn. Trong hướng dẫn này, chúng tôi cũng sẽ chỉ cho bạn cách **load excel workbook java** và **remove autofilter from excel table** mà không làm hỏng bất kỳ phần nào khác trong tệp.
@@ -239,8 +235,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [Tạo một Excel Workbook bằng Aspose.Cells trong Java: Hướng dẫn từng bước](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Tự động hoá lọc Excel với Aspose.Cells trong Java: Hướng dẫn toàn diện về triển khai AutoFilter](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
 - [Cách tải tệp Excel mà không có biểu đồ bằng Aspose.Cells cho Java: Hướng dẫn toàn diện](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

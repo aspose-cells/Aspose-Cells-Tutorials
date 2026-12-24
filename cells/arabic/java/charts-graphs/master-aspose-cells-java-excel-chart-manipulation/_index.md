@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells Java: تبسيط معالجة مخططات Excel للمطورين والمحللين
 
 ## مقدمة
@@ -193,11 +186,3 @@ license.setLicense("path_to_your_license_file");
 - **منتدى الدعم:** [دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 من خلال اتباع هذا البرنامج التعليمي، ستكون في طريقك إلى إتقان استخدام Aspose.Cells لـ Java، مما يجعل معالجة مخططات Excel أمرًا سهلاً في مشاريعك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

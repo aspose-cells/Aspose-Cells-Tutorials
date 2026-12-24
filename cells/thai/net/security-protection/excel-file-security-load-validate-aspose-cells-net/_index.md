@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การรักษาความปลอดภัยไฟล์ Excel: โหลดและตรวจสอบรหัสผ่านด้วย Aspose.Cells สำหรับ .NET
 ## การแนะนำ
 ในสภาพแวดล้อมที่ขับเคลื่อนด้วยข้อมูลในปัจจุบัน การรักษาความปลอดภัยข้อมูลที่ละเอียดอ่อนถือเป็นสิ่งสำคัญ ไม่ว่าจะเป็นการจัดการรายงานทางการเงินหรือเอกสารโครงการที่เป็นความลับ การปกป้องไฟล์ Excel ของคุณจากการเข้าถึงโดยไม่ได้รับอนุญาตถือเป็นสิ่งสำคัญที่สุด บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการโหลดเวิร์กบุ๊ก Excel ที่เข้ารหัสและตรวจสอบรหัสผ่านโดยใช้ Aspose.Cells สำหรับ .NET เพื่อเพิ่มความปลอดภัยอย่างราบรื่น
@@ -122,11 +115,3 @@ bool isCorrectPassword2 = workbook.Settings.WriteProtection.ValidatePassword("56
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose.Cells ฟรี](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

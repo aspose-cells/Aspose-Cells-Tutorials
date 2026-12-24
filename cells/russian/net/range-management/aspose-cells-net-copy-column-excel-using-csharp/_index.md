@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как скопировать один столбец в Excel с помощью C# с Aspose.Cells .NET
 
 ## Введение
@@ -152,12 +145,3 @@ workbook.Save(outputDir + "outputCopyingSingleColumn.xlsx");
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Не стесняйтесь изучать эти ресурсы, расширяя свои навыки работы с Aspose.Cells для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

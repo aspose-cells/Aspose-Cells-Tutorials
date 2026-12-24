@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estratégias de bloqueio de células
-
 
 ## Introdução
 
@@ -140,11 +133,3 @@ Sim, você pode bloquear células condicionalmente com base em critérios espec�
 ### Como posso testar minhas estratégias de bloqueio de células?
 
 Para garantir a eficácia das suas estratégias de bloqueio de células, teste-as exaustivamente com vários cenários e funções de usuário. Verifique se as suas regras de bloqueio estão alinhadas com os seus objetivos de segurança de dados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

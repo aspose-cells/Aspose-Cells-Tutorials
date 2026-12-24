@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como evitar a exportação de planilhas ocultas usando Aspose.Cells Java
 
 No mundo atual, movido a dados, gerenciar arquivos do Excel de forma eficiente e programática é crucial para empresas e desenvolvedores. Este tutorial orienta você no uso do Aspose.Cells para Java para evitar a exportação de planilhas ocultas de um arquivo do Excel, garantindo resultados limpos.
@@ -177,11 +170,3 @@ R5: Com certeza. O Aspose.Cells gerencia e exporta planilhas com cálculos de f�
 - **Documentação**: Explore guias detalhados em [Documentação Aspose](https://reference.aspose.com/cells/java/).
 - **Download**: Obtenha a versão mais recente do Aspose.Cells em [Lançamentos](https://releases.aspose.com/cells/java/).
 - **Comprar**:Para acesso total, considere adquirir uma licença via [Aspose Compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

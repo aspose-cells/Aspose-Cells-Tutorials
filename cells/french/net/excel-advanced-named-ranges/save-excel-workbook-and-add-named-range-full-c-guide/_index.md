@@ -29,10 +29,6 @@ title: Enregistrer le classeur Excel et ajouter une plage nommée – Guide comp
 url: /fr/net/excel-advanced-named-ranges/save-excel-workbook-and-add-named-range-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer un classeur Excel et ajouter une plage nommée – Guide complet C#
 
 Vous avez déjà eu besoin d'**enregistrer un classeur Excel** après avoir ajouté quelques noms personnalisés dans la feuille ? Vous n'êtes pas seul. Dans de nombreux outils de reporting ou applications pilotées par les données, on crée une plage nommée, on l'utilise dans des formules, puis on persiste les modifications sur le disque.  
@@ -203,14 +199,8 @@ Testez, modifiez la référence, ou injectez le nom dans un tableau croisé dyna
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques présentées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Créer et enregistrer un classeur Excel avec Aspose Cells .NET](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Comment créer et enregistrer un classeur Excel au format ODS avec Aspose.Cells pour .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Créer et enregistrer un classeur Excel en PDF avec Asp.NET Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Java로 엑셀 테이블 만들기 – 단계별 가이드
 url: /ko/java/tables-structured-references/create-excel-table-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Excel 테이블 만들기 – 단계별 가이드
 
 Java에서 **Excel 테이블을 만들**어야 한다면, 이 튜토리얼이 정확한 방법을 보여줍니다. **셀 범위 정의**, **자동 필터 끄기**, 그리고 **워크북을 xlsx로 저장**하는 단일 실행 가능한 프로그램을 배울 수 있습니다.
@@ -217,8 +213,3 @@ Microsoft Excel에서 `TableNoAutoFilter.xlsx`를 열면 **MyTable**이라는 �
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

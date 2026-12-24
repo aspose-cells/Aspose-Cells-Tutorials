@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách cấu hình và lưu sổ làm việc .NET để in bằng Aspose.Cells: Hướng dẫn FitToPages
 
 ## Giới thiệu
@@ -179,11 +172,3 @@ A5: Diễn đàn hỗ trợ Aspose có sẵn tại [Diễn đàn Aspose](https:/
 - **Mua**: Để truy cập đầy đủ, hãy truy cập [Mua Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí & Giấy phép tạm thời**: Bắt đầu bằng bản dùng thử hoặc yêu cầu cấp giấy phép tạm thời tại [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Cần giúp đỡ? Tham gia thảo luận cộng đồng trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

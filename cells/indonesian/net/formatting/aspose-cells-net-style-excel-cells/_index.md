@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menata Sel Excel dengan Mudah dengan Aspose.Cells .NET: Panduan Lengkap untuk Pengembang C#
 
 Temukan cara menyederhanakan proses penataan gaya sel Excel dengan Aspose.Cells untuk .NET, yang meningkatkan tampilan dan fungsionalitas dalam lembar kerja Anda.
@@ -190,11 +183,3 @@ Anda kini telah mempelajari cara membuat dan menata rentang sel menggunakan Aspo
 - **Támogatás**: Berinteraksi dengan komunitas atau cari bantuan di forum Aspose. 
 
 Mulailah mengubah file Excel Anda hari ini dengan Aspose.Cells untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

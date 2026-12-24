@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác thực dữ liệu có điều kiện
-
 
 ## Giới thiệu về Aspose.Cells cho Java
 
@@ -114,11 +107,3 @@ Hoàn toàn được! Bạn có thể tùy chỉnh thông báo lỗi, tiêu đ�
 ### Có bất kỳ hạn chế nào đối với việc xác thực dữ liệu có điều kiện trong Aspose.Cells cho Java không?
 
 Mặc dù Aspose.Cells for Java cung cấp các tính năng xác thực dữ liệu mạnh mẽ, nhưng điều cần thiết là phải xem xét tài liệu để biết bất kỳ hạn chế hoặc cân nhắc cụ thể nào khi triển khai các quy tắc xác thực phức tạp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

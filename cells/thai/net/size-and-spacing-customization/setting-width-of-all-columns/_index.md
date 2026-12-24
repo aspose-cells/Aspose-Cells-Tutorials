@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # กำหนดความกว้างของคอลัมน์ทั้งหมดด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -89,11 +83,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 แน่นอน! คุณสามารถดูเวอร์ชันทดลองใช้งานฟรีได้จาก [ลิงค์นี้](https://releases-aspose.com/).
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้อย่างไร
 คุณสามารถติดต่อขอความช่วยเหลือได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)ซึ่งมีชุมชนและทีมงานที่พร้อมให้ความช่วยเหลือ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

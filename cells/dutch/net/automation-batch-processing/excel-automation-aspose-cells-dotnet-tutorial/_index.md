@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-automatisering onder de knie krijgen met Aspose.Cells .NET: een uitgebreide tutorial
 
 ## Invoering
@@ -242,12 +235,3 @@ Je hebt nu geleerd hoe je repetitieve taken in Excel kunt automatiseren met Aspo
 - "Excel-automatisering met Aspose.Cells"
 - "Aspose.Cellen .NET"
 - "Slimme markerverwerking in Excel"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

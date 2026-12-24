@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ bảng dữ liệu tùy chỉnh trong Excel với Aspose.Cells cho .NET: Hướng dẫn toàn diện
 
 Trong thế giới dữ liệu ngày nay, việc quản lý và trình bày dữ liệu dạng bảng hiệu quả trong các ứng dụng là rất quan trọng. Cho dù bạn là nhà phát triển đang làm việc trên các công cụ trí tuệ kinh doanh hay xây dựng các mô hình tài chính, việc thành thạo cách thao tác các tệp Excel theo chương trình có thể nâng cao đáng kể năng suất. Hướng dẫn này sẽ hướng dẫn bạn triển khai các bảng dữ liệu tùy chỉnh bằng Aspose.Cells cho .NET, giúp bạn tích hợp liền mạch chức năng này vào các dự án của mình.
@@ -229,12 +222,3 @@ Khi làm việc với Aspose.Cells, hãy cân nhắc các mẹo về hiệu su�
 Để khám phá và hỗ trợ thêm:
 
 - [Tài liệu Aspose.Cells](https://reference.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

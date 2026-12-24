@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatyzacja arkuszy kalkulacyjnych
-
 
 Odkryj moc Aspose.Cells dla Java w naszych samouczkach automatyzacji arkuszy kalkulacyjnych. Naucz się usprawniać zadania związane z danymi, manipulować arkuszami kalkulacyjnymi i generować raporty bez wysiłku.
 
@@ -91,11 +84,3 @@ Dowiedz się, jak usunąć autofilter z tabeli w Excelu przy użyciu Aspose.Cell
 
 ### [Jak używać Aspose.Cells: Dodaj własną właściwość i zapisz jako XLSB](./how-to-use-aspose-cells-add-custom-property-save-xlsb/)
 Dowiedz się, jak dodać własną właściwość do skoroszytu i zapisać go w formacie XLSB przy użyciu Aspose.Cells for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

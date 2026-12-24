@@ -21,10 +21,6 @@ title: Automate Invoice Generation – Dynamic Worksheet Naming & Repeating in C
 url: /net/smart-markers-dynamic-data/automate-invoice-generation-dynamic-worksheet-naming-repeati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automate Invoice Generation – Dynamic Worksheet Naming & Repeating in C#
 
 Ever wondered how to **automate invoice generation** without manually copying sheets for each order? You're not alone. Many developers hit a wall when they need a separate worksheet per invoice but also want the sheet name to reflect the order number. In this tutorial we’ll solve that problem using SmartMarker’s `SmartMarkerProcessor` and show you **how to name worksheets** dynamically while also covering **how to repeat worksheet** for each record. By the end you’ll have a ready‑to‑run C# sample that produces a workbook where each invoice lives on its own, nicely‑named tab.
@@ -291,8 +287,3 @@ We’ve just **automate invoice generation** by leveraging SmartMarker’s repea
 From pulling data, setting up a template, configuring `SmartMarkerOptions`, to handling edge cases, you now have a complete, runnable solution. Next, try adding line‑item tables, applying conditional formatting, or exporting the same data to PDF for a fully‑automated billing pipeline.
 
 Ready to level up? Explore related topics such as “bulk Excel export with Aspose.Cells”, “PDF conversion of worksheets”, or “emailing generated invoices directly from C#”. The sky’s the limit—happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

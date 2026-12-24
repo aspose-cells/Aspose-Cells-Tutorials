@@ -55,10 +55,6 @@ title: Převod JSON do XLSX v C# pomocí SmartMarker
 url: /cs/net/smart-markers-dynamic-data/convert-json-to-xlsx-in-c-using-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod JSON do XLSX v C# pomocí SmartMarker
 
 Pokud potřebujete **převést JSON do XLSX v C#**, tento průvodce vám ukáže, jak **importovat JSON do Excelu** a **naplnit Excel z JSON** pomocí několika řádků kódu. Uvidíte, jak **vytvořit Excel sešit v C#**, nakonfigurovat procesor SmartMarker a nakonec **importovat JSON do buněk listu**.
@@ -203,8 +199,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Převod JSON do Excelu s C# – krok za krokem průvodce](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
 - [Jak vložit JSON do šablony Excel – krok za krokem](/cells/english/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/)
 - [Vytvořit Excel sešit v C# – vložit JSON a uložit jako XLSX](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

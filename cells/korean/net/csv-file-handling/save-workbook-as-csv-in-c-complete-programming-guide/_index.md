@@ -29,10 +29,6 @@ title: C#에서 워크북을 CSV로 저장하기 – 완전 프로그래밍 가�
 url: /ko/net/csv-file-handling/save-workbook-as-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 워크북을 CSV로 저장하기 – 완전 프로그래밍 가이드
 
 소중한 숫자 정밀도를 잃지 않고 **save workbook as CSV** 하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 보고 파이프라인에서 **export worksheet to CSV** 가 매일 필요하며, 개발자들은 소수점 자리를 유지하려고 애쓰곤 합니다.  
@@ -291,8 +287,3 @@ Total,9876.54
 - [Excel CSV 로드 및 저장 (Aspose Cells .NET)](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [워크북을 텍스트 CSV 형식으로 저장](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Aspose Cells Java Excel CSV 로드 및 저장](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

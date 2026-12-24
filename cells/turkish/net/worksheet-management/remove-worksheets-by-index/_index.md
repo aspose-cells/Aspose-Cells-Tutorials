@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Çalışma Sayfalarını Dizinlere Göre Kaldırın
 
 ## giriiş
@@ -87,12 +81,3 @@ Hayır, bir çalışma sayfası kaldırıldığında, o çalışma kitabı örne
 Evet, Aspose.Cells XLSX, CSV ve PDF dahil olmak üzere birden fazla dosya formatını işleyebilir.
 ### Aspose.Cells için geçici lisansı nasıl alabilirim?  
 Bir tane alabilirsin [geçici lisans](https://purchase.aspose.com/temporary-license/) Değerlendirme için, sınırlı bir süre için tam işlevsellik sağlayan.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

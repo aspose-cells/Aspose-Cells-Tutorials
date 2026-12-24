@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ ورقة عمل من مصنف إلى آخر باستخدام Aspose.Cells
 
 ## مقدمة
@@ -120,12 +114,3 @@ excelWorkbook1.Save(dataDir + "CopyWorksheetFromWorkbookToOther_out.xls");
 بإمكانك استخدام الكود المخصص لنسخ القيم خلية بخلية إذا كنت تفضل استبعاد التنسيق.
 ### هل يمكنني اختبار هذه الميزة بدون ترخيص؟  
 نعم، تقدم Aspose [نسخة تجريبية مجانية](https://releases.aspose.com/) لاستكشاف ميزاته دون قيود.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

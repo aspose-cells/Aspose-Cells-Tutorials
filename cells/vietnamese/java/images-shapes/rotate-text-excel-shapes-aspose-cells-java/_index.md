@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells Java: Xoay văn bản bằng hình dạng trong Excel
 
 ## Giới thiệu
@@ -199,11 +192,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách thao tác văn bả
 - Giấy phép tạm thời: [Giấy phép Aspose](https://purchase.aspose.com/temporary-license/)
 
 Hãy thử nghiệm các kỹ thuật này và nâng cao khả năng thao tác tài liệu Excel của bạn bằng Aspose.Cells for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

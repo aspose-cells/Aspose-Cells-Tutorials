@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mesterkép-renderelés Excelben az Aspose.Cells for .NET használatával
 
 ## Pixelformátum beállítása és képek renderelése az Aspose.Cells for .NET használatával
@@ -161,12 +154,3 @@ Most már elsajátítottad az Aspose.Cells for .NET beállítását az Excel-fá
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Nyugodtan kísérletezz a kóddal és a konfigurációkkal az igényeidnek megfelelően, és ne habozz kapcsolatba lépni az Aspose fórumokon, ha bármilyen problémába ütközöl. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

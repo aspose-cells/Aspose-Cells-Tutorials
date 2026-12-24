@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение диапазонов отображения Excel в Java с использованием Aspose.Cells
 
 ## Введение
@@ -198,11 +191,3 @@ The `MaxDisplayRange` Функция имеет множество практи�
 
 **В4: Что делать, если мой набор данных слишком велик для памяти JVM?**
 - Рассмотрите возможность использования таких методов, как потоковая передача данных или оптимизация кода.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

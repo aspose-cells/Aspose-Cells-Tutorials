@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में OLE ऑब्जेक्ट लेबल तक पहुँचें
 
 ## परिचय
@@ -131,11 +125,3 @@ OLE ऑब्जेक्ट्स एम्बेडेड फ़ाइले�
 बिल्कुल! आप लूप से गुजर सकते हैं `ws.OleObjects` किसी वर्कशीट में सभी एम्बेडेड OLE ऑब्जेक्ट्स तक पहुंचने के लिए।
 ### मैं Aspose.Cells के लिए लाइसेंस कैसे खरीदूं?  
 आप सीधे लाइसेंस खरीद सकते हैं [यहाँ](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gérer les classeurs et les segments Excel avec Aspose.Cells pour Java
 ## Introduction
 Vous en avez assez de gérer manuellement des classeurs Excel complexes et remplis de segments ? Que vous soyez analyste de données, professionnel ou développeur de logiciels, automatiser ces tâches peut vous faire gagner un temps précieux. Ce guide complet vous explique comment utiliser la puissante bibliothèque Aspose.Cells pour Java pour gérer vos fichiers Excel par programmation.
@@ -185,11 +178,3 @@ Prochaines étapes : implémentez un petit projet utilisant ces fonctionnalité
    - Un segment fournit un moyen interactif de filtrer les données et de les visualiser dans des tableaux croisés dynamiques.
 3. **Puis-je utiliser Aspose.Cells sans licence ?**
    - Oui, mais avec certaines limitations. Envisagez de demander une licence temporaire ou permanente pour bénéficier de toutes les fonctionnalités.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: كيفية تحويل Excel إلى PNG باستخدام C# – دليل �
 url: /ar/net/converting-excel-files-to-other-formats/how-to-convert-excel-to-png-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تحويل Excel إلى PNG باستخدام C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **تحويل Excel إلى PNG** برمجيًا، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام Aspose.Cells for .NET. سواء كنت تبني خدمة تقارير أو لوحة تحكم آلية، ستتعلم كيفية تصدير نطاق Excel، وحفظ النتيجة كملف PNG، ومعالجة الحالات الخاصة الشائعة.
@@ -244,8 +240,3 @@ Successfully converted Excel to PNG: C:\Temp\Pivot.png
 - [كيفية تصدير ورقة عمل Excel إلى PNG باستخدام Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [تحويل Excel إلى PNG، TIFF، وPDF في Java باستخدام Aspose.Cells](/cells/english/java/workbook-operations/render-excel-as-png-tiff-pdf-aspose-cells-java/)
 - [إتقان Aspose.Cells Java: تحويل Excel إلى PNG مع موفر تدفق مخصص](/cells/english/java/advanced-features/aspose-cells-java-custom-stream-provider/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # โหลดไฟล์ Excel โดยไม่ใช้ VBA Macro โดยใช้ Aspose.Cells สำหรับ .NET | คู่มือการดำเนินการเวิร์กบุ๊ก
 
 ## การแนะนำ
@@ -169,12 +162,3 @@ Aspose.Cells สำหรับ .NET สามารถรวมเข้าก�
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว:** [หน้าใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 มีส่วนร่วมกับชุมชนและสนับสนุนผ่าน [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9) หากมีคำถามหรือต้องการแบ่งปันประสบการณ์ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

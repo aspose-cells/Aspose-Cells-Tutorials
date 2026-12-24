@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 .NET에서 동적 차트 만들기
 
 ## 소개
@@ -183,11 +176,3 @@ Aspose.Cells는 영역형 차트와 막대형 차트를 포함한 다양한 3D �
 - [Aspose.Cells for .NET 다운로드](https://releases.aspose.com/cells/net/)
 - [라이센스 구매](https://purchase.aspose.com/buy)
 - [무료 체험판으로 시작하세요](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

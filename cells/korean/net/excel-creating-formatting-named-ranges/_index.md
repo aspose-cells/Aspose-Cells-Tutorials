@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 명명된 범위 만들기 및 서식 지정
 
 ## 소개
@@ -44,11 +38,3 @@ Aspose.Cells for .NET은 이 모든 것을 종합하여 Excel에서 명명된 �
 Aspose.Cells for .NET을 사용하여 Excel에서 명명된 셀 범위를 쉽게 만드는 방법을 단계별 가이드를 통해 알아보세요. 데이터 관리를 간소화하세요.
 ### [Excel에서 범위 서식 지정](./format-ranges/)
 Aspose.Cells for .NET을 사용하여 Excel에서 범위 서식을 지정하는 방법을 단계별 가이드를 통해 익혀 보세요. 데이터 프레젠테이션을 더욱 풍성하게 만들어 줄 것입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Excel 预定义样式和格式
 
 ## 介绍
@@ -106,11 +100,3 @@ workbook.Save(dataDir + "book1.out.xlsx");
 您可以设置字体、颜色、边框等样式，从而对电子表格进行广泛的自定义。
 ### 在哪里可以找到更详细的文档？
 检查综合 [文档](https://reference.aspose.com/cells/net/) 了解更多示例和功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

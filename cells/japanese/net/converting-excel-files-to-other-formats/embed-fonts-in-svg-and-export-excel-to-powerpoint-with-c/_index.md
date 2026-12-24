@@ -46,10 +46,6 @@ title: C#でSVGにフォントを埋め込み、ExcelをPowerPointにエクス�
 url: /ja/net/converting-excel-files-to-other-formats/embed-fonts-in-svg-and-export-excel-to-powerpoint-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で SVG にフォントを埋め込み、Excel を PowerPoint にエクスポートする方法
 
 Excel ファイルを C# で扱う際に **SVG にフォントを埋め込み** たい場合は、このガイドがエンドツーエンドの完全なソリューションを示します。また、**Excel を PowerPoint にエクスポート**、**ブックを SVG として保存**、そして Aspose.Cells for .NET を使用した **JSON から Excel へのデータ投入** も学べます。
@@ -227,8 +223,6 @@ Smart Marker はテンプレート内の `${}` で囲まれたプレースホル
 
 以下は、4 つのシナリオすべてを 1 つの実行可能ファイルでデモンストレーションする最小コンソール アプリケーションです。ファイル パスを環境に合わせて調整すればすぐに実行できます。
 
-
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示したテクニックを発展させた関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、API の追加機能習得や代替実装アプローチの探索に役立ちます。
@@ -236,8 +230,3 @@ Smart Marker はテンプレート内の `${}` で囲まれたプレースホル
 - [How to embed fonts in SVG when converting Excel files to SVG and PowerPoint](/cells/english/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Embed Fonts in HTML – Export Excel Workbook to HTML with Aspose.Cells](/cells/english/net/exporting-excel-to-html-with-advanced-options/embed-fonts-in-html-export-excel-workbook-to-html-with-aspos/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

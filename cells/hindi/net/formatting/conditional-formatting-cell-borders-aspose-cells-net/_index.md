@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके .NET में सशर्त सेल बॉर्डर सेट करें
 
 डेटा प्रबंधन के क्षेत्र में, जानकारी को स्पष्ट रूप से प्रस्तुत करना महत्वपूर्ण है। सशर्त स्वरूपण आपको .NET के लिए Aspose.Cells का उपयोग करके विशिष्ट डेटा को आसानी से विज़ुअली अलग करने की अनुमति देता है। चाहे रिपोर्ट तैयार करना हो या स्प्रेडशीट का विश्लेषण करना हो, सेल बॉर्डर को सशर्त रूप से सेट करना दक्षता और दृश्य अपील को बढ़ाता है।
@@ -152,11 +145,3 @@ workbook.Save("output.xlsx");
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 इस गाइड का पालन करके, आप सशर्त स्वरूपण के साथ अपनी एक्सेल फ़ाइलों को बढ़ाने के लिए Aspose.Cells का प्रभावी ढंग से उपयोग कर सकते हैं, जिससे डेटा दृश्यता और निर्णय लेने की प्रक्रिया दोनों में सुधार हो सकता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

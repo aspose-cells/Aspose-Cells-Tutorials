@@ -34,10 +34,6 @@ title: Hogyan töröljünk sorokat Excelben C#-val – a táblázatfejléc véde
 url: /hu/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hogyan töröljünk sorokat Excelben C#‑val – a táblázatfejléc védelme
 
 Ha **tudni szeretnéd, hogyan törölj sorokat** egy Excel munkalapon C#‑ban, ez az útmutató egy biztonságos megközelítést mutat be, amely megvédi a táblázatfejlécet. Emellett megmutatjuk, hogyan **olvass excel fájlt c#‑val** anélkül, hogy a fejlécet beolvasnád az adatkészletbe, így **kihagyhatod a fejlécsorokat** a lap feldolgozása során.
@@ -179,8 +175,6 @@ Törlés után exportálhatod a maradék adatot egy `DataTable`‑be. Az `Export
 
 ## Teljes, futtatható példa  
 
-
-
 ## Mit tanulj meg legközelebb?
 
 Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás tartalmaz teljes, működő kódrészleteket lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
@@ -188,8 +182,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Protect Rows in Excel Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

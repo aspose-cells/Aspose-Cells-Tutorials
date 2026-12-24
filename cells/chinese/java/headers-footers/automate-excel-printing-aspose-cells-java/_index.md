@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 Java 中自动执行 Excel 打印
 
 解锁 Aspose.Cells for Java 的强大功能，轻松自动化您的 Excel 打印任务。本指南将指导您如何使用 Aspose.Cells（专为轻松处理 Excel 文件而设计的高级库）从 Excel 文件创建工作簿、访问工作表以及打印工作簿和单个工作表。
@@ -211,11 +204,3 @@ Aspose.Cells for Java 提供多种功能。以下是一些实际用例：
 - **购买**： [购买 Aspose.Cells](https://purchase.aspose.com/buy)
 - **免费试用**： [免费试用 Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **临时执照**：[申请临时许可证]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

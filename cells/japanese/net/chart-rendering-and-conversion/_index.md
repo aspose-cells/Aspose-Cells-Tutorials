@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # チャートのレンダリングと変換
 
 ##導入
@@ -52,11 +46,3 @@ Aspose.Cells を使い、C# で Excel のチャートを Word 文書に埋め込
 ### [C# を使用して Excel のチャートを PowerPoint にエクスポートする方法](./how-to-export-excel-charts-to-powerpoint-using-c/)
 ### [C# で Excel のチャートを PNG 画像としてエクスポートする方法](./how-to-export-excel-chart-as-a-png-image-with-c/)
 Aspose.Cells を使用して、C# で Excel のチャートを PNG 画像にエクスポートする手順をステップバイステップで解説します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

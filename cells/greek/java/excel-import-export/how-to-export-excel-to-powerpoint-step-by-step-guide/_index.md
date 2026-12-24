@@ -57,10 +57,6 @@ title: Πώς να εξάγετε το Excel στο PowerPoint – οδηγός 
 url: /el/java/excel-import-export/how-to-export-excel-to-powerpoint-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε το Excel σε PowerPoint – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **how to export Excel** σε μια επεξεργάσιμη παρουσίαση PowerPoint, αυτός ο οδηγός παρέχει την πλήρη λύση. Θα δείτε πώς να μετατρέψετε το Excel σε PPTX, να ορίσετε την περιοχή εκτύπωσης και να δημιουργήσετε ένα σύνολο διαφανειών που μπορείτε να επεξεργαστείτε απευθείας στο PowerPoint.
@@ -205,8 +201,3 @@ pres.save("YOUR_DIRECTORY/FinalPresentation.pptx", SaveFormat.Pptx);
 - [Πώς να Ορίσετε Περιοχή Εκτύπωσης στο Excel Χρησιμοποιώντας το Aspose.Cells για .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Πώς να Μετατρέψετε το Excel σε PowerPoint Χρησιμοποιώντας το Aspose.Cells για .NET: Πλήρης Οδηγός](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Πώς να Αντιγράψετε Πίνακα Pivot σε C# – Μετατροπή Excel σε PPTX, Αντιγραφή Περιοχής & Δημιουργία Πλαισίου Κειμένου](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

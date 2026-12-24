@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajouter des feuilles de calcul à un fichier Excel existant avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -150,11 +143,3 @@ Dans ce guide, vous avez appris à utiliser Aspose.Cells pour .NET pour ajouter 
 - [Téléchargement d'essai gratuit](https://releases.aspose.com/cells/net/)
 - [Informations sur les licences temporaires](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 将样式应用于 Excel 单元格
 
 ## 介绍
@@ -204,12 +197,3 @@ compile(group: 'com.aspose', name: 'aspose-cells', version: '25.3')
 - **支持论坛：** [Aspose.Cells 支持](https://forum.aspose.com/c/cells/9)
 
 希望本教程对您有所帮助。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

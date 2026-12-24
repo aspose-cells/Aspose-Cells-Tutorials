@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Βελτιστοποίηση βιβλίων εργασίας Excel σε Java χρησιμοποιώντας Aspose.Cells: Οδηγός απόδοσης
 
 ## Εισαγωγή
@@ -199,12 +192,3 @@ wb.save(outDir + "/Demo_out.xlsx", opt);
 3. **Μπορώ να χρησιμοποιήσω το Aspose.Cells δωρεάν;**
    - Ναι, μπορείτε να κατεβάσετε μια προσωρινή άδεια χρήσης για σκοπούς αξιολόγησης ή να αγοράσετε μια πλήρη άδεια χρήσης για εμπορική χρήση.
 4. **Ποια είναι τα κύρια οφέλη
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

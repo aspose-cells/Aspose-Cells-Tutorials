@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Truy cập các trang tính theo tên bằng Aspose.Cells
 
 ## Giới thiệu
@@ -82,12 +76,3 @@ Sử dụng một `foreach` vòng lặp để lặp lại qua `workbook.Workshee
 Chắc chắn rồi! Aspose.Cells hỗ trợ .NET Core, .NET Framework và .NET Standard.
 ### Tôi có thể chỉnh sửa định dạng ô bằng Aspose.Cells không?
 Có, Aspose.Cells cung cấp nhiều tùy chọn định dạng ô, bao gồm kiểu phông chữ, màu sắc, đường viền, v.v.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

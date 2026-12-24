@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rotera text med form i Excel
 
 ## Introduktion
@@ -116,11 +110,3 @@ Ja, funktionen kan tillämpas på äldre format som stöds av Aspose.Cells.
 Du kan utforska den omfattande [dokumentation](https://reference.aspose.com/cells/net/) för mer insikter.
 ### Hur får jag support för Aspose.Cells?
 Du kan be om stöd genom att besöka [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

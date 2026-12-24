@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizace sešitů aplikace Excel v Javě pomocí Aspose.Cells: Průvodce výkonem
 
 ## Zavedení
@@ -199,12 +192,3 @@ Jste připraveni začít? Implementujte toto řešení ve svém dalším projekt
 3. **Mohu používat Aspose.Cells zdarma?**
    - Ano, můžete si stáhnout dočasnou licenci pro účely zkušebního použití nebo si zakoupit plnou licenci pro komerční použití.
 4. **Jaké jsou hlavní výhody
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

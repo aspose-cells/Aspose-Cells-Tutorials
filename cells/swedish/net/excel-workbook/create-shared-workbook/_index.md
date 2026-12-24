@@ -7,12 +7,6 @@
 "weight": 70
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa delad arbetsbok
 
 ## Introduktion
@@ -125,11 +119,3 @@ Du kan hitta stöd och ställa frågor på [Aspose.Cells supportforum](https://f
 
 ### Hur börjar jag använda Aspose.Cells?
 Börja med att ladda ner biblioteket från [Aspose.Cells Nedladdningar](https://releases.aspose.com/cells/net/) sidan och följ installationsstegen som anges i den här guiden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

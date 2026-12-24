@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Masterverzeichnis- und Arbeitsmappenverwaltung in .NET mit Aspose.Cells für die Excel-Automatisierung
 
 ## Einführung
@@ -196,11 +189,3 @@ Schauen Sie sich die [Aspose-Dokumentation](https://reference.aspose.com/cells/n
 - **Support-Forum:** [Aspose Support-Community](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung sind Sie nun in der Lage, Verzeichnisse zu erstellen und zu verwalten sowie Excel-Arbeitsmappen mit Aspose.Cells in .NET anzupassen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

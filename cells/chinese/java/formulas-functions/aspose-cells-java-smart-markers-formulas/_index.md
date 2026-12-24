@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：实现 Excel 自动化的智能标记和公式
 
 ## 介绍
@@ -205,11 +198,3 @@ Aspose.Cells for Java可以集成到各种应用程序中，例如：
 - **下载：** 获取最新版本 [Aspose 版本](https://releases。aspose.com/cells/java/).
 - **购买：** 通过以下方式访问不同的许可选项 [Aspose 购买](https://purchase。aspose.com/buy).
 - **免费试用和临时许可证：** 开始免费试用或获取临时许可证 [Aspose 免费试用](https://releases.aspose.com/cells/java/) 和 [临时执照](https://purchase。aspose.com/temporary-license).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

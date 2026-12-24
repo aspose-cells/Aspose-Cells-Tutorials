@@ -41,10 +41,6 @@ title: Javaで数値エクスポートの精度を設定する：有効数字を
 url: /ja/java/excel-import-export/set-numeric-export-precision-in-java-set-significant-digits/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaで数値エクスポートの精度を設定する：有効数字を設定する
 
 スプレッドシートをJavaで生成するときに、数値のエクスポート精度をどう設定すればいいか、疑問に思ったことはありませんか？ あなた一人だけではありません。開発者は数値が予期しない形で丸められる壁に何度もぶつかります。 良いニュースは、どの設定を調整すればよいか分かれば、精度の調整はとても簡単だということです。
@@ -205,8 +201,3 @@ Apache POI を使用している場合は、同等の操作は `WorkbookFactory.
 - [How to Set Excel Document Version Using Aspose.Cells for Java](/cells/english/java/workbook-operations/set-excel-version-aspose-cells-java/)
 - [Aspose.Cells Java&#58; How to Set Image Preferences for HTML Conversion of Excel Files](/cells/english/java/workbook-operations/aspose-cells-java-image-preferences-html-conversion-guide/)
 - [How to Set Excel Page Margins Using Aspose.Cells in Java&#58; A Comprehensive Guide](/cells/english/java/headers-footers/master-excel-page-margins-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

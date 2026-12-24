@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Cells के साथ वर्कशीट में पंक्ति की ऊंचाई सेट करें
 
 ## परिचय
@@ -85,11 +79,3 @@ Aspose.Cells .NET अनुप्रयोगों में Excel फ़ाइ
 बिल्कुल! आप कोशिकाओं में मौजूद सामग्री के आधार पर ऊंचाई की गणना कर सकते हैं और फिर आवश्यकतानुसार प्रत्येक पंक्ति को समायोजित करने के लिए लूप का उपयोग करके इसे सेट कर सकते हैं।
 ### मैं अधिक दस्तावेज कहां पा सकता हूं?
 आप विस्तृत दस्तावेज पा सकते हैं [यहाँ](https://reference.aspose.com/cells/net/) आगे एक्सेल हेरफेर में आपकी मदद करने के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

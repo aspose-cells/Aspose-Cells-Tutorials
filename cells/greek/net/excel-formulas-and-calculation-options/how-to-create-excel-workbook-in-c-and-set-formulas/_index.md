@@ -37,10 +37,6 @@ title: Πώς να δημιουργήσετε βιβλίο εργασίας Exce
 url: /el/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-and-set-formulas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε βιβλίο εργασίας Excel σε C# και να ορίσετε τύπους
 
 Αν χρειάζεστε κώδικα **create Excel workbook C#** που γράφει έναν τύπο σε ένα κελί, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα δείτε πώς να ορίσετε έναν τύπο σε ένα φύλλο εργασίας, να χρησιμοποιήσετε τη ενσωματωμένη συνάρτηση PI και να υπολογίσετε το συνημίτονο μιας γωνίας — όλα με το Aspose.Cells.
@@ -178,8 +174,3 @@ Cotangent of PI/4 = 1
 - [How to Calculate Cotangent in Excel with C# – Create Workbook, Use EXPAND](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

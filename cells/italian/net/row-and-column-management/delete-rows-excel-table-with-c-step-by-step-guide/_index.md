@@ -24,10 +24,6 @@ title: Elimina righe da una tabella Excel con C# – Guida passo passo
 url: /it/net/row-and-column-management/delete-rows-excel-table-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Elimina righe da una tabella Excel con C# – Tutorial di programmazione completo
 
 Ti è mai capitato di dover **delete rows excel table** da una cartella di lavoro ma non eri sicuro di quale chiamata API utilizzare? Non sei l'unico—la maggior parte degli sviluppatori si imbatte nello stesso ostacolo quando tenta per la prima volta di ridurre una tabella programmaticamente.  
@@ -238,8 +234,3 @@ La soluzione completa è nel frammento di codice sopra—copia, incolla e esegui
 * Automatizza aggiornamenti massivi su decine di cartelle di lavoro usando un semplice ciclo `foreach (var file in Directory.GetFiles(...))`.  
 
 Hai altre domande sull'automazione di Excel in C#? Lascia un commento e continuiamo la conversazione. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

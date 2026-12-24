@@ -24,10 +24,6 @@ title: ISO-Datum aus Excel formatieren – Vollständiger C#‑Leitfaden
 url: /de/net/excel-custom-number-date-formatting/format-date-iso-from-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ISO‑Datum aus Excel formatieren – Vollständiger C#‑Leitfaden
 
 Haben Sie schon einmal **ISO‑Datum formatieren** müssen, wenn Sie Daten aus einer Excel‑Tabelle auslesen? Vielleicht arbeiten Sie mit japanischen Ära‑Datumsangaben, oder Sie benötigen einfach einen sauberen `yyyy‑MM‑dd`‑String für ein API‑Payload. In diesem Tutorial zeigen wir Ihnen genau, wie Sie **Excel‑Datum‑Zeit**‑Zellen **auslesen**, **Excel‑Datum‑Zeit**‑Werte **extrahieren** und in das ISO‑8601‑Format umwandeln – ganz ohne Rätselraten.
@@ -211,8 +207,3 @@ Wir haben alles behandelt, was Sie benötigen, um **ISO‑Datum aus einer Excel�
 Nächste Schritte? Durchlaufen Sie eine ganze Spalte mit Datumswerten, schreiben Sie die ISO‑Ergebnisse in ein neues Blatt zurück oder übergeben Sie sie direkt an ein JSON‑Payload für einen Web‑Service. Wenn Sie neugierig auf andere Kalendersysteme (Hebräisch, Islamisch) sind, machen Aspose.Cells und .NET‑`CultureInfo` solche Experimente ebenso einfach.
 
 Fragen oder ein kniffliges Datumsformat, das Sie nicht knacken können? Hinterlassen Sie einen Kommentar unten – und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

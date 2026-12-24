@@ -23,10 +23,6 @@ title: تنسيق الأرقام المخصص في إكسل باستخدام C# 
 url: /ar/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنسيق الأرقام المخصص في Excel – دليل C# كامل‑المكدس
 
 هل تساءلت يومًا كيف تطبق **custom number format excel** مباشرةً من C#؟ ربما حاولت تصدير DataTable إلى جدول بيانات ورأيت أرقامًا عادية، بدون ألوان، وبدون تنسيق عملة. هذه مشكلة شائعة—خصوصًا عندما تحتاج إلى تقرير مصقول لأصحاب المصلحة.
@@ -288,8 +284,3 @@ namespace ExcelExportDemo
 ## الخلاصة
 
 لقد غطينا كل ما تحتاجه لتطبيق **custom number format excel** من خلال C#: استخراج البيانات من `DataTable`، **import datatable to excel**، تطبيق **set column background color**، استخدام **format column as currency**، وأخيرًا **save workbook as x
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

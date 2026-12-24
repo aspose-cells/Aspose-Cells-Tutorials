@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java elsajátítása: Egyéni betöltési szűrők megvalósítása és Excel-táblázatok képként exportálása
 
 ## Bevezetés
@@ -187,12 +180,3 @@ A következő lépések közé tartozik az Aspose.Cells más funkcióival való 
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével most már készen állsz arra, hogy kihasználd az Aspose.Cells for Java erejét a projektjeidben. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: 使用 Aspose.Cells Smart Marker 建立條件儲存格值
 url: /zh-hant/net/smart-markers-dynamic-data/create-conditional-cell-value-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells Smart Marker 建立條件儲存格值
 
 有沒有想過 **在 Excel 檔案中建立條件儲存格值**，卻不想寫上千行 VBA？你並不孤單。許多開發人員需要根據業務規則填充範本——例如「Premium」與「Standard」定價——同時保持 Excel 活頁簿的乾淨與可維護性。
@@ -247,14 +243,8 @@ namespace ConditionalCellDemo
 
 Run
 
-
 ## 相關教學
 
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Új munkafüzet létrehozása C#‑ban – Lépésről lépésre útmutat
 url: /hu/net/excel-workbook/create-new-workbook-c-step-by-step-guide-with-spilled-formul/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új munkafüzet létrehozása C#‑ban – Teljes programozási útmutató
 
 Gondolkodtál már azon, hogyan **create new workbook C#** anélkül, hogy a COM interopbal küzdenél? Nem vagy egyedül. Sok projektben szükség van arra, hogy futás közben egy Excel fájlt hozzunk létre, beilleszünk egy dinamikus tömbképletet, és minden automatikusan frissüljön.  
@@ -191,8 +187,3 @@ Készen állsz a következő lépésre? Próbáld meg cserélni a statikus `5`�
 ---  
 
 *Ha hasznosnak találtad ezt az útmutatót, fontold meg a repository csillagozását, a csapattagokkal való megosztását, vagy hagyj egy megjegyzést alább. A visszajelzésed táplálja a jövőbeli útmutatókat!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

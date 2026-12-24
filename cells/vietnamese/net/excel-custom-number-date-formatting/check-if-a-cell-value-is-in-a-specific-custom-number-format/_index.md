@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kiểm tra xem Giá trị ô có ở Định dạng số tùy chỉnh cụ thể không
 
 ## Giới thiệu
@@ -147,11 +141,3 @@ Aspose.Cells chủ yếu hỗ trợ các ngôn ngữ .NET như C# và VB.NET.
 
 ### Tôi có thể báo cáo sự cố hoặc nhận hỗ trợ bằng cách nào?
 Bạn có thể đặt câu hỏi hoặc báo cáo các vấn đề trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

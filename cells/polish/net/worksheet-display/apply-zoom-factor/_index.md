@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zastosuj współczynnik powiększenia do arkusza kalkulacyjnego
 
 ## Wstęp
@@ -137,13 +131,3 @@ Chociaż możesz skorzystać z bezpłatnej wersji próbnej, do ciągłego profes
 
 ### Gdzie mogę znaleźć dodatkową pomoc?  
 Wsparcie znajdziesz na forum Aspose [Tutaj](https://forum.aspose.com/c/cells/9).
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

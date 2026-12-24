@@ -37,10 +37,6 @@ title: Как сохранить рабочую книгу в формате CSV
 url: /ru/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить книгу в CSV с точным форматированием с помощью Aspose.Cells
 
 Если вам нужно **сохранить книгу в CSV**, сохранив только определённое количество значимых цифр, это руководство покажет, как это сделать. Вы узнаете, как настроить **параметры экспорта CSV**, задать количество **значимых цифр** и создать чистый числовой CSV‑файл всего в несколько строк кода C#.
@@ -215,17 +211,10 @@ namespace CsvExportDemo
 
 Приятного кодинга и наслаждайтесь простотой экспорта точных числовых данных с Aspose.Cells!
 
-
 ## Что вам стоит изучить дальше?
-
 
 Следующие учебники охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
 
 - [Save Workbook to Text CSV Format](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ title: Excel शीट को इमेज के रूप में कैस�
 url: /hi/net/image-and-chart-operations/how-to-save-excel-sheet-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save Excel Sheet as Image – Complete C# Guide
 
 यदि आप कभी यह सोचते रहे हैं **how to save excel sheet as image**, तो आप सही जगह पर हैं। चाहे आपको रिपोर्ट के लिए एक त्वरित स्नैपशॉट चाहिए या वेब पेज में चार्ट एम्बेड करना हो, सही लाइब्रेरी के साथ Excel शीट को PNG में बदलना आश्चर्यजनक रूप से आसान है। इस ट्यूटोरियल में हम **export pivot table as image**, **save workbook as png**, और यहाँ तक कि **convert excel range to image** करने के तरीके भी कवर करेंगे।
@@ -293,8 +289,3 @@ class Program
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Export Excel Workbook As Image Using Aspose Cells For Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

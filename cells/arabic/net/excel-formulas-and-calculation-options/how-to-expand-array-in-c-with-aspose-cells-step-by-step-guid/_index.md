@@ -22,10 +22,6 @@ title: كيفية توسيع المصفوفة في C# باستخدام Aspose.Ce
 url: /ar/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية توسيع المصفوفة في C# باستخدام Aspose.Cells – دليل خطوة بخطوة
 
 هل تساءلت يومًا **كيف يتم توسيع المصفوفة** داخل ورقة Excel من C# دون الحاجة إلى حلقات معقدة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى تحويل مصفوفة ثابتة صغيرة إلى عمود أو صف أكبر لحسابات لاحقة. الخبر السار؟ Aspose.Cells يجعل الأمر سهلًا، ويمكنك القيام بذلك باستخدام صيغة Excel واحدة.
@@ -216,8 +212,3 @@ namespace ExpandArrayDemo
 برمجة سعيدة، واستمتع بتحويل المصفوفات الصغيرة إلى أعمدة قوية!
 
 ![مخطط يوضح برنامج C# ينشئ مصنفًا، يطبق صيغة EXPAND، ويطبع النتائج – يوضح كيفية توسيع المصفوفة باستخدام Aspose.Cells](https://example.com/expand-array-diagram.png "مخطط يوضح كيفية توسيع المصفوفة باستخدام Aspose.Cells في C#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

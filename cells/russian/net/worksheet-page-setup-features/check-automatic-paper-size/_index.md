@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверьте, установлен ли автоматический размер бумаги рабочего листа.
 
 ## Введение
@@ -94,11 +88,3 @@ Aspose.Cells — мощная библиотека, предназначенна
 Вы можете работать с различными форматами Excel, включая XLS, XLSX, CSV и многими другими.
 ### Где я могу найти поддержку Aspose.Cells?
 Вы можете найти форумы поддержки и ресурсы [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

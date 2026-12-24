@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Åtkomst till dokumentegenskaper i .NET
 
 ## Introduktion
@@ -78,11 +72,3 @@ Absolut! Du kan läsa, skriva och modifiera Excel-filer med hjälp av biblioteke
 Ja, du har tillgång till omfattande supportresurser, inklusive forum och dokumentation, som är tillgängliga [här](https://forum.aspose.com/c/cells/9).
 ### Hur kan jag få en tillfällig licens för Aspose.Cells?
 Du kan ansöka om en tillfällig licens för att utvärdera produkten genom att besöka [den här länken](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

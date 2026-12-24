@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Beherrschen der Arbeitsmappen- und Arbeitsblattmanipulation mit Aspose.Cells für .NET
 
 Verwalten Sie Excel-Arbeitsmappen effizient in Ihren .NET-Anwendungen mit der leistungsstarken Aspose.Cells-Bibliothek. Diese umfassende Anleitung führt Sie durch das Erstellen neuer Arbeitsmappen, den Zugriff auf Arbeitsblätter, die Verwaltung von Zellbereichen, das Einfügen von Werten, das Anwenden von Textumbrüchen, die automatische Zeilenanpassung und das Speichern von Arbeitsmappen.
@@ -192,11 +185,3 @@ Aspose.Cells unterstützt verschiedene Tabellenkalkulationsformate wie CSV, ODS 
 - **Kostenlose Testversion:** [Kostenlose Testversion](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz:** [Erhalten Sie eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose.Cells Gemeinschaftsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

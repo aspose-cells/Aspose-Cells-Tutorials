@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser la manipulation des classeurs et des tableaux croisés dynamiques avec Aspose.Cells Java
 
 ## Introduction
@@ -208,12 +201,3 @@ Prêt à plonger plus profondément ? Visitez le [Documentation Aspose](https:/
    - Absolument ! Il s'intègre parfaitement à divers environnements et frameworks Java.
 
 Explorez-en davantage sur [Ressources officielles d'Aspose](https://releases.aspose.com/cells/java/) et si vous avez besoin d'aide, n'hésitez pas à demander à la communauté sur leur [forum d'assistance](https://forum.aspose.com/c/cells/9)Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

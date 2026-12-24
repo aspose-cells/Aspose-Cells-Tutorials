@@ -7,12 +7,6 @@
 "weight": 170
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Kitabı Baskı Önizleme
 
 ## giriiş
@@ -149,11 +143,3 @@ Kapsamlı belgeleri şu adreste inceleyebilirsiniz: [Aspose.Cells Belgeleri](htt
 
 ### Aspose.Cells kullanırken sorunlarla karşılaşırsam ne olur?
 Herhangi bir sorunla karşılaşırsanız veya sorularınız varsa Aspose forumu aracılığıyla destek alabilirsiniz: [Aspose Desteği](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

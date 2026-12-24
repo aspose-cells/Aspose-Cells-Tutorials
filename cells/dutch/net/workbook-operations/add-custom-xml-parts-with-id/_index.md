@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste XML-onderdelen met ID toevoegen aan werkmap
 
 ## Invoering
@@ -113,12 +107,3 @@ Absoluut! Je kunt zoveel aangepaste XML-onderdelen toevoegen als je nodig hebt, 
 Als u de ID's niet kent, kunt u door de `CustomXmlParts` verzameling om de beschikbare onderdelen en hun ID's te bekijken, waardoor u ze gemakkelijker kunt identificeren en openen.
 ### Waar kan ik meer bronnen of ondersteuning voor Aspose.Cells vinden?  
 Je kunt de [documentatie](https://reference.aspose.com/cells/net/) voor gedetailleerde begeleiding, of bezoek de [ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp van de gemeenschap.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

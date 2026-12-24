@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání pracovních listů do existujícího souboru aplikace Excel pomocí Aspose.Cells
 
 ## Zavedení
@@ -35,7 +29,6 @@ Install-Package Aspose.Cells
 
 Pokud pracujete na licencované verzi, použijte licenci, abyste odemkli plný potenciál knihovny. Pro dočasnou licenci zaškrtněte [tento odkaz](https://purchase.aspose.com/temporary-license/).
 
-
 ## Importovat balíčky
 
 Než se ponoříte do kódu, ujistěte se, že jste importovali potřebný balíček Aspose.Cells a System.IO pro práci se soubory.
@@ -46,7 +39,6 @@ using Aspose.Cells;
 ```
 
 Rozdělme si celý proces na jasné kroky, abyste pochopili, jak to do sebe všechno zapadá.
-
 
 ## Krok 1: Definování cesty k souboru
 
@@ -59,7 +51,6 @@ string dataDir = "Your Document Directory";
 
 Tento adresář by měl ukazovat na místo, kde se nachází vaše `book1.xls` soubor je uložen. Pokud si nejste jisti cestou, použijte absolutní cestu (např. `C:\\Users\\YourName\\Documents\\`).
 
-
 ## Krok 2: Otevřete soubor Excel jako FileStream
 
 Chcete-li pracovat s existujícím souborem aplikace Excel, otevřete jej jako `FileStream`To umožňuje Aspose.Cells číst a manipulovat s daty souboru.
@@ -70,7 +61,6 @@ FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
 ```
 
 Zde, `FileMode.Open` říká programu, aby soubor otevřel, pokud existuje. Ujistěte se, že `book1.xls` je správně pojmenován a umístěn ve vašem adresáři, aby se předešlo chybám.
-
 
 ## Krok 3: Vytvoření instance objektu Workbook
 
@@ -84,7 +74,6 @@ Workbook workbook = new Workbook(fstream);
 
 Teď, `workbook` uchovává váš soubor Excel, připravený k úpravám.
 
-
 ## Krok 4: Přidání nového pracovního listu do sešitu
 
 Po vytvoření instance sešitu je dalším krokem přidání nového listu. V tomto případě Aspose.Cells poskytuje snadný `Add()` metoda, jak to zvládnout.
@@ -95,7 +84,6 @@ int i = workbook.Worksheets.Add();
 ```
 
 Ten/Ta/To `Add()` Metoda vrací index nově přidaného listu, který můžete použít k jeho přístupu a úpravě.
-
 
 ## Krok 5: Přístup k nově přidanému pracovnímu listu pomocí indexu
 
@@ -108,7 +96,6 @@ Worksheet worksheet = workbook.Worksheets[i];
 
 Zde, `worksheet` představuje váš nový prázdný list v sešitu.
 
-
 ## Krok 6: Přejmenujte nový pracovní list
 
 Pojmenování listu může usnadnit organizaci, zejména při práci s více listy. Zadejte název pomocí `Name` vlastnictví.
@@ -119,7 +106,6 @@ worksheet.Name = "My Worksheet";
 ```
 
 Nebojte se to přejmenovat na něco smysluplného pro kontext vašeho projektu.
-
 
 ## Krok 7: Uložení upraveného souboru aplikace Excel
 
@@ -132,7 +118,6 @@ workbook.Save(dataDir + "output.out.xls");
 
 Uložení jako `output.out.xls` ponechá původní soubor nedotčený. Pokud chcete přepsat existující soubor, jednoduše použijte stejný název souboru jako vstupní soubor.
 
-
 ## Krok 8: Zavřete FileStream
 
 Nakonec zavřete FileStream, abyste uvolnili prostředky.
@@ -143,7 +128,6 @@ fstream.Close();
 ```
 
 Uzavření streamu je nezbytné, aby se zabránilo únikům paměti, zejména pokud pracujete s velkými soubory nebo více streamy v jednom programu.
-
 
 ## Závěr
 
@@ -165,11 +149,3 @@ Ano, heslo si můžete nastavit pomocí `workbook.Settings.Password = "yourPassw
 
 ### Podporuje Aspose.Cells i jiné formáty souborů, jako je CSV nebo PDF?
 Ano, Aspose.Cells podporuje širokou škálu formátů souborů, včetně CSV, PDF, HTML a dalších.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Grafik Eksen Algılamada Ustalaşma
 
 ## giriiş
@@ -152,11 +145,3 @@ A: Aspose web sitesi üzerinden geçici lisans başvurusunda bulunmayı veya mev
 - **Destek:** [Aspose Forumları](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET ile keyifli kodlama ve grafik yönetimi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

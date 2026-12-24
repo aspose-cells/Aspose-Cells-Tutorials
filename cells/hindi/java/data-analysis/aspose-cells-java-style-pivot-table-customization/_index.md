@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा के लिए मास्टर Aspose.Cells: शैली और पिवट तालिका अनुकूलन
 ## परिचय
 जावा का उपयोग करके एक्सेल स्प्रेडशीट में डेटा के साथ काम करते समय, पिवट टेबल को स्टाइल करना और कस्टमाइज़ करना आपकी रिपोर्ट को सामान्य से आकर्षक रूप में बदल सकता है। यह गाइड आपको बताएगी कि कस्टम स्टाइल बनाने और उन्हें पिवट टेबल पर लागू करने के लिए जावा के लिए Aspose.Cells का लाभ कैसे उठाया जाए, जिससे पठनीयता और पेशेवर उपस्थिति बढ़े।
@@ -177,11 +170,3 @@ wb.save(outDir + "/ModifyPivotTableQuickStyle_out.xlsx");
 ## संसाधन
 - [Aspose.Cells दस्तावेज़ीकरण](https://reference.aspose.com/cells/java/)
 - [Java के लिए Aspose.Cells डाउनलोड करें](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

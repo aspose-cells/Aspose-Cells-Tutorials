@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells .NET: automatizzare i titoli di stampa nei fogli di lavoro Excel
 
 ## Introduzione
@@ -168,12 +161,3 @@ Ora hai imparato a impostare i titoli di stampa nei fogli di lavoro Excel utiliz
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Ora che hai acquisito le conoscenze necessarie, perché non implementi questa funzionalità e scopri come può trasformare la gestione dei tuoi documenti Excel? Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

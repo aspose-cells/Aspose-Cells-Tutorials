@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan Aspose.Cells Java untuk Menggabungkan Data dengan Notifikasi
 
 ## Bevezetés
@@ -221,12 +214,3 @@ Berikut adalah beberapa skenario dunia nyata di mana penggabungan data dengan no
 ## Következtetés
 
 Dengan mengikuti panduan ini, Anda telah mempelajari cara menggunakan Aspose.Cells for Java secara efektif untuk menggabungkan data ke dalam templat Excel sambil menerima pemberitahuan secara langsung. Fungsionalitas ini sangat berharga dalam skenario yang memerlukan pembaruan konten dinamis dengan pengawasan pada setiap langkah.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

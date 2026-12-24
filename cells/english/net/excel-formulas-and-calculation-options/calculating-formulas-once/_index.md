@@ -7,12 +7,6 @@ weight: 12
 url: /net/excel-formulas-and-calculation-options/calculating-formulas-once/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Calculating Formulas Once Programmatically in Excel
 
 ## Introduction
@@ -97,11 +91,3 @@ Yes, you can calculate specific formulas by targeting particular cells or ranges
 Aspose.Cells supports a wide range of file formats, including XLS, XLSX, CSV, and many more.
 ### How can I get support for Aspose.Cells?
 You can get support through the [Aspose forum](https://forum.aspose.com/c/cells/9) where you can ask questions and find answers from the community.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Crear libro de Excel con estilo en Java – Guía completa
 url: /es/java/formatting/create-styled-excel-workbook-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Libro de Excel con Estilo en Java – Guía Completa
 
 ¿Alguna vez necesitaste **create styled excel workbook** desde Java pero te sentiste abrumado por los detalles de formato? No estás solo. Ya sea que estés extrayendo datos de una base de datos o exportando un informe, obtener el aspecto correcto—símbolos de moneda, máscaras de fecha, encabezados en negrita—puede sentirse como una tarea.  
@@ -257,8 +253,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Crear un Libro de Excel usando Aspose.Cells en Java: Guía Paso a Paso](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Cómo crear libro de Excel con Aspose.Cells para Java - Añadiendo una Forma de Etiqueta](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
 - [Crear un Libro de Excel con un Botón usando Aspose.Cells para Java: Guía Completa](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel कार्यपुस्तिकाओं को TIFF के रूप में कैसे लोड और प्रिंट करें
 
 ## परिचय
@@ -180,12 +173,3 @@ Aspose.Cells का उपयोग करते समय प्रदर्श
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 यदि आपके पास और प्रश्न हों या .NET के लिए Aspose.Cells के संबंध में सहायता की आवश्यकता हो तो कृपया फोरम पर संपर्क करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

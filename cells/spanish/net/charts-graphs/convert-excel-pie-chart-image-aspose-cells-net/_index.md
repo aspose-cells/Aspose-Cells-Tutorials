@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convertir un gráfico circular de Excel en una imagen con Aspose.Cells .NET: guía paso a paso
 
 ## Introducción
@@ -134,12 +127,3 @@ Ya aprendió a convertir gráficos circulares de archivos de Excel a imágenes c
 - **Foro de soporte**: [Soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Embárquese en su viaje con Aspose.Cells y mejore su forma de manejar la visualización de datos en aplicaciones .NET hoy mismo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

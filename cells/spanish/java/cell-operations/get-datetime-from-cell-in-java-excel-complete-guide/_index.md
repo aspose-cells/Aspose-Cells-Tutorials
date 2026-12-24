@@ -41,10 +41,6 @@ title: Obtener fecha y hora de una celda en Java Excel – Guía completa
 url: /es/java/cell-operations/get-datetime-from-cell-in-java-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener fecha y hora de una celda en Java Excel – Guía completa
 
 ¿Alguna vez necesitaste **obtener fecha y hora de una celda** pero el valor aparece como una cadena de era japonesa? No eres el único. En muchas hojas de cálculo heredadas las fechas se almacenan como “Reiwa 3/04/01”, y extraer un `java.time.LocalDateTime` correcto de eso puede sentirse como descifrar un mensaje secreto.  
@@ -263,17 +259,10 @@ Ahora sabes cómo **obtener fecha y hora de una celda** cuando la fuente usa not
 
 ![Get datetime from cell example](https://example.com/images/get-datetime-from-cell.png "Get datetime from cell example")
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Master the 1904 Date System in Excel Using Aspose.Cells Java for Effective Cell Operations](/cells/english/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [How to Implement Recursive Cell Calculation in Aspose.Cells Java for Enhanced Excel Automation](/cells/english/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
 - [How to Convert Excel Cell Names to Indices Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

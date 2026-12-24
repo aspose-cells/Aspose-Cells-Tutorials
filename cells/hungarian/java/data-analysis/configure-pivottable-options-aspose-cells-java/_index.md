@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # PivotTable beállítások konfigurálása az Aspose.Cells segítségével Java-ban: Átfogó útmutató
 
 ## Bevezetés
@@ -167,11 +160,3 @@ A következő lépések magukban foglalhatják más funkciók, például a diagr
 - **Ingyenes próbaverzió**: Tesztelje a funkciókat egy [ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 
 Ez az útmutató segít abban, hogy teljes mértékben kihasználd az Aspose.Cells Java-ban rejlő lehetőségeket a PivotTables hatékony konfigurálásában. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

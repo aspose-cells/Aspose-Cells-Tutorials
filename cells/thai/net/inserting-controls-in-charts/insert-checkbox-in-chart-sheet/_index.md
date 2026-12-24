@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกช่องกาเครื่องหมายในแผ่นงานแผนภูมิ
 
 ## การแนะนำ
@@ -149,11 +143,3 @@ Aspose.Cells เป็นไลบรารีอันทรงพลังส�
 
 ### ฉันจะได้รับการสนับสนุนได้อย่างไรหากประสบปัญหา?  
 Aspose มีฟอรัมสนับสนุนซึ่งคุณสามารถถามคำถามและค้นหาวิธีแก้ไขได้ ลองดู [หน้าสนับสนุน](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

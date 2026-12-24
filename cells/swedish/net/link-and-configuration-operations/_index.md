@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Länk- och konfigurationsåtgärder
 
 ## Introduktion
@@ -30,11 +24,3 @@ Redo att hoppa in? Besök vår [Konfigurera egenskapen Länk till innehållsdoku
 Lär dig hur du länkar dokumentegenskaper till innehåll i Excel med hjälp av Aspose.Cells för .NET. Steg-för-steg-handledning för utvecklare.
 ### [Skapa GridJsOptions-instans – Konfigurera Grid Options JavaScript](./create-gridjsoptions-instance-configure-grid-options-javascr/)
 Lär dig hur du skapar en GridJsOptions-instans och konfigurerar rutnätsalternativ med JavaScript.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

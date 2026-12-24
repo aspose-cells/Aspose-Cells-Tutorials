@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thêm siêu liên kết hình ảnh vào sổ làm việc .NET bằng Aspose.Cells để tăng cường tính tương tác
 
 ## Giới thiệu
@@ -216,12 +209,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách cải thiệ
 - **Diễn đàn hỗ trợ:** [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/cells/9)
 
 Hướng dẫn toàn diện này cung cấp cho bạn các công cụ cần thiết để sử dụng hiệu quả Aspose.Cells cho .NET trong các ứng dụng của bạn. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

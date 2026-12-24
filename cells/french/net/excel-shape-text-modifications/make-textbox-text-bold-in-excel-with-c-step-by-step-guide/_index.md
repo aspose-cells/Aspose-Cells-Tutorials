@@ -24,10 +24,6 @@ title: Mettre le texte d’une zone de texte en gras dans Excel avec C# – Guid
 url: /fr/net/excel-shape-text-modifications/make-textbox-text-bold-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mettre le texte d’une TextBox en gras dans Excel avec C# – Guide étape par étape
 
 Vous devez **mettre le texte d’une TextBox en gras** dans un fichier Excel en C# ? Dans ce tutoriel, nous vous montrons exactement comment *charger un classeur Excel*, **modifier la taille de police d’une TextBox**, et formater le texte de la forme avec Aspose.Cells.  
@@ -213,8 +209,3 @@ Et ensuite ? Essayez de parcourir chaque feuille pour mettre toutes les textbo
 Vous avez une variante à partager, ou vous avez rencontré une erreur inattendue ? Laissez un commentaire, et continuons la discussion. Bon codage !
 
 ![mettre le texte d’une textbox en gras dans Excel avec C#](/images/make-textbox-text-bold-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: إنشاء مصنف إكسل لتنسيق شرطي لتاريخ بايث�
 url: /ar/python/formatting/create-excel-workbook-python-date-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel باستخدام Python وتنسيق شرطي حسب التاريخ
 
 إذا كنت بحاجة إلى **create Excel workbook Python** وتريد تمييز الخلايا التي تطابق تاريخًا محددًا تلقائيًا، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. ستتعلم تطبيق **conditional formatting based on date** بحيث تُظهر تواريخ الأمس باللون الوردي، باستخدام مكتبة Aspose.Cells.
@@ -251,8 +247,3 @@ print(f"Workbook saved to: {output_path}")
 - [إنشاء مصنف Excel باستخدام Aspose.Cells في Java: دليل خطوة بخطوة](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [إنشاء مصنف Excel مع مخططات باستخدام Aspose.Cells .NET | دليل خطوة بخطوة](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [أتمتة Excel: إنشاء مصنف وإضافة ListBox باستخدام Aspose.Cells لـ .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

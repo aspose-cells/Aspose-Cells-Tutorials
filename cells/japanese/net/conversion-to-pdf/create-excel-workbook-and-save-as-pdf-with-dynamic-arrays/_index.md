@@ -33,10 +33,6 @@ title: Excelブックを作成し、動的配列でPDFとして保存
 url: /ja/net/conversion-to-pdf/create-excel-workbook-and-save-as-pdf-with-dynamic-arrays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブックを作成し、動的配列で PDF に保存する
 
 プログラムで **Excel ワークブックを作成**し、さらに **ワークブックを PDF として保存**したい場合、このガイドでは C# による完全なエンドツーエンドのソリューションを示します。また、**EXPAND 関数**を使用して **動的配列をスピル**させる方法も紹介します。これは VBA を使わずに配列を生成する最新の方法です。
@@ -210,8 +206,3 @@ PDF バージョンは、Smart Marker の処理前にワークシートの状態
 - [Aspose.Cells を使用して ASP.NET で Excel ワークブックを PDF として作成・保存する](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose.Cells for .NET を使用して Excel ワークブックを ODS として作成・保存する方法](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells for Java を使用して Excel ワークブックを SVG として作成・保存する方法](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

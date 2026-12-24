@@ -45,10 +45,6 @@ title: 從 Excel 建立 Word – 匯出 XLSX 完整指南
 url: /zh-hant/java/excel-import-export/create-word-from-excel-complete-guide-to-exporting-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Excel 建立 Word – 完整的 XLSX 匯出指南
 
 是否曾需要 **create word from excel** 但不確定哪個函式庫能在不需要大量變通的情況下完成？你並不孤單。許多開發者在嘗試 **convert excel to word** 以用於報告或文件時，都會碰到同樣的障礙。  
@@ -212,8 +208,3 @@ java -cp ".:aspose-cells-23.9.jar" ExcelToWordDemo
 - [如何使用 Aspose.Cells Java 建立並匯出 Excel 為 HTML | 工作簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [如何在 Java 中使用 Aspose.Cells 將 Excel 轉換為 PDF：逐步指南](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [如何使用 Aspose.Cells Java 將 Excel 工作表轉換為 XPS 格式](/cells/english/java/workbook-operations/render-excel-to-xps-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

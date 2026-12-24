@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 分割工作表窗格
 
 ## 介紹
@@ -114,11 +108,3 @@ book.Save(dataDir + "output.xls");
 
 ### 我可以在沒有許可證的情況下使用 Aspose.Cells 嗎？  
 是的，但它有限制。為了獲得完整的體驗，最好使用 [暫時的](https://purchase.aspose.com/temp或者ary-license/) or [付費許可證](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

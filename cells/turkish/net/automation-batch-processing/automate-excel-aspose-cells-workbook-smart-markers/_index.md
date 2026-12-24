@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel Çalışma Kitaplarını Otomatikleştirin: Verimli Veri İşleme için Akıllı İşaretleyicileri Kullanın
 ## giriiş
 Manuel, tekrarlayan Excel görevlerinden bıktınız mı? Aspose.Cells for .NET ile iş akışınızı kolaylaştırın. Bu kılavuz, zamandan tasarruf etmek ve hataları azaltmak için akıllı işaretleyicileri kullanarak çalışma kitaplarını kurma ve otomatikleştirme konusunda size yol gösterecektir.
@@ -142,11 +135,3 @@ A5: Çok yönlü olmasına rağmen, Excel sürüm uyumluluğuna bağlı olarak k
 - **Ücretsiz Deneme**: [Ücretsiz Sürümle Başlayın](https://releases.aspose.com/cells/net/)
 - **Geçici Lisans**: [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

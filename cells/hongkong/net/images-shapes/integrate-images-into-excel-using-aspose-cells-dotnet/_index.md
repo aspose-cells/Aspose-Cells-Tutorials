@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 將影像整合到 Excel：逐步指南
 
 ## 介紹
@@ -204,12 +197,3 @@ A5：JPEG、PNG 和 BMP 等常見影像格式可用 Aspose.Cells 處理。
 - **支援論壇**： [Aspose 社區支持](https://forum.aspose.com/c/cells/9)
 
 透過探索這些資源，您可以加深理解並增強使用 Aspose.Cells for .NET 的實作。編碼愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

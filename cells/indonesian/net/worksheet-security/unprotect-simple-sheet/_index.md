@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyszerű munkalap védelmének feloldása az Aspose.Cells használatával
 
 ## Bevezetés
@@ -75,12 +69,3 @@ Az Aspose.Cells ingyenes próbaverziót kínál, de a próbaidőszak utáni foly
 Igen, az Aspose.Cells számos Excel formátumot támogat, beleértve az XLS-t, az XLSX-et és még sok mást. 
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Támogatást találhatsz a [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

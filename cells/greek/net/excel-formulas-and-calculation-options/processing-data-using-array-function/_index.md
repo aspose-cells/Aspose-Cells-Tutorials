@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επεξεργασία δεδομένων χρησιμοποιώντας συνάρτηση πίνακα στο Excel
 
 ## Εισαγωγή
@@ -120,11 +114,3 @@ workbook.Save(dataDir + "output.xls");
 Μπορείτε να λάβετε υποστήριξη από το φόρουμ Aspose [εδώ](https://forum.aspose.com/c/cells/9) για τυχόν αντιμετώπιση προβλημάτων ή συγκεκριμένες ερωτήσεις.
 ### Πού μπορώ να βρω λεπτομερή τεκμηρίωση;
 Διατίθεται λεπτομερής τεκμηρίωση [εδώ](https://reference.aspose.com/cells/net/) για όλες τις δυνατότητες και τις λειτουργίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Cómo copiar un rango con tablas dinámicas en C# – Guía completa
 url: /es/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo copiar un rango con tablas dinámicas en C# – Guía completa
 
 ¿Alguna vez te has preguntado **cómo copiar un rango** que contiene una tabla dinámica sin romper el vínculo con sus datos de origen? No eres el único. En muchos proyectos del mundo real me he topado con este mismo problema: los archivos de Excel llegan con tablas dinámicas sofisticadas y el requisito es reubicarlas o duplicar los datos en otro lugar.  
@@ -197,8 +193,3 @@ Pruébalo con tus propios archivos, ajusta la dirección de destino y experiment
 ![Diagram showing the source range A1:G20 being copied to A25 in the same worksheet – how to copy range with pivot tables](/images/how-to-copy-range-diagram.png "how to copy range with pivot tables")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

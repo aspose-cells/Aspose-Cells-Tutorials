@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение файлов в разных форматах
 
 ## Введение
@@ -66,11 +60,3 @@
 Узнайте, как сохранять файлы XLSX с помощью Aspose.Cells для .NET с помощью этого пошагового руководства. Оптимизируйте управление Excel без усилий.
 ### [Как завершить учебник flat OPC с Aspose.Cells в C#](./how-to-complete-a-flat-opc-tutorial-with-aspose-cells-in-c/)
 Узнайте, как завершить flat OPC учебник с помощью Aspose.Cells в C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

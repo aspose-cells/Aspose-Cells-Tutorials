@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ajouter des sauts de page dans Excel avec Aspose.Cells pour Java : guide complet
 
 Dans le domaine de la gestion et du reporting des données, la clarté de la présentation des informations est essentielle. Les feuilles de calcul longues peuvent souvent devenir complexes si elles ne sont pas correctement formatées. Ce tutoriel aborde ce problème en montrant comment utiliser Aspose.Cells pour Java pour ajouter efficacement des sauts de page horizontaux et verticaux dans les fichiers Excel.
@@ -181,12 +174,3 @@ En maîtrisant les fonctionnalités de saut de page d'Aspose.Cells pour Java, vo
 - [Soutien](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide complet, vous serez sur la bonne voie pour exploiter pleinement la puissance d'Aspose.Cells pour Java dans vos projets Excel. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

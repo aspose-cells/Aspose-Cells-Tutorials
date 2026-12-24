@@ -49,10 +49,6 @@ title: Új munkafüzet létrehozása C#-ban – Markdown gyors konvertálása Ex
 url: /hu/net/excel-data-import-export/create-new-workbook-in-c-convert-markdown-to-excel-fast/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új munkafüzet létrehozása C#‑ban – Markdown gyors konvertálása Excelbe
 
 Gondolkodtál már azon, hogyan **hozz létre új munkafüzetet** egy Markdown forrásból anélkül, hogy a hajadba nyúlnál? Nem vagy egyedül. Egy egyszerű `.md` fájl teljes értékű Excel táblázattá alakítása meglepően gyakori igény – gondolj heti jelentésekre, adat‑alapú hírlevelekre vagy akár egy gyors költségkövetőre.  
@@ -293,15 +289,8 @@ class MarkdownToExcel
 
 **Várható kimenet** (konzol):
 
-
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan hozzunk létre és konfiguráljunk Excel munkafüzeteket az Aspose.Cells .NET‑el: Lépésről‑lépésre útmutató](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Excel konvertálása Markdown‑ra az Aspose.Cells .NET‑el: Átfogó útmutató](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
 - [Hogyan importáljunk tömböket Excelbe az Aspose.Cells for .NET‑el: Lépésről‑lépésre útmutató](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

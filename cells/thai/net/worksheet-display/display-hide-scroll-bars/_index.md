@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แสดงหรือซ่อนแถบเลื่อนในเวิร์กชีต
 
 ## การแนะนำ
@@ -95,11 +89,3 @@ Aspose.Cells คือไลบรารี .NET ที่ช่วยให้�
 ห้องสมุดรองรับคุณลักษณะต่างๆ มากมาย เช่น การอ่าน การเขียน การจัดรูปแบบสเปรดชีต และการคำนวณที่ซับซ้อน
 ### ฉันสามารถหาเอกสารเพิ่มเติมได้ที่ไหน  
 คุณสามารถค้นหาเอกสารประกอบที่ครอบคลุมเกี่ยวกับคุณลักษณะและฟังก์ชันทั้งหมดของ Aspose.Cells ได้ [ที่นี่](https://reference-aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

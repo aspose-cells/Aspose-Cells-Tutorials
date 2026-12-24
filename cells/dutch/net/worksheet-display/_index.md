@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkbladweergave
 
 ## Invoering
@@ -80,11 +74,3 @@ Leer hoe u deelvensters uit werkbladen verwijdert met Aspose.Cells voor .NET in 
 Leer hoe je werkbladvensters kunt splitsen met Aspose.Cells voor .NET in een stapsgewijze handleiding. Perfect voor verbeterde data-analyse en weergaveaanpassing.
 ### [Zoomfactor toepassen op werkblad](./apply-zoom-factor/)
 Leer hoe u de zoomfactor van Excel-werkbladen kunt aanpassen met Aspose.Cells voor .NET. Stapsgewijze handleiding voor verbeterde leesbaarheid en gegevenspresentatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java için Aspose.Cells Kullanarak ODS Dosyaları Oluşturun ve Kaydedin
 
 ## Java için Aspose.Cells Kullanarak ODS Dosyaları Nasıl Oluşturulur ve Kaydedilir: Geliştiricinin Kılavuzu
@@ -210,11 +203,3 @@ C5: Evet, Aspose.Cells çeşitli Java çerçeveleri ve kütüphaneleriyle soruns
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java ile yolculuğunuza bugün başlayın ve elektronik tablo yönetimi görevlerinizi basitleştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

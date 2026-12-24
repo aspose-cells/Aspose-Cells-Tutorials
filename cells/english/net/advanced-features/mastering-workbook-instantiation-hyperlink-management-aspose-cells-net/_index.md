@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Workbook Instantiation and Hyperlink Management with Aspose.Cells .NET
 
 In today's data-driven world, efficiently managing and manipulating Excel files programmatically is a game-changer for businesses and developers alike. With the power of Aspose.Cells for .NET, you can streamline these tasks effortlessly. This comprehensive guide will walk you through creating workbooks, obtaining worksheet references, adding hyperlinks, and saving your work using Aspose.Cells. By the end of this tutorial, you'll have mastered essential features that enhance your Excel file handling capabilities.
@@ -174,11 +167,3 @@ Explore more advanced functionalities in the [Aspose.Cells Documentation](https:
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Embark on your journey with Aspose.Cells for .NET today and unlock the full potential of Excel file automation!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

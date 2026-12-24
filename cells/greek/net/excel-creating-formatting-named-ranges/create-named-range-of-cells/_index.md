@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία ονομασμένης περιοχής κελιών στο Excel
 
 ## Εισαγωγή
@@ -153,11 +147,3 @@ Console.WriteLine("CreateNamedRangeofCells executed successfully.");
 
 ### Πού μπορώ να βρω επιπλέον τεκμηρίωση για το Aspose.Cells;
 Μπορείτε να βρείτε εκτενή τεκμηρίωση και παραδείγματα στο [Σελίδα τεκμηρίωσης Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

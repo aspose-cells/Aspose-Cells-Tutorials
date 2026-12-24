@@ -36,12 +36,6 @@ url: /ru/java/advanced-features/excel-slicer-modifications-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить срез к сводной таблице в Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -212,16 +206,8 @@ A: The Aspose.Cells documentation and the official GitHub repository contain ext
 **Тестировано с:** Aspose.Cells 25.3 for Java  
 **Автор:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Связанные руководства
 
 - [Освойте Aspose.Cells для Java: эффективная загрузка и доступ к сводным таблицам в Excel](/cells/java/data-analysis/aspose-cells-java-load-pivot-tables/)
 - [Сохранить Excel File Java и обновить срезы с помощью Aspose.Cells](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [Обновить Excel Slicer и настроить с помощью Aspose.Cells для Java](/cells/java/advanced-features/customize-slicers-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

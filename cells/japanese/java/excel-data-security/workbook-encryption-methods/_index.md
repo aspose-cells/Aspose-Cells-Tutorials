@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークブックの暗号化方法
-
 
 ## ワークブックの暗号化方法の概要
 
@@ -104,11 +97,3 @@ Aspose.Cells for Java は、AES-128 などの強力な暗号化アルゴリズ�
 ### Aspose.Cells for Java は他のファイル形式の暗号化をサポートしていますか?
 
 Aspose.Cells for Javaは主にExcelブックの暗号化に重点を置いていますが、他のファイル形式の暗号化もサポートしている可能性があります。詳細については、ドキュメントをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

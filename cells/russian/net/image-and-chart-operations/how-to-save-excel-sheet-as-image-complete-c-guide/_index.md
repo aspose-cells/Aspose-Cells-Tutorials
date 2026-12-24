@@ -76,10 +76,6 @@ title: Как сохранить лист Excel как изображение �
 url: /ru/net/image-and-chart-operations/how-to-save-excel-sheet-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить лист Excel в виде изображения – Полное руководство по C#
 
 Если вы когда‑нибудь задавались вопросом **how to save excel sheet as image**, вы попали в нужное место. Независимо от того, нужен ли вам быстрый снимок для отчёта или вы хотите встроить график в веб‑страницу, преобразовать лист Excel в PNG удивительно просто с правильной библиотекой. В этом руководстве мы также рассмотрим, как **export pivot table as image**, как **save workbook as png**, и даже как **convert excel range to image** для редких сценариев.
@@ -289,8 +285,3 @@ class Program
 - [Как создать диаграмму Excel с линией тренда и экспортировать в изображение с помощью Aspose.Cells для Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Экспорт книги Excel в изображение с использованием Aspose.Cells для Java: пошаговое руководство](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Экспорт книги Excel в изображение с использованием Aspose Cells для Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

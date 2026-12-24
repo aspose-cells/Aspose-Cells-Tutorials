@@ -11,12 +11,6 @@ url: /cs/java/cell-operations/aspose-cells-java-set-active-cell-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání dat do buňky v Excelu pomocí Aspose.Cells pro Java
 
 V dnešních aplikacích řízených daty jsou operace **add data to cell** (přidání dat do buňky) základní součástí automatizace pracovních postupů v Excelu. Ať už vytváříte finanční model, importér průzkumných dat nebo reportingový engine, možnost programově vložit hodnoty a následně nastavit aktivní buňku výrazně zlepšuje uživatelský zážitek. Tento průvodce vás provede instalací Aspose.Cells pro Java, přidáním dat do buňky a použitím knihovny k nastavení aktivní buňky, uložení sešitu a řízení počátečního zobrazení.
@@ -150,11 +144,3 @@ A: Yes, you can adjust the visible window using `setFirstVisibleRow` and `setFir
 **Poslední aktualizace:** 2026-03-07  
 **Testováno s:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

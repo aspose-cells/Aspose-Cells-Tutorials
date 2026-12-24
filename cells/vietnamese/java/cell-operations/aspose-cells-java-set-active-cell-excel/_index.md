@@ -11,12 +11,6 @@ url: /vi/java/cell-operations/aspose-cells-java-set-active-cell-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Dữ liệu vào Ô trong Excel bằng Aspose.Cells cho Java
 
 Trong các ứng dụng dựa trên dữ liệu ngày nay, các thao tác **add data to cell** là một phần cốt lõi của việc tự động hoá quy trình làm việc với Excel. Dù bạn đang xây dựng mô hình tài chính, công cụ nhập dữ liệu khảo sát, hay động cơ báo cáo, khả năng đặt giá trị một cách lập trình và sau đó thiết lập ô hoạt động sẽ làm cho trải nghiệm người dùng mượt mà hơn rất nhiều. Hướng dẫn này sẽ chỉ cho bạn cách cài đặt Aspose.Cells cho Java, thêm dữ liệu vào ô, và sử dụng thư viện để thiết lập ô hoạt động, lưu workbook và kiểm soát chế độ xem ban đầu.
@@ -150,11 +144,3 @@ A: Có, bạn có thể điều chỉnh cửa sổ hiển thị bằng `setFirst
 **Cập nhật lần cuối:** 2026-03-07  
 **Được kiểm tra với:** Aspose.Cells 25.3 cho Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

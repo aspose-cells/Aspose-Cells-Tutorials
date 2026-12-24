@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從工作簿中提取嵌入的 Mol 文件
 
 ## 介紹
@@ -99,11 +93,3 @@ Aspose.Cells 是一個商業庫，但你可以 [限時免費試用](https://rele
 絕對地！您可以透過將程式碼放入排程任務或腳本中來自動執行此程序。
 ### 在哪裡可以找到有關 Aspose.Cells 的更多文件？
 您可以查看 [Aspose.Cells 文檔](https://reference.aspose.com/cells/net/) 了解更多詳細資訊和範例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

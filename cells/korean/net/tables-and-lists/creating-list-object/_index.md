@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 Excel에서 목록 개체 만들기
 
 ## 소개
@@ -140,11 +134,3 @@ Aspose.Cells는 C#을 포함한 다양한 프로그래밍 언어로 Excel 문서
 
 ### 더 많은 문서는 어디에서 찾을 수 있나요?  
 더 많은 정보와 심층적인 문서를 보려면 사이트를 방문하세요. [여기](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

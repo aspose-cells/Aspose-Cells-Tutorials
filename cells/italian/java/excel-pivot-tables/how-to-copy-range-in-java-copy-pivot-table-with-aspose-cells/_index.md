@@ -54,10 +54,6 @@ title: Come copiare un intervallo in Java – Copia tabella pivot con Aspose.Cel
 url: /it/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come copiare un intervallo in Java – Copia tabella pivot con Aspose.Cells
 
 Ti sei mai chiesto **come copiare un intervallo** da una cartella di lavoro Excel a un'altra senza perdere l'integrità della tabella pivot? Non sei l'unico. In molti flussi di reporting è necessario *duplicare un intervallo Excel* mantenendo la logica della pivot, un vero grattacapo quotidiano. Fortunatamente, Aspose.Cells per Java rende tutto questo un gioco da ragazzi, e in questo tutorial percorreremo un esempio completo e eseguibile che ti mostrerà anche come **caricare una cartella di lavoro Excel**, copiare una tabella pivot e salvare il risultato.
@@ -253,14 +249,8 @@ Hai domande o vuoi condividere le tue personalizzazioni? Lascia un commento qui 
 
 ## Cosa dovresti imparare dopo?
 
-
 I tutorial seguenti trattano argomenti strettamente correlati che si basano sulle tecniche dimostrate in questa guida. Ogni risorsa include esempi di codice completi e spiegazioni passo‑passo per aiutarti a padroneggiare ulteriori funzionalità dell'API e a esplorare approcci alternativi nei tuoi progetti.
 
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [How to Copy Multiple Columns in Excel Using Aspose.Cells Java: A Complete Guide](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -88,10 +88,6 @@ url: /hi/java/advanced-excel-charts/combined-chart-types/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट को PNG में निर्यात करें और संयुक्त चार्ट के लिए डेटा सीरीज़ जोड़ें
 
 इस ट्यूटोरियल में आप **डेटा सीरीज़** को एक Excel वर्कबुक में जोड़ेंगे, **लाइन और कॉलम चार्ट** तत्वों को मिलाएंगे, और Aspose.Cells for Java का उपयोग करके **चार्ट को PNG में निर्यात** करना सीखेंगे। हम हर कदम से गुजरेंगे—वर्कबुक सेटअप करना, वर्कशीट में चार्ट जोड़ना, लेजेंड को कस्टमाइज़ करना, **वर्कबुक को XLSX के रूप में सहेजना** और चार्ट की PNG छवि बनाना। अंत में आपके पास एक तैयार‑उपयोगीय संयुक्त चार्ट होगा जिसे आप रिपोर्ट या डैशबोर्ड में एम्बेड कर सकते हैं।
@@ -239,11 +235,3 @@ chart.toImage("CombinedChart.png", ImageFormat.getPng());
 - [How to Add Labels to Excel Charts Using Aspose.Cells for Java](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/java/advanced-excel-charts/trendline-analysis/)
 - [Export Excel Charts to PDF Using Aspose.Cells for Java: Custom Page Sizes Guide](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание срезов в сводных таблицах с использованием Aspose.Cells для .NET
 
 ## Введение
@@ -195,12 +188,3 @@ wb.Save(outputDir + "outputCreateSlicerToPivotTable.xlsb", SaveFormat.Xlsb);
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
 
 Используя эти ресурсы, вы сможете еще больше улучшить свои навыки использования Aspose.Cells для динамической обработки данных Excel. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

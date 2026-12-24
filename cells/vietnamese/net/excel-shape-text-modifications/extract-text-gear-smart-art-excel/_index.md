@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất văn bản từ Gear Type Smart Art trong Excel
 
 ## Giới thiệu
@@ -121,11 +115,3 @@ Aspose.Cells cung cấp bản dùng thử miễn phí, nhưng để sử dụng 
 Chắc chắn rồi! Bạn có thể tìm thấy sự hỗ trợ của cộng đồng tại [Diễn đàn Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### Tôi có thể trích xuất các loại SmartArt khác bằng phương pháp này không?
 Có, chỉ cần một vài sửa đổi nhỏ, bạn có thể trích xuất văn bản từ nhiều hình dạng SmartArt khác nhau bằng cách thay đổi các điều kiện trong mã của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

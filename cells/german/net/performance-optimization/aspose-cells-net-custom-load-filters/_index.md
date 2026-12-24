@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie einen SEO-reichen Titel:
 **Optimieren Sie das Laden von Arbeitsmappen mit benutzerdefinierten Filtern unter Verwendung von Aspose.Cells .NET**
 
@@ -211,11 +204,3 @@ Nächste Schritte:
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um das effiziente und selektive Laden von Excel-Arbeitsmappen mit Aspose.Cells für .NET zu implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

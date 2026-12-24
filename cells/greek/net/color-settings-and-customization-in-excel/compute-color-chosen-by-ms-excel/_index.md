@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Υπολογισμός χρώματος που επιλέχθηκε από το MS Excel μέσω προγραμματισμού
 
 ## Εισαγωγή
@@ -93,11 +87,3 @@ Console.WriteLine(c.Name);
 Μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση του Aspose.Cells για .NET από [εδώ](https://releases.aspose.com/).
 ### Πώς μπορώ να χειριστώ μεγάλα αρχεία Excel με το Aspose.Cells;
 Το Aspose.Cells είναι βελτιστοποιημένο για απόδοση, ακόμα και όταν χειρίζεται μεγάλα αρχεία. Μπορείτε να χρησιμοποιήσετε API ροής για να χειρίζεστε αποτελεσματικά μεγάλα δεδομένα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

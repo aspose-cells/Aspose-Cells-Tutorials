@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här konfigurerar och sparar du en .NET-arbetsbok för utskrift med Aspose.Cells: Guide för FitToPages
 
 ## Introduktion
@@ -179,11 +172,3 @@ A5: Asposes supportforum finns tillgängligt på [Aspose-forumet](https://forum.
 - **Köpa**För fullständig åtkomst, besök [Aspose-köp](https://purchase.aspose.com/buy).
 - **Gratis provperiod och tillfällig licens**Börja med en provperiod eller begär en tillfällig licens på [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Behöver du hjälp? Delta i diskussionen på [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

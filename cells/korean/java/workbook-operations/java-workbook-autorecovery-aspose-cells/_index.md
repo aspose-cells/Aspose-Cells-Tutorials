@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java Workbook 자동 복구: Aspose.Cells를 사용하여 Excel 파일 관리
 
 **소개**
@@ -180,11 +173,3 @@ Excel 파일을 관리할 준비가 되셨나요? 다음 프로젝트에 이 솔
 - **무료 체험**: 30일 전체 기능 체험판을 통해 시작하세요. [Aspose 무료 체험판](https://releases.aspose.com/cells/java/).
 - **임시 면허**: 평가를 위해 하나를 얻으세요 [여기](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 토론에 참여하고 도움을 구하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

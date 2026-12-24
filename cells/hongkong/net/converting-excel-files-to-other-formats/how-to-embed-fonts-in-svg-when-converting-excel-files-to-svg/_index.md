@@ -47,10 +47,6 @@ title: 將 Excel 檔案轉換為 SVG 及 PowerPoint 時，如何在 SVG 中嵌�
 url: /zh-hant/net/converting-excel-files-to-other-formats/how-to-embed-fonts-in-svg-when-converting-excel-files-to-svg/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在將 Excel 檔案轉換為 SVG 及 PowerPoint 時於 SVG 中嵌入字型  
 
 如果您需要在將 Excel 活頁簿轉換為 SVG 時 **在 SVG 中嵌入字型**，本指南會精確說明操作步驟。您還將學習如何 **將 Excel 圖表匯出至 PowerPoint**，以及如何 **將 XLSX 轉換為 SVG** 與 **將 XLSX 轉換為 PPTX**（含可編輯的圖表）。  
@@ -282,8 +278,3 @@ class ExcelExportDemo
 - [如何使用 Aspose.Cells for .NET（逐步指南）將 Excel 圖表轉換為 SVG](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [將 Excel 圖表轉換為 SVG Aspose Cells .NET](/cells/german/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [將 Excel 圖表轉換為 SVG Aspose Cells .NET](/cells/french/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

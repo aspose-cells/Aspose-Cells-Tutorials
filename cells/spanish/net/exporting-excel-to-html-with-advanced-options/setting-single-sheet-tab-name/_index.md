@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración del nombre de pestaña de una sola hoja en la exportación HTML
 
 ## Introducción
@@ -115,11 +109,3 @@ Para obtener documentación completa, visite el sitio [Documentación de Aspose.
 El [Foros de Aspose](https://forum.aspose.com/c/cells/9) Proporcionar soporte comunitario donde usted pueda hacer preguntas y encontrar soluciones.
 ### ¿Es posible gestionar hojas ocultas en la exportación HTML?  
 ¡Por supuesto! Al configurar `options.ExportHiddenWorksheet = true;`, las hojas ocultas se incluyen en la exportación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -20,10 +20,6 @@ title: 建立主資料物件 – 逐步指南產生明細表
 url: /zh-hant/net/smart-markers-dynamic-data/create-master-data-object-step-by-step-guide-to-generate-det/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立主資料物件 – 完整教學
 
 有沒有曾經需要為 Excel 工作表 **建立主資料物件**，卻不確定如何將它連結到 SmartMarker 明細工作表？你並不孤單。在許多報表情境中，主物件會驅動動態的明細工作表，而正確的配接往往感覺像在沒有圖示的情況下拼拼圖。  
@@ -207,8 +203,3 @@ SmartMarker 能有效串流資料，但若超過數十萬列，可能會觸及 E
 - 使用 `workbook.SaveAsPdf(...)` 將產生的活頁簿匯出為 PDF
 
 盡情試驗、打破再重組吧。這是掌握工作表自動化的最快方式。祝開發愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

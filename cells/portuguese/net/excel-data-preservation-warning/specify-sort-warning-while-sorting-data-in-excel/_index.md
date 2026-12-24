@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especificar aviso de classificação ao classificar dados no Excel
 
 ## Introdução
@@ -153,11 +147,3 @@ Com certeza! Você pode conferir o teste gratuito [aqui](https://releases.aspose
 
 ### Como posso obter suporte para o Aspose.Cells?  
 Você pode obter assistência no [Fórum de suporte Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

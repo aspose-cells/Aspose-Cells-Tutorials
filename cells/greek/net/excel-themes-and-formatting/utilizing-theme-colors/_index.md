@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χρήση χρωμάτων θέματος στο Excel μέσω προγραμματισμού
 
 ## Εισαγωγή
@@ -125,11 +119,3 @@ workbook.Save(dataDir + "output.out.xlsx");
 Ναι, μπορείτε επίσης να ορίσετε προσαρμοσμένα χρώματα RGB ή HEX, αλλά η χρήση χρωμάτων θέματος διασφαλίζει τη συμβατότητα με τα προκαθορισμένα θέματα του Excel.
 ### Πώς μπορώ να αποκτήσω μια δωρεάν δοκιμαστική έκδοση του Aspose.Cells;
 Μπορείτε να λάβετε μια δωρεάν δοκιμή από το [Σελίδα δωρεάν δοκιμής Aspose.Cells](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

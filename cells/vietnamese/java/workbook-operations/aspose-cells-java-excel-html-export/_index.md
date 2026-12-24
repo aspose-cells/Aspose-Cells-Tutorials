@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tạo và xuất tệp Excel sang HTML bằng Aspose.Cells Java
 
 ## Giới thiệu
@@ -172,11 +165,3 @@ Trong hướng dẫn này, bạn đã học cách khai thác sức mạnh của 
 - **Tài liệu:** Tìm hiểu thêm tại [Trang web tài liệu Aspose.Cells](https://reference.aspose.com/cells/java/).
 - **Tải xuống thư viện:** Nhận phiên bản mới nhất từ [Trang tải xuống của Aspose](https://releases.aspose.com/cells/java/).
 - **Mua giấy phép:** Khám phá các tùy chọn cấp phép tại [Trang mua hàng của Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حماية صف محدد في ورقة عمل Excel
 
 ## مقدمة
@@ -158,11 +152,3 @@ Aspose.Cells هو منتج تجاري، ولكن يمكنك تجربته من خ
 
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟  
 لأي استفسارات أو دعم يمكنك زيارة [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

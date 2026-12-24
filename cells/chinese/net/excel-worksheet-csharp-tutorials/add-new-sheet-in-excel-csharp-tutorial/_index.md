@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel C# 教程中添加新工作表
 
 ## 介绍
@@ -134,11 +128,3 @@ Aspose.Cells for .NET 是一个功能强大的库，无需安装 Microsoft Excel
 
 ### 我可以在哪里找到更多信息和支持？  
 您可以探索 [文档](https://reference.aspose.com/cells/net/) 获取详细指南并加入社区支持 [论坛](https://forum。aspose.com/c/cells/9). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

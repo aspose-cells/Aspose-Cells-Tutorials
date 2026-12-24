@@ -24,10 +24,6 @@ title: Скрыть стрелки фильтра в Excel с помощью C#�
 url: /ru/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hide filter arrows excel – Полное руководство
 
 Когда‑то задумывались, как **скрыть стрелки фильтра в Excel** без ручного клика по каждому столбцу? Вы не одиноки — эти маленькие выпадающие стрелки могут отвлекать, когда вы встраиваете лист в отчёт или делитесь файлом с пользователями, не знакомыми с техникой. Хорошая новость: их можно отключить программно, написав всего несколько строк на C#.
@@ -261,8 +257,3 @@ package.SaveAs(new FileInfo(outputPath));
 Happy coding, and may your spreadsheets stay tidy! 
 
 ![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

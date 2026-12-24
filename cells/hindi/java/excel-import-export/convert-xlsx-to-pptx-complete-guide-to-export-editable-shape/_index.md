@@ -63,10 +63,6 @@ title: XLSX को PPTX में बदलें – संपादन यो�
 url: /hi/java/excel-import-export/convert-xlsx-to-pptx-complete-guide-to-export-editable-shape/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX को PPTX में बदलें – संपादन योग्य आकारों को निर्यात करने के लिए पूर्ण गाइड
 
 क्या आप कभी सोचते थे कि **XLSX को PPTX में कैसे बदलें** बिना आपके सुंदर चार्ट और आरेखों को सपाट छवियों में बदले? आप अकेले नहीं हैं। कई डेवलपर्स को तब समस्या आती है जब उन्हें एक PowerPoint डेक चाहिए जो प्राप्तकर्ता को आकारों को समायोजित करने, टेक्स्ट बॉक्स का आकार बदलने, या कनेक्टर को एडजस्ट करने की अनुमति देता हो। अच्छी खबर? Aspose इसे आसान बनाता है, और इस ट्यूटोरियल में हम आपको बिल्कुल दिखाएंगे **आकारों को निर्यात करने का तरीका** और **रूपांतरण के दौरान आकारों को संपादन योग्य रखने का तरीका**।
@@ -259,8 +255,3 @@ Aspose.Slides एक फ़्लैग `setSaveEditableShape` प्रदा�
 - [Java में Aspose.Cells का उपयोग करके Excel को PDF में कैसे बदलें&#58; चरण‑दर‑चरण गाइड](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
 - [Java में Aspose.Cells का उपयोग करके SmartArt को समूह आकारों में कैसे बदलें&#58; एक व्यापक गाइड](/cells/english/java/images-shapes/convert-smartart-group-shapes-java/)
 - [Aspose.Cells Java का उपयोग करके Excel में आकार जोड़ने और शैली देने का तरीका](/cells/english/java/images-shapes/aspose-cells-java-add-styling-shapes-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

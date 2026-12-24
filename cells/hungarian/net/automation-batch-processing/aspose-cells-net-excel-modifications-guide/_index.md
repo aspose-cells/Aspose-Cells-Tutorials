@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel módosítások automatizálása az Aspose.Cells segítségével .NET-ben
 ## Bevezetés
 Szeretnéd egyszerűsíteni a munkafolyamatodat az Excel-módosítások .NET-tel történő automatizálásával? Akár adatintegrációs projekteken dolgozó fejlesztő vagy, akár gyakran frissítesz táblázatokat, az Excel-fájlok programozott manipulációjának elsajátítása jelentősen növelheti a termelékenységet. Ez az átfogó útmutató bemutatja, hogyan tölthetsz be egy meglévő Excel-fájlt, hogyan szúrhatsz be oszlopokat, és hogyan mentheted el a frissített munkafüzetet – mindezt az Aspose.Cells for .NET segítségével.
@@ -140,11 +133,3 @@ Készen állsz az Excel-feladatok automatizálására? Merülj el az Aspose.Cell
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatás](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

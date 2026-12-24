@@ -32,10 +32,6 @@ title: Maak Excel-werkmap met Aspose.Cells – Volledige gids
 url: /nl/net/excel-workbook/create-excel-workbook-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkmap maken – Complete Aspose.Cells‑tutorial
 
 Heb je ooit geprobeerd om **een excel‑werkmap** programmatisch te maken en liep je tegen een muur toen de output er saai uitzag of de PDF zijn lettertypen verloor? Je bent niet de enige. In veel real‑world projecten—denk aan maandelijkse verkooprapporten of geautomatiseerde financiële dashboards—heb je een gepolijste spreadsheet **en** een PDF die de huisstijl respecteert nodig.  
@@ -237,8 +233,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

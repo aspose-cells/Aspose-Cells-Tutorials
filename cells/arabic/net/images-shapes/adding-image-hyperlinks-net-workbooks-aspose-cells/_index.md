@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إضافة ارتباطات تشعبية للصور في مصنفات .NET باستخدام Aspose.Cells لتحسين التفاعل
 
 ## مقدمة
@@ -216,12 +209,3 @@ public static void InitializeWorkbook()
 - **منتديات الدعم:** [منتدى مجتمع Aspose](https://forum.aspose.com/c/cells/9)
 
 يوفر لك هذا الدليل الشامل الأدوات اللازمة لاستخدام Aspose.Cells for .NET بفعالية في تطبيقاتك. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

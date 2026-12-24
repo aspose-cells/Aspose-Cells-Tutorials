@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar Aspose.Cells .NET för att läsa trådade kommentarer i Excel-kalkylblad
 
 ## Introduktion
@@ -131,11 +124,3 @@ Nästa steg kan innefatta att utforska andra funktioner i Aspose.Cells eller int
 - **Köpa**För licensalternativ, besök [Aspose köpsida](https://purchase.aspose.com/buy)
 - **Gratis provperiod**Börja med en testversion på [Aspose Gratis Provperiod](https://releases.aspose.com/cells/net/)
 - **Tillfällig licens**Ansök om ett tillfälligt körkort på [Licenssida](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

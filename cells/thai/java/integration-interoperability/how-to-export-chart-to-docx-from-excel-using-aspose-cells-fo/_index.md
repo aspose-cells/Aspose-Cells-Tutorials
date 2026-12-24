@@ -35,10 +35,6 @@ title: วิธีส่งออกแผนภูมิเป็นไฟล�
 url: /th/java/integration-interoperability/how-to-export-chart-to-docx-from-excel-using-aspose-cells-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ส่งออกแผนภูมิเป็น docx จากเวิร์กบุ๊ก Excel โดยใช้ Java
 
 หากคุณต้องการ **ส่งออกแผนภูมิเป็น docx** โดยตรงจากไฟล์ Excel, บทแนะนำนี้จะแสดงวิธีแก้ที่พร้อมใช้งาน เมื่อคุณอ่านจนจบแล้วคุณจะรู้วิธี **แปลงเวิร์กบุ๊ก Excel เป็น docx** พร้อมคงแผนภูมิที่แก้ไขได้, ดังนั้นเอกสาร Word ที่ได้จึงสามารถแก้ไขได้โดยไม่สูญเสียความแม่นยำ
@@ -199,17 +195,10 @@ public class ExportEditableChartToDocx {
 
 Happy coding!
 
-
 ## สิ่งที่คุณควรเรียนต่อไป
-
 
 บทแนะนำต่อไปนี้ครอบคลุมหัวข้อที่เกี่ยวข้องอย่างใกล้ชิดและต่อยอดจากเทคนิคที่แสดงในคู่มือนี้ แต่ละแหล่งรวมโค้ดทำงานเต็มรูปแบบพร้อมคำอธิบายทีละขั้นตอน เพื่อช่วยให้คุณเชี่ยวชาญฟีเจอร์ API เพิ่มเติมและสำรวจแนวทางการทำงานอื่น ๆ ในโปรเจกต์ของคุณ
 
 - [How to Create Excel Chart with Trendline and Export to Image using Aspose.Cells for Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Automate Excel Chart Access Using Aspose.Cells Java: A Step-by-Step Guide](/cells/english/java/charts-graphs/excel-charts-access-aspose-cells-java/)
 - [Customize Excel Chart Data Labels Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/charts-graphs/customize-chart-data-labels-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

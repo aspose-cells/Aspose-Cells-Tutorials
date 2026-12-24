@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatizálja az Excel PDF-be konvertálását az Aspose.Cells .NET segítségével
 
 ## Bevezetés
@@ -176,12 +169,3 @@ Most már felvértezve van az Excel-feladatok automatizálásának képességeiv
 - **Támogatás:** Csatlakozz a közösséghez, és kérj segítséget a [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Használja ki az Aspose.Cells for .NET erejét, és alakítsa át az Excel-adatok kezelését még ma!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

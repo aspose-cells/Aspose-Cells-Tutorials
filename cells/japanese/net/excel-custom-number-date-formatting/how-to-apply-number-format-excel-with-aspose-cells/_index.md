@@ -33,10 +33,6 @@ title: Aspose.CellsでExcelの数値書式を適用する方法
 url: /ja/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cellsで数値書式（Excel）を適用する方法
 
 DataTableからデータを読み込む際に **apply number format excel** を適用したい場合、このガイドで具体的な手順を示します。また、インポート時に **set date format excel**、**set currency format excel**、**preserve header row excel** を行う方法も学べるので、余分な後処理なしでプロフェッショナルなワークシートが作成できます。
@@ -222,8 +218,3 @@ columnStyles[1] = euroStyle;   // replace the built‑in currency style
 - [apply number format excel – 列の書式設定ステップバイステップガイド](/cells/english/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
 - [Excel ワークブック作成 C# – 通貨書式を適用し DataTable をインポート](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [C# で Excel の日付書式を設定 – 完全インポート書式ガイド](/cells/english/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

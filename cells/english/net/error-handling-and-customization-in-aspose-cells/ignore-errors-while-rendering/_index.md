@@ -7,12 +7,6 @@ weight: 11
 url: /net/error-handling-and-customization-in-aspose-cells/ignore-errors-while-rendering/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ignore Errors in Excel to PDF Rendering with Aspose.Cells
 
 ## Introduction
@@ -84,11 +78,3 @@ You can get a temporary license [here](https://purchase.aspose.com/temporary-lic
 If unexpected behaviors occur, consult the [Aspose support forums](https://forum.aspose.com/c/cells/9) for guidance or assistance.
 ### Is there a free trial version of Aspose.Cells available?
 Yes! You can try out Aspose.Cells for free by downloading it [here](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

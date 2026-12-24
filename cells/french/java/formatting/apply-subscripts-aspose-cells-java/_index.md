@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Appliquer des indices dans Excel à l'aide d'Aspose.Cells pour Java
 
 Dans un monde où les données sont omniprésentes, présenter l'information de manière claire et précise est crucial. L'un des défis courants rencontrés par les développeurs lors de l'automatisation de tâches Excel est l'application programmatique de formats de texte spécifiques, comme les indices ou les exposants, dans les cellules. Ce guide complet vous explique comment utiliser la bibliothèque Aspose.Cells en Java pour appliquer facilement des formats d'indices.
@@ -148,11 +141,3 @@ Les prochaines étapes incluent l'exploration d'autres options de mise en forme 
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Expérimentez avec Aspose.Cells pour Java pour débloquer de puissantes capacités d'automatisation d'Excel et n'hésitez pas à explorer sa documentation complète pour plus d'informations.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les connexions du classeur avec Aspose.Cells pour .NET : gestion avancée des données dans Excel
 
 ## Introduction
@@ -230,11 +223,3 @@ Vous maîtrisez désormais le chargement de classeurs Excel et l'inspection de l
 - **Essai gratuit**: [Fonctionnalités de test](https://releases.aspose.com/cells/net/)
 - **Permis temporaire**: [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

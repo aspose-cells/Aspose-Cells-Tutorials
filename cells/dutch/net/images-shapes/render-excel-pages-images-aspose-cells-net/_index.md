@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-pagina's weergeven als afbeeldingen met Aspose.Cells voor .NET
 In de huidige datagedreven wereld is het cruciaal om informatie op een visueel aantrekkelijke manier te presenteren. Het converteren van Excel-sheets naar afbeeldingen verbetert de leesbaarheid en toegankelijkheid, waardoor het ideaal is voor het delen van rapporten of presentaties. Deze uitgebreide handleiding laat zien hoe u specifieke pagina's van een Excel-bestand als afbeeldingen kunt weergeven met behulp van de krachtige Aspose.Cells-bibliotheek voor .NET.
 
@@ -168,11 +161,3 @@ Klaar om aan de slag te gaan? Volg deze stappen en ontdek hoe ze je datapresenta
 - [Gratis proefperiode](https://releases.aspose.com/cells/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

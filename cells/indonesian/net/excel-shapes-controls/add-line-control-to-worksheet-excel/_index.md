@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tambahkan Kontrol Garis ke Lembar Kerja di Excel
 
 ## Bevezetés
@@ -135,11 +129,3 @@ Aspose.Cells adalah pustaka berbayar, tetapi Anda dapat memulai dengan [ingyenes
 Tentu saja! Anda dapat mengatur properti warna garis menggunakan garis `LineColor` ingatlan.
 ### Di mana saya dapat meminta dukungan teknis?
 Anda bisa mendapatkan dukungan dari [Aspose fórum](https://forum.aspose.com/c/cells/9) tempat anggota komunitas dan anggota tim Aspose membantu pengguna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

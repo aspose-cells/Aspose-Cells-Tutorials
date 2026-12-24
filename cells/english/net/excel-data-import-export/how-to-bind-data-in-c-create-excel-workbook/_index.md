@@ -22,10 +22,6 @@ title: How to Bind Data in C# – Create Excel Workbook
 url: /net/excel-data-import-export/how-to-bind-data-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Bind Data in C# – Create Excel Workbook
 
 Ever wondered **how to bind data** to a chart in C# without pulling your hair out? You're not the only one. Many developers hit a wall when they need to programmatically generate Excel files that actually *look* like the ones they’d build manually.  
@@ -188,8 +184,3 @@ You now have a full, end‑to‑end example that demonstrates **how to bind data
 Ready for the next step? Try adding multiple series, experiment with stacked charts, or automate the generation of monthly reports that get emailed to stakeholders. The sky’s the limit once you’ve mastered the basics of Excel automation with Aspose.Cells.
 
 Happy coding, and may your spreadsheets always render perfectly!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

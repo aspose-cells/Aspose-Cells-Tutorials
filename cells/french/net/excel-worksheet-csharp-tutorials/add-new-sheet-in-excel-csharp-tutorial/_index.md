@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriel C# sur l'ajout d'une nouvelle feuille dans Excel
 
 ## Introduction
@@ -134,11 +128,3 @@ Absolument ! Vous pouvez appliquer des styles, des formats et même des formule
 
 ### Où puis-je trouver plus d’informations et de soutien ?  
 Vous pouvez explorer le [documentation](https://reference.aspose.com/cells/net/) pour des guides détaillés et rejoignez le support communautaire [forum](https://forum.aspose.com/c/cells/9). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

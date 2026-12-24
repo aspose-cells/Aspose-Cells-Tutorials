@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μορφοποίηση αντικειμένου λίστας στο Excel με το Aspose.Cells
 
 ## Εισαγωγή
@@ -113,11 +107,3 @@ workbook.Save(dataDir + "output.xlsx");
 Απολύτως! Μπορείτε να ορίσετε προσαρμοσμένους τύπους χρησιμοποιώντας το `ListColumn.TotalsCalculation` ιδιότητα για την εφαρμογή συγκεκριμένων υπολογισμών όπως άθροισμα, μέσος όρος ή προσαρμοσμένων τύπων.
 ### Είναι δυνατόν να αυτοματοποιήσω αρχεία Excel χωρίς να έχω εγκατεστημένο το Excel;
 Ναι, το Aspose.Cells είναι ένα αυτόνομο API που δεν απαιτεί την εγκατάσταση του Microsoft Excel στον διακομιστή ή στον υπολογιστή που εκτελεί τον κώδικα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

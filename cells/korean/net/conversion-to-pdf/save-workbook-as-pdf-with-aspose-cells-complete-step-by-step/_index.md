@@ -22,10 +22,6 @@ title: Aspose.Cells로 워크북을 PDF로 저장하는 완전 단계별 가이�
 url: /ko/net/conversion-to-pdf/save-workbook-as-pdf-with-aspose-cells-complete-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크북을 pdf로 저장 – 완전 단계별 가이드
 
 워크북을 **save workbook as pdf** 해야 했지만 어떤 라이브러리가 숫자를 그대로 유지할지 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다. 많은 프로젝트에서 Excel 데이터를 깔끔한 PDF로 변환해야 하며, 올바른 방법을 사용하면 디버깅 시간을 크게 절약할 수 있습니다.
@@ -237,8 +233,3 @@ class Program
 *행복한 코딩 되세요! 문제가 발생하면 아래에 댓글을 남겨주시면 함께 해결해 보겠습니다.*
 
 ![save workbook as pdf screenshot](/images/save-workbook-as-pdf.png){alt="생성된 PDF 파일을 보여주는 워크북을 pdf로 저장 예시"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odemknout jednoduchý list pomocí Aspose.Cells
 
 ## Zavedení
@@ -75,12 +69,3 @@ Aspose.Cells nabízí bezplatnou zkušební verzi, ale pro další používání
 Ano, Aspose.Cells podporuje širokou škálu formátů Excelu, včetně XLS, XLSX a mnoha dalších. 
 ### Kde mohu získat podporu pro Aspose.Cells?
 Podporu můžete najít na [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

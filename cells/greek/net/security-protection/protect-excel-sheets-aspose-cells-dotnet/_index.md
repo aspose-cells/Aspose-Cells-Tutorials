@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε ρυθμίσεις προστασίας φύλλου εργασίας στο .NET χρησιμοποιώντας το Aspose.Cells
 ## Εισαγωγή
 Η διαχείριση ευαίσθητων δεδομένων σε υπολογιστικά φύλλα είναι ζωτικής σημασίας για την αποτροπή ακούσιων τροποποιήσεων ή διαγραφών. Αυτός ο ολοκληρωμένος οδηγός θα σας δείξει πώς να το χρησιμοποιείτε. **Aspose.Cells για .NET** για να ασφαλίσετε αποτελεσματικά τα φύλλα Excel σας, διασφαλίζοντας ότι μόνο εξουσιοδοτημένοι χρήστες μπορούν να κάνουν αλλαγές, επιτρέποντας παράλληλα συγκεκριμένες ενέργειες.
@@ -137,11 +130,3 @@ A5: Υλοποίηση μπλοκ try-catch γύρω από λειτουργίε
 - [Δωρεάν δοκιμαστική πρόσβαση](https://releases.aspose.com/cells/net/)
 - [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

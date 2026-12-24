@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verloopeffecten toepassen in Excel
 
 ## Invoering
@@ -137,11 +131,3 @@ U kunt toegang krijgen tot het ondersteuningsforum [hier](https://forum.aspose.c
 De gratis proefperiode kent bepaalde beperkingen, waaronder een watermerk op de uitvoerbestanden. Overweeg een licentie aan te schaffen voor volledige functionaliteit.
 ### Waar kan ik Aspose.Cells-documentatie vinden?
 U kunt uitgebreide documentatie vinden [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके Excel तालिकाओं में टिप्पणियाँ जोड़ें: एक चरण-दर-चरण मार्गदर्शिका
 
 एक्सेल स्प्रेडशीट में स्पष्टता बढ़ाना प्रभावी डेटा प्रबंधन और रिपोर्टिंग के लिए महत्वपूर्ण है। यह ट्यूटोरियल आपको Aspose.Cells .NET का उपयोग करके एक्सेल फ़ाइलों में टेबल या सूची ऑब्जेक्ट में टिप्पणियाँ जोड़ने के माध्यम से मार्गदर्शन करता है, यह सुनिश्चित करता है कि आपका डेटा प्रस्तुतिकरण स्पष्ट और जानकारीपूर्ण दोनों है।
@@ -135,11 +128,3 @@ workbook.Save(dataDir + "SetCommentOfTableOrListObject_out.xlsx", SaveFormat.Xls
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

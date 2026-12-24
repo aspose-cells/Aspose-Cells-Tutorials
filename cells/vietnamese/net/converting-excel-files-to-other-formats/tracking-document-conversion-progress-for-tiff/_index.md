@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Theo dõi tiến trình chuyển đổi tài liệu cho TIFF theo chương trình trong .NET
 
 ## Giới thiệu
@@ -114,11 +108,3 @@ Mặc dù bạn có thể dùng thử miễn phí, nhưng cần có giấy phép
 Bạn có thể ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và nhóm Aspose hỗ trợ.
 ### Làm thế nào để bắt đầu sử dụng Aspose.Cells?  
 Bạn có thể tải xuống thư viện và kiểm tra [tài liệu](https://reference.aspose.com/cells/net/) để có hướng dẫn và ví dụ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

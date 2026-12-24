@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Memverifikasi Tanda Tangan Proyek VBA dalam File Excel Menggunakan Aspose.Cells .NET untuk Keamanan yang Lebih Baik
 
 ## Bevezetés
@@ -170,12 +163,3 @@ Aspose.Cells kaya akan fitur, tetapi tinjau ketentuan lisensi untuk kasus penggu
 - **Támogatási fórum:** [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
 
 Kami harap tutorial ini memberdayakan Anda untuk meningkatkan kemampuan penanganan berkas Excel dengan Aspose.Cells untuk .NET. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

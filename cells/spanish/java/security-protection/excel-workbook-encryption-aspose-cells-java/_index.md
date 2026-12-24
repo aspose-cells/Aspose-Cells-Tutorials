@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cifrado y protección de libros de Excel con Aspose.Cells Java: una guía completa
 
 ## Introducción
@@ -179,11 +172,3 @@ A continuación, intente implementar estas técnicas en sus proyectos o profundi
    - Asegúrese de que tengan la contraseña correcta y verifique si es necesario establecer permisos adicionales.
 3. **¿Puedo utilizar Aspose.Cells para el procesamiento por lotes de archivos?**
    - Sí, admite operaciones por lotes, lo que puede mejorar significativamente la productividad al manejar múltiples archivos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

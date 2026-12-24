@@ -46,10 +46,6 @@ title: Maak een nieuw werkblad in C# – Complete gids voor dynamische arrayform
 url: /nl/net/excel-worksheet-csharp-tutorials/create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nieuwe werkblad maken in C# – Complete gids voor dynamische arrayformules
 
 Heb je je ooit afgevraagd hoe je **create new worksheet** in C# kunt maken zonder Excel handmatig te openen? Je bent niet de enige. Veel ontwikkelaars moeten rapporten genereren, gegevens ter plekke sorteren en het resultaat als een .xlsx‑bestand verzenden — allemaal vanuit code.  
@@ -250,8 +246,3 @@ Veel programmeerplezier, en moge je spreadsheets altijd gesorteerd blijven!
 - [Hoe een Excel‑werkboek maken en opslaan als ODS met Aspose.Cells voor .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel‑werkboek maken en opslaan als PDF in ASP.NET met Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Hoe Excel‑tabellen maken en opmaken met Aspose.Cells voor .NET | Stapsgewijze gids](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

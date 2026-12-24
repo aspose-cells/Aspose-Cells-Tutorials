@@ -27,10 +27,6 @@ title: C#로 Excel 워크북 만들기 – Excel에서 유효숫자 제한
 url: /ko/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#로 Excel 워크북 만들기 – 유효 숫자 자리 제한
 
 Ever needed to **create excel workbook c#** but weren’t sure how to keep the numbers tidy? You’re not the only one. When you dump a raw double into a cell, Excel loves to show every decimal place—great for scientists, not so much for business reports.  
@@ -162,8 +158,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells를 사용하여 ASP.NET에서 Excel 워크북을 PDF로 만들고 저장하기](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose.Cells for .NET을 사용하여 Excel 워크북을 ODS 형식으로 만들고 저장하는 방법](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells .NET을 사용하여 차트가 포함된 Excel 워크북 만들기 | 단계별 가이드](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

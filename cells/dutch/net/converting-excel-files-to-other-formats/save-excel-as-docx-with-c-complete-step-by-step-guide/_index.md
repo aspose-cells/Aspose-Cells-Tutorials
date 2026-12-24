@@ -23,10 +23,6 @@ title: Excel opslaan als Docx met C# – Complete stap‑voor‑stapgids
 url: /nl/net/converting-excel-files-to-other-formats/save-excel-as-docx-with-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel opslaan als Docx met C# – Complete stap‑voor‑stap handleiding
 
 Heb je ooit moeten **Excel opslaan als Docx** maar wist je niet waar te beginnen? Je bent niet de enige—veel ontwikkelaars lopen tegen dezelfde muur aan wanneer ze *Excel naar Word willen converteren* terwijl ze de grafieken intact houden. In deze tutorial lopen we de exacte code door die je nodig hebt, leggen we uit waarom elke regel belangrijk is, en laten we je zien hoe je Excel‑grafieken kunt insluiten zonder kwaliteitsverlies.
@@ -243,8 +239,3 @@ Klaar voor de volgende uitdaging? Probeer een batch‑conversie te automatiseren
 Heb je vragen of een lastig werkboek dat niet wil converteren? Laat een reactie achter, en we lossen het samen op. Veel programmeerplezier!  
 
 ![Diagram showing the flow from Excel workbook to Word DOCX file – save excel as docx process illustration](https://example.com/images/save-excel-as-docx.png "Save Excel as Docx workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

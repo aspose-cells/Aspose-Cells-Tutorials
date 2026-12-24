@@ -72,10 +72,6 @@ title: Marcador inteligente de rango para procesar datos anidados en C# – Guí
 url: /es/net/smart-markers-dynamic-data/range-smart-marker-to-process-nested-data-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Marcador inteligente de rango para procesar datos anidados en C# – Tutorial completo  
 
 ¿Alguna vez te has preguntado cómo **range smart marker to process nested data** sin escribir bucles interminables? No estás solo. Muchos desarrolladores se topan con un obstáculo cuando sus plantillas de Excel deben reflejar objetos jerárquicos como pedidos con líneas de artículos.  
@@ -284,8 +280,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Automatizar libros de trabajo de Excel con Aspose.Cells .NET: Utilizar Smart Markers para un procesamiento de datos eficiente](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Manejar objetos anidados con Smart Markers Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Dominar Aspose.Cells .NET Smart Markers e integración con DataTable para una gestión de datos eficiente en Excel](/cells/english/net/import-export/aspose-cells-net-smart-markers-data-table-integration/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

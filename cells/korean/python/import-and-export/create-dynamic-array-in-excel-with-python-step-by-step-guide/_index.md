@@ -31,10 +31,6 @@ title: Python으로 Excel에서 동적 배열 만들기 – 단계별 가이드
 url: /ko/python/import-and-export/create-dynamic-array-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python으로 Excel에서 동적 배열 만들기 – 완전 가이드
 
 Python 스크립트를 떠나지 않고 **동적 배열** 수식을 Excel에 **생성**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 월간 보고서를 자동화하거나 가벼운 데이터 엔진을 구축하든, `SEQUENCE` 수식을 워크북에 삽입하고 재계산한 뒤 스필 범위를 Python으로 다시 가져오는 것은 큰 변화를 가져다 줍니다.
@@ -213,8 +209,3 @@ Python에서 Excel로 **동적 배열** 수식을 만들고, **SEQUENCE 함수**
 - [Processing Data Using Array Function in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
 - [Create Dynamic Line Charts in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [Create Dynamic Excel Charts with Aspose.Cells Java&#58; A Comprehensive Guide for Developers](/cells/english/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

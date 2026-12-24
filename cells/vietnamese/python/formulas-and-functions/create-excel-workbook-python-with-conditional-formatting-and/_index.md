@@ -57,10 +57,6 @@ title: Tạo workbook Excel bằng Python với định dạng có điều kiệ
 url: /vi/python/formulas-and-functions/create-excel-workbook-python-with-conditional-formatting-and/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Excel workbook python với conditional formatting và màu nền ô
 
 Nếu bạn cần **create Excel workbook python** nhanh chóng, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ thấy một ví dụ đầy đủ, có thể chạy được, trong đó thêm **excel conditional formatting python**, thay đổi **cell background color python**, và **format cells date python** để làm nổi bật “Yesterday”.  
@@ -288,8 +284,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Tạo Excel Workbook Python – Hướng dẫn đầy đủ với Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
 - [Tạo và Lưu Excel Workbook dưới dạng PDF trong ASP.NET sử dụng Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Cách tạo và lưu Excel Workbook dưới dạng ODS sử dụng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementing Aspose.Cells for Java: Workbook & Style Management
 
 ## Introduction
@@ -277,11 +270,3 @@ A5: The HtmlSaveOptions object configures how Excel files are saved as HTML, inc
 - **Support:** [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9)
 
 By following this tutorial, you're well-equipped to leverage Aspose.Cells for Java in your projects, enhancing productivity and efficiency. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

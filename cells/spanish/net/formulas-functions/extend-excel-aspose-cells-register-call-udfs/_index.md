@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Amplíe Excel con Aspose.Cells: registre y llame a funciones definidas por el usuario (UDF) en .NET
 
 ## Introducción
@@ -148,12 +141,3 @@ Ahora puede ampliar las capacidades de Excel con Aspose.Cells para registrar y l
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Siguiendo esta guía completa, estará bien preparado para aprovechar al máximo las UDF en libros de Excel con Aspose.Cells para .NET. ¡Que disfrute programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Сохранить рабочую книгу в CSV – Полное р�
 url: /ru/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранить книгу Excel в CSV – Полное руководство по экспорту Excel в CSV на C#
 
 Когда‑нибудь задумывались, как **save workbook as CSV** без потери точности? Возможно, вы пробовали перетащить файл Excel в текстовый редактор и получали искажённые числа. Такое разочарование реально, особенно когда требуется сохранить научную нотацию для последующего анализа. В этом руководстве мы пошагово рассмотрим, как **export Excel to CSV** с помощью C#, настроить вывод так, чтобы числа сохраняли точность до пяти значимых цифр, и окончательно ответим на вопрос «как сохранить Excel как CSV».
@@ -267,17 +263,10 @@ using (var ms = new MemoryStream())
 
 ![иллюстрация сохранения книги в CSV](https://example.com/images/save-workbook-as-csv.png "сохранить книгу в CSV")
 
-
 ## Что стоит изучить дальше?
-
 
 Ниже представлены руководства, охватывающие смежные темы, которые развивают техники, продемонстрированные в этом гайде. Каждый ресурс включает полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Excel Aspose Cells Java Trim Save Csv](/cells/hongkong/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 数据透视表中的计算字段
 
 ## 介绍
@@ -85,11 +79,3 @@ pivotTable.calculateData();
 
 ### 在哪里可以找到有关 Aspose.Cells for Java 的更多资源？
    您可以在以下位置浏览 API 文档 [Aspose.Cells for Java文档](https://reference。aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

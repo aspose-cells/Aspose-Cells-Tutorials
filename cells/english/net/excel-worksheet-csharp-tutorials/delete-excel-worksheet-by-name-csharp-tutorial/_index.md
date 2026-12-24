@@ -7,12 +7,6 @@ weight: 40
 url: /net/excel-worksheet-csharp-tutorials/delete-excel-worksheet-by-name-csharp-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Delete Excel Worksheet By Name C# Tutorial
 
 ## Introduction
@@ -117,11 +111,3 @@ Once a worksheet is deleted and changes are saved, you cannot restore it unless 
 
 ### Where can I find more resources on Aspose.Cells?
 You can check out the comprehensive [documentation](https://reference.aspose.com/cells/net/) available to explore more features and functionalities.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

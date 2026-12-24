@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 튜토리얼: ODS 파일을 효과적으로 읽고 검증하는 방법
 
 오늘날처럼 빠르게 변화하는 비즈니스 환경에서 스프레드시트 데이터를 효율적으로 처리하는 것은 의사 결정 및 보고에 매우 중요합니다. OpenDocument 스프레드시트(ODS) 파일은 적절한 도구 없이는 관리하기 복잡할 수 있습니다. 이 튜토리얼에서는 Aspose.Cells for Java를 사용하여 ODS 파일을 원활하게 읽고 검증하는 방법을 안내합니다.
@@ -192,11 +185,3 @@ Aspose.Cells의 포괄적인 기능을 살펴보고 더욱 고급 기능을 탐�
 - **무료 체험:** [Aspose Cells 무료 체험판](https://releases.aspose.com/cells/java/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose 지원](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ title: สร้างไฟล์งาน Excel ด้วย Python และ�
 url: /th/python/import-and-export/create-excel-workbook-in-python-and-set-cell-background/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel workbook ใน Python และตั้งค่าพื้นหลังของเซลล์
 
 สร้าง Excel workbook ใน Python และใช้การจัดรูปแบบตามเงื่อนไขด้วยเพียงไม่กี่บรรทัดของโค้ด บทเรียนนี้จะแสดงให้คุณ **วิธีสร้าง excel** อย่างอัตโนมัติ ตั้งค่าสีพื้นหลังของเซลล์ ปรับขนาดคอลัมน์ Excel ให้พอดีอัตโนมัติ และใส่วันที่ใน Excel โดยใช้ไลบรารี Aspose.Cells
@@ -234,8 +230,3 @@ Workbook saved to: YOUR_DIRECTORY/TimePeriodDemo.xlsx
 - [สร้าง Excel Workbook ด้วย Python – คู่มือเต็ม](/cells/english/python/import-and-export/create-excel-workbook-python-full-guide/)
 - [สร้าง Excel Workbook ด้วย Python – คู่มือขั้นตอนเต็ม](/cells/english/python/import-and-export/create-excel-workbook-python-complete-step-by-step-guide/)
 - [สร้าง Excel Workbook ด้วย Python – คู่มือเต็มพร้อม Lambda](/cells/english/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

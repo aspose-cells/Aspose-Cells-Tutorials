@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells dla Java: Dostosowywanie stylu i tabeli przestawnej
 ## Wstęp
 Podczas pracy z danymi w arkuszach kalkulacyjnych programu Excel przy użyciu języka Java, stylizowanie i dostosowywanie tabel przestawnych może przekształcić raporty z przyziemnych w wizualnie atrakcyjne. Ten przewodnik przeprowadzi Cię przez proces wykorzystania Aspose.Cells for Java do tworzenia niestandardowych stylów i stosowania ich do tabel przestawnych, zwiększając czytelność i profesjonalny wygląd.
@@ -177,11 +170,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak ulepszyć swoje raporty w progr
 ## Zasoby
 - [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/java/)
 - [Pobierz Aspose.Cells dla Java](https://releases.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء مصنف Excel باستخدام مخطط دائري باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -234,11 +227,3 @@ workbook.Save(outputDir + "outputHowToCreatePieChart.xlsx");
 - "Aspose.Cells لـ .NET"
 - "إنشاء مصنف Excel"
 - "مخطط دائري في Excel"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

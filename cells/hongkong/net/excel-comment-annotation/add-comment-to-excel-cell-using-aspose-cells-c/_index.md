@@ -50,10 +50,6 @@ title: 使用 Aspose.Cells C# 為 Excel 儲存格新增註解
 url: /zh-hant/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells C# 為 Excel 儲存格新增註解
 
 有沒有想過如何在不手動開啟檔案的情況下 **add comment to Excel cell**？你並不孤單——許多開發人員在自動化報告產生或品質檢查表時都會碰到這個障礙。好消息是？使用 Aspose.Cells 的 Smart Marker 引擎，只需一行 C# 程式碼即可在任意儲存格中加入註解。
@@ -216,8 +212,3 @@ Smart Marker 引擎支援所有 Aspose.Cells 能讀取的格式，包括 `.xlsx`
 - [使用 Aspose.Cells for Java 為 Excel 註解加入圖片：完整指南](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [在 Excel 註解加入圖片 Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [在 Excel 註解加入圖片 Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Buat Workbook Excel C# – Tambahkan Properti Kustom & Simpan XLSB
 url: /id/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat Workbook Excel C# – Tambahkan Properti Kustom & Simpan XLSB
 
 Perlu **membuat workbook Excel C#** dan menyematkan beberapa metadata kustom? Pada panduan ini kami akan menunjukkan cara menambahkan properti kustom, **menyimpan workbook sebagai XLSB**, dan kemudian **mengambil nilai properti kustom**—semua dengan kode singkat yang siap dijalankan.  
@@ -198,8 +194,3 @@ Sekarang Anda tahu cara **membuat workbook Excel C#**, menyematkan properti kust
 Silakan ubah contoh, ganti ID numerik dengan GUID, atau bereksperimen dengan format file lain. API-nya sederhana; kekuatan sesungguhnya terletak pada bagaimana Anda memanfaatkan metadata tersembunyi dalam logika bisnis Anda.
 
 Selamat coding! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel でプログラム的にセルをアクティブにする
 
 ## 導入
@@ -115,12 +109,3 @@ Aspose.Cells for .NET は、マシンに Excel をインストールしなくて
 いいえ、Aspose.Cells は Microsoft Excel とは独立して動作するため、任意のサーバーまたは環境で Excel ファイルを作成および操作できます。
 ### Aspose.Cells のサポートを受けるにはどうすればよいですか?
 Aspose.Cellsのサポートには、 [Asposeフォーラム](https://forum.aspose.com/c/cells/9)では、他のユーザーと質問したり、経験を共有したりすることができます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

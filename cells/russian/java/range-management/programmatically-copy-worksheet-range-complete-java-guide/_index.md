@@ -52,10 +52,6 @@ title: Программное копирование диапазона лист
 url: /ru/java/range-management/programmatically-copy-worksheet-range-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Программное копирование диапазона листа – Полное руководство на Java
 
 Когда‑нибудь задумывались, как **программно копировать диапазон листа** без ручного открытия Excel? Вы не одиноки. Нужно продублировать отчёт, клонировать панель управления на основе сводных таблиц или просто переместить данные между файлами — сделать это в коде экономит время и исключает человеческие ошибки.
@@ -287,8 +283,3 @@ public class CopyWorksheetRange {
 - [Как копировать несколько столбцов в Excel с помощью Aspose.Cells Java: Полное руководство](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Эффективное копирование столбцов Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/range-management/copy-excel-columns-aspose-cells-java/)
 - [Копирование изображений между листами в Excel с помощью Aspose.Cells for Java: Полное руководство](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skydda kolumn i Excel-arbetsblad
 
 ## Introduktion
@@ -181,11 +175,3 @@ Om du glömmer ditt lösenord kanske du inte kan komma åt det låsta innehålle
 
 ### Var kan jag hitta mer dokumentation om Aspose.Cells?
 Du hittar omfattande dokumentation om Aspose.Cells för .NET [här](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

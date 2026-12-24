@@ -54,10 +54,6 @@ title: 如何在 C# 中使用 Aspose.Cells 将 Excel 转换为 CSV
 url: /zh/net/csv-file-handling/how-to-create-csv-from-excel-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 在 C# 中从 Excel 创建 CSV
 
 如果您需要在 .NET 项目中**从 Excel 创建 CSV**，本指南将准确展示如何仅用几行 C# 代码将 Excel 工作簿转换为 CSV 文件。您将看到如何**将 Excel 转换为 CSV**、配置有效数字的位数，以及如何**将 Excel 保存为 CSV**，以适用于大型、生产级文件。
@@ -227,8 +223,3 @@ class ExcelToCsvDemo
 - [在 C# 中将工作簿保存为 CSV – 将 Excel 导出为 CSV](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [使用 Aspose.Cells .NET 将 Excel 转换为 CSV：完整指南](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [使用 Aspose.Cells for Java 将 CSV 转换为 Excel – 工作簿与单元格操作指南](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u Excel VBA-projecten digitaal ondertekent met Aspose.Cells voor .NET: een complete handleiding
 
 ## Invoering
@@ -184,12 +177,3 @@ Klaar om deze oplossing te implementeren? Ga naar de officiële bronnen hieronde
 ## Bronnen
 - [Aspose.Cells-documentatie](https://docs.aspose.com/cells/net/)
 - [Overzicht digitale handtekening](https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.x509certificates.x509certificate2?view=net-7.0)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

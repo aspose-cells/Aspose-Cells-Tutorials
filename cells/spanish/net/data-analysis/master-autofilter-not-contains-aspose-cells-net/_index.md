@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo usar el autofiltro "No contiene" con Aspose.Cells .NET
 
 ## Introducción
@@ -175,11 +168,3 @@ R: Sí, Aspose.Cells admite formato condicional que puede aplicarse después del
 - **Apoyo**:Únase a las discusiones y busque ayuda en el [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9).
 
 Siguiendo esta guía, ya está preparado para optimizar sus tareas de procesamiento de datos en Excel con Aspose.Cells. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

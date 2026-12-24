@@ -12,12 +12,6 @@ url: /it/java/cell-operations/aspose-cells-java-data-retrieval-excel/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # aspose cells performance: Recuperare i dati delle celle Excel con Java
 
 ## Introduzione
@@ -231,11 +225,3 @@ A: Usa `LoadOptions.setLoadFilter(new LoadFilter())` per specificare le righe/co
 **Ultimo aggiornamento:** 2026-03-07  
 **Testato con:** Aspose.Cells 25.3  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

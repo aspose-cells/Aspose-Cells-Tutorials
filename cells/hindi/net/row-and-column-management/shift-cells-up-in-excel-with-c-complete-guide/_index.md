@@ -51,10 +51,6 @@ title: C# के साथ Excel में सेल्स को ऊपर श�
 url: /hi/net/row-and-column-management/shift-cells-up-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में C# के साथ सेल्स को ऊपर शिफ्ट करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि Excel फ़ाइल में पंक्तियों को हटाने के बाद **सेल्स को ऊपर शिफ्ट** कैसे किया जाए? आप अकेले नहीं हैं। चाहे आप आयातित डेटा को साफ़ कर रहे हों या बड़े रिपोर्ट को छोटा कर रहे हों, तालिका को तोड़े बिना पहली पंक्तियों को हटाने की क्षमता किसी भी C# डेवलपर के लिए आवश्यक कौशल है।
@@ -244,8 +240,3 @@ class Program
 - [Delete Multiple Rows in Excel with Aspose.Cells .NET&#58; A Comprehensive Guide for Data Manipulation](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

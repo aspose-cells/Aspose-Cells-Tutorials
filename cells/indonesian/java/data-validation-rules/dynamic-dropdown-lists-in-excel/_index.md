@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Daftar Dropdown Dinamis di Excel
-
 
 ## Pengenalan Daftar Dropdown Dinamis di Excel
 
@@ -113,11 +106,3 @@ Ya, Anda dapat melindungi lembar kerja sambil tetap memperbolehkan pengguna beri
 ### Apakah ada batasan jumlah item pada daftar dropdown?
 
 Jumlah item dalam daftar dropdown dibatasi oleh ukuran lembar kerja maksimum Excel. Namun, sebaiknya daftar dibuat ringkas dan relevan dengan konteks untuk meningkatkan pengalaman pengguna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

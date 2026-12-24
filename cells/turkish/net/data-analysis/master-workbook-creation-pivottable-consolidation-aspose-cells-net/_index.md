@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Veri Analizi için Aspose.Cells .NET ile Çalışma Kitabı Oluşturma ve PivotTable Birleştirmede Ustalaşma
 
 Mevcut Excel dosyalarından çalışma kitapları oluşturarak ve Average ve DistinctCount gibi güçlü birleştirme işlevlerini uygulayarak Aspose.Cells .NET'in potansiyelini açığa çıkarın. Bu kapsamlı kılavuz, .NET ortamında veri işleme becerilerinizi geliştirerek her adımda size rehberlik edecektir.
@@ -196,11 +189,3 @@ Excel otomasyonunuzu bir üst seviyeye taşımaya hazır mısınız? Bu çözüm
 - **İndirmek:** [Aspose.Cells Sürümleri](https://releases.aspose.com/cells/net/)
 - **Lisans Satın Alın:** [Aspose.Cells'i satın alın](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme & Geçici Lisans:** [Aspose Ücretsiz Deneme](https://releases.aspose.com/cells/net/), [Geçici Lisans](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

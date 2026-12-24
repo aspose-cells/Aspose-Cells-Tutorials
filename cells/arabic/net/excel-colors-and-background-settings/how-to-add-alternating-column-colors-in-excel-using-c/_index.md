@@ -35,10 +35,6 @@ title: كيفية إضافة ألوان أعمدة متناوبة في Excel ب�
 url: /ar/net/excel-colors-and-background-settings/how-to-add-alternating-column-colors-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إضافة ألوان أعمدة متناوبة في Excel باستخدام C#
 
 إذا كنت بحاجة إلى **alternating column colors excel** في تقرير يتم إنشاؤه من تطبيقك، فإن هذا الدليل يوضح لك حلاً كاملاً. ستتعرف على كيفية إنشاء ملف Excel من `DataTable`، وتعيين لون خلفية الخلية بأسلوب C#، واستيراد datatable إلى excel مع تطبيق نمط مميز لكل عمود.
@@ -253,8 +249,3 @@ class Program
 - [Set Column Background in Excel with C# – Complete Guide](/cells/english/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/)
 - [Add background color excel – Alternating Row Styles in C#](/cells/english/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/)
 - [Create Workbook C# – Import DataTable to Excel with Styles](/cells/english/net/excel-data-import-export/create-workbook-c-import-datatable-to-excel-with-styles/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

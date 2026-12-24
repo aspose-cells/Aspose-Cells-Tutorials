@@ -54,12 +54,6 @@ url: /ko/java/automation-batch-processing/excel-workbook-automation-aspose-cells
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 PDF로 변환하기 (Aspose.Cells for Java 사용) – 가이드
 
 ## 소개
@@ -277,17 +271,8 @@ A: 파일 경로가 정확한지 확인하고, 파일이 손상되지 않았는�
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Convert Excel to Optimized PDF using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/java/workbook-operations/convert-excel-to-optimized-pdf-aspose-cells-java/)
 - [Convert Excel to PDF Using Aspose.Cells Java&#58; A Compliance Guide for PDFA-1a](/cells/java/workbook-operations/convert-excel-pdf-aspose-cells-compliance-guide/)
 - [Optimize Excel Workbooks in Java using Aspose.Cells&#58; A Performance Guide](/cells/java/performance-optimization/optimize-excel-workbooks-java-aspose-cells-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

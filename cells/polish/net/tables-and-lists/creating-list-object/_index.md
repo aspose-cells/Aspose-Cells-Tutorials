@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz obiekt listy w programie Excel za pomocą Aspose.Cells
 
 ## Wstęp
@@ -140,11 +134,3 @@ Nie, Aspose.Cells nie wymaga zainstalowania programu Excel na komputerze, aby tw
 
 ### Gdzie mogę znaleźć więcej dokumentacji?  
 Aby uzyskać więcej informacji i szczegółową dokumentację, odwiedź witrynę [Tutaj](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

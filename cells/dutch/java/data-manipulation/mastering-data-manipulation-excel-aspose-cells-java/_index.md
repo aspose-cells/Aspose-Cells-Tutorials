@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gegevensmanipulatie in Excel onder de knie krijgen met Aspose.Cells Java
 
 ## Invoering
@@ -211,12 +204,3 @@ Om uw kennis te verdiepen, kunt u overwegen om meer geavanceerde functies te ver
 - **Aankoop en licenties**: Verken de aankoopopties en verkrijg een tijdelijke licentie op [Aspose's aankooppagina](https://purchase.aspose.com/buy).
 
 Experimenteer met wat je vandaag hebt geleerd en aarzel niet om contact op te nemen met de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9) Voor vragen of hulp. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

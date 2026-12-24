@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ phong cách ô Excel trong Java với Aspose.Cells
 
 ## Giới thiệu
@@ -170,12 +163,3 @@ Hãy thử áp dụng những gì bạn đã học bằng cách tạo một sổ
 - **Diễn đàn hỗ trợ:** https://forum.aspose.com/c/cells/9
 
 Hướng dẫn này sẽ giúp bạn bắt đầu với việc định dạng ô Excel trong Java bằng Aspose.Cells. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

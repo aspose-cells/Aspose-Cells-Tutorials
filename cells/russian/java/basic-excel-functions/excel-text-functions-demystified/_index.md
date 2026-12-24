@@ -72,12 +72,6 @@ url: /ru/java/basic-excel-functions/excel-text-functions-demystified/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как объединять ячейки с помощью текстовых функций Excel в Java
 
 В этом руководстве вы узнаете **как объединять ячейки** и работать с другими важными текстовыми функциями Excel, используя API Aspose.Cells for Java. Независимо от того, нужно ли вам объединять имена, создавать динамические URL‑адреса или очищать импортированные данные, освоение этих функций сделает ваши таблицы гораздо мощнее, а код Java — чище.
@@ -269,12 +263,3 @@ cell.setFormula("=FIND(\"for\", A5)");
 - [How to Convert Text to Numbers in Excel Using Aspose.Cells for Java](/cells/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [Master Workbook Cell Manipulation with Aspose.Cells in Java: A Complete Guide to Excel Automation](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Master Excel Add-In Functions with Aspose.Cells for Java](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

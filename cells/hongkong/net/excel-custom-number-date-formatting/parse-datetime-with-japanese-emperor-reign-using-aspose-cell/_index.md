@@ -55,10 +55,6 @@ title: 使用 Aspose.Cells 解析含日本天皇年號的日期時間
 url: /zh-hant/net/excel-custom-number-date-formatting/parse-datetime-with-japanese-emperor-reign-using-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 解析帶有日本天皇年號的 DateTime
 
 如果您需要在 .NET 應用程式中 **解析帶有日本天皇年號的 DateTime**，本指南將一步步示範如何使用 Aspose.Cells 完成。只要啟用日本年號曆、寫入帶年號的字串，並讀取產生的 `DateTime` 值，即可取得可靠且符合文化的日期，無需自行處理字串。
@@ -252,8 +248,3 @@ Parsed Gregorian date: 2021-05-10
 - [Parse Japanese Era Dates in Excel – Full Guide for C# Developers](/cells/english/net/data-loading-and-parsing/parse-japanese-era-dates-in-excel-full-guide-for-c-developer/)
 - [How to Parse Japanese Dates in C# – Complete Guide](/cells/english/net/data-loading-and-parsing/how-to-parse-japanese-dates-in-c-complete-guide/)
 - [How to Implement Date Validation in .NET Using Aspose.Cells: A Comprehensive Guide](/cells/english/net/data-validation/implement-date-validation-net-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

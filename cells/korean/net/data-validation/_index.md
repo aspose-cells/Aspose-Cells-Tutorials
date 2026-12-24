@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용한 데이터 검증
 
 ## 소개
@@ -136,11 +129,3 @@ Excel은 Aspose.Cells를 사용하여 프로그래밍 방식으로 구현할 수
 4. **문서 검증 규칙**: 구현된 검증에 대한 명확한 문서를 보관하세요.
 
 Aspose.Cells for .NET을 사용하여 이러한 데이터 검증 기술을 익히면 사용자가 정확한 데이터를 입력하도록 안내하고, 오류를 방지하고, 높은 데이터 품질을 유지하는 Excel 스프레드시트를 만들 수 있습니다. 이 모든 것이 Excel을 설치하지 않고도 프로그래밍 방식으로 가능합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

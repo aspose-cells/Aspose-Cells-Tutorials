@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-táblázatok konvertálása PDF-fájlokká az Aspose.Cells for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -200,11 +193,3 @@ Ebben az oktatóanyagban megtanultad, hogyan automatizálhatod az Excel-munkafü
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Most, hogy felvértezve van az Excel-táblázatok PDF-be konvertálásához az Aspose.Cells for .NET segítségével, kezdje el automatizálni a munkafolyamatát még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

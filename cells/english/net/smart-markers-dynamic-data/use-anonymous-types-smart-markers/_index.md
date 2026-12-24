@@ -7,12 +7,6 @@ weight: 17
 url: /net/smart-markers-dynamic-data/use-anonymous-types-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Use Anonymous Types with Smart Markers Aspose.Cells
 
 ## Introduction
@@ -120,12 +114,3 @@ Aspose.Cells is a paid product, but you can start with a free trial to explore i
 It supports a wide range of file formats, including XLS, XLSX, CSV, and more.
 ### Where can I find more information about Aspose.Cells?
 For more details, check out the [documentation](https://reference.aspose.com/cells/net/) or visit the [support forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

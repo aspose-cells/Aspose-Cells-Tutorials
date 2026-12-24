@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytváření dynamických sestav v Excelu pomocí Aspose.Cells v Javě a inteligentních markerů
 
 ## Zavedení
@@ -235,11 +228,3 @@ A: Inteligentní značky umožňují vnořené vlastnosti, což vám umožňuje 
 
 **Otázka: Jaké jsou možnosti licencování pro Aspose.Cells?**
 A: Možnosti zahrnují bezplatnou zkušební verzi, dočasnou licenci a plnou koupi. Navštivte [Webové stránky společnosti Aspose](https://purchase.aspose.com/buy) pro více informací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

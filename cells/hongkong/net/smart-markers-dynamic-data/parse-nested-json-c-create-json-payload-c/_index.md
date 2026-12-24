@@ -17,10 +17,6 @@ title: 解析巢狀 JSON C# – 建立 JSON 有效載荷 C#
 url: /zh-hant/net/smart-markers-dynamic-data/parse-nested-json-c-create-json-payload-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 解析巢狀 JSON C# – 建立 JSON Payload C#  
 
 是否曾需要 **parse nested JSON C#**，卻不知從何下手？你並不孤單——許多開發者在資料包含物件內的陣列時會卡關。好消息是，只要幾行程式碼，你就能同時 **create JSON payload C#**，並讓 SmartMarkers 為你走訪巢狀結構。  
@@ -178,8 +174,3 @@ JSON 字串若包含引號、反斜線或 Unicode 必須正確跳脫。使用逐
 歡迎自行實驗——把 `Orders` 陣列換成客戶、發票或任何層級式資料，皆可使用相同的 **parse nested json c#** 模式。
 
 祝開發順利！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

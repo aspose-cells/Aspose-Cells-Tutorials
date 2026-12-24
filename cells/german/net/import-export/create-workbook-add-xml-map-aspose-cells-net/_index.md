@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen Sie eine Arbeitsmappe und fügen mit Aspose.Cells .NET eine XML-Zuordnung darin hinzu
 
 ## Einführung
@@ -185,11 +178,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Cells für .NET eine ne
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Durch die Nutzung dieser Ressourcen können Sie die Funktionen von Aspose.Cells weiter erkunden und Ihre Datenverwaltungsfunktionen in .NET-Anwendungen verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ title: 如何在 C# 中处理 Excel 模板并自动命名工作表
 url: /zh/net/templates-reporting/how-to-process-excel-template-and-automatically-name-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中处理 Excel 模板并自动命名工作表
 
 如果您需要在 .NET 应用程序中**处理 Excel 模板**，本指南将向您展示一种可靠的方法来生成工作簿并**自动命名工作表**。使用 GroupDocs.Parser 的 `SmartMarkerProcessor`，您可以将数据绑定到模板，动态创建明细工作表，并保持工作簿整洁，无需手动重命名。
@@ -295,8 +291,3 @@ class ExcelTemplateProcessor
 - [从模板创建 Excel – .NET 开发者分步指南](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
 - [使用 Aspose.Cells for .NET 合并并重命名 Excel 工作表：分步指南](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [使用 SmartMarker 在 Excel 中链接工作表 – 分步指南](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -12,12 +12,6 @@ url: /hi/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for Java के साथ Excel सेल पंक्ति कॉलम सूचकांक को बदलें
 
 ## परिचय
@@ -196,11 +190,3 @@ A: ट्रायल संस्करण में पूरी कार्�
 - [Free Trial](https://releases.aspose.com/cells/java/)  
 - [Temporary License](https://purchase.aspose.com/temporary-license/)  
 - [Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

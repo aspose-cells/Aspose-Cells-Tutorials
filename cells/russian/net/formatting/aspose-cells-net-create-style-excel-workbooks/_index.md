@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Aspose.Cells .NET: создание и стилизация книг Excel программным способом
 
 В современной бизнес-среде, ориентированной на данные, автоматизация задач Excel может значительно повысить эффективность и производительность. С Aspose.Cells для .NET вы можете программно создавать и оформлять файлы Excel, экономя время и обеспечивая согласованность в рабочих процессах. Это руководство проведет вас через использование Aspose.Cells для точного управления рабочими книгами Excel.
@@ -190,11 +183,3 @@ workbook.Save(outputDir + "styled_workbook.xlsx");
 - [Бесплатная пробная версия](https://releases.aspose.com/cells/net/)
 - [Приобретение временной лицензии](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

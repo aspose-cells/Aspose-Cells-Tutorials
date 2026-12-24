@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak používat Aspose.Cells pro .NET: Export podobných stylů ohraničení z Excelu do HTML
 
 ## Zavedení
@@ -140,11 +133,3 @@ Pro další rozšíření svých dovedností zvažte prozkoumání dalších fun
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells pro .NET ještě dnes a transformujte způsob, jakým zpracováváte export dat z Excelu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

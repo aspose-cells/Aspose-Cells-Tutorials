@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment implémenter des avertissements de substitution de polices avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -159,12 +152,3 @@ Prêt à commencer ? Essayez d'implémenter cette solution dans votre prochain 
 - **Essai gratuit :** Explorez les fonctionnalités avec un [essai gratuit](https://releases.aspose.com/cells/net/)
 - **Licence temporaire :** Obtenir un [permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** Obtenez de l'aide sur le [Forum Aspose](https://forum.aspose.com/c/cells/) pour une aide et des discussions supplémentaires.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

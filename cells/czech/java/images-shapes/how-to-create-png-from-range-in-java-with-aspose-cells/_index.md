@@ -61,10 +61,6 @@ title: Jak vytvořit PNG z rozsahu v Javě pomocí Aspose.Cells
 url: /cs/java/images-shapes/how-to-create-png-from-range-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit PNG z rozsahu v Javě s Aspose.Cells
 
 Pokud potřebujete **vytvořit PNG z rozsahu** v sešitu Excel, tento tutoriál vám přesně ukáže, jak na to. Na konci průvodce budete schopni **exportovat data jako PNG**, uložit obrázek rozsahu Excelu a znovu použít soubor v reportech nebo webových stránkách.
@@ -275,8 +271,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak exportovat list Excelu do PNG pomocí Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Převod Excelu na PNG pomocí Aspose.Cells pro Java: krok za krokem průvodce](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
 - [Vytvoření sjednoceného rozsahu v Excelu pomocí Aspose.Cells Java: komplexní průvodce](/cells/english/java/range-management/create-union-range-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

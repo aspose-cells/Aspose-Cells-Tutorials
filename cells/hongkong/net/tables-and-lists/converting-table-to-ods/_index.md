@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 將表格轉換為 ODS
 
 ## 介紹
@@ -124,11 +118,3 @@ Aspose.Cells 是一個功能強大的程式庫，用於在 .NET 應用程式中�
 
 ### 我可以使用 Aspose.Cells 轉換哪些類型的檔案格式？
 使用 Aspose.Cells，您可以在各種格式之間進行轉換，包括 XLSX、XLS、ODS、CSV 等等！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -34,10 +34,6 @@ title: C#에서 사용자 지정 서식을 사용하여 워크북을 CSV로 저�
 url: /ko/net/csv-file-handling/how-to-save-workbook-as-csv-with-custom-formatting-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 사용자 지정 형식으로 워크북을 CSV로 저장하는 방법
 
 소수점 자리수 제어, 값 인용, 일본 연호 날짜 처리와 함께 **워크북을 CSV로 저장**해야 하는 경우, 이 튜토리얼에서는 Aspose.Cells for .NET을 사용하여 방법을 보여줍니다. **Excel을 CSV로 내보내기**, **Excel 숫자 형식 설정**, **CSV 값 인용**을 배워서 출력이 일반적인 데이터 교환 요구 사항에 맞도록 할 수 있습니다.
@@ -193,8 +189,3 @@ using (MemoryStream ms = new MemoryStream())
 - [워크북을 CSV로 저장 – 제어된 Excel을 CSV로 내보내는 완전 가이드](/cells/english/net/csv-file-handling/save-workbook-as-csv-complete-guide-to-export-excel-to-csv-w/)
 - [C#에서 워크북을 CSV로 저장 – Excel을 CSV로 내보내기](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [Aspose.Cells를 사용해 ASP.NET에서 Excel 워크북을 PDF로 만들고 저장하기](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

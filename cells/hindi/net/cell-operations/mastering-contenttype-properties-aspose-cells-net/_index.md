@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells के साथ Excel में ContentType गुणों में महारत हासिल करना
 
 ## परिचय
@@ -168,11 +161,3 @@ Aspose.Cells को CRM या ERP समाधान जैसे अन्य 
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 ContentType Properties को प्रबंधित करने के लिए .NET के लिए Aspose.Cells को लागू करने से न केवल आपकी Excel कार्यपुस्तिकाएँ बेहतर होती हैं, बल्कि आपके अनुप्रयोगों में लचीलापन और शक्ति की एक परत भी जुड़ती है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

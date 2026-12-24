@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Basitçe Korunan Çalışma Sayfasının Korumasını Kaldırın
 
 ## giriiş
@@ -82,12 +76,3 @@ Hayır, Aspose.Cells Microsoft Excel'den bağımsız olarak çalışır, dolayı
 Evet, yapabilirsiniz. Aspose.Cells, aşağıdakiler de dahil olmak üzere birden fazla formatı destekler: `XLSX`. Sadece kaydetme biçimini buna göre değiştirin `Save` yöntem.
 ### Aspose.Cells .NET dışındaki platformlarda da kullanılabilir mi?
 Evet, Aspose.Cells'in Java ve diğer platformlar için sürümleri mevcuttur ve bu sayede farklı programlama ortamlarında benzer işlevsellik sağlanabilir.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

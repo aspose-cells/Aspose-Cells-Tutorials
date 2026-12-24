@@ -52,10 +52,6 @@ title: Cara Memuat Data Excel Secara Lazy di Python – Panduan Lengkap
 url: /id/python/integration-and-interoperability/how-to-lazy-load-excel-data-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Memuat Data Excel Secara Lazy di Python – Panduan Lengkap
 
 Memuat workbook Excel besar secara lazy di Python adalah tantangan umum bagi siapa saja yang menangani gigabyte baris. Pernah membuka spreadsheet dan melihat skrip Anda melambat hingga berhenti? Dalam tutorial ini Anda akan menemukan **how to lazy load** data secara efisien, **how to bind worksheet** objek, **how to limit columns**, dan **how to get config** untuk komponen GridJs sisi klien—semua sambil menggunakan alur kerja `load excel workbook python` yang sederhana.
@@ -258,8 +254,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Memuat File Excel Secara Efisien Menggunakan Aspose.Cells di .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [Cara Memuat File Excel Tanpa Grafik Menggunakan Aspose.Cells untuk Java: Panduan Komprehensif](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [Cara Memuat dan Memodifikasi File Excel Menggunakan Aspose.Cells untuk .NET: Panduan Komprehensif](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

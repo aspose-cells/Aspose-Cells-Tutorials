@@ -56,10 +56,6 @@ title: Cách xuất Excel sang PowerPoint – hướng dẫn từng bước
 url: /vi/java/excel-import-export/how-to-export-excel-to-powerpoint-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất Excel sang PowerPoint – hướng dẫn từng bước
 
 Nếu bạn cần **cách xuất Excel** thành một bản trình chiếu PowerPoint có thể chỉnh sửa, hướng dẫn này cung cấp giải pháp đầy đủ. Bạn sẽ thấy cách chuyển đổi Excel sang PPTX, thiết lập vùng in, và tạo một bộ slide mà bạn có thể chỉnh sửa trực tiếp trong PowerPoint.
@@ -204,8 +200,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách đặt vùng in trong Excel bằng Aspose.Cells cho .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Cách chuyển đổi Excel sang PowerPoint bằng Aspose.Cells cho .NET&#58; Hướng dẫn đầy đủ](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Cách sao chép Pivot Table trong C# – Chuyển đổi Excel sang PPTX, sao chép phạm vi & tạo Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Rendi il testo della TextBox in grassetto in Excel con C# – Guida passo
 url: /it/net/excel-shape-text-modifications/make-textbox-text-bold-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendere il testo della TextBox in grassetto in Excel con C# – Guida passo‑passo
 
 Hai bisogno di **rendere il testo della TextBox in grassetto** in un file Excel usando C#? In questo tutorial ti mostreremo esattamente come *caricare una cartella di lavoro Excel*, **modificare la dimensione del carattere della TextBox** e formattare il testo della forma con Aspose.Cells.  
@@ -212,8 +208,3 @@ Qual è il prossimo passo? Prova a scorrere tutti i fogli per rendere in grasset
 Hai un trucco da condividere, o hai incontrato un errore inaspettato? Lascia un commento e continuiamo la conversazione. Buona programmazione! 
 
 ![rendere il testo della textbox in grassetto in Excel usando C#](/images/make-textbox-text-bold-csharp.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

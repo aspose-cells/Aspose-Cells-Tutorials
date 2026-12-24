@@ -30,10 +30,6 @@ title: Munkalap konvertálása DataTable-re C#-ban – Teljes programozási útm
 url: /hu/net/excel-data-import-export/convert-worksheet-to-datatable-in-c-complete-programming-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Worksheet to DataTable in C# – Complete Programming Guide
 
 Valaha is szükséged volt **worksheet átalakítására DataTable‑é**, de nem tudtad, melyik API‑t kell hívni? Nem vagy egyedül – sok fejlesztő ütközik ebben a problémában, amikor jelentéseket automatizál vagy Excel‑adatokat adatbázisba szeretne betölteni. A jó hír? Néhány C# sorral beolvashatsz egy Excel‑fájlt egy `DataTable`‑ba, és már készen állsz LINQ lekérdezések, tömeges beszúrások vagy bármilyen további művelet futtatására.
@@ -234,8 +230,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Export Excel Data to DataTable Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/import-export/export-excel-data-datatatable-aspose-cells-net/)
 - [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Lägg till bakgrundsfärg i Excel – alternerande radstilar i C#
 url: /sv/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägg till bakgrundsfärg i Excel – Växlande radstilar i C#
 
 Har du någonsin behövt **add background color excel** rader men var osäker på hur du gör det utan tusen rader krånglig kod? Du är inte ensam—de flesta utvecklare stöter på den muren när de första gången försöker få sina kalkylblad att se mer ut än bara en rå dataavläsning.  
@@ -287,8 +283,3 @@ class Program
 ```
 
 Kör programmet, öppna `Report.xlsx`, och du kommer att se den växlande bakgrunden exakt som beskrivet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

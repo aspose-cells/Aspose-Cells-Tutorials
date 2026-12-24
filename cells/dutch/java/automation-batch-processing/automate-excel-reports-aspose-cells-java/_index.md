@@ -13,12 +13,6 @@ url: /nl/java/automation-batch-processing/automate-excel-reports-aspose-cells-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/pf/main-container >}}  
-
-{{< blocks/products/pf/tutorial-page-section >}}  
-
 # Bouw KPI-dashboard Excel – Verkeerslichtpictogrammen met Aspose.Cells Java  
 
 Excel blijft het favoriete hulpmiddel voor KPI‑dashboards, maar handmatig verkeerslichtpictogrammen toevoegen, kolombreedtes aanpassen en het bestand performant houden is een hoofdpijn. In deze tutorial zul je **KPI-dashboard Excel** van de grond af opbouwen met Aspose.Cells voor Java, leren hoe je kolombreedtes dynamisch configureert, conditionele opmaakpictogrammen toepast en grote Excel‑bestanden efficiënt verwerkt. Aan het einde heb je een productie‑klaar werkboek dat met één regel Java‑code kan worden opgeslagen.  
@@ -225,11 +219,3 @@ A5: Door elke kolom's cellen te doorlopen, de maximale tekenlengte te berekenen,
 **Laatst bijgewerkt:** 2026-04-21  
 **Getest met:** Aspose.Cells Java 25.3  
 **Auteur:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}  
-
-{{< /blocks/products/pf/main-container >}}  
-
-{{< /blocks/products/pf/main-wrap-class >}}  
-
-{{< blocks/products/products-backtop-button >}}

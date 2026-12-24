@@ -23,10 +23,6 @@ title: บันทึก Excel เป็นข้อความ – คู่�
 url: /th/net/converting-excel-files-to-other-formats/save-excel-as-text-complete-c-guide-to-export-excel-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # บันทึก Excel เป็นข้อความ – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **save Excel as text** แต่ไม่แน่ใจว่าจะใช้ API ใด? คุณไม่ได้เป็นคนเดียว นักพัฒนาหลายคนเจออุปสรรคเมื่อพยายาม **export Excel to txt** เพราะไลบรารี interop เริ่มต้นนั้นยุ่งยากและช้า  
@@ -194,8 +190,3 @@ Console.WriteLine(lines.Length > 0 ? lines[0] : "File is empty!");
 อย่ากลัวที่จะทดลอง—เปลี่ยนตัวคั่น, ปรับความแม่นยำของหลัก, หรือแม้กระทั่งสตรีมผลลัพธ์โดยตรงไปยังซ็อกเก็ตเครือข่าย API มีความยืดหยุ่น, และเมื่อคุณเชี่ยวชาญพื้นฐานแล้ว การขยายต่อเป็นเรื่องง่าย.
 
 *ขอให้สนุกกับการเขียนโค้ด! หากคุณเจอปัญหาใด ๆ ฝากคอมเมนต์ด้านล่างหรือส่งข้อความไปยังฟอรั่มชุมชนของ Aspose. เราทุกคนอยู่ด้วยกัน.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

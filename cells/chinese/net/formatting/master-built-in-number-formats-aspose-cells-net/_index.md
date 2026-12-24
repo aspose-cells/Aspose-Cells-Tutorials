@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells for .NET 中的内置数字格式
 
 在当今数据驱动的世界中，以编程方式创建和管理 Excel 文件对于开发人员来说是一项至关重要的技能。如果您需要使用 C# 格式化 Excel 文件中的数字，那么这份关于使用 Aspose.Cells for .NET 实现内置数字格式的综合指南将是您的理想解决方案。本教程将指导您设置和使用 Aspose.Cells 自定义数字显示，确保您的数据呈现既准确又美观。
@@ -175,11 +168,3 @@ Aspose.Cells for .NET功能多样，可以集成到各种场景中，例如：
 - **免费试用**：从免费试用开始 [Aspose 下载](https://releases。aspose.com/cells/net/).
 - **临时执照**：获取全功能评估的临时许可证 [Aspose临时许可证](https://purchase。aspose.com/temporary-license/).
 - **支持**：获取帮助 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

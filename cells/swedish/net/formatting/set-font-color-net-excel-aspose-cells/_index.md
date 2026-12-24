@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här ställer du in teckenfärg i .NET Excel-filer med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -182,11 +175,3 @@ För mer detaljerad information och resurser om Aspose.Cells för .NET:
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Genom att använda Aspose.Cells för .NET kan du avsevärt förbättra funktionaliteten och utseendet på dina Excel-filer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

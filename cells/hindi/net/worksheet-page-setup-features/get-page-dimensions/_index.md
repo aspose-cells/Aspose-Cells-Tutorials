@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट के पृष्ठ आयाम प्राप्त करें
 
 ## परिचय
@@ -85,11 +79,3 @@ Console.WriteLine("PaperLetter: " + sheet.PageSetup.PaperWidth + "x" + sheet.Pag
 यद्यपि Aspose.Cells ग्राफिकल पूर्वावलोकन प्रदान नहीं करता है, फिर भी आप प्रोग्रामेटिक रूप से लेआउट सेट कर सकते हैं और Excel में प्रिंट पूर्वावलोकन का उपयोग कर सकते हैं।
 ### मैं .NET के लिए Aspose.Cells कैसे स्थापित करूं?  
 आप Visual Studio में NuGet पैकेज मैनेजर का उपयोग करके Aspose.Cells को स्थापित कर सकते हैं या DLL को डाउनलोड कर सकते हैं [Aspose.Cells डाउनलोड पृष्ठ](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

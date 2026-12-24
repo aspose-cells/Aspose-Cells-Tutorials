@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเรนเดอร์แผ่นงาน Excel เป็นรูปภาพโดยใช้ Aspose.Cells สำหรับ Java
 ## การแนะนำ
 คุณกำลังประสบปัญหาในการแสดงข้อมูล Excel ในแอปพลิเคชัน Java ของคุณหรือไม่ คู่มือนี้จะสอนวิธีการแสดงแผ่นงาน Excel เป็นรูปภาพโดยใช้ไลบรารี Aspose.Cells สำหรับ Java ที่มีประสิทธิภาพ ไม่ว่าคุณจะเป็นนักพัฒนาที่ต้องการปรับปรุงฟังก์ชันการรายงานหรือต้องการผสานรวมข้อมูล Excel เข้าด้วยกันอย่างราบรื่น บทช่วยสอนนี้จะแนะนำคุณในแต่ละขั้นตอน
@@ -145,11 +138,3 @@ ImageSaver.saveImage(image, "/RWToGraphicContext_out.png");
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/cells/java/)
 - **ใบอนุญาตชั่วคราว:** [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 ด้วยเครื่องมือและเคล็ดลับเหล่านี้ คุณก็พร้อมที่จะเชี่ยวชาญการเรนเดอร์แผ่นงาน Excel ใน Java ด้วย Aspose.Cells แล้ว!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

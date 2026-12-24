@@ -56,10 +56,6 @@ title: Excel-grafiek exporteren naar PowerPoint met C# – volledige Aspose.Cell
 url: /nl/net/chart-rendering-and-conversion/export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-grafiek exporteren naar PowerPoint met C# – volledige Aspose.Cells-gids
 
 Als je een **Excel-grafiek naar PowerPoint wilt exporteren**, laat deze tutorial zien hoe je dit doet met Aspose.Cells en Aspose.Slides in C#. Je krijgt een volledig bewerkbaar PPTX‑bestand dat de grafiekgegevens en vormen behoudt, waardoor de conversie klaar is voor verdere ontwerptaken.
@@ -275,8 +271,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Excel naar PowerPoint converteren met Aspose.Cells voor .NET: Een volledige gids](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Hoe Excel‑grafieken exporteren naar PDF met Aspose.Cells voor .NET: Een stap‑voor‑stap‑gids](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Excel‑cellen exporteren naar afbeelding met Aspose.Cells .NET: Een stap‑voor‑stap‑gids](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

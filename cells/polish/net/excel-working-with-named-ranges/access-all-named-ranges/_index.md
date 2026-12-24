@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dostęp do wszystkich nazwanych zakresów w programie Excel
 
 ## Wstęp
@@ -81,11 +75,3 @@ Aspose.Cells oferuje bezpłatną wersję próbną, ale do pełnego wykorzystania
 Możesz odwiedzić [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) Aby uzyskać bardziej szczegółowe informacje.
 ### Co powinienem zrobić, jeśli napotkam problemy?
 Jeśli napotkasz jakiekolwiek problemy, możesz szukać wsparcia w [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

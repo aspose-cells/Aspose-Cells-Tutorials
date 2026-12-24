@@ -34,10 +34,6 @@ title: Cara menghapus tabel dari Excel menggunakan C# – panduan langkah demi l
 url: /id/net/tables-and-lists/how-to-delete-table-from-excel-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menghapus tabel dari Excel menggunakan C# – panduan langkah demi langkah
 
 Jika Anda perlu **delete table from Excel** secara programatis, panduan ini menunjukkan secara tepat cara melakukannya dengan C#. Anda akan melihat contoh lengkap yang dapat dijalankan yang memuat workbook Excel, menghapus tabel pertama, dan menyimpan hasilnya. Pola yang sama juga mencakup **read excel file c#** dan **load excel workbook c#**, sehingga Anda dapat menyesuaikannya dengan skenario otomatisasi apa pun.
@@ -242,8 +238,3 @@ Tutorial berikut mencakup topik terkait erat yang dibangun di atas teknik yang d
 - [Baca File Excel C# – Cara Memuat Workbook Excel C# Secara Efisien](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 - [Cara menghapus baris dari tabel Excel dan mengubah namanya di C#](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
 - [Cara Mengganti Nama Tabel di Excel dengan C# – Panduan Langkah demi Langkah](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

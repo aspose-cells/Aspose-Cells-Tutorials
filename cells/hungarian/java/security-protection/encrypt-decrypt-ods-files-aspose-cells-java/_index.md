@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ODS fájlok titkosítása és visszafejtése az Aspose.Cells for Java használatával
 
 mai adatvezérelt világban a bizalmas információk védelme kiemelkedő fontosságú. Akár pénzügyi jelentésekkel, akár személyes adatokkal foglalkozik, a fájlok védelme kulcsfontosságú. Ez az átfogó útmutató végigvezeti Önt az ODS-fájlok titkosításának és visszafejtésének folyamatán az Aspose.Cells for Java segítségével – ez egy robusztus könyvtár, amely leegyszerűsíti ezeket a feladatokat.
@@ -172,11 +165,3 @@ Most már megtanultad, hogyan titkosíthatod és dekódolhatod az ODS fájlokat 
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével felkészült leszel arra, hogy fájltitkosítást és visszafejtést valósíts meg Java-alkalmazásaidban az Aspose.Cells használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

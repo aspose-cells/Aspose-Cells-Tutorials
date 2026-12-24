@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo crear y formatear tablas dinámicas con Aspose.Cells para .NET: una guía completa
 
 ## Introducción
@@ -214,12 +207,3 @@ Has aprendido a crear y dar formato a tablas dinámicas con Aspose.Cells para .N
 - Crear tablas dinámicas con Aspose.Cells
 - Formatear datos de Excel con Aspose.Cells
 - Analizar datos en aplicaciones .NET con Aspose.Cells
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

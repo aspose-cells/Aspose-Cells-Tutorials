@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel दस्तावेज़ स्वरूपण के लिए Aspose.Cells .NET में कस्टम फ़ॉन्ट प्रबंधन में महारत हासिल करें
 
 क्या आप Aspose.Cells .NET का उपयोग करके Excel दस्तावेज़ बनाते समय फ़ॉन्ट संसाधनों के प्रबंधन के लिए प्रभावी समाधान खोज रहे हैं? यह व्यापक मार्गदर्शिका आपको कस्टम फ़ॉन्ट फ़ोल्डर कॉन्फ़िगर करने में मार्गदर्शन करेगी ताकि यह सुनिश्चित हो सके कि आपके एप्लिकेशन दस्तावेज़ों को सटीक और सुसंगत रूप से प्रस्तुत करें।
@@ -173,11 +166,3 @@ FontConfigs.SetFontSubstitutes("Arial", new string[] { "Times New Roman", "Calib
 - [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/cells/net/)
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

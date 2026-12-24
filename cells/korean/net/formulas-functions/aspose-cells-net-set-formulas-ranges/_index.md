@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용한 Excel 자동화: 범위 내 수식 설정
 
 ## 소개
@@ -181,12 +174,3 @@ A5: 네, 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 커
 - **지원하다**: Aspose 포럼에서 도움을 받으세요
 
 이 솔루션을 구현하고 Aspose.Cells가 데이터 조작 작업을 어떻게 변화시킬 수 있는지 확인해 보세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

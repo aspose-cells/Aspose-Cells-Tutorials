@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Actualizar el historial del registro de revisiones en el libro de trabajo compartido
 
 ## Introducción
@@ -95,12 +89,3 @@ Puedes descargar la biblioteca desde [aquí](https://releases.aspose.com/cells/n
 Si necesita ayuda, visite el [Foro de Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### ¿Cómo compro Aspose.Cells?
 Puedes comprarlo de forma segura [aquí](https://purchase.aspose.com/buy).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

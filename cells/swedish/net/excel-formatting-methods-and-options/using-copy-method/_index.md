@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Använda kopieringsmetoden programmatiskt i Excel
 
 ## Introduktion
@@ -114,11 +108,3 @@ Aspose.Cells erbjuder en gratis provperiod, men för fortsatt användning måste
 Du kan söka hjälp via Asposes supportforum [här](https://forum.aspose.com/c/cells/9).
 ### Var kan jag ladda ner Aspose.Cells-biblioteket?
 Du kan ladda ner biblioteket från utgåvesidan [här](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

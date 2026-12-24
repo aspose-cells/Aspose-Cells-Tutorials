@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εισαγωγή στοιχείων ελέγχου σε γραφήματα
 
 ## Εισαγωγή
@@ -48,11 +42,3 @@
 Μάθετε πώς να προσθέτετε ένα πλαίσιο κειμένου σε γραφήματα στο Excel χρησιμοποιώντας το Aspose.Cells για .NET. Βελτιώστε την οπτικοποίηση των δεδομένων σας χωρίς κόπο.
 ### [Εισαγωγή πλαισίου ελέγχου σε φύλλο γραφήματος](./insert-checkbox-in-chart-sheet/)
 Μάθετε πώς να εισάγετε εύκολα ένα πλαίσιο ελέγχου σε ένα φύλλο γραφήματος Excel χρησιμοποιώντας το Aspose.Cells για .NET με αυτό το βήμα προς βήμα σεμινάριο.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

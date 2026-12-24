@@ -36,10 +36,6 @@ title: Hogyan exportáljuk az Excelt HTML-be, miközben megőrizzük a rögzíte
 url: /hu/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-while-preserving-frozen-panes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel exportálása HTML-be a rögzített panelek megőrzésével
 
 Ha Excel-t szeretne HTML-be exportálni, és meg szeretné tartani a rögzített panelek láthatóságát, ez az útmutató pontosan megmutatja, hogyan teheti ezt. Megtanulja, hogyan konvertálja az Excelt HTML-be, hogyan mentse a munkafüzetet HTML-ként, és hogyan őrizze meg a rögzített panelek állapotát extra utófeldolgozás nélkül.
@@ -187,8 +183,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek a jelen
 - [Mentsd az Excelt HTML-ként rögzített panelekkel – Teljes C# útmutató](/cells/english/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-with-frozen-panes-complete-c-guide/)
 - [Hogyan exportálj Excelt HTML-be – Rögzített panelek megőrzése C#-ban](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Excel exportálása HTML-be – Rögzített sorok megőrzése C#-ban](/cells/english/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

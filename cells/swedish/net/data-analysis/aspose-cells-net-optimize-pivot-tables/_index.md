@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra pivottabelloptimering med Aspose.Cells .NET
 
 ## Introduktion
@@ -158,11 +151,3 @@ Redo att förbättra dina dataanalysmöjligheter? Implementera lösningen i ditt
 - **Köpa**Få din licens genom [Aspose köpportal](https://purchase.aspose.com/buy)
 - **Gratis provperiod och tillfällig licens**Börja med en gratis provperiod eller begär en tillfällig licens via deras respektive länkar.
 - **Stöd**För eventuella frågor, besök [Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

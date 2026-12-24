@@ -7,12 +7,6 @@ weight: 21
 url: /net/excel-shapes-controls/add-combo-box-to-worksheet-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Add Combo Box to Worksheet in Excel
 
 ## Introduction
@@ -146,11 +140,3 @@ Aspose.Cells supports saving files in multiple formats like XLSX, XLS, CSV, PDF,
 No, there is no strict limit; you can add as many combo boxes as your project requires.
 ### How do I get support for Aspose.Cells?
 You can get support from the [Aspose forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

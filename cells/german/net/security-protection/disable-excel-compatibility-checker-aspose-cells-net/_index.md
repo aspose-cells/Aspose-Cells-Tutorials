@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So deaktivieren Sie die Excel-Kompatibilitätsprüfung mit Aspose.Cells für .NET
 
 ## Einführung
@@ -175,12 +168,3 @@ A5: Überprüfen Sie die Verzeichnisberechtigungen, stellen Sie sicher, dass die
 - **Support-Forum**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf die Reise zur Optimierung der Excel-Dateiverwaltung mit Aspose.Cells für .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

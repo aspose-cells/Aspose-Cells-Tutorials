@@ -52,10 +52,6 @@ title: Как лениво загружать данные Excel в Python – 
 url: /ru/python/integration-and-interoperability/how-to-lazy-load-excel-data-in-python-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как лениво загружать данные Excel в Python – Полное руководство
 
 Как лениво загружать большие книги Excel в Python – это распространённая задача для тех, кто работает с гигабайтами строк. Когда‑нибудь открывали таблицу и видели, как ваш скрипт полностью «запирается»? В этом руководстве вы узнаете **как лениво загружать** данные эффективно, **как привязывать worksheet**‑объекты, **как ограничивать столбцы** и **как получать конфиг** для клиентского компонента GridJs — всё это с использованием простого рабочего процесса `load excel workbook python`.
@@ -251,17 +247,10 @@ if __name__ == "__main__":
 
 Что дальше? Попробуйте заменить REST‑endpoint на GraphQL‑обёртку, поэкспериментируйте с разными значениями `page_size` или добавьте форматирование столбцов (даты, валюты) перед отправкой клиенту. Та же схема работает с CSV‑файлами, Google Sheets или даже таблицами баз данных — 
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом гиде. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
 
 - [How to Load Excel Files Efficiently Using Aspose.Cells in .NET](/cells/english/net/workbook-operations/efficient-excel-load-aspose-cells-net/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java&#58; A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [How to Load and Modify Excel Files Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/load-modify-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

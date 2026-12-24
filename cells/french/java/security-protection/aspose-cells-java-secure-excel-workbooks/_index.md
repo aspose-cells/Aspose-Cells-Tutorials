@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Classeurs Excel sécurisés avec Aspose.Cells pour Java : protection par mot de passe et chiffrement
 
 ## Introduction
@@ -157,11 +150,3 @@ Dans ce tutoriel, vous avez appris à sécuriser vos classeurs Excel avec Aspose
    - Assurez-vous que tous les chemins sont correctement spécifiés et que vous disposez des autorisations d’écriture pour votre répertoire de sortie.
 5. **Aspose.Cells est-il compatible avec différentes versions de fichiers Excel ?**
    - Oui, Aspose.Cells prend en charge une large gamme de formats de fichiers Excel, y compris les anciennes versions telles que `.xls` et des plus récents comme `.xlsx`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

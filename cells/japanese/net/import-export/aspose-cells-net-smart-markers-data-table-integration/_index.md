@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET をマスターする: スマートマーカーとデータテーブルの統合
 
 ## 導入
@@ -211,11 +204,3 @@ A: 訪問 [Asposeのライセンスページ](https://purchase.aspose.com/tempor
 - **ダウンロード**Aspose.Cellsの最新バージョンを入手するには、 [このリンク](https://releases。aspose.com/cells/net/).
 - **購入**ライセンスオプションについては、 [Asposeの購入ページ](https://purchase。aspose.com/buy).
 - **無料トライアル**無料トライアルで機能をご確認ください [ここ](https://releases。aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

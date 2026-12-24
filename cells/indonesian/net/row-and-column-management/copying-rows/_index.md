@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salin Baris menggunakan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -81,11 +75,3 @@ Abszolút! A `CopyRow` metode menyalin data, pemformatan, gambar, dan bahkan obj
 Ya, Aspose.Cells mendukung .NET Framework, .NET Core, dan .NET Standard, memberikan fleksibilitas di berbagai lingkungan .NET.
 ### Szükségem van licencre az Aspose.Cells for .NET használatához?  
 Meskipun ada uji coba gratis yang tersedia, [lisensi sementara atau penuh](https://purchase.aspose.com/buy) direkomendasikan untuk fungsionalitas penuh dan menghilangkan segala batasan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

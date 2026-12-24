@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gegevens groeperen in draaitabellen
-
 
 Draaitabellen zijn een krachtige tool voor het analyseren en samenvatten van gegevens in spreadsheets. Ze stellen je in staat gegevens te groeperen en te categoriseren om waardevolle inzichten te verkrijgen. In dit artikel onderzoeken we hoe je gegevens in draaitabellen effectief kunt groeperen met Aspose.Cells voor Java, inclusief voorbeelden van broncode.
 
@@ -110,11 +103,3 @@ U kunt de groepering van gegevens in een draaitabel aanpassen met behulp van de 
 ### 3. Kan ik het maken van draaitabellen automatiseren met Aspose.Cells voor Java?
 
 Ja, u kunt het maken van draaitabellen in Excel automatiseren met Aspose.Cells voor Java, zoals wordt gedemonstreerd in de meegeleverde broncodevoorbeelden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

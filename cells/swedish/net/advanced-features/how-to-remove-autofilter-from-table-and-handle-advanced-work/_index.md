@@ -37,10 +37,6 @@ title: Hur man tar bort autofilter från en tabell och hanterar avancerade arbet
 url: /sv/net/advanced-features/how-to-remove-autofilter-from-table-and-handle-advanced-work/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så tar du bort autofilter från tabell och hanterar avancerade arbetsbokuppgifter i C#
 
 Om du behöver **remove autofilter from table** i en Excel‑fil visar den här guiden de exakta stegen med Aspose.Cells för .NET. Du får också se hur du **copy range to workbook**, **export charts to Powerpoint** och **save workbook as pptx** samtidigt som formerna förblir redigerbara. Den kompletta, körbara koden ingår så att du kan klistra in den i ditt projekt och se resultatet omedelbart.
@@ -244,8 +240,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [How to remove autofilter from table in Excel using Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
 - [How to copy range from Excel and export it to PowerPoint using Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
 - [How to Save PPTX from Excel – Complete Guide to Export Excel Sheet PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

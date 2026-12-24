@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cellastílusok és igazítás elsajátítása Excelben Aspose.Cells Java segítségével
 
 ## Bevezetés
@@ -197,11 +190,3 @@ Készen állsz az Excel-munkafolyamataid fejlesztésére? Próbáld ki ezeket a 
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose-t ingyenesen](https://releases.aspose.com/cells/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórumok**: [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

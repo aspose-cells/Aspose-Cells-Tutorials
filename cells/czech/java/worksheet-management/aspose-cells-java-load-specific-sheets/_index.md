@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efektivní načítání konkrétních listů pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -203,12 +196,3 @@ Jste připraveni posunout své dovednosti v práci s Excelem v Javě na další 
 - **Bezplatná zkušební verze**: [Začněte zde](https://releases.aspose.com/cells/java/)
 - **Dočasná licence**: [Přihlásit se nyní](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum komunity](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

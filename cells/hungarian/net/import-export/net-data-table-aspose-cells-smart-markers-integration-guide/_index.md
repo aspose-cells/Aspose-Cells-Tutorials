@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET DataTable integrálása Aspose.Cells intelligens jelölőkkel: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -176,12 +169,3 @@ További kutatás céljából érdemes lehet kísérletezni összetettebb sablon
 - **Letöltés**: [Aspose.Cells kiadások](https://releases.aspose.com/cells/net/)
 - **Licenc vásárlása**: [Vásároljon Aspose.Cells-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

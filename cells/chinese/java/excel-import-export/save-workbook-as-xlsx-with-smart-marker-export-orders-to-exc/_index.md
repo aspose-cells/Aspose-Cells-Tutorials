@@ -49,10 +49,6 @@ title: 使用智能标记将工作簿另存为 XLSX – 导出订单到 Excel
 url: /zh/java/excel-import-export/save-workbook-as-xlsx-with-smart-marker-export-orders-to-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Smart Marker 将工作簿保存为 XLSX – 导出订单到 Excel
 
 是否曾经需要 **save workbook as xlsx**，但不确定如何将订单集合转换为整齐的 Excel 工作表？你并不孤单。在许多报告场景中，数据存放在对象中，而你希望得到一个精美的电子表格，而无需手动编写行和列。  
@@ -322,8 +318,3 @@ Run the class, locate `
 - [使用 Aspose.Cells 在 Java 中创建 Excel 工作簿：分步指南](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 保存 Excel 工作簿 – 完整指南](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 将 Excel 加载并保存为 CSV：综合指南](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

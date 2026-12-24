@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Защитите определенные строки на рабочем листе с помощью Aspose.Cells
 
 ## Введение
@@ -119,11 +113,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 Да, вы можете защитить весь рабочий лист, применив защиту ко всем ячейкам и не оставив ни одной ячейки незаблокированной.
 ### Как снять защиту с рабочего листа?  
 Вы можете снять защиту, позвонив по номеру `Unprotect` метод на рабочем листе и указав пароль защиты (если он был установлен).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

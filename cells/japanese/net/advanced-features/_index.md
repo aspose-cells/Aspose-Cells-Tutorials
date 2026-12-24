@@ -5,13 +5,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET の高度な Excel 機能
 
 基本的なスプレッドシート操作だけでは不十分な場合、Aspose.Cells for .NET は Excel の最も高度な機能を包括的にサポートします。これらのチュートリアルでは、高度なインタラクティブ性、データ接続性、自動化機能を備えた標準的なワークブックを強力なビジネスツールに変える高度な機能を紹介します。Microsoft のスプレッドシート プラットフォームの可能性を最大限に活用した、プロフェッショナル グレードの Excel ソリューションの実装方法を学びましょう。
@@ -19,7 +12,6 @@
 スライサーを使ってインタラクティブなデータダッシュボードを作成する方法、ハイパーリンクを管理してナビゲーションを改善する方法、外部接続を処理してリアルタイムデータフィードを維持する方法、VBAマクロを操作して自動化する方法、カスタム関数を実装して計算機能を拡張する方法などを学びます。これらの高度な機能により、複雑なビジネス要件とユーザーの期待に応える、より洗練されたExcelソリューションを作成できます。
 
 スライサーを使用してデータのフィルタリングを強化したり、ハイパーリンクを使用してドキュメントの関係を維持したり、VBA コードを使用してタスクを自動化したり、カスタム実装を使用して Excel の機能を拡張したりする必要がある場合でも、これらのチュートリアルでは、Aspose.Cells for .NET を使用してこれらの高度な機能をプログラムで習得するために必要なガイダンスが提供されます。
-
 
 ## 高度な機能のチュートリアル
 
@@ -112,11 +104,3 @@ Aspose.Cells for .NET を使用して Excel スライサー項目をプログラ
 
 ### [C# でテーブルからオートフィルターを削除し、上級ブックタスクを処理する方法](./how-to-remove-autofilter-from-table-and-handle-advanced-work)
 C# を使用してテーブルのオートフィルターを削除し、複雑なブック操作を実装する手順を学びます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ url: /ja/java/automation-batch-processing/
 weight: 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブックの作成（Java） – Aspose.Cells を使用した処理
 
 ## クイック回答
@@ -96,11 +90,3 @@ A: はい。`PdfSaveOptions options = new PdfSaveOptions(); workbook.save("outpu
 **最終更新日:** 2026-03-01  
 **テスト環境:** Aspose.Cells for Java 24.12  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

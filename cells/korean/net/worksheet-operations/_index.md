@@ -7,12 +7,6 @@
 "weight": 33
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트 작업
 
 ## 소개
@@ -78,11 +72,3 @@ Aspose.Cells for .NET으로 Excel의 강력한 기능을 활용하세요. 단계
 Aspose.Cells for .NET을 사용하여 동적으로 워크시트를 생성하고 Excel 파일을 자동으로 만드는 방법을 단계별로 안내합니다.
 ### [항목당 워크시트 만들기 – C#에서 워크시트 반복 방법](./create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 Aspose.Cells for .NET을 사용하여 각 항목마다 워크시트를 생성하고 C#에서 워크시트를 반복하는 방법을 단계별로 안내합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

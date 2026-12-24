@@ -24,10 +24,6 @@ title: Hoe lettertypen insluiten – Complete gids voor HTML-, XPS- en OLE-expor
 url: /nl/java/ole-objects-embedded-content/how-to-embed-fonts-complete-guide-for-html-xps-and-ole-expor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen inbedden – Complete gids voor HTML, XPS en OLE‑export
 
 Heb je je ooit afgevraagd **hoe je lettertypen inbedt** wanneer je een Excel‑werkmap omzet naar een webpagina of een afdrukbaar document? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer de output er op hun machine goed uitziet, maar op een andere machine kapot gaat omdat de benodigde lettertypen ontbreken.  
@@ -223,8 +219,3 @@ Een nieuwe werkmap (`smartMarkerResult.xlsx`) waarin de template‑plaatsaanduid
 1. Open `embeddedFonts.html` in Chrome/Firefox. De tabel moet worden weergegeven met het ingebedde lettertype (bijv. Arial) zelfs als dat lettertype niet op de machine is geïnstalleerd.  
 2. Open `withVariations.xps` in de Windows XPS Viewer. Emoji zoals 👍 moeten correct worden weergegeven.  
 3. Open `oleEditable.pptx` in PowerPoint. Dubbel‑klik op de OLE‑vorm;
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

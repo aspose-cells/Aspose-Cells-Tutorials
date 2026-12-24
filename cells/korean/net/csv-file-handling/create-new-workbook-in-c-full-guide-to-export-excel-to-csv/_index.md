@@ -29,10 +29,6 @@ title: C#에서 새 워크북 만들기 – Excel을 CSV로 내보내는 전체 
 url: /ko/net/csv-file-handling/create-new-workbook-in-c-full-guide-to-export-excel-to-csv/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 새 워크북 만들기 – Excel을 CSV로 내보내는 완전 가이드
 
 C#에서 **create new workbook**이 필요했지만 셀에 아주 작은 숫자를 넣고 깨끗한 CSV로 내보내는 방법을 몰랐던 적이 있나요? 당신만 그런 것이 아닙니다—많은 개발자들이 Excel 자동화와 데이터 교환 형식을 처음 다룰 때 이 장벽에 부딪힙니다.
@@ -189,8 +185,3 @@ class Program
 - [Aspose.Cells .NET을 사용하여 차트가 포함된 Excel 워크북 만들기 | 단계별 가이드](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Aspose.Cells for .NET을 사용하여 Excel 워크북을 ODS로 만들고 저장하는 방법](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose Cells Dotnet으로 Excel 워크북 만들기 및 저장](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

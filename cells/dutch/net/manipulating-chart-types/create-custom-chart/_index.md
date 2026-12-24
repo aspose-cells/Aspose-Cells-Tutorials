@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste grafiek maken
 
 ## Invoering
@@ -78,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 Deze regel geeft toegang tot het eerste werkblad (index 0). Met Aspose.Cells kunt u meerdere werkbladen hebben, zodat u de juiste keuze kunt maken.
 
 ## Stap 4: Voorbeeldgegevens toevoegen aan het werkblad
-
 
 Nu het werkblad klaar is, is het tijd om wat voorbeeldgegevens aan je cellen toe te voegen. Een eenvoudige dataset helpt ons om de gegevens effectiever te visualiseren met behulp van grafieken.
 
@@ -173,11 +166,3 @@ Ja, u kunt een tijdelijke licentie verkrijgen bij [deze link](https://purchase.a
 
 ### Waar kan ik meer documentatie over Aspose.Cells vinden?
 U kunt de volledige documentatie bekijken [hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

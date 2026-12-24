@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين الحدود برمجيًا في Excel
 
 ## مقدمة
@@ -157,11 +151,3 @@ workbook.Save(dataDir + "output.xlsx");
 
 ### أين يمكنني الحصول على الدعم إذا واجهت مشاكل؟  
 يمكنك زيارة منتدى دعم Aspose لأي استفسارات أو مشكلات تواجهها: [منتدى أسبوزي](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

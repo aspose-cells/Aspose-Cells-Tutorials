@@ -57,10 +57,6 @@ title: Arbeitsblatt pro Element erstellen – Wie man ein Arbeitsblatt in C# wie
 url: /de/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsblatt pro Element erstellen – Wie man ein Arbeitsblatt in C# wiederholt
 
 Haben Sie sich jemals gefragt, wie man **create worksheet per item** beim Exportieren einer Monatsliste nach Excel erledigt? Sie sind nicht allein. Die meisten Entwickler stoßen an Grenzen, wenn sie versuchen, ein Vorlagenblatt für jeden Eintrag in einer Sammlung zu duplizieren, und die üblichen Kopier‑Einfüge‑Schleifen werden schnell zu einem Wartungsalptraum.
@@ -243,8 +239,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Arbeitsblatt‑Bereiche in Excel mit Aspose.Cells .NET für erweiterte Datenanalyse aufteilt](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Wie man Excel‑Arbeitsmappen mit Aspose.Cells für .NET erstellt und gestaltet (2023‑Leitfaden)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
 - [Excel‑Arbeitsblatt‑Thumbnails mit Aspose.Cells für .NET generieren | Schritt‑für‑Schritt‑Anleitung](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

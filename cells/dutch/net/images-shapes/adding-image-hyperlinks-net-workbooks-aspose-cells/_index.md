@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afbeeldingshyperlinks toevoegen in .NET-werkmappen met Aspose.Cells voor verbeterde interactiviteit
 
 ## Invoering
@@ -216,12 +209,3 @@ Voor verdere verkenning:
 - **Ondersteuningsforums:** [Aspose Community Forum](https://forum.aspose.com/c/cells/9)
 
 Deze uitgebreide handleiding biedt u de tools die u nodig hebt om Aspose.Cells voor .NET effectief te gebruiken in uw applicaties. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

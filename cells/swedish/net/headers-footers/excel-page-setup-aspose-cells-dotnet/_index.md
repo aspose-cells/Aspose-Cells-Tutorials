@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-sidformat med Aspose.Cells .NET
 
 dagens datadrivna värld är det avgörande att presentera information effektivt. Oavsett om du skapar rapporter eller förbereder dokument för tryck kan rätt sidinställningar avsevärt förbättra läsbarheten och professionalismen. Med Aspose.Cells för .NET får du kraftfulla funktioner för att justera ditt kalkylblads sidorientering, anpassa innehåll över flera sidor, ställa in anpassade pappersstorlekar och mer. I den här handledningen utforskar vi hur du använder dessa funktioner för att optimera dina Excel-dokument med Aspose.Cells i en .NET-miljö.
@@ -175,11 +168,3 @@ A: Nej, Aspose.Cells erbjuder omfattande anpassningsmöjligheter för olika utsk
 - [Information om gratis provperiod och tillfällig licens](https://releases.aspose.com/cells/net/)
 
 Genom att följa den här guiden kan du förbättra dina Excel-dokument med hjälp av Aspose.Cells för .NETs kraftfulla sidinställningar. Utforska dessa alternativ för att effektivisera din dokumentförberedelseprocess!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

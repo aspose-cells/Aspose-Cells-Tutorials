@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thema's toepassen op grafiekreeksen in Excel met Aspose.Cells Java
 
 ## Invoering
@@ -185,11 +178,3 @@ Je hebt geleerd hoe je thema's kunt toepassen op een grafiekreeks met Aspose.Cel
 - **Gratis proefperiode:** [Aspose gratis proefversies](https://releases.aspose.com/cells/java/)
 - **Tijdelijke licentie:** [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

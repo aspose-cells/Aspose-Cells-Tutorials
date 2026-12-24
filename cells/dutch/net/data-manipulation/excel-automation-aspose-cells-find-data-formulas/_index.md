@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiseer Excel-gegevens- en formulezoekopdrachten met Aspose.Cells voor .NET
 
 ## Invoering
@@ -168,11 +161,3 @@ Probeer deze technieken vandaag nog uit en ervaar zelf de kracht van geautomatis
 - **Gratis proefperiode:** Probeer Aspose.Cells met een gratis proefversie beschikbaar op [Aspose-releases](https://releases.aspose.com/cells/net/).
 - **Tijdelijke licentie:** Verkrijg tijdelijke toegang voor evaluatie via [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
 - **Steun:** Neem deel aan de discussie over veelvoorkomende problemen en oplossingen in de [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

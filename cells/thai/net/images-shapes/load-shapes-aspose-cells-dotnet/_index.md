@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การโหลดรูปร่างที่มีประสิทธิภาพด้วย Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -135,11 +128,3 @@ A: ใช่ โปรดระบุแผ่นงานที่จะโห�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 การเชี่ยวชาญเทคนิคเหล่านี้ช่วยให้คุณสามารถปรับปรุงความสามารถในการจัดการไฟล์ Excel ในแอปพลิเคชัน .NET ได้อย่างมีนัยสำคัญ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

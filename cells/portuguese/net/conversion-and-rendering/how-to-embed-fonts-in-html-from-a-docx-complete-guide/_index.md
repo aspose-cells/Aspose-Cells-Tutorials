@@ -57,10 +57,6 @@ title: Como Incorporar Fontes em HTML a partir de um DOCX – Guia Completo
 url: /pt/net/conversion-and-rendering/how-to-embed-fonts-in-html-from-a-docx-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Incorporar Fontes em HTML a partir de um DOCX – Guia Completo
 
 Já se perguntou **como incorporar fontes** ao converter um arquivo DOCX para HTML? Você não está sozinho. Muitos desenvolvedores se deparam com o problema de que o HTML resultante fica bom na máquina deles, mas quebra em outra porque as fontes necessárias estão ausentes. A boa notícia? Com algumas linhas de código você pode incorporar todas as fontes diretamente no HTML, fazendo com que ele seja renderizado exatamente como o documento Word original — sem necessidade de arquivos de fonte externos.
@@ -264,8 +260,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [How to Load and Extract Fonts from Excel Files Using Aspose.Cells Java: A Complete Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-extract-fonts/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ladda Excel-filer utan VBA-makron med Aspose.Cells för .NET | Handbok för arbetsböcker
 
 ## Introduktion
@@ -169,12 +162,3 @@ För ytterligare läsning och verktyg, utforska dessa länkar:
 - **Gratis provperiod och tillfällig licens:** [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Engagera dig i samhället och stöd genom [Aspose-forumet](https://forum.aspose.com/c/cells/9) För frågor eller för att dela dina erfarenheter. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

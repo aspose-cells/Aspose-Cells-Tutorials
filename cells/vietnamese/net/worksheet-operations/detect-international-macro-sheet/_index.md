@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phát hiện Macro quốc tế trong Workbook
 
 ## Giới thiệu
@@ -84,11 +78,3 @@ Có, bạn có thể tìm thấy tài liệu đầy đủ về Aspose.Cells [đ�
 Aspose.Cells hỗ trợ nhiều định dạng Excel khác nhau, bao gồm `.xls`, `.xlsx`, `.xlsm`, `.csv`và nhiều hơn nữa.
 ### Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể truy cập hỗ trợ thông qua diễn đàn Aspose [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

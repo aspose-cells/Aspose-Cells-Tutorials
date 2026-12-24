@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konversi Excel ke PDF yang Dioptimalkan menggunakan Aspose.Cells Java: Panduan Langkah demi Langkah
 
 ## Bevezetés
@@ -154,11 +147,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara memuat file Excel ke d
 - [Támogatás](https://forum.aspose.com/c/cells/9)
 
 Ambil langkah berikutnya dalam perjalanan pengembangan Anda dengan bereksperimen dengan Aspose.Cells untuk Java, dan tingkatkan proses konversi Excel ke PDF Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

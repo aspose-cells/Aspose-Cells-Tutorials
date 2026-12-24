@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 .NET 目錄和 Excel 工作簿管理
 
 管理目錄和建立複雜的 Excel 工作簿是軟體開發中的常見任務，尤其是在處理資料量大的應用程式時。本教學將引導您完成檢查目錄是否存在、根據需要建立目錄以及使用 Aspose.Cells for .NET 管理 Excel 工作簿的過程。
@@ -202,11 +195,3 @@ Aspose.Cells for .NET 可以在各種場景中使用：
 - [社群支援論壇](https://forum.aspose.com/c/cells/9)
 
 立即使用 Aspose.Cells for .NET 踏上掌握目錄和 Excel 工作簿管理的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

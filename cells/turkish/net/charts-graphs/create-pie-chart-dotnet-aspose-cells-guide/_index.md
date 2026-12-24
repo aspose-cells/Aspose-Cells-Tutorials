@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Kullanarak .NET'te Pasta Grafiği Nasıl Oluşturulur: Adım Adım Kılavuz
 
 ## giriiş
@@ -264,11 +257,3 @@ Veri görselleştirme becerilerinizi bir üst seviyeye taşımaya hazır mısın
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, artık Aspose.Cells kullanarak .NET uygulamalarında görsel olarak çekici pasta grafikleri oluşturmak için donanımlısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -50,10 +50,6 @@ title: كيفية إعادة حساب المصنف في بايثون – دلي�
 url: /ar/python/formulas-and-functions/how-to-recalculate-workbook-in-python-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إعادة حساب المصنف في بايثون – دليل أتمتة إكسل
 
 هل تساءلت يومًا **how to recalculate workbook** بعد أن وضعت صيغة في ورقة؟ لست وحدك. في العديد من المشاريع الواقعية، تقوم بإرسال البيانات من بايثون، وتضيف تركيبة MAP/LAMBDA المتقدمة إلى إكسل، ثم تراقب ورقة ثابتة لأن محرك الحساب لم يُنفّذ.  
@@ -217,8 +213,3 @@ ws.cells["B1:B5"].style.number = "0 \"°F\""
 - [كيفية إنشاء وحفظ مصنف إكسل كملف ODS باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [كيفية تحميل مصنف إكسل بدون أسماء معرفة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [كيفية تحميل مصنف إكسل وتعيين أحجام الطابعة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

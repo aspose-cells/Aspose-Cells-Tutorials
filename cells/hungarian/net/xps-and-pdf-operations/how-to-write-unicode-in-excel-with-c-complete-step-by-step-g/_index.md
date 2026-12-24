@@ -25,10 +25,6 @@ title: Hogyan írjunk Unicode karaktereket Excelbe C#‑al – Teljes lépésrő
 url: /hu/net/xps-and-pdf-operations/how-to-write-unicode-in-excel-with-c-complete-step-by-step-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan írjunk Unicode karaktereket Excelbe C#‑al – Teljes lépésről‑lépésre útmutató
 
 Gondolkodtál már azon, **hogyan írjunk Unicode‑t** egy Excel munkalapra anélkül, hogy a hajadba hajtanád a kezed? Nem vagy egyedül. A fejlesztőknek gyakran kell emoji‑kat, speciális szimbólumokat vagy nyelvspecifikus karaktereket beilleszteniük a táblázatokba, és a szokásos `Cell.Value = "😀"` trükk gyakran nem működik a kódolási eltérések miatt.  
@@ -205,8 +201,3 @@ Készen állsz a következő kihívásra? Próbáld meg ugyanazt a munkafüzetet
 Van kérdésed más Unicode szimbólumokkal, betűtípuskezeléssel vagy kötegelt konverziókkal kapcsolatban? Írj kommentet alább, és jó kódolást kívánunk! 
 
 ![how to write unicode in Excel using C#](/images/unicode-excel-csharp.png "Screenshot of Excel with Unicode emoji in cell A1")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

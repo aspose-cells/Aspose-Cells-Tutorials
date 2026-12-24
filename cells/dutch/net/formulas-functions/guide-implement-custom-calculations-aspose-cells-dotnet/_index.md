@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aangepaste berekeningen implementeren in Aspose.Cells voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -170,11 +163,3 @@ Door een aangepaste rekenengine te implementeren met Aspose.Cells voor .NET, ont
 - **Downloaden:** Ontvang uw exemplaar van [deze link](https://releases.aspose.com/cells/net/).
 - **Aankoop:** Voor volledige licenties, bezoek [De aankooppagina van Aspose](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie:** Krijg toegang tot proef- en tijdelijke licentieopties op de [downloadpagina](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

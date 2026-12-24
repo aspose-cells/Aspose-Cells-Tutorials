@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ใบงานการดำเนินการค่า
 
 ## การแนะนำ
@@ -48,11 +42,3 @@
 เรียนรู้การย้ายแผ่นงานในสมุดงาน Excel โดยใช้ Aspose.Cells สำหรับ .NET ด้วยบทช่วยสอนแบบทีละขั้นตอนนี้ ปรับปรุงการจัดการไฟล์ Excel ของคุณ
 ### [ลบตัวแบ่งหน้าเฉพาะออกจากเวิร์กชีตโดยใช้ Aspose.Cells](./remove-specific-page-break/)
 เรียนรู้การลบตัวแบ่งหน้าที่เฉพาะเจาะจงในเวิร์กชีต Excel โดยใช้ Aspose.Cells สำหรับ .NET ด้วยคู่มือทีละขั้นตอนโดยละเอียดนี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

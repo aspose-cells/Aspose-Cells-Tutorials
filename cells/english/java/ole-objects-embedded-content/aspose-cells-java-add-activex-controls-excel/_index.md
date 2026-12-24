@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Add ActiveX Controls to Excel Using Aspose.Cells Java: A Complete Guide
 
 ## Introduction
@@ -204,11 +197,3 @@ A: While optimized for performance, numerous complex shapes and controls may aff
 - **Purchase**: Buy a license via [Aspose's purchase site](https://purchase.aspose.com/buy).
 - **Free Trial and Temporary License**: Start with free or temporary access through the provided links.
 - **Support**: Join discussions or ask questions on the [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,10 +65,6 @@ title: Как экспортировать фигуры из Excel в PowerPoint
 url: /ru/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как экспортировать фигуры из Excel в PowerPoint – Полное руководство
 
 Когда‑нибудь задумывались **как экспортировать фигуры** из файла Excel и сохранить их редактируемыми в презентации PowerPoint? Вы не одиноки. Независимо от того, создаёте ли вы конвейер отчетности или просто нуждаетесь в быстром способе превратить таблицу в презентацию, возможность **convert worksheet to PowerPoint** без потери редактируемости фигур может сэкономить вам часы ручной работы.
@@ -274,8 +270,3 @@ Exported worksheet with editable shapes.
 - [Как экспортировать лист Excel в PNG с помощью Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Как экспортировать ячейки Excel как изображения с помощью Aspose.Cells for Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
 - [Как экспортировать диаграммы Excel в SVG с помощью Aspose.Cells Java для масштабируемой векторной графики](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

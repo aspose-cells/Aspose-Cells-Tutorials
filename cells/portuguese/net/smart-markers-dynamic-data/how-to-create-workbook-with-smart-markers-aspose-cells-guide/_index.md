@@ -22,10 +22,6 @@ title: Como criar uma pasta de trabalho com marcadores inteligentes – Guia Asp
 url: /pt/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Criar uma Pasta de Trabalho com Marcadores Inteligentes – Guia Aspose.Cells
 
 Já se perguntou **como criar uma pasta de trabalho** que preenche automaticamente os dados a partir de uma fonte JSON? Você não está sozinho—desenvolvedores perguntam constantemente como adicionar marcadores que extraem valores de arrays, especialmente ao trabalhar com Aspose.Cells. A boa notícia? É bem simples depois que você entende o conceito de smart‑marker. Neste tutorial vamos percorrer a criação de uma pasta de trabalho, a adição de marcadores, o uso de um array JSON e a configuração de smart markers no Aspose.Cells para que você possa gerar arquivos Excel dinamicamente.
@@ -202,8 +198,3 @@ Percorremos **como criar uma pasta de trabalho** do zero, **como adicionar marca
 Teste o código, ajuste o JSON e experimente marcadores adicionais. Quando você dominar esses blocos de construção, gerar relatórios Excel sofisticados se tornará muito fácil. Tem dúvidas ou quer compartilhar um caso de uso interessante? Deixe um comentário abaixo—bom código!
 
 ![Diagrama mostrando como criar uma pasta de trabalho com marcadores inteligentes no Aspose.Cells](https://example.com/images/create-workbook-smart-markers.png "como criar pasta de trabalho com marcadores inteligentes Aspose.Cells")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

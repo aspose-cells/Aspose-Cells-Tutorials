@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعبئة البيانات تلقائيًا عبر الأوراق في Aspose.Cells
 
 ## مقدمة
@@ -125,11 +119,3 @@ Console.WriteLine("AutoPopulateSmartMarkerDataToOtherWorksheets executed success
 بالتأكيد! يمكن لـ Aspose.Cells العمل مع مجموعة متنوعة من مصادر البيانات، بما في ذلك قواعد البيانات. يمكنك استخدام `DataTableReader` أو ال `DataReader` فئة للاتصال بقاعدة البيانات الخاصة بك واستخدام البيانات للتعبئة التلقائية.
 ### هل هناك طريقة لأتمتة عملية ملء البيانات تلقائيًا عبر الأوراق بالكامل؟
 نعم، يمكنك إنشاء مكون أو طريقة قابلة لإعادة الاستخدام تُجسّد الخطوات التي تناولناها في هذا البرنامج التعليمي. بهذه الطريقة، يمكنك بسهولة دمج منطق التعبئة التلقائية في تطبيقك أو نصك البرمجي، مما يجعلها عملية سلسة وآلية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

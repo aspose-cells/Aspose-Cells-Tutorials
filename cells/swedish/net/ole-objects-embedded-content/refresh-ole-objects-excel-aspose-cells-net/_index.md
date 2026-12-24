@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man uppdaterar OLE-objekt i Excel med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -168,11 +161,3 @@ Redo att omsätta den här lösningen i praktiken? Försök att implementera den
 - **Stöd**: [Aspose Community Forum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden kommer du att vara väl rustad för att effektivt hantera och uppdatera OLE-objekt i dina Excel-arbetsböcker. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

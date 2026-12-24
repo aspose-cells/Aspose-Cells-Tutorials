@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Laporan Excel Dinamis dengan Aspose.Cells Java
 
 ## Bevezetés
@@ -179,11 +172,3 @@ Siap menerapkan apa yang telah Anda pelajari? Mulailah membuat laporan dinamis h
 - **Támogatási fórum:** [Ajukan pertanyaan](https://forum.aspose.com/c/cells/9)
 
 Selami dunia laporan Excel yang dinamis dengan Aspose.Cells untuk Java dan buka potensi baru dalam manajemen data!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

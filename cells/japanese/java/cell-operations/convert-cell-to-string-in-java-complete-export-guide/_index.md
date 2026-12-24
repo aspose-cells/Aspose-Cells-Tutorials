@@ -55,10 +55,6 @@ title: Javaでexcel列を文字列に変換 – エクスポートガイド
 url: /ja/java/cell-operations/convert-cell-to-string-in-java-complete-export-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでExcel列を文字列に変換 – エクスポートガイド
 
 Ever needed to **convert excel column to string** when working with Excel files in Java? It’s a common hiccup—especially when the source data contains numbers that you want to preserve exactly as they appear, like IDs or scientific values. In this tutorial we’ll walk through a hands‑on solution that not only forces a cell’s value to be saved as a string, but also shows **how to export excel cell as text** using custom settings such as scientific notation.
@@ -302,10 +298,3 @@ After mastering column conversion, you can explore related export scenarios such
 - [Aspose.Cells Java で Excel セルの行列インデックスを変換する方法](/cells/java/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-java/)
 - [Aspose.Cells for Java を使用して Excel をテキストに変換する方法：包括的ガイド](/cells/java/workbook-operations/convert-excel-text-aspose-cells-java/)
 - [Aspose.Cells for Java でインデックスをセル名に変換する方法](/cells/java/cell-operations/aspose-cells-java-cell-index-to-name-conversion/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

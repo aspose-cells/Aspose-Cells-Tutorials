@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí automatizace Excelu s Aspose.Cells pro Javu
 
 ## Zavedení
@@ -228,11 +221,3 @@ této příručce jste se naučili, jak vytvářet a konfigurovat sešity aplika
    - Ano, styly můžete na rozsahy aplikovat pomocí `StyleFlag` třída.
 3. **Jaké formáty souborů Aspose.Cells podporuje pro Javu?**
    - Podporuje různé formáty Excelu, včetně XLSX a CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

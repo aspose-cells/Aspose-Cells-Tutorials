@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تصدير ملفات Excel بصيغة HTML باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -215,12 +208,3 @@ A2: على الرغم من أن هذا الدليل يركز على تصدير �
 - **منتدى الدعم:** [دعم Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 استفد من هذه الموارد لتعميق فهمك وتحسين استخدامك لـ Aspose.Cells في Java. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

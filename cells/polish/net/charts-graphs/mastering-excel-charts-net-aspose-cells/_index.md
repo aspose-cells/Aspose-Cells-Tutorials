@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanuj wykresy Excela w .NET: kompleksowy przewodnik z Aspose.Cells
 
 ## Wstęp
@@ -187,12 +180,3 @@ Dalsze informacje i narzędzia znajdziesz w następujących zasobach:
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę ze sztuką manipulowania plikami Excela dzięki Aspose.Cells for .NET i już dziś zwiększ możliwości przetwarzania danych w swojej aplikacji!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

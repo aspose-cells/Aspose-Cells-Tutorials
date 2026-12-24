@@ -55,10 +55,6 @@ title: Hogyan hozzunk létre xlsb fájlt egyedi munkalap‑tulajdonságokkal C#�
 url: /hu/net/saving-and-exporting-excel-files-with-options/how-to-create-xlsb-file-with-custom-worksheet-properties-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre xlsb fájlt egyéni munkalap tulajdonságokkal C#-ban
 
 Ha programozott módon **xlsb fájlt kell létrehozni**, ez az útmutató teljes megoldást nyújt. Megmutatja pontosan, **hogyan adhatunk hozzá tulajdonságokat** egy Excel munkalaphoz, majd **hogyan menthetjük a munkafüzetet xlsb formátumban** az Aspose.Cells segítségével. A lépések .NET 6 és újabb verziókkal működnek, és nem igényelnek manuális Excel telepítést.
@@ -184,8 +180,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Create Excel Workbook C# – Add Custom Property & Save XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [How to Save XLSB and Add Custom Document Properties in C#](/cells/english/net/document-properties/how-to-save-xlsb-and-add-custom-document-properties-in-c/)
 - [How to Save XLSB with Custom Properties in C# – Step‑by‑Step Guide](/cells/english/net/document-properties/how-to-save-xlsb-with-custom-properties-in-c-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

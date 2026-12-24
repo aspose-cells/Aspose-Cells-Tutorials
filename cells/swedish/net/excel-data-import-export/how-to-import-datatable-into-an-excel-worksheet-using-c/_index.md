@@ -37,10 +37,6 @@ title: Hur man importerar DataTable till ett Excel‑ark med C#
 url: /sv/net/excel-data-import-export/how-to-import-datatable-into-an-excel-worksheet-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man importerar DataTable till ett Excel‑blad med C#
 
 Om du behöver **hur man importerar datatable** till ett Excel‑blad, visar den här guiden de exakta stegen i C#. Oavsett om du bygger en rapporteringsmotor eller exporterar rutnätsdata, får du se hur du behåller kolumnrubriker och cellstilar intakta med Aspose.Cells. Lösningen fungerar med .NET 6+ och kräver bara några få rader kod.
@@ -235,17 +231,10 @@ Du har nu ett komplett, produktionsklart svar på **hur man importerar datatable
 
 Redo att automatisera ditt rapporteringsflöde? Prova att byta ut exempel‑`DataTable` mot en riktig databasfråga, experimentera med anpassade cellstilar och integrera metoden i ditt befintliga servicelag. Lycka till med kodandet!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
 - [How to Import Arrays into Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
 - [How to Import XML Data into Excel with Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
 - [How to Import HTML-Formatted DataTables into Excel Using Aspose.Cells for .NET](/cells/english/net/import-export/aspose-cells-net-data-table-import-html-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

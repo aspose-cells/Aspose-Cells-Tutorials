@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Praca z czfontami w programie Excel
 
 ## Wstęp
@@ -75,11 +69,3 @@ Dowiedz się, jak w Aspose.Cells dla .NET zastosować pogrubioną czfontę w pol
 Dowiedz się, jak osadzić czfonty w eksportowanych plikach Excel przy użyciu Aspose.Cells dla .NET w C#, aby zachować wygląd dokumentu.
 ### [Jak skopiować czfont z komórki Excel do TextBoxa – przewodnik krok po kroku](./how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/)
 Dowiedz się, jak skopiować formatowanie czfontu z komórki Excel i zastosować je w TextBoxie przy użyciu Aspose.Cells dla .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Anpassa Excel-diagrametiketter med Aspose.Cells för .NET: En komplett guide
 
 ## Introduktion
@@ -152,12 +145,3 @@ Nästa steg? Utforska mer av vad Aspose.Cells erbjuder genom att dyka ner i dess
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/cells/net/)
 
 Dyk ner i världen av automatiserade Excel-lösningar med Aspose.Cells och förbättra dina datapresentationsmöjligheter idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

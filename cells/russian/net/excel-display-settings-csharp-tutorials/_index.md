@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройки отображения Excel
 
 ## Введение
@@ -69,11 +63,3 @@
 | [Предварительный просмотр рабочего листа с разрывом страницы](./page-break-preview-of-worksheet/) | Изучите простое пошаговое руководство по использованию Aspose.Cells для .NET для включения предварительного просмотра разрывов страниц в рабочих листах Excel. |  
 | [Удалить панели рабочего листа](./remove-panes-of-worksheet/) Узнайте, как легко удалить панели из листа Excel с помощью Aspose.Cells для .NET с помощью нашего пошагового руководства. |  
 | [Разделение панелей рабочего листа](./split-panes-of-worksheet/) | Узнайте, как разделить панели листов в Aspose.Cells для .NET с помощью нашего пошагового руководства. Улучшите навигацию по файлам Excel с помощью этого простого руководства. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

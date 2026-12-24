@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel शीट को कैसे मर्ज और नाम बदलें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -176,11 +169,3 @@ workbook.Save(YOUR_OUTPUT_DIRECTORY + "/outputMergeFiles.xls");
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: अपने संबंधित पृष्ठों पर निःशुल्क परीक्षण तक पहुंच प्राप्त करें और परीक्षण के लिए अस्थायी लाइसेंस का अनुरोध करें।
 
 इस ट्यूटोरियल का पालन करके, अब आप .NET के लिए Aspose.Cells का उपयोग करके जटिल Excel फ़ाइल संचालन को आसानी से संभालने में सक्षम हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

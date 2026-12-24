@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Add Image to Excel Comment with Aspose.Cells for Java: A Complete Guide
 
 ## Introduction
@@ -178,11 +171,3 @@ For more in-depth information and additional features:
 - [Purchase or Trial License](https://purchase.aspose.com/buy)
 - [Free Trial Version](https://releases.aspose.com/cells/java/)
 - [Request Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

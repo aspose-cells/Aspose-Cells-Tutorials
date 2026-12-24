@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel exportálása HTML-be keret nélküli szkriptek használatával .NET-hez az Aspose.Cells használatával
 
 ## Bevezetés
@@ -160,12 +153,3 @@ Készen állsz kipróbálni? Alkalmazd ezeket a lépéseket a projektedben, és 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ezekkel az anyagokkal felkészülhetsz bármilyen kihívás leküzdésére, és a legtöbbet hozhatod ki az Aspose.Cells for .NET-ből. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

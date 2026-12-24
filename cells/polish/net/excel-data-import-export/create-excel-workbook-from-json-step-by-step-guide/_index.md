@@ -25,10 +25,6 @@ title: Utwórz skoroszyt Excel z JSON – przewodnik krok po kroku
 url: /pl/net/excel-data-import-export/create-excel-workbook-from-json-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel z JSON – Kompletny samouczek C#
 
 Czy kiedykolwiek potrzebowałeś **create excel workbook** z ładunku JSON, ale nie wiedziałeś, od czego zacząć? Nie jesteś sam; wielu programistów napotyka tę przeszkodę, gdy próbują przekształcić dane API w schludny arkusz kalkulacyjny. Dobra wiadomość? Kilkoma liniami C# i Aspose.Cells możesz **export json to xlsx**, **generate excel from json** i **populate excel from json** bez używania konwerterów zewnętrznych.
@@ -238,8 +234,3 @@ Teraz wiesz **how to create excel workbook** z łańcucha JSON, **export json to
 Co dalej? Spróbuj zamienić statyczny JSON na wywołanie API, dodaj formatowanie warunkowe w zależności od wyników lub wygeneruj wiele arkuszy dla różnych domen danych. Ten sam wzorzec działa dla CSV, XML czy nawet zestawów wyników z bazy danych — wystarczy zmienić łańcuch źródłowy i dostosować token SmartMarker.
 
 Miłego kodowania i niech Twoje arkusze zawsze będą uporządkowane!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

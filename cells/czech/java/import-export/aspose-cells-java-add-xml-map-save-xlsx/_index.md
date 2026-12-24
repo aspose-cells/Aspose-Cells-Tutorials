@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java: Přidání map XML a uložení jako XLSX
 
 V dnešním světě založeném na datech je efektivní správa a transformace dat klíčová pro firmy všech velikostí. Ať už jste podnik, který chce zefektivnit své operace, nebo vývojář pracující na sofistikovaných projektech integrace dat, zvládnutí umění programově manipulovat s excelovými soubory může výrazně zvýšit produktivitu. Tento tutoriál vás provede používáním Aspose.Cells v Javě k přidávání map XML do sešitů a jejich ukládání jako souborů XLSX, čímž odemknete výkonné funkce pro zpracování dat.
@@ -139,11 +132,3 @@ Nyní jste zvládli klíčové funkce Aspose.Cells v Javě, od inicializace seš
 - [Zakoupit licenci](https://purchase.aspose.com/buy)
 - [Bezplatná zkušební verze](https://releases.aspose.com/cells/java/)
 - [Informace o dočasné licenci](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

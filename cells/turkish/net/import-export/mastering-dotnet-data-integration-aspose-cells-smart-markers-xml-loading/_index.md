@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile .NET Veri Entegrasyonuna Hakim Olmak: Akıllı İşaretleyiciler ve XML Yükleme Teknikleri
 
 ## giriiş
@@ -209,11 +202,3 @@ Verimliliği korumak için verileri toplu olarak işlemeyi, bellek kullanımın�
 - [Aspose.Cells Belgeleri](https://reference.aspose.com/cells/net/)
 - [.NET için Aspose.Cells'i indirin](https://releases.aspose.com/cells/net/)
 - [Lisans Satın Alma Seçenekleri](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

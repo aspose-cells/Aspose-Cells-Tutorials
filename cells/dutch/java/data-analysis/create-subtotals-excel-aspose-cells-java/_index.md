@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Subtotalen maken in Excel met Aspose.Cells voor Java: een uitgebreide handleiding
 
 Het maken van subtotalen in een Excel-werkmap is een cruciale taak voor het efficiënt samenvatten van grote datasets. Met de krachtige Aspose.Cells-bibliotheek voor Java kunt u dit proces programmatisch automatiseren. Deze tutorial begeleidt u bij het gebruik van Aspose.Cells om subtotalen te maken in uw Java-applicaties.
@@ -154,11 +147,3 @@ A: Ja, het ondersteunt een breed scala aan Excel-formaten, waaronder XLS en XLSX
 - **Ondersteuningsforum**: [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/cells/9)
 
 Door deze handleiding te volgen, bent u nu goed toegerust om subtotaalfunctionaliteiten in uw Java-applicaties te integreren met Aspose.Cells. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

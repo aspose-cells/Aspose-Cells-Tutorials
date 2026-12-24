@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Handling Large Excel Files Efficiently with Aspose.Cells in Java
 
 ## Introduction
@@ -157,11 +150,3 @@ Ready to apply these skills in your next project? Try implementing them and expe
 - Support: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 With this comprehensive guide, you're now equipped to handle large Excel files like a pro using Aspose.Cells for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # チャートにコントロールを挿入する
 
 ## 導入
@@ -48,11 +42,3 @@ Aspose.Cells for .NET を使って、Excel のグラフに画像を簡単に追�
 Aspose.Cells for .NET を使用して、Excel のグラフにテキストボックスを追加する方法を学びましょう。データの視覚化を簡単に強化できます。
 ### [チャートシートにチェックボックスを挿入する](./insert-checkbox-in-chart-sheet/)
 このステップバイステップのチュートリアルでは、Aspose.Cells for .NET を使用して Excel チャート シートにチェックボックスを簡単に挿入する方法を学習します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vẽ ranh giới đối tượng với Aspose.Cells
-
 
 ## Giới thiệu
 
@@ -162,11 +155,3 @@ Bạn có thể khám phá thêm các ví dụ và tài liệu chi tiết trên 
 
 ### Tôi có thể nhận được hỗ trợ cho Aspose.Cells như thế nào?
 Để được hỗ trợ, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) nơi bạn có thể đặt câu hỏi và nhận được sự trợ giúp từ cộng đồng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Druckvorschau der Arbeitsmappe mit Aspose.Cells
 
 ## Einführung
@@ -93,11 +87,3 @@ Ja, Sie können mit einer kostenlosen Testversion beginnen [Hier](https://releas
 Nein, Aspose.Cells arbeitet unabhängig und erfordert kein Excel.
 ### Wo finde ich Unterstützung für Aspose.Cells?
 Support erhalten Sie auf deren [Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: Vytvoření nového sešitu Excel v C# – krok za krokem
 url: /cs/net/excel-workbook/create-new-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření nového sešitu Excel v C# – Kompletní programovací průvodce
 
 Už jste někdy potřebovali **create new Excel workbook** z kódu a nebyli jste si jisti, kde začít? Nejste v tom sami; mnoho vývojářů narazí na tuto překážku při automatizaci reportů nebo tvorbě datových pipeline. V tomto tutoriálu vám přesně ukážeme, jak vytvořit nový sešit Excel, napsat několik užitečných vzorců a poté **save workbook to file** pro pozdější kontrolu.  
@@ -198,8 +194,3 @@ Neváhejte experimentovat—vyměňte argument `SEQUENCE`, vyzkoušejte různé 
 ---
 
 *Šťastné programování! Pokud narazíte na problémy, zanechte komentář níže nebo mi napište na Twitteru @YourHandle. Rád pomohu.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

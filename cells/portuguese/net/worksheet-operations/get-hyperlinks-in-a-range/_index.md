@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obter hiperlinks em um intervalo no .NET
 
 ## Introdução
@@ -113,11 +107,3 @@ O teste pode ter algumas limitações de funcionalidade, como marcas d'água em 
 Conhecimento básico de programação em C# ou .NET é recomendado para utilizar a biblioteca de forma eficaz.
 ### Como posso obter suporte se tiver problemas com o Aspose.Cells?
 Você pode acessar o fórum de suporte [aqui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

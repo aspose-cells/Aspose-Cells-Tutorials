@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zobrazit možnost filtru stránek sestavy v .NET
 
 ## Zavedení
@@ -110,11 +104,3 @@ Ano, můžete si Aspose.Cells vyzkoušet zdarma. Najděte ji. [zde](https://rele
 Podporu můžete získat prostřednictvím [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
 ### Kde mohu zakoupit Aspose.Cells?
 Licenci si můžete zakoupit přímo na jejich [webové stránky](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

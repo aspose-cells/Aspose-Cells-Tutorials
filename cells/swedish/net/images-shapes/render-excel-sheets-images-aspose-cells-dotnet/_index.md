@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertera Excel-ark till bilder med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -173,12 +166,3 @@ Nästa steg kan innefatta att integrera dessa funktioner i större applikationer
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Börja rendera dina Excel-data som bilder idag och lås upp nya möjligheter för att dela och presentera dina insikter!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

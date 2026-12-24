@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 将 Excel 图表导出为 PDF：自定义页面大小指南
 
 掌握使用 Aspose.Cells for Java 将 Excel 图表导出为高质量 PDF 的技巧，同时保持自定义页面大小。本教程将指导您完成整个过程，确保您的文档兼具美观的视觉效果和专业的格式。
@@ -176,12 +169,3 @@ ch.toPdf(outDir + "/outputCreateChartPDFWithDesiredPageSize.pdf", 7, 7,
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 立即踏上 Aspose.Cells for Java 之旅，改变您在专业或学术项目中处理 Excel 数据的方式！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

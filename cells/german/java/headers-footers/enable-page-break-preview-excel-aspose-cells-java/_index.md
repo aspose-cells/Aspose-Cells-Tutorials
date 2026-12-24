@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So aktivieren Sie die Seitenumbruchvorschau in Excel mit Aspose.Cells für Java
 
 ## Einführung
@@ -192,11 +185,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie die Seitenumbruchvorschau in Excel
 - **Kostenlose Testversion und temporäre Lizenz:** Testen Sie die Funktionen mit einer kostenlosen Testversion oder einer temporären Lizenz unter [dieser Link](https://releases.aspose.com/cells/java/)
 
 Mit diesem umfassenden Leitfaden sind Sie bestens gerüstet, Aspose.Cells für Java zu nutzen und Seitenumbruchvorschauen effektiv zu aktivieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

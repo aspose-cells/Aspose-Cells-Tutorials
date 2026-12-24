@@ -35,10 +35,6 @@ title: Salvar planilha como CSV usando Aspose.Cells para Java – guia passo a p
 url: /pt/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar pasta de trabalho como CSV usando Aspose.Cells para Java – guia passo a passo
 
 Se você precisa **salvar pasta de trabalho como CSV** de forma rápida e confiável, este tutorial o conduz por todo o processo com Aspose.Cells para Java. Seja você quem esteja construindo um pipeline de dados, gerando relatórios para sistemas downstream ou simplesmente precise de uma representação de texto portátil de um arquivo Excel, você aprenderá como **exportar Excel para CSV**, forçar que cada célula seja tratada como string e até aplicar transformações personalizadas, como converter valores para maiúsculas.
@@ -227,17 +223,10 @@ Agora você sabe como **salvar pasta de trabalho como CSV** com Aspose.Cells par
 * Explore `CsvSaveOptions` para definir delimitadores personalizados, codificação ou regras de aspas.  
 * Combine esta abordagem
 
-
 ## O que você deve aprender a seguir?
-
 
 Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as técnicas demonstradas neste guia. Cada recurso inclui exemplos de código completos com explicações passo a passo para ajudá‑lo a dominar recursos adicionais da API e explorar abordagens de implementação alternativas em seus próprios projetos.
 
 - [How to Load and Save Excel as CSV Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [Trim & Save Excel Files as CSV Using Aspose.Cells in Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

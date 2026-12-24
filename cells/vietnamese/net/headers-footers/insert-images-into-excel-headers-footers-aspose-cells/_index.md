@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chèn hình ảnh vào tiêu đề và chân trang bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -183,11 +176,3 @@ Các bước tiếp theo bao gồm thử nghiệm các cấu hình đầu trang/
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hướng dẫn toàn diện này sẽ trang bị cho bạn kiến thức để tự tin sử dụng Aspose.Cells cho .NET trong các dự án của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как установить ширину столбца в пикселях с помощью Aspose.Cells .NET
 
 ## Введение
@@ -173,11 +166,3 @@ workbook.Save(outDir + "SetColumnViewWidthInPixels_Out.xlsx");
 - **Поддерживать**: Присоединяйтесь к форуму сообщества для поддержки и обсуждений.
 
 Следуя этому подробному руководству, вы сможете уверенно устанавливать ширину столбцов в пикселях в файлах Excel с помощью Aspose.Cells .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Как применить пользовательский числово
 url: /ru/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как применить custom number format excel в C#
 
 Если вам нужен **custom number format excel**, который отображает определённое количество значимых цифр, это руководство покажет, как сделать это в C#. Вы увидите, как задать значимые цифры, создать рабочую книгу Excel и сохранить её как файл XLSX — всё это с помощью нескольких строк кода.
@@ -208,8 +204,3 @@ ws.Cells["E1"].SetStyle(negStyle);
 - [Пользовательский числовой формат Excel в C# – Полное руководство](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
 - [Создание рабочей книги Excel C# – Ограничение значимых цифр в Excel](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
 - [Как применить number format excel с Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

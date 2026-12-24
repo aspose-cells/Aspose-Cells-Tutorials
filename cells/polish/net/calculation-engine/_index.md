@@ -5,11 +5,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Silnik obliczeniowy programu Excel dla aplikacji .NET
 
 ## Przegląd
@@ -73,13 +68,3 @@ Dowiedz się, jak rozwinąć jednowymiarową tablicę w Excelu, przekształcają
 - Rozwiązania Business Intelligence wymagające niestandardowych wdrożeń formuł
 
 Zapoznaj się z naszymi samouczkami, aby poznać możliwości modułu obliczeniowego Aspose.Cells dla platformy .NET i przenieść automatyzację zadań w programie Excel na wyższy poziom.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

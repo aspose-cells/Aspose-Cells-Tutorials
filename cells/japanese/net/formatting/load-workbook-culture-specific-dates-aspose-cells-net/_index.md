@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用してカルチャ固有の日付を含む Excel ブックを読み込む
 
 ## 導入
@@ -184,11 +177,3 @@ Aspose.Cells を統合すると、システム間のスムーズな相互運用�
 
 5. **Aspose.Cells に関する詳細なリソースはどこで見つかりますか?**
    - 訪問 [公式文書](https://reference.aspose.com/cells/net/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

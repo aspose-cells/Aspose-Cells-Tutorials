@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wyłączyć wstążkę tabeli przestawnej w programie Excel z Aspose.Cells dla języka Java
 
 W dzisiejszym środowisku zorientowanym na dane zarządzanie i analizowanie dużych zestawów danych jest niezbędne. Często wiąże się to z pracą z plikami Excela, które zawierają tabele przestawne — potężne narzędzie do podsumowywania złożonych informacji. Jednak zdarzają się sytuacje, w których możesz chcieć usprawnić interfejs Excela, wyłączając wstążkę tabeli przestawnej za pomocą Aspose.Cells dla Java. Ten samouczek przeprowadzi Cię przez proces osiągnięcia właśnie tego.
@@ -163,12 +156,3 @@ A5: Wizyta [Oficjalna dokumentacja Aspose](https://reference.aspose.com/cells/ja
 - **Bezpłatna wersja próbna:** [Aspose Cells Bezpłatna wersja próbna](https://releases.aspose.com/cells/java/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Fora wsparcia:** [Zadaj pytanie na forum Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -21,10 +21,6 @@ title: Aspose Cells ลบแถว – ปกป้องแถวหัวต�
 url: /th/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells Delete Rows – ปกป้องแถวหัวเรื่องใน Excel
 
 เคยลอง **aspose cells delete rows** จากตารางแล้วพบว่าหัวเรื่องหายไปหรือไม่? นี่เป็นข้อผิดพลาดทั่วไปเมื่อจัดการแผ่นงาน Excel ด้วยโปรแกรม ในคู่มือนี้เราจะพาคุณผ่านโซลูชันที่สมบูรณ์และสามารถรันได้ซึ่ง **protects the header row**, แสดงวิธี **retrieve first table**, และลบ **Excel table rows** อย่างปลอดภัยโดยไม่ทำให้โครงสร้างเสียหาย.
@@ -255,8 +251,3 @@ class AsposeDeleteRowsDemo
 ถ้าคุณพบว่าคู่มือนี้มีประโยชน์ อย่าลืมกดไลค์, แชร์ให้เพื่อนร่วมทีม, หรือแสดงความคิดเห็นพร้อมโซลูชันกรณีพิเศษของคุณเอง. Happy coding!  
 
 ![ตัวอย่าง Aspose Cells Delete Rows – ปกป้องแถวหัวเรื่อง](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

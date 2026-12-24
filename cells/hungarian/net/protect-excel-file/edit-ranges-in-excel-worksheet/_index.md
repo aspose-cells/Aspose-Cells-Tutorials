@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tartományok szerkesztése az Excel munkalapban
 
 ## Bevezetés
@@ -158,11 +152,3 @@ Bár ez az oktatóanyag a .NET-re összpontosít, az Aspose.Cells számos progra
 
 ### Hol találok több információt az Aspose.Cells-ről?  
 A teljes dokumentációt megtekintheti [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

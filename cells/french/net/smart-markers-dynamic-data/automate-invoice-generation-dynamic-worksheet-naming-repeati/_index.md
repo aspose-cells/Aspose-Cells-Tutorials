@@ -25,10 +25,6 @@ title: Automatiser la génération de factures – Nommage dynamique des feuille
 url: /fr/net/smart-markers-dynamic-data/automate-invoice-generation-dynamic-worksheet-naming-repeati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatiser la génération de factures – Nomination dynamique des feuilles de calcul et répétition en C#
 
 Vous êtes‑vous déjà demandé comment **automatiser la génération de factures** sans copier manuellement les feuilles pour chaque commande ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un obstacle lorsqu'ils ont besoin d'une feuille de calcul distincte par facture tout en souhaitant que le nom de la feuille reflète le numéro de commande. Dans ce tutoriel, nous résoudrons ce problème en utilisant le `SmartMarkerProcessor` de SmartMarker et nous vous montrerons **comment nommer les feuilles de calcul** dynamiquement tout en couvrant **comment répéter une feuille de calcul** pour chaque enregistrement. À la fin, vous disposerez d'un exemple C# prêt à l'emploi qui produit un classeur où chaque facture se trouve sur son propre onglet, correctement nommé.
@@ -295,8 +291,3 @@ Nous venons d'**automatiser la génération de factures** en exploitant la fonct
 De la récupération des données, à la mise en place d'un modèle, la configuration de `SmartMarkerOptions`, jusqu'à la gestion des cas limites, vous disposez maintenant d'une solution complète et exécutable. Ensuite, essayez d'ajouter des tableaux d'articles, d'appliquer un formatage conditionnel, ou d'exporter les mêmes données en PDF pour une chaîne de facturation entièrement automatisée.
 
 Prêt à passer au niveau supérieur ? Explorez des sujets connexes tels que « exportation massive d'Excel avec Aspose.Cells », « conversion PDF des feuilles de calcul », ou « envoi des factures générées directement depuis C# ». Le ciel est la limite — bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

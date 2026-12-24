@@ -30,10 +30,6 @@ title: Maak een nieuw werkboek in Java – Stapsgewijze gids
 url: /nl/java/workbook-operations/create-new-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nieuwe Werkmap Maken in Java – Complete Programmeergids
 
 Heb je je ooit afgevraagd hoe je **een nieuwe werkmap** in Java kunt **maken** zonder te worstelen met low‑level bestandsstreams? Je bent niet de enige. Of je nu een rapportage‑engine bouwt of een project‑specifiek Excel‑bestand moet leveren, de mogelijkheid om programmatically een Excel‑werkmap te genereren is een onmisbare vaardigheid.  
@@ -199,17 +195,10 @@ Met deze basis kun je nu Excel‑generatie automatiseren voor facturen, dashboar
 
 Voel je vrij om te experimenteren: wijzig de eigenschapsnaam, voeg grafieken toe, of wissel het uitvoerformaat naar `XLSX` voor een mens‑leesbare versie. Als je ergens vastloopt, zijn de Aspose‑documentatie en community‑forums uitstekende bronnen. Veel plezier met coderen!
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

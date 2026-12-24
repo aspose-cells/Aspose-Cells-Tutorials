@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como gerenciar partes XML de uma pasta de trabalho com Aspose.Cells para Java: um guia completo
 
 ## Introdução
@@ -202,11 +195,3 @@ Explore mais integrando essas técnicas em aplicativos maiores ou experimentando
 - **Compra e Licenciamento**: Explore opções para comprar ou obter uma licença temporária em [Aspose Compra](https://purchase.aspose.com/buy) e [Licença Temporária](https://purchase.aspose.com/temporary-license/).
 
 Embarque em sua jornada com o Aspose.Cells para Java hoje mesmo e transforme a maneira como você lida com pastas de trabalho do Excel em seus aplicativos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

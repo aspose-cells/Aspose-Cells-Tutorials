@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trimma inledande tomma rader och kolumner vid export
 
 ## Introduktion
@@ -89,11 +83,3 @@ Du kan exportera till olika format, inklusive CSV, XLSX, PDF med flera.
 Du kan utforska olika handledningar och dokumentation på [Aspose.Cells dokumentationswebbplats](https://reference.aspose.com/cells/net/).
 ### Vad ska jag göra om jag stöter på problem med Aspose.Cells?
 Du kan söka stöd och råd från [Aspose-forumet](https://forum.aspose.com/c/cells/9) att få hjälp från samhället.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

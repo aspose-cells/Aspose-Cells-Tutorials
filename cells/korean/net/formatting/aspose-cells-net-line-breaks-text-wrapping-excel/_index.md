@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 줄 바꿈 및 텍스트 줄 바꿈 구현
 
 ## 소개
@@ -163,11 +156,3 @@ Aspose.Cells를 사용하여 줄 바꿈과 텍스트 줄바꿈을 구현하면 �
 - **라이센스 구매:** 라이선스 옵션을 탐색하세요 [구매 페이지](https://purchase.aspose.com/buy).
 - **무료 체험판 및 임시 라이센스:** 약속 없이 기능을 사용해 보세요 [Aspose의 임시 라이센스 섹션](https://purchase.aspose.com/temporary-license/).
 - **지원하다:** Aspose.Cells 관련 지원 및 토론을 위한 커뮤니티 포럼에 참여하세요. [포럼 페이지](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

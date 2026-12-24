@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파이 차트 수정
 
 ## 소개
@@ -183,11 +177,3 @@ Aspose 포럼에서 커뮤니티 멤버와 Aspose 직원이 도움을 드릴 수
 
 ### Aspose.Cells를 사용하려면 Microsoft Excel을 설치해야 합니까?  
 아니요, Aspose.Cells는 Microsoft Excel과 독립적으로 작동합니다. 시스템에 설치할 필요가 없습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

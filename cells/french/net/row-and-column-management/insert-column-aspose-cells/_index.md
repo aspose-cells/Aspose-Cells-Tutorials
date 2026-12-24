@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insérer une colonne dans Aspose.Cells .NET
 
 ## Introduction
@@ -99,11 +93,3 @@ Oui, vous pouvez formater des colonnes en appliquant des styles aux cellules de 
 Les données des colonnes de droite seront décalées d'une colonne, préservant ainsi toutes les données existantes.
 ### Aspose.Cells est-il compatible avec .NET Core ?  
 Oui, Aspose.Cells prend en charge .NET Core, ce qui le rend polyvalent pour différentes applications .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

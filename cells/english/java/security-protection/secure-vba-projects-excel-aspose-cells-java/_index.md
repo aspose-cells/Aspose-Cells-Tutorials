@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Secure Excel VBA Projects with Aspose.Cells in Java
 
 ## Introduction
@@ -216,12 +209,3 @@ In this tutorial, we covered how to load an Excel workbook, access and protect i
 
 ## Resources
 - **Documentation**: [Aspose.Cells Java Documentation](https://docs.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

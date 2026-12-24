@@ -55,10 +55,6 @@ title: Aspose.Cells akıllı işaretçileri kullanarak Excel yorumu ekleme
 url: /tr/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells akıllı işaretçileri kullanarak Excel yorumu ekleme
 
 Programlı olarak **Excel yorumu eklemeniz** gerekiyorsa, Aspose.Cells akıllı işaretçileri bunu temiz, veri‑odaklı bir şekilde yapmanızı sağlar. Bu öğreticide, bir akıllı‑işaretçi yer tutucusu yerleştirerek, bir model oluşturarak ve işaretçileri işleyerek bir çalışma sayfasına **yorumu nasıl ekleyeceğinizi** tam olarak göreceksiniz. Tam, çalıştırılabilir örnek .NET 6+ ve en son Aspose.Cells for .NET kütüphanesi ile çalışır.
@@ -247,8 +243,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells Akıllı İşaretçi ile Excel'e Yorum Hücresi Ekleme](/cells/english/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
 - [Aspose.Cells C# kullanarak Excel Hücresine Yorum Ekleme](/cells/english/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
 - [Aspose.Cells kullanarak Excel'e Yorum Ekleme](/cells/english/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

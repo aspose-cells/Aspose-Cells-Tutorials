@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Optimalizace Excelu s ručním výpočtem vzorců pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -155,11 +148,3 @@ Nastavením ručního režimu výpočtu vzorců v sešitu aplikace Excel pomocí
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Tento tutoriál si klade za cíl poskytnout solidní základ pro optimalizaci sešitů aplikace Excel pomocí Aspose.Cells a umožnit vám vylepšit výkon a funkčnost vašich aplikací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

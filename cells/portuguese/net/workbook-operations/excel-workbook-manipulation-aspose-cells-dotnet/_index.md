@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guia completo para manipulação de pastas de trabalho do Excel usando Aspose.Cells para .NET
 ## Introdução
 No mundo atual, movido a dados, gerenciar e manipular planilhas do Excel com eficiência é crucial para empresas e desenvolvedores. Automatizar tarefas como processar grandes conjuntos de dados ou gerar relatórios pode economizar tempo e reduzir erros.
@@ -144,11 +137,3 @@ R5: Sempre salve as pastas de trabalho em diretórios confiáveis e use criptogr
 - **Teste grátis**: [Teste gratuito do Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licença Temporária**: [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Dynamic Excel Reports with Aspose.Cells Java
 
 ## Introduction
@@ -184,11 +177,3 @@ Ready to implement what you've learned? Start building dynamic reports today!
 - **Support Forum:** [Ask questions](https://forum.aspose.com/c/cells/9)
 
 Dive into the world of dynamic Excel reports with Aspose.Cells for Java and unlock new potentials in data management!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

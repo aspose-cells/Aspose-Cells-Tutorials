@@ -56,10 +56,6 @@ title: C# टेम्प्लेट का उपयोग करके डे
 url: /hi/net/templates-reporting/how-to-export-data-to-excel-using-a-c-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# टेम्प्लेट का उपयोग करके Excel में डेटा निर्यात कैसे करें – चरण‑दर‑चरण गाइड
 
 यदि आपको .NET एप्लिकेशन से **Excel में डेटा निर्यात** करने की आवश्यकता है, तो यह गाइड एक पूर्ण समाधान दिखाता है जो अंत‑से‑अंत चलता है। पहले से Smart Marker टैग वाले Excel टेम्प्लेट को लोड करके, आप **Excel जनरेशन को स्वचालित** कर सकते हैं और बिना किसी सेल‑दर‑सेल कोड लिखे एक परिष्कृत **employee report Excel** बना सकते हैं।
@@ -281,8 +277,3 @@ namespace ExcelExportDemo
 - [Export Data to Excel: Populate a Template from an Array in C#](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Export Data to Excel – Complete Guide to Populate Excel Template with Smart](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
 - [How to Load Template and Create Excel Report with SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converter nomes de células do Excel em índices de linha e coluna usando Aspose.Cells para .NET
 
 ## Introdução
@@ -158,12 +151,3 @@ R5: A versão de teste inclui todos os recursos, mas adiciona marcas d'água aos
 - [Fórum de Suporte à Comunidade](https://forum.aspose.com/c/cells/9)
 
 Embarque em sua jornada com o Aspose.Cells e aprimore seus aplicativos .NET hoje mesmo!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 마크다운을 엑셀로 변환하고 확장 함수를 사용하는 방�
 url: /ko/net/conversion-and-rendering/how-to-convert-markdown-to-excel-and-use-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # markdown를 Excel로 변환하고 expand 함수 사용하기
 
 If you need to **markdown를 Excel로 변환**, this guide shows you a complete, runnable solution using Aspose.Cells for .NET. At the same time you’ll see how to **Excel에서 expand 함수를 사용** to generate dynamic arrays without VBA. Both tasks are common when building reporting pipelines that start from lightweight markdown documentation and end with rich Excel workbooks.
@@ -238,8 +234,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Aspose.Cells ImportFromMarkdown를 사용하여 C#에서 Markdown으로 Excel 만들기 – 단계별 가이드](/cells/english/net/conversion-and-rendering/how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
 - [Markdown를 Excel로 변환 – Aspose.Cells를 사용한 완전 가이드](/cells/english/java/excel-import-export/convert-markdown-to-excel-complete-guide-using-aspose-cells/)
 - [Markdown를 로드하고 Excel로 변환하는 방법 – 단계별 가이드](/cells/english/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

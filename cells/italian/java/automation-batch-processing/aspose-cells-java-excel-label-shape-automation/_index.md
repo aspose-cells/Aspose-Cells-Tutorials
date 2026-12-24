@@ -69,12 +69,6 @@ url: /it/java/automation-batch-processing/aspose-cells-java-excel-label-shape-au
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare una cartella di lavoro Excel con Aspose.Cells per Java: aggiungere una forma di etichetta
 
 ## Introduzione
@@ -285,11 +279,3 @@ Seguendo questa guida, ora hai una solida base per **create excel workbook** fil
 - [Aspose.Cells Java: Creare e salvare cartelle di lavoro Excel - Guida passo passo](/cells/java/workbook-operations/aspose-cells-java-create-save-excel-workbooks/)
 - [Creare una cartella di lavoro Excel con un pulsante usando Aspose.Cells per Java: Guida completa](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Creare una cartella di lavoro Excel con Aspose.Cells Java - Guida completa](/cells/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

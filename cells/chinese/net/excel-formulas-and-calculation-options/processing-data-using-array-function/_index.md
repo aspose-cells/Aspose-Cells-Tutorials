@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用数组函数处理数据
 
 ## 介绍
@@ -120,11 +114,3 @@ Aspose.Cells 是一个功能强大的库，用于在 .NET 应用程序中创建�
 您可以从 Aspose 论坛获得支持 [这里](https://forum.aspose.com/c/cells/9) 对于任何故障排除或具体疑问。
 ### 在哪里可以找到详细的文档？
 提供详细文档 [这里](https://reference.aspose.com/cells/net/) 适用于所有特性和功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

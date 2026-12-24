@@ -53,10 +53,6 @@ title: إنشاء أوراق تفاصيل مكررة في Excel باستخدام
 url: /ar/net/excel-copy-worksheet/create-duplicated-detail-sheets-in-excel-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء أوراق تفاصيل مكررة في Excel باستخدام C#
 
 إذا كنت بحاجة إلى **إنشاء أوراق تفاصيل مكررة** في مصنف Excel، فإن هذا الدليل يشرح لك العملية بالكامل. ستتعرف على كيفية **إنشاء أوراق عمل متعددة** من مجموعة بيانات رئيسية‑تفصيلية وإنتاج تقرير Excel مصقول مباشرةً من الجداول.
@@ -250,8 +246,6 @@ static void GenerateReport()
 
 ## الكود الكامل (جاهز للنسخ)
 
-
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات التي تم توضيحها في هذا الدليل. كل مصدر يتضمن أمثلة كود كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك الخاصة.
@@ -259,8 +253,3 @@ static void GenerateReport()
 - [كيفية تسمية الأوراق تلقائيًا – إنشاء أوراق متعددة في C#](/cells/english/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/)
 - [كيفية إنشاء أوراق العمل – دليل خطوة بخطوة لإنشاء Excel ديناميكي](/cells/english/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/)
 - [كيفية إنشاء تقرير Excel في C# – دليل كامل باستخدام SmartMarker](/cells/english/net/smart-markers-dynamic-data/how-to-generate-excel-report-in-c-full-guide-using-smartmark/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

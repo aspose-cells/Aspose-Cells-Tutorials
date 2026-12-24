@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guía completa: Manipulación de datos con Aspose.Cells .NET
 
 ## Introducción
@@ -226,11 +219,3 @@ Para explorar más a fondo las capacidades de Aspose.Cells, considere:
 
 4. **¿Puedo personalizar el formato de salida de mis informes?**
    - ¡Por supuesto! Aspose.Cells ofrece amplias opciones de formato para adaptar sus informes según sus necesidades.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

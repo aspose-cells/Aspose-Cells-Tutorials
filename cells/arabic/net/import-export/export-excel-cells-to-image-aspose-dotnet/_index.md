@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تصدير خلايا Excel إلى صورة باستخدام Aspose.Cells .NET
 
 ## كيفية تصدير نطاق من الخلايا من ورقة عمل Excel إلى صورة باستخدام Aspose.Cells .NET
@@ -194,12 +187,3 @@ sr.ToImage(0, "outputExportRangeOfCellsInWorksheetToImage.jpg");
 - **يدعم**: [منتديات أسبوزي](https://forum.aspose.com/c/cells/9)
 
 بإتقان هذه التقنية، أصبحتَ الآن جاهزًا للتعامل مع مهام تصدير بيانات Excel المتخصصة بسهولة ودقة. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

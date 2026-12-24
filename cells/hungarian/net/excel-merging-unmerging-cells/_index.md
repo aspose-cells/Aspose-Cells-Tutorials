@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellák egyesítése és szétválasztása Excelben
 
 ## Bevezetés
@@ -28,11 +22,3 @@ Az oktatóanyagunkban [egyesített cellák szétválasztása az Excelben](./unme
 ## Cellák egyesítése és szétválasztása Excelben Oktatóanyagok
 ### [Egyesített cellák szétválasztása Excelben](./unmerge-merged-cells/)
 Az egyesített cellák egyszerű szétválasztása Excelben az Aspose.Cells for .NET segítségével. Kövesd lépésről lépésre szóló útmutatónkat a jobb táblázatok létrehozásához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

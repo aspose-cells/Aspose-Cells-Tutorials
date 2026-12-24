@@ -24,10 +24,6 @@ title: एक्सेल वर्कबुक बनाएं – तालि
 url: /hi/net/excel-advanced-named-ranges/create-excel-workbook-step-by-step-guide-to-adding-tables-an/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel वर्कबुक बनाएं – टेबल्स और नेमिंग पर पूर्ण C# गाइड
 
 क्या आपको कभी प्रोग्रामेटिकली **create excel workbook** बनाने की ज़रूरत पड़ी है और आश्चर्य हुआ कि आपका टेबल नाम अचानक एक named range से टकरा रहा है? आप अकेले नहीं हैं। कई ऑटोमेशन प्रोजेक्ट्स में जब आप टेबल को एक दोस्ताना पहचानकर्ता देने की कोशिश करते हैं, तो Excel एक *named range error* फेंकता है जो पूरी प्रक्रिया को रोक देता है।
@@ -187,8 +183,3 @@ System.ArgumentException: A name with the identifier "SalesData" already exists.
 ---
 
 *हैप्पी कोडिंग, और आपके वर्कबुक्स फिर कभी टकराव न करें!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

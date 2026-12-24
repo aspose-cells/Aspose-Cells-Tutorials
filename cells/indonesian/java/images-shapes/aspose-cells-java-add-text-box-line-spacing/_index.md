@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menambahkan Kotak Teks dan Mengatur Spasi Baris di Excel Menggunakan Aspose.Cells untuk Java
 
 ## Bevezetés
@@ -280,12 +273,3 @@ Anda telah berhasil mempelajari cara menambahkan kotak teks dan mengatur spasi b
 - "Mengatur Spasi Baris di Excel"
 - "Buku Kerja Excel dengan Teks Bergaya"
 - "Java dan Aspose.Cells"
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

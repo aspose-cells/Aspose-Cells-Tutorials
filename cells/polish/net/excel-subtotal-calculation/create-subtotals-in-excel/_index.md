@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie sum częściowych w programie Excel
 
 ## Wstęp
@@ -90,11 +84,3 @@ Oczywiście! Aspose.Cells umożliwia wykonywanie różnych operacji w programie 
 Możesz [wypróbuj bezpłatną wersję próbną](https://releases.aspose.com/) Aspose.Cells, aby zapoznać się z jego funkcjami przed podjęciem decyzji o zakupie.
 ### Jakie opcje wsparcia są dostępne?
 W przypadku jakichkolwiek problemów możesz odwiedzić stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) aby uzyskać pomoc i podzielić się swoimi spostrzeżeniami ze społecznością użytkowników i programistów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

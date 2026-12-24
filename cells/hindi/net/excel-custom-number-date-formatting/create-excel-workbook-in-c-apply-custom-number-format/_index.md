@@ -33,10 +33,6 @@ title: C# में Excel वर्कबुक बनाएं – कस्ट
 url: /hi/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में Excel वर्कबुक बनाएं – कस्टम नंबर फ़ॉर्मेट लागू करें
 
 C# में Excel वर्कबुक बनाना आपके सोच से आसान है। इस गाइड में हम आपको कस्टम नंबर फ़ॉर्मेट लागू करने, एक सेल को वैज्ञानिक नोटेशन में फ़ॉर्मेट करने, प्रोग्रामेटिकली सेल स्टाइल सेट करने, और अंत में वर्कबुक को xlsx फ़ाइल में सहेजने की प्रक्रिया दिखाएंगे।
@@ -232,8 +228,3 @@ class Program
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

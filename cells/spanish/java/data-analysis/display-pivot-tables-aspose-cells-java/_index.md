@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Visualizar tablas dinámicas con Aspose.Cells Java: formatos compactos, de esquema y tabulares
 
 ## Introducción
@@ -185,12 +178,3 @@ Explore funciones más avanzadas de Aspose.Cells sumergiéndose en su completo [
 - **Licencia temporal:** [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/) 
 
 Intenta implementar estas soluciones en tus proyectos y explora las potentes capacidades de Aspose.Cells Java. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

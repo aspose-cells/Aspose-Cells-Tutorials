@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 创建和格式化 Excel 图表
 
 ## 介绍
@@ -243,11 +236,3 @@ Aspose.Cells for Java 可用于各种场景：
 
 - **文档**： [Aspose.Cells for Java参考](https://reference.aspose.com/cells/java/)
 - **下载**： [Aspose.Cells for Java下载页面](https://downloads.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salin Lembar Kerja Excel Dari Buku Kerja Lain
 
 ## Bevezetés
@@ -149,11 +143,3 @@ Anda dapat menemukan dokumentasi terperinci [itt](https://reference.aspose.com/c
 
 ### Apakah ada dukungan yang tersedia untuk pengguna Aspose.Cells?  
 Természetesen! Támogatást kaphatsz a következőn keresztül: [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

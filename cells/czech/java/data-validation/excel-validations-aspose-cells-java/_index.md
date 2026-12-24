@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí ověřování dat v Excelu v Javě s Aspose.Cells
 ## Zavedení
 Zajištění integrity dat je klíčové při správě složitých datových sad v Excelu. Neplatné nebo nekonzistentní položky mohou vést k chybám v analýze a rozhodování. Aspose.Cells pro Javu je výkonná knihovna, která umožňuje automatizovat úlohy Excelu přímo z vašich aplikací Java. Tento tutoriál vás provede používáním Aspose.Cells k načítání sešitů, přístupu k pracovním listům, správě ověřovacích pravidel, definování oblastí buněk pro validaci a ukládání změn – to vše s lehkostí.
@@ -147,12 +140,3 @@ Naučili jste se, jak načítat sešity aplikace Excel, přistupovat k listům, 
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 Tato příručka vám pomůže implementovat validace Excelu pomocí Aspose.Cells v aplikacích Java. V případě dalších dotazů si projděte Často kladené otázky nebo se obraťte na komunitu podpory Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

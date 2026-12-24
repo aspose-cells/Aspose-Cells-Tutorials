@@ -54,10 +54,6 @@ url: /zh/java/advanced-excel-charts/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Java 为 Excel 图表添加动画
 
 在当今数据驱动的环境中，学习使用 Java 为 Excel 图表 **为 Excel 添加动画** 能让您将静态电子表格转换为引人入胜、具备故事性的可视化。使用 Aspose.Cells for Java，您可以在不打开 Microsoft Office 文件的情况下，以编程方式创建、样式化并 **为 Excel 添加动画** 工作簿。本教程将带您了解概念、优势以及实现 **创建动画 Excel 图表** 所需的逐步实现，帮助您打动利益相关者并实现报告自动化。
@@ -169,11 +165,3 @@ A: 虽然 Aspose.Cells 可以设置动画属性，但在运行时数据更改时
 - [使用 Aspose.Cells for Java 创建 Excel 工作簿和图表：综合指南](/cells/java/charts-graphs/aspose-cells-java-excel-workbook-charts/)
 - [使用 Aspose.Cells Java 创建动态图表：面向开发者的综合指南](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [如何使用 Aspose.Cells for Java 为 Excel 图表添加标签](/cells/java/charts-graphs/adding-labels-to-charts-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

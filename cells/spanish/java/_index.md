@@ -48,10 +48,6 @@ url: /es/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo combinar archivos Excel con Aspose.Cells para Java
 
 Aspose.Cells for Java le permite **how to merge excel** libros de trabajo rápidamente y de forma fiable, sin necesidad de tener Microsoft Excel instalado. En esta guía aprenderá cómo configurar la biblioteca, crear nuevos libros de trabajo, agregar datos, aplicar formato y usar la API integrada `Workbook.merge` para combinar varios archivos en una sola hoja de cálculo lista para publicar.
@@ -211,10 +207,3 @@ A: Cree un objeto `Validation`, establezca su `Type`, `Operator` y mensajes de e
 - [Crear y acceder a hojas de Excel, agregar marcadores PDF usando Aspose.Cells para Java](/cells/java/workbook-operations/create-access-excel-sheets-add-pdf-bookmarks-aspose-cells-java/)
 - [Dominar la manipulación de celdas de libro de trabajo con Aspose.Cells en Java: Guía completa de automatización de Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Dominar Aspose.Cells Java: Instanciar libros de trabajo y aprovechar Smart Markers para la manipulación de datos](/cells/java/data-manipulation/master-aspose-cells-java-workbook-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

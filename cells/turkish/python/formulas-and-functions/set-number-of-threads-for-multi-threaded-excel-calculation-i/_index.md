@@ -32,10 +32,6 @@ title: Python'da Çok İş Parçacıklı Excel Hesaplaması için İş Parçacı
 url: /tr/python/formulas-and-functions/set-number-of-threads-for-multi-threaded-excel-calculation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python'da Çok İş Parçacıklı Excel Hesaplaması için İş Parçacığı Sayısını Ayarlama
 
 Excel formüllerinizin daha hızlı çalışması için **iş parçacığı sayısını ayarlamayı** hiç merak ettiniz mi? Tek başınıza değilsiniz—birçok veri mühendisi, büyük çalışma kitapları CPU'yu yavaşlattığında bir duvara çarpar. İyi haber? Sadece birkaç Python satırıyla **çok iş parçacıklı hesaplamayı etkinleştirebilir** ve **Excel hesaplama hızını** büyük ölçüde **artırabilirsiniz**.
@@ -243,8 +239,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Aspose.Cells Java Kullanarak Excel Hesaplamalarını Optimize Etme: Verimli Çalışma Kitabı İşleme İçin Hesaplama Zincirlerini Ustalıkla Yönetme](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Aspose.Cells for .NET Kullanarak Excel Çalışma Kitabı Yükleme ve Yazıcı Boyutlarını Ayarlama](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Excel İlk Sayfa Numarasını Ayarlama](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utilisation programmatique des formats numériques intégrés dans Excel
 
 ## Introduction
@@ -124,12 +118,3 @@ Absolument ! Vous pouvez appliquer des styles à des lignes ou des colonnes ent
 Vous pouvez utiliser le `Range` objet permettant de sélectionner plusieurs cellules et d'appliquer des styles à toutes en même temps.
 ### Ai-je besoin d’installer Microsoft Excel pour utiliser Aspose.Cells ?
 Non, Aspose.Cells fonctionne indépendamment de Microsoft Excel, vous n'avez donc pas besoin d'installer Excel sur votre machine.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

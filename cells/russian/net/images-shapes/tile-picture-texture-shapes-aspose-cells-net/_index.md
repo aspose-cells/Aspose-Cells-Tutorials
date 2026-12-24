@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как разместить изображение в виде текстуры внутри фигур с помощью Aspose.Cells .NET
 
 ## Введение
@@ -150,11 +143,3 @@ Console.WriteLine("TilePictureAsTextureInsideShape executed successfully.\r\n");
 - **Лицензия на покупку:** [Купить Aspose.Cells](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия и временная лицензия:** [Попробуйте бесплатно или получите временную лицензию](https://releases.aspose.com/cells/net/)
 - **Форум поддержки:** [Поддержка сообщества Aspose.Cells](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

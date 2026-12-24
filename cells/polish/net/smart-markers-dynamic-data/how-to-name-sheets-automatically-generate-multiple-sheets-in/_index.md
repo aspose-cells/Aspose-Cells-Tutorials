@@ -22,10 +22,6 @@ title: Jak automatycznie nazywać arkusze – generowanie wielu arkuszy w C#
 url: /pl/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak automatycznie nadawać nazwy arkuszom – generowanie wielu arkuszy w C#
 
 Zastanawiałeś się kiedyś **jak nadawać nazwy arkuszom** w skoroszycie Excel bez ręcznego klikania „Zmień nazwę” za każdym razem? Nie jesteś sam. W wielu scenariuszach raportowania kończysz z dziesiątkami arkuszy szczegółowych, które potrzebują systematycznych nazw, a robienie tego ręcznie to koszmar.  
@@ -236,8 +232,3 @@ Teraz wiesz **jak nadawać nazwy arkuszom** w skoroszycie C#, jak **generować w
 Co dalej? Spróbuj zamienić źródło danych na zapytanie do bazy danych, eksperymentuj z własnymi formatami przyrostków lub połącz wiele grup SmartMarker, aby uzyskać pełnoprawny silnik raportowania. Nie ma ograniczeń, gdy pozwolisz bibliotece zająć się powtarzalnym nadawaniem nazw.
 
 Jeśli uznałeś ten przewodnik za przydatny, wystaw mu gwiazdkę na GitHubie, podziel się nim z zespołem lub zostaw komentarz poniżej z własnymi sztuczkami nazewniczymi. Szczęśliwego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

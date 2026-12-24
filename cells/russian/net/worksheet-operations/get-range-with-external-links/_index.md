@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить диапазон с внешними ссылками на рабочем листе
 
 ## Введение
@@ -103,12 +97,3 @@ Aspose.Cells — это надежная библиотека для созда�
 Да, вы можете использовать `GetReferredAreas` метод для доступа к внешним ссылкам, связанным с именованным диапазоном.
 ### Существует ли бесплатная пробная версия Aspose.Cells?
 Да, вы можете начать с [бесплатная пробная версия здесь](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้ตัวกรองอัตโนมัติของ Excel "EndsWith" โดยใช้ Aspose.Cells สำหรับ .NET
 
 ในโลกที่ขับเคลื่อนด้วยข้อมูลในปัจจุบัน การกรองและจัดการชุดข้อมูลขนาดใหญ่อย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับทั้งธุรกิจและนักพัฒนา ไม่ว่าคุณจะทำงานเกี่ยวกับรายงานทางการเงินหรือการวิเคราะห์การขาย การมีเครื่องมือที่เหมาะสมจะปรับปรุงเวิร์กโฟลว์ของคุณได้อย่างมาก คุณลักษณะอันทรงพลังอย่างหนึ่งในโดเมนนี้คือฟังก์ชัน Excel Autofilter ซึ่งช่วยให้ผู้ใช้สามารถกรองข้อมูลตามเกณฑ์เฉพาะได้อย่างราบรื่น ในบทช่วยสอนนี้ เราจะเจาะลึกถึงวิธีการนำตัวกรอง "EndsWith" มาใช้โดยใช้ Aspose.Cells สำหรับ .NET ซึ่งเป็นไลบรารีที่มีประสิทธิภาพที่ช่วยลดความซับซ้อนในการทำงานกับไฟล์ Excel ด้วยโปรแกรม
@@ -156,11 +149,3 @@ workbook.Save("outSourceSampleCountryNames.xlsx");
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยเวอร์ชันฟรีจาก [การเปิดตัว Aspose](https://releases.aspose.com/cells/net/)
 - **ใบอนุญาตชั่วคราว**:สมัครใช้งานฟีเจอร์เต็มรูปแบบผ่านใบอนุญาตชั่วคราวได้ที่ [ใบอนุญาตชั่วคราว Aspose](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**: เข้าร่วมชุมชนและถามคำถามใน [ฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

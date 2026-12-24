@@ -48,10 +48,6 @@ title: Aspose ile Özel Özellik Oluşturma – Tam Excel Rehberi
 url: /tr/net/document-properties/create-custom-property-aspose-complete-excel-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Özel Özellik Aspose Oluşturma – Tam Excel Rehberi
 
 Excel çalışma kitabı için VBA'ya girmeden **create custom property aspose** nasıl oluşturulur hiç merak ettiniz mi? Yalnız değilsiniz. Birçok raporlama senaryosunda bir sayfayı *ReportId* gibi bir etiketle ya da dosyanın içinde doğrudan bulunan bazı meta verilerle işaretlemeniz gerekir. Neyse ki Aspose.Cells bunu çok kolay hâle getiriyor ve bu öğreticide tam olarak **add custom property excel**, **retrieve custom property value** ve hatta **read excel file aspose** işlemlerini birkaç C# satırıyla nasıl yapacağınızı göreceksiniz.
@@ -194,8 +190,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Cells .NET Kullanarak Excel Çalışma Kitabı Özel Özellik Yönetimi](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Aspose.Cells Kullanarak Özel Ayırıcıyla Excel'i Metin Dosyası Olarak Kaydet](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Excel Çalışma Kitabı Özellik Yönetimi Aspose Cells Net](/cells/hindi/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

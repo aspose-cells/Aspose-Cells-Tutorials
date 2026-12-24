@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET onder de knie krijgen: Excel-werkmappen beveiligen en opslaan
 
 ## Invoering
@@ -172,11 +165,3 @@ Volgende stappen omvatten het verkennen van meer geavanceerde functionaliteiten,
 - **Tijdelijke licentie:** Vraag een tijdelijke licentie aan voor volledige toegang tot de functies [hier](https://purchase.aspose.com/temporary-license/)
 
 Met deze handleiding bent u nu in staat om vol vertrouwen met Excel-bestanden te werken met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

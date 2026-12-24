@@ -33,10 +33,6 @@ title: Utwórz skoroszyt Excel w C# – Zastosuj własny format liczbowy
 url: /pl/net/excel-custom-number-date-formatting/create-excel-workbook-in-c-apply-custom-number-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel w C# – Zastosuj własny format liczbowy
 
 Utworzenie skoroszytu Excel w C# jest łatwiejsze, niż możesz myśleć. W tym przewodniku przeprowadzimy Cię przez zastosowanie własnego formatu liczbowego, formatowanie komórki w notacji naukowej, programowe ustawienie stylu komórki oraz ostateczne zapisanie skoroszytu do pliku xlsx.
@@ -232,8 +228,3 @@ Właśnie **utworzyliśmy skoroszyt Excel** od podstaw, **zastosowaliśmy własn
 - [Jak utworzyć i zapisać skoroszyt Excel jako ODS przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Utwórz i zapisz skoroszyt Excel Aspose Cells .NET](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [Utwórz i zapisz skoroszyt Excel w formacie PDF Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

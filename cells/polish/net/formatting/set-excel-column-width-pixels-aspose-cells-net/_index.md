@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ustaw szerokość kolumn w programie Excel w pikselach za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -185,12 +178,3 @@ Gotowy na głębsze zanurzenie się w automatyzację Excela? Spróbuj wdrożyć 
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Mamy nadzieję, że ten samouczek był pouczający i pomógł Ci wykorzystać moc Aspose.Cells dla .NET w Twoich projektach. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

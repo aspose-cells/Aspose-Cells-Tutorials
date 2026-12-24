@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 寫入保護工作簿時指定作者
 
 ## 介紹
@@ -85,12 +79,3 @@ Aspose.Cells 是一個強大的 .NET 程式庫，可讓開發人員以程式設�
 是的，Aspose.Cells 與各種 .NET 應用程式相容，包括桌面、Web 和服務導向的專案。
 ### 在哪裡可以找到有關 Aspose.Cells 的更多文件？
 完整的文檔可在 [Aspose.Cells參考指南](https://reference。aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

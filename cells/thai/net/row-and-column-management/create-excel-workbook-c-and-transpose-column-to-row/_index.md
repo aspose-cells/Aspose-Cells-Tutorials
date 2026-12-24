@@ -33,10 +33,6 @@ title: สร้างเวิร์กบุ๊ก Excel ด้วย C# แ�
 url: /th/net/row-and-column-management/create-excel-workbook-c-and-transpose-column-to-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel workbook C# และแปลงคอลัมน์เป็นแถว
 
 หากคุณต้องการ **create excel workbook c#** และต้องการแปลงรายการแนวตั้งเป็นแนวนอนทันที บทแนะนำนี้จะแสดงวิธีทำอย่างละเอียด คุณจะได้เห็นตัวอย่างที่พร้อม‑รันครบถ้วนซึ่งใช้ Aspose.Cells, บังคับให้สูตรคำนวณ, และตั้งค่า workbook ให้คำนวณอัตโนมัติสำหรับการเปลี่ยนแปลงในอนาคต
@@ -230,8 +226,3 @@ namespace ExcelTransposeDemo
 - [สร้าง Workbook ใหม่ใน C# – เพิ่มสูตรและบันทึกไฟล์ Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [เชี่ยวชาญการจัดรูปแบบแถวและคอลัมน์ใน Excel ด้วย Aspose.Cells .NET&#58; คู่มือฉบับสมบูรณ์สำหรับนักพัฒนา](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
 - [สร้าง Excel Workbook พร้อมแผนภูมิวงกลมโดยใช้ Aspose.Cells .NET - คู่มือฉบับสมบูรณ์](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

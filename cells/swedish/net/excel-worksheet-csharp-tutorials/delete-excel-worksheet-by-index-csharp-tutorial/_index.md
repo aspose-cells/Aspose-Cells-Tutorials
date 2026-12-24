@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort Excel-arbetsblad efter index C#-handledning
 
 ## Introduktion
@@ -135,11 +129,3 @@ Om du inte har sparat arbetsboken efter att du tagit bort den kan du helt enkelt
 
 ### Var kan jag hitta mer detaljerad dokumentation om Aspose.Cells?
 Du kan kontrollera dokumentationen [här](https://reference.aspose.com/cells/net/) för omfattande guider och ytterligare funktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hapus Baris di Aspose.Cells .NET
 
 ## Bevezetés
@@ -87,12 +81,3 @@ Használat `worksheet.Cells.DeleteColumn(columnIndex)` ahol `columnIndex` adalah
 Tentu saja. Anda dapat menggunakan pernyataan kondisional untuk mengidentifikasi dan menghapus baris berdasarkan data atau nilai dalam sel tertentu.
 ### Bagaimana saya bisa mendapatkan Aspose.Cells secara gratis?  
 Anda dapat mencoba Aspose.Cells secara gratis dengan mendapatkan [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) atau mengunduh [versi uji coba gratis](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

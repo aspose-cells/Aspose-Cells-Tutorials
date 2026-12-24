@@ -5,13 +5,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn về Đối tượng OLE Excel và Nội dung nhúng cho Aspose.Cells Java
 
 Làm chủ các thành phần tài liệu phức tạp với hướng dẫn Aspose.Cells của chúng tôi dành cho các đối tượng OLE và nội dung nhúng trong Java. Các hướng dẫn chi tiết này trình bày cách chèn, trích xuất và thao tác các đối tượng nhúng, quản lý các tệp được liên kết và làm việc với các tài liệu hợp thành theo chương trình. Mỗi hướng dẫn bao gồm các ví dụ mã Java đang hoạt động cho thấy cách triển khai các tài liệu Excel phong phú chứa nội dung nhúng từ nhiều nguồn khác nhau, nâng cao bảng tính của bạn bằng các thành phần đa phương tiện và tương tác.
@@ -22,7 +15,6 @@ Làm chủ các thành phần tài liệu phức tạp với hướng dẫn Aspo
 - Triển khai từng bước với các ví dụ mã hoàn chỉnh
 - Thực hành tốt nhất và kỹ thuật tối ưu hóa
 - Giải pháp cho những thách thức phổ biến trong các đối tượng ole và nội dung nhúng
-
 
 ## Hướng dẫn có sẵn
 
@@ -57,12 +49,3 @@ Tìm hiểu cách nhúng phông chữ vào tài liệu khi xuất sang HTML, XPS
 - [Tải xuống Aspose.Cells cho Java](https://releases.aspose.com/cells/java/)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel dokumentumtulajdonságok elsajátítása az Aspose.Cells for .NET segítségével
 
 mai adatvezérelt világban a dokumentumtulajdonságok kezelése az Excelben nagymértékben javíthatja a rendszerezést és az akadálymentesítést. Ez az oktatóanyag megtanítja, hogyan adhat hozzá és kérhet le egyéni dokumentumtulajdonságokat a következő használatával: **Aspose.Cells .NET-hez**—egy hatékony könyvtár, amelyet az Excel fájlkezelési képességeinek javítására terveztek.
@@ -176,11 +169,3 @@ A4: Előfordulhat, hogy a régebbi verziókban nem szerkeszthetők közvetlenül
 - **Támogatás**Csatlakozz a [Aspose Fórum](https://forum.aspose.com/c/cells/9) közösségi támogatásért és útmutatásért.
 
 Ezen képességek elsajátításával felkészült leszel a haladó Excel fájlkezelési feladatok kezelésére az Aspose.Cells és a .NET használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

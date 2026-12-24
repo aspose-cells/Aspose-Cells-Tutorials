@@ -7,12 +7,6 @@
 "weight": 130
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chia ô của bảng tính
 
 ## Giới thiệu
@@ -114,11 +108,3 @@ Vâng, `Split()` Phương pháp này áp dụng cho cả định dạng XLS và 
 
 ### Tôi có thể sử dụng Aspose.Cells mà không cần giấy phép không?  
 Có, nhưng nó đi kèm với những hạn chế. Để có trải nghiệm đầy đủ, tốt nhất là sử dụng [tạm thời](https://purchase.aspose.com/temphoặcary-license/) or [giấy phép trả phí](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

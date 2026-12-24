@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λειτουργίες χαρτογράφησης Xml
 
 ## Εισαγωγή
@@ -38,11 +32,3 @@
 Μάθετε πώς να λαμβάνετε τη διαδρομή XML από έναν Πίνακα Αντικειμένων Λίστας στο Excel χρησιμοποιώντας το Aspose.Cells για .NET. Οδηγός βήμα προς βήμα για προγραμματιστές .NET.
 ### [Περιοχές κελιών ερωτήματος που αντιστοιχίζονται σε διαδρομή αντιστοίχισης Xml χρησιμοποιώντας Aspose.Cells](./query-cell-areas-mapped-to-xml-map-path/)
 Μάθετε πώς να υποβάλλετε ερωτήματα σε περιοχές κελιών με αντιστοίχιση XML στο Excel χρησιμοποιώντας το Aspose.Cells για .NET. Αυτός ο οδηγός βήμα προς βήμα σάς βοηθά να εξαγάγετε δομημένα δεδομένα XML απρόσκοπτα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

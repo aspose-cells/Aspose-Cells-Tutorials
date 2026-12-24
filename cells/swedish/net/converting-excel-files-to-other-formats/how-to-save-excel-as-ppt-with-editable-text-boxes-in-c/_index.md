@@ -55,10 +55,6 @@ title: Hur man sparar Excel som PPT med redigerbara textrutor i C#
 url: /sv/net/converting-excel-files-to-other-formats/how-to-save-excel-as-ppt-with-editable-text-boxes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar Excel som PPT med redigerbara textrutor i C#
 
 Om du behöver **save Excel as PPT** och behålla varje textruta och form redigerbar, visar den här guiden exakt hur. Med Aspose.Cells för .NET kan du **convert Excel to PowerPoint** med några få kodrader, och bevara den ursprungliga layouten så att den resulterande presentationen kan redigeras i PowerPoint utan att förlora några objekt.
@@ -211,8 +207,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man konverterar Excel till PowerPoint med Aspose.Cells för .NET: En komplett guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [Hur man lägger till och får åtkomst till textrutor i Excel med Aspose.Cells .NET | Steg‑för‑steg‑guide](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [Hur man konverterar Excel‑ark till bilder med Aspose.Cells .NET (Steg‑för‑steg‑guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

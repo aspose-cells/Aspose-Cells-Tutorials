@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen und formatieren Sie benannte Bereiche in Excel mit Aspose.Cells .NET
 
 ## Einführung
@@ -177,12 +170,3 @@ Sie beherrschen nun das Erstellen und Gestalten benannter Bereiche in Excel mit 
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Wir hoffen, dass dieser Leitfaden Ihnen hilft, Ihre Excel-Daten mit Aspose.Cells .NET effizient zu verwalten und zu formatieren. Bei Fragen wenden Sie sich gerne an das Support-Forum oder lesen Sie die weitere Dokumentation von Aspose. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Arc Control với Điểm Kết Nối
 
 ## Giới thiệu
@@ -115,11 +109,3 @@ Bạn có thể sử dụng các lớp khác nhau có sẵn trong không gian t�
 Bạn có thể tạo và thao tác nhiều định dạng Excel khác nhau bao gồm XLS, XLSX, CSV, v.v.
 ### Có hỗ trợ kỹ thuật cho Aspose.Cells không?
 Chắc chắn rồi! Bạn có thể truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

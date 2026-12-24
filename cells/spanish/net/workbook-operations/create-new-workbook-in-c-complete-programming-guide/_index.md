@@ -22,10 +22,6 @@ title: Crear un nuevo libro de trabajo en C# – Guía completa de programación
 url: /es/net/workbook-operations/create-new-workbook-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear un nuevo libro de trabajo en C# – Guía completa de programación
 
 ¿Alguna vez necesitaste **crear un nuevo libro de trabajo** en C# pero no sabías por dónde empezar? No eres el único. Ya sea que estés automatizando una canalización de informes o simplemente jugando con fórmulas de Excel en código, la capacidad de generar un libro de trabajo, insertar fórmulas como `EXPAND` o `COT`, y luego **guardar el libro de trabajo en un archivo** es una habilidad esencial para cualquier desarrollador .NET.
@@ -175,8 +171,3 @@ Ahora sabes **cómo crear nuevos libros de trabajo** en C#, aprovechar la potenc
 Siéntete libre de experimentar: cambia los valores del arreglo, ajusta el ángulo o escribe el resultado en una hoja diferente. El cielo es el límite cuando combinas C# con el motor de fórmulas moderno de Excel.
 
 ¡Feliz codificación, y que tus hojas de cálculo siempre calculen correctamente!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

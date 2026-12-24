@@ -52,10 +52,6 @@ title: تعيين خلفية العمود في إكسل باستخدام C# – 
 url: /ar/net/excel-colors-and-background-settings/set-column-background-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعيين خلفية العمود في Excel باستخدام C# – دليل كامل
 
 هل احتجت يومًا إلى **set column background** في ورقة عمل Excel من C# لكنك لم تكن متأكدًا من أين تبدأ؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عندما يحاولون تنسيق جداول البيانات برمجيًا للمرة الأولى. الخبر السار؟ ببضع أسطر من الشيفرة يمكنك **style specific column**, تغيير **background color excel column**, وحتى **import datatable excel** في عملية واحدة سلسة.
@@ -272,8 +268,3 @@ columnStyles[2].Pattern = BackgroundType.Solid;
 - [كيفية تعيين عرض عمود Excel بالبكسل باستخدام Aspose.Cells .NET | دليل للمطورين](/cells/english/net/formatting/set-column-width-pixels-aspose-cells-dotnet/)
 - [كيفية تعيين عرض العمود في Excel باستخدام Aspose.Cells لـ .NET - دليل كامل](/cells/english/net/formatting/set-column-width-excel-aspose-cells-net/)
 - [تعيين عرض أعمدة Excel بالبكسل باستخدام Aspose.Cells لـ .NET | دليل خطوة بخطوة](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells .NET 中格式化切片器
 
 ## 介绍
@@ -114,11 +108,3 @@ Aspose.Cells 是一个 .NET 库，允许开发人员以编程方式管理 Excel 
 当然！切片器允许用户以交互方式过滤和浏览 Excel 文件中的数据。
 ### 我可以将工作簿保存为哪些格式？  
 Aspose.Cells 支持各种格式，例如 XLSX、XLS 和 CSV 等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

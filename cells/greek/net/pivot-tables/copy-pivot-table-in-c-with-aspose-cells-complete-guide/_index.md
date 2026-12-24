@@ -52,10 +52,6 @@ title: Αντιγραφή συγκεντρωτικού πίνακα σε C# με
 url: /el/net/pivot-tables/copy-pivot-table-in-c-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αντιγραφή pivot table σε C# με Aspose.Cells – πλήρης οδηγός
 
 Αν χρειάζεστε να **copy pivot table** από ένα σημείο σε άλλο σε ένα βιβλίο εργασίας Excel χρησιμοποιώντας C#, αυτό το tutorial σας δείχνει πώς. Θα δείτε μια σύντομη, ολοκληρωμένη λύση που φορτώνει το βιβλίο εργασίας, διπλασιάζει το pivot table και διατηρεί κάθε λεπτομέρεια μορφοποίησης.
@@ -206,8 +202,3 @@ class CopyPivotTableDemo
 - [Δημιουργία Νέου Βιβλίου Εργασίας Excel – Αντιγραφή & Διπλασιασμός Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Δημιουργία Pivot Table στο Excel Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/pivot-tables/create-pivot-table/)
 - [Αποτελεσματική Αλλαγή Διατάξεων Pivot Table στο Excel Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/data-analysis/change-excel-pivot-table-layouts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

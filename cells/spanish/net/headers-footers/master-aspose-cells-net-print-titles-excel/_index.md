@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells .NET: Automatizando la impresión de títulos en hojas de cálculo de Excel
 
 ## Introducción
@@ -168,12 +161,3 @@ Si bien Aspose.Cells es eficiente, siga estas prácticas recomendadas para obten
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 Ahora que ya tienes los conocimientos, ¿por qué no implementar esta función y ver cómo puede transformar tu gestión de documentos de Excel? ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: C# 中的力學公式計算 – Excel 自動化完整指南
 url: /zh-hant/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中強制公式計算 – Excel 自動化完整指南
 
 是否曾經需要在 C# 產生的 Excel 檔案中 **強制公式計算**，卻不知從何下手？你並不孤單。許多開發者在想要即時 *計算 Excel 公式* 時會卡關，尤其是使用較新的 Office‑365 函式（例如 `REDUCE`）或是將 Markdown 文件轉成試算表時。
@@ -254,8 +250,3 @@ dotnet run
 ![force formula calculation diagram](force-formula-calculation.png "Diagram illustrating force formula calculation process")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

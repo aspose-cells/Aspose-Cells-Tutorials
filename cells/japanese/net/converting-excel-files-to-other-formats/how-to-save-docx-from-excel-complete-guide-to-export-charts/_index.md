@@ -20,10 +20,6 @@ title: ExcelからDOCXを保存する方法 – グラフをWordにエクスポ�
 url: /ja/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel から DOCX を保存する方法 – チャートを Word にエクスポートする完全ガイド
 
 手動でコピー＆ペーストせずに、Excel ブックから直接 **DOCX を保存する方法** を考えたことはありませんか？レポートエンジンを構築していて、チャートを自動的に Word 文書に表示させたい場合などに便利です。良いニュースは、適切なライブラリさえあればとても簡単に実現できるということです。このチュートリアルでは、`.xlsx` ファイルを `.docx` に変換し、ブック全体 **と** そのチャートを Word にエクスポートする手順を、C# の数行のコードで解説します。
@@ -236,8 +232,3 @@ docxOptions.MemorySetting = MemorySetting.MemoryPreference; // uses disk cache
 これで **Excel から DOCX を保存する方法**、**Excel を DOCX に変換する方法**、そして Aspose.Cells for .NET を使った **チャートを Word にエクスポートする方法** が分かりました。ロード、設定、保存というシンプルなステップで、クライアント向けレポート作成やドキュメントパイプラインの自動化といった実務シナリオにも柔軟に対応できます。
 
 他に質問がありますか？たとえば **export Excel workbook word** にカスタムヘッダーを付けたい、エクスポート後に複数の DOCX を結合したい、などがあれば Aspose のドキュメントを参照するか、下のコメント欄で質問してください。コーディングを楽しみながら、手作業ゼロでスプレッドシートを編集可能な Word 文書に変換しましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

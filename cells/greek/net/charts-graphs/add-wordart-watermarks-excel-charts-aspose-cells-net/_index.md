@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Προσθήκη υδατογραφημάτων WordArt σε γραφήματα Excel χρησιμοποιώντας το Aspose.Cells .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -191,11 +184,3 @@ using Aspose.Cells.Drawing;
 - [Πληροφορίες για Δωρεάν Δοκιμή και Προσωρινή Άδεια Χρήσης](https://releases.aspose.com/cells/net/)
 
 Ακολουθώντας αυτόν τον οδηγό, θα πρέπει πλέον να έχετε μια πλήρη κατανόηση του τρόπου χρήσης του Aspose.Cells για την προσθήκη υδατογραφημάτων WordArt σε γραφήματα Excel χρησιμοποιώντας .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

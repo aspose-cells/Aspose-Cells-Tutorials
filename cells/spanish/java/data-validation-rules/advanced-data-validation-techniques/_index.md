@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Técnicas avanzadas de validación de datos
-
 
 ## Introducción
 
@@ -111,11 +104,3 @@ Sí, puede definir listas desplegables con opciones predefinidas para la validac
 ### ¿Dónde puedo encontrar más documentación sobre Aspose.Cells para Java?
 
 Puede encontrar documentación detallada y referencias en [Referencias de la API de Aspose.Cells para Java](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

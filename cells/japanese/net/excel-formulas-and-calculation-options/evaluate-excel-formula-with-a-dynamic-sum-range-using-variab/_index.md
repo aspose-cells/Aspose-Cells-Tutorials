@@ -51,10 +51,6 @@ title: 変数を使用した動的な合計範囲でExcel数式を評価する
 url: /ja/net/excel-formulas-and-calculation-options/evaluate-excel-formula-with-a-dynamic-sum-range-using-variab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 変数を使用した動的合計範囲で Excel 数式を評価する
 
 変化するデータに適応する **Excel 数式を評価** する必要がある場合、このガイドでは **動的合計範囲** を使用する方法を示します。**数式内の変数** を使用することで、セルアドレスをハードコーディングせずに **合計数式の自動化** を実現でき、スプレッドシートの保守性が向上し、コードの再利用性も高まります。
@@ -232,8 +228,3 @@ The dynamic sum of B2:B10 is 54
 - [Java で Excel ファイルを生成 – Excel SUM 数式ガイド](/cells/english/java/basic-excel-functions/excel-sum-formula-guide/)
 - [C# で動的配列数式を使用した Excel ワークブックの作成方法](/cells/english/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/)
 - [EXPAND 数式を使用した Excel ワークブックの作成 – 完全ガイド](/cells/english/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

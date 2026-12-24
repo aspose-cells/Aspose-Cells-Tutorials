@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuration de la propriété Lien vers le document de contenu dans .NET
 
 ## Introduction
@@ -152,11 +146,3 @@ Oui, mais la version gratuite a des limitations. Vous pouvez obtenir un [permis 
 
 ### Puis-je utiliser cette fonctionnalité avec d’autres formats de documents comme CSV ?
 Non, cette fonctionnalité est spécifiquement destinée aux fichiers Excel, car les fichiers CSV ne prennent pas en charge les propriétés de document personnalisées.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

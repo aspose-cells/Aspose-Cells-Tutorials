@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier des données dans un classeur à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -80,11 +74,3 @@ Absolument ! Aspose.Cells prend en charge les environnements .NET Framework et 
 Le `AddCopy` La méthode préserve tout le contenu et la mise en forme, de sorte que votre feuille copiée ressemblera exactement à l'original.
 ### Que faire si je souhaite copier une feuille dans un autre classeur ?
 Vous pouvez utiliser le `Copy` méthode avec une référence à un autre classeur, comme `sheets.Add().Copy(wb.Worksheets["Sheet1"]);`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

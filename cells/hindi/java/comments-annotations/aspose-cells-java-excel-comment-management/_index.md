@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में महारत हासिल करना: कुशल Excel टिप्पणी प्रबंधन
 
 ## परिचय
@@ -172,11 +165,3 @@ Java के लिए Aspose.Cells का उपयोग करते समय
    - हाँ, जैसे तरीकों का उपयोग करके `addThreadedComment(String cellName, String text)` पर `CommentCollection`.
 5. **मैं बड़ी कार्यपुस्तिकाओं को कुशलतापूर्वक कैसे संभालूँ?**
    - केवल आवश्यक शीट लोड करें और डेटा को टुकड़ों में संसाधित करके मेमोरी उपयोग को अनुकूलित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

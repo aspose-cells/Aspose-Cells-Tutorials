@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So fügen Sie mit Aspose.Cells für .NET Bogenformen in Excel hinzu
 
 ## Einführung
@@ -193,12 +186,3 @@ Erwägen Sie zur weiteren Untersuchung die Integration dieser Funktionalität in
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Bringen Sie Ihre Excel-Automatisierung auf die nächste Ebene, indem Sie mit diesen leistungsstarken Funktionen experimentieren in `Aspose.Cells for .NET`!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

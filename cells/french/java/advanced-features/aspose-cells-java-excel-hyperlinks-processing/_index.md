@@ -51,10 +51,6 @@ url: /fr/java/advanced-features/aspose-cells-java-excel-hyperlinks-processing/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # comment extraire des hyperliens d'excel – gestion avancée
 
 Dans le monde actuel axé sur les données, **comment extraire des hyperliens d'Excel** rapidement et de manière fiable est une exigence fondamentale pour quiconque automatise les rapports Excel. Que vous construisiez un tableau de bord financier, un outil de migration de données ou un service de génération de documents, gérer des classeurs remplis d'hyperliens peut être un défi fréquent. Dans ce tutoriel, vous apprendrez à charger un classeur Excel, accéder à ses feuilles de calcul et **récupérer les hyperliens d'Excel** à l'aide d'Aspose.Cells pour Java. À la fin, vous serez prêt à intégrer le traitement des hyperliens dans vos propres applications et même à **traiter par lots des fichiers Excel** pour des scénarios à grande échelle.
@@ -276,11 +272,3 @@ Si vous avez d’autres questions, n’hésitez pas à visiter le [forum d’ass
 - [Comment ajouter un hyperlien Excel avec Aspose.Cells pour Java – Guide étape par étape](/cells/java/advanced-features/create-hyperlinks-excel-aspose-cells-java/)
 - [Traiter de gros fichiers Excel : gérer les hyperliens via Aspose.Cells](/cells/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [Comment trouver les liens externes cachés dans les classeurs Excel avec Aspose.Cells pour Java](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

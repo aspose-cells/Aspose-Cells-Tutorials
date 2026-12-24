@@ -25,10 +25,6 @@ title: Export Excel naar HTML – Behoud bevroren rijen in C#
 url: /nl/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-preserve-frozen-rows-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel naar HTML – Bevroren rijen behouden in C#
 
 Heb je ooit **export Excel to HTML** nodig gehad en je afgevraagd of de bevroren rijen die je uren hebt ingesteld, de conversie zouden overleven? Je bent niet de enige. In veel rapportagedashboards blijven de bovenste rijen vastgeplakt terwijl gebruikers scrollen, en het verlies van die lay-out in de HTML‑weergave is een echt pijnpunt.  
@@ -204,8 +200,3 @@ Onthoud, de belangrijkste stappen zijn:
 Vanaf hier kun je verder verkennen—misschien een hele map batch‑verwerken, je eigen CSS injecteren, of de HTML in een groter rapportage‑portaal embedden. Hetzelfde patroon werkt voor **save workbook as html** in elk .NET‑project, of je nu een desktop‑hulpmiddel of een cloud‑service target.
 
 Heb je vragen over het verwerken van grafieken, afbeeldingen, of het beschermen van gevoelige gegevens tijdens export? Laat een reactie achter of bekijk onze gerelateerde tutorials over **convert xlsx to html** met aangepaste styling en **export excel with freeze** voor werkmappen met meerdere bladen. Veel plezier met coderen, en geniet van de soepele overgang van Excel naar het web!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

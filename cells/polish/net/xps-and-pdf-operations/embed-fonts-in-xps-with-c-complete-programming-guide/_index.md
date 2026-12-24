@@ -31,10 +31,6 @@ title: Osadzanie czcionek w XPS przy użyciu C# – Kompletny przewodnik program
 url: /pl/net/xps-and-pdf-operations/embed-fonts-in-xps-with-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Osadzanie czcionek w XPS przy użyciu C# – Kompletny przewodnik programistyczny
 
 Kiedykolwiek potrzebowałeś **osadzić czcionki w XPS**, ale nie byłeś pewien, które flagi API włączyć? Nie jesteś jedyny — wielu programistów napotyka ten problem przy eksportowaniu PDF‑ów lub innych dokumentów do formatu XPS. Dobre wieści? Kilka linii C# i odpowiednie opcje pozwolą zamknąć te czcionki wewnątrz pliku XPS i zapewnić spójne renderowanie wszędzie.
@@ -217,8 +213,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [Eksportuj Excel do XPS przy użyciu Aspose.Cells .NET](/cells/english/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Jak wyodrębnić czcionki z plików Excel przy użyciu Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Renderowanie Excela do PNG, TIFF, PDF z własnymi czcionkami w .NET przy użyciu Aspose.Cells](/cells/english/net/workbook-operations/render-excel-custom-fonts-aspose-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

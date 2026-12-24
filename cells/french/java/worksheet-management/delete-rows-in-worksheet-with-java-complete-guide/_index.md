@@ -51,10 +51,6 @@ title: Supprimer des lignes dans une feuille de calcul avec Java – Guide compl
 url: /fr/java/worksheet-management/delete-rows-in-worksheet-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer des lignes dans une feuille de calcul – Tutoriel complet Java
 
 Vous avez déjà eu besoin de **supprimer des lignes dans une feuille de calcul** mais vous êtes tombé sur un mur parce que l’en‑tête du tableau refuse de bouger ? Vous n'êtes pas le seul. Dans de nombreux scénarios d’automatisation Excel, la première ligne appartient à un tableau structuré, et un appel naïf à `deleteRows` lève une exception ou laisse simplement l’en‑tête intact.
@@ -274,8 +270,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Gestion efficace des lignes dans Excel avec Aspose.Cells for Java : insertion et suppression de lignes](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [Comment supprimer les lignes vides des fichiers Excel avec Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
 - [Comment supprimer des lignes dans Excel en utilisant Aspose.Cells for Java | Guide & Tutoriel](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

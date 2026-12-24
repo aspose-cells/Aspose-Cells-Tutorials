@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αντιγραφή εικόνων μεταξύ φύλλων εργασίας Excel με Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -165,11 +158,3 @@ targetWorkbook.Save(targetDir + "outputCopyingPicture.xlsx");
 - [Δωρεάν δοκιμαστικές λήψεις](https://releases.aspose.com/cells/net/)
 - [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -54,10 +54,6 @@ title: Как удалить строки из таблицы Excel с помо�
 url: /ru/net/row-and-column-management/how-to-delete-rows-from-excel-table-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как удалить строки из таблицы Excel с помощью C#
 
 Если вам нужно удалить строки из таблицы Excel, используя C#, это руководство покажет, как это сделать. Вы также увидите, как удалить несколько строк из листа Excel, не затрагивая остальные данные.
@@ -227,8 +223,3 @@ class SheetRowDeletion
 - [как удалить строки в Excel с C# — защитить заголовок таблицы](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [Как использовать Aspose.Cells для удаления строк в таблице Excel, сохраняя](/cells/english/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/)
 - [Загрузка Excel‑файла C# — как удалить строки и удалить конкретные строки](/cells/english/net/row-and-column-management/load-excel-file-c-how-to-delete-rows-and-remove-specific-row/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

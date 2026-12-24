@@ -50,10 +50,6 @@ title: วิธีรักษาแผนภูมิ – รักษาก�
 url: /th/net/setting-chart-appearance/how-to-preserve-charts-preserve-chart-formatting-in-powerpoi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการรักษาแผนภูมิ – การรักษาการจัดรูปแบบแผนภูมิใน PowerPoint C#
 
 เคยสงสัย **วิธีการรักษาแผนภูมิ** เมื่อคุณต้องการส่งออกหรือจัดการไฟล์ PowerPoint ด้วยโปรแกรมหรือไม่? บางครั้งคุณอาจบันทึกอย่างเร็วแล้วแผนภูมิกลายเป็นภาพคงที่ ทำให้ความสามารถในการแก้ไขหายไป  
@@ -202,8 +198,3 @@ A: ขนาดสไลด์ถูกเก็บในเมตาดาต�
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Convert Excel Charts to SVG Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/charts-graphs/convert-excel-chart-to-svg-aspose-cells-net/)
 - [How to Create Charts in Excel Using Aspose.Cells for .NET&#58; A Developer's Guide](/cells/english/net/charts-graphs/create-charts-excel-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 10진수 데이터 유효성 검사
 
 ## 소개
@@ -78,7 +72,6 @@ Workbook workbook = new Workbook();
 통합 문서를 데이터를 담을 빈 캔버스라고 생각해 보세요. 지금은 내용이 없지만, 그림을 그릴 준비가 된 것입니다.
 
 ## 4단계: 워크시트 만들기 및 액세스
-
 
 이제 워크시트를 만들고 통합 문서의 첫 번째 시트에 액세스해 보겠습니다.
 
@@ -218,11 +211,3 @@ Aspose.Cells를 사용하면 정수, 소수, 날짜, 목록, 사용자 지정 �
 
 ### Aspose.Cells에 대한 추가 문서는 어디에서 찾을 수 있나요?
 광범위한 문서를 탐색할 수 있습니다. [여기](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

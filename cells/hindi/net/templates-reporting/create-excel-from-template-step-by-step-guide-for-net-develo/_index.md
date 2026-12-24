@@ -25,10 +25,6 @@ title: टेम्प्लेट से एक्सेल बनाएं –
 url: /hi/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # टेम्प्लेट से Excel बनाएं – पूर्ण .NET ट्यूटोरियल
 
 क्या आपको कभी **टेम्प्लेट से Excel बनाना** पड़ा और JSON डेटा व वर्कशीट नामों को संभालते‑समय अटक गए? आप अकेले नहीं हैं। कई रिपोर्टिंग प्रोजेक्ट्स में टेम्प्लेट लेआउट रखता है जबकि JSON पेलोड वास्तविक मानों को प्रदान करता है, और इन्हें आपस में जोड़ना अक्सर सिरदर्द बन जाता है।  
@@ -270,8 +266,3 @@ namespace ExcelTemplateDemo
 हमने **create excel from template**, **map JSON to Excel**, **populate Excel from JSON**, **dynamic worksheet naming excel**, और अंत में **generate Excel using JSON** के सभी पहलुओं को कवर किया। कोड पूरा है, व्याख्याएँ बताती हैं कि हर लाइन क्यों जरूरी है, और अब आपके पास बड़े रिपोर्टिंग पाइपलाइन बनाने की ठोस नींव है।
 
 कोई नया ट्विस्ट या समस्या है जिसे आप लागू करना चाहते हैं? नीचे कमेंट करें, हम मिलकर सॉल्यूशन निकालेंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

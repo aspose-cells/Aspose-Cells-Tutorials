@@ -24,10 +24,6 @@ title: Πώς να δημιουργήσετε βιβλίο εργασίας κα
 url: /el/net/data-loading-and-parsing/how-to-create-workbook-and-insert-json-into-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε βιβλίο εργασίας και να εισάγετε JSON στο Excel
 
 Έχετε αναρωτηθεί ποτέ **πώς να δημιουργήσετε βιβλίο εργασίας** που ήδη περιέχει τα δεδομένα που χρειάζεστε, χωρίς να αντιγράφετε χειροκίνητα γραμμές; Ίσως έχετε ένα JSON payload που προέρχεται από μια υπηρεσία web και θα θέλατε να το δείτε αμέσως σε ένα φύλλο Excel. Σε αυτό το tutorial θα περάσουμε ακριβώς από αυτό—**πώς να δημιουργήσετε βιβλίο εργασίας**, να φορτώσουμε JSON στο Excel, και ακόμη να ρυθμίσουμε τις επιλογές SmartMarker ώστε οι πίνακες να συμπεριφέρονται όπως αναμένετε.
@@ -210,8 +206,3 @@ namespace JsonToExcelDemo
 Έχετε ερωτήσεις ή ένα ενδιαφέρον use‑case που θέλετε να μοιραστείτε; Αφήστε ένα σχόλιο παρακάτω και ας συνεχίσουμε τη συζήτηση. Καλό κώδικα!  
 
 ![how to create workbook illustration](workbook-json.png){alt="παράδειγμα δημιουργίας βιβλίου εργασίας"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

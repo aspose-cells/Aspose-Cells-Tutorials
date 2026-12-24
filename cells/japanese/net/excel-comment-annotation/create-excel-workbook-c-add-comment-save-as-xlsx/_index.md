@@ -20,10 +20,6 @@ title: C#でExcelブックを作成 – コメントを追加し、XLSXとして
 url: /ja/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel ワークブックの作成 C# – コメントの追加と XLSX での保存
 
 Ever needed to **Excel ワークブックを C# で作成** and stick a note inside a cell, but weren’t sure where to start? You’re not the only one—developers constantly ask *コメントの追加方法* without opening Excel manually.  
@@ -189,8 +185,3 @@ If you’re curious about **add excel comment** programmatically in other contex
 C# から Excel ファイルにコメントを追加することは面倒な作業である必要はありません。Aspose.Cells の Smart Marker エンジンを活用することで、最小限のボイラープレートで **Excel コメントの追加**, **Excel コメントの生成**, そして **ワークブックを xlsx として保存** という簡潔でデータ駆動型の方法が得られます。  
 
 ぜひ試してみて、JSON を調整し、生データを洗練されたコメント豊富なスプレッドシートにすばやく変換できる様子をご確認ください。コーディングを楽しんで！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

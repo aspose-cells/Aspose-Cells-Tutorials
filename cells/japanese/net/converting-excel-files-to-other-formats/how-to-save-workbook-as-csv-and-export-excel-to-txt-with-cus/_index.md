@@ -32,10 +32,6 @@ title: C#でワークブックをCSVとして保存し、Excelをカスタム書
 url: /ja/net/converting-excel-files-to-other-formats/how-to-save-workbook-as-csv-and-export-excel-to-txt-with-cus/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でブックを CSV として保存し、Excel を TXT にエクスポートしてカスタム書式を適用する方法
 
 **ブックを CSV として保存**しながら、ワークシートをプレーンテキストとしてエクスポートし、カスタム数値書式を適用したい場合、このガイドでは完全に実行可能なソリューションを示します。数値の精度を保持し、すべてのセル値を大文字に変換し、和暦日付を処理する方法を Aspose.Cells for .NET を使って学べます。
@@ -247,7 +243,6 @@ Japanese era date formatted: 4/1/2021
 
 ---
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれているので、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
@@ -255,8 +250,3 @@ Japanese era date formatted: 4/1/2021
 - [Save Workbook To Text Csv Format](/cells/german/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/french/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Save Workbook To Text Csv Format](/cells/spanish/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

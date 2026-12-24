@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавить наконечник стрелки к фигуре в Excel
 
 ## Введение
@@ -127,11 +121,3 @@ Aspose.Cells — платный продукт, но он предлагает [
 Конечно! Aspose.Cells поддерживает различные формы, включая прямоугольники, эллипсы и многое другое.
 ### Где я могу найти дополнительную документацию?
 Вы можете найти подробную документацию по использованию Aspose.Cells для .NET [здесь](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

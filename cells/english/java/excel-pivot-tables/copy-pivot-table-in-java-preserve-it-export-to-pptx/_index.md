@@ -23,10 +23,6 @@ title: Copy Pivot Table in Java – Preserve It, Export to PPTX
 url: /java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copy Pivot Table in Java – Preserve It, Export to PPTX
 
 Ever needed to **copy pivot table** from one workbook to another without losing the underlying pivot definition? You're not the only one scratching your head over this. In many real‑world projects you’ll find yourself moving data around, and the last thing you want is a broken pivot that throws errors at runtime.  
@@ -195,8 +191,3 @@ public class CompleteExcelAutomation {
         Workbook srcWb = new Workbook("YOUR_DIRECTORY/src.xlsx");
         Worksheet srcSheet = srcWb.getWorksheets
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

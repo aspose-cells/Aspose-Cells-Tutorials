@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Шифрование файлов в .NET
 
 ## Введение
@@ -90,11 +84,3 @@ Aspose.Cells — мощная библиотека .NET, используема�
 Поддержку можно получить через форум Aspose по адресу [Поддержка Aspose](https://forum.aspose.com/c/cells/9).
 ### Как приобрести Aspose.Cells?
 Вы можете приобрести лицензию у [страница покупки](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

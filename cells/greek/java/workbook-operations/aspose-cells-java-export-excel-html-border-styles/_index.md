@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξαγωγή Excel σε HTML Διατήρηση στυλ περιγράμματος χρησιμοποιώντας Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -208,11 +201,3 @@ public class SaveWorkbookAsHtml {
 - **Απόδειξη με έγγραφα**Εξερευνήστε λεπτομερείς οδηγούς στο [Ιστότοπος Αναφοράς του Aspose](https://reference.aspose.com/cells/java/).
 - **Λήψη**: Αποκτήστε την τελευταία έκδοση από [Aspose Releases](https://releases.aspose.com/cells/java/).
 - **Αγορά**Αγοράστε μια άδεια χρήσης στο [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/temporary-license/) για μακροχρόνια χρήση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

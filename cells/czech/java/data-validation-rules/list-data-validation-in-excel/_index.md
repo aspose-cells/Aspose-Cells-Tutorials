@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ověření dat seznamu v Excelu
-
 
 ## Úvod do ověřování dat seznamů v Excelu
 
@@ -136,11 +129,3 @@ Ano, Aspose.Cells pro Javu je všestranný a zvládne jednoduché i složité sc
 ### Mohu si přizpůsobit vzhled chybových zpráv v Excelu?
 
 Ano, můžete si přizpůsobit chybové zprávy zobrazené, když uživatelé zadají neplatná data. Aspose.Cells pro Javu umožňuje nastavit vlastní chybové zprávy, které uživatelům poskytnou jasné pokyny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

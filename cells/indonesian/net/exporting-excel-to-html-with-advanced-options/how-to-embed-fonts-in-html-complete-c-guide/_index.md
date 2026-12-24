@@ -22,10 +22,6 @@ title: Cara Menyematkan Font di HTML – Panduan Lengkap C#
 url: /id/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyematkan Font dalam HTML – Panduan Lengkap C#
 
 Pernah bertanya-tanya **bagaimana cara menyematkan font dalam HTML** saat mengekspor workbook Excel? Anda tidak sendirian. Banyak pengembang mengalami kendala ketika HTML yang dihasilkan terlihat baik di mesin mereka tetapi kehilangan tipografinya di perangkat lain. Kabar baik? Dengan Aspose.Cells untuk .NET Anda dapat menyematkan file font yang tepat langsung ke dalam output HTML—tidak ada lagi glyph yang hilang.
@@ -212,8 +208,3 @@ Kami telah membahas **cara menyematkan font dalam HTML** menggunakan Aspose.Cell
 Siap untuk langkah selanjutnya? Cobalah mengganti font yang disematkan dengan tipe huruf khusus merek, atau bereksperimen dengan mode penyematan `Subset` untuk menjaga HTML tetap ringan. Pola yang sama bekerja untuk PDF, gambar, bahkan ekspor CSV—cukup ubah kelas `SaveOptions`.
 
 Ada pertanyaan lebih lanjut tentang penyematan font, penanganan formula, atau trik area cetak? Tinggalkan komentar di bawah atau hubungi saya di forum komunitas Aspose. Selamat coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

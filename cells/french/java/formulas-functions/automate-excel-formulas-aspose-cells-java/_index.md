@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisez les formules Excel avec la propagation des formules dans Aspose.Cells pour Java
 
 ## Introduction
@@ -208,11 +201,3 @@ N'hésitez pas à expérimenter et à explorer les nombreuses fonctionnalités d
 ## Section FAQ
 1. **Qu'est-ce qu'une formule de propagation dans Excel ?**
    Une formule de propagation se met automatiquement à jour à mesure que de nouvelles lignes de données sont ajoutées, garantissant une précision continue sans intervention manuelle.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

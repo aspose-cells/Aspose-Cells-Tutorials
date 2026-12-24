@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение автоматизации Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -228,11 +221,3 @@ Aspose.Cells для Java предлагает множество реальны�
    - Да, вы можете применять стили к диапазонам с помощью `StyleFlag` сорт.
 3. **Какие форматы файлов поддерживает Aspose.Cells для Java?**
    - Поддерживает различные форматы Excel, включая XLSX и CSV.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

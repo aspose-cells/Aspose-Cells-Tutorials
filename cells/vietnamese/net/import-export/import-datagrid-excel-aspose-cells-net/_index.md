@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách nhập DataGrid vào sổ làm việc Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -185,11 +178,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách nhập DataGr
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách tận dụng Aspose.Cells for .NET, bạn có thể cải thiện đáng kể khả năng tương tác với các tệp Excel của ứng dụng, cung cấp giải pháp mạnh mẽ cho nhu cầu xuất dữ liệu và báo cáo. Hãy thử triển khai hướng dẫn này vào dự án của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

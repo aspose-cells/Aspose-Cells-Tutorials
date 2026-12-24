@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtrisez les classeurs Excel avec Aspose.Cells .NET
 ## Comment créer et gérer des classeurs Excel avec Aspose.Cells .NET
 ### Introduction
@@ -147,12 +140,3 @@ Prêt à passer à l'étape suivante ? Essayez dès aujourd'hui d'intégrer ces
    - Outre XLSX, il prend en charge divers formats, notamment CSV, PDF, etc., offrant une flexibilité dans les options de sortie.
 5. **Comment résoudre les problèmes liés aux formules qui ne sont pas calculées correctement ?**
    - Assurez-vous que toutes les références sont correctes, utilisez `book.CalculateFormula()` pour forcer le recalcul et vérifier les erreurs dans la syntaxe de la formule.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

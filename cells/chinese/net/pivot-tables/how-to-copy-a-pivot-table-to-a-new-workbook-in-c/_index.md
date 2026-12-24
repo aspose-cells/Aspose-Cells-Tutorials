@@ -71,10 +71,6 @@ title: 如何在 C# 中将数据透视表复制到新工作簿
 url: /zh/net/pivot-tables/how-to-copy-a-pivot-table-to-a-new-workbook-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中将数据透视表复制到新工作簿
 
 如果您需要 **how to copy pivot table** 从一个 Excel 文件复制到全新的工作簿，本指南将为您展示完整步骤。您将学习如何 **load excel workbook c#**，定义源范围，以及 **copy range to new workbook**，同时保持数据透视表完整。
@@ -282,8 +278,3 @@ A: 不能。数据透视表需要其缓存。最可靠的方式是复制包含�
 - [Create New Workbook in C# – Copy Pivot Table](/cells/english/net/pivot-tables/create-new-workbook-in-c-copy-pivot-table/)
 - [How to copy pivot table in Excel with C# and Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Copy pivot table to new workbook, export shape to PowerPoint](/cells/english/net/pivot-tables/copy-pivot-table-to-new-workbook-export-shape-to-powerpoint/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

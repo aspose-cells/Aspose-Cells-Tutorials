@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie dynamicznych raportów programu Excel z inteligentnymi znacznikami i wykresami przy użyciu Aspose.Cells dla platformy .NET
 
 ## Wstęp
@@ -183,11 +176,3 @@ A3: Wyzwania obejmują zużycie pamięci i wolne działanie. Optymalizuj, przetw
 - **Wsparcie**:W przypadku pytań odwiedź stronę [Forum Aspose](https://forum.aspose.com/c/cells/9).
 
 Teraz, gdy posiadasz już tę wiedzę, możesz wdrożyć te funkcje w swoich projektach, aby usprawnić raportowanie danych!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

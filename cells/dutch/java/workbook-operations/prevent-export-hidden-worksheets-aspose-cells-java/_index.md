@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hoe u kunt voorkomen dat verborgen werkbladen worden geëxporteerd met Aspose.Cells Java
 
 In de huidige datagedreven wereld is het efficiënt beheren van Excel-bestanden via een programma cruciaal voor bedrijven en ontwikkelaars. Deze tutorial begeleidt je bij het gebruik van Aspose.Cells voor Java om te voorkomen dat verborgen werkbladen uit een Excel-bestand worden geëxporteerd, zodat je een schone uitvoer krijgt.
@@ -177,11 +170,3 @@ A5: Absoluut. Aspose.Cells beheert en exporteert efficiënt werkbladen met ingew
 - **Documentatie**: Ontdek gedetailleerde gidsen op [Aspose-documentatie](https://reference.aspose.com/cells/java/).
 - **Download**: Download de nieuwste versie van Aspose.Cells van [Uitgaven](https://releases.aspose.com/cells/java/).
 - **Aankoop**: Voor volledige toegang kunt u overwegen een licentie aan te schaffen via [Aspose Aankoop](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Создать рабочую книгу Excel на C# и транспо�
 url: /ru/net/row-and-column-management/create-excel-workbook-c-and-transpose-column-to-row/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создать Excel workbook C# и транспонировать столбец в строку
 
 Если вам нужно **создать Excel workbook C#** и мгновенно превратить вертикальный список в горизонтальную строку, этот учебник покажет вам, как это сделать. Вы увидите полностью готовый к запуску пример, использующий Aspose.Cells, принудительно вычисляющий формулу и оставляющий workbook настроенным на авто‑вычисление будущих изменений.
@@ -233,8 +229,3 @@ namespace ExcelTransposeDemo
 - [Create New Workbook in C# – Add Formula and Save Excel File](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Mastering Row and Column Styling in Excel with Aspose.Cells .NET&#58; A Comprehensive Guide for Developers](/cells/english/net/formatting/mastering-row-column-styling-aspose-cells-dotnet/)
 - [Create Excel Workbook with Pie Chart Using Aspose.Cells .NET - Comprehensive Guide](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

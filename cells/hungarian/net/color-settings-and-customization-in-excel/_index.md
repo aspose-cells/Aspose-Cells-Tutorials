@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Színbeállítások és testreszabás az Excelben
 
 ## Bevezetés
@@ -28,11 +22,3 @@ Az Excel egyik lenyűgöző funkciója a feltételes formázás. Az Excel automa
 ## Színbeállítások és testreszabás Excelben Oktatóanyagok
 ### [Számítsa ki az MS Excel által kiválasztott színt programozottan](./compute-color-chosen-by-ms-excel/)
 Ismerje meg, hogyan számíthatja ki az MS Excel által kiválasztott színt az Aspose.Cells for .NET használatával. Kövesse ezt a lépésről lépésre szóló útmutatót az Excel feltételes formázási színének programozott eléréséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

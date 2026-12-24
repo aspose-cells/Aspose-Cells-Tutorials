@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menyiapkan Buku Kerja ODS dan Menambahkan Latar Belakang Grafis di Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -174,11 +167,3 @@ A5: Gunakan `Workbook` metode kelas untuk mengatur berbagai properti seperti nam
 - **Ingyenes próbaverzió**: [Rilis Aspose untuk .NET](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: [Ajukan Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

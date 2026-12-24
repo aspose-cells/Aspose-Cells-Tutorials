@@ -7,12 +7,6 @@ weight: 17
 url: /net/rendering-and-export/output-blank-page-when-nothing-to-print/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Output Blank Page if Nothing to Print in Aspose.Cells
 
 ## Introduction
@@ -87,11 +81,3 @@ You can buy Aspose.Cells from the [purchase page](https://purchase.aspose.com/bu
 Yes, you can acquire a temporary license for Aspose.Cells [here](https://purchase.aspose.com/temporary-license/).
 ### What should I do if I encounter issues?  
 Check the [support forum](https://forum.aspose.com/c/cells/9) for community help or contact Aspose support.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

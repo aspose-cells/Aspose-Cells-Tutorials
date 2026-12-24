@@ -37,10 +37,6 @@ title: C# kullanarak DataTable'ı bir Excel çalışma sayfasına nasıl aktarı
 url: /tr/net/excel-data-import-export/how-to-import-datatable-into-an-excel-worksheet-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# kullanarak bir Excel çalışma sayfasına DataTable nasıl içe aktarılır
 
 Excel çalışma sayfasına **how to import datatable** ihtiyacınız varsa, bu kılavuz C#'ta tam adımları gösterir. Raporlama motoru oluşturuyor ya da ızgara verilerini dışa aktarıyorsanız, Aspose.Cells ile sütun başlıklarını ve hücre stillerini nasıl koruyacağınızı göreceksiniz. Çözüm .NET 6+ ile çalışır ve sadece birkaç satır kod gerektirir.
@@ -240,8 +236,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Cells for .NET ile Excel'e Dizi İçe Aktarma: Adım Adım Kılavuz](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
 - [Aspose.Cells for .NET ile Excel'e XML Verisi İçe Aktarma: Adım Adım Kılavuz](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
 - [Aspose.Cells for .NET ile Excel'e HTML Biçimli DataTable'lar İçe Aktarma](/cells/english/net/import-export/aspose-cells-net-data-table-import-html-formatting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

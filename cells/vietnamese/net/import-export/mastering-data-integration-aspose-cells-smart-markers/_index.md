@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ tích hợp dữ liệu: Sử dụng Aspose.Cells .NET Smart Markers
 
 Trong môi trường kinh doanh phát triển nhanh như hiện nay, việc quản lý và trình bày dữ liệu hiệu quả là rất quan trọng. Cho dù bạn là nhà phát triển muốn tự động hóa việc tạo báo cáo hay nhà phân tích tìm kiếm quy trình làm việc hợp lý, việc tích hợp dữ liệu vào bảng tính Excel có thể là một thách thức—đặc biệt là với các tập dữ liệu lớn. Hướng dẫn này sẽ hướng dẫn bạn sử dụng Aspose.Cells cho .NET để dễ dàng kết hợp dữ liệu vào Excel bằng Smart Markers.
@@ -173,11 +166,3 @@ Xin chúc mừng! Bây giờ bạn đã có nền tảng vững chắc để tí
 - **Ủng hộ**: Ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được giúp đỡ.
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có thể tận dụng Aspose.Cells .NET Smart Markers một cách hiệu quả trong các dự án của mình. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

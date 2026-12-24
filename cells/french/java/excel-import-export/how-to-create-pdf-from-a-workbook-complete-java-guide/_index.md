@@ -23,10 +23,6 @@ title: Comment créer un PDF à partir d’un classeur – Guide complet Java
 url: /fr/java/excel-import-export/how-to-create-pdf-from-a-workbook-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un PDF à partir d'un classeur – Guide complet Java
 
 Vous vous êtes déjà demandé **comment créer un PDF** directement à partir d'un classeur Excel sans jongler avec des convertisseurs tiers ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils ont besoin d'une exportation PDF rapide, d'un aperçu HTML ou de formules de tableau dynamiques—le tout en une seule fois.  
@@ -294,8 +290,3 @@ GridJs est une grille JavaScript légère qu’Aspose peut rendre en HTML. Align
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

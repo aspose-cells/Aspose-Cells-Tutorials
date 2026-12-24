@@ -64,10 +64,6 @@ title: Cómo agregar un gráfico a Word con Aspose – incrustar gráfico de Exc
 url: /es/net/chart-rendering-and-conversion/how-to-add-chart-to-word-with-aspose-embed-excel-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar un gráfico a Word con Aspose – incrustar gráfico de Excel
 
 Si necesitas **agregar un gráfico a Word** rápidamente, este tutorial te brinda una solución completa y lista para ejecutar. Verás cómo incrustar un gráfico de Excel en un archivo Word, exportar el gráfico de Excel a Word y, finalmente, **guardar el documento Word con el gráfico** con solo unas pocas líneas de C#.
@@ -263,8 +259,3 @@ Próximos pasos que podrías explorar:
 - [Crear un gráfico de burbujas en Excel usando Aspose.Cells .NET: Guía paso a paso](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
 
 Usa Aspose.Slides si lo necesitas
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

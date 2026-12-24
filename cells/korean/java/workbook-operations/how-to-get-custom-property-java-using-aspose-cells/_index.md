@@ -58,10 +58,6 @@ title: Aspose.Cells를 사용하여 Java에서 사용자 정의 속성을 가져
 url: /ko/java/workbook-operations/how-to-get-custom-property-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 custom property java 가져오기
 
 XLSB 워크북에 대한 **custom property java**를 가져와야 하는 경우, 이 튜토리얼에서는 완전한 솔루션을 보여줍니다. Aspose.Cells for Java를 사용하여 워크시트에서 **custom property value**를 검색하는 방법을 단계별로 안내합니다.
@@ -224,17 +220,10 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 
 *다음 단계*: `add`, `set`, `remove` 메서드를 사용해 사용자 정의 속성을 추가, 업데이트 또는 삭제해 보세요. 수식 평가, 차트 생성, XLSB를 PDF로 변환하는 등 Aspose.Cells의 다른 기능을 탐색하여 완전한 문서 자동화 솔루션을 구축해 보시기 바랍니다.
 
-
 ## 다음에 배워야 할 내용은?
-
 
 다음 튜토리얼들은 이 가이드에서 시연한 기술을 기반으로 하며, 관련 주제를 깊이 있게 다룹니다. 각 리소스에는 단계별 설명과 완전한 코드 예제가 포함되어 있어 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하는 데 도움이 됩니다.
 
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Excel Workbook Custom Property Management Using Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [How to Create a Custom Static Value Function in Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

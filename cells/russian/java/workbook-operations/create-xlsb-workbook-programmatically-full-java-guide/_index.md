@@ -30,10 +30,6 @@ title: Создание XLSB‑книги программно — Полное 
 url: /ru/java/workbook-operations/create-xlsb-workbook-programmatically-full-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание XLSB Workbook программно – Полное руководство по Java
 
 Когда‑нибудь задавались вопросом, как **создать XLSB workbook программно** без предварительного открытия Excel? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда им нужен бинарный файл Excel, содержащий дополнительный метаданные — например, идентификаторы проектов, владельцев или любой пользовательский флаг — при этом полностью из кода.  
@@ -190,8 +186,3 @@ public class XlsbCreator {
 - [Создать рабочую книгу и задать пользовательский размер бумаги с помощью Aspose.Cells for Java](/cells/english/java/headers-footers/create-workbook-custom-paper-size-aspose-cells-java/)
 - [Добавить свойства пользовательского типа контента к Excel‑рабочим книгам с помощью Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Как создать и экспортировать Excel в HTML с помощью Aspose.Cells Java | Руководство по операциям с рабочей книгой](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

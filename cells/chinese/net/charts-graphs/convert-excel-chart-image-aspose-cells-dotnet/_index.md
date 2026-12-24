@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 将 Excel 图表转换为图像
 
 ## 介绍
@@ -155,11 +148,3 @@ chart.ToImage("outputConvertingColumnChartToImage.jpeg", System.Drawing.Imaging.
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 通过学习本教程，您现在可以使用 Aspose.Cells for .NET 将 Excel 图表无缝转换为图像。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

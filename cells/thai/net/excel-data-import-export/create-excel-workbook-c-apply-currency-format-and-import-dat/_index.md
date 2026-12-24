@@ -22,10 +22,6 @@ title: สร้างไฟล์ Excel ด้วย C# – ใช้รูป�
 url: /th/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook C# – ใช้รูปแบบสกุลเงินและนำเข้า DataTable
 
 เคยต้องการ **create Excel workbook C#** ที่ดูเหมือนรายงานที่เรียบหรูแล้วหรือไม่? บางทีคุณอาจดึงตัวเลขการขายจากฐานข้อมูลและต้องการให้คอลัมน์ราคาแสดงเป็นดอลลาร์โดยไม่ต้องแก้ไข Excel ด้วยตนเอง ฟังดูคุ้นเคยไหม? คุณไม่ได้อยู่คนเดียว—นักพัฒนาส่วนใหญ่เจออุปสรรคนี้เมื่อต้องอัตโนมัติการส่งออก Excel ครั้งแรก
@@ -276,8 +272,3 @@ class Program
 ลองทำตามดู แล้วคุณจะกลายเป็นผู้เชี่ยวชาญด้านการรายงาน Excel ในทีมของคุณได้อย่างรวดเร็ว มีไอเดียหรือวิธีพิเศษอยากแชร์? แสดงความคิดเห็นด้านล่าง—ขอให้สนุกกับการเขียนโค้ด!  
 
 ![create excel workbook c# screenshot](image.png "create excel workbook c#")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So ändern Sie die Quelldaten einer Pivot-Tabelle mit Aspose.Cells für .NET
 
 In der heutigen datengetriebenen Welt kann die programmgesteuerte Verwaltung und Aktualisierung von Excel-Dateien unzählige Stunden sparen, die sonst für manuelle Aktualisierungen aufgewendet werden müssten. Dieses Tutorial führt Sie durch die Änderung von Quelldaten in einer Pivot-Tabelle mithilfe der Aspose.Cells-Bibliothek für .NET – einem leistungsstarken Tool zur Automatisierung von Excel-Aufgaben.
@@ -191,12 +184,3 @@ A: Validieren Sie Ihre neuen Daten, bevor Sie sie anwenden, und stellen Sie sich
 - **Kostenlose Testversion**: [Starten Sie mit einer kostenlosen Testversion](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

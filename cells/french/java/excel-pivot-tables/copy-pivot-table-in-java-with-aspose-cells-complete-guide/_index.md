@@ -79,10 +79,6 @@ title: Copier un tableau croisé dynamique en Java avec Aspose.Cells – Guide c
 url: /fr/java/excel-pivot-tables/copy-pivot-table-in-java-with-aspose-cells-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier un tableau croisé dynamique en Java avec Aspose.Cells – Guide complet
 
 Vous avez déjà eu besoin de **copy pivot table** d'un fichier Excel à un autre mais vous ne saviez pas par où commencer ? Vous n'êtes pas seul. Dans de nombreux pipelines de reporting, nous devons déplacer un résumé piloté par un tableau croisé dynamique d'un classeur maître vers un fichier léger pour la distribution, et le faire manuellement est pénible.  
@@ -284,7 +280,6 @@ Essayez avec vos propres fichiers, ajustez la plage, et voyez le tableau migrer 
 
 ![Copy pivot table diagram showing source and destination workbooks](https://example.com/images/copy-pivot-table-diagram.png)
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -292,8 +287,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Comment mettre à jour la source d’un tableau croisé dynamique Excel avec Aspose.Cells pour Java : guide complet](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Optimiser le chargement des tableaux croisés dynamiques en Java avec Aspose.Cells : guide complet](/cells/english/java/data-analysis/optimize-pivot-table-loading-aspose-cells-java/)
 - [Manipulation des tableaux croisés dynamiques Excel avec Aspose.Cells Java : guide complet](/cells/english/java/data-analysis/excel-pivot-table-manipulation-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

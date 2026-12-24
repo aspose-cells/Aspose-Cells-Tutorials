@@ -43,10 +43,6 @@ title: 使用 C# 创建 Excel 工作簿 – Aspose.Cells 完整指南
 url: /zh/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建 Excel 工作簿 C# – 使用 Aspose.Cells 的完整指南
 
 是否曾经需要从零 **create Excel workbook C#** 并且想知道如何在不打开 Excel 本身的情况下注入实时公式？你并非唯一有此需求的人。无论是构建报表引擎、发票生成器，还是仅仅自动化数据处理，掌握以编程方式 **write Excel formulas** 能节省大量手工工作时间。
@@ -246,8 +242,3 @@ namespace ExcelAutomationDemo
 - [在 Excel 中显示公式（使用 Aspose.Cells .NET）：高效工作簿管理的综合指南](/cells/english/net/formulas-functions/display-excel-formulas-aspose-cells-net/)
 - [如何在 Excel 中使用 Aspose.Cells .NET 创建工作簿范围的命名区域](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [使用 Aspose.Cells .NET 进行 Excel 自动化：创建工作簿并设置外部链接](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

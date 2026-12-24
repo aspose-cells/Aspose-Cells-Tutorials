@@ -50,12 +50,6 @@ url: /nl/java/advanced-excel-charts/interactive-dashboards/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een interactieve dashboard Excel maken met een knop
 
 In de snel veranderende wereld van data‑gedreven besluitvorming, **het maken van een interactieve dashboard Excel** stelt je in staat een statisch werkblad om te zetten in een self‑service rapportage‑hub. Door een knop aan het blad toe te voegen geef je eindgebruikers een vertrouwde klik‑om‑te‑run‑controle die direct grafieken ververst of aangepaste Java‑logica uitvoert — allemaal zonder Excel te verlaten. Deze stap‑voor‑stap‑tutorial laat zien hoe je een leeg werkboek opstelt, gegevens importeert, een kolomgrafiek bouwt, een ververs‑grafiek‑knop toevoegt en uiteindelijk het dashboard exporteert naar PDF met Aspose.Cells for Java.
@@ -206,11 +200,3 @@ Je hebt nu geleerd hoe je **een knop aan Excel toevoegt**, een dynamische kolomg
 - [Maak een Excel-werkmap met een knop met Aspose.Cells voor Java: Een uitgebreide gids](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [Interactieve grafieken maken in Excel met selectievakjes met Aspose.Cells voor Java](/cells/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/)
 - [Dynamische Excel‑grafieken maken met Aspose.Cells Java: Een uitgebreide gids voor ontwikkelaars](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

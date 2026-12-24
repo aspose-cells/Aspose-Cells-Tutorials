@@ -24,10 +24,6 @@ title: Wie man Schriftarten in HTML einbettet – Excel in HTML mit C# konvertie
 url: /de/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Schriftarten in HTML einbettet – Excel nach HTML konvertieren mit C#
 
 Haben Sie sich jemals gefragt **wie man Schriftarten in HTML einbettet**, damit Ihre Excel‑zu‑HTML‑Konvertierung pixelperfekt aussieht? Sie sind nicht der Einzige. Wenn Sie eine Arbeitsmappe nach HTML exportieren, verweist das Standardverhalten auf die Systemschriftarten, was das Layout auf Rechnern, auf denen diese Schriftarten nicht installiert sind, zerstören kann.  
@@ -188,8 +184,3 @@ Als Nächstes könnten Sie **HTML aus Excel erstellen** für mehrere Arbeitsblä
 Probieren Sie es aus, passen Sie die Optionen an und lassen Sie die eingebetteten Schriftarten die schwere Arbeit übernehmen. Wenn Sie auf Probleme stoßen, hinterlassen Sie einen Kommentar – happy coding!  
 
 ![Beispiel für das Einbetten von Schriftarten in HTML](https://example.com/images/embed-fonts.png "Wie man Schriftarten in HTML einbettet")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

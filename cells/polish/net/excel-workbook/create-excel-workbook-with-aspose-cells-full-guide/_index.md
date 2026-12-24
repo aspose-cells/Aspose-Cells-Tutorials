@@ -32,10 +32,6 @@ title: Utwórz skoroszyt Excel przy użyciu Aspose.Cells – pełny przewodnik
 url: /pl/net/excel-workbook/create-excel-workbook-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel – Kompletny samouczek Aspose.Cells
 
 Czy kiedykolwiek próbowałeś **utworzyć skoroszyt Excel** programowo i napotkałeś problem, gdy wynik wyglądał nijako lub PDF tracił czcionki? Nie jesteś sam. W wielu rzeczywistych projektach — myśl o comiesięcznych raportach sprzedaży lub zautomatyzowanych pulpitach finansowych — potrzebny jest dopracowany arkusz **i** PDF, który zachowuje firmową identyfikację wizualną.  
@@ -232,14 +228,8 @@ Wiesz już, jak **create excel workbook** przy użyciu Aspose.Cells, **apply tab
 
 ## Co powinieneś nauczyć się dalej?
 
-
 Poniższe samouczki dotyczą ściśle powiązanych tematów, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu oraz szczegółowe wyjaśnienia, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia w własnych projektach.
 
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

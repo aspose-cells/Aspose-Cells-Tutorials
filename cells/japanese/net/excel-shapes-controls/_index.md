@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel の図形とコントロール
 
 ## 導入
@@ -50,7 +44,6 @@ Excelで複雑なデータやフォームを扱う際、図形やコントロー
 Aspose.Cellsを使えば、基本的なデータ入力以外にも多くのことができます。 [グループボックス](./add-group-box-to-worksheet-excel/) 関連するコントロールをまとめたり、 [チェックボックス](./add-checkbox-to-worksheet-excel/) タスクを完了としてマークしたいですか？わずか数行のコードで完了です。インタラクティブなフォームを作成したい場合は、 [ラジオボタン](./add-radio-button-to-worksheet-excel/) このチュートリアルでは、単一選択オプションをシームレスに追加する方法を説明します。
 
 ## 複雑なデータインタラクションを簡素化
-
 
 その [スクロールバー](./add-scroll-bar-to-worksheet-excel/) この機能は、ユーザーが自分の位置を見失うことなく素早くナビゲートする必要がある大規模なデータセットに最適です。また、基本的な図形から、 [矢印](./add-arrow-head-to-shape-excel/) 複雑なオブジェクトに [長方形コントロール](./add-rectangle-control-to-worksheet-excel/)では、Excel ファイルのあらゆる側面を強化する方法を学習します。
 
@@ -97,11 +90,3 @@ Aspose.Cells for .NET を使用して、Excel にグループボックスとラ�
 この包括的なチュートリアルでは、Aspose.Cells for .NET を使用して Excel ワークシートに線コントロールを追加およびカスタマイズする方法を学習します。
 ### [接続ポイントを使用して円弧コントロールを追加する](./add-arc-control-with-connection-points/)
 この詳細なガイドでは、Aspose.Cells for .NET を使用して接続ポイントを持つ円弧コントロールを追加する方法について説明します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

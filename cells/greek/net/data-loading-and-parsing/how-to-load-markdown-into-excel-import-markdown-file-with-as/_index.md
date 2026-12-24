@@ -25,10 +25,6 @@ title: Πώς να φορτώσετε Markdown στο Excel – Εισαγωγή
 url: /el/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε Markdown στο Excel – Πλήρης οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να φορτώσετε markdown** σε ένα βιβλίο εργασίας του Excel χωρίς να χρησιμοποιήσετε τρίτους μετατροπείς; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν πρέπει να εισάγουν ένα αρχείο `.md` απευθείας σε ένα φύλλο για αναφορές ή ανάλυση δεδομένων. Τα καλά νέα; Με το Aspose.Cells μπορείτε **να εισάγετε αρχείο markdown** με μία κλήση, στη συνέχεια **να μετατρέψετε το markdown** σε φύλλο Excel και να διατηρήσετε τα πάντα οργανωμένα.
@@ -297,8 +293,3 @@ namespace MarkdownToExcelDemo
 ## Συμπέρασμα
 
 Καλύψαμε **πώς να φορτώσετε markdown** σε ένα βιβλίο εργασίας του Excel χρησιμοποιώντας το Aspose.Cells, δείξαμε **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

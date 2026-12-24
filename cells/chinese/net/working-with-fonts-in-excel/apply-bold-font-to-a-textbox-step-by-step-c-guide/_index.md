@@ -20,10 +20,6 @@ title: 将粗体字体应用于文本框 – C# 步骤指南
 url: /zh/net/working-with-fonts-in-excel/apply-bold-font-to-a-textbox-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在文本框中应用粗体字体 – 完整 C# 教程
 
 是否曾经需要**应用粗体字体**到文本框，却不知从何入手？你并不孤单。在许多 UI 框架中，API 看起来有些分散，而“粗体”这个词可能隐藏在 `Bold`、`Weight`，甚至是单独的 `FontStyle` 枚举中。  
@@ -229,8 +225,3 @@ namespace BoldFontDemo
 多加实验、迭代，让你的 UI 在关键位置通过粗体文字更有表现力。祝编码愉快！
 
 ![显示粗体 “Note” 文本框的窗口截图 – 应用粗体字体示例](https://example.com/images/bold-font-textbox.png "应用粗体字体示例")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

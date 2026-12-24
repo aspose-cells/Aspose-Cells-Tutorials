@@ -13,12 +13,6 @@ url: /ru/java/cell-operations/aspose-cells-java-split-names-columns/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Освоение **aspose cells java**: Разделение имен на столбцы
 
 Добро пожаловать в наш всесторонний учебник по **aspose cells java**. В этом руководстве вы узнаете **как разделять имена**, хранящиеся в одном столбце Excel, на два отдельных столбца — имя и фамилия — с помощью мощной функции text‑to‑columns. Независимо от того, очищаете ли вы список контактов, готовите данные для импорта в CRM или просто нуждаетесь в быстром способе реструктуризации таблиц, это руководство покажет вам точно, как **save workbook xlsx** после преобразования.
@@ -172,14 +166,6 @@ A: Поддерживает широкий спектр форматов фай�
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 
 Приятного кодинга и наслаждайтесь полным использованием возможностей **aspose cells java** в ваших проектах!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
 
 ---
 

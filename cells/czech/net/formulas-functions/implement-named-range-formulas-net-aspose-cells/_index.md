@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat vzorce pro pojmenované oblasti v .NET pomocí Aspose.Cells
 
 ## Zavedení
@@ -174,12 +167,3 @@ Nyní jste se naučili, jak implementovat vzorce pro pojmenované oblasti v loka
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Posuňte automatizaci Excelu na další úroveň implementací vzorců pojmenovaných oblastí s Aspose.Cells pro .NET ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

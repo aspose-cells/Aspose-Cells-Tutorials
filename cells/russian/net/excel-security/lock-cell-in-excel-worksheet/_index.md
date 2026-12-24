@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Блокировка ячейки на листе Excel
 
 ## Введение
@@ -121,11 +115,3 @@ workbook.Save(dataDir + "output.xlsx");
 
 ### Можно ли использовать Aspose.Cells бесплатно?
 Aspose.Cells предлагает бесплатную пробную версию для пользователей. Однако для постоянного использования необходимо приобрести лицензию. Посетите [Страница покупки Aspose](https://purchase.aspose.com/buy) для более подробной информации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

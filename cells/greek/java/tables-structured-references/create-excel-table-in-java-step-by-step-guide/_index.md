@@ -53,10 +53,6 @@ title: Δημιουργία πίνακα Excel σε Java – βήμα‑βήμα
 url: /el/java/tables-structured-references/create-excel-table-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία πίνακα Excel σε Java – οδηγός βήμα‑βήμα
 
 Αν χρειάζεστε **να δημιουργήσετε πίνακα Excel** σε Java, αυτό το tutorial σας δείχνει ακριβώς πώς να το κάνετε. Θα μάθετε να **ορίζετε περιοχή κελιών**, **απενεργοποιείτε το autofilter**, και **αποθηκεύετε το βιβλίο εργασίας ως xlsx** με ένα ενιαίο, εκτελέσιμο πρόγραμμα.
@@ -219,8 +215,3 @@ public class CreateExcelTable {
 - [Πώς να δημιουργήσετε και να αποθηκεύσετε ένα βιβλίο εργασίας Excel ως SVG χρησιμοποιώντας το Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Δημιουργία και αποθήκευση βιβλίου εργασίας Excel Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Δημιουργία και αποθήκευση βιβλίου εργασίας Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

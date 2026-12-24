@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementatie van XAdES digitale handtekeningen in Excel met Aspose.Cells voor Java
 
 In het huidige digitale tijdperk is het cruciaal om de authenticiteit en integriteit van documenten te waarborgen. Of u nu een ontwikkelaar bent of een organisatie die gevoelige gegevens verwerkt, een digitale handtekening kan een extra beveiligingslaag bieden. Deze uitgebreide handleiding begeleidt u bij het implementeren van XAdES (XML Advanced Electronic Signatures) digitale handtekeningen in Excel-bestanden met behulp van Aspose.Cells voor Java.
@@ -179,12 +172,3 @@ Klaar om uw documentbeveiliging te verbeteren? Start vandaag nog met de implemen
 - Tijdelijke licentie: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 
 Door deze uitgebreide handleiding te volgen, beschikt u over de kennis om de beveiliging en betrouwbaarheid van uw Java-applicaties te verbeteren met behulp van digitale handtekeningen in Excel-bestanden. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

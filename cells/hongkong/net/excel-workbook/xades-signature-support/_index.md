@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xades 簽名支持
 
 ## 介紹
@@ -131,11 +125,3 @@ Aspose.Cells 支援各種版本的 .NET 框架。檢查 [文件](https://referen
 
 ### 如果遇到問題，我可以在哪裡獲得支援？
 您可以訪問 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 尋求社區支持和援助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

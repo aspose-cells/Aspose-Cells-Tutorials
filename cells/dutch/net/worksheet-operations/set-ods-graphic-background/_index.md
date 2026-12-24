@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafische achtergrond instellen in ODS-bestand
 
 ## Invoering
@@ -162,12 +156,3 @@ Absoluut! Je kunt de stappen voor elk werkblad in je werkmap herhalen.
 
 ### Is er ondersteuning beschikbaar voor Aspose.Cells?
 Ja, u kunt ondersteuning vinden op de [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -63,12 +63,6 @@ url: /de/java/calculation-engine/aspose-cells-java-manual-calculation-mode/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meistern von Aspose.Cells Java: Formelberechnungsmodus auf manuell setzen
 
 ## Einführung
@@ -216,17 +210,8 @@ workbook.save("SFCalculationMode_out.xlsx", SaveFormat.XLSX);
 **Getestet mit:** Aspose.Cells 25.3 für Java  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Verwandte Tutorials
 
 - [Aspose.Cells Java: Leitfaden für benutzerdefinierte Berechnungs-Engine](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [Meistern von Aspose.Cells Java: Wie man die Formelb berechnung in Excel‑Arbeitsmappen unterbricht](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Wie man rekursive Zellberechnung in Aspose.Cells Java für erweiterte Excel‑Automatisierung implementiert](/cells/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

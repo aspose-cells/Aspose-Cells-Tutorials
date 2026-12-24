@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดอันดับรูปแบบการแสดงข้อมูลตารางสรุปข้อมูลใน .NET
 
 ## การแนะนำ
@@ -107,11 +101,3 @@ Aspose.Cells คือไลบรารี .NET ที่ช่วยให้�
 คุณสามารถดูแบบครอบคลุมได้ [เอกสารประกอบ Aspose.Cells](https://reference.aspose.com/cells/net/) สำหรับคำแนะนำโดยละเอียดและการอ้างอิง API
 ### หากฉันประสบปัญหาจะทำอย่างไร?
 หากคุณประสบปัญหาใดๆ โปรดติดต่อชุมชนและให้การสนับสนุนได้ที่ [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

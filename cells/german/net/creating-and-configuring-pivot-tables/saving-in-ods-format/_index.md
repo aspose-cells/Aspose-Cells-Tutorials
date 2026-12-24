@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot-Tabelle im ODS-Format programmgesteuert in .NET speichern
 
 ## Einführung
@@ -133,11 +127,3 @@ Es unterstützt zahlreiche Formate, darunter XLSX, XLS, ODS, PDF und viele ander
 Hilfe finden Sie auf der [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
 ### Ist eine temporäre Lizenz verfügbar?
 Ja, Sie können über die Aspose-Site eine temporäre Lizenz beantragen [Hier](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

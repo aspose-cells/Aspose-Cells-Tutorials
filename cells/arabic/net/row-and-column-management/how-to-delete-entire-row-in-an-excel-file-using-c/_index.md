@@ -34,10 +34,6 @@ title: كيفية حذف الصف بالكامل في ملف Excel باستخد�
 url: /ar/net/row-and-column-management/how-to-delete-entire-row-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حذف صف كامل في ملف Excel باستخدام C#
 
 إذا كنت بحاجة إلى **حذف صف كامل** في مصنف Excel، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك باستخدام C#. سواءً كنت تقوم بتنظيف البيانات المستوردة أو بناء أداة تقارير، فإن الخطوات أدناه تتيح لك إزالة صف بناءً على فهرسه وحفظ النتيجة دون فقدان البيانات الأخرى.
@@ -215,8 +211,3 @@ workbook.Save("YOUR_DIRECTORY/cleaned.xlsx");
 - [كيفية حذف صف Excel باستخدام Aspose.Cells .NET: دليل شامل](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Aspose Cells حذف الصفوف – حماية صف الرأس في Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [إدارة الصفوف بكفاءة في Excel باستخدام Aspose.Cells للـ Java: إدراج وحذف الصفوف](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

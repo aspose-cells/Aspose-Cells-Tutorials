@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adatfeldolgozás beépített függvényekkel az Excelben
 
 ## Bevezetés
@@ -115,11 +109,3 @@ A teljes dokumentáció megtalálható [itt](https://reference.aspose.com/cells/
 Nem, az Aspose.Cells a Microsoft Exceltől függetlenül működik.
 ### Hogyan tudok támogatást nyújtani egy Aspose.Cells-szel kapcsolatos lekérdezéshez?
 Kérdéseidet felteheted a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

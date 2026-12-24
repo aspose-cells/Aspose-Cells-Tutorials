@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bestanden versleutelen in .NET
 
 ## Invoering
@@ -90,11 +84,3 @@ Ja, u kunt een gratis proefversie downloaden van hun [website](https://releases.
 Ondersteuning is beschikbaar via het Aspose-forum op [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9).
 ### Hoe kan ik Aspose.Cells kopen?
 U kunt een licentie kopen bij de [aankooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

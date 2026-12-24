@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hiển thị hoặc ẩn thanh cuộn trong trang tính
 
 ## Giới thiệu
@@ -95,11 +89,3 @@ Trong khi Aspose.Cells cung cấp bản dùng thử miễn phí, để mở khó
 Thư viện hỗ trợ nhiều tính năng như đọc, viết, định dạng bảng tính và thực hiện các phép tính phức tạp.
 ### Tôi có thể tìm thêm tài liệu ở đâu?  
 Bạn có thể tìm thấy tài liệu toàn diện về tất cả các tính năng và chức năng của Aspose.Cells [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

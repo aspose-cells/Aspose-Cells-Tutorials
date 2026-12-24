@@ -41,10 +41,6 @@ title: Hogyan exportáljuk az Excelt PowerPointba – Teljes útmutató
 url: /hu/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk Excel-t PowerPoint-ba – Teljes útmutató
 
 Valaha is elgondolkodtál **hogyan exportáljunk excel** adatot közvetlenül egy PowerPoint prezentációba anélkül, hogy elveszítenéd a szerkeszthetőséget? Nem vagy egyedül. Ebben a bemutatóban gyakorlati módot mutatunk be **PowerPoint létrehozására Excel-ből**, miközben a szövegdobozok és alakzatok teljesen szerkeszthetőek maradnak.
@@ -215,17 +211,10 @@ Mindezek a témák ugyanazokra az alapokra épülnek, amelyeket most megtanultá
 
 Nyugodtan hagyj megjegyzést, ha elakadsz, vagy oszd meg, hogyan bővítetted ezt a mintát a saját projektjeidben. Boldog kódolást, és élvezd a zökkenőmentes hidat az Excel és a PowerPoint között!
 
-
 ## Mit érdemes legközelebb megtanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódrészleteket tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek további API‑funkciók elsajátításában és alternatív megvalósítási megközelítések felfedezésében saját projektjeidben.
 
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Add and Access Text Boxes in Excel using Aspose.Cells .NET | Step‑by‑Step Guide](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [How to Export Excel Files in .NET Using Aspose.Cells&#58; A Comprehensive Guide](/cells/english/net/workbook-operations/export-excel-files-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

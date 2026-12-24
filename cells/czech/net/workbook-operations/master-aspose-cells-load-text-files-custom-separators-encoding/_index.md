@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Načítání textových souborů s vlastními oddělovači pomocí Aspose.Cells pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -173,12 +166,3 @@ Zvládnutím načítání textových souborů s vlastními oddělovači a kódov
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Vydejte se na cestu s Aspose.Cells pro .NET ještě dnes a odemkněte potenciál efektivní práce s textovými soubory ve vašich aplikacích!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

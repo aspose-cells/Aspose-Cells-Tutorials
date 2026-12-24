@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 形状和文本修改
 
 ## 介绍
@@ -72,11 +66,3 @@
 使用 Aspose.Cells for .NET 在 Excel 中通过 C# 将文本框中的文字设置为粗体。提供分步指南和代码示例。
 ### [在 Excel 中使用 C# 更改文本框字体大小](./change-textbox-font-size-in-excel-with-c-complete-guide/)
 使用 Aspose.Cells for .NET 在 Excel 中通过 C# 调整文本框的字体大小，提供分步指南和代码示例。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

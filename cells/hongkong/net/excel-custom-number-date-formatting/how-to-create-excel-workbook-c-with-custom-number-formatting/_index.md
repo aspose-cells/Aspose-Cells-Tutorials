@@ -49,10 +49,6 @@ title: 如何使用 C# 建立具自訂數字格式的 Excel 活頁簿
 url: /zh-hant/net/excel-custom-number-date-formatting/how-to-create-excel-workbook-c-with-custom-number-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中使用自訂數字格式建立 Excel 工作簿
 
 如果你需要 **create excel workbook c#** 以精確顯示數字，本指南將一步步說明如何完成。你將學會套用自訂數字格式、設定儲存格小數位，最後 **save workbook as xlsx** 供後續使用。
@@ -280,8 +276,3 @@ namespace ExcelDemo
 - [建立 Excel 工作簿 C# – 套用貨幣格式並匯入 DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [建立 Excel 工作簿 C# – 逐步指南與條件格式化](/cells/english/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/)
 - [建立 Excel 工作簿 C# – 新增註解並另存為 XLSX](/cells/english/net/excel-comment-annotation/create-excel-workbook-c-add-comment-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

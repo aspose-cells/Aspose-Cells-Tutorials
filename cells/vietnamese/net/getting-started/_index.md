@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bắt đầu với Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -65,12 +58,3 @@ Khám phá các kỹ thuật chuyên biệt để khởi tạo sổ làm việc 
 
 ### [Thiết lập thư mục và tạo sổ làm việc với Aspose.Cells .NET](./set-up-directories-create-workbooks-aspose-cells-dotnet)
 Tìm hiểu cách cấu trúc đúng các thư mục dự án của bạn và tạo sổ làm việc Excel theo chương trình bằng Aspose.Cells cho .NET. Hướng dẫn này trình bày các phương pháp hay nhất để tổ chức tệp và quản lý sổ làm việc trong các ứng dụng .NET.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

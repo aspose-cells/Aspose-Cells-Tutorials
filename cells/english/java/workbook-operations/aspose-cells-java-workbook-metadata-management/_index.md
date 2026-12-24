@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Workbook Metadata Management in Java with Aspose.Cells
 
 ## Introduction
@@ -184,11 +177,3 @@ A5: Visit [Aspose’s support forum](https://forum.aspose.com/c/cells/9) for com
 - **Free Trial:** Start with a free trial to test out Aspose.Cells capabilities.
 - **Temporary License:** Apply for a temporary license for in-depth evaluation.
 - **Support:** Access community and professional support through the [Aspose forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

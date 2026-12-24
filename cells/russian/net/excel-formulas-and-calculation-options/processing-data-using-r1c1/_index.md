@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка данных с использованием R1C1 в Excel
 
 ## Введение 
@@ -79,11 +73,3 @@ Aspose.Cells предлагает бесплатную пробную верси
 Посетите [Документация Aspose](https://reference.aspose.com/cells/net/) для получения подробных примеров и руководств.
 ### Как я могу получить поддержку по Aspose.Cells?
 Вы можете задать вопросы и обратиться за поддержкой в [Форум Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

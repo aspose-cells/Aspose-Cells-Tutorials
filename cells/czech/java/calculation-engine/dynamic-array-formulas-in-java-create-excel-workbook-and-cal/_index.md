@@ -31,10 +31,6 @@ title: 'Dynamické pole vzorců v Javě: Vytvořte Excel sešit a vypočítejte 
 url: /cs/java/calculation-engine/dynamic-array-formulas-in-java-create-excel-workbook-and-cal/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dynamické pole vzorců v Javě: Vytvořte Excel sešit a vypočítejte všechny vzorce
 
 Už jste se někdy zamýšleli, jak **dynamic array formulas** fungují, když automatizujete Excel z Javy? Nejste sami — mnoho vývojářů narazí na problém, když potřebují vložit složité vzorce jako `EXPAND` nebo `REDUCE` do sešitu, aniž by otevřeli samotný Excel.  
@@ -231,8 +227,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvořte Excel sešit pomocí Aspose.Cells v Javě: průvodce krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Vypočítejte Excel vzorce v Javě: optimalizace s Aspose.Cells](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [Mistrovství Excel pole vzorců s Aspose.Cells Java: zjednodušte výpočty a formátování](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

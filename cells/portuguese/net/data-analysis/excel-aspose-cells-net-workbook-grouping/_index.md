@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine o agrupamento e a sumarização de pastas de trabalho no Excel com Aspose.Cells .NET
 
 O Excel é uma ferramenta indispensável para análise de dados, mas gerenciar grandes conjuntos de dados pode ser desafiador. Com o Aspose.Cells para .NET, você pode inicializar pastas de trabalho, agrupar linhas ou colunas, definir colunas de resumo e salvar seus arquivos com eficiência. Este guia o guiará por esses recursos para aprimorar o gerenciamento de arquivos do Excel.
@@ -193,11 +186,3 @@ Pronto para levar suas habilidades em Excel para o próximo nível? Experimente 
 ---
 
 Seguindo este guia, você estará no caminho certo para dominar a manipulação de arquivos do Excel usando o Aspose.Cells para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

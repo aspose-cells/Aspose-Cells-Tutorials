@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET'te Ana Çalışma Kitabı İşlemleri: Çalışma Kitaplarını Yükleme ve Hücre Örneklerini İzleme Konusunda Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -148,11 +141,3 @@ Bu kılavuz boyunca, Aspose.Cells for .NET'in çalışma kitabı yükleme ve hü
 - [Ücretsiz Deneme Lisansı](https://releases.aspose.com/cells/net/)
 - [Geçici Lisans Bilgileri](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

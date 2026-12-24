@@ -80,10 +80,6 @@ url: /zh/java/advanced-excel-charts/custom-chart-templates/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自定义图表模板
 
 在当今数据驱动的应用程序中，**动态图表生成**是将原始数字转化为引人入胜的可视化故事的关键。**aspose.cells bar chart example** 正好展示了如何在 Java 中自动化此过程。Aspose.Cells for Java 为您提供完整功能的 API，以直接从代码中构建、样式化和重用自定义图表模板，让您**从数据生成 Excel 图表**即时用于任何报告场景。
@@ -226,10 +222,3 @@ A: 加载已保存的 `CustomChartTemplate.xlsx`，替换数据范围并保存�
 - [使用 Aspose.Cells Java 精通 Excel：工作簿创建与图表自定义](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [使用 Aspose.Cells Java 创建动态 Excel 图表：面向开发者的完整指南](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [aspose cells java – 创建带注释的 Excel 图表](/cells/java/advanced-excel-charts/chart-annotations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

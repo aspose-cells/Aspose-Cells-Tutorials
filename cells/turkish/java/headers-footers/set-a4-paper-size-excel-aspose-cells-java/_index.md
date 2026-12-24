@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Excel'de A4 Kağıt Boyutunu Ayarlama: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -189,11 +182,3 @@ Becerilerinizi daha da geliştirmek için:
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells Java ile yolculuğunuza bugün başlayın ve Excel dosya düzenlemenin tüm potansiyelini ortaya çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

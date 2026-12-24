@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man säkrar Excel-ark med Aspose.Cells för Java
 
 ## Introduktion
@@ -173,12 +166,3 @@ Redo att skydda dina Excel-ark? Börja med att testa de medföljande kodavsnitte
 För ytterligare stöd, gå med i [Aspose Community Forum](https://forum.aspose.com/c/cells/9) att få kontakt med andra användare och experter.
 
 Ge dig ut på din resa för att säkra dina Excel-arbetsböcker idag!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

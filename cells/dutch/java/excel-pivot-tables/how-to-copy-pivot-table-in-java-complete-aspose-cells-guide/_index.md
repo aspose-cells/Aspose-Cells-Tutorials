@@ -66,10 +66,6 @@ title: Hoe een draaitabel te kopiëren in Java – Complete Aspose.Cells-gids
 url: /nl/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een draaitabel te kopiëren in Java – Complete Aspose.Cells-gids
 
 Heb je je ooit afgevraagd **hoe je een draaitabel** van het ene Excel-werkboek naar het andere kunt kopiëren met Java? Het goede nieuws is dat Aspose.Cells het een fluitje van een cent maakt om **een bereik tussen werkboeken te kopiëren** terwijl elk detail van de draaitabel behouden blijft.  
@@ -283,17 +279,10 @@ A: Niet direct. De draaitabel‑cache zit in het werkboek; het verwijderen van d
 
 Je hebt nu een helder, end‑to‑end‑antwoord op **hoe je een draaitabel kopieert** in Java met Aspose.Cells. Door het bron‑werkboek te laden, het bereik van de draaitabel te definiëren en `copyRange` te gebruiken, kun je moeiteloos **een bereik tussen werkboeken kopiëren** terwijl je ervoor zorgt dat de draaitabel behouden blijft.
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap‑uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [Hoe de bron van een Excel‑draaitabel bij te werken met Aspose.Cells for Java: Een uitgebreide gids](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [Hoe draaitabellen te maken in Excel met Aspose.Cells for Java: Een uitgebreide gids](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Hoe slicers in draaitabellen te implementeren met Aspose.Cells for Java: Een uitgebreide gids](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

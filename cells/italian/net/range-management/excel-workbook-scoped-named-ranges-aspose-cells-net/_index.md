@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare intervalli denominati con ambito cartella di lavoro in Excel utilizzando Aspose.Cells .NET
 
 ## Introduzione
@@ -161,11 +154,3 @@ Per ulteriori approfondimenti, si consiglia di integrare Aspose.Cells con altre 
 - **Prova gratuita**: [Licenza temporanea](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea**: [Fai domanda qui](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

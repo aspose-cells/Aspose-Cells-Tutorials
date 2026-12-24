@@ -12,12 +12,6 @@ url: /vi/java/charts-graphs/aspose-cells-java-copy-chart-worksheets/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sao chép biểu đồ giữa các trang tính với Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -218,11 +212,3 @@ Sẵn sàng áp dụng kiến thức? [Hãy thử triển khai giải pháp ngay
 **Cập nhật lần cuối:** 2026-04-05  
 **Được kiểm tra với:** Aspose.Cells 25.3 cho Java  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

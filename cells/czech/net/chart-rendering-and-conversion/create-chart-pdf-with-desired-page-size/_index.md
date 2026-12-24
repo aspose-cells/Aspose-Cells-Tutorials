@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte PDF grafu s požadovanou velikostí stránky
 
 ## Zavedení
@@ -147,11 +141,3 @@ Pomoc můžete vyhledat v komunitě Aspose na jejich [fórum podpory](https://fo
 
 ### Jak si mohu zakoupit Aspose.Cells?  
 Aspose.Cells si můžete koupit od [stránka nákupu](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

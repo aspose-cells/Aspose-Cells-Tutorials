@@ -53,10 +53,6 @@ title: Установка пользовательского числового 
 url: /ru/java/formatting/set-custom-number-format-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить пользовательский числовой формат в Excel с помощью Java – Полное руководство
 
 Когда‑то вам нужно **установить пользовательский числовой формат** в листе Excel, работая на Java? Вы не одиноки. Будь то построение движка отчётности или просто корректное отображение дат в японской эре, освоение этого приёма экономит часы пост‑обработки. В этом руководстве мы пройдём реальный пример, который **создаёт Excel‑книгу Java**, применяет локализованный формат, пересчитывает формулы и, наконец, **получает DateTime из ячейки** для **вывода значения даты‑времени**.
@@ -244,8 +240,6 @@ Converted DateTime: Tue Apr 01 00:00:00 UTC 2020
 
 Если нужен один файл без лишних комментариев, вот минимальная версия:
 
-
-
 ## Что следует изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, чтобы вы могли освоить дополнительные возможности API и исследовать альтернативные подходы в своих проектах.
@@ -253,8 +247,3 @@ Converted DateTime: Tue Apr 01 00:00:00 UTC 2020
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Mastering Data Presentation in Excel: Number and Custom Date Formatting with Aspose.Cells for Java](/cells/english/java/formatting/aspose-cells-java-data-formatting-excel/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

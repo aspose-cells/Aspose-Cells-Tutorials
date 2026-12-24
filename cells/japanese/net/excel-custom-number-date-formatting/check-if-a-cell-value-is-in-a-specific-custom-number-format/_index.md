@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # セル値が特定のカスタム数値形式になっているかどうかを確認する
 
 ## 導入
@@ -147,11 +141,3 @@ Aspose.Cells は主に C# や VB.NET などの .NET 言語をサポートして�
 
 ### 問題を報告したりサポートを受けるにはどうすればよいですか?
 質問や問題の報告は [Asposeフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

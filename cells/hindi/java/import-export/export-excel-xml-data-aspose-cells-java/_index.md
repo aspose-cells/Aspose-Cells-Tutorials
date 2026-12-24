@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # जावा में Aspose.Cells के साथ Excel से XML डेटा कैसे निर्यात करें
 
 ## परिचय
@@ -153,11 +146,3 @@ Aspose.Cells का उपयोग करके विभिन्न प्र
 - **खरीदना**: के माध्यम से वाणिज्यिक लाइसेंस प्राप्त करें [Aspose खरीद](https://purchase.aspose.com/buy) पूर्ण उत्पाद पहुंच के लिए.
 - **मुफ्त परीक्षण**: सुविधाओं का मूल्यांकन करने के लिए एक निःशुल्क परीक्षण के साथ शुरुआत करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/cells/java/).
 - **अस्थायी लाइसेंस**: से एक अस्थायी लाइसेंस प्राप्त करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल थीम्स और फ़ॉर्मेटिंग
 
 ## परिचय
@@ -38,11 +32,3 @@
 इस आसान-से-अनुसरण ट्यूटोरियल के साथ .NET के लिए Aspose.Cells का उपयोग करके Excel में थीम रंग प्राप्त करना और सेट करना सीखें। संपूर्ण चरण-दर-चरण मार्गदर्शिका और कोड उदाहरण शामिल हैं।
 ### [एक्सेल में थीम रंगों का प्रोग्रामेटिक रूप से उपयोग करना](./utilizing-theme-colors/)
 .NET के लिए Aspose.Cells का उपयोग करके Excel में थीम रंग प्रोग्रामेटिक रूप से लागू करना सीखें। कोड उदाहरणों और चरण-दर-चरण निर्देशों के साथ हमारी विस्तृत मार्गदर्शिका का पालन करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

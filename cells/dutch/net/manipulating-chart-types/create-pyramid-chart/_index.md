@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Piramidediagram maken
 
 ## Invoering
@@ -178,11 +172,3 @@ Zorg ervoor dat u .NET-ontwikkeltools zoals Visual Studio op uw computer hebt ge
 
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Cells?
 Voor ondersteuning kunt u terecht op de [Aspose.Cells Ondersteuningsforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

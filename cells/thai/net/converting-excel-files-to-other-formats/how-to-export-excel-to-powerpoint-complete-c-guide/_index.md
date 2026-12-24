@@ -66,10 +66,6 @@ title: วิธีส่งออก Excel ไปยัง PowerPoint – ค�
 url: /th/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการส่งออก Excel ไปยัง PowerPoint – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัยไหมว่า **วิธีการส่งออกข้อมูล Excel** ไปยังสไลด์ PowerPoint โดยไม่สูญเสียรูปแบบ? คุณไม่ได้เป็นคนเดียว ในหลาย ๆ กระบวนการรายงาน จุดคอขวดคือการย้ายแผนภูมิและตารางจากไฟล์ Excel ไปยังสไลด์ที่ดูสวยงาม ข่าวดีคือ? ด้วยเพียงไม่กี่บรรทัดของ C# คุณสามารถ **แปลง Excel เป็น PowerPoint**, สร้างไฟล์ PPTX ที่สามารถแก้ไขได้เต็มที่, และแม้แต่รักษาความแม่นยำของแผนภูมิ
@@ -275,8 +271,3 @@ A: Open‑source libraries like EPPlus can read Excel, but they don’t provide 
 - [วิธีแปลง Excel เป็น PowerPoint ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [วิธีส่งออกแผนภูมิ Excel เป็น PDF ด้วย Aspose.Cells สำหรับ .NET: คู่มือขั้นตอนต่อขั้นตอน](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [วิธีส่งออก Excel เป็น HTML พร้อมเส้นกริดด้วย Aspose.Cells สำหรับ .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

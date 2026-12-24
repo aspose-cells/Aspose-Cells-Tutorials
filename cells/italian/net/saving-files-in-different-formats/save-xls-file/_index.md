@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva file XLS
 
 ## Introduzione
@@ -104,11 +98,3 @@ Sebbene sia possibile utilizzare Aspose.Cells con una prova gratuita, per contin
 Sì, Aspose.Cells è ottimizzato per le prestazioni e può gestire in modo efficiente grandi set di dati.
 ### Dove posso trovare una documentazione più dettagliata?
 Puoi fare riferimento alla documentazione [Qui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

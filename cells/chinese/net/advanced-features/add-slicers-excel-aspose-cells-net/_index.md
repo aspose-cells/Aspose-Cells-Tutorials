@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 向 Excel 表添加切片器
 ## 介绍
 使用切片器添加动态数据筛选器，增强您的 Excel 报告。本指南将向您展示如何使用以下工具以编程方式向 Excel 表格添加切片器： **Aspose.Cells for .NET**，将静态工作表转变为交互式仪表板。
@@ -140,11 +133,3 @@ license.SetLicense("Aspose.Total.NET.lic");
 - [免费试用](https://releases.aspose.com/cells/net/)
 - [临时执照申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose.Cells 支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

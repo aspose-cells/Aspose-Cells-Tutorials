@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Exportera Excel till HTML Bevara kantstilar med Aspose.Cells för Java
 
 ## Introduktion
@@ -208,11 +201,3 @@ Redo att dyka djupare? Försök att implementera dessa lösningar i dina projekt
 - **Dokumentation**Utforska detaljerade guider på [Asposes referenswebbplats](https://reference.aspose.com/cells/java/).
 - **Ladda ner**Hämta den senaste versionen från [Aspose-utgåvor](https://releases.aspose.com/cells/java/).
 - **Köpa**Köp en licens på [Aspose köpsida](https://purchase.aspose.com/temporary-license/) för långvarig användning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

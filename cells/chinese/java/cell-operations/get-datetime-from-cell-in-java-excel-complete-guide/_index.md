@@ -43,10 +43,6 @@ title: 如何在 Java 中使用 Aspose.Cells 从 Excel 单元格读取日期
 url: /zh/java/cell-operations/get-datetime-from-cell-in-java-excel-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Cells 从单元格读取 Excel 日期
 
 如果您需要 **how to read Excel** 存储为日本纪元字符串的值，您来对地方了。许多旧版工作簿包含类似 “Reiwa 3/04/01” 的日期，提取合适的 `java.time.LocalDateTime` 可能像破解密码一样。Aspose.Cells for Java 能够理解这些纪元表示法，并且它还允许您 **write value to excel** 单元格而不丢失格式。在本指南中，您将获得完整的逐步演练，您可以将其粘贴到任何 Maven 项目中。
@@ -272,11 +268,3 @@ A: 是的，生产部署需要有效的 Aspose.Cells 许可证；提供免费试
 - [aspose cells 性能：使用 Java 检索 Excel 单元格数据](/cells/java/cell-operations/aspose-cells-java-data-retrieval-excel/)
 - [使用 Aspose.Cells for Java 更改 Excel 1904 日期系统](/cells/java/cell-operations/aspose-cells-java-configure-1904-date-system-excel/)
 - [掌握 Java 文件处理与 Aspose.Cells：高效读取、写入和处理数据](/cells/java/workbook-operations/java-file-handling-aspose-cells-read-write-process/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

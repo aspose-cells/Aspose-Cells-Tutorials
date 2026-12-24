@@ -36,10 +36,6 @@ title: Как ограничить значимые цифры в Excel с по�
 url: /ru/java/formatting/how-to-limit-significant-digits-excel-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как ограничить значащие цифры в Excel с помощью Java
 
 Если вам нужно **ограничить значащие цифры в Excel** для большого набора данных, это руководство покажет полное решение. Вы увидите, как округлять числа до фиксированного количества значащих цифр, поддерживать порядок в листах и избегать ошибок вычислений в дальнейшем.
@@ -238,8 +234,3 @@ System.out.println("Rounded value: " + testCell.getDoubleValue());
 - [Как открыть файл Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [Как добавить листы в Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [Как загрузить и сохранить Excel как CSV с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص محاور ووحدات الرسم البياني
 
 ## مقدمة
@@ -33,11 +27,3 @@
 تعلّم كيفية التعامل مع وحدات المحور التلقائية في Excel باحترافية باستخدام Aspose.Cells لـ .NET! يتضمن هذا البرنامج التعليمي شرحًا خطوة بخطوة.
 ### [قراءة تسميات المحور بعد حساب الرسم البياني](./read-axis-labels-after-calculating-chart/)
 أطلق العنان لإمكانياتك مع Aspose.Cells لـ .NET. تعلّم كيفية قراءة تسميات محاور المخططات بسهولة من خلال دليلنا المفصل خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

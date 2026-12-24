@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξαγωγή κελιών Excel σε εικόνα με το Aspose.Cells .NET
 
 ## Πώς να εξαγάγετε μια περιοχή κελιών από ένα φύλλο εργασίας Excel σε μια εικόνα χρησιμοποιώντας το Aspose.Cells .NET
@@ -194,12 +187,3 @@ sr.ToImage(0, "outputExportRangeOfCellsInWorksheetToImage.jpg");
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
 
 Κατακτώντας αυτήν την τεχνική, είστε πλέον εξοπλισμένοι για να χειρίζεστε εξειδικευμένες εργασίες εξαγωγής δεδομένων Excel με ευκολία και ακρίβεια. Καλή κωδικοποίηση!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

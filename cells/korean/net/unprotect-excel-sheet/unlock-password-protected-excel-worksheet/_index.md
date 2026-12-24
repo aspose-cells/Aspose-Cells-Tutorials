@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 암호로 보호된 Excel 워크시트 잠금 해제
 
 ## 소개
@@ -154,11 +148,3 @@ NuGet을 통해 설치하거나 다음에서 직접 다운로드할 수 있습�
 
 ### Aspose.Cells에 대한 지원은 어디에서 받을 수 있나요?  
 커뮤니티 중심의 지원은 다음에서 찾을 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

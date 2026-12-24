@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vind het maximale aantal rijen en kolommen dat wordt ondersteund door de XLS- en XLSX-indelingen
 
 ## Invoering
@@ -86,12 +80,3 @@ Het maximale aantal rijen dat door de XLSX-indeling (Excel 2007 en later) wordt 
 Het maximale aantal kolommen dat door de XLSX-indeling (Excel 2007 en later) wordt ondersteund, is 16.384.
 ### Kan ik de Aspose.Cells voor .NET-bibliotheek gebruiken om met andere Excel-bestandsindelingen te werken?
 Ja, de Aspose.Cells voor .NET-bibliotheek ondersteunt een breed scala aan Excel-bestandsindelingen, waaronder XLS, XLSX, ODS en meer. U kunt de [documentatie](https://reference.aspose.com/cells/net/) om meer te weten te komen over de beschikbare functies en functionaliteiten.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

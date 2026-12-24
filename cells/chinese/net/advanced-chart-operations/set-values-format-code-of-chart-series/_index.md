@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置图表系列的值格式代码
 
 ## 介绍
@@ -157,11 +151,3 @@ Aspose.Cells for .NET 是一个功能强大的库，允许开发人员使用 .NE
 
 ### Excel文件保存支持哪些格式？
 Aspose.Cells 支持多种格式，包括 XLSX、XLS、CSV、PDF 等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

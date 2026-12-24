@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αυτοματοποιήστε τα μερικά αθροίσματα του Excel χρησιμοποιώντας το Aspose.Cells στο .NET
 
 ## Εισαγωγή
@@ -172,11 +165,3 @@ workbook.Save(outputDir + "output.out.xls");
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose](https://forum.aspose.com/c/cells/9) 
 
 Εξερευνώντας αυτούς τους πόρους, μπορείτε να εμβαθύνετε την κατανόησή σας και να επεκτείνετε τη λειτουργικότητα του Aspose.Cells για να καλύψετε ακόμη πιο σύνθετες ανάγκες επεξεργασίας δεδομένων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

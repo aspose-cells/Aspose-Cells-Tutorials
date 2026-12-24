@@ -50,10 +50,6 @@ title: كيفية تصدير الشكل من إكسل إلى باوربوينت 
 url: /ar/java/integration-interoperability/how-to-export-shape-from-excel-to-powerpoint-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير الشكل من Excel إلى PowerPoint باستخدام Java
 
 إذا كنت بحاجة إلى **كيفية تصدير الشكل** من مصنف Excel إلى شريحة PowerPoint، فإن هذا الدليل يوضح لك الخطوات الدقيقة. ستتعرف على كيفية **تحويل كائنات مخطط Excel**، وتحويلها إلى **شكل إلى PowerPoint**، وأخيرًا **حفظ الشكل بصيغة PPTX** مع خيارات التصدير الصحيحة.
@@ -225,8 +221,3 @@ Export completed. File saved as shape.pptx
 - [كيفية تصدير الشكل باستخدام ShapeExportOptions في Java](/cells/english/java/images-shapes/how-to-export-shape-with-shapeexportoptions-in-java/)
 - [كيفية تصدير ورقة Excel إلى PowerPoint باستخدام Aspose.Cells في Java](/cells/english/java/excel-import-export/how-to-export-excel-sheet-to-powerpoint-with-aspose-cells-in/)
 - [كيفية تصدير المخططات من Excel إلى PowerPoint – دليل Java كامل](/cells/english/java/integration-interoperability/how-to-export-charts-from-excel-to-powerpoint-full-java-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

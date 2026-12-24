@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriais de planilhas do Excel em C#
 
 ## Introdução
@@ -40,11 +34,3 @@ Acessar planilhas específicas por nome ou índice pode, às vezes, parecer uma 
 | [Tutorial para obter planilha do Excel por nome em C#](./get-excel-worksheet-by-name-csharp-tutorial/) | Acesse planilhas do Excel por nome em C# com orientação passo a passo, usando Aspose.Cells para .NET para melhor eficiência de código. |  
 | [Tutorial para criar nova planilha em C# – Guia completo de fórmulas de matriz dinâmica](./create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/) | Aprenda a criar uma nova planilha em C# e usar fórmulas de matriz dinâmica com Aspose.Cells para .NET. |  
 | [Criar planilhas a partir de lista – Guia de modelo Excel em C#](./create-worksheets-from-list-c-excel-template-guide/) | Aprenda a gerar múltiplas planilhas a partir de uma lista usando um modelo Excel com Aspose.Cells em C#. |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

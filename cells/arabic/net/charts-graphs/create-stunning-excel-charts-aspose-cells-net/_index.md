@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إنشاء مخططات Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -219,11 +212,3 @@ PM> NuGet\Install-Package Aspose.Cells
 3. **البحث الأكاديمي**:عرض نتائج الأبحاث بشكل فعال باستخدام المخططات المخصصة في الأوراق الأكاديمية أو العروض التقديمية.
 
 4. **التنبؤ المالي**:تطوير النماذج المالية باستخدام الرسوم البيانية الديناميكية للتنبؤ بالاتجاهات والنتائج المستقبلية من أجل التخطيط الاستراتيجي الأفضل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

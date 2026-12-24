@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 他のワークシートからページ設定をコピーする
 
 ## 導入
@@ -158,11 +152,3 @@ Aspose.Cells は主に .NET 言語をサポートしていますが、他の言�
 
 ### Aspose.Cells の一時ライセンスを取得できますか?  
 もちろんです！ [一時ライセンス](https://purchase.aspose.com/temporary-license/) 製品を評価するため。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

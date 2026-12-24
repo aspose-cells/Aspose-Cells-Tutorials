@@ -22,10 +22,6 @@ title: XLSB 저장 방법 – C#에서 사용자 정의 속성 추가
 url: /ko/net/document-properties/how-to-save-xlsb-add-custom-property-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSB 저장 방법 – C#에서 사용자 정의 속성 추가
 
 XLSB 파일을 저장하면서 메타데이터를 함께 넣고 싶으신가요? 예를 들어 숨겨진 ProjectId를 포함한 보고서 엔진을 만들거나, 워크시트를 다운스트림 처리용으로 태그하고 싶을 때 말이죠. **XLSB 저장 방법**은 복잡하지 않지만, 사용자 정의 속성을 함께 사용하면 많은 개발자가 간과하는 작은 트릭이 있습니다.
@@ -267,8 +263,3 @@ A: 직접적으로는 보이지 않습니다. 사용자는 **File → Info → P
 속성 이름을 바꾸거나 바이너리 형식 대신 XLSX로 교체하는 등 자유롭게 실험해 보세요. 어려운 상황이 있으면 댓글로 알려 주세요. 함께 해결해 나갑시다. Happy coding!  
 
 ![how to save xlsb example](
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

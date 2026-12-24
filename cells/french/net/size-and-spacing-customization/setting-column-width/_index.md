@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir la largeur des colonnes en pixels avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -90,12 +84,3 @@ Non, la modification de la largeur de la colonne n'affectera que la feuille de c
 Aspose.Cells est principalement conçu pour les langages .NET, mais il existe également des versions pour Java, Android et d'autres plates-formes.
 ### Existe-t-il un moyen d’annuler les modifications que j’ai apportées ?
 Si vous enregistrez les modifications dans un nouveau fichier, l'original restera inchangé. Conservez toujours des sauvegardes avant toute modification.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

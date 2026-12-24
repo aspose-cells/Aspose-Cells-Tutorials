@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как скрыть нулевые значения в Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -155,12 +148,3 @@ Console.WriteLine("HidingDisplayOfZeroValues executed successfully.\r\n");
 - **Форум поддержки**: Посетите [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9) для запросов.
 
 Начните оптимизировать свои таблицы Excel уже сегодня и ощутите повышенную ясность данных с Aspose.Cells!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

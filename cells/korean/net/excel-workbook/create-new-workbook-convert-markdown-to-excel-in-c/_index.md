@@ -23,10 +23,6 @@ title: 새 워크북 만들기 – C#에서 마크다운을 엑셀로 변환
 url: /ko/net/excel-workbook/create-new-workbook-convert-markdown-to-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 새 워크북 만들기 – C#에서 Markdown을 Excel로 변환
 
 평문 소스에서 **새 워크북 만들기**가 필요했지만 복사‑붙여넣기 없이 데이터를 Excel로 가져오는 방법이 궁금했나요? 당신만 그런 것이 아닙니다. 많은 프로젝트—보고서 생성기, 데이터 마이그레이션 스크립트, 혹은 간단한 메모 도구—에서 우리는 Markdown 파일을 가지고 있고 최종 산출물로 깔끔한 `.xlsx` 파일을 원합니다.  
@@ -198,8 +194,3 @@ A: 네, 많은 라이브러리가 `ExportToMarkdown` 을 제공합니다. 이는
 공유하고 싶은 팁이나 겪은 문제점이 있나요? 아래에 댓글을 남겨 주세요. 함께 이야기를 이어가며 더 나은 솔루션을 만들어갑시다. Happy coding!  
 
 ![Create new workbook example screenshot](https://example.com/assets/create-new-workbook.png "Create new workbook example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel konvertálása TIFF-be az Aspose.Cells for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -145,11 +138,3 @@ Készen állsz a gyakorlatba ültetni? További információkért és támogatá
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ennek a megoldásnak a megvalósítása jelentősen javíthatja .NET-alkalmazásai képességeit, biztosítva, hogy egy robusztus eszköz álljon rendelkezésére az Excel-munkafüzetek egyszerű TIFF-képekké konvertálásához.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

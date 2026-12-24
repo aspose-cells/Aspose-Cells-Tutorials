@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellungszeitpunkt von Thread-Kommentaren im Arbeitsblatt lesen
 
 ## Einführung
@@ -92,11 +86,3 @@ Ja, Sie können Aspose.Cells kostenlos testen, indem Sie die [Seite zur kostenlo
 Absolut! Sie können den Zellbezug im `GetThreadedComments` Methode, um von jeder Zelle aus auf Kommentare zuzugreifen.
 ### Wo erhalte ich Support für Aspose.Cells?
 Für Unterstützung besuchen Sie bitte die [Aspose-Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

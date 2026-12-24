@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان استخدام Aspose.Cells في Java: تحميل ملفات Excel وحفظها بكفاءة
 
 ## مقدمة
@@ -224,13 +217,3 @@ public class DefineCellArea {
    - يوصى باستخدام JDK 8 أو إصدار أحدث.
 2. **هل يمكنني حفظ ملف Excel بتنسيقات مختلفة باستخدام Aspose.Cells؟**
    - نعم، يدعم Aspose.Cells تنسيقات إخراج متعددة بما في ذلك XLSX، وPDF، وCSV، والمزيد.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

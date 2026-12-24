@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การผสานเซลล์ใน Excel โดยใช้ Aspose.Cells สำหรับ .NET
   
 Aspose.Cells สำหรับ .NET เป็นไลบรารีที่มีประสิทธิภาพสำหรับการทำงานกับไฟล์ Excel ด้วยโปรแกรม ในบทช่วยสอนนี้ คุณจะได้เรียนรู้วิธีการผสานเซลล์ในเวิร์กชีต Excel โดยใช้ C# เราจะเริ่มต้นด้วยการสร้างเวิร์กบุ๊กใหม่ เข้าถึงเวิร์กชีต และผสานเซลล์เฉพาะเพื่อจัดรูปแบบเอกสารอย่างมีประสิทธิภาพ คำแนะนำทีละขั้นตอนนี้จะช่วยให้คุณจัดการสเปรดชีตของคุณได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ .NET  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/merging-cells" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## คำแนะนำในการติดตั้ง  
 หากต้องการใช้ Aspose.Cells สำหรับ .NET ในโปรเจ็กต์ของคุณ ให้ทำตามขั้นตอนเหล่านี้:  
 
@@ -49,11 +38,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีที่�
 หากต้องการซื้อใบอนุญาต ให้ไปที่ [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).  
 สำหรับเอกสารประกอบทั้งหมด กรุณาเยี่ยมชม [เอกสาร Aspose.Cells สำหรับ .NET](https://docs-aspose.com/cells/net/).  
 หากต้องการสำรวจข้อมูลอ้างอิง API แบบเต็ม โปรดดู [เอกสารอ้างอิง API Aspose.Cells สำหรับ .NET](https://reference-aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

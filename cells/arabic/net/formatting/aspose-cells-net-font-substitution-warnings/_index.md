@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ تحذيرات استبدال الخط باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -159,12 +152,3 @@ public static class ConvertWorkbookToPdfWithWarnings
 - **نسخة تجريبية مجانية:** استكشف الميزات باستخدام [نسخة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة:** احصل على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** احصل على المساعدة بشأن [منتدى Aspose](https://forum.aspose.com/c/cells/) لمزيد من المساعدة والمناقشات.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

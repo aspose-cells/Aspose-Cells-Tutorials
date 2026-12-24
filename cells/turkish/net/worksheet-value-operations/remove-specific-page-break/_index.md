@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'i kullanarak Çalışma Sayfasından Belirli Sayfa Sonunu Kaldırın
 
 ## giriiş
@@ -81,11 +75,3 @@ Farklı bir ad altında kaydettiğiniz sürece her zaman orijinal dosyanıza ger
 Evet! Ücretsiz deneme sürümünü şuradan indirebilirsiniz: [Aspose.Cells Sürüm Sayfası](https://releases.aspose.com/cells/net/).
 ### Bir sorunla karşılaşırsam nasıl destek alabilirim?
 Bize ulaşabilirsiniz [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9) Herhangi bir soru veya sorununuzda yardım için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

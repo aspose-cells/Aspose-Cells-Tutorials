@@ -53,10 +53,6 @@ title: Aspose.Cells के साथ Java में Excel से तिथि �
 url: /hi/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel से तिथि पढ़ें Java में Aspose.Cells – पूर्ण गाइड
 
 यदि आपको **read date from Excel** कार्यपत्रकों को पढ़ना है जिनमें जापानी युग स्ट्रिंग्स हैं, तो आप सही जगह पर आए हैं। कई पुराने लेखा‑जांच या सरकारी स्प्रेडशीट्स में तिथि “令和3年5月10日” के रूप में संग्रहीत होती है, और इसे मानक Gregorian `LocalDateTime` में बदलना त्रुटिपूर्ण हो सकता है। यह ट्यूटोरियल आपको चरण‑दर‑चरण दिखाता है कि युग‑सजग पार्सिंग को कैसे सक्षम करें, सेल मान को पढ़ें, और Aspose.Cells for Java का उपयोग करके **extract datetime from Excel** करें।
@@ -278,11 +274,3 @@ A: हाँ, एक वैध Aspose.Cells लाइसेंस मूल्�
 - [Parse Japanese Era Date From Excel In Java Full Guide](/cells/java/cell-operations/parse-japanese-era-date-from-excel-in-java-full-guide/)
 - [Read Excel File Java with Aspose.Cells – Complete Guide](/cells/java/automation-batch-processing/aspose-cells-java-excel-manipulation/)
 - [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer patrones programáticamente en Excel
 
 ## Introducción
@@ -102,11 +96,3 @@ Puede crear y manipular varios formatos de Excel, incluidos XLS, XLSX, CSV y má
 ¡Por supuesto! Si tienes algún problema, puedes buscar ayuda en la comunidad de Aspose. [aquí](https://forum.aspose.com/c/cells/9).
 ### ¿Cómo puedo aplicar diferentes patrones a diferentes rangos de celdas?
 Puedes definir varios `CellArea` objetos y aplicar diferentes reglas y estilos de formato condicional a cada área según sea necesario.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

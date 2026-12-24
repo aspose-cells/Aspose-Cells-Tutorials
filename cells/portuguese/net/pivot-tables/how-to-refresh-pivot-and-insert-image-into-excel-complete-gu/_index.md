@@ -24,10 +24,6 @@ title: Como atualizar a tabela dinâmica e inserir imagem no Excel – Guia Comp
 url: /pt/net/pivot-tables/how-to-refresh-pivot-and-insert-image-into-excel-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como atualizar uma Tabela Dinâmica e inserir imagem no Excel – Guia Completo
 
 Já se perguntou **como atualizar uma Tabela Dinâmica** quando os dados de origem mudam e, em seguida, inserir uma imagem nova do gráfico ou da tabela diretamente na mesma planilha? Você não está sozinho. Em muitos fluxos de relatório, os dados vivem em um banco de dados, a Tabela Dinâmica os traz, e o arquivo final do Excel precisa mostrar os números mais recentes como uma imagem — para que os usuários posteriores não possam editar acidentalmente a fonte.
@@ -236,8 +232,3 @@ Próximos passos que você pode explorar:
 Sinta‑se à vontade para experimentar — troque o PNG por JPEG, altere o DPI ou adicione várias imagens. A ideia central permanece a mesma: mantenha os dados atualizados, capture‑os como imagem e incorpore‑os onde precisar.
 
 Boa codificação! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

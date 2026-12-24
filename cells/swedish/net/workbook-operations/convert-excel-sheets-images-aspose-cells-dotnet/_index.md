@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man konverterar Excel-ark till bilder med hjälp av Aspose.Cells .NET
 
 ## Introduktion
@@ -209,11 +202,3 @@ EMF-formatet (Enhanced Metafile) bibehåller hög kvalitet och stöder vektorgra
 
 ### 3. Kan jag justera bildupplösningen vid rendering?
 Ja, du kan ställa in `Resolution` fastighet i `ImageOrPrintOptions` för att anpassa utmatningsupplösningen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

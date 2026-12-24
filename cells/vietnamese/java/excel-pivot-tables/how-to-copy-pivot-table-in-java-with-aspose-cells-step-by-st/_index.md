@@ -49,10 +49,6 @@ title: Cách sao chép bảng pivot trong Java với Aspose.Cells – hướng d
 url: /vi/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-with-aspose-cells-step-by-st/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sao chép bảng tổng hợp trong Java với Aspose.Cells – hướng dẫn từng bước
 
 Nếu bạn cần **cách sao chép bảng tổng hợp** trong một ứng dụng Java, hướng dẫn này sẽ chỉ cho bạn các bước chi tiết. Dù bạn đang xây dựng một công cụ báo cáo hay tự động hoá việc di chuyển dữ liệu, bạn sẽ thấy cách sao chép vùng dữ liệu sang sheet mới mà vẫn giữ nguyên định nghĩa và dữ liệu của bảng tổng hợp.
@@ -234,8 +230,3 @@ Các hướng dẫn sau đây đề cập đến các chủ đề liên quan ch�
 - [How to copy range and preserve a pivot table in Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
 - [Create New Workbook in Java – Full Guide to Copy Pivot Table](/cells/english/java/excel-pivot-tables/create-new-workbook-in-java-full-guide-to-copy-pivot-table/)
 - [Copy Pivot Table Between Workbooks – Step‑by‑Step Java Guide](/cells/english/java/excel-pivot-tables/copy-pivot-table-between-workbooks-step-by-step-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -31,10 +31,6 @@ title: Comment écrire une date Excel en C# – Guide complet de programmation
 url: /fr/net/cell-operations/how-to-write-date-excel-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment écrire une date Excel en C# – Guide complet de programmation
 
 Vous vous êtes déjà demandé **comment écrire une date Excel** depuis C# sans vous battre avec les formats de chaîne ? Vous n’êtes pas seul. De nombreux développeurs se heurtent à un mur lorsque le calendrier de l’Empereur japonais ou d’autres dates spécifiques à une locale s’infiltrent dans leurs feuilles de calcul. Bonne nouvelle : avec quelques lignes de code, vous pouvez **définir la valeur de la cellule date** correctement, et le classeur complet peut être créé, chargé et enregistré depuis votre projet .NET.
@@ -267,14 +263,8 @@ Si vous rencontrez un problème, laissez un commentaire ci‑dessous ou explorez
 
 ## Que devriez‑vous apprendre ensuite ?
 
-
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Master Workbook Operations in Aspose.Cells .NET: Load Excel Files and Trace Cell Precedents Effectively](/cells/english/net/workbook-operations/aspose-cells-net-master-workbook-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Proteggere i progetti Excel VBA con Aspose.Cells in Java
 
 ## Introduzione
@@ -211,12 +204,3 @@ In questo tutorial, abbiamo spiegato come caricare una cartella di lavoro di Exc
 
 ## Risorse
 - **Documentazione**: [Documentazione Java di Aspose.Cells](https://docs.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

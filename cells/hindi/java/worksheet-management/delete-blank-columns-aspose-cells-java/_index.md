@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java का उपयोग करके Excel में रिक्त कॉलम कैसे हटाएँ
 
 आज के डेटा-संचालित वातावरण में, स्प्रेडशीट को कुशलतापूर्वक प्रबंधित करना व्यवसायों और डेवलपर्स दोनों के लिए महत्वपूर्ण है। अनावश्यक रिक्त स्तंभों को हटाकर डेटा को साफ करना आपके एक्सेल फ़ाइल संगठन को महत्वपूर्ण रूप से बढ़ा सकता है। यह व्यापक मार्गदर्शिका आपको दिखाएगी कि इन अप्रयुक्त स्थानों को सहजता से समाप्त करने के लिए जावा के साथ Aspose.Cells का उपयोग कैसे करें।
@@ -161,12 +154,3 @@ workbook.save(dataDir + "DBlankColumns_out.xlsx");
 - **खरीद और लाइसेंसिंग:** खरीद विकल्पों के बारे में अधिक जानें [Aspose खरीद](https://purchase.aspose.com/buy) या अस्थायी लाइसेंस प्राप्त करें [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
 - **मुफ्त परीक्षण:** सुविधाओं का परीक्षण करने के लिए एक निःशुल्क परीक्षण के साथ शुरुआत करें [विज्ञप्ति पृष्ठ](https://releases.aspose.com/cells/java/)
 - **सहायता:** समुदाय के सहयोग से जुड़ें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

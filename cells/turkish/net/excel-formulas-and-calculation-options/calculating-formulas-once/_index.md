@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Formülleri Programlı Olarak Bir Kez Hesaplama
 
 ## giriiş
@@ -97,11 +91,3 @@ Evet, çalışma kitabınızdaki belirli hücreleri veya aralıkları hedefleyer
 Aspose.Cells, XLS, XLSX, CSV ve daha birçok dosya biçimini destekler.
 ### Aspose.Cells için nasıl destek alabilirim?
 Destek almak için: [Aspose forumu](https://forum.aspose.com/c/cells/9) Sorularınızı sorabileceğiniz ve topluluktan yanıtlar bulabileceğiniz bir yer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

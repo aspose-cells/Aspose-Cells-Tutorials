@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ODS ファイルのチャートのサブタイトルを取得
 
 ## 導入
@@ -143,11 +137,3 @@ Aspose 購入プラットフォームから評価目的の一時ライセンス�
 
 ### Aspose.Cells のサポートはどこで見つかりますか?
 サポートは Aspose フォーラムを通じて提供され、質問したり既存の解決策を見つけたりすることができます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

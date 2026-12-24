@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET에서 여러 행과 열 숨기기
 
 ## 소개
@@ -109,11 +103,3 @@ Aspose.Cells for .NET을 사용하면 Excel에서 행과 열을 숨기는 것이
 Aspose.Cells는 XLS, XLSX, CSV 등 다양한 파일 형식을 지원합니다. [선적 서류 비치](https://reference.aspose.com/cells/net/) 전체 목록은 여기에서 확인하세요.
 ### Aspose.Cells를 무료로 사용해 보려면 어떻게 해야 하나요?  
 다운로드할 수 있습니다 [무료 체험](https://releases.aspose.com/) 또는 신청하세요 [임시 면허](https://purchase.aspose.com/temporary-license/) Aspose.Cells용.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

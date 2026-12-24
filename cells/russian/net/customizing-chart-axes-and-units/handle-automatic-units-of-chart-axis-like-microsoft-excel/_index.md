@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка автоматических единиц осей диаграммы, как в Microsoft Excel
 
 ## Введение
@@ -160,11 +154,3 @@ Aspose.Cells — мощная библиотека .NET для создания,
 
 ### Где я могу найти поддержку, если у меня возникнут проблемы?
 Вы можете обратиться за помощью в сообщество Aspose. [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

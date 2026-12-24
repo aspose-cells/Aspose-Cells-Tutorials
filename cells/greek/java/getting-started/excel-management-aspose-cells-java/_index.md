@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τη διαχείριση βιβλίων εργασίας με το Aspose.Cells για Java: Δημιουργήστε και αποθηκεύστε αρχεία Excel χωρίς κόπο
 
 ## Εισαγωγή
@@ -201,11 +194,3 @@ System.out.println("Workbook saved successfully.");
 - **Δωρεάν δοκιμή:** [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/cells/java/)
 - **Προσωρινή Άδεια:** [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

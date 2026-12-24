@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Rentang Bernama di Excel dengan Aspose.Cells untuk Java
 
 Manfaatkan kekuatan rentang bernama di Excel menggunakan Aspose.Cells untuk Java untuk menyederhanakan tugas manajemen data Anda.
@@ -192,11 +185,3 @@ Anda kini telah menguasai pembuatan dan penggunaan rentang bernama dengan Aspose
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan mengikuti panduan ini, Anda akan diperlengkapi dengan baik untuk memanfaatkan kekuatan rentang bernama dengan Aspose.Cells untuk Java dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

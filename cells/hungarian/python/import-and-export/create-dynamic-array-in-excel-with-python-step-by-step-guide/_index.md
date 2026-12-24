@@ -34,10 +34,6 @@ title: Dinamikus tömb létrehozása Excelben Python segítségével – Lépés
 url: /hu/python/import-and-export/create-dynamic-array-in-excel-with-python-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dinamikus tömb létrehozása Excelben Python‑nal – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **create dynamic array** képleteket tudsz létrehozni Excelben anélkül, hogy elhagynád a Python‑szkriptedet? Nem vagy egyedül. Legyen szó havi jelentés automatizálásáról vagy egy könnyű adat‑motor építéséről, egy `SEQUENCE` képlet beillesztése a munkafüzetbe, újraszámolása, majd a spill‑tartomány visszanyerése Pythonba igazi áttörés.
@@ -216,8 +212,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Processing Data Using Array Function in Excel](/cells/english/net/excel-formulas-and-calculation-options/processing-data-using-array-function/)
 - [Create Dynamic Line Charts in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/charts-graphs/create-line-charts-excel-aspose-cells-dotnet/)
 - [Create Dynamic Excel Charts with Aspose.Cells Java&#58; A Comprehensive Guide for Developers](/cells/english/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

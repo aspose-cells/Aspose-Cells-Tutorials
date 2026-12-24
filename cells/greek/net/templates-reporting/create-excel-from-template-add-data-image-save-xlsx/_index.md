@@ -31,10 +31,6 @@ title: Δημιουργία Excel από Πρότυπο – Προσθήκη Δ�
 url: /el/net/templates-reporting/create-excel-from-template-add-data-image-save-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Excel από Πρότυπο – Πλήρης Οδηγός C#
 
 Χρειάζεστε **δημιουργία Excel από πρότυπο** σε C#; Δεν είστε μόνοι—πολλοί προγραμματιστές αντιμετωπίζουν αυτό το ίδιο εμπόδιο όταν αυτοματοποιούν αναφορές, τιμολόγια ή πίνακες ελέγχου. Σε αυτό το tutorial θα περάσουμε βήμα‑βήμα μια πρακτική, ολοκληρωμένη λύση που δείχνει πώς να φορτώσετε ένα πρότυπο, **προσθέσετε δεδομένα στο Excel**, να ενσωματώσετε μια **εικόνα στο Excel**, και τελικά **αποθηκεύσετε το βιβλίο εργασίας ως XLSX** ώστε να μπορείτε να στείλετε το αρχείο σε χρήστες ή downstream συστήματα.
@@ -98,15 +94,8 @@ Worksheet sheet = workbook.Worksheets[0];
 
 Με το workbook στη μνήμη, το επόμενο λογικό βήμα είναι να **προσθέσετε δεδομένα στο Excel**. Φανταστείτε ότι έχετε μια λίστα πωλήσεων που θέλετε να τοποθετήσετε σε έναν πίνακα που ξεκινά από το κελί `A2`. Ακολουθεί ένας σύντομος τρόπος για να το κάνετε:
 
-
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Εισάγετε Εικόνες στο Excel χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός Βήμα‑Βήμα](/cells/english/net/images-shapes/insert-image-into-excel-aspose-cells-net/)
 - [Δημιουργία Excel Workbook με Διαγράμματα Χρησιμοποιώντας Aspose.Cells .NET | Οδηγός Βήμα‑Βήμα](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
 - [Δημιουργία και Αποθήκευση Excel Workbook ως PDF σε ASP.NET Χρησιμοποιώντας Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

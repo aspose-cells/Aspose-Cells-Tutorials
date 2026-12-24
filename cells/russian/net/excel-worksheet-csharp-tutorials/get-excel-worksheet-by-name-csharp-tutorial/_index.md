@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получить лист Excel по имени C# Tutorial
 
 ## Введение
@@ -127,11 +121,3 @@ Aspose.Cells поддерживает различные форматы, вкл�
 
 ### Где я могу найти поддержку Aspose.Cells?
 Вы можете получить поддержку через них [форум поддержки](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

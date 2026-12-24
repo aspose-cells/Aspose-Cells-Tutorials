@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java में कंडीशनल फ़ॉर्मेटिंग में महारत हासिल करना: एक संपूर्ण गाइड
 
 ## परिचय
@@ -182,11 +175,3 @@ book.save(outDir + "ASToARAC_out.xlsx");
 
 **प्रश्न 4: कार्यपुस्तिकाओं को सहेजते समय मैं Excel के पुराने संस्करणों के साथ संगतता कैसे सुनिश्चित करूँ?**
 विभिन्न Excel संस्करणों के साथ संगतता बनाए रखने के लिए वांछित सेव फ़ॉर्मेट (जैसे, XLS या XLSX) निर्दिष्ट करें। Aspose.Cells कई फ़ॉर्मेट का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

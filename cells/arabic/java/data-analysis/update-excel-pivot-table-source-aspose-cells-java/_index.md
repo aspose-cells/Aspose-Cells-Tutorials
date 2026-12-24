@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تحديث مصدر جدول Pivot في Excel باستخدام Aspose.Cells لـ Java: دليل شامل
 
 ## مقدمة
@@ -201,11 +194,3 @@ public class ChangeSourceData {
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 بفضل هذه الموارد وهذا الدليل الشامل، أصبحتَ الآن جاهزًا للتعامل بفعالية مع تغييرات بيانات مصدر جدول المحور باستخدام Aspose.Cells في Java. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # CSVファイルを開く
 
 ## 導入
@@ -76,11 +70,3 @@ Aspose.CellsはXLSX、XLS、ODSなど、複数の形式で動作します。 [�
 閲覧できます [サポートフォーラム](https://forum.aspose.com/c/cells/9) サポートが必要な場合や他のユーザーとの交流にご利用ください。素晴らしいコミュニティですので、ぜひご参加ください！
 ### Aspose.Cells を使用することに決めた場合、どこで購入できますか?
 Aspose.Cellsを購入するには、 [このリンク](https://purchase.aspose.com/buy) さまざまなライセンス オプションについて。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

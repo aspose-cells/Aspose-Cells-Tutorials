@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání pracovních listů do nového souboru aplikace Excel pomocí Aspose.Cells
 
 ## Zavedení
@@ -109,11 +103,3 @@ Ano, ale zkušební verze má omezení. Pro plnou funkčnost si požádejte o [d
 Použití `worksheet.Name = "New Name";` dát každému listu vlastní název.
 ### 5. Kde mohu získat podporu, pokud narazím na problémy?
 V případě jakýchkoli problémů se podívejte na [Fórum podpory Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

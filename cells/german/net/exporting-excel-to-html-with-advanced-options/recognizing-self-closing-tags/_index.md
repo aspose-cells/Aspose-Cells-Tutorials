@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Selbstschließende Tags programmgesteuert in Excel erkennen
 
 ## Einführung
@@ -83,11 +77,3 @@ Für Unterstützung besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/c
 Ja, Aspose.Cells ist mit mehreren .NET-Versionen kompatibel, einschließlich .NET Core.
 ### Wie kann ich eine Lizenz für Aspose.Cells erwerben?  
 Du kannst [Kaufen Sie hier eine Lizenz](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

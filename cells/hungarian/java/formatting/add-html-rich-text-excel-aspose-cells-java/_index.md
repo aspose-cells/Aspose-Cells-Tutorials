@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # HTML-gazdag szöveg hozzáadása Excelben az Aspose.Cells for Java használatával
 
 ## Bevezetés
@@ -149,12 +142,3 @@ V: Bár a HTML képes szöveg formázására, bizonyos formázásokhoz, példáu
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Használd ki az Aspose.Cells for Java erejét, hogy átalakítsd az Excel adatkezelésedet és -megjelenítésedet. Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

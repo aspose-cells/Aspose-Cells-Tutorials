@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportowanie podobnego stylu obramowania programowo w programie Excel
 
 ## Wstęp
@@ -90,11 +84,3 @@ Tak! Aspose.Cells obsługuje wiele formatów, takich jak XLSX, CSV, PDF i inne.
 Wsparcie jest dostępne poprzez [Forum Aspose](https://forum.aspose.com/c/cells/9) w celu uzyskania pomocy społecznej.
 ### Jak pobrać Aspose.Cells?
 Można go pobrać bezpośrednio ze strony [Strona wydań Aspose.Cells](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

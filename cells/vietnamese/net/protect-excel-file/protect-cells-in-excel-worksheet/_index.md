@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo vệ ô trong bảng tính Excel
 
 ## Giới thiệu
@@ -165,11 +159,3 @@ Tài liệu có thể được tìm thấy [đây](https://reference.aspose.com/
 
 ### Tôi có thể lưu tệp Excel ở định dạng nào?
 Aspose.Cells hỗ trợ nhiều định dạng bao gồm XLSX, XLS, CSV, v.v.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

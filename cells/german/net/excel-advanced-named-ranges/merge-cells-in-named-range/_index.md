@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zellen in benannten Bereichen in Excel zusammenführen
 
 ## Einführung
@@ -185,11 +179,3 @@ Nein, ein zusammengeführter Bereich verhält sich wie eine einzelne Zelle. Sie 
 
 ### Wie greife ich nach dem Zusammenführen auf eine zusammengeführte Zelle zu?  
 Nach dem Zusammenführen können Sie weiterhin über die Koordinaten der oberen linken Ecke auf die zusammengeführte Zelle zugreifen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

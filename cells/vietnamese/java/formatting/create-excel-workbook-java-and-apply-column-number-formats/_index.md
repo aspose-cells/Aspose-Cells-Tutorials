@@ -36,10 +36,6 @@ title: Tạo workbook Excel bằng Java và áp dụng định dạng số cho c
 url: /vi/java/formatting/create-excel-workbook-java-and-apply-column-number-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo workbook Excel bằng Java và áp dụng định dạng số cho cột
 
 Nếu bạn cần **create Excel workbook java** và định dạng các cột số, hướng dẫn này sẽ chỉ cho bạn cách thực hiện. Bạn sẽ học cách nhập dữ liệu SQL vào Excel, đặt định dạng số cho mỗi cột, và **save workbook as XLSX** bằng thư viện Aspose.Cells.
@@ -255,8 +251,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

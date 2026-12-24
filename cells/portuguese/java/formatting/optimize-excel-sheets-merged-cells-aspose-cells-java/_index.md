@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a otimização de planilhas do Excel com células mescladas usando Aspose.Cells para Java
 
 ## Introdução
@@ -210,12 +203,3 @@ Explore outras funcionalidades do Aspose.Cells analisando sua extensa documenta�
 - **Teste grátis**: Experimente o Aspose.Cells com um teste gratuito disponível em [este link](https://releases.aspose.com/cells/java/)
 - **Licença Temporária**Solicite uma licença temporária para explorar recursos avançados [aqui](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**:Para qualquer dúvida, visite o [Fórum Aspose](https://forum.aspose.com/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

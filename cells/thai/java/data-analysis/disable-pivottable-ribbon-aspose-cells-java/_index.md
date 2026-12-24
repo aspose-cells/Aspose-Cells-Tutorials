@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีปิดใช้งาน Ribbon PivotTable ใน Excel ด้วย Aspose.Cells สำหรับ Java
 
 ในสภาพแวดล้อมที่ขับเคลื่อนด้วยข้อมูลในปัจจุบัน การจัดการและวิเคราะห์ชุดข้อมูลขนาดใหญ่ถือเป็นสิ่งสำคัญ โดยส่วนใหญ่แล้วจะต้องทำงานกับไฟล์ Excel ที่มี PivotTables ซึ่งเป็นเครื่องมือที่มีประสิทธิภาพในการสรุปข้อมูลที่ซับซ้อน อย่างไรก็ตาม บางครั้งคุณอาจต้องการปรับแต่งอินเทอร์เฟซ Excel ของคุณโดยปิดใช้งาน Ribbon PivotTable โดยใช้ Aspose.Cells สำหรับ Java บทช่วยสอนนี้จะแนะนำคุณตลอดขั้นตอนในการบรรลุเป้าหมายดังกล่าว
@@ -163,12 +156,3 @@ A5: เยี่ยมชม [เอกสารประกอบอย่า�
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose Cells ฟรี](https://releases.aspose.com/cells/java/)
 - **ใบอนุญาตชั่วคราว:** [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [ถามคำถามในฟอรั่ม Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

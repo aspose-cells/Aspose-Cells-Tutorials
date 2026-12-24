@@ -34,10 +34,6 @@ title: تكوين SmartMarkerOptions ArrayAsSingle في C# لمصفوفات JS
 url: /ar/net/smart-markers-dynamic-data/configure-smartmarkeroptions-arrayassingle-in-c-for-json-arr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تكوين SmartMarkerOptions ArrayAsSingle في C# لمصفوفات JSON
 
 إذا كنت بحاجة إلى **تكوين SmartMarkerOptions ArrayAsSingle** أثناء إنشاء ملفات Excel باستخدام Aspose.Cells، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سترى كيف تحتفظ بمصفوفة JSON سليمة في خلية واحدة بدلاً من توزيع عناصرها عبر عدة صفوف.
@@ -230,8 +226,3 @@ namespace SmartMarkerDemo
 - [إنشاء مصنف Excel من JSON – دليل Aspose.Cells الكامل](/cells/english/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/)
 - [إنشاء وتكوين مصنف Excel Aspose Cells Net](/cells/hindi/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [إنشاء وتكوين مصنف Excel Aspose Cells Net](/cells/german/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

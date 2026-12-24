@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thiết lập chất lượng in Excel
 
 ## Giới thiệu
@@ -117,11 +111,3 @@ Có, chất lượng in cao hơn thường dẫn đến kích thước tệp l�
 
 ### Tôi có thể tìm thêm tài nguyên về Aspose.Cells ở đâu?  
 Bạn có thể khám phá tài liệu [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

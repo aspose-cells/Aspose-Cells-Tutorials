@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot Tablo Stillerini Özelleştirme
-
 
 Pivot tablolar, bir elektronik tablodaki verileri özetlemek ve analiz etmek için güçlü araçlardır. Aspose.Cells for Java API ile, yalnızca pivot tablolar oluşturmakla kalmaz, aynı zamanda veri sunumunuzu görsel olarak çekici hale getirmek için stillerini de özelleştirebilirsiniz. Bu adım adım kılavuzda, kaynak kod örnekleriyle bunu nasıl başaracağınızı göstereceğiz.
 
@@ -89,11 +82,3 @@ Aspose.Cells for Java API'de pivot tablo stillerini özelleştirmek basittir ve 
    API belgelerine şu adresten ulaşabilirsiniz: [Java API Referansları için Aspose.Cells](https://reference.aspose.com/cells/java/) Detaylı bilgi için.
 
 Artık Aspose.Cells for Java'da pivot tablo stilleri oluşturma ve özelleştirme bilgisine sahipsiniz. Daha fazlasını keşfedin ve veri sunumlarınızı gerçekten olağanüstü hale getirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

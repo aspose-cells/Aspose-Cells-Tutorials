@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Redigera trådade kommentarer i kalkylbladet
 
 ## Introduktion
@@ -103,12 +97,3 @@ Du kan börja med en gratis provperiod som är tillgänglig [här](https://relea
 Du kan få tillgång till den fullständiga dokumentationen [här](https://reference.aspose.com/cells/net/).
 ### Vad händer om jag stöter på problem när jag använder Aspose.Cells?
 För eventuella frågor eller hjälp, besök gärna supportforumet [här](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

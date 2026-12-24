@@ -76,10 +76,6 @@ title: Cómo guardar una hoja de Excel como imagen – Guía completa de C#
 url: /es/net/image-and-chart-operations/how-to-save-excel-sheet-as-image-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo guardar una hoja de Excel como imagen – Guía completa en C#
 
 Si alguna vez te has preguntado **cómo guardar una hoja de Excel como imagen**, estás en el lugar correcto. Ya sea que necesites una captura rápida para un informe o quieras incrustar un gráfico en una página web, convertir una hoja de Excel en PNG es sorprendentemente fácil con la biblioteca adecuada. En este tutorial también cubriremos cómo **exportar tabla dinámica como imagen**, cómo **guardar el libro de trabajo como png**, e incluso cómo **convertir rango de Excel a imagen** para esos escenarios extremos.
@@ -291,8 +287,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo crear un gráfico de Excel con línea de tendencia y exportarlo a imagen usando Aspose.Cells para Java](/cells/english/java/advanced-excel-charts/trendline-analysis/)
 - [Exportar libro de Excel como imagen usando Aspose.Cells para Java: Guía paso a paso](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [Exportar libro de Excel como imagen usando Aspose Cells para Java](/cells/german/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

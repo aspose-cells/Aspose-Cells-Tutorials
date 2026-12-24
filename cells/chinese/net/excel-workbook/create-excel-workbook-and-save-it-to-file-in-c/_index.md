@@ -51,10 +51,6 @@ title: 在 C# 中创建 Excel 工作簿并保存为文件
 url: /zh/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中创建 Excel 工作簿并保存到文件
 
 如果您需要 **创建 Excel 工作簿**，本教程将展示如何在 C# 中使用 Aspose.Cells 完成此操作。您将看到一个简洁的端到端示例，不仅创建工作簿，还会 **将工作簿保存到文件**，并演示如何 **以编程方式创建 Excel 文件**。
@@ -212,7 +208,6 @@ else
 
 欢迎根据自己的数据导出场景调整代码，祝编码愉快！
 
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并探索在项目中的替代实现方式，每篇资源均提供完整可运行的代码示例和逐步解释。
@@ -220,8 +215,3 @@ else
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

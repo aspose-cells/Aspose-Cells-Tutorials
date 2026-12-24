@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nhập Đối tượng Tùy chỉnh vào Ô Excel Đã hợp nhất với Aspose.Cells cho Java
 ## Giới thiệu
 Bạn đã bao giờ đối mặt với thách thức nhập dữ liệu hiệu quả vào các tệp Excel, đặc biệt là khi xử lý các ô đã hợp nhất chưa? Nhiệm vụ này có thể rất khó khăn nếu không có đúng công cụ. May mắn thay, với Aspose.Cells for Java, bạn có thể hợp lý hóa quy trình này một cách dễ dàng. Hướng dẫn toàn diện này hướng dẫn bạn nhập các đối tượng tùy chỉnh vào các vùng đã hợp nhất trong các trang tính Excel bằng Aspose.Cells. Bằng cách thành thạo chức năng này, bạn sẽ nâng cao khả năng xử lý dữ liệu của mình trong các ứng dụng Java.
@@ -164,12 +157,3 @@ Sẵn sàng để tiến xa hơn? Hãy thử áp dụng các kỹ thuật này v
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 Bây giờ bạn đã được trang bị kiến thức và công cụ, hãy bắt tay vào dự án của mình và xem Aspose.Cells có thể biến đổi khả năng xử lý dữ liệu của bạn như thế nào!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

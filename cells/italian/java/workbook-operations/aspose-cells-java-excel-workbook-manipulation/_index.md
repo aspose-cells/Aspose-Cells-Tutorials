@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells Java per la gestione delle cartelle di lavoro di Excel
 
 ## Come implementare Aspose.Cells Java per la manipolazione delle cartelle di lavoro di Excel
@@ -161,11 +154,3 @@ In questo tutorial, abbiamo esplorato come sfruttare Aspose.Cells per Java per e
 - **Forum di supporto**: [Comunità di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Ora metti alla prova le tue nuove competenze creando o modificando cartelle di lavoro di Excel utilizzando Aspose.Cells per Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

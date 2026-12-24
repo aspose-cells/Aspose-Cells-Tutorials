@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chèn hình ảnh vào Excel bằng Java và Aspose.Cells
 
 ## Giới thiệu
@@ -235,11 +228,3 @@ A4: Đảm bảo đường dẫn thư mục tồn tại và có quyền ghi phù
 
 **Câu hỏi 5: Aspose.Cells có thể xử lý các định dạng hình ảnh khác nhau không?**
 A5: Có, nó hỗ trợ nhiều định dạng khác nhau bao gồm JPEG, PNG, BMP, GIF và nhiều định dạng khác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

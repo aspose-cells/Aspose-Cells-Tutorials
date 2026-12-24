@@ -23,10 +23,6 @@ title: Wie man eine Arbeitsmappe mit Smart Markern erstellt – Aspose.Cells‑L
 url: /de/net/smart-markers-dynamic-data/how-to-create-workbook-with-smart-markers-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man eine Arbeitsmappe mit Smart Markers erstellt – Aspose.Cells Anleitung
 
 Haben Sie sich jemals gefragt, **wie man eine Arbeitsmappe erstellt**, die Daten automatisch aus einer JSON‑Quelle füllt? Sie sind nicht allein – Entwickler fragen ständig, wie man Marker hinzufügt, die Werte aus Arrays ziehen, besonders beim Arbeiten mit Aspose.Cells. Die gute Nachricht? Es ist ziemlich einfach, sobald man das Smart‑Marker‑Konzept versteht. In diesem Tutorial gehen wir Schritt für Schritt durch das Erstellen einer Arbeitsmappe, das Hinzufügen von Markern, die Verwendung eines JSON‑Arrays und das Konfigurieren von Smart Markern in Aspose.Cells, sodass Sie Excel‑Dateien on‑the‑fly erzeugen können.
@@ -203,8 +199,3 @@ Wir haben **wie man eine Arbeitsmappe erstellt**, **wie man Marker hinzufügt** 
 Probieren Sie den Code aus, passen Sie das JSON an und experimentieren Sie mit zusätzlichen Markern. Wenn Sie diese Bausteine beherrschen, wird das Erzeugen anspruchsvoller Excel‑Berichte zum Kinderspiel. Haben Sie Fragen oder möchten Sie einen coolen Anwendungsfall teilen? Hinterlassen Sie unten einen Kommentar – happy coding!
 
 ![Diagramm, das zeigt, wie man eine Arbeitsmappe mit Smart Markern in Aspose.Cells erstellt](https://example.com/images/create-workbook-smart-markers.png "wie man eine Arbeitsmappe mit Aspose.Cells Smart Markern erstellt")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

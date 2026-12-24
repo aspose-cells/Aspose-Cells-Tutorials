@@ -53,12 +53,6 @@ url: /sv/java/advanced-features/edit-excel-hyperlinks-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Redigera Excel‑hyperlänkar Java – Bearbeta flera filer
 
 När du behöver **edit Excel hyperlinks Java** över en mängd arbetsböcker, är det manuella arbetet felbenäget och tidskrävande. Oavsett om du migrerar en företagswebbplats, åtgärdar föråldrade URL:er eller rensar trasiga länkar efter en datamigrering, låter Aspose.Cells for Java dig programatiskt ladda Excel‑arbetsbok‑Java‑objekt, ändra hyperlänk‑URL:er och säkert ta bort trasiga Excel‑länkar — allt i ett enda automatiserat körning. Denna guide leder dig genom hela arbetsflödet, från projektinställning till att spara de uppdaterade filerna.
@@ -270,17 +264,8 @@ A: Kontrollera regelbundet din prenumerationsstatus på Aspose‑instrumentpanel
 **Tested With:** Aspose.Cells 25.3 for Java  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Relaterade handledningar
 
 - [Master Aspose.Cells for Java&#58; Load and Modify Excel Workbooks Efficiently](/cells/java/workbook-operations/aspose-cells-java-load-modify-excel/)
 - [Mastering Aspose.Cells for Java&#58; Load and Save Excel Files Efficiently](/cells/java/workbook-operations/aspose-cells-java-load-save-excel-files/)
 - [Extract URL from Excel with Aspose.Cells for Java – Load Data Connections](/cells/java/advanced-features/aspose-cells-java-excel-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

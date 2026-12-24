@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Di chuyển Worksheet trong Workbook bằng Aspose.Cells
 
 ## Giới thiệu
@@ -91,11 +85,3 @@ Có, bạn có thể di chuyển một bảng tính đến bất kỳ vị trí 
 Aspose.Cells hỗ trợ nhiều định dạng Excel, bao gồm XLS, XLSX, CSV và nhiều định dạng khác.
 ### Có phiên bản miễn phí của Aspose.Cells không?  
 Có, Aspose.Cells cung cấp phiên bản dùng thử miễn phí mà bạn có thể khám phá trước khi mua. Kiểm tra [Liên kết dùng thử miễn phí](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

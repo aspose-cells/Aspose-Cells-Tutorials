@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak převést grafy z Excelu do SVG pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -167,12 +160,3 @@ Naučili jste se, jak převést graf z Excelu do formátu SVG pomocí Aspose.Cel
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Začněte převádět své excelové grafy do formátu SVG ještě dnes a posuňte své dovednosti v oblasti vizualizace dat na další úroveň!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

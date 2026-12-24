@@ -40,10 +40,6 @@ title: Comment enregistrer un classeur au format PDF et incorporer les polices a
 url: /fr/java/templates-reporting/how-to-save-workbook-as-pdf-and-embed-fonts-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un classeur au format PDF et incorporer les polices avec Java
 
 Si vous devez **save workbook as PDF** et garantir que le fichier résultant affiche les mêmes polices sur n'importe quel appareil, ce tutoriel vous montre exactement comment faire. L'incorporation des polices évite les problèmes de glyphes manquants lorsque le PDF est ouvert sur un système qui n'a pas les polices d'origine installées. Dans ce guide, vous apprendrez également **how to embed fonts in PDF** tout en **convertissant un classeur Excel en PDF** avec seulement trois lignes de code.
@@ -247,8 +243,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment incorporer des polices dans un PDF – Enregistrer le classeur au format PDF en C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
 - [comment incorporer des polices lors de la conversion d'Excel en PDF avec Java](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
 - [Comment exporter un PDF depuis Excel – Guide complet pour enregistrer le classeur au format PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

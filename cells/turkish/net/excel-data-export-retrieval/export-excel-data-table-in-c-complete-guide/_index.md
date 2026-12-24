@@ -23,10 +23,6 @@ title: C#'ta Excel Veri Tablosunu Dışa Aktarma – Tam Kılavuz
 url: /tr/net/excel-data-export-retrieval/export-excel-data-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Veri Tablosunu Dışa Aktarma – Tam C# Kılavuzu
 
 Bir çalışma kitabından .NET `DataTable`'a **excel veri tablosunu dışa aktar** mı istiyorsunuz? Doğru yerdesiniz—bu kılavuz tam olarak nasıl yapılacağını, sütun başlıklarını korumayı, ondalık basamakları sınırlamayı ve yalnızca ilk 100 satırı çekmeyi gösteriyor.  
@@ -206,8 +202,3 @@ Programı çalıştırın, ve sayfanızın ilk 100 satırını, güzelce yuvarla
 |----------|--------|
 | **Sayfamda birleştirilmiş hücreler varsa ne olur?** | `ExportDataTable` birleştirilmiş hücreleri, sol‑üst hücrenin değerini alarak düzleştirir. Özel bir işleme ihtiyacınız varsa, önce birleştirmeyi kaldırın ya da ham `Cell` nesnelerini okuyun. |
 | **Bunun yerine bir `DataSet`'e dışa aktarabilir miyim?** | Evet—`ExportDataTable` kullanın |
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

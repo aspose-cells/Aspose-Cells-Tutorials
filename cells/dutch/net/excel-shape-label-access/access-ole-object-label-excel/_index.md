@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Toegang tot OLE-objectlabel in Excel
 
 ## Invoering
@@ -131,11 +125,3 @@ Ja! Je kunt het uitproberen [hier](https://releases.aspose.com/).
 Absoluut! Je kunt doorlussen `ws.OleObjects` om toegang te krijgen tot alle ingesloten OLE-objecten in een werkblad.
 ### Hoe koop ik een licentie voor Aspose.Cells?  
 U kunt rechtstreeks een licentie kopen bij [hier](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

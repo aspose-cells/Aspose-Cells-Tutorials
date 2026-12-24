@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak použít styly buněk v Excelu pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -187,11 +180,3 @@ Další kroky by mohly zahrnovat prozkoumání možností podmíněného formát
 - **Podpora**: [Fórum komunity](https://forum.aspose.com/c/cells/9)
 
 Dodržováním tohoto návodu jste na dobré cestě k zvládnutí používání stylů buněk v Excelu s využitím Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

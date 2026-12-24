@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hosszú szövegek sorba vágása cellákon belül Excelben
 
 ## Bevezetés
@@ -109,11 +103,3 @@ Természetesen! Hasonlóképpen végigmehetsz a kívánt cellatartományon, és 
 Az Aspose.Cells különféle formátumokat támogat, többek között az XLSX, CSV és PDF fájlokat.
 ### Hol találok részletes dokumentációt az Aspose.Cells-ről?  
 Nézd meg a [dokumentáció](https://reference.aspose.com/cells/net/) további információkért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

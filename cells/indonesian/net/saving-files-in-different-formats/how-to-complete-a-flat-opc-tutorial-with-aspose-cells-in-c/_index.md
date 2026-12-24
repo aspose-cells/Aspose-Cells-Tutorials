@@ -53,10 +53,6 @@ title: Cara menyelesaikan tutorial flat OPC dengan Aspose.Cells di C#
 url: /id/net/saving-files-in-different-formats/how-to-complete-a-flat-opc-tutorial-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutorial Flat OPC – menyimpan workbook Excel sebagai Flat OPC menggunakan Aspose.Cells
 
 Jika Anda mencari **tutorial flat OPC**, panduan ini menunjukkan secara tepat cara **memuat workbook Excel** dan mengekspornya ke format file Flat OPC dengan Aspose.Cells untuk C#. Baik Anda membutuhkan representasi berbasis XML yang ringan dari file XLSX untuk kontrol versi atau pemrosesan khusus, langkah‑langkah di bawah ini memberikan solusi lengkap yang dapat dijalankan.
@@ -243,8 +239,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Cara Memuat Workbook Excel Tanpa Nama Terdefinisi Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Cara Membuat dan Menyimpan Workbook Excel sebagai ODS Menggunakan Aspose.Cells untuk .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Memuat File Excel Tanpa Makro VBA Menggunakan Aspose.Cells untuk .NET | Panduan Operasi Workbook](/cells/english/net/workbook-operations/aspose-cells-net-exclude-vba-macros/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

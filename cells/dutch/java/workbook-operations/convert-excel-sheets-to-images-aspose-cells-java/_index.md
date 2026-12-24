@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converteer Excel-sheets naar afbeeldingen met Aspose.Cells in Java: een uitgebreide handleiding
 
 ## Invoering
@@ -219,12 +212,3 @@ Klaar om het zelf te proberen? Begin vandaag nog met de implementatie van deze o
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Begin vandaag nog met het gebruik van Aspose.Cells voor Java om uw workflows voor het converteren van Excel naar afbeeldingen te stroomlijnen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

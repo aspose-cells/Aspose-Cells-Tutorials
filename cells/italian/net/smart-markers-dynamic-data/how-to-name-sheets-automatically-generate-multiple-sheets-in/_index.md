@@ -23,10 +23,6 @@ title: Come denominare i fogli automaticamente – Genera più fogli in C#
 url: /it/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come Nominare i Fogli Automaticamente – Generare più Fogli in C#
 
 Ti sei mai chiesto **come nominare i fogli** in una cartella di lavoro Excel senza dover cliccare manualmente su “Rinomina” ogni volta? Non sei l’unico. In molti scenari di reporting ti ritrovi con decine di fogli di dettaglio che necessitano di nomi sistematici, e farlo a mano è un incubo.  
@@ -237,8 +233,3 @@ Ora sai **come nominare i fogli** in una cartella di lavoro C#, **come generare 
 Cosa fare dopo? Prova a sostituire la fonte dati con una query al database, sperimenta formati di suffisso personalizzati, o collega più gruppi di SmartMarker per un motore di reporting completo. Il cielo è il limite quando lasci che la libreria gestisca il lavoro ripetitivo di denominazione.
 
 Se questa guida ti è stata utile, metti una stella su GitHub, condividila con i colleghi o lascia un commento qui sotto con i tuoi trucchi di denominazione. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définition de la police par programmation dans Excel
 
 ## Introduction
@@ -114,11 +108,3 @@ Aspose.Cells est un produit commercial, mais vous pouvez l'essayer gratuitement 
 Oui ! Vous pouvez définir la mise en forme d'une ligne ou d'une colonne entière en fonction de la valeur d'une cellule spécifique grâce à la mise en forme conditionnelle.
 ### Où puis-je trouver plus d'informations sur Aspose.Cells ?  
 Vous trouverez une documentation et des ressources complètes sur le [Page de documentation d'Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

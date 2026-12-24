@@ -32,10 +32,6 @@ title: GridJs में कस्टम कॉन्टेक्स्ट मे
 url: /hi/python/formulas-and-functions/add-custom-context-menu-to-gridjs-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJs में कस्टम कॉन्टेक्स्ट मेन्यू जोड़ें – पूर्ण गाइड
 
 क्या आप **GridJs कॉम्पोनेन्ट** में **कस्टम कॉन्टेक्स्ट मेन्यू** जोड़ना चाहते हैं? इस ट्यूटोरियल में हम आपको ठीक‑ठीक वही दिखाएंगे, और यह भी बताएंगे कि **ग्रिड को CSV में एक्सपोर्ट** कैसे किया जाए **download CSV file blob** का उपयोग करके। चाहे आप एक त्वरित एडमिन पैनल बना रहे हों या पूर्ण‑स्तरीय रिपोर्टिंग डैशबोर्ड, एक राइट‑क्लिक मेन्यू जो उपयोगकर्ताओं को डेटा CSV के रूप में निकालने की अनुमति देता है, उत्पादकता में बड़ा इज़ाफ़ा कर सकता है।
@@ -278,7 +274,6 @@ def index():
     <head>
 ```
 
-
 ## आगे क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
@@ -286,8 +281,3 @@ def index():
 - [Load Csv Files Custom Parsers Aspose Cells Java](/cells/hindi/java/import-export/load-csv-files-custom-parsers-aspose-cells-java/)
 - [Csv Export Java Code](/cells/hindi/java/excel-import-export/csv-export-java-code/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

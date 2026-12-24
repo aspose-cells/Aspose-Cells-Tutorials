@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A diagram fő rácsvonalainak módosítása
 
 ## Bevezetés
@@ -199,11 +193,3 @@ Az Aspose.Cells több fájlformátumot támogat, beleértve az XLSX, XLS, CSV é
 
 ### Hol találok dokumentációt az Aspose.Cells-hez?  
 A részletes dokumentációt a következő címen tekintheti meg: [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

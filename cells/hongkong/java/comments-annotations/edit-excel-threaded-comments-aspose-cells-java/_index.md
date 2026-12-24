@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Java 中的 Aspose.Cells 編輯 Excel 執行緒註釋
 
 Excel 對於協作和資料管理至關重要，但以程式設計方式編輯執行緒註解可能具有挑戰性。本教學將指導您使用 Aspose.Cells 函式庫透過 Java 在 Excel 檔案中有效地編輯線程註解。
@@ -161,12 +154,3 @@ workbook.save(filePath); // 將更改儲存回文件
 - **免費試用**： [免費試用 Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

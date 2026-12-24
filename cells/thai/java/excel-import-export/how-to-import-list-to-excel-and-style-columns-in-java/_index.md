@@ -55,10 +55,6 @@ title: วิธีนำเข้ารายการไปยัง Excel แ
 url: /th/java/excel-import-export/how-to-import-list-to-excel-and-style-columns-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีนำเข้ารายการไปยัง Excel และจัดรูปแบบคอลัมน์ใน Java
 
 หากคุณต้องการ **นำเข้ารายการไปยัง Excel** จากแอปพลิเคชัน Java คำแนะนำนี้จะแสดงวิธีแก้ปัญหาที่พร้อมใช้งานและทำงานได้เต็มรูปแบบ คุณจะได้เห็นวิธีสร้าง workbook ของ Excel, นำเข้ารายการของแผนที่ (maps) เป็นตารางข้อมูล, ใส่สไตล์ตัวหนาให้คอลัมน์เฉพาะ, และบันทึกผลลัพธ์เป็นไฟล์ **xlsx**  
@@ -233,8 +229,3 @@ public class ImportListToExcelFull {
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [Create & Import XML Data into Excel Using Aspose.Cells for Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
 - [Excel Data Import and Export Tutorials for Aspose.Cells Java](/cells/english/java/import-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

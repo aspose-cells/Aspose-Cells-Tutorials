@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 保護工作表中的特定列
 
 ## 介紹
@@ -109,12 +103,3 @@ wb.Save(dataDir + "output.out.xls", SaveFormat.Excel97To2003);
 是的，您可以循環遍歷一系列單元格或列並將其解鎖，類似於我們解鎖工作表中的所有列的方式。
 ### 我可以對不同的欄位套用不同的保護設定嗎？
 是的，您可以透過結合使用樣式和保護標誌對不同的列或儲存格套用不同的保護設定。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET을 사용하여 Excel 통합 문서를 만들고 저장하는 방법
 
 ## 소개
@@ -172,11 +165,3 @@ A5: 공식 문서를 방문하세요. [Aspose.Cells 문서](https://reference.as
 - **지원하다**: 토론에 참여하세요 [Aspose 포럼](https://forum.aspose.com/c/cells/9) 지역사회 지원을 위해. 
 
 지금 당장 Aspose.Cells for .NET을 사용하여 동적인 Excel 솔루션을 만드는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Erstelle ein formatiertes Excel‑Arbeitsbuch in Java – Vollständiger 
 url: /de/java/formatting/create-styled-excel-workbook-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen eines formatierten Excel-Workbooks in Java – Komplettanleitung
 
 Haben Sie jemals **ein formatiertes Excel-Workbook** aus Java erstellen müssen, waren aber von den Formatierungsdetails überfordert? Sie sind nicht allein. Egal, ob Sie Daten aus einer Datenbank ziehen oder einen Bericht exportieren, das richtige Aussehen – Währungssymbole, Datumsformate, fette Überschriften – kann wie eine lästige Aufgabe erscheinen.  
@@ -258,8 +254,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Erstellen eines Excel-Workbooks mit Aspose.Cells in Java: Eine Schritt‑für‑Schritt‑Anleitung](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Wie man ein Excel-Workbook mit Aspose.Cells für Java erstellt – Hinzufügen einer Beschriftungsform](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-label-shape-automation/)
 - [Erstellen eines Excel-Workbooks mit einem Button unter Verwendung von Aspose.Cells für Java: Ein umfassender Leitfaden](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

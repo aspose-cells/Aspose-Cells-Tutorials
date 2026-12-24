@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 텍스트에 취소선 효과 만들기
 
 ## 소개
@@ -125,11 +119,3 @@ Aspose.Cells의 라이센스는 웹사이트를 통해 구매할 수 있습니�
 예, 다음에서 많은 예제와 코드 조각을 찾을 수 있습니다. [Aspose.Cells 문서](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells에 대한 지원은 어디에서 받을 수 있나요?
 커뮤니티 지원 및 도움을 받을 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

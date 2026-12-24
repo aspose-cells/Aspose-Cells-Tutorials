@@ -60,10 +60,6 @@ title: JavaでExcelのピボットテーブルを複製する方法 – ステ�
 url: /ja/java/excel-pivot-tables/how-to-duplicate-pivot-tables-in-excel-with-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelでピボットテーブルを複製する方法 – Javaによるステップバイステップガイド
 
 Excelブックでピボットテーブルを **複製する方法** が必要な場合、このチュートリアルでは完全で実行可能なソリューションを示します。Aspose.Cells for Java を使用すると、基になる範囲をコピーすることでピボットテーブルとそのソースデータを一緒にコピーし、結果を新しいブックとして保存できます。
@@ -267,7 +263,6 @@ public class DuplicatePivot {
             destSheet
 ```
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示した手法に密接に関連するトピックを扱っており、ステップバイステップの解説と完全なコード例が含まれています。これらを活用して、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを探求してください。
@@ -275,8 +270,3 @@ public class DuplicatePivot {
 - [Javaでピボットテーブルをコピーする方法 – 完全な Aspose.Cells ガイド](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Java用 Aspose.Cells で Excel のピボットテーブルを作成する方法 – 包括的ガイド](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Java用 Aspose.Cells で Excel ピボットテーブルのソースを更新する方法 – 包括的ガイド](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

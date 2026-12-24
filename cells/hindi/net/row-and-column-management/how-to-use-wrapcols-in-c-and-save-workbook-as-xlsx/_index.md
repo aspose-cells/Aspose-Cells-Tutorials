@@ -60,10 +60,6 @@ title: C# में WRAPCOLS का उपयोग कैसे करें �
 url: /hi/net/row-and-column-management/how-to-use-wrapcols-in-c-and-save-workbook-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में WRAPCOLS का उपयोग कैसे करें और वर्कबुक को XLSX के रूप में सहेजें
 
 यदि आपको **WRAPCOLS का उपयोग कैसे करें** Excel फ़ाइल में डेटा को पुनः व्यवस्थित करने की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, चलाने योग्य समाधान दिखाता है। आप एक **excel wrapcols example** देखेंगे, WRAPROWS के साथ **range को rows में विभाजित करना** सीखेंगे, और **save workbook as XLSX** के साथ समाप्त करेंगे—सभी **programmatically** किया गया।
@@ -227,8 +223,3 @@ workbook.Save("output.csv", SaveFormat.Csv);   // Export to CSV
 - [C# में WRAPCOLS का उपयोग कैसे करें – Excel WRAPROWS और फ़ॉर्मूला पुनर्गणना के साथ पूर्ण गाइड](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [C# में WRAPCOLS का उपयोग – Excel में एरे को मैट्रिक्स में बदलना](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
 - [WRAPCOLS का उपयोग – C# Excel ऑटोमेशन के लिए पूर्ण गाइड](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

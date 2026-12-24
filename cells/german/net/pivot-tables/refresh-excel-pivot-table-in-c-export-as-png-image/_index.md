@@ -24,10 +24,6 @@ title: Excel-Pivot-Tabelle in C# aktualisieren – Als PNG-Bild exportieren
 url: /de/net/pivot-tables/refresh-excel-pivot-table-in-c-export-as-png-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Pivot-Tabelle in C# aktualisieren – Als PNG-Bild exportieren
 
 Haben Sie jemals eine **Excel-Pivot-Tabelle** aus einer C#‑Anwendung heraus aktualisieren und dann in ein Bild umwandeln müssen? Sie sind nicht der Einzige, der darüber nachdenkt. In diesem Tutorial zeigen wir Ihnen Schritt für Schritt, wie Sie **Excel-Pivot-Tabelle aktualisieren**, **Excel-Arbeitsmappe C# laden** und schließlich **Pivot als Bild exportieren** – alles in einem sauberen, ausführbaren Code‑Snippet.
@@ -228,8 +224,3 @@ Als Nächstes könnten Sie **export pivot as image** in anderen Formaten (PDF, S
 Fühlen Sie sich frei zu experimentieren, Dinge zu zerlegen und Fragen in den Kommentaren zu stellen – happy coding! 
 
 ![Refresh Excel pivot table screenshot](image.png)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

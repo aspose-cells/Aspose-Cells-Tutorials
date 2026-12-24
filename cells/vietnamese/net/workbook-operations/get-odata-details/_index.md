@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy thông tin chi tiết OData từ Workbook bằng Aspose.Cells
 
 ## Giới thiệu
@@ -86,11 +80,3 @@ Vâng! Bạn có thể dùng thử Aspose.Cells miễn phí. Chỉ cần truy c�
 Nếu bạn cần giúp đỡ, nơi tốt nhất để ghé thăm là [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9), nơi bạn có thể đặt câu hỏi và kết nối với những người dùng khác.
 ### Tôi có thể sử dụng Aspose.Cells cho mục đích thương mại không?  
 Có, bạn có thể! Chỉ cần nhớ rằng bạn sẽ cần phải mua giấy phép. Bạn có thể kiểm tra các tùy chọn giá trên [mua trang](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

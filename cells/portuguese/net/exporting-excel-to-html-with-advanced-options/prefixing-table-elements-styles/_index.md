@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Prefixando estilos de elementos de tabela com opções de salvamento em HTML
 
 ## Introdução
@@ -105,11 +99,3 @@ Sim! Você pode percorrer um intervalo de células e aplicar estilos da mesma fo
 Com certeza! Você pode pegar um [teste gratuito aqui](https://releases.aspose.com/) para testar a biblioteca.
 ### Posso postar perguntas sobre o Aspose.Cells?  
 Sim, você pode obter suporte da comunidade postando suas perguntas no [Fóruns Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

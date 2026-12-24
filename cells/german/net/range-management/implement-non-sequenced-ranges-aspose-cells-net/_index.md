@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie nicht sequenzierte Bereiche mit Aspose.Cells .NET
 
 ## Einführung
@@ -195,11 +188,3 @@ Weitere Informationen und Ressourcen:
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit diesem Tutorial sind Sie auf dem besten Weg, nicht sequenzierte Bereiche in Excel mit Aspose.Cells für .NET effizient zu verwalten und zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

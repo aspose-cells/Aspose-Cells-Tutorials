@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xử lý dễ dàng các tệp Excel lớn bằng Aspose.Cells .NET và LightCells API
 
 ## Giới thiệu
@@ -218,11 +211,3 @@ A5: Kiểm tra [Tài liệu Aspose](https://reference.aspose.com/cells/net/) và
 - **Dùng thử miễn phí**: [Bắt đầu](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Yêu cầu ở đây](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

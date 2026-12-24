@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel のカスタム数値と日付の書式設定
 
 ## 導入
@@ -90,10 +84,3 @@ C#を使用して和暦と西暦の相互変換方法をステップバイステ
 
 ### [C# でセルの数値書式を設定し日本の日付を変換する](./set-cell-number-format-and-convert-japanese-dates-in-c/)
 Aspose.Cells for .NET を使用し、C# でセルの数値書式を設定し、日本の和暦日付を変換する方法を解説します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

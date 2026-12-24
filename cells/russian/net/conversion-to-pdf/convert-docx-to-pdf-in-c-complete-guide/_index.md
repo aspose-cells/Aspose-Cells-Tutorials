@@ -23,10 +23,6 @@ title: Конвертация docx в pdf на C# – Полное руково
 url: /ru/net/conversion-to-pdf/convert-docx-to-pdf-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Конвертировать docx в pdf с C# – Пошаговое руководство
 
 Нужно **конвертировать docx в pdf** быстро из вашего C# приложения? Преобразование Word‑документа в PDF — распространённая задача, и с Aspose.Words вы можете *save word as pdf* всего несколькими строками кода. В этом руководстве мы пройдём всё, что вам нужно — от настройки проекта до готового PDF‑файла — чтобы вы могли generate pdf from word без поиска разрозненной документации.
@@ -196,8 +192,3 @@ foreach (var file in docxFiles)
 * **Потоковую передачу PDF** напрямую в веб‑ответ для скачивания без записи на диск.
 
 Экспериментируйте с этими вариантами — каждый из них опирается на ту же основу, которую мы только что построили. Если возникнут проблемы, обратитесь к документации Aspose.Words или оставьте комментарий ниже. Счастливого кодинга!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

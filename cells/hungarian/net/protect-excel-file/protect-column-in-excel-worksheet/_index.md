@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Oszlop védelme az Excel munkalapban
 
 ## Bevezetés
@@ -181,11 +175,3 @@ Ha elfelejti a védelmi jelszavát, előfordulhat, hogy nem férhet hozzá a zá
 
 ### Hol találok további dokumentációt az Aspose.Cells-ről?
 Átfogó dokumentációt találsz az Aspose.Cells for .NET oldalon. [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

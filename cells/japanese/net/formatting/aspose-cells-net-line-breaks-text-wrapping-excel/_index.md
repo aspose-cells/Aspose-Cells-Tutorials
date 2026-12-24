@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel で改行とテキストの折り返しを実装する
 
 ## 導入
@@ -163,11 +156,3 @@ Aspose.Cells for .NET を使用する場合:
 - **ライセンスを購入:** ライセンスオプションを調べる [購入ページ](https://purchase。aspose.com/buy).
 - **無料トライアルと一時ライセンス:** コミットメントなしで機能を試してみる [Asposeの一時ライセンスセクション](https://purchase。aspose.com/temporary-license/).
 - **サポート：** Aspose.Cellsに関するサポートやディスカッションについては、コミュニティフォーラムに参加してください。 [フォーラムページ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

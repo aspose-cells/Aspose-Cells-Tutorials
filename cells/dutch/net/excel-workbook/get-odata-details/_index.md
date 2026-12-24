@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ontvang Odata-details
 
 ## Invoering
@@ -135,11 +129,3 @@ U kunt de [Aspose Forum](https://forum.aspose.com/c/cells/9) voor ondersteuning 
 
 ### Waar kan ik Aspose.Cells kopen?
 U kunt Aspose.Cells kopen bij hun [aankooppagina](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

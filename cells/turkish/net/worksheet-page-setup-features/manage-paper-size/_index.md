@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasının Kağıt Boyutunu Yönetin
 
 ## giriiş
@@ -82,12 +76,3 @@ Sadece değiştir `.Save(dataDir + "ManagePaperSize_out.xls")` ile `.Save(dataDi
 Evet, Aspose.Cells yönlendirme, ölçekleme, kenar boşlukları ve üstbilgiler/altbilgiler gibi birçok ayarı düzenlemenize olanak tanır. `worksheet.PageSetup`.
 ### Aspose.Cells'in ücretsiz deneme sürümünü nasıl edinebilirim?
 Ücretsiz deneme sürümünü şu adresten indirebilirsiniz: [Aspose.Cells indirme sayfası](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

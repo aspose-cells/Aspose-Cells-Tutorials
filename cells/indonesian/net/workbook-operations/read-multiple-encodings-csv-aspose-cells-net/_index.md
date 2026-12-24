@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Többszörös kódolású CSV-fájlok olvasása az Aspose.Cells .NET használatával
 
 ## Bevezetés
@@ -207,11 +200,3 @@ Ennek további fejlesztéséhez érdemes lehet az Aspose.Cells egyéb funkcióit
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Reméljük, hogy ez az oktatóanyag segít abban, hogy hatékonyabban kezeld a többféle kódolással rendelkező CSV-fájlokat. Ha további kérdéseid vannak, fordulj bizalommal az Aspose fórumhoz, vagy tekintsd meg átfogó dokumentációnkat további információkért és támogatásért. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

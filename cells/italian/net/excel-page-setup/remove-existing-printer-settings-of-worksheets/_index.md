@@ -7,12 +7,6 @@
 "weight": 80
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rimuovi le impostazioni di stampa esistenti dei fogli di lavoro
 
 ## Introduzione
@@ -167,11 +161,3 @@ Puoi visitare il [Forum di Aspose](https://forum.aspose.com/c/cells/9) per il so
 
 ### È disponibile una licenza temporanea?  
 Assolutamente! Puoi fare domanda per un [licenza temporanea](https://purchase.aspose.com/temporary-license/) per accedere a tutte le funzionalità senza limitazioni per un periodo di tempo limitato.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

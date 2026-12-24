@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 创建和配置数据透视表
 
 ## 介绍
@@ -93,11 +87,3 @@ Aspose.Cells 还支持自动化复杂的数据透视表功能，例如刷新嵌�
 学习如何使用 Aspose.Cells 在 .NET 中以编程方式对数据透视表进行排序。本指南将逐步讲解设置、配置、排序以及如何将结果保存为 Excel 和 PDF 文件。
 ### [.NET 中的数据透视表数据显示格式排名](./pivot-table-data-display-format-ranking/)
 通过本分步指南了解如何使用 Aspose.Cells 在 .NET 中创建和管理数据透视表数据显示格式排名。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

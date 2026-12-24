@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells에 지정된 목적지를 사용하여 PDF 책갈피 추가
 
 ## 소개
@@ -117,11 +111,3 @@ Aspose.Cells는 Excel 파일을 작업하기 위한 강력한 라이브러리로
 XLSX, XLS, CSV, PDF 등 다양한 형식으로 작업할 수 있습니다.
 ### 문제가 생기면 어디에서 도움을 받을 수 있나요?
 다음에서 지원을 찾을 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

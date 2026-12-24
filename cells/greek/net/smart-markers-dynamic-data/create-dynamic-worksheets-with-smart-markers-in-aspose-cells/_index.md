@@ -21,10 +21,6 @@ title: Δημιουργήστε δυναμικά φύλλα εργασίας μ�
 url: /el/net/smart-markers-dynamic-data/create-dynamic-worksheets-with-smart-markers-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Δυναμικών Φύλλων Εργασίας με Smart Markers στο Aspose.Cells
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε δυναμικά φύλλα εργασίας** που επεκτείνονται αυτόματα βάσει των δεδομένων σας; Ίσως έχετε κοιτάξει ένα στατικό πρότυπο Excel και σκεφτείτε, «Πρέπει να υπάρχει ένας πιο έξυπνος τρόπος». Τα καλά νέα είναι ότι μπορείτε να **δημιουργήσετε δυναμικά φύλλα εργασίας** σε μια στιγμή αξιοποιώντας **smart markers aspose.cells**.  
@@ -242,8 +238,3 @@ namespace ExcelDynamicDemo
 Τώρα έχετε μια στέρεη, ολοκληρωμένη συνταγή για **δημιουργία δυναμικών φύλλων εργασίας** με τα smart markers του Aspose.Cells. Προετοιμάζοντας μια πηγή δεδομένων, φορτώνοντας ένα πρότυπο πλούσιο σε markers, ρυθμίζοντας το `SmartMarkerOptions` και καλώντας τον επεξεργαστή, αφήνετε τη βιβλιοθήκη να αναλάβει όλη τη βαριά δουλειά.  
 
 Από εδώ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

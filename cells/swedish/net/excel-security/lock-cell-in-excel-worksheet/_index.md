@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lås cell i Excel-arbetsblad
 
 ## Introduktion
@@ -121,11 +115,3 @@ Absolut! Du kan låsa upp celler genom att ställa in `IsLocked` egendom till `f
 
 ### Är Aspose.Cells gratis att använda?
 Aspose.Cells erbjuder en gratis provperiod för användare. För kontinuerlig användning måste du dock köpa en licens. Besök [Aspose köpsida](https://purchase.aspose.com/buy) för mer information.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

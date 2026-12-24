@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-kleuren en achtergrondinstellingen
 
 ## Invoering
@@ -44,11 +38,3 @@ Leer hoe u afwisselende rijkleuren toepast in Excel-werkbladen met Aspose.Cells 
 Leer hoe u met Aspose.Cells voor .NET afwisselende rijkleuren in Excel kunt toepassen via C# voor betere leesbaarheid en presentatie.
 ### [Afwisselende kolomkleuren toevoegen in Excel met C#](./how-to-add-alternating-column-colors-in-excel-using-c/)
 Leer hoe u met Aspose.Cells voor .NET afwisselende kolomkleuren toevoegt aan uw Excel‑sheets via C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

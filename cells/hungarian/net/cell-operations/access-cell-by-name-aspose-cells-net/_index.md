@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan lehet név szerint elérni egy Excel cellát az Aspose.Cells for .NET használatával: Lépésről lépésre útmutató
 
 ## Bevezetés
@@ -167,12 +160,3 @@ Fedezze fel az Aspose.Cells fejlettebb funkcióit, vagy integrálja a könyvtár
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Az útmutató követésével felkészült leszel az Aspose.Cells for .NET megvalósítására a projektjeidben, javítva ezzel az Excel-fájlokkal való programozott interakciót.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

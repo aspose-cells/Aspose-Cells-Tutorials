@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypenaam instellen in Excel
 
 ## Invoering
@@ -124,11 +118,3 @@ Aspose.Cells is een commercieel product, maar u kunt beginnen met een [gratis pr
 Absoluut! Je kunt itereren door `workbook.Worksheets` om toegang te krijgen tot meerdere werkbladen in dezelfde werkmap en deze te wijzigen.
 ### Waar kan ik hulp vinden als ik problemen ondervind?  
 U kunt de [Aspose-ondersteuningsforum](https://forum.aspose.com/c/cells/9) voor hulp bij eventuele vragen of problemen die u ondervindt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

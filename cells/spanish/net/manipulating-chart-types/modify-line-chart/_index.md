@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificar gráfico de líneas
 
 ## Introducción
@@ -166,11 +160,3 @@ Consulte la documentación [aquí](https://reference.aspose.com/cells/net/).
 
 ### ¿Qué pasa si encuentro un problema al utilizar Aspose.Cells?
 Asegúrese de buscar ayuda en el foro de soporte de Aspose [aquí](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

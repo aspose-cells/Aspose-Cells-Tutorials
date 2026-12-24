@@ -30,10 +30,6 @@ title: Zkopírujte kontingenční tabulku do jiného listu – kompletní průvo
 url: /cs/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zkopírovat kontingenční tabulku do jiného listu – Kompletní průvodce v C# Guide
 
 Už jste někdy potřebovali **zkopírovat kontingenční tabulku do jiného listu**, ale obávali jste se, že ztratíte řezače, vypočítaná pole nebo formátování? Nejste sami. Mnoho vývojářů narazí na tento problém při automatizaci Excelových reportů a frustrace je reálná. V tomto průvodci vás provedeme čistým, komplexním řešením, které **zachová kontingenční tabulku** přesně tak, jak vypadá.
@@ -199,8 +195,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak změnit zdrojová data kontingenční tabulky pomocí Aspose.Cells pro .NET | Průvodce analýzou dat](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [Mistrovství ve formátování kontingenčních tabulek v .NET pomocí Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
 - [Přístup k externím datovým zdrojům kontingenční tabulky v .NET pomocí Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

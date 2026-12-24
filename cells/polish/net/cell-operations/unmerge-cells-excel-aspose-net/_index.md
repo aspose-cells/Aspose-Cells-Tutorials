@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rozdzielanie połączonych komórek w programie Excel za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -156,11 +149,3 @@ W tym przewodniku dowiedziałeś się, jak używać Aspose.Cells dla .NET do roz
 - **Bezpłatna wersja próbna**: [Rozpocznij](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Złóż wniosek tutaj](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Wsparcie społeczności Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

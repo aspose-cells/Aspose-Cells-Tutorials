@@ -56,10 +56,6 @@ title: C#'ta HTML Kaydetme Seçeneklerini Oluşturma – Tam Rehber
 url: /tr/net/exporting-excel-to-html-with-advanced-options/create-html-save-options-in-c-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#’ta HTML Kaydetme Seçenekleri Oluşturma – Tam Kılavuz
 
 Her zaman **HTML kaydetme seçeneklerini** oluşturup, Excel’deki her fontun tam olarak aynı şekilde görünmesini nasıl sağlayacağınızı merak ettiniz mi? Tek başınıza değilsiniz. Birçok geliştirici, dışa aktarılan HTML’nin özel fontları kaybetmesi ve sayfanın soluk görünmesi sorunuyla karşılaşıyor. İyi haber? Birkaç satır C# kodu ile **tüm fontları HTML’ye gömebilir** ve **çalışma kitabını HTML olarak kaydedebilirsiniz** sorunsuz bir şekilde.
@@ -227,14 +223,8 @@ Bir sonraki adıma hazır mısınız? Grafik içeren bir çalışma kitabı dı�
 
 ## Sonraki Öğrenmeniz Gerekenler
 
-
 Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ilgili konuları derinlemesine ele alan tam çalışan kod örnekleri ve adım adım açıklamalar içerir.
 
 - [Prefixing Table Elements Styles with Html Save Options](/cells/english/net/exporting-excel-to-html-with-advanced-options/prefixing-table-elements-styles/)
 - [Set Default Font in Excel-to-HTML Conversion with Aspose.Cells for .NET | Workbook Operations Guide](/cells/english/net/workbook-operations/excel-html-conversion-default-font-aspose-cells-net/)
 - [Export Excel Workbook and Worksheet Properties to HTML Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-properties-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

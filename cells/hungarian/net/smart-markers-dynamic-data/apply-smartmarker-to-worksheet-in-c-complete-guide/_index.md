@@ -45,10 +45,6 @@ title: SmartMarker alkalmazása munkalapon C#-ban – Teljes útmutató
 url: /hu/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartMarker alkalmazása munkalapra C#‑ben – Teljes útmutató
 
 Gondolkodtál már azon, hogyan **alkalmazhatod a SmartMarker‑t egy munkalapon** anélkül, hogy alacsony szintű cellahivatkozásokkal kellene bajlódni? Nem vagy egyedül. Sok jelentéskészítési helyzetben van egy mester‑részlet adatmodell, és a táblázatnak automatikusan kell bővülnie – éppen ebben jeleskedik a SmartMarker.
@@ -244,8 +240,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Excel automatizálás .NET‑ben: Aspose.Cells használata FileStream létrehozásához és munkalap védelemhez](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
 - [Hogyan oszd fel a munkalap ablaktábláit Excelben az Aspose.Cells .NET‑el a jobb adat‑elemzés érdekében](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Excel munkalap bélyegképek generálása Aspose.Cells for .NET‑el | Lépés‑ről‑lépésre útmutató](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

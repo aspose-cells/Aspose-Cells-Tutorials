@@ -32,10 +32,6 @@ title: Cara Mengganti Nama Worksheet di C# – Panduan Lengkap
 url: /id/net/worksheet-operations/how-to-rename-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengubah Nama Worksheet di C# – Panduan Lengkap
 
 Pernah bertanya-tanya **how to rename worksheet** secara programatis tanpa membuka Excel? Anda bukan satu-satunya. Banyak pengembang perlu menghasilkan laporan secara cepat, dan hal pertama yang mereka tanyakan adalah cara mengubah nama worksheet menjadi sesuatu yang bermakna seperti “Report”. Dalam panduan ini kami akan membahas contoh lengkap yang dapat dijalankan yang menunjukkan cara mengubah nama worksheet, serta beberapa trik tambahan seperti membuat Excel workbook, mengatur nama worksheet, dan bahkan membuat worksheet laporan yang dapat digunakan kembali nanti.
@@ -229,8 +225,3 @@ Jika Anda mengalami kendala—mungkin error “invalid sheet name” atau masala
 - [Cara Membagi Panel Worksheet di Excel Menggunakan Aspose.Cells .NET untuk Analisis Data yang Ditingkatkan](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Mengatur Warna Tab Worksheet di Excel Menggunakan Aspose.Cells .NET - Panduan Komprehensif](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
 - [Cara Memeriksa Perlindungan Kata Sandi Worksheet di Excel menggunakan Aspose.Cells untuk .NET](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

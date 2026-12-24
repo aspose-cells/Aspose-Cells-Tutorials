@@ -74,10 +74,6 @@ title: Eksportowanie Excela do HTML – Kompletny przewodnik po zachowaniu zamro
 url: /pl/net/exporting-excel-to-html-with-advanced-options/export-excel-to-html-complete-guide-for-preserving-frozen-pa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportowanie Excela do HTML – Kompletny przewodnik zachowania zamrożonych okienek
 
 Czy kiedykolwiek potrzebowałeś **eksportować Excel do HTML**, ale obawiałeś się, że zamrożone wiersze znikną w przeglądarce? Nie jesteś jedyny. W wielu pulpitach nawigacyjnych raportów, te najwyższe wiersze nagłówka pozostają widoczne podczas przewijania, a utrata tego zachowania sprawia, że interfejs wydaje się zepsuty. Dobra wiadomość? Kilka linijek C# pozwala **konwertować xlsx do HTML**, zachować zamrożone okienka i uzyskać czysty plik gotowy do przeglądarki.
@@ -313,8 +309,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Eksportowanie Excela do HTML w .NET z Aspose.Cells: Przewodnik krok po kroku](/cells/english/net/workbook-operations/mastering-aspose-cells-export-excel-html-dotnet/)
 - [Jak eksportować Excel do HTML z liniami siatki przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Jak eksportować podobne style obramowań z Excela do HTML przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/export-similar-border-styles-excel-html-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

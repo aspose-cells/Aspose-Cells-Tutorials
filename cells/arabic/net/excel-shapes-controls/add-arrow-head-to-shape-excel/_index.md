@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة رأس السهم إلى الشكل في Excel
 
 ## مقدمة
@@ -127,11 +121,3 @@ Aspose.Cells هو منتج مدفوع، ولكنه يقدم [نسخة تجريب
 بالتأكيد! يدعم Aspose.Cells أشكالًا متنوعة، بما في ذلك المستطيلات والقطع الناقصة وغيرها.
 ### أين يمكنني العثور على وثائق إضافية؟
 يمكنك العثور على وثائق شاملة حول استخدام Aspose.Cells لـ .NET [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ενεργοποιήσετε την προεπισκόπηση αλλαγής σελίδας στο Excel χρησιμοποιώντας το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -192,11 +185,3 @@ workbook.save(dataDir + "PageBreakPreview_out.xls");
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης:** Δοκιμάστε τις λειτουργίες με μια δωρεάν δοκιμαστική έκδοση ή μια προσωρινή άδεια χρήσης στη διεύθυνση [αυτός ο σύνδεσμος](https://releases.aspose.com/cells/java/)
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε άρτια εξοπλισμένοι για να χρησιμοποιήσετε το Aspose.Cells για Java για να ενεργοποιήσετε αποτελεσματικά τις προεπισκοπήσεις αλλαγής σελίδας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Manajemen Skenario Excel dengan Aspose.Cells untuk .NET
 
 ## Bevezetés
@@ -157,12 +150,3 @@ Nézd meg a [Aspose dokumentáció](https://reference.aspose.com/cells/net/) ata
 - **Támogatási fórum**:Berinteraksi dengan komunitas di [Aspose támogatás](https://forum.aspose.com/c/cells/9) 
 
 Dengan panduan ini, Anda akan siap memanfaatkan Aspose.Cells for .NET dalam proyek Anda. Selamat membuat kode!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

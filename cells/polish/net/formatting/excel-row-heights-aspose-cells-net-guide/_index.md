@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatyzacja regulacji wysokości wierszy w programie Excel za pomocą Aspose.Cells .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -172,12 +165,3 @@ Teraz widziałeś, jak używać Aspose.Cells .NET do ustawiania wysokości wiers
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij już dziś przygodę z programem Excel za pomocą Aspose.Cells .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

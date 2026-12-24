@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Úprava popisků objektů OLE v Excelu pomocí Aspose.Cells
 
 Tento příklad ukazuje, jak přistupovat k popisku objektu Ole v souboru aplikace Excel a jak jej upravit pomocí knihovny Aspose.Cells pro .NET. Dodržováním poskytnutých úryvků kódu mohou vývojáři snadno manipulovat s objekty Ole, aktualizovat jejich popisky a efektivně ukládat změny. Tato funkce je nezbytná pro dynamické vylepšování souborů aplikace Excel v aplikacích.
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/access-and-modify-label-of-ole-object" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 1. Instalace Aspose.Cells pro .NET: K instalaci knihovny Aspose.Cells do projektu použijte Správce balíčků NuGet.
    ```
@@ -40,11 +29,3 @@ Pro bezplatnou zkušební verzi navštivte [Bezplatná zkušební verze Aspose](
 Chcete-li zakoupit licenci, přejděte na [Nákupní stránka Aspose](https://purchase.aspose.com/buy).  
 Úplnou dokumentaci naleznete na [Dokumentace k Aspose.Cells pro .NET](https://docs.aspose.com/cells/net/).  
 Chcete-li si prohlédnout kompletní referenci API, podívejte se na [Referenční příručka k Aspose.Cells pro .NET API](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

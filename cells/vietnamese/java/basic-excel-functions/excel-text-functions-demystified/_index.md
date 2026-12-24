@@ -71,12 +71,6 @@ url: /vi/java/basic-excel-functions/excel-text-functions-demystified/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nối các ô bằng các hàm văn bản Excel trong Java
 
 Trong hướng dẫn này, bạn sẽ khám phá **cách nối các ô** và làm việc với các hàm văn bản Excel thiết yếu khác bằng cách sử dụng API Aspose.Cells cho Java. Cho dù bạn cần hợp nhất tên, xây dựng URL động, hoặc làm sạch dữ liệu nhập khẩu, việc thành thạo các hàm này sẽ làm cho bảng tính của bạn mạnh mẽ hơn rất nhiều và mã Java của bạn sạch sẽ hơn.
@@ -268,12 +262,3 @@ cell.setFormula("=FIND(\"for\", A5)");
 - [Cách chuyển đổi văn bản thành số trong Excel bằng Aspose.Cells cho Java](/cells/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [Thành thạo thao tác ô Workbook với Aspose.Cells trong Java: Hướng dẫn đầy đủ về tự động hóa Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [Thành thạo các hàm Add-In Excel với Aspose.Cells cho Java](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

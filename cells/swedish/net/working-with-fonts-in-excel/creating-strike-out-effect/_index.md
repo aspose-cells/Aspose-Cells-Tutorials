@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa en överstruken effekt på text i Excel
 
 ## Introduktion
@@ -125,11 +119,3 @@ Du kan köpa en licens för Aspose.Cells via deras webbplats [Köp Aspose.Cells]
 Ja, du kan hitta massor av exempel och kodavsnitt i [Aspose.Cells-dokumentation](https://reference.aspose.com/cells/net/).
 ### Var kan jag få support för Aspose.Cells?
 Du kan få stöd och hjälp från samhället [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

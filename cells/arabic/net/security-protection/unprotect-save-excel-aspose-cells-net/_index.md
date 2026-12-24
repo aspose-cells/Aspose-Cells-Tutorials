@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells .NET: إلغاء حماية مصنفات Excel وحفظها
 
 ## مقدمة
@@ -172,11 +165,3 @@ workbook.Save(outputDir + "/output.out.xls", SaveFormat.Excel97To2003);
 - **رخصة مؤقتة:** اطلب ترخيصًا مؤقتًا للوصول إلى الميزات الكاملة [هنا](https://purchase.aspose.com/temporary-license/)
 
 بفضل هذا الدليل، أصبحتَ الآن جاهزًا للتعامل مع ملفات Excel بثقة باستخدام Aspose.Cells لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

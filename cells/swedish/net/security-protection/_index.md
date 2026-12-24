@@ -5,13 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-säkerhet och skydd i Aspose.Cells för .NET
 
 Att säkra känsliga kalkylbladsdata är ett avgörande krav för många affärsapplikationer. Aspose.Cells för .NET tillhandahåller robusta funktioner för att implementera olika säkerhetsåtgärder som skyddar Excel-dokument från obehörig åtkomst och modifieringar. Dessa handledningar visar hur du programmatiskt tillämpar omfattande säkerhetslösningar som skyddar ditt kalkylbladsinnehåll samtidigt som korrekt åtkomst för behöriga användare bibehålls.
@@ -19,7 +12,6 @@ Att säkra känsliga kalkylbladsdata är ett avgörande krav för många affärs
 Du lär dig tekniker för att kryptera arbetsböcker med starka lösenord, använda digitala signaturer för autentisering och integritetsverifiering, implementera kalkylbladsskydd för att förhindra strukturella förändringar, låsa specifika celler samtidigt som andra kan redigeras, skydda VBA-projekt från manipulation och hantera dokumentbehörigheter. Dessa säkerhetsfunktioner gör det möjligt för applikationer att uppfylla efterlevnadskrav, skydda immateriella rättigheter och upprätthålla datasekretess vid delning av Excel-dokument.
 
 Oavsett om du behöver säkra ekonomiska kalkylblad, skydda rapportmallar, implementera rollbaserade åtkomstkontroller eller säkerställa dokumentäkthet, ger dessa handledningar praktisk vägledning för att effektivt implementera Excel-säkerhetsåtgärder i dina .NET-applikationer.
-
 
 ## Handledningar om säkerhet och skydd
 
@@ -130,13 +122,3 @@ En kodhandledning för Aspose.Cells Net
 
 ### [Verifiera och skydda lösenord för arbetsblad med Aspose.Cells för .NET](./verify-password-protection-aspose-cells-net)
 Lär dig hur du verifierar lösenordsskydd för Excel-kalkylblad med Aspose.Cells för .NET. Den här guiden behandlar installation, implementering och felsökning.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Exponera containerport i Docker – Fullständig Dockerfile-guide
 url: /sv/python/import-and-export/expose-container-port-in-docker-full-dockerfile-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exponera containerport i Docker – Fullständig Dockerfile‑guide
 
 Har du någonsin funderat på hur du **exponerar containerport** när du containeriserar ett Python‑API? Du är inte ensam. De flesta utvecklare stöter på samma problem: appen körs lokalt, men när den är i Docker kan ingen nå den. I den här handledningen går vi igenom en komplett Dockerfile som inte bara **exponerar containerport** utan också **set working directory docker**, **dockerfile copy app** och **copy source into container** – alla bitar du behöver för att **dockerize python api** utan krångel.
@@ -288,17 +284,10 @@ Vi började med en enkel Flask‑app, valde en robust basimage, **dockerfile cop
 - **Implementera loggning** till stdout så Docker kan fånga den.
 - **Säkra API‑tjänsten** med HTTPS
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationssätt i dina egna projekt.
 
 - [Copy Sheets Within Workbook Using Aspose.Cells for .NET - Step-by-Step Guide](/cells/english/net/worksheet-management/copy-sheets-within-workbook-aspose-cells-net/)
 - [Copy Data in Excel Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

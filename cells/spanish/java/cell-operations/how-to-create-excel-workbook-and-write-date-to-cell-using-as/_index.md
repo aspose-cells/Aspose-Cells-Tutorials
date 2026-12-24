@@ -37,10 +37,6 @@ title: Cómo crear un libro de Excel y escribir una fecha en una celda usando As
 url: /es/java/cell-operations/how-to-create-excel-workbook-and-write-date-to-cell-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un libro de Excel y escribir una fecha en una celda usando Aspose.Cells en Java
 
 Si necesitas **crear libro de Excel** programáticamente, este tutorial te muestra exactamente cómo. Verás un ejemplo completo en Java que analiza una fecha de era japonesa y escribe el valor resultante `DateTime` en una celda de la hoja de cálculo. Al final de la guía podrás duplicar la solución en cualquier proyecto Java que use Aspose.Cells.
@@ -215,8 +211,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear un libro de Excel usando Aspose.Cells en Java: Guía paso a paso](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Cómo crear un libro de Excel con fechas de era japonesa en Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
 - [Cómo crear y formatear celdas de Excel usando Aspose.Cells para Java: Guía paso a paso](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

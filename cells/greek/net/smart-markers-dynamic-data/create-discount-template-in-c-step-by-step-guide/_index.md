@@ -23,10 +23,6 @@ title: Δημιουργία προτύπου έκπτωσης σε C# – Οδη
 url: /el/net/smart-markers-dynamic-data/create-discount-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Προτύπου Έκπτωσης – Πλήρης Οδηγός C#
 
 Έχετε ποτέ χρειαστεί να **create discount template** για μια αναφορά πωλήσεων αλλά δεν ήξερες πώς να τροφοδοτήσεις αυτόματα τους αριθμούς σε ένα υπολογιστικό φύλλο; Δεν είστε μόνοι. Σε αυτό το εκπαιδευτικό υλικό θα σας δείξουμε ακριβώς πώς να **create discount template**, στη συνέχεια **apply discount in spreadsheet** στα κελιά, **inject data into template**, και ακόμη **define variable prefix** για τα smart markers σας—όλα με καθαρό κώδικα C#.
@@ -232,8 +228,3 @@ class Program
 Αυτές οι επεκτάσεις διατηρούν την κύρια ιδέα αμετάβλητη ενώ επεκτείνουν τη χρηστικότητα του προτύπου έκπτωσης.
 
 Έχετε ερωτήσεις ή ένα ενδιαφέρον use‑case; Αφήστε ένα σχόλιο παρακάτω, και καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

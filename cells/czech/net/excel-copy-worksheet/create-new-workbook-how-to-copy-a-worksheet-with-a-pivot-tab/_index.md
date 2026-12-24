@@ -23,10 +23,6 @@ title: Vytvořit nový sešit – Jak zkopírovat list s kontingenční tabulkou
 url: /cs/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření nového sešitu – Kopírování listu a kontingenční tabulky v C#
 
 Už jste někdy potřebovali **create new workbook**, který obsahuje připravenou kontingenční tabulku, aniž byste ji museli stavět od nuly? Nejste jediní. V mnoha scénářích reportování máte hlavní soubor (`src.xlsx`) s komplexní kontingenční tabulkou a chcete odeslat čistou kopii (`dest.xlsx`) klientovi nebo jinému systému. Dobrá zpráva? Můžete to udělat pouhými dvěma řádky C# — a tento průvodce vám přesně ukáže, jak.
@@ -254,8 +250,3 @@ Nyní víte, jak **create new workbook** kopírováním listu, který obsahuje k
 - Prozkoumejte `WorkbookDesigner` z Aspose.Cells pro generování reportů založených na šablonách.
 
 Vyzkoušejte to, upravte cesty a uvidíte, jak snadné je distribuovat čisté, připravené sešity s kontingenčními tabulkami. Máte otázky ohledně okrajových případů nebo licencování? Zanechte komentář níže a šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

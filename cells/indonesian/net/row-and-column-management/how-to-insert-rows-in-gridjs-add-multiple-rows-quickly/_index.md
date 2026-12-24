@@ -24,10 +24,6 @@ title: Cara Menyisipkan Baris di GridJs – Tambahkan Beberapa Baris dengan Cepa
 url: /id/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menyisipkan Baris di GridJs – Tambahkan Banyak Baris dengan Cepat
 
 Pernah bertanya-tanya **cara menyisipkan baris** ke dalam grid data GridJs tanpa menulis loop yang tak berujung? Anda tidak sendirian. Dalam banyak aplikasi perusahaan, Anda akan sampai pada titik di mana Anda perlu memberi ruang untuk impor massal, templat, atau sekadar placeholder untuk data di masa depan. Kabar baiknya? GridJs menyediakan satu metode yang melakukan semua pekerjaan berat untuk Anda.
@@ -205,8 +201,3 @@ Kita telah menelusuri solusi end‑to‑end yang jelas untuk **cara menyisipkan 
 Langkah selanjutnya? Coba gabungkan teknik ini dengan impor data massal dari file CSV, atau bereksperimen dengan pembuatan baris kondisional berdasarkan input pengguna. Jika Anda penasaran tentang menghapus baris, mengurutkan, atau menerapkan pemformatan kondisional, itu adalah ekstensi alami dari API yang sama.
 
 Selamat coding, semoga grid Anda selalu berukuran sempurna!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

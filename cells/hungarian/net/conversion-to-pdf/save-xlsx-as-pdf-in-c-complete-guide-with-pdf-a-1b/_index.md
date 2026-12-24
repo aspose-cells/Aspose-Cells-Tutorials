@@ -51,10 +51,6 @@ title: XLSX mentése PDF formátumba C#-ban – Teljes útmutató PDF/A‑1b-vel
 url: /hu/net/conversion-to-pdf/save-xlsx-as-pdf-in-c-complete-guide-with-pdf-a-1b/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSX mentése PDF‑ként C#‑ban – Teljes útmutató PDF/A‑1b‑vel
 
 Valaha is szükséged volt **XLSX PDF‑ként mentésére**, de nem tudtad, melyik API‑t válaszd? Nem vagy egyedül. Akár jelentéskészítő motor, akár export funkciót építesz egy SaaS alkalmazásba, az **Excel PDF‑re konvertálása** megbízhatóan elengedhetetlen képesség minden C# fejlesztő számára.
@@ -268,8 +264,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

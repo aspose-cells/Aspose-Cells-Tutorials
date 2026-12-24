@@ -24,10 +24,6 @@ title: Exportar Gráfico para PowerPoint com C# – Guia Completo Passo a Passo
 url: /pt/net/chart-rendering-and-conversion/export-chart-to-powerpoint-with-c-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar Gráfico para PowerPoint – Tutorial Completo de Programação
 
 Já se perguntou como **exportar gráfico para PowerPoint** sem perder a editabilidade? Em muitos cenários de relatórios você precisa de um gráfico ao vivo dentro de um slide, mas copiar e colar manualmente é um incômodo. A boa notícia é que você pode fazer isso programaticamente com algumas linhas de C#.
@@ -233,8 +229,3 @@ Cobremos como **exportar gráfico para PowerPoint** usando C#, demonstramos o c�
 Se encontrar algum obstáculo, deixe um comentário abaixo ou consulte a documentação oficial do Aspose.Cells para as últimas mudanças de API. Boa codificação e aproveite para transformar aqueles gráficos do Excel em apresentações PowerPoint polidas com apenas algumas linhas de C#!
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

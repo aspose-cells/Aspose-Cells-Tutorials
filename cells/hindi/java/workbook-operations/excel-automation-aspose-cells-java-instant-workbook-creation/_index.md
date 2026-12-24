@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ Excel स्वचालन में महारत हासिल करें: त्वरित कार्यपुस्तिका निर्माण
 
 ## परिचय
@@ -194,12 +187,3 @@ workbook.save(outDir + "SettingWidthOfAllColumns_out.xls");
 - **सहायता:** कोई प्रश्न है? [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
 
 आज ही अपनी Excel स्वचालन यात्रा शुरू करें और Aspose.Cells for Java के साथ दक्षता की दुनिया को अनलॉक करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

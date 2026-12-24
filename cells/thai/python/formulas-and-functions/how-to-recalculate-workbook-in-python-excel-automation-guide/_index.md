@@ -50,10 +50,6 @@ title: วิธีคำนวณเวิร์กบุ๊กใหม่ใ�
 url: /th/python/formulas-and-functions/how-to-recalculate-workbook-in-python-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคำนวณใหม่ Workbook ใน Python – คู่มือการทำอัตโนมัติ Excel
 
 เคยสงสัย **how to recalculate workbook** หลังจากคุณใส่สูตรลงในแผ่นงานหรือไม่? คุณไม่ได้เป็นคนเดียว ในหลายโครงการจริง คุณส่งข้อมูลจาก Python, เติมสูตร MAP/LAMBDA สุดเจ๋งลงใน Excel, แล้วมองแผ่นงานที่ค้างอยู่เพราะเครื่องคำนวณไม่ทำงานเลย  
@@ -217,8 +213,3 @@ ws.cells["B1:B5"].style.number = "0 \"°F\""
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

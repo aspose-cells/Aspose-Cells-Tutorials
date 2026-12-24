@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer un classeur Excel avec Aspose.Cells et Images en Java
 
 ## Introduction
@@ -207,12 +200,3 @@ Lorsque vous travaillez avec Aspose.Cells et que vous manipulez de grands ensemb
 ## Conclusion
 
 En suivant ce guide, vous avez appris à intégrer des images dans des classeurs Excel à l'aide de Java et d'Aspose.Cells. Cette technique est précieuse pour enrichir vos rapports et présentations avec du contenu visuel.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

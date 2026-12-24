@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 工作表安全性
 
 ## 介紹
@@ -77,11 +71,3 @@
 在本逐步教學中學習如何使用 Aspose.Cells for .NET 在寫入保護 Excel 工作簿時指定作者。
 ### [使用 Aspose.Cells 在 C# 中鎖定 Excel 標題列](./how-to-lock-excel-header-row-with-aspose-cells-in-c/)
 了解如何使用 Aspose.Cells for .NET 在 C# 程式碼中鎖定 Excel 工作表的標題列，防止未授權編輯。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

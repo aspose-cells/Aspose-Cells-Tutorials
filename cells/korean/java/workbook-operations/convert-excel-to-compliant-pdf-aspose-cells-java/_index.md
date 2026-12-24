@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Aspose.Cells를 사용하여 Excel을 호환 PDF로 변환
 
 ## 소개
@@ -197,11 +190,3 @@ Aspose.Cells 및 대용량 Excel 파일을 작업할 때:
 
 5. **다양한 PDF/A 표준에 대한 자세한 정보는 어디에서 찾을 수 있나요?**
    - 당신은 탐험할 수 있습니다 [국제 표준화 기구(ISO)](https://www.iso.org/standards.html) 다양한 PDF/A 규정 준수 수준에 대한 자세한 문서는 웹사이트에서 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

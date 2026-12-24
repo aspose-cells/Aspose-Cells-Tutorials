@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخدام الأنواع المجهولة مع العلامات الذكية Aspose.Cells
 
 ## مقدمة
@@ -120,12 +114,3 @@ Aspose.Cells هو منتج مدفوع، ولكن يمكنك البدء بفتر�
 إنه يدعم مجموعة واسعة من تنسيقات الملفات، بما في ذلك XLS، وXLSX، وCSV، والمزيد.
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Cells؟
 لمزيد من التفاصيل، راجع [التوثيق](https://reference.aspose.com/cells/net/) أو قم بزيارة [منتدى الدعم](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

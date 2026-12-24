@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vereniging van bereiken in Excel met Aspose.Cells voor .NET
 
 ## Invoering
@@ -159,11 +152,3 @@ Klaar voor de volgende stap? Implementeer deze technieken vandaag nog in uw proj
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Ga op reis met Aspose.Cells voor .NET en transformeer de manier waarop u Excel-bestanden in uw toepassingen verwerkt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

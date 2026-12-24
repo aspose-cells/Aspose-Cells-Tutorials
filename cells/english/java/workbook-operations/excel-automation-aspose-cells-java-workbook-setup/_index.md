@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Workbook and Worksheet Page Configuration with Aspose.Cells Java
 
 ## Introduction
@@ -181,12 +174,3 @@ A5: Explore the comprehensive [documentation](https://reference.aspose.com/cells
 - **Support**: https://forum.aspose.com/c/cells/9
 
 Now, it's your turn to experiment and implement these powerful features in your Java projects using Aspose.Cells. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

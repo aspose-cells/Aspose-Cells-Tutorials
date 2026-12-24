@@ -36,10 +36,6 @@ title: Hur man tar bort hela raden i en Excel‑fil med C#
 url: /sv/net/row-and-column-management/how-to-delete-entire-row-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort hela raden i en Excel‑fil med C#
 
 Om du behöver **ta bort hela raden** i en Excel‑arbetsbok visar den här guiden exakt hur du gör det med C#. Oavsett om du rensar importerad data eller bygger ett rapportverktyg låter stegen nedan dig ta bort en rad efter dess index och spara resultatet utan att förlora annan data.
@@ -219,8 +215,3 @@ De följande handledningarna täcker närbesläktade ämnen som bygger på tekni
 - [Hur man tar bort en Excel‑rad med Aspose.Cells .NET: En omfattande guide](/cells/english/net/worksheet-management/delete-excel-row-aspose-cells-net-tutorial/)
 - [Aspose Cells Delete Rows – Skydda rubrikrad i Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Effektiv rad‑hantering i Excel med Aspose.Cells för Java: Infoga och ta bort rader](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

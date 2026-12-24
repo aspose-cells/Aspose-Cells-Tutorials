@@ -52,10 +52,6 @@ title: Hogyan mentse el az Excel sablonfájlt – Lépésről lépésre útmutat
 url: /hu/net/templates-reporting/how-to-save-excel-template-file-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el az Excel sablonfájlt – Teljes C# útmutató
 
 Gondolkodtál már azon, **hogyan mentse el az Excel sablonfájlt**, hogy újra és újra felhasználhasd ugyanazt a felépítést? Nem vagy egyedül. Sok fejlesztőnek szüksége van egy tiszta módra, hogy egy táblázatot szállítson, amelyet később valós adatokkal töltenek fel, és a trükk az, hogy helyőrzőket ágyazzunk be közvetlenül a munkafüzetbe.
@@ -260,8 +256,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan hozzunk létre és mentsünk Excel fájlokat az Aspose.Cells for .NET használatával: Teljes útmutató](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Hogyan mentsünk Excel fájlokat több formátumban az Aspose.Cells .NET használatával (2023-as útmutató)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Hogyan mentsünk Excel munkafüzetet Java-ban az Aspose.Cells használatával](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

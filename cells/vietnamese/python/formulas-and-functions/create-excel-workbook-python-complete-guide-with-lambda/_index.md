@@ -29,10 +29,6 @@ title: Tạo Workbook Excel bằng Python – Hướng dẫn toàn diện với 
 url: /vi/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo Sổ Excel Python – Hướng Dẫn Toàn Diện với Lambda
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create Excel workbook Python** script tự động hoá việc tính toán nhàm chán? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi cần tạo một sheet, chèn công thức, và lấy kết quả trở lại trong code.  
@@ -226,17 +222,10 @@ for r_idx, row in enumerate(matrix, start=1):
 # 3️⃣ Insert BYROW + Lambda formula
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Tạo Sổ Excel với Aspose.Cells Java - Hướng Dẫn Toàn Diện](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [Tạo Sổ Excel & Tự Động Hóa Báo Cáo với Aspose.Cells](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
 - [Cách Tạo và Lưu Sổ Excel dưới dạng ODS bằng Aspose.Cells cho .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

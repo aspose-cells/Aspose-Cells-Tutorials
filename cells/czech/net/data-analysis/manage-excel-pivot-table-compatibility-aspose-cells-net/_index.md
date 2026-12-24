@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak spravovat kompatibilitu kontingenčních tabulek v Excelu s Aspose.Cells pro .NET
 ## Zavedení
 Práce se soubory aplikace Excel často zahrnuje problémy s kompatibilitou při práci s kontingenčními tabulkami v různých verzích nebo platformách aplikace Excel. Rozdíly ve zpracování dat mezi staršími verzemi, jako je Excel 2003, a novějšími, mohou způsobovat komplikace. Tato příručka vám ukáže, jak tyto problémy řešit pomocí Aspose.Cells pro .NET.
@@ -163,12 +156,3 @@ A: Ano, můžete upravit styly, jako je velikost písma, barva, a použít obté
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Začněte zvládat správu souborů v Excelu s Aspose.Cells pro .NET ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

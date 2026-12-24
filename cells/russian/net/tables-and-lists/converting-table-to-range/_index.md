@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразовать таблицу в диапазон в Excel
 
 ## Введение
@@ -75,12 +69,3 @@ Aspose.Cells — это мощная библиотека .NET, которая �
 Подробную документацию и примеры вы можете найти на сайте [Страница документации Aspose.Cells](https://reference.aspose.com/cells/net/).
 ### Что делать, если у меня возникнут проблемы при использовании Aspose.Cells?
 Вы можете обратиться за поддержкой, посетив форум Aspose, где вам помогут и дадут полезные советы. [здесь](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

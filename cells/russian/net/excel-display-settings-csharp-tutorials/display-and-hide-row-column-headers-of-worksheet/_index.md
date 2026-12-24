@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отображение и скрытие заголовков строк и столбцов рабочего листа
 
 ## Введение
@@ -133,11 +127,3 @@ Aspose.Cells — это мощная библиотека .NET для управ
 
 ### Как получить временную лицензию для Aspose.Cells?  
 Вы можете подать заявку на временную лицензию для целей оценки по адресу [эта ссылка](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

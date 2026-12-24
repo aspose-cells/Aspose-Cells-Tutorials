@@ -49,10 +49,6 @@ title: Použití číselného formátu v Excelu v Javě – Kompletní průvodce
 url: /cs/java/formatting/apply-number-format-excel-in-java-complete-aspose-cells-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití formátu čísel v Excelu v Javě – Kompletní průvodce Aspose.Cells
 
 Už jste se někdy zamýšleli, jak **aplikovat formát čísel v Excelu** přímo z Java kódu? Možná vytváříte finanční zprávy nebo potřebujete rychle naformátovat sloupec částek, aniž byste museli ručně otevírat Excel. Dobrá zpráva? S Aspose.Cells to můžete udělat během několika řádků a zároveň se naučíte, jak **aplikovat styl měny v Excelu**, **vytvořit Excel sešit v Javě** a **importovat datatable do Excelu** v jedné přehledné rutině.
@@ -196,8 +192,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Apply Styles to Excel Cells Using Aspose.Cells for Java - Complete Guide](/cells/english/java/formatting/apply-styles-excel-aspose-cells-java/)
 - [Merge Cells & Apply Styles in Excel using Aspose.Cells for Java - A Complete Guide](/cells/english/java/formatting/merge-cells-apply-styles-aspose-cells-java/)
 - [Aspose.Cells for Java&#58; How to Create and Format Excel Workbooks Efficiently](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

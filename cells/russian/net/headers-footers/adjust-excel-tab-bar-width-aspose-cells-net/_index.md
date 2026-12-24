@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как настроить ширину панели вкладок Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -186,11 +179,3 @@ workbook.Save(dataDir + "output.xls");
 - [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 
 Мы надеемся, что это руководство было полезным для настройки ширины панели вкладок Excel с помощью Aspose.Cells для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

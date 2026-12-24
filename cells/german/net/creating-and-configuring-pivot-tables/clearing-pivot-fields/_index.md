@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot-Felder programmgesteuert in .NET löschen
 
 ## Einführung
@@ -156,11 +150,3 @@ Sie können mit verschiedenen Excel-Formaten wie XLS, XLSX, CSV und vielen mehr 
 
 ### Gibt es eine Community, die Hilfe zu Aspose.Cells bietet?
 Absolut! Den Aspose Community Support finden Sie [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

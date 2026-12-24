@@ -24,10 +24,6 @@ title: C# में पिवट टेबल कॉपी करें – च�
 url: /hi/net/pivot-tables/copy-pivot-table-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में पिवट टेबल कॉपी करें – पूर्ण प्रोग्रामिंग गाइड
 
 क्या आपको कभी एक वर्कबुक के एक हिस्से से दूसरे हिस्से में **copy pivot table** कॉपी करनी पड़ी, लेकिन अंतर्निहित डेटा कनेक्शन खोए बिना कैसे करें, यह नहीं पता था? आप अकेले नहीं हैं। कई डेवलपर्स को Excel रिपोर्ट को ऑटोमेट करते समय यह समस्या आती है, विशेषकर जब पिवट बड़े डेटा ब्लॉक के अंदर रहता है। अच्छी खबर? Aspose.Cells के साथ आप पिवट टेबल **जैसी है वैसी** कॉपी कर सकते हैं, और आप सीखेंगे कि कैसे **copy excel range**, **duplicate excel pivot**, और यहाँ तक कि **copy pivot to sheet** केवल कुछ ही C# लाइनों में।
@@ -236,8 +232,3 @@ worksheet.Cells.CopyRange(
 इसे आज़माएँ: लक्ष्य कोऑर्डिनेट्स बदलें, नई वर्कबुक में कॉपी करें, या कई वर्कशीट्स पर लूप करके एक कंसॉलिडेटेड रिपोर्ट बनाएं। संभावनाएँ अनंत हैं, और अब आपके पास बुनियादी आधार है जिससे आप लगभग किसी भी Excel ऑटोमेशन टास्क को अनुकूलित कर सकते हैं।
 
 Happy coding, and may your pivots always stay perfectly in sync!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

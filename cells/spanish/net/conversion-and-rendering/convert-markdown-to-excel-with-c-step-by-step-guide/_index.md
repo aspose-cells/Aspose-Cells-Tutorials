@@ -44,10 +44,6 @@ title: Convertir Markdown a Excel con C# – Guía paso a paso
 url: /es/net/conversion-and-rendering/convert-markdown-to-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir Markdown a Excel con C# – Guía paso a paso
 
 ¿Alguna vez te has preguntado cómo **convertir markdown a excel** sin abrir primero un editor de hojas de cálculo? No eres el único; muchos desarrolladores necesitan convertir documentación, informes o notas simples en un archivo XLSX ordenado para su procesamiento posterior.  
@@ -253,8 +249,3 @@ Ahora tienes una receta completa y lista para producción para **convertir markd
 - [Convertir Excel a Markdown con Aspose.Cells .NET: Guía completa](/cells/english/net/workbook-operations/excel-to-markdown-aspose-cells-net/)
 - [Cómo importar DataTable a Excel usando Aspose.Cells para .NET (Guía paso a paso)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Cómo importar matrices a Excel usando Aspose.Cells para .NET: Guía paso a paso](/cells/english/net/import-export/import-arrays-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

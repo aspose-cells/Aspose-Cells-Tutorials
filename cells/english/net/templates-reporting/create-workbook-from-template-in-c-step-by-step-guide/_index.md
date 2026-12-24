@@ -22,10 +22,6 @@ title: Create workbook from template in C# – Step‑by‑Step Guide
 url: /net/templates-reporting/create-workbook-from-template-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create workbook from template in C# – Complete Programming Guide
 
 Ever needed to **create workbook from template** but weren’t sure where to start? Maybe you’ve got a blank spreadsheet, a pre‑formatted invoice, or a data‑dump that you want to reuse over and over. In this tutorial we’ll walk through exactly that—how to spin up a new Excel file from an existing template, copy a range Excel‑style, save the result as an XLSX file, and even export it to PDF—all with Aspose.Cells in C#.
@@ -193,8 +189,3 @@ Next, you might explore:
 - **Streaming large workbooks** to avoid high memory consumption (`Workbook.LoadOptions` with `MemoryOptimization`)
 
 Feel free to experiment with those ideas, and let the community know how it works for you. Happy coding, and may your spreadsheets always stay tidy!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

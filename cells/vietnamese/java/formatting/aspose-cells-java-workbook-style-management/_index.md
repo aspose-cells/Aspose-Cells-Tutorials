@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Triển khai Aspose.Cells cho Java: Quản lý sổ làm việc và kiểu
 
 ## Giới thiệu
@@ -270,11 +263,3 @@ A5: Đối tượng HtmlSaveOptions cấu hình cách lưu tệp Excel dưới d
 - **Ủng hộ:** [Diễn đàn Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để tận dụng Aspose.Cells for Java trong các dự án của mình, nâng cao năng suất và hiệu quả. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

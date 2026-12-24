@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ασφάλεια αρχείων Excel: Φόρτωση και επικύρωση κωδικών πρόσβασης με το Aspose.Cells για .NET
 ## Εισαγωγή
 Στο σημερινό περιβάλλον που βασίζεται σε δεδομένα, η ασφάλεια των ευαίσθητων πληροφοριών είναι ζωτικής σημασίας. Είτε διαχειρίζεστε οικονομικές αναφορές είτε εμπιστευτικά έγγραφα έργων, η προστασία των αρχείων Excel σας από μη εξουσιοδοτημένη πρόσβαση είναι ύψιστης σημασίας. Αυτό το σεμινάριο σας καθοδηγεί στη φόρτωση κρυπτογραφημένων βιβλίων εργασίας Excel και στην επικύρωση κωδικών πρόσβασης χρησιμοποιώντας το Aspose.Cells για .NET για την απρόσκοπτη ενίσχυση της ασφάλειας.
@@ -122,11 +115,3 @@ bool isCorrectPassword2 = workbook.Settings.WriteProtection.ValidatePassword("56
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose.Cells δωρεάν](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: [Λήψη προσωρινής άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

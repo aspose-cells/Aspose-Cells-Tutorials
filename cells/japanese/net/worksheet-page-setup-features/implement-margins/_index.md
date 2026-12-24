@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ワークシートに余白を実装する
 
 ## 導入
@@ -90,11 +84,3 @@ Asposeフォーラムでサポートを受けることができます。 [Aspose
 もちろんです! Aspose.Cells では、余白以外にも、フォント、色、境界線など、幅広い書式設定オプションが使用できます。
 ### Aspose.Cells のライセンスを購入するにはどうすればよいですか?  
 ライセンスは直接購入することができます [Aspose 購入ページ](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

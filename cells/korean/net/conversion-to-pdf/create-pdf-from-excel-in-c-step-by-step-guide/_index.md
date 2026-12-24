@@ -23,10 +23,6 @@ title: C#에서 Excel을 PDF로 만들기 – 단계별 가이드
 url: /ko/net/conversion-to-pdf/create-pdf-from-excel-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Excel을 PDF로 만들기 – 완전 프로그래밍 튜토리얼
 
 Ever needed to **Excel에서 PDF 만들기** but weren’t sure which library or settings to pick? You’re not alone. In many office‑automation projects the boss asks for a one‑click export, and the developer ends up hunting through docs for a reliable solution.  
@@ -212,8 +208,3 @@ If you’re ready to go further, consider:
 * **Combining PDFs** – 변환 후 **Aspose.Pdf**를 이용해 여러 PDF를 하나의 보고서로 병합합니다.
 
 Feel free to experiment with the advanced `PdfSaveOptions` we touched on, or drop a comment if you hit a snag. Happy coding, and enjoy the simplicity of turning spreadsheets into polished PDFs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -38,10 +38,6 @@ title: Munkafüzet létrehozása SmartMarkerrel – Excel munkafüzet feltölté
 url: /hu/java/templates-reporting/create-workbook-smartmarker-populate-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkafüzet SmartMarker létrehozása – Excel munkafüzet feltöltése
 
 Valaha szükséged volt **create workbook smartmarker** logikára, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő ütközik ebbe a problémába, amikor futás közben próbál Excel fájlokat generálni. A jó hír? Elég egyszerű, ha megérted a két alapvető elképzelést: egy SmartMarker‑t támogató munkafüzet inicializálása, majd adatokat adni neki, hogy automatikusan *populate Excel workbook* cellákat töltsön fel.
@@ -174,8 +170,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Excel munkafüzet létrehozása Aspose.Cells használatával Java-ban: Lépésről‑lépésre útmutató](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Hogyan hozhatunk létre és exportálhatunk Excel-t HTML-re Aspose.Cells Java használatával | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Excel munkafüzet létrehozása gombbal Aspose.Cells for Java segítségével: Átfogó útmutató](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

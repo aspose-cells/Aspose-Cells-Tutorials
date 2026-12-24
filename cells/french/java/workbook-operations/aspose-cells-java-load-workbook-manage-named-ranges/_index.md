@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les opérations du classeur avec Aspose.Cells en Java
 
 ## Introduction
@@ -161,12 +154,3 @@ Prêt à franchir une nouvelle étape ? Rendez-vous sur [Documentation d'Aspose
 - [Informations sur l'essai gratuit et la licence temporaire](https://releases.aspose.com/cells/java/)
 
 Ce guide complet vise à vous fournir les outils et les connaissances nécessaires pour optimiser vos applications Java avec Aspose.Cells. Bon codage !
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

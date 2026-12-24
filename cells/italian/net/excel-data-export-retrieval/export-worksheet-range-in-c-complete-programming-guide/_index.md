@@ -24,10 +24,6 @@ title: Esporta l’intervallo del foglio di lavoro in C# – Guida completa alla
 url: /it/net/excel-data-export-retrieval/export-worksheet-range-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Esporta intervallo di foglio di lavoro in C# – Guida completa di programmazione
 
 Hai mai avuto bisogno di **export worksheet range** ma l'output predefinito non era quello che desideravi? Non sei l'unico—molti sviluppatori incontrano lo stesso ostacolo quando cercano di estrarre un blocco di celle in un file CSV o JSON. La buona notizia? Con poche righe di C# puoi non solo **export excel range** ma anche **customize cell export** per adattarlo a qualsiasi formato successivo.
@@ -183,8 +179,3 @@ Abbiamo coperto **how to export worksheet range** con pieno controllo sull'aspet
 Prossimi passi? Prova a sostituire il wrapper a parentesi con un formato compatibile JSON, o sperimenta una logica condizionale che salta le righe nascoste. Potresti anche esplorare l'esportazione diretta in un `MemoryStream` per risposte di web‑API—senza file temporanei.
 
 Se hai seguito il tutorial, ora disponi di un modello solido e riutilizzabile per esportare qualsiasi intervallo di foglio di lavoro esattamente come ti serve. Buon coding, e sentiti libero di lasciare un commento se incontri difficoltà!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

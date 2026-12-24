@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη διαστάσεων σελίδας φύλλου εργασίας
 
 ## Εισαγωγή
@@ -85,11 +79,3 @@ Console.WriteLine("PaperLetter: " + sheet.PageSetup.PaperWidth + "x" + sheet.Pag
 Ενώ το Aspose.Cells δεν προσφέρει γραφική προεπισκόπηση, μπορείτε να ρυθμίσετε μέσω προγραμματισμού διατάξεις και να χρησιμοποιήσετε προεπισκοπήσεις εκτύπωσης στο Excel.
 ### Πώς μπορώ να εγκαταστήσω το Aspose.Cells για .NET;  
 Μπορείτε να εγκαταστήσετε το Aspose.Cells χρησιμοποιώντας το NuGet Package Manager στο Visual Studio ή να κατεβάσετε το DLL από το [Σελίδα λήψης του Aspose.Cells](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

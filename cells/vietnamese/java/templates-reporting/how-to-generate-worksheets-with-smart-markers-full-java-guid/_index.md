@@ -51,10 +51,6 @@ title: Cách tạo bảng tính bằng Smart Markers – Hướng dẫn Java đ�
 url: /vi/java/templates-reporting/how-to-generate-worksheets-with-smart-markers-full-java-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách tạo các worksheet bằng Smart Markers – Hướng dẫn đầy đủ cho Java
 
 Bạn đã bao giờ tự hỏi **cách tạo các worksheet** một cách tự động từ một mẫu Excel duy nhất chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển gặp khó khăn khi cần một sheet riêng cho mỗi mục trong danh sách—ví dụ báo cáo nhân viên, bảng kê hàng tháng, hoặc danh mục sản phẩm. Tin tốt là gì? Smart markers cho phép bạn thực hiện điều đó chỉ với vài dòng code.
@@ -226,8 +222,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [How to Automate Excel Smart Markers with Aspose.Cells for Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [How to Add Worksheets in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/worksheet-management/add-spreadsheets-excel-aspose-cells-java/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

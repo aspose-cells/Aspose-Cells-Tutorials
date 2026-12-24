@@ -35,10 +35,6 @@ title: C#에서 EXPAND 함수를 사용하여 Excel 워크북 만드는 방법
 url: /ko/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-with-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 EXPAND 함수를 사용하여 Excel 워크북 만들기
 
 프로그램matically **create Excel workbook** 해야 한다면, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 보여줍니다. **populate column with numbers** 하는 방법, **EXPAND** 함수를 사용해 데이터를 가로로 퍼뜨리는 방법, **force formula calculation** 하는 방법, 그리고 마지막으로 **save workbook as XLSX** 하는 방법을 확인할 수 있습니다.  
@@ -208,8 +204,3 @@ class Program
 - [C#로 Excel에서 코탄젠트 계산하기 – 워크북 만들기, EXPAND 사용,](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [C#에서 WRAPCOLS 사용하기 – 랩 함수와 함께 Excel 워크북 만들기](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Aspose.Cells for .NET을 사용해 Excel 워크북을 ODS로 만들고 저장하기](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

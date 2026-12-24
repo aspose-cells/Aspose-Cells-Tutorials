@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thiết lập căn chỉnh văn bản theo chiều ngang trong Excel bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -190,11 +183,3 @@ Sẵn sàng tiến xa hơn nữa? Áp dụng các kỹ thuật này vào dự á
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
 
 Bắt đầu khám phá các tài nguyên này để nâng cao khả năng xử lý Excel của bạn trong các ứng dụng Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

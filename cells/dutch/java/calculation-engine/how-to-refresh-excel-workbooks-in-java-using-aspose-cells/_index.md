@@ -58,10 +58,6 @@ title: Hoe Excel-werkboeken te vernieuwen in Java met Aspose.Cells
 url: /nl/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Excel-werkboeken te vernieuwen in Java met Aspose.Cells
 
 Als je **how to refresh Excel** bestanden programmatisch moet vernieuwen, laat deze gids je precies dat zien met Java en Aspose.Cells. Aan het einde van de tutorial weet je hoe je een Excel-werkboek laadt, een volledige formuleherberekening start en het vernieuwde resultaat opslaat — allemaal in een paar beknopte stappen.
@@ -222,8 +218,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe een Excel‑bestand te openen met Aspose.Cells voor Java: Een volledige gids](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [Hoe Excel‑bestanden te laden zonder grafieken met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [Hoe een Excel‑werkboek op te slaan in Java met Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

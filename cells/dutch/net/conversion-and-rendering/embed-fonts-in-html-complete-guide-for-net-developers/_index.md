@@ -55,10 +55,6 @@ title: lettertypen insluiten in html – Complete gids voor .NET‑ontwikkelaars
 url: /nl/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-for-net-developers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # lettertypen insluiten in html – Complete gids voor .NET-ontwikkelaars
 
 Ever wondered how to **embed fonts in html** so that your web pages look exactly like the original Word document? You're not the only one. When you need to **convert docx to html** for a client portal or an e‑learning platform, missing fonts are the silent killers of design fidelity.  
@@ -236,8 +232,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Efficiënt Excel naar HTML converteren met Aspose.Cells voor Java: Een uitgebreide gids](/cells/english/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
 - [Excel naar HTML converteren met verbeterde presentatie met Aspose.Cells in .NET](/cells/english/net/workbook-operations/convert-excel-html-aspose-cells-dotnet/)
 - [Excel naar HTML converteren met Aspose.Cells Java: Een stap‑voor‑stap‑gids](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

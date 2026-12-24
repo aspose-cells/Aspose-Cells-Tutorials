@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'den OLE Nesnesini Çıkar
 
 ## giriiş
@@ -120,11 +114,3 @@ Evet, Aspose.Cells Word belgeleri, Excel sayfaları, PowerPoint sunumları ve re
 Aspose.Cells'i şu adresten indirerek yükleyebilirsiniz: [yayın sayfası](https://releases.aspose.com/cells/net/).
 ### Aspose.Cells için desteği nereden bulabilirim?
 Aspose.Cells için desteği şu adresten alabilirsiniz: [destek forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

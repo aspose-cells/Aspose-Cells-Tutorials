@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel'de Verimli Arama ve Değiştirme: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -193,12 +186,3 @@ C5: .NET uygulamalarınızda Excel dosyalarını programlı bir şekilde oluştu
 - [Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Anlayışınızı derinleştirmek ve Aspose.Cells for .NET'ten en iyi şekilde yararlanmak için bu kaynakları keşfedin. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

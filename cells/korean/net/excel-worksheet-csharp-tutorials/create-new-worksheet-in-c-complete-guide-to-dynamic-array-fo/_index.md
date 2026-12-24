@@ -44,10 +44,6 @@ title: C#에서 새 워크시트 만들기 – 동적 배열 수식 완전 가�
 url: /ko/net/excel-worksheet-csharp-tutorials/create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 새 워크시트 만들기 – 동적 배열 수식 완전 가이드
 
 Excel을 수동으로 열지 않고 C#에서 **새 워크시트 만들기**가 궁금했나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 코드를 통해 보고서를 생성하고, 데이터를 즉시 정렬하며, 결과를 .xlsx 파일로 전달해야 합니다.  
@@ -265,8 +261,3 @@ C#에서 **새 워크시트 만들기**, **동적 배열 수식 삽입**, **정�
 - [Aspose.Cells for .NET을 사용하여 Excel 워크북을 ODS로 만들고 저장하는 방법](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Aspose.Cells를 사용하여 ASP.NET에서 Excel 워크북을 PDF로 만들고 저장하기](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Aspose.Cells for .NET을 사용하여 Excel 테이블 만들고 스타일 적용하기 | 단계별 가이드](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

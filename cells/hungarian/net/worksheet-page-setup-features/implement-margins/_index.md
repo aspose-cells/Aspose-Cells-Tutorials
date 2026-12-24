@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Margók implementálása a munkalapon
 
 ## Bevezetés
@@ -90,11 +84,3 @@ Támogatást az Aspose fórumon találhatsz, amely a következőkre specializál
 Abszolút! Az Aspose.Cells a margókon túlmutató formázási lehetőségeket kínál, beleértve a betűtípusokat, színeket és szegélyeket.
 ### Hogyan vásárolhatok licencet az Aspose.Cells-hez?  
 Licenc vásárlása közvetlenül a következő címen lehetséges: [Aspose vásárlási oldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Очистка UI фильтра в Excel с помощью C# – У
 url: /ru/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Очистка UI фильтра в Excel с C# – Удаление кнопки AutoFilter
 
 Когда‑нибудь вам нужно было **очистить UI фильтра** в листе Excel, но вы не знали, какая строка кода действительно скрывает эту маленькую выпадающую стрелку? Вы не одиноки. Кнопка фильтра может раздражать, когда вы отправляете отчет конечным пользователям, которым никогда не нужно менять представление.  
@@ -227,8 +223,3 @@ namespace ExcelFilterCleaner
 ## Заключение
 
 Мы только что продемонстрировали вам **как удалить AutoFilter** и **очистить UI фильтра** в книге Excel с помощью C#. Трёхстрочная ядро (`AutoFilter = null;`, `ShowHeader = true;`) выполняет основную работу, а окружающий шаблон делает решение
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

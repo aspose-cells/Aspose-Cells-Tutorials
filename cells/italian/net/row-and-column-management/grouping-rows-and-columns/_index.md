@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Raggruppa righe e colonne in Excel con Aspose.Cells
 
 ## Introduzione
@@ -106,12 +100,3 @@ Assolutamente. Chiama il `GroupRows` O `GroupColumns` su ogni intervallo che vuo
 Sì, sebbene sia disponibile una versione di prova, è necessaria una licenza per sbloccare tutte le funzionalità. È possibile ottenere una licenza temporanea. [Qui](https://purchase.aspose.com/temporary-license/).
 ### Posso raggruppare righe e colonne con la logica condizionale?  
 Sì! Puoi creare raggruppamenti condizionali incorporando la logica nel codice prima del raggruppamento, in base ai dati presenti in ogni riga o colonna.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

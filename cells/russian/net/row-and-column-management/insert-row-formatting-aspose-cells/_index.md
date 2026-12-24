@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка строки с форматированием в Aspose.Cells .NET
 
 ## Введение
@@ -105,12 +99,3 @@ Aspose.Cells для .NET — это мощная библиотека, кото�
 Aspose.Cells поддерживает различные форматы, включая XLSX, CSV и PDF, а также другие.
 ### Как я могу узнать больше о возможностях Aspose.Cells?
 Вы можете изучить больше функций и возможностей, посетив [документация](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

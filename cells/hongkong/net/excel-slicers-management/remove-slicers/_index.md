@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Cells .NET 中刪除切片器
 
 ## 介紹
@@ -101,11 +95,3 @@ Console.WriteLine("Removing Slicer executed successfully.");
 Aspose.Cells 提供 [免費試用](https://releases.aspose.com/) 版本，但您需要付費許可證才能獲得全部功能。
 ### 我可以將 Aspose.Cells 與 .NET Core 應用程式一起使用嗎？
 是的，Aspose.Cells 支援 .NET Core，因此您可以將它與您的 .NET Core 專案一起使用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

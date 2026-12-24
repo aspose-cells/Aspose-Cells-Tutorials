@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfasının Izgara Çizgilerini Göster ve Gizle
 
 ## giriiş
@@ -142,11 +136,3 @@ Bir Excel Interop kütüphanesi kullanmanız gerekir, ancak Aspose.Cells daha ve
 
 ### Aspose.Cells hangi dosya formatlarını destekler?  
 Aspose.Cells, aşağıdakiler de dahil olmak üzere çok çeşitli biçimleri destekler: `.xls`, `.xlsx`, `.csv`, `.pdf`ve daha fazlası.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

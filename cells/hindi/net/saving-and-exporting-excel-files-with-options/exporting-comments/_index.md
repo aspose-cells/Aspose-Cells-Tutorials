@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel फ़ाइल को HTML में सहेजते समय टिप्पणियाँ निर्यात करना
 
 ## परिचय
@@ -87,11 +81,3 @@ ExportCommentsWhileSavingExcelFileToHtml executed successfully.
 Aspose.Cells स्वचालित रूप से टिप्पणियों के स्थान को संभालता है, यह सुनिश्चित करता है कि वे Excel फ़ाइल की तरह उचित स्थानों पर दिखाई दें।
 ### क्या Aspose.Cells Excel के सभी संस्करणों के साथ संगत है?  
 हां, Aspose.Cells को Excel के सभी प्रमुख संस्करणों के साथ काम करने के लिए डिज़ाइन किया गया है, जो आपकी फ़ाइलों के साथ संगतता सुनिश्चित करता है, चाहे वे XLS, XLSX या अन्य Excel प्रारूपों में हों।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

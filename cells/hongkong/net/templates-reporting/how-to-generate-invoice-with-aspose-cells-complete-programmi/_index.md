@@ -41,10 +41,6 @@ title: 如何使用 Aspose.Cells 產生發票 – 完整程式設計指南
 url: /zh-hant/net/templates-reporting/how-to-generate-invoice-with-aspose-cells-complete-programmi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 產生發票 – 完整程式設計指南
 
 有沒有想過 **how to generate invoice** 檔案，而不需要手動在 Excel 中輸入數字？你並不是唯一有此需求的人。在許多小型企業應用程式中，痛點在於使用現成的發票範本，填入客戶資料，然後產出一個整齊的 XLSX 檔案，隨時可以電郵發送。  
@@ -286,8 +282,3 @@ namespace InvoiceGenerator
 - [如何使用 Aspose.Cells for .NET 建立與儲存 Excel 檔案：完整指南](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [如何在不使用已定義名稱的情況下載入 Excel 活頁簿（使用 Aspose.Cells for .NET）](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [如何載入 Excel 活頁簿並設定列印尺寸（使用 Aspose.Cells for .NET）](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

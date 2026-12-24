@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungi casella di gruppo al foglio di lavoro in Excel
 
 ## Introduzione
@@ -151,11 +145,3 @@ Assolutamente! Aspose.Cells offre ampie opzioni per definire lo stile delle form
 Sì! Puoi provarlo gratuitamente visitando [Prova gratuita di Aspose](https://releases.aspose.com/).
 ### Dove posso trovare ulteriori risorse o supporto per Aspose.Cells?
 IL [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9) è un luogo eccellente per cercare aiuto e condividere conoscenze con la comunità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

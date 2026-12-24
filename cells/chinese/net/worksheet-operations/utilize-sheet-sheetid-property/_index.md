@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作表中利用 OpenXml 的 Sheet_SheetId 属性
 
 ## 介绍
@@ -97,12 +91,3 @@ Aspose.Cells 是一个用于操作 Excel 文件的 .NET 组件，无需安装 Mi
 您可以在 [Aspose 支持论坛](https://forum。aspose.com/c/cells/9).
 ### 我可以使用 Aspose.Cells 从头开始创建 Excel 文件吗？
 当然！Aspose.Cells 允许您以编程方式创建、修改和转换 Excel 文件。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

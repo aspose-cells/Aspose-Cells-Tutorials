@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bedingte Formatierung in Aspose.Cells Java beherrschen: Eine vollständige Anleitung
 Nutzen Sie die volle Leistungsfähigkeit Ihrer Datenpräsentation, indem Sie die bedingte Formatierung in Excel mit Aspose.Cells für Java beherrschen. Dieser Leitfaden führt Sie durch die Grundlagen und ermöglicht Ihnen, Ihre Tabellen mit dynamischen und optisch ansprechenden Formaten zu optimieren.
 
@@ -216,11 +209,3 @@ public class SetBorderStyle {
 - **Leistungs-Dashboards**: Heben Sie wichtige Leistungsindikatoren in Echtzeit hervor.
 
 Durch die Integration von Aspose.Cells in andere Systeme wie Datenbanken oder Cloud-Dienste kann die Funktionalität weiter verbessert werden, sodass Sie umfassendere und automatisiertere Datenlösungen erstellen können.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

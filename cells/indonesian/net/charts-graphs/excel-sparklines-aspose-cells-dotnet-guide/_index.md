@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Sparklines Excel dengan Aspose.Cells di .NET: Baca & Tambahkan
 
 Grafik mini Excel adalah representasi grafis ringkas dari tren data dalam sel, yang memberikan wawasan cepat tanpa menghabiskan banyak ruang di lembar kerja Anda. Namun, mengelola grafik mini secara terprogram dapat menjadi tantangan. Tutorial ini akan memandu Anda membaca dan menambahkan grafik mini ke lembar kerja Excel menggunakan Aspose.Cells for .NET, menyederhanakan alur kerja Anda, dan meningkatkan produktivitas.
@@ -183,11 +176,3 @@ A5: Ada pustaka lain, tetapi Aspose.Cells menawarkan fitur yang komprehensif dan
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan memanfaatkan sumber daya ini, Anda dapat memperdalam pemahaman dan meningkatkan aplikasi Anda dengan Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

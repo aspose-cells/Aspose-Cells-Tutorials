@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में कक्षों से डेटा पुनर्प्राप्त करें
 
 ## परिचय
@@ -46,7 +40,6 @@ using System;
 
 पहला कदम आपके दस्तावेज़ निर्देशिका का पथ निर्धारित करना है जहाँ आपकी एक्सेल फ़ाइल स्थित है। यह महत्वपूर्ण है क्योंकि यह एप्लिकेशन को बताता है कि वह फ़ाइल कहाँ मिलेगी जिसके साथ आप काम करना चाहते हैं।
 
-
 ```csharp
 // दस्तावेज़ निर्देशिका का पथ.
 string dataDir = "Your Document Directory";
@@ -57,7 +50,6 @@ string dataDir = "Your Document Directory";
 ## चरण 2: मौजूदा कार्यपुस्तिका खोलें
 
 अब जब आपने दस्तावेज़ निर्देशिका स्थापित कर ली है, तो अगला चरण वह कार्यपुस्तिका (एक्सेल फ़ाइल) खोलना है जिसके साथ आप काम करना चाहते हैं।
-
 
 ```csharp
 // मौजूदा कार्यपुस्तिका खोलना
@@ -70,7 +62,6 @@ Workbook workbook = new Workbook(dataDir + "book1.xls");
 
 वर्कबुक खोलने के बाद, आप उस विशिष्ट वर्कशीट तक पहुँचना चाहेंगे जिससे आप डेटा प्राप्त करना चाहते हैं। इस मामले में, हम पहली वर्कशीट तक पहुँचेंगे।
 
-
 ```csharp
 // प्रथम कार्यपत्रक तक पहुँचना
 Worksheet worksheet = workbook.Worksheets[0];
@@ -81,7 +72,6 @@ The `Worksheets` संग्रह आपको कार्यपुस्त�
 ## चरण 4: कोशिकाओं के माध्यम से लूप करें
 
 अब जब आपके पास वर्कशीट है, तो डेटा को पुनः प्राप्त करने के लिए प्रत्येक सेल के माध्यम से लूप करने का समय है। यहीं पर जादू होता है!
-
 
 ```csharp
 foreach (Cell cell1 in worksheet.Cells)
@@ -161,11 +151,3 @@ Aspose.Cells एक .NET लाइब्रेरी है जो डेवल�
 
 ### क्या कोई अस्थायी लाइसेंस उपलब्ध है?  
 हां, Aspose मूल्यांकन उद्देश्यों के लिए एक अस्थायी लाइसेंस प्रदान करता है। आप अधिक जानकारी पा सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

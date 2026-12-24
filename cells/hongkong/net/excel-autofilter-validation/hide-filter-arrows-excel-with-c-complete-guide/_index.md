@@ -20,10 +20,6 @@ title: 使用 C# 隱藏 Excel 篩選箭頭 – 完整指南
 url: /zh-hant/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hide filter arrows excel – 完整指南
 
 有沒有想過如何在不手動點擊每一欄的情況下 **hide filter arrows excel**？你並不是唯一有此疑問的人——當你將工作表嵌入報告或與非技術使用者共享檔案時，那些小小的下拉箭頭會顯得很吵雜。好消息是，你只需要幾行 C# 程式碼就能以程式方式關閉它們。
@@ -257,8 +253,3 @@ package.SaveAs(new FileInfo(outputPath));
 祝程式開發順利，讓你的試算表保持整潔！
 
 ![hide filter arrows excel example](https://example.com/images/hide-filter-arrows-excel.png "hide filter arrows excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

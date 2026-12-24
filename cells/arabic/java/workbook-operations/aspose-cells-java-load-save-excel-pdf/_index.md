@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحميل وحفظ Excel بتنسيق PDF باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -153,11 +146,3 @@ System.out.println("Workbook saved as one-page-per-sheet PDF.");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 ابدأ بتنفيذ هذه الميزات القوية اليوم وقم بتعزيز قدرات معالجة مصنف Excel لديك باستخدام Aspose.Cells for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

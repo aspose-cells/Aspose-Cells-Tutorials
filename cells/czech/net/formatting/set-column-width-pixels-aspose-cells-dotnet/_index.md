@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak nastavit šířku sloupce v pixelech pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -173,11 +166,3 @@ této příručce jste se naučili, jak nastavit šířku sloupců v pixelech po
 - **Podpora**: Připojte se k komunitnímu fóru pro podporu a diskuze.
 
 Dodržováním tohoto komplexního průvodce můžete s jistotou nastavit šířku sloupců v pixelech v souborech Excelu pomocí Aspose.Cells .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

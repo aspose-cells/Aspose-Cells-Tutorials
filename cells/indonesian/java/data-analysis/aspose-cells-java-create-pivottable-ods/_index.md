@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat dan Menyimpan PivotTable Menggunakan Aspose.Cells Java dalam Format ODS
 ## Adatelemző eszközök
 Dalam dunia analisis data yang serba cepat, memiliki alat yang tangguh untuk mengelola dan menginterpretasikan kumpulan data yang besar sangatlah penting. Baik Anda sedang mengerjakan laporan keuangan atau menganalisis tren pemasaran, membuat PivotTable yang berwawasan luas dapat mengubah data mentah menjadi wawasan yang dapat ditindaklanjuti. Tutorial ini akan memandu Anda menggunakan Aspose.Cells for Java—pustaka canggih yang menyederhanakan otomatisasi Excel dalam aplikasi Java—untuk membuat dan menyimpan PivotTable sebagai file ODS.
@@ -155,11 +148,3 @@ Anda kini telah menguasai pembuatan dan penyimpanan PivotTable menggunakan Aspos
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

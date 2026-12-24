@@ -23,10 +23,6 @@ title: Jak exportovat grafy z Wordu – kompletní průvodce C#
 url: /cs/net/chart-rendering-and-conversion/how-to-export-charts-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak exportovat grafy z Wordu – Kompletní průvodce v C#  
 
 Už jste někdy potřebovali **jak exportovat grafy** z dokumentu Word, ale nevedeli jste, kde začít? Nejste v tom sami; mnoho vývojářů narazí na tento problém při automatizaci reportů. V tomto tutoriálu vás provedeme praktickým, end‑to‑end řešením, které nejen ukáže **jak exportovat grafy**, ale také vysvětlí **jak zahrnout grafy** do exportovaného souboru. Na konci budete schopni exportovat grafy z Wordu pomocí několika řádků C#.
@@ -155,8 +151,3 @@ Právě jsme probrali **jak exportovat grafy** z dokumentu Word pomocí Aspose.W
 Co dál? Zkuste extrahovat jen vybrané grafy, převést je na PNG pro webové použití, nebo automatizovat dávkový proces, který projde složku se soubory Word a exportuje jejich grafy najednou. Každé z těchto rozšíření staví na základní technice, kterou jste právě zvládli.
 
 Neváhejte zanechat komentář, pokud narazíte na problémy, nebo se podělit, jak jste tento vzor přizpůsobili ve svých projektech. Šťastné programování a ať se vaše grafy vždy vykreslují perfektně!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

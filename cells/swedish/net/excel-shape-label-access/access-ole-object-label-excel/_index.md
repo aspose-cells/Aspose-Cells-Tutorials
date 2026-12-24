@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Åtkomst till OLE-objektetikett i Excel
 
 ## Introduktion
@@ -131,11 +125,3 @@ Ja! Du kan prova det [här](https://releases.aspose.com/).
 Absolut! Du kan loopa igenom `ws.OleObjects` för att komma åt alla inbäddade OLE-objekt i ett kalkylblad.
 ### Hur köper jag en licens för Aspose.Cells?  
 Du kan köpa en licens direkt från [här](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

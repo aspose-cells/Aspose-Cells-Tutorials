@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # चार्ट में शीर्षक और अक्ष सेट करें
 
 ## परिचय
@@ -221,11 +215,3 @@ Aspose.Cells एक शक्तिशाली लाइब्रेरी ह�
 
 ### मैं Aspose.Cells के लिए समर्थन कैसे प्राप्त करूं?
 आप सामुदायिक सहायता प्राप्त कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

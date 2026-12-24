@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Feltételes formázás elsajátítása Aspose.Cells Java-ban: Teljes útmutató
 Engedd szabadjára az adatprezentáció erejét az Excel feltételes formázásának elsajátításával az Aspose.Cells for Java segítségével. Ez az útmutató végigvezet a lényegen, lehetővé téve a táblázatok dinamikus és vizuálisan vonzó formátumokkal való kiegészítését.
 
@@ -216,11 +209,3 @@ public class SetBorderStyle {
 - **Teljesítmény-műszerfalak**: Jelölje ki a fő teljesítménymutatókat valós időben.
 
 Az Aspose.Cells más rendszerekkel, például adatbázisokkal vagy felhőszolgáltatásokkal való integrálása tovább javíthatja a funkcionalitását, lehetővé téve átfogóbb és automatizáltabb adatmegoldások létrehozását.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

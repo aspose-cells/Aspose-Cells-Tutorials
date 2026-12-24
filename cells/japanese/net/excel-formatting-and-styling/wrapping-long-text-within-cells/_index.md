@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelでセル内の長いテキストを折り返す
 
 ## 導入
@@ -109,11 +103,3 @@ Aspose.Cells for .NET を使えば、わずか数ステップで Excel セル内
 Aspose.Cells は、XLSX、CSV、PDF など、さまざまな形式をサポートしています。
 ### Aspose.Cells の詳細なドキュメントはどこで入手できますか?  
 チェックしてください [ドキュメント](https://reference.aspose.com/cells/net/) 詳細についてはこちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

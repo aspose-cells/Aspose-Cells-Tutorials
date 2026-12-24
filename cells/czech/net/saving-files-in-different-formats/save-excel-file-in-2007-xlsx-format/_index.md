@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložit soubor Excel ve formátu xlsx 2007
 
 ## Zavedení
@@ -67,11 +61,3 @@ Příklady a podrobné informace o Aspose.Cells naleznete v dokumentaci. [zde](h
 Ano, Aspose.Cells můžete použít v jakémkoli prostředí kompatibilním s .NET, nejen ve Visual Studiu.
 ### Jak získám podporu pro Aspose.Cells?
 Komunitní podporu můžete získat prostřednictvím [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

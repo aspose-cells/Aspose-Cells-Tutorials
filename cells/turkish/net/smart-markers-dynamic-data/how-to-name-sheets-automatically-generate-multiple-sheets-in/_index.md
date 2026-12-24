@@ -23,10 +23,6 @@ title: Sayfaları Otomatik Olarak Nasıl Adlandırılır – C#'ta Çoklu Sayfa 
 url: /tr/net/smart-markers-dynamic-data/how-to-name-sheets-automatically-generate-multiple-sheets-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sayfaları Otomatik Olarak Adlandırma – C#'ta Birden Çok Sayfa Oluşturma
 
 Her seferinde “Rename” (Yeniden Adlandır) düğmesine manuel olarak tıklamadan bir Excel çalışma kitabında **sayfaları nasıl adlandıracağınızı** hiç merak ettiniz mi? Yalnız değilsiniz. Birçok raporlama senaryosunda, sistematik adlara ihtiyaç duyan onlarca detay sayfası elde edersiniz ve bunları elle yapmak bir kabus olur.  
@@ -237,8 +233,3 @@ Artık bir C# çalışma kitabında **sayfaları nasıl adlandıracağınızı**
 Sıradaki adım ne? Veri kaynağını bir veritabanı sorgusuyla değiştirin, özel ek biçimleriyle deney yapın veya tam bir raporlama motoru için birden çok SmartMarker grubunu zincirleyin. Kütüphane tekrarlayan adlandırma işini üstlendiğinde sınır yoktur.
 
 Bu kılavuzu faydalı bulduysanız, GitHub'da yıldız verin, ekip arkadaşlarınızla paylaşın veya kendi adlandırma ipuçlarınızı aşağıya yorum olarak bırakın. Kodlamanın tadını çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -62,12 +62,6 @@ url: /hi/java/calculation-engine/aspose-cells-java-manual-calculation-mode/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells Java में महारत: फ़ॉर्मूला गणना मोड को मैन्युअल सेट करें
 
 ## परिचय
@@ -205,15 +199,7 @@ A: आधिकारिक दस्तावेज़ीकरण देखे
 **परीक्षण किया गया:** Aspose.Cells 25.3 for Java  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 - [Aspose.Cells Java: कस्टम कैल्कुलेशन इंजन गाइड](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [Aspose.Cells Java में महारत: Excel वर्कबुक में फ़ॉर्मूला गणना को बाधित कैसे करें](/cells/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Aspose.Cells Java में उन्नत Excel ऑटोमेशन के लिए पुनरावर्ती सेल गणना कैसे लागू करें](/cells/java/calculation-engine/aspose-cells-java-recursive-cell-calculations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

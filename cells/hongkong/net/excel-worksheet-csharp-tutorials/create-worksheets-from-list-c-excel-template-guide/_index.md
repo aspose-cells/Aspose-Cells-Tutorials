@@ -41,10 +41,6 @@ title: 從清單建立工作表 – C# Excel 範本指南
 url: /zh-hant/net/excel-worksheet-csharp-tutorials/create-worksheets-from-list-c-excel-template-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從清單建立工作表 – C# Excel 範本指南
 
 是否曾需要 **從清單建立工作表**，卻不確定要如何把簡單的集合變成完整的 Excel 檔案？你並不孤單。在許多報表或人力資源的情境下，你會先有一個範本，然後提供部門清單，期望每個項目都自動產生一個全新的工作表，而不必手動複製工作表。
@@ -269,7 +265,6 @@ A: 能。Aspose.Cells 為跨平台套件，通常不需要額外的原生相依�
 
 ![Diagram illustrating the flow from loading a workbook template, processing a list, and
 
-
 ## 接下來該學什麼？
 
 以下教學與本篇內容緊密相關，能進一步深化你的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能或探索替代實作方式。
@@ -277,8 +272,3 @@ A: 能。Aspose.Cells 為跨平台套件，通常不需要額外的原生相依�
 - [Create Excel List Objects Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [How to Merge Worksheets in Excel Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
 - [How to Unlock and Protect Excel Worksheets Using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: Excel'i PowerPoint'e Aktar – Tam C# Rehberi
 url: /tr/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'i PowerPoint'e Aktar – Tam C# Kılavuzu
 
 Excel'i **PowerPoint'e aktarmak** mı istiyorsunuz? Doğru yerdesiniz. Haftalık satış sunumları hazırlıyor ya da raporlama hattını otomatikleştiriyor olun, bir Excel çalışma sayfasını PowerPoint slayt destesine dönüştürmek, saatler süren kopyala‑yapıştır işini ortadan kaldırabilir.  
@@ -241,8 +237,3 @@ Bundan sonra şunları keşfedebilirsiniz:
 Kodu çalıştırın, yazdırma alanını ayarlayın ve Excel verilerinizin PowerPoint'te sihirli bir şekilde belirdiğini izleyin – manuel kopyala‑yapıştıra gerek kalmadan. Sorun yaşarsanız Aspose.Cells belgelerine bakın ya da aşağıya yorum bırakın. İyi kodlamalar!  
 
 ![Diagram showing export excel to powerpoint workflow](/images/export-excel-to-powerpoint.png "export excel to powerpoint workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

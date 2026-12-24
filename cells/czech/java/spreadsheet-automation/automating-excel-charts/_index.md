@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatizace grafů v Excelu
-
 
 Grafy v Excelu jsou výkonné nástroje pro vizualizaci dat a automatizace jejich vytváření a přizpůsobení může výrazně zvýšit produktivitu. V tomto tutoriálu vám ukážeme, jak automatizovat úlohy s grafy v Excelu pomocí Aspose.Cells pro Javu, všestranného rozhraní Java API pro práci s excelovými soubory.
 
@@ -119,11 +112,3 @@ Automatizace grafů v Excelu pomocí Aspose.Cells pro Javu zjednodušuje proces 
    Prozkoumejte dokumentaci k API na adrese [https://reference.aspose.com/cells/java/](https://reference.aspose.com/cells/java/) pro podrobné informace a příklady.
 
 Automatizujte své úkoly tvorby grafů v Excelu snadno pomocí Aspose.Cells pro Javu a vylepšete své možnosti vizualizace dat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

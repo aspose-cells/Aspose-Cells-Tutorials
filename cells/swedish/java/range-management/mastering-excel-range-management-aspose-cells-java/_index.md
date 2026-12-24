@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-områdeshantering med Aspose.Cells för Java
 
 ## Introduktion
@@ -164,12 +157,3 @@ För vidare läsning och resurser:
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Vi hoppas att den här guiden har varit upplysande och uppmuntrar dig att fördjupa dig i funktionerna i Aspose.Cells för Java. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

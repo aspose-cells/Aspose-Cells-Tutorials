@@ -34,10 +34,6 @@ title: كيفية حفظ المصنف كملف CSV مع تنسيق دقيق با
 url: /ar/net/csv-file-handling/how-to-save-workbook-as-csv-with-precise-formatting-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ المصنف كملف CSV مع تنسيق دقيق باستخدام Aspose.Cells
 
 إذا كنت بحاجة إلى **save workbook as CSV** مع الحفاظ على عدد محدد فقط من الأرقام ذات الدلالة، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. ستتعلم كيفية تكوين **CSV export options**، وتعيين عدد **significant digits**، وإنشاء ملف CSV رقمي نظيف في بضع أسطر فقط من C#.
@@ -219,8 +215,3 @@ namespace CsvExportDemo
 - [حفظ المصنف إلى تنسيق CSV نصي](/cells/english/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [كيفية تحميل وحفظ Excel كملف CSV باستخدام Aspose.Cells للـ Java: دليل شامل](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [اقتطاع وحفظ ملفات Excel كملف CSV باستخدام Aspose.Cells في Java](/cells/english/java/workbook-operations/excel-aspose-cells-java-trim-save-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

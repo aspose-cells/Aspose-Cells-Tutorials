@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Lembar Kerja ke SVG di .NET
 
 ## Bevezetés
@@ -133,11 +127,3 @@ Ya, Aspose.Cells memerlukan lisensi untuk penggunaan produksi. Anda dapat memper
 
 ### Bisakah saya menyesuaikan keluaran SVG?
 Ya, Anda dapat mengubah `ImageOrPrintOptions` untuk menyesuaikan berbagai aspek keluaran SVG, seperti resolusi dan skala.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

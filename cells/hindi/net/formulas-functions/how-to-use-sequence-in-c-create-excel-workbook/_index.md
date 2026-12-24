@@ -62,10 +62,6 @@ title: C# में SEQUENCE का उपयोग कैसे करें �
 url: /hi/net/formulas-functions/how-to-use-sequence-in-c-create-excel-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में SEQUENCE का उपयोग कैसे करें – Excel वर्कबुक बनाएं
 
 क्या आपने कभी सोचा है **how to use SEQUENCE** को C# से Excel शीट में संख्याओं की सूची निकालने के लिए? आप अकेले नहीं हैं। चाहे आप रिपोर्टिंग डैशबोर्ड बना रहे हों, डेटा‑ग्रिड को भर रहे हों, या सिर्फ IDs जल्दी से जेनरेट करने की जरूरत हो, इस ट्रिक में महारत हासिल करने से आप लूप्स से जूझने से बचेंगे।
@@ -256,8 +252,3 @@ for (int i = 0; i < 5; i++)
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Save Excel Files with Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Create and Style Excel Workbooks Using Aspose.Cells for .NET (2023 Guide)](/cells/english/net/formatting/create-style-excel-workbooks-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

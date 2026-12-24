@@ -46,10 +46,6 @@ title: สร้าง Excel Workbook ด้วย C# – คู่มือเ�
 url: /th/net/excel-workbook/create-excel-workbook-with-c-complete-guide-to-using-expand/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook ด้วย C# – คู่มือเต็มสำหรับการใช้ EXPAND
 
 เคยสงสัยไหมว่าจะ **create excel workbook** จากศูนย์โดยใช้ C# อย่างไร? ในบทเรียนนี้เราจะแสดงให้คุณเห็นขั้นตอนนั้น รวมถึง **how to use expand** เพื่อสร้าง **dynamic array formula** เราจะครอบคลุมขั้นตอน **write excel file** และ **add sample data** เพื่อให้คุณเห็นผลลัพธ์ทันที  
@@ -196,8 +192,3 @@ class Program
 - [Excel Automation&#58; Create a Workbook and Add a ListBox Using Aspose.Cells for .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

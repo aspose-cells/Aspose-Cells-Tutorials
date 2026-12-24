@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách phát hiện các trang tính trống trong .NET bằng Aspose.Cells
 
 Chào mừng bạn đến với hướng dẫn toàn diện của chúng tôi về cách phát hiện các trang tính trống bằng Aspose.Cells cho .NET. Chức năng này rất cần thiết khi xử lý các sổ làm việc lớn, vì việc xác định các trang tính không có người dùng có thể tiết kiệm thời gian và tài nguyên. Trong hướng dẫn này, bạn sẽ học cách xác định hiệu quả các trang tính trống trong sổ làm việc bằng C#.
@@ -173,11 +166,3 @@ Sẵn sàng để thực hiện nhiều hơn? Hãy thử áp dụng các kỹ th
 - [Dùng thử miễn phí](https://releases.aspose.com/cells/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

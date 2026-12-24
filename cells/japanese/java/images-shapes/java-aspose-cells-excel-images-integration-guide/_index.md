@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # JavaでAspose.Cellsと画像を使ってExcelブックを作成する方法
 
 ## 導入
@@ -207,12 +200,3 @@ Aspose.Cells を使用して大規模なデータセットや多数の画像を�
 ## 結論
 
 このガイドでは、JavaとAspose.Cellsを使用してExcelブックに画像を統合する方法を学習しました。このテクニックは、レポートやプレゼンテーションにビジュアルコンテンツを加えることで、より魅力的なものにすることができます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

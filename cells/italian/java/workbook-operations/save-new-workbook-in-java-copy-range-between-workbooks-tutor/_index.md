@@ -39,10 +39,6 @@ title: Salva nuova cartella di lavoro in Java – Tutorial per copiare intervall
 url: /it/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salva un nuovo Workbook in Java – Tutorial su Copia di Intervallo tra Workbook
 
 Hai mai dovuto **salvare un nuovo workbook** dopo aver spostato dati da un file Excel a un altro, ma non eri sicuro di come mantenere lo stile originale? Non sei l'unico. In molte applicazioni aziendali dobbiamo **trasferire un intervallo Excel** da un modello a un file generato dall'utente, e il trucco è assicurarsi che la formattazione sopravviva al trasferimento.
@@ -214,8 +210,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Save Excel Workbook with Aspose.Cells for Java – Complete Guide](/cells/english/java/automation-batch-processing/excel-workbook-automation-aspose-cells-java/)
 - [Save Excel File Java with Aspose.Cells – Mastering Workbook Automation](/cells/english/java/automation-batch-processing/aspose-cells-java-excel-workbook-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

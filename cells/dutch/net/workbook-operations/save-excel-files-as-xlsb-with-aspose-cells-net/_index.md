@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-bestanden opslaan als XLSB-indeling met Aspose.Cells .NET
 
 ## Invoering
@@ -144,12 +137,3 @@ Voor meer informatie over Aspose.Cells voor .NET:
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Met deze bronnen kunt u de mogelijkheden van Aspose.Cells verder benutten en uw Excel-verwerkingstaken stroomlijnen.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

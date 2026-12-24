@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menggunakan Format Angka Bawaan di Excel Secara Terprogram
 
 ## Bevezetés
@@ -124,12 +118,3 @@ Tentu saja! Anda dapat menerapkan gaya ke seluruh baris atau kolom menggunakan `
 Használhatod a `Range` objek untuk memilih beberapa sel dan menerapkan gaya ke semuanya sekaligus.
 ### Telepítenem kell a Microsoft Excelt az Aspose.Cells használatához?
 Tidak, Aspose.Cells bekerja secara independen dari Microsoft Excel, jadi Anda tidak perlu menginstal Excel di komputer Anda.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

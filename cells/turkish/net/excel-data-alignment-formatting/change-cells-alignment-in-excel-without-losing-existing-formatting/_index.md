@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Biçimlendirmeyi Kaybetmeden Excel Hücrelerinin Hizalamasını Değiştirin
 
 ## giriiş
@@ -184,11 +178,3 @@ Herhangi bir sorunuz veya destekle ilgili sorunlarınız varsa şu adresi ziyare
 
 ### Birden fazla stili aynı anda uygulayabilir miyim?
 Evet, birden fazla Stil nesnesi oluşturabilir ve bunları gerektiğinde sırayla veya koşullu olarak uygulayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

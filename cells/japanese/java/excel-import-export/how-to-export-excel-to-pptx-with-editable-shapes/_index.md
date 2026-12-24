@@ -70,10 +70,6 @@ title: Excel を PPTX に、編集可能な図形付きでエクスポートす�
 url: /ja/java/excel-import-export/how-to-export-excel-to-pptx-with-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を編集可能なシェイプ付きで PPTX にエクスポートする方法
 
 PowerPoint にエクスポートする際に、編集可能なテキストボックスやシェイプを保持したまま **how to export Excel** ファイルを変換したい場合、本ガイドではその全手順を解説します。また、スライドを絞り込むための **set print area** の設定方法や、エクスポート後も完全に編集可能なままにする **convert Excel chart** オブジェクトの変換方法も学べます。
@@ -234,8 +230,3 @@ workbook.save("Converted.pdf", SaveFormat.PDF);
 - [How to set print area excel and export to PowerPoint](/cells/english/java/excel-import-export/how-to-set-print-area-excel-and-export-to-powerpoint/)
 - [Convert Excel to PowerPoint and set print area](/cells/english/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/)
 - [Set Print Area in Excel and Export to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

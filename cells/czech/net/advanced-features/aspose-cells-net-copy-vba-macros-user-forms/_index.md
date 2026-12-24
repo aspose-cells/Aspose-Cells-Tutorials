@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak kopírovat makra VBA a uživatelské formuláře pomocí Aspose.Cells .NET
 
 dnešním světě založeném na datech může automatizace úloh v Excelu pomocí maker VBA výrazně zvýšit produktivitu. Tento tutoriál vás provede používáním Aspose.Cells .NET pro snadné kopírování maker VBA a uživatelských formulářů mezi soubory Excelu.
@@ -201,11 +194,3 @@ Jste připraveni posunout své excelovské projekty na další úroveň? Zkuste 
 - [Stáhnout zkušební verzi zdarma](https://releases.aspose.com/cells/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

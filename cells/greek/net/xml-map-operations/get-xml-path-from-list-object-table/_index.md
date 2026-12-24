@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη διαδρομής XML από τον πίνακα αντικειμένων λίστας χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -84,11 +78,3 @@ Console.WriteLine(url);
 Ναι, το Aspose.Cells είναι πλήρως συμβατό με το .NET Core, το .NET Framework και διάφορες άλλες πλατφόρμες, καθιστώντας το ευέλικτο για διαφορετικά έργα.
 ### Χρειάζομαι άδεια χρήσης για να χρησιμοποιήσω το Aspose.Cells για .NET;
 Ναι, το Aspose.Cells απαιτεί άδεια χρήσης για παραγωγική χρήση. Μπορείτε να αποκτήσετε μια [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/) ή αγοράστε μια πλήρη άδεια χρήσης από το [Σελίδα αγοράς Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

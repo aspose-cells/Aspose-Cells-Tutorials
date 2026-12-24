@@ -24,10 +24,6 @@ title: Come creare una cartella di lavoro in C# – Guida passo passo
 url: /it/net/excel-workbook/how-to-create-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un Workbook in C# – Tutorial di programmazione completo
 
 Ti sei mai chiesto **come creare un workbook** in C# senza passare ore a cercare esempi? Non sei solo. In molti progetti—che tu stia costruendo un motore di report, un generatore di fatture o uno strumento di esportazione dati—la possibilità di generare un file Excel al volo è un vero acceleratore di produttività.
@@ -257,8 +253,3 @@ Il ciclo manuale richiede di creare fogli, copiare stili e gestire gli indici de
 * **Pro tip:** Usa nomi di foglio significativi (`Detail_${MasterId}`) per facilitare la navigazione agli utenti finali.  
 * **Attenzione a:** Nomi di foglio duplicati quando due righe master condividono lo stesso ID. Assicurati che la chiave master sia davvero unica.  
 * **Consiglio di performance:** Se generi migliaia di righe, chiama `Workbook.BeginUpdate()` prima del processing e `Workbook.EndUpdate`
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -24,10 +24,6 @@ title: วิธีจัดรูปแบบคอลัมน์ใน Excel 
 url: /th/net/excel-formatting-and-styling/how-to-style-columns-in-excel-with-c-import-datatable/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีทำให้คอลัมน์ใน Excel มีสไตล์ด้วย C# – นำเข้า DataTable
 
 เคยสงสัย **วิธีทำให้คอลัมน์มีสไตล์** ในแผ่นงาน Excel ขณะดึงข้อมูลโดยตรงจาก `DataTable` หรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหา นักพัฒนาหลายคนมักติดขัดเมื่อต้องการเพิ่มสีสันอย่างรวดเร็ว—อาจเป็นสีแดงสำหรับคอลัมน์แรก, สีน้ำเงินสำหรับคอลัมน์ที่สอง—โดยไม่ต้องแก้ไขแต่ละเซลล์หลังจากการนำเข้า  
@@ -276,8 +272,3 @@ class Program
 - ใช้ **conditional formatting** เพื่อไฮไลต์ค่าตามเงื่อนไข (เชื่อมโยงกับ “color second column excel”)  
 - ส่งออกหลาย worksheet จากชุด `DataTable` เดียว (เหมาะสำหรับแดชบอร์ดรายเดือน)  
 - ผสานกับการแปลง **CSV → DataTable** เพื่อสร้างโซลูชันแบบ end‑to‑
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

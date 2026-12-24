@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java 마스터하기: Excel 시트 스타일 지정 및 라디오 버튼 추가
 
 ## 소개
@@ -200,11 +193,3 @@ Java용 Aspose.Cells를 사용할 때 다음 팁을 고려하세요.
 
 ## 자원
 - **선적 서류 비치**: 포괄적인 가이드와 API 참조는 다음에서 찾을 수 있습니다. [Aspose.Cells 문서](https://reference.aspose.com/cells/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

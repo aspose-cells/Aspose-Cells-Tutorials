@@ -19,10 +19,6 @@ title: 從 Excel 提取日期並輸出為 yyyy‑mm‑dd – 完整 C# 指南
 url: /zh-hant/net/data-loading-and-parsing/extract-date-from-excel-and-output-date-yyyy-mm-dd-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Excel 提取日期 – 如何以 ISO 格式輸出 yyyy‑mm‑dd 日期
 
 是否曾需要 **extract date from Excel**，卻不確定如何處理日本元號日期或取得乾淨的 `yyyy‑mm‑dd` 字串？你並不孤單。在許多資料遷移專案中，來源活頁簿會使用日本天皇曆儲存日期，而下游系統則期待像 `2024-04-01` 這樣符合 ISO 標準的日期。
@@ -219,8 +215,3 @@ loadOptions.Calendar = new HebrewCalendar();         // for Hebrew dates
 我們已說明如何 **extract date from Excel**、處理日本元號值，並 **output date yyyy‑mm‑dd**，使其符合現代 API 常用的 **display date iso format**。此解決方案自包含、相容任何支援 Aspose.Cells 的 .NET 版本，且只需一行程式碼即可擴充至其他曆法。
 
 有其他曆法需求嗎？或是需要從多欄位抓取日期？歡迎自行調整 `ExtractIsoDate` 輔助函式或在下方留言。祝開發順利，願你的日期永遠保持完美的 ISO 同步！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

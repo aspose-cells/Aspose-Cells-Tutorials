@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So kopieren Sie eine einzelne Zeile in Excel mit Aspose.Cells für Java
 
 ## Einführung
@@ -170,11 +163,3 @@ A5: Große Dateien und komplexe Vorgänge können den Speicherbedarf erhöhen. O
 - **Support-Forum**: [Aspose.Cells Forum](https://forum.aspose.com/c/cells/9)
 
 Erkunden Sie diese Ressourcen, um Ihr Verständnis von Aspose.Cells für Java zu vertiefen und das volle Potenzial der Excel-Manipulation in Ihren Anwendungen auszuschöpfen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

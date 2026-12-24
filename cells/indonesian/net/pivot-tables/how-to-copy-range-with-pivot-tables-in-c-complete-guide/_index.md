@@ -24,10 +24,6 @@ title: Cara menyalin rentang dengan tabel pivot di C# – Panduan Lengkap
 url: /id/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyalin rentang dengan tabel pivot di C# – Panduan Lengkap
 
 Pernah bertanya-tanya **cara menyalin rentang** yang berisi tabel pivot tanpa memutus tautan ke data sumbernya? Anda bukan satu-satunya. Dalam banyak proyek dunia nyata saya pernah mengalami masalah ini—file Excel datang dengan tabel pivot yang canggih, dan kebutuhannya adalah memindahkannya atau menduplikasi data ke tempat lain.  
@@ -198,8 +194,3 @@ Cobalah dengan file Anda sendiri, ubah alamat tujuan, dan bereksperimen dengan k
 ![Diagram yang menunjukkan rentang sumber A1:G20 disalin ke A25 dalam lembar kerja yang sama – cara menyalin rentang dengan tabel pivot](/images/how-to-copy-range-diagram.png "cara menyalin rentang dengan tabel pivot")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

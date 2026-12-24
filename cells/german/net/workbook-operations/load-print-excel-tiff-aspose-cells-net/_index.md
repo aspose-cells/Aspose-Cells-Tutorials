@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So laden und drucken Sie Excel-Arbeitsmappen als TIFF mit Aspose.Cells für .NET
 
 ## Einführung
@@ -180,12 +173,3 @@ Versuchen Sie noch heute, diese Lösungen zu implementieren und sehen Sie, wie s
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Wenn Sie weitere Fragen haben oder Hilfe zu Aspose.Cells für .NET benötigen, können Sie sich gerne an das Forum wenden!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

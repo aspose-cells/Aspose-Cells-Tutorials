@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksportuj wartość ciągu HTML komórek do tabeli danych w programie Excel
 
 ## Wstęp
@@ -142,11 +136,3 @@ Oczywiście! Możesz dostosować `ExportTableOptions` aby dopasować je do Twoic
 
 ### Gdzie mogę znaleźć bardziej szczegółową dokumentację Aspose.Cells?  
 Można znaleźć obszerną dokumentację [Tutaj](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

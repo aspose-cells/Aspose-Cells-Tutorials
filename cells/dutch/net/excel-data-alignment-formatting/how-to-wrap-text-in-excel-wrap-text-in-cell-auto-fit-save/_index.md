@@ -26,10 +26,6 @@ title: 'Hoe tekst in Excel te laten afbreken: tekst in cel, automatisch aanpasse
 url: /nl/net/excel-data-alignment-formatting/how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe tekst in Excel te laten omsluiten: Tekst in cel laten omsluiten, automatisch aanpassen & opslaan
 
 Heb je je ooit afgevraagd **hoe je tekst kunt omsluiten** in een Excel-werkblad zonder handmatig de kolombreedtes aan te passen? Je bent niet de enige. In veel rapportagescenario's moet een lange beschrijving in één cel blijven, maar wil je toch dat de kolom net breed genoeg wordt om elke regel netjes weer te geven. Het goede nieuws? Met Aspose.Cells kun je programmatisch tekst in een cel omsluiten, de kolom automatisch aanpassen terwijl je die omsloten regels respecteert, en vervolgens **het Excel‑bestand opslaan** in één soepele stroom.
@@ -196,8 +192,3 @@ Al deze onderwerpen bouwen natuurlijk voort op de hier behandelde concepten en h
 ---
 
 *Veel plezier met coderen!* Als je tegen problemen aanloopt, laat dan een reactie achter of ping me op Twitter @YourHandle. Laten we die spreadsheets netjes houden en je code nog netter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

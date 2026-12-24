@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να αποτρέψετε την εξαγωγή κρυφών φύλλων εργασίας χρησιμοποιώντας το Aspose.Cells Java
 
 Στον σημερινό κόσμο που βασίζεται στα δεδομένα, η αποτελεσματική διαχείριση αρχείων Excel μέσω προγραμματισμού είναι ζωτικής σημασίας για τις επιχειρήσεις και τους προγραμματιστές. Αυτό το σεμινάριο σας καθοδηγεί στη χρήση του Aspose.Cells για Java για να αποτρέψετε την εξαγωγή κρυφών φύλλων εργασίας από ένα αρχείο Excel, εξασφαλίζοντας καθαρά αποτελέσματα.
@@ -177,11 +170,3 @@ A5: Απολύτως. Το Aspose.Cells διαχειρίζεται και εξά
 - **Απόδειξη με έγγραφα**Εξερευνήστε λεπτομερείς οδηγούς στο [Τεκμηρίωση Aspose](https://reference.aspose.com/cells/java/).
 - **Λήψη**Αποκτήστε την τελευταία έκδοση του Aspose.Cells από [Κυκλοφορίες](https://releases.aspose.com/cells/java/).
 - **Αγορά**Για πλήρη πρόσβαση, σκεφτείτε να αγοράσετε μια άδεια χρήσης μέσω [Αγορά Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

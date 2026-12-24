@@ -56,10 +56,6 @@ title: Hoe een draaitabel tussen werkbladen te kopiëren in Java
 url: /nl/java/excel-pivot-tables/how-to-copy-a-pivot-table-between-worksheets-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een draaitabel tussen werkbladen te kopiëren in Java
 
 Als je **how to copy pivot table** van het ene blad naar het andere in dezelfde werkmap moet kopiëren, biedt deze gids een complete, kant‑klaar oplossing. Je ziet hoe je het bronbereik dat de draaitabel bevat kopieert, de functionaliteit behoudt en het resultaat verifieert — allemaal met Aspose.Cells for Java.
@@ -239,8 +235,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe bereik te kopiëren in Java – Kopieer draaitabel met Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
 - [Hoe draaitabel te kopiëren in Java – Complete Aspose.Cells-gids](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Draaitabel kopiëren Excel – Stapsgewijze gids met Java](/cells/english/java/excel-pivot-tables/copy-pivot-table-excel-step-by-step-guide-using-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

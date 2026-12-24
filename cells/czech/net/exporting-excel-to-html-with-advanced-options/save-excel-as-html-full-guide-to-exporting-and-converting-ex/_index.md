@@ -31,10 +31,6 @@ title: Uložte Excel jako HTML – Kompletní průvodce exportem a konverzí sou
 url: /cs/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-full-guide-to-exporting-and-converting-ex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uložení Excelu jako HTML – Kompletní tutoriál exportu v C#
 
 Už jste někdy zkusili **uložit Excel jako HTML** a skončili s nečitelnou stránkou plnou inline stylů? Nejste v tom sami. V mnoha projektech—například v reportovacích panelech nebo webových prohlížečích dat—je schopnost **exportovat Excel do HTML** každodenní problém. Dobrá zpráva? S několika řádky C# a správnou knihovnou můžete **převést Excel do HTML** čistě, zachovat rozvržení, zmrazené panely a dokonce i vzorce.
@@ -244,8 +240,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Export Excel do HTML pomocí Aspose.Cells pro .NET: Kompletní průvodce](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [Jak exportovat Excel do HTML s mřížkami pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Převod Excelu do HTML s tooltipy pomocí Aspose.Cells pro .NET: Krok‑za‑krokem průvodce](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

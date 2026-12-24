@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sorok és oszlopok elrejtése az Aspose.Cells .NET-ben
 
 ## Bevezetés
@@ -102,11 +96,3 @@ Nem, a sorok vagy oszlopok elrejtése csak láthatatlanná teszi őket. Az adato
 Igen, a következő cikluson keresztül `Worksheets` A munkafüzet gyűjteményében elrejtési és felfedési műveleteket alkalmazhat több munkalapra is.
 ### Szükségem van licencre az Aspose.Cells for .NET használatához?  
 Az Aspose ideiglenes licenc opciót kínál [itt](https://purchase.aspose.com/temporary-license/) ha ki szeretnéd próbálni. Teljes licencért nézd meg a [árképzési részletek](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

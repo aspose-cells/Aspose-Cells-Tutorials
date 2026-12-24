@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copier des feuilles de calcul entre des classeurs Excel
 
 ## Introduction
@@ -39,7 +33,6 @@ using Aspose.Cells;
 ```
 
 Cette simple ligne de code importe la bibliothèque Aspose.Cells, qui est votre passerelle vers toute la magie Excel sur laquelle nous sommes sur le point de travailler.
-
 
 Maintenant que tout est configuré, découvrons le processus de copie de feuilles de calcul entre classeurs Excel. Chaque étape est détaillée pour une compréhension simplifiée. Ainsi, même si vous débutez avec Aspose.Cells, vous pourrez suivre le processus.
 
@@ -127,11 +120,3 @@ Oui ! Aspose.Cells prend entièrement en charge la copie de feuilles de calcul 
 ### Comment copier une feuille de calcul vers une position spécifique dans le nouveau classeur ?
 
 Vous pouvez spécifier l'index où la feuille de calcul copiée doit être placée à l'aide de la `Worksheets.AddCopy` méthode, permettant un meilleur contrôle sur l'endroit où va la feuille.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

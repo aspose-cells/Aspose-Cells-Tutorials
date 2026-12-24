@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Acesse o intervalo máximo de exibição em pastas de trabalho do Excel usando Aspose.Cells Java
 ## Introdução
 Navegar por grandes pastas de trabalho do Excel pode ser desafiador, especialmente quando é necessário identificar o intervalo máximo de exibição de uma planilha. Este tutorial utiliza o Aspose.Cells para Java para acessar e compreender com eficiência esse aspecto crucial.
@@ -118,11 +111,3 @@ Pronto para colocar isso em prática? Experimente implementar a solução no seu
 - **Teste gratuito:** [Downloads de teste grátis do Aspose](https://releases.aspose.com/cells/java/)
 - **Licença temporária:** [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de suporte:** [Comunidade de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

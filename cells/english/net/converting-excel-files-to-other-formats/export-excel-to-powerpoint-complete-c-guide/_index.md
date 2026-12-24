@@ -22,10 +22,6 @@ title: Export Excel to PowerPoint – Complete C# Guide
 url: /net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Export Excel to PowerPoint – Complete C# Guide
 
 Need to **export Excel to PowerPoint**? You're in the right place. Whether you’re building a weekly sales deck or automating a reporting pipeline, turning an Excel worksheet into a PowerPoint slide deck can save you hours of copy‑and‑paste work.  
@@ -239,8 +235,3 @@ From here you can explore:
 Give the code a spin, tweak the print area, and watch your Excel data magically appear in PowerPoint—no manual copy‑pasting required. If you run into hiccups, check the Aspose.Cells documentation or drop a comment below. Happy coding!  
 
 ![Diagram showing export excel to powerpoint workflow](/images/export-excel-to-powerpoint.png "export excel to powerpoint workflow")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

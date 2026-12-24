@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Effacement programmatique des champs de pivot dans .NET
 
 ## Introduction
@@ -156,11 +150,3 @@ Vous pouvez travailler avec différents formats Excel tels que XLS, XLSX, CSV et
 
 ### Existe-t-il une communauté pour obtenir de l'aide avec Aspose.Cells ?
 Absolument ! Vous pouvez trouver le soutien de la communauté Aspose. [ici](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

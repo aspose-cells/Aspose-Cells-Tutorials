@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een tekstvak aanpassen in Excel-grafieken met Aspose.Cells voor .NET
 
 ## Invoering
@@ -156,12 +149,3 @@ Voor verdere verkenning:
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/cells/9)
 
 Door deze stappen te volgen, bent u goed op weg om Aspose.Cells voor .NET effectief te gebruiken en uw Excel-grafiekpresentaties te verbeteren met aangepaste tekstvakbesturingselementen. Veel plezier met coderen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

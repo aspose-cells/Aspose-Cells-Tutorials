@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Автоматически переименовывать повторяющиеся столбцы при экспорте данных Excel
 
 ## Введение
@@ -105,11 +99,3 @@ Aspose предлагает бесплатную пробную версию, к
 Форум сообщества Aspose — отличный ресурс для устранения неполадок и получения советов: [Поддержка Aspose](https://forum.aspose.com/c/cells/9).
 ### Существует ли временная лицензия для Aspose.Cells?
 Да! Вы можете подать заявку на временную лицензию [здесь](https://purchase.aspose.com/temporary-license/) чтобы опробовать все функции без ограничений.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-tecken- och cellformatering
 
 ## Introduktion
@@ -36,11 +30,3 @@ Tänk dig att du arbetar med en försäljningsrapport och vill att fokus ska var
 Lär dig hur du formaterar markerade tecken i Excel med hjälp av Aspose.Cells för .NET med vår steg-för-steg-handledning.
 ### [Att göra en cell aktiv programmatiskt i Excel](./making-a-cell-active/)
 Lär dig hur du programmatiskt ställer in en aktiv cell i Excel med hjälp av Aspose.Cells för .NET med den här omfattande guiden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

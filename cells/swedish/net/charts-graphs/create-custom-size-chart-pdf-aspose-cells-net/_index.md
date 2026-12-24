@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa en PDF med en anpassad storlekstabell med Aspose.Cells .NET: Steg-för-steg-guide
 
 ## Introduktion
@@ -138,11 +131,3 @@ Redo att dyka djupare? Försök att implementera dessa tekniker i dina projekt i
 - **Gratis provperiod:** Börja med en gratis provperiod för att testa funktioner.
 - **Tillfällig licens:** Ansök om tillfällig åtkomst för att utvärdera Aspose.Cells fullständigt.
 - **Stöd:** För eventuella frågor, besök [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

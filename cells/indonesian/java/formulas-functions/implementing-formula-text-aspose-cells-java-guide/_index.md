@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Menerapkan FormulaText di Aspose.Cells untuk Java: Panduan Langkah demi Langkah
 
 ## Bevezetés
@@ -186,11 +179,3 @@ Siap untuk meningkatkan keterampilan otomatisasi spreadsheet Anda ke tingkat ber
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Dengan memanfaatkan Aspose.Cells dengan Java, Anda dapat mengelola dan memanipulasi file Excel secara efisien dalam aplikasi Anda. Jelajahi lebih banyak fungsi untuk memaksimalkan potensinya dalam proyek Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

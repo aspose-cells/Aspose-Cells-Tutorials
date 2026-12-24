@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट में ग्रिडलाइन प्रदर्शित करें या छिपाएँ
 
 ## परिचय
@@ -86,12 +80,3 @@ Aspose.Cells निःशुल्क परीक्षण प्रदान �
 बिल्कुल! Aspose.Cells अत्यधिक बहुमुखी है और वर्कशीट में हेरफेर करने के लिए गुणों की एक विस्तृत श्रृंखला प्रदान करता है, जैसे कि कोशिकाओं को प्रारूपित करना, सूत्र जोड़ना, और बहुत कुछ।
 ### मैं Aspose.Cells का उपयोग करने के लिए समर्थन कहां से प्राप्त कर सकता हूं?
 Aspose.Cells से संबंधित सहायता और प्रश्नों के लिए, आप यहां जा सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

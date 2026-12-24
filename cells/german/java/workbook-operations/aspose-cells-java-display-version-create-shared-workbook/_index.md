@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java beherrschen: Version anzeigen und eine freigegebene Arbeitsmappe erstellen
 
 Möchten Sie die volle Leistungsfähigkeit von Excel-Dateien in Ihren Java-Anwendungen nutzen? Haben Sie Schwierigkeiten, Bibliotheksversionen zu verfolgen oder freigegebene Arbeitsmappen effizient zu verwalten? Dieses Tutorial führt Sie durch die Verwendung von Aspose.Cells für Java, um sowohl die Version anzuzeigen als auch eine freigegebene Arbeitsmappe zu erstellen und sicherzustellen, dass Sie dieses leistungsstarke Tool voll ausschöpfen können.
@@ -175,11 +168,3 @@ A: Besuchen Sie die [Aspose-Forum](https://forum.aspose.com/c/cells/9) für Comm
 - **Temporäre Lizenz:** [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 
 Mit dieser Anleitung sind Sie nun in der Lage, Aspose.Cells für Java effizient in Ihre Projekte zu integrieren und zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

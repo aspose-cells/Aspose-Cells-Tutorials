@@ -45,10 +45,6 @@ title: Guardar imagen PNG de una tabla dinámica de Excel en C# – Guía comple
 url: /es/net/conversion-and-rendering/save-image-png-from-excel-pivot-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar Imagen PNG desde una Tabla Dinámica de Excel en C# – Guía Completa
 
 ¿Alguna vez te has preguntado cómo **save image PNG** directamente desde una tabla dinámica de Excel usando C#? No eres el único—los desarrolladores preguntan constantemente *how to export pivot* datos a un formato de imagen portátil. En este tutorial recorreremos la lectura de un archivo XLSX, la localización de la primera tabla dinámica, su renderizado y, finalmente, **save image PNG** en disco. Sin rodeos, solo una solución clara y ejecutable.
@@ -247,8 +243,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo Gestionar la Compatibilidad de Tablas Dinámicas de Excel con Aspose.Cells para .NET | Guía de Análisis de Datos](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [Cómo Guardar Páginas Específicas de un Archivo Excel como PDF Usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Convertir Excel a PNG Usando Aspose.Cells para Java: Guía Paso a Paso](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo crear y guardar un libro de Excel como ODS con Aspose.Cells para .NET
 
 ## Introducción
@@ -142,11 +135,3 @@ Siguiendo este tutorial, ahora dispone de las herramientas necesarias para crear
 - [Descarga de prueba gratuita](https://releases.aspose.com/cells/net/)
 - [Solicitar licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

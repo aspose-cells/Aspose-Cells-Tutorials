@@ -7,12 +7,6 @@
 "weight": 29
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Draaitabel aangepast sorteren programmatisch in .NET
 
 ## Invoering
@@ -136,11 +130,3 @@ Ja! U kunt het gratis uitproberen door naar de [Link naar gratis proefperiode](h
 Absoluut! U kunt meerdere velden toevoegen en sorteren op basis van uw wensen.
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 De community is behoorlijk actief en je kunt vragen stellen op hun forum [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: Wechselnde Zeilenfarben in C#‑Arbeitsblättern – Komplettanleitung
 url: /de/net/excel-colors-and-background-settings/alternating-row-colors-in-c-worksheets-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alternierende Zeilenfarben in C#‑Arbeitsblättern – Komplettanleitung
 
 Haben Sie sich jemals gefragt, wie Sie Ihren Excel‑Export mit **alternierenden Zeilenfarben** professionell aussehen lassen können? Sie sind nicht allein – Entwickler fragen ständig, wie man *Hintergrundfarbe* zu Zeilen hinzufügen kann, ohne Millionen Zeilen Code zu schreiben.  
@@ -226,8 +222,3 @@ Probieren Sie es in Ihrer nächsten Export‑Routine aus – Ihre Nutzer werden 
 - [Zeilenhöhe im Arbeitsblatt mit Aspose.Cells für .NET festlegen](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
 - [Excel‑Zellnamen in Zeilen‑ und Spaltenindizes umwandeln mit Aspose.Cells für .NET](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
 - [Arbeitsblatt‑Tab‑Farben in Excel mit Aspose.Cells .NET setzen – Ein umfassender Leitfaden](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

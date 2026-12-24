@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Java 中的 Excel 操作：使用 Aspose.Cells 管理形狀和 ActiveX 控制項
 
 ## 介紹
@@ -220,11 +213,3 @@ public class UpdateComboBox {
 - **支援論壇**： [Aspose 支持社區](https://forum.aspose.com/c/cells/9)
 
 立即開始使用 Aspose.Cells 掌握 Java 中的 Excel 操作！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

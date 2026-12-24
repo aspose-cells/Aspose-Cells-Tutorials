@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างแผนภูมิ Waterfall ใน .NET โดยใช้ Aspose.Cells: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -174,11 +167,3 @@ workbook.Save("output_out.xlsx");
 
 **ถาม: ฉันสามารถใช้ Aspose.Cells สำหรับ .NET ในแอปพลิเคชันเว็บได้หรือไม่**
 A: ใช่ Aspose.Cells สำหรับ .NET สามารถรวมเข้ากับแอปพลิเคชันประเภทต่างๆ ได้ รวมถึงแอปพลิเคชันบนเว็บ ตรวจสอบให้แน่ใจว่าคุณได้ตั้งค่าสิทธิ์และการกำหนดค่าที่จำเป็นแล้ว
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

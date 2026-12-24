@@ -36,10 +36,6 @@ title: Πώς να αφαιρέσετε το autofilter από πίνακες Ex
 url: /el/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αφαιρέσετε το autofilter από πίνακες Excel χρησιμοποιώντας C#
 
 Αν χρειάζεστε **να αφαιρέσετε το autofilter από το Excel**, αυτός ο οδηγός σας δείχνει πώς να το κάνετε προγραμματιστικά με C#. Θα μάθετε πώς να κρύψετε τα βέλη φίλτρου στο Excel και να απενεργοποιήσετε το φίλτρο του πίνακα ώστε το φύλλο εργασίας να φαίνεται καθαρό.
@@ -221,8 +217,3 @@ namespace ExcelFilterRemoval
 - [απόκρυψη βελών φίλτρου excel με C# – Πλήρης Οδηγός](/cells/english/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
 - [Καθαρισμός UI φίλτρου στο Excel με C# – Αφαίρεση κουμπιού AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [Πώς να χρησιμοποιήσετε AutoFilter σε αυτοματοποίηση Excel με C# – Πλήρης Οδηγός βήμα‑βήμα](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

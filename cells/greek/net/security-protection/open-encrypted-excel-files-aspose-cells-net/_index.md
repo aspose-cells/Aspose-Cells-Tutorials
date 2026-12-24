@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να ανοίξετε κρυπτογραφημένα αρχεία Excel χρησιμοποιώντας το Aspose.Cells για .NET: Ένας ασφαλής οδηγός
 
 Το άνοιγμα κρυπτογραφημένων αρχείων Excel είναι ζωτικής σημασίας για τους προγραμματιστές που χειρίζονται ευαίσθητα δεδομένα. Με το Aspose.Cells για .NET, μπορείτε να διαχειριστείτε αυτήν την εργασία με ασφάλεια και αποτελεσματικότητα. Αυτός ο οδηγός σας καθοδηγεί στη χρήση του Aspose.Cells για το άνοιγμα κρυπτογραφημένων αρχείων Excel.
@@ -126,11 +119,3 @@ Console.WriteLine("Encrypted excel file opened successfully!");
 - **Δωρεάν δοκιμή**: Ξεκινήστε με μια δωρεάν δοκιμαστική περίοδο για να δοκιμάσετε τις δυνατότητές του [εδώ](https://releases.aspose.com/cells/net/).
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**Συμμετέχετε στη συζήτηση και λάβετε βοήθεια από την κοινότητα στη διεύθυνση [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

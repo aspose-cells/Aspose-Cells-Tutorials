@@ -60,10 +60,6 @@ title: hur man använder wrapcols i C# – fullständig guide med Excel WRAPROWS
 url: /sv/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hur man använder wrapcols i C# – Fullständig guide med Excel WRAPROWS & Recalculate Formulas
 
 Har du någonsin funderat **hur man använder wrapcols** när du behöver omforma en lång lista till ett prydligt rutnät? Kanske har du provat den manuella kopiera‑klistra‑tricket, men det är långsamt, felbenäget och ärligt talat en plåga. Den goda nyheten? Excels `WRAPCOLS` (och dess syster `WRAPROWS`) kan göra det tunga arbetet åt dig—*och* du kan styra dem från C#‑kod.
@@ -279,17 +275,10 @@ Känn dig fri att justera exemplet, lägga till formatering, eller integrera det
 
 ![Diagram som visar hur wrapcols och wraprows omvandlar en enda kolumn till ett rutnät – how to use wrapcols example](wrapcols-wraprows-diagram.png "how to use wrapcols example")
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger vidare på teknikerna som demonstrerats i denna guide. Varje resurs innehåller kompletta fungerande kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [Hur man använder Aspose.Cells för .NET för att gruppera rader och kolumner i Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [Hur man döljer rader och kolumner i Excel med Aspose.Cells .NET: En omfattande guide](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
 - [Hur man skapar och konfigurerar Excel‑arbetsböcker med Aspose.Cells .NET: En steg‑för‑steg‑guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

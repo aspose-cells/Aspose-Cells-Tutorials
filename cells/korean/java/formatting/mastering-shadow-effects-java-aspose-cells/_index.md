@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells를 사용하여 Java에서 그림자 효과를 적용하는 방법
 
 Aspose.Cells for Java를 사용하여 전문적인 그림자 효과를 적용하여 Excel 차트와 도형을 더욱 돋보이게 하세요. 이 종합 가이드는 데이터를 매력적인 시각적 스토리로 변환하는 데 필요한 단계를 안내합니다.
@@ -163,12 +156,3 @@ workbook.save(dataDir + "WorkingWithShadowEffect_out.xlsx");
 - **지원 포럼**: 커뮤니티에 참여하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 가이드는 Aspose.Cells for Java를 사용하여 Excel 문서를 창의적이고 효과적으로 개선하는 방법을 알려드립니다. 즐거운 코딩 되세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

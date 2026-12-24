@@ -54,10 +54,6 @@ title: เพิ่มความเร็วสูตร Excel ด้วยก
 url: /th/python/import-and-export/speed-up-excel-formulas-with-parallel-calculation-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เร่งความเร็วสูตร Excel ด้วยการคำนวณแบบขนาน – คู่มือเต็ม
 
 **เร่งความเร็วสูตร Excel** โดยเปิดการคำนวณแบบขนานใน Aspose.Cells ในบทเรียนนี้คุณจะได้เห็น **วิธีเปิดใช้งานการคำนวณแบบขนาน** การ **คำนวณสูตรทั้งหมดใหม่** และในที่สุด **ปรับปรุงความเร็วการคำนวณของ Excel** สำหรับสมุดงานขนาดใหญ่  
@@ -237,8 +233,3 @@ if __name__ == "__main__":
 - [ตัวเลือกสูตร Excel และการคำนวณ](/cells/english/net/excel-formulas-and-calculation-options/)
 - [สูตร Excel และตัวเลือกการคำนวณ](/cells/german/net/excel-formulas-and-calculation-options/)
 - [สูตรการคำนวณโดยตรงใน Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์](/cells/english/net/formulas-functions/excel-direct-calculation-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

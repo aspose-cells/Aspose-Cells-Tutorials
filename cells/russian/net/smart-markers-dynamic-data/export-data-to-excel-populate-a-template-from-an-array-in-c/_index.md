@@ -24,10 +24,6 @@ title: 'Экспорт данных в Excel: заполнение шаблон�
 url: /ru/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт данных в Excel: Заполнение шаблона из массива в C#
 
 Когда‑нибудь вам нужно было **export data to Excel**, но вы не знали, как превратить обычный массив в красиво оформленную книгу? Вы не одиноки — большинство разработчиков сталкиваются с этой проблемой, когда впервые пытаются поделиться данными с нетехническими заинтересованными сторонами. Хорошая новость в том, что с помощью нескольких строк C# вы можете **load an Excel template**, добавить свои данные и мгновенно **generate an Excel report**, выглядящий профессионально.
@@ -228,8 +224,3 @@ namespace ExcelExportDemo
 Что дальше? Попробуйте заменить анонимный тип на реальный класс `Order`, добавить более сложные маркеры вроде `${OrderDate:MM/dd/yyyy}` или интегрировать эту логику в Web API, который будет возвращать файл по запросу. Та же схема подходит для счетов‑фактур, листов инвентаризации или любого табличного вывода, которым нужно поделиться.
 
 Есть вопросы или сложный сценарий? Оставьте комментарий ниже, и happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

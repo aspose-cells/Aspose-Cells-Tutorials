@@ -24,10 +24,6 @@ title: Ocultar setas de filtro do Excel com C# – Guia Completo
 url: /pt/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ocultar setas de filtro excel com C# – Guia Completo
 
 Já se perguntou como **ocultar setas de filtro excel** sem precisar clicar manualmente em cada coluna? Você não está sozinho — essas pequenas setas suspensas podem ser incômodas quando você incorpora uma planilha em um relatório ou compartilha um arquivo com usuários não‑técnicos. A boa notícia é que você pode desativá‑las programaticamente em apenas algumas linhas de C#.
@@ -261,8 +257,3 @@ A partir daqui, você pode explorar tópicos relacionados como **carregar arquiv
 Feliz codificação, e que suas planilhas permaneçam organizadas! 
 
 ![exemplo de ocultar setas de filtro excel](https://example.com/images/hide-filter-arrows-excel.png "ocultar setas de filtro excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

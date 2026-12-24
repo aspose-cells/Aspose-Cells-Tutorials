@@ -7,12 +7,6 @@ weight: 120
 url: /net/excel-workbook/password-protect-or-unprotect-shared-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Password Protect Or Unprotect Shared Workbook
 
 ## Introduction
@@ -126,11 +120,3 @@ Aspose.Cells primarily supports .NET, but they have libraries for Java and other
 
 ### How do I get support for Aspose.Cells?
 You can reach out for help through their support forum: [Aspose Support](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

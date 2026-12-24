@@ -21,10 +21,6 @@ title: 在 C# 中从范围创建表格 – 完整的 Aspose.Cells 教程
 url: /zh/net/tables-and-lists/create-table-from-range-in-c-complete-aspose-cells-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中从范围创建表格 – 完整 Aspose.Cells 教程
 
 是否曾经需要在 C# 中 **create table from range**，但不确定如何将普通的数据块转换为功能完整的 Excel 表格？你并不是唯一遇到这个问题的人。无论是自动化报表、生成记分卡，还是仅仅为后续分析清理数据，掌握这个小技巧都能为你省下大量手动工作。
@@ -222,8 +218,3 @@ namespace AsposeTableDemo
 欢迎尝试不同的数据集、表格样式，甚至多工作表。该 API 足够灵活，能够处理从小型记分板到大型财务账本的各种场景。
 
 有疑问或遇到问题？在下方留言或在 GitHub 上私信我。祝编码愉快，玩转原始范围到精美 Excel 表格的转换！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

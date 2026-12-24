@@ -36,10 +36,6 @@ title: Az első két sor rögzítése Excelben Java-val – Teljes útmutató
 url: /hu/java/worksheet-management/freeze-first-two-rows-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az első két sor rögzítése Excelben Java‑val – Teljes útmutató
 
 Valaha is szükséged volt **az első két sor rögzítésére** egy Excel munkalapon, miközben programozottan generálod a jelentéseket? Nem vagy egyedül – semmi sem frusztrálóbb, mint amikor a fejléc sor fölött görgetsz és elveszíted a kontextust. A jó hír, hogy az Aspose.Cells for Java segítségével rögzítheted ezeket a felső sorokat, és akár **save workbook as HTML**‑t is végrehajthatsz, így a rögzített állapot megmarad a webes nézetben.
@@ -203,8 +199,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan rögzítsünk ablaktáblákat Excelben Java‑val – Aspose.Cells](/cells/english/java/advanced-features/)
 - [Hogyan hozzunk létre és exportáljunk Excel‑t HTML‑re az Aspose.Cells Java segítségével | Munkafüzet műveletek útmutató](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Excel konvertálása HTML‑re az Aspose.Cells Java használatával: Lépésről‑lépésre útmutató](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

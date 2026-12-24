@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการใช้เอฟเฟกต์เงาใน Java โดยใช้ Aspose.Cells
 
 ปรับปรุงแผนภูมิและรูปทรง Excel ของคุณด้วยการใช้เอฟเฟกต์เงาแบบมืออาชีพโดยใช้ Aspose.Cells สำหรับ Java คู่มือที่ครอบคลุมนี้จะแนะนำคุณเกี่ยวกับขั้นตอนต่างๆ ที่จำเป็นในการแปลงข้อมูลของคุณให้กลายเป็นเรื่องราวภาพที่น่าสนใจ
@@ -163,12 +156,3 @@ workbook.save(dataDir + "WorkingWithShadowEffect_out.xlsx");
 - **ฟอรั่มสนับสนุน**:มีส่วนร่วมกับชุมชนบน [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 คู่มือนี้จะช่วยให้คุณปรับปรุงเอกสาร Excel ของคุณได้อย่างสร้างสรรค์และมีประสิทธิภาพโดยใช้ Aspose.Cells สำหรับ Java ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

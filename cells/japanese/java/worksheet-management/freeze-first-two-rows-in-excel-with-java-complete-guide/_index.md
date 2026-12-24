@@ -34,10 +34,6 @@ title: JavaでExcelの最初の2行を固定する – 完全ガイド
 url: /ja/java/worksheet-management/freeze-first-two-rows-in-excel-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelで最初の2行を固定（Java） – 完全ガイド
 
 レポートをプログラムで生成しているときに、Excelシートの**最初の2行を固定**する必要がありましたか？ あなただけではありません—ヘッダー行をスクロールして見失うほどイライラすることはありません。 良いニュースは、Aspose.Cells for Java を使えば、上部の行をロックでき、さらに **save workbook as HTML** で凍結状態をウェブビューでも保持できることです。
@@ -217,8 +213,3 @@ public class HtmlFreezeTopRows {
 - [JavaでExcelのペインを固定する方法 – Aspose.Cells](/cells/english/java/advanced-features/)
 - [Aspose.Cells Javaを使用してExcelをHTMLに作成・エクスポートする方法 | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Aspose.Cells JavaでExcelをHTMLに変換する方法：ステップバイステップガイド](/cells/english/java/workbook-operations/excel-to-html-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

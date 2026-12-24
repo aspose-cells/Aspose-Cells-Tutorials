@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: eksportowanie arkuszy kalkulacyjnych do HTML
 
 ## Wstęp
@@ -178,11 +171,3 @@ Zachęcamy do wypróbowania tego rozwiązania w swoich projektach i dzielenia si
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
 
 Postępując zgodnie z tym przewodnikiem, powinieneś być dobrze wyposażony do wykorzystania Aspose.Cells for Java w eksportowaniu arkuszy kalkulacyjnych Excela jako HTML. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

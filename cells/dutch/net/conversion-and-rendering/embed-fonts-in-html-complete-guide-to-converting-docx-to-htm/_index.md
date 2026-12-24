@@ -69,10 +69,6 @@ title: Lettertypen insluiten in HTML – Complete gids voor het converteren van 
 url: /nl/net/conversion-and-rendering/embed-fonts-in-html-complete-guide-to-converting-docx-to-htm/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lettertypen insluiten in HTML – Complete gids voor het converteren van DOCX naar HTML met volledige lettertypeondersteuning
 
 Heb je je ooit afgevraagd hoe je lettertypen kunt insluiten in HTML bij het converteren van een Word‑document? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer de geëxporteerde HTML er op hun eigen machine goed uitziet, maar op een andere computer uit elkaar valt omdat de lettertypen ontbreken. Het goede nieuws? Lettertypen insluiten in HTML is een eitje zodra je de juiste opties kent.
@@ -298,17 +294,10 @@ If you’re curious about the next steps, consider exploring **how to convert DO
 
 Happy coding, and may your HTML always render with the perfect typography!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Configure HTML Cross-Type Settings in Aspose.Cells .NET for Excel-to-HTML Conversion](/cells/english/net/workbook-operations/configure-html-cross-type-aspose-cells-net/)
 - [How to Control Comments in .NET HTML Export Using Aspose.Cells](/cells/english/net/comments-annotations/net-html-export-comment-control-aspose-cells/)
 - [How to Implement a Custom Stream Provider for HTML Export in Aspose.Cells .NET](/cells/english/net/import-export/custom-stream-provider-html-export-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

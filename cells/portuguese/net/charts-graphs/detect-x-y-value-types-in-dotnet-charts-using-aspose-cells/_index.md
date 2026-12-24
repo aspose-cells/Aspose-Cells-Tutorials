@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Detectar tipos de valores X e Y em gráficos .NET usando Aspose.Cells: um guia completo
 ## Introdução
 Compreender a natureza exata dos pontos de dados do seu gráfico é crucial na visualização de dados. Seja você um analista de negócios ou um desenvolvedor, saber se os valores X e Y do seu gráfico são datas, categorias ou números pode influenciar os processos de análise e tomada de decisão. Este guia explica como usar o Aspose.Cells para .NET para identificar esses tipos de valores em gráficos do Excel com eficiência.
@@ -121,11 +114,3 @@ Visita [Fórum de suporte da Aspose](https://forum.aspose.com/c/cells/9) para ob
 - **Licenças de compra**: Saiba mais sobre como adquirir uma licença ou obter uma avaliação gratuita em [Aspose Compra](https://purchase.aspose.com/buy)
 - **Suporte e Fóruns**: Acesse o suporte da comunidade e os fóruns para obter ajuda adicional.
 Com esses recursos, você está pronto para aprimorar seus recursos de visualização de dados usando o Aspose.Cells em aplicativos .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

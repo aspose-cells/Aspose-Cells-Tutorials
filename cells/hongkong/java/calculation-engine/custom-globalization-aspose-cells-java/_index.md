@@ -44,12 +44,6 @@ url: /zh-hant/java/calculation-engine/custom-globalization-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Cells 添加全球化
 
 ## 簡介
@@ -268,12 +262,3 @@ A: 影響極小。函式庫僅在呈現儲存格值時查找字串，並不會�
 - [Aspose.Cells Java：自訂計算引擎指南](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [如何使用 Aspose Cells – Java Excel 引擎教學](/cells/java/calculation-engine/)
 - [Aspose Cells Maven 依賴 – 在 Java 中使用 Aspose.Cells 管理 Excel 資料連接](/cells/java/advanced-features/aspose-cells-java-excel-external-data-connections/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

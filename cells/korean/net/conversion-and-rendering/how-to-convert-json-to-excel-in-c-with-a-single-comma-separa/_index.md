@@ -48,10 +48,6 @@ title: 'C#에서 JSON을 Excel로 변환하는 방법: 단일 콤마 구분 셀 
 url: /ko/net/conversion-and-rendering/how-to-convert-json-to-excel-in-c-with-a-single-comma-separa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 단일 쉼표 구분 셀로 JSON을 Excel로 변환하는 방법
 
 C# 프로젝트에서 **convert JSON to Excel**이 필요하다면, 이 가이드는 완전하고 바로 실행할 수 있는 솔루션을 보여줍니다. **load JSON file C#**, **deserialize JSON string array**, 그리고 전체 배열이 **comma separated Excel cell**로 표시되는 **save JSON as Excel** 방법을 배울 수 있습니다. 이 접근 방식은 Aspose.Cells의 Smart Marker 기능을 사용하여 수동 루프를 없애고 코드를 간결하게 유지합니다.
@@ -250,8 +246,3 @@ A: 물론 가능합니다. `workbook.Save(outPath);`를 `using var ms = new Memo
 - [json data to excel – JSON 배열을 Excel로 변환하는 전체 가이드](/cells/english/net/excel-data-import-export/json-data-to-excel-full-guide-to-convert-json-array-excel/)
 - [Convert JSON to Excel with C# – 단계별 가이드](/cells/english/net/smart-markers-dynamic-data/convert-json-to-excel-with-c-step-by-step-guide/)
 - [Create Excel Workbook C# – JSON 삽입 및 XLSX로 저장](/cells/english/net/excel-data-import-export/create-excel-workbook-c-insert-json-and-save-as-xlsx/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -35,10 +35,6 @@ title: Převést datový soubor do Excelu a vyplnit Excelovou šablonu
 url: /cs/net/templates-reporting/convert-dataset-to-excel-and-populate-an-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod datasetu do Excelu a naplnění Excel šablony
 
 Pokud potřebujete **převést dataset do Excelu** a automaticky vyplnit existující sešit, tento průvodce vám ukáže, jak to provést pomocí Aspose.Cells pro .NET. Naučíte se, jak **načíst Excel šablonu**, nahradit smart markery daty a **vygenerovat Excel ze šablony** během několika řádků kódu.
@@ -205,17 +201,10 @@ Ovládnutím **převodu datasetu do Excelu**, **naplnění Excel šablony** a **
 
 ---
 
-
 ## Co byste se měli naučit dál?
-
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobnými vysvětleními, která vám pomohou zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vašich projektech.
 
 - [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [How to Load Template and Create Excel Report with SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
 - [Excel Template and Reporting Tutorials for Aspose.Cells Java](/cells/english/java/templates-reporting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 21
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Werkmapbewerkingen Aspose.Cells
 
 ## Invoering
@@ -602,13 +596,3 @@ Leer hoe u Excel-bestanden programmatisch kunt opslaan met Aspose.Cells voor .NE
 
 ### [Excel-documentversie instellen met Aspose.Cells in C#](./set-excel-document-version-aspose-csharp)
 Een codetutorial voor Aspose.Cells Net
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

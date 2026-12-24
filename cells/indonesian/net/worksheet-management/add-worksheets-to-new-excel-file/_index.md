@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Munkalapok hozzáadása új Excel fájlhoz az Aspose.Cells használatával
 
 ## Bevezetés
@@ -109,11 +103,3 @@ Igen, de a próbaverziónak vannak korlátai. A teljes funkcionalitás elérés�
 Használat `worksheet.Name = "New Name";` hogy minden munkalapnak egyéni nevet adjon.
 ### 5. Hol kaphatok támogatást, ha problémákba ütközöm?
 Bármilyen probléma esetén tekintse meg a [Aspose.Cells támogatói fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 ## Nastavení barvy písma v buňkách aplikace Excel pomocí Aspose.Cells
   
 Tento tutoriál ukazuje, jak nastavit barvu písma v buňce aplikace Excel pomocí Aspose.Cells pro .NET. Naučíte se, jak vytvořit sešit aplikace Excel, přidat list, upravit hodnotu a styl buňky a použít vlastní barvu písma. Pomocí těchto kroků můžete programově ovládat formátování buněk v souborech aplikace Excel pomocí jazyka C#. To je obzvláště užitečné pro generování sestav, zvýrazňování důležitých dat a zvyšování čitelnosti tabulek.  
  
 ---
 
-{{< tutorial-widget sourcePath="cells/net/formatting/setting-font-color" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci  
 Chcete-li použít Aspose.Cells pro .NET, postupujte takto:  
 
@@ -50,11 +39,3 @@ Chcete-li použít Aspose.Cells pro .NET, postupujte takto:
 Chcete-li zakoupit licenci, přejděte na [Nákupní stránka Aspose](https://purchase.aspose.com/buy).  
 Úplnou dokumentaci naleznete na [Dokumentace k Aspose.Cells pro .NET](https://docs.aspose.com/cells/net/).  
 Chcete-li si prohlédnout kompletní referenci API, podívejte se na [Referenční příručka k Aspose.Cells pro .NET API](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

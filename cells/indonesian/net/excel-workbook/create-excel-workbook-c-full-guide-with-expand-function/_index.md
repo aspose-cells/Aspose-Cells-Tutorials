@@ -63,10 +63,6 @@ title: Membuat Workbook Excel C# – Panduan Lengkap dengan Fungsi Expand
 url: /id/net/excel-workbook/create-excel-workbook-c-full-guide-with-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Workbook Excel C# – Panduan Lengkap dengan Fungsi Expand
 
 Pernah bertanya-tanya bagaimana **membuat workbook Excel C#** tanpa harus berurusan dengan COM interop atau memanipulasi XML? Anda tidak sendirian. Dalam banyak proyek .NET kami perlu menghasilkan spreadsheet, mengisinya dengan rumus, dan menyerahkannya kepada pengguna non‑teknis. Kabar baiknya? Dengan library modern seperti **Aspose.Cells** seluruh proses menjadi sangat mudah.
@@ -240,8 +236,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [How to Create and Use Union Ranges in Excel with Aspose.Cells .NET (C# Guide)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

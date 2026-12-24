@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menambahkan Komentar ke Tabel Excel Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah
 
 Meningkatkan kejelasan dalam lembar kerja Excel sangat penting untuk manajemen dan pelaporan data yang efektif. Tutorial ini memandu Anda dalam menambahkan komentar ke tabel atau objek daftar dalam file Excel menggunakan Aspose.Cells .NET, memastikan presentasi data Anda jelas dan informatif.
@@ -135,11 +128,3 @@ Bereksperimenlah dengan konsep-konsep ini untuk melihat bagaimana konsep tersebu
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

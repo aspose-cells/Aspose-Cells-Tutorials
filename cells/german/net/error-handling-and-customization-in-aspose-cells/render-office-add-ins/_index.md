@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendern Sie Office-Add-Ins in Excel mit Aspose.Cells in PDF
 
 ## Einführung
@@ -80,11 +74,3 @@ Sie können die Testversion nutzen, für eine erweiterte Nutzung ist jedoch auch
 Überprüfen Sie, ob Sie den Aspose.Cells-Namespace fehlerfrei importieren können. Sie können auch auf die [Dokumentation](https://reference.aspose.com/cells/net/) für weitere Details.
 ### Wo finde ich Unterstützung für Aspose.Cells?
 Sie können Unterstützung von der Aspose-Community und dem Support-Forum erhalten, [Hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

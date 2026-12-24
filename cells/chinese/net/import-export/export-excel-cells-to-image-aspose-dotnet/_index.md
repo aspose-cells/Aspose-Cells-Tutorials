@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 将 Excel 单元格导出为图像
 
 ## 如何使用 Aspose.Cells .NET 将 Excel 工作表中的单元格区域导出为图像
@@ -194,12 +187,3 @@ Aspose.Cells 支持多种格式，包括 JPEG、PNG、BMP 和 TIFF。
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 掌握这项技术后，您现在可以轻松、准确地处理专业的 Excel 数据导出任务。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

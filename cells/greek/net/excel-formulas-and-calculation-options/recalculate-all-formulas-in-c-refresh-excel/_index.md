@@ -24,10 +24,6 @@ title: Επανυπολογισμός όλων των τύπων σε C# – Α�
 url: /el/net/excel-formulas-and-calculation-options/recalculate-all-formulas-in-c-refresh-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επαναϋπολογισμός Όλων των Τύπων σε C# – Ανανέωση Excel
 
 Έχετε αναρωτηθεί ποτέ πώς να **recalculate all formulas** σε ένα βιβλίο εργασίας Excel χωρίς να το ανοίξετε χειροκίνητα; Δεν είστε οι μόνοι—οι προγραμματιστές χρειάζονται συνεχώς έναν τρόπο να διατηρούν τις δυναμικές σειρές και άλλους υπολογισμούς ενημερωμένους από τον κώδικα. Σε αυτό το tutorial θα περάσουμε ακριβώς από αυτό: φόρτωση ενός αρχείου Excel, εξαναγκασμός πλήρους ανανέωσης τύπων, και στη συνέχεια αποθήκευση ή άνοιγμα του βιβλίου εργασίας ξανά.
@@ -246,8 +242,3 @@ A1 after recalculation: 12345
 <img src="placeholder.png" alt="Επαναϋπολογισμός όλων των τύπων σε βιβλίο εργασίας Excel χρησιμοποιώντας C#" style="display:none;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

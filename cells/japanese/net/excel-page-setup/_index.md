@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelのページ設定
 
 ## 導入
@@ -60,7 +54,6 @@ Excel文書の書式設定は、プロフェッショナルなプレゼンテー
 
 豊富なチュートリアルをご用意していますので、Aspose.Cells for .NET をマスターするのは決して難しいことではありません。各ガイドは、分かりやすく実践的なソリューションを提供することで、スプレッドシート管理スキルの向上を目指しています。印刷設定からページサイズまで、各チュートリアルを通して、Excel のプロへの近道を見つけられます。さあ、スプレッドシートをアップグレードする準備はできていますか？今すぐチュートリアルを始めて、データ管理の可能性を解き放ちましょう！ 
 
-
 ## チュートリアル 
 タイトル | 説明 |
 | --- | --- |
@@ -82,11 +75,3 @@ Excel文書の書式設定は、プロフェッショナルなプレゼンテー
 | [Excelの印刷品質を設定する](./set-excel-print-quality/) Aspose.Cells for .NET を使用して Excel の印刷品質を設定する方法を、ステップバイステップガイドで学習します。シンプルなコーディングテクニックで、より良い印刷結果を実現します。 |  
 | [Excelの印刷タイトルを設定する](./set-excel-print-title/) Aspose.Cells for .NET を使用して、Excel の印刷タイトルを効率的に設定する方法を学びます。ステップバイステップのガイドで印刷プロセスを効率化しましょう。 |  
 | [Excelのスケール係数を設定する](./set-excel-scaling-factor/) Aspose.Cells for .NET を使用して、Excel ファイルを簡単に操作し、スケーリング係数をカスタマイズする方法を学習します。 |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

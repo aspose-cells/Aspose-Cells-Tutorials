@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير حجم الرسم البياني وموضعه
 
 ## مقدمة
@@ -139,11 +133,3 @@ Aspose.Cells for .NET هي مكتبة قوية تسمح للمطورين بإن�
 
 ### هل يوجد ترخيص مؤقت متاح؟  
 نعم، يمكنك الحصول على ترخيص مؤقت لتقييم Aspose.Cells لفترة قصيرة، وهو متاح [هنا](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

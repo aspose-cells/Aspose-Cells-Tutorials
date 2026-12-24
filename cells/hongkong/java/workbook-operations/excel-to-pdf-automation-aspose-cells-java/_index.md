@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 自動將 Excel 轉換為 PDF
 
 ## 介紹
@@ -165,11 +158,3 @@ Aspose.Cells Java 的自動化功能提供了多種實際應用：
 - **支援論壇：** [Aspose 支持社區](https://forum.aspose.com/c/cells/9)
 
 立即使用 Aspose.Cells Java 控制您的 Excel 資料並享受自動化的強大功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

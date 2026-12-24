@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Modify Excel Chart Legends Using Aspose.Cells for .NET
 ## A Comprehensive Guide
 Unlock the power of modifying Excel chart legends effortlessly with Aspose.Cells for .NET. This comprehensive guide will take you through loading an existing workbook, accessing specific charts and worksheets, altering legend properties, and saving your changes. Learn how to enhance your data visualization skills in Java using this robust library.
@@ -165,11 +158,3 @@ For further information and resources, visit:
 - **Temporary License**: [Request a Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Happy coding, and enjoy enhancing your Excel file manipulations with Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

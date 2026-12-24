@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка данных с использованием функции массива в Excel
 
 ## Введение
@@ -120,11 +114,3 @@ Aspose.Cells — мощная библиотека для создания, об
 Вы можете получить поддержку на форуме Aspose. [здесь](https://forum.aspose.com/c/cells/9) для устранения неполадок или конкретных запросов.
 ### Где я могу найти подробную документацию?
 Подробная документация доступна [здесь](https://reference.aspose.com/cells/net/) для всех функций и возможностей.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

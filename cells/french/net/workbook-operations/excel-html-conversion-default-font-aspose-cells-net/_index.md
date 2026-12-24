@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Maîtriser les paramètres de police par défaut lors de la conversion d'Excel en HTML avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -182,11 +175,3 @@ Vous avez appris à définir une police par défaut lors de la conversion de fic
 - **Achat**: [Acheter Aspose.Cells](https://purchase.aspose.com/buy)
 - **Essai gratuit**: [Téléchargement d'essai](https://releases.aspose.com/cells/net/)
 - **Permis temporaire**: [Demande de licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

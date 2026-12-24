@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel에서 셀을 잠그고 시트를 보호하는 방법
 
 ## 소개
@@ -147,11 +140,3 @@ workbook.Save(outputDir + "/output.xlsx");
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 오늘부터 이러한 기능을 구현하고 Aspose.Cells for .NET을 사용하여 Excel 통합 문서의 보안을 강화하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

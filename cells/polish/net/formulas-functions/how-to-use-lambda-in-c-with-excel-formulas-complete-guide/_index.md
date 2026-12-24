@@ -25,10 +25,6 @@ title: Jak używać lambdy w C# z formułami Excela – Kompletny przewodnik
 url: /pl/net/formulas-functions/how-to-use-lambda-in-c-with-excel-formulas-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak używać Lambda w C# z formułami Excel – Kompletny przewodnik
 
 Zastanawiałeś się kiedyś **jak używać lambda**, gdy automatyzujesz Excel z C#? Nie jesteś sam. Wielu programistów napotyka trudności, gdy muszą połączyć moc nowych funkcji dynamicznych tablic Excela z możliwościami `LAMBDA` w C#. Dobra wiadomość? To w rzeczywistości dość proste, gdy zobaczysz, jak elementy do siebie pasują.
@@ -250,8 +246,3 @@ Hyperbolic cotangent of 1: 1.31303528549933
 - **Przypadek brzegowy:** Gdy skoroszyt zawiera formuły zależne od funkcji zmiennych (np. `NOW()`), wywołaj `workbook.Calculate()` po ustawieniu wszystkich formuł, aby zapewnić aktualność danych.
 - **Uwaga dotycząca wydajności:** Przy dużych rozlewach rozważ ograniczenie rozmiaru w wywołaniu `EXPAND`; w przeciwnym razie możesz przydzielić więcej pamięci niż potrzebne.
 - **Compatibility:** The `
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

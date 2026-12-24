@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Nastavení barvy záložky v Excelu pomocí Aspose.Cells pro Javu: Kompletní průvodce
 
 ## Zavedení
@@ -164,12 +157,3 @@ Dalšími kroky budou experimentování s dalšími funkcemi, které Aspose.Cell
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/cells/java/)
 
 Prozkoumejte tyto zdroje, abyste si prohloubili znalosti a rozšířili možnosti manipulace s excelovými soubory pomocí Aspose.Cells pro Javu. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

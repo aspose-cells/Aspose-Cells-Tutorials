@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte barvy motivu Aspose.Cells .NET: Komplexní průvodce stylingem v Excelu
 
 ## Zavedení
@@ -158,12 +151,3 @@ Prozkoumejte další funkce Aspose.Cells ponořením se do jeho rozsáhlé dokum
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Zkuste tyto techniky implementovat ve svém dalším projektu a uvidíte, jaký rozdíl mohou udělat!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Cómo usar wrapcols para convertir una lista en múltiples columnas en Ja
 url: /es/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo usar wrapcols para convertir una lista en varias columnas en Java
 
 Si necesitas **how to use wrapcols** en un proyecto Java, esta guía te muestra los pasos exactos. Aprenderás cómo establecer la fórmula, convertir una lista en columnas y crear un diseño multi‑columna sin copiar y pegar manualmente.
@@ -222,8 +218,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cómo usar WRAPCOLS en Java – Guía completa de fórmulas de matriz de Excel](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [Cómo usar WRAPCOLS en Java – Ejemplo completo de WRAPCOLS en Excel](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
 - [Cómo usar Reduce en Excel con Java – Guía de fórmulas Lambda](/cells/english/java/formulas-functions/how-to-use-reduce-in-excel-with-java-lambda-formula-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

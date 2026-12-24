@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Título: Implementación de un motor de cálculo personalizado en Aspose.Cells Java: Mejore su funcionalidad SUM
 
 ## Introducción
@@ -219,11 +212,3 @@ Como próximos pasos, considere explorar características más avanzadas de Aspo
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 Ahora que dominas la implementación de un motor de cálculo personalizado en Aspose.Cells Java, ¡pon a prueba tus habilidades y comienza a optimizar tus hojas de cálculo como nunca antes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

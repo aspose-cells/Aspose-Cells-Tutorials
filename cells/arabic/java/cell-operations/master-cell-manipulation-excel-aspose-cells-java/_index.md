@@ -11,12 +11,6 @@ url: /ar/java/cell-operations/master-cell-manipulation-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قص الخلايا في Excel باستخدام Aspose.Cells للـ Java
 
 معالجة جداول البيانات الكبيرة بفعالية هي مهمة حاسمة للمطورين الذين يعملون مع البيانات يوميًا. في هذا الدليل، ستكتشف **كيفية قص الخلايا** بسرعة وبشكل موثوق باستخدام Aspose.Cells للـ Java، مما يساعدك على **تحسين ملفات Excel الكبيرة** دون الحاجة إلى نسخ‑لصق يدوي.
@@ -153,11 +147,3 @@ workbook.save(dataDir + "CutAndPasteCells.xlsx");
 **آخر تحديث:** 2026-03-20  
 **تم الاختبار مع:** Aspose.Cells 25.3 للـ Java  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

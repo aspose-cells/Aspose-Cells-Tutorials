@@ -7,18 +7,10 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 数据安全
-
 
 ## 介绍
 在数据为王的时代，确保 Excel 电子表格的安全至关重要。无论您处理的是敏感的财务数据、机密的业务报告还是其他任何关键信息，保护您的 Excel 文件免遭未经授权的访问和篡改都至关重要。Aspose.Cells for Java 提供了强大的工具来增强您的 Excel 数据安全性，在本教程中，我们将引导您完成保护宝贵数据的基本步骤。
-
 
 ## 密码保护
 密码保护是您的第一道防线。使用 Aspose.Cells for Java，您可以设置打开和修改 Excel 文件的密码。这种双重保护确保只有授权人员才能访问和更改您的电子表格。我们将为您提供代码示例，以便您无缝地实施此安全措施。
@@ -42,11 +34,3 @@
 了解如何使用 Aspose.Cells for Java API 审计文件访问。包含源代码和常见问题解答的分步指南。
 ### [安全数据验证](./data-validation-for-security/)
 使用 Aspose.Cells for Java 增强数据安全性。探索全面的数据验证技术。学习如何实施强大的验证和保护。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

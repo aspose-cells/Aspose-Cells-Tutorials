@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells .NET 阅读 Excel 中的线程注释
 
 ## 介绍
@@ -141,12 +134,3 @@ foreach (ThreadedComment comment in threadedComments)
 - **支持：** 访问 [Aspose 论坛](https://forum.aspose.com/c/cells/9) 寻求社区支持。
 
 有了这份全面的指南，您现在就可以使用 Aspose.Cells for .NET 增强您的 Excel 处理能力。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

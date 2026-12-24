@@ -12,12 +12,6 @@ url: /el/java/charts-graphs/aspose-cells-java-create-bubble-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε γράφημα: Διάγραμμα φυσαλίδων Excel με Aspose.Cells Java
 
 Βελτιώστε τις αναφορές Excel σας με δυναμικά διαγράμματα φυσαλίδων χρησιμοποιώντας το Aspose.Cells για Java. Σε αυτό το tutorial, θα μάθετε **πώς να δημιουργείτε αντικείμενα γραφήματος** που οπτικοποιούν τα δεδομένα ως διαγράμματα φυσαλίδων, καθιστώντας τις παρουσιάσεις σας πιο διεισδυτικές και διαδραστικές. Θα περάσουμε από κάθε βήμα — από τη ρύθμιση του περιβάλλοντος ανάπτυξης μέχρι τη διαμόρφωση των δεδομένων του γραφήματος και, τέλος, την αποθήκευση του βιβλίου εργασίας.
@@ -203,11 +197,3 @@ workbook.save(dataDir + "/HToCrBChart_out.xls", SaveFormat.EXCEL_97_TO_2003);
 **Τελευταία ενημέρωση:** 2026-04-02  
 **Δοκιμάστηκε με:** Aspose.Cells 25.3 for Java  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Add and Position Images in Excel Using Aspose.Cells .NET: A Comprehensive Guide
 
 **Introduction**
@@ -153,11 +146,3 @@ By following this guide, you've learned how to leverage Aspose.Cells to add and 
    - Verify the output directory path is correct and has write permissions.
 5. **Can I change an image's size programmatically?**
    - Yes, use properties like `picture.WidthScale` and `picture.HeightScale`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

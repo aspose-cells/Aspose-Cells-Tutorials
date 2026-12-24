@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando a manipulação do Excel com Aspose.Cells .NET: Definindo as cores das guias da planilha
 
 ## Introdução
@@ -165,12 +158,3 @@ Você aprendeu a abrir, acessar e modificar pastas de trabalho do Excel usando o
 - **Fórum de suporte:** [Participe da discussão](https://forum.aspose.com/c/cells/9)
 
 Boa codificação e deixe seus arquivos do Excel brilharem com clareza e organização!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

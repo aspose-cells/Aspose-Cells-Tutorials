@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Taglia e salva i file Excel come CSV utilizzando Aspose.Cells in Java
 
 Nell'attuale ambiente basato sui dati, gestire e trasformare efficacemente i file Excel in formato CSV è essenziale per un'elaborazione e un'integrazione dati fluide. Questo tutorial vi guiderà nell'utilizzo della libreria Aspose.Cells in Java per caricare una cartella di lavoro Excel, eliminare righe e colonne vuote non necessarie e salvarla come file CSV, il tutto senza compromettere prestazioni o precisione.
@@ -154,11 +147,3 @@ Per approfondire ulteriormente, si consiglia di approfondire le funzionalità pi
 - [Download di prova gratuito](https://releases.aspose.com/cells/java/)
 - [Acquisizione di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

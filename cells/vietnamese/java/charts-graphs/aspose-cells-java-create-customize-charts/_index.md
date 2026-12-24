@@ -14,12 +14,6 @@ url: /vi/java/charts-graphs/aspose-cells-java-create-customize-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo biểu đồ cột với Aspose.Cells Java
 
 Trong các ứng dụng dựa trên dữ liệu ngày nay, **việc generate column chart** nhanh chóng và lập trình có thể biến các con số thô thành những hiểu biết trực quan rõ ràng. Dù bạn đang xây dựng một bảng điều khiển báo cáo, một công cụ phân tích, hay một tính năng xuất đơn giản, Aspose.Cells cho Java cung cấp cho bạn một API mượt mà để **create chart java** mà không cần thao tác với giao diện Excel. Trong hướng dẫn này, bạn sẽ học cách cài đặt thư viện, **populate Excel cells**, thêm một **chart sheet**, tùy chỉnh **chart title**, và cuối cùng **export workbook excel** ra một tệp.
@@ -243,11 +237,3 @@ A: Điền ô bằng `cells.importArray()` và giảm việc vẽ lại biểu �
 - [Bản dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Yêu cầu giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converteer Excel naar HTML en verberg opmerkingen met Aspose.Cells Java
 
 ## Invoering
@@ -159,12 +152,3 @@ Om het potentieel van de bibliotheek verder te verkennen, kunt u experimenteren 
 - **Download**: Download de nieuwste versie van [Releases-pagina](https://releases.aspose.com/cells/java/)
 - **Aankoop & Proefperiode**: Bekijk de prijzen en ontvang een proeflicentie op [Aspose's aankooppagina](https://purchase.aspose.com/buy) of [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Doe mee aan de discussie in de [Aspose Forum](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

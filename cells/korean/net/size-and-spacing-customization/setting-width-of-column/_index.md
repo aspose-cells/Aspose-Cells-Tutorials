@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 Excel에서 열 너비 설정
 
 ## 소개
@@ -77,12 +71,3 @@ fstream.Close();
 행의 너비를 설정하려면 다음을 사용할 수 있습니다. `SetRowHeight` 대신 방법 `SetColumnWidth` 방법.
 ### Aspose.Cells를 사용하여 Excel 파일의 열을 숨기는 방법이 있나요?
 예, 다음을 사용하여 열 너비를 0으로 설정하여 열을 숨길 수 있습니다. `SetColumnWidth` 방법.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

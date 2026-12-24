@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลงแผ่นงาน Excel เป็นรูปภาพโดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -173,12 +166,3 @@ sr.ToImage(0, OutputDir + "/outputWorksheetToImageDesiredSize.png");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9)
 
 เริ่มเรนเดอร์ข้อมูล Excel ของคุณเป็นรูปภาพวันนี้ และปลดล็อกความเป็นไปได้ใหม่ๆ สำหรับการแบ่งปันและนำเสนอข้อมูลเชิงลึกของคุณ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

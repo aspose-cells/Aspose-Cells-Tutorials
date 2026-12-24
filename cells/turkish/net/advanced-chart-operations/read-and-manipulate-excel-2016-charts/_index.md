@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 2016 Grafiklerini Okuyun ve Düzenleyin
 
 ## giriiş
@@ -150,11 +144,3 @@ Evet, Aspose erişebileceğiniz ücretsiz bir deneme sunuyor [Burada](https://re
 
 ### Aspose.Cells için desteği nereden alabilirim?
 Aspose forumunda destek ve topluluk tartışmaları bulabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

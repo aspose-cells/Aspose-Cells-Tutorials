@@ -36,10 +36,6 @@ title: डेटासेट को एक्सेल में बदलें
 url: /hi/net/templates-reporting/convert-dataset-to-excel-and-populate-an-excel-template/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # डेटासेट को Excel में बदलें और Excel टेम्पलेट को भरें
 
 यदि आपको **डेटासेट को Excel में बदलने** और मौजूदा वर्कबुक को स्वचालित रूप से भरने की आवश्यकता है, तो यह गाइड Aspose.Cells for .NET के साथ इसे कैसे करें दिखाता है। आप सीखेंगे कि **Excel टेम्पलेट को कैसे लोड करें**, स्मार्ट मार्कर को डेटा से कैसे बदलें, और **टेम्पलेट से Excel कैसे जनरेट करें** केवल कुछ लाइनों के कोड में।
@@ -206,17 +202,10 @@ class Program
 
 ---
 
-
 ## What Should You Learn Next?
-
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में निपुण हो सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
 
 - [Add Comment Excel – How to Populate an Excel Template with Smart Markers in](/cells/english/net/excel-comment-annotation/add-comment-excel-how-to-populate-an-excel-template-with-sma/)
 - [How to Load Template and Create Excel Report with SmartMarker](/cells/hindi/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
 - [Excel Template and Reporting Tutorials for Aspose.Cells Java](/cells/english/java/templates-reporting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /ar/java/charts-graphs/create-chart-workbook-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إنشاء ملف xlsx جافا باستخدام مخططات Aspose.Cells
 
 ## مقدمة
@@ -266,10 +262,3 @@ public class SaveWorkbook {
 - [إتقان Aspose.Cells في Java: إعداد المصنف وتصور البيانات بالمخططات](/cells/java/charts-graphs/aspose-cells-java-setup-data-visualization/)
 - [إتقان Excel مع Aspose.Cells Java: إنشاء المصنف وتخصيص المخططات](/cells/java/charts-graphs/aspose-cells-java-workbook-chart-customization/)
 - [إضافة تسميات البيانات إلى مخطط Excel باستخدام Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,12 +12,6 @@ url: /pt/java/cell-operations/master-cell-merging-unmerging-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como criar cabeçalho mesclado no Excel com Aspose.Cells para Java
 
 ## Introdução
@@ -237,11 +231,3 @@ A: Após mesclar, recupere a célula superior esquerda e modifique sua proprieda
 **Última atualização:** 2026-03-28  
 **Testado com:** Aspose.Cells 25.3 (Java)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

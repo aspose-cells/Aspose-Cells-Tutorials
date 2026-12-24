@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 将 DataGrid 导入 Excel 工作簿
 
 ## 介绍
@@ -185,11 +178,3 @@ workbook.save(outputDir + "/output.xlsx");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 利用 Aspose.Cells for .NET，您可以显著增强应用程序与 Excel 文件的交互能力，为数据导出和报表需求提供强大的解决方案。立即在您的项目中尝试实施本指南！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

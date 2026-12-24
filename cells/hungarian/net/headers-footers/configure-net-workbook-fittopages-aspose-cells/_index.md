@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET munkafüzet konfigurálása és mentése nyomtatásra az Aspose.Cells használatával: FitToPages útmutató
 
 ## Bevezetés
@@ -179,11 +172,3 @@ A5: Az Aspose támogatási fórum elérhető a következő címen: [Aspose Fóru
 - **Vásárlás**Teljes hozzáférésért látogasson el ide: [Aspose vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**: Kezdje próbaverzióval, vagy igényeljen ideiglenes licencet a következő címen: [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Segítségre van szüksége? Csatlakozzon a közösségi beszélgetéshez a következőn: [Aspose Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

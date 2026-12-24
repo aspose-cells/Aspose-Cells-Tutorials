@@ -47,10 +47,6 @@ title: Arbeitsmappe als XPS in C# speichern – Schritt‑für‑Schritt‑Anlei
 url: /de/net/xps-and-pdf-operations/save-workbook-as-xps-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arbeitsmappe als XPS in C# speichern – Vollständiger Programmierleitfaden
 
 Haben Sie schon versucht, **eine Arbeitsmappe als XPS zu speichern** und sind an einer Wand gestoßen, weil die Dokumentation vage war? Sie sind nicht allein. Egal, ob Sie eine druckbare XPS‑Version eines Finanzberichts benötigen oder einfach mit vektor‑basierten Formaten experimentieren – das Umwandeln einer Excel‑Arbeitsmappe in ein XPS‑Dokument ist überraschend einfach, sobald man die richtigen API‑Aufrufe kennt.
@@ -253,14 +249,8 @@ Experimentieren Sie, brechen Sie Dinge und stellen Sie Fragen in den Kommentaren
 
 ## Was sollten Sie als Nächstes lernen?
 
-
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, damit Sie weitere API‑Funktionen meistern und alternative Implementierungsansätze in Ihren eigenen Projekten erkunden können.
 
 - [Export Excel to XPS with Aspose.Cells for Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/aspose-cells-java-export-excel-xps/)
 - [Export Excel Xps Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-xps-aspose-cells-net/)
 - [Export Excel Xps Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-xps-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

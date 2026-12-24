@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Az Aspose.Cells használata .NET-hez: Hasonló szegélystílusok exportálása Excelből HTML-be
 
 ## Bevezetés
@@ -140,11 +133,3 @@ Készségeid további fejlesztéséhez érdemes lehet az Aspose.Cells további f
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el utazását még ma az Aspose.Cells for .NET segítségével, és alakítsa át az Excel adatexportálás kezelését!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

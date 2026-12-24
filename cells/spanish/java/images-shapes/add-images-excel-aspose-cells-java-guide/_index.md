@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo agregar imágenes a Excel usando Aspose.Cells con Java
 
 ## Introducción
@@ -186,12 +179,3 @@ R: Implemente bloques try-catch alrededor de su código y consulte la documentac
 - **Apoyo:** [Soporte del foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Pruebe implementar esta solución en su próximo proyecto y vea cuánto tiempo puede ahorrar al automatizar la inserción de imágenes en archivos Excel con Aspose.Cells para Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

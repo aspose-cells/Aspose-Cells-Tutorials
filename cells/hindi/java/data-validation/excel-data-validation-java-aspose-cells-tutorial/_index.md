@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके जावा में Excel डेटा सत्यापन में महारत हासिल करें
 
 ## परिचय
@@ -195,11 +188,3 @@ A5: अलग का उपयोग करें `Validation` विशिष�
 - **सहयता मंच**: [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 इन संसाधनों का पता लगाने के लिए स्वतंत्र महसूस करें और आज ही Java के लिए Aspose.Cells के साथ आरंभ करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

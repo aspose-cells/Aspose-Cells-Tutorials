@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在工作表中編輯主題評論
 
 ## 介紹
@@ -103,12 +97,3 @@ Console.WriteLine("EditThreadedComments executed successfully.");
 您可以存取完整的文檔 [這裡](https://reference。aspose.com/cells/net/).
 ### 如果我在使用 Aspose.Cells 時遇到問題怎麼辦？
 如有任何疑問或需要協助，請隨時造訪支援論壇 [這裡](https://forum。aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

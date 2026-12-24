@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konfigurasikan Opsi PivotTable dengan Aspose.Cells untuk Java: Panduan Lengkap
 
 ## Bevezetés
@@ -167,11 +160,3 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur lain seperti integrasi bag
 - **Ingyenes próbaverzió**: Uji fitur dengan [versi uji coba gratis](https://releases.aspose.com/cells/java/)
 
 Panduan ini akan membantu Anda memanfaatkan potensi penuh Aspose.Cells untuk Java dalam mengonfigurasi PivotTable secara efektif. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

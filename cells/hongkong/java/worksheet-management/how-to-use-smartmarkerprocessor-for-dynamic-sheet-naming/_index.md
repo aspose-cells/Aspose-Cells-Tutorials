@@ -45,10 +45,6 @@ title: 如何使用 SmartMarkerProcessor 進行動態工作表命名
 url: /zh-hant/java/worksheet-management/how-to-use-smartmarkerprocessor-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 SmartMarkerProcessor 進行動態工作表命名
 
 有沒有想過 **如何使用 SmartMarkerProcessor** 在需要從範本輸出大量明細工作表時？你並不是唯一的開發者——在資料產生數十列時，保持工作表名稱整齊是一大挑戰。好消息是，只要寫幾行 Java 程式碼，就能讓 SmartMarkerProcessor 承擔繁重工作，並自動為每個產生的工作表賦予有意義的名稱。
@@ -221,7 +217,6 @@ processor.setDetailSheetNewName("Report_{0}_{1}");
 
 盡情實驗——更換命名模式、玩弄不同資料結構，或將此片段整合到更大的報表管線中。祝開發順利！
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南所示技術緊密相關，能進一步深化你的技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並探索在專案中使用的替代實作方式。
@@ -229,8 +224,3 @@ processor.setDetailSheetNewName("Report_{0}_{1}");
 - [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
 - [How to Use Aspose to Manage Excel Hyperlinks in Java](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

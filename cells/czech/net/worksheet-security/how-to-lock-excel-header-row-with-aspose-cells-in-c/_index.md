@@ -48,10 +48,6 @@ title: Jak zamknout řádek záhlaví v Excelu pomocí Aspose.Cells v C#
 url: /cs/net/worksheet-security/how-to-lock-excel-header-row-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zamknout řádek záhlaví v Excelu pomocí Aspose.Cells v C#
 
 Pokud potřebujete **zamknout řádek záhlaví v Excelu**, aby uživatelé nemohli upravovat názvy sloupců, tento návod vám ukáže přesné kroky. Uvidíte, jak chránit záhlaví tabulky, ověřit ochranu a **uložit chráněný sešit** bez další konfigurace.
@@ -197,7 +193,6 @@ Nyní máte spolehlivý programový způsob, jak **chránit záhlaví tabulky** 
 
 *Chcete automatizovat další úkoly v Excelu? Prozkoumejte naše tutoriály o **zamykání buněk**, aplikaci datové validace a generování grafů přímo z C#.*
 
-
 ## Co se naučíte dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční ukázky kódu s podrobným vysvětlením, aby vám pomohl zvládnout další funkce API a prozkoumat alternativní implementační přístupy ve vlastních projektech.
@@ -205,8 +200,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [how to delete rows in Excel with C# – protect table header](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [How to Lock Cells and Protect Sheets in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

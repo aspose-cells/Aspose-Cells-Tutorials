@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Megjegyzések hozzáadása Excel-táblázatokhoz az Aspose.Cells .NET használatával: lépésről lépésre útmutató
 
 Az Excel-táblázatok áttekinthetőségének javítása kulcsfontosságú a hatékony adatkezelés és jelentéskészítés szempontjából. Ez az oktatóanyag végigvezet azon, hogyan adhatsz megjegyzéseket táblázatokhoz vagy listaobjektumokhoz Excel-fájlokban az Aspose.Cells .NET használatával, biztosítva, hogy az adatok bemutatása világos és informatív legyen.
@@ -135,11 +128,3 @@ Kísérletezz ezekkel a koncepciókkal, hogy lásd, hogyan illeszkednek a projek
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

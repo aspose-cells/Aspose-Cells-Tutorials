@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 切片器管理
 
 ## 介绍
@@ -51,11 +45,3 @@
 掌握使用 Aspose.Cells for .NET 渲染切片器的方法。按照我们详细的指南，轻松创建视觉上引人入胜的 Excel 演示文稿。
 ### [在 Aspose.Cells .NET 中更新切片器](./update-slicers/)
 通过本分步指南了解如何使用 Aspose.Cells for .NET 更新 Excel 中的切片器并增强您的数据分析技能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

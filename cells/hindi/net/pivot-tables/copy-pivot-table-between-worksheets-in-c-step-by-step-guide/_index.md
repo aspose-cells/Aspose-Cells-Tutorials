@@ -34,10 +34,6 @@ title: C# में वर्कशीट्स के बीच पिवट �
 url: /hi/net/pivot-tables/copy-pivot-table-between-worksheets-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में वर्कशीट्स के बीच पिवट टेबल कॉपी करना – चरण‑दर‑चरण गाइड
 
 यदि आपको .xlsx फ़ाइल में एक शीट से दूसरी शीट में **पिवट टेबल कॉपी** करनी है, तो यह गाइड आपको C# के साथ इसे कैसे करना है, बिल्कुल दिखाएगा। आप सीखेंगे कि **Excel workbook C# लोड** कैसे करें, मिलते‑जुलते रेंज को परिभाषित करें, और **range को worksheet में कॉपी** करें जबकि पिवट को अपरिवर्तित रखें। समाधान Aspose.Cells .NET के साथ काम करता है, जो कॉपी ऑपरेशन्स के दौरान पिवट परिभाषाओं को संरक्षित रखता है।
@@ -170,8 +166,3 @@ Sheet1 (original)          Sheet2 (copy)
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [How to copy range with pivot tables in C# – Complete Guide](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

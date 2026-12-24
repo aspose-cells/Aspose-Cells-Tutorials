@@ -21,10 +21,6 @@ title: Ανάλυση Φωλιασμένου JSON C# – Δημιουργία JS
 url: /el/net/smart-markers-dynamic-data/parse-nested-json-c-create-json-payload-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Parse Nested JSON C# – Create JSON Payload C#  
 
 Έχετε χρειαστεί ποτέ να **αναλύσετε nested JSON C#** αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είστε μόνοι—πολλοί προγραμματιστές συναντούν εμπόδια όταν τα δεδομένα τους περιέχουν πίνακες μέσα σε αντικείμενα. Το καλό νέο είναι ότι με λίγες γραμμές κώδικα μπορείτε τόσο να **δημιουργήσετε JSON payload C#** όσο και να αφήσετε το SmartMarkers να διασχίσει τη δομή με εσάς.  
@@ -182,8 +178,3 @@ Order Id: 2
 Νιώστε ελεύθεροι να πειραματιστείτε—αντικαταστήστε τον πίνακα `Orders` με πελάτες, τιμολόγια ή οποιαδήποτε ιεραρχικά δεδομένα χρειάζεστε για **parse nested json c#**. Το μοτίβο παραμένει το ίδιο.
 
 Καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

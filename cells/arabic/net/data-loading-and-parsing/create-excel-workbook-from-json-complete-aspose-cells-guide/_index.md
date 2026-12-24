@@ -23,10 +23,6 @@ title: إنشاء دفتر عمل إكسل من JSON – دليل Aspose.Cells �
 url: /ar/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مصنف Excel من JSON – دليل Aspose.Cells الكامل
 
 هل احتجت يوماً إلى **إنشاء مصنف Excel** من قطعة JSON لكن لم تكن متأكدًا من أين تبدأ؟ لست وحدك. كثير من المطورين يواجهون نفس المشكلة عندما يكون لديهم حمولة JSON ويحتاجون إلى جدول بيانات منظم للتقارير أو تبادل البيانات.  
@@ -251,8 +247,3 @@ workbook.Worksheets[0].Cells["A1"].SetStyle(style);
 إذا كان لديك أسئلة أو واجهت أي عائق، اترك تعليقًا أدناه. برمجة سعيدة، واستمتع بتحويل JSON إلى جداول بيانات رائعة! 
 
 ![Create Excel workbook with JSON data](/images/create-excel-workbook-json.png "Illustration of a JSON array being transformed into an Excel sheet")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

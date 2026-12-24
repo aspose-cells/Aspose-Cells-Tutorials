@@ -56,10 +56,6 @@ title: C#でwrapcolsを使用する方法 – ExcelのWRAPROWSと数式再計算
 url: /ja/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で wrapcols を使用する方法 – Excel WRAPROWS と数式再計算の完全ガイド
 
 長いリストをきれいなグリッドに変形したいとき、**wrapcols の使い方** を考えたことはありませんか？ 手動でコピー＆ペーストする方法もありますが、遅くてミスが起きやすく、正直面倒です。 良いニュースは、Excel の `WRAPCOLS`（とその兄弟関数 `WRAPROWS`）がその重い作業を代行してくれ、さらに C# コードから操作できることです。
@@ -275,7 +271,6 @@ class Program
 
 ![Diagram showing how wrapcols and wraprows transform a single column into a grid – how to use wrapcols example](wrapcols-wraprows-diagram.png "how to use wrapcols example")
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。 各リソースには完全なコード例とステップバイステップの解説が含まれており、API の追加機能を習得したり、代替実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
@@ -283,8 +278,3 @@ class Program
 - [How to Use Aspose.Cells for .NET to Group Rows and Columns in Excel](/cells/english/net/data-analysis/excel-grouping-aspose-cells-net/)
 - [How to Hide Rows and Columns in Excel Using Aspose.Cells .NET: A Comprehensive Guide](/cells/english/net/range-management/aspose-cells-net-hide-rows-columns-excel/)
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step-by-Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

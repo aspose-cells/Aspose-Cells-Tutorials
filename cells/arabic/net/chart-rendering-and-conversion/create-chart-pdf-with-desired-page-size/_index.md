@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء مخطط PDF بحجم الصفحة المطلوب
 
 ## مقدمة
@@ -147,11 +141,3 @@ Console.WriteLine("CreateChartPDFWithDesiredPageSize executed successfully.");
 
 ### كيف يمكنني شراء Aspose.Cells؟  
 يمكنك شراء Aspose.Cells من [صفحة الشراء](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Odczyt pliku Excel w C# – Jak efektywnie wczytać skoroszyt Excel w C#
 url: /pl/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odczyt pliku Excel C# – Kompletny przewodnik po ładowaniu skoroszytu Excel
 
 Zastanawiałeś się kiedyś, jak **read Excel file C#** bez walki z COM interop lub niechlujnymi sztuczkami CSV? Nie jesteś sam. W wielu projektach — czy to generator raportów finansowych, czy narzędzie do migracji danych — będziesz potrzebował **load Excel workbook C#** szybko, bezpiecznie i z pełną wiernością.  
@@ -283,8 +279,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak załadować skoroszyt Excel bez zdefiniowanych nazw przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Efektywna obsługa plików Excel: ładowanie plików bez wykresów przy użyciu Aspose.Cells .NET](/cells/english/net/workbook-operations/load-excel-files-without-charts-aspose-cells-dotnet/)
 - [Jak załadować skoroszyt Excel i ustawić rozmiary drukarki przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

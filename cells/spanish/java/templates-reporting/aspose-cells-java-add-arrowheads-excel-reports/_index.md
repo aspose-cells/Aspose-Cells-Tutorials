@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando los informes de Excel: Cómo añadir puntas de flecha en Aspose.Cells para Java
 
 ## Introducción
@@ -218,11 +211,3 @@ A: Acceda a ellos utilizando `getWorksheets().get(index)` con el índice deseado
 
 **P: ¿Existen consideraciones de rendimiento al procesar libros de trabajo grandes?**
 R: Sí, optimice el código minimizando la creación de objetos dentro de los bucles y monitoree el uso de memoria para evitar fugas. Utilice las estructuras de datos eficientes que ofrece Aspose.Cells para un mejor rendimiento.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

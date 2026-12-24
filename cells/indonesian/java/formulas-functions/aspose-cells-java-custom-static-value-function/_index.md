@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuat Fungsi Nilai Statis Kustom di Aspose.Cells Java
 
 ## Bevezetés
@@ -179,12 +172,3 @@ Dalam tutorial ini, kami telah menjelajahi cara memperluas `AbstractCalculationE
 ## GYIK szekció
 1. **Apa itu Aspose.Cells untuk Java?**
    - Pustaka yang memungkinkan pengembang untuk membuat, memodifikasi, dan mengonversi file Excel secara terprogram.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiera kalkylblad från en arbetsbok till en annan med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -120,12 +114,3 @@ Du kan använda `Cells` egenskap för att komma åt och manipulera specifika cel
 Du kan använda anpassad kod för att kopiera värden cell för cell om du föredrar att utesluta formatering.
 ### Kan jag testa den här funktionen utan licens?  
 Ja, Aspose erbjuder en [gratis provperiod](https://releases.aspose.com/) att utforska dess funktioner utan begränsningar.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: Ubah Buku Kerja Excel ke CSV – Panduan Lengkap C#
 url: /id/net/csv-file-handling/convert-excel-workbook-to-csv-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi Workbook Excel ke CSV – Panduan Lengkap C#
 
 Pernah bertanya-tanya bagaimana **mengonversi workbook Excel ke CSV** tanpa kehilangan presisi yang Anda butuhkan? Anda bukan satu-satunya. Banyak pengembang menemui kendala saat mereka mencoba *menulis data Excel ke file CSV* dan berakhir dengan angka yang rusak atau pemisah yang tidak tepat.
@@ -238,8 +234,3 @@ Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan d
 - [Mengonversi Excel ke CSV menggunakan Aspose.Cells .NET: Panduan Lengkap](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Cara Mengonversi File Excel ke MHTML Menggunakan Aspose.Cells untuk .NET: Panduan Langkah‑demi‑Langkah](/cells/english/net/workbook-operations/excel-to-mht-conversion-aspose-cells-net/)
 - [Cara Mengonversi Lembar Excel ke Gambar Menggunakan Aspose.Cells .NET (Panduan Langkah‑demi‑Langkah)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

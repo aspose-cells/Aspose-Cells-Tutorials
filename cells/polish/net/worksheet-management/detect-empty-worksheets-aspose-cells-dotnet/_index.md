@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak wykrywać puste arkusze kalkulacyjne w .NET przy użyciu Aspose.Cells
 
 Witamy w naszym kompleksowym przewodniku wykrywania pustych arkuszy roboczych za pomocą Aspose.Cells dla .NET. Ta funkcjonalność jest niezbędna w przypadku dużych skoroszytów, ponieważ identyfikacja pustych arkuszy może zaoszczędzić czas i zasoby. W tym samouczku dowiesz się, jak skutecznie identyfikować puste arkusze robocze w skoroszycie za pomocą języka C#.
@@ -173,11 +166,3 @@ Gotowy na więcej? Spróbuj wdrożyć te techniki w swoim następnym projekcie!
 - [Bezpłatna wersja próbna](https://releases.aspose.com/cells/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

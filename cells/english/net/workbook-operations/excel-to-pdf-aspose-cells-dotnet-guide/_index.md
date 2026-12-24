@@ -13,13 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converting Excel Files to PDF Using Aspose.Cells for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -166,11 +159,3 @@ Ready to try it out? Begin by integrating Aspose.Cells into your next project an
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 With this comprehensive guide, you're well-equipped to start converting Excel files to PDFs using Aspose.Cells for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

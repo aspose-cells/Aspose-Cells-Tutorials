@@ -50,10 +50,6 @@ title: Cách Lưu Tệp Mẫu Excel – Hướng Dẫn Từng Bước
 url: /vi/net/templates-reporting/how-to-save-excel-template-file-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Lưu Tệp Mẫu Excel – Hướng Dẫn C# Hoàn Chỉnh
 
 Bạn đã bao giờ tự hỏi **cách lưu tệp mẫu Excel** để có thể tái sử dụng cùng một bố cục nhiều lần chưa? Bạn không phải là người duy nhất. Nhiều nhà phát triển cần một cách sạch sẽ để gửi một bảng tính mà sau này sẽ được điền dữ liệu thực, và bí quyết là nhúng các placeholder ngay trong workbook.
@@ -258,8 +254,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách Tạo và Lưu File Excel với Aspose.Cells cho .NET: Hướng Dẫn Toàn Diện](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [Cách Lưu File Excel ở Nhiều Định Dạng Sử Dụng Aspose.Cells .NET (Hướng Dẫn 2023)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [Cách Lưu Workbook Excel trong Java Sử Dụng Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

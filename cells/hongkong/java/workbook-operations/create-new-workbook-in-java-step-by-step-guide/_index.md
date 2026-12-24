@@ -27,10 +27,6 @@ title: 在 Java 中建立新工作簿 – 逐步指南
 url: /zh-hant/java/workbook-operations/create-new-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Java 中建立新工作簿 – 完整程式指南
 
 有沒有想過 **在 Java 中建立新工作簿**，卻不想與低階檔案串流糾纏？你並不孤單。無論是建構報表引擎，或是需要產出專案特定的 Excel 檔案，程式化產生 Excel 工作簿都是必備技能。
@@ -203,8 +199,3 @@ Loaded ProjectId: 12345
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java \| Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

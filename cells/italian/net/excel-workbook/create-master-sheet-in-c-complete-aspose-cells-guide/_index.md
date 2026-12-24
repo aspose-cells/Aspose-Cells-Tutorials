@@ -23,10 +23,6 @@ title: Crea foglio master in C# – Guida completa a Aspose.Cells
 url: /it/net/excel-workbook/create-master-sheet-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea foglio master in C# – Guida completa ad Aspose.Cells
 
 Ti è mai capitato di dover **creare un foglio master** in un file Excel ma non eri sicuro di come gestire una serie di fogli di dettaglio che condividono lo stesso nome di base? Non sei solo. In molti scenari di reporting ti ritrovi con decine di schede di dettaglio, e il comportamento predefinito della maggior parte delle librerie è lanciare un'eccezione quando due fogli dovessero avere lo stesso nome.  
@@ -221,8 +217,3 @@ Assolutamente. Il metodo `Save` scrive il pacchetto Open XML che Excel si aspett
 | Tip | Why it matters |
 |-----|----------------|
 | **Dispose `Workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

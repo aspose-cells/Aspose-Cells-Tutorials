@@ -29,10 +29,6 @@ title: Pobierz adres wybranej komórki w GridJs – Pełny przewodnik JavaScript
 url: /pl/python/integration-and-interoperability/get-selected-cell-address-in-gridjs-full-javascript-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pobierz adres wybranej komórki – Kompletny samouczek JavaScript dla GridJs
 
 Czy kiedykolwiek potrzebowałeś **get selected cell address** z tabeli GridJs, ale nie byłeś pewien, którego wywołania API użyć? Nie jesteś jedyny. W wielu panelach administracyjnych użytkownicy klikają komórkę, edytują wartość w modalnym oknie i oczekują, że siatka natychmiast odzwierciedli zmianę. Ten samouczek pokazuje dokładnie, jak pobrać ten adres, odczytać nową cenę z pola wejściowego i **update grid cell value** bez przeładowania strony.
@@ -289,7 +285,6 @@ Poniżej pełny kod, który możesz skopiować‑wkleić do jednego pliku HTML. 
         document.getElementById('editModal').classList
 ```
 
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu wraz z krok‑po‑kroku wyjaśnieniami, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -297,8 +292,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Uzyskaj adres, liczbę komórek i offset dla całego zakresu Excel](/cells/english/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Uzyskaj adres, liczbę komórek i offset dla całego zakresu Excel](/cells/german/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
 - [Uzyskaj adres, liczbę komórek i offset dla całego zakresu Excel](/cells/french/net/excel-range-address-calculation/get-address-cell-count-and-offset-for-entire-excel-range/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

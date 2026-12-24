@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel automatizálás elsajátítása Aspose.Cells Java segítségével: Adatok betöltése és keresése
 
 ## Bevezetés
@@ -162,12 +155,3 @@ Mostanra már magabiztosan kell tudnod Excel-fájlokat betölteni munkafüzetekb
 - [Támogatási fórum](https://forum.aspose.com/c/cells/9)
 
 Kezdje el a hatékony Excel-automatizálás útját még ma az Aspose.Cells for Java segítségével!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

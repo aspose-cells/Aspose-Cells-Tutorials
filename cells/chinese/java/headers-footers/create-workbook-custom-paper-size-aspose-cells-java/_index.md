@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 创建工作簿并设置自定义纸张尺寸
 
 ## 介绍
@@ -173,12 +166,3 @@ import com.aspose.cells.Workbook;
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 深入研究 Aspose.Cells for Java 并立即提升您的 Excel 自动化项目！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

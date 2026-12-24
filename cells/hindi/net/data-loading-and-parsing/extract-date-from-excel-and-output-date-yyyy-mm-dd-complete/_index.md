@@ -22,10 +22,6 @@ title: Excel से तारीख निकालें और yyyy‑mm‑dd 
 url: /hi/net/data-loading-and-parsing/extract-date-from-excel-and-output-date-yyyy-mm-dd-complete/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel से तिथि निकालें – ISO फ़ॉर्मेट में yyyy‑mm‑dd तिथि कैसे आउटपुट करें
 
 क्या आपको कभी **Excel से तिथि निकालनी** पड़ी है लेकिन जापानी युग तिथियों को संभालने या साफ़ `yyyy‑mm‑dd` स्ट्रिंग प्राप्त करने में संदेह रहा है? आप अकेले नहीं हैं। कई डेटा‑माइग्रेशन प्रोजेक्ट्स में स्रोत वर्कबुक जापानी सम्राट कैलेंडर का उपयोग करके तिथियों को संग्रहीत करता है, और डाउनस्ट्रीम सिस्टम एक ISO‑अनुपालन तिथि जैसे `2024-04-01` की अपेक्षा करता है।
@@ -220,8 +216,3 @@ loadOptions.Calendar = new HebrewCalendar();         // for Hebrew dates
 हमने वह सब कवर किया है जो आपको **Excel से तिथि निकालने**, जापानी युग मानों को संभालने, और **yyyy‑mm‑dd तिथि आउटपुट करने** के लिए चाहिए, ताकि यह आधुनिक APIs द्वारा पसंद किए जाने वाले **display date iso format** के अनुरूप हो। समाधान स्व-निहित है, किसी भी .NET संस्करण के साथ काम करता है जो Aspose.Cells का समर्थन करता है, और एक ही लाइन परिवर्तन से अन्य कैलेंडरों में विस्तारित किया जा सकता है।
 
 क्या आपके मन में कोई अलग कैलेंडर है? या शायद आप कई कॉलम से तिथियाँ निकाल रहे हैं? `ExtractIsoDate` हेल्पर को संशोधित करने या नीचे टिप्पणी छोड़ने में संकोच न करें। कोडिंग का आनंद लें, और आपकी तिथियाँ हमेशा परिपूर्ण ISO सिंक में रहें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

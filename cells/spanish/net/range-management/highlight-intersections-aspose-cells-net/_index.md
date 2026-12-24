@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Resaltar rangos que se intersecan en Excel con Aspose.Cells .NET
 
 ## Introducción
@@ -166,11 +159,3 @@ Ya domina la detección y el resaltado de rangos que se intersecan con Aspose.Ce
 - [Foro de soporte](https://forum.aspose.com/c/cells/9)
 
 ¡Ahora es tu turno de implementar esta solución y mejorar la gestión de tus hojas de cálculo de Excel con Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

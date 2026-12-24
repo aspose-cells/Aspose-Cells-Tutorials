@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa pracovních listů v Excelu s Aspose.Cells pro .NET
 
 ## Zavedení
@@ -157,11 +151,3 @@ Naučte se, jak pomocí Aspose.Cells pro .NET v C# vytvořit v Excelu více prac
 
 ### [Jak použít SmartMarkerProcessor – Přejmenovat existující list v Excelu](./how-to-use-smartmarkerprocessor-rename-existing-sheet-in-exc/)
 Naučte se, jak pomocí SmartMarkerProcessor přejmenovat existující list v Excelu pomocí Aspose.Cells pro .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Att göra en cell aktiv programmatiskt i Excel
 
 ## Introduktion
@@ -115,12 +109,3 @@ Absolut! Aspose.Cells är utformat för att hantera stora Excel-filer effektivt,
 Nej, Aspose.Cells fungerar oberoende av Microsoft Excel, vilket gör att du kan skapa och manipulera Excel-filer på vilken server eller miljö som helst.
 ### Hur kan jag få support för Aspose.Cells?
 Du kan få tillgång till support för Aspose.Cells via [Aspose-forumet](https://forum.aspose.com/c/cells/9), där du kan ställa frågor och dela erfarenheter med andra användare.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

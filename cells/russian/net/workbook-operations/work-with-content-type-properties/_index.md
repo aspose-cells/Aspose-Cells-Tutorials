@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Работа со свойствами типа контента рабочей книги
 
 ## Введение
@@ -85,11 +79,3 @@ Aspose.Cells — мощная библиотека для работы с фай
 Конечно! Вы можете ознакомиться с бесплатной пробной версией [эта ссылка](https://releases.aspose.com/).
 ### Где я могу найти поддержку Aspose.Cells?
 По любым вопросам поддержки вы можете обратиться по адресу [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

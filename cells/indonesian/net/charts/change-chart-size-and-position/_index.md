@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengubah Ukuran dan Memposisikan Ulang Bagan di Excel menggunakan Aspose.Cells 
 Aspose.Cells untuk .NET menyediakan API yang canggih untuk bekerja dengan file Excel secara terprogram. Contoh ini menunjukkan cara mengubah ukuran dan memposisikan ulang bagan dalam buku kerja Excel menggunakan Aspose.Cells. Apakah Anda perlu menyesuaikan dimensi bagan atau memindahkannya ke posisi tertentu, tutorial ini memandu Anda melalui proses tersebut dengan kode C# yang mudah diikuti. Dengan memanfaatkan Aspose.Cells, Anda dapat memanipulasi bagan Excel dengan lancar, memastikan laporan dan presentasi data visual Anda diformat dengan tepat.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/change-chart-size-and-position" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Telepítési utasítások:  
 
 Untuk menggunakan Aspose.Cells untuk .NET, ikuti langkah-langkah berikut:  
@@ -55,11 +44,3 @@ Untuk uji coba gratis, kunjungi [Aspose ingyenes próbaverzió](https://releases
 Untuk membeli lisensi, kunjungi [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).  
 Untuk dokumentasi lengkap, kunjungi [Aspose.Cells .NET dokumentációhoz](https://docs.aspose.com/cells/net/).  
 Untuk menjelajahi referensi API lengkap, lihat [Aspose.Cells .NET API-referencia](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

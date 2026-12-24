@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování souborů CSV
 
 ## Zavedení
@@ -27,7 +23,6 @@ Představte si to jako pořádání večírku – potřebujete vědět, kolik ho
 
 Pro další informace se neváhejte podívat na naše podrobné návody na [otevírání souborů CSV](./csv-file-opening-csv-files/) a [použití preferovaných parserů](./csv-file-opening-csv-files-with-preferred-parser/)Přeji vám šťastné programování a ať je vaše práce s CSV soubory vždy efektivní!
 
-
 ## Návody na práci se soubory CSV
 ### [Otevírání souborů CSV](./csv-file-opening-csv-files/)
 Naučte se, jak otevírat soubory CSV pomocí Aspose.Cells pro .NET s naším komplexním návodem krok za krokem. Manipulace s kmenovými daty.
@@ -42,14 +37,8 @@ Naučte se vytvořit nový sešit a exportovat jej do CSV pomocí Aspose.Cells p
 ### [Jak vytvořit CSV z Excelu pomocí Aspose.Cells v C#](./how-to-create-csv-from-excel-using-aspose-cells-in-c/)
 Naučte se, jak převést Excel do CSV pomocí Aspose.Cells v C# krok za krokem.
 
-
-
-
 ### [Jak exportovat Excel do CSV v C# pomocí Aspose.Cells](./how-to-export-excel-to-csv-in-c-with-aspose-cells/)
 Naučte se exportovat soubory Excel do CSV v C# s využitím Aspose.Cells.
-
-
-
 
 ### [Export tabulky do CSV – Kompletní průvodce C# s vlastními formáty čísel](./export-table-to-csv-complete-c-guide-with-custom-number-form/)
 Naučte se exportovat tabulky do CSV v C# s podporou vlastních formátů čísel pomocí Aspose.Cells.
@@ -79,10 +68,3 @@ Naučte se, jak uložit sešit jako CSV v C# pomocí Aspose.Cells krok za krokem
 Naučte se, jak exportovat Excel sešit do CSV pomocí Aspose.Cells pro .NET v C# krok za krokem.
 ### [Jak uložit sešit jako CSV a formátovat buňky](./how-to-save-workbook-as-csv-and-format-cells/)
 Naučte se, jak uložit sešit jako CSV a aplikovat formátování buněk pomocí Aspose.Cells pro .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

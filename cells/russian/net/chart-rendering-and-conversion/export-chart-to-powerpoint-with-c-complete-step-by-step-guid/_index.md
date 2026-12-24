@@ -24,10 +24,6 @@ title: Экспорт диаграммы в PowerPoint с помощью C# �
 url: /ru/net/chart-rendering-and-conversion/export-chart-to-powerpoint-with-c-complete-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Экспорт диаграммы в PowerPoint – Полный программный учебник
 
 Задумывались ли вы когда‑нибудь, как **export chart to PowerPoint** без потери возможности редактирования? Во многих сценариях отчётности вам нужен живой график внутри набора слайдов, но копировать и вставлять вручную — это хлопотно. Хорошая новость: это можно сделать программно, используя несколько строк C#.
@@ -231,8 +227,3 @@ Aspose.Cells копирует *текущие* значения данных в 
 - Попробуйте экспортировать **pivot charts** или **3‑D charts** — те же параметры применимы, но возможно потребуется подправить форматирование осей после экспорта.
 
 Если возникнут какие‑либо проблемы, оставьте комментарий ниже или ознакомьтесь с официальной документацией Aspose.Cells для последних изменений API. Счастливого кодинга и наслаждайтесь преобразованием диаграмм Excel в изысканные презентации PowerPoint всего лишь несколькими строками C#!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

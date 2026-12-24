@@ -35,10 +35,6 @@ title: Создание Excel‑файла программно на C# – ру
 url: /ru/net/excel-file-handling/create-excel-file-programmatically-in-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание Excel‑файла программно на C# – руководство
 
 Если вам нужно **создать Excel‑файл программно**, вы можете сделать это в несколько строк кода C#. В этом руководстве показано, как сгенерировать книгу Excel с помощью Aspose.Cells, разобрать дату в японском императорском формате, используя **кастомный формат DateTime.ParseExact**, записать эту дату в ячейку листа и, наконец, **сохранить Excel‑файл в стиле C#**. К концу у вас будет готовый к использованию файл *.xlsx*, содержащий правильно преобразованную григорианскую дату.
@@ -197,17 +193,10 @@ class Program
 
 ---
 
-
 ## Что следует изучить дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью рабочие примеры кода с пошаговыми объяснениями, помогающими освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Как создать и сохранить книгу Excel в формате ODS с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Как сохранить отдельные страницы Excel‑файла в PDF с помощью Aspose.Cells для .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Как создать и сохранить книгу Excel в формате SVG с помощью Aspose.Cells для Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

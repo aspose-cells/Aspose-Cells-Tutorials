@@ -54,10 +54,6 @@ title: Wie man Schriftarten beim Konvertieren von Excel nach HTML mit Aspose.Cel
 url: /de/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-converting-excel-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Schriftarten einbetten beim Konvertieren von Excel zu HTML mit Aspose.Cells
 
 Wie man Schriftarten in HTML einbettet, wenn ein Excel‑Arbeitsbuch konvertiert wird, ist entscheidend, um das ursprüngliche Aussehen in verschiedenen Browsern beizubehalten. Wenn Sie Excel zu HTML konvertieren und dabei benutzerdefinierte Schriftarten erhalten möchten, zeigt Ihnen dieser Leitfaden den kompletten Prozess. Sie erfahren außerdem, wie Sie Excel als HTML exportieren und warum das Einbetten von Schriftarten in HTML für eine konsistente Darstellung wichtig ist.
@@ -240,8 +236,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man Excel zu HTML exportiert – Schritt‑für‑Schritt‑Anleitung](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [Wie man Schriftarten in HTML einbettet – Vollständiger C#‑Leitfaden](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [Wie man Schriftarten beim Konvertieren von Excel zu PDF einbettet – Schritt‑für‑Schritt‑Anleitung](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

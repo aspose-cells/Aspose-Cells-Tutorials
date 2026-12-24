@@ -23,10 +23,6 @@ title: C# में स्ट्रिंग को DateTime में बदल
 url: /hi/net/excel-custom-number-date-formatting/convert-string-to-datetime-in-c-write-read-dates-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # स्ट्रिंग को DateTime में बदलें – C# के साथ Excel में तिथियों को लिखें और पढ़ें
 
 क्या आपको C# में Excel फ़ाइलों के साथ काम करते समय **convert string to DateTime** करने की ज़रूरत पड़ी है? शायद आपको बाहरी सिस्टम से `"R3/04/01"` फ़ॉर्मेट में कोई तिथि मिली और आप नहीं जानते कि उसे सही `DateTime` ऑब्जेक्ट में कैसे बदलें। अच्छी ख़बर यह है कि समाधान काफी सरल है—केवल कुछ लाइनों का कोड और एक छोटा “force formula calculation” ट्रिक।
@@ -182,8 +178,3 @@ class ExcelDateDemo
 बिना झिझक प्रयोग करें: इनपुट स्ट्रिंग बदलें, विभिन्न लोकल्स आज़माएँ, या लॉजिक को पूरे कॉलम तक विस्तारित करें। जब आप इन बुनियादी बातों में निपुण हो जाएंगे, तो Excel में तिथियों को संभालना बहुत आसान हो जाएगा।
 
 **अगले कदम** – **सेल्स को तिथि के रूप में फ़ॉर्मेट करना**, **कस्टम नंबर फ़ॉर्मेट्स का उपयोग**, या **वेब API के लिए वर्कबुक को स्ट्रीम में एक्सपोर्ट करना** जैसे संबंधित विषयों को एक्सप्लोर करें। Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

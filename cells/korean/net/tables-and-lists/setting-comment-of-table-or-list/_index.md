@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 표 또는 목록의 주석 설정
 
 ## 소개
@@ -86,12 +80,3 @@ Aspose.Cells를 체험판 기간 외에 사용하려면 라이선스를 구매�
 물론입니다! 지원 포럼에서 도움을 받으실 수 있습니다. [여기](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells 기능에 대한 자세한 내용은 어디에서 볼 수 있나요?  
 포괄적인 문서는 다음으로 이동하세요. [Aspose.Cells 문서 페이지](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatiser l'ajustement de la hauteur des lignes Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -189,11 +182,3 @@ Prêt à essayer ? Mettez en pratique ce que vous avez appris aujourd'hui dans 
 - **Options d'achat**: Trouvez les détails de la licence sur [Achat Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit**: Testez Aspose.Cells avec leur essai gratuit disponible [ici](https://releases.aspose.com/cells/java/).
 - **Forums de soutien**:Rejoignez les discussions et posez des questions dans le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

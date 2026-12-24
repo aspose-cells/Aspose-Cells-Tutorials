@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как открыть файлы с разделителями табуляции с помощью Aspose.Cells для .NET
 
 Эффективное открытие файлов с разделителями табуляции может быть сложной задачей, особенно при работе с большими наборами данных или определенными конфигурациями. Это всеобъемлющее руководство проведет вас через использование Aspose.Cells для .NET для беспрепятственного открытия этих файлов в ваших приложениях C#.
@@ -147,12 +140,3 @@ Aspose.Cells for .NET предоставляет универсальные ре
 - **Бесплатная пробная версия и временная лицензия**: [Попробуйте Aspose бесплатно](https://releases.aspose.com/cells/net/) | [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 
 Мы надеемся, что этот урок был полезен для начала работы с Aspose.Cells для .NET. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

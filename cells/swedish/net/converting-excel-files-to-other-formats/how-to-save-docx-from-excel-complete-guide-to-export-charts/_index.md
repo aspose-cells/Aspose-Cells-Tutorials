@@ -24,10 +24,6 @@ title: Hur man sparar DOCX från Excel – Komplett guide för att exportera dia
 url: /sv/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar DOCX från Excel – Komplett guide för att exportera diagram till Word
 
 Har du någonsin undrat **hur man sparar DOCX** direkt från en Excel-arbetsbok utan manuell copy‑paste? Kanske bygger du en rapporteringsmotor och behöver att diagrammet visas i ett Word‑dokument automatiskt. De goda nyheterna? Det är en barnlek med rätt bibliotek. I den här handledningen går vi igenom hur man konverterar en `.xlsx`‑fil till en `.docx`, exporterar hela arbetsboken **och** dess diagram till Word—allt i några få rader C#.
@@ -250,8 +246,3 @@ docxOptions.MemorySetting = MemorySetting.MemoryPreference; // uses disk cache
 Du vet nu **hur man sparar DOCX** från en Excel‑arbetsbok, hur man **convert Excel to DOCX**, och hur man **export chart to Word** med Aspose.Cells för .NET. De grundläggande stegen—ladda, konfigurera, spara—är enkla men ändå tillräckligt flexibla för verkliga scenarier som att generera kundklara rapporter eller automatisera dokumentpipelines.
 
 Har du fler frågor? Kanske behöver du **export Excel workbook word** med anpassade rubriker, eller du är nyfiken på att slå ihop flera DOCX‑filer efter export. Känn dig fri att utforska Aspose‑dokumentationen eller lämna en kommentar nedan. Lycka till med kodandet, och njut av att förvandla kalkylblad till redigerbara Word‑dokument utan manuellt arbete!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

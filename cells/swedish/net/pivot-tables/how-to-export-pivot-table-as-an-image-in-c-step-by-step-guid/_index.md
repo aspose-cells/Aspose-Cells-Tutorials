@@ -25,10 +25,6 @@ title: Hur man exporterar pivottabell som bild i C# – Steg‑för‑steg‑gui
 url: /sv/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man exporterar pivottabell som bild i C# – Komplett guide
 
 Har du någonsin undrat **hur man exporterar pivottabell som bild i C#** utan att behöva använda tredjepartsverktyg för skärmdumpar? Du är inte ensam—utvecklare behöver ofta en ren bild av ett pivottabell‑diagram för att bädda in i PDF‑filer, webbsidor eller e‑postrapporter. Den goda nyheten? Med några rader kod kan du hämta pivottabellen direkt ur en Excel‑fil och skriva den till en PNG.
@@ -277,8 +273,3 @@ Alla dessa tillägg bygger på samma grundkoncept som behandlats här, så känn
 Vi har gått igenom allt du behöver veta om **hur man exporterar pivottabell som bild i C#**: att ladda arbetsboken, extrahera pivottabell‑området och spara det som en bildfil. Det kompletta, körbara exemplet ovan visar de exakta stegen, förklarar “varför” bakom varje anrop och pekar även på vanliga fallgropar.
 
 Prova det med dina egna Excel‑filer, justera upplösningen eller loopa över flera pivottabeller—det finns gott om utrymme
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

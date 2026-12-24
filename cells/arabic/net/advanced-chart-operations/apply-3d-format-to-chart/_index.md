@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق تنسيق ثلاثي الأبعاد على الرسم البياني
 
 ## مقدمة
@@ -220,11 +214,3 @@ Aspose.Cells for .NET هي مكتبة قوية تسمح للمطورين بمع�
 
 ### أين يمكنني العثور على الدعم لـ Aspose.Cells؟
 للحصول على الدعم، يمكنك زيارة [منتدى أسبوزي](https://forum.aspose.com/c/cells/9) للمساعدة والمساعدة المجتمعية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

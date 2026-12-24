@@ -24,10 +24,6 @@ title: Terapkan Font Tebal pada Kotak Teks – Panduan C# Langkah demi Langkah
 url: /id/net/working-with-fonts-in-excel/apply-bold-font-to-a-textbox-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Terapkan Font Tebal pada Kotak Teks – Tutorial Lengkap C#
 
 Pernah membutuhkan untuk **menerapkan font tebal** pada sebuah kotak teks tetapi tidak yakin harus mulai dari mana? Anda tidak sendirian. Pada banyak kerangka UI, API terasa agak tersebar, dan kata “bold” dapat tersembunyi di balik properti seperti `Bold`, `Weight`, atau bahkan enum `FontStyle` yang terpisah.  
@@ -233,8 +229,3 @@ Siap untuk tantangan berikutnya? Coba gabungkan teknik ini dengan:
 Bereksperimen, iterasi, dan biarkan UI Anda berbicara lebih keras dengan teks tebal di tempat yang penting. Selamat coding!  
 
 ![Screenshot of a window displaying a bold “Note” textbox – apply bold font example](https://example.com/images/bold-font-textbox.png "apply bold font example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

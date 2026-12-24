@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Formule zoeken implementeren in Excel-bestanden met Aspose.Cells voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -152,11 +145,3 @@ Volgende stappen zijn onder meer het experimenteren met complexere zoekopdrachte
 - **Ondersteuningsforum**: [Aspose.Cells Gemeenschap](https://forum.aspose.com/c/cells/9)
 
 Met deze hulpmiddelen bent u goed toegerust om uw Excel-verwerkingsmogelijkheden te verbeteren met Aspose.Cells voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

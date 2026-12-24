@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Leer comentarios encadenados en Excel con Aspose.Cells .NET
 
 ## Introducción
@@ -141,12 +134,3 @@ estas alturas, ya debería tener una comprensión clara de cómo leer comentario
 - **Apoyo:** Visita el [Foro de Aspose](https://forum.aspose.com/c/cells/9) para el apoyo de la comunidad.
 
 Con esta guía completa, ya está preparado para mejorar sus capacidades de manejo de Excel con Aspose.Cells para .NET. ¡Que disfrute programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

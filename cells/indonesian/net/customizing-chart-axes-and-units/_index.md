@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyesuaikan Sumbu dan Unit Bagan
 
 ## Bevezetés
@@ -33,11 +27,3 @@ Sekarang setelah Anda menguasai penanganan unit otomatis, saatnya untuk menangan
 Pelajari cara menangani unit sumbu grafik otomatis di Excel seperti seorang profesional menggunakan Aspose.Cells for .NET! Tutorial langkah demi langkah disertakan.
 ### [Membaca Label Sumbu setelah Menghitung Bagan](./read-axis-labels-after-calculating-chart/)
 Bebaskan potensi Anda dengan Aspose.Cells untuk .NET. Pelajari cara membaca label sumbu bagan dengan mudah dalam panduan langkah demi langkah terperinci kami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

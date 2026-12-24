@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение и обработка диаграмм Excel 2016
 
 ## Введение
@@ -150,11 +144,3 @@ Aspose.Cells для .NET — это библиотека для программ
 
 ### Где я могу получить поддержку по Aspose.Cells?
 Поддержку и обсуждения в сообществе можно найти на форуме Aspose. [здесь](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar la creación y el estilo de libros de trabajo con Aspose.Cells .NET
 
 ## Introducción
@@ -234,11 +227,3 @@ A estas alturas, ya debería tener una base sólida para crear y aplicar estilos
 - **Descargar**:Acceda a la última versión desde [Lanzamientos de Aspose](https://releases.aspose.com/cells/net/).
 - **Licencias de compra y prueba**:Explore las opciones de compra y licencias de prueba en [Compra de Aspose](https://purchase.aspose.com/buy) y [Licencia temporal](https://purchase.aspose.com/temporary-license/) páginas.
 - **Foro de soporte**:Únase a las discusiones o haga preguntas en el [Comunidad de soporte de Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

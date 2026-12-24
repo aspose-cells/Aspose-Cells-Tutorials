@@ -23,10 +23,6 @@ title: Trích xuất ngày từ Excel trong C# – Hướng dẫn chi tiết t�
 url: /vi/net/data-loading-and-parsing/extract-date-from-excel-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trích xuất ngày từ Excel – Hướng dẫn lập trình đầy đủ
 
 Bạn đã bao giờ cần **trích xuất ngày từ Excel** nhưng không chắc cách xử lý các định dạng theo khu vực chưa? Bạn không phải là người duy nhất. Cho dù bạn đang lấy một kỳ tài chính từ bảng tính Nhật Bản hoặc chỉ đơn giản là chuẩn hoá ngày tháng cho một pipeline báo cáo, bí quyết là tải workbook đúng cách, đọc ô đúng, và cho .NET biết khu vực nào sẽ dùng.
@@ -213,8 +209,3 @@ Chúc lập trình vui vẻ, và hy vọng mọi bảng tính bạn gặp đều
 ---  
 
 ![Ví dụ trích xuất ngày từ Excel](image.png "Ví dụ trích xuất ngày từ Excel"){: alt="ví dụ trích xuất ngày từ excel"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

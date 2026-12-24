@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configuración de colores y fondo de Excel
 
 ## Introducción
@@ -44,11 +38,3 @@ Aprenda a aplicar colores alternados a columnas en Excel usando Aspose.Cells par
 Aprenda a aplicar colores alternados a filas en hojas de cálculo usando Aspose.Cells para .NET y mejore la legibilidad de sus datos.
 ### [Aplicar colores alternados a filas en Excel con C# – Guía completa](./apply-alternating-row-colors-in-excel-with-c-complete-guide/)
 Aprenda a aplicar colores alternados a filas en Excel usando Aspose.Cells para .NET y C#, mejorando la legibilidad de sus tablas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

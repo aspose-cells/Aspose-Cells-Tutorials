@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java'da Ustalaşma: Excel Çalışma Kitaplarına Satır Ekleme
 
 ## giriiş
@@ -199,11 +192,3 @@ Tebrikler! Aspose.Cells for Java kullanarak Excel çalışma kitaplarına satır
 - **Destek:** Tartışmalara katılın ve yardım isteyin [Aspose Forum](https://forum.aspose.com/c/cells/9).
 
 Aspose.Cells for Java ile yolculuğunuza bugün başlayın ve Excel verilerini işleme biçiminizi kökten değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

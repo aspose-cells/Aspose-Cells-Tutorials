@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET kullanarak Excel Çalışma Sayfasına WordArt Filigranı Nasıl Eklenir
 
 ## giriiş
@@ -187,11 +180,3 @@ A: Açık sınırlar yoktur, ancak büyük belgelerde aşırı şekillerle perfo
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Excel otomasyon yolculuğunuzda Aspose.Cells for .NET ile bir sonraki adımı atın ve kapsamlı yeteneklerini keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

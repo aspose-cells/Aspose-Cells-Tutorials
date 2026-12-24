@@ -22,10 +22,6 @@ title: Hoe Markdown in een spreadsheet te laden – Base64‑afbeeldingen decode
 url: /nl/net/data-loading-and-parsing/how-to-load-markdown-into-a-spreadsheet-decode-base64-images/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Markdown in een Spreadsheet Laden – Base64‑afbeeldingen Decoderen
 
 **Hoe markdown in een spreadsheet te laden** is een veelvoorkomend obstakel wanneer je documentatie moet omzetten naar data die geanalyseerd, gefilterd of gedeeld kan worden met niet‑technische belanghebbenden. Als je markdown ingesloten afbeeldingen bevat die als Base64‑strings zijn opgeslagen, wil je base64‑afbeeldingen decoderen tijdens het importeren zodat het werkboek de daadwerkelijke afbeeldingen toont in plaats van onleesbare tekst.
@@ -182,8 +178,3 @@ Je weet nu **hoe je markdown** in een spreadsheet laadt, **Base64‑afbeeldingen
 Klaar voor de volgende stap? Probeer aangepaste opmaak toe te voegen aan de gegenereerde werkbladen, experimenteer met verschillende kopniveaus, of verken het exporteren van het werkboek naar CSV voor downstream‑datapijplijnen. De concepten die je net onder de knie hebt – markdown laden, Base64‑afbeeldingen verwerken en werkbladen tellen – vormen bouwstenen voor tal van automatiseringsscenario’s.
 
 Happy coding, en voel je vrij om een reactie achter te laten als je ergens tegenaan loopt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

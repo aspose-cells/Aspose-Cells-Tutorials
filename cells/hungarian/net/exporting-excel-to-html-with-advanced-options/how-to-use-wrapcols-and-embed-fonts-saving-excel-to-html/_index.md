@@ -39,10 +39,6 @@ title: Hogyan használjuk a wrapcols-t és ágyazzuk be a betűtípusokat az Exc
 url: /hu/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # A wrapcols használata és betűtípusok beágyazása Excel HTML-be mentésekor
 
 Ha szükséged van arra, hogy **how to use wrapcols** egy Aspose.Cells képletben, ez az útmutató pontos lépéseket mutat. Emellett megtanulod, hogyan **ágyazz be betűtípusokat HTML-be** és **mentsd az Excelt HTML-ként**, hogy a kimenet minden böngészőben azonosuljon.  
@@ -145,8 +141,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan használjuk a WRAPCOLS‑t C#‑ban – Excel munkafüzet létrehozása wrap függvényekkel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Hogyan ágyazzunk be betűtípusokat HTML-be – Excel konvertálása HTML-be C#‑al](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-convert-excel-to-html-with-c/)
 - [Hogyan konvertáljunk Excel fájlokat HTML-be az Aspose.Cells for .NET használatával: átfedő tartalom elrejtése](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zabezpečené projekty Excel VBA s Aspose.Cells v Javě
 
 ## Zavedení
@@ -211,12 +204,3 @@ V tomto tutoriálu jsme si ukázali, jak načíst sešit aplikace Excel, přistu
 
 ## Zdroje
 - **Dokumentace**: [Dokumentace k Aspose.Cells v Javě](https://docs.aspose.com/cells/java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

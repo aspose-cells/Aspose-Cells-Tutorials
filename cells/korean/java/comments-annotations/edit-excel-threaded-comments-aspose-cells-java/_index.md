@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Java에서 Aspose.Cells를 사용하여 Excel 스레드 주석 편집
 
 Excel은 협업 및 데이터 관리에 필수적이지만, 스레드 댓글을 프로그래밍 방식으로 편집하는 것은 어려울 수 있습니다. 이 튜토리얼에서는 Aspose.Cells 라이브러리를 사용하여 Java를 사용하는 Excel 파일에서 스레드 댓글을 효율적으로 편집하는 방법을 안내합니다.
@@ -161,12 +154,3 @@ Aspose.Cells for Java를 사용하여 Excel에서 스레드된 댓글을 편집�
 - **무료 체험**: [Aspose.Cells를 무료로 사용해 보세요](https://releases.aspose.com/cells/java/)
 - **임시 면허**: [임시 면허증을 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

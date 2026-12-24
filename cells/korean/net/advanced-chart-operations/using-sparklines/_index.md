@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 스파크라인 사용하기
 
 ## 소개
@@ -175,11 +169,3 @@ Aspose.Cells for .NET에 대한 자세한 설명서와 예제에 액세스할 �
 
 ### 무료 체험판이 있나요?
 네, Aspose.Cells의 무료 평가판 버전을 다운로드할 수 있습니다. [여기](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

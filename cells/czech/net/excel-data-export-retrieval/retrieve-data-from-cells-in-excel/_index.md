@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Načtení dat z buněk v Excelu
 
 ## Zavedení
@@ -46,7 +40,6 @@ Po importu těchto jmenných prostorů jste připraveni začít s programování
 
 Prvním krokem je definování cesty k adresáři s dokumenty, kde se nachází váš soubor Excel. To je klíčové, protože to aplikaci říká, kde má najít soubor, se kterým chcete pracovat.
 
-
 ```csharp
 // Cesta k adresáři s dokumenty.
 string dataDir = "Your Document Directory";
@@ -57,7 +50,6 @@ Nahradit `"Your Document Directory"` se skutečnou cestou, kde se nachází vaš
 ## Krok 2: Otevření existujícího sešitu
 
 Nyní, když máte nastavený adresář dokumentů, je dalším krokem otevření sešitu (souboru aplikace Excel), se kterým chcete pracovat.
-
 
 ```csharp
 // Otevření existujícího sešitu
@@ -70,7 +62,6 @@ Zde vytváříme `Workbook` objekt předáním celé cesty k souboru aplikace Ex
 
 Po otevření sešitu budete chtít přistupovat ke konkrétnímu listu, ze kterého chcete načíst data. V tomto případě přistupujeme k prvnímu listu.
 
-
 ```csharp
 // Přístup k prvnímu listu
 Worksheet worksheet = workbook.Worksheets[0];
@@ -81,7 +72,6 @@ Ten/Ta/To `Worksheets` kolekce umožňuje přístup k různým listům v sešitu
 ## Krok 4: Procházení buněk
 
 Nyní, když máte pracovní list, je čas projít každou buňku a načíst data. A tady se začne dít ta pravá magie!
-
 
 ```csharp
 foreach (Cell cell1 in worksheet.Cells)
@@ -161,11 +151,3 @@ Podporu můžete získat návštěvou [Fórum Aspose](https://forum.aspose.com/c
 
 ### Je k dispozici dočasná licence?  
 Ano, Aspose nabízí dočasnou licenci pro účely hodnocení. Více informací naleznete [zde](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

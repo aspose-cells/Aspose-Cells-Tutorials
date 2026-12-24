@@ -43,10 +43,6 @@ title: 목록에서 워크시트 만들기 – C# Excel 템플릿 가이드
 url: /ko/net/excel-worksheet-csharp-tutorials/create-worksheets-from-list-c-excel-template-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 리스트에서 워크시트 만들기 – C# Excel 템플릿 가이드
 
 간단한 컬렉션을 완전한 Excel 파일로 바꾸는 방법을 몰라 **리스트에서 워크시트를 만들** 필요성을 느낀 적이 있나요? 당신만 그런 것이 아닙니다. 많은 보고서나 인사 시나리오에서 하나의 템플릿을 시작점으로 삼고 부서 리스트를 제공하면 각 항목마다 새로운 워크시트가 자동으로 생성되기를 기대합니다—시트를 수동으로 복사하지 않고도 말이죠.
@@ -278,8 +274,3 @@ A: 네. Aspose.Cells는 크로스‑플랫폼이며 별도의 네이티브 종�
 - [Create Excel List Objects Using Aspose.Cells .NET&#58; A Step-by-Step Guide](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [How to Merge Worksheets in Excel Using Aspose.Cells for .NET&#58; A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
 - [How to Unlock and Protect Excel Worksheets Using Aspose.Cells for .NET](/cells/english/net/security-protection/aspose-cells-net-unlock-protect-spreadsheets/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

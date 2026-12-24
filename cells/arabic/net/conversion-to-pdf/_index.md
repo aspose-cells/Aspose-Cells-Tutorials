@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحويل إلى PDF
 
 ## مقدمة
@@ -81,11 +75,3 @@
 
 ### [كيفية تضمين الخطوط عند تصدير Excel إلى PDF باستخدام C#](./how-to-embed-fonts-when-exporting-excel-to-pdf-with-c/)
 تعلم كيفية تضمين الخطوط في ملفات PDF عند تصدير جداول Excel باستخدام C# مع Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # รีเฟรชวัตถุ OLE ใน Excel
 
 ## การแนะนำ
@@ -76,11 +70,3 @@ wb.Save(dataDir + "RefreshOLEObjects_out.xlsx", SaveFormat.Xlsx);
 Aspose.Cells ไม่ฟรี แต่มีรุ่นทดลองใช้งานฟรี คุณสามารถดาวน์โหลดได้ [ที่นี่](https://releases-aspose.com/).
 ### ฉันจะได้รับการสนับสนุนสำหรับ Aspose.Cells ได้จากที่ไหน
 ฟอรัมสนับสนุน Aspose เป็นแหล่งข้อมูลที่ยอดเยี่ยมสำหรับคำถามหรือการแก้ไขปัญหาใดๆ ที่คุณอาจต้องการความช่วยเหลือ ([ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

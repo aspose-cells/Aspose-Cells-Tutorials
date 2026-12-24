@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ إعدادات إعداد الصفحة من ورقة العمل المصدر إلى ورقة العمل الوجهة
 
 ## مقدمة
@@ -92,11 +86,3 @@ Aspose.Cells هي مكتبة .NET قوية لإدارة ملفات Excel، مم�
 نعم، إذا كنت تريد اختبار الإمكانات الكاملة لـ Aspose.Cells، فيمكنك التقدم بطلب للحصول على [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/) لاستخدام المكتبة لفترة محدودة.
 ### هل يمكنني تخصيص خيارات إعداد صفحتي؟
 بالتأكيد! يوفر Aspose.Cells مجموعة واسعة من الخيارات لتخصيص إعدادات الصفحات، بما في ذلك الهوامش، والرؤوس، والتذييلات، والمزيد.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

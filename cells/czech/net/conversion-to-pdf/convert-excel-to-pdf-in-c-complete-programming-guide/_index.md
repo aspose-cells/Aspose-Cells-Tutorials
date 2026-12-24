@@ -53,10 +53,6 @@ title: Převod Excelu do PDF v C# – kompletní programovací průvodce
 url: /cs/net/conversion-to-pdf/convert-excel-to-pdf-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod Excelu do PDF v C# – kompletní programovací průvodce
 
 Pokud potřebujete **convert Excel to PDF** rychle, tento průvodce vám přesně ukáže, jak to provést pomocí Aspose.Cells pro .NET. Ať už budujete reporting engine, fakturační systém nebo službu pro archivaci dokumentů, naučíte se **export workbook as PDF** a dokonce vytvořit soubory splňující PDF/A‑1b pro dlouhodobé uchování.
@@ -233,8 +229,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak převést Excel do PDF/A pomocí Aspose.Cells pro .NET (Komplexní průvodce)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Jak exportovat grafy Excelu do PDF pomocí Aspose.Cells pro .NET: Průvodce krok za krokem](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Jak exportovat řezače Excelu do PDF pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/export-excel-slicers-to-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

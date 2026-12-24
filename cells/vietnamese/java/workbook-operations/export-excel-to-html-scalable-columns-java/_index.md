@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách xuất Excel sang HTML với các cột có thể mở rộng bằng Aspose.Cells cho Java
 
 ## Giới thiệu
@@ -209,11 +202,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng khác c
 - **Ủng hộ**: https://forum.aspose.com/c/cells/9
 
 Bắt đầu hành trình làm chủ thao tác với tệp Excel bằng Aspose.Cells for Java và cải thiện khả năng trình bày dữ liệu của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

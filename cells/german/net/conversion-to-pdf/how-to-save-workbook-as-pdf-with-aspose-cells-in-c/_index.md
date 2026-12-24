@@ -38,10 +38,6 @@ title: Wie man eine Arbeitsmappe mit Aspose.Cells in C# als PDF speichert
 url: /de/net/conversion-to-pdf/how-to-save-workbook-as-pdf-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man ein Arbeitsbuch mit Aspose.Cells in C# als PDF speichert
 
 Wenn Sie ein **Arbeitsbuch schnell als PDF speichern** möchten, zeigt Ihnen dieses Tutorial den genauen Code und die Begründung zu jedem Schritt. Egal, ob Sie einen Reporting‑Service, eine Export‑Funktion für eine Web‑App oder einen automatisierten Batch‑Job erstellen – Sie lernen, wie Sie Excel zuverlässig mit Aspose.Cells in PDF konvertieren.
@@ -230,17 +226,10 @@ Ab hier können Sie:
 
 Probieren Sie die Optionen aus, testen Sie Randfälle und teilen Sie Ihre Ergebnisse. Viel Spaß beim Coden!
 
-
 ## Was sollten Sie als Nächstes lernen?
-
 
 Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Leitfaden gezeigten Techniken aufbauen. Jede Ressource enthält vollständige, funktionierende Code‑Beispiele mit Schritt‑für‑Schritt‑Erklärungen, um Ihnen zu helfen, weitere API‑Funktionen zu meistern und alternative Implementierungsansätze in Ihren Projekten zu erkunden.
 
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Workbook as PDF in C# – Export Excel to PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

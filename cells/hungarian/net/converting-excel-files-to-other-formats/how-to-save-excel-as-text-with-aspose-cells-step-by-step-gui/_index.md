@@ -63,10 +63,6 @@ title: Hogyan menthetünk Excel fájlt szövegként az Aspose.Cells segítségé
 url: /hu/net/converting-excel-files-to-other-formats/how-to-save-excel-as-text-with-aspose-cells-step-by-step-gui/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan menthetünk Excel-t szövegként az Aspose.Cells‑szel – lépésről‑lépésre útmutató
 
 Ha **gyorsan szeretnél Excel‑t szövegként menteni**, ez a bemutató pontosan megmutatja, hogyan teheted ezt meg C#‑ban az Aspose.Cells‑szel. Megtanulod, hogyan **konvertálj Excel‑t txt‑be**, hogyan szabályozd a numerikus pontosságot, és hogyan kezeld a gyakori szélsőséges eseteket – mindezt egyetlen, futtatható példában.
@@ -265,17 +261,10 @@ Nyugodtan kísérletezz a beállításokkal – változtasd a szeparátort, a po
 
 Boldog kódolást!
 
-
 ## Mit érdemes még megtanulni?
-
 
 Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a jelen útmutatóban bemutatott technikákra épülnek. Minden forrás komplett, működő kódpéldákat tartalmaz lépésről‑lépésre magyarázatokkal, hogy segítsenek elsajátítani további API‑funkciókat és alternatív megvalósítási megközelítéseket a saját projektjeidben.
 
 - [Save Excel as Text File with Custom Separator using Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Save Excel as txt – Complete C# Guide to Export Numbers with Significant Digits](/cells/english/net/converting-excel-files-to-other-formats/save-excel-as-txt-complete-c-guide-to-export-numbers-with-si/)
 - [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

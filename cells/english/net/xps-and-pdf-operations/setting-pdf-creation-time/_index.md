@@ -7,12 +7,6 @@ weight: 11
 url: /net/xps-and-pdf-operations/setting-pdf-creation-time/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setting PDF Creation Time in .NET
 
 ## Introduction
@@ -82,11 +76,3 @@ You can set various PDF properties using the `PdfSaveOptions` class, such as pag
 Yes, you can loop through a list of files and apply the same conversion process to each one.
 ### Where can I get support for Aspose.Cells?
 You can get support from the Aspose community on their [support forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

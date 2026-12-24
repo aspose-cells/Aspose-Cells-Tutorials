@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Csoportmező és választógomb vezérlők implementálása Excelben az Aspose.Cells for .NET használatával
 
 Interaktív űrlapok létrehozása az Excelben jelentősen növelheti az adatbevitel hatékonyságát azáltal, hogy lehetővé teszi a felhasználók strukturált bevitelét. Az Aspose.Cells for .NET segítségével zökkenőmentesen adhatsz hozzá csoportmező vezérlőket és választógombokat az Excel munkalapjaidhoz. Ez az átfogó útmutató végigvezet a folyamaton C# használatával.
@@ -146,11 +139,3 @@ Az útmutató követésével megtanultad, hogyan gazdagíthatod Excel-munkafüze
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/cells/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

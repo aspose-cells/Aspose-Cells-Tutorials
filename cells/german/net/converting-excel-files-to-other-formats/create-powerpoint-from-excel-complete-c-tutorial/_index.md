@@ -25,10 +25,6 @@ title: PowerPoint aus Excel erstellen – Komplettes C#‑Tutorial
 url: /de/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # PowerPoint aus Excel erstellen – Komplettes C#‑Tutorial
 
 Haben Sie schon einmal **PowerPoint aus Excel erstellen** müssen, wussten aber nicht, welche API Sie dafür verwenden sollen? Sie sind nicht allein. Viele Entwickler stoßen an Grenzen, wenn sie ein datenreiches Arbeitsblatt in ein professionelles Folienset umwandeln wollen, besonders wenn die Textfelder nach der Konvertierung editierbar bleiben sollen.  
@@ -217,8 +213,3 @@ Sie wissen jetzt, wie Sie **PowerPoint aus Excel erstellen** mit Aspose.Cells, w
 Bereit für die nächste Herausforderung? Kombinieren Sie diesen Ansatz mit **Aspose.Slides**, um programmgesteuert Übergänge, Referenten‑Notizen oder sogar die erzeugten Folien in eine größere Präsentation einzubetten. Oder experimentieren Sie mit der Umwandlung einer kompletten Arbeitsmappe in ein mehrseitiges Deck – ideal für automatisierte Reporting‑Pipelines.
 
 Haben Sie Fragen oder einen cleveren Trick entdeckt? Hinterlassen Sie einen Kommentar unten, und happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

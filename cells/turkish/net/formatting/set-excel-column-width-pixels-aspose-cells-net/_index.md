@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells Kullanarak Excel Sütun Genişliklerini Piksel Olarak Ayarlama
 
 ## giriiş
@@ -185,12 +178,3 @@ Excel otomasyonuna daha derinlemesine dalmaya hazır mısınız? Bir sonraki pro
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu eğitimin bilgilendirici olduğunu ve projelerinizde Aspose.Cells for .NET'in gücünden yararlanmanıza yardımcı olduğunu umuyoruz. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

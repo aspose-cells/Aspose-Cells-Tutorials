@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rijen automatisch aanpassen voor samengevoegde cellen Aspose.Cells .NET
 
 ## Invoering
@@ -146,11 +140,3 @@ kunt het eenvoudig installeren met NuGet in Visual Studio met de opdracht: `Inst
 Aspose.Cells is voornamelijk ontworpen voor .NET, maar kan ook worden gebruikt met andere .NET-compatibele talen zoals C# en VB.NET.
 ### Waar kan ik ondersteuning voor Aspose.Cells vinden?
 Hulp en hulpmiddelen vindt u op het Aspose-forum [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

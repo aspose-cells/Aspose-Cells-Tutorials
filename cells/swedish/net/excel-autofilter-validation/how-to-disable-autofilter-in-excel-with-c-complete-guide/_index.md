@@ -47,10 +47,6 @@ title: Hur man inaktiverar autofilter i Excel med C# – komplett guide
 url: /sv/net/excel-autofilter-validation/how-to-disable-autofilter-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man inaktiverar autofilter i Excel med C# – komplett guide
 
 Om du behöver **inaktivera autofilter i Excel**, visar den här guiden exakt hur du gör det från C#. Oavsett om du rensar upp en rapport innan publicering eller automatiserar en data‑exportpipeline, säkerställer borttagning av filtret att kalkylbladet visar varje rad. Du kommer också att lära dig hur du **tar bort autofilter från Excel‑tabell** i ett enda, pålitligt anrop.
@@ -229,8 +225,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man tar bort autofilter från Excel‑tabeller med C#](/cells/english/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/)
 - [Rensa filter‑UI i Excel med C# – Ta bort AutoFilter‑knappen](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [Hur man använder AutoFilter i C# Excel‑automatisering – Fullständig steg‑för‑steg‑guide](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

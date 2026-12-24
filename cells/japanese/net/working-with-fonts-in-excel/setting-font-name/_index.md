@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelでフォント名を設定する
 
 ## 導入
@@ -124,11 +118,3 @@ Aspose.Cellsは商用製品ですが、 [無料トライアル](https://releases
 もちろんです！ `workbook.Worksheets` 同じブック内の複数のワークシートにアクセスして変更します。
 ### 問題が発生した場合、どこでサポートを受けられますか?  
 訪問することができます [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9) ご質問や問題が発生した場合のサポートについては、お問い合わせください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

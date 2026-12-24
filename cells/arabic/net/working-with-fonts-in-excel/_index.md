@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # العمل مع الخطوط في Excel
 
 ## مقدمة
@@ -74,11 +68,3 @@
 اكتشف كيفية نسخ تنسيق الخط من خلية Excel إلى عنصر TextBox باستخدام Aspose.Cells لـ .NET خطوة بخطوة.
 ### [تطبيق الخط العريض على مربع النص – دليل خطوة بخطوة C#](./apply-bold-font-to-a-textbox-step-by-step-c-guide/)
 اكتشف كيفية تطبيق الخط العريض على مربع النص في Excel باستخدام Aspose.Cells لـ .NET عبر دليل خطوة بخطوة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

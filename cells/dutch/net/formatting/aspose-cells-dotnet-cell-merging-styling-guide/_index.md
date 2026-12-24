@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Het samenvoegen en stylen van cellen in Aspose.Cells voor .NET onder de knie krijgen: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -224,11 +217,3 @@ A4: Hoewel er geen directe voorbeelden beschikbaar zijn, kunt u tijdens de ontwi
 
 **V5: Hoe kan ik grote datasets efficiënt verwerken met Aspose.Cells?**
 A5: Voor optimale prestaties met grote datasets kunt u overwegen om geheugenefficiënte technieken te gebruiken, zoals streaming dataverwerking.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

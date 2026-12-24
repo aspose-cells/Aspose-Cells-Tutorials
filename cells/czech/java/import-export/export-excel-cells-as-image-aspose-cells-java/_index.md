@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak exportovat buňky aplikace Excel jako obrázky pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -209,12 +202,3 @@ Pro další zkoumání zvažte hlouběji se ponořit do bohaté sady funkcí Asp
 - **Podpora**: [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9)
 
 Prozkoumejte tyto zdroje, abyste si lépe porozuměli Aspose.Cells pro Javu a lépe si ho implementovali. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

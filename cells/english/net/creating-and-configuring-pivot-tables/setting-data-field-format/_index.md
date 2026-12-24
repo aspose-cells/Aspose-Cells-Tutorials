@@ -7,12 +7,6 @@ weight: 19
 url: /net/creating-and-configuring-pivot-tables/setting-data-field-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Setting Data Field Format Programmatically in .NET
 
 ## Introduction
@@ -119,11 +113,3 @@ It supports various formats including XLS, XLSX, CSV, and more.
 You have a couple of options! You can purchase a license on the [Buy page](https://purchase.aspose.com/buy). Alternatively, a [Temporary License](https://purchase.aspose.com/temporary-license/) is also available.
 ### Where can I find support if I have issues?
 You can find support on their [Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

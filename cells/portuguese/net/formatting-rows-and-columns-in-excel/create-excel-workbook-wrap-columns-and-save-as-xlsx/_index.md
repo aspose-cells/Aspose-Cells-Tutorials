@@ -25,10 +25,6 @@ title: Criar Pasta de Trabalho do Excel – Ajustar Texto nas Colunas e Salvar c
 url: /pt/net/formatting-rows-and-columns-in-excel/create-excel-workbook-wrap-columns-and-save-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel – Envolver Colunas e Salvar como XLSX
 
 Já precisou **criar pasta de trabalho Excel** programaticamente e se perguntou como fazer os dados se ajustarem bem a um layout de múltiplas colunas? Você não está sozinho. Neste tutorial vamos percorrer a criação da pasta de trabalho, aplicar a fórmula `WRAPCOLS` para **envelopar colunas no Excel**, forçar o motor a calcular o resultado e, finalmente, **salvar a pasta de trabalho como XLSX** para que você possa abri‑la em qualquer programa de planilha.
@@ -208,8 +204,3 @@ Agora você sabe **como criar objetos de pasta de trabalho Excel** em C#, aplica
 - Integre essa lógica em um endpoint ASP.NET Core para que os usuários possam baixar um relatório personalizado com um único clique.
 
 Sinta‑se à vontade para ajustar a contagem de colunas, o intervalo de origem ou o caminho de saída para atender às necessidades do seu projeto. Se encontrar algum problema, deixe um comentário abaixo—bom código!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

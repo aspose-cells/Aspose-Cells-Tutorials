@@ -35,10 +35,6 @@ title: Создать книгу Excel и сохранить её в PDF с ди
 url: /ru/net/conversion-to-pdf/create-excel-workbook-and-save-as-pdf-with-dynamic-arrays/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание рабочей книги Excel и сохранение её в PDF с динамическими массивами
 
 Если вам нужно **программно создать рабочую книгу Excel** и затем **сохранить её как PDF**, это руководство покажет полное решение от начала до конца на C#. Вы также увидите, как **разлить результаты динамического массива** с помощью **функции EXPAND**, которая является современным способом создания массивов без VBA.  
@@ -207,17 +203,10 @@ PDF‑версия сохраняет тот же разлив чисел, по�
 
 **Итоги** – В этом руководстве вы узнали, как **создать рабочую книгу Excel**, использовать **функцию EXPAND** для **разлива динамического массива**, внедрить **Smart Marker**, работающий с вложенным источником данных, и, наконец, **сохранить книгу как PDF**, сохраняя расширенные возможности шрифтов. Полный, готовый к запуску пример можно скопировать в любой C#‑проект и адаптировать под свои структуры данных. Приятного кодинга!
 
-
 ## Что изучать дальше?
-
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом пособии. Каждый ресурс содержит полностью работающие примеры кода с пошаговыми объяснениями, помогающие освоить дополнительные возможности API и исследовать альтернативные подходы в ваших проектах.
 
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

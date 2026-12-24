@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان معالجة البيانات في Excel باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -211,12 +204,3 @@ System.out.println("Data Added Successfully");
 - **الشراء والترخيص**:استكشف خيارات الشراء واحصل على ترخيص مؤقت على [صفحة شراء Aspose](https://purchase.aspose.com/buy).
 
 جرب ما تعلمته اليوم، ولا تتردد في التواصل مع [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9) لأي استفسار أو مساعدة. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

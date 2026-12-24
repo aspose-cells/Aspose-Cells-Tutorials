@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir la liste des polices utilisées dans la feuille de calcul
 
 ## Introduction
@@ -75,12 +69,3 @@ Oui, vous pouvez obtenir un essai gratuit à partir du [lien de téléchargement
 Si vous avez besoin d'aide, le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) est une excellente ressource.
 ### Aspose.Cells est-il compatible avec .NET Core ?
 Oui, Aspose.Cells est également compatible avec les projets .NET Core.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

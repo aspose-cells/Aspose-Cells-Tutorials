@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με τον αυτοματισμό του Excel: Δημιουργία και διαχείριση τύπων με το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -203,11 +196,3 @@ wb.Save(outputDir + "SetAndAddFormulasToWatchWindow.xlsx", SaveFormat.Xlsx);
 - **Υποστήριξη:** Χρειάζεστε βοήθεια; Δείτε το [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9). 
 
 Ξεκινήστε το ταξίδι αυτοματοποίησης του Excel σήμερα με το Aspose.Cells και μεταμορφώστε τον τρόπο που διαχειρίζεστε τα δεδομένα αποτελεσματικά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

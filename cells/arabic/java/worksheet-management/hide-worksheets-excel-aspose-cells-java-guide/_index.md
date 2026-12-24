@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إخفاء أوراق عمل Excel باستخدام Aspose.Cells Java: دليل خطوة بخطوة
 
 تُعد إدارة جداول البيانات أمرًا بالغ الأهمية في بيئة العمل الحالية المعتمدة على البيانات، سواءً كنت مدير مكتب أو مطور برامج. قد تحتاج أحيانًا إلى إخفاء معلومات معينة داخل ملف Excel لأسباب أمنية أو تبسيط العمل. سيرشدك هذا الدليل إلى كيفية إخفاء أوراق العمل في ملفات Excel باستخدام Aspose.Cells Java، موفرًا لك أدوات وتقنيات فعّالة.
@@ -145,11 +138,3 @@ workbook.save(outDir + "/HideUnhideWorksheet_out.xls");
 - [نسخة تجريبية مجانية](https://releases.aspose.com/cells/java/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

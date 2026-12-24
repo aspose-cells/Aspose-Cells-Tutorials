@@ -24,10 +24,6 @@ title: 'Excel में टेक्स्ट को रैप कैसे क�
 url: /hi/net/excel-data-alignment-formatting/how-to-wrap-text-in-excel-wrap-text-in-cell-auto-fit-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में टेक्स्ट को रैप कैसे करें: सेल में रैप टेक्स्ट, ऑटो‑फ़िट और सेव
 
 क्या आपने कभी **Excel वर्कशीट में टेक्स्ट को रैप** करने के बारे में सोचा है बिना कॉलम की चौड़ाई मैन्युअली एडजस्ट किए? आप अकेले नहीं हैं। कई रिपोर्टिंग परिदृश्यों में एक लंबा विवरण एक ही सेल में रहना चाहिए, फिर भी आप चाहते हैं कि कॉलम इतना ही विस्तृत हो कि हर लाइन साफ़-साफ़ दिखे। अच्छी खबर? Aspose.Cells के साथ आप प्रोग्रामेटिकली सेल में टेक्स्ट को रैप कर सकते हैं, उन रैप्ड लाइनों को ध्यान में रखते हुए कॉलम को ऑटो‑फ़िट कर सकते हैं, और फिर **Excel फ़ाइल को सेव** कर सकते हैं एक ही सहज प्रवाह में।
@@ -194,8 +190,3 @@ A: The operation is O(n) in the number of cells. For massive sheets, consider au
 ---
 
 *Happy coding! If you run into any hiccups, drop a comment below or ping me on Twitter @YourHandle. Let’s keep those spreadsheets tidy and your code even tidier.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

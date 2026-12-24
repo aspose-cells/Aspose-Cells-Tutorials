@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládnutí vlastní konverze PDF stránek s Aspose.Cells pro .NET
 
 Vítejte v tomto komplexním průvodci o využití Aspose.Cells pro .NET ke spuštění vlastních zpětných volání pro převod stránek PDF. Tento tutoriál, který je ideální pro ty, kteří potřebují přesnost při převodu dokumentů Excel do PDF – zejména při selektivním přidávání nebo vylučování stránek – vám umožní převést konkrétní stránky ze sešitu Excel do souboru PDF pomocí robustních funkcí Aspose.Cells.
@@ -157,12 +150,3 @@ Experimentujte s dalšími funkcemi, jako je export grafů nebo výpočet vzorc�
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
 
 Jste připraveni uplatnit své nové dovednosti? Začněte implementací tohoto průvodce ve svém dalším projektu a prozkoumejte plný potenciál Aspose.Cells pro .NET. Přejeme vám příjemné programování!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

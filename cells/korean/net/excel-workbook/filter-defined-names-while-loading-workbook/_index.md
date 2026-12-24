@@ -7,12 +7,6 @@
 "weight": 100
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 통합 문서 로드 중 정의된 이름 필터링
 
 ## 소개
@@ -115,11 +109,3 @@ Aspose.Cells는 Excel 파일을 프로그래밍 방식으로 만들고, 조작�
 
 ### 더 많은 예와 문서는 어디에서 찾을 수 있나요?
 Aspose.Cells 참조 페이지에서 포괄적인 문서와 더 많은 예를 찾을 수 있습니다. [여기](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

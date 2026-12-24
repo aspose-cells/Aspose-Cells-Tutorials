@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握.NET中的自定义解析：使用Aspose.Cells高效加载CSV
 
 ## 介绍
@@ -238,11 +231,3 @@ namespace CsvLoadingExample
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 有了这份全面的指南，您现在就可以使用 Aspose.Cells for .NET 和自定义解析器来应对 CSV 解析挑战。立即开始转变您的数据处理工作流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

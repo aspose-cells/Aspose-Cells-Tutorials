@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET でプログラム的にピボットテーブルの自動フォーマットを設定する
 
 ## 導入
@@ -99,11 +93,3 @@ Aspose.Cells は、Microsoft Excel をインストールしなくても Excel �
 ピボット テーブルが正しく参照されており、自動フォーマット タイプが存在することを確認してください。そうでない場合、デフォルト設定に戻る可能性があります。
 ### スケジュールされたタスクを使用してこのプロセスを自動化できますか?
 はい！このコードをスケジュールされたタスクに組み込むことで、レポートの生成とフォーマットを定期的に自動化できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

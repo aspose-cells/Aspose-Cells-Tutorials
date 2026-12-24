@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como otimizar as propriedades do slicer do Excel usando Aspose.Cells .NET para filtragem dinâmica de dados
 
 ## Introdução
@@ -205,12 +198,3 @@ Neste tutorial, você aprendeu a otimizar as propriedades do segmentador do Exce
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Sinta-se à vontade para explorar esses recursos e entrar em contato com a comunidade Aspose se tiver alguma dificuldade. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

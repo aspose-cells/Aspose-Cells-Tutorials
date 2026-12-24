@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان إنشاء المصنفات ودمج الجداول المحورية باستخدام Aspose.Cells .NET لتحليل البيانات
 
 أطلق العنان لإمكانيات Aspose.Cells .NET من خلال إنشاء مصنفات من ملفات Excel الحالية وتطبيق وظائف دمج فعّالة مثل Average وDistinctCount. سيرشدك هذا الدليل الشامل خلال كل خطوة، مما يُحسّن مهاراتك في معالجة البيانات في بيئة .NET.
@@ -196,11 +189,3 @@ workbook.Save(outputFilePath);
 - **تحميل:** [إصدارات Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **شراء ترخيص:** [شراء Aspose.Cells](https://purchase.aspose.com/buy)
 - **النسخة التجريبية المجانية والترخيص المؤقت:** [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/cells/net/)، [رخصة مؤقتة](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

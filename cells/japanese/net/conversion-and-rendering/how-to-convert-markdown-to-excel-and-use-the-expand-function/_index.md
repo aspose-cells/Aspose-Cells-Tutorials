@@ -32,10 +32,6 @@ title: Markdown を Excel に変換し、expand 関数を使用する方法
 url: /ja/net/conversion-and-rendering/how-to-convert-markdown-to-excel-and-use-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Markdown を Excel に変換し、EXPAND 関数を使用する方法
 
 **Markdown を Excel に変換**したい場合は、このガイドで Aspose.Cells for .NET を使用した完全かつ実行可能なソリューションをご紹介します。同時に **Excel の EXPAND 関数**を使って VBA なしで動的配列を生成する方法も解説します。どちらのタスクも、軽量な Markdown ドキュメントからリッチな Excel ワークブックへとレポート パイプラインを構築する際に頻繁に必要となります。
@@ -239,8 +235,3 @@ namespace AsposeCellsDemo
 - [How to use Aspose.Cells ImportFromMarkdown to create Excel from Markdown in C# – step‑by‑step guide](/cells/english/net/conversion-and-rendering/how-to-create-excel-from-markdown-in-c-step-by-step-guide/)
 - [Convert Markdown to Excel – Complete Guide Using Aspose.Cells](/cells/english/java/excel-import-export/convert-markdown-to-excel-complete-guide-using-aspose-cells/)
 - [How to Load Markdown and Convert It to Excel – Step‑by‑Step Guide](/cells/english/net/conversion-and-rendering/how-to-load-markdown-and-convert-it-to-excel-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

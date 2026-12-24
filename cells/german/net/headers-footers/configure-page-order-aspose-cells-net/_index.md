@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So konfigurieren Sie die Seitenreihenfolge in Excel mit Aspose.Cells .NET
 
 Die Konfiguration der Seitenreihenfolge eines Excel-Dokuments ist für das gewünschte Layout unerlässlich, insbesondere bei der Erstellung von Berichten oder Präsentationen. Aspose.Cells für .NET bietet leistungsstarke Tools, die diesen Prozess nahtlos in Ihre Anwendungen integrieren. Diese Anleitung führt Sie durch die Konfiguration der Seitenreihenfolge mit Aspose.Cells für .NET, um eine präzise Kontrolle über das Drucklayout Ihrer Arbeitsmappe zu gewährleisten.
@@ -164,11 +157,3 @@ Versuchen Sie, die Lösung in Ihrem nächsten Projekt zu implementieren und ersc
 - **Kostenlose Testversion und temporäre Lizenz**: [Hier anfordern](https://releases.aspose.com/cells/net/)
 
 Für Unterstützung wenden Sie sich bitte an das [Aspose Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Excel-cellformatering och arbetsbokshantering med Aspose.Cells för .NET
 
 ## Introduktion
@@ -199,12 +192,3 @@ A5: Du kan få tillgång till en omfattande [supportforum](https://forum.aspose.
 - **Stöd**För frågor och support från communityt, besök [Aspose-forumet](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden är du väl rustad att hantera Excel-data mer effektivt med Aspose.Cells för .NET. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,10 +59,6 @@ title: Jak vytvořit excelový sešit s formátem měny a tučným písmem v Jav
 url: /cs/java/formatting/how-to-create-excel-workbook-with-currency-format-and-bold-f/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit Excel sešit s formátem měny a tučným písmem v Javě
 
 Pokud potřebujete **create excel workbook** programově, tento návod vám přesně ukáže, jak na to. Provedeme vás tvorbou sešitu, aplikací formátu měny, přidáním tučného písma a použitím funkce **how to import style** v Aspose.Cells, aby každá importovaná buňka vypadala konzistentně.
@@ -252,8 +248,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Vytvoření Excel sešitu pomocí Aspose.Cells v Javě: krok za krokem](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Jak vytvořit a formátovat buňky Excel pomocí Aspose.Cells pro Java: krok za krokem](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
 - [Jak stylovat buňky Excel a přidávat hypertextové odkazy pomocí Aspose.Cells pro Java](/cells/english/java/formatting/style-excel-cells-hyperlinks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

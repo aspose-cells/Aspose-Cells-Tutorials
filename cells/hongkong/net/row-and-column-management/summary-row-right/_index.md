@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for .NET 建立摘要行
 
 ## 介紹
@@ -94,11 +88,3 @@ Aspose.Cells 可以處理各種 Excel 格式，包括 XLS、XLSX、CSV 等。
 您可以透過訪問 [Aspose.Cells 支援論壇](https://forum。aspose.com/c/cells/9).
 ### 我可以使用 Aspose.Cells 建立圖表嗎？
 絕對地！ Aspose.Cells 支援創建各種圖表，讓您有效地將資料視覺化。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

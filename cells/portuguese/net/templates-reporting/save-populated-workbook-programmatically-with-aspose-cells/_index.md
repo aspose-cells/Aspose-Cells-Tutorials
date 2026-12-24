@@ -51,10 +51,6 @@ title: Salvar pasta de trabalho preenchida programaticamente com Aspose.Cells
 url: /pt/net/templates-reporting/save-populated-workbook-programmatically-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # salvar planilha preenchida programaticamente – Guia Completo em C#
 
 Já se perguntou como **salvar planilha preenchida programaticamente** sem abrir o Excel manualmente? Você não está sozinho — muitos desenvolvedores precisam de uma forma confiável de **gerar relatório Excel a partir de modelo** para faturas, dashboards ou logs de auditoria.  
@@ -276,8 +272,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Como criar e salvar uma Workbook Excel como ODS usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Criar e salvar Workbook Excel como PDF em ASP.NET usando Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Salvar Workbook Excel como PDF com fontes personalizadas usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

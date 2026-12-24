@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách hợp nhất và đổi tên các trang tính Excel bằng Aspose.Cells cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -176,11 +169,3 @@ Sẵn sàng bắt đầu chưa? Triển khai giải pháp này vào dự án ti�
 - **Dùng thử miễn phí và Giấy phép tạm thời**: Truy cập bản dùng thử miễn phí và yêu cầu giấy phép tạm thời để thử nghiệm tại các trang tương ứng.
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có thể xử lý các thao tác phức tạp trên tệp Excel một cách dễ dàng bằng Aspose.Cells cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

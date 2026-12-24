@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converteer Excel naar een PDF met één pagina met Aspose.Cells voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -160,11 +153,3 @@ De volgende stappen zijn het verkennen van andere Aspose.Cells-functies of het i
 - **Gratis proefperiode**Test functies met een gratis proefperiode op [Aspose-downloads](https://releases.aspose.com/cells/net/).
 - **Tijdelijke licentie**: Koop er een voor volledige toegang op [Aspose Tijdelijke Licenties](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Word lid van de community op [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

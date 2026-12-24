@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 綜合指南：使用 Aspose.Cells for Java 在 Excel 中隱藏零值
 
 ## 介紹
@@ -171,11 +164,3 @@ workbook.save(dataDir + "HDOfZeroValues_out.xls");
 - **下載**：造訪最新版本 [Aspose 下載](https://releases.aspose.com/cells/java/)
 - **購買與許可**：可用選項 [Aspose 購買](https://purchase.aspose.com/buy) 和 [臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**：請造訪 Aspose 社群論壇尋求協助 [Aspose 論壇](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

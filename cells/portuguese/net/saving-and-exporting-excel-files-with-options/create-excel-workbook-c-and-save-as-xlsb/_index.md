@@ -52,10 +52,6 @@ title: Criar pasta de trabalho Excel em C# e salvar como XLSB
 url: /pt/net/saving-and-exporting-excel-files-with-options/create-excel-workbook-c-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar pasta de trabalho Excel C# e salvar como XLSB
 
 Se você precisa **create Excel workbook C#** para uma rotina de relatórios, provavelmente também quer que o arquivo mantenha metadados extras, como o proprietário do relatório. Este tutorial mostra como **set worksheet custom property** e então **save workbook as XLSB** em um fluxo de trabalho único e reproduzível.
@@ -221,8 +217,3 @@ Os tutoriais a seguir cobrem tópicos estreitamente relacionados que se baseiam 
 - [Criar Pasta de Trabalho Excel C# – Adicionar Propriedade Personalizada e Salvar XLSB](/cells/english/net/document-properties/create-excel-workbook-c-add-custom-property-save-xlsb/)
 - [Criar Pasta de Trabalho Excel – Adicionar Propriedades Personalizadas e Salvar como XLSB](/cells/english/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/)
 - [Como criar pasta de trabalho Excel C# com formatação personalizada e salvar como XLSX](/cells/english/net/excel-formatting-and-styling/how-to-create-excel-workbook-c-with-custom-formatting-and-sa/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

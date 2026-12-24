@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET ile Excel Çalışma Kitabı Nasıl Oluşturulur ve Yapılandırılır
 
 ## giriiş
@@ -158,12 +151,3 @@ Aspose.Cells ile çalışırken şu ipuçlarını göz önünde bulundurun:
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu çözümleri projelerinize uygulamaya başlayın ve Excel dosya yönetimi görevlerinizi kolaylaştırmak için Aspose.Cells for .NET'ten yararlanın!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

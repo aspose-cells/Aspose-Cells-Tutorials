@@ -20,10 +20,6 @@ title: SmartMarkerでテンプレートを読み込み、Excelレポートを作
 url: /ja/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SmartMarker を使用したテンプレートの読み込みと Excel レポートの作成方法
 
 C# の数行だけで **テンプレートの読み込み方法** を知り、洗練された Excel レポートに変換できたらと思ったことはありませんか？ あなただけではありません—レポート自動化に初めて取り組む多くの開発者がこの壁にぶつかります。 良いニュースは、Aspose.Cells SmartMarker を使えば **excel テンプレートの処理** が可能で、必要に応じてシート名を自動的に変更し、Excel を開くことなく完成したブックを出力できることです。
@@ -241,8 +237,3 @@ class ExcelReportGenerator
 質問や難しいケースを見つけたら、下にコメントを残してください—会話を続けましょう。コーディングを楽しんで！
 
 ![SmartMarker を使用した Excel でテンプレートを読み込む方法](/images/how-to-load-template-excel.png "テンプレートの読み込み方法")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

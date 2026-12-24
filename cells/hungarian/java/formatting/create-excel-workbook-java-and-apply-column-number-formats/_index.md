@@ -38,10 +38,6 @@ title: Excel munkafüzet létrehozása Java-val és oszlopszám formátumok alka
 url: /hu/java/formatting/create-excel-workbook-java-and-apply-column-number-formats/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel munkafüzet létrehozása Java-ban és oszlopszámformátumok alkalmazása
 
 Ha **Excel munkafüzetet kell létrehoznod Java-ban** és numerikus oszlopokat szeretnél formázni, ez az útmutató pontosan megmutatja, hogyan. Megtanulod, hogyan importálj SQL adatokat Excelbe, hogyan állíts be számformátumot minden oszlopra, és hogyan **mentsd el a munkafüzetet XLSX formátumban** az Aspose.Cells könyvtár segítségével.
@@ -259,8 +255,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Create Save Excel Workbook Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

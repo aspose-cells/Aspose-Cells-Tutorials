@@ -23,10 +23,6 @@ title: Rensa filter‑UI i Excel med C# – Ta bort AutoFilter‑knappen
 url: /sv/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rensa filter‑UI i Excel med C# – Ta bort AutoFilter‑knappen
 
 Har du någonsin behövt **rensa filter‑UI** i ett Excel‑ark men varit osäker på vilken kodrad som faktiskt döljer den lilla rullgardins‑pilen? Du är inte ensam. Filterknappen kan vara en ögonirritation när du levererar en rapport till slutanvändare som aldrig behöver ändra vyn.  
@@ -226,8 +222,3 @@ Kör `dotnet add package EPPlus --version 6.0.8` (eller den senaste) innan du by
 ## Slutsats
 
 Vi har just visat dig **hur du tar bort AutoFilter** och **rensar filter‑UI** i en Excel‑arbetsbok med C#. Den tre‑radiga kärnan (`AutoFilter = null;`, `ShowHeader = true;`) gör det tunga arbetet, medan den omgivande boilerplate‑koden gör lösningen
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

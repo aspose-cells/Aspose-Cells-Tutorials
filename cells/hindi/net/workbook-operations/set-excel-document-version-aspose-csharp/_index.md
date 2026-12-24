@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel दस्तावेज़ संस्करणों में महारत हासिल करना
 
 ## परिचय
@@ -174,11 +167,3 @@ workbook.Save(outputDir + "outputSpecifyDocumentVersionOfExcelFile.xlsx", SaveFo
 - **सहयता मंच**: सहायता प्राप्त करें और जानकारी साझा करें [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9).
 
 इस व्यापक गाइड के साथ, अब आप .NET के लिए Aspose.Cells का उपयोग करके Excel दस्तावेज़ संस्करणों को प्रभावी ढंग से प्रबंधित करने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

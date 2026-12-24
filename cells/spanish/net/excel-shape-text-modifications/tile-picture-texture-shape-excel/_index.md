@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Imagen de mosaico como textura en forma en Excel
 
 ## Introducción
@@ -92,11 +86,3 @@ Sí, Aspose ofrece un período de prueba gratuito donde puedes usar las funcione
 Puede buscar ayuda en el foro de soporte de Aspose para resolver cualquier problema o consulta que pueda tener.
 ### ¿Dónde puedo comprar una licencia para Aspose.Cells?
 Puede comprar una licencia directamente desde el [Página de compra de Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

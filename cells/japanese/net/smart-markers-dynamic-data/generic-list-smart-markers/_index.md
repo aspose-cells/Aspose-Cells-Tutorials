@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # スマートマーカーAspose.Cellsで汎用リストを使用する
 
 ## 導入
@@ -170,12 +164,3 @@ Aspose.Cells は、Microsoft Excel をインストールしなくても Excel �
 スマート マーカーは Excel テンプレート内のプレースホルダーであり、Aspose.Cells によって処理されるときに実際のデータに置き換えられます。
 ### Aspose.Cells は大規模なデータセットに適していますか?
 もちろんです! Aspose.Cells はパフォーマンスが最適化されており、大規模なデータセットを効率的に処理できます。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

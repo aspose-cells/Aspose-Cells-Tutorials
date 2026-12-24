@@ -28,10 +28,6 @@ title: Crear libro de Excel en Python – Guía completa con Lambda
 url: /es/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de Excel con Python – Guía completa con Lambda
 
 ¿Alguna vez te has preguntado cómo **crear Excel workbook Python** scripts que automaticen cálculos aburridos? No estás solo: muchos desarrolladores se encuentran con un obstáculo cuando necesitan generar una hoja, insertar una fórmula y recuperar los resultados en su código.  
@@ -200,8 +196,6 @@ Ambos enfoques devuelven la misma lista `[6, 15, 24]`, confirmando que **how to 
 
 ## Ejemplo completo (listo para copiar‑pegar)
 
-
-
 ## ¿Qué deberías aprender a continuación?
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos con explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
@@ -209,8 +203,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear libro de Excel con Aspose.Cells Java - Guía completa](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [Crear libro de Excel y automatizar informes con Aspose.Cells](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
 - [Cómo crear y guardar un libro de Excel como ODS usando Aspose.Cells para .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hinzufügen von WordArt-Wasserzeichen zu Excel-Diagrammen mit Aspose.Cells .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -191,11 +184,3 @@ In diesem Tutorial haben wir gezeigt, wie Sie mit Aspose.Cells .NET WordArt-Wass
 - [Informationen zur kostenlosen Testversion und zur temporären Lizenz](https://releases.aspose.com/cells/net/)
 
 Mit dieser Anleitung haben Sie nun ein umfassendes Verständnis für die Verwendung von Aspose.Cells zum Hinzufügen von WordArt-Wasserzeichen in Excel-Diagrammen mithilfe von .NET. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

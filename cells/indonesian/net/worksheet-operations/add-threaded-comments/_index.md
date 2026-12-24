@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hozzáfűzött megjegyzések hozzáadása a munkalaphoz
 
 ## Bevezetés
@@ -79,11 +73,3 @@ Bár az Aspose.Cells ingyenes próbaverzióval is kipróbálható, éles haszná
 A megjegyzések hozzáadása után megtekintheti őket, ha az egérmutatót a megjegyzést tartalmazó cella fölé viszi, vagy a megjegyzések ablaktáblán keresztül.
 ### Hol találok több információt az Aspose.Cells-ről?  
 Hivatkozhat a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/net/) további információkért és részletes példákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,12 +36,6 @@ url: /th/java/advanced-features/excel-slicer-modifications-java-aspose-cells/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่ม Slicer ให้กับ Pivot ใน Excel ด้วย Aspose.Cells for Java
 
 ## บทนำ
@@ -212,17 +206,8 @@ A: เอกสาร Aspose.Cells และ repository GitHub อย่าง�
 **ทดสอบด้วย:** Aspose.Cells 25.3 for Java  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทเรียนที่เกี่ยวข้อง
 
 - [เชี่ยวชาญ Aspose.Cells for Java: โหลดและเข้าถึง Pivot Tables ใน Excel อย่างมีประสิทธิภาพ](/cells/java/data-analysis/aspose-cells-java-load-pivot-tables/)
 - [บันทึกไฟล์ Excel Java & อัปเดต Slicers ด้วย Aspose.Cells](/cells/java/advanced-features/update-slicers-java-excel-aspose-cells/)
 - [รีเฟรช Excel Slicer และปรับแต่งด้วย Aspose.Cells for Java](/cells/java/advanced-features/customize-slicers-excel-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -53,10 +53,6 @@ title: C# 워크시트에서 교차 행 색상 적용 – 완전 가이드
 url: /ko/net/excel-colors-and-background-settings/alternating-row-colors-in-c-worksheets-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 워크시트에서 교차 행 색상 적용 – 완전 가이드
 
 Excel 내보내기를 **교차 행 색상**으로 깔끔하게 만들고 싶었던 적이 있나요? 당신만 그런 것이 아닙니다—개발자들은 행에 *배경 색상*을 추가하는 방법을 수많은 코드를 작성하지 않고도 자주 묻습니다.  
@@ -224,8 +220,3 @@ for (int row = 0; row < dataTable.Rows.Count + 1; row++) // +1 for header
 - [Aspose.Cells for .NET을 사용하여 워크시트 행 높이 설정](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
 - [Aspose.Cells for .NET을 사용하여 Excel 셀 이름을 행 및 열 인덱스로 변환](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
 - [Aspose.Cells .NET을 사용하여 Excel 워크시트 탭 색상 설정 - 종합 가이드](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

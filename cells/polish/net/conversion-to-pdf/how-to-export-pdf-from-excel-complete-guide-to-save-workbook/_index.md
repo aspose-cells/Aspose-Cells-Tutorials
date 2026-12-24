@@ -46,10 +46,6 @@ title: Jak wyeksportować PDF z Excela – Kompletny przewodnik, jak zapisać sk
 url: /pl/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wyeksportować PDF z Excela – Kompletny przewodnik zapisu skoroszytu jako PDF
 
 Zastanawiałeś się kiedyś **jak wyeksportować PDF** bezpośrednio z skoroszytu Excel, unikając korzystania z zewnętrznych narzędzi online? Nie jesteś sam. W wielu aplikacjach korporacyjnych trzeba przekształcić arkusz kalkulacyjny w profesjonalnie wyglądający PDF w locie, a zrobienie tego programowo oszczędza mnóstwo ręcznej pracy.
@@ -234,8 +230,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak przekonwertować Excel do PDF/A przy użyciu Aspose.Cells dla .NET (Kompleksowy przewodnik)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Jak zapisać konkretne strony pliku Excel jako PDF przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Jak zoptymalizować rozmiar pliku Excel do PDF przy użyciu Aspose.Cells dla .NET](/cells/english/net/workbook-operations/optimize-excel-pdf-size-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

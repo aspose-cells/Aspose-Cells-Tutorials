@@ -47,10 +47,6 @@ title: Como usar o SmartMarkerProcessor para nomeação dinâmica de planilhas
 url: /pt/java/worksheet-management/how-to-use-smartmarkerprocessor-for-dynamic-sheet-naming/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Usar SmartMarkerProcessor para Nomeação Dinâmica de Planilhas
 
 Já se perguntou **como usar SmartMarkerProcessor** quando precisa gerar várias planilhas de detalhe a partir de um modelo? Você não está sozinho — desenvolvedores frequentemente enfrentam dificuldades para manter os nomes das planilhas organizados enquanto os dados geram dezenas de linhas. A boa notícia? Com algumas linhas de Java você pode deixar o SmartMarkerProcessor fazer o trabalho pesado e atribuir automaticamente a cada planilha gerada um nome significativo.
@@ -230,8 +226,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que expandem as 
 - [How to Use Aspose.Cells for Excel Slicer Automation in Java](/cells/english/java/advanced-features/excel-slicer-modifications-java-aspose-cells/)
 - [How to Use Aspose to Manage Excel Hyperlinks in Java](/cells/english/java/advanced-features/manage-excel-hyperlinks-aspose-cells-java/)
 - [How to Convert Excel to PDF in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

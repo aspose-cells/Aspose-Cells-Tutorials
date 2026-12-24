@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：如何在 Excel 工作簿中插入行
 
 ## 介绍
@@ -199,11 +192,3 @@ Aspose.Cells Java 可以集成到各种企业系统（如 CRM 平台、ERP 解�
 - **支持：** 加入讨论并寻求帮助 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
 
 立即踏上 Aspose.Cells for Java 之旅，彻底改变您处理 Excel 数据的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Eksportuj mapy XML programu Excel za pomocą Aspose.Cells dla platformy .NET
 ## Jak efektywnie eksportować mapy XML programu Excel za pomocą Aspose.Cells dla platformy .NET
 
@@ -124,12 +117,3 @@ O: Aspose.Cells nie nakłada żadnych konkretnych ograniczeń, ale wydajność m
 - **Forum wsparcia:** [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Mamy nadzieję, że ten samouczek pomoże Ci wykorzystać moc Aspose.Cells dla .NET w Twoich projektach. Skontaktuj się z nami, jeśli masz jakieś pytania lub potrzebujesz dalszej pomocy!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

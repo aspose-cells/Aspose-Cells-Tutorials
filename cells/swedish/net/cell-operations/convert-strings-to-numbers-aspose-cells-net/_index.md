@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konvertera strängar till tal i Excel med hjälp av Aspose.Cells .NET: En omfattande guide
 
 ## Introduktion
@@ -147,11 +140,3 @@ A5: Aspose.Cells stöder olika språkinställningar; se till att inställningarn
 - **Supportforum**: [Aspose Support Community](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden är du nu rustad att hantera sträng-till-tal-konverteringar effektivt med Aspose.Cells för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

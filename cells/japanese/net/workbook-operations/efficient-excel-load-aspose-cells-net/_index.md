@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET で Aspose.Cells を使用して Excel ファイルを効率的に読み込む方法
 
 Excelファイルはサイズが大きくなり、さまざまなデータタイプやフォーマットオプションが含まれるため、読み込み時間が長くなります。 **Aspose.Cells .NET 版**特定のシートやセルデータなど、ファイルの必要な部分のみを選択的に読み込むことで、この問題を回避できます。このチュートリアルでは、LoadFilterオプションを使用して、.NETアプリケーションにおけるExcelファイルの処理を最適化する方法について説明します。
@@ -153,11 +146,3 @@ LoadFilter オプションを使用して、特定のシートやセル デー�
 - **ライセンスを購入**購入オプションを調べる [Aspose 購入ページ](https://purchase。aspose.com/buy).
 - **無料トライアル**Aspose.Cells の機能を無料トライアルでお試しください。 [Aspose リリース](https://releases。aspose.com/cells/net/).
 - **サポート**ご質問がありましたら、 [Aspose サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

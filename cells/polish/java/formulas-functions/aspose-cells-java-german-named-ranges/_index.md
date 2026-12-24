@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zarządzaj nazwanymi formułami zakresów w ustawieniach regionalnych języka niemieckiego za pomocą Aspose.Cells Java
 
 ## Wstęp
@@ -163,11 +156,3 @@ Aby rozwinąć swoje umiejętności, zapoznaj się z bardziej zaawansowanymi fun
 - **Zakup**:Rozważ nabycie pełnej licencji na szerokie użytkowanie [Zakup Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna i licencja tymczasowa**:Testuj funkcje za pomocą [bezpłatny okres próbny](https://releases.aspose.com/cells/java/) lub uzyskać [licencja tymczasowa](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Dołącz do społeczności i uzyskaj wsparcie pod adresem [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

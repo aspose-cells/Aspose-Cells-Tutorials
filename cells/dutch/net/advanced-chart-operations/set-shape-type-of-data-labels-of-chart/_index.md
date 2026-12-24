@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Stel het vormtype van de gegevenslabels van de grafiek in
 
 ## Invoering
@@ -162,11 +156,3 @@ Aspose.Cells is een commercieel product, maar ze bieden een gratis proefversie a
 
 ### Waar kan ik hulp krijgen als ik problemen heb met Aspose.Cells?  
 Als u problemen ondervindt, [ondersteuningsforum](https://forum.aspose.com/c/cells/9) is een geweldige bron voor hulp van experts.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

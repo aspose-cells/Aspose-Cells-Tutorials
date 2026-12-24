@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz Slicer dla tabeli przestawnej w Aspose.Cells .NET
 
 ## Wstęp
@@ -107,11 +101,3 @@ Aspose.Cells to płatna biblioteka, ale w okresie próbnym możesz wypróbować 
 Możesz sprawdzić [Dokumentacja Aspose.Cells](https://reference.aspose.com/cells/net/) Aby uzyskać więcej szczegółów.
 ### Czy istnieje sposób na uzyskanie wsparcia dla Aspose.Cells?
 Oczywiście! Możesz skontaktować się z pomocą techniczną na [Forum Aspose'a](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

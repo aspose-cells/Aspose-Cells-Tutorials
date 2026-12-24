@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menyimpan File ke Streaming
 
 ## Bevezetés
@@ -93,11 +87,3 @@ Ya, Anda dapat menggunakannya dengan batasan dengan mendaftar [ingyenes próba](
 Anda dapat mencari bantuan dari [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
 ### Hogyan szerezhetek ideiglenes licencet az Aspose.Cells-hez?
 Pályázatot tehet egy [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) jika Anda membutuhkannya untuk tujuan evaluasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

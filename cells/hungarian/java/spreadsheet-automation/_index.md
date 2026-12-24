@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Táblázatkezelő automatizálás
-
 
 Fedezd fel az Aspose.Cells for Java erejét Táblázatkezelő Automatizálási Oktatóanyagainkban. Tanuld meg, hogyan egyszerűsítheted az adatfeladatokat, hogyan kezelheted a táblázatokat és hogyan készíthetsz könnyedén jelentéseket.
 
@@ -78,11 +71,3 @@ Ismerje meg, hogyan adhat hozzá egyéni tulajdonságot egy Excel-fájlhoz, majd
 Tanulja meg, hogyan távolíthatja el az AutoFilter funkciót egy Excel‑táblázatból Java kóddal az Aspose.Cells segítségével.
 ### [Munkalapok létrehozása listából Java-ban Smart Markers használatával](./how-to-create-sheets-from-list-in-java-using-smart-markers/)
 Ismerje meg, hogyan hozhat létre több munkalapot egy lista alapján Java és Smart Markers segítségével az Aspose.Cells for Java használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

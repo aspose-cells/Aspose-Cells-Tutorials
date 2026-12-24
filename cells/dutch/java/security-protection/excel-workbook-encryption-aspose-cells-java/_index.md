@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Versleuteling en beveiliging van Excel-werkmappen met Aspose.Cells Java: een uitgebreide handleiding
 
 ## Invoering
@@ -179,11 +172,3 @@ Probeer vervolgens deze technieken in uw projecten te implementeren of verdiep u
    - Zorg ervoor dat ze het juiste wachtwoord hebben en controleer of er extra rechten moeten worden ingesteld.
 3. **Kan ik Aspose.Cells gebruiken voor batchverwerking van bestanden?**
    - Ja, batchbewerkingen worden ondersteund, wat de productiviteit bij het verwerken van meerdere bestanden aanzienlijk kan verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for .NET で列幅をピクセル単位で設定する
 
 ## 導入
@@ -90,12 +84,3 @@ Console.WriteLine("SetColumnWidthInPixels executed successfully.");
 Aspose.Cells は主に .NET 言語向けに設計されていますが、Java、Android、その他のプラットフォーム用のバージョンもあります。
 ### 行った変更を元に戻す方法はありますか?
 新しいファイルに変更を保存しても、元のファイルは変更されません。変更を行う際は必ずバックアップを保存してください。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

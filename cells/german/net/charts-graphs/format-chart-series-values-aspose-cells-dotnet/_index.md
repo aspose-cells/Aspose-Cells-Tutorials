@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So formatieren Sie Diagrammreihenwerte in Excel mit Aspose.Cells .NET
 
 ## Einführung
@@ -183,11 +176,3 @@ A5: Entdecken Sie detaillierte Anleitungen und Codebeispiele unter [Aspose-Dokum
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Mit diesen Ressourcen sind Sie bestens gerüstet, um Aspose.Cells für .NET in Ihren Projekten zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

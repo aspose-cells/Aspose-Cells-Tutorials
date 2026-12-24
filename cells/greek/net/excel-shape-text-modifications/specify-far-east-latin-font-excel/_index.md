@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Καθορισμός γραμματοσειράς Άπω Ανατολής και Λατινικής στο Excel
 
 ## Εισαγωγή
@@ -107,11 +101,3 @@ Console.WriteLine("SpecifyFarEastAndLatinNameOfFontInTextOptionsOfShape executed
 Μπορείτε να ζητήσετε υποστήριξη και να βρείτε πολύτιμους πόρους στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
 ### Πού μπορώ να αγοράσω το Aspose.Cells;
 Μπορείτε να αγοράσετε το Aspose.Cells απευθείας από το [Ιστότοπος Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

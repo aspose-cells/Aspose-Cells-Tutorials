@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Regrouper des lignes et des colonnes dans Excel avec Aspose.Cells
 
 ## Introduction
@@ -106,12 +100,3 @@ Absolument. Appelez le `GroupRows` ou `GroupColumns` méthode sur chaque plage q
 Oui, une version d'essai est disponible, mais vous aurez besoin d'une licence pour accéder à toutes les fonctionnalités. Vous pouvez obtenir une licence temporaire. [ici](https://purchase.aspose.com/temporary-license/).
 ### Puis-je regrouper des lignes et des colonnes avec une logique conditionnelle ?  
 Oui ! Vous pouvez créer un regroupement conditionnel en intégrant une logique à votre code avant le regroupement, en fonction des données de chaque ligne ou colonne.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

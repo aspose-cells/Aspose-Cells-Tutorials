@@ -7,12 +7,6 @@
 "weight": 110
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seitenumbruchvorschau des Arbeitsblatts
 
 ## Einführung
@@ -47,7 +41,6 @@ using Aspose.Cells;
 ### Erstellen einer neuen C#-Datei
 
 Öffnen Sie Visual Studio oder die IDE und erstellen Sie eine neue C#-Datei, falls noch nicht geschehen. Hier schreiben wir unseren Implementierungscode.
-
 
 Lassen Sie uns nun den Code zum Aktivieren der Seitenumbruchvorschau in Excel-Dateien Schritt für Schritt aufschlüsseln.
 
@@ -135,11 +128,3 @@ Absolut! Sie erhalten Unterstützung durch die [Aspose-Supportforum](https://for
 
 ### Kann ich Seitenumbruchvorschauen auf mehrere Arbeitsblätter anwenden?
 Ja, Sie können die Arbeitsblätter Ihrer Arbeitsmappe durchlaufen und für jedes einzeln dieselbe Eigenschaft anwenden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

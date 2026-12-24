@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So verwalten Sie XML-Arbeitsmappenteile mit Aspose.Cells für Java: Ein umfassender Leitfaden
 
 ## Einführung
@@ -202,11 +195,3 @@ Gehen Sie noch tiefer in die Materie, indem Sie diese Techniken in größere Anw
 - **Kauf & Lizenzierung**: Informieren Sie sich über die Möglichkeiten zum Kauf oder Erhalt einer temporären Lizenz unter [Aspose Kauf](https://purchase.aspose.com/buy) Und [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/).
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Cells für Java und verändern Sie die Art und Weise, wie Sie Excel-Arbeitsmappen in Ihren Anwendungen handhaben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

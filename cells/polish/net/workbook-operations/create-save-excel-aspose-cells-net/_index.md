@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Przewodnik po tworzeniu i zapisywaniu plików Excela za pomocą Aspose.Cells dla .NET
 
 ## Wstęp
@@ -165,11 +158,3 @@ Aby uzyskać bardziej szczegółową pomoc, odwiedź stronę [Forum wsparcia Asp
 - **Zakup:** Jesteś zainteresowany pełną licencją? Odwiedź [Strona zakupu Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna:** Zacznij od bezpłatnego okresu próbnego na [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa:** Złóż wniosek o tymczasową licencję na rozszerzoną ocenę pod adresem [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

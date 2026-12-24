@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Formule e funzioni di Excel con Aspose.Cells per .NET
 
 ## Introduzione
@@ -123,11 +116,3 @@ Scopri come creare cartelle di lavoro Excel in C# sfruttando le funzioni Lambda,
 ### [Come utilizzare Lambda in C# con le formule di Excel – Guida completa](./how-to-use-lambda-in-c-with-excel-formulas-complete-guide/)
 ### [Crea cartella di lavoro Excel con la formula EXPAND – Guida completa](./create-excel-workbook-with-expand-formula-complete-guide/)
 Scopri come creare una cartella di lavoro Excel e utilizzare la formula EXPAND per generare dati dinamicamente con Aspose.Cells per .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

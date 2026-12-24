@@ -21,10 +21,6 @@ title: 在 C# 中建立主工作表 – 完整的 Aspose.Cells 指南
 url: /zh-hant/net/excel-workbook/create-master-sheet-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中建立主工作表 – 完整 Aspose.Cells 指南
 
 是否曾需要 **建立主工作表** 於 Excel 檔案中，但不確定要如何處理一堆共用相同基礎名稱的明細工作表？你並不孤單。在許多報表情境下，你會得到數十個明細分頁，而大多數函式庫的預設行為是在兩個工作表名稱相同時拋出例外。
@@ -245,8 +241,3 @@ namespace MasterSheetDemo
 遵循以上要點，你的程式將在開發與上線階段都更為穩定與可維護。
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

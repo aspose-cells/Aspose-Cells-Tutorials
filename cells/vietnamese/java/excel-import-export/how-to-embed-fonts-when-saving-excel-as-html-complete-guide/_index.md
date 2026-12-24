@@ -54,10 +54,6 @@ title: Cách nhúng phông chữ khi lưu Excel dưới dạng HTML – hướng
 url: /vi/java/excel-import-export/how-to-embed-fonts-when-saving-excel-as-html-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách nhúng phông chữ khi lưu Excel dưới dạng HTML – hướng dẫn đầy đủ
 
 Nếu bạn cần **cách nhúng phông chữ** khi xuất một workbook Excel sang HTML, hướng dẫn này sẽ chỉ cho bạn các bước chính xác. Việc nhúng phông chữ đảm bảo rằng tệp HTML được tạo ra hiển thị cùng kiểu chữ như workbook gốc, ngay cả trên các hệ thống không có các phông chữ cần thiết. Bạn cũng sẽ học cách **bật tính năng nhúng phông chữ** bằng Aspose.Cells for Java, một cách đáng tin cậy để **lưu Excel dưới dạng HTML** với độ trung thực hình ảnh đầy đủ.
@@ -222,8 +218,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Cách nhúng phông chữ khi lưu Excel sang HTML với Aspose.Cells cho C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-saving-excel-to-html-with-c/)
 - [Cách sử dụng wrapcols và nhúng phông chữ khi lưu Excel sang HTML](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-use-wrapcols-and-embed-fonts-saving-excel-to-html/)
 - [Cách nhúng phông chữ trong HTML khi lưu một workbook](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

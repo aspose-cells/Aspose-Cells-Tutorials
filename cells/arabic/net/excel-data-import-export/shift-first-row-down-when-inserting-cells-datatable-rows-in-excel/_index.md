@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل الصف الأول إلى الأسفل عند إدراج صفوف جدول البيانات في Excel
 
 ## مقدمة
@@ -182,11 +176,3 @@ Aspose.Cells for .NET هي مكتبة برمجة تسمح للمطورين بإ�
 
 ### أين يمكنني الحصول على الدعم لـ Aspose.Cells؟
 يمكنك طرح الأسئلة أو العثور على المساعدة في [منتديات Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

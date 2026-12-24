@@ -24,10 +24,6 @@ title: Excel munkafüzet létrehozása C#-ban – Megjegyzések hozzáadása és
 url: /hu/net/excel-comment-annotation/create-excel-workbook-c-add-and-fill-comments-with-smart-mar/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Excel Workbook C# – Add and Fill Comments with Smart Markers
 
 Valaha szükséged volt **create Excel workbook C#**-ra, és azon tűnődtél, hogyan ágyazz be egy megjegyzést, amely automatikusan frissül? Nem vagy egyedül. Sok jelentéskészítési helyzetben egy cellamegjegyzést szeretnél, amely azt mondja *„Created by Alice on 2024‑07‑15”* anélkül, hogy minden alkalommal kézzel kódolnád a nevet vagy a dátumot.
@@ -244,8 +240,3 @@ Kísérletezz a kódrészletekkel, cseréld le az adatforrást, és hamarosan me
 Áttekintettük a teljes folyamatot: **create excel workbook c#**, **add comment to excel**, és **fill excel comment** Okos Jelölőkkel. A megoldás kompakt, újrahasználható, és készen áll a termelésre.  
 
 Próbáld ki, módosítsd a helyőrzőket, és hagyd, hogy a könyvtár végezze a nehéz munkát. Ha bármilyen problémába ütközöl, hagyj egy megjegyzést alább – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

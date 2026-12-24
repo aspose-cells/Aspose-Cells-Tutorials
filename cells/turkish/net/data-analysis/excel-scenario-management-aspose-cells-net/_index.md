@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET ile Excel Senaryo Yönetiminde Ustalaşma
 
 ## giriiş
@@ -157,12 +150,3 @@ Tipik zorluklar arasında hatalı hücre referansları ve büyük veri kümeleri
 - **Destek Forumu**: Toplulukla etkileşim kurun [Aspose Desteği](https://forum.aspose.com/c/cells/9) 
 
 Bu kılavuzla, projelerinizde Aspose.Cells for .NET'i kullanmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

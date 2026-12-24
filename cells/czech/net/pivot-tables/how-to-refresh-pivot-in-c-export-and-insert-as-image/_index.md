@@ -23,10 +23,6 @@ title: Jak obnovit Pivot v C# – Exportovat a vložit jako obrázek
 url: /cs/net/pivot-tables/how-to-refresh-pivot-in-c-export-and-insert-as-image/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obnovit kontingenční tabulku v C# – Export a vložení jako obrázek
 
 Obnovení kontingenční tabulky v C# je častou překážkou při automatizaci Excelových reportů. V tomto průvodci uvidíte přesně **jak obnovit kontingenční tabulku**, exportovat ji jako PNG a vložit tento obrázek do zástupce listu – vše v jediném spustitelném programu.
@@ -235,8 +231,3 @@ Nyní víte, **jak obnovit kontingenční tabulku** v C#, exportovat tento obnov
 Jste připraveni na další výzvu? Zkuste zkombinovat **how to export pivot** s dávkovým zpracováním více souborů, nebo prozkoumejte **refresh pivot table code** pro dynamické zdroje dat jako databáze nebo CSV kanály. Stejný vzor platí: načíst, obnovit, exportovat, vložit, uložit.
 
 Šťastné programování a ať vaše Excel automatizace zůstane čerstvá a dokonalá jako obrázek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

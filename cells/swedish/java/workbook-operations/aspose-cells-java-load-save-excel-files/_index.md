@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra Aspose.Cells för Java: Ladda och spara Excel-filer effektivt
 
 ## Introduktion
@@ -224,13 +217,3 @@ För att utforska Aspose.Cells funktioner ytterligare, överväg att dyka ner i 
    - JDK 8 eller senare rekommenderas.
 2. **Kan jag spara en Excel-fil i olika format med hjälp av Aspose.Cells?**
    - Ja, Aspose.Cells stöder flera utdataformat, inklusive XLSX, PDF, CSV och mer.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Guia completo para converter pastas de trabalho em PDFs usando Aspose.Cells Java
 
 ## Introdução
@@ -194,11 +187,3 @@ Pronto para levar suas habilidades mais longe? Mergulhe no [Documentação do As
 - **Download:** Acesse os últimos lançamentos de [Página de downloads do Aspose](https://releases.aspose.com/cells/java)
 - **Licença de compra:** Opções de compra direta disponíveis em [Aspose Compra](https://purchase.aspose.com/buy)
 - **Teste gratuito e licença temporária:** Explore os recursos com uma avaliação gratuita ou solicite uma licença temporária.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

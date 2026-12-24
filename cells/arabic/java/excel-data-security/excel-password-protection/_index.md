@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حماية كلمة المرور في Excel
-
 
 ## مقدمة حول حماية كلمة المرور في Excel
 
@@ -131,11 +124,3 @@ public class ExcelPasswordProtection {
 ### هل هناك أي قيود على حماية كلمة المرور في ملفات Excel؟
 
 إن حماية كلمة المرور في ملفات Excel هي إجراء أمني قوي، ولكن من الضروري اختيار كلمات مرور قوية والحفاظ عليها سرية لتحقيق أقصى قدر من الأمان.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

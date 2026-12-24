@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ピボットテーブルでのデータのグループ化
-
 
 ピボットテーブルは、スプレッドシートでデータを分析・集計するための強力なツールです。データをグループ化・分類することで、貴重な洞察を得ることができます。この記事では、Aspose.Cells for Javaを使用してピボットテーブルでデータを効果的にグループ化する方法を、ソースコード例とともに解説します。
 
@@ -110,11 +103,3 @@ Excelのピボットテーブルは、大規模なデータセットを要約・
 ### 3. Aspose.Cells for Java を使用してピボット テーブルの作成を自動化できますか?
 
 はい、提供されているソース コードの例に示されているように、Aspose.Cells for Java を使用して Excel でのピボット テーブルの作成を自動化できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

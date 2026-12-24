@@ -7,12 +7,6 @@
 "weight": 160
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Power Query-formule-item bijwerken
 
 ## Invoering
@@ -131,11 +125,3 @@ Ja, u kunt een gratis proefversie downloaden van de [Aspose Cells-releasepagina]
 
 ### Hoe kan ik ondersteuning krijgen voor Aspose.Cells?
 U kunt ondersteuning krijgen via de [Aspose-forum](https://forum.aspose.com/c/cells/9), waar u vragen kunt stellen en antwoorden kunt krijgen van de community en het Aspose-team.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ title: Πώς να εφαρμόσετε προσαρμοσμένη μορφή α
 url: /el/net/excel-custom-number-date-formatting/how-to-apply-a-custom-number-format-excel-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εφαρμόσετε προσαρμοσμένη μορφή αριθμού excel σε C#
 
 Αν χρειάζεστε μια **προσαρμοσμένη μορφή αριθμού excel** που εμφανίζει συγκεκριμένο αριθμό σημαντικών ψηφίων, αυτός ο οδηγός σας δείχνει ακριβώς πώς να το κάνετε σε C#. Θα δείτε πώς να ορίσετε τα σημαντικά ψηφία, να δημιουργήσετε ένα βιβλίο εργασίας Excel και να αποθηκεύσετε το βιβλίο ως αρχείο XLSX — όλα με λίγες γραμμές κώδικα.
@@ -208,8 +204,3 @@ ws.Cells["E1"].SetStyle(negStyle);
 - [Προσαρμοσμένη μορφή αριθμού Excel σε C# – Πλήρης Οδηγός](/cells/english/net/excel-custom-number-date-formatting/custom-number-format-excel-in-c-complete-guide/)
 - [Δημιουργία βιβλίου εργασίας Excel C# – Περιορισμός σημαντικών ψηφίων Excel](/cells/english/net/excel-custom-number-date-formatting/create-excel-workbook-c-limit-significant-digits-excel/)
 - [Πώς να εφαρμόσετε μορφή αριθμού excel με Aspose.Cells](/cells/english/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

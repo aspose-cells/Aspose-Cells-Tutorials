@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET'te Excel Tablosu için Dilimleyici Oluşturma
 
 ## giriiş
@@ -106,11 +100,3 @@ Aspose.Cells ücretsiz deneme sunuyor ancak tam kapsamlı kullanım için bir li
   
 ### Aspose.Cells için nasıl destek alabilirim?
 Mevcut özel destek forumları aracılığıyla yardım alabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

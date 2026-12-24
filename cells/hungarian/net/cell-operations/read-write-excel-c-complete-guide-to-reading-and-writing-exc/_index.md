@@ -25,10 +25,6 @@ title: Excel olvasása és írása C# – Teljes útmutató az Excel cellák olv
 url: /hu/net/cell-operations/read-write-excel-c-complete-guide-to-reading-and-writing-exc/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read Write Excel C# – Teljes útmutató az Excel cellák olvasásához és írásához
 
 Próbáltad már a **read write Excel C#**-t, és egy titokzatos kivétellel vagy hibás dátummal találtad magad? Nem vagy egyedül. Sok fejlesztő elakad, amikor egy japán era dátumot kell kinyerni egy munkalapról, majd egy megfelelő `DateTime`-ot visszatárolni ugyanabba a cellába.
@@ -240,8 +236,3 @@ Most már elsajátítottad a **read write Excel C#** technikát, megtanultad, ho
 Mi a következő? Próbáld meg kibővíteni a szkriptet, hogy egy teljes oszlop era dátumait dolgozza fel, vagy fedezd fel az Aspose.Cells gazdag formázási lehetőségeit a kimeneti cellák stílusozásához. Kísérletezhetsz más könyvtárakkal is, mint az EPPlus vagy a ClosedXML – a logika nagy része ugyanaz marad, csak az API hívások különböznek.
 
 Van kérdésed vagy egy bonyolult Excel szituáció? Írj egy megjegyzést alább, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

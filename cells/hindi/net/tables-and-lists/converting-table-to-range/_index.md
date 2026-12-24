@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में टेबल को रेंज में बदलें
 
 ## परिचय
@@ -75,12 +69,3 @@ Aspose.Cells एक शक्तिशाली .NET लाइब्रेरी
 आप यहाँ पर विस्तृत दस्तावेज और उदाहरण पा सकते हैं। [Aspose.Cells दस्तावेज़ीकरण पृष्ठ](https://reference.aspose.com/cells/net/).
 ### यदि Aspose.Cells का उपयोग करते समय मुझे कोई समस्या आती है तो क्या होगा?
 आप सहायता और जानकारी के लिए Aspose फ़ोरम पर जाकर सहायता प्राप्त कर सकते हैं [यहाँ](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

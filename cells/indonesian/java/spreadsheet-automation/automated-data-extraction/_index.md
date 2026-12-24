@@ -7,15 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ekstraksi Data Otomatis
-
-
 
 # Mengotomatiskan Ekstraksi Data dengan Aspose.Cells untuk Java
 
@@ -113,11 +105,3 @@ Mengotomatiskan ekstraksi data dengan Aspose.Cells untuk Java menyederhanakan pr
    Jelajahi dokumentasi API di [https://reference.aspose.com/sel/java/](https://reference.aspose.com/cells/java/) untuk informasi dan contoh yang mendalam.
 
 Mulailah mengotomatiskan tugas ekstraksi data Anda hari ini dengan Aspose.Cells untuk Java dan sederhanakan proses pengambilan data Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

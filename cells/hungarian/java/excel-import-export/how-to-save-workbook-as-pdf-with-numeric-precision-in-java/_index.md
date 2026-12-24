@@ -35,10 +35,6 @@ title: Hogyan menthetünk munkafüzetet PDF-ként numerikus pontossággal Java-b
 url: /hu/java/excel-import-export/how-to-save-workbook-as-pdf-with-numeric-precision-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse a munkafüzetet PDF-ként numerikus pontossággal Java-ban
 
 Ha **save workbook as PDF**-t kell menteni, miközben megőrzi a pontos numerikus formátumot, ez az útmutató pontosan megmutatja, hogyan. Megtanulja, hogyan **export excel to pdf**, szabályozza a jelentős számjegyek számát, és biztosítja, hogy a létrehozott PDF megegyezzen a táblázat pontosságával.
@@ -160,8 +156,3 @@ Az alábbi útmutatók szorosan kapcsolódó témákat fednek le, amelyek a jele
 - [Hogyan exportáljunk PDF-et Excelből – Teljes útmutató a munkafüzet PDF-ként mentéséhez](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
 - [Hogyan állítsuk be a PDF opciókat C#-ban – Export Excel to PDF teljes irányítással](/cells/english/net/conversion-to-pdf/how-to-set-pdf-options-in-c-export-excel-to-pdf-with-full-co/)
 - [Munkafüzet mentése PDF-ként C#-ban – Export Excel to PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

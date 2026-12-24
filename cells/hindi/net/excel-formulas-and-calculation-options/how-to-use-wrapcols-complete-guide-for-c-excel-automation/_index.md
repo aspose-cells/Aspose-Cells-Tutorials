@@ -52,10 +52,6 @@ title: WRAPCOLS का उपयोग कैसे करें – C# Excel �
 url: /hi/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # WRAPCOLS का उपयोग कैसे करें – C# Excel ऑटोमेशन के लिए पूर्ण गाइड
 
 क्या आपने कभी सोचा है **how to use WRAPCOLS** जब आपको C# से जेनरेट की गई Excel फ़ाइल में एक फ्लैट लिस्ट को एक साफ़ टेबल में बदलना हो? आप अकेले नहीं हैं। चाहे आप रिपोर्टिंग इंजन बना रहे हों, सर्वे परिणाम एक्सपोर्ट कर रहे हों, या सिर्फ डेटा के साथ खेल रहे हों, WRAPCOLS फ़ंक्शन तुरंत एक एरे को आप द्वारा निर्दिष्ट कॉलम संख्या में पुनः आकार दे सकता है।  
@@ -321,8 +317,3 @@ namespace WrapColsDemo
 - [Aspose.Cells .NET&#58; How to Create & Style Excel Workbooks Programmatically](/cells/english/net/formatting/aspose-cells-net-create-style-excel-workbooks/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

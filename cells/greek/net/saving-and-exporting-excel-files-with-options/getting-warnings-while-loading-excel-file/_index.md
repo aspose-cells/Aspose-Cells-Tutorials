@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Λήψη προειδοποιήσεων κατά τη φόρτωση αρχείου Excel στο .NET
 
 ## Εισαγωγή
@@ -92,11 +86,3 @@ private class WarningCallback : IWarningCallback
 Μπορείτε να διαχειριστείτε διάφορες προειδοποιήσεις όπως διπλότυπα καθορισμένα ονόματα, προειδοποιήσεις τύπων και προειδοποιήσεις στυλ χρησιμοποιώντας το `WarningCallback`.
 ### Πού μπορώ να βρω τεκμηρίωση για το Aspose.Cells;
 Μπορείτε να δείτε την ολοκληρωμένη [τεκμηρίωση εδώ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

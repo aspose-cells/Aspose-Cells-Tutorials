@@ -61,10 +61,6 @@ title: Exportar tabla a CSV en C# – Guía completa de programación
 url: /es/net/csv-file-handling/export-table-to-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exportar tabla a CSV en C# – Guía completa de programación
 
 ¿Alguna vez necesitaste **exportar tabla a CSV** pero la salida predeterminada simplemente no era suficiente? Tal vez querías anteponer un símbolo de moneda, cambiar los delimitadores o omitir ciertas columnas. En este tutorial te mostraremos exactamente cómo **exportar tabla a CSV** usando la poderosa clase `TableExportOptions` y un *controlador de exportación de celdas* personalizado—sin scripts externos.
@@ -307,8 +303,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que se basan e
 - [Cargar CSV y Exportar a JSON usando Aspose.Cells para .NET: Guía completa](/cells/english/net/import-export/load-csv-export-json-aspose-cells-dotnet/)
 - [Exportar Excel CSV Filas en blanco Aspose Cells Net](/cells/hindi/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Exportar Excel CSV Filas en blanco Aspose Cells Net](/cells/spanish/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

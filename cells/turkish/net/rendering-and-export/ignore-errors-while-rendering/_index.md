@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile Excel'den PDF'e İşlemede Hataları Göz Ardı Edin
 
 ## giriiş
@@ -83,11 +77,3 @@ Hataları göz ardı etmek dönüştürmenin devam etmesini sağlar, ancak Excel
 Geçici bir lisans alabilirsiniz [Burada](https://purchase.aspose.com/temporary-license/).
 ### Aspose.Cells kullanımına dair daha fazla örneği nerede bulabilirim?
 Şuna bir göz atın: [belgeleme](https://reference.aspose.com/cells/net/) Daha fazla eğitim ve örnek için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

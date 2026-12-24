@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Laden Sie Excel-Dateien ohne VBA-Makros mit Aspose.Cells für .NET | Handbuch zu Arbeitsmappenoperationen
 
 ## Einführung
@@ -169,12 +162,3 @@ Weitere Informationen und Tools finden Sie unter diesen Links:
 - **Kostenlose Testversion und temporäre Lizenz:** [Seite „Temporäre Lizenz“](https://purchase.aspose.com/temporary-license/)
 
 Engagieren Sie sich in der Community und unterstützen Sie sie durch die [Aspose Forum](https://forum.aspose.com/c/cells/9) für Fragen oder zum Teilen Ihrer Erfahrungen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

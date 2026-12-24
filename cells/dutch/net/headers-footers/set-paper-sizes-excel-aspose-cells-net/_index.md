@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Papierformaten instellen en aanpassen in Excel met Aspose.Cells .NET
 
 In het huidige digitale landschap is het aanpassen van afdruklay-outs essentieel voor professionele documenten zoals rapporten, facturen of presentaties met veel data. Deze tutorial laat je zien hoe je papierformaten in Excel kunt instellen en aanpassen met Aspose.Cells voor .NET, een krachtige bibliotheek voor spreadsheetbeheer.
@@ -202,11 +195,3 @@ In deze tutorial heb je geleerd hoe je verschillende papierformaten in Excel kun
 - **Gratis proefperiode**: [Probeer Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose Community Support](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

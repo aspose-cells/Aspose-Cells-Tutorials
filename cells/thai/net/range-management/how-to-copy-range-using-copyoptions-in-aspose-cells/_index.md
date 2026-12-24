@@ -56,10 +56,6 @@ title: วิธีคัดลอกช่วงโดยใช้ CopyOptions 
 url: /th/net/range-management/how-to-copy-range-using-copyoptions-in-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคัดลอกช่วงโดยใช้ CopyOptions ใน Aspose.Cells
 
 หากคุณต้องการ **copy range using CopyOptions** ใน Aspose.Cells คู่มือนี้จะแสดงให้คุณเห็นอย่างชัดเจนว่าจะแนบบล็อกเซลล์หนึ่งให้ซ้ำได้อย่างไรโดยยังคงรักษาการจัดรูปแบบทั้งหมดและ Pivot Table ที่ฝังอยู่ให้สมบูรณ์ นักพัฒนาหลายคนมักประสบปัญหาในการรักษาสไตล์เมื่อย้ายข้อมูลระหว่างแผ่นงาน และคลาส `CopyOptions` ช่วยแก้ปัญหานี้ได้โดยไม่ต้องทำขั้นตอนเพิ่มเติมด้วยตนเอง
@@ -265,8 +261,3 @@ target.Save("target.xlsx");
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/german/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/french/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
 - [Excel Aspose Cells Dotnet Copy Range Data](/cells/spanish/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

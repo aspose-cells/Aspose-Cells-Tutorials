@@ -22,10 +22,6 @@ title: Excel 워크북 만들기 – 사용자 정의 속성 추가 및 XLSB로 
 url: /ko/net/document-properties/create-excel-workbook-add-custom-properties-and-save-as-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 만들기 – 사용자 정의 속성 추가 및 XLSB로 저장
 
 프로그래밍으로 **Excel 워크북을 만들** 필요가 있었지만 메타데이터도 함께 보관해야 했던 적이 있나요? 보고서 ID, 작성자 이름, 버전 번호와 같은 태그를 각 파일에 붙이는 보고 엔진을 구축하고 있을지도 모릅니다. 이런 경우 **사용자 정의 속성을 추가**하고 **워크시트 이름을 설정**한 뒤 최종적으로 **XLSB로 저장**하는 방법을 배우면 수많은 수동 후처리를 줄일 수 있습니다.
@@ -238,8 +234,3 @@ namespace ExcelDemo
 ---  
 
 ![Create Excel workbook screenshot](image.png){alt="사용자 정의 속성이 포함된 Excel 워크북 만들기"}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

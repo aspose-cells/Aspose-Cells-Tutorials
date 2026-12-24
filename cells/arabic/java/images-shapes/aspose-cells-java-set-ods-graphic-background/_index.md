@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تعيين الخلفيات الرسومية في ملفات ODS باستخدام Aspose.Cells Java
 
 ## مقدمة
@@ -192,11 +185,3 @@ A3: يمكن استخدام أي تنسيق صورة مدعوم من قبل فئ
 - **منتدى الدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ بإنشاء ملفات ODS مذهلة بصريًا باستخدام Aspose.Cells اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

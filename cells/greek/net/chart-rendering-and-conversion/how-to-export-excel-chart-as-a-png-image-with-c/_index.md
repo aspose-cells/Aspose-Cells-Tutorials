@@ -35,10 +35,6 @@ title: Πώς να εξάγετε ένα γράφημα Excel ως εικόνα 
 url: /el/net/chart-rendering-and-conversion/how-to-export-excel-chart-as-a-png-image-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε διάγραμμα Excel ως εικόνα PNG με C#
 
 Αν χρειάζεστε **how to export Excel chart** σε μια φορητή εικόνα, αυτός ο οδηγός δείχνει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Χρησιμοποιώντας το Aspose.Cells μπορείτε να **save Excel chart image** σε μορφή PNG με μόνο τρεις γραμμές κώδικα, και το tutorial εξηγεί επίσης πώς να **set image format png** και **save Excel picture file** με ασφάλεια.
@@ -209,8 +205,3 @@ using (var ms = new MemoryStream())
 - [Μετατροπή διαγράμματος πίτας Excel σε εικόνα χρησιμοποιώντας Aspose.Cells .NET&#58; Οδηγός βήμα‑βήμα](/cells/english/net/charts-graphs/convert-excel-pie-chart-image-aspose-cells-net/)
 - [Εξαγωγή διαγράμματος ως PNG – Πλήρης οδηγός για μετατροπή Excel σε HTML με Aspose.Cells](/cells/english/net/chart-rendering-and-conversion/export-chart-as-png-complete-guide-to-convert-excel-to-html/)
 - [Εξαγωγή κελιών Excel σε εικόνα χρησιμοποιώντας Aspose.Cells .NET&#58; Οδηγός βήμα‑βήμα](/cells/english/net/import-export/export-excel-cells-to-image-aspose-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Προσθήκη και τοποθέτηση εικόνων στο Excel χρησιμοποιώντας το Aspose.Cells .NET: Ένας πλήρης οδηγός
 
 **Εισαγωγή**
@@ -148,11 +141,3 @@ workbook.Save(outputPath); // Αποθήκευση του βιβλίου εργ�
    - Επαληθεύστε ότι η διαδρομή του καταλόγου εξόδου είναι σωστή και έχει δικαιώματα εγγραφής.
 5. **Μπορώ να αλλάξω το μέγεθος μιας εικόνας μέσω προγραμματισμού;**
    - Ναι, χρησιμοποιήστε ιδιότητες όπως `picture.WidthScale` και `picture.HeightScale`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

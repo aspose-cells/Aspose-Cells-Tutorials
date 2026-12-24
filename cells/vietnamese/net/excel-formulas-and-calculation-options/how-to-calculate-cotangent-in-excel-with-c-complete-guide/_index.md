@@ -31,10 +31,6 @@ title: Cách tính cotang trong Excel bằng C# – Hướng dẫn toàn diện
 url: /vi/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Tính Cotangent trong Excel bằng C# – Hướng Dẫn Đầy Đủ
 
 Bạn đã bao giờ tự hỏi **cách tính cotangent** trong một bảng tính Excel từ mã C# chưa? Bạn không phải là người duy nhất—các nhà phát triển xây dựng công cụ báo cáo hoặc máy tính khoa học thường gặp khó khăn này. Trong hướng dẫn này, chúng tôi sẽ trình bày một ví dụ thực tế không chỉ hiển thị cách tính cotangent mà còn minh họa cách **tạo Excel workbook**, **đặt công thức cho ô**, **viết công thức mảng**, và cuối cùng **lấy giá trị ô**—tất cả với Aspose.Cells.
@@ -184,8 +180,3 @@ Các hướng dẫn sau đây bao gồm các chủ đề liên quan chặt chẽ
 - [Cách Truy Cập Ô Excel theo Tên Sử Dụng Aspose.Cells cho .NET: Hướng Dẫn Từng Bước](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [Cách Điều Chỉnh Kích Thước Ô Excel Theo Pixel Sử Dụng Aspose.Cells cho .NET](/cells/english/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
 - [Cách Tạo Phạm Vi Đặt Tên Có Phạm Vi Workbook trong Excel Sử Dụng Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

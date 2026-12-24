@@ -23,10 +23,6 @@ title: كيفية تنسيق العملة في عمود الشبكة – دلي�
 url: /ar/net/number-and-display-formats-in-excel/how-to-format-currency-in-a-grid-column-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تنسيق العملة في عمود شبكة – دليل برمجي كامل
 
 هل تساءلت يومًا **كيف تنسق العملة** في عمود شبكة دون أن تفقد أعصابك؟ لست وحدك. عندما تنظر إلى رقم بسيط مثل `1234.5` وتتمنى أن يظهر سحريًا كـ `$1,234.50`، يكون الجواب عادةً بضع أسطر من الإعدادات فقط.  
@@ -227,8 +223,3 @@ Formatted Currency Grid:
 
 - **ثقافات ديناميكية** – غيّر سلسلة التنسيق بناءً على لغة المستخدم.  
 - **Conditional
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

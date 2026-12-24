@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Uitgebreide handleiding voor het maken en formatteren van werkmappen met Aspose.Cells voor Java
 
 ## Invoering
@@ -188,11 +181,3 @@ Om uw begrip van Aspose.Cells te verdiepen, verken de [officiële documentatie](
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/) 
 
 Ga op reis met Aspose.Cells voor Java en ontgrendel het volledige potentieel van Excel-automatisering in uw toepassingen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

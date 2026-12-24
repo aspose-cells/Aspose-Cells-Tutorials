@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تنفيذ التحقق من صحة بيانات الأعداد الصحيحة في Excel باستخدام Aspose.Cells لـ Java
 
 ## مقدمة
@@ -187,11 +180,3 @@ tWorkbook.save(dataDir + "WNDValidation_out.xls", SaveFormat.EXCEL_97_TO_2003);
 - **نسخة تجريبية مجانية:** https://releases.aspose.com/cells/java/
 - **رخصة مؤقتة:** https://purchase.aspose.com/temporary-license/
 - **يدعم:** https://forum.aspose.com/c/cells/9
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

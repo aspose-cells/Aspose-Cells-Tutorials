@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中旋轉並變更文字方向
 
 ## 介紹
@@ -127,11 +121,3 @@ Aspose.Cells 支援各種格式，如 XLSX、CSV 和 PDF。
 只需要將 Aspose.Cells 庫新增到您的專案中。
 ### 在哪裡可以找到有關 Aspose.Cells 的更多資訊？  
 您可以檢查 [文件](https://reference.aspose.com/cells/net/) 以獲得全面的指南和 API 參考。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

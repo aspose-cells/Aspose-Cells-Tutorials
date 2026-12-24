@@ -29,10 +29,6 @@ title: Utwórz nowy skoroszyt w Javie – przewodnik krok po kroku
 url: /pl/java/workbook-operations/create-new-workbook-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utworzyć nowy skoroszyt w Javie – Kompletny przewodnik programistyczny
 
 Zastanawiałeś się kiedyś, jak **create new workbook** w Javie bez walki z niskopoziomowymi strumieniami plików? Nie jesteś sam. Niezależnie od tego, czy budujesz silnik raportowania, czy musisz dostarczyć specyficzny dla projektu plik Excel, możliwość programowego tworzenia skoroszytu Excel jest niezbędną umiejętnością.  
@@ -205,8 +201,3 @@ Poniższe samouczki obejmują tematy ściśle powiązane, które rozwijają tech
 - [Jak utworzyć i wyeksportować Excel do HTML przy użyciu Aspose.Cells Java | Przewodnik po operacjach skoroszytu](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Jak utworzyć i zapisać skoroszyt Excel jako SVG przy użyciu Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Utwórz i zapisz skoroszyt Excel Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

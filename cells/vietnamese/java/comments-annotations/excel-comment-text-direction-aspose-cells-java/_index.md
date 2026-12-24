@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ hướng văn bản bình luận Excel bằng Aspose.Cells cho Java
 
 Trong quản lý dữ liệu, trình bày là chìa khóa. Thay đổi hướng văn bản trong chú thích Excel có thể tăng khả năng đọc và đảm bảo tính rõ ràng trên nhiều nền tảng ngôn ngữ khác nhau. Hướng dẫn này hướng dẫn bạn sử dụng Aspose.Cells for Java để điều chỉnh hướng văn bản chú thích, hỗ trợ các ngôn ngữ từ phải sang trái như tiếng Ả Rập hoặc tiếng Do Thái.
@@ -154,12 +147,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thao tác hư
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu thử nghiệm Aspose.Cells for Java ngay hôm nay và thay đổi cách bạn xử lý tài liệu Excel trong ứng dụng của mình!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

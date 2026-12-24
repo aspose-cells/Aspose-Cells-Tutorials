@@ -24,10 +24,6 @@ title: Neues Excel‑Arbeitsbuch in C# erstellen – Schritt‑für‑Schritt‑
 url: /de/net/excel-workbook/create-new-excel-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neues Excel‑Arbeitsbuch in C# erstellen – Vollständiger Programmierleitfaden
 
 Haben Sie jemals **create new Excel workbook** aus dem Code erstellen müssen und wussten nicht, wo Sie anfangen sollten? Sie sind nicht allein; viele Entwickler stoßen an diese Grenze, wenn sie Berichte automatisieren oder Datenpipelines bauen. In diesem Tutorial zeigen wir Ihnen genau, wie Sie ein neues Excel‑Arbeitsbuch erstellen, ein paar coole Formeln schreiben und dann **save workbook to file** für eine spätere Prüfung speichern.  
@@ -200,8 +196,3 @@ Fühlen Sie sich frei zu experimentieren – tauschen Sie das `SEQUENCE`‑Argum
 ---
 
 *Viel Spaß beim Coden! Wenn Sie auf Probleme stoßen, hinterlassen Sie unten einen Kommentar oder schreiben Sie mir auf Twitter @YourHandle. Ich helfe gern.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

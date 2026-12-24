@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo verificar la firma de un proyecto VBA en archivos de Excel con Aspose.Cells .NET para mayor seguridad
 
 ## Introducción
@@ -170,12 +163,3 @@ Aspose.Cells tiene una gran cantidad de funciones, pero revise los términos de 
 - **Foro de soporte:** [Comunidad de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Esperamos que este tutorial te ayude a mejorar tus capacidades de gestión de archivos de Excel con Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

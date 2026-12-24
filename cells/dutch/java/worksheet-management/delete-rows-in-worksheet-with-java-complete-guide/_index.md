@@ -50,10 +50,6 @@ title: Rijen verwijderen in werkblad met Java – Complete gids
 url: /nl/java/worksheet-management/delete-rows-in-worksheet-with-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rijen verwijderen in werkblad – Complete Java-tutorial
 
 Heb je ooit moeten **rijen verwijderen in een werkblad** maar liep je tegen een muur omdat de tabelkop weigert te bewegen? Je bent niet de enige. In veel Excel‑automatiseringsscenario's behoort de eerste rij tot een gestructureerde tabel, en een naïeve aanroep van `deleteRows` veroorzaakt een uitzondering of laat de kop simpelweg onaangeroerd.
@@ -273,8 +269,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Efficiënt rijenbeheer in Excel met Aspose.Cells for Java: rijen invoegen en verwijderen](/cells/english/java/worksheet-management/aspose-cells-java-row-operations-excel/)
 - [Hoe lege rijen uit Excel‑bestanden te verwijderen met Aspose.Cells for Java](/cells/english/java/data-manipulation/delete-blank-rows-aspose-cells-java/)
 - [Hoe rijen te verwijderen in Excel met Aspose.Cells for Java | Gids & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

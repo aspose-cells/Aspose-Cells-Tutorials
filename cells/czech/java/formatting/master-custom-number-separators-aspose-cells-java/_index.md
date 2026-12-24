@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zvládněte vlastní oddělovače čísel v Excelu s Aspose.Cells pro Javu
 ## Zavedení
 Při práci s velkými datovými sadami v souborech aplikace Excel je zachování přehlednosti zásadní – zejména při formátování čísel. Výchozí nastavení často používá čárky jako oddělovače desetinných míst a tečky pro tisíce, což může zmást mezinárodní uživatele zvyklé na různé formáty. Zvládnutím vlastních oddělovačů čísel pomocí Aspose.Cells pro Javu můžete své soubory aplikace Excel bez problémů přizpůsobit různým regionálním standardům.
@@ -125,12 +118,3 @@ Pro další informace si můžete prohlédnout tyto zdroje:
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Podpora komunity Aspose](https://forum.aspose.com/c/cells/9)
 Tento tutoriál vám umožní vylepšit vaše aplikace založené na Excelu pomocí vlastního formátování čísel, což zajistí, že data budou prezentována co nejjasnějším a nejrelevantnějším způsobem pro jakékoli publikum. Začněte experimentovat ještě dnes!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

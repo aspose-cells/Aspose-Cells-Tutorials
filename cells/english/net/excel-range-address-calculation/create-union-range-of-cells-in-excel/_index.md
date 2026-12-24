@@ -7,12 +7,6 @@ weight: 10
 url: /net/excel-range-address-calculation/create-union-range-of-cells-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Create Union Range of Cells in Excel
 
 ## Introduction
@@ -88,11 +82,3 @@ For help, you can visit the [Aspose forum](https://forum.aspose.com/c/cells/9) w
 Yes! Aspose.Cells is available for multiple languages, including Java, Python, and more. You can find support for your language of choice in the Aspose documentation.
 ### Is there a way to get a temporary license for Aspose.Cells?
 Yes, you can obtain a [temporary license](https://purchase.aspose.com/temporary-license/) for evaluation purposes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

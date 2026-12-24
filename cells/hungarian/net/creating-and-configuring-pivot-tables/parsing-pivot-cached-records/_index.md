@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot gyorsítótárazott rekordok elemzése Excel fájl betöltésekor .NET-ben
 
 ## Bevezetés
@@ -131,11 +125,3 @@ Igen! Az Aspose egy [ingyenes próba](https://releases.aspose.com/) így vásár
 Részletes dokumentációt találhat [itt](https://reference.aspose.com/cells/net/).
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?
 Segítségért látogassa meg az Aspose fórumot. [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

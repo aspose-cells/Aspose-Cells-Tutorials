@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells का उपयोग करके .NET में डेटा बार उत्पन्न करें
 
 ## परिचय
@@ -168,11 +161,3 @@ File.WriteAllBytes(outputDir + "outputGenerateDatabarImage.png", imgBytes);
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells के साथ अपने डेटा विज़ुअलाइज़ेशन यात्रा पर लगना!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

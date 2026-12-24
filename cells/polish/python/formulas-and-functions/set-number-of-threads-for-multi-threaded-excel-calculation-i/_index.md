@@ -31,10 +31,6 @@ title: Ustaw liczbę wątków dla wielowątkowego obliczania w Excelu w Pythonie
 url: /pl/python/formulas-and-functions/set-number-of-threads-for-multi-threaded-excel-calculation-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustaw liczbę wątków dla wielowątkowego obliczania w Excelu w Pythonie
 
 Zastanawiałeś się kiedyś, jak **ustawić liczbę wątków**, aby formuły w Excelu działały szybciej? Nie jesteś sam — wielu inżynierów danych napotyka problem, gdy duże skoroszyty blokują CPU. Dobra wiadomość? Kilka linijek Pythona wystarczy, aby **włączyć wielowątkowe obliczenia** i **zwiększyć prędkość obliczeń w Excelu** znacząco.
@@ -244,8 +240,3 @@ Poniższe tutoriale obejmują tematy blisko powiązane, które rozwijają techni
 - [Optimize Excel Calculations Using Aspose.Cells Java: Mastering Calculation Chains for Efficient Workbook Processing](/cells/english/java/calculation-engine/optimize-excel-aspose-cells-java-calculation-chains/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
 - [Set Excel First Page Number](/cells/english/net/excel-page-setup/set-excel-first-page-number/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

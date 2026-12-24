@@ -36,10 +36,6 @@ title: Εξαγωγή επιλεγμένων κελιών σε CSV στη Java �
 url: /el/java/excel-import-export/export-selected-cells-to-csv-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή επιλεγμένων κελιών σε CSV σε Java – πλήρης οδηγός
 
 Αν χρειάζεστε να **εξάγετε επιλεγμένα κελιά σε CSV** από ένα βιβλίο εργασίας Excel, αυτό το tutorial σας παρουσιάζει μια έτοιμη λύση. Στο τέλος του οδηγού θα μπορείτε να **εξάγετε περιοχή Excel σε CSV** με προσαρμοσμένη ακρίβεια ψηφίων, καθιστώντας το αποτέλεσμα καθαρό για επεξεργασία downstream. Θα δείτε πώς να φορτώσετε ένα βιβλίο εργασίας, να διαμορφώσετε τις επιλογές εξαγωγής, να επιλέξετε μια συγκεκριμένη περιοχή και να γράψετε το αρχείο CSV—όλα με σαφή κώδικα Java. Δεν απαιτούνται εξωτερικά scripts ή χειροκίνητα βήματα copy‑paste. Η μόνη προαπαιτούμενη προϋπόθεση είναι ένα περιβάλλον ανάπτυξης Java και η βιβλιοθήκη Aspose.Cells for Java.
@@ -195,8 +191,3 @@ public class CsvExportExample {
 - [Εξαγωγή Excel σε CSV με Κενές Γραμμές Χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Εξαγωγή Excel Csv Κενές Γραμμές Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Πώς να Εξάγετε Προσαρμοσμένες Ιδιότητες Excel σε PDF Χρησιμοποιώντας Aspose.Cells για Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

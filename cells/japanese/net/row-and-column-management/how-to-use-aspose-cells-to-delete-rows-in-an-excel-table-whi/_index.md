@@ -34,10 +34,6 @@ title: Aspose.Cells を使用してヘッダーを保持しながら Excel テ�
 url: /ja/net/row-and-column-management/how-to-use-aspose-cells-to-delete-rows-in-an-excel-table-whi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して Excel テーブルの行を削除し、ヘッダーを保持する方法
 
 テーブルから **aspose cells delete rows** で行を削除しつつヘッダー行を保持したい場合、本ガイドでは完全に実行可能なソリューションを示します。テーブルが保護されているときに `ListObject.DeleteRows` を直接呼び出すと失敗する理由と、データの完全性を損なわずにその制限を回避する方法が分かります。
@@ -270,8 +266,3 @@ Excel で `TableProtection_Modified.xlsx` を開きます。**Orders** テーブ
 - [Aspose Cells Delete Rows – Excel でヘッダー行を保護する](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [Aspose.Cells for .NET を使用した Excel の行の挿入と削除 – 包括的ガイド](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Aspose.Cells .NET を使用した Excel の空白行削除 – データクリーンアップ](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

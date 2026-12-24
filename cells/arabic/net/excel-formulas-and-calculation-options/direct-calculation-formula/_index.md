@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # صيغة الحساب المباشر في برنامج Excel برمجيًا
 
 ## مقدمة
@@ -93,11 +87,3 @@ Aspose.Cells for .NET هي مكتبة قوية لإدارة ملفات Excel ب�
 يمكنك العثور على وثائق شاملة [هنا](https://reference.aspose.com/cells/net/).
 ### كيف يمكنني الحصول على الدعم لـ Aspose.Cells؟
 للحصول على الدعم، لا تتردد في التواصل معهم [منتدى الدعم](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

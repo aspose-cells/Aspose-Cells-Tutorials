@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ตั้งค่าความคิดเห็นของตารางหรือรายการใน Excel
 
 ## การแนะนำ
@@ -86,12 +80,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 แน่นอน! คุณสามารถขอความช่วยเหลือได้จากฟอรัมสนับสนุนของพวกเขา [ที่นี่](https://forum-aspose.com/c/cells/9).
 ### ฉันสามารถหารายละเอียดเพิ่มเติมเกี่ยวกับคุณลักษณะของ Aspose.Cells ได้จากที่ใด  
 สำหรับเอกสารประกอบที่ครอบคลุม โปรดไปที่ [หน้าเอกสาร Aspose.Cells](https://reference-aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pengaturan Cetak Excel dengan Aspose.Cells Java
 
 ## Bevezetés
@@ -183,11 +176,3 @@ Dengan menguasai fitur pengaturan cetak ini menggunakan Aspose.Cells Java, Anda 
    - Periksa konfigurasi pengaturan cetak Anda, seperti ukuran halaman, orientasi, dan margin, untuk memastikan semuanya sesuai dengan harapan Anda.
 4. **Apakah Aspose.Cells cocok untuk pemrosesan Excel skala besar?**
    - Tentu saja! Dirancang untuk menangani kumpulan data besar secara efisien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

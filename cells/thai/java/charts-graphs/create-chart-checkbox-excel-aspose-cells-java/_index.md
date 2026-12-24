@@ -48,10 +48,6 @@ url: /th/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้างแผนภูมิ Excel แบบโต้ตอบด้วยช่องทำเครื่องหมาย
 
 ## บทนำ
@@ -323,11 +319,3 @@ A: โดยปฏิบัติคุณสามารถเพิ่มไ�
 - [วิธีเพิ่มช่องทำเครื่องหมายใน Excel ด้วย Aspose.Cells for Java: คู่มือขั้นตอนโดยละเอียด](/cells/java/data-validation/add-checkbox-excel-aspose-cells-java/)
 - [สร้างแผนภูมิ Excel แบบไดนามิกด้วย Aspose.Cells Java: คู่มือครบสำหรับนักพัฒนา](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
 - [เพิ่มป้ายข้อมูลลงในแผนภูมิ Excel ด้วย Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

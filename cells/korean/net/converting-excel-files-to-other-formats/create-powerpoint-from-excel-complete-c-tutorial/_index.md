@@ -23,10 +23,6 @@ title: Excel에서 PowerPoint 만들기 – 완전 C# 튜토리얼
 url: /ko/net/converting-excel-files-to-other-formats/create-powerpoint-from-excel-complete-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 PowerPoint 만들기 – 완전 C# 튜토리얼
 
 Ever needed to **Excel에서 PowerPoint 만들기** but weren't sure which API to reach for? You're not alone. Many developers hit a wall when they want to turn a data‑rich worksheet into a polished slide deck, especially when they need the text boxes to stay editable after the conversion.  
@@ -215,8 +211,3 @@ You now know how to **create PowerPoint from Excel** using Aspose.Cells, with fu
 Ready for the next challenge? Try combining this approach with **Aspose.Slides** to programmatically add transitions, speaker notes, or even embed the generated slides into a larger presentation. Or experiment with converting a whole workbook into a multi‑slide deck—perfect for automated reporting pipelines.
 
 Got questions, or discovered a clever tweak? Drop a comment below, and happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

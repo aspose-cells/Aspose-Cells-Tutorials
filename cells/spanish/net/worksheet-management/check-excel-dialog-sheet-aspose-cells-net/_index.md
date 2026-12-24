@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo identificar hojas de diálogo en Excel con Aspose.Cells .NET: una guía completa
 
 ## Introducción
@@ -162,11 +155,3 @@ Los próximos pasos podrían incluir la exploración de técnicas de manipulaci�
 - **Prueba gratuita y licencia temporal**:Comience con una prueba gratuita o solicite una licencia temporal en los enlaces respectivos provistos.
 
 Con esta guía completa, estará bien preparado para integrar y aprovechar Aspose.Cells .NET en sus proyectos de forma eficaz. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

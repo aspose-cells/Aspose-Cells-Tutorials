@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominar la detección de archivos y las comprobaciones de cifrado con Aspose.Cells Java
 
 ## Introducción
@@ -187,11 +180,3 @@ En este tutorial, exploramos cómo detectar formatos de archivo y comprobar el e
 - **Foro de soporte:** [Soporte de Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Lleva tu programación Java al siguiente nivel aprovechando el poder de Aspose.Cells. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 페이지에 맞춤 옵션
 
 ## 소개
@@ -115,11 +109,3 @@ Aspose는 다른 사용자와 지원을 받고 문제를 논의할 수 있는 �
 
 ### Aspose.Cells에 대한 임시 라이센스를 얻을 수 있나요?
 예, Aspose에서는 임시 라이선스 옵션을 제공하며 이를 요청할 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

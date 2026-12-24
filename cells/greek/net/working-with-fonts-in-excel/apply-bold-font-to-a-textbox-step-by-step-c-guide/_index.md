@@ -24,10 +24,6 @@ title: Εφαρμογή έντονου γραμματοσειράς σε πεδ�
 url: /el/net/working-with-fonts-in-excel/apply-bold-font-to-a-textbox-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εφαρμογή έντονου γραμματοσειράς σε Textbox – Πλήρες Tutorial C#
 
 Κάποτε χρειάστηκε να **εφαρμόσετε έντονη γραμματοσειρά** σε ένα textbox αλλά δεν ήξερες από πού να ξεκινήσεις; Δεν είσαι μόνος/η. Σε πολλά UI frameworks το API φαίνεται λίγο ακαταστασία, και η λέξη “bold” μπορεί να κρύβεται πίσω από ιδιότητες όπως `Bold`, `Weight` ή ακόμη ένα ξεχωριστό enum `FontStyle`.
@@ -233,8 +229,3 @@ namespace BoldFontDemo
 Πειραματίσου, επανάλαβε και άσε το UI σου να μιλήσει πιο δυνατά με έντονο κείμενο όπου χρειάζεται. Καλό coding!  
 
 ![Screenshot of a window displaying a bold “Note” textbox – apply bold font example](https://example.com/images/bold-font-textbox.png "apply bold font example")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

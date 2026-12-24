@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment copier plusieurs colonnes dans une feuille de calcul Excel à l'aide d'Aspose.Cells Java
 ## Introduction
 Réorganisez efficacement vos données dans Excel avec Aspose.Cells pour Java. Ce guide complet vous explique comment automatiser la copie de plusieurs colonnes dans une feuille de calcul, gagner du temps et réduire les erreurs.
@@ -126,11 +119,3 @@ Ce guide explique comment copier plusieurs colonnes dans une feuille de calcul a
 - [Téléchargements d'essai gratuits](https://releases.aspose.com/cells/java/)
 - [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

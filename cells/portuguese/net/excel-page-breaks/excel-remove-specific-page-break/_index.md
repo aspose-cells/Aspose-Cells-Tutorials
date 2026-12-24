@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Remover Quebra de Página Específica
 
 ## Introdução
@@ -126,11 +120,3 @@ Com certeza! Basta alterar o número do índice em `workbook.Worksheets[index]` 
 
 ### O Aspose.Cells é uma ferramenta gratuita?  
 O Aspose.Cells oferece um teste gratuito, mas para a funcionalidade completa, você precisará adquirir uma licença. Você pode conferir [aqui](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

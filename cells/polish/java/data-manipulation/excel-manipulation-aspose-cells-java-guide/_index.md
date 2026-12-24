@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie manipulacji plikami Excela za pomocą Aspose.Cells w Javie
 ## Wstęp
 Praca z plikami Excela programowo może być trudna, szczególnie jeśli chodzi o zadania takie jak ładowanie lub zapisywanie dokumentów i zarządzanie kształtami w arkuszach kalkulacyjnych. Dzięki potężnej bibliotece Aspose.Cells w Javie te wyzwania stają się łatwe do opanowania i wydajne. Ten samouczek przeprowadzi Cię przez korzystanie z Aspose.Cells dla Javy w celu ładowania i zapisywania plików Excela, a także manipulowania pozycjami kolejności kształtów w arkuszach kalkulacyjnych.
@@ -161,11 +154,3 @@ Upewnij się, że ścieżka wyjściowa jest prawidłowa i sprawdź, czy masz wys
 - **Bezpłatna wersja próbna:** [Rozpocznij bezpłatny okres próbny](https://releases.aspose.com/cells/java/)
 - **Licencja tymczasowa:** [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Wsparcie dla komórek Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

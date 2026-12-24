@@ -30,10 +30,6 @@ title: إنشاء دفتر عمل إكسل باستخدام Aspose.Cells – د�
 url: /ar/net/excel-workbook/create-excel-workbook-with-aspose-cells-full-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء دفتر عمل Excel – دليل Aspose.Cells الكامل
 
 هل حاولت يومًا **إنشاء دفتر عمل Excel** برمجيًا وصادفت صعوبة عندما كان الناتج بسيطًا أو فقد ملف PDF خطوطه؟ لست وحدك. في العديد من المشاريع الواقعية—مثل تقارير المبيعات الشهرية أو لوحات التحكم المالية الآلية—تحتاج إلى جدول بيانات مصقول **و** ملف PDF يحافظ على هوية العلامة التجارية للشركة.  
@@ -235,8 +231,3 @@ void CreateWorkbook()
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/german/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/french/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

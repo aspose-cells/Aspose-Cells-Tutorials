@@ -43,10 +43,6 @@ title: Stwórz interaktywną siatkę danych z Grid.js – pełny przewodnik krok
 url: /pl/python/import-and-export/create-interactive-data-grid-with-grid-js-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz interaktywną siatkę danych z Grid.js – Pełny przewodnik krok po kroku
 
 Zastanawiałeś się kiedyś, jak **utworzyć interaktywną siatkę danych**, która pozwala użytkownikom sortować, wyszukiwać i przeglądać wiersze bez pisania backendu? Nie jesteś sam. W wielu pulpitach nawigacyjnych największym problemem jest przekształcenie statycznego zrzutu JSON w elegancką, przeszukiwalną tabelę — coś, co działa tak płynnie jak arkusz kalkulacyjny, ale działa całkowicie w przeglądarce.
@@ -270,7 +266,6 @@ Poniżej znajduje się kompletny plik HTML, który możesz zapisać jako `index.
 </html
 ```
 
-
 ## Co warto nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne, działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -278,8 +273,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Create an Excel Data Validation List with Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/data-validation/excel-data-validation-aspose-cells-java/)
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Create & Import XML Data into Excel Using Aspose.Cells for Java](/cells/english/java/import-export/create-import-xml-data-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

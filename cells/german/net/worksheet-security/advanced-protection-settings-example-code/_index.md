@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementieren Sie erweiterte Schutzeinstellungen mit Beispielcode unter Verwendung von Aspose.Cells
 
 ## Einführung
@@ -137,12 +131,3 @@ Ja! Sie erhalten eine [kostenlose Testversion](https://releases.aspose.com/) um 
 Aspose.Cells unterstützt eine Vielzahl von Formaten, darunter XLS, XLSX, CSV und andere.
 ### Wo finde ich Unterstützung für Aspose.Cells?
 Sie können auf Community-Support zugreifen über die [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

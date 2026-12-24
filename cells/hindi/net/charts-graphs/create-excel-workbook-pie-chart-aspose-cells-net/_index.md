@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET का उपयोग करके पाई चार्ट के साथ Excel कार्यपुस्तिका बनाएँ
 
 ## परिचय
@@ -234,11 +227,3 @@ workbook.Save(outputDir + "outputHowToCreatePieChart.xlsx");
 - ".NET के लिए Aspose.Cells"
 - "एक्सेल वर्कबुक बनाएं"
 - "एक्सेल पाई चार्ट"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

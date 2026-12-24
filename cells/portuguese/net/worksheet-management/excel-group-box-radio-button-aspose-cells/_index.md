@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementando controles de caixa de grupo e botão de opção no Excel usando Aspose.Cells para .NET
 
 Criar formulários interativos no Excel pode aumentar significativamente a eficiência da entrada de dados, permitindo a entrada estruturada dos usuários. Com o Aspose.Cells para .NET, você pode adicionar controles de caixa de grupo e botões de opção às suas planilhas do Excel sem problemas. Este guia completo o guiará pelo processo usando C#.
@@ -146,11 +139,3 @@ Seguindo este guia, você aprendeu a aprimorar suas planilhas do Excel com caixa
 - [Download de teste gratuito](https://releases.aspose.com/cells/net/)
 - [Solicitação de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

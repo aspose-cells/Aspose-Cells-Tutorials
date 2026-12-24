@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تنسيق جدول Pivot في .NET باستخدام Aspose.Cells
 
 ## مقدمة
@@ -161,12 +154,3 @@ workbook.Save(dataDir + "output.xls");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 باستخدام Aspose.Cells، يمكنك الارتقاء بإمكانيات معالجة Excel في تطبيق .NET الخاص بك إلى مستوى أعلى. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

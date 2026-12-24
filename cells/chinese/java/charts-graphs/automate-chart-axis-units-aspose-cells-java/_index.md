@@ -53,10 +53,6 @@ url: /zh/java/charts-graphs/automate-chart-axis-units-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 导出图表为 PDF 并在 Java 中自动化坐标轴单位
 
 ## 简介
@@ -215,11 +211,3 @@ A: 调用 `chart.getCategoryAxis().setMajorUnit(10.0)`（或 `setMinorUnit`）�
 - [使用 Aspose.Cells for Java 导出 Excel 图表为 PDF：自定义页面尺寸指南](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
 - [使用 Aspose.Cells 在 Java 中创建和导出图表：完整指南](/cells/java/charts-graphs/aspose-cells-java-create-export-charts/)
 - [使用 Aspose.Cells Java 提取 Excel 图表坐标轴标签：综合指南](/cells/java/charts-graphs/aspose-cells-java-excel-chart-axis-labels/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear una tabla dinámica en Excel usando Aspose.Cells
 
 ¡Crear tablas dinámicas en Excel mediante programación nunca ha sido tan fácil! Con Aspose.Cells para .NET, puede generar un libro de Excel, agregar datos estructurados y crear una tabla dinámica para el análisis dinámico de datos. Este tutorial le guiará en la inicialización de un libro, la introducción de datos, la inserción de una tabla dinámica y la configuración de su estructura, todo en C#. Tanto si automatiza informes como si analiza datos de ventas, este ejemplo le ayudará a optimizar el proceso.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/pivot-tables/create-pivot-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Instrucciones de instalación
 Para utilizar Aspose.Cells para .NET en su proyecto, siga estos pasos:  
 
@@ -52,11 +41,3 @@ Para utilizar Aspose.Cells para .NET en su proyecto, siga estos pasos:
 Para comprar una licencia, vaya a [Página de compra de Aspose](https://purchase.aspose.com/buy).  
 Para obtener la documentación completa, visite [Documentación de Aspose.Cells para .NET](https://docs.aspose.com/cells/net/).  
 Para explorar la referencia completa de la API, consulte [Referencia de la API de Aspose.Cells para .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

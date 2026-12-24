@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operazioni di collegamento e configurazione
 
 ## Introduzione
@@ -31,11 +25,3 @@ Scopri come collegare le proprietà del documento al contenuto in Excel utilizza
 
 ### [Crea istanza GridJsOptions – Configura le opzioni della griglia JavaScript](./create-gridjsoptions-instance-configure-grid-options-javascr/)
 Impara a creare un'istanza GridJsOptions e configurare le opzioni della griglia in JavaScript con Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

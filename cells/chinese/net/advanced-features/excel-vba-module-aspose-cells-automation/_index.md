@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Excel 自动化：使用 Aspose.Cells for .NET 将 VBA 模块添加到 Excel 工作簿
 
 ## 介绍
@@ -156,11 +149,3 @@ Aspose.Cells for .NET 是一个库，允许开发人员以编程方式创建、�
 - **支持论坛：** [Aspose 细胞支持](https://forum.aspose.com/c/cells/9)
 
 有了这份全面的指南，您就能使用 Aspose.Cells for .NET 在 Excel 中实现 VBA 模块了。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการสร้างและกำหนดรูปแบบช่วงที่ตั้งชื่อใน Excel โดยใช้ Aspose.Cells .NET
 
 ## การแนะนำ
@@ -177,12 +170,3 @@ workbook.Save("outputCreateNamedRangeofCells.xlsx");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 เราหวังว่าคู่มือนี้จะช่วยให้คุณจัดการและกำหนดรูปแบบข้อมูล Excel ของคุณได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Cells .NET หากคุณมีคำถามใดๆ โปรดติดต่อที่ฟอรัมสนับสนุนหรือดูเอกสารเพิ่มเติมที่ Aspose จัดเตรียมไว้ ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

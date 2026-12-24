@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # การปรับแถวให้พอดีอัตโนมัติในเซลล์ที่ผสานโดยใช้ Aspose.Cells สำหรับ .NET
 
 ## การแนะนำ
@@ -209,11 +202,3 @@ Aspose.Cells ประมวลผลชุดข้อมูลขนาดใ�
 - **ทดลองใช้งานฟรี**:ทดสอบคุณสมบัติด้วยการดาวน์โหลดรุ่นทดลองใช้งานฟรี
 - **ใบอนุญาตชั่วคราว**:สมัครขอขยายขีดความสามารถการทดสอบ
 - **สนับสนุน**: เข้าร่วมการสนทนาหรือขอความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

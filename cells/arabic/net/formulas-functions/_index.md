@@ -5,13 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # صيغ ووظائف Excel مع Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -118,11 +111,3 @@
 
 ### [كيفية استخدام Lambda في C# مع صيغ Excel – دليل شامل](./how-to-use-lambda-in-c-with-excel-formulas-complete-guide/)
 تعلم كيفية تطبيق تعبيرات Lambda في C# لتوليد صيغ Excel ديناميكية وتحسين الأداء في تطبيقات .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

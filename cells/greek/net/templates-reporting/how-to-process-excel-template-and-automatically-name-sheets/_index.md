@@ -55,10 +55,6 @@ title: Πώς να επεξεργαστείτε πρότυπο Excel και να
 url: /el/net/templates-reporting/how-to-process-excel-template-and-automatically-name-sheets/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να επεξεργαστείτε πρότυπο Excel και να ονομάσετε αυτόματα τα φύλλα σε C#
 
 Αν χρειάζεστε να **process Excel template** σε μια εφαρμογή .NET, αυτός ο οδηγός σας δείχνει έναν αξιόπιστο τρόπο για τη δημιουργία βιβλίων εργασίας και **automatically name sheets**. Χρησιμοποιώντας το `SmartMarkerProcessor` του GroupDocs.Parser μπορείτε να συνδέσετε δεδομένα με ένα πρότυπο, να δημιουργήσετε φύλλα λεπτομερειών εν κινήσει και να διατηρήσετε το βιβλίο εργασίας τακτοποιημένο χωρίς χειροκίνητη μετονομασία.
@@ -298,8 +294,3 @@ class ExcelTemplateProcessor
 - [Δημιουργία Excel από Πρότυπο – Οδηγός βήμα‑βήμα για .NET Developers](/cells/english/net/templates-reporting/create-excel-from-template-step-by-step-guide-for-net-develo/)
 - [Πώς να συγχωνεύσετε και να μετονομάσετε φύλλα Excel χρησιμοποιώντας Aspose.Cells για .NET: Οδηγός βήμα‑βήμα](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Πώς να συνδέσετε φύλλα στο Excel με SmartMarker – Οδηγός βήμα‑βήμα](/cells/english/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

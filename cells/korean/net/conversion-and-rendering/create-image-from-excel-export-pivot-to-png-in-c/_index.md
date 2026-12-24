@@ -22,10 +22,6 @@ title: Excel에서 이미지 만들기 – C#로 피벗을 PNG로 내보내기
 url: /ko/net/conversion-and-rendering/create-image-from-excel-export-pivot-to-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # **create image from Excel** – 피벗을 PNG로 내보내기 (C#)
 
 **create image from Excel** 해야 할 때, 어떤 API를 사용해야 할지 몰라 고민한 적 있나요? 당신만 그런 것이 아니라—많은 개발자들이 실시간 피벗 테이블을 공유 가능한 PNG로 변환하려 할 때 이 장벽에 부딪힙니다.  
@@ -247,8 +243,3 @@ imageOptions.PrintArea = "A1:D20";
 다음 단계는? 이 익스포터를 이메일 서비스와 연결해 PNG를 자동으로 전송하거나, `ImageOrPrintOptions` 를 활용해 PNG 대신 PDF를 생성해 보세요. 동일한 패턴은 다양한 형식의 **convert excel to image** 작업에도 적용됩니다.
 
 추가 질문이 있나요? 댓글을 남겨 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ottieni il sottotitolo del grafico per il file ODS
 
 ## Introduzione
@@ -143,11 +137,3 @@ Sì, puoi provare Aspose.Cells tramite la versione di prova gratuita disponibile
 
 ### Dove posso trovare supporto per Aspose.Cells?
 Il supporto è disponibile tramite il forum Aspose, dove è possibile porre domande e trovare soluzioni esistenti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

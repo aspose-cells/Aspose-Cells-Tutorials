@@ -7,12 +7,6 @@
 "weight": 90
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定 Excel 首頁頁碼
 
 ## 介紹
@@ -125,11 +119,3 @@ Aspose.Cells 是一個 .NET 函式庫，旨在建立、操作和轉換 Excel 文
 
 ### 我可以在雲端環境中使用 Aspose.Cells 嗎？
 是的，只要支援 .NET 運行時，Aspose.Cells 就可以整合到任何 .NET 應用程式中，包括基於雲端的設定。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

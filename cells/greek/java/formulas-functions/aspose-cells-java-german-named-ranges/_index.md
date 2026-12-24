@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Διαχείριση τύπων ονομαστικών περιοχών σε γερμανικές τοπικές ρυθμίσεις με το Aspose.Cells Java
 
 ## Εισαγωγή
@@ -163,11 +156,3 @@ wbSource.save("sampleOutputNamedRangeTest.xlsm");
 - **Αγορά**: Σκεφτείτε το ενδεχόμενο να αποκτήσετε μια πλήρη άδεια χρήσης για εκτεταμένη χρήση στο [Αγορά Aspose](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**: Δοκιμή χαρακτηριστικών με ένα [δωρεάν δοκιμή](https://releases.aspose.com/cells/java/) ή να αποκτήσετε ένα [προσωρινή άδεια](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**Γίνετε μέλος της κοινότητας και λάβετε υποστήριξη στο [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

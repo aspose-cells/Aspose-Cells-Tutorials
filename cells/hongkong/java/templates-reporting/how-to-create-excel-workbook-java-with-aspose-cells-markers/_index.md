@@ -67,10 +67,6 @@ title: 如何在 Java 中使用 Aspose.Cells 標記建立 Excel 活頁簿
 url: /zh-hant/java/templates-reporting/how-to-create-excel-workbook-java-with-aspose-cells-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Cells 標記在 Java 中建立 Excel 活頁簿
 
 如果您需要 **在 Java 中建立 Excel 活頁簿** 的程式碼，將 JSON 陣列寫入單一儲存格，本教學將一步步示範。透過 Aspose.Cells 智能標記，您可以將整個陣列視為一個值，免除手動迴圈與逐格寫入的繁瑣。
@@ -230,8 +226,3 @@ workbook.save("JsonSingleValue.xlsx");
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step‑by‑Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

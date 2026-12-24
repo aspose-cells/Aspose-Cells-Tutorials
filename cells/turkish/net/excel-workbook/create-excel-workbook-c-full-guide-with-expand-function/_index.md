@@ -63,10 +63,6 @@ title: Excel Çalışma Kitabı Oluşturma C# – Genişlet Fonksiyonu ile Tam R
 url: /tr/net/excel-workbook/create-excel-workbook-c-full-guide-with-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabı Oluşturma C# – Expand Fonksiyonu ile Tam Kılavuz
 
 Hiç **create Excel workbook C#**'ı COM interop ile uğraşmadan ya da XML ile oynayarak nasıl oluşturabileceğinizi merak ettiniz mi? Tek başınıza değilsiniz. Birçok .NET projesinde bir elektronik tablo oluşturup, formüllerle doldurup, teknik olmayan kullanıcılara teslim etmemiz gerekir. İyi haber? **Aspose.Cells** gibi modern bir kütüphane ile tüm süreç çocuk oyuncağı.
@@ -240,8 +236,3 @@ Aşağıdaki öğreticiler, bu kılavuzda gösterilen tekniklere dayanan ve ek A
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [How to Create and Use Union Ranges in Excel with Aspose.Cells .NET (C# Guide)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
 - [Create Excel Workbook with Charts Using Aspose.Cells .NET | Step-by-Step Guide](/cells/english/net/charts-graphs/create-excel-workbook-charts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

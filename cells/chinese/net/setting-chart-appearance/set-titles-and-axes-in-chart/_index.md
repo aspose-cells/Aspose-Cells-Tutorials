@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置图表中的标题和轴
 
 ## 介绍
@@ -221,11 +215,3 @@ Aspose.Cells 是一个功能强大的库，允许您在 .NET 应用程序中创�
 
 ### 如何获得 Aspose.Cells 的支持？
 您可以在以下位置获得社区支持 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

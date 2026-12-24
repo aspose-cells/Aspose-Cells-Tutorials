@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中将列表框添加到工作表
 
 ## 介绍
@@ -115,11 +109,3 @@ workbook.Save(dataDir + "book1.out.xls");
 是的，只需更改 `LinkedCell` 属性到您想要显示所选值的任何其他单元格。
 ### 如何向列表框添加更多项目？  
 只需通过在指定单元格中插入更多值来更新输入范围，列表框就会自动更新。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

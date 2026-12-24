@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Master Aspose.Cells .NET: Penanda Cerdas & Integrasi DataTable
 
 ## Bevezetés
@@ -211,11 +204,3 @@ V: Látogatás [Halaman lisensi Aspose](https://purchase.aspose.com/temporary-li
 - **Letöltés**Szerezd meg az Aspose.Cells legújabb verzióját innen: [ezt a linket](https://releases.aspose.com/cells/net/).
 - **Vásárlás**: Jelajahi opsi lisensi di [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió**: Mulailah dengan uji coba gratis untuk menjelajahi kemampuannya [itt](https://releases.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

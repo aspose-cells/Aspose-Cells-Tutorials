@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficient CSV Imports with Formulas Using Aspose.Cells .NET
 
 ## Introduction
@@ -141,11 +134,3 @@ By now, you should have a solid understanding of how to import CSV files contain
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Embark on your journey to streamline data imports with Aspose.Cells for .NET today, and unlock the full potential of your CSV datasets in Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

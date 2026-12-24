@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desfazer mesclagem de células mescladas no Excel
 
 ## Introdução
@@ -151,11 +145,3 @@ Sim, o Aspose.Cells é compatível com o .NET Core, o que o torna versátil para
 
 ### Onde posso encontrar mais documentação sobre o Aspose.Cells?  
 Você pode explorar a documentação completa no [Página de referência do Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

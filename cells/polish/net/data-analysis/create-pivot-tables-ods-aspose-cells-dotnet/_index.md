@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie tabel przestawnych w plikach ODS przy użyciu Aspose.Cells .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -175,12 +168,3 @@ Następne kroki? Spróbuj zintegrować Aspose.Cells z innymi systemami lub zbada
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Teraz, gdy dysponujesz już odpowiednimi narzędziami i wiedzą, możesz już dziś zacząć tworzyć dynamiczne tabele przestawne w plikach ODS za pomocą Aspose.Cells dla platformy .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man implementerar utsnitt i pivottabeller med Aspose.Cells för Java: En omfattande guide
 
 ## Introduktion
@@ -210,11 +203,3 @@ Genom att komma åt utsnittet kan du göra ytterligare anpassningar eller kontro
 **Förklaring:**
 - **Parametrar och returvärden:** Tar en `Worksheet` och `PivotTable` som indata och returnerar inget värde men modifierar kalkylbladet genom att lägga till en utsnitt.
 - **Ändamål:** Lägger till en utsnittsfunktion för att förbättra datainteraktiviteten i pivottabellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

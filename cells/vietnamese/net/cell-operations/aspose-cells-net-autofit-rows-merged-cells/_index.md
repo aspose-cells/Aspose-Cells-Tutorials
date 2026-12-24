@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động điều chỉnh các hàng trong các ô đã hợp nhất bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -209,11 +202,3 @@ Làm theo hướng dẫn thiết lập của chúng tôi và khám phá [Tài li
 - **Dùng thử miễn phí**: Kiểm tra tính năng bằng cách tải xuống bản dùng thử miễn phí.
 - **Giấy phép tạm thời**: Áp dụng cho khả năng thử nghiệm mở rộng.
 - **Ủng hộ**: Tham gia thảo luận hoặc tìm kiếm sự trợ giúp trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

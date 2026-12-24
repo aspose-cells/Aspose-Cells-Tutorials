@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Voorwaardelijke opmaak in Aspose.Cells Java onder de knie krijgen: een complete gids
 
 ## Invoering
@@ -182,11 +175,3 @@ Ja, u kunt cellen in verschillende werkbladen raadplegen met behulp van standaar
 
 **V4: Hoe zorg ik voor compatibiliteit met oudere versies van Excel bij het opslaan van werkmappen?**
 Geef de gewenste opslagindeling op (bijv. XLS of XLSX) om compatibiliteit met verschillende Excel-versies te behouden. Aspose.Cells ondersteunt meerdere indelingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

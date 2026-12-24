@@ -7,12 +7,6 @@
 "weight": 190
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دعم Xades Signature
 
 ## مقدمة
@@ -131,11 +125,3 @@ Xades (التوقيعات الإلكترونية المتقدمة XML) هو مع
 
 ### أين يمكنني الحصول على الدعم إذا واجهت مشاكل؟
 يمكنك زيارة [منتدى Aspose](https://forum.aspose.com/c/cells/9) للحصول على الدعم والمساعدة المجتمعية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

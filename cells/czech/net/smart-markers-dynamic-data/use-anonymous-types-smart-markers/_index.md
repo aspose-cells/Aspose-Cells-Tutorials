@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Použití anonymních typů s inteligentními značkami Aspose.Cells
 
 ## Zavedení
@@ -120,12 +114,3 @@ Aspose.Cells je placený produkt, ale můžete začít s bezplatnou zkušební v
 Podporuje širokou škálu formátů souborů, včetně XLS, XLSX, CSV a dalších.
 ### Kde najdu více informací o Aspose.Cells?
 Pro více informací se podívejte na [dokumentace](https://reference.aspose.com/cells/net/) nebo navštivte [fórum podpory](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

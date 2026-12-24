@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Định dạng phạm vi trong Excel
 
 ## Giới thiệu
@@ -200,11 +194,3 @@ Aspose.Cells tương thích với .NET Framework 4.0 trở lên, bao gồm .NET 
 
 ### Tôi phải làm gì nếu gặp sự cố khi sử dụng Aspose.Cells?
 Nếu bạn gặp bất kỳ thách thức nào, hãy thoải mái ghé thăm [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9) để được cộng đồng và các chuyên gia của Aspose giúp đỡ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

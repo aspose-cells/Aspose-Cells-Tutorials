@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Extraire des fichiers de molécules intégrées d'Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -168,11 +161,3 @@ Essayez d’implémenter cette fonctionnalité d’extraction dès aujourd’hui
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Explorez ces ressources pour approfondir votre compréhension et maximiser le potentiel d'Aspose.Cells pour Java dans vos projets.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells for .NET을 사용하여 워크시트의 행 높이 설정
 
 ## 소개
@@ -85,11 +79,3 @@ Aspose.Cells는 .NET 애플리케이션에서 Excel 파일을 처리하기 위�
 물론입니다! 셀의 내용을 기반으로 높이를 계산한 다음, 루프를 사용하여 필요에 따라 각 행을 조정하여 높이를 설정할 수 있습니다.
 ### 더 많은 문서는 어디에서 찾을 수 있나요?
 광범위한 문서를 찾을 수 있습니다 [여기](https://reference.aspose.com/cells/net/) 추가적인 Excel 조작에 도움이 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

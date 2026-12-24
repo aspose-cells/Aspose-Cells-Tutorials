@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells .NET 建立 Excel 工作簿：下標儲存格和目錄管理
 
 在當今數據驅動的世界中，自動建立 Excel 工作簿可以顯著提高工作效率並確保文件格式的一致性。如果您希望使用 C# 和 Aspose.Cells for .NET 來發揮這些優勢，那麼本綜合指南可以為您提供協助。本教學將引導您從頭開始建立 Excel 工作簿、設定儲存格樣式以及有效管理目錄。
@@ -188,11 +181,3 @@ if (!isExists)
 - [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 本指南為您提供了使用 Aspose.Cells for .NET 掌握 Excel 工作簿建立和操作的知識。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

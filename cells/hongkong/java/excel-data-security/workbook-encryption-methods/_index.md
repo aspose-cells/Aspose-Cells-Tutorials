@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 工作簿加密方法
-
 
 ## 工作簿加密方法簡介
 
@@ -104,11 +97,3 @@ Aspose.Cells for Java 使用 AES-128 等強大的加密演算法來保護您的�
 ### Aspose.Cells for Java 是否支援其他檔案格式的加密？
 
 Aspose.Cells for Java 主要關注 Excel 工作簿，但它也可能為其他文件格式提供加密支援。查看文件以了解更多詳細資訊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

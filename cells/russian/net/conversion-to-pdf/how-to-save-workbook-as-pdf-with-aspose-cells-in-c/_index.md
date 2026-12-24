@@ -37,10 +37,6 @@ title: Как сохранить книгу в формате PDF с помощ�
 url: /ru/net/conversion-to-pdf/how-to-save-workbook-as-pdf-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить книгу Excel в PDF с помощью Aspose.Cells на C#
 
 Если вам нужно **быстро сохранить книгу Excel в PDF**, этот учебник покажет точный код и объяснение каждого шага. Независимо от того, создаёте ли вы сервис отчетности, функцию экспорта для веб‑приложения или автоматизированную пакетную задачу, вы узнаете, как надёжно конвертировать Excel в PDF с помощью Aspose.Cells.
@@ -236,8 +232,3 @@ namespace ExcelToPdfDemo
 - [Создать и сохранить книгу Excel в PDF в ASP.NET с помощью Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Сохранить книгу Excel в PDF с пользовательскими шрифтами, используя Aspose.Cells для .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Сохранить книгу в PDF на C# – экспорт Excel в PDF/A‑3b](/cells/english/net/conversion-to-pdf/save-workbook-as-pdf-in-c-export-excel-to-pdf-a-3b/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

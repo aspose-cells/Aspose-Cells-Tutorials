@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 在图表系列中应用主题颜色
 ## 介绍
 创建美观的图表对于有效呈现数据至关重要，而应用主题颜色可以显著提升您的 Excel 视觉效果。如果您曾为如何将图表的美观度与公司或个人的配色方案相匹配而苦恼，本教程将帮助您使用 Aspose.Cells for .NET 简化这一流程。
@@ -131,11 +124,3 @@ A5：对于动态更新，请考虑在数据发生变化时以编程方式刷新
 - **免费试用**： [从免费试用开始](https://releases.aspose.com/cells/net/)
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 社区支持论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

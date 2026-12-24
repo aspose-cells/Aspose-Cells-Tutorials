@@ -5,12 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحليل البيانات في Excel
 
 يُعد تحليل البيانات حجر الزاوية في اتخاذ القرارات المستنيرة، ويوفر برنامج Excel أدوات فعّالة لتحويل البيانات الخام إلى رؤى قيّمة. يوفر Aspose.Cells for .NET للمطورين مجموعة شاملة من واجهات برمجة التطبيقات لأتمتة وتحسين سير عمل تحليل البيانات. ستُعلّمك هذه الدروس كيفية الاستفادة من الميزات المتقدمة مثل جداول البيانات المحورية، والتصفية المتطورة، والفرز المخصص، وإدارة السيناريوهات، وتقنيات تجميع البيانات المعقدة. سواء كنت تعمل على التقارير المالية، أو ذكاء الأعمال، أو البحث العلمي، ستتعلم كيفية استخراج البيانات ومعالجتها وتصورها برمجيًا بكفاءة ودقة غير مسبوقتين.    
@@ -145,13 +139,3 @@
 
 ### [تصميم جداول المحور باستخدام Aspose.Cells لـ .NET](./styling-pivot-tables-aspose-cells-dotnet)
 برنامج تعليمي لبرمجة Aspose.Cells Net
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

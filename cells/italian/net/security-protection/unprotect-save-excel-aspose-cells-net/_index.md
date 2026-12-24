@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare Aspose.Cells .NET: rimuovere la protezione e salvare le cartelle di lavoro di Excel
 
 ## Introduzione
@@ -172,11 +165,3 @@ I prossimi passi includono l'esplorazione di funzionalità più avanzate, come l
 - **Licenza temporanea:** Richiedi una licenza temporanea per l'accesso completo alle funzionalità [Qui](https://purchase.aspose.com/temporary-license/)
 
 Con questa guida, ora sei pronto a gestire i file Excel con sicurezza utilizzando Aspose.Cells per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

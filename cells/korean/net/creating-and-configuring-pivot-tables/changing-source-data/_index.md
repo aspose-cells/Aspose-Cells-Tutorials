@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 피벗 테이블의 소스 데이터를 프로그래밍 방식으로 변경
 
 ## 소개
@@ -113,11 +107,3 @@ Aspose.Cells는 Excel 파일을 다루기 위한 강력한 .NET 라이브러리�
 Aspose.Cells는 무료 체험판을 제공하지만, 모든 기능을 사용하려면 라이선스를 구매해야 합니다. 자세한 내용은 여기에서 확인하세요. [여기](https://purchase.aspose.com/buy).
 ### 더 많은 예와 지원은 어디에서 찾을 수 있나요?
 더 많은 예와 지원을 보려면 다음을 확인하세요. [Aspose.Cells 문서](https://reference.aspose.com/cells/net/) 그리고 그들의 커뮤니티 포럼 [여기](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 14
 url: /net/manipulating-chart-types/apply-microsoft-theme-color-in-chart-series/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Apply Microsoft Theme Color in Chart Series
 
 ## Introduction
@@ -176,11 +170,3 @@ You can explore the Aspose.Cells documentation [here](https://reference.aspose.c
 
 ### Is there support available if I encounter issues?
 Yes! You can visit the Aspose forum [here](https://forum.aspose.com/c/cells/9) for community support and to get help with your questions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

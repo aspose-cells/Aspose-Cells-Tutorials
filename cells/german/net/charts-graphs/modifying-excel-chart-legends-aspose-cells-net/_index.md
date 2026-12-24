@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ändern Sie Excel-Diagrammlegenden mit Aspose.Cells für .NET
 ## Ein umfassender Leitfaden
 Nutzen Sie die Möglichkeiten zur mühelosen Bearbeitung von Excel-Diagrammlegenden mit Aspose.Cells für .NET. Diese umfassende Anleitung führt Sie durch das Laden einer vorhandenen Arbeitsmappe, den Zugriff auf bestimmte Diagramme und Arbeitsblätter, das Ändern von Legendeneigenschaften und das Speichern Ihrer Änderungen. Erfahren Sie, wie Sie Ihre Datenvisualisierungsfähigkeiten in Java mit dieser robusten Bibliothek verbessern können.
@@ -160,11 +153,3 @@ Weitere Informationen und Ressourcen finden Sie unter:
 - **Temporäre Lizenz**: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 
 Viel Spaß beim Programmieren und beim Verbessern Ihrer Excel-Dateibearbeitungen mit Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

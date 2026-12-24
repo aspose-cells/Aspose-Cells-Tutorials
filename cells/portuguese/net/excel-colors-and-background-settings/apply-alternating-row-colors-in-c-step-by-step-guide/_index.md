@@ -25,10 +25,6 @@ title: Aplicar cores alternadas nas linhas em C# – Guia passo a passo
 url: /pt/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aplicar Cores Alternadas nas Linhas em C# – Tutorial Completo
 
 Já precisou **aplicar cores alternadas nas linhas** a uma planilha orientada a dados, mas não sabia por onde começar? Você não é o único — a maioria dos desenvolvedores encontra esse obstáculo ao tentar deixar as tabelas um pouco mais amigáveis. A boa notícia? Em apenas algumas linhas de C# você pode **definir a cor de fundo da linha**, adicionar um **fundo amarelo claro**, e obter uma grade polida que melhora instantaneamente a legibilidade.
@@ -244,8 +240,3 @@ A: Sim. Se sua biblioteca suportar regras condicionais, você pode traduzir a me
 
 **Q: E se eu precisar **colorir linhas alternadamente** em uma tabela PDF em vez de uma planilha Excel?**  
 A: A maioria dos geradores de tabelas PDF (por exemplo, iTextSharp, PdfSharp) permite definir um `BackgroundColor` por linha. O mesmo cálculo de módulo se aplica—
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

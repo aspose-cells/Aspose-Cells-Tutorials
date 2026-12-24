@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ जर्मन लोकेल में नामित श्रेणी सूत्रों का प्रबंधन करें
 
 ## परिचय
@@ -163,11 +156,3 @@ Aspose.Cells के साथ काम करते समय इष्टत�
 - **खरीदना**: व्यापक उपयोग के लिए पूर्ण लाइसेंस प्राप्त करने पर विचार करें [Aspose खरीद](https://purchase.aspose.com/buy).
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: सुविधाओं का परीक्षण करें [मुफ्त परीक्षण](https://releases.aspose.com/cells/java/) या प्राप्त करें [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: समुदाय में शामिल हों और समर्थन प्राप्त करें [एस्पोज फोरम](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

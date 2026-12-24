@@ -35,10 +35,6 @@ title: Hogyan exportáljuk az Excelt PNG‑be – teljes lépésről‑lépésre
 url: /hu/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan exportáljunk Excel‑t PNG‑be – teljes lépés‑ről‑lépésre útmutató
 
 Ha **hogyan exportáljunk Excel‑t PNG‑be**, ez az útmutató végigvezet a teljes folyamaton az Aspose.Cells for .NET használatával. Akár **Excel‑tartományt szeretne képként menteni**, egy munkalap‑képet beágyazni egy jelentésbe, vagy **pivot tábla képet exportálni** egy műszerfalhoz, az alábbi lépések egy azonnal futtatható megoldást nyújtanak.
@@ -228,8 +224,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [Export Excel Workbook as Image Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [How to Export Excel Cells as Images Using Aspose.Cells for Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

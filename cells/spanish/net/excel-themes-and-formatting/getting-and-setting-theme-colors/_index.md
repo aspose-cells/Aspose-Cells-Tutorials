@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtener y configurar colores de tema en Excel
 
 ## Introducción
@@ -103,11 +97,3 @@ Sí, puedes manipular los colores del tema de hojas individuales dentro del libr
 Sí, si desea volver a los colores del tema predeterminados, puede recuperarlos y restablecerlos utilizando los mismos métodos GetThemeColor y SetThemeColor.
 ### ¿Puedo automatizar este proceso para varios libros de trabajo?
 ¡Por supuesto! Aspose.Cells permite aplicar cambios de tema mediante programación en varios libros de trabajo en un proceso por lotes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

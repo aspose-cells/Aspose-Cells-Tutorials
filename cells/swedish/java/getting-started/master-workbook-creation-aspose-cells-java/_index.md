@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bemästra skapande av arbetsböcker och textbrytning i Aspose.Cells för Java
 
 Vill du utnyttja kraften i Aspose.Cells för Java för att skapa dynamiska Excel-arbetsböcker? Den här handledningen guidar dig genom att skapa en arbetsbok, konfigurera kalkylblad, justera celldimensioner, lägga till text med tydliga radbrytningar, formatera celler för textbrytning och spara ditt arbete – allt med hjälp av Aspose.Cells. I slutet av den här guiden kommer du att vara rustad att effektivt utnyttja dessa funktioner i dina Java-applikationer.
@@ -218,11 +211,3 @@ För vidare utforskning:
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att följa den här guiden bör du vara väl förberedd för att implementera kraftfulla Excel-funktioner med Aspose.Cells för Java i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

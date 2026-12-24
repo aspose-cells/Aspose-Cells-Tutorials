@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vyřešit výjimku OutOfMemoryException při načítání velkých souborů aplikace Excel pomocí Aspose.Cells pro .NET
 
 ## Zavedení
@@ -165,12 +158,3 @@ Doporučujeme vám implementovat tyto strategie a uvidíte rozdíl ve zpracován
 - **Dočasná licence**Požádejte o delší dobu hodnocení na [Stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/)
 
 S touto příručkou jste nyní vybaveni k tomu, abyste se s jistotou vypořádali s velkými soubory Excelu v .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

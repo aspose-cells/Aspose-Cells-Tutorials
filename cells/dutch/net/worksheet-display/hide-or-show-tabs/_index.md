@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tabbladen in werkbladen verbergen of weergeven met Aspose.Cells
 
 ## Invoering
@@ -129,11 +123,3 @@ Absoluut! Je hebt toegang tot een [gratis proefperiode](https://releases.aspose.
 
 ### Hoe kan ik ondersteuning krijgen als ik problemen ondervind?
 U kunt hulp zoeken via het speciale ondersteuningsforum dat u hier kunt vinden [hier](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

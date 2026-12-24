@@ -5,13 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Учебники по работе с книгами Excel с помощью Aspose.Cells для Java
 
 Наши руководства по работе с рабочими книгами предоставляют исчерпывающее руководство по программной обработке файлов Excel в Java. Следуйте этим пошаговым руководствам, чтобы узнать, как создавать новые рабочие книги, открывать существующие файлы из различных источников, сохранять в различных форматах и конвертировать между популярными типами электронных таблиц. Эти практические руководства включают полные примеры кода для преобразования файлов, управления свойствами рабочих книг и методов оптимизации для создания надежных приложений обработки Excel в Java.
@@ -23,11 +16,9 @@
 - Лучшие практики и методы оптимизации
 - Решения распространенных проблем при работе с рабочими тетрадями
 
-
 ## Доступные обучающие материалы
 
 ### [How to create XLSB workbook in Java – step‑by‑step guide](./how-to-create-xlsb-workbook-in-java-step-by-step-guide/)
-
 
 ### [Aspose.Cells Java: создание и сохранение рабочих книг Excel — пошаговое руководство](./aspose-cells-java-create-save-excel-workbooks/)
 Узнайте, как автоматизировать создание и управление книгами Excel с помощью Aspose.Cells для Java. В этом руководстве рассматривается создание экземпляров, сохранение и настройка свойств страницы.
@@ -528,12 +519,3 @@
 - [Загрузить Aspose.Cells для Java](httpshttps://releases.aspose.com/cells/java/)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

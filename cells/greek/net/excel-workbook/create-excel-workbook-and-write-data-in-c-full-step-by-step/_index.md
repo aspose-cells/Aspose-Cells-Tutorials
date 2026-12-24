@@ -54,10 +54,6 @@ title: Δημιουργία βιβλίου εργασίας Excel και εγγ�
 url: /el/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Βιβλίου Εργασίας Excel και Εγγραφή Δεδομένων σε C# – Πλήρης Οδηγός Βήμα‑βήμα
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε βιβλίο εργασίας Excel και να γράψετε δεδομένα** χωρίς να ανοίξετε το Excel; Δεν είστε οι μόνοι—οι προγραμματιστές χρειάζονται συνεχώς να αποθηκεύουν JSON, αρχεία καταγραφής ή υπολογισμένα αποτελέσματα απευθείας σε ένα φύλλο. Τα καλά νέα; Με λίγες γραμμές C# μπορείτε να δημιουργήσετε ένα αρχείο Excel, να τοποθετήσετε έναν πίνακα JSON σε ένα μόνο κελί και να αποθηκεύσετε το αρχείο όπου θέλετε.
@@ -266,8 +262,3 @@ using (MemoryStream ms = new MemoryStream())
 - [Πώς να Δημιουργήσετε και να Αποθηκεύσετε ένα Βιβλίο Εργασίας Excel ως ODS με Aspose.Cells για .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Δημιουργία & Αποθήκευση Βιβλίου Εργασίας Excel σε PDF με Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Δημιουργία & Αποθήκευση Βιβλίου Εργασίας Excel με Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

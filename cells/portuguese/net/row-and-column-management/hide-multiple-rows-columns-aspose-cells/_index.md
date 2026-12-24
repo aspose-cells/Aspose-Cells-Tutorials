@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ocultar várias linhas e colunas em Aspose.Cells .NET
 
 ## Introdução
@@ -109,11 +103,3 @@ Não, ocultar linhas ou colunas não afeta o tamanho do arquivo, pois os dados p
 O Aspose.Cells suporta vários formatos de arquivo, incluindo XLS, XLSX, CSV e outros. Verifique o [documentação](https://reference.aspose.com/cells/net/) para a lista completa.
 ### Como posso testar o Aspose.Cells gratuitamente?  
 Você pode baixar um [teste gratuito](https://releases.aspose.com/) ou solicitar um [licença temporária](https://purchase.aspose.com/temporary-license/) para Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

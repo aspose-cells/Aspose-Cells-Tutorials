@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelszóval védje az Excel munkafüzet VBA projektjét az Aspose.Cells használatával
 
 ## Bevezetés
@@ -76,12 +70,3 @@ Ha elfelejti a jelszót, harmadik féltől származó szoftver nélkül nem fér
 Igen, a VBA-projekt védelmét feloldhatja a következővel: `Unprotect` módszert a helyes jelszó megadásával.
 ### A jelszóvédelem minden Excel verzióban működik?
 Igen, amennyiben az Excel-fájl megfelelő formátumú (.xlsm), a jelszóvédelemnek működnie kell az Excel különböző verzióiban.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

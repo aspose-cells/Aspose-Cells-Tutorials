@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Określ autora podczas ochrony zapisu skoroszytu programu Excel
 
 ## Wstęp
@@ -119,11 +113,3 @@ Oczywiście! Aspose.Cells działa bezproblemowo zarówno w aplikacjach desktopow
 
 ### Co mam zrobić, jeśli potrzebuję wsparcia?  
 przypadku pytań i rozwiązywania problemów, społeczność Aspose jest bardzo pomocna. Możesz odwiedzić ich [forum wsparcia](https://forum.aspose.com/c/cells/9) po pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

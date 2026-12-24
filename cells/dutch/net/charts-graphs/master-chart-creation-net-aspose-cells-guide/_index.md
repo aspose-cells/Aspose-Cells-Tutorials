@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Het maken van grafieken in .NET met Aspose.Cells onder de knie krijgen: een uitgebreide handleiding
 
 ## Invoering
@@ -210,11 +203,3 @@ De volgende stappen omvatten het verkennen van geavanceerdere functies zoals voo
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Met deze uitgebreide handleiding bent u klaar om uw Excel-applicaties uit te breiden met krachtige grafiekmogelijkheden met Aspose.Cells. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

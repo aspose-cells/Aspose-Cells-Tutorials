@@ -54,10 +54,6 @@ title: Vytvořte Excel report v C# – krok za krokem
 url: /cs/net/templates-reporting/generate-excel-report-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generování Excel reportu – Kompletní C# tutoriál
 
 Už jste někdy potřebovali **vygenerovat Excel report** ze seznamu objednávek, ale nevedeli jste, kde začít? Nejste v tom sami. V mnoha podnikových aplikacích je největší bolestí převést surové objekty do pěkně formátovaného tabulkového listu, který ne‑technickí uživatelé mohou otevřít jedním kliknutím.  
@@ -326,8 +322,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
 - [Aspose Cells Dotnet Populate Excel Data](/cells/hongkong/net/cell-operations/aspose-cells-dotnet-populate-excel-data/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

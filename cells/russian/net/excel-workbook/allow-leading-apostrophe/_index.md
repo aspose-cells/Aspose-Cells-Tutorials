@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Разрешить начальный апостроф
 
 ## Введение
@@ -162,11 +156,3 @@ Aspose.Cells поддерживает множество форматов, та�
 
 ### Как приобрести лицензию на Aspose.Cells?
 Вы можете купить лицензию на Aspose.Cells прямо на странице покупки. [здесь](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在.NET中將圖表轉換為PDF
 
 ## 介紹
@@ -104,11 +98,3 @@ Aspose.Cells 是一個功能強大的 .NET 程式庫，可讓開發人員以程�
 是的，除了 XLS/XLSX，Aspose.Cells 還支援多種格式，包括 CSV、PDF、HTML 等。
 ### 我可以購買 Aspose.Cells 的授權嗎？
 絕對地！你可以 [購買許可證](https://purchase.aspose.com/buy) 在 Aspose 網站上取得完整版本的優勢。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

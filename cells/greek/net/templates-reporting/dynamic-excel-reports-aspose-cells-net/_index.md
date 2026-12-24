@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Κατανόηση Δυναμικών Αναφορών Excel με Έξυπνους Μαρκαδόρους και Γραφήματα Χρησιμοποιώντας Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -183,11 +176,3 @@ A3: Οι προκλήσεις περιλαμβάνουν την κατανάλω
 - **Υποστήριξη**: Για ερωτήσεις, επισκεφθείτε την [Φόρουμ Aspose](https://forum.aspose.com/c/cells/9).
 
 Τώρα που είστε εξοπλισμένοι με αυτές τις γνώσεις, εφαρμόστε αυτές τις λειτουργίες στα έργα σας για να βελτιστοποιήσετε την αναφορά δεδομένων!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 掌握工作簿实例化和单元格样式
 
 ## 介绍
@@ -183,11 +176,3 @@ workbook.save(dataDir); // 保存工作簿并进行更改
 - **免费试用**：从免费试用开始 [Aspose 下载](https://releases。aspose.com/cells/java/).
 - **临时执照**：获取您的临时驾照 [Aspose 临时许可证](https://purchase。aspose.com/temporary-license/).
 - **支持**：加入社区或通过以下方式获得帮助 [Aspose 论坛](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

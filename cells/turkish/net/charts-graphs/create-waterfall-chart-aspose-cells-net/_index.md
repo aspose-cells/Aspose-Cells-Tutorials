@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells kullanarak .NET'te Şelale Grafiği Nasıl Oluşturulur: Adım Adım Kılavuz
 
 ## giriiş
@@ -174,11 +167,3 @@ A: Kullanım `chart.NSeries[0].UpBars.Area.ForegroundColor` Ve `chart.NSeries[0]
 
 **S: Aspose.Cells for .NET'i bir web uygulamasında kullanabilir miyim?**
 A: Evet, Aspose.Cells for .NET, web uygulamaları da dahil olmak üzere çeşitli uygulama türlerine entegre edilebilir. Gerekli izinlere ve yapılandırmalara sahip olduğunuzdan emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

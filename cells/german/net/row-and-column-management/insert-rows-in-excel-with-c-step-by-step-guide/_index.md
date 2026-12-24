@@ -22,10 +22,6 @@ title: Zeilen in Excel mit C# einfügen – Schritt‑für‑Schritt‑Anleitung
 url: /de/net/row-and-column-management/insert-rows-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeilen in Excel mit C# einfügen – Schritt‑für‑Schritt‑Anleitung
 
 Haben Sie jemals **Zeilen in Excel einfügen** müssen, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein – die meisten Entwickler stoßen an diese Grenze, wenn sie zum ersten Mal Tabellenkalkulationen automatisieren. Die gute Nachricht ist, dass Sie mit ein paar Zeilen C# Zeilen an jeder Position einfügen, bulk‑insert rows und sogar 500 Zeilen auf einmal hinzufügen können, ohne Performance‑Einbußen.
@@ -197,8 +193,3 @@ Probieren Sie es aus – ändern Sie die Variablen `startRow` und `rowsToInsert`
 Wenn Sie an verwandten Themen interessiert sind, schauen Sie sich Tutorials zu **how to insert columns**, **apply conditional formatting via code** oder **export Excel data to JSON** an. Jeder baut auf denselben Prinzipien auf, die Sie gerade gemeistert haben.  
 
 Viel Spaß beim Coden und möge Ihre Tabellenkalkulation stets ordentlich bleiben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

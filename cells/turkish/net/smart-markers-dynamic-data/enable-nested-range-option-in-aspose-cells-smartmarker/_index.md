@@ -32,10 +32,6 @@ title: Aspose.Cells SmartMarker'da İç İçe Aralık Seçeneğini Etkinleştir
 url: /tr/net/smart-markers-dynamic-data/enable-nested-range-option-in-aspose-cells-smartmarker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells SmartMarker'da İç İçe Aralık Seçeneğini Etkinleştirme
 
 Aspose.Cells SmartMarkerProcessor'da **iç içe aralık seçeneğini etkinleştirme**'yi hiç merak ettiniz mi? Bu özelliği etkinleştirmek, siparişler ve satır öğeleri gibi hiyerarşik verilerle sorunsuz çalışmanızı sağlar.  
@@ -246,8 +242,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan yakından
 - [Akıllı İşaretçilerle İç İçe Nesneleri İşleme Aspose.Cells](/cells/english/net/smart-markers-dynamic-data/nested-objects-smart-markers/)
 - [Aspose.Cells for Java ile İç İçe Veri Kullanarak Excel Doldurma: Kapsamlı Rehber](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Excel İç İçe Veri Doldurma Aspose Cells Java](/cells/german/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

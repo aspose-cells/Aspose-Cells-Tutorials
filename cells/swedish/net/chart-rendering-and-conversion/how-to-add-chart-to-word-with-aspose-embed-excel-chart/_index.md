@@ -64,10 +64,6 @@ title: Hur man lägger till diagram i Word med Aspose – bädda in Excel-diagra
 url: /sv/net/chart-rendering-and-conversion/how-to-add-chart-to-word-with-aspose-embed-excel-chart/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så lägger du till diagram i Word med Aspose – bädda in Excel‑diagram
 
 Om du snabbt behöver **add chart to Word**, ger den här handledningen dig en komplett, färdig‑körbar lösning. Du kommer att se hur du bäddar in ett Excel‑diagram i en Word‑fil, exporterar diagrammet från Excel till Word, och slutligen **save chart Word document** med bara några rader C#.
@@ -269,8 +265,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Hur man sparar DOCX från Excel – Komplett guide för att exportera diagram till Word](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/)
 - [Skapa Excel‑arbetsbok med cirkeldiagram med Aspose.Cells .NET – Omfattande guide](/cells/english/net/charts-graphs/create-excel-workbook-pie-chart-aspose-cells-net/)
 - [Skapa ett bubbeldiagram i Excel med Aspose.Cells .NET&#58; En steg‑för‑steg‑guide](/cells/english/net/charts-graphs/create-bubble-chart-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

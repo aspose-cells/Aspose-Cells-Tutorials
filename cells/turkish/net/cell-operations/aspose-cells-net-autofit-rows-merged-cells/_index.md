@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET için Aspose.Cells'i Kullanarak Birleştirilmiş Hücrelerdeki Satırları Otomatik Olarak Sığdırma
 
 ## giriiş
@@ -209,11 +202,3 @@ Kurulum kılavuzumuzu takip edin ve keşfedin [Aspose belgeleri](https://referen
 - **Ücretsiz Deneme**: Ücretsiz deneme sürümüyle özellikleri test edin.
 - **Geçici Lisans**:Genişletilmiş test olanakları için başvuruda bulunun.
 - **Destek**: Tartışmalara katılın veya yardım isteyin [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

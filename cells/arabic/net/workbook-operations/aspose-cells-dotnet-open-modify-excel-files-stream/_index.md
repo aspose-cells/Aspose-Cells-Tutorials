@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells .NET: معالجة ملفات Excel المستندة إلى التدفق
 
 ## مقدمة
@@ -166,12 +159,3 @@ fstream.Close();
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 نأمل أن يكون هذا البرنامج التعليمي قد مكّنك من الاستفادة من قوة Aspose.Cells في مشاريعك المتعلقة بـ Excel. برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

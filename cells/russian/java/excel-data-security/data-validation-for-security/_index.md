@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверка данных для безопасности
-
 
 ## Введение
 
@@ -154,11 +147,3 @@ workbook.protect(ProtectionType.ALL);
 ### Какие существуют передовые методы проверки данных?
 
 Расширенные методы включают каскадные раскрывающиеся списки и использование формул для проверки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

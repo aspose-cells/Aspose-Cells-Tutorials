@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excelのセルからデータを取得する
 
 ## 導入
@@ -46,7 +40,6 @@ using System;
 
 最初のステップは、Excelファイルが保存されているドキュメントディレクトリへのパスを定義することです。これは、アプリケーションに操作したいファイルの場所を伝えるため、非常に重要です。
 
-
 ```csharp
 // ドキュメント ディレクトリへのパス。
 string dataDir = "Your Document Directory";
@@ -57,7 +50,6 @@ string dataDir = "Your Document Directory";
 ## ステップ2: 既存のワークブックを開く
 
 ドキュメント ディレクトリが設定されたので、次の手順では、作業するワークブック (Excel ファイル) を開きます。
-
 
 ```csharp
 // 既存のワークブックを開く
@@ -70,7 +62,6 @@ Workbook workbook = new Workbook(dataDir + "book1.xls");
 
 ワークブックを開いたら、データを取得したい特定のワークシートにアクセスします。今回は、最初のワークシートにアクセスします。
 
-
 ```csharp
 // 最初のワークシートにアクセスしています
 Worksheet worksheet = workbook.Worksheets[0];
@@ -81,7 +72,6 @@ Worksheet worksheet = workbook.Worksheets[0];
 ## ステップ4: セルをループする
 
 ワークシートが完成したら、各セルをループ処理してデータを取得します。ここで魔法が起こります！
-
 
 ```csharp
 foreach (Cell cell1 in worksheet.Cells)
@@ -161,11 +151,3 @@ Aspose.Cells は、Microsoft Excel をインストールしなくても開発者
 
 ### 一時ライセンスはありますか?  
 はい、Asposeは評価目的での一時ライセンスを提供しています。詳細については、 [ここ](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

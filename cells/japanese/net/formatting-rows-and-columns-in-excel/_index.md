@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel での行と列の書式設定
 
 ## 導入
@@ -27,7 +21,6 @@ Excelスプレッドシートをプログラムで操作する場合、Aspose.Ce
 
 列の見栄えが良くなりましたが、行も忘れてはいけません！行の書式設定はデータに活気を与え、傾向や重要な指標を強調するのに役立ちます。Aspose.Cellsを使えば、Excelの行にプログラムで書式を設定するのが簡単です。わずか数行のコードで、素晴らしい結果を得ることができます。 [プログラムでExcelの行に書式を適用する](./applying-formatting-to-an-excel-row/) このプロセスをシームレスにガイドするように設計されています。 
 
-
 ## Excelチュートリアルで行と列を書式設定する
 ### [列の書式設定をカスタマイズする](./customizing-a-column/)
 このステップバイステップガイドでは、Aspose.Cells for .NET を使用して Excel の列の書式をカスタマイズする方法を学習します。Excel タスクを自動化する開発者に最適です。
@@ -39,11 +32,3 @@ Aspose.Cells for .NET を使用して、列のテキストを折り返し設定�
 Aspose.Cells for .NET を使用して、C# で Excel の列書式設定を行う手順を詳しく解説します。
 ### [C# で wrapcols を使用して Excel のデータを折り返す方法](./how-to-use-wrapcols-in-c-to-wrap-data-in-excel/)
 Aspose.Cells for .NET を使用し、C# で wrapcols 機能を活用して Excel のセルデータを自動的に折り返す手順を解説します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

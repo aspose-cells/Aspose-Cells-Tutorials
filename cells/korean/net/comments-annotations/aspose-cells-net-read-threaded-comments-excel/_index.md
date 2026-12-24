@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel 워크시트에서 스레드된 주석을 읽기 위해 Aspose.Cells .NET을 구현하는 방법
 
 ## 소개
@@ -131,11 +124,3 @@ Aspose.Cells를 사용할 때 .NET 모범 사례를 준수하면 성능도 향�
 - **구입**: 라이선스 옵션은 다음을 방문하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy)
 - **무료 체험**체험판으로 시작하세요 [Aspose 무료 체험판](https://releases.aspose.com/cells/net/)
 - **임시 면허**: 임시면허 신청 [라이센스 페이지](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

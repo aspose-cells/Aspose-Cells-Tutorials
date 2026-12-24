@@ -23,10 +23,6 @@ title: Alle formules opnieuw berekenen in C# – Excel vernieuwen
 url: /nl/net/excel-formulas-and-calculation-options/recalculate-all-formulas-in-c-refresh-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alle formules opnieuw berekenen in C# – Excel vernieuwen
 
 Heb je je ooit afgevraagd hoe je **alle formules opnieuw kunt berekenen** in een Excel-werkmap zonder deze handmatig te openen? Je bent niet de enige—ontwikkelaars hebben voortdurend een manier nodig om dynamische arrays en andere berekeningen up-to-date te houden vanuit code. In deze tutorial lopen we precies dat door: een Excel‑bestand laden, een volledige formule‑verversing afdwingen, en vervolgens de werkmap opslaan of opnieuw openen.  
@@ -245,8 +241,3 @@ Heb je een scenario dat hier niet wordt behandeld? Laat een reactie achter of pi
 <img src="placeholder.png" alt="Alle formules opnieuw berekenen in Excel-werkmap met C#" style="display:none;" />
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

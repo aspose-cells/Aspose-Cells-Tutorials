@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz wykres piramidalny
 
 ## Wstęp
@@ -178,11 +172,3 @@ Upewnij się, że na swoim komputerze zainstalowałeś narzędzia programistyczn
 
 ### Gdzie mogę uzyskać pomoc techniczną dotyczącą Aspose.Cells?
 Aby uzyskać pomoc, możesz odwiedzić stronę [Forum wsparcia Aspose.Cells](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

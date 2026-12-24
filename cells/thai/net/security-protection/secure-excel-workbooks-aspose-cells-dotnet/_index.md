@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการรักษาความปลอดภัยเวิร์กบุ๊ก Excel ด้วย Aspose.Cells สำหรับ .NET: คู่มือฉบับสมบูรณ์
 ปลดล็อกพลังของการรักษาความปลอดภัยเวิร์กบุ๊ก Excel ที่ใช้ร่วมกันได้อย่างง่ายดายโดยใช้ Aspose.Cells สำหรับ .NET ในคู่มือนี้ คุณจะได้เรียนรู้วิธีป้องกันและยกเลิกการป้องกันเวิร์กบุ๊ก จัดการคุณสมบัติ และเพิ่มประสิทธิภาพการทำงาน
 
@@ -148,11 +141,3 @@ wb.Save(outputDir + "/WorkbookProperties.xlsx");
 - **ดาวน์โหลด:** เข้าถึงเวอร์ชันล่าสุดของ Aspose.Cells สำหรับ .NET [ที่นี่](https://releases-aspose.com/cells/net/).
 - **ซื้อใบอนุญาต:** ซื้อใบอนุญาตเต็มรูปแบบเพื่อปลดล็อคคุณสมบัติทั้งหมดโดยไม่มีข้อจำกัด
 - **ทดลองใช้งานฟรี:** เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อประเมินความสามารถของ Aspose.Cells
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: 在 C# 中将工作簿保存为 CSV – 完整编程指南
 url: /zh/net/csv-file-handling/save-workbook-as-csv-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 将工作簿保存为 CSV（C#） – 完整编程指南
 
 有没有想过如何 **save workbook as CSV** 而不丢失宝贵的数值精度？你并不是唯一的疑惑者。在许多报表流水线中，**export worksheet to CSV** 的需求每天都会出现，开发者常常为保留小数位而手忙脚乱。
@@ -302,7 +298,6 @@ Total,9876.54
 
 ## 结论
 
-
 ## 接下来该学习什么？
 
 以下教程涵盖了与本指南技术紧密相关的主题，帮助你进一步掌握 API 功能并探索在项目中的替代实现方式。
@@ -310,8 +305,3 @@ Total,9876.54
 - [Load Save Excel Csv Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [Save Workbook To Text Csv Format](/cells/hongkong/net/saving-files-in-different-formats/save-workbook-to-text-csv-format/)
 - [Aspose Cells Java Load Save Excel Csv](/cells/hongkong/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 链接和配置操作
 
 ## 介绍
@@ -31,11 +25,3 @@ Aspose.Cells for .NET 提供了丰富的功能，可以彻底改变您处理 Exc
 
 ### [创建 GridJsOptions 实例 – 配置 Grid Options JavaScript](./create-gridjsoptions-instance-configure-grid-options-javascr/)
 学习如何在 JavaScript 中创建 GridJsOptions 实例并配置网格选项，以实现自定义表格功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,13 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Μορφοποίηση Excel με Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -38,23 +31,6 @@
 - Βελτιστοποίηση μορφοποίησης για καλύτερη απόδοση
 
 ## Δημοφιλή εκπαιδευτικά σεμινάρια μορφοποίησης
-
-{{< tutorial-card link="./adding-borders-to-range/" title="Προσθήκη περιγραμμάτων σε μια περιοχή στο Excel χρησιμοποιώντας το Aspose.Cells" imgSrc="./adding-borders-to-range/images/thumb.png" >}}
-
-{{< tutorial-card link="./colors-and-background/" title="Εφαρμογή χρωμάτων και φόντου στο Excel χρησιμοποιώντας το Aspose.Cells" imgSrc="./colors-and-background/images/thumb.png" >}}
-
-{{< tutorial-card link="./merging-cells/" title="Συγχώνευση κελιών στο Excel χρησιμοποιώντας το Aspose.Cells για .NET" imgSrc="./merging-cells/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-color/" title="Ορισμός χρώματος γραμματοσειράς σε κελιά του Excel χρησιμοποιώντας το Aspose.Cells" imgSrc="./setting-font-color/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-name/" title="Ορισμός ονόματος γραμματοσειράς στο Excel χρησιμοποιώντας το Aspose.Cells" imgSrc="./setting-font-name/images/thumb.png" >}}
-
-{{< tutorial-card link="./setting-font-size/" title="Ορισμός μεγέθους γραμματοσειράς στο Excel χρησιμοποιώντας το Aspose.Cells" imgSrc="./setting-font-size/images/thumb.png" >}}
-
-{{< tutorial-card link="./text-alignment-horizontal/" title="Οριζόντια στοίχιση κειμένου στο Excel με το Aspose.Cells" imgSrc="./text-alignment-horizontal/images/thumb.png" >}}
-
-{{< tutorial-card link="./wrapping-text/" title="Αναδίπλωση κειμένου σε κελιά του Excel χρησιμοποιώντας το Aspose.Cells" imgSrc="./wrapping-text/images/thumb.png" >}}
-
 
 ## Όλα τα σεμινάρια μορφοποίησης
 
@@ -273,11 +249,3 @@
 
 ### [Πώς να αναδιπλώσετε κείμενο στο Excel χρησιμοποιώντας το Aspose.Cells για .NET | Εκμάθηση μορφοποίησης](./wrap-text-excel-aspose-cells-net)
 Μάθετε πώς να αναδιπλώνετε κείμενο σε αρχεία Excel χρησιμοποιώντας το Aspose.Cells για .NET, εξασφαλίζοντας επαγγελματική μορφοποίηση και βελτιωμένη αναγνωσιμότητα διατηρώντας το περιεχόμενο των κελιών ορατό χωρίς να επεκτείνετε το πλάτος των στηλών.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

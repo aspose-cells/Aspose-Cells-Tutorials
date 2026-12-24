@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 從 Excel 擷取 OLE 對象
 
 ## 介紹
@@ -120,11 +114,3 @@ OLE 物件是一種允許在 Excel 工作表中嵌入和連結到其他應用程
 您可以從他們的 [發布頁面](https://releases。aspose.com/cells/net/).
 ### 在哪裡可以找到對 Aspose.Cells 的支援？
 您可以在 Aspose.Cells 上獲得支持 [支援論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

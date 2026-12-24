@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine el formato condicional en Excel con Aspose.Cells .NET
 ## Introducción
 ¿Quieres resaltar visualmente datos críticos en tus hojas de cálculo de Excel con C#? Esta guía completa te mostrará cómo aplicar fácilmente formato condicional dinámico con Aspose.Cells para .NET. Aprovechando sus potentes funciones, puedes implementar formatos personalizables que mejoran tanto el análisis como la presentación de datos.
@@ -156,11 +149,3 @@ Visita el [Repositorio de GitHub de Aspose.Cells](https://github.com/aspose-cell
 - **Licencia temporal**: [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 Siguiendo esta guía, estarás bien preparado para aprovechar al máximo el potencial de Aspose.Cells para .NET en tus proyectos de Excel. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

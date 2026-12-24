@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Legen Sie die Excel-Spaltenbreite in Pixeln mit Aspose.Cells für .NET fest
 
 ## Einführung
@@ -185,12 +178,3 @@ Sind Sie bereit, tiefer in die Excel-Automatisierung einzutauchen? Versuchen Sie
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Wir hoffen, dieses Tutorial war informativ und hilft Ihnen, die Leistungsfähigkeit von Aspose.Cells für .NET in Ihren Projekten zu nutzen. Viel Spaß beim Programmieren!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

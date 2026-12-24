@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konversi File Excel ke PNG, TIFF, dan PDF Menggunakan Aspose.Cells untuk Java
 
 Dalam lingkungan bisnis berbasis data saat ini, mengonversi file Excel ke berbagai format seperti gambar atau PDF sangat penting untuk meningkatkan kualitas laporan yang dibagikan kepada para pemangku kepentingan. Tutorial komprehensif ini akan memandu Anda mengubah lembar kerja Excel ke format gambar seperti PNG dan TIFF atau menyimpannya sebagai PDF menggunakan Aspose.Cells untuk Java.
@@ -185,11 +178,3 @@ Anda sekarang telah mempelajari cara mengonversi file Excel ke format PNG, TIFF,
 - **Támogatási fórum:** [Dukungan Sel Aspose](https://forum.aspose.com/c/cells/9)
 
 Dengan panduan ini, Anda kini siap mengonversi file Excel ke format PNG, TIFF, dan PDF menggunakan Aspose.Cells untuk Java. Tingkatkan kemampuan berbagi data Anda dengan teknik konversi serbaguna ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment créer des classeurs Excel avec des boutons radio à l'aide d'Aspose.Cells .NET
 
 ## Introduction
@@ -199,11 +192,3 @@ R : Oui, pensez à utiliser des listes déroulantes ou des cases à cocher selo
 Pour plus d'informations et de ressources, visitez les liens suivants :
 - [Documentation d'Aspose.Cells](https://reference.aspose.com/cells/net)
 - [Référence de l'API Aspose.Cells .NET](https://apireference.aspose.com/cells/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

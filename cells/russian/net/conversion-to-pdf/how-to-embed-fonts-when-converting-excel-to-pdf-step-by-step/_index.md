@@ -67,10 +67,6 @@ title: Как встроить шрифты при конвертации Excel 
 url: /ru/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как встраивать шрифты при конвертации Excel в PDF – Полный учебник
 
 Когда‑то задавались вопросом **как встраивать шрифты при конвертации Excel в PDF**, чтобы полученный файл выглядел точно так же, как оригинальная таблица? Вы не одиноки — отсутствие шрифтов или их замена часто вызывают проблемы, особенно когда вы делитесь PDF‑файлами с коллегами, у которых не установлены те же шрифты. В этом руководстве мы пошагово разберём компактное, полностью рабочее решение, которое не только **конвертирует Excel в PDF**, но и гарантирует, что шрифты будут включены в файл.
@@ -255,8 +251,3 @@ A: Да. Используйте `pdfOptions.FontEmbeddingMode = FontEmbeddingMod
 - [Сохранить книгу Excel в PDF с пользовательскими шрифтами с помощью Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

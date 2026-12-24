@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Čtení a zápis tabulky s dotazem na zdroj dat
 
 ## Zavedení
@@ -97,11 +91,3 @@ K dispozici je dočasná licence [zde](https://purchase.aspose.com/temporary-lic
 Kompletní dokumentaci naleznete [zde](https://reference.aspose.com/cells/net/).
 ### Jak mohu vyhledat podporu pro Aspose.Cells?  
 V případě jakýchkoli dotazů nebo problémů můžete navštívit fórum podpory Aspose. [zde](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

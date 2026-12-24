@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen und Gestalten von PivotTable-Zellen mit Aspose.Cells für .NET
 
 ## Einführung
@@ -186,11 +179,3 @@ Versuchen Sie, diese Lösung in Ihrem nächsten Projekt zu implementieren, und s
 - [Support-Forum](https://forum.aspose.com/c/cells/9)
 
 Mit dieser Anleitung können Sie Aspose.Cells für .NET effektiv nutzen, um die Präsentation und Funktionalität Ihrer Pivot-Tabellen zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

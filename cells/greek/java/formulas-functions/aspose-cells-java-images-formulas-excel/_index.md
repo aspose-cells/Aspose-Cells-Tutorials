@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells Java: Προσθήκη εικόνων και τύπων σε βιβλία εργασίας του Excel
 
 ## Εισαγωγή
@@ -301,11 +294,3 @@ workbook.save(outDir + "IPCellReference_out.xlsx");
 
 - Βεβαιωθείτε ότι ο κώδικας είναι καθαρός και αρθρωτός για εύκολη συντήρηση.
 - Ενημερώνετε τακτικά το Aspose.Cells για να αξιοποιείτε τις πιο πρόσφατες δυνατότητες και βελτιώσεις στην απόδοση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cellen samenvoegen en opmaken in Excel met Aspose.Cells voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -171,12 +164,3 @@ In deze handleiding hebben we behandeld hoe je cellen effectief kunt samenvoegen
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Gebruik de kracht van Aspose.Cells voor Java in uw volgende Excel-project en verander eenvoudig de manier waarop u met gegevens omgaat!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

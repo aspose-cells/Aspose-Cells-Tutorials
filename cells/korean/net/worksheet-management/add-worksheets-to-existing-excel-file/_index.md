@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 기존 Excel 파일에 워크시트 추가
 
 ## 소개
@@ -35,7 +29,6 @@ Install-Package Aspose.Cells
 
 라이선스가 있는 버전으로 작업하는 경우, 라이브러리의 잠재력을 최대한 활용하기 위해 라이선스를 적용하세요. 임시 라이선스의 경우 다음을 확인하세요. [이 링크](https://purchase.aspose.com/temporary-license/).
 
-
 ## 패키지 가져오기
 
 코드를 살펴보기 전에 파일 처리를 위해 필요한 Aspose.Cells 패키지와 System.IO를 가져왔는지 확인하세요.
@@ -46,7 +39,6 @@ using Aspose.Cells;
 ```
 
 모든 것이 어떻게 연결되는지 이해하는 데 도움이 되도록 과정을 명확한 단계로 나누어 보겠습니다.
-
 
 ## 1단계: 파일 경로 정의
 
@@ -59,7 +51,6 @@ string dataDir = "Your Document Directory";
 
 이 디렉토리는 귀하의 위치를 가리켜야 합니다. `book1.xls` 파일이 저장됩니다. 경로가 확실하지 않으면 절대 경로를 사용하세요(예: `C:\\Users\\YourName\\Documents\\`).
 
-
 ## 2단계: Excel 파일을 FileStream으로 열기
 
 기존 Excel 파일을 사용하려면 다음 형식으로 엽니다. `FileStream`이를 통해 Aspose.Cells는 파일 데이터를 읽고 조작할 수 있습니다.
@@ -70,7 +61,6 @@ FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
 ```
 
 여기, `FileMode.Open` 파일이 있으면 열도록 프로그램에 지시합니다. `book1.xls` 오류를 방지하기 위해 올바른 이름이 지정되어 디렉토리에 배치되었습니다.
-
 
 ## 3단계: 통합 문서 개체 인스턴스화
 
@@ -84,7 +74,6 @@ Workbook workbook = new Workbook(fstream);
 
 지금, `workbook` 수정할 수 있도록 Excel 파일을 보관합니다.
 
-
 ## 4단계: 통합 문서에 새 워크시트 추가
 
 통합 문서 인스턴스가 생성되면 다음 단계는 새 워크시트를 추가하는 것입니다. 여기서 Aspose.Cells는 다음과 같은 간편한 기능을 제공합니다. `Add()` 이를 처리하는 방법입니다.
@@ -95,7 +84,6 @@ int i = workbook.Worksheets.Add();
 ```
 
 그만큼 `Add()` 이 메서드는 새로 추가된 워크시트의 인덱스를 반환하는데, 이를 사용하여 워크시트에 액세스하고 수정할 수 있습니다.
-
 
 ## 5단계: 인덱스별로 새로 추가된 워크시트에 액세스
 
@@ -108,7 +96,6 @@ Worksheet worksheet = workbook.Worksheets[i];
 
 여기, `worksheet` 는 통합 문서 내의 새로운 빈 시트를 나타냅니다.
 
-
 ## 6단계: 새 워크시트 이름 바꾸기
 
 워크시트에 이름을 지정하면 특히 여러 시트를 다룰 때 정리하는 데 도움이 됩니다. 이름을 다음과 같이 설정하세요. `Name` 재산.
@@ -119,7 +106,6 @@ worksheet.Name = "My Worksheet";
 ```
 
 프로젝트의 맥락에 맞게 의미 있는 이름으로 바꿔도 좋습니다.
-
 
 ## 7단계: 수정된 Excel 파일 저장
 
@@ -132,7 +118,6 @@ workbook.Save(dataDir + "output.out.xls");
 
 이것을 다음과 같이 저장합니다. `output.out.xls` 원본 파일은 그대로 유지합니다. 기존 파일을 덮어쓰려면 입력 파일과 동일한 파일 이름을 사용하면 됩니다.
 
-
 ## 8단계: FileStream 닫기
 
 마지막으로 FileStream을 닫아 리소스를 해제합니다.
@@ -143,7 +128,6 @@ fstream.Close();
 ```
 
 메모리 누수를 방지하려면 스트림을 닫는 것이 필수적이며, 특히 대용량 파일이나 하나의 프로그램에서 여러 스트림을 작업하는 경우 더욱 그렇습니다.
-
 
 ## 결론
 
@@ -165,11 +149,3 @@ Aspose.Cells for .NET을 사용하면 기존 Excel 파일에 워크시트를 추
 
 ### Aspose.Cells는 CSV나 PDF 등 다른 파일 형식을 지원합니까?
 네, Aspose.Cells는 CSV, PDF, HTML 등 다양한 파일 형식을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

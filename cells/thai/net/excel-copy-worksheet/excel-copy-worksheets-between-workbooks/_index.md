@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การคัดลอกแผ่นงาน Excel ระหว่างสมุดงาน
 
 ## การแนะนำ
@@ -39,7 +33,6 @@ using Aspose.Cells;
 ```
 
 โค้ดบรรทัดง่าย ๆ นี้จะนำเข้าไลบรารี Aspose.Cells ซึ่งเป็นประตูสู่ความสามารถทั้งหมดของ Excel ที่เรากำลังจะทำ
-
 
 ตอนนี้คุณได้ตั้งค่าทุกอย่างเรียบร้อยแล้ว มาดูขั้นตอนการคัดลอกเวิร์กชีตระหว่างเวิร์กบุ๊ก Excel กัน แต่ละขั้นตอนจะถูกแบ่งย่อยเพื่อให้เข้าใจง่าย ดังนั้น แม้ว่าคุณจะเป็นผู้ใช้ Aspose.Cells ใหม่ คุณก็สามารถทำตามได้
 
@@ -127,11 +120,3 @@ excelWorkbook1.Save(dataDir + "CopyWorksheetsBetweenWorkbooks_out.xls");
 ### ฉันจะคัดลอกเวิร์กชีตไปยังตำแหน่งเฉพาะในเวิร์กบุ๊กใหม่ได้อย่างไร
 
 คุณสามารถระบุดัชนีที่จะวางเวิร์กชีตที่คัดลอกได้โดยใช้ `Worksheets.AddCopy` วิธีการนี้ช่วยให้สามารถควบคุมตำแหน่งที่จะวางแผ่นงานได้มากขึ้น
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

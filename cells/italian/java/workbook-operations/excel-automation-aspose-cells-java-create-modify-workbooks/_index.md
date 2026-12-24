@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare l'automazione di Excel con Aspose.Cells Java: creare e modificare cartelle di lavoro in modo efficiente
 
 ## Introduzione
@@ -195,11 +188,3 @@ Ora hai una solida base per automatizzare le attività di Excel con Aspose.Cells
 - [Forum di supporto della comunità](https://forum.aspose.com/c/cells/9)
 
 Seguendo questa guida completa, sarai sulla buona strada per padroneggiare l'automazione di Excel con Aspose.Cells per Java. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

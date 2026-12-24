@@ -24,10 +24,6 @@ title: C#'da Dizeyi DateTime'ye Dönüştür – Excel'de Tarihleri Yaz ve Oku
 url: /tr/net/excel-custom-number-date-formatting/convert-string-to-datetime-in-c-write-read-dates-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dizeyi DateTime’a Dönüştür – Excel’de Tarihleri Yazma ve Okuma C# ile
 
 C# ile Excel dosyalarıyla çalışırken **convert string to DateTime** yapmanız gerektiğinde hiç oldu mu? Belki dış bir sistemden `"R3/04/01"` biçiminde bir tarih aldınız ve bunu uygun bir `DateTime` nesnesine nasıl dönüştüreceğinizi bilmiyorsunuz. İyi haber şu ki çözüm oldukça basit—sadece birkaç satır kod ve küçük bir “force formula calculation” hilesi.
@@ -183,8 +179,3 @@ Artık C# ile Excel üzerinde çalışırken **convert string to datetime** içi
 Denemekten çekinmeyin: giriş dizesini değiştirin, farklı yerel ayarları deneyin veya mantığı bir bütün sütuna genişletin. Bu temelleri ustalaştığınızda, Excel'de tarihlerle çalışmak çocuk oyuncağı olur.
 
 **Next steps** – **formatting cells as dates**, **using custom number formats**, or **exporting the workbook back to a stream for web APIs** gibi ilgili konuları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

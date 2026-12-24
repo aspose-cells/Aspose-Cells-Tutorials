@@ -24,10 +24,6 @@ title: How to Add Custom Property in Excel with C# – Step‑by‑Step Guide
 url: /net/document-properties/how-to-add-custom-property-in-excel-with-c-step-by-step-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Add Custom Property in Excel with C# – Step‑by‑Step Guide
 
 Ever wondered **how to add custom property** to an Excel file using C#? In this tutorial we’ll walk through loading an Excel workbook, accessing custom properties, and printing the result to the console. It’s a pretty common scenario when you need to tag a sheet with metadata like “Department” or “Budget” without altering the visible data.
@@ -247,8 +243,3 @@ We’ve just covered **how to add custom property** to an Excel worksheet using 
 Next, you might explore **access custom properties c#** at the workbook level, or experiment with more complex data types like dates and booleans. If you’re curious about automating report generation, check out our guide on **write console output c#** for logging large data sets, or dive into the **load excel workbook c#** series for advanced sheet manipulation.
 
 Feel free to tweak the property names, add your own metadata, and integrate this pattern into larger data‑processing pipelines. Happy coding, and may your spreadsheets stay richly annotated!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

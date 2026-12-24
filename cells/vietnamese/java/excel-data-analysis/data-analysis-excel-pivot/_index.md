@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân tích dữ liệu Excel Pivot
-
 
 ## Giới thiệu về Aspose.Cells cho Java
 
@@ -118,11 +111,3 @@ Chắc chắn rồi! Aspose.Cells for Java cho phép bạn tự động hóa cá
 ### Có yêu cầu cấp phép nào cho Aspose.Cells dành cho Java không?
 
 Có, Aspose.Cells for Java là một thư viện thương mại và bạn sẽ cần giấy phép hợp lệ để sử dụng trong các dự án của mình. Truy cập trang web Aspose để biết thông tin chi tiết về cấp phép và giá cả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

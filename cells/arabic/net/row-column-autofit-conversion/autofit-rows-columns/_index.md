@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الملاءمة التلقائية للصفوف والأعمدة في Aspose.Cells .NET
 
 ## مقدمة
@@ -87,11 +81,3 @@ Aspose.Cells for .NET عبارة عن مكتبة قوية مصممة لإنشا�
 يمكنك استكشاف جميع وظائف Aspose.Cells بالتفصيل على [صفحة التوثيق](https://reference.aspose.com/cells/net/).
 ### ماذا لو واجهت أي مشاكل أثناء استخدام Aspose.Cells؟
 لأي استفسارات أو مشاكل، يمكنك الحصول على الدعم من منتدى Aspose [هنا](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

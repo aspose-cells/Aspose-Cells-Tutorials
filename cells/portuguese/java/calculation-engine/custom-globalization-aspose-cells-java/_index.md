@@ -47,12 +47,6 @@ url: /pt/java/calculation-engine/custom-globalization-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como adicionar globalização em Java com Aspose.Cells
 
 ## Introdução
@@ -271,11 +265,3 @@ A: Negligivelmente. A biblioteca procura a string apenas ao renderizar valores d
 - [Aspose.Cells Java: Guia de Motor de Cálculo Personalizado](/cells/java/calculation-engine/aspose-cells-java-custom-engine-guide/)
 - [Como Usar Aspose Cells – Tutoriais do Motor Excel para Java](/cells/java/calculation-engine/)
 - [Dependência Maven do Aspose Cells – Gerencie Conexões de Dados Excel com Aspose.Cells em Java](/cells/java/advanced-features/aspose-cells-java-excel-external-data-connections/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

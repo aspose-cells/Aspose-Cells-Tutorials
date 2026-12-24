@@ -25,10 +25,6 @@ title: एक्सेल में पृष्ठभूमि रंग जो
 url: /hi/net/excel-colors-and-background-settings/add-background-color-excel-alternating-row-styles-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में बैकग्राउंड रंग जोड़ें – C# में वैकल्पिक पंक्ति शैलियाँ
 
 क्या आपको कभी **add background color excel** पंक्तियों को जोड़ने की ज़रूरत पड़ी है लेकिन हजारों पंक्तियों वाले जटिल कोड के बिना यह नहीं पता चला? आप अकेले नहीं हैं—अधिकांश डेवलपर्स इस समस्या का सामना करते हैं जब वे पहली बार अपने स्प्रेडशीट को सिर्फ कच्चे डेटा के ढेर से अधिक दिखाने की कोशिश करते हैं।  
@@ -287,8 +283,3 @@ class Program
 ```
 
 प्रोग्राम चलाएँ, `Report.xlsx` खोलें, और आप वर्णित अनुसार वैकल्पिक बैकग्राउंड देखेंगे।  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

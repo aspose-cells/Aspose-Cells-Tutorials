@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man skapar och sammanfogar Excel-arbetsböcker med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -167,11 +160,3 @@ Redo att ta nästa steg? Implementera dessa tekniker i dina projekt och se skill
 - **Gratis provperiod:** [Börja med en gratis provperiod](https://releases.aspose.com/cells/java/)
 - **Tillfällig licens:** [Ansök om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

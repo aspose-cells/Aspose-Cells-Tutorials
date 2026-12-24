@@ -59,10 +59,6 @@ title: Créer un nouveau classeur Java – Guide complet
 url: /fr/java/workbook-operations/create-new-workbook-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Créer un nouveau classeur Java – Guide complet
 
 Vous avez déjà eu besoin de **create new workbook java** pour un module de reporting mais vous ne saviez pas par où commencer ? Dans ce tutoriel, nous vous guiderons pas à pas pour créer un nouveau workbook java puis **save workbook as xlsb** en utilisant la puissante bibliothèque Aspose.Cells. À la fin, vous comprendrez également comment **save Excel binary format** de manière fiable, même lorsque vous ajoutez des propriétés personnalisées aux feuilles de calcul.
@@ -272,7 +268,6 @@ Ouvrez le fichier généré dans Excel pour voir :
 - Feuille nommée **Report**  
 - Deux lignes de données de fruits
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets et fonctionnels avec des explications étape par étape pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d'implémentation alternatives dans vos propres projets.
@@ -280,8 +275,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment créer et enregistrer un classeur Excel au format SVG avec Aspose.Cells pour Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Créer et enregistrer un classeur Excel Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Créer et enregistrer un classeur Excel Aspose Cells Java](/cells/german/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

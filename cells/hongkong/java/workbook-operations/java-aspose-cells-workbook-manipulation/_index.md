@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 掌握 Java 中的工作簿操作
 
 ## 介紹
@@ -190,11 +183,3 @@ Aspose.Cells 功能多樣，可整合到各種場景：
 - [社群支援論壇](https://forum.aspose.com/c/cells/9)
 
 踏上 Aspose.Cells 之旅，探索 Java 中 Excel 自動化的全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

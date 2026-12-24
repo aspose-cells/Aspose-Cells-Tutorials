@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como carregar e acessar pastas de trabalho do Excel com Aspose.Cells para .NET: um guia completo
 
 No mundo atual, movido a dados, gerenciar e processar arquivos do Excel com eficiência é crucial para empresas e desenvolvedores. Se você deseja automatizar o carregamento e o acesso a pastas de trabalho do Excel em seus aplicativos .NET, este guia o orientará no uso de **Aspose.Cells para .NET** para conseguir exatamente isso. Você aprenderá a carregar uma pasta de trabalho do Excel de um diretório, acessar suas planilhas e recuperar identificadores exclusivos.
@@ -161,11 +154,3 @@ Considere explorar mais recursos, como manipulação de dados ou exportação de
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia, você estará no caminho certo para dominar o Aspose.Cells para .NET em seus projetos de processamento de dados. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

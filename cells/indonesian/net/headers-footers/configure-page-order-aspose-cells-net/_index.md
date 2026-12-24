@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Mengonfigurasi Urutan Halaman di Excel Menggunakan Aspose.Cells .NET
 
 Mengonfigurasi urutan halaman dokumen Excel sangat penting untuk mencapai tata letak yang diinginkan, terutama saat menyiapkan laporan atau presentasi. Aspose.Cells untuk .NET menawarkan berbagai alat canggih yang membuat proses ini lancar dalam aplikasi Anda. Panduan ini akan memandu Anda mengonfigurasi pengaturan urutan halaman menggunakan Aspose.Cells untuk .NET guna memastikan kontrol yang tepat atas tata letak cetak buku kerja Anda.
@@ -164,11 +157,3 @@ Cobalah menerapkan solusi ini di proyek Anda berikutnya dan buka potensi baru un
 - **Ingyenes próbaverzió és ideiglenes licenc**: [Kérelem itt](https://releases.aspose.com/cells/net/)
 
 Untuk dukungan, jangan ragu untuk menghubungi melalui [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: 如何將 Excel 匯出為 PNG – 完整逐步指南
 url: /zh-hant/net/image-and-chart-operations/how-to-export-excel-to-png-full-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何將 Excel 匯出為 PNG – 完整逐步指南
 
 如果您需要 **how to export Excel to PNG**，本指南將帶您使用 Aspose.Cells for .NET 完整說明整個流程。無論您想 **save Excel range as image**、在報告中嵌入工作表圖片，或是為儀表板 **export pivot table image**，以下步驟都提供即用的解決方案。
@@ -223,8 +219,3 @@ Pivot table image saved to: YOUR_DIRECTORY\PivotImage.png
 - [如何使用 Aspose.Cells Java 將 Excel 工作表匯出為 PNG](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 匯出 Excel 活頁簿為影像：逐步指南](/cells/english/java/import-export/export-excel-workbook-as-image-using-aspose-cells-for-java/)
 - [如何使用 Aspose.Cells for Java 將 Excel 儲存格匯出為影像](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

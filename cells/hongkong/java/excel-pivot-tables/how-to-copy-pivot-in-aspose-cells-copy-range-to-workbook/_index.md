@@ -55,10 +55,6 @@ title: 如何在 Aspose.Cells 中複製樞紐分析表 – 複製範圍至工作
 url: /zh-hant/java/excel-pivot-tables/how-to-copy-pivot-in-aspose-cells-copy-range-to-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Cells 中複製樞紐分析表 – 複製範圍至工作簿
 
 如果您需要在 Excel 檔案中使用 Aspose.Cells **複製樞紐分析表**，本指南將向您展示完整的操作流程。完成本教學後，您將能夠 **將範圍複製至工作簿**，同時保留樞紐分析表的定義。
@@ -204,8 +200,3 @@ Aspose.Cells 會覆寫目標儲存格。為避免資料遺失，請確保目標�
 - [如何使用 Aspose.Cells for Java 在 Excel 中建立樞紐分析表：完整指南](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 更新 Excel 樞紐分析表來源：完整指南](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 在樞紐分析表中實作切片器：完整指南](/cells/english/java/data-analysis/implement-slicers-pivot-tables-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

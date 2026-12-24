@@ -25,10 +25,6 @@ title: Jak aktualizovat kontingenční tabulku a vložit obrázek do Excelu – 
 url: /cs/net/pivot-tables/how-to-refresh-pivot-and-insert-image-into-excel-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak obnovit kontingenční tabulku a vložit obrázek do Excelu – Kompletní průvodce
 
 Už jste se někdy zamysleli **jak obnovit kontingenční tabulku**, když se změní zdrojová data, a pak vložit čerstvý graf nebo obrázek tabulky přímo do stejného listu? Nejste v tom sami. V mnoha reportovacích řetězcích data žijí v databázi, kontingenční tabulka je načte a finální soubor Excelu musí zobrazovat nejnovější čísla jako obrázek – aby koncoví uživatelé nemohli omylem upravit zdroj.
@@ -237,8 +233,3 @@ Dále můžete zkoumat:
 Klidně experimentujte – vyměňte PNG za JPEG, změňte DPI nebo přidejte více obrázků. Hlavní myšlenka zůstává stejná: udržujte data čerstvá, zachyťte je jako obrázek a vložte tam, kde je potřebujete.
 
 Šťastné programování! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

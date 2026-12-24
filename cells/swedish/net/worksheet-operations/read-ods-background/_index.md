@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läs ODS-bakgrundsbild
 
 ## Introduktion
@@ -98,11 +92,3 @@ Ja, du kan loopa igenom flera arbetsblad och deras respektive bakgrunder för at
 Absolut! Aspose.Cells stöder många format som XLS, XLSX, CSV och fler.
 ### Var kan jag hitta hjälp om jag kör fast?
 Du kan besöka [Aspose supportforum](https://forum.aspose.com/c/cells/9) för hjälp från communityn och utvecklarna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

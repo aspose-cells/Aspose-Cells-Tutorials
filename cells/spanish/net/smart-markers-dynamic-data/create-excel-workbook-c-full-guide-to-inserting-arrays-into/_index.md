@@ -56,10 +56,6 @@ title: Crear libro de Excel C# – Guía completa para insertar matrices en celd
 url: /es/net/smart-markers-dynamic-data/create-excel-workbook-c-full-guide-to-inserting-arrays-into/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear Libro de Excel C# – Guía Completa para Insertar Matrices en Celdas
 
 ¿Alguna vez necesitaste **create excel workbook c#** pero no estabas seguro de cómo obtener una matriz completa en una sola celda de Excel? No estás solo. En muchos escenarios de informes tienes una lista de valores —por ejemplo códigos de producto o etiquetas— y quieres que aparezcan como `A, B, C` dentro de una celda en lugar de distribuirse en filas. La buena noticia es que el motor SmartMarker de Aspose.Cells hace esto muy fácil.
@@ -257,8 +253,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create and Save Excel Workbook as PDF in ASP.NET Using Aspose.Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

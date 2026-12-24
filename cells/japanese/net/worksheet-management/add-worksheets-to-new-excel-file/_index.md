@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して新しい Excel ファイルにワークシートを追加する
 
 ## 導入
@@ -109,11 +103,3 @@ Aspose.Cells for .NET は、.NET アプリケーションでプログラムに�
 使用 `worksheet.Name = "New Name";` 各ワークシートにカスタム名を付けます。
 ### 5. 問題が発生した場合、どこでサポートを受けることができますか?
 何か問題がありましたら、 [Aspose.Cells サポートフォーラム](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ title: Hoe lettertypen in HTML insluiten bij het opslaan van een werkmap
 url: /nl/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-when-saving-a-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe lettertypen in HTML inbedden bij het opslaan van een werkmap
 
 Als je **how to embed fonts in HTML** moet tijdens het exporteren van een spreadsheet, laat deze tutorial je een complete, kant‑klaar oplossing zien. Of je nu een rapportage‑portaal of een client‑side analytics‑weergave bouwt, het inbedden van lettertypen garandeert dat de gerenderde HTML er precies uitziet als de oorspronkelijke werkmap, ongeacht de geïnstalleerde lettertypen van de kijker.
@@ -292,8 +288,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe lettertypen in HTML inbedden – Complete C#‑gids](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [Hoe Excel naar HTML exporteren – Stap‑voor‑stap gids](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [Hoe lettertypen in PDF inbedden – Werkmap opslaan als PDF in C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

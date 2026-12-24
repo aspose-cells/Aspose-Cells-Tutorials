@@ -59,10 +59,6 @@ title: Thêm ô bình luận trong Excel với Smart Marker của Aspose.Cells
 url: /vi/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm Ô Bình Luận trong Excel bằng Aspose.Cells Smart Marker
 
 Bạn đã bao giờ cần **thêm nội dung ô bình luận** một cách lập trình và tự hỏi làm sao để giữ cho văn bản bình luận linh hoạt? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn này khi tạo báo cáo cần ghi chú của người xem hoặc theo dõi kiểm toán. Tin tốt là tính năng **Smart Marker** của Aspose.Cells giúp bạn **điền dữ liệu vào bình luận Excel** một cách nhanh chóng.
@@ -225,8 +221,3 @@ Các hướng dẫn sau đây bao phủ các chủ đề liên quan chặt chẽ
 - [Thêm Hình Ảnh vào Bình Luận Excel với Aspose.Cells cho Java: Hướng Dẫn Toàn Diện](/cells/english/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Thêm Hình Ảnh Bình Luận Excel Aspose Cells Java](/cells/german/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
 - [Thêm Hình Ảnh Bình Luận Excel Aspose Cells Java](/cells/french/java/comments-annotations/add-image-excel-comment-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ कार्यपुस्तिका और कार्यपत्रक पृष्ठों की गणना करें
 
 आज की तेज़ गति वाली डिजिटल दुनिया में, दस्तावेज़ों का कुशलतापूर्वक प्रबंधन करना महत्वपूर्ण है। चाहे आप डेवलपर हों या डेटा विश्लेषक, यह जानना कि आपकी कार्यपुस्तिका या कार्यपत्रक कितने पृष्ठों तक फैलेगी, अमूल्य हो सकती है। Aspose.Cells for Java की शक्ति के साथ, पृष्ठ गणना की गणना सहज हो जाती है, जिससे आप दस्तावेज़ हैंडलिंग और प्रस्तुति को अनुकूलित कर सकते हैं। यह ट्यूटोरियल आपको एक ऐसी सुविधा को लागू करने के माध्यम से मार्गदर्शन करता है जो Aspose.Cells Java का उपयोग करके किसी कार्यपुस्तिका और उसकी कार्यपत्रकों में पृष्ठों की कुल संख्या की गणना और प्रिंट करता है।
@@ -195,11 +188,3 @@ A5: हां, Aspose.Cells को Maven या Gradle का उपयोग �
 - **मुफ्त परीक्षण**: [निःशुल्क परीक्षण के साथ शुरुआत करें](https://releases.aspose.com/cells/java/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose सामुदायिक मंच](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

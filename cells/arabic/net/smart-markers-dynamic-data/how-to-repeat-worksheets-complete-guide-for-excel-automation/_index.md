@@ -77,10 +77,6 @@ title: كيفية تكرار أوراق العمل – دليل شامل لأت�
 url: /ar/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تكرار أوراق العمل – دليل شامل لأتمتة Excel
 
 هل تساءلت يومًا **كيف تُكرر أوراق العمل** في ملف Excel دون الحاجة إلى نسخها يدويًا واحدةً تلو الأخرى؟ لست وحدك. في العديد من سيناريوهات التقارير لديك ورقة قالب تحتاج إلى تكرارها لكل شهر أو قسم أو أي شريحة بيانات أخرى. الخبر السار؟ ببضع أسطر من C# يمكنك **إنشاء أوراق Excel ديناميكية** تلقائيًا، مما يسمح للدفتر بالنمو مع بياناتك.
@@ -246,8 +242,3 @@ namespace ExcelWorksheetRepeater
 - [إنشاء تقارير Excel ديناميكية باستخدام Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [كيفية دمج وإعادة تسمية أوراق Excel باستخدام Aspose.Cells for .NET: دليل خطوة بخطوة](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [كيفية دمج أوراق العمل في Excel باستخدام Aspose.Cells for .NET: دليل شامل](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

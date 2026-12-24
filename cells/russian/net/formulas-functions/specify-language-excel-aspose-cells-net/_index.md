@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как указать язык файла Excel с помощью Aspose.Cells .NET
 В сегодняшней глобальной бизнес-среде управление документами на нескольких языках имеет решающее значение. Независимо от того, готовите ли вы отчеты для международных заинтересованных сторон или обеспечиваете соответствие местным нормам, настройка языка ваших файлов Excel может быть простой, но важной задачей. Это руководство проведет вас через использование Aspose.Cells для .NET для указания языка файла Excel без усилий.
 
@@ -141,11 +134,3 @@ A: Распространенные проблемы включают в себ�
 - **Бесплатная пробная версия**: [Попробуйте Aspose.Cells бесплатно](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

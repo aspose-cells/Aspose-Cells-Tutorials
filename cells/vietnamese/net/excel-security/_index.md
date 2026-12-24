@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo mật Excel
 
 ## Giới thiệu
@@ -35,18 +29,9 @@ Sổ làm việc của bạn có thể chứa thông tin nhạy cảm và hoàn 
 
 Tóm lại, những người đam mê Excel, thế giới của Aspose.Cells cho .NET chứa đầy những tiềm năng đang chờ được khai phá. Các hướng dẫn được biên soạn cẩn thận của chúng tôi chính là chìa khóa để bạn thành thạo các công cụ này. Chúc bạn học tập vui vẻ và đừng quên xem các liên kết để biết hướng dẫn chi tiết hơn!
 
-
 ## Hướng dẫn 
 | Tiêu đề | Mô tả |
 | --- | --- |
 | [Thiết lập bảo vệ nâng cao cho bảng tính Excel](./advanced-protection-settings-for-excel-worksheet/) Bảo vệ dữ liệu Excel của bạn bằng các thiết lập bảo vệ nâng cao sử dụng Aspose.Cells cho .NET! Tìm hiểu cách triển khai các điều khiển từng bước trong hướng dẫn toàn diện này. |  
 | [Khóa ô trong bảng tính Excel](./lock-cell-in-excel-worksheet/) | Học cách khóa ô trong bảng tính Excel bằng Aspose.Cells cho .NET. Hướng dẫn từng bước dễ dàng để quản lý dữ liệu an toàn. |  
 | [Chỉ định tác giả trong khi viết bảo vệ sổ làm việc Excel](./specify-author-while-write-protecting-excel-workbook/) | Tìm hiểu cách viết và bảo vệ sổ làm việc Excel của bạn trong khi chỉ định tác giả bằng Aspose.Cells cho .NET trong hướng dẫn từng bước này. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

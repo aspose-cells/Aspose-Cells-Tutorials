@@ -7,12 +7,6 @@
 "weight": 28
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Práce s vlastnostmi typu obsahu sešitu
 
 ## Zavedení
@@ -85,11 +79,3 @@ Aspose.Cells si můžete koupit na [odkaz na nákup zde](https://purchase.aspose
 Rozhodně! Bezplatnou zkušební verzi si můžete vyzkoušet zde [tento odkaz](https://releases.aspose.com/).
 ### Kde najdu podporu pro Aspose.Cells?
 S jakýmikoli dotazy ohledně podpory se můžete obrátit na [Fórum podpory Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

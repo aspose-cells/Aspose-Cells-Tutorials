@@ -5,12 +5,6 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # البحث عن نوع قيم X وY في نقاط الرسم البياني باستخدام Aspose.Cells  
 
 في هذا البرنامج التعليمي، ستتعلم كيفية تحديد أنواع قيم X وY لنقاط الرسم البياني في ملف Excel باستخدام Aspose.Cells لـ .NET. يُعد هذا مفيدًا عند تحليل بيانات الرسم البياني ديناميكيًا ضمن تطبيق .NET. سنبدأ بتحميل ملف Excel يحتوي على رسم بياني، ثم الوصول إلى ورقة العمل والرسم البياني، وحساب بيانات الرسم البياني، واستخراج أنواع القيم من نقطة بيانات محددة. وأخيرًا، سنطبع هذه القيم في وحدة التحكم للتحقق منها.  
@@ -19,11 +13,6 @@
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/find-type-of-x-and-y-values-of-points-in-chart-series" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## تعليمات التثبيت  
 
 لاستخدام Aspose.Cells لـ .NET في مشروعك، اتبع الخطوات التالية:  
@@ -58,11 +47,3 @@ using Aspose.Cells.Charts;
 لشراء الترخيص، انتقل إلى [صفحة شراء Aspose](https://purchase.aspose.com/buy).  
 للحصول على الوثائق الكاملة، قم بزيارة [توثيق Aspose.Cells لـ .NET](https://docs.aspose.com/cells/net/).  
 لاستكشاف مرجع واجهة برمجة التطبيقات الكامل، راجع [مرجع واجهة برمجة التطبيقات Aspose.Cells لـ .NET](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

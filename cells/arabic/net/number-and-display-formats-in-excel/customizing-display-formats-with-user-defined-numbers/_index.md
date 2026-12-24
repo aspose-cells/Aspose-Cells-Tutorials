@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخصيص تنسيقات العرض باستخدام أرقام محددة من قبل المستخدم
 
 ## مقدمة
@@ -126,12 +120,3 @@ workbook.Save(dataDir + "book1.out.xls", SaveFormat.Excel97To2003);
 بالتأكيد! يمكنك استخدام تنسيقات أرقام مخصصة لعرض الأرقام السالبة بألوان أو رموز مختلفة.
 ### هل Aspose.Cells لـ .NET مجاني؟
 يقدم Aspose.Cells نسخة تجريبية مجانية، ولكن للاستفادة من كامل وظائفه، ستحتاج إلى ترخيص ساري المفعول. يمكنك الحصول على [رخصة مؤقتة هنا](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

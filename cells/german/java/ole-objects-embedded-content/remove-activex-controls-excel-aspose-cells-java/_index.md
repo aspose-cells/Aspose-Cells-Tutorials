@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So entfernen Sie ActiveX-Steuerelemente aus Excel-Arbeitsmappen mit Aspose.Cells Java
 
 ## Einführung
@@ -190,11 +183,3 @@ Worauf warten Sie noch? Beginnen Sie noch heute mit der Implementierung dieser T
 - **Support-Forum:** [Aspose Support-Community](https://forum.aspose.com/c/cells/9)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Cells Java und schöpfen Sie das volle Potenzial der Excel-Dateibearbeitung aus!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

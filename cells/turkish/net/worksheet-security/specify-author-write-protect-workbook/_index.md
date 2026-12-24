@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells kullanarak Çalışma Kitabını Yazma Koruması Sırasında Yazarı Belirleme
 
 ## giriiş
@@ -85,12 +79,3 @@ Geçici lisans talebinde bulunabilirsiniz. [Aspose web sitesi](https://purchase.
 Evet, Aspose.Cells masaüstü, web ve servis odaklı projeler de dahil olmak üzere çeşitli .NET uygulamalarıyla uyumludur.
 ### Aspose.Cells hakkında daha fazla dokümanı nerede bulabilirim?
 Kapsamlı dokümantasyon şu adreste mevcuttur: [Aspose.Cells referans kılavuzu](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

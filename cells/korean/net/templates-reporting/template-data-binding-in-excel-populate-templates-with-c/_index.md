@@ -22,10 +22,6 @@ title: 'Excel 템플릿 데이터 바인딩: C#로 템플릿 채우기'
 url: /ko/net/templates-reporting/template-data-binding-in-excel-populate-templates-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 템플릿 데이터 바인딩 – C#로 템플릿 채우기
 
 끝없는 VBA 루프를 작성하지 않고 **template data binding**을 Excel에서 수행하는 방법이 궁금하셨나요? 혼자가 아닙니다. 레이아웃이 이미 디자인된 상태에서 코드로 Excel 보고서를 채워야 할 때 많은 개발자들이 벽에 부딪히곤 합니다. 좋은 소식은? 몇 줄의 C# 코드만으로 Excel 템플릿을 채우고, Excel 보고서를 자동화하며, 템플릿에서 몇 초 만에 보고서를 생성할 수 있다는 것입니다.
@@ -250,8 +246,3 @@ Experiment, break things, and then fix them—because that’s how you truly mas
 Got questions or a tricky scenario? Drop a comment below, and happy coding! 
 
 ![Excel에서 템플릿 데이터 바인딩 예시](https://example.com/images/template-data-binding.png "Excel에서 템플릿 데이터 바인딩 예시")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

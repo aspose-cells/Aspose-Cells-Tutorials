@@ -36,10 +36,6 @@ title: Usa la función expand en Aspose.Cells Java – guía paso a paso
 url: /es/java/formulas-functions/use-expand-function-in-aspose-cells-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Use expand function in Aspose.Cells Java – guía paso a paso
 
 Si necesitas **usar la función expand** en un libro de Excel generado con Java, este tutorial te muestra cómo hacerlo con Aspose.Cells. Aprenderás a **crear excel workbook java**, aplicar la función `EXPAND`, **recuperar el primer valor del arreglo**, **leer el valor de una celda java**, y finalmente **write excel file aspose** en disco.
@@ -219,8 +215,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear libro de Excel Aspose Cells Java](/cells/hindi/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Crear y guardar libro de Excel Aspose Cells Java](/cells/hindi/java/workbook-operations/create-save-excel-workbook-aspose-cells-java/)
 - [Crear botón en libro de Excel Aspose Cells Java](/cells/hindi/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -13,12 +13,6 @@ url: /cs/java/charts-graphs/aspose-cells-java-excel-charts-creation/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření a stylování grafů Excel pomocí Aspose.Cells Java
 
 ## Úvod
@@ -267,11 +261,3 @@ A: Ano, Aspose.Cells zapisuje nativní objekty grafu Excel, takže všechny styl
 **Poslední aktualizace:** 2026-04-08  
 **Testováno s:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

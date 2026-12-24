@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μέθοδοι κρυπτογράφησης βιβλίου εργασίας
-
 
 ## Εισαγωγή στις μεθόδους κρυπτογράφησης βιβλίου εργασίας
 
@@ -104,11 +97,3 @@ workbook.save("path/to/encrypted/workbook.xlsx");
 ### Υποστηρίζει το Aspose.Cells για Java κρυπτογράφηση για άλλες μορφές αρχείων;
 
 Το Aspose.Cells για Java εστιάζει κυρίως σε βιβλία εργασίας του Excel, αλλά ενδέχεται να προσφέρει υποστήριξη κρυπτογράφησης και για άλλες μορφές αρχείων. Ανατρέξτε στην τεκμηρίωση για περισσότερες λεπτομέρειες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

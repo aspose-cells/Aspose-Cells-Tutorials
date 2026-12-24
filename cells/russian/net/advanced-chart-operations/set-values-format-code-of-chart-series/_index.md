@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить код формата значений серии диаграмм
 
 ## Введение
@@ -157,11 +151,3 @@ Aspose.Cells для .NET — это мощная библиотека, кото�
 
 ### Какие форматы поддерживаются при сохранении файлов Excel?
 Aspose.Cells поддерживает широкий спектр форматов, включая XLSX, XLS, CSV, PDF и другие.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

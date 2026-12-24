@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Poznaj opcje drukowania komentarzy w programie Excel w języku Java z Aspose.Cells: kompletny przewodnik
 
 ## Wstęp
@@ -199,11 +192,3 @@ A5: Obsługuje szeroką gamę formatów, w tym XLS i XLSX, co zapewnia wszechstr
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Zacznij już dziś opanowywać drukowanie komentarzy w programie Excel za pomocą Aspose.Cells Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

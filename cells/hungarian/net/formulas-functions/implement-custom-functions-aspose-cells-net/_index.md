@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Egyéni függvények implementálása az Aspose.Cells for .NET-ben: Átfogó útmutató
 
 ## Bevezetés
@@ -192,11 +185,3 @@ A: Az Aspose.Cells segítségével létrehozott egyéni függvények az Excel-f�
 
 **K: Mi van, ha az egyéni függvényemnek külső adatforrásokhoz kell hozzáférnie?**
 A: Győződjön meg róla, hogy a logikája figyelembe veszi a lehetséges késleltetést és a hibakezelést ezen források elérésekor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

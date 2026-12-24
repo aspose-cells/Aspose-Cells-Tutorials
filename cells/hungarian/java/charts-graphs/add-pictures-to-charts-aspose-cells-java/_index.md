@@ -12,12 +12,6 @@ url: /hu/java/charts-graphs/add-pictures-to-charts-aspose-cells-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk képet a Java diagramokhoz az Aspose.Cells használatával
 
 ## Bevezetés
@@ -172,11 +166,3 @@ A5: Igen – töltsd le a képet a Java `HttpURLConnection`‑nel vagy egy, pél
 **Utoljára frissítve:** 2026-03-31  
 **Tesztelve:** Aspose.Cells for Java 25.3  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

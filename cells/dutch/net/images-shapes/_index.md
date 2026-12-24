@@ -5,17 +5,9 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Afbeeldingen en vormen in Excel
 Visuele elementen transformeren Excel-documenten van louter gegevensopslagplaatsen tot boeiende, informatieve presentaties. Aspose.Cells voor .NET biedt ontwikkelaars krachtige, flexibele API's om programmatisch afbeeldingen, grafieken, SmartArt en andere grafische componenten te maken, aan te passen en te beheren. Of u nu rapporten genereert, interactieve dashboards maakt of datavisualisatie verbetert, deze tutorials begeleiden u door geavanceerde technieken voor beeld- en vormmanipulatie. Van het toevoegen van aangepaste illustraties tot het toepassen van geavanceerde styling- en renderingeffecten, u leert hoe u Aspose.Cells kunt gebruiken om professionele, visueel aantrekkelijke spreadsheets te maken met minimale programmeerinspanning.
     
-
 ## Tutorials over afbeeldingen en vormen
 
 ### [Boogvormen toevoegen in Excel met Aspose.Cells voor .NET: een stapsgewijze handleiding](./add-arc-shapes-excel-aspose-cells)
@@ -176,13 +168,3 @@ Leer hoe u uw Excel-documenten kunt verbeteren door afbeeldingen als texturen in
 
 ### [Hoe u SmartArt-tekst in Excel automatisch kunt bijwerken met Aspose.Cells .NET](./update-smartart-text-aspose-cells-net)
 Leer hoe u SmartArt-tekst in Excel-werkmappen automatisch kunt bijwerken met Aspose.Cells voor .NET. Zo bespaart u tijd en vermindert u fouten.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

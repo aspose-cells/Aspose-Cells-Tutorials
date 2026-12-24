@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με την επικόλληση γραμμών και στηλών σε .NET με το Aspose.Cells για διαχείριση δεδομένων Excel
 
 Δυσκολεύεστε με την αποτελεσματική διαχείριση δεδομένων Excel στις εφαρμογές .NET; Ανακαλύψτε πώς να επικολλήσετε απρόσκοπτα γραμμές και στήλες χρησιμοποιώντας το Aspose.Cells για .NET. Αυτό το σεμινάριο καλύπτει προηγμένες επιλογές όπως `PasteOptions` για βέλτιστη διαχείριση δεδομένων.
@@ -169,11 +162,3 @@ destination.Cells.CopyRows(source.Cells, 0, 0, source.Cells.MaxDisplayRange.RowC
 - **Αγορά**Αγοράστε μια άδεια χρήσης μέσω [Αγορά Aspose](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: Λήψη και δοκιμή λειτουργιών στο [Δωρεάν δοκιμή](https://releases.aspose.com/cells/net/)
 - **Προσωρινή Άδεια**: Λάβετε πληροφορίες για εκτεταμένες δοκιμές από [Σελίδα Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

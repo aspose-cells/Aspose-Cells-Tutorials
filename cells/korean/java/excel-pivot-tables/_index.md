@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 피벗 테이블
 
 Excel 피벗 테이블은 데이터 분석 및 보고를 위한 강력한 도구입니다. Aspose.Cells for Java를 사용하면 피벗 테이블의 잠재력을 최대한 활용하여 피벗 테이블 전문가가 될 수 있습니다. 이 튜토리얼에서는 피벗 테이블의 핵심 개념과 작동 방식을 안내해 드립니다.
@@ -93,11 +87,3 @@ Aspose.Cells for Java를 사용하여 Excel 시트를 복제하고 피벗 테이
 
 ### [Aspose.Cells Java를 사용한 피벗 테이블 복제 방법](./how-to-duplicate-pivot-tables-using-aspose-cells-java/)
 Aspose.Cells for Java를 활용해 피벗 테이블을 복제하는 방법을 단계별로 안내합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

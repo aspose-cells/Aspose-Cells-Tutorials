@@ -52,10 +52,6 @@ title: Cómo habilitar fuentes al convertir Excel a XPS – Guía completa
 url: /es/net/xps-and-pdf-operations/how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo habilitar fuentes al convertir Excel a XPS – Guía completa
 
 ¿Alguna vez te has preguntado **cómo habilitar fuentes** para que tu conversión de Excel‑a‑XPS se vea exactamente como el libro original? No eres el único. Muchos desarrolladores se topan con un problema cuando el archivo XPS resultante pierde variaciones de fuentes personalizadas, dejando el documento con un aspecto apagado.  
@@ -197,8 +193,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Cómo establecer estilos de fuente en Excel usando Aspose.Cells para .NET (Guía paso a paso)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [Cómo extraer fuentes de archivos Excel usando Aspose.Cells para .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Cómo convertir hojas de Excel a imágenes usando Aspose.Cells .NET (Guía paso a paso)]( /cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

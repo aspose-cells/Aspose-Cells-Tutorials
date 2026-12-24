@@ -23,10 +23,6 @@ title: Maak een gelicentieerd werkboek – Volledige Aspose.Cells Java-gids
 url: /nl/java/getting-started/create-licensed-workbook-full-aspose-cells-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak een gelicentieerde werkmap – Volledige Aspose.Cells Java‑gids
 
 Heb je je ooit afgevraagd hoe je **een gelicentieerde werkmap** kunt maken zonder licentie‑fouten? Je bent niet de enige—veel ontwikkelaars lopen tegen die muur aan wanneer ze voor het eerst met Aspose.Cells werken. Het goede nieuws? De oplossing is eenvoudig, en deze gids leidt je stap‑voor‑stap erdoorheen.
@@ -215,8 +211,3 @@ Vervolgens kun je wellicht verkennen:
 - Werken met grote datasets – gebruik `WorkbookDesigner` voor templating.
 
 Voel je vrij om te experimenteren, en als je ergens vastloopt, laat dan een reactie achter. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

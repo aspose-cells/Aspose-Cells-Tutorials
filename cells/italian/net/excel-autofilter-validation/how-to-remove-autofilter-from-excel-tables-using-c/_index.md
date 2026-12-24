@@ -36,10 +36,6 @@ title: Come rimuovere l'autofiltro dalle tabelle Excel usando C#
 url: /it/net/excel-autofilter-validation/how-to-remove-autofilter-from-excel-tables-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come rimuovere l'autofiltro dalle tabelle Excel usando C#
 
 Se hai bisogno di **rimuovere l'autofiltro da Excel**, questa guida ti mostra come farlo programmaticamente con C#. Imparerai come nascondere le frecce di filtro in Excel e disabilitare il filtro della tabella in modo che il foglio di lavoro appaia pulito.
@@ -219,8 +215,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [nascondi frecce filtro excel con C# – Guida completa](/cells/english/net/excel-autofilter-validation/hide-filter-arrows-excel-with-c-complete-guide/)
 - [Cancella interfaccia filtro in Excel con C# – Rimuovi pulsante AutoFilter](/cells/english/net/excel-autofilter-validation/clear-filter-ui-in-excel-with-c-remove-autofilter-button/)
 - [Come usare AutoFilter in C# Excel Automation – Guida completa passo‑passo](/cells/english/net/excel-autofilter-validation/how-to-use-autofilter-in-c-excel-automation-full-step-by-ste/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

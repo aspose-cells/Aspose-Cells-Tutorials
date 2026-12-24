@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Renderização e Exportação
 
 ## Introdução
@@ -72,11 +66,3 @@ Aprenda a exportar a imagem de uma Tabela Dinâmica como PNG definindo um interv
 Aprenda a exportar tabelas dinâmicas do Excel para imagens PNG usando Aspose.Cells para .NET em C#.
 ### [Criar imagem PNG de Tabela Dinâmica em C# – Guia completo passo a passo](./create-png-pivot-image-in-c-full-step-by-step-guide/)
 Aprenda a gerar imagens PNG de tabelas dinâmicas no Excel usando Aspose.Cells para .NET com este tutorial detalhado passo a passo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

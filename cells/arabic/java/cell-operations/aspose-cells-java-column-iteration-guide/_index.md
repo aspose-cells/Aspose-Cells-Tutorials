@@ -69,10 +69,6 @@ url: /ar/java/cell-operations/aspose-cells-java-column-iteration-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة ملفات إكسل الكبيرة باستخدام تكرار Aspose.Cells Java
 
 اكتشف قوة معالجة البيانات في جداول إكسل باستخدام Aspose.Cells for Java! سيوضح لك هذا الدليل الشامل كيفية التكرار عبر الأعمدة في ملف إكسل، موضحًا كيفية الاستفادة من هذه الوظيفة بفعالية—خاصة عندما تحتاج إلى **معالجة ملفات إكسل الكبيرة**.
@@ -256,10 +252,3 @@ while (colsIterator.hasNext()) {
 - [كيفية تحميل ملفات إكسل بدون مخططات باستخدام Aspose.Cells for Java: دليل شامل](/cells/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [تحميل وتكرار صفوف إكسل باستخدام Aspose.Cells في Java: دليل شامل](/cells/java/workbook-operations/excel-manipulation-aspose-cells-java/)
 - [إتقان عمليات دفتر العمل في Java: تحميل ملفات إكسل وإدارة النطاقات المسماة باستخدام Aspose.Cells](/cells/java/workbook-operations/aspose-cells-java-load-workbook-manage-named-ranges/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

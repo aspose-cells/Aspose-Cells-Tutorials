@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak otwierać pliki Microsoft Excel 97/2003 w Javie za pomocą Aspose.Cells
 
 ## Wstęp
@@ -146,11 +139,3 @@ A: Odwiedź oficjalną stronę [Dokumentacja Aspose](https://reference.aspose.co
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 
 Zacznij zarządzać plikami Excel w Javie za pomocą Aspose.Cells już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

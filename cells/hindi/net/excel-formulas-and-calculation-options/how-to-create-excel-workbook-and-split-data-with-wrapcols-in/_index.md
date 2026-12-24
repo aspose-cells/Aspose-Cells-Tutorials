@@ -57,10 +57,6 @@ title: C# में Excel वर्कबुक कैसे बनाएं औ
 url: /hi/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-and-split-data-with-wrapcols-in/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to create Excel workbook and split data with WRAPCOLS in C#
 
 यदि आपको प्रोग्रामेटिक रूप से **Excel workbook बनाना** है, तो यह गाइड आपको दिखाएगा कि इसे कैसे किया जाए और **array डेटा** को `WRAPCOLS` फ़ंक्शन का उपयोग करके कॉलम में कैसे विभाजित किया जाए। आपको एक पूर्ण, चलाने योग्य उदाहरण मिलेगा जो डेटा को तीन कॉलम में वितरित करते हुए `.xlsx` फ़ाइल उत्पन्न करता है।
@@ -257,8 +253,3 @@ class ExcelWrapColsDemo
 - [How to Use WRAPCOLS in C# – Create Excel Workbook with Wrap Functions](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Create Excel Workbook – Convert Array to Matrix with WRAPCOLS](/cells/english/net/calculation-engine/create-excel-workbook-convert-array-to-matrix-with-wrapcols/)
 - [Create Excel Workbook C# – Step‑by‑Step Guide](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

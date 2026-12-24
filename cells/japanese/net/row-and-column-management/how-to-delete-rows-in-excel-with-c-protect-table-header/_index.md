@@ -31,10 +31,6 @@ title: C#でExcelの行を削除する方法 – テーブルヘッダーを保�
 url: /ja/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ExcelでC#を使用して行を削除する方法 – テーブルヘッダーを保護する
 
 C# を使用して Excel ワークシートの **行の削除方法** を知りたい場合、このガイドではテーブルヘッダーを保護する安全なアプローチを示します。また、**read excel file c#** を使用してヘッダーをデータセットに取り込まずに、シートを処理する際に実質的に **skip header rows** する方法も紹介します。
@@ -176,8 +172,6 @@ class ExcelRowDeletion
 
 ## 完全な実行可能サンプル  
 
-
-
 ## 次に学ぶべきこと
 
 以下のチュートリアルは、本ガイドで示した手法を基にした密接に関連するトピックを取り上げています。各リソースには、ステップバイステップの解説と完全な動作コード例が含まれており、追加の API 機能を習得し、独自プロジェクトで代替実装アプローチを検討するのに役立ちます。
@@ -185,8 +179,3 @@ class ExcelRowDeletion
 - [Aspose.Cells for .NET を使用した Excel の行の挿入と削除：包括的ガイド](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Aspose.Cells for .NET を使用した Excel の行の保護：完全ガイド](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
 - [Aspose.Cells .NET を使用した Excel の空白行削除：データクリーンアップ](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

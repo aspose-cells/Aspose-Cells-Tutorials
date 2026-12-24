@@ -27,10 +27,6 @@ title: Comment enregistrer un classeur en C# – Guide complet pour effacer les 
 url: /fr/net/saving-and-exporting-excel-files-with-options/how-to-save-workbook-in-c-complete-guide-to-clearing-filters/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un classeur en C# – Guide complet pour effacer les filtres et exporter Excel
 
 Vous vous êtes déjà demandé **comment enregistrer un classeur** après avoir nettoyé ces flèches de filtre gênantes ? Vous n'êtes pas seul. De nombreux développeurs se heurtent à un mur lorsqu'ils doivent supprimer un filtre de manière programmatique, lire un fichier Excel en C#, puis persister les modifications sans perdre de données. Bonne nouvelle ? C’est assez simple une fois que vous connaissez les bonnes étapes.
@@ -227,8 +223,3 @@ Testez-le, ajustez les chemins, et expérimentez avec des tables ou des feuilles
 Des questions ou un scénario Excel difficile ? Laissez un commentaire ci‑dessous, et résolvons-le ensemble. Bon codage !  
 
 ![Diagramme montrant le chargement du classeur, la suppression du filtre et le processus d’enregistrement – comment enregistrer un classeur](/images/save-workbook-flow.png "comment enregistrer un classeur")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

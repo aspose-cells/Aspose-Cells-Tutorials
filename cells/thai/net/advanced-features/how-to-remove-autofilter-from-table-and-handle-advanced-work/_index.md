@@ -34,10 +34,6 @@ title: วิธีลบตัวกรองอัตโนมัติจา�
 url: /th/net/advanced-features/how-to-remove-autofilter-from-table-and-handle-advanced-work/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีลบ autofilter จากตารางและจัดการงานขั้นสูงของ workbook ใน C#
 
 หากคุณต้องการ **remove autofilter from table** ในไฟล์ Excel คำแนะนำนี้จะแสดงขั้นตอนที่แน่นอนโดยใช้ Aspose.Cells for .NET คุณยังจะได้เห็นวิธี **copy range to workbook**, **export charts to Powerpoint**, และ **save workbook as pptx** พร้อมกับคงรูปทรงให้แก้ไขได้ โค้ดที่ทำงานได้เต็มรูปแบบรวมอยู่ด้วยเพื่อให้คุณสามารถนำไปวางในโปรเจกต์ของคุณและเห็นผลลัพธ์ทันที
@@ -241,8 +237,3 @@ smartWb.Save("YOUR_DIRECTORY/SmartMarkerResult.xlsx");
 - [วิธีลบ autofilter จากตารางใน Excel ด้วย Java](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
 - [วิธีคัดลอกช่วงจาก Excel และส่งออกไปยัง PowerPoint ด้วย Java](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
 - [วิธีบันทึก PPTX จาก Excel – คู่มือเต็มสำหรับการส่งออกแผ่นงาน Excel ไปยัง PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

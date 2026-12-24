@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazione del colore del carattere in Excel
 
 ## Introduzione
@@ -122,11 +116,3 @@ Assolutamente! Aspose.Cells è compatibile con vari framework, incluso .NET Core
 La documentazione offre una vasta gamma di esempi e guide. Puoi consultarla. [Qui](https://reference.aspose.com/cells/net/).
 ### Cosa succede se ho bisogno di supporto?  
 Se riscontri problemi, puoi visitare il [Forum di supporto di Aspose](https://forum.aspose.com/c/cells/9) per assistenza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

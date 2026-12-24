@@ -57,10 +57,6 @@ title: Hur man använder WRAPCOLS i C# och sparar arbetsboken som XLSX
 url: /sv/net/row-and-column-management/how-to-use-wrapcols-in-c-and-save-workbook-as-xlsx/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man använder WRAPCOLS i C# och sparar arbetsbok som XLSX
 
 Om du behöver **how to use WRAPCOLS** för att omorganisera data i en Excel-fil, visar den här guiden en komplett, körbar lösning. Du kommer att se ett **excel wrapcols example**, lära dig hur du **split range into rows** med WRAPROWS, och avsluta med **save workbook as XLSX**—allt gjort **programmatically**.
@@ -226,8 +222,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [hur man använder wrapcols i C# – Fullständig guide med Excel WRAPROWS & omberäkna formler](/cells/english/net/row-and-column-management/how-to-use-wrapcols-in-c-full-guide-with-excel-wraprows-reca/)
 - [Hur man använder WRAPCOLS i C# – Omforma en array till en matris i Excel](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-reshape-an-array-to-a-matrix-in-exc/)
 - [Hur man använder WRAPCOLS – Komplett guide för C# Excel‑automatisering](/cells/english/net/excel-formulas-and-calculation-options/how-to-use-wrapcols-complete-guide-for-c-excel-automation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

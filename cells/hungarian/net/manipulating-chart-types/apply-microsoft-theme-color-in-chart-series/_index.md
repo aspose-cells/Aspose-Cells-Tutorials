@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Microsoft Theme Color alkalmazása diagramsorozatokban
 
 ## Bevezetés
@@ -176,11 +170,3 @@ Az Aspose.Cells dokumentációját is megtekintheted. [itt](https://reference.as
 
 ### Van elérhető támogatás, ha problémákba ütközöm?
 Igen! Meglátogathatod az Aspose fórumot [itt](https://forum.aspose.com/c/cells/9) közösségi támogatásért és segítségért a kérdéseiddel kapcsolatban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 如何在 Aspose.Cells 中套用 Excel 數字格式
 url: /zh-hant/net/excel-custom-number-date-formatting/how-to-apply-number-format-excel-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Aspose.Cells 中套用 Excel 數字格式
 
 如果您需要在從 `DataTable` 載入資料時 **套用 Excel 數字格式**，本指南將逐步說明。您還將學習如何 **設定 Excel 日期格式**、**設定 Excel 貨幣格式**，以及在匯入過程中 **保留 Excel 標題列**，使最終工作表看起來專業，無需額外的後處理。
@@ -220,8 +216,3 @@ columnStyles[1] = euroStyle;   // replace the built‑in currency style
 - [套用 Excel 數字格式 – 分步說明欄位格式化指南](/cells/english/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/)
 - [建立 Excel 活頁簿 C# – 套用貨幣格式並匯入 DataTable](/cells/english/net/excel-data-import-export/create-excel-workbook-c-apply-currency-format-and-import-dat/)
 - [使用 C# 設定 Excel 日期格式 – 完整匯入格式化指南](/cells/english/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

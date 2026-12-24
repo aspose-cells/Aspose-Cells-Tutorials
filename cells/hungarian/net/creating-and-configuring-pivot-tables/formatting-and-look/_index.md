@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot táblák formázása és kinézete programozottan .NET-ben
 
 ## Bevezetés
@@ -109,11 +103,3 @@ Az Aspose.Cells különféle előre definiált stílusokat kínál, amelyek a k�
 Az Excelben pivottáblázatot az eszköztár „Beszúrás” fülével, a felugró ablakban a „PivotTable” opció kiválasztásával hozhat létre.
 ### Hol kaphatok támogatást az Aspose.Cells-hez?
 Segítséget találhatsz az Aspose fórumon [itt](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

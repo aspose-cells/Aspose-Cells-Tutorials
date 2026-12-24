@@ -7,10 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Intelligens jelölők az Aspose.Cells-ben dinamikus adatokhoz
 
 ## Bevezetés
@@ -192,10 +188,3 @@ Ismerje meg, hogyan ismételhet munkalapokat automatikusan az Aspose.Cells segí
 ### [Munkalap kiterjesztése intelligens jelölőkkel C#-ban Excel sablonokhoz](./expand-worksheet-smart-markers-in-c-for-excel-templates/)
 
 ### [Smart marker helyőrző beszúrása Excelben C#-val](./insert-smart-marker-placeholder-in-excel-with-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

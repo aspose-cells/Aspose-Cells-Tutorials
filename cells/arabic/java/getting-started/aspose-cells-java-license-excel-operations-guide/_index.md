@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تنفيذ Aspose.Cells في Java: دليل إعداد الترخيص وعمليات Excel
 
 ## مقدمة
@@ -217,11 +210,3 @@ workbook.save(outDir + "OpeningExistingFile_out.ods", SaveFormat.ODS);
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 من خلال اتباع هذا الدليل، ستكون مجهزًا بشكل جيد للاستفادة من Aspose.Cells في تطبيقات Java الخاصة بك لأتمتة Excel القوية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

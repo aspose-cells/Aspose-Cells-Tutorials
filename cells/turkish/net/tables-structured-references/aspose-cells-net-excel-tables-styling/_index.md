@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel Tabloları Nasıl Oluşturulur ve Biçimlendirilir
 
 ## giriiş
@@ -202,12 +195,3 @@ Denemeye hazır mısınız? Bu çözümleri bugün projelerinizde uygulamaya ba�
 - [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu kılavuzu takip ederek, .NET için Aspose.Cells'te ustalaşmaya doğru önemli bir adım attınız. Tam potansiyelini ortaya çıkarmak için daha fazlasını keşfedin!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

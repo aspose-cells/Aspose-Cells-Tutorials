@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Открытие файла только с данными
 
 ## Введение
@@ -83,11 +77,3 @@ Aspose.Cells — коммерческий продукт, но вы можете
 Дополнительные примеры и руководства можно найти в документации Aspose.Cells.
 ### Как получить поддержку по Aspose.Cells?
 Для получения поддержки вы можете посетить [Форум Aspose](https://forum.aspose.com/c/cells/9) получить помощь от сообщества или каналов поддержки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

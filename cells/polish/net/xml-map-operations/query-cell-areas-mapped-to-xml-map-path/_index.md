@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zapytanie o obszary komórek mapowane na ścieżkę mapy XML przy użyciu Aspose.Cells
 
 ## Wstęp
@@ -104,11 +98,3 @@ Tak, licencja jest wymagana do pełnej funkcjonalności. Możesz wypróbować [b
 Oczywiście! Możesz wyodrębnić dane zapytania i zapisać je w innym pliku Excel lub dowolnym innym formacie obsługiwanym przez Aspose.Cells.
 ### Czy możliwe jest zapytanie o mapy XML w formatach innych niż Excel (.xlsx)?  
 Mapowanie XML jest obsługiwane w plikach .xlsx. W przypadku innych formatów funkcjonalność może być ograniczona lub nieobsługiwana.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

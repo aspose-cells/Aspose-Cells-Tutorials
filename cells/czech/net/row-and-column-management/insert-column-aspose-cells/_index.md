@@ -7,12 +7,6 @@
 "weight": 22
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vložení sloupce do Aspose.Cells .NET
 
 ## Zavedení
@@ -99,11 +93,3 @@ Ano, sloupce můžete formátovat tak, že po vložení daného sloupce na buňk
 Data ve sloupcích vpravo se posunou o jeden sloupec dále a zachovají se tak všechna existující data.
 ### Je Aspose.Cells kompatibilní s .NET Core?  
 Ano, Aspose.Cells podporuje .NET Core, takže je všestranný pro různé .NET aplikace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

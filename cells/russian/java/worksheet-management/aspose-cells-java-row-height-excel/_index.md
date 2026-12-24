@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Автоматизируйте регулировку высоты строк Excel с помощью Aspose.Cells для Java
 
 ## Введение
@@ -189,11 +182,3 @@ workbook.save(outDir + "SettingHeightOfRow_out.xls");
 - **Варианты покупки**: Подробности лицензирования можно найти на сайте [Покупка Aspose](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия**: протестируйте Aspose.Cells с доступной бесплатной пробной версией [здесь](https://releases.aspose.com/cells/java/).
 - **Форумы поддержки**: Присоединяйтесь к обсуждениям и задавайте вопросы в [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

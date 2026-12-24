@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Tabloyu Aralığa Dönüştür
 
 ## giriiş
@@ -75,12 +69,3 @@ Kesinlikle! Mevcut tabloları aralıklara dönüştürdükten sonra bile Excel d
 Kapsamlı dokümanları ve örnekleri şu adreste bulabilirsiniz: [Aspose.Cells Belgeler sayfası](https://reference.aspose.com/cells/net/).
 ### Aspose.Cells kullanırken bir sorunla karşılaşırsam ne olur?
 Yardım ve içgörüler için Aspose forumunu ziyaret ederek destek alabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

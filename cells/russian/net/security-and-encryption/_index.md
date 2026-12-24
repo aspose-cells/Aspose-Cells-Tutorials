@@ -7,12 +7,6 @@
 "weight": 32
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Безопасность и шифрование
 
 ## Введение
@@ -38,11 +32,3 @@
 Защитите свои файлы Excel с помощью пароля с помощью Aspose.Cells for .NET. Это руководство проведет вас через пошаговое шифрование.
 ### [Шифрование ODS-файлов в .NET](./encrypting-ods-files/)
 Узнайте, как шифровать и расшифровывать файлы ODS с помощью Aspose.Cells для .NET. Пошаговое руководство по защите ваших данных.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

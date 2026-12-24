@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-teman och formatering
 
 ## Introduktion
@@ -38,11 +32,3 @@ Lär dig hur du anpassar Excel-teman programmatiskt med Aspose.Cells för .NET m
 Lär dig hur du hämtar och ställer in temafärger i Excel med Aspose.Cells för .NET med den här lättförståeliga handledningen. Komplett steg-för-steg-guide och kodexempel ingår.
 ### [Använda temafärger i Excel programmatiskt](./utilizing-theme-colors/)
 Lär dig hur du programmatiskt använder temafärger i Excel med Aspose.Cells för .NET. Följ vår detaljerade guide med kodexempel och steg-för-steg-instruktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

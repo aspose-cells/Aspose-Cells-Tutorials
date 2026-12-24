@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tentukan Font Timur Jauh & Latin di Excel
 
 ## Bevezetés
@@ -107,11 +101,3 @@ Ya, Aspose menawarkan uji coba gratis. Anda dapat [töltsd le itt](https://relea
 Anda dapat meminta dukungan dan menemukan sumber daya berharga di [Aspose fórumok](https://forum.aspose.com/c/cells/9).
 ### Hol lehet Aspose.Cells-t vásárolni?
 Anda dapat membeli Aspose.Cells langsung dari [Aspose weboldal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

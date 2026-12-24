@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitapları Arasında Çalışma Sayfalarını Kopyalama
 
 ## giriiş
@@ -39,7 +33,6 @@ using Aspose.Cells;
 ```
 
 Bu basit kod satırı, üzerinde çalışacağımız tüm Excel sihrine açılan kapınız olan Aspose.Cells kütüphanesini içe aktarır.
-
 
 Artık her şeyi ayarladığınıza göre, Excel çalışma kitapları arasında çalışma sayfalarını kopyalama sürecini inceleyelim. Her adım, kolay anlaşılması için parçalara ayrılmıştır. Yani, Aspose.Cells'e yeni başlamış olsanız bile, takip edebileceksiniz.
 
@@ -127,11 +120,3 @@ Evet! Aspose.Cells, grafikler, resimler ve diğer nesneler içeren çalışma sa
 ### Yeni çalışma kitabındaki çalışma sayfasını belirli bir konuma nasıl kopyalarım?
 
 Kopyalanan çalışma sayfasının yerleştirileceği dizini, şunu kullanarak belirtebilirsiniz: `Worksheets.AddCopy` Bu yöntem, sayfanın nereye gideceği konusunda daha fazla kontrole olanak tanır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

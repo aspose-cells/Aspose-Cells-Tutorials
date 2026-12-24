@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bild in Kopf-/Fußzeile einfügen
 
 ## Einführung
@@ -157,11 +151,3 @@ Stellen Sie sicher, dass der Bildpfad korrekt ist und die Datei vorhanden ist. �
 
 ### Wo finde ich zusätzliche Dokumentation für Aspose.Cells?
 Eine ausführliche Dokumentation finden Sie [Hier](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

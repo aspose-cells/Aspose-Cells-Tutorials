@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Vytvoření a uložení sešitu aplikace Excel s Aspose.Cells pro .NET
 
 Programové vytváření a správa sešitů aplikace Excel je klíčové pro vývojáře, kteří se zabývají úlohami správy dat. **Aspose.Cells pro .NET** zjednodušuje tento proces a umožňuje vám snadno automatizovat vytváření a manipulaci se sešity. Tento tutoriál vás provede používáním Aspose.Cells k vytvoření nového sešitu, přidání ovládacích prvků popisků, konfiguraci vlastností a efektivnímu uložení dokumentu.
@@ -161,11 +154,3 @@ Chcete-li si dále vylepšit své dovednosti, prozkoumejte další funkce Aspose
 - [Získejte bezplatnou zkušební verzi](https://releases.aspose.com/cells/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

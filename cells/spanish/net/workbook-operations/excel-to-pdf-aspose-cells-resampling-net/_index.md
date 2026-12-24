@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Convierta archivos de Excel a PDF con remuestreo de imágenes usando Aspose.Cells para .NET
 
 ## Introducción
@@ -150,12 +143,3 @@ Siguiendo este tutorial, ha aprendido a convertir archivos de Excel a PDF con As
 - **Foro de soporte:** [Soporte de la comunidad de Aspose.Cells](https://forum.aspose.com/c/cells/9)
 
 Con esta guía, estarás bien preparado para realizar conversiones de Excel a PDF con Aspose.Cells para .NET. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

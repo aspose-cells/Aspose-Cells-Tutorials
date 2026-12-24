@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rimuovere in modo efficiente i filtri dai file Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -167,11 +160,3 @@ Esplora altre funzionalità di Aspose.Cells, come la creazione di grafici dinami
 - **Prova gratuita**: [Ottieni una prova gratuita](https://releases.aspose.com/cells/net/)
 - **Licenza temporanea**: [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

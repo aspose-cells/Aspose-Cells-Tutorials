@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatisieren Sie Excel-Zwischensummen in Java mit Aspose.Cells
 ## Einführung
 Die Verwaltung großer Datensätze erfordert oft eine effiziente Zusammenfassung der Daten. Die programmgesteuerte Anwendung von Zwischensummen ist hierfür eine leistungsstarke Methode, insbesondere bei der Arbeit mit Tabellenkalkulationen über Java. Dieses Tutorial führt Sie durch die Automatisierung des Hinzufügens von Zwischensummen in Excel-Dateien mithilfe von **Aspose.Cells für Java**Optimieren Sie Ihre Datenanalyseaufgaben direkt aus Ihren Java-Anwendungen, indem Sie die robuste API von Aspose.Cells nutzen.
@@ -150,11 +143,3 @@ Stellen Sie sicher, dass Ihr Zellenbereich richtig definiert ist und dass Sie di
 - **Kostenlose Testversion**: [Kostenlose Testversion von Aspose.Cells](https://releases.aspose.com/cells/java/)
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

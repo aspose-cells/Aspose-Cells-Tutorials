@@ -26,10 +26,6 @@ title: Applicera talformat i Excel – Steg‑för‑steg guide för att formate
 url: /sv/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # apply number format excel – Hur man formaterar Excel-kolumner i C#
 
 Har du någonsin undrat hur man **apply number format excel** medan du redan loopar igenom en `DataTable`? Du är inte ensam. De flesta utvecklare stöter på problem när de behöver ett blått teckensnitt i rubriken *och* en valuta‑formaterad kolumn i samma importoperation. Den goda nyheten? Med några rader C# och rätt stil‑objekt kan du göra det utan efterbearbetning av bladet.
@@ -262,8 +258,3 @@ Känn dig fri att utöka mönstret: lägg till villkorad formatering, slå ihop 
 - Prova **set column number format** för datum, procentsatser eller anpassad vetenskaplig notation.
 
 Got a twist you tried? Share it in the comments—let’s keep the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

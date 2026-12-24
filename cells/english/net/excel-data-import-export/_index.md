@@ -7,12 +7,6 @@ weight: 39
 url: /net/excel-data-import-export/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Data Import and Export
 
 ## Introduction
@@ -66,11 +60,3 @@ Learn how to import JSON data into Excel using Aspose.Cells for .NET in a compre
 Learn how to convert JSON data to XLSX files in C# using Aspose.Cells for .NET in a complete step-by-step guide.
 ### [How to import DataTable into an Excel worksheet using C#](./how-to-import-datatable-into-an-excel-worksheet-using-c/)
 Learn how to import a DataTable into an Excel worksheet using C# and Aspose.Cells for .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

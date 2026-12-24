@@ -23,10 +23,6 @@ title: Utwórz inteligentną kolekcję markerów – Kompletny przewodnik C#
 url: /pl/net/smart-markers-dynamic-data/create-smart-marker-collection-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz kolekcję smart markerów – Kompletny przewodnik C#
 
 Kiedykolwiek potrzebowałeś **utworzyć kolekcję smart markerów** w arkuszu kalkulacyjnym, ale nie wiedziałeś od czego zacząć? Nie jesteś sam; wielu deweloperów napotyka ten sam problem, gdy po raz pierwszy pracuje z funkcją SmartMarkers w Aspose.Cells. Dobra wiadomość? To całkiem proste, gdy poznasz schemat, a ja przeprowadzę Cię przez to krok po kroku.
@@ -235,8 +231,3 @@ Teraz wiesz, jak **utworzyć kolekcję smart markerów** w C# przy użyciu Aspos
 ---
 
 ![Diagram pokazujący, jak utworzyć kolekcję smart markerów w Aspose.Cells](https://example.com/images/smart-marker-collection-diagram.png "Diagram tworzenia kolekcji smart markerów")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

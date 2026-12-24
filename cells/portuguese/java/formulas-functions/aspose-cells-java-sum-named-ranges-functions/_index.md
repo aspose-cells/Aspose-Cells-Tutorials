@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Somando Valores com Intervalos Nomeados em Aspose.Cells Java: Um Tutorial Abrangente
 
 ## Introdução
@@ -179,11 +172,3 @@ Este tutorial demonstrou como usar intervalos nomeados com funções SOMA no Asp
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/cells/9)
 
 Este tutorial oferece uma compreensão abrangente da implementação de intervalos nomeados e funções de soma usando Aspose.Cells para Java. Experimente e aproveite todo o potencial da automação do Excel em seus aplicativos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

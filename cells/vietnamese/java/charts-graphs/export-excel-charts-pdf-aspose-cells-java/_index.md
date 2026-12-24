@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Xuất biểu đồ Excel sang PDF bằng Aspose.Cells cho Java: Hướng dẫn về kích thước trang tùy chỉnh
 
 Làm chủ nghệ thuật xuất biểu đồ Excel dưới dạng PDF chất lượng cao trong khi vẫn duy trì kích thước trang tùy chỉnh với Aspose.Cells for Java. Hướng dẫn này sẽ hướng dẫn bạn thực hiện quy trình, đảm bảo rằng tài liệu của bạn vừa hấp dẫn về mặt hình ảnh vừa được định dạng chuyên nghiệp.
@@ -176,12 +169,3 @@ A: Tùy chỉnh các tùy chọn hiển thị như độ phân giải và tỷ l
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu hành trình cùng Aspose.Cells for Java ngay hôm nay và thay đổi cách bạn xử lý dữ liệu Excel trong các dự án chuyên môn hoặc học thuật của mình!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

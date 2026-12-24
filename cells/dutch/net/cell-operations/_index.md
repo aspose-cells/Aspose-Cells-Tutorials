@@ -5,13 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Celbewerkingen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -51,11 +44,3 @@ Deze verzameling tutorials behandelt alles van basistoegang tot en -manipulatie 
 ### [Samengevoegde cellen in Excel ontkoppelen met Aspose.Cells voor .NET | Handleiding voor celbewerkingen](./unmerge-cells-excel-aspose-net)
 ### [Revisielogboekdagen bijwerken in gedeelde Excel met Aspose.Cells](./update-revision-logs-days-aspose-cells-net)
 ### [Lezen en schrijven van Excel C# – Complete gids voor het lezen en schrijven van Excel-cellen](./read-write-excel-c-complete-guide-to-reading-and-writing-exc/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

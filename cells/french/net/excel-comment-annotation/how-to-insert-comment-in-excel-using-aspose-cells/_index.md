@@ -52,10 +52,6 @@ title: Comment insérer un commentaire dans Excel avec Aspose.Cells
 url: /fr/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment insérer un commentaire dans Excel avec Aspose.Cells
 
 Vous vous êtes déjà demandé **comment insérer un commentaire** dans une feuille Excel sans ouvrir le fichier manuellement ? Vous n'êtes pas seul. De nombreux développeurs doivent générer Excel à partir de fichiers modèle, ajouter des annotations et livrer le résultat aux utilisateurs finaux — tout cela en code. Dans ce tutoriel, nous allons parcourir un exemple pratique qui montre non seulement **comment insérer un commentaire**, mais aussi comment générer Excel à partir d'un modèle, créer un modèle de classeur Excel et remplir les données du modèle Excel à l'aide des smart markers d'Aspose.Cells.
@@ -269,8 +265,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Remplir Excel avec des données en utilisant Aspose.Cells et les Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Comment automatiser les Smart Markers Excel avec Aspose.Cells pour Java](/cells/english/java/automation-batch-processing/aspose-cells-java-smart-markers-excel/)
 - [Comment implémenter les Smart Markers Aspose.Cells en C# pour des rapports Excel dynamiques](/cells/english/net/automation-batch-processing/implement-aspose-cells-smart-markers-with-csharp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

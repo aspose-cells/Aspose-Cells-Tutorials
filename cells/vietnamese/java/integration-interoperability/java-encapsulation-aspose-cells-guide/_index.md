@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Triển khai các đối tượng dữ liệu được đóng gói trong Java với Aspose.Cells
 
 ## Giới thiệu
@@ -219,11 +212,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo các đ
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy thoải mái khám phá những nguồn tài nguyên này để biết thêm thông tin và hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 링크 및 구성 작업
 
 ## 소개
@@ -31,11 +25,3 @@ Aspose.Cells for .NET을 사용하여 Excel에서 문서 속성을 콘텐츠에 
 
 ### [GridJsOptions 인스턴스 만들기 – Grid 옵션 JavaScript 구성](./create-gridjsoptions-instance-configure-grid-options-javascr/)
 GridJsOptions 인스턴스를 생성하고 JavaScript에서 그리드 옵션을 구성하는 방법을 단계별로 안내합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

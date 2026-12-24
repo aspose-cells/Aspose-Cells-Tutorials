@@ -35,10 +35,6 @@ title: Excel を PowerPoint に変換し、印刷範囲を設定する
 url: /ja/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を PowerPoint に変換し、印刷範囲を設定する
 
 **convert Excel to PowerPoint** が必要な場合、このガイドでは C# での具体的な手順を示します。最初に印刷範囲を定義することで、各スライドに表示されるセルを制御でき、最終的な PPTX ファイルはレイアウトの期待通りになります。このソリューションは “how to export Excel” と “how to set print area” にも同じコードベースで答えます。
@@ -245,8 +241,3 @@ PowerPoint でファイルを開き、レイアウトが定義した印刷範囲
 - [How to Set a Print Area in Excel Using Aspose.Cells for .NET](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Set Print Area in Excel and Export to PowerPoint – Step‑by‑Step Guide](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Set Print Area Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

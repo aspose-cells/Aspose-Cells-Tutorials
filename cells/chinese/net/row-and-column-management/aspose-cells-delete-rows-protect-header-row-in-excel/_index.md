@@ -19,10 +19,6 @@ title: Aspose Cells 删除行 – 保护 Excel 中的标题行
 url: /zh/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Cells 删除行 – 保护 Excel 中的标题行
 
 是否曾尝试从表格中 **aspose cells delete rows**，却发现标题行消失了？这在以编程方式操作 Excel 工作表时是一个常见的陷阱。在本指南中，我们将演示一个完整、可运行的解决方案，**保护标题行**，展示如何 **retrieve first table**，以及安全地 **delete Excel table rows** 而不破坏结构。
@@ -256,8 +252,3 @@ class AsposeDeleteRowsDemo
 如果您觉得本教程有帮助，请点个赞，分享给团队成员，或留下评论分享您的特殊案例解决方案。祝编码愉快！  
 
 ![Aspose Cells 删除行示例 – 标题行受保护](https://example.com/images/aspose-delete-rows.png "aspose cells delete rows")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

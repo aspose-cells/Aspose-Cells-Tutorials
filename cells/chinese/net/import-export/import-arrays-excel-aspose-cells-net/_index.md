@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 将数组导入 Excel：分步指南
 
 您是否厌倦了手动将数据输入 Excel 电子表格？自动化此任务可以节省您的时间并减少错误。本指南将向您展示如何使用 Aspose.Cells for .NET 将数组直接导入 Excel 文件。
@@ -180,12 +173,3 @@ workbook.Save(dataDir + "DataImport.out.xls");
 - [Aspose 支持论坛](https://forum.aspose.com/c/cells/9)
 
 有了这份全面的指南，您现在就可以在项目中使用 Aspose.Cells for .NET 了。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

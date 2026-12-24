@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cree libros de trabajo dinámicos de Excel con Aspose.Cells .NET: rangos con nombre y fórmulas complejas
 
 ## Introducción
@@ -170,11 +163,3 @@ Los próximos pasos incluyen explorar más características de Aspose.Cells, com
 - **Foro de soporte:** [Foro de Aspose](https://forum.aspose.com/c/cells/9)
 
 Explora estos recursos para profundizar tu comprensión e implementación de Aspose.Cells para .NET en tus proyectos. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 禁用数据透视表功能区
 
 ## 介绍
@@ -182,11 +175,3 @@ wb.Save("outputSamplePivotTableTest.xlsx");
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 希望本教程对您有所帮助。尝试在您的项目中实现这些解决方案，并进一步探索 Aspose.Cells for .NET！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

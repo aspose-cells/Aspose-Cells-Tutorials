@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Создание объектов списка Excel с помощью Aspose.Cells .NET
 
 Создание динамических и интерактивных рабочих листов Excel необходимо для эффективного анализа данных, отчетности и задач автоматизации. С Aspose.Cells для .NET вы можете программно добавлять объекты списков, такие как таблицы с итоговыми значениями и фильтрами, в файлы Excel. Это пошаговое руководство покажет вам, как использовать Aspose.Cells для создания и управления объектами списков в Excel.
@@ -167,12 +160,3 @@ workbook.Save(dataDir + "output.xls");
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/cells/net/)
 
 Изучите эти ресурсы, чтобы еще больше расширить свои знания и возможности с Aspose.Cells. Удачного кодирования!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

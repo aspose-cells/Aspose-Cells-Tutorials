@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zaawansowane operacje na wykresach
 
 ## Wstęp
@@ -75,11 +69,3 @@ Dowiedz się, jak ustawiać dane wykresu za pomocą Aspose.Cells dla .NET, korzy
 Dowiedz się, jak ustawić kod formatu wartości serii wykresów w Aspose.Cells dla .NET dzięki temu szczegółowemu samouczkowi krok po kroku. Idealne dla początkujących.
 ### [Korzystanie z wykresów Sparkline](./using-sparklines/)
 Dowiedz się, jak skutecznie używać wykresów sparkline w programie Excel z Aspose.Cells dla .NET. Dołączony przewodnik krok po kroku dla płynnego działania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

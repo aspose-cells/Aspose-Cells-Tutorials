@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαχείριση μεγέθους χαρτιού φύλλου εργασίας
 
 ## Εισαγωγή
@@ -82,12 +76,3 @@ workbook.Save(dataDir + "ManagePaperSize_out.xls");
 Ναι, το Aspose.Cells σάς επιτρέπει να προσαρμόσετε πολλές ρυθμίσεις όπως προσανατολισμό, κλιμάκωση, περιθώρια και κεφαλίδες/υποσέλιδα μέσω `worksheet.PageSetup`.
 ### Πώς μπορώ να αποκτήσω μια δωρεάν δοκιμαστική έκδοση του Aspose.Cells;
 Μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση από το [Σελίδα λήψης του Aspose.Cells](https://releases.aspose.com/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

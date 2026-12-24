@@ -48,10 +48,6 @@ title: Excel naar HTML converteren in C# – Complete gids
 url: /nl/net/exporting-excel-to-html-with-advanced-options/convert-excel-to-html-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel naar HTML converteren in C# – Complete gids
 
 Heb je ooit **Excel naar HTML** moeten converteren in een .NET‑applicatie, maar wist je niet waar te beginnen? Je bent niet de enige—veel ontwikkelaars lopen tegen dit obstakel aan wanneer ze spreadsheet‑gegevens op een webpagina willen weergeven zonder zware client‑side bibliotheken te gebruiken.  
@@ -244,14 +240,8 @@ Probeer het—vervang het invoerbestand, pas de `HtmlSaveOptions` aan, en zie de
 
 ![Voorbeeld van Excel naar HTML converteren](excel-to-html.png "Schermafbeelding van Excel geconverteerd naar HTML – convert excel to html")
 
-
 ## Gerelateerde tutorials
 
 - [Hoe Excel‑bestanden naar HTML te converteren met Aspose.Cells voor .NET&#58; Verborgen overlappende inhoud](/cells/english/net/workbook-operations/excel-to-html-hide-overlaid-content-aspose-cells/)
 - [Excel naar HTML converteren met tooltips met Aspose.Cells voor .NET&#58; Een stapsgewijze gids](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
 - [HTML naar Excel converteren met Aspose.Cells .NET&#58; Een uitgebreide gids](/cells/english/net/workbook-operations/convert-html-to-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

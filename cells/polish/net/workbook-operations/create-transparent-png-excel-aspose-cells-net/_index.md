@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tworzenie przezroczystych obrazów PNG z programu Excel przy użyciu Aspose.Cells .NET
 
 W dzisiejszym świecie opartym na danych, prezentacja informacji w formie wizualnej jest kluczowa dla skutecznej komunikacji. Często może zaistnieć potrzeba przekształcenia arkuszy Excela w obrazy, które płynnie integrują się ze stronami internetowymi lub prezentacjami. Ten samouczek przeprowadzi Cię przez proces konwersji arkusza kalkulacyjnego Excela na przezroczysty obraz PNG przy użyciu Aspose.Cells dla .NET.
@@ -144,11 +137,3 @@ Spróbuj przekonwertować różne typy arkuszy i poznaj dodatkowe funkcje dostos
 - **Bezpłatna wersja próbna**: [Bezpłatne wersje próbne Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

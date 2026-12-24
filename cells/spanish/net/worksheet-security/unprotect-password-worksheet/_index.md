@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Desproteger una hoja de cálculo protegida con contraseña usando Aspose.Cells
 
 ## Introducción
@@ -93,11 +87,3 @@ Por supuesto, desproteger su hoja de trabajo con su propia contraseña es seguro
 Puedes explorar el completo [Documentación aquí](https://reference.aspose.com/cells/net/).
 ### ¿Cómo puedo comprar Aspose.Cells?
 Puedes comprar Aspose.Cells directamente en [este enlace de compra](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

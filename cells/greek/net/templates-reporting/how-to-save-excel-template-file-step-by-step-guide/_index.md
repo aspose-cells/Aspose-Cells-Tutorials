@@ -52,10 +52,6 @@ title: Πώς να αποθηκεύσετε αρχείο προτύπου Excel 
 url: /el/net/templates-reporting/how-to-save-excel-template-file-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Αποθηκεύσετε Αρχείο Προτύπου Excel – Πλήρης Οδηγός C#
 
 Έχετε αναρωτηθεί ποτέ **πώς να αποθηκεύσετε αρχείο προτύπου Excel** ώστε να μπορείτε να επαναχρησιμοποιείτε την ίδια διάταξη ξανά και ξανά; Δεν είστε μόνοι. Πολλοί προγραμματιστές χρειάζονται έναν καθαρό τρόπο να διανείμουν ένα φύλλο εργασίας που αργότερα θα γεμίσει με πραγματικά δεδομένα, και το κόλπο είναι να ενσωματώσετε placeholders απευθείας μέσα στο βιβλίο εργασίας.
@@ -262,8 +258,3 @@ class ExcelTemplateDemo
 - [How to Create and Save Excel Files with Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Save Excel Files in Multiple Formats Using Aspose.Cells .NET (2023 Guide)](/cells/english/net/workbook-operations/aspose-cells-net-save-excel-formats/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

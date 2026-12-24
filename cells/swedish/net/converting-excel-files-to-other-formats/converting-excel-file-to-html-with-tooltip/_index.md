@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera Excel-fil till HTML med verktygstips i .NET
 
 ## Introduktion
@@ -111,7 +105,6 @@ Ja, du kan manuellt ställa in anpassade verktygstips för enskilda celler med A
 ### Är det möjligt att konvertera en Excel-fil med flera ark till en enda HTML-fil?
 Ja! Aspose.Cells låter dig styra hur flera ark hanteras under konverteringen. Du kan antingen exportera alla ark som separata HTML-sidor eller kombinera dem till en fil.
 
-
 ### Kan jag anpassa utseendet på verktygstipsen i HTML?
 Medan Aspose.Cells lägger till grundläggande verktygstips kan du utforma dem ytterligare med hjälp av CSS och JavaScript i din HTML-fil efter konverteringen.
 
@@ -120,11 +113,3 @@ Aspose.Cells stöder ett brett utbud av Excel-format, inklusive `.xlsx`, `.xls`o
 
 ### Kan jag prova Aspose.Cells gratis?
 Ja, Aspose erbjuder en [Gratis provperiod](https://releases.aspose.com/) för alla deras produkter, så att du kan utforska alla funktioner innan du bestämmer dig för ett köp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การระบุแหล่งข้อมูลการเชื่อมต่อภายนอกใน .NET
 
 ## การแนะนำ
@@ -90,11 +84,3 @@ Aspose.Cells สำหรับ .NET เป็นไลบรารีอัน�
 ใช่! Aspose.Cells มีฟังก์ชันสำหรับการอ่าน แก้ไข และสร้างตารางสรุปข้อมูล รวมถึงโต้ตอบกับแหล่งข้อมูลภายนอก
 ### ฉันจะได้รับใบอนุญาตชั่วคราวสำหรับ Aspose.Cells ได้อย่างไร  
 คุณสามารถสมัครได้ [ใบอนุญาตชั่วคราวที่นี่](https://purchase.aspose.com/temporary-license/) เพื่อวัตถุประสงค์ในการประเมินผล
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

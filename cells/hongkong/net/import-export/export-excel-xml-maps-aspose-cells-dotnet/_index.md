@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 匯出 Excel XML 地圖
 ## 如何使用 Aspose.Cells for .NET 有效率地匯出 Excel XML 映射
 
@@ -124,12 +117,3 @@ global for (int i = 0; i < workbook.Worksheets.XmlMaps.Count; i++) {
 - **支援論壇：** [Aspose 支援論壇](https://forum.aspose.com/c/cells/9)
 
 我們希望本教學能幫助您在專案中發揮 Aspose.Cells for .NET 的強大功能。如果您有任何疑問或需要進一步的協助，請隨時與我們聯繫！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

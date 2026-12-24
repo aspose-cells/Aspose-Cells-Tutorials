@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đánh giá IsBlank với Smart Markers trong Aspose.Cells
 
 ## Giới thiệu
@@ -118,11 +112,3 @@ Nếu tập dữ liệu trống, các đánh dấu thông minh sẽ không đi�
 Mặc dù có bản dùng thử miễn phí, nhưng việc tiếp tục sử dụng sẽ yêu cầu mua giấy phép. Có thể tìm thêm thông tin chi tiết [đây](https://purchase.aspose.com/buy).
 ### Tôi có thể nhận hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể tìm thấy sự hỗ trợ trong [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) nơi cộng đồng và bộ phận hỗ trợ kỹ thuật hoạt động tích cực.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

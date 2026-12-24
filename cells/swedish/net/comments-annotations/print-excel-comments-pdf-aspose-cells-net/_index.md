@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skriv ut Excel-kommentarer i PDF med Aspose.Cells för .NET: En omfattande guide
 
 ## Introduktion
@@ -145,12 +138,3 @@ Genom att följa den här guiden har du lärt dig hur du skriver ut kommentarer 
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att integrera Aspose.Cells i dina .NET-projekt kan du låsa upp kraftfulla funktioner för Excel-bearbetning och PDF-generering. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

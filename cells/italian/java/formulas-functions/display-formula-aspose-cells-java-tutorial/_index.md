@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come visualizzare le formule del foglio di lavoro utilizzando Aspose.Cells per Java
 
 ## Introduzione
@@ -141,11 +134,3 @@ R: Aspose.Cells è altamente compatibile e può essere integrato in Spring, Hibe
 - **Versione di prova gratuita**: [Prova gratis](https://releases.aspose.com/cells/java/)
 - **Richiedi licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Supporto alla comunità Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

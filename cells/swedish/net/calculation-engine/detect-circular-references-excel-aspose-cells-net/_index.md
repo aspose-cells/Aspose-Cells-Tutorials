@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Identifiera cirkulära referenser i Excel med Aspose.Cells för .NET
 
 ## Introduktion
@@ -196,11 +189,3 @@ De `CircularMonitor` Klassen kan spåra cirkulära referenser över olika arbets
 
 **F4: Vad är iterativa beräkningar i Aspose.Cells?**
 Iterativa beräkningar gör det möjligt att utvärdera formler som är beroende av andra beräknade celler upprepade gånger tills ett resultat är stabilt eller ett maximalt antal iterationer uppnås.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

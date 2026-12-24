@@ -45,10 +45,6 @@ title: إنشاء عدة أوراق باستخدام SmartMarker – دليل C#
 url: /ar/net/smart-markers-dynamic-data/generate-multiple-sheets-with-smartmarker-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء أوراق متعددة باستخدام SmartMarker – دليل C# الكامل
 
 هل احتجت يومًا إلى **إنشاء أوراق متعددة** من قالب واحد لكنك لم تكن متأكدًا من كيفية جعل العملية ديناميكية حقًا؟ لست وحدك—العديد من المطورين يواجهون هذه المشكلة عند العمل مع أتمتة Excel. لحسن الحظ، محرك **SmartMarker** في Aspose.Cells يجعل من السهل **إنشاء أوراق ديناميكية** في الوقت الفعلي، دون الحاجة لكتابة أي كود حلقة منخفض المستوى.
@@ -249,7 +245,6 @@ Generated sheets:
 
 ![مخطط يوضح التدفق من مصفوفة البيانات → معالجة SmartMarker → أوراق عمل متعددة](/images/generate-multiple-sheets-diagram.png "إنشاء أوراق متعددة باستخدام SmartMarker")
 
-
 ## ما الذي يجب أن تتعلمه بعد ذلك؟
 
 الدروس التالية تغطي مواضيع ذات صلة وثيقة تبني على التقنيات الموضحة في هذا الدليل. كل مورد يتضمن أمثلة شفرة كاملة مع شروحات خطوة بخطوة لمساعدتك على إتقان ميزات API إضافية واستكشاف أساليب تنفيذ بديلة في مشاريعك.
@@ -257,8 +252,3 @@ Generated sheets:
 - [كيفية دمج وإعادة تسمية أوراق Excel باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [كيفية دمج أوراق Excel في ملف نصي واحد باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/combine-excel-sheets-aspose-cells-net/)
 - [تحويل أوراق Excel إلى ملفات PDF باستخدام Aspose.Cells لـ .NET: دليل خطوة بخطوة](/cells/english/net/workbook-operations/convert-excel-sheets-to-pdfs-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

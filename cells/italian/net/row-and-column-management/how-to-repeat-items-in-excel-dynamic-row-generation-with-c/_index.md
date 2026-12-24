@@ -22,10 +22,6 @@ title: Come ripetere gli elementi in Excel – Generazione dinamica di righe con
 url: /it/net/row-and-column-management/how-to-repeat-items-in-excel-dynamic-row-generation-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come ripetere elementi in Excel – Generazione dinamica di righe con C#
 
 Ti sei mai chiesto **come ripetere elementi in Excel** senza copiare manualmente le righe? Forse hai una lista di ordini, ognuno con diversi articoli, e ti serve un foglio di lavoro ordinato che si espanda automaticamente. In questo tutorial vedrai esattamente questo: genereremo righe Excel in modo dinamico e **popoleremo un modello Excel C#** usando la potente funzionalità Smart Marker di Aspose.Cells.
@@ -231,8 +227,3 @@ Qual è il prossimo passo? Prova ad aggiungere totali, formattazione condizional
 Se questa guida ti è stata utile, metti una stella su GitHub, condividila con i colleghi o lascia un commento qui sotto. Buon coding e goditi la potenza della generazione automatica di Excel!
 
 ![Screenshot delle righe Excel generate che mostrano come ripetere elementi in Excel](/images/repeat-items-excel.png "come ripetere elementi in Excel")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

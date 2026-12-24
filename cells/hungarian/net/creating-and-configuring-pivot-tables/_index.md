@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot táblák létrehozása és konfigurálása
 
 ## Bevezetés
@@ -94,11 +88,3 @@ Tanulja meg, hogyan hozhat létre és kezelhet Pivot Table adatmegjelenítési f
 
 ### [Hogyan hozzunk létre Pivot táblát C#-ban – Teljes útmutató az Aspose.Cells használatával](./how-to-create-pivot-in-c-full-guide-with-aspose-cells/)
 Tanulja meg, hogyan hozhat létre teljes körű Pivot táblát C#-ban az Aspose.Cells segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

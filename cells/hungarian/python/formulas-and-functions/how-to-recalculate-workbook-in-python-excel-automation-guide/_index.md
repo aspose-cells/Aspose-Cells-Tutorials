@@ -52,10 +52,6 @@ title: Hogyan számítsuk újra a munkafüzetet Pythonban – Excel automatizál
 url: /hu/python/formulas-and-functions/how-to-recalculate-workbook-in-python-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan számítsuk újra a munkafüzetet Pythonban – Excel automatizálási útmutató
 
 Gondolkodtál már azon, **hogyan számítsuk újra a munkafüzetet** miután egy képletet helyeztél el egy lapon? Nem vagy egyedül. Sok valós projektben adatokat küldesz Pythonból, egy elegáns MAP/LAMBDA kombinációt szórsz az Excelbe, majd egy elavult táblázatra bámulsz, mert a motor sosem futtatta le a számítási motorját.  
@@ -219,8 +215,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

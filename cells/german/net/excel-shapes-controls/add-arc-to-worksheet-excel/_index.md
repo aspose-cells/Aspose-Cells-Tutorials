@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fügen Sie dem Arbeitsblatt in Excel einen Bogen hinzu
 
 ## Einführung
@@ -121,11 +115,3 @@ Ja, Sie können Aspose.Cells mit ihren [Kostenlose Testversion](https://releases
 Aspose.Cells unterstützt mehrere Sprachen, darunter C#, VB.NET und mehr.
 ### Wo erhalte ich Support für Aspose.Cells?
 Unterstützung erhalten Sie durch die [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

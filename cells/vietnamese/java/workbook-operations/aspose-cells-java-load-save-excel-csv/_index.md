@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách tải và lưu Excel dưới dạng CSV bằng Aspose.Cells cho Java
 ## Giới thiệu
 Việc chuyển đổi các tập dữ liệu Excel sang các định dạng văn bản như CSV trong khi vẫn giữ nguyên các chi tiết cụ thể như dấu phân cách có thể là một thách thức. Hướng dẫn toàn diện này trình bày cách sử dụng Aspose.Cells cho Java để tải, cấu hình và lưu sổ làm việc Excel dưới dạng tệp CSV một cách hiệu quả. Đến cuối hướng dẫn này, bạn sẽ nắm vững các quy trình này trong các ứng dụng Java của mình.
@@ -124,11 +117,3 @@ Khám phá thêm các tính năng của Aspose.Cells như thao tác dữ liệu 
 - [Dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

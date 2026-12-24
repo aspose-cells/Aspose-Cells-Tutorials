@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Memformat Baris dan Kolom di Excel
 
 ## Bevezetés
@@ -27,7 +21,6 @@ Bayangkan Anda sedang berhadapan dengan lembar Excel yang berisi data penjualan.
 
 Sekarang kolom Anda sudah terlihat menarik, jangan lupakan barisnya! Memformat baris dapat membuat data Anda tampak lebih hidup, membantu menyorot tren atau metrik penting. Dengan Aspose.Cells, menerapkan pemformatan ke baris Excel secara terprogram menjadi sangat mudah—hanya dengan beberapa baris kode, Anda dapat memperoleh hasil yang menakjubkan. Tutorial kami tentang [menerapkan pemformatan ke baris Excel secara terprogram](./applying-formatting-to-an-excel-row/) dirancang untuk memandu Anda melalui proses ini dengan lancar. 
 
-
 ## Tutorial Memformat Baris dan Kolom di Excel
 ### [Menyesuaikan Pengaturan Format Kolom](./customizing-a-column/)
 Pelajari cara menyesuaikan format kolom di Excel menggunakan Aspose.Cells for .NET dengan panduan langkah demi langkah ini. Sempurna bagi pengembang yang mengotomatiskan tugas Excel.
@@ -39,11 +32,3 @@ Pelajari cara membuat workbook Excel, membungkus kolom, dan menyimpannya sebagai
 Pelajari cara memformat kolom Excel menggunakan Aspose.Cells for .NET dengan panduan lengkap langkah demi langkah.
 ### [Cara menggunakan wrapcols di C# untuk membungkus data di Excel](./how-to-use-wrapcols-in-c-to-wrap-data-in-excel/)
 Pelajari cara menggunakan wrapcols di C# untuk membungkus data dalam file Excel menggunakan Aspose.Cells for .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

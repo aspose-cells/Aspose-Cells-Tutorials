@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वर्कशीट के अंदर सेल काटें और चिपकाएँ
 
 ## परिचय
@@ -94,11 +88,3 @@ Aspose.Cells निःशुल्क परीक्षण प्रदान �
 आप विस्तृत दस्तावेज पा सकते हैं [यहाँ](https://reference.aspose.com/cells/net/) अतिरिक्त सुविधाओं और उदाहरणों के लिए.
 ### यदि मुझे कोई समस्या आती है तो मैं सहायता कैसे प्राप्त कर सकता हूँ?  
 यदि आपको सहायता की आवश्यकता हो तो आप हमेशा संपर्क कर सकते हैं [एस्पोज फोरम](https://forum.aspose.com/c/cells/9) समुदाय और विशेषज्ञ सहायता के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

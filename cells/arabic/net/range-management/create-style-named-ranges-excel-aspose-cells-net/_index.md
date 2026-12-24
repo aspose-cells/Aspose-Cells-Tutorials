@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء نطاقات مسماة وتصميمها في Excel باستخدام Aspose.Cells .NET
 
 ## مقدمة
@@ -177,12 +170,3 @@ workbook.Save("outputCreateNamedRangeofCells.xlsx");
 - [منتدى الدعم](https://forum.aspose.com/c/cells/9)
 
 نأمل أن يساعدك هذا الدليل في إدارة بيانات Excel وتنسيقها بكفاءة باستخدام Aspose.Cells .NET. إذا كانت لديك أي أسئلة، فلا تتردد في التواصل معنا عبر منتدى الدعم أو تصفح المزيد من الوثائق التي تقدمها Aspose. نتمنى لك برمجة ممتعة!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

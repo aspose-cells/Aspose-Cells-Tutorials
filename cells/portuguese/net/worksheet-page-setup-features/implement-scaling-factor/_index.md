@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementar fator de escala na planilha
 
 ## Introdução
@@ -29,7 +23,6 @@ Antes de começar, certifique-se de ter os seguintes requisitos atendidos:
 - Licença: Para obter todos os recursos, obtenha uma [Licença temporária Aspose](https://purchase.aspose.com/temporary-license/) ou considere comprar um [licença completa](https://purchase.aspose.com/buy).
 
 Certifique-se de ter instalado o Aspose.Cells para .NET. Quando tudo estiver pronto, vamos importar os namespaces necessários.
-
 
 ## Pacotes de importação
 
@@ -52,9 +45,7 @@ Todo projeto precisa de um local para armazenar o arquivo gerado. Comece definin
 string dataDir = "Your Document Directory";
 ```
 
-
 Esta linha inicializa um caminho para a pasta onde o arquivo de saída será salvo. Substituir `"Your Document Directory"` com o caminho real para onde você quer que o arquivo do Excel vá. Simples, certo? Vamos para o próximo passo.
-
 
 ## Etapa 2: Instanciar o objeto Workbook
 
@@ -65,9 +56,7 @@ Para começar a trabalhar com arquivos do Excel, crie uma instância do `Workboo
 Workbook workbook = new Workbook();
 ```
 
-
 Aqui, estamos inicializando um novo `Workbook` objeto. Pense em uma pasta de trabalho como um arquivo Excel inteiro que pode conter várias planilhas. No momento, ela está vazia, mas pronta para que possamos fazer modificações.
-
 
 ## Etapa 3: Acesse a primeira planilha
 
@@ -78,9 +67,7 @@ Depois de configurar a pasta de trabalho, vamos acessar a primeira planilha. É 
 Worksheet worksheet = workbook.Worksheets[0];
 ```
 
-
 `Worksheets[0]` é usado aqui para obter a primeira planilha. Se você está acostumado a trabalhar com o Excel, pense nisso como simplesmente selecionar a primeira planilha da sua pasta de trabalho. Para simplificar, trabalhamos com a primeira planilha.
-
 
 ## Etapa 4: Defina o fator de escala para a planilha
 
@@ -91,9 +78,7 @@ Agora, a parte principal do tutorial: configurar o fator de escala. Aqui, você 
 worksheet.PageSetup.Zoom = 100;
 ```
 
-
 Nesta linha, estamos aplicando um fator de escala de 100%, o que significa que a planilha será exibida em seu tamanho real. Você pode alterar esse valor conforme suas necessidades, como defini-lo para 50 para uma visualização menor ou 150 para ampliá-la. Isso é particularmente útil para ajustar dados em uma única página ou ajustá-los para diferentes dispositivos.
-
 
 ## Etapa 5: Salve a pasta de trabalho com o fator de escala aplicado
 
@@ -104,9 +89,7 @@ Por fim, é hora de salvar a pasta de trabalho. Depois de salva, sua planilha ma
 workbook.Save(dataDir + "ScalingFactor_out.xls");
 ```
 
-
 Aqui, estamos salvando a pasta de trabalho com o nome do arquivo `ScalingFactor_out.xls`Este arquivo conterá sua planilha com o fator de escala aplicado. Certifique-se de que o caminho especificado (em `dataDir`) está correto, então você não terá problemas para encontrar o arquivo.
-
 
 ## Conclusão
 
@@ -128,11 +111,3 @@ Definir um fator de escala de 0 é inválido e provavelmente gerará um erro. Ma
 
 ### Preciso de uma licença para usar o recurso de fator de escala do Aspose.Cells for .NET?  
 Você pode tentar com um [teste gratuito](https://releases.aspose.com/), mas para funcionalidade completa, um [temporário](https://purchase.aspose.com/temporary-license/) ou licença paga é recomendada.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -44,10 +44,6 @@ title: C# में Excel पिवट टेबल से PNG इमेज स�
 url: /hi/net/conversion-and-rendering/save-image-png-from-excel-pivot-table-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Pivot Table से PNG इमेज को C# में सेव करें – पूर्ण गाइड
 
 क्या आपने कभी सोचा है कि **PNG इमेज को** सीधे Excel पिवट टेबल से C# का उपयोग करके कैसे **सेव** किया जाए? आप अकेले नहीं हैं—डेवलपर्स लगातार पूछते हैं *पिवट डेटा को पोर्टेबल इमेज फॉर्मेट में कैसे एक्सपोर्ट करें*। इस ट्यूटोरियल में हम XLSX फ़ाइल पढ़ने, पहले पिवट को खोजने, उसे रेंडर करने और अंत में **PNG इमेज को** डिस्क पर **सेव** करने की प्रक्रिया को चरण‑दर‑चरण दिखाएंगे। कोई फालतू बात नहीं, सिर्फ़ एक स्पष्ट, चलने योग्य समाधान।
@@ -239,7 +235,6 @@ namespace PivotToPngDemo
 
 **Congratulations!** You now
 
-
 ## What Should You Learn Next?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -247,8 +242,3 @@ The following tutorials cover closely related topics that build on the technique
 - [How to Manage Excel Pivot Table Compatibility with Aspose.Cells for .NET | Data Analysis Guide](/cells/english/net/data-analysis/manage-excel-pivot-table-compatibility-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Convert Excel to PNG Using Aspose.Cells for Java: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-to-png-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

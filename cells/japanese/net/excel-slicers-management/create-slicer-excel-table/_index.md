@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells .NET で Excel テーブルのスライサーを作成する
 
 ## 導入
@@ -106,11 +100,3 @@ Aspose.Cellsは無料トライアルを提供していますが、本格的な�
   
 ### Aspose.Cells のサポートを受けるにはどうすればよいですか?
 専用のサポートフォーラムからサポートを受けることができます [ここ](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

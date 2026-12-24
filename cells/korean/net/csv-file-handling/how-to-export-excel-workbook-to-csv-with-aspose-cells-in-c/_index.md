@@ -46,10 +46,6 @@ title: C#에서 Aspose.Cells를 사용하여 Excel 워크북을 CSV로 내보내
 url: /ko/net/csv-file-handling/how-to-export-excel-workbook-to-csv-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 Aspose.Cells를 사용하여 Excel 워크북을 CSV로 내보내기
 
 Excel 워크북을 **CSV로 내보내야** 하는 경우, 이 가이드는 C#에서 Aspose.Cells를 사용하여 수행하는 방법을 보여줍니다. 또한 소수점 구분자와 유효숫자를 제어하면서 **xlsx 파일을 CSV로 변환**하는 방법도 확인할 수 있습니다.
@@ -318,8 +314,3 @@ Sample Numbers
 - [Aspose.Cells for .NET을 사용하여 빈 행이 포함된 Excel을 CSV로 내보내기](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Aspose.Cells .NET을 사용한 Excel to CSV 변환: 완전 가이드](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [C#에서 워크북을 CSV로 저장 – Excel을 CSV로 내보내기](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

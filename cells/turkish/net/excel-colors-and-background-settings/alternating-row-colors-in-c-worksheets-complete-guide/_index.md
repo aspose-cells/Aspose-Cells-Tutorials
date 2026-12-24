@@ -55,10 +55,6 @@ title: C# Çalışma Sayfalarında Alternatif Satır Renkleri – Tam Kılavuz
 url: /tr/net/excel-colors-and-background-settings/alternating-row-colors-in-c-worksheets-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# Çalışma Sayfalarında Satır Renklerini Değiştirme – Tam Kılavuz
 
 Excel dışa aktarmalarınızı **alternating row colors** kullanarak nasıl daha şık hale getirebileceğinizi hiç merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli olarak satırlara *add background color* eklemenin, milyonlarca satır kod yazmadan nasıl yapılacağını soruyor.  
@@ -226,8 +222,3 @@ Bir sonraki dışa aktarma rutininizde deneyin—kullanıcılarınız daha temiz
 - [Aspose.Cells for .NET ile Çalışma Sayfasında Satır Yüksekliğini Ayarlama](/cells/english/net/size-and-spacing-customization/setting-height-of-all-rows-in-worksheet/)
 - [Aspose.Cells for .NET Kullanarak Excel Hücre Adlarını Satır ve Sütun İndekslerine Dönüştürme](/cells/english/net/cell-operations/convert-excel-cell-names-to-indices-aspose-cells-dotnet/)
 - [Aspose.Cells .NET ile Excel'de Çalışma Sayfası Sekmesi Renklerini Ayarlama - Kapsamlı Rehber](/cells/english/net/worksheet-management/set-worksheet-tab-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

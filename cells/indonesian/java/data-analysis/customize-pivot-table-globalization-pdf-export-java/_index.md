@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kustomisasi Globalisasi Tabel Pivot & Ekspor PDF di Java dengan Aspose.Cells
 
 ## Bevezetés
@@ -188,12 +181,3 @@ Siap menerapkan solusi ini? Mulailah dengan mencoba proyek sederhana hari ini!
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ambil langkah berikutnya dalam perjalanan pengelolaan data Anda dengan Aspose.Cells untuk Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

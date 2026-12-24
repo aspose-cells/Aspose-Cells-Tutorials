@@ -24,10 +24,6 @@ title: Excel-werkmap maken in C# – Lambda, SEQUENCE & EXPAND‑gids
 url: /nl/net/formulas-functions/create-excel-workbook-c-lambda-sequence-expand-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-werkmap maken C# – Lambda, SEQUENCE & EXPAND gids
 
 Heb je ooit een **Excel-werkmap C#** moeten maken voor een geautomatiseerd rapport, maar wist je niet welke API‑aanroepen je moest gebruiken? Je bent niet de enige—veel ontwikkelaars lopen tegen dezelfde muur aan wanneer ze voor het eerst programmatiche Excel‑generatie proberen. In deze gids zie je een volledig, uitvoerbaar voorbeeld dat alles behandelt, van de nieuwe **SEQUENCE‑functie Excel** tot de krachtige **LAMBDA‑functie Excel**, en zelfs hoe je **array‑resultaten Excel uitbreidt**.  
@@ -206,8 +202,3 @@ En wanneer je *NewFunctions.xlsx* opent, zie je dezelfde cijfers in de eerste vi
 
 - **Opslaan naar een stream in plaats van een bestand?**  
   `work
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

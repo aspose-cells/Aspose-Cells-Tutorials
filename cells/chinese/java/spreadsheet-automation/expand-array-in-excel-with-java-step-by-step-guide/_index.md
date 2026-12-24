@@ -47,10 +47,6 @@ title: 使用 Java 在 Excel 中展开数组 – 步骤指南
 url: /zh/java/spreadsheet-automation/expand-array-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 Java 扩展数组 – 完整编程指南
 
 是否曾想过如何在不手动拖动单元格的情况下 **在 Excel 中扩展数组**？你并不孤单。许多开发者在需要以编程方式生成动态范围时会遇到困难——尤其是当全新的 Excel `EXPAND` 函数尚未普及时。在本指南中，我们将准确展示 **如何使用 EXPAND**，将公式插入工作表，并让结果溢出到你想要的行。完成后，你将能够在一行 Java 代码中 **将数组扩展到行**。
@@ -278,8 +274,3 @@ public class ExpandArrayDemo {
 - [如何使用 Aspose.Cells for Java 向 Excel 工作簿插入行](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
 - [如何使用 Aspose.Cells for Java 在 Excel 中插入列 - 综合指南](/cells/english/java/worksheet-management/aspose-cells-java-insert-column-excel/)
 - [如何使用 Aspose.Cells for Java 在 Excel 中选择单元格范围（2023 指南）](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: Αποθήκευση του Excel ως HTML – Πλήρης Οδηγός
 url: /el/net/exporting-excel-to-html-with-advanced-options/save-excel-as-html-full-guide-to-exporting-and-converting-ex/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποθήκευση Excel ως HTML – Πλήρης Εκμάθηση Εξαγωγής C#
 
 Προσπαθήσατε ποτέ να **αποθηκεύσετε το Excel ως HTML** και να βρεθείτε με μια ακατάστατη σελίδα γεμάτη ενσωματωμένα στυλ; Δεν είστε μόνοι. Σε πολλά έργα—όπως πίνακες ελέγχου αναφορών ή διαδικτυακές προβολές δεδομένων—η δυνατότητα **εξαγωγής Excel σε HTML** αποτελεί καθημερινό πρόβλημα. Τα καλά νέα; Με λίγες γραμμές C# και τη σωστή βιβλιοθήκη μπορείτε να **μετατρέψετε το Excel σε HTML** καθαρά, διατηρώντας τη διάταξη, τις παγωμένες στήλες/γραμμές και ακόμη και τους τύπους.
@@ -246,8 +242,3 @@ class Program
 - [Export Excel to HTML Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/export-excel-html-aspose-cells-net/)
 - [How to Export Excel to HTML with Grid Lines Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Convert Excel to HTML with Tooltips Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/workbook-operations/convert-excel-html-tooltips-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

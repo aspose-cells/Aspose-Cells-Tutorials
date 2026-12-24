@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Egyszerűen védett munkalap védelmének feloldása az Aspose.Cells használatával
 
 ## Bevezetés
@@ -82,12 +76,3 @@ Nem, az Aspose.Cells a Microsoft Exceltől függetlenül működik, így nem kel
 Igen, megteheti. Az Aspose.Cells több formátumot is támogat, beleértve a következőket: `XLSX`. Csak módosítsa a mentési formátumot ennek megfelelően a `Save` módszer.
 ### Az Aspose.Cells elérhető a .NET-en kívüli platformokon is?
 Igen, az Aspose.Cells-nek vannak Java és más platformokra készült verziói, amelyek hasonló funkciókat tesznek lehetővé a különböző programozási környezetekben.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

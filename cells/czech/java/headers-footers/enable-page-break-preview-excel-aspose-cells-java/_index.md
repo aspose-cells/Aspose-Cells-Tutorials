@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak povolit náhled zalomení stránky v Excelu pomocí Aspose.Cells pro Javu
 
 ## Zavedení
@@ -192,11 +185,3 @@ Díky tomuto tutoriálu jste se naučili, jak povolit náhled zalomení stránky
 - **Bezplatná zkušební verze a dočasná licence:** Vyzkoušejte si funkce s bezplatnou zkušební verzí nebo dočasnou licencí na [tento odkaz](https://releases.aspose.com/cells/java/)
 
 tímto komplexním průvodcem jste dobře vybaveni k efektivnímu využití Aspose.Cells pro Javu k povolení náhledů zalomení stránek. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

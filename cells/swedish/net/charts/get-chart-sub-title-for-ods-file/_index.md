@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta diagramunderrubrik från ODS-fil med Aspose.Cells  
 Det här exemplet visar hur man använder Aspose.Cells för .NET för att läsa in en ODS-fil, komma åt ett specifikt diagram i ett kalkylblad och hämta dess underrubrik. Genom att följa den här guiden kan utvecklare effektivt läsa och extrahera diagraminformation från ODS-kalkylblad med hjälp av C#. Exemplet ger en tydlig steg-för-steg-metod för att arbeta med diagram i Excel-filer, vilket säkerställer en smidig implementering i .NET-applikationer.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/get-chart-sub-title-for-ods-file" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Installationsanvisningar:  
 För att använda det här exemplet, följ dessa steg:  
 
@@ -40,11 +29,3 @@ För en gratis provperiod, besök [Aspose Gratis Provperiod](https://releases.as
 För att köpa en licens, gå till [Aspose köpsida](https://purchase.aspose.com/buy).  
 För fullständig dokumentation, besök [Aspose.Cells för .NET-dokumentation](https://docs.aspose.com/cells/net/).  
 För att utforska hela API-referensen, kolla in [Aspose.Cells för .NET API-referens](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

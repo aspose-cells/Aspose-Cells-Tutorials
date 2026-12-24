@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Aspose.Cells .NET: Aplicar formato condicional a filas alternas
 
 ## Introducción
@@ -191,12 +184,3 @@ Experimente con diferentes estilos y condiciones para personalizar aún más la 
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Con esta guía, dominarás el formato condicional con Aspose.Cells. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

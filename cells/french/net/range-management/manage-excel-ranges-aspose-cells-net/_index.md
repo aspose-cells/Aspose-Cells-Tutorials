@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Créez et gérez efficacement des plages Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -178,11 +171,3 @@ Prêt à passer à l'étape suivante ? Essayez dès aujourd'hui d'intégrer ces
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
 
 Profitez de ces ressources pour approfondir vos connaissances d'Aspose.Cells pour .NET et améliorer vos compétences en automatisation Excel. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Δημιουργία Φύλλου Εργασίας Ιαπωνικού Η�
 url: /el/java/workbook-operations/create-workbook-japanese-calendar-complete-java-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία Workbook με Ιαπωνικό Ημερολόγιο – Πλήρες Java Tutorial
 
 Έχετε αναρωτηθεί ποτέ πώς να **δημιουργήσετε εγγραφές workbook japanese calendar** χωρίς να μπείτε σε προβλήματα τοπικής ρύθμισης; Δεν είστε οι μόνοι. Όταν χρειάζεται να αποθηκεύσετε ημερομηνίες όπως *Reiwa 3/05/01* σε ένα αρχείο Excel, η συνηθισμένη ανάλυση του Γρηγοριανού ημερολογίου δεν αρκεί.  
@@ -188,8 +184,3 @@ public class JapaneseEraDateExample {
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step‑By‑Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Aspose Cells Java Display Version – Create Shared Workbook](/cells/english/java/workbook-operations/aspose-cells-java-display-version-create-shared-workbook/)
 - [Create an Excel Workbook with a Button using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

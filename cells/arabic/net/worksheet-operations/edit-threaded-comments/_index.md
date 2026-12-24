@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحرير التعليقات المترابطة في ورقة العمل
 
 ## مقدمة
@@ -103,12 +97,3 @@ Console.WriteLine("EditThreadedComments executed successfully.");
 يمكنك الوصول إلى الوثائق الكاملة [هنا](https://reference.aspose.com/cells/net/).
 ### ماذا لو واجهت مشاكل أثناء استخدام Aspose.Cells؟
 لأي استفسارات أو مساعدة، لا تتردد في زيارة منتدى الدعم [هنا](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

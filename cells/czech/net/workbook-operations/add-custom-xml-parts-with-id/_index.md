@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání vlastních částí XML s ID do sešitu
 
 ## Zavedení
@@ -113,12 +107,3 @@ Rozhodně! Můžete přidat libovolný počet vlastních částí XML a každé 
 Pokud neznáte ID, můžete je procházet smyčkou. `CustomXmlParts` kolekci pro zobrazení dostupných dílů a jejich ID, což usnadňuje jejich identifikaci a přístup k nim.
 ### Kde najdu další zdroje nebo podporu pro Aspose.Cells?  
 Můžete se podívat na [dokumentace](https://reference.aspose.com/cells/net/) pro podrobné pokyny nebo navštivte [fórum podpory](https://forum.aspose.com/c/cells/9) za pomoc komunitě.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -55,10 +55,6 @@ title: 'excel σε pptx: Πλήρης Οδηγός Java για Εξαγωγή Ε
 url: /el/java/integration-interoperability/excel-to-pptx-complete-java-guide-to-export-editable-shapes/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel to pptx: Πλήρης Οδηγός Java για Εξαγωγή Επεξεργάσιμων Σχημάτων
 
 Έχετε αναρωτηθεί ποτέ πώς να **excel to pptx** χωρίς να χάσετε τη δυνατότητα επεξεργασίας των πλαισίων κειμένου αργότερα; Ίσως έχετε δημιουργήσει ένα βιβλίο εργασίας αναφορών στο Excel, προσθέσατε μερικά γραφήματα και τώρα χρειάζεστε αυτά τα οπτικά στοιχεία σε μια παρουσίαση PowerPoint που η ομάδα σας μπορεί να τροποποιήσει άμεσα. Τα καλά νέα; Μπορείτε να το κάνετε προγραμματιστικά με Aspose Cells και Aspose Slides, και θα διατηρήσετε επεξεργάσιμα πλαίσια κειμένου, θα μετατρέψετε το σχήμα του γραφήματος και ακόμη θα ενσωματώσετε εικόνες pptx στη διαδικασία.
@@ -227,8 +223,3 @@ public class ExportEditableShapes {
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [How to Add and Access Text Boxes in Excel using Aspose.Cells .NET | Step‑By‑Step Guide](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [How to Convert Excel Sheets to Images Using Aspose.Cells .NET (Step‑By‑Step Guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

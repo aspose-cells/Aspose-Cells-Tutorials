@@ -52,10 +52,6 @@ title: Hogyan hozzunk létre Excel munkafüzetet Pythonban, és formázzuk a dá
 url: /hu/python/formatting/how-to-create-excel-workbook-in-python-and-format-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre Excel munkafüzetet Pythonban és formázzuk a dátumokat
 
 Ha **create Excel workbook Python**-ra van szükséged, és vizuális jelzéseket szeretnél alkalmazni a dátumok alapján, ez az útmutató pontos lépéseket mutat. Megmutatjuk, hogyan szúrj be dátumokat az Excel cellákba, formázd ezeket a cellákat `mm/dd/yyyy` formátummal, színezd a cellákat a dátum alapján, és végül **save workbook as XLSX**.
@@ -228,8 +224,3 @@ A következő tutorialok szorosan kapcsolódó témákat fednek le, amelyek a je
 - [Excel munkafüzet létrehozása Pythonban az Aspose.Cells segítségével](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
 - [Excel munkafüzet létrehozása Pythonban – Lépésről‑lépésre útmutató az Aspose.Cells segítségével](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
 - [Excel munkafüzet létrehozása Pythonban – Teljes útmutató az Aspose.Cells segítségével](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

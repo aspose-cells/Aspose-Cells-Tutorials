@@ -5,13 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Проверка данных с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -136,11 +129,3 @@ Excel предлагает несколько типов проверки дан
 4. **Правила проверки документов**: Ведите четкую документацию по реализованным проверкам
 
 Освоив эти методы проверки данных с помощью Aspose.Cells для .NET, вы сможете создавать электронные таблицы Excel, которые помогут пользователям вводить точные данные, предотвращать ошибки и поддерживать высокое качество данных — и все это программным способом, без необходимости установки Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

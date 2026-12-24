@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare la protezione delle colonne di Excel con Aspose.Cells per Java
 
 Sfrutta appieno il potenziale delle tue cartelle di lavoro Excel padroneggiando le funzionalità di protezione delle colonne con Aspose.Cells per Java. Questa guida completa ti guiderà nello sblocco e nel blocco delle colonne, nonché nella protezione di interi fogli di lavoro.
@@ -223,11 +216,3 @@ Padroneggiando Aspose.Cells per Java, hai imparato come sbloccare e bloccare le 
 - [Scarica l'ultima versione](https://releases.aspose.com/cells/java/)
 - [Acquista una licenza](https://purchase.aspose.com/buy)
 - [Pacchetto di prova gratuito](#)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render Halaman Berurutan di Aspose.Cells
 
 ## Bevezetés
@@ -105,11 +99,3 @@ Untuk file besar, pertimbangkan untuk memecah render menjadi beberapa bagian yan
 Ya, `ImageOrPrintOptions` memungkinkan pengaturan DPI untuk resolusi khusus dengan menggunakan `HorizontalResolution` és `VerticalResolution`.
 ### Bagaimana jika saya hanya perlu merender sebagian halaman?  
 Használhatod a `PrintArea` ingatlan `PageSetup` untuk menentukan area tertentu pada lembar kerja yang akan dirender.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

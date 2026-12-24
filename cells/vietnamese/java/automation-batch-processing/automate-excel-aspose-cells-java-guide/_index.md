@@ -53,10 +53,6 @@ url: /vi/java/automation-batch-processing/automate-excel-aspose-cells-java-guide
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn toàn diện: tự động hóa Excel với Java sử dụng Aspose.Cells
 
 ## Giới thiệu
@@ -244,11 +240,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã có công cụ để **t�
 - [Tự động hóa Excel với Aspose.Cells Java: Tạo và sửa đổi Workbook một cách dễ dàng](/cells/java/workbook-operations/excel-automation-aspose-cells-java-create-modify-workbooks/)
 - [Tự động hóa Excel với Aspose.Cells cho Java: Hướng dẫn định dạng Workbook & Cell](/cells/java/formatting/excel-automation-aspose-cells-java-workbook-cell-styling/)
 - [Xử lý các tệp Excel lớn với Aspose.Cells cho Java](/cells/java/automation-batch-processing/master-excel-automation-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -29,10 +29,6 @@ title: คัดลอก Pivot Table ไปยังแผ่นงานอื
 url: /th/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คัดลอก Pivot Table ไปยังแผ่นงานอื่น – คู่มือ C# ฉบับสมบูรณ์
 
 เคยต้องการ **copy pivot table to another sheet** แต่กังวลว่าจะเสีย slicers, calculated fields หรือ formatting หรือไม่? คุณไม่ได้เป็นคนเดียว นักพัฒนาจำนวนมากเจอปัญหานี้เมื่อทำอัตโนมัติรายงาน Excel และความหงุดหงิดนั้นเป็นเรื่องจริง ในคู่มือนี้เราจะพาคุณผ่านโซลูชันที่สะอาดและครบวงจรที่ **preserves the pivot table** อย่างตรงตามที่ปรากฏ
@@ -194,8 +190,3 @@ Pivot table อยู่ภายในบล็อกสี่เหลี่�
 - [วิธีการเปลี่ยนแหล่งข้อมูล Pivot Table ด้วย Aspose.Cells for .NET | คู่มือการวิเคราะห์ข้อมูล](/cells/english/net/data-analysis/change-pivot-table-source-aspose-cells-net/)
 - [เชี่ยวชาญการจัดรูปแบบ Pivot Table ใน .NET ด้วย Aspose.Cells](/cells/english/net/formatting/format-pivot-tables-dotnet-aspose-cells/)
 - [เข้าถึงแหล่งข้อมูลภายนอกของ Pivot Table ใน .NET ด้วย Aspose.Cells](/cells/english/net/data-analysis/access-pivot-table-data-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

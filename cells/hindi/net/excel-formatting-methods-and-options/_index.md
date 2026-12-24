@@ -7,12 +7,6 @@
 "weight": 31
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल फ़ॉर्मेटिंग विधियाँ और विकल्प
 
 ## परिचय 
@@ -26,11 +20,3 @@
 ## एक्सेल फ़ॉर्मेटिंग विधियाँ और विकल्प ट्यूटोरियल
 ### [एक्सेल में प्रोग्रामेटिक रूप से कॉपी विधि का उपयोग करना](./using-copy-method/)
 एक्सेल फ़ाइलों को कुशलतापूर्वक संचालित करने के लिए Aspose.Cells for .NET में कॉपी विधि का उपयोग करना सीखें। चरण-दर-चरण मार्गदर्शिका शामिल है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

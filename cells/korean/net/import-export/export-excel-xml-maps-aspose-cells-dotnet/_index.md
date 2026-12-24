@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET을 사용하여 Excel XML 맵 내보내기
 ## Aspose.Cells for .NET을 사용하여 Excel XML 맵을 효율적으로 내보내는 방법
 
@@ -124,12 +117,3 @@ global for (int i = 0; i < workbook.Worksheets.XmlMaps.Count; i++) {
 - **지원 포럼:** [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 튜토리얼이 여러분의 프로젝트에서 Aspose.Cells for .NET의 강력한 기능을 활용하는 데 도움이 되기를 바랍니다. 궁금한 점이 있거나 추가 도움이 필요하시면 언제든지 문의해 주세요!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -36,10 +36,6 @@ title: Nastavit vlastní oddělovač buněk – Exportovat tabulku Excel do TXT
 url: /cs/java/excel-import-export/set-custom-cell-separator-export-excel-table-to-txt/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavte vlastní oddělovač buněk – Export tabulky Excel do TXT
 
 Nastavení vlastního oddělovače buněk je tajná ingredience, kterou potřebujete, když chcete čistý textový výpis z listu Excel. Už jste se někdy ptali, jak **export excel table to txt** bez toho, aby výsledek byl chaotický zmatek čárek a konců řádků? V tomto tutoriálu projdeme celý proces pomocí Aspose.Cells pro Java, od načtení sešitu až po **save worksheet as txt file** s oddělovačem, který si zvolíte.
@@ -174,8 +170,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Uložit Excel jako textový soubor s vlastním oddělovačem pomocí Aspose.Cells](/cells/english/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Uložit Excel Text Vlastní Oddělovač Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
 - [Uložit Excel Text Vlastní Oddělovač Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-text-custom-separator-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

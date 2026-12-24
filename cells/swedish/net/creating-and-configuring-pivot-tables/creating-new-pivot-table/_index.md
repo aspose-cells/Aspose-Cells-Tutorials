@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa en ny pivottabell programmatiskt i .NET
 
 ## Introduktion
@@ -137,11 +131,3 @@ Du kan kontrollera [dokumentation](https://reference.aspose.com/cells/net/) för
 
 ### Hur får jag support för Aspose.Cells?
 Du kan få stöd genom [Aspose-forumet](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

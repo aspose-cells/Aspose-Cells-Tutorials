@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Konwersja wykresu kołowego programu Excel na obraz za pomocą Aspose.Cells .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -134,12 +127,3 @@ Teraz wiesz, jak konwertować wykresy kołowe z plików Excela na obrazy za pomo
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/cells/9)
 
 Rozpocznij przygodę z Aspose.Cells i już dziś popraw jakość obsługi wizualizacji danych w aplikacjach .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

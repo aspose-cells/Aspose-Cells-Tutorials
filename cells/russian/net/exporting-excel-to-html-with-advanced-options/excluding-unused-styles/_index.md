@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Исключение неиспользуемых стилей при экспорте Excel в HTML
 
 ## Введение
@@ -109,11 +103,3 @@ Aspose.Cells — это библиотека .NET, которая позволя
 Вы можете получить помощь от сообщества Aspose.Cells и форума поддержки. [здесь](https://forum.aspose.com/c/cells/9).
 ### Можно ли включить неиспользуемые стили, если они мне нужны?  
 Конечно! Просто установите `opts.ExcludeUnusedStyles` к `false` чтобы включить все стили, как используемые, так и неиспользуемые.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

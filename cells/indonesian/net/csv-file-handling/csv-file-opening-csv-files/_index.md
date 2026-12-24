@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuka File CSV
 
 ## Bevezetés
@@ -76,11 +70,3 @@ Tidak diperlukan instalasi perangkat lunak tambahan, tetapi memiliki lingkungan 
 Anda dapat menelusuri mereka [támogató fórum](https://forum.aspose.com/c/cells/9) untuk mendapatkan bantuan atau untuk terhubung dengan pengguna lain. Komunitas yang hebat untuk diikuti!
 ### Di mana saya dapat membeli Aspose.Cells jika saya memutuskan untuk menggunakannya?
 Untuk membeli Aspose.Cells, cukup kunjungi [ezt a linket](https://purchase.aspose.com/buy) untuk pilihan lisensi yang berbeda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

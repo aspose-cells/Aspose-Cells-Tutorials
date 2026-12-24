@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ Excel स्वचालन में महारत हासिल करना: डेटा लोड करना और ढूँढना
 
 ## परिचय
@@ -162,12 +155,3 @@ Aspose.Cells के अपने उपयोग को अनुकूलित
 - [सहयता मंच](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for Java के साथ आज ही कुशल Excel स्वचालन की अपनी यात्रा शुरू करें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Find the Root Element Name of an XML Map in Excel Using Aspose.Cells for .NET
 
 In today's data-driven world, efficiently managing and manipulating spreadsheet data is crucial. Often, you need to work with XML maps within Excel files—perhaps to integrate them into other systems or simply analyze their structure. Understanding how to extract specific details from these XML maps, like the root element name, can save time and enhance your data processing workflows. This guide will walk you through using Aspose.Cells for .NET to find the root element name of an XML map within Excel files, a powerful tool that simplifies complex spreadsheet tasks.
@@ -175,11 +168,3 @@ You've learned how to effectively find the root element name of an XML map using
 - **Support**: For assistance, visit the [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Implement this solution in your projects today to unlock powerful capabilities for Excel file management with Aspose.Cells for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

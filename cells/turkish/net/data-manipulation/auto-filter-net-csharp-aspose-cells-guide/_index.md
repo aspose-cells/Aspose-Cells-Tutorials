@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET C#'ta Aspose.Cells ile AutoFilter'ı Uygulama: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -150,11 +143,3 @@ Becerilerinizi test etmeye hazır mısınız? Bu adımları örnek bir projede u
 - **Geçici Lisans:** [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 
 Otomatik Excel veri yönetimine dalın ve bugün üretkenliğinizi artırın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,12 +65,6 @@ url: /ko/java/automation-batch-processing/automate-excel-tasks-aspose-cells-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 Aspose.Cells for Java로 자동화하는 방법
 
 ## 소개
@@ -237,16 +231,8 @@ wb.save(outDir + "/outputAdvancedFilter.xlsx", SaveFormat.XLSX);
 **테스트 환경:** Aspose.Cells for Java 25.3  
 **작성자:** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Cells Java용 Excel 자동화 및 배치 처리 튜토리얼](/cells/java/automation-batch-processing/)
 - [Aspose.Cells for Java로 Excel 자동화 마스터: 워크북을 쉽게 생성 및 보호](/cells/java/automation-batch-processing/master-excel-automation-aspose-cells-java/)
 - [Aspose.Cells를 사용한 Java 대용량 Excel 파일 효율적 처리](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

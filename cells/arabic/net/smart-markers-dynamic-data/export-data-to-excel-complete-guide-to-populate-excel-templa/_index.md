@@ -42,10 +42,6 @@ title: تصدير البيانات إلى إكسل – دليل شامل لمل�
 url: /ar/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تصدير البيانات إلى Excel – دليل شامل مع العلامات الذكية
 
 هل تساءلت يوماً كيف **تصدّر البيانات إلى Excel** دون كتابة مئات الأسطر من الشيفرة المتكررة؟ لست وحدك. يواجه العديد من المطورين صعوبة عندما يحتاجون إلى ملء قالب جدول موجود ببيانات هرمية — فكر في تقارير رئيس‑تفصيل، الفواتير، أو ملخصات الطلبات. الخبر السار؟ باستخدام العلامات الذكية في Aspose.Cells يمكنك **ملء قالب Excel** بنداء واحد، وإضافة **ورقة تفصيل** تلقائيًا، وأخيرًا **حفظ المصنف xlsx** دون أي عناء.
@@ -209,8 +205,3 @@ workbook.Save("filled-report.xlsx", SaveFormat.Xlsx);
 - [Populate Excel with Data Using Aspose.Cells and Smart Markers](/cells/english/java/cell-operations/populate-excel-aspose-cells-smart-markers/)
 - [Automate Excel Workbooks with Aspose.Cells .NET: Utilize Smart Markers for Efficient Data Processing](/cells/english/net/automation-batch-processing/automate-excel-aspose-cells-workbook-smart-markers/)
 - [Master Aspose.Cells .NET Smart Markers for Data Integration in Excel](/cells/english/net/import-export/mastering-data-integration-aspose-cells-smart-markers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

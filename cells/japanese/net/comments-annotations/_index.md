@@ -5,13 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET の Excel コメントと注釈
 
 コメントと注釈は、Excelドキュメントでの共同作業に不可欠であり、スプレッドシート内でコンテキスト、フィードバック、説明を提供します。Aspose.Cells for .NETは、プログラムからコメントを追加、編集、管理するための包括的な機能を提供し、開発者がアプリケーション内にドキュメントのレビュー機能と注釈機能を実装できるようにします。これらのチュートリアルでは、Excelファイル内のコメントとスレッド化されたディスカッションの操作方法について説明します。
@@ -19,7 +12,6 @@
 セルコメントの作成と書式設定（カスタムテキスト、作成者情報、表示設定を含む）、複数人でのディスカッションのための最新のスレッドコメントの操作、既存のコメントを編集してフィードバックを更新する方法、レビューの追跡のためにコメント情報を抽出する方法を学びます。これらの注釈機能により、アプリケーションはドキュメントレビューワークフローを実装し、変更を追跡し、コンテキストヘルプを提供し、Excelファイル内でのチームコラボレーションを促進できます。
 
 共同ドキュメント システムの構築、レビュー プロセスの実装、またはスプレッドシートへのコンテキスト ガイダンスの追加など、これらのチュートリアルでは、Microsoft Excel を必要とせずに .NET アプリケーションで Excel のコメントと注釈を効果的に管理するための実用的な例が提供されます。
-
 
 ## コメントと注釈のチュートリアル
 ### [Aspose.Cells .NET を使用して Excel テーブルにコメントを追加する: ステップバイステップ ガイド](./aspose-cells-net-add-comments-excel-tables)
@@ -54,13 +46,3 @@ Aspose.Cells for .NET を使用して Excel ファイルからスレッド化さ
 
 ### [Aspose.Cells for .NET を使用して Excel ファイルからスレッド化されたコメントを削除する](./remove-threaded-comments-aspose-cells-net)
 Aspose.Cells for .NET を使用して、Excel ブックからスレッド化されたコメントを効率的に削除する方法を学びます。このガイドでは、セットアップ、実装、パフォーマンスに関するヒントを紹介します。
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование Excel в MHTML в .NET
 
 ## Введение
@@ -119,11 +113,3 @@ Aspose.Cells — очень мощный инструмент, но для ис�
 
 ### Как получить временную лицензию для Aspose.Cells?
 Вы можете получить временную лицензию, посетив сайт [эта ссылка](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

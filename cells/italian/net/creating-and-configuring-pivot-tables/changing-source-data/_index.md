@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modificare i dati di origine della tabella pivot a livello di programmazione in .NET
 
 ## Introduzione
@@ -113,11 +107,3 @@ No! Aspose.Cells è una libreria autonoma, il che significa che non è necessari
 Aspose.Cells offre una versione di prova gratuita, ma per usufruire di tutte le funzionalità è necessario acquistare una licenza. Puoi trovare i dettagli [Qui](https://purchase.aspose.com/buy).
 ### Dove posso trovare altri esempi e supporto?
 Per ulteriori esempi e supporto, consulta il [Documentazione di Aspose.Cells](https://reference.aspose.com/cells/net/) e il loro forum comunitario [Qui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

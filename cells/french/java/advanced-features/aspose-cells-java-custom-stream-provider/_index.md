@@ -73,10 +73,6 @@ url: /fr/java/advanced-features/aspose-cells-java-custom-stream-provider/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir Excel en PNG en Java avec un fournisseur de flux personnalisé
 
 Dans les applications modernes axées sur les données, la conversion **excel to png java** est une exigence courante pour générer des instantanés compatibles avec le web des feuilles de calcul. Que vous ayez besoin d’intégrer une image de feuille de calcul dans un tableau de bord, d’envoyer par e‑mail un rapport statique ou d’archiver un enregistrement visuel, Aspose.Cells for Java rend le processus simple. Ce tutoriel vous montre comment implémenter un fournisseur de flux personnalisé afin que les images liées soient résolues depuis n’importe quelle source — système de fichiers, base de données ou stockage cloud — lors de l’exportation du classeur en PNG de haute qualité.
@@ -210,14 +206,6 @@ Si vous avez besoin d’aide supplémentaire, consultez le [forum de support Asp
 **Testé avec** : Aspose.Cells 25.3 (Java)  
 **Auteur** : Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 import java.io.File;
 import java.io.FileInputStream;
@@ -281,11 +269,3 @@ public class ControlExternalResourcesUsingWorkbookSetting {
 - [Aspose.Cells Java : Comment initialiser un fournisseur de flux personnalisé pour une gestion efficace des fichiers](/cells/java/import-export/aspose-cells-java-stream-provider-initialization/)
 - [Aspose.Cells Java : Implémentation de filtres de chargement personnalisés et exportation de feuilles Excel en images](/cells/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
 - [Optimiser le chargement Excel Java avec Aspose.Cells : Implémenter des filtres de feuille de calcul personnalisés pour des performances améliorées](/cells/java/performance-optimization/java-excel-optimization-aspose-cells-filters/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

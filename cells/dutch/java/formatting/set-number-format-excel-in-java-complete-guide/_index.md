@@ -53,10 +53,6 @@ title: Getalnotatie instellen in Excel met Java – Complete gids
 url: /nl/java/formatting/set-number-format-excel-in-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Getalnotatie instellen in Excel met Java – Complete Gids
 
 Heb je je ooit afgevraagd hoe je **getalnotatie in Excel** vanuit een Java‑programma kunt instellen zonder je haar uit te trekken? Je bent niet de enige. Of je nu financiële rapporten opstelt of sensorgegevens weggooit, die enorme getallen netjes laten weergeven in een *.xlsx*-bestand is een onmisbare vaardigheid.
@@ -264,17 +260,10 @@ Probeer die opties uit, en je wordt de go‑to persoon voor Excel‑automatiseri
 
 *Afbeelding die de workflow illustreert (alt‑tekst: “workflowdiagram voor getalnotatie in Excel, met Java‑code, wetenschappelijke notatie en export naar xlsx”)*
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids worden gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Set Active Cell Excel](/cells/german/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [Aspose Cells Java Set Active Cell Excel](/cells/french/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

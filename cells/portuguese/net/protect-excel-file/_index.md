@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Proteger arquivo do Excel
 
 ## Introdução
@@ -45,8 +39,6 @@ Uma das melhores maneiras de entender qualquer tecnologia é se aprofundando e c
 
 Em resumo, o mundo do Aspose.Cells para .NET é rico e variado, repleto de possibilidades para aprimorar suas tarefas relacionadas ao Excel. Com nossos tutoriais abrangentes, você encontrará tudo o que precisa para aprimorar suas habilidades, automatizar processos e garantir a segurança dos dados. Então, o que está esperando? Mergulhe em nossos recursos, explore cada tutorial e transforme sua maneira de trabalhar com o Excel hoje mesmo! Se a curiosidade bater, não se esqueça de [leia mais](./protect-excel-worksheet/) sobre funcionalidades específicas para aprimorar ainda mais seu conhecimento.
 
-
-
 ## Tutoriais 
 | Título | Descrição |
 | --- | --- |
@@ -59,11 +51,3 @@ Em resumo, o mundo do Aspose.Cells para .NET é rico e variado, repleto de possi
 | [Proteger células específicas em uma planilha do Excel](./protect-specific-cells-in-a-excel-worksheet/) | Aprenda como proteger células específicas em uma planilha do Excel usando o Aspose.Cells para .NET com este tutorial passo a passo. |  
 | [Proteger coluna específica em planilha do Excel](./protect-specific-column-in-excel-worksheet/) | Aprenda a proteger colunas específicas no Excel usando o Aspose.Cells para .NET de forma eficaz, garantindo que seus dados permaneçam seguros e inalteráveis. |  
 | [Proteger linha específica em planilha do Excel](./protect-specific-row-in-excel-worksheet/) | Aprenda a proteger linhas específicas em planilhas do Excel usando o Aspose.Cells para .NET. Um guia passo a passo personalizado para desenvolvedores. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

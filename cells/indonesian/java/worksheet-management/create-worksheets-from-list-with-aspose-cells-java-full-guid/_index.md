@@ -55,10 +55,6 @@ title: Buat lembar kerja dari daftar dengan Aspose.Cells Java – Panduan Lengka
 url: /id/java/worksheet-management/create-worksheets-from-list-with-aspose-cells-java-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat worksheet dari list dengan Aspose.Cells Java – Panduan Lengkap
 
 Pernah bertanya-tanya bagaimana cara **membuat worksheet dari list** tanpa menulis ratusan baris kode boilerplate? Anda bukan satu‑satunya. Ketika Anda membutuhkan lembar baru untuk setiap pesanan, faktur, atau baris data, melakukannya secara manual menjadi mimpi buruk. Kabar baiknya? Aspose.Cells untuk Java membuatnya sangat mudah, bahkan Anda dapat mengatur mesin untuk **mengizinkan nama sheet duplikat** bila itu sesuai dengan skenario Anda.
@@ -289,14 +285,8 @@ Selanjutnya? Cobalah menambahkan gambar, menerapkan gaya sel, atau menghasilkan 
 
 ## Apa yang Harus Anda Pelajari Selanjutnya?
 
-
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑demi‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [Create an Excel Workbook using Aspose.Cells in Java&#58; A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Create and Customize Excel Workbooks Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/workbook-operations/create-customize-excel-workbooks-aspose-cells-java/)
 - [Hide Excel Worksheets Using Aspose.Cells Java&#58; A Step-by-Step Guide](/cells/english/java/worksheet-management/hide-worksheets-excel-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

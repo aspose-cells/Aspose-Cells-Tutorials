@@ -35,10 +35,6 @@ title: 使用 Aspose.Cells 复制数据透视表并将 Excel 导出为 PPTX
 url: /zh/net/converting-excel-files-to-other-formats/copy-pivot-table-and-export-excel-to-pptx-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 复制数据透视表并将 Excel 导出为 PPTX（使用 Aspose.Cells）
 
 如果您需要将数据透视表从一个工作表复制到另一个工作表，然后将 Excel 文件导出为 PowerPoint 演示文稿，本指南将手把手教您如何操作。使用 Aspose.Cells，您只需几行 C# 代码即可生成可编辑的 PPTX 并将工作簿保存为 PPTX。
@@ -187,7 +183,6 @@ Pivot table copied and workbook exported to PPTX successfully.
 
 ---
 
-
 ## 接下来应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助您进一步掌握 API 功能并在项目中探索替代实现方案。每个资源都提供完整的可运行代码示例和逐步解释。
@@ -195,8 +190,3 @@ Pivot table copied and workbook exported to PPTX successfully.
 - [How to Copy Pivot Table in C# – Convert Excel to PPTX, Copy Range & Make Textbox](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/)
 - [Create New Excel Workbook – Copy & Duplicate Pivot Table](/cells/english/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/)
 - [Create a Pivot Table in Excel Using Aspose.Cells for .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

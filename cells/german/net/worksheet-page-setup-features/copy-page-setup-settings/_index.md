@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopieren der Seiteneinrichtungseinstellungen vom Quell- in das Zielarbeitsblatt
 
 ## Einführung
@@ -92,11 +86,3 @@ Sie können auf den technischen Support zugreifen über die [Aspose-Supportforum
 Ja, wenn Sie die volle Leistungsfähigkeit von Aspose.Cells testen möchten, können Sie sich für eine [vorläufige Lizenz](https://purchase.aspose.com/temporary-license/) die Bibliothek für eine begrenzte Zeit zu nutzen.
 ### Kann ich meine Seiteneinrichtungsoptionen anpassen?
 Absolut! Aspose.Cells bietet zahlreiche Optionen zum Anpassen von Seiteneinstellungen – einschließlich Rändern, Kopf- und Fußzeilen und mehr.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

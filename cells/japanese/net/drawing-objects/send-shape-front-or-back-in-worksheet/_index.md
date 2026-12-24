@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells を使用して Excel の図形の Z オーダーを操作する
  
 この例では、Aspose.Cells for .NET を使用して Excel ブックを読み込み、ワークシート内の図形の Z オーダーを調整し、更新されたブックを保存する方法を示します。このガイドに従うことで、開発者は図形へのアクセス、図形の視覚的な重ね順の調整、そして Excel ファイル内の要素の正しい表示方法を理解することができます。提供されているコードスニペットは、これらの操作を効率的に実行するための明確なステップバイステップのアプローチを提供します。
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/drawing-objects/send-shape-front-or-back-in-worksheet" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## インストール手順  
 1. Visual Studio などの .NET 開発環境が設定されていることを確認します。  
 2. Aspose.Cells for .NET は NuGet パッケージ マネージャー経由でインストールします。パッケージ マネージャー コンソールで以下のコマンドを実行します。  
@@ -41,11 +30,3 @@
 ライセンスを購入するには、 [Aspose 購入ページ](https://purchase。aspose.com/buy).  
 完全なドキュメントについては、 [Aspose.Cells for .NET ドキュメント](https://docs。aspose.com/cells/net/).  
 完全なAPIリファレンスについては、 [Aspose.Cells for .NET API リファレンス](https://reference。aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ title: 使用 Java 將 Excel 匯出為 TXT – 完整逐步指南
 url: /zh-hant/java/excel-import-export/export-excel-to-txt-with-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Java 匯出 Excel 為 TXT – 完整逐步指南
 
 有沒有想過 **如何將 Excel 匯出為 TXT** 而不失去數值精度？也許你需要為舊有系統提供純文字匯出，或是將資料輸入到需要特定有效位數的科學流程中。在本教學中，我們將逐步示範一個 **完整、可執行的 Java 範例**，向你展示如何 **設定有效位數**、**將 Excel 儲存為文字檔**，以及使用 Aspose.Cells **將活頁簿儲存為 txt**。
@@ -304,8 +300,3 @@ public class ExportExcelToTxtDemo {
 - [如何使用 Aspose.Cells Java 將 Excel 檔案儲存為各種格式](/cells/english/java/workbook-operations/save-excel-files-aspose-cells-java/)
 - [如何使用 Aspose.Cells for Java 載入並儲存 Excel 為 CSV：完整指南](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
 - [如何使用 Aspose.Cells Java 建立並匯出 Excel 為 HTML | 活頁簿操作指南](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

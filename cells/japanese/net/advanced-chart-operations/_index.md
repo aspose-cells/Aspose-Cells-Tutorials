@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 高度なチャート操作
 
 ## 導入
@@ -75,11 +69,3 @@ Aspose.Cells for .NET を使用して、Excel グラフにカテゴリデータ�
 Aspose.Cells for .NET でチャート系列の値の書式設定コードを設定する方法を、ステップバイステップで解説する詳細なチュートリアルで学びましょう。初心者の方にも最適です。
 ### [スパークラインの使用](./using-sparklines/)
 Aspose.Cells for .NET を使って、Excel でスパークラインを効果的に活用する方法を学びましょう。ステップバイステップのガイドが付属しているので、スムーズに操作できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells'i kullanarak Çalışma Sayfasındaki Sekmeleri Gizle veya Göster
 
 ## giriiş
@@ -129,11 +123,3 @@ Kesinlikle! Birine erişebilirsiniz [ücretsiz deneme](https://releases.aspose.c
 
 ### Sorun yaşarsam nasıl destek alabilirim?
 Bulunan özel destek forumundan yardım alabilirsiniz [Burada](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

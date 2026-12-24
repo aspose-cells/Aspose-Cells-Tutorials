@@ -56,10 +56,6 @@ title: CSV létrehozása Excelből az Aspose.Cells használatával C#‑ban
 url: /hu/net/csv-file-handling/how-to-create-csv-from-excel-using-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan készítsünk CSV-t Excelből az Aspose.Cells segítségével C#-ban
 
 Ha egy .NET projektben **CSV-t kell létrehozni Excelből**, ez az útmutató pontosan megmutatja, hogyan konvertálhat egy Excel munkafüzetet CSV fájlba néhány C# kódsorral. Meg fogja látni, hogyan **konvertálja az Excelt CSV-be**, hogyan állíthatja be a jelentős számjegyek számát, és hogyan **mentse az Excelt CSV-ként** oly módon, hogy nagy, termelés‑kész fájloknál is működjön.
@@ -229,8 +225,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Munkafüzet mentése CSV‑ként C#‑ban – Excel exportálása CSV‑be](/cells/english/net/csv-file-handling/save-workbook-as-csv-in-c-export-excel-to-csv/)
 - [Excel konvertálása CSV‑be Aspose.Cells .NET használatával: Teljes útmutató](/cells/english/net/workbook-operations/load-save-excel-csv-aspose-cells-dotnet/)
 - [CSV konvertálása Excelbe Aspose.Cells for Java‑val – Munkafüzet és cella műveletek útmutatója](/cells/english/java/cell-operations/aspose-cells-java-workbook-cell-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

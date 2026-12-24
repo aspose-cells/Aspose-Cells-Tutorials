@@ -7,12 +7,6 @@ weight: 12
 url: /net/worksheet-display/display-hide-row-column-headers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Display or Hide Row and Column Headers in Worksheet
 
 ## Introduction
@@ -140,11 +134,3 @@ You can explore more details and methods related to Aspose.Cells on the [Documen
 
 ### What if I encounter issues or bugs?
 If you face any issues while using Aspose.Cells, you can ask for help in their dedicated [Support Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

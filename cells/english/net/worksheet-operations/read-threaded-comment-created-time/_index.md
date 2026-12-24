@@ -7,12 +7,6 @@ weight: 21
 url: /net/worksheet-operations/read-threaded-comment-created-time/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Read Created Time of Threaded Comments in Worksheet
 
 ## Introduction
@@ -92,11 +86,3 @@ Yes, you can try Aspose.Cells for free by visiting the [free trial page](https:/
 Absolutely! You can modify the cell reference in the `GetThreadedComments` method to access comments from any cell.
 ### Where can I get support for Aspose.Cells?
 For support, you can visit the [Aspose forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

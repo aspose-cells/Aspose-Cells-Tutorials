@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET'te PDF'ye Gelişmiş Dönüştürme
 
 ## giriiş
@@ -138,11 +132,3 @@ Aspose.Cells, PDF'nin yanı sıra XLSX, CSV, HTML ve daha birçok formatı da de
 
 ### Aspose.Cells'in ücretsiz bir versiyonu var mı?
 Evet, özellikleri keşfetmek için ücretsiz deneme sürümüyle başlayabilirsiniz [Burada](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

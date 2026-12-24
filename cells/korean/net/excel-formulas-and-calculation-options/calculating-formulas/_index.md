@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 프로그래밍 방식으로 수식 계산
 
 ## 소개
@@ -118,11 +112,3 @@ Aspose.Cells for .NET은 개발자가 .NET 애플리케이션에서 Excel 문서
 네, Aspose.Cells를 사용하면 기존 Excel 파일을 로드하고 필요에 따라 수정할 수 있습니다.
 ### .NET용 Aspose.Cells에 대한 추가 문서는 어디에서 찾을 수 있나요?
 포괄적인 문서를 찾을 수 있습니다 [여기](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

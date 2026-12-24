@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Tabel Pivot di Java dengan Aspose.Cells
 **Membuat dan Memodifikasi Tabel Pivot Menggunakan Aspose.Cells untuk Java**
 
@@ -172,11 +165,3 @@ Jelajahi fitur Aspose.Cells lainnya seperti pembuatan bagan, perhitungan rumus, 
 - **Letöltés:** [Aspose sejtek kibocsátásai](https://releases.aspose.com/cells/java/)
 - **Vásárlás és próbaverzió:** [Pembelian Aspose & Uji Coba Gratis](https://purchase.aspose.com/buy)
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

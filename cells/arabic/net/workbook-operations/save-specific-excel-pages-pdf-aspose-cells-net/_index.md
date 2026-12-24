@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية حفظ صفحات محددة من ملف Excel بتنسيق PDF باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -183,11 +176,3 @@ Console.WriteLine("Excel document saved as PDF with specific pages.");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 هذا الدليل الشامل يشرح لك عملية تحويل صفحات محددة من مستند Excel إلى ملف PDF باستخدام Aspose.Cells لـ .NET. الآن، ابدأ بتطبيق هذه المهارات في مشاريعك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

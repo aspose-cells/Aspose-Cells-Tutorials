@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách bỏ bảo vệ trang tính Excel bằng Aspose.Cells cho Java
 
 Bạn có thấy mệt mỏi khi phải xử lý các tệp Excel được bảo vệ chặn sửa đổi không? Cho dù bạn đang cập nhật tệp được chia sẻ hay cần chỉnh sửa một số dữ liệu, việc quản lý cài đặt bảo vệ có thể rất phức tạp. **Aspose.Cells cho Java** cung cấp giải pháp liền mạch để bỏ bảo vệ các bảng tính Excel, tích hợp hiệu quả vào các ứng dụng của bạn.
@@ -186,11 +179,3 @@ A: Mặc dù Aspose.Cells được tối ưu hóa để tăng hiệu quả, hãy
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy bắt đầu triển khai giải pháp này ngay hôm nay để hợp lý hóa việc quản lý tệp Excel của bạn với Aspose.Cells for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

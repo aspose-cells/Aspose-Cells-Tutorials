@@ -53,10 +53,6 @@ title: Aspose.Cells के साथ Excel को HTML में बदलते
 url: /hi/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-when-converting-excel-to-html-with-aspose/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel को HTML में बदलते समय फ़ॉन्ट एम्बेड करने का तरीका Aspose.Cells के साथ
 
 Excel वर्कबुक को HTML में बदलते समय फ़ॉन्ट एम्बेड करना मूल लुक को विभिन्न ब्राउज़रों में बनाए रखने के लिए आवश्यक है। यदि आपको कस्टम फ़ॉन्ट को बरकरार रखते हुए Excel को HTML में बदलना है, तो यह गाइड पूरी प्रक्रिया दिखाता है। आप यह भी देखेंगे कि Excel को HTML के रूप में कैसे एक्सपोर्ट किया जाता है और HTML में फ़ॉन्ट एम्बेड करना स्थिर रेंडरिंग के लिए क्यों महत्वपूर्ण है।
@@ -239,8 +235,3 @@ class ExcelToHtmlWithEmbeddedFonts
 - [Excel को HTML में एक्सपोर्ट करने का स्टेप‑बाय‑स्टेप गाइड](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-step-by-step-guide/)
 - [HTML में फ़ॉन्ट एम्बेड करने का पूरा C# गाइड](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-embed-fonts-in-html-complete-c-guide/)
 - [Excel को PDF में बदलते समय फ़ॉन्ट एम्बेड करने का स्टेप‑बाय‑स्टेप गाइड](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

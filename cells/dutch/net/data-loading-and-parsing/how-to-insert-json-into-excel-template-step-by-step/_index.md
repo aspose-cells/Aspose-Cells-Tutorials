@@ -22,10 +22,6 @@ title: Hoe JSON in een Excel‑sjabloon in te voegen – Stap voor stap
 url: /nl/net/data-loading-and-parsing/how-to-insert-json-into-excel-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe JSON in een Excel‑sjabloon in te voegen – Complete gids
 
 Heb je je ooit afgevraagd **hoe je JSON** in een Excel‑sjabloon kunt invoegen zonder een dozijn rommelige code‑regels te schrijven? Je bent niet de enige. Veel ontwikkelaars lopen tegen een muur aan wanneer ze dynamische gegevens – zoals een lijst met personen – in een vooraf ontworpen werkmap moeten stoppen. Het goede nieuws? Met een paar eenvoudige stappen kun je een Excel‑sjabloon laden, ruwe JSON injecteren en de SmartMarker‑engine het zware werk laten doen.
@@ -196,8 +192,3 @@ Al deze uitbreidingen bouwen voort op dezelfde kernconcepten die we hebben behan
 We hebben stap voor stap **hoe je JSON** in een Excel‑sjabloon kunt invoegen doorgenomen, van het laden van de sjabloon tot het opslaan van de uiteindelijke werkmap. Je hebt nu een solide, productie‑klare codefragment dat **load excel template**, **how to populate workbook** en **populate workbook from json** demonstreert — allemaal in één samenhangende flow.
 
 Probeer het, pas de JSON‑payload aan, en zie hoe Aspose.Cells het zware werk voor je doet. Als je tegen problemen aanloopt, bekijk dan opnieuw de tabel “Veelvoorkomende valkuilen & Pro‑tips” of laat een reactie achter. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

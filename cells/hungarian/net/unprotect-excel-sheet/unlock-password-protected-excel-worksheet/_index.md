@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jelszóval védett Excel-munkalap feloldása
 
 ## Bevezetés
@@ -154,11 +148,3 @@ Telepítheted a NuGet segítségével, vagy letöltheted közvetlenül innen: [i
 
 ### Hol kaphatok támogatást az Aspose.Cells-hez?  
 Közösségi támogatást találhatsz a következő oldalon: [Aspose fórum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

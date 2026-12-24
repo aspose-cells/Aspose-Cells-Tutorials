@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET के साथ Excel स्वचालन में महारत हासिल करें: कार्यपुस्तिकाएँ बनाएँ, फ़ॉर्मेट करें और सहेजें
 
 ## परिचय
@@ -199,12 +192,3 @@ Aspose.Cells सुविधाओं का और अधिक पता ल�
 - **डाउनलोड करना**: Aspose.Cells का उपयोग करके आरंभ करें [विज्ञप्ति पृष्ठ](https://releases.aspose.com/cells/net/)
 - **खरीदना**: लाइसेंसिंग विकल्पों का अन्वेषण करें [खरीद पृष्ठ](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: सुविधाओं का परीक्षण करने के लिए एक परीक्षण डाउनलोड करें [एस्पोज रिलीज](https://releases.aspose.com/cells/net/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

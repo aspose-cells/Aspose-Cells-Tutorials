@@ -65,10 +65,6 @@ title: Cara Menambahkan Properti Kustom di Excel Menggunakan Java – Panduan Le
 url: /id/java/workbook-operations/how-to-add-custom-property-in-excel-using-java-complete-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Properti Kustom di Excel Menggunakan Java – Panduan Lengkap
 
 Pernah bertanya‑tanya **cara menambahkan properti kustom** ke workbook Excel dari Java? Mungkin Anda sedang membangun mesin pelaporan dan perlu menandai setiap file dengan identifier proyek, nomor versi, atau metadata apa pun yang dapat dibaca proses hilir Anda nanti. Kabar baiknya? Ini cukup mudah setelah Anda memiliki pustaka yang tepat.
@@ -242,17 +238,10 @@ Jika Anda merasa panduan ini membantu, pertimbangkan memberi bintang pada reposi
 
 ![Diagram showing how to add custom property to an Excel workbook using Java](/images/add-custom-property-diagram.png "How to add custom property example diagram")
 
-
 ## Apa yang Harus Anda Pelajari Selanjutnya?
-
 
 Tutorial berikut mencakup topik terkait yang membangun teknik yang ditunjukkan dalam panduan ini. Setiap sumber menyertakan contoh kode lengkap dengan penjelasan langkah‑per‑langkah untuk membantu Anda menguasai fitur API tambahan dan mengeksplorasi pendekatan implementasi alternatif dalam proyek Anda.
 
 - [How to Export Custom Excel Properties to PDF Using Aspose.Cells for Java](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Add Custom Content Type Properties to Excel Workbooks Using Aspose.Cells Java](/cells/english/java/tables-structured-references/aspose-cells-java-custom-content-types/)
 - [Efficiently Convert Excel to PDF with Custom Date Formats Using Aspose.Cells for Java](/cells/english/java/workbook-operations/render-excel-custom-date-formats-pdf-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

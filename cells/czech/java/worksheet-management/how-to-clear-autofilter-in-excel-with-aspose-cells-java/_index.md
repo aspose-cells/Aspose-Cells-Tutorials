@@ -54,10 +54,6 @@ title: Jak odstranit automatický filtr v Excelu pomocí Aspose.Cells (Java)
 url: /cs/java/worksheet-management/how-to-clear-autofilter-in-excel-with-aspose-cells-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vymazat automatický filtr v Excelu pomocí Aspose.Cells (Java)
 
 Vymazání automatického filtru v Excelu pomocí Aspose.Cells pro Java je častá potřeba při programovém generování reportů. Tento průvodce vám ukáže, jak rychle a bezpečně odstranit automatický filtr z listů Excelu, aby výsledný soubor vypadal čistě pro koncové uživatele.
@@ -232,8 +228,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Automatizace filtrování v Excelu pomocí Aspose.Cells v Javě: Komplexní průvodce implementací AutoFilter](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
 - [Implementace AutoFilter „Začíná na“ v Excelu pomocí Aspose.Cells Java](/cells/english/java/data-analysis/implement-autofilter-begins-with-aspose-cells-java/)
 - [Implementace AutoFilter „Končí na“ v Excelu pomocí Aspose.Cells pro Java: Komplexní průvodce](/cells/english/java/data-analysis/aspose-cells-java-autofilter-ends-with/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

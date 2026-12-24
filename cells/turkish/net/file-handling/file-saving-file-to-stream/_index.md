@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dosyayı Akışa Kaydetme
 
 ## giriiş
@@ -93,11 +87,3 @@ Evet, bir üyelik kaydı oluşturarak bunu sınırlı olarak kullanabilirsiniz. 
 Yardım isteyebilirsiniz [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells için geçici lisansı nasıl alabilirim?
 Başvuruda bulunabilirsiniz [geçici lisans](https://purchase.aspose.com/temporary-license/) Değerlendirme amaçlı ihtiyacınız varsa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

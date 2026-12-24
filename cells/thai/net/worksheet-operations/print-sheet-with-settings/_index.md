@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # พิมพ์แผ่นงานพร้อมการตั้งค่าเพิ่มเติม
 
 ## การแนะนำ
@@ -97,11 +91,3 @@ Aspose.Cells เสนอให้ทดลองใช้งานฟรี แ
 คุณสามารถปรับการตั้งค่าและตัวเลือกการพิมพ์ได้ผ่านทาง `ImageOrPrintOptions` และ `PrinterSettings` ชั้นเรียนตามความต้องการของคุณ
 ### ฉันสามารถค้นหาการสนับสนุนสำหรับ Aspose.Cells ได้ที่ไหน  
 คุณสามารถขอความช่วยเหลือจากชุมชน Aspose ได้โดยไปที่ [ฟอรั่มสนับสนุน](https://forum-aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

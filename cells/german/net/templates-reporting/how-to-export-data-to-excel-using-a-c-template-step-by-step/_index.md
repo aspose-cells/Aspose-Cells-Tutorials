@@ -57,10 +57,6 @@ title: Wie man Daten mit einer C#‑Vorlage nach Excel exportiert – Schritt‑
 url: /de/net/templates-reporting/how-to-export-data-to-excel-using-a-c-template-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So exportieren Sie Daten nach Excel mit einer C#‑Vorlage – Schritt‑für‑Schritt‑Anleitung
 
 Wenn Sie **Daten nach Excel exportieren** müssen aus einer .NET‑Anwendung, zeigt Ihnen diese Anleitung eine vollständige Lösung, die End‑zu‑End läuft. Durch das Laden einer Excel‑Vorlage, die bereits Smart‑Marker‑Tags enthält, können Sie **die Excel‑Erstellung automatisieren** und einen professionellen **employee report Excel** erzeugen, ohne Code Zeile‑für‑Zeile zu schreiben.
@@ -282,8 +278,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Daten nach Excel exportieren: Vorlage aus einem Array in C# füllen](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-populate-a-template-from-an-array-in-c/)
 - [Daten nach Excel exportieren – Vollständige Anleitung zum Befüllen einer Excel‑Vorlage mit Smart](/cells/english/net/smart-markers-dynamic-data/export-data-to-excel-complete-guide-to-populate-excel-templa/)
 - [Wie man eine Vorlage lädt und einen Excel‑Bericht mit SmartMarker erstellt](/cells/english/net/smart-markers-dynamic-data/how-to-load-template-and-create-excel-report-with-smartmarke/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

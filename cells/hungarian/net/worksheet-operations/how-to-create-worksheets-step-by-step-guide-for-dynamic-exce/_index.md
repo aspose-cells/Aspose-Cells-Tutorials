@@ -24,10 +24,6 @@ title: Munkalapok létrehozása – Lépésről lépésre útmutató a dinamikus
 url: /hu/net/worksheet-operations/how-to-create-worksheets-step-by-step-guide-for-dynamic-exce/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan hozzunk létre munkalapokat – Teljes C# útmutató
 
 Gondoltad már valaha, **hogyan hozzunk létre munkalapokat** menet közben anélkül, hogy minden alkalommal manuálisan megnyitnád az Excelt? Nem vagy egyedül. Sok fejlesztő szembesül nehézséggel, amikor **Excel lapokat kell generálni** adatforrásokból, és minden lapnak jelentős, dinamikus nevet szeretne adni. A jó hír? Az Aspose.Cells segítségével automatizálhatod az egész folyamatot, **process master sheet**, és végül **save workbook as XLSX** csak néhány kódsorral.
@@ -259,8 +255,3 @@ Ezek a kiegészítések mind a **process master sheet** koncepcióra épülnek, 
 Megtettük a teljes folyamatot: egy munkafüzet inicializálásától, a smart‑marker beillesztésén, a **dynamic worksheet names** konfigurálásán, a master sheet **generate Excel sheets** feldolgozásán, egészen a **saving the workbook as XLSX**-ig. A példa teljes, futtatható, és bemutatja a legjobb gyakorlatokat mind a teljesítmény, mind a karbantarthatóság szempontjából.  
 
 Próbáld ki, finomítsd a névmintát, tápláld valós üzleti adatokkal, és nézd, ahogy az Excel automatizáció felrepül. Ha bármilyen problémába ütközöl, írj egy megjegyzést alább – jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

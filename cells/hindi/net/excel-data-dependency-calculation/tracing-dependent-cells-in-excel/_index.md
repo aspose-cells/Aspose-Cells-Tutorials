@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल में आश्रित कोशिकाओं का अनुरेखण
 
 ## परिचय
@@ -148,11 +142,3 @@ Aspose.Cells .NET अनुप्रयोगों में Excel फ़ाइ
 
 ### क्या मैं Aspose.Cells खरीद सकता हूँ?
 हाँ! आप उनके माध्यम से Aspose.Cells खरीद सकते हैं [खरीदें पेज](https://purchase.aspose.com/buy) लचीले लाइसेंसिंग विकल्पों के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

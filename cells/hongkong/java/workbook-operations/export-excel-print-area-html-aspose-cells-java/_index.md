@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 掌握 Aspose.Cells Java：載入和匯出 Excel 的列印區域為 HTML
 
 ## 介紹
@@ -228,11 +221,3 @@ wb.save(outDir + "/outputInlineCharts.html", options);
 - **免費試用：** 取得試用許可證以測試功能 [Aspose 免費試用](https://releases.aspose.com/cells/java/)
 - **臨時執照：** 申請臨時許可證以進行延長評估 [許可證頁面](https://purchase。aspose.com/temporary-license/).
 - **支持：** 從社區或 Aspose 支援團隊獲取協助 [論壇](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

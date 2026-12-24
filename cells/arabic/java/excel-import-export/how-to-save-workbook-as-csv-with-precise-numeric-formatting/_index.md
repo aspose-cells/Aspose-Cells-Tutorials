@@ -35,10 +35,6 @@ title: كيفية حفظ دفتر العمل كملف CSV مع تنسيق رقم
 url: /ar/java/excel-import-export/how-to-save-workbook-as-csv-with-precise-numeric-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ المصنف كملف CSV مع تنسيق عددي دقيق في Java
 
 إذا كنت بحاجة إلى **حفظ المصنف كملف CSV** والحفاظ على القيم الرقمية تحت السيطرة، فإن هذا الدليل يوضح لك بالضبط كيفية القيام بذلك. سواءً كنت تقوم بتصدير Excel إلى CSV لسلاسل البيانات اللاحقة أو تحويل مصنف إلى CSV للتقارير، فإن الخطوات أدناه توفر لك حلاً كاملاً وجاهزًا للتنفيذ.
@@ -216,8 +212,3 @@ public static void exportToCsv(String excelPath, String csvPath, int precision) 
 - [حفظ المصنف كملف CSV – دليل Java كامل لتصدير Excel إلى CSV](/cells/english/java/excel-import-export/save-workbook-as-csv-complete-java-guide-to-export-excel-to/)
 - [حفظ المصنف كملف CSV باستخدام Aspose.Cells for Java – دليل خطوة بخطوة](/cells/english/java/excel-import-export/save-workbook-as-csv-using-aspose-cells-for-java-step-by-ste/)
 - [كيفية تحميل وحفظ Excel كملف CSV باستخدام Aspose.Cells for Java: دليل شامل](/cells/english/java/workbook-operations/aspose-cells-java-load-save-excel-csv/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET による Excel データ管理のマスター: 開発者とアナリストのための総合ガイド
 
 ## 導入
@@ -156,11 +149,3 @@ A5: データベース、クラウド サービス、その他のソフトウェ
 - **サポート**訪問 [Asposeフォーラム](https://forum.aspose.com/c/cells/9) コミュニティのサポートのため。
 
 今すぐ Aspose.Cells を使い始めて、.NET アプリケーションで Excel データを処理する方法を変革しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

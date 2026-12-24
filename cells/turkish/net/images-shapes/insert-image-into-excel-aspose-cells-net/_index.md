@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanarak Excel'e Resim Ekleme
 
 Günümüzün veri odaklı dünyasında, raporları ve sunumları görsellerle zenginleştirmek yaygın bir gerekliliktir. İster Excel'de satış raporları ister proje planları oluşturuyor olun, görselleri yerleştirmek belgelerinizin kalitesini önemli ölçüde artırabilir. Bu eğitim, Java kullanarak bir URL'den bir görseli indirme ve bunu Aspose.Cells for .NET kullanarak bir Excel çalışma kitabına ekleme konusunda size rehberlik eder. Bu kılavuzu izleyerek, belge özelleştirmesini verimli bir şekilde otomatikleştirmeyi öğreneceksiniz.
@@ -164,11 +157,3 @@ A3: Kesinlikle, Aspose.Cells satır, sütun dizinleri, ölçekleme faktörleri v
 
 **S4: Bir resim indirilemez veya eklenemez ise ne yapmalıyım?**
 A4: Kodunuzda hata işleme mekanizmaları uygulayın. İndirme sorunları için ağ bağlantısını kontrol edin ve eklemeden önce görüntü biçimi uyumluluğunu doğrulayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

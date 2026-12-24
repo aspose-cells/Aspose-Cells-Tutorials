@@ -54,10 +54,6 @@ title: Crear libro de Excel con Python – Guía completa de estilo y formato co
 url: /es/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear libro de Excel con Python – Guía completa de estilo y formato condicional
 
 ¿Alguna vez te has preguntado cómo **crear libro de Excel con Python** desde cero sin abrir Excel tú mismo? No estás solo. Muchos desarrolladores necesitan generar informes, paneles o incluso simples registros de datos al vuelo, y hacerlo programáticamente ahorra horas de trabajo manual.
@@ -342,17 +338,10 @@ class ConditionalFormatting:
     def get_cell_area_by_name(name:
 ```
 
-
 ## ¿Qué deberías aprender a continuación?
-
 
 Los siguientes tutoriales cubren temas estrechamente relacionados que amplían las técnicas demostradas en esta guía. Cada recurso incluye ejemplos de código completos y explicaciones paso a paso para ayudarte a dominar funciones adicionales de la API y explorar enfoques de implementación alternativos en tus propios proyectos.
 
 - [Automatización de Excel con Aspose.Cells .NET: crear libro de trabajo y establecer enlaces externos](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Domina el formato de celdas de Excel y la gestión de libros de trabajo con Aspose.Cells para .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Automatización de Excel: crear un libro de trabajo y añadir un ListBox usando Aspose.Cells para .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

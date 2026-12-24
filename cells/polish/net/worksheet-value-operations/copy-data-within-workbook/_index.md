@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kopiowanie danych w skoroszycie za pomocą Aspose.Cells
 
 ## Wstęp
@@ -80,11 +74,3 @@ Oczywiście! Aspose.Cells obsługuje zarówno środowiska .NET Framework, jak i 
 Ten `AddCopy` Metoda ta zachowuje całą zawartość i formatowanie, dzięki czemu skopiowany arkusz będzie wyglądał dokładnie tak samo jak oryginał.
 ### Co zrobić, jeśli chcę skopiować arkusz do innego skoroszytu?
 Możesz użyć `Copy` metoda z odwołaniem do innego skoroszytu, np. `sheets.Add().Copy(wb.Worksheets["Sheet1"]);`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

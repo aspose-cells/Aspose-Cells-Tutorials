@@ -23,10 +23,6 @@ title: Criar Pasta de Trabalho Excel C# – Guia Passo a Passo com Formatação 
 url: /pt/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel C# – Tutorial Completo de Programação
 
 Já precisou **criar excel workbook c#** dinamicamente mas não sabia por onde começar? Você não está sozinho—muitos desenvolvedores encontram essa barreira ao automatizar relatórios pela primeira vez. Neste guia vamos mostrar exatamente como criar excel workbook c# com Aspose.Cells, aplicar formatação condicional, importar datatable para excel e, finalmente, salvar a pasta de trabalho como xlsx.  
@@ -217,8 +213,3 @@ Sinta‑se à vontade para experimentar diferentes regras condicionais, cores ou
 ---
 
 *Pronto para tentar por conta própria? Pegue o código, execute‑o e abra o `SmartMarkersConditional.xlsx` gerado. Se encontrar algum problema, deixe um comentário abaixo—bom código!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells .NET: تصفية واسترداد مؤشرات الصفوف المخفية
 
 في عالمنا اليوم الذي يعتمد على البيانات، يُعدّ العمل بكفاءة مع ملفات Excel أمرًا بالغ الأهمية للشركات والمطورين على حد سواء. سواء كنت تُؤتمت التقارير أو تُحلل مجموعات البيانات، فإن القدرة على التعامل مع جداول بيانات Excel برمجيًا تُوفّر عليك ساعات لا تُحصى. سيُرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells .NET لتطبيق المُرشّحات واسترجاع مؤشرات الصفوف المخفية بكفاءة.
@@ -172,11 +165,3 @@ for (int i = 0; i < rowIndices.Length; i++)
 - **الشراء والتجربة**:للحصول على الترخيص، قم بزيارة [شراء Aspose](https://purchase.aspose.com/buy) وحاول مع [رخصة تجريبية مجانية](https://releases.aspose.com/cells/net/)
 
 ابدأ رحلتك لإتقان معالجة بيانات Excel باستخدام Aspose.Cells لـ .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

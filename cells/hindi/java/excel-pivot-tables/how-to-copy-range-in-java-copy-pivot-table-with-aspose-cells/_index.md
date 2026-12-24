@@ -53,10 +53,6 @@ title: जावा में रेंज कैसे कॉपी करे�
 url: /hi/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java में रेंज कॉपी कैसे करें – Aspose.Cells के साथ पिवट टेबल कॉपी करें
 
 क्या आपने कभी सोचा है कि **रेंज कैसे कॉपी करें** एक Excel वर्कबुक से दूसरे में पिवट टेबल की अखंडता खोए बिना? आप अकेले नहीं हैं। कई रिपोर्टिंग पाइपलाइन में *Excel रेंज डुप्लिकेट* करने की आवश्यकता होती है जबकि पिवट लॉजिक को संरक्षित रखना एक दैनिक सिरदर्द बन जाता है। सौभाग्य से, Aspose.Cells for Java इसे आसान बना देता है, और इस ट्यूटोरियल में हम एक पूर्ण, चलाने योग्य उदाहरण के माध्यम से आपको दिखाएंगे कि कैसे **load Excel workbook**, पिवट टेबल कॉपी करें, और परिणाम सहेजें।
@@ -257,8 +253,3 @@ public class CopyPivotDemo {
 - [Aspose.Cells Java में वर्कबुक स्कोप के साथ नेम्ड रेंज को लागू करने का तरीका – उन्नत Excel डेटा प्रबंधन के लिए](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
 - [Aspose.Cells Java का उपयोग करके Excel में कई कॉलम कॉपी करने का तरीका: एक पूर्ण गाइड](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Excel Aspose Cells .NET में रेंज डेटा कॉपी करना](/cells/hindi/net/range-management/excel-aspose-cells-dotnet-copy-range-data/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

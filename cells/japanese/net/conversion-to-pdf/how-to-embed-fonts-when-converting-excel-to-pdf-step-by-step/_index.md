@@ -65,10 +65,6 @@ title: Excel を PDF に変換するときにフォントを埋め込む方法 �
 url: /ja/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel を PDF に変換するときにフォントを埋め込む方法 – 完全チュートリアル
 
 Excel を PDF に変換するときにフォントを埋め込む方法が気になったことはありませんか？出力が元のスプレッドシートとまったく同じに見えるようにしたいですよね。フォントが欠落したり置き換えられたりする問題はよくある頭痛の種です。特に、同じフォントがインストールされていない同僚と PDF を共有する場合は顕著です。このガイドでは、**Excel を PDF に変換**するだけでなく、フォントがファイルに同梱されることを保証する、簡潔で完全に動作するソリューションを順を追って説明します。  
@@ -235,8 +231,3 @@ A: はい。`pdfOptions.FontEmbeddingMode = FontEmbeddingMode.Custom` を使用�
 - [Aspose.Cells for .NET を使用してカスタムフォントで Excel ワークブックを PDF に保存する](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Aspose Cells Net でカスタムフォントを使用して Excel ワークブックを PDF に保存](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Aspose Cells Net でカスタムフォントを使用して Excel ワークブックを PDF に保存](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

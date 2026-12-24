@@ -69,10 +69,6 @@ title: Come incorporare i caratteri durante la conversione da Excel a PDF – Gu
 url: /it/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come incorporare i font durante la conversione da Excel a PDF – Tutorial completo
 
 Ti sei mai chiesto **come incorporare i font durante la conversione da Excel a PDF** affinché il risultato sia esattamente come il foglio di calcolo originale? Non sei solo: font mancanti o sostituiti sono un problema comune, soprattutto quando condividi PDF con colleghi che non hanno gli stessi caratteri installati. In questa guida percorreremo una soluzione concisa e funzionante che non solo **convert Excel to PDF** ma garantisce anche che i font viaggino con il file.  
@@ -257,8 +253,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Save Excel Workbook as PDF with Custom Fonts using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/german/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
 - [Save Excel Workbook Pdf Custom Fonts Aspose Cells Net](/cells/french/net/workbook-operations/save-excel-workbook-pdf-custom-fonts-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

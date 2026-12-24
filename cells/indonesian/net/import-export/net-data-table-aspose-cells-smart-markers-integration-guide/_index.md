@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Integrasikan .NET DataTable dengan Penanda Cerdas Aspose.Cells: Panduan Langkah demi Langkah
 
 ## Bevezetés
@@ -176,12 +169,3 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan templat 
 - **Letöltés**: [Aspose.Cells kiadások](https://releases.aspose.com/cells/net/)
 - **Licenc vásárlása**: [Vásároljon Aspose.Cells-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: [Dapatkan Uji Coba Gratis](https://purchase.aspose.com/temporary-license/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 18
 url: /net/rendering-and-export/render-limited-number-of-sequential-pages/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Render Sequential Pages in Aspose.Cells
 
 ## Introduction
@@ -105,11 +99,3 @@ For large files, consider breaking up the render into smaller sections to manage
 Yes, `ImageOrPrintOptions` allows setting DPI for custom resolution by using `HorizontalResolution` and `VerticalResolution`.
 ### What if I need to render only a portion of a page?  
 You can use the `PrintArea` property in `PageSetup` to define specific areas on a worksheet to render.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ title: Πώς να αντιγράψετε ένα φύλλο Excel και να δ
 url: /el/java/excel-pivot-tables/how-to-duplicate-an-excel-sheet-and-keep-pivot-tables-intact/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αντιγράψετε ένα φύλλο Excel και να διατηρήσετε τα pivot tables αμετάβλητα σε Java
 
 Αν χρειάζεστε **να αντιγράψετε ένα φύλλο Excel** ενώ διατηρείτε κάθε pivot table ενεργό, αυτός ο οδηγός σας δείχνει ακριβώς πώς. Θα δείτε μια σύντομη λύση που αντιγράφει ένα φύλλο, αντιγράφει μια συγκεκριμένη περιοχή και ακόμη αντιγράφει ένα pivot table σε άλλο βιβλίο εργασίας — όλα σε καθαρή Java χρησιμοποιώντας το Aspose.Cells.
@@ -216,8 +212,3 @@ System.out.println("Pivot cache ID: " + pt.getCacheIndex());
 - [Πώς να αντιγράψετε φύλλο εργασίας και να διατηρήσετε τα pivot tables σε Java](/cells/english/java/excel-pivot-tables/how-to-duplicate-worksheet-and-preserve-pivot-tables-in-java/)
 - [Πώς να αντιγράψετε Pivot Table σε Java – Πλήρης Οδηγός Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Πώς να αντιγράψετε περιοχή και να διατηρήσετε ένα pivot table σε Java](/cells/english/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

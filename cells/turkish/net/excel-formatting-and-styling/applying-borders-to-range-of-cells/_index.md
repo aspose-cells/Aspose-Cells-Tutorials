@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Hücre Aralığına Kenarlık Uygulama
 
 ## giriiş
@@ -96,11 +90,3 @@ Belgeleri bulabilirsiniz [Burada](https://reference.aspose.com/cells/net/).
 Aspose.Cells, XLS, XLSX, ODS ve daha fazlası dahil olmak üzere çeşitli Excel formatlarıyla çalışabilir.
 ### Aspose.Cells sorunlarıyla ilgili desteği nasıl alabilirim?
 Destek almak için şu adresi ziyaret edebilirsiniz: [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

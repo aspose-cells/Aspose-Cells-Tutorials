@@ -7,12 +7,6 @@
 "weight": 34
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Läser in och sparar Excel-filer med alternativ
 
 ## Introduktion
@@ -36,11 +30,3 @@ Lär dig hur du inaktiverar kommentarer som visas på lägre nivåer när du spa
 Lär dig hur du skapar en ny arbetsbok i C# och laddar en Excel-fil med japansk kalender med Aspose.Cells för .NET.
 ### [Läs Excel-fil C# – Så laddar du Excel-arbetsbok C# effektivt](./read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 Lär dig hur du läser en Excel-fil och laddar en arbetsbok i C# på ett effektivt sätt med Aspose.Cells för .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

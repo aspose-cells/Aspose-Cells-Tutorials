@@ -12,12 +12,6 @@ url: /hu/java/charts-graphs/aspose-cells-java-copy-chart-worksheets/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan másolhat diagramot munkalapok között az Aspose.Cells for Java segítségével
 
 ## Bevezetés
@@ -218,11 +212,3 @@ A: Az Aspose.Cells for Java támogatja a JDK 8 és újabb verziókat.
 **Utoljára frissítve:** 2026-04-05  
 **Tesztelve:** Aspose.Cells 25.3 for Java  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

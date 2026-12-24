@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zugriff auf Excel-Weberweiterungsinformationen mit Aspose.Cells
 
 ## Einführung
@@ -102,11 +96,3 @@ Absolut! Aspose.Cells kann verschiedene Datentypen wie Formeln, Diagramme und Pi
 Sie können die [Dokumentation](https://reference.aspose.com/cells/net/) für detaillierte Anleitungen und Ressourcen.
 ### Gibt es eine kostenlose Testversion für Aspose.Cells?
 Ja! Sie können eine kostenlose Testversion erhalten [Hier](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

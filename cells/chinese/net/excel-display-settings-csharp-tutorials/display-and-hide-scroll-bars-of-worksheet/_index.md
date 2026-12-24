@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 显示和隐藏工作表的滚动条
 
 ## 介绍
@@ -48,7 +42,6 @@ using Aspose.Cells;
 
 您可以在此处指定要使用的 Excel 文件的路径。
 
-
 ```csharp
 string dataDir = "YOUR DOCUMENT DIRECTORY";
 ```
@@ -58,7 +51,6 @@ string dataDir = "YOUR DOCUMENT DIRECTORY";
 ## 步骤2：创建文件流
 
 在这里，您创建一个文件流来读取 Excel 文件。
-
 
 ```csharp
 FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
@@ -70,7 +62,6 @@ FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
 
 接下来，您需要创建一个 `Workbook` 在代码中代表您的 Excel 文件的对象。
 
-
 ```csharp
 Workbook workbook = new Workbook(fstream);
 ```
@@ -80,7 +71,6 @@ Workbook workbook = new Workbook(fstream);
 ## 步骤4：隐藏垂直滚动条
 
 现在到了最有趣的部分！您可以隐藏垂直滚动条，以创建更简洁的界面。
-
 
 ```csharp
 workbook.Settings.IsVScrollBarVisible = false;
@@ -92,7 +82,6 @@ workbook.Settings.IsVScrollBarVisible = false;
 
 与垂直滚动一样，您也可以隐藏水平滚动条。
 
-
 ```csharp
 workbook.Settings.IsHScrollBarVisible = false;
 ```
@@ -103,7 +92,6 @@ workbook.Settings.IsHScrollBarVisible = false;
 
 更改可见性设置后，您需要保存更改。 
 
-
 ```csharp
 workbook.Save(dataDir + "output.xls");
 ```
@@ -113,7 +101,6 @@ workbook.Save(dataDir + "output.xls");
 ## 步骤 7：关闭文件流
 
 最后，请务必记得关闭文件流以释放系统资源。
-
 
 ```csharp
 fstream.Close();
@@ -141,11 +128,3 @@ Aspose.Cells 并非完全免费，但您可以在限定时间内免费试用，�
 
 ### 如果我在使用 Aspose.Cells 时遇到问题怎么办？  
 您可以在 Aspose 支持论坛寻求帮助或报告问题 [这里](https://forum。aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

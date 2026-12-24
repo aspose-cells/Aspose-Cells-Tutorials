@@ -26,10 +26,6 @@ title: Hogyan nevezhetünk át táblát Excelben C#‑val – Lépésről lépé
 url: /hu/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan nevezzen át táblát Excelben C#‑val – Lépés‑ről‑lépésre útmutató
 
 Gondolkodtál már azon, **how to rename table** programozott módon egy Excel munkafüzetben? Lehet, hogy egy havi jelentést automatizálsz, és az alapértelmezett „Table1” már nem elegendő. A jó hír? Egy tábla átnevezése gyerekjáték, ha C#‑t és az Aspose.Cells könyvtárat használod.
@@ -253,8 +249,3 @@ ws.ListObjects[index].Name = "NewSalesTable";
 Próbáld ki a saját jelentéseidben—lehet, hogy átnevezed a “RawData” táblát egy üzleti szempontból barátságosabb névre, vagy a hónap alapján generálsz neveket menet közben. A minta skálázható, akár egyetlen lapot, akár egy teljes munkafüzetgyűjteményt kezelsz.
 
 Ha hasznosnak találtad ezt az útmutatót, érdemes megtekinteni a kapcsolódó témákat, például **how to add a new table**, **how to delete a table**, vagy **how to format table styles programmatically**. Folytasd a kísérletezést, és jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

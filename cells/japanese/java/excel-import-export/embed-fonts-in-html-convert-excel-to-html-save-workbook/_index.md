@@ -47,10 +47,6 @@ title: HTMLにフォントを埋め込む – ExcelをHTMLに変換してブッ�
 url: /ja/java/excel-import-export/embed-fonts-in-html-convert-excel-to-html-save-workbook/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML にフォントを埋め込む – Excel を HTML に変換してブックを保存
 
 Excel を HTML に変換するときに **HTML にフォントを埋め込む** 必要はありませんか？レポート ポータルを構築していて、デフォルトの Web フォントでは物足りないときなどに役立ちます。良いニュースは、見た目が地味で汎用的になる必要はないということです。Aspose.Cells を使えば、スプレッドシートで使用した正確な書体を生成された HTML ファイルにそのまま詰め込むことができます。
@@ -235,8 +231,3 @@ Happy coding, and enjoy the pixel‑perfect HTML you can now serve directly from
 - [Convert Excel to HTML in Java Using Aspose.Cells: A Step-by-Step Guide](/cells/english/java/workbook-operations/convert-excel-html-aspose-cells-java/)
 - [Export Excel to HTML Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/workbook-operations/export-excel-to-html-aspose-cells-java/)
 - [Export Excel to HTML using IStreamProvider & Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/export-excel-html-streamprovider-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

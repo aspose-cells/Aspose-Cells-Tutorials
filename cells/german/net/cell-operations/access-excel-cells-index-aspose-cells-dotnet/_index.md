@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Zugriff auf Excel-Zellen nach Index mit Aspose.Cells für .NET
 
 Willkommen zu diesem umfassenden Leitfaden zum Zugriff auf Excel-Zellen über ihre Zeilen- und Spaltenindizes mit Aspose.Cells für .NET. Wenn Sie Daten programmgesteuert bearbeiten oder aus Excel-Dateien extrahieren möchten, bietet Ihnen dieses Tutorial die notwendigen Tools und Techniken.
@@ -131,11 +124,3 @@ A: Erwägen Sie die Verwendung der Streaming-Funktionen von Aspose.Cells, um Dat
 - **Support-Forum:** Bei Fragen besuchen Sie die [Aspose-Supportforum](https://forum.aspose.com/c/cells/9).
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Cells für .NET und revolutionieren Sie die Art und Weise, wie Sie Excel-Dateien in Ihren Anwendungen verarbeiten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

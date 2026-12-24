@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment actualiser les objets OLE dans Excel avec Aspose.Cells .NET
 
 ## Introduction
@@ -168,11 +161,3 @@ Prêt à mettre cette solution en pratique ? Essayez-la dans votre prochain pro
 - **Soutien**: [Forum communautaire Aspose](https://forum.aspose.com/c/cells/9)
 
 En suivant ce guide, vous serez bien équipé pour gérer et actualiser efficacement les objets OLE de vos classeurs Excel. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

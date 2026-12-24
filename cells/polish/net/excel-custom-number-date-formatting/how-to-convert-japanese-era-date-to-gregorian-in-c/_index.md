@@ -53,10 +53,6 @@ title: Jak przekonwertować japońską datę z erą na kalendarz gregoriański w
 url: /pl/net/excel-custom-number-date-formatting/how-to-convert-japanese-era-date-to-gregorian-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak przekonwertować japoński kalendarz era na datę gregoriańską w C#
 
 Jeśli potrzebujesz **konwertować japońskie daty era** na daty gregoriańskie w C#, ten przewodnik pokaże Ci dokładnie, jak to zrobić. Niezależnie od tego, czy przetwarzasz starsze dane, odczytujesz dane wejściowe od użytkownika, czy generujesz raporty, biblioteka Aspose.Cells ułatwia konwersję. Dodatkowo odkryjesz najlepszy sposób **jak konwertować japoński kalendarz** przy pracy z arkuszami kalkulacyjnymi.
@@ -229,8 +225,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Parse Japanese Era Date in C# with Aspose.Cells – Full Guide](/cells/english/net/excel-custom-number-date-formatting/parse-japanese-era-date-in-c-with-aspose-cells-full-guide/)
 - [Enable Japanese Era Parsing in C# with Aspose.Cells](/cells/english/net/workbook-settings/enable-japanese-era-parsing-in-c-with-aspose-cells/)
 - [How to create workbook and convert string to date in C#](/cells/english/net/excel-custom-number-date-formatting/how-to-create-workbook-and-convert-string-to-date-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

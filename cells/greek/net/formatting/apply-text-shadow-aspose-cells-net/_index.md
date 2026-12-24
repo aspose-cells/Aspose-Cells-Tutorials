@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Πώς να εφαρμόσετε σκιά κειμένου στο Excel χρησιμοποιώντας το Aspose.Cells .NET
 
 ## Εισαγωγή
@@ -142,11 +135,3 @@ wb.Save(outputDir + "/outputSettingTextEffectsShadowOfShapeOrTextbox.xlsx", Save
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμή για να αξιολογήσετε το Aspose.Cells.
 - **Προσωρινή Άδεια**: Ζητήστε ένα εάν χρειάζεστε εκτεταμένη πρόσβαση.
 - **Υποστήριξη**: Επικοινωνήστε μαζί μας στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/cells/9) για βοήθεια.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

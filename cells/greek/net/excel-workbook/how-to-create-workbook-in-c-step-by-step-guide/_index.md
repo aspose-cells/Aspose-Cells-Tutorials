@@ -25,10 +25,6 @@ title: Πώς να δημιουργήσετε βιβλίο εργασίας σε
 url: /el/net/excel-workbook/how-to-create-workbook-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε Workbook σε C# – Πλήρης Προγραμματιστικός Οδηγός
 
 Έχετε αναρωτηθεί ποτέ **πώς να δημιουργήσετε workbook** σε C# χωρίς να περνάτε ώρες ψάχνοντας παραδείγματα; Δεν είστε μόνοι. Σε πολλά έργα—είτε δημιουργείτε μηχανή αναφορών, γεννήτρια τιμολογίων ή εργαλείο εξαγωγής δεδομένων—η δυνατότητα δημιουργίας αρχείου Excel επί τόπου είναι πραγματικός ενισχυτής παραγωγικότητας.
@@ -258,8 +254,3 @@ foreach (Worksheet sheet in wb.Worksheets)
 * **Pro tip:** Χρησιμοποιήστε περιγραφικά ονόματα φύλλων (`Detail_${MasterId}`) για ευκολότερη πλοήγηση από τους τελικούς χρήστες.  
 * **Προσοχή σε:** Διπλότυπα ονόματα φύλλων όταν δύο εγγραφές master έχουν το ίδιο ID. Βεβαιωθείτε ότι το κλειδί master είναι πραγματικά μοναδικό.  
 * **Tip απόδοσης:** Αν δημιουργείτε χιλιάδες γραμμές, καλέστε `Workbook.BeginUpdate()` πριν την επεξεργασία και `Workbook.EndUpdate` μετά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

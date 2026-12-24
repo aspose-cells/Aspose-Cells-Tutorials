@@ -7,12 +7,6 @@ weight: 20
 url: /net/workbook-operations/get-odata-details/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Get OData Details from Workbook using Aspose.Cells
 
 ## Introduction
@@ -86,11 +80,3 @@ Yes! You can try out Aspose.Cells for free. Just head over to the [free trial pa
 If you need help, the best place to visit is the [Aspose support forum](https://forum.aspose.com/c/cells/9), where you can ask questions and connect with other users.
 ### Can I use Aspose.Cells for commercial purposes?  
 Yes, you can! Just keep in mind that you’ll need to purchase a license. You may check the pricing options on the [buy page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

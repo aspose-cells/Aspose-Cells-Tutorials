@@ -44,10 +44,6 @@ title: Applicare SmartMarker al foglio di lavoro in C# – Guida completa
 url: /it/net/smart-markers-dynamic-data/apply-smartmarker-to-worksheet-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Applica SmartMarker al foglio di lavoro in C# – Guida completa
 
 Ti sei mai chiesto come **applicare SmartMarker al foglio di lavoro** senza lottare con riferimenti di cella a basso livello? Non sei l'unico. In molti scenari di reporting, hai un modello di dati master‑detail e hai bisogno che il foglio di calcolo si espanda automaticamente—esattamente ciò in cui SmartMarker eccelle.
@@ -243,8 +239,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Automazione Excel in .NET: Utilizzo di Aspose.Cells per la creazione di FileStream e protezione del foglio di lavoro](/cells/english/net/security-protection/excel-automation-aspose-cells-filestream-protection/)
 - [Come dividere i riquadri del foglio di lavoro in Excel usando Aspose.Cells .NET per un'analisi dei dati migliorata](/cells/english/net/worksheet-management/split-worksheet-panes-excel-aspose-cells-dotnet/)
 - [Generare miniature dei fogli di lavoro Excel usando Aspose.Cells per .NET | Guida passo passo](/cells/english/net/images-shapes/generate-excel-worksheet-thumbnails-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

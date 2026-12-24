@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java Kullanarak Biçimlendirmeyle Satır Ekleme
 
 ## giriiş
@@ -158,11 +151,3 @@ Bu eğitimde, Aspose.Cells Java kullanarak bir Excel dosyasına biçimlendirmeyl
 - **Destek**: [Aspose Forumları](https://forum.aspose.com/c/cells/9)
 
 Bu çözümü Java uygulamanızda uygulamaya hazır mısınız? Deneyin ve Aspose.Cells'in Excel dosya işlemlerinizi nasıl kolaylaştırabileceğini görün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

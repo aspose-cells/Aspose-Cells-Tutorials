@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Validação de dados decimais no Excel
 
 ## Introdução
@@ -78,7 +72,6 @@ Workbook workbook = new Workbook();
 Pense em uma pasta de trabalho como uma tela em branco para seus dados. Nesse ponto, ela não tem conteúdo, mas está pronta para ser pintada.
 
 ## Etapa 4: Crie e acesse a planilha
-
 
 Agora, vamos criar uma planilha e acessar a primeira planilha na pasta de trabalho:
 
@@ -218,11 +211,3 @@ Com o Aspose.Cells, você pode validar vários tipos de dados, incluindo número
 
 ### Onde posso encontrar mais documentação do Aspose.Cells?
 Você pode explorar a extensa documentação [aqui](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

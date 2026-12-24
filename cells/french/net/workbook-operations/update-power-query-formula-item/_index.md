@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mettre à jour l'élément de formule Power Query dans le classeur
 
 ## Introduction
@@ -90,12 +84,3 @@ Le processus décrit se concentre sur la mise à jour des éléments Power Query
 Consultez la documentation pour des conseils complets et des exemples. Visitez le [documentation](https://reference.aspose.com/cells/net/).
 ### Comment signaler des bugs ou des problèmes avec Aspose.Cells ?
 Vous pouvez les contacter sur leur forum pour obtenir de l'aide concernant tout problème que vous rencontrez.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

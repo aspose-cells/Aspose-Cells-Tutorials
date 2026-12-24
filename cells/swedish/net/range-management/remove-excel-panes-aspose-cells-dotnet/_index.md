@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här tar du bort rutor i Excel med hjälp av Aspose.Cells för .NET (C#-guide)
 
 ## Introduktion
@@ -173,12 +166,3 @@ Genom att följa den här guiden har du lärt dig hur du tar bort rutor från Ex
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att utnyttja funktionerna i Aspose.Cells för .NET kan du höja din Excel-filhantering till nya höjder. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

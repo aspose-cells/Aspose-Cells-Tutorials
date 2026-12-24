@@ -23,10 +23,6 @@ title: 如何在 C# 中複製樞紐分析表 – 將 Excel 轉換為 PPTX、複�
 url: /zh-hant/net/pivot-tables/how-to-copy-pivot-table-in-c-convert-excel-to-pptx-copy-rang/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中複製樞紐分析表 – 完整的 Excel 轉 PPTX 指南
 
 從一個工作簿複製樞紐分析表到另一個工作簿是自動化 Excel 報表時常見的問題。在本教學中，我們將使用 **Aspose.Cells for .NET** 逐步說明三個實務情境：複製樞紐分析表範圍、將工作表匯出為可編輯文字方塊的 PPTX 檔案，以及透過 Smart Markers 將 JSON 陣列填入單一儲存格。  
@@ -228,8 +224,3 @@ A: 可以。對每個工作表迴圈，使用相同的 `ImageOrPrintOptions` 呼
 
 **Q: 若我的 JSON 陣列包含巢狀物件該怎麼辦？**  
 A: 將 `ArrayAsSingle = false`，並使用自訂模板來迭代
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

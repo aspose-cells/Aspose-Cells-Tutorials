@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Munkafüzet-tervezés és SmartMarker-feldolgozás elsajátítása Aspose.Cells Java-val
 
 Üdvözlünk az Aspose.Cells Java-ban való használatának átfogó útmutatójában, amely munkafüzetek tervezését és intelligens jelölők hatékony feldolgozását ismerteti! Ha egyszerűsíteni szeretné az Excel automatizálási feladatait, különösen az adatvezérelt jelentések kezelésekor, ez az oktatóanyag végigvezet minden szükséges lépésen. A tanfolyam végére jártas leszel a dinamikus Excel-jelentések SmartMarker technológia használatával történő létrehozásában.
@@ -202,11 +195,3 @@ A következő lépések közé tartozik a bonyolultabb sablonokkal való kísér
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 
 Használja ki az Aspose.Cells for Java erejét, és alakítsa át adatfeldolgozási feladatait könnyedén!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Çalışma Sayfası CSS'sini Çıktı HTML'sine Ayrı Ayrı Dışa Aktarma
 
 ## giriiş
@@ -101,11 +95,3 @@ Evet, Aspose.Cells ihtiyaçlarınıza göre HTML çıktısını özelleştirmek 
 Kesinlikle! Aspose.Cells, bir elektronik tablodaki grafikleri, görüntüleri ve diğer birçok öğeyi düzenlemenize olanak tanır.
 ### Ek kaynakları nerede bulabilirim?
 Şuna bir göz atın: [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı kılavuzlar ve API referansları için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

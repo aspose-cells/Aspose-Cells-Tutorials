@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells Java 将 HTML 转换为 Excel：综合指南
 
 在当今数据驱动的世界中，将基于 Web 的数据转换为 Excel 等结构化格式已是常态。无论您是从网页中提取财务报告，还是将 HTML 内容转换为电子表格进行分析，都可以使用强大的工具简化这一流程。在本教程中，我们将探索如何使用 Aspose.Cells Java 将 HTML 字符串转换为 Excel 工作簿，从而更轻松地以熟悉的格式操作和分析数据。
@@ -184,11 +177,3 @@ public class SaveWorkbookAsXlsx {
 - **免费试用**： [Aspose 免费下载](https://releases.aspose.com/cells/java/)
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

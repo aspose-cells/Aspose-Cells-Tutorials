@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية ضبط محاذاة النص في Excel باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -165,11 +158,3 @@ workbook.Save(dataDir + "formatted_book1.xls", SaveFormat.Excel97To2003);
 - **منتدى الدعم:** [منتدى خلايا أسبوزي](https://forum.aspose.com/c/cells/9)
 
 الآن بعد أن أصبحت لديك المعرفة بمحاذاة النص في Excel باستخدام Aspose.Cells لـ .NET، قم بتطبيق هذه المهارات على مشاريعك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

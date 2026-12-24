@@ -28,10 +28,6 @@ title: Python으로 Excel 워크북 만들기 – 람다와 함께하는 완전 
 url: /ko/python/formulas-and-functions/create-excel-workbook-python-complete-guide-with-lambda/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 Python 만들기 – Lambda를 활용한 완전 가이드
 
 Ever wondered how to **create Excel workbook Python** scripts that automate boring number‑crunching? You're not alone—many developers hit a wall when they need to generate a sheet, drop a formula in, and pull the results back into their code.
@@ -211,17 +207,10 @@ for r_idx, row in enumerate(matrix, start=1):
 # 3️⃣ Insert BYROW + Lambda formula
 ```
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [Aspose.Cells Java로 Excel 워크북 만들기 - 완전 가이드](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [Aspose.Cells로 Excel 워크북 만들기 및 보고서 자동화](/cells/english/java/automation-batch-processing/aspose-cells-java-two-three-color-scales/)
 - [.NET용 Aspose.Cells를 사용해 Excel 워크북을 ODS로 만들고 저장하는 방법](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

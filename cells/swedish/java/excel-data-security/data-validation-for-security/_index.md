@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Datavalidering för säkerhet
-
 
 ## Introduktion
 
@@ -154,11 +147,3 @@ Ja, du kan skapa anpassade datavalideringsregler med Aspose.Cells för Java.
 ### Vilka är några avancerade datavalideringstekniker?
 
 Avancerade tekniker inkluderar kaskadformade rullgardinslistor och användning av formler för validering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

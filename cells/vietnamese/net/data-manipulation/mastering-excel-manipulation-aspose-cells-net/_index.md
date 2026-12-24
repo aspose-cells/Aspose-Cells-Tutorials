@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thao tác Excel trong .NET sử dụng Aspose.Cells: Mở khóa định dạng có điều kiện
 
 ## Giới thiệu
@@ -204,11 +197,3 @@ Bây giờ bạn có các công cụ để tự động hóa thao tác Excel b�
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bắt đầu hành trình làm chủ thao tác .NET Excel với Aspose.Cells và thay đổi cách bạn xử lý các tác vụ trực quan hóa dữ liệu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

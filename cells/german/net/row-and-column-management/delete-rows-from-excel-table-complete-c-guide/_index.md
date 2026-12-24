@@ -46,10 +46,6 @@ title: Zeilen aus Excel‑Tabelle löschen – vollständiger C#‑Leitfaden
 url: /de/net/row-and-column-management/delete-rows-from-excel-table-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zeilen aus Excel‑Tabelle löschen – vollständige C#‑Anleitung
 
 Wenn Sie **Zeilen aus Excel‑Tabelle löschen** in einem .NET‑Projekt benötigen, zeigt Ihnen dieses Tutorial einen zuverlässigen Weg, dies zu tun. Egal, ob Sie importierte Daten bereinigen oder einen Bericht kürzen möchten, Sie sehen, wie Sie Datenzeilen in Excel entfernen, während die API automatisch **protect header row excel** vor versehentlichem Löschen schützt.
@@ -215,8 +211,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Delete Multiple Rows in Excel with Aspose.Cells .NET: A Comprehensive Guide for Data Manipulation](/cells/english/net/data-manipulation/delete-rows-excel-aspose-cells-net/)
 - [How to Insert and Delete Rows in Excel with Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [How to Delete Blank Rows in Excel Using Aspose.Cells .NET for Data Cleanup](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

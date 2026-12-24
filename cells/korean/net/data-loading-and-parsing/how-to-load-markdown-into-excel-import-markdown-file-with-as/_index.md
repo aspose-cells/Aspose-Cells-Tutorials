@@ -23,10 +23,6 @@ title: Excel에 마크다운 로드하는 방법 – Aspose.Cells로 마크다�
 url: /ko/net/data-loading-and-parsing/how-to-load-markdown-into-excel-import-markdown-file-with-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 마크다운을 Excel에 로드하는 방법 – 완전 C# 튜토리얼
 
 서드‑파티 변환기를 사용하지 않고 **마크다운을 로드**하는 방법이 궁금하셨나요? 당신만 그런 것이 아닙니다. 많은 개발자들이 보고서나 데이터 분석을 위해 `.md` 파일을 바로 스프레드시트로 가져와야 할 때 벽에 부딪히곤 합니다. 좋은 소식은? Aspose.Cells를 사용하면 **마크다운 파일을 한 번의 호출로 가져올** 수 있고, 이어서 **마크다운을 Excel 시트로 변환**하여 모든 것을 깔끔하게 정리할 수 있습니다.
@@ -295,8 +291,3 @@ A: 현재 Aspose.Cells는 import만 제공하고 export는 지원하지 않습�
 ## Conclusion
 
 우리는 Aspose.Cells를 사용해 **마크다운을 Excel 워크북에 로드하는 방법**을 다루었으며, **
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

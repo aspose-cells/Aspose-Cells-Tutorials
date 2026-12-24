@@ -23,10 +23,6 @@ title: Wie man Diagramme aus Word exportiert – Vollständiger C#‑Leitfaden
 url: /de/net/chart-rendering-and-conversion/how-to-export-charts-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Diagramme aus Word exportiert – Vollständiger C#‑Leitfaden
 
 Haben Sie schon einmal **wie man Diagramme exportiert** aus einem Word‑Dokument gesucht, wussten aber nicht, wo Sie anfangen sollen? Sie sind nicht allein; viele Entwickler stoßen bei der Automatisierung von Berichten auf dieses Problem. In diesem Tutorial führen wir Sie durch eine praktische, durchgängige Lösung, die Ihnen nicht nur **zeigt, wie man Diagramme exportiert**, sondern auch erklärt, **wie man Diagramme** in die exportierte Datei einbindet. Am Ende können Sie Diagramme aus Word mit nur wenigen Zeilen C# exportieren.
@@ -157,8 +153,3 @@ Wir haben gerade **wie man Diagramme aus einem Word‑Dokument exportiert** mit 
 Was kommt als Nächstes? Versuchen Sie, nur ausgewählte Diagramme zu extrahieren, sie in PNG für das Web zu konvertieren oder einen Batch‑Prozess zu automatisieren, der einen Ordner mit Word‑Dateien durchläuft und deren Diagramme in einem Schritt exportiert. Jede dieser Erweiterungen baut auf der Kerntechnik auf, die Sie gerade gemeistert haben.
 
 Hinterlassen Sie gern einen Kommentar, falls Sie Probleme haben, oder teilen Sie, wie Sie dieses Muster in Ihren eigenen Projekten angepasst haben. Viel Spaß beim Coden, und mögen Ihre Diagramme immer perfekt gerendert werden!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

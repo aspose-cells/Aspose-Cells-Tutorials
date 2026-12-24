@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man laddar och ändrar Excel-filer med Aspose.Cells för .NET
 
 ## Introduktion
@@ -170,12 +163,3 @@ Att bemästra Aspose.Cells för .NET öppnar upp en värld av möjligheter för 
 - **Supportforum:** [Aspose-stöd](https://forum.aspose.com/c/cells/9)
 
 Nu när du är utrustad med kunskapen och verktygen kan du börja implementera dessa lösningar i dina projekt!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

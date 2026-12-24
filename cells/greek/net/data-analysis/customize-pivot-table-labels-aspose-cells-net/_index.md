@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Προσαρμόστε τις ετικέτες του Συγκεντρωτικού Πίνακα στο .NET χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -207,11 +200,3 @@ A5: Επικοινωνήστε με την υποστήριξη της Aspose μ
 - **Λήψη:** [Λήψεις Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Αγορά:** [Αγοράστε το Aspose.Cells](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή:** [Ξεκινήστε μια δωρεάν δοκιμή](https://www.aspose.com/purchase/pricing.aspx?k=aspose.cells)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

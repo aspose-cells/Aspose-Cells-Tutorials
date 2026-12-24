@@ -54,10 +54,6 @@ title: Comment créer Gridjs – Guide complet de la grille JavaScript
 url: /fr/python/integration-and-interoperability/how-to-create-gridjs-complete-javascript-grid-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer Gridjs – Guide complet du tableau JavaScript
 
 Vous vous êtes déjà demandé **comment créer gridjs** et voir instantanément un tableau de données élégant sur votre page ? Vous n'êtes pas le seul. De nombreux développeurs se heurtent à un mur lorsqu'ils essaient pour la première fois d'intégrer Gridjs, notamment autour de l'objet de configuration et de l’appel de rendu. Bonne nouvelle ? C’est en fait un jeu d’enfant une fois que vous connaissez les bonnes étapes.
@@ -271,8 +267,6 @@ Chaque grille fonctionne indépendamment, vous pouvez donc mélanger limites de 
 
 Voici le fichier HTML complet que vous pouvez enregistrer sous `gridjs-demo.html` et ouvrir directement dans un navigateur.
 
-
-
 ## Que devriez‑vous apprendre ensuite ?
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource inclut des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser d’autres fonctionnalités de l’API et explorer des approches d’implémentation alternatives dans vos propres projets.
@@ -280,8 +274,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Aspose.Cells for Java : Comment créer et formater des classeurs Excel efficacement](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
 - [Comment créer et exporter Excel en HTML avec Aspose.Cells Java | Guide des opérations sur les classeurs](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Comment créer et fusionner des classeurs Excel avec Aspose.Cells for Java | Guide complet](/cells/english/java/workbook-operations/create-merge-excel-workbooks-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

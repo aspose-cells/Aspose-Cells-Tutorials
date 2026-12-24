@@ -32,10 +32,6 @@ title: Создание линейного спарклайна в Excel с по
 url: /ru/net/charts/create-line-sparkline-in-excel-with-c-complete-programming-g/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание линейного спарклайна в Excel с помощью C# – Полное руководство по программированию
 
 Вы когда‑нибудь задумывались, как **создать линейный спарклайн** в файле Excel с помощью C#? Вы не один — разработчики постоянно спрашивают: «как добавить спарклайн в отчет без ручного открытия Excel?» Хорошая новость в том, что с помощью нескольких строк кода вы можете сгенерировать стильный линейный спарклайн прямо внутри книги, без пользовательского интерфейса.
@@ -243,8 +239,3 @@ namespace SparklineDemo
 - [Автоматизация Excel: Создание книги и добавление ListBox с помощью Aspose.Cells для .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Автоматизация Excel: Создание книги и добавление ListBox Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Автоматизация Excel: Создание книги и добавление ListBox Aspose Cells](/cells/french/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # برنامج تعليمي في Java باستخدام Aspose.Cells: كيفية قراءة ملفات ODS والتحقق من صحتها بفعالية
 
 في بيئة الأعمال سريعة التطور اليوم، يُعدّ التعامل بكفاءة مع بيانات جداول البيانات أمرًا بالغ الأهمية لاتخاذ القرارات وإعداد التقارير. قد تكون إدارة ملفات جداول بيانات OpenDocument (ODS) معقدةً بدون الأدوات المناسبة. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Cells لـ Java لقراءة ملفات ODS والتحقق من صحتها بسلاسة.
@@ -192,11 +185,3 @@ if (cell.getValidation() != null) {
 - **نسخة تجريبية مجانية:** [تجربة مجانية لـ Aspose Cells](https://releases.aspose.com/cells/java/)
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

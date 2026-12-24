@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan importálhatunk egy adattáblát egy Excel-munkalapba az Aspose.Cells for .NET használatával?
 
 ## Bevezetés
@@ -184,12 +177,3 @@ További információkért és a speciális funkciókért lásd:
 - [Ingyenes próbaverzió és ideiglenes licenc](https://purchase.aspose.com/temporary-license/)
 
 Ha bármilyen kérdése van, forduljon a [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)Jó kódolást!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เพิ่มกล่องกลุ่มลงในเวิร์กชีตใน Excel
 
 ## การแนะนำ
@@ -151,11 +145,3 @@ Aspose.Cells คือไลบรารี .NET สำหรับจัดก�
 ใช่แล้ว! คุณสามารถทดลองใช้งานฟรีได้โดยเข้าไปที่ [ทดลองใช้ Aspose ฟรี](https://releases-aspose.com/).
 ### ฉันสามารถหาทรัพยากรเพิ่มเติมหรือการสนับสนุนสำหรับ Aspose.Cells ได้จากที่ใด
 การ [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/cells/9) เป็นสถานที่ที่ยอดเยี่ยมในการขอความช่วยเหลือและแบ่งปันความรู้กับชุมชน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

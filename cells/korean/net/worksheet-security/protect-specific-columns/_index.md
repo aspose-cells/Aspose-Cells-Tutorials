@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 워크시트의 특정 열 보호
 
 ## 소개
@@ -109,12 +103,3 @@ Aspose.Cells for .NET을 사용하여 Excel 워크시트의 특정 열을 보호
 네, 워크시트에서 모든 열의 잠금을 해제한 것과 비슷하게 특정 범위의 셀이나 열을 반복하여 잠금을 해제할 수 있습니다.
 ### 각 열에 다른 보호 설정을 적용할 수 있나요?
 네, 스타일과 보호 플래그를 조합하여 다양한 열이나 셀에 다른 보호 설정을 적용할 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

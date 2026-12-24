@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zmień wyrównanie komórek w programie Excel bez utraty formatowania
 
 ## Wstęp
@@ -184,11 +178,3 @@ W przypadku pytań lub problemów związanych ze wsparciem odwiedź stronę [for
 
 ### Czy mogę zastosować wiele stylów jednocześnie?
 Tak, możesz utworzyć wiele obiektów stylów i stosować je sekwencyjnie lub warunkowo, zależnie od potrzeb.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

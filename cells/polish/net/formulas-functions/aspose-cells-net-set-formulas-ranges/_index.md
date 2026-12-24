@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Automatyzacja programu Excel za pomocą Aspose.Cells .NET: ustawianie formuł w zakresach
 
 ## Wstęp
@@ -181,12 +174,3 @@ A5: Tak, odwiedź [Forum Aspose](https://forum.aspose.com/c/cells/9) o wsparcie 
 - **Wsparcie**:Uzyskaj pomoc na forum Aspose
 
 Wdróż to rozwiązanie i odkryj, jak Aspose.Cells może odmienić Twoje zadania związane z manipulowaniem danymi!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -37,10 +37,6 @@ title: Hogyan használjuk az Aspose-t Java-ban – új funkciókkal ellátott Ex
 url: /hu/java/formulas-functions/how-to-use-aspose-in-java-create-excel-workbook-with-new-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan használjuk az Aspose-t Java-ban – Excel munkafüzet létrehozása új függvényekkel
 
 Ha **how to use Aspose**-ra van szükséged Java-ban Excel fájlok generálásához, ez az útmutató bemutatja a teljes munkafolyamatot. Megtanulod, hogyan **create Excel workbook Java** kódot írj, amely beilleszti a legújabb Excel függvényeket, többek között a **use lambda function java**-t egy `REDUCE` képletben és a **calculate cot function**-t.
@@ -229,8 +225,3 @@ A következő oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek 
 - [Hogyan használjuk az Aspose Cells-et – Excel Engine oktatóanyagok Java-hoz](/cells/english/java/calculation-engine/)
 - [Hogyan hozzunk létre egy egyedi statikus érték függvényt az Aspose.Cells Java-ban](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
 - [Aspose.Cells for Java: Hogyan hozzunk létre és formázzunk Excel munkafüzeteket hatékonyan](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

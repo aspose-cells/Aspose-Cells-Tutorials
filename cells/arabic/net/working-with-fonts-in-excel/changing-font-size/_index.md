@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تغيير حجم الخط في Excel
 
 ## مقدمة
@@ -123,11 +117,3 @@ Aspose.Cells هي مكتبة قوية لإنشاء ملفات Excel ومعالج
 يمكنك الحفظ بتنسيقات مختلفة، بما في ذلك XLS، وXLSX، وCSV، وغيرها.
 ### أين يمكنني شراء Aspose.Cells؟
 يمكنك شراء الترخيص من [صفحة الشراء](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

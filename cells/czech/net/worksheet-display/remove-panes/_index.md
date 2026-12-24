@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odstranění panelů z pracovního listu pomocí Aspose.Cells
 
 ## Zavedení
@@ -79,11 +73,3 @@ Ano, procházením více pracovních listů a použitím `RemoveSplit()` metodou
 Můžete navštívit [Fórum podpory Aspose.Cells](https://forum.aspose.com/c/cells/9) klást otázky a získávat pomoc od odborníků.
 ### Funguje Aspose.Cells s .NET Core?  
 Ano, Aspose.Cells je kompatibilní s .NET Core i .NET Framework, takže je všestranný pro různá nastavení projektů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

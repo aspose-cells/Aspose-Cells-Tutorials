@@ -7,12 +7,6 @@
 "weight": 60
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visa fliken i kalkylbladet
 
 ## Introduktion
@@ -101,11 +95,3 @@ Ja, Aspose.Cells stöder konvertering av Excel-filer till olika format som PDF, 
 
 ### Finns det en gratis provperiod för Aspose.Cells?
 Ja, du kan ladda ner en [gratis provperiod här](https://releases.aspose.com/) för att utforska alla funktioner i Aspose.Cells innan du köper.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

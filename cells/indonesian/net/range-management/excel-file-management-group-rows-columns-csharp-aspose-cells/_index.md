@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Kuasai Manipulasi File Excel dengan Aspose.Cells .NET: Pengelompokan Baris dan Kolom
 
 ## Bevezetés
@@ -194,11 +187,3 @@ Dengan menguasai pengelompokan baris dan kolom di Aspose.Cells, Anda dapat menin
 - **Támogatás**: Bergabunglah dengan forum komunitas Aspose untuk mendapatkan bantuan.
 
 Siap untuk meningkatkan keterampilan pengelolaan berkas Excel Anda ke tingkat berikutnya? Mulailah menerapkan fitur-fitur hebat ini dengan Aspose.Cells hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

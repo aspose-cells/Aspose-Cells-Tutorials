@@ -23,10 +23,6 @@ title: C# Excel 내보내기에서 글꼴을 삽입하는 방법 – 완전 가�
 url: /ko/net/working-with-fonts-in-excel/how-to-embed-fonts-in-c-excel-exports-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# Excel 내보내기에서 글꼴 임베드하는 방법 – 완전 가이드
 
 Excel 내보내기에서 **글꼴을 임베드하는 방법**을 궁금해 본 적 있나요? 출력 파일이 모든 컴퓨터에서 똑같이 보이게 하고 싶다면 이 가이드를 확인하세요. 클라이언트가 동일한 글꼴을 설치하지 않은 경우, 특히 특수 Unicode 기호가 포함된 경우 문서가 깨져 보일 수 있습니다. 이번 튜토리얼에서는 **글꼴을 임베드하는 방법**을 보여줄 뿐만 아니라 **excel을 svg로 내보내는 방법**, **Unicode를 쓰는 방법**, **xps로 내보내는 방법**을 Aspose.Cells를 사용해 단계별로 설명합니다.  
@@ -172,8 +168,3 @@ namespace FontEmbeddingDemo
 다음 과제로는 서버에 설치되지 않은 사용자 정의 TrueType 글꼴을 임베드하거나, PDF로 내보내면서 글꼴 임베드를 유지하는 것을 시도해 보세요. 두 경우 모두 여기서 배운 원리를 그대로 적용할 수 있습니다.
 
 코딩 즐겁게, 그리고 내보낸 문서가 언제나 픽셀 완벽하게 보이길 바랍니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

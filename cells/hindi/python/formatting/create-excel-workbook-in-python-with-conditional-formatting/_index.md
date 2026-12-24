@@ -36,10 +36,6 @@ title: Python में कंडीशनल फॉर्मेटिंग क
 url: /hi/python/formatting/create-excel-workbook-in-python-with-conditional-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Python में Conditional Formatting के साथ Excel वर्कबुक बनाएं
 
 यदि आपको रिपोर्टिंग कार्य के लिए **create Excel workbook python** की आवश्यकता है, तो यह गाइड आपको दिखाएगा कि कैसे एक वर्कबुक जनरेट करें और एक conditional formatting नियम लागू करें जो कल की तिथियों को हाइलाइट करे। आप सटीक कोड, प्रत्येक पंक्ति का उद्देश्य, और अन्य तिथि रेंज के लिए समाधान को कैसे अनुकूलित करें, देखेंगे।
@@ -228,8 +224,6 @@ print(f"Workbook saved to {output_path}")
 
 यदि आप Excel खोले बिना फॉर्मेटिंग की पुष्टि करना चाहते हैं, तो सहेजने के बाद किसी सेल की शैली को inspect कर सकते हैं:
 
-
-
 ## अब आपको क्या सीखना चाहिए?
 
 निम्नलिखित ट्यूटोरियल्स निकट संबंधित विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जो आपको अतिरिक्त API फीचर्स में महारत हासिल करने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों का अन्वेषण करने में मदद करेंगे।
@@ -237,8 +231,3 @@ print(f"Workbook saved to {output_path}")
 - [Excel Automation: Aspose.Cells for .NET का उपयोग करके वर्कबुक बनाएं और ListBox जोड़ें](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
 - [Aspose.Cells for Java के साथ Excel वर्कबुक बनाएं और लेबल जोड़ें](/cells/english/java/advanced-excel-charts/data-labeling/)
 - [Excel Automation: वर्कबुक बनाएं और ListBox जोड़ें Aspose Cells](/cells/german/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

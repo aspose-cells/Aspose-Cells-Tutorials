@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiungere il controllo rettangolo al foglio di lavoro in Excel
 
 ## Introduzione
@@ -108,11 +102,3 @@ Sì, Aspose.Cells supporta .NET Core, nonché .NET Framework e altre piattaforme
 Sì, puoi posizionare il rettangolo all'interno di righe e colonne specifiche oppure utilizzare il `PlacementType` per controllare il modo in cui è ancorato.
 ### È disponibile una prova gratuita per Aspose.Cells?  
 Sì, puoi ottenere un [prova gratuita](https://releases.aspose.com/) dal sito web per testare le funzionalità della libreria prima di acquistarla.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

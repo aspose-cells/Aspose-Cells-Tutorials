@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells 在 Java 中將 Excel 工作表轉換為 JPEG：逐步指南
 
 ## 介紹
@@ -171,12 +164,3 @@ A4：是的，使用以下方法調整 JPEG 壓縮級別 `imgOptions.setJpegQual
 A5：您可以在 [Aspose 下載頁面](https://releases.aspose.com/cells/java/)。確保您擁有有效的許可證或試用版。
 
 透過本指南，您現在可以使用 Aspose.Cells for Java 將 Excel 資料無縫轉換為影像。開始探索並將這些技術整合到您的專案中！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

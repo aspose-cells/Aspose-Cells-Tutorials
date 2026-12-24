@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Trouver le nombre maximal de lignes et de colonnes prises en charge par les formats XLS et XLSX
 
 ## Introduction
@@ -86,12 +80,3 @@ Le nombre maximal de lignes prises en charge par le format XLSX (Excel 2007 et v
 Le nombre maximal de colonnes prises en charge par le format XLSX (Excel 2007 et versions ultérieures) est de 16 384.
 ### Puis-je utiliser la bibliothèque Aspose.Cells pour .NET pour travailler avec d’autres formats de fichiers Excel ?
 Oui, la bibliothèque Aspose.Cells pour .NET prend en charge un large éventail de formats de fichiers Excel, notamment XLS, XLSX, ODS, etc. Vous pouvez explorer [documentation](https://reference.aspose.com/cells/net/) pour en savoir plus sur les fonctionnalités et fonctionnalités disponibles.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sử dụng bảng màu có sẵn trong Excel
 
 ## Giới thiệu
@@ -148,11 +142,3 @@ Chắc chắn rồi! Bạn có thể sửa đổi `Style` đối tượng của 
 
 ### Tôi có thể tìm thêm ví dụ và tài liệu ở đâu?
 Truy cập Aspose.Cells để biết tài liệu .NET ([https://reference.aspose.com/cells/net/](https://reference.aspose.com/cells/net/)) để biết thêm thông tin và ví dụ về mã.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

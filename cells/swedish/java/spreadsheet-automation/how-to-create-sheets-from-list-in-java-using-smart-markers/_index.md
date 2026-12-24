@@ -57,10 +57,6 @@ title: Hur man skapar ark från en lista i Java med Smart Markers
 url: /sv/java/spreadsheet-automation/how-to-create-sheets-from-list-in-java-using-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man skapar blad från lista i Java med Smart Markers
 
 Om du behöver **create sheets from list** i en Java‑applikation visar den här guiden en komplett, färdig‑att‑köra‑lösning. Genom att använda Aspose.Cells Smart Markers kan du **repeat sheet**‑mallar för varje objekt i en samling, **automate sheet creation**, och **populate Excel workbook** utan manuella loopar.
@@ -287,8 +283,3 @@ Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna
 - [Create detail sheets in Java with Aspose.Cells smart markers](/cells/english/java/templates-reporting/create-detail-sheets-in-java-with-aspose-cells-smart-markers/)
 - [Create Multiple Sheets in Excel with Java – Complete Template‑Based Guide](/cells/english/java/worksheet-management/create-multiple-sheets-in-excel-with-java-complete-template/)
 - [Create Excel Workbook with Smart Markers – Java Guide](/cells/english/java/templates-reporting/create-excel-workbook-with-smart-markers-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

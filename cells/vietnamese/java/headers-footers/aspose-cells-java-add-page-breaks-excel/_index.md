@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Thêm ngắt trang trong Excel bằng Aspose.Cells cho Java: Hướng dẫn toàn diện
 
 Trong lĩnh vực quản lý và báo cáo dữ liệu, việc trình bày thông tin rõ ràng là chìa khóa. Thông thường, các bảng tính dài có thể trở nên khó sử dụng nếu không được định dạng đúng cách. Hướng dẫn này giải quyết thách thức này bằng cách trình bày cách sử dụng Aspose.Cells for Java để thêm cả ngắt trang theo chiều ngang và chiều dọc trong các tệp Excel một cách hiệu quả.
@@ -181,12 +174,3 @@ Bằng cách thành thạo các tính năng ngắt trang của Aspose.Cells for 
 - [Ủng hộ](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm theo hướng dẫn toàn diện này, bạn đang trên đường tận dụng sức mạnh của Aspose.Cells for Java trong các dự án liên quan đến Excel của mình. Chúc bạn viết mã vui vẻ!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

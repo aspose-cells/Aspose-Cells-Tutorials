@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java教學：如何有效讀取和驗證ODS文件
 
 在當今快節奏的商業環境中，高效處理電子表格資料對於決策和報告至關重要。如果沒有合適的工具，開放文件電子表格 (ODS) 文件的管理會很複雜。本教學將指導您使用 Aspose.Cells for Java 無縫讀取和驗證 ODS 檔案。
@@ -192,11 +185,3 @@ if (cell.getValidation() != null) {
 - **免費試用：** [Aspose Cells 免費試用](https://releases.aspose.com/cells/java/)
 - **臨時執照：** [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** [Aspose 支援](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

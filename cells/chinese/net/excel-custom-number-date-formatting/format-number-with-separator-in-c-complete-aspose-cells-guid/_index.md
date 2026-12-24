@@ -21,10 +21,6 @@ title: 在 C# 中使用分隔符格式化数字 – 完整的 Aspose.Cells 指�
 url: /zh/net/excel-custom-number-date-formatting/format-number-with-separator-in-c-complete-aspose-cells-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 为数字添加分隔符 – 完整 Aspose.Cells 指南
 
 是否曾经需要在电子表格中**为数字添加分隔符**但不确定使用哪个 API 调用？你并不是唯一的——开发者在导出数据时经常要处理千位分隔符、小数位数和自定义模式。
@@ -241,8 +237,3 @@ class Program
 * 将格式化后的字符串集成到使用 Aspose.Words 的 PDF 报表中。
 
 试一试这些技巧，你很快就会成为团队中电子表格格式化的首选专家。祝编码愉快！   (Image: ![显示在 Aspose.Cells 输出中的带分隔符的格式化数字的截图](image-placeholder.png){alt="在 Aspose.Cells 输出中显示的带分隔符的格式化数字"} )
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách thiết lập chú thích cho các đối tượng danh sách Excel bằng Aspose.Cells cho Java
 
 Trong lĩnh vực quản lý dữ liệu, việc chú thích hiệu quả các bảng tính là điều cần thiết để có sự rõ ràng và cộng tác. Nếu bạn gặp phải những thách thức khi thêm chú thích trực tiếp vào các đối tượng cụ thể trong sổ làm việc Excel bằng Java, hướng dẫn này sẽ giúp ích. Chúng ta sẽ khám phá cách đặt chú thích cho các đối tượng bảng hoặc danh sách trong bảng tính Excel bằng Aspose.Cells for Java—giải pháp toàn diện của bạn cho các thao tác Excel nâng cao.
@@ -171,11 +164,3 @@ Xin chúc mừng! Bạn đã học cách thiết lập chú thích trên các đ
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Hãy khám phá những tài nguyên này khi bạn tiếp tục hành trình với Aspose.Cells for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

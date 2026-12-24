@@ -34,10 +34,6 @@ title: Hướng dẫn gridjs cho người mới bắt đầu – Xây dựng b�
 url: /vi/python/integration-and-interoperability/gridjs-tutorial-for-beginners-build-interactive-worksheets-i/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # hướng dẫn gridjs cho người mới – Xây dựng Bảng tính Tương tác trong Python
 
 Bạn đã bao giờ tự hỏi làm sao biến một bảng tính kiểu Excel đơn giản thành một lưới web hiện đại mà không cần viết một dòng JavaScript nào không? **gridjs tutorial for beginners** sẽ giúp bạn. Trong hướng dẫn này, chúng ta sẽ tạo một instance `GridJs`, gắn một worksheet, bật tính năng giải thích công thức, tinh chỉnh độ trễ tooltip, và cuối cùng lấy JSON cấu hình phía client để debug hoặc nhúng.
@@ -247,8 +243,3 @@ Các tutorial sau đây đề cập đến các chủ đề liên quan chặt ch
 - [Display Formula Aspose Cells Java Tutorial](/cells/hindi/java/formulas-functions/display-formula-aspose-cells-java-tutorial/)
 - [How to Delete Rows in Excel Using Aspose.Cells for Java | Guide & Tutorial](/cells/english/java/worksheet-management/delete-row-excel-aspose-cells-java/)
 - [How to Create Checkboxes in Excel using Aspose.Cells for .NET | Data Validation Tutorial](/cells/english/net/data-validation/create-checkboxes-net-excel-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

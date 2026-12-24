@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में ऐड-इन से फ़ंक्शन पंजीकृत करना और कॉल करना
 
 ## परिचय
@@ -113,11 +107,3 @@ Console.WriteLine("RegisterAndCallFuncFromAddIn executed successfully.");
 हाँ! आप एक ही ऐड-इन फ़ाइल से कई फ़ंक्शन पंजीकृत कर सकते हैं `RegisterAddInFunction` तरीका।
 ### मैं Aspose.Cells पर अधिक दस्तावेज़ कहां पा सकता हूं?  
 आप साइट पर उनके व्यापक दस्तावेज़ देख सकते हैं [यहाँ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

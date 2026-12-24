@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التنسيق الشرطي في Aspose.Cells .NET لـ Excel
 
 ## مقدمة
@@ -180,12 +173,3 @@ workbook.Save(outputDir + "output.xls");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 ابدأ باستخدام Aspose.Cells اليوم لتبسيط عمليات معالجة بيانات Excel الخاصة بك!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

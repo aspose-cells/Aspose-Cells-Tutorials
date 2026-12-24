@@ -53,10 +53,6 @@ title: 如何在 C# 中将 Excel 保存为 PPT 并保留可编辑的文本框
 url: /zh/net/converting-excel-files-to-other-formats/how-to-save-excel-as-ppt-with-editable-text-boxes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中将 Excel 保存为 PPT 并保留可编辑的文本框
 
 如果您需要 **将 Excel 保存为 PPT** 并保持所有文本框和形状可编辑，本指南将为您详细演示。使用 Aspose.Cells for .NET，您可以通过几行代码 **将 Excel 转换为 PowerPoint**，保留原始布局，使生成的演示文稿在 PowerPoint 中可编辑且不丢失任何对象。
@@ -209,8 +205,3 @@ catch (Exception ex)
 - [如何使用 Aspose.Cells for .NET 将 Excel 转换为 PowerPoint：完整指南](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
 - [如何使用 Aspose.Cells .NET 在 Excel 中添加和访问文本框 | 步骤指南](/cells/english/net/images-shapes/aspose-cells-net-add-text-boxes-excel/)
 - [如何使用 Aspose.Cells .NET 将 Excel 工作表转换为图像（步骤指南）](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

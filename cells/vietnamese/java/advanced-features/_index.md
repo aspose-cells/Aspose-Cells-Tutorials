@@ -7,12 +7,6 @@ url: /vi/java/advanced-features/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Freeze Panes Excel Java – Hướng Dẫn Nâng Cao Aspose.Cells
 
 Nếu bạn đang xây dựng các giải pháp bảng tính tinh vi với **Aspose.Cells for Java**, việc nắm vững các tính năng như **freeze panes**—và biết **how to freeze panes**—có thể cải thiện đáng kể trải nghiệm người dùng cuối. Trung tâm này tập hợp tất cả các hướng dẫn Excel nâng cao mà bạn cần để tạo các workbook tương tác, dựa trên dữ liệu—từ slicers và hyperlinks đến kết nối dữ liệu bên ngoài và, dĩ nhiên, freeze panes trong Excel bằng Java.
@@ -143,11 +137,3 @@ A: Gọi `worksheet.freezePanes(0, 0)` để xóa bất kỳ cấu hình freeze 
 **Last Updated:** 2026-02-14  
 **Tested With:** Aspose.Cells for Java (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

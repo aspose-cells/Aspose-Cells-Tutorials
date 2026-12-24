@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τροποποιήσεις Σχήματος και Κειμένου στο Excel
 
 ## Εισαγωγή
@@ -72,11 +66,3 @@
 Μάθετε πώς να ανανεώνετε αντικείμενα OLE στο Excel χρησιμοποιώντας το Aspose.Cells για .NET με έναν οδηγό βήμα προς βήμα, βελτιώνοντας απρόσκοπτα τις δεξιότητές σας στον αυτοματισμό του Excel.
 ### [Αλλαγή μεγέθους γραμματοσειράς σε πλαίσιο κειμένου στο Excel με C# – Πλήρης οδηγός](./change-textbox-font-size-in-excel-with-c-complete-guide/)
 Μάθετε πώς να αλλάζετε το μέγεθος γραμματοσειράς σε πλαίσια κειμένου στο Excel με C# χρησιμοποιώντας το Aspose.Cells για .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # सुरक्षा के लिए डेटा सत्यापन
-
 
 ## परिचय
 
@@ -154,11 +147,3 @@ Java के लिए Aspose.Cells सेट अप करने के लि�
 ### कुछ उन्नत डेटा सत्यापन तकनीकें क्या हैं?
 
 उन्नत तकनीकों में कैस्केडिंग ड्रॉप-डाउन सूचियाँ और सत्यापन के लिए सूत्रों का उपयोग करना शामिल है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

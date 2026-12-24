@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment gérer les parties XML d'un classeur avec Aspose.Cells pour Java : guide complet
 
 ## Introduction
@@ -202,11 +195,3 @@ Explorez davantage en intégrant ces techniques dans des applications plus vaste
 - **Achat et licence**: Explorez les options pour acheter ou obtenir une licence temporaire sur [Achat Aspose](https://purchase.aspose.com/buy) et [Permis temporaire](https://purchase.aspose.com/temporary-license/).
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.Cells pour Java et transformez la façon dont vous gérez les classeurs Excel dans vos applications !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment ajuster la taille des cellules Excel en pixels avec Aspose.Cells pour .NET
 
 Bienvenue dans ce guide complet sur l'ajustement de la taille des cellules en pixels avec Aspose.Cells pour .NET. Perfectionnez la mise en page de vos feuilles de calcul pour vos présentations ou rapports en maîtrisant le redimensionnement dynamique.
@@ -147,11 +140,3 @@ R : Bien qu’Aspose.Cells gère efficacement les textes volumineux, les chaîn
 - [Accès d'essai gratuit](https://releases.aspose.com/cells/net/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

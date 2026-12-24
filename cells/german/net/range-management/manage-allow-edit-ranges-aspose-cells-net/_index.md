@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So erstellen und verwalten Sie zulässige Bearbeitungsbereiche in Excel mit Aspose.Cells .NET
 
 ## Einführung
@@ -164,11 +157,3 @@ Verwenden Sie Try-Catch-Blöcke für kritische Vorgänge und lesen Sie die Dokum
 - **Kostenlose Testversion**: [Kostenlose Testversion starten](https://releases.aspose.com/cells/net/)
 - **Temporäre Lizenz**: [Beantragung einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

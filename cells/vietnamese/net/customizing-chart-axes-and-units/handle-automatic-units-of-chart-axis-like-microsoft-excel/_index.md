@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý các đơn vị tự động của trục biểu đồ như Microsoft Excel
 
 ## Giới thiệu
@@ -160,11 +154,3 @@ Chắc chắn rồi! Aspose.Cells hỗ trợ nhiều định dạng khác nhau n
 
 ### Tôi có thể tìm sự hỗ trợ ở đâu nếu gặp vấn đề?
 Bạn có thể tìm kiếm sự trợ giúp từ cộng đồng Aspose [đây](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

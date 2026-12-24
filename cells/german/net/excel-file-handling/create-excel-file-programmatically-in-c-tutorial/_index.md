@@ -36,10 +36,6 @@ title: Excel-Datei programmgesteuert in C# erstellen – Tutorial
 url: /de/net/excel-file-handling/create-excel-file-programmatically-in-c-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Datei programmgesteuert in C# – Tutorial
 
 Wenn Sie **eine Excel-Datei programmgesteuert erstellen** müssen, können Sie dies in wenigen Zeilen C#‑Code tun. Dieser Leitfaden zeigt Ihnen, wie Sie ein Excel‑Arbeitsbuch mit Aspose.Cells erzeugen, ein japanisches Ära‑Datum mit einem **DateTime.ParseExact‑Benutzerdefinierten Format** parsen, dieses Datum in eine Arbeitsblattzelle schreiben und schließlich **die Excel-Datei C#‑artig speichern**. Am Ende haben Sie eine sofort einsetzbare *.xlsx*-Datei, die ein korrekt konvertiertes gregorianisches Datum enthält.
@@ -205,8 +201,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man ein Excel-Arbeitsbuch als ODS mit Aspose.Cells für .NET erstellt und speichert](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Wie man bestimmte Seiten einer Excel-Datei als PDF mit Aspose.Cells für .NET speichert](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
 - [Wie man ein Excel-Arbeitsbuch als SVG mit Aspose.Cells für Java erstellt und speichert](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

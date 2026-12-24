@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نسخ الصفوف باستخدام Aspose.Cells لـ .NET
 
 ## مقدمة
@@ -81,11 +75,3 @@ excelWorkbook1.Save(dataDir + "output.xls");
 نعم، يدعم Aspose.Cells .NET Framework، و.NET Core، و.NET Standard، مما يوفر المرونة عبر بيئات .NET المختلفة.
 ### هل أحتاج إلى ترخيص لاستخدام Aspose.Cells لـ .NET؟  
 على الرغم من وجود نسخة تجريبية مجانية متاحة، [رخصة مؤقتة أو كاملة](https://purchase.aspose.com/buy) يوصى به للحصول على الوظائف الكاملة وإزالة أي قيود.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

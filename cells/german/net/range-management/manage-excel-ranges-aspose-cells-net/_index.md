@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Effizientes Erstellen und Verwalten von Excel-Bereichen mit Aspose.Cells für .NET
 
 ## Einführung
@@ -178,11 +171,3 @@ Bereit für den nächsten Schritt? Versuchen Sie noch heute, diese Lösungen in 
 - [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
 
 Nutzen Sie diese Ressourcen, um tiefer in Aspose.Cells für .NET einzutauchen und Ihre Excel-Automatisierungskenntnisse zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

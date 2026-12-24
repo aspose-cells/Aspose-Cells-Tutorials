@@ -22,10 +22,6 @@ title: Jak uložit DOCX z Excelu – Kompletní průvodce exportem grafů do Wor
 url: /cs/net/converting-excel-files-to-other-formats/how-to-save-docx-from-excel-complete-guide-to-export-charts/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit DOCX z Excelu – Kompletní průvodce exportem grafů do Wordu
 
 Už jste se někdy ptali, **jak uložit DOCX** přímo z sešitu Excelu bez ručního kopírování‑vkládání? Možná budujete reportingový engine a potřebujete, aby se graf automaticky objevil ve Word dokumentu. Dobrá zpráva? S tou správnou knihovnou je to hračka. V tomto tutoriálu vás provedeme konverzí souboru `.xlsx` na `.docx`, exportem celého sešitu **a** jeho grafů do Wordu — vše během několika řádků C#.
@@ -248,8 +244,3 @@ docxOptions.MemorySetting = MemorySetting.MemoryPreference; // uses disk cache
 Nyní víte **jak uložit DOCX** ze sešitu Excel, jak **convert Excel to DOCX**, a jak **export chart to Word** pomocí Aspose.Cells pro .NET. Základní kroky — načtení, nastavení, uložení — jsou jednoduché, ale dostatečně flexibilní pro reálné scénáře, jako je generování zpráv připravených pro klienty nebo automatizace dokumentových pipeline.
 
 Máte další otázky? Možná potřebujete **export Excel workbook word** s vlastními záhlavími, nebo vás zajímá slučování více DOCX souborů po exportu. Klidně prozkoumejte dokumentaci Aspose nebo zanechte komentář níže. Šťastné programování a užívejte si převod tabulek na editovatelné Word dokumenty bez jakékoliv ruční práce!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

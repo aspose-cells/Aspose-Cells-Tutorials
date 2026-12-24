@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเปิดไฟล์ผ่านสตรีม
 
 ## การแนะนำ
@@ -78,11 +72,3 @@ Aspose.Cells คือไลบรารี .NET ที่ช่วยให้�
 แน่นอนครับ สามารถตรวจสอบได้ [ทดลองใช้งานฟรี](https://releases.aspose.com/) เพื่อดูว่ามันตรงตามความต้องการของคุณหรือไม่
 ### ฉันสามารถซื้อ Aspose.Cells ได้อย่างไร?
 คุณสามารถซื้อ Aspose.Cells ได้โดยตรงจาก [ลิงค์ซื้อ](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

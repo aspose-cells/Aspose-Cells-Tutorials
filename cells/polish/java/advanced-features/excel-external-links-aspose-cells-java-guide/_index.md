@@ -64,10 +64,6 @@ url: /pl/java/advanced-features/excel-external-links-aspose-cells-java-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zaktualizować zewnętrzne łącza Excel przy użyciu Aspose.Cells dla Javy
 
 ## Wprowadzenie
@@ -234,11 +230,3 @@ A: Wywołaj `setAbsolutePath()` z prawidłową bazową ścieżką, aby poprawnie
 - [Jak znaleźć ukryte zewnętrzne łącza w skoroszytach Excel przy użyciu Aspose.Cells dla Javy](/cells/java/advanced-features/detect-hidden-external-links-excel-aspose-cells-java/)
 - [Modyfikuj połączenia danych Excel przy użyciu Aspose.Cells dla Javy – przewodnik krok po kroku](/cells/java/advanced-features/master-excel-data-connections-aspose-cells-java/)
 - [Jak zaktualizować źródło tabeli przestawnej Excel przy użyciu Aspose.Cells dla Javy: Kompletny przewodnik](/cells/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

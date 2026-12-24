@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Efficiently Search and Replace in Excel Using Aspose.Cells for .NET: A Developer’s Guide
 
 ## Introduction
@@ -198,12 +191,3 @@ A5: Leverage Aspose.Cells' capabilities to create, manipulate, and save Excel fi
 - [Support Forum](https://forum.aspose.com/c/cells/9)
 
 Explore these resources to deepen your understanding and get the most out of Aspose.Cells for .NET. Happy coding!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

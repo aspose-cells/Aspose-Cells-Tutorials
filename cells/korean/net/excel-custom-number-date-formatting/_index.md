@@ -7,10 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 사용자 지정 숫자 및 날짜 서식
 
 ## 소개
@@ -85,10 +81,3 @@ Aspose.Cells for .NET을 사용해 C#에서 Excel에 사용자 지정 숫자 형
 이 튜토리얼에서는 Aspose.Cells for .NET을 사용해 DataTable 데이터를 Excel로 내보내며 날짜 열을 원하는 형식으로 지정하는 방법을 단계별로 안내합니다.
 ### [C#에서 일본 달력 변환 – 전체 가이드](./japanese-calendar-conversion-in-c-full-guide/)
 이 가이드에서는 Aspose.Cells for .NET을 사용하여 C#에서 일본 달력으로 변환하는 방법을 단계별로 설명합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

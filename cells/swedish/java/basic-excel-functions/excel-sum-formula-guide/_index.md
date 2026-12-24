@@ -53,12 +53,6 @@ url: /sv/java/basic-excel-functions/excel-sum-formula-guide/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera Excel-fil Java – Excel SUM-formelguide
 
 ## Introduktion
@@ -227,11 +221,3 @@ A: Du kan komma åt omfattande dokumentation och ytterligare resurser för Aspos
 - [Hur man automatiserar Excel med Aspose.Cells för Java – En omfattande guide](/cells/java/automation-batch-processing/aspose-cells-java-excel-automation-tutorial/)
 - [Behärska Excel-cellformatering i Java med Aspose.Cells&#58; En omfattande guide](/cells/java/formatting/mastering-cell-styling-aspose-cells-java/)
 - [Behärska dynamiska Excel-ark i Java med Aspose.Cells&#58; En omfattande guide](/cells/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

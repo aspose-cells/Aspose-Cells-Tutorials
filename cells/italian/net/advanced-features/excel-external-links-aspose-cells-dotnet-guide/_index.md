@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare i collegamenti esterni di Excel con Aspose.Cells per .NET
 
 ## Introduzione
@@ -168,12 +161,3 @@ Pronti ad approfondire? Iniziate a implementare queste tecniche nei vostri proge
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Questa guida completa ti aiuterà a padroneggiare l'arte della gestione delle cartelle di lavoro di Excel con Aspose.Cells per .NET. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

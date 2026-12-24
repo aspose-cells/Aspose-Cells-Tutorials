@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αυτοματοποιήστε τους Συγκεντρωτικούς Πίνακες του Excel χρησιμοποιώντας το Aspose.Cells Java για Ανάλυση Δεδομένων
 
 ## Εισαγωγή
@@ -176,12 +169,3 @@ workbook.save(outDir + "/GetCellObject_out.xlsx"); // Αποθήκευση το�
 - **Αγορά:** Αγοράστε μια άδεια χρήσης στο [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή:** Δοκιμάστε τα χαρακτηριστικά με ένα [Άδεια Δωρεάν Δοκιμής](https://releases.aspose.com/cells/java/)
 - **Προσωρινή Άδεια:** Αίτηση για προσωρινή πρόσβαση μέσω του [Σελίδα Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

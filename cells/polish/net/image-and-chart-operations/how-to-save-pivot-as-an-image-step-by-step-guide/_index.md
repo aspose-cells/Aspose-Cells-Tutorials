@@ -23,10 +23,6 @@ title: Jak zapisać tabelę przestawną jako obraz – Przewodnik krok po kroku
 url: /pl/net/image-and-chart-operations/how-to-save-pivot-as-an-image-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać tabelę przestawną jako obraz – Kompletny samouczek C# 
 
 Zastanawiałeś się kiedyś **how to save pivot** bezpośrednio z arkusza Excel bez ręcznego otwierania pliku? Nie jesteś jedyny. W wielu przepływach raportowania tabela przestawna jest ostatecznym wizualnym elementem, a kolejny krok — osadzenie jej w PDF, wysłanie e‑mailem lub umieszczenie na pulpicie — wymaga statycznego obrazu. Dobra wiadomość? Dzięki kilku wywołaniom API możesz **how to save pivot** bez interakcji UI.
@@ -251,8 +247,3 @@ Kolejne kroki? Spróbuj osadzić wygenerowany PNG w PDF przy użyciu Aspose.PDF 
 Masz pytania dotyczące przypadków brzegowych, licencjonowania lub wydajności? zostaw komentarz poniżej i szczęśliwego kodowania! 
 
 ![jak zapisać tabelę przestawną](/images/pivot-save-example.png "jak zapisać tabelę przestawną")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

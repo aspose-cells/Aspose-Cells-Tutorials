@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 프로그래밍 방식으로 통합 기능 사용
 
 ## 소개
@@ -99,11 +93,3 @@ Aspose.Cells는 개발자가 애플리케이션에서 Excel 파일을 프로그�
 물론입니다! 도움을 요청하실 수 있습니다. [지원 포럼](https://forum.aspose.com/c/cells/9).
 ### Aspose.Cells 라이선스는 어디에서 구매할 수 있나요?
 라이센스를 구매할 수 있습니다 [여기](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

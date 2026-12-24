@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come modificare il codice VBA in Excel utilizzando Aspose.Cells per .NET
 
 ## Introduzione
@@ -180,12 +173,3 @@ Seguendo questa guida, è possibile verificare le firme VBA nei file Excel e mod
 - [Forum di supporto](https://forum.aspose.com/c/cells/9)
 
 Con queste risorse, sarai pronto per iniziare a sfruttare la potenza di Aspose.Cells nelle tue applicazioni .NET. Buona programmazione!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

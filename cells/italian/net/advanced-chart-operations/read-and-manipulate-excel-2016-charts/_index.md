@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Leggere e manipolare i grafici di Excel 2016
 
 ## Introduzione
@@ -150,11 +144,3 @@ Sì, Aspose offre una prova gratuita a cui puoi accedere [Qui](https://releases.
 
 ### Dove posso ottenere supporto per Aspose.Cells?
 Puoi trovare supporto e discussioni della community nel forum Aspose [Qui](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

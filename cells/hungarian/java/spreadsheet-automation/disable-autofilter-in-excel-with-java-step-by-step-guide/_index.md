@@ -46,10 +46,6 @@ title: Az Autofilter letiltása Excelben Java-val – Lépésről lépésre útm
 url: /hu/java/spreadsheet-automation/disable-autofilter-in-excel-with-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az Autofilter letiltása Excelben Java‑val – Lépésről‑lépésre útmutató
 
 Ha **disable autofilter in Excel**‑t szeretnél Java‑val letiltani, jó helyen jársz. Akár egy jelentés tisztításáról van szó a terjesztéshez, akár egyszerűen csak tisztább felhasználói felületet akarsz a végfelhasználók számára, a szűrő legördülő menük kikapcsolása egy apró módosítás, amely nagy különbséget jelent. Ebben az útmutatóban megmutatjuk, hogyan **load excel workbook java**‑t és hogyan **remove autofilter from excel table**‑t anélkül, hogy bármi mást tönkretennél a fájlban.
@@ -240,8 +236,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Create an Excel Workbook using Aspose.Cells in Java: A Step-by-Step Guide](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [Automate Excel Filtering with Aspose.Cells in Java: A Comprehensive Guide to AutoFilter Implementation](/cells/english/java/data-analysis/aspose-cells-java-apply-autofilter-excel/)
 - [How to Load Excel Files without Charts Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implementación de fórmulas dinámicas de Excel y cuadros combinados con Aspose.Cells para .NET
 
 ## Introducción
@@ -173,12 +166,3 @@ Ha aprendido a crear rangos con nombre, agregar cuadros combinados vinculados a 
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Esta guía te permite crear informes dinámicos e interactivos de Excel fácilmente. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

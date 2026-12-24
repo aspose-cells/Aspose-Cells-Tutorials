@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تحويل فعال من Excel إلى PDF في Java باستخدام Aspose.Cells
 
 ## مقدمة
@@ -136,11 +129,3 @@ A5: تحقق من مسارات الملفات، وتأكد من حصولك عل�
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/cells/9)
 
 الآن بعد أن أصبحت لديك الأدوات والمعرفة، ابدأ بتحويل ملفات Excel إلى ملفات PDF بكفاءة باستخدام Aspose.Cells!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,12 +12,6 @@ url: /pl/java/charts-graphs/aspose-cells-java-create-bubble-charts/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć wykres: wykres bąbelkowy Excel przy użyciu Aspose.Cells Java
 
 Ulepsz swoje raporty Excel dynamicznymi wykresami bąbelkowymi przy użyciu Aspose.Cells for Java. W tym samouczku dowiesz się **jak tworzyć obiekty wykresu**, które wizualizują dane jako wykresy bąbelkowe, czyniąc Twoje prezentacje bardziej wnikliwymi i interaktywnymi. Przejdziemy przez każdy krok — od skonfigurowania środowiska programistycznego po ustawienie danych wykresu i ostateczne zapisanie skoroszytu.
@@ -203,11 +197,3 @@ O: Odwiedź [stronę tymczasowej licencji Aspose](https://purchase.aspose.com/te
 **Ostatnia aktualizacja:** 2026-04-02  
 **Testowane z:** Aspose.Cells 25.3 for Java  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

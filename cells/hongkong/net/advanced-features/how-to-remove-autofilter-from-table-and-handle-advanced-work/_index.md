@@ -32,10 +32,6 @@ title: 如何從表格中移除自動篩選，並在 C# 中處理進階工作簿
 url: /zh-hant/net/advanced-features/how-to-remove-autofilter-from-table-and-handle-advanced-work/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何從表格中移除自動篩選並處理進階工作簿任務（C#）
 
 如果您需要在 Excel 檔案中 **remove autofilter from table**，本指南將示範使用 Aspose.Cells for .NET 的完整步驟。您還會看到如何 **copy range to workbook**、**export charts to Powerpoint**，以及 **save workbook as pptx**，同時保持圖形可編輯。完整可執行的程式碼已包含，您可以直接放入專案，即時看到結果。
@@ -241,8 +237,3 @@ smartWb.Save("YOUR_DIRECTORY/SmartMarkerResult.xlsx");
 - [如何在 Excel 中使用 Java 移除自動篩選](/cells/english/java/spreadsheet-automation/how-to-remove-autofilter-from-table-in-excel-using-java/)
 - [如何使用 Java 從 Excel 複製範圍並匯出至 PowerPoint](/cells/english/java/integration-interoperability/how-to-copy-range-from-excel-and-export-it-to-powerpoint-usi/)
 - [如何從 Excel 儲存為 PPTX – 完整指南：將 Excel 工作表匯出至 PowerPoint](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

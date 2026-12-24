@@ -56,10 +56,6 @@ title: Hogyan ágyazzuk be a betűtípusokat az Excel‑SVG konverzió során
 url: /hu/java/excel-import-export/how-to-embed-fonts-in-excel-to-svg-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be betűtípusokat az Excel‑ről SVG‑re konverzió során
 
 Gondolkodtál már azon, **hogyan ágyazzunk be betűtípusokat** egy Excel munkafüzet SVG képpé alakítása közben? Nem vagy egyedül – a fejlesztők gyakran akadnak el, amikor a keletkezett SVG elveszíti az eredeti betűstílust vagy elhagyja a variációs szelektorokat. A jó hír, hogy néhány kódsorral megőrizheted minden glifet pontosan úgy, ahogy a táblázatban megjelenik.
@@ -174,8 +170,3 @@ A következő útmutatók szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Convert Excel to SVG Using Aspose.Cells for .NET&#58; A Step-by-Step Guide](/cells/english/net/workbook-operations/convert-excel-to-svg-aspose-cells-net/)
 - [How to Extract Fonts from Excel Files Using Aspose.Cells for .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [How to Set Font Styles in Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

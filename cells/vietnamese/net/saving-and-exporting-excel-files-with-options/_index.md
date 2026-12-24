@@ -7,10 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lưu và Xuất Tệp Excel với Tùy chọn
 
 ## Giới thiệu
@@ -46,13 +42,6 @@ Tối ưu hóa việc xuất CSV của bạn bằng cách cắt bớt các hàng
 Hướng dẫn chi tiết cách lưu workbook bằng C# sử dụng Aspose.Cells, bao gồm các tùy chọn lưu và tự động hoá quy trình Excel.
 ### [Cách sử dụng FlatOpcSaveOptions trong C# – Hướng dẫn đầy đủ](./how-to-use-flatopcsaveoptions-in-c-complete-guide/)
 
-
-
-
-
-
-
-
 ### [Cách Lưu Workbook trong C# – Hướng Dẫn Toàn Diện về Xóa Bộ Lọc và Xuất Excel](./how-to-save-workbook-in-c-complete-guide-to-clearing-filters/)
 ### [Lưu Workbook Excel từ JSON – Hướng dẫn C# đầy đủ](./save-excel-workbook-from-json-complete-c-guide/)
 Hướng dẫn chi tiết cách chuyển đổi dữ liệu JSON thành workbook Excel bằng C# và Aspose.Cells.
@@ -64,10 +53,3 @@ Hướng dẫn chi tiết cách lưu workbook thành tệp XLSX, tạo file Exce
 Tìm hiểu cách lưu workbook trong C# bằng Aspose.Cells cho .NET qua hướng dẫn lập trình chi tiết và đầy đủ.
 ### [Cách tạo tệp xlsb với thuộc tính trang tính tùy chỉnh trong C#](./how-to-create-xlsb-file-with-custom-worksheet-properties-in/)
 ### [Tạo workbook Excel C# và lưu dưới dạng XLSB](./create-excel-workbook-c-and-save-as-xlsb/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tải và phân tích biểu đồ Excel bằng Aspose.Cells cho .NET
 
 ## Giới thiệu
@@ -169,11 +162,3 @@ Khám phá thêm bằng cách tích hợp Aspose.Cells với các hệ thống k
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
 
 Bắt đầu hành trình làm chủ khả năng thao tác dữ liệu Excel với Aspose.Cells cho .NET và mở ra những khả năng mới trong phân tích và báo cáo dữ liệu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Converter preenchimentos de gradiente do Excel em HTML usando Aspose.Cells para .NET
 
 ## Introdução
@@ -146,11 +139,3 @@ R5: Uma avaliação gratuita ou uma licença temporária são suficientes. Uma l
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Comece a exportar seus arquivos do Excel com preenchimentos de gradiente para HTML usando o Aspose.Cells para .NET hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

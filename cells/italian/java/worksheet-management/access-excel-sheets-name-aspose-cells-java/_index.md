@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Accesso efficiente ai fogli di lavoro Excel in base al nome utilizzando Aspose.Cells in Java
 
 ## Introduzione
@@ -151,11 +144,3 @@ Per informazioni e documentazione più dettagliate:
 - [Forum di supporto Aspose](https://forum.aspose.com/c/cells/9)
 
 Sentiti libero di esplorare queste risorse mentre prosegui il tuo viaggio con Aspose.Cells e Java. Buon coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -64,10 +64,6 @@ title: Définir le format de date dans Excel avec C# – Guide complet du format
 url: /fr/net/excel-custom-number-date-formatting/set-date-format-in-excel-with-c-full-import-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définir le format de date dans Excel avec C# – Guide complet de formatage d'importation
 
 Vous avez déjà eu besoin de **définir le format de date** dans une feuille Excel générée à partir de code C#, mais vous vouliez également que la colonne ait un arrière‑plan ou une couleur de texte personnalisés ? Vous n'êtes pas le seul. Dans de nombreux scénarios de reporting, vous récupérez un `DataTable` depuis une base de données, le déposez dans une feuille de calcul, puis vous vous précipitez pour que les dates soient correctes et que les colonnes ressortent avec les bonnes couleurs.  
@@ -263,7 +259,6 @@ foreach (DataRow row in dataTable.Rows)
 
 Then adjust the style to display a custom format that shows “N/A” for the sentinel value.
 
-
 ## Que devriez‑vous apprendre ensuite ?
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step‑by‑step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
@@ -271,8 +266,3 @@ The following tutorials cover closely related topics that build on the technique
 - [Définir la couleur de police dans les cellules Excel avec Aspose.Cells pour .NET](/cells/english/net/formatting/setting-font-color/)
 - [Définir la couleur de police dans Excel .NET avec Aspose.Cells](/cells/english/net/formatting/set-font-color-net-excel-aspose-cells/)
 - [Définir la largeur des colonnes Excel en pixels avec Aspose.Cells pour .NET | Guide étape par étape](/cells/english/net/formatting/set-excel-column-width-pixels-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

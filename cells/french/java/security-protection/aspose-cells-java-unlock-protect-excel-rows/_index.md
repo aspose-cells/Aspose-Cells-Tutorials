@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment déverrouiller et protéger les lignes d'une feuille de calcul Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -180,11 +173,3 @@ A5 : L'essai gratuit offre un accès complet, mais ajoute un filigrane. Demande
 - **Télécharger**: Dernière version de [Page de téléchargement d'Aspose](https://releases.aspose.com/cells/java/).
 - **Achat**: Achetez une licence directement via [Portail d'achat d'Aspose](https://purchase.aspose.com/buy) pour un accès ininterrompu.
 - **Soutien**: Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour toute question.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

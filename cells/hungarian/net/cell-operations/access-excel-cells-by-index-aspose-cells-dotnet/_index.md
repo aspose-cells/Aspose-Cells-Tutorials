@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel cellák elérése sor- és oszlopindex alapján az Aspose.Cells for .NET használatával
 
 ## Bevezetés
@@ -150,11 +143,3 @@ A5: Számos formátumot támogat, beleértve az XLS, XLSX, CSV és egyebeket. L�
 - **Ingyenes próbaverzió**: Kezdje a próbaverzióval innen: [Letöltések részleg](https://releases.aspose.com/cells/net/)
 - **Ideiglenes engedély**: Jelentkezz rá [itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**Csatlakozz a közösséghez, vagy tegyél fel kérdéseket a következő címen: [Aspose Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

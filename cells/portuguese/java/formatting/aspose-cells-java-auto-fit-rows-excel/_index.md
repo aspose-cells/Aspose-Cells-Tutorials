@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Ajuste automático de linhas no Excel com Aspose.Cells para Java
 
 No âmbito da gestão de dados, apresentar as informações de forma organizada é crucial. Este guia demonstra como ajustar linhas automaticamente em arquivos do Excel usando **Aspose.Cells para Java**, tornando seus conjuntos de dados mais legíveis.
@@ -162,12 +155,3 @@ Para explorar mais detalhadamente o Aspose.Cells:
 - **Fórum de Suporte**: [Suporte à Comunidade Aspose](https://forum.aspose.com/c/cells/9)
 
 Com esses recursos, você pode se aprofundar nos recursos do Aspose.Cells para Java e aplicá-los às suas necessidades específicas. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

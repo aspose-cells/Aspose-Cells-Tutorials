@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان Aspose.Cells .NET: إنشاء وتخصيص المصنفات والمخططات الخطية
 
 هل ترغب في تحسين مهاراتك في أتمتة Excel باستخدام C#؟ سواء كنت تُطوّر تطبيقات أعمال، أو تُؤتمت التقارير، أو تستكشف إمكانيات تصور البيانات، فإن إتقان Aspose.Cells for .NET يُبسّط سير عملك بشكل كبير. سيرشدك هذا البرنامج التعليمي خلال إنشاء مصنف وإضافة مخططات خطية قابلة للتخصيص في أوراق العمل باستخدام Aspose.Cells for .NET.
@@ -220,12 +213,3 @@ workbook.Save(outputDir + "outputLineChart.xlsx");
 
 5. **أين يمكنني العثور على موارد إضافية لتعلم Aspose.Cells؟**
    - قم بزيارة [الوثائق الرسمية](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

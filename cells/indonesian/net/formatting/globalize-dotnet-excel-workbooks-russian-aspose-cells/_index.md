@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Globalisasikan Buku Kerja Excel .NET dalam Bahasa Rusia Menggunakan Aspose.Cells
 
 ## Bevezetés
@@ -205,11 +198,3 @@ Siap untuk menerapkannya? Cobalah solusi ini di proyek Anda berikutnya dan lihat
 
 5. **Di mana saya bisa mendapatkan dukungan jika saya mengalami masalah dengan Aspose.Cells?**
    Látogassa meg a [Aspose fórum](https://forum.aspose.com/c/cells/9) untuk dukungan komunitas dan profesional terhadap tantangan umum.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

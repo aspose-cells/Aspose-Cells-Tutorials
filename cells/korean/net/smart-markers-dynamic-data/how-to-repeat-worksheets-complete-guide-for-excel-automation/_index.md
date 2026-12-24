@@ -77,10 +77,6 @@ title: 워크시트를 복제하는 방법 – 엑셀 자동화를 위한 완전
 url: /ko/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 워크시트 복제 방법 – Excel 자동화를 위한 완전 가이드
 
 Excel 파일에서 워크시트를 하나씩 수동으로 복사하지 않고 **워크시트를 복제하는 방법**을 궁금해 본 적 있나요? 당신만 그런 것이 아닙니다. 많은 보고 시나리오에서 매월, 부서별 또는 기타 데이터 조각마다 복제해야 하는 템플릿 시트가 있습니다. 좋은 소식은? 몇 줄의 C# 코드만으로 **동적 Excel 시트**를 자동으로 **생성**할 수 있어, 데이터가 늘어남에 따라 워크북도 성장합니다.
@@ -246,8 +242,3 @@ namespace ExcelWorksheetRepeater
 - [Generate Dynamic Excel Reports Using Aspose.Cells .NET Smart Markers](/cells/english/net/templates-reporting/generate-excel-reports-aspose-cells-net-smart-markers/)
 - [How to Merge and Rename Excel Sheets Using Aspose.Cells for .NET: A Step‑By‑Step Guide](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [How to Merge Worksheets in Excel Using Aspose.Cells for .NET: A Comprehensive Guide](/cells/english/net/worksheet-management/merge-spreadsheets-with-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

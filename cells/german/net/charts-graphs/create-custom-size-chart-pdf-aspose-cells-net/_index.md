@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Erstellen Sie mit Aspose.Cells .NET eine benutzerdefinierte Größentabelle im PDF-Format: Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -138,11 +131,3 @@ Bereit, tiefer einzutauchen? Versuchen Sie, diese Techniken noch heute in Ihren 
 - **Kostenlose Testversion:** Beginnen Sie mit einer kostenlosen Testversion, um die Funktionen zu testen.
 - **Temporäre Lizenz:** Beantragen Sie vorübergehenden Zugriff, um Aspose.Cells vollständig zu testen.
 - **Unterstützung:** Bei Fragen besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

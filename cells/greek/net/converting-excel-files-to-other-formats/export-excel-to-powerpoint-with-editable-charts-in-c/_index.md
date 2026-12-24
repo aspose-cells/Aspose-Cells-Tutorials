@@ -69,10 +69,6 @@ title: Εξαγωγή Excel σε PowerPoint με επεξεργάσιμα δια
 url: /el/net/converting-excel-files-to-other-formats/export-excel-to-powerpoint-with-editable-charts-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή Excel σε PowerPoint με επεξεργάσιμα διαγράμματα σε C#
 
 Η εξαγωγή Excel σε PowerPoint με επεξεργάσιμα διαγράμματα είναι μια κοινή απαίτηση όταν χρειάζεται να επαναχρησιμοποιήσετε τις οπτικές του υπολογιστικού φύλλου σε παρουσιάσεις. Αυτός ο οδηγός δείχνει πώς να **export Excel to PowerPoint** διατηρώντας την επεξεργασιμότητα των διαγραμμάτων, χρησιμοποιώντας το Aspose.Cells for .NET.
@@ -231,8 +227,3 @@ namespace ExcelToPowerPointDemo
 Τα παρακάτω tutorials καλύπτουν στενά συναφή θέματα που επεκτείνουν τις τεχνικές που παρουσιάστηκαν σε αυτόν τον οδηγό. Κάθε πόρος περιλαμβάνει πλήρη παραδείγματα κώδικα με βήμα‑βήμα εξηγήσεις για να σας βοηθήσει να κατακτήσετε πρόσθετες δυνατότητες του API και να εξερευνήσετε εναλλακτικές προσεγγίσεις υλοποίησης στα δικά σας έργα.
 
 - [How to Convert Excel to PowerPoint Using Aspose.Cells for .NET: A Complete Guide](/cells/english/net/workbook-operations/convert-excel-to-powerpoint-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

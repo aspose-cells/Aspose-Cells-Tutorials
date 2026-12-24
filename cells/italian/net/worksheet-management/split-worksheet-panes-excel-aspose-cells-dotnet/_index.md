@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come dividere i riquadri del foglio di lavoro in Excel utilizzando Aspose.Cells .NET
 
 **Migliora l'analisi dei dati dividendo i riquadri del foglio di lavoro con Aspose.Cells per .NET**
@@ -181,11 +174,3 @@ Ottimizza le prestazioni limitando il numero di suddivisioni e utilizzando strut
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/cells/9)
 
 Intraprendi il tuo viaggio con Aspose.Cells per .NET e rivoluziona il modo in cui gestisci i dati Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

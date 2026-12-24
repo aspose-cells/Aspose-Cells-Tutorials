@@ -48,10 +48,6 @@ title: Come creare un array in Excel con C# – Guida passo passo
 url: /it/net/excel-formulas-and-calculation-options/how-to-create-array-in-excel-with-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come creare un array in Excel con C# – Guida completa
 
 Ti sei mai chiesto **how to create array** all'interno di un foglio Excel senza aprire l'interfaccia? Non sei l'unico—gli sviluppatori chiedono costantemente *how to create array* in modo programmatico quando hanno bisogno di dati massivi, report templati o dashboard dinamiche. La buona notizia? Con poche righe di C# puoi creare un workbook, inserire una formula che si espande in un array, ricalcolare e salvare il file—tutto senza toccare manualmente Excel.
@@ -230,8 +226,3 @@ Sentiti libero di sperimentare, modificare la formula o integrare questo snippet
 - [Come creare intervalli denominati a livello di cartella di lavoro in Excel usando Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Come creare e stilizzare intervalli denominati in Excel usando Aspose.Cells .NET | Guida passo‑passo](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
 - [Come creare e usare intervalli di unione in Excel con Aspose.Cells .NET (Guida C#)](/cells/english/net/range-management/excel-union-range-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

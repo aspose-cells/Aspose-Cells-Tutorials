@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cách chuyển đổi bảng tính Excel thành hình ảnh bằng Aspose.Cells .NET
 
 ## Giới thiệu
@@ -209,11 +202,3 @@ Sử dụng vòng lặp để lặp lại từng trang tính trong một sổ l�
 
 ### 3. Tôi có thể điều chỉnh độ phân giải hình ảnh khi kết xuất không?
 Có, bạn có thể thiết lập `Resolution` tài sản trong `ImageOrPrintOptions` để tùy chỉnh độ phân giải đầu ra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

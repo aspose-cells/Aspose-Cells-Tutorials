@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java でワークブックとピボットテーブル操作をマスターする
 
 ## 導入
@@ -208,12 +201,3 @@ Aspose.Cells for Java を使用して各機能の実装を詳しく見ていき�
    - もちろんです！さまざまな Java 環境やフレームワークにうまく統合されます。
 
 詳細はこちら [Asposeの公式リソース](https://releases.aspose.com/cells/java/) もし助けが必要な場合は、コミュニティに遠慮なく尋ねてください。 [サポートフォーラム](https://forum.aspose.com/c/cells/9)楽しいコーディングを！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

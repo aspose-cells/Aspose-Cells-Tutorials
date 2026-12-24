@@ -50,10 +50,6 @@ title: Excel‑Arbeitsmappe mit japanischen Kalenderdaten erstellen – Vollstä
 url: /de/net/excel-custom-number-date-formatting/create-excel-workbook-with-japanese-calendar-dates-full-guid/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel‑Arbeitsmappe mit japanischen Kalenderdaten erstellen – Vollständige Anleitung
 
 Haben Sie schon einmal eine **Excel‑Arbeitsmappe** erstellen müssen, die den japanischen Ära‑Kalender berücksichtigt? Sie sind nicht allein – vielen Entwicklern fällt es schwer, Datumsangaben wie „令和3年5月1日“ zu parsen und in ein Tabellenblatt zu übernehmen. Die gute Nachricht? Es ist ein Kinderspiel, sobald Sie die richtigen Schritte kennen.
@@ -250,8 +246,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel‑Automatisierung mit Aspose.Cells .NET: Arbeitsmappe erstellen & externe Links setzen](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Wie man eine Excel‑Arbeitsmappe als ODS speichert mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Wie man eine Excel‑Arbeitsmappe lädt & Druckgrößen festlegt mit Aspose.Cells für .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

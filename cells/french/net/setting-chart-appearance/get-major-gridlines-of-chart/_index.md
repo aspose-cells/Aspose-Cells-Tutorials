@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obtenir les principales lignes de la grille du graphique
 
 ## Introduction
@@ -173,11 +167,3 @@ Vous trouverez une documentation complète sur [Page de référence d'Aspose](ht
 
 ### Existe-t-il un essai gratuit disponible pour Aspose.Cells ?
 Oui ! Vous pouvez l'essayer en le téléchargeant depuis [ici](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

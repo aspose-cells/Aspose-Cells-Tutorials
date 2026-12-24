@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copiar filas usando Aspose.Cells para .NET
 
 ## Introducción
@@ -81,11 +75,3 @@ Simplemente especifique las hojas de trabajo de origen y destino en el `CopyRow`
 Sí, Aspose.Cells es compatible con .NET Framework, .NET Core y .NET Standard, lo que proporciona flexibilidad en diferentes entornos .NET.
 ### ¿Necesito una licencia para usar Aspose.Cells para .NET?  
 Si bien hay una prueba gratuita disponible, una [licencia temporal o completa](https://purchase.aspose.com/buy) Se recomienda para una funcionalidad completa y para eliminar cualquier limitación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

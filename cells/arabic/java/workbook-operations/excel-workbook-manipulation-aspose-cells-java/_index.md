@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # تنفيذ Aspose.Cells: معالجة مصنفات Excel في Java
 
 ## مقدمة
@@ -171,12 +164,3 @@ try {
 - [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
 
 يُزوِّدك هذا الدليل الشامل بالمعرفة اللازمة للتعامل بفعالية مع ملفات Excel باستخدام Aspose.Cells لجافا. ابدأ باستكشاف إمكانياته الكاملة اليوم!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

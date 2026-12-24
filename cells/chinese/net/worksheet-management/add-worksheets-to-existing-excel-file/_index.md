@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 将工作表添加到现有 Excel 文件
 
 ## 介绍
@@ -35,7 +29,6 @@ Install-Package Aspose.Cells
 
 如果您正在使用许可版本，请申请许可证以充分发挥该库的潜力。对于临时许可，请查看 [此链接](https://purchase。aspose.com/temporary-license/).
 
-
 ## 导入包
 
 在深入研究代码之前，请确保您已导入必要的 Aspose.Cells 包和 System.IO 来进行文件处理。
@@ -46,7 +39,6 @@ using Aspose.Cells;
 ```
 
 让我们将这个过程分解成清晰的步骤，以帮助您了解各个步骤是如何组合在一起的。
-
 
 ## 步骤 1：定义文件路径
 
@@ -59,7 +51,6 @@ string dataDir = "Your Document Directory";
 
 此目录应该指向您的 `book1.xls` 文件已保存。如果您不确定路径，请使用绝对路径（例如， `C:\\Users\\YourName\\Documents\\`）。
 
-
 ## 步骤 2：以 FileStream 形式打开 Excel 文件
 
 要使用现有的 Excel 文件，请将其作为 `FileStream`这使 Aspose.Cells 能够读取和操作文件数据。
@@ -70,7 +61,6 @@ FileStream fstream = new FileStream(dataDir + "book1.xls", FileMode.Open);
 ```
 
 这里， `FileMode.Open` 告诉程序如果文件存在就打开它。确保 `book1.xls` 正确命名并放置在您的目录中以避免错误。
-
 
 ## 步骤 3：实例化工作簿对象
 
@@ -84,7 +74,6 @@ Workbook workbook = new Workbook(fstream);
 
 现在， `workbook` 保存您的 Excel 文件，以便进行修改。
 
-
 ## 步骤 4：向工作簿添加新工作表
 
 创建工作簿实例后，下一步是添加新的工作表。Aspose.Cells 提供了一个简单的 `Add()` 方法来处理这个问题。
@@ -95,7 +84,6 @@ int i = workbook.Worksheets.Add();
 ```
 
 这 `Add()` 方法返回新添加的工作表的索引，您可以使用该索引来访问和修改它。
-
 
 ## 步骤5：通过索引访问新添加的工作表
 
@@ -108,7 +96,6 @@ Worksheet worksheet = workbook.Worksheets[i];
 
 这里， `worksheet` 代表工作簿中的新空白表。
 
-
 ## 步骤 6：重命名新工作表
 
 命名工作表有助于组织，尤其是在处理多张工作表时。使用 `Name` 财产。
@@ -119,7 +106,6 @@ worksheet.Name = "My Worksheet";
 ```
 
 您可以随意将其重命名为对您的项目上下文有意义的名称。
-
 
 ## 步骤7：保存修改后的Excel文件
 
@@ -132,7 +118,6 @@ workbook.Save(dataDir + "output.out.xls");
 
 另存为 `output.out.xls` 保持原始文件不变。如果要覆盖现有文件，只需使用与输入文件相同的文件名即可。
 
-
 ## 步骤8：关闭FileStream
 
 最后关闭FileStream以释放资源。
@@ -143,7 +128,6 @@ fstream.Close();
 ```
 
 关闭流对于防止内存泄漏至关重要，特别是当您在一个程序中处理大文件或多个流时。
-
 
 ## 结论
 
@@ -165,11 +149,3 @@ fstream.Close();
 
 ### Aspose.Cells 是否支持其他文件格式，例如 CSV 或 PDF？
 是的，Aspose.Cells 支持多种文件格式，包括 CSV、PDF、HTML 等。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

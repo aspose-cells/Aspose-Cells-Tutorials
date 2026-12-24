@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # VBA 프로젝트가 보호되고 보기가 잠겨 있는지 확인하세요
 
 ## 소개
@@ -72,12 +66,3 @@ Aspose.Cells는 .NET 프레임워크 내에서 C#, VB.NET 및 기타 여러 프�
 Aspose.Cells를 구매하려면 다음 사이트를 방문하세요. [구매 페이지](https://purchase.aspose.com/buy).
 ### Aspose.Cells에 대한 지원은 어디에서 찾을 수 있나요?
 문의사항이나 문제가 있으시면 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/cells/9) 전문가의 도움을 받으세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

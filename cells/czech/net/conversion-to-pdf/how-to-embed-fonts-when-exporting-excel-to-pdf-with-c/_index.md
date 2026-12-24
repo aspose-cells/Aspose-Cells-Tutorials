@@ -60,10 +60,6 @@ title: Jak vložit písma při exportu Excelu do PDF pomocí C#
 url: /cs/net/conversion-to-pdf/how-to-embed-fonts-when-exporting-excel-to-pdf-with-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit písma při exportu Excel do PDF pomocí C#
 
 Pokud potřebujete **jak vložit písma** při exportu sešitu Excel do PDF, tento průvodce ukazuje kompletní postup. Naučíte se **exportovat Excel do PDF** s vloženými písmy, aby výsledný soubor byl správně zobrazen na jakémkoli zařízení.
@@ -188,8 +184,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vložit písma při převodu Excel do PDF – Kompletní průvodce](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-complete-gui/)
 - [Jak vložit písma při převodu Excel do PDF – Průvodce krok za krokem](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-when-converting-excel-to-pdf-step-by-step/)
 - [Jak exportovat PDF z Excel – Kompletní průvodce pro uložení sešitu jako PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

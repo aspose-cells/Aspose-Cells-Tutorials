@@ -6,12 +6,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φύλλο εργασίας Excel C# Tutorials
 
 ## Εισαγωγή
@@ -40,11 +34,3 @@
 | [Λήψη φύλλου εργασίας Excel με όνομα - Εκμάθηση C#](./get-excel-worksheet-by-name-csharp-tutorial/) | Αποκτήστε πρόσβαση σε φύλλα εργασίας Excel με βάση το όνομα σε C# με αναλυτικές οδηγίες, χρησιμοποιώντας το Aspose.Cells για .NET για καλύτερη αποτελεσματικότητα κώδικα. |  
 | [Δημιουργία νέου φύλλου εργασίας σε C# – Πλήρης οδηγός για δυναμικούς τύπους πίνακα](./create-new-worksheet-in-c-complete-guide-to-dynamic-array-fo/) | Μάθετε πώς να δημιουργήσετε νέο φύλλο εργασίας στο Excel με C# και να εφαρμόσετε δυναμικούς τύπους πίνακα χρησιμοποιώντας Aspose.Cells. |
 | [Δημιουργία φύλλων εργασίας από λίστα - Οδηγός προτύπου Excel C#](./create-worksheets-from-list-c-excel-template-guide/) | Μάθετε πώς να δημιουργήσετε πολλά φύλλα εργασίας από λίστα δεδομένων χρησιμοποιώντας πρότυπο Excel σε C# με Aspose.Cells. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando la automatización de Excel con Aspose.Cells Java: Cargar libros y recuperar resultados de tablas de consulta
 
 ## Introducción
@@ -186,12 +179,3 @@ En este tutorial, hemos explorado cómo cargar libros de trabajo desde archivos 
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 Aprovecha el poder de la automatización con Aspose.Cells Java y transforma tu interacción con archivos de Excel en tus aplicaciones. ¡Que disfrutes programando!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

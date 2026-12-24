@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grafik Sayfasına Onay Kutusu Ekle
 
 ## giriiş
@@ -149,11 +143,3 @@ Aspose.Cells'i şu adresten satın alabilirsiniz: [satın alma bağlantısı](ht
 
 ### Sorun yaşarsam nasıl destek alabilirim?  
 Aspose, sorular sorabileceğiniz ve çözümler bulabileceğiniz bir destek forumu sunar. Şuraya göz atın: [destek sayfası](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

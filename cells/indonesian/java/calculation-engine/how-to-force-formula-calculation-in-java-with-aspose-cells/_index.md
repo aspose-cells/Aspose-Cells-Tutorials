@@ -34,10 +34,6 @@ title: Cara memaksa perhitungan formula di Java dengan Aspose.Cells
 url: /id/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara memaksa perhitungan formula di Java dengan Aspose.Cells
 
 Jika Anda perlu **memaksa perhitungan formula** dalam workbook Java, panduan ini menunjukkan cara melakukannya secara tepat. Anda akan belajar untuk **menetapkan formula sel**, memanggil fungsi **EXPAND**, dan **menulis file Excel Java** menggunakan Aspose.Cells dalam beberapa langkah saja.
@@ -177,8 +173,3 @@ Silakan sesuaikan kode untuk set data yang lebih besar, integrasikan ke layanan 
 - [Menguasai Workbook Interupsi Perhitungan Formula Aspose Cells Java](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Paksa Perhitungan Formula di C# – Panduan Lengkap Otomasi Excel](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Implementasikan Mesin Perhitungan Kustom Menggunakan Aspose.Cells untuk .NET | Peningkatan Formula Excel](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

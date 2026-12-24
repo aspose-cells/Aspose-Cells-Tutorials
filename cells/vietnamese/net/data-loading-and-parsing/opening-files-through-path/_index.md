@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mở tập tin thông qua Path
 
 ## Giới thiệu
@@ -86,11 +80,3 @@ Chắc chắn rồi! Bạn có thể tạo nhiều `Workbook` các đối tượ
 Aspose.Cells có thể mở các định dạng .xls, .xlsx, .csv và các định dạng Excel khác.
 ### Tôi có thể tìm tài liệu về Aspose.Cells ở đâu?
 Bạn có thể tìm thấy tài liệu toàn diện [đây](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells ile Çizim Nesnesi Sınırlarını Alın
-
 
 ## giriiş
 
@@ -162,11 +155,3 @@ Daha fazla örneği ve ayrıntılı belgeleri sitelerinde inceleyebilirsiniz: [A
 
 ### Aspose.Cells için nasıl destek alabilirim?
 Destek için şu adresi ziyaret edin: [Aspose Forum](https://forum.aspose.com/c/cells/9) Sorularınızı sorabileceğiniz ve topluluktan yardım alabileceğiniz bir yer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

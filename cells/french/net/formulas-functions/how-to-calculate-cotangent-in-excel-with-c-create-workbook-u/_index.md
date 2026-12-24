@@ -24,10 +24,6 @@ title: Comment calculer la cotangente dans Excel avec C# – Créer un classeur,
 url: /fr/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment calculer la cotangente dans Excel avec C# – Guide complet
 
 Vous vous êtes déjà demandé **comment calculer la cotangente** directement dans un fichier Excel généré par C# ? Peut‑être que vous construisez un modèle financier, un rapport scientifique, ou que vous automatisez simplement une tâche fastidieuse de feuille de calcul. Bonne nouvelle ? Vous pouvez le faire en quelques lignes de code—pas de formules manuelles, pas de gymnastique copier‑coller.
@@ -213,8 +209,3 @@ Nous avons couvert **comment calculer la cotangente** dans une feuille Excel gé
 Prochaines étapes ? Essayez de remplacer l’angle dans la formule `COT` par une cellule de référence (`=COT(PI()*A1/180)`) pour permettre aux utilisateurs d’entrer des degrés. Ou explorez d’autres fonctions mathématiques comme `SIN`, `COS` et `ATAN2`—elles fonctionnent toutes de la même manière dans un classeur généré.
 
 Bon codage, et que vos feuilles de calcul restent sans erreur ! 🚀
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

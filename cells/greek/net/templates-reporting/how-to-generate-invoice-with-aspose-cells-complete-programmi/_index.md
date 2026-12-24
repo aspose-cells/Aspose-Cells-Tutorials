@@ -45,10 +45,6 @@ title: Πώς να δημιουργήσετε τιμολόγιο με το Aspos
 url: /el/net/templates-reporting/how-to-generate-invoice-with-aspose-cells-complete-programmi/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να δημιουργήσετε τιμολόγιο με Aspose.Cells – Πλήρης οδηγός προγραμματισμού
 
 Έχετε αναρωτηθεί ποτέ **πώς να δημιουργήσετε τιμολόγιο** αρχεία χωρίς να πληκτρολογείτε χειροκίνητα αριθμούς στο Excel; Δεν είστε μόνοι. Σε πολλές εφαρμογές μικρών επιχειρήσεων, το πρόβλημα είναι να παίρνετε ένα έτοιμο πρότυπο τιμολογίου, να ενσωματώνετε τα δεδομένα του πελάτη και να παράγετε ένα καθαρό αρχείο XLSX έτοιμο για αποστολή μέσω email.  
@@ -290,8 +286,3 @@ namespace InvoiceGenerator
 - [How to Create and Save Excel Files with Aspose.Cells for .NET&#58; A Complete Guide](/cells/english/net/workbook-operations/create-save-excel-file-aspose-cells-dotnet/)
 - [How to Load an Excel Workbook Without Defined Names Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

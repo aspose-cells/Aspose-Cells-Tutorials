@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przesuń pierwszy wiersz w dół podczas wstawiania wierszy tabeli danych w programie Excel
 
 ## Wstęp
@@ -182,11 +176,3 @@ Możesz tworzyć różnorodne formaty plików Excel, w tym XLSX, XLS, CSV i inne
 
 ### Gdzie mogę uzyskać pomoc dotyczącą Aspose.Cells?
 Możesz zadać pytania lub znaleźć pomoc w [Fora Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

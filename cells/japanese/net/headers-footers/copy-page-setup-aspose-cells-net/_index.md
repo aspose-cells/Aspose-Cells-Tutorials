@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells .NET を使用して、ソース ワークシートから宛先ワークシートにページ設定をコピーする方法
 
 ## 導入
@@ -201,12 +194,3 @@ Console.WriteLine($"After Paper Size: {TestSheet2.PageSetup.PaperSize}");
 - **ライセンスを購入:** [今すぐ購入](https://purchase.aspose.com/buy)
 - **無料トライアル:** [始める](https://releases.aspose.com/cells/net/)
 - **一時ライセンス:** [こちらからお申し込みください](https://purchase.aspose.com/temporary-license/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

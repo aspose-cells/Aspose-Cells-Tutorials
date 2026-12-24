@@ -52,10 +52,6 @@ title: Wczytaj szablon Excela w C# – Szybko generuj wiele arkuszy
 url: /pl/net/smart-markers-dynamic-data/load-excel-template-in-c-generate-multiple-sheets-quickly/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Załaduj szablon Excela w C# – Szybko generuj wiele arkuszy
 
 Zastanawiałeś się kiedyś, jak **załadować szablon Excela** w C# i natychmiast stworzyć skoroszyt z arkuszem dla każdego pracownika, klienta lub transakcji? Nie jesteś jedyny. W wielu scenariuszach raportowania zaczynasz od ładnie sformatowanego szablonu, a następnie musisz **wypełnić Excel danymi** i **wygenerować wiele arkuszy** bez pisania pętli, która ręcznie klonuje arkusze.
@@ -229,8 +225,6 @@ Jeśli którykolwiek arkusz jest pusty, sprawdź ponownie, czy znaczniki Smart M
 
 ## Pełny działający przykład (gotowy do kopiowania)
 
-
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -238,8 +232,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Jak scalić i zmienić nazwę arkuszy Excela przy użyciu Aspose.Cells dla .NET : Przewodnik krok po kroku](/cells/english/net/worksheet-management/merge-rename-excel-sheets-aspose-cells-net/)
 - [Jak konwertować arkusze Excela na obrazy przy użyciu Aspose.Cells .NET (Przewodnik krok po kroku)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
 - [Jak importować dane XML do Excela przy użyciu Aspose.Cells dla .NET : Przewodnik krok po kroku](/cells/english/net/import-export/import-xml-data-net-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

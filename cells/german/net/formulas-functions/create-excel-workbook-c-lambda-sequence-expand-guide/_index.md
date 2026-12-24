@@ -24,10 +24,6 @@ title: Excel-Arbeitsmappe erstellen mit C# – Lambda, SEQUENCE & EXPAND Leitfad
 url: /de/net/formulas-functions/create-excel-workbook-c-lambda-sequence-expand-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel-Arbeitsmappe mit C# erstellen – Leitfaden zu LAMBDA, SEQUENCE & EXPAND
 
 Haben Sie schon einmal **eine Excel‑Arbeitsmappe mit C#** für einen automatisierten Bericht erstellen müssen, waren sich aber nicht sicher, welche API‑Aufrufe Sie verwenden sollten? Sie sind nicht allein – viele Entwickler stoßen beim ersten Einstieg in die programmgesteuerte Excel‑Erstellung auf dieselbe Hürde. In diesem Leitfaden sehen Sie ein vollständiges, ausführbares Beispiel, das alles von der neuen **SEQUENCE‑Funktion Excel** über die leistungsstarke **LAMBDA‑Funktion Excel** bis hin zur **expand array Excel**‑Ergebnisdarstellung abdeckt.
@@ -206,8 +202,3 @@ Und wenn Sie *NewFunctions.xlsx* öffnen, sehen Sie dieselben Zahlen in den erst
 
 - **In einen Stream statt in eine Datei speichern?**  
   `work
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

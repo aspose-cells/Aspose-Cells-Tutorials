@@ -20,10 +20,6 @@ title: 在 C# 中使用樞紐分析表複製範圍的完整指南
 url: /zh-hant/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 C# 中複製包含樞紐分析表的範圍 – 完整指南
 
 有沒有想過 **如何複製範圍** 時，裡面包含樞紐分析表卻不會斷開與來源資料的連結？你並不是唯一遇到這個問題的人。在許多實務專案中，我也曾碰到這樣的狀況——Excel 檔案帶有複雜的樞紐分析表，而需求是要將它們重新定位或在其他地方複製資料。
@@ -193,8 +189,3 @@ sourceWorksheet.CopyRange("A1:G20", new WorksheetCopyOptions { CopyPivotTables =
 ![Diagram showing the source range A1:G20 being copied to A25 in the same worksheet – how to copy range with pivot tables](/images/how-to-copy-range-diagram.png "how to copy range with pivot tables")
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

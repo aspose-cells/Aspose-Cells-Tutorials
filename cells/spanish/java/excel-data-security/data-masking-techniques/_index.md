@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Técnicas de enmascaramiento de datos
-
 
 ## Introducción
 
@@ -131,11 +124,3 @@ El impacto del enmascaramiento de datos en el rendimiento depende en gran medida
 ### ¿Cómo puedo obtener más información sobre las mejores prácticas de enmascaramiento de datos?
 
 Para explorar las mejores prácticas de enmascaramiento y seguridad de datos, considere consultar las pautas específicas de la industria y consultar con expertos en seguridad de datos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

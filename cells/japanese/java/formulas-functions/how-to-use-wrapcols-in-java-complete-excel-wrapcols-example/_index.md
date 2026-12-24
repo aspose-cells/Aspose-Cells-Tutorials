@@ -48,10 +48,6 @@ title: JavaでWRAPCOLSを使用する方法 – 完全なExcel WRAPCOLS例
 url: /ja/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java で WRAPCOLS を使用する方法 – 完全な Excel WRAPCOLS 例
 
 シンプルな配列を Excel の整然としたテーブルに変換したいとき、**WRAPCOLS の使い方**を疑問に思ったことはありませんか？ あなただけではありません。多くの開発者が `WRAPCOLS` 関数を初めて目にしたときに壁にぶつかり、「Java からセルにこの数式を書き込むにはどうすればいいのか？」と考えます。良いニュースは、正しい手順さえ分かればかなりシンプルだということです。
@@ -235,7 +231,6 @@ public class WrapColsDemo {
 
 ![wrapcols の使用例](/images/wrapcols-demo.png "Java で wrapcols を使用する – スピルデータのスクリーンショット")
 
-
 ## 次に学ぶべきことは？
 
 以下のチュートリアルは、本ガイドで示したテクニックを応用した関連トピックを扱っています。各リソースには、ステップバイステップの解説と完全なコード例が含まれており、API の追加機能を習得したり、別の実装アプローチを自分のプロジェクトで試したりするのに役立ちます。
@@ -243,8 +238,3 @@ public class WrapColsDemo {
 - [How to Select Cell Ranges in Excel Using Aspose.Cells for Java (2023 Guide)](/cells/english/java/range-management/aspose-cells-java-select-cell-ranges-excel/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [How to Insert Rows into Excel Workbooks Using Aspose.Cells for Java](/cells/english/java/worksheet-management/aspose-cells-java-insert-rows-excel-workbooks/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

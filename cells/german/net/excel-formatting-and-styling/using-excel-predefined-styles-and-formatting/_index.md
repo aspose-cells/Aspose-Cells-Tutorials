@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden vordefinierter Excel-Stile und -Formatierungen
 
 ## Einführung
@@ -106,11 +100,3 @@ Die Testversion kann bestimmte Funktionen einschränken, ist aber eine großarti
 Sie können Schriftarten, Farben, Rahmen und vieles mehr gestalten und so Ihre Tabellen umfassend anpassen.
 ### Wo finde ich ausführlichere Dokumentation?
 Überprüfen Sie die umfassende [Dokumentation](https://reference.aspose.com/cells/net/) für weitere Beispiele und Funktionen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

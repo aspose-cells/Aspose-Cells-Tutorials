@@ -70,12 +70,6 @@ url: /th/java/basic-excel-functions/excel-text-functions-demystified/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีการต่อข้อความในเซลล์โดยใช้ฟังก์ชันข้อความของ Excel ใน Java
 
 ในบทเรียนนี้คุณจะได้ค้นพบ **วิธีการต่อข้อความในเซลล์** และทำงานกับฟังก์ชันข้อความสำคัญอื่น ๆ ของ Excel โดยใช้ Aspose.Cells for Java API ไม่ว่าคุณจะต้องการรวมชื่อ สร้าง URL แบบไดนามิก หรือทำความสะอาดข้อมูลที่นำเข้า การเชี่ยวชาญฟังก์ชันเหล่านี้จะทำให้สเปรดชีตของคุณมีพลังมากขึ้นและโค้ด Java ของคุณสะอาดขึ้น
@@ -266,11 +260,3 @@ cell.setFormula("=FIND(\"for\", A5)");
 - [วิธีแปลงข้อความเป็นตัวเลขใน Excel ด้วย Aspose.Cells for Java](/cells/java/cell-operations/convert-text-to-numbers-excel-aspose-cells-java/)
 - [เชี่ยวชาญการจัดการเซลล์ใน Workbook ด้วย Aspose.Cells ใน Java: คู่มือเต็มสำหรับการทำงานอัตโนมัติของ Excel](/cells/java/cell-operations/aspose-cells-java-workbook-cell-manipulation/)
 - [เชี่ยวชาญฟังก์ชัน Excel Add-In ด้วย Aspose.Cells for Java](/cells/java/formulas-functions/excel-addin-functions-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

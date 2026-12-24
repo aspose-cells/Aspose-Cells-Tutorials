@@ -54,10 +54,6 @@ title: Hur man rensar AutoFilter i Excel med Java – Komplett guide
 url: /sv/java/spreadsheet-automation/how-to-clear-autofilter-in-excel-using-java-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så rensar du AutoFilter i Excel med Java – Komplett guide
 
 Har du någonsin funderat **hur man rensar autofilter** i ett kalkylblad när du bearbetar det programmässigt? Kanske har du byggt en data‑import‑rutin, men det kvarvarande filtret döljer rader och stör dina beräkningar. I den här handledningen går vi igenom en kortfattad, produktionsklar lösning som **raderar auto‑filter** i en Excel‑fil med Java.  
@@ -279,17 +275,10 @@ Känner du dig säker? Prova att byta ut anropet `clearAutoFilter()` mot en egen
 
 Har du frågor eller ett annat användningsfall? Lämna en kommentar, och happy coding!
 
-
 ## Vad bör du lära dig härnäst?
-
 
 Följande handledningar täcker närbesläktade ämnen som bygger på teknikerna som demonstrerats i den här guiden. Varje resurs innehåller kompletta kodexempel med steg‑för‑steg‑förklaringar för att hjälpa dig bemästra ytterligare API‑funktioner och utforska alternativa implementationsmetoder i dina egna projekt.
 
 - [How to Implement Autofilter in Aspose.Cells for Java: A Complete Guide](/cells/english/java/data-analysis/autofilter-aspose-cells-java-guide/)
 - [How to Efficiently Filter Data While Loading Excel Workbooks Using Aspose.Cells in Java](/cells/english/java/data-analysis/filter-data-excel-aspose-cells-java-tutorial/)
 - [How to Filter Blank Cells in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/data-analysis/filter-blank-cells-excel-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gitternetzlinien des Arbeitsblatts anzeigen und ausblenden
 
 ## Einführung
@@ -142,11 +136,3 @@ Sie müssten eine Excel-Interop-Bibliothek verwenden, aber Aspose.Cells bietet e
 
 ### Welche Dateiformate unterstützt Aspose.Cells?  
 Aspose.Cells unterstützt eine Vielzahl von Formaten, darunter `.xls`, `.xlsx`, `.csv`, `.pdf`und mehr.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

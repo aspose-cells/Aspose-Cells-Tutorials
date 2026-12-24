@@ -24,10 +24,6 @@ title: Como Exportar Excel para HTML – Preservar Painéis Congelados em C#
 url: /pt/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como Exportar Excel para HTML – Preservar Painéis Congelados em C#
 
 Já se perguntou **como exportar Excel** para um formato amigável à web sem perder aquelas úteis linhas ou colunas congeladas? Você não está sozinho. Quando precisa compartilhar uma planilha em um site, a última coisa que deseja é uma visualização quebrada onde o cabeçalho desaparece ao rolar.  
@@ -257,8 +253,3 @@ Agora você pode incorporar planilhas ao portal da sua intranet, compartilhar re
 **Próximos passos:** experimente CSS personalizado, tente exportar apenas planilhas específicas ou integre essa lógica em uma API ASP.NET Core para que usuários façam upload de um XLSX e recebam instantaneamente uma pré‑visualização HTML polida.  
 
 Tem dúvidas sobre *freeze panes export* ou outras particularidades de Excel‑para‑HTML? Deixe um comentário abaixo, e feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

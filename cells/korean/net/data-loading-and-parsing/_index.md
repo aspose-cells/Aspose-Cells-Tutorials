@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 파일 로딩 및 파싱
 
 ## 소개
@@ -75,11 +69,3 @@ Aspose.Cells for .NET을 사용하여 JSON 데이터를 Excel 파일로 변환�
 Aspose.Cells for .NET을 사용하여 C#에서 Excel 워크북을 생성하고 셀의 날짜 값을 읽는 방법을 단계별로 안내합니다.
 ### [C#에서 일본 연호 날짜 파싱 – 완전 가이드](./parse-japanese-era-date-in-c-complete-guide/)
 Aspose.Cells for .NET을 사용하여 C#에서 일본 연호 날짜를 파싱하는 방법을 단계별로 안내합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

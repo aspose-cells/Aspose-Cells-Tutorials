@@ -25,10 +25,6 @@ title: Feuille Excel en PNG – Exporter un tableau croisé dynamique en PNG en 
 url: /fr/net/conversion-and-rendering/excel-sheet-to-png-export-a-pivot-table-as-png-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # excel sheet to png – Exporter un tableau croisé dynamique en PNG avec C#
 
 Vous avez déjà eu besoin de transformer une **excel sheet to png** mais vous ne saviez pas comment capturer uniquement le tableau croisé dynamique ? Vous n'êtes pas seul. Dans de nombreux pipelines de reporting, la visualisation d'un pivot est la vedette, et l'exporter en PNG vous permet de l'intégrer dans des e‑mails, des tableaux de bord ou de la documentation sans devoir inclure l'ensemble du classeur.
@@ -221,8 +217,3 @@ Et ensuite ? Essayez de remplacer le PNG par un PDF haute résolution (`ImageF
 Vous avez une variante à partager ? Laissez un commentaire, ou lancez le prochain tutoriel où nous explorerons **export worksheet to image** pour des captures d’écran de feuille entière, incluant graphiques et mise en forme conditionnelle. Bon codage !  
 
 <img src="pivot.png" alt="exemple d'exportation d'un tableau croisé dynamique excel sheet to png">
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

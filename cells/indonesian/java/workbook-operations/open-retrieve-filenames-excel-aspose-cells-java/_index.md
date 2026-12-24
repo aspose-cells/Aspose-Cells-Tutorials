@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cara Membuka dan Mengambil Nama File dari File XLSX Menggunakan Aspose.Cells di Java
 ## Bevezetés
 Menangani file Microsoft Excel dalam aplikasi Java bisa jadi sulit, terutama saat menangani format yang rumit seperti XLSX. Tutorial ini memperkenalkan pustaka Aspose.Cells yang canggih untuk Java, yang memandu Anda membuka file Excel 2007 (XLSX) dan mengambil nama filenya.
@@ -133,11 +126,3 @@ Siap untuk melangkah lebih jauh? Bereksperimenlah dengan berbagai kemampuan Aspo
 - [Ingyenes próbaverzió](https://releases.aspose.com/cells/java/)
 - [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

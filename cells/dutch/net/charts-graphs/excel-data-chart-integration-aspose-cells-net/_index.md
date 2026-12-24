@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Gegevens- en grafiekintegratie in Excel beheersen met Aspose.Cells voor .NET
 
 ## Invoering
@@ -209,12 +202,3 @@ Overweeg om verder te kijken door u te verdiepen in geavanceerdere functies of A
 - [Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Duik in Aspose.Cells voor .NET en begin vandaag nog met het transformeren van uw Excel-workflows!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

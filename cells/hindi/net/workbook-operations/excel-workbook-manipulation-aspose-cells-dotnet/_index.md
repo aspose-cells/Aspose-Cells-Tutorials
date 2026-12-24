@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # .NET के लिए Aspose.Cells का उपयोग करके Excel वर्कबुक मैनिपुलेशन की पूरी गाइड
 ## परिचय
 आज की डेटा-संचालित दुनिया में, एक्सेल वर्कबुक को कुशलतापूर्वक प्रबंधित करना और उसमें हेरफेर करना व्यवसायों और डेवलपर्स के लिए महत्वपूर्ण है। बड़े डेटासेट को प्रोसेस करने या रिपोर्ट बनाने जैसे कार्यों को स्वचालित करने से समय की बचत हो सकती है और त्रुटियाँ कम हो सकती हैं।
@@ -144,11 +137,3 @@ A5: कार्यपुस्तिकाओं को हमेशा वि�
 - **मुफ्त परीक्षण**: [Aspose.Cells निःशुल्क परीक्षण](https://releases.aspose.com/cells/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

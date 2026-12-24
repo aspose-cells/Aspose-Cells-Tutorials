@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Voorwaardelijke celranden instellen in .NET met Aspose.Cells
 
 In het domein van gegevensbeheer is het duidelijk presenteren van informatie cruciaal. Met voorwaardelijke opmaak kunt u specifieke gegevens moeiteloos visueel onderscheiden met Aspose.Cells voor .NET. Of u nu rapporten voorbereidt of spreadsheets analyseert, het voorwaardelijk instellen van celranden verbetert de efficiëntie en visuele aantrekkingskracht.
@@ -152,11 +145,3 @@ Je hebt geleerd hoe je voorwaardelijke opmaak met stippelranden toepast in Excel
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/cells/9)
 
 Als u deze handleiding volgt, kunt u Aspose.Cells effectief gebruiken om uw Excel-bestanden te verbeteren met voorwaardelijke opmaak. Zo verbetert u zowel de zichtbaarheid van de gegevens als de besluitvormingsprocessen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

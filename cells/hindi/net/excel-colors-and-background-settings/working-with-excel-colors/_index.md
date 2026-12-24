@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सेल रंगों के साथ प्रोग्रामेटिक रूप से कार्य करना
 
 ## परिचय
@@ -158,11 +152,3 @@ Aspose.Cells एक शक्तिशाली लाइब्रेरी ह�
 
 ### क्या मुझे Aspose.Cells के लिए अस्थायी लाइसेंस मिल सकता है?
 हां, Aspose आपको मूल्यांकन उद्देश्यों के लिए एक अस्थायी लाइसेंस प्राप्त करने की अनुमति देता है। आप इसे पा सकते हैं [यहाँ](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verwenden Sie die Sheet_SheetId-Eigenschaft von OpenXml im Arbeitsblatt
 
 ## Einführung
@@ -97,12 +91,3 @@ Nein, aber Kenntnisse in OpenXML können Ihre Erfahrung bei der Arbeit mit Excel
 Unterstützung erhalten Sie auf der [Aspose-Supportforum](https://forum.aspose.com/c/cells/9).
 ### Kann ich mit Aspose.Cells Excel-Dateien von Grund auf neu erstellen?
 Absolut! Mit Aspose.Cells können Sie Excel-Dateien programmgesteuert erstellen, ändern und konvertieren.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

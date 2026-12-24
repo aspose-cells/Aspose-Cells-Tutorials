@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells 锁定工作表中的单元格
 
 ## 介绍
@@ -31,7 +25,6 @@ Install-Package Aspose.Cells
 2. 开发环境：本教程假设您使用 .NET 开发环境（例如 Visual Studio）。请确保该环境已设置完毕并准备好运行 C# 代码。
 
 3. 许可证设置（可选）：虽然 Aspose.Cells 可以免费试用，但您需要许可证才能使用完整功能。您可以获取 [此处为临时驾照](https://purchase.aspose.com/temporary-license/) 如果您想测试完整的功能集。
-
 
 ## 导入包
 
@@ -116,11 +109,9 @@ workbook.Save(dataDir + "output.xlsx");
 - 将包含锁定单元格的工作簿保存到名为 `output.xlsx` 在指定的目录中。
 - 如果要覆盖原文件，可以使用原文件名代替。
 
-
 ## 结论
 
 就这样！您已成功使用 Aspose.Cells for .NET 锁定工作表中的特定单元格。按照以下步骤操作，您可以保护 Excel 文件中的重要数据，确保只有您选择的单元格可编辑。Aspose.Cells 让您能够以最少的代码轻松添加此功能，使您的文档更安全、更专业。
-
 
 ## 常见问题解答
 
@@ -138,12 +129,3 @@ workbook.Save(dataDir + "output.xlsx");
 
 ### 是否可以用密码保护工作表？
 是的，Aspose.Cells 允许您在保护工作表时添加密码，从而增加额外的安全层。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

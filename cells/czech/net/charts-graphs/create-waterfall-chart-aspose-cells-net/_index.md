@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak vytvořit vodopádový graf v .NET pomocí Aspose.Cells: Podrobný návod
 
 ## Zavedení
@@ -174,11 +167,3 @@ A: Použití `chart.NSeries[0].UpBars.Area.ForegroundColor` a `chart.NSeries[0].
 
 **Otázka: Mohu použít Aspose.Cells pro .NET ve webové aplikaci?**
 A: Ano, Aspose.Cells pro .NET lze integrovat do různých typů aplikací, včetně webových aplikací. Ujistěte se, že máte nastavená potřebná oprávnění a konfigurace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

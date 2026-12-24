@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Opanowanie Aspose.Cells Java: Zapytanie i manipulowanie danymi mapy XML w programie Excel
 
 ## Wstęp
@@ -149,11 +142,3 @@ Opanowując bibliotekę Aspose.Cells do wyszukiwania danych map XML w programie 
 - **Forum wsparcia**: [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9)
 
 Po wykonaniu tego samouczka będziesz dobrze wyposażony, aby wykorzystać moc Aspose.Cells for Java w zapytaniach do danych map XML w plikach Excel. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # वेब एक्सटेंशन जोड़ें
 
 ## परिचय
@@ -152,11 +146,3 @@ Aspose.Cells मुख्यतः .NET अनुप्रयोगों के
 
 ### मैं Aspose.Cells के लिए समर्थन कहां पा सकता हूं?
 यदि आपको कोई समस्या आती है या आपके कोई प्रश्न हैं, तो कृपया यहां जाएं [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9) सहायता के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

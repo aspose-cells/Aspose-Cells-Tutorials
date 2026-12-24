@@ -7,12 +7,6 @@
 "weight": 50
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προστασία φύλλου εργασίας Excel
 
 ## Εισαγωγή
@@ -133,11 +127,3 @@ fstream.Close();
 
 ### Πού μπορώ να βρω περισσότερα παραδείγματα;
 Μπορείτε να εξερευνήσετε λεπτομερή τεκμηρίωση και παραδείγματα [εδώ](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

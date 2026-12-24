@@ -24,10 +24,6 @@ title: Vet lettertype toepassen op een tekstvak – Stapsgewijze C#‑gids
 url: /nl/net/working-with-fonts-in-excel/apply-bold-font-to-a-textbox-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vet lettertype toepassen op een tekstvak – Complete C# Tutorial
 
 Heb je ooit **vet lettertype toepassen** op een tekstvak nodig gehad maar wist je niet waar te beginnen? Je bent niet de enige. In veel UI‑frameworks voelt de API wat verspreid, en het woord “vet” kan zich verbergen achter eigenschappen zoals `Bold`, `Weight`, of zelfs een aparte `FontStyle`‑enum.  
@@ -233,8 +229,3 @@ Klaar voor de volgende uitdaging? Probeer deze techniek te combineren met:
 Experimenteer, itereer, en laat je UI harder spreken met vetgedrukte tekst waar het telt. Happy coding!  
 
 ![Schermafbeelding van een venster met een vet “Note” tekstvak – voorbeeld van vet lettertype toepassen](https://example.com/images/bold-font-textbox.png "voorbeeld van vet lettertype toepassen")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

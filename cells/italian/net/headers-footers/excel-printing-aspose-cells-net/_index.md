@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Padroneggiare le funzionalità di stampa di Excel con Aspose.Cells .NET
 
 ## Introduzione
@@ -236,11 +229,3 @@ Queste funzionalità di stampa sono particolarmente utili in scenari quali:
 4. **Materiale didattico**: Produzione di materiale stampato trasparente per uso didattico.
 
 Padroneggiando queste funzionalità, puoi migliorare significativamente la qualità e l'efficacia delle presentazioni dei tuoi documenti Excel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Implémentation du tri personnalisé des tableaux croisés dynamiques dans Aspose.Cells avec Java
 
 ## Introduction
@@ -184,11 +177,3 @@ Pour plus de lectures et d’assistance, reportez-vous à ces ressources :
 - [Forum d'assistance](https://forum.aspose.com/c/cells/9)
 
 Commencez à explorer Aspose.Cells dès aujourd'hui et améliorez vos capacités de manipulation de données avec Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

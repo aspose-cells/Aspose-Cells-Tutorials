@@ -7,12 +7,6 @@
 "weight": 37
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Link- en configuratiebewerkingen
 
 ## Invoering
@@ -31,11 +25,3 @@ Leer hoe u documenteigenschappen koppelt aan inhoud in Excel met Aspose.Cells vo
 
 ### [GridJsOptions-instantie maken – Gridopties configureren in JavaScript](./create-gridjsoptions-instance-configure-grid-options-javascr/)
 Leer hoe u een GridJsOptions-object maakt en de gridopties in JavaScript configureert met Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

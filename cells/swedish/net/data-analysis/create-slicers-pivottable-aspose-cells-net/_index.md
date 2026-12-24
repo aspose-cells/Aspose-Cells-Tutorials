@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Skapa utsnitt i pivottabeller med Aspose.Cells för .NET
 
 ## Introduktion
@@ -195,12 +188,3 @@ För mer detaljerad information och ytterligare resurser:
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Genom att utnyttja dessa resurser kan du ytterligare förbättra dina färdigheter i att använda Aspose.Cells för dynamisk Excel-databehandling. Lycka till med kodningen!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

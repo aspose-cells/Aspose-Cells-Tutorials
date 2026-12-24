@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java를 사용하여 스트림에서 Excel 통합 문서를 여는 방법
 
 **소개**
@@ -171,11 +164,3 @@ Aspose.Cells를 Java 스트림 처리와 통합하면 다양한 실제 응용 �
 - [지원 포럼](https://forum.aspose.com/c/cells/9)
 
 이 포괄적인 가이드를 따르면 프로젝트에서 Aspose.Cells for Java를 효과적으로 활용하여 기능성과 효율성을 모두 향상시킬 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Come creare una cartella di lavoro Excel con Aspose.Cells e immagini in Java
 
 ## Introduzione
@@ -207,12 +200,3 @@ Quando lavori con Aspose.Cells e gestisci grandi set di dati o numerose immagini
 ## Conclusione
 
 Seguendo questa guida, hai imparato come integrare le immagini nelle cartelle di lavoro di Excel utilizzando Java e Aspose.Cells. Questa tecnica è preziosa per arricchire report e presentazioni con contenuti visivi.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

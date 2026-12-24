@@ -55,10 +55,6 @@ title: Как использовать wrapcols в Java с Aspose.Cells
 url: /ru/java/range-management/how-to-use-wrapcols-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как использовать wrapcols в Java с Aspose.Cells
 
 Если вам нужно **how to use wrapcols** для преобразования данных в рабочей книге Excel, этот учебник показывает полный процесс. Вы увидите, как формула WRAPCOLS превращает вертикальный диапазон в набор столбцов, упрощая представление списков рядом друг с другом.
@@ -215,8 +211,3 @@ public class WrapColsExample {
 - [Как использовать wrapcols для преобразования списка в несколько столбцов в Java](/cells/english/java/formulas-functions/how-to-use-wrapcols-to-convert-a-list-into-multiple-columns/)
 - [Как использовать WRAPCOLS в Java – Полное руководство по формульным массивам Excel](/cells/english/java/integration-interoperability/how-to-use-wrapcols-in-java-complete-guide-to-excel-array-fo/)
 - [Как использовать WRAPCOLS в Java – Полный пример Excel WRAPCOLS](/cells/english/java/formulas-functions/how-to-use-wrapcols-in-java-complete-excel-wrapcols-example/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

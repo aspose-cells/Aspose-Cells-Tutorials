@@ -55,10 +55,6 @@ title: 如何在 Java 中使用 Aspose.Cells 重新整理 Excel 工作簿
 url: /zh-hant/java/calculation-engine/how-to-refresh-excel-workbooks-in-java-using-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 使用 Aspose.Cells 重新整理 Excel 活頁簿
 
 如果您需要以程式方式 **how to refresh Excel** 檔案，本指南將示範如何使用 Java 與 Aspose.Cells 完成。完成本教學後，您將了解如何載入 Excel 活頁簿、觸發完整的公式重新計算，並儲存重新整理後的結果——只需幾個簡潔步驟。
@@ -219,8 +215,3 @@ System.out.println("Recalculated value: " + cell.getStringValue());
 - [如何使用 Aspose.Cells for Java 開啟 Excel 檔案：完整指南](/cells/english/java/getting-started/open-excel-aspose-cells-java-guide/)
 - [如何在 Aspose.Cells for Java 中載入不含圖表的 Excel 檔案：完整指南](/cells/english/java/workbook-operations/efficient-excel-loading-aspose-cells-java/)
 - [如何在 Java 中使用 Aspose.Cells 儲存 Excel 活頁簿](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

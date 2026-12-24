@@ -49,10 +49,6 @@ title: Cómo crear un libro de Excel en C# con una fórmula de matriz dinámica
 url: /es/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-c-with-a-dynamic-array-formula/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un libro de Excel C# con una fórmula de matriz dinámica
 
 Si necesitas **create Excel workbook C#** programáticamente, esta guía te muestra exactamente cómo hacerlo usando Aspose.Cells. También obtendrás un **dynamic array formula example** que demuestra la mejor manera de **write Excel formula C#** para funciones modernas de Excel como `SORT`.
@@ -276,8 +272,3 @@ Los siguientes tutoriales cubren temas estrechamente relacionados que amplían l
 - [Crear nuevo libro de trabajo en C# – Añadir fórmula y guardar archivo Excel](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Automatización de Excel con Aspose.Cells .NET: Dominando cálculos de libro de trabajo y fórmulas](/cells/english/net/formulas-functions/excel-automation-aspose-cells-net-workbook-formulas/)
 - [Crear libro de Excel C# – Guía completa con Aspose.Cells](/cells/english/net/excel-workbook/create-excel-workbook-c-complete-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

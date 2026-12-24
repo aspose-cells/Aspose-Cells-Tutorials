@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrer le fichier XLSX
 
 ## Introduction
@@ -89,11 +83,3 @@ Absolument ! Vous pouvez charger des fichiers XLSX existants en transmettant le
 Si vous n'êtes pas dans un environnement Web, vous pouvez simplement enregistrer le classeur dans un chemin de fichier sans utiliser le `HttpResponse`.
 ### Où puis-je trouver une assistance supplémentaire ?
 Vous pouvez accéder au [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9) pour toute question ou problème.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

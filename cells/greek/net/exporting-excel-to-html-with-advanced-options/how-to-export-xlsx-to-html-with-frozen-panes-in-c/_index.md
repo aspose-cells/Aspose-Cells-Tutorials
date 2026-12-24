@@ -54,10 +54,6 @@ title: Πώς να εξάγετε xlsx σε html με παγωμένα πλαί�
 url: /el/net/exporting-excel-to-html-with-advanced-options/how-to-export-xlsx-to-html-with-frozen-panes-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε xlsx σε html με παγωμένα πλαίσια σε C#
 
 Αν χρειάζεστε **export xlsx to html** ενώ διατηρείτε τα αρχικά παγωμένα πλαίσια, αυτός ο οδηγός σας παρουσιάζει μια πλήρη, έτοιμη‑για‑εκτέλεση λύση. Θα δείτε γιατί η διατήρηση των παγωμένων πλαισίων είναι σημαντική, πώς να ρυθμίσετε τις επιλογές αποθήκευσης και πώς φαίνεται το παραγόμενο HTML.
@@ -234,8 +230,3 @@ Export finished. HTML saved to: C:\Exports\frozen.html
 - [Πώς να εξάγετε Excel σε HTML – Διατήρηση παγωμένων πλαισίων σε C#](/cells/english/net/exporting-excel-to-html-with-advanced-options/how-to-export-excel-to-html-preserve-frozen-panes-in-c/)
 - [Πώς να εξάγετε Excel σε HTML με γραμμές πλέγματος χρησιμοποιώντας Aspose.Cells για .NET](/cells/english/net/workbook-operations/export-excel-to-html-grid-lines-aspose-cells-net/)
 - [Εξαγωγή Excel σε HTML χρησιμοποιώντας Aspose.Cells για .NET: Ένας πλήρης οδηγός](/cells/english/net/workbook-operations/export-excel-to-html-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

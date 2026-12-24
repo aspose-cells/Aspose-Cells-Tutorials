@@ -56,10 +56,6 @@ title: Tworzenie skoroszytu Excel w Pythonie – Pełny przewodnik po stylizacji
 url: /pl/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Utwórz skoroszyt Excel w Pythonie – Pełny przewodnik po stylizacji i formatowaniu warunkowym
 
 Zastanawiałeś się kiedyś, jak **create Excel workbook Python** od podstaw, nie otwierając Excela? Nie jesteś sam. Wielu programistów musi generować raporty, pulpity nawigacyjne lub nawet proste dzienniki danych w locie, a robienie tego programowo oszczędza godziny ręcznej pracy.
@@ -344,7 +340,6 @@ class ConditionalFormatting:
     def get_cell_area_by_name(name:
 ```
 
-
 ## Co powinieneś nauczyć się dalej?
 
 Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają techniki przedstawione w tym przewodniku. Każdy zasób zawiera kompletne działające przykłady kodu z wyjaśnieniami krok po kroku, aby pomóc Ci opanować dodatkowe funkcje API i odkrywać alternatywne podejścia implementacyjne w własnych projektach.
@@ -352,8 +347,3 @@ Poniższe samouczki obejmują ściśle powiązane tematy, które rozwijają tech
 - [Automatyzacja Excel z Aspose.Cells .NET: Tworzenie skoroszytu i ustawianie linków zewnętrznych](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [Mistrzowskie formatowanie komórek Excel i zarządzanie skoroszytem z Aspose.Cells dla .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Automatyzacja Excel: Tworzenie skoroszytu i dodawanie ListBoxa przy użyciu Aspose.Cells dla .NET](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Eksportuj komórki Excela do obrazu za pomocą Aspose.Cells .NET
 
 ## Jak eksportować zakres komórek z arkusza kalkulacyjnego programu Excel do obrazu przy użyciu Aspose.Cells .NET
@@ -194,12 +187,3 @@ Odkryj [Dokumentacja Aspose](https://reference.aspose.com/cells/net/) Aby uzyska
 - **Wsparcie**: [Fora Aspose](https://forum.aspose.com/c/cells/9)
 
 Opanowując tę technikę, jesteś teraz wyposażony, aby obsługiwać specjalistyczne zadania eksportu danych Excel z łatwością i precyzją. Miłego kodowania!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@ weight: 11
 url: /net/excel-formatting-and-styling/using-excel-predefined-styles-and-formatting/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Using Excel Predefined Styles and Formatting
 
 ## Introduction
@@ -106,11 +100,3 @@ The trial version may limit certain features, but it’s a great way to get star
 You can style fonts, colors, borders, and much more, allowing for extensive customization of your spreadsheets.
 ### Where can I find more detailed documentation?
 Check the comprehensive [documentation](https://reference.aspose.com/cells/net/) for more examples and features.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

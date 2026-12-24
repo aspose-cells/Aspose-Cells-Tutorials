@@ -52,10 +52,6 @@ title: Programově kopírovat rozsah listu – kompletní průvodce Java
 url: /cs/java/range-management/programmatically-copy-worksheet-range-complete-java-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Programově kopírovat oblast listu – Kompletní průvodce v Javě
 
 Už jste se někdy zamysleli, jak **programově kopírovat oblast listu** bez ručního otevírání Excelu? Nejste v tom sami. Ať už potřebujete duplikovat zprávu, klonovat dashboard založený na kontingenční tabulce, nebo jen přesunout data mezi soubory, provedení toho v kódu šetří čas a eliminuje lidské chyby.
@@ -267,8 +263,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak kopírovat více sloupců v Excelu pomocí Aspose.Cells Java&#58; Kompletní průvodce](/cells/english/java/range-management/copy-multiple-columns-excel-aspose-cells-java/)
 - [Efektivní kopírování sloupců v Excelu pomocí Aspose.Cells pro Java&#58; Komplexní průvodce](/cells/english/java/range-management/copy-excel-columns-aspose-cells-java/)
 - [Kopírování obrázků mezi listy v Excelu pomocí Aspose.Cells pro Java&#58; Komplexní průvodce](/cells/english/java/images-shapes/copy-images-between-sheets-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -25,10 +25,6 @@ title: Excel átalakítása PowerPointba – Lépésről lépésre C# útmutató
 url: /hu/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-step-by-step-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel konvertálása PowerPoint‑ba – Lépés‑ről‑lépésre C# útmutató
 
 Valaha is szükséged volt **Excel‑ről PowerPoint‑ra konvertálásra**, de nem tudtad, hol kezdjed? Nem vagy egyedül – sok fejlesztő ütközik ebben a problémában, amikor adatgazdag táblázatokat szeretne prezentációkészletté alakítani.  
@@ -254,8 +250,3 @@ Futtasd a programot, és egy vadonatúj `.pptx` áll majd rendelkezésedre a kö
 ## Összegzés
 
 Most már tudod, **hogyan konvertálj Excel‑t PowerPoint‑ba** C#‑val és az Aspose.Cells‑szel. A fő lépések – a munkafüzet betöltése, a `PresentationSaveOptions` beállítása és a `Save` meghívása – egyszerűek, a tutorial pedig kitért a **PowerPoint generálása Excel‑ből** finomságaira, például a memória kezelésére.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

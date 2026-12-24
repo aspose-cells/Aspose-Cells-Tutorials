@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Détection de références circulaires dans Excel avec Aspose.Cells pour .NET
 
 ## Introduction
@@ -196,11 +189,3 @@ Le `CircularMonitor` la classe peut suivre les références circulaires sur diff
 
 **Q4 : Que sont les calculs itératifs dans Aspose.Cells ?**
 Les calculs itératifs permettent d'évaluer à plusieurs reprises des formules qui dépendent d'autres cellules calculées jusqu'à ce qu'un résultat soit stable ou qu'un nombre maximal d'itérations soit atteint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Освоение Excel с Aspose.Cells для .NET
 ## Расширенные функции управления рабочими книгами и ячейками Excel
 В современном мире, где все основано на данных, эффективное управление файлами Excel имеет решающее значение как для бизнеса, так и для разработчиков. Независимо от того, создаете ли вы отчеты, автоматизируете рабочие процессы или организуете данные, овладение манипуляциями с файлами Excel экономит время и сокращает количество ошибок. Это руководство проведет вас через создание книги Excel и управление ячейками с помощью Aspose.Cells для .NET — мощной библиотеки, которая упрощает программную работу с файлами Excel.
@@ -140,12 +133,3 @@ Aspose.Cells можно интегрировать с такими систем�
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9)
 Сделайте следующий шаг и узнайте, как Aspose.Cells может кардинально изменить ваши задачи по обработке данных Excel!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

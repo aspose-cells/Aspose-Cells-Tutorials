@@ -7,12 +7,6 @@ weight: 17
 url: /net/excel-slicers-management/update-slicers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Update Slicers in Aspose.Cells .NET
 
 ## Introduction
@@ -111,11 +105,3 @@ Absolutely! You can loop through the `Slicers` collection and apply changes to m
 Yes, you can find support and connect with the community through the [Aspose forum](https://forum.aspose.com/c/cells/9).
 ### What formats can I save my workbook in?
 Aspose.Cells supports various formats including XLS, XLSX, CSV, and more!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

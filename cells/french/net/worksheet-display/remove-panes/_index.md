@@ -7,12 +7,6 @@
 "weight": 20
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Supprimer les volets d'une feuille de calcul à l'aide d'Aspose.Cells
 
 ## Introduction
@@ -79,11 +73,3 @@ Oui, en parcourant plusieurs feuilles de calcul et en appliquant les `RemoveSpli
 Vous pouvez visiter le [Forum d'assistance Aspose.Cells](https://forum.aspose.com/c/cells/9) pour poser des questions et obtenir de l'aide d'experts.
 ### Aspose.Cells fonctionne-t-il avec .NET Core ?  
 Oui, Aspose.Cells est compatible avec .NET Core ainsi qu'avec .NET Framework, ce qui le rend polyvalent pour différentes configurations de projet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -52,10 +52,6 @@ schemas:
     answer: Over 70 formats, including XLS, XLSX, CSV, ODS, and HTML, are fully supported.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convert Excel to ODS with Aspose.Cells for Java – Complete Guide
 
 Automating Excel ‑ work‑flows is a daily reality for many Java developers, and **convert Excel to ODS** is often the first step toward cross‑platform compatibility. In this tutorial you’ll discover how to retrieve the Aspose.Cells version, read tables from an Excel workbook, and finally **convert Excel to ODS** using Aspose.Cells for Java. We’ll also cover licensing tips, performance best practices, and real‑world scenarios so you can apply these techniques confidently in production.
@@ -211,17 +207,8 @@ A: Over 70 formats, including XLS, XLSX, CSV, ODS, and HTML, are fully supported
 - **Purchase Licenses:** Secure your commercial license through [Aspose Purchase](https://purchase.aspose.com/buy)  
 - **Free Trial and Temporary License:** Start with a free trial or request a temporary license for full access.
 
-
-
 ## Related Tutorials
 
 - [Efficiently Convert Excel to HTML Using Aspose.Cells for Java: A Comprehensive Guide](/cells/java/workbook-operations/convert-excel-to-html-aspose-cells-java/)
 - [Convert Excel Sheets to Images with Aspose.Cells in Java: A Complete Guide](/cells/java/workbook-operations/convert-excel-sheets-to-images-aspose-cells-java/)
 - [Guide: Aspose.Cells Java License & Excel Tasks](/cells/java/getting-started/aspose-cells-java-license-excel-operations-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

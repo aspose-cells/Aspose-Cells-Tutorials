@@ -39,10 +39,6 @@ title: Jak uložit Excel jako PowerPoint pomocí Aspose.Cells v C#
 url: /cs/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit Excel jako PowerPoint pomocí Aspose.Cells v C#
 
 Pokud potřebujete **uložit Excel jako PowerPoint** programově, tento tutoriál vám poskytne kompletní, připravené řešení. Ať už vytváříte reportingový engine nebo automatizovaný generátor snímků, níže uvedené kroky vám umožní převést list Excelu na editovatelný PPTX snímek během několika řádků kódu.
@@ -209,8 +205,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak uložit Excel jako PowerPoint pomocí C# a Aspose.Cells](/cells/english/net/converting-excel-files-to-other-formats/how-to-save-excel-as-powerpoint-using-c-and-aspose-cells/)
 - [Jak uložit PPTX z Excelu – Kompletní průvodce exportem listu Excel do PowerPointu](/cells/english/java/integration-interoperability/how-to-save-pptx-from-excel-complete-guide-to-export-excel-s/)
 - [Převod Excelu do PowerPointu – Kompletní krok‑za‑krokem průvodce](/cells/english/java/integration-interoperability/convert-excel-to-powerpoint-full-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

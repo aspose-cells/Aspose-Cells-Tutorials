@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية إنشاء دالة قيمة ثابتة مخصصة في Aspose.Cells Java
 
 ## مقدمة
@@ -179,12 +172,3 @@ public class Main {
 ## قسم الأسئلة الشائعة
 1. **ما هو Aspose.Cells لـ Java؟**
    - مكتبة تسمح للمطورين بإنشاء ملفات Excel وتعديلها وتحويلها برمجيًا.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

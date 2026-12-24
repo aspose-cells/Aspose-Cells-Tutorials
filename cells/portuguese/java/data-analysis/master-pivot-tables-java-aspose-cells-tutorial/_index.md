@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Dominando Tabelas Dinâmicas em Java com Aspose.Cells
 
 ## Introdução
@@ -185,12 +178,3 @@ Ao dominar o Aspose.Cells para Java, você pode automatizar tarefas complexas en
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/cells/9)
 
 Seguindo este guia, você adquirirá as habilidades necessárias para usar o Aspose.Cells para Java com eficácia em suas tarefas de processamento de dados. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

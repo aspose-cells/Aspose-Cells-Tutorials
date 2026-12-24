@@ -24,10 +24,6 @@ title: Neues Arbeitsbuch in C# erstellen – Markdown nach Excel importieren
 url: /de/net/conversion-and-rendering/create-new-workbook-in-c-import-markdown-to-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Neues Workbook in C# – Markdown nach Excel importieren
 
 Haben Sie sich jemals gefragt, wie man **ein neues Workbook** aus einer Markdown‑Quelle erstellt, ohne sich die Haare zu raufen? Sie sind nicht allein. Viele Entwickler stoßen an ihre Grenzen, wenn sie reine Textdokumentation in ein schön formatiertes Excel‑Blatt verwandeln müssen, besonders wenn die Daten in einer `.md`‑Datei liegen.
@@ -261,8 +257,3 @@ Als Nächstes könnten Sie erkunden:
 Probieren Sie es aus, passen Sie die Formatierung an und lassen Sie die Tabellen‑Automatisierung die schwere Arbeit für Sie übernehmen. Haben Sie Fragen oder eine eigenartige Markdown‑Datei, die sich nicht importieren lässt? Hinterlassen Sie unten einen Kommentar – happy coding!
 
 ![Diagram illustrating the flow from Markdown file to Excel workbook
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -69,12 +69,6 @@ url: /cs/java/advanced-excel-charts/chart-animation/
 weight: 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak animovat graf v Javě
 
 Vytváření poutavých vizualizací může proměnit statický tabulkový list v přesvědčivý příběh. V tomto tutoriálu se naučíte **how to animate chart** pomocí Aspose.Cells for Java API a přesně uvidíte, jak **add animation Excel chart** prvky, které oživí vaše data. Provedeme vás každým krokem, od nastavení projektu až po uložení animovaného sešitu, abyste mohli s jistotou integrovat animované grafy do zpráv, dashboardů nebo prezentací.
@@ -186,17 +180,8 @@ Po absolvování těchto kroků nyní víte, jak **animate chart** a **add anima
 **Testováno s:** Aspose.Cells for Java 24.12  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Přidat popisky dat do Excel grafu s Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Vytvořit dynamické grafy s inteligentními značkami v Aspose.Cells pro Java | Průvodce krok za krokem](/cells/java/charts-graphs/dynamic-charts-smart-markers-aspose-cells-java/)
 - [Vytvořit dynamické Excel grafy s Aspose.Cells Java: Kompletní průvodce pro vývojáře](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

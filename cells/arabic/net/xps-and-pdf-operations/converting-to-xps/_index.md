@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التحويل إلى XPS في .NET
 
 ## مقدمة
@@ -91,11 +85,3 @@ XPS (مواصفات ورق XML) هو تنسيق مستند ثابت يحتفظ �
 يمكنك تحديد فهرس الورقة التي تريدها في `SheetRender` الكائن كما هو موضح في خطواتنا.
 ### أين يمكنني العثور على مزيد من المعلومات حول Aspose.Cells؟
 يمكنك استكشاف [التوثيق](https://reference.aspose.com/cells/net/) لمزيد من الميزات والخيارات المتقدمة المتوفرة مع المكتبة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for .NET 掌握 Excel 中的图像渲染
 
 ## 如何使用 Aspose.Cells for .NET 设置像素格式和渲染图像
@@ -161,12 +154,3 @@ sr.ToImage(0, RunExamples.Get_OutputDirectory() + "outputSetPixelFormatRenderedI
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 您可以随意尝试代码和配置，以满足您的特定需求。如果您遇到任何问题，请随时访问 Aspose 论坛。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

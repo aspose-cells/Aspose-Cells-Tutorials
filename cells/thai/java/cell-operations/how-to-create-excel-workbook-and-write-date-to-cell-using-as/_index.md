@@ -34,10 +34,6 @@ title: วิธีสร้างสมุดงาน Excel และเขี
 url: /th/java/cell-operations/how-to-create-excel-workbook-and-write-date-to-cell-using-as/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีสร้าง excel workbook และเขียนวันที่ลงในเซลล์โดยใช้ Aspose.Cells ใน Java
 
 หากคุณต้องการ **create excel workbook** อย่างโปรแกรมเมติก คู่มือนี้จะแสดงให้คุณเห็นอย่างละเอียด คุณจะได้เห็นตัวอย่าง Java ฉบับเต็มที่แยกวิเคราะห์วันที่แบบยุคญี่ปุ่นและเขียนค่า `DateTime` ที่ได้ลงในเซลล์ของแผ่นงาน เมื่อจบคู่มือคุณจะสามารถทำสำเนาโซลูชันนี้ในโครงการ Java ใด ๆ ที่ใช้ Aspose.Cells ได้
@@ -210,8 +206,3 @@ public class JapaneseEraParse {
 - [สร้าง Excel Workbook ด้วย Aspose.Cells ใน Java: คู่มือขั้นตอนโดยละเอียด](/cells/english/java/getting-started/create-excel-workbook-aspose-cells-java/)
 - [วิธีสร้าง Excel workbook พร้อมวันที่ยุคญี่ปุ่นใน Java](/cells/english/java/formatting/how-to-create-excel-workbook-with-japanese-era-dates-in-java/)
 - [วิธีสร้างและจัดรูปแบบเซลล์ Excel ด้วย Aspose.Cells สำหรับ Java: คู่มือขั้นตอนโดยละเอียด](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

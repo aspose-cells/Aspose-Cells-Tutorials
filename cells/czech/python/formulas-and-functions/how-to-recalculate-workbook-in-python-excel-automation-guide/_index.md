@@ -51,10 +51,6 @@ title: Jak přepočítat sešit v Pythonu – Průvodce automatizací Excelu
 url: /cs/python/formulas-and-functions/how-to-recalculate-workbook-in-python-excel-automation-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přepočítat sešit v Pythonu – Průvodce automatizací Excelu
 
 Už jste se někdy ptali, **jak přepočítat sešit** poté, co jste do listu vložili vzorec? Nejste sami. V mnoha reálných projektech posíláte data z Pythonu, nasypete šikovnou kombinaci MAP/LAMBDA do Excelu a pak zíráte na neaktualizovaný list, protože výpočetní engine se nikdy nespustil.  
@@ -218,8 +214,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak vytvořit a uložit Excel sešit jako ODS pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Jak načíst Excel sešit bez definovaných názvů pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/load-excel-workbook-without-defined-names-aspose-cells-net/)
 - [Jak načíst Excel sešit a nastavit velikosti tisku pomocí Aspose.Cells pro .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

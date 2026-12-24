@@ -66,10 +66,6 @@ title: Hoe getallen afronden bij het converteren van Excel naar PDF – Complete
 url: /nl/net/conversion-to-pdf/how-to-round-numbers-when-converting-excel-to-pdf-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe getallen afronden bij het converteren van Excel naar PDF – Complete C# Gids
 
 Heb je je ooit afgevraagd **hoe je getallen kunt afronden** wanneer je een Excel-werkmap naar een PDF converteert? Je bent niet de enige—ontwikkelaars moeten vaak financiële cijfers netjes houden of wetenschappelijke gegevens leesbaar, en de standaardconversie kan je achterlaten met een muur van onhandige decimalen.  
@@ -255,8 +251,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [How to Convert Excel to PDF/A Using Aspose.Cells for .NET (Comprehensive Guide)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [How to Export Excel Charts to PDF Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [How to Save Specific Pages of an Excel File as PDF Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

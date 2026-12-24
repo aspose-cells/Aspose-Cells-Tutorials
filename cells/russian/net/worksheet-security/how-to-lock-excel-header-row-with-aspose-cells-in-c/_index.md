@@ -49,10 +49,6 @@ title: Как заблокировать строку заголовка в Exce
 url: /ru/net/worksheet-security/how-to-lock-excel-header-row-with-aspose-cells-in-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как заблокировать строку заголовка Excel с помощью Aspose.Cells в C#
 
 Если вам нужно **заблокировать строку заголовка Excel**, чтобы пользователи не могли редактировать названия столбцов, это руководство покажет вам точные шаги. Вы увидите, как защитить заголовок таблицы, проверить защиту и **сохранить защищённую книгу** без дополнительной настройки.
@@ -205,8 +201,3 @@ foreach (Table tbl in ws.Tables)
 - [Aspose Cells Delete Rows – Protect Header Row in Excel](/cells/english/net/row-and-column-management/aspose-cells-delete-rows-protect-header-row-in-excel/)
 - [how to delete rows in Excel with C# – protect table header](/cells/english/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/)
 - [How to Lock Cells and Protect Sheets in Excel using Aspose.Cells for .NET](/cells/english/net/security-protection/secure-excel-cell-lock-sheet-protection-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

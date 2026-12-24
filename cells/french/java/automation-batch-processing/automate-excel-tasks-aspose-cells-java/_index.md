@@ -66,12 +66,6 @@ url: /fr/java/automation-batch-processing/automate-excel-tasks-aspose-cells-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment automatiser Excel avec Aspose.Cells pour Java
 
 ## Introduction
@@ -238,17 +232,8 @@ R : Oui. Ajoutez la dépendance Maven/Gradle, injectez la logique de traitemen
 **Testé avec :** Aspose.Cells pour Java 25.3  
 **Auteur :** Aspose
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Tutoriels d’automatisation et de traitement par lots Excel pour Aspose.Cells Java](/cells/java/automation-batch-processing/)
 - [Maîtrisez l’automatisation Excel avec Aspose.Cells pour Java : créez et protégez facilement des classeurs](/cells/java/automation-batch-processing/master-excel-automation-aspose-cells-java/)
 - [Gestion efficace de gros fichiers Excel en Java avec Aspose.Cells](/cells/java/performance-optimization/aspose-cells-java-large-excel-files/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

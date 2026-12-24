@@ -34,10 +34,6 @@ title: Comment créer un classeur Excel en C# et définir des formules
 url: /fr/net/excel-formulas-and-calculation-options/how-to-create-excel-workbook-in-c-and-set-formulas/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment créer un classeur Excel en C# et définir des formules
 
 Si vous avez besoin de **créer un classeur Excel en C#** qui écrit une formule dans une cellule, ce guide vous montre exactement comment. Vous verrez comment définir une formule dans une feuille de calcul, utiliser la fonction intégrée PI, et calculer la cotangente d’un angle — le tout avec Aspose.Cells.
@@ -175,8 +171,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s'appuient sur
 - [Comment calculer la cotangente dans Excel avec C# – Créer un classeur, utiliser EXPAND](/cells/english/net/formulas-functions/how-to-calculate-cotangent-in-excel-with-c-create-workbook-u/)
 - [Comment utiliser WRAPCOLS en C# – Créer un classeur Excel avec des fonctions d'enveloppe](/cells/english/net/formulas-functions/how-to-use-wrapcols-in-c-create-excel-workbook-with-wrap-fun/)
 - [Comment créer des plages nommées à portée du classeur dans Excel en utilisant Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

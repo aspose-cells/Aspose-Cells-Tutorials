@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان التعامل مع Excel في Java باستخدام Aspose.Cells
 
 ## مقدمة
@@ -235,11 +228,3 @@ class SaveWorkbook {
 - **المعالجة المتوازية**:استخدم ميزات التزامن الخاصة بـ Java لمعالجة مجموعات البيانات الكبيرة بكفاءة أكبر.
 
 من خلال إتقان هذه التقنيات، يمكنك تحسين أداء وموثوقية مهام أتمتة Excel باستخدام Aspose.Cells في Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

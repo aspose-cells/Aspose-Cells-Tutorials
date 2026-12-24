@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So verbergen Sie Zeilen und Spalten in Excel mit Aspose.Cells für Java
 
 In der dynamischen Geschäftswelt ist effizientes Tabellenkalkulationsmanagement unerlässlich. Ob beim Erstellen von Berichten oder beim Organisieren von Daten: Das Ausblenden bestimmter Zeilen oder Spalten verbessert die Lesbarkeit deutlich und optimiert Prozesse. Diese umfassende Anleitung führt Sie durch die Verwendung der Aspose.Cells-Bibliothek mit Java zum nahtlosen Ausblenden von Zeilen und Spalten in Excel-Dateien.
@@ -147,11 +140,3 @@ Sie haben gelernt, wie Sie Aspose.Cells mit Java verwenden, um bestimmte Zeilen 
 - [Kaufen Sie eine Lizenz oder erhalten Sie eine kostenlose Testversion](https://purchase.aspose.com/buy)
 
 Bereit, Ihr Excel-Dateimanagement zu verbessern? Implementieren Sie diese Lösungen noch heute in Ihren Projekten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

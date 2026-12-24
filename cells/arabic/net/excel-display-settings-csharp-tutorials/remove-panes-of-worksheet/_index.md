@@ -7,12 +7,6 @@
 "weight": 120
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة أجزاء من ورقة العمل
 
 ## مقدمة
@@ -128,11 +122,3 @@ Aspose.Cells عبارة عن مكتبة قوية للتعامل مع ملفات 
 
 ### كيف أحصل على الدعم لـ Aspose.Cells؟
 للحصول على الدعم، يمكنك زيارة منتدى Aspose على هذا الرابط [وصلة](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

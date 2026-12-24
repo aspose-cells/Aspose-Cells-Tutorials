@@ -24,10 +24,6 @@ title: Jak utworzyć tabelę przestawną w C# – pełny przewodnik z Aspose.Cel
 url: /pl/net/creating-and-configuring-pivot-tables/how-to-create-pivot-in-c-full-guide-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak utworzyć tabelę przestawną w C# – Kompletny samouczek Aspose.Cells
 
 Zastanawiałeś się kiedyś **jak utworzyć tabelę przestawną** w C# bez walki z COM interop? Nie jesteś jedyny. W wielu aplikacjach opartych na danych potrzebujemy szybkiego sposobu na przekształcenie surowych danych sprzedażowych w przejrzyste podsumowanie, a Aspose.Cells sprawia, że to pestka.  
@@ -245,8 +241,3 @@ Zapisz plik, uruchom go i otwórz wygenerowany **PivotRefresh.xlsx** – właśn
 ## Podsumowanie
 
 Omówiliśmy **tworzenie tabel przestawnych** programowo, jak **dodawać dane**, jak **włączać odświeżanie**, a na koniec jak **zapisać skoroszyt jako xlsx** przy użyciu Aspose.Cells. Kod
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

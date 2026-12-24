@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # แปลงแผ่นงาน Excel เป็น PDF โดยใช้ Aspose.Cells สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -200,11 +193,3 @@ for (int j = 0; j < workbook.Worksheets.Count; j++) {
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/cells/9)
 
 ตอนนี้คุณได้รับความรู้ในการแปลงแผ่นงาน Excel เป็น PDF โดยใช้ Aspose.Cells สำหรับ .NET แล้ว เริ่มต้นจัดการเวิร์กโฟลว์ของคุณให้เป็นแบบอัตโนมัติได้ตั้งแต่วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

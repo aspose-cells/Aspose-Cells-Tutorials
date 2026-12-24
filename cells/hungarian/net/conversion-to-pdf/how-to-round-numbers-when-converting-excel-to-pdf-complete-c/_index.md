@@ -65,10 +65,6 @@ title: Hogyan kerekítsünk számokat Excel PDF-re konvertálásakor – Teljes 
 url: /hu/net/conversion-to-pdf/how-to-round-numbers-when-converting-excel-to-pdf-complete-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan kerekítsük a számokat Excel PDF‑re konvertálásakor – Teljes C# útmutató
 
 Gondolkodtál már azon, **hogyan kerekítsük a számokat**, amikor egy Excel munkafüzetet PDF‑re konvertálsz? Nem vagy egyedül – a fejlesztőknek gyakran kell rendezetté tenniük a pénzügyi adatokat vagy olvashatóvá tenniük a tudományos adatokat, és az alapértelmezett konverzió egy sor nehezen kezelhető tizedesjegyet hagyhat maga után.  
@@ -252,8 +248,3 @@ Az alábbi oktatóanyagok szorosan kapcsolódó témákat fednek le, amelyek a j
 - [Hogyan konvertáljunk Excel‑t PDF/A‑vá az Aspose.Cells for .NET használatával (Átfogó útmutató)](/cells/english/net/workbook-operations/convert-excel-to-pdf-a-aspose-cells-dotnet/)
 - [Hogyan exportáljunk Excel diagramokat PDF‑be az Aspose.Cells for .NET használatával: Lépésről‑lépésre útmutató](/cells/english/net/workbook-operations/export-excel-charts-pdf-aspose-cells-net/)
 - [Hogyan mentsünk egy Excel fájl konkrét oldalait PDF‑ként az Aspose.Cells for .NET használatával](/cells/english/net/workbook-operations/save-specific-excel-pages-pdf-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

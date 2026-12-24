@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Mastering Workbook Creation and Styling with Aspose.Cells .NET
 
 ## Introduction
@@ -239,11 +232,3 @@ Ready to take the next step? Try implementing these solutions today!
 - **Download**: Access the latest version from [Aspose Releases](https://releases.aspose.com/cells/net/).
 - **Purchase & Trial Licenses**: Explore purchasing options and trial licenses on [Aspose Purchase](https://purchase.aspose.com/buy) and [Temporary License](https://purchase.aspose.com/temporary-license/) pages.
 - **Support Forum**: Join discussions or ask questions in the [Aspose Support Community](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

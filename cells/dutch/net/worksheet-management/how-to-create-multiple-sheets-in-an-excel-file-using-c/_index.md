@@ -51,10 +51,6 @@ title: Hoe meerdere werkbladen in een Excel‑bestand te maken met C#
 url: /nl/net/worksheet-management/how-to-create-multiple-sheets-in-an-excel-file-using-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe meerdere werkbladen in een Excel‑bestand maken met C#
 
 Als je **meerdere werkbladen** in een Excel‑werkmap vanuit C# wilt **aanmaken**, biedt deze tutorial een kant‑klaar werkende oplossing. Aan het einde van de gids heb je een programma dat een master‑blad genereert, detail‑bladen maakt via smart markers, en het resultaat opslaat als een **XLSX**‑bestand—terwijl het veilig omgaat met **dubbele werkbladnamen**.
@@ -247,8 +243,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Maak Excel‑werkmap C# – Stapsgewijze handleiding om datums te schrijven & op te slaan als XLSX](/cells/english/net/excel-workbook/create-excel-workbook-c-step-by-step-guide-to-write-dates-sa/)
 - [Maak nieuw workbook in C# – Voeg formule toe en sla Excel‑bestand op](/cells/english/net/excel-workbook/create-new-workbook-in-c-add-formula-and-save-excel-file/)
 - [Maak Excel‑werkmap en sla deze op als bestand in C#](/cells/english/net/excel-workbook/create-excel-workbook-and-save-it-to-file-in-c/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

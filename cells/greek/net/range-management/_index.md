@@ -5,13 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Διαχείριση εύρους με Aspose.Cells για .NET
 
 ## Εισαγωγή
@@ -164,11 +157,3 @@
 - **Επιτρέπεται η επεξεργασία εύρους**: Ορισμός συγκεκριμένων επεξεργάσιμων περιοχών σε προστατευμένα φύλλα εργασίας
 
 Κατακτώντας αυτές τις προηγμένες τεχνικές διαχείρισης εύρους, μπορείτε να δημιουργήσετε πιο αποτελεσματικές λύσεις αυτοματοποίησης του Excel που λειτουργούν με λογικές ομάδες δεδομένων αντί για μεμονωμένα κελιά, μειώνοντας την πολυπλοκότητα του κώδικα και βελτιώνοντας την απόδοση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

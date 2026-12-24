@@ -47,10 +47,6 @@ title: Menulis formula array di C# – Panduan Pemrograman Lengkap
 url: /id/net/formulas-functions/write-array-formula-in-c-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menulis formula array di C# – Panduan Pemrograman Lengkap
 
 Pernah membutuhkan untuk **menulis formula array** di C# tetapi tidak yakin bagaimana cara membuat Excel menghasilkan daftar yang terbungkus rapi? Anda tidak sendirian. Banyak pengembang mengalami kebuntuan ketika mereka mencoba *menghasilkan array Excel* tanpa membuka UI. Dalam tutorial ini kami akan membahas contoh singkat, end‑to‑end yang **menulis formula array**, **menghitung sel Excel**, dan **membungkus daftar ke dalam kolom** untuk **membuat array 2‑kolom** yang dapat Anda simpan dan periksa.
@@ -224,8 +220,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Menguasai Formula Array Excel dengan Aspose.Cells Java: Mempercepat Perhitungan dan Pemformatan](/cells/english/java/formulas-functions/aspose-cells-java-array-formulas-custom-calculations/)
 - [Membuat Objek Daftar Excel Menggunakan Aspose.Cells .NET: Panduan Langkah demi Langkah](/cells/english/net/tables-structured-references/create-excel-list-objects-aspose-cells-net/)
 - [Mengimpor Array Multi Dimensi Excel dengan Aspose Cells Java](/cells/german/java/import-export/import-multi-dimensional-array-excel-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

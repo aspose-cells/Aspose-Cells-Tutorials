@@ -7,12 +7,6 @@
 "weight": 40
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Visa och dölj rad- och kolumnrubriker i kalkylbladet
 
 ## Introduktion
@@ -133,11 +127,3 @@ Ja, Aspose erbjuder support via sina forum, som du kan komma åt [här](https://
 
 ### Hur kan jag få en tillfällig licens för Aspose.Cells?  
 Du kan ansöka om en tillfällig licens för utvärderingsändamål på [den här länken](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

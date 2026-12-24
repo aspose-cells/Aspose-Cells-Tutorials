@@ -53,10 +53,6 @@ title: Hur man aktiverar teckensnitt vid konvertering av Excel till XPS – Komp
 url: /sv/net/xps-and-pdf-operations/how-to-enable-fonts-when-converting-excel-to-xps-complete-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Så aktiverar du teckensnitt vid konvertering av Excel till XPS – Komplett guide
 
 Har du någonsin undrat **hur man aktiverar teckensnitt** så att din Excel‑till‑XPS‑konvertering ser exakt ut som den ursprungliga arbetsboken? Du är inte ensam. Många utvecklare stöter på problem när den resulterande XPS‑filen tappar anpassade teckensnittsvarianter, vilket får dokumentet att se tråkigt ut.  
@@ -198,8 +194,3 @@ Följande handledningar täcker närliggande ämnen som bygger vidare på teknik
 - [Hur man ställer in teckenstilar i Excel med Aspose.Cells för .NET (Steg‑för‑steg‑guide)](/cells/english/net/formatting/aspose-cells-dotnet-set-font-styles-excel/)
 - [Hur man extraherar teckensnitt från Excel‑filer med Aspose.Cells för .NET](/cells/english/net/formatting/extract-fonts-excel-aspose-cells-dotnet-guide/)
 - [Hur man konverterar Excel‑ark till bilder med Aspose.Cells .NET (Steg‑för‑steg‑guide)](/cells/english/net/workbook-operations/convert-excel-sheets-images-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

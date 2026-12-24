@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengaturan Tampilan Excel
 
 ## Bevezetés
@@ -69,11 +63,3 @@ Menemukan pendekatan yang paling sesuai untuk Anda adalah kuncinya. Pelajari tut
 | [Pratinjau Jeda Halaman Lembar Kerja](./page-break-preview-of-worksheet/) | Pelajari cara menggunakan Aspose.Cells untuk .NET untuk mengaktifkan pratinjau hentian halaman di lembar kerja Excel melalui tutorial langkah demi langkah yang sederhana. |  
 | [Hapus Panel Lembar Kerja](./remove-panes-of-worksheet/) Temukan cara mudah menghapus panel dari lembar kerja Excel menggunakan Aspose.Cells untuk .NET dengan panduan langkah demi langkah kami. |  
 | [Membagi Panel Lembar Kerja](./split-panes-of-worksheet/) | Pelajari cara membagi panel lembar kerja di Aspose.Cells untuk .NET dengan panduan langkah demi langkah kami. Tingkatkan navigasi file Excel dengan tutorial mudah ini. |  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

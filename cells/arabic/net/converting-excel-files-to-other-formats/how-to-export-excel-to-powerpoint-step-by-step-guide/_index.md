@@ -22,10 +22,6 @@ title: كيفية تصدير إكسل إلى باوربوينت – دليل خ�
 url: /ar/net/converting-excel-files-to-other-formats/how-to-export-excel-to-powerpoint-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير Excel إلى PowerPoint – دليل كامل
 
 هل تساءلت يومًا **كيف تصدر Excel** إلى PowerPoint دون تحويل المخططات الجميلة إلى صور ثابتة؟ لست وحدك. في العديد من خطوط تقارير البيانات تظهر الحاجة إلى **تحويل Excel إلى PowerPoint** يوميًا، والحيل التقليدية للنسخ‑اللصق إما تكسر التخطيط أو تقفل بيانات المخطط.  
@@ -184,8 +180,3 @@ pres.Save(@"YOUR_DIRECTORY\FinalPresentation.pptx", SaveFormat.Pptx);
 ---
 
 *برمجة سعيدة! إذا واجهت أي صعوبات أثناء محاولة **حفظ Excel كـ PowerPoint**، اترك تعليقًا أدناه أو راجع وثائق Aspose.Cells لأحدث التحديثات.*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

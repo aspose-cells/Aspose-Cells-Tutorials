@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET を使用して Excel のタブ バーの幅を調整する方法
 
 ## 導入
@@ -186,11 +179,3 @@ Aspose.Cells for .NET を使用して Excel のタブバーの幅を調整する
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
 
 このガイドが、Aspose.Cells for .NET を使用して Excel のタブバーの幅を調整する上でお役に立てば幸いです。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man låser upp och skyddar Excel-kalkylblad med hjälp av Aspose.Cells för .NET
 Frigör den fulla potentialen i dina Excel-kalkylblad genom att bemästra hur du låser upp kolumner, låser rader och skyddar kalkylblad med Aspose.Cells för .NET. Den här omfattande guiden guidar dig genom hur du implementerar dessa funktioner effektivt, vilket säkerställer både flexibilitet och säkerhet i dina datahanteringsuppgifter.
 
@@ -191,11 +184,3 @@ För vidare läsning och resurser:
 - [Aspose Supportforum](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa mot att bemästra Excel-automation med Aspose.Cells för .NET idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

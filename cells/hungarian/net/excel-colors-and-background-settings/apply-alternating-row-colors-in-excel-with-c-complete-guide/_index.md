@@ -56,10 +56,6 @@ title: Váltakozó sorok színének alkalmazása Excelben C#-val – Teljes útm
 url: /hu/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Alternáló sorok színezése Excelben C#‑vel – Teljes útmutató
 
 Valaha is szükséged volt **alternáló sorok színezésére**, amikor egy C# `DataTable`‑t exportálsz Excelbe? Nem vagy egyedül – a fejlesztők gyakran kérdezik, hogyan lehet a táblázatokat kifinomulttá tenni anélkül, hogy manuálisan kellene szerkeszteni az Excelt később. A jó hír? Néhány sor kóddal programozottan megoldható.
@@ -301,8 +297,3 @@ Az alábbi tutorialok szorosan kapcsolódó témákat fednek le, amelyek tovább
 - [How to Import DataTable into Excel Using Aspose.Cells for .NET (Step-by-Step Guide)](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [Apply Colors & Backgrounds in Excel using Aspose.Cells for .NET](/cells/english/net/formatting/colors-and-background/)
 - [Automate Excel Theme Colors Using Aspose.Cells .NET for Efficient Formatting](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

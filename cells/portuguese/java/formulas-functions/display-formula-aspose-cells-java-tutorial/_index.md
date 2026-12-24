@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como exibir fórmulas de planilha usando Aspose.Cells para Java
 
 ## Introdução
@@ -141,11 +134,3 @@ R: O Aspose.Cells é altamente compatível e pode ser integrado ao Spring, Hiber
 - **Versão de teste gratuita**: [Experimente gratuitamente](https://releases.aspose.com/cells/java/)
 - **Solicitar Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Suporte à Comunidade Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

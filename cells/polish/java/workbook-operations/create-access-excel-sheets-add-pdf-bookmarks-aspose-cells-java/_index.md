@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak tworzyć i uzyskiwać dostęp do arkuszy Excela oraz dodawać zakładki PDF za pomocą Aspose.Cells dla Java
 
 ## Wstęp
@@ -198,11 +191,3 @@ Ten samouczek pokazuje, jak używać Aspose.Cells for Java do ładowania plików
 - Licencja tymczasowa: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/) 
 
 Rozpocznij przygodę z Aspose.Cells już dziś i zmień sposób, w jaki korzystasz z danych programu Excel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

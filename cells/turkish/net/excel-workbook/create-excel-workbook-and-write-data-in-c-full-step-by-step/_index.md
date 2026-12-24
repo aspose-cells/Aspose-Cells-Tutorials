@@ -52,10 +52,6 @@ title: C# ile Excel Çalışma Kitabı Oluşturma ve Veri Yazma – Tam Adım Ad
 url: /tr/net/excel-workbook/create-excel-workbook-and-write-data-in-c-full-step-by-step/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabı Oluşturma ve C#'ta Veri Yazma – Tam Adım‑Adım Kılavuz
 
 Hiç **excel workbook ve veri yazma** işlemini Excel'i kendiniz açmadan nasıl yapabileceğinizi merak ettiniz mi? Tek başınıza değilsiniz—geliştiriciler sürekli olarak JSON, günlük dosyaları veya hesaplanmış sonuçları doğrudan bir tabloya dökmek zorunda kalıyor. İyi haber? Birkaç C# satırıyla bir Excel dosyası oluşturabilir, bir JSON dizisini tek bir hücreye yerleştirebilir ve dosyayı istediğiniz yere kaydedebilirsiniz.
@@ -265,8 +261,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanarak yakınd
 - [Aspose.Cells for .NET kullanarak Excel Çalışma Kitabını ODS olarak Oluşturma ve Kaydetme](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Excel Çalışma Kitabını PDF Olarak Oluşturma ve Kaydetme Aspnet Aspose Cells](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
 - [Excel Çalışma Kitabını Oluşturma ve Kaydetme Aspose Cells Dotnet](/cells/hongkong/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

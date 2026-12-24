@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Anpassad sortering i pivottabeller med Aspose.Cells för .NET
 
 ## Introduktion
@@ -165,11 +158,3 @@ För mer detaljerad information och dokumentation om Aspose.Cells:
 - **Tillfällig licens**Skaffa en tillfällig licens för att låsa upp alla funktioner för utvärdering från [Aspose tillfällig licenssida](https://purchase.aspose.com/temporary-license/)
 
 Dyk ner i Aspose.Cells .NET och revolutionera dina kunskaper i Excel-datahantering idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

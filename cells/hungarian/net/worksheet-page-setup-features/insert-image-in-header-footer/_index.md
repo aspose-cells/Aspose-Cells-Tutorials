@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kép beszúrása a munkalap fejlécébe és láblécébe
 
 ## Bevezetés
@@ -106,11 +100,3 @@ Az Aspose.Cells funkcióiba és funkcióiba mélyebben belemerülhetsz, ha ellá
 Igen, amíg rendelkezel a .NET futtatókörnyezettel, az Aspose.Cells-t bármilyen .NET-kompatibilis fejlesztői környezetben használhatod.
 ### Mit tegyek, ha problémákba ütközöm?
 Ha bármilyen problémába ütközik, vagy segítségre van szüksége, ellenőrizze a [Aspose támogatói fórum](https://forum.aspose.com/c/cells/9) segítséget kérek a közösségtől és a fejlesztőktől.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

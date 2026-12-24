@@ -60,10 +60,6 @@ title: Buat file Excel C# – gaya sel dan atur format mata uang
 url: /id/net/excel-formatting-and-styling/create-excel-file-c-style-cells-and-set-currency-format/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Buat file excel c# – gaya sel dan atur format mata uang
 
 Jika Anda perlu **create excel file c#** yang terlihat profesional, panduan ini menunjukkan secara tepat cara menata sel excel dan memformat sebuah kolom sebagai mata uang. Anda akan melihat contoh lengkap, end‑to‑end yang mengimpor `DataTable`, menerapkan header tebal, dan mengatur format angka `$#,##0.00` untuk kolom harga.
@@ -292,8 +288,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Excel Automation with Aspose.Cells .NET&#58; Create, Format, and Save Workbooks Efficiently](/cells/english/net/formatting/excel-automation-aspose-cells-create-format-save/)
 - [Create & Save Workbooks in Excel 97-2003 Format Using Aspose.Cells](/cells/english/net/getting-started/create-save-excel-97-2003-aspose-cells-dotnet/)
 - [Create and Format 3D Charts in Excel Using Aspose.Cells for .NET](/cells/english/net/charts/applying-3d-format/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

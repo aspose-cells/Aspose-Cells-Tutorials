@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان أتمتة Excel باستخدام Aspose.Cells لـ .NET: فتح الملفات وتنسيقها وحفظها وإدارتها بكفاءة
 
 ## مقدمة
@@ -172,11 +165,3 @@ using Aspose.Cells;
 - **نسخة تجريبية مجانية:** ابدأ بتجربة مجانية على [موقع Aspose](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة:** الحصول على ترخيص مؤقت من [هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** انضم إلى مجتمع Aspose على [منتدى الدعم](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

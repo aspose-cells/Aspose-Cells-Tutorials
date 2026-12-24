@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conversion d'une feuille de calcul en SVG dans .NET
 
 ## Introduction
@@ -133,11 +127,3 @@ Oui, Aspose.Cells nécessite une licence pour une utilisation en production. Vou
 
 ### Puis-je personnaliser la sortie SVG ?
 Oui, vous pouvez modifier le `ImageOrPrintOptions` pour personnaliser divers aspects de la sortie SVG, tels que la résolution et la mise à l'échelle.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

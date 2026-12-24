@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for .NET 匯出可見的 Excel 行：逐步指南
 
 ## 介紹
@@ -151,11 +144,3 @@ Aspose.Cells for .NET 可用於各領域：
 - **免費試用**：從免費試用開始 [這裡](https://releases。aspose.com/cells/net/).
 - **臨時執照**：申請一個來測試進階功能，不受限制。
 - **支援**：如有任何疑問，請透過官方支援論壇聯繫。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

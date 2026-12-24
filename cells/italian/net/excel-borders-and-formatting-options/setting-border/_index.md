@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Impostazione del bordo a livello di programmazione in Excel
 
 ## Introduzione
@@ -157,11 +151,3 @@ Assolutamente! Puoi accedere alla documentazione completa [Qui](https://referenc
 
 ### Dove posso trovare supporto se riscontro dei problemi?  
 Per qualsiasi domanda o problema riscontrato, puoi visitare il forum di supporto di Aspose: [Forum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

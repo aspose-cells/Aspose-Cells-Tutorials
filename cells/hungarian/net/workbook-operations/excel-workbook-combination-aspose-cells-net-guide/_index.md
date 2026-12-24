@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel-munkafüzetek egyesítése az Aspose.Cells for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -166,11 +159,3 @@ Szakértelmed további fejlesztéséhez fedezd fel az Aspose.Cells további funk
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Ezen források felfedezésével elmélyítheted az Aspose.Cells for .NET használatának megértését és jártasságát. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

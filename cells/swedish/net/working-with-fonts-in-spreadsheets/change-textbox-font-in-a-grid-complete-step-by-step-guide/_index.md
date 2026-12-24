@@ -55,10 +55,6 @@ title: Ändra textrutans teckensnitt i ett rutnät – Komplett steg‑för‑st
 url: /sv/net/working-with-fonts-in-spreadsheets/change-textbox-font-in-a-grid-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ändra textrutans teckensnitt i ett rutnät – Komplett steg‑för‑steg‑guide
 
 Har du någonsin behövt **change textbox font** i ett data‑grid men varit osäker på vilken egenskap du ska justera? Du är inte ensam—de flesta utvecklare stöter på detta problem när de bygger redigerbara tabeller eller instrumentpaneler. I den här handledningen går vi igenom exakt hur du ändrar textrutans teckensnitt, sätter dess färg programatiskt och till och med justerar teckenstorleken cell‑för‑cell.
@@ -296,8 +292,3 @@ Följande handledningar täcker närliggande ämnen som bygger på teknikerna so
 - [How to Change Font Color in Excel Using Aspose.Cells for Java&#58; A Complete Guide](/cells/english/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/german/java/formatting/change-font-color-aspose-cells-java-tutorial/)
 - [Change Font Color Aspose Cells Java Tutorial](/cells/french/java/formatting/change-font-color-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

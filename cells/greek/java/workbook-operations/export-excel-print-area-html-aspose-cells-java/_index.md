@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Εξοικείωση με το Aspose.Cells Java: Φόρτωση και εξαγωγή της περιοχής εκτύπωσης του Excel σε HTML
 
 ## Εισαγωγή
@@ -228,11 +221,3 @@ wb.save(outDir + "/outputInlineCharts.html", options);
 - **Δωρεάν δοκιμή:** Αποκτήστε πρόσβαση σε δοκιμαστικές άδειες χρήσης για να δοκιμάσετε λειτουργίες στη διεύθυνση [Δωρεάν δοκιμές Aspose](https://releases.aspose.com/cells/java/)
 - **Προσωρινή Άδεια:** Αίτημα προσωρινής άδειας για εκτεταμένη αξιολόγηση στη διεύθυνση [Σελίδα άδειας χρήσης](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη:** Λάβετε βοήθεια από την κοινότητα ή την ομάδα υποστήριξης Aspose για το [Δικαστήριο](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

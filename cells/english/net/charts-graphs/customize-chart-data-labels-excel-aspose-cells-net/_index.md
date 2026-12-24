@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # How to Set the Shape Type of Data Labels in Charts Using Aspose.Cells .NET
 
 ## Introduction
@@ -156,11 +149,3 @@ Try implementing this solution today to transform your data presentations!
 - **Free Trial**: Start with a free trial today at [Aspose Free Trials](https://releases.aspose.com/cells/net/).
 - **Temporary License**: Evaluate Aspose.Cells fully by acquiring a temporary license from [Aspose Temporary License](https://purchase.aspose.com/temporary-license/).
 - **Support**: Join discussions or seek help in the [Aspose Forum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -22,10 +22,6 @@ title: สร้าง Excel Workbook ด้วย C# – คู่มือข�
 url: /th/net/excel-conditional-formatting/create-excel-workbook-c-step-by-step-guide-with-conditional/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สร้าง Excel Workbook ด้วย C# – คู่มือการเขียนโปรแกรมแบบครบถ้วน
 
 เคยต้อง **create excel workbook c#** อย่างรวดเร็วแต่ไม่รู้ว่าจะเริ่มจากตรงไหนหรือไม่? คุณไม่ได้เป็นคนเดียว—นักพัฒนาหลายคนเจออุปสรรคนี้เมื่อต้องอัตโนมัติรายงานครั้งแรก ในคู่มือนี้เราจะสาธิตวิธีสร้าง excel workbook c# ด้วย Aspose.Cells, ใส่ conditional formatting, นำเข้าข้อมูลจาก DataTable ไปยัง Excel และบันทึกไฟล์เป็น xlsx สุดท้าย  
@@ -216,8 +212,3 @@ class SmartMarkerConditionalDemo
 ---
 
 *พร้อมจะลองเองหรือยัง? ดาวน์โหลดโค้ด, รัน, แล้วเปิดไฟล์ `SmartMarkersConditional.xlsx` ที่สร้างขึ้น หากเจอปัญหาใด ๆ แสดงความคิดเห็นด้านล่าง—ขอให้สนุกกับการเขียนโค้ด!*
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إنشاء مخططات ديناميكية في .NET باستخدام Aspose.Cells
 
 ## مقدمة
@@ -183,11 +176,3 @@ tworkbook.Save(outputDir + "outputSettingChartsData.xlsx");
 - [تنزيل Aspose.Cells لـ .NET](https://releases.aspose.com/cells/net/)
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [ابدأ بإصدار تجريبي مجاني](https://releases.aspose.com/cells/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ title: Copia le righe da un foglio di lavoro all'altro – Guida completa a C#
 url: /it/net/row-and-column-management/copy-rows-from-one-worksheet-to-another-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Copia righe da un foglio di lavoro a un altro – Guida completa C#
 
 Ti è mai capitato di **copiare righe da un foglio di lavoro a un altro** senza sapere come mantenere intatti formule e tabelle pivot? Non sei il solo. In molti flussi di reporting dobbiamo estrarre una porzione di dati da un foglio master e inserirla in una nuova cartella di lavoro per l'elaborazione successiva. La buona notizia? Con Aspose.Cells puoi farlo programmaticamente, e l’intera operazione richiede solo poche righe di codice.
@@ -227,8 +223,3 @@ I tutorial seguenti trattano argomenti strettamente correlati che si basano sull
 - [Come copiare righe in Excel usando Aspose.Cells per .NET: Guida C#](/cells/english/net/worksheet-management/copy-rows-excel-aspose-cells-net-guide/)
 - [Copia foglio di lavoro da un workbook a un altro usando Aspose.Cells](/cells/english/net/worksheet-value-operations/copy-worksheet-between-workbooks/)
 - [Come esportare le righe visibili di Excel usando Aspose.Cells per .NET: Guida passo‑passo](/cells/english/net/workbook-operations/export-visible-rows-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

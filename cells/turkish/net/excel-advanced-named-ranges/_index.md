@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel'de Adlandırılmış Aralıklarla Gelişmiş İşlemler
 
 ## giriiş
@@ -46,11 +40,3 @@ C# ve Aspose.Cells for .NET kullanarak yeni bir Excel dosyası oluşturun, adlan
 Aspose.Cells for .NET kullanarak Excel tablosuna ad atama ve olası ad çakışmalarını önleme yöntemlerini öğrenin.
 ### [C# ile Excel adını yeniden adlandırma ve tablo adı çakışmalarını önleme](./how-to-rename-excel-name-in-c-and-avoid-table-name-conflicts/)
 Aspose.Cells for .NET ile Excel adını yeniden adlandırın ve tablo adı çakışmalarını önleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

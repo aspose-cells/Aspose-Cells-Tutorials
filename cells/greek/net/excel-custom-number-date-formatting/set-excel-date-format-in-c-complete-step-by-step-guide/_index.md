@@ -24,10 +24,6 @@ title: Ορισμός μορφής ημερομηνίας στο Excel με C# �
 url: /el/net/excel-custom-number-date-formatting/set-excel-date-format-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ορισμός μορφής ημερομηνίας excel – Πλήρης Οδηγός C#
 
 Έχετε ποτέ δυσκολευτεί να **ορίσετε μορφή ημερομηνίας excel** όταν δημιουργείτε υπολογιστικά φύλλα εν κινήσει; Δεν είστε μόνοι. Πολλοί προγραμματιστές συναντούν πρόβλημα όταν το κελί εμφανίζει μια ακατέργαστη συμβολοσειρά αντί για μια σωστή ημερομηνία, ειδικά με ημερομηνίες ιαπωνικής εποχής ή προσαρμοσμένες συμβολοσειρές τοπικής ρύθμισης.  
@@ -179,8 +175,3 @@ static List<DateTime> ExtractAllDates(string filePath)
 - **Ημερομηνίες με γνώση ζώνης ώρας:** Συνδυάστε `DateTimeOffset` με τους σειριακούς αριθμούς του Excel για παγκόσμιες εφαρμογές.
 
 Πειραματιστείτε, προσθέστε υπό-συνθήκες μορφοποίησης ή σπρώξτε τις ημερομηνίες σε βάση δεδομένων. Αν συναντήσετε προβλήματα, αφήστε ένα σχόλιο—καλή προγραμματιστική!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

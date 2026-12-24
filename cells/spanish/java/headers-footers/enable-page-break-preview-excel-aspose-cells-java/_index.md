@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo habilitar la vista previa de salto de página en Excel con Aspose.Cells para Java
 
 ## Introducción
@@ -192,11 +185,3 @@ Siguiendo este tutorial, aprendiste a habilitar la vista previa de saltos de pá
 - **Prueba gratuita y licencia temporal:** Pruebe las funciones con una prueba gratuita o una licencia temporal en [este enlace](https://releases.aspose.com/cells/java/)
 
 Con esta guía completa, estará bien preparado para usar Aspose.Cells para Java y habilitar vistas previas de saltos de página de forma eficaz. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

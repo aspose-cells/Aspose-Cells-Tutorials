@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # إتقان تحسينات المصنفات والأشكال باستخدام Aspose.Cells لـ .NET
 
 هل ترغب في تحسين مصنفات Excel برمجيًا؟ سواءً كنت تُؤتمت إنشاء التقارير أو تُنشئ جداول بيانات تفاعلية، فإن إتقان فن أتمتة Excel أمرٌ أساسي. سيُرشدك هذا الدليل الشامل إلى كيفية استخدام Aspose.Cells لـ .NET لإنشاء مصنفات وتكوينها، وإضافة أشكال مثل مربعات النص، وتطبيق أنماط مثل WordArt.
@@ -193,11 +186,3 @@ workbook.Save(outputDir + "outputSetPresetWordArtStyle.xlsx");
 - **منتدى الدعم**: [اطرح الأسئلة](https://forum.aspose.com/c/cells/9)
 
 الآن وقد أصبحت لديك المعرفة والأدوات اللازمة لإنشاء مصنفات Excel متطورة، لمَ لا تجربها؟ استكشف إمكانيات Aspose.Cells لـ .NET وشاهد كيف يُسهّل سير عملك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

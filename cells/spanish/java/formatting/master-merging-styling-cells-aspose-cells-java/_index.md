@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Cómo combinar y aplicar estilo a celdas en Excel con Aspose.Cells para Java: una guía completa
 
 ## Introducción
@@ -171,12 +164,3 @@ En esta guía, explicamos cómo combinar y aplicar estilos a celdas eficazmente 
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/cells/9)
 
 ¡Adopte el poder de Aspose.Cells para Java en su próximo proyecto de Excel y transforme su forma de manejar datos con facilidad!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 使用 Aspose.Cells for Java 掌握 Excel 单元格中的文本方向：综合指南
 
 在当今数据驱动的世界中，高效管理和自定义电子表格内容对于业务运营和清晰度至关重要。无论您是开发企业应用程序的开发人员，还是负责自动化报告的自由职业者，Aspose.Cells for Java 都提供强大的功能，让您能够以编程方式操作 Excel 文件。本教程重点介绍如何使用 Aspose.Cells 设置 Excel 工作簿中单元格的文本方向，确保您的数据呈现方式完全符合用户期望。
@@ -218,12 +211,3 @@ workbook.save(dataDir + "/ChangeTextDirection_out.xls");
 - **支持：** 加入讨论或寻求帮助 [Aspose 论坛](https://forum.aspose.com/c/cells/9)
 
 利用 Aspose.Cells for Java，您将能够通过强大的 Excel 文件处理功能增强您的应用程序。祝您编码愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

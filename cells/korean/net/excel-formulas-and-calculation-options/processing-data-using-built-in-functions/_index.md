@@ -7,12 +7,6 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel의 내장 함수를 사용하여 데이터 처리
 
 ## 소개
@@ -115,11 +109,3 @@ Aspose.Cells for .NET은 개발자가 .NET 애플리케이션 내에서 Excel �
 아니요, Aspose.Cells는 Microsoft Excel과 독립적으로 작동합니다.
 ### Aspose.Cells에 관한 질의를 어떻게 지원할 수 있나요?
 질문은 여기에 게시할 수 있습니다. [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

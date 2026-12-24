@@ -7,12 +7,6 @@
 "weight": 27
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET에서 중첩 또는 자식 피벗 테이블 찾기 및 새로 고침
 
 ## 소개
@@ -94,11 +88,3 @@ Aspose.Cells for .NET은 Excel 파일을 관리하기 위한 강력한 라이브
 Aspose.Cells를 효과적으로 활용하려면 C# 또는 .NET에 대한 기본 지식이 필요합니다.
 ### 문제가 발생하면 어떻게 도움을 받을 수 있나요?
 확인할 수 있습니다 [Aspose 지원 포럼](https://forum.aspose.com/c/cells/9) 지역사회의 도움 또는 지원을 요청합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

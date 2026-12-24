@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rijen en kolommen in Excel degroeperen met Aspose.Cells Java
 
 ## Invoering
@@ -166,12 +159,3 @@ Als u de mogelijkheden van Aspose.Cells verder wilt verkennen of meer geavanceer
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/cells/java/)
 
 Neem gerust contact met ons op via [Aspose Forum](https://forum.aspose.com/c/cells/9) Heeft u nog vragen of hulp nodig? Begin vandaag nog met de implementatie van deze oplossingen en stroomlijn uw Excel-gegevensbeheer met Aspose.Cells Java!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

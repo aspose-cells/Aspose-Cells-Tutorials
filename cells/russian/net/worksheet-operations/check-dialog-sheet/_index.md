@@ -7,12 +7,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Проверьте, является ли рабочий лист диалоговым листом
 
 ## Введение
@@ -133,12 +127,3 @@ Aspose.Cells для .NET — мощная библиотека для созда
 
 ### Где я могу получить поддержку по Aspose.Cells?  
 Вы можете получить помощь по [Форум поддержки Aspose](https://forum.aspose.com/c/cells/9).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Comment copier des macros VBA et des formulaires utilisateur avec Aspose.Cells .NET
 
 Dans un monde où les données sont omniprésentes, l'automatisation des tâches dans Excel à l'aide de macros VBA peut considérablement améliorer la productivité. Ce tutoriel vous guide dans l'utilisation d'Aspose.Cells .NET pour copier facilement des macros VBA et des formulaires utilisateur entre des fichiers Excel.
@@ -201,11 +194,3 @@ Prêt à propulser vos projets Excel au niveau supérieur ? Essayez dès aujour
 - [Téléchargement d'essai gratuit](https://releases.aspose.com/cells/net/)
 - [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

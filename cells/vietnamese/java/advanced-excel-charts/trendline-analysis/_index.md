@@ -74,10 +74,6 @@ url: /vi/java/advanced-excel-charts/trendline-analysis/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm đường xu hướng vào biểu đồ và xuất nó dưới dạng hình ảnh
 
 Trong hướng dẫn này, bạn sẽ học cách **thêm đường xu hướng vào biểu đồ**, hiển thị giá trị R‑squared, và xuất hình ảnh ra file PNG hoặc JPEG bằng Aspose.Cells for Java. Bạn sẽ thấy tại sao đường xu hướng quan trọng, cách chuẩn bị workbook, và các bước chính xác để tạo ra hình ảnh độ phân giải cao có thể nhúng vào báo cáo, email hoặc trang web.
@@ -200,11 +196,3 @@ A: Có. Bạn có thể chỉ định DPI khi gọi `chart.toImage()` và sau đ
 - [Thêm Nhãn Dữ liệu vào Biểu đồ Excel với Aspose.Cells Java](/cells/java/advanced-excel-charts/chart-interactivity/)
 - [Cách Xuất Biểu đồ Excel dưới dạng SVG bằng Aspose.Cells Java cho Đồ họa Vector có thể mở rộng](/cells/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
 - [Xuất Biểu đồ Excel ra PDF bằng Aspose.Cells for Java: Hướng dẫn Kích thước Trang Tùy chỉnh](/cells/java/charts-graphs/export-excel-charts-pdf-aspose-cells-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

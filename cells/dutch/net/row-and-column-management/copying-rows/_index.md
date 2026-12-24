@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rijen kopiëren met Aspose.Cells voor .NET
 
 ## Invoering
@@ -81,11 +75,3 @@ Absoluut! De `CopyRow` methode kopieert gegevens, opmaak, afbeeldingen en zelfs 
 Ja, Aspose.Cells ondersteunt .NET Framework, .NET Core en .NET Standard, en biedt flexibiliteit in verschillende .NET-omgevingen.
 ### Heb ik een licentie nodig om Aspose.Cells voor .NET te gebruiken?  
 Hoewel er een gratis proefversie beschikbaar is, [tijdelijke of volledige licentie](https://purchase.aspose.com/buy) wordt aanbevolen voor volledige functionaliteit en om eventuele beperkingen te verwijderen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

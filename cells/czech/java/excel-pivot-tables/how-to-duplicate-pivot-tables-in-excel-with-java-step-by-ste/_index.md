@@ -64,10 +64,6 @@ title: Jak duplikovat kontingenční tabulky v Excelu pomocí Java – krok za k
 url: /cs/java/excel-pivot-tables/how-to-duplicate-pivot-tables-in-excel-with-java-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak duplikovat kontingenční tabulky v Excelu pomocí Javy – krok za krokem průvodce
 
 Pokud potřebujete **jak duplikovat pivot** tabulky v sešitu Excel, tento tutoriál vám ukáže kompletní, připravené řešení. Pomocí Aspose.Cells pro Javu můžete zkopírovat kontingenční tabulku spolu s jejími zdrojovými daty zkopírováním podkladového rozsahu a následným uložením výsledku jako nový sešit.
@@ -229,8 +225,6 @@ destSheet.getCells().copyRange(srcRange, "A1", options);
 
 ## Kompletní výpis zdrojového kódu (připravený ke kompilaci)
 
-
-
 ## Co byste se měli naučit dál?
 
 Následující tutoriály pokrývají úzce související témata, která staví na technikách předvedených v tomto průvodci. Každý zdroj obsahuje kompletní funkční příklady kódu s krok za krokem vysvětleními, které vám pomohou zvládnout další funkce API a prozkoumat alternativní přístupy k implementaci ve vašich projektech.
@@ -238,8 +232,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Jak zkopírovat kontingenční tabulku v Javě – Kompletní průvodce Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-table-in-java-complete-aspose-cells-guide/)
 - [Jak vytvořit kontingenční tabulky v Excelu pomocí Aspose.Cells pro Javu: Kompletní průvodce](/cells/english/java/data-analysis/create-pivot-tables-excel-aspose-cells-java/)
 - [Jak aktualizovat zdroj kontingenční tabulky v Excelu s Aspose.Cells pro Javu: Kompletní průvodce](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

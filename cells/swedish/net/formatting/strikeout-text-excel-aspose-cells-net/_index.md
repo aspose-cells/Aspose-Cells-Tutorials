@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hur man använder överstruken text i Excel med Aspose.Cells .NET med C#
 
 ## Introduktion
@@ -168,11 +161,3 @@ A: Besök [Aspose-forumet](https://forum.aspose.com/c/cells/9) att dela dina tan
 - **Gratis provperiod**Testa Aspose.Cells med deras kostnadsfria provperiod tillgänglig [här](https://releases.aspose.com/cells/net/).
 - **Tillfällig licens**Ansök om ett tillfälligt körkort via [sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd**För eventuella frågor, gå till [supportforum](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

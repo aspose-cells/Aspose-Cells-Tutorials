@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozpoznawanie samozamykających się tagów programowo w programie Excel
 
 ## Wstęp
@@ -83,11 +77,3 @@ Aby uzyskać pomoc, odwiedź stronę [Forum Aspose](https://forum.aspose.com/c/c
 Tak, Aspose.Cells jest kompatybilny z wieloma wersjami .NET, w tym .NET Core.
 ### Jak mogę zakupić licencję na Aspose.Cells?  
 Możesz [kup licencję tutaj](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java：掌握 Excel 表格操作
 
 ## 介绍
@@ -173,12 +166,3 @@ Aspose.Cells 提供广泛的功能，适用于各种用例：
 - [支持论坛](https://forum.aspose.com/c/cells/9)
 
 遵循本指南，您将能够在项目中充分发挥 Aspose.Cells for Java 的潜力。祝您编程愉快！
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

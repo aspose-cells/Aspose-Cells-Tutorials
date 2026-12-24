@@ -56,10 +56,6 @@ title: Cara menyisipkan komentar Excel menggunakan smart marker Aspose.Cells
 url: /id/net/excel-comment-annotation/how-to-insert-excel-comment-using-aspose-cells-smart-markers/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyisipkan komentar Excel menggunakan Aspose.Cells smart markers
 
 Jika Anda perlu **menyisipkan komentar Excel** secara programatis, smart markers Aspose.Cells memberikan cara yang bersih dan berbasis data untuk melakukannya. Dalam tutorial ini Anda akan melihat secara tepat **cara menambahkan komentar** ke lembar kerja dengan menempatkan placeholder smart‑marker, membangun model, dan memproses marker. Contoh lengkap yang dapat dijalankan ini bekerja dengan .NET 6+ dan perpustakaan Aspose.Cells for .NET terbaru.
@@ -248,8 +244,3 @@ Tutorial berikut mencakup topik yang sangat terkait yang membangun teknik yang d
 - [Menambahkan Sel Komentar di Excel dengan Aspose.Cells Smart Marker](/cells/english/net/excel-comment-annotation/add-comment-cell-in-excel-with-aspose-cells-smart-marker/)
 - [Menambahkan Komentar ke Sel Excel menggunakan Aspose.Cells C#](/cells/english/net/excel-comment-annotation/add-comment-to-excel-cell-using-aspose-cells-c/)
 - [Cara Menyisipkan Komentar di Excel menggunakan Aspose.Cells](/cells/english/net/excel-comment-annotation/how-to-insert-comment-in-excel-using-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

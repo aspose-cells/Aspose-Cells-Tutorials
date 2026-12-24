@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teknik Validasi Data Lanjutan
-
 
 ## Bevezetés
 
@@ -111,11 +104,3 @@ Ya, Anda dapat menentukan daftar dropdown dengan opsi yang telah ditetapkan sebe
 ### Di mana saya dapat menemukan dokumentasi lebih lanjut tentang Aspose.Cells untuk Java?
 
 Anda dapat menemukan dokumentasi dan referensi terperinci di [Referensi API Aspose.Cells untuk Java](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

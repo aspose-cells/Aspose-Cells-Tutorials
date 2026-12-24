@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sesuaikan Baris Secara Otomatis dalam Rentang Tertentu Aspose.Cells .NET
 
 ## Bevezetés
@@ -95,12 +89,3 @@ Megnézheted a [Aspose.Cells dokumentáció](https://reference.aspose.com/cells/
 Tentu saja! Anda bisa mendapatkan [ideiglenes engedély](https://purchase.aspose.com/temporary-license/) untuk mengeksplorasi sepenuhnya kemampuan perpustakaan tanpa batasan.
 ### Hogyan kaphatok támogatást az Aspose.Cells-hez?  
 Támogatásért látogassa meg a következőt: [Aspose fórumok](https://forum.aspose.com/c/cells/9) tempat Anda dapat mengajukan pertanyaan dan berbagi wawasan dengan pengguna lain.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

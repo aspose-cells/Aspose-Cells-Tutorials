@@ -47,12 +47,6 @@ url: /zh-hant/java/advanced-excel-charts/interactive-dashboards/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用按鈕建立互動式儀表板 Excel
 
 在快速變化的資料驅動決策世界中，**建立互動式儀表板 Excel** 讓您將靜態工作表轉變為自助報告中心。透過在工作表中加入按鈕，為最終使用者提供熟悉的點擊執行控制，即時刷新圖表或執行自訂 Java 程式碼——全部不必離開 Excel。本步驟教學將示範如何建立空白活頁簿、匯入資料、建立柱狀圖、附加刷新圖表的按鈕，最後使用 Aspose.Cells for Java 匯出儀表板為 PDF。
@@ -203,11 +197,3 @@ workbook.save("InteractiveDashboard.pdf", SaveFormat.PDF);
 - [使用 Aspose.Cells for Java 的按鈕建立 Excel 活頁簿：完整指南](/cells/java/automation-batch-processing/create-excel-workbook-button-aspose-cells-java/)
 - [使用 Aspose.Cells for Java 於 Excel 中以核取方塊建立互動式圖表](/cells/java/charts-graphs/create-chart-checkbox-excel-aspose-cells-java/)
 - [使用 Aspose.Cells Java 建立動態 Excel 圖表：開發者完整指南](/cells/java/charts-graphs/aspose-cells-java-dynamic-excel-charts/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

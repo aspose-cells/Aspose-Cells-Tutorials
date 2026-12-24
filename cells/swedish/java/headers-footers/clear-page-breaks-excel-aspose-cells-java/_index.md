@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Rensa sidbrytningar i Excel med hjälp av Aspose.Cells för Java
 
 ## Introduktion
@@ -194,11 +187,3 @@ I den här guiden har vi utforskat hur man tar bort horisontella och vertikala s
 **Nästa steg:**
 - Experimentera med olika arbetsblad och arbetsböcker för att öva på dessa tekniker.
 - Utforska ytterligare funktioner i Aspose.Cells för Java för att ytterligare förbättra dina hanteringsmöjligheter i Excel-dokument.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

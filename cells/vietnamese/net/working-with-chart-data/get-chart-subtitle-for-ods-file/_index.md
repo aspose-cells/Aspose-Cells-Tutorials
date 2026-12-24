@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận phụ đề biểu đồ cho tệp ODS
 
 ## Giới thiệu
@@ -143,11 +137,3 @@ Bạn có thể yêu cầu cấp giấy phép tạm thời để đánh giá t�
 
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?
 Bạn có thể nhận được hỗ trợ thông qua diễn đàn Aspose, nơi bạn có thể đặt câu hỏi và tìm ra giải pháp hiện có.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

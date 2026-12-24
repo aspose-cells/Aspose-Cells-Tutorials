@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hogyan valósítsuk meg a biztonságos lapnevezést .NET-ben az Aspose.Cells használatával
 
 ## Bevezetés
@@ -146,11 +139,3 @@ A4: A korlátot maga az Excel szabja meg (255 munkalap munkafüzetenként), nem 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/cells/9)
 
 Implementáld ezt a megoldást a következő projektedben, és fedezd fel az Aspose.Cells for .NET teljes potenciálját!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

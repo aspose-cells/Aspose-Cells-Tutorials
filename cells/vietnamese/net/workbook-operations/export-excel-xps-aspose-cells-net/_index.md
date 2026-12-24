@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Làm chủ Aspose.Cells .NET: Xuất Excel sang XPS thật đơn giản
 
 Trong thế giới hiện đại, dữ liệu là vua. Cho dù bạn là nhà phát triển muốn hợp lý hóa quy trình kinh doanh hay tổ chức muốn tự động hóa báo cáo, việc chuyển đổi tệp Excel sang định dạng XPS có thể rất quan trọng đối với tính nhất quán và bảo mật của tài liệu. Hướng dẫn này sẽ giúp bạn tận dụng Aspose.Cells cho .NET để xuất tệp Excel của bạn dưới dạng tài liệu XPS một cách dễ dàng.
@@ -208,11 +201,3 @@ Trong suốt hướng dẫn này, bạn đã học cách sử dụng hiệu qu�
 - **Diễn đàn hỗ trợ**:Tham gia với cộng đồng và các chuyên gia về [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách làm chủ Aspose.Cells for .NET, bạn có thể nâng cao các tác vụ xử lý tài liệu của mình lên một tầm cao mới. Hãy tận hưởng việc khám phá vô số khả năng mà thư viện mạnh mẽ này mang lại!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

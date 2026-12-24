@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konverzió vagy betöltés leállítása az Interrupt Monitor használatával
 
 ## Bevezetés
@@ -126,11 +120,3 @@ Igen, módosítsa a késleltetést `WaitForWhileAndThenInterrupt()` rövidebb id
 ### A megszakítási folyamat hatással lesz a teljesítményre?  
 hatás minimális, és rendkívül előnyös a hosszan futó folyamatok kezeléséhez.
 További információkért lásd a [Aspose.Cells .NET dokumentációhoz](https://reference.aspose.com/cells/net/)Ha segítségre van szüksége, tekintse meg a [Támogatási fórum](https://forum.aspose.com/c/cells/9) vagy szerezz egy [Ingyenes próbaverzió](https://releases.aspose.com/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

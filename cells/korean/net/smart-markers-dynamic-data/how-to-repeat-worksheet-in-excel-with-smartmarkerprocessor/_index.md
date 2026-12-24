@@ -48,10 +48,6 @@ title: SmartMarkerProcessor를 사용하여 Excel에서 워크시트를 반복�
 url: /ko/net/smart-markers-dynamic-data/how-to-repeat-worksheet-in-excel-with-smartmarkerprocessor/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel에서 SmartMarkerProcessor를 사용해 워크시트 반복하기
 
 Excel 보고서를 생성할 때 **워크시트를 반복하는 방법**이 필요하다면, 이 가이드는 완전하고 실행 가능한 솔루션을 제공합니다. 튜토리얼을 마치면 **배열 데이터로 Excel 채우기**, **다중 워크시트 생성**, **리스트에서 워크시트 채우기**를 SmartMarkerProcessor 라이브러리를 사용해 수행할 수 있게 됩니다.
@@ -260,17 +256,10 @@ class Program
 
 코드를 자신의 보고 시나리오에 맞게 자유롭게 변형하고, Excel 워크북 자동화에 자신감을 가지세요!
 
-
 ## 다음에 배워야 할 내용
-
 
 다음 튜토리얼들은 이 가이드에서 다룬 기술을 기반으로 하는 밀접한 주제를 다룹니다. 각 리소스는 완전한 코드 예제와 단계별 설명을 포함해 추가 API 기능을 마스터하고 프로젝트에 다양한 구현 방식을 적용하도록 돕습니다.
 
 - [How to Repeat Worksheets – Complete Guide for Excel Automation](/cells/english/net/smart-markers-dynamic-data/how-to-repeat-worksheets-complete-guide-for-excel-automation/)
 - [Create Worksheet Per Item – How to Repeat Worksheet in C#](/cells/english/net/worksheet-operations/create-worksheet-per-item-how-to-repeat-worksheet-in-c/)
 - [How to expand array in Excel and populate a template](/cells/english/net/templates-reporting/how-to-expand-array-in-excel-and-populate-a-template/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -32,10 +32,6 @@ title: Salvar Pasta de Trabalho do Excel e Adicionar Intervalo Nomeado – Guia 
 url: /pt/net/excel-advanced-named-ranges/save-excel-workbook-and-add-named-range-full-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvar Pasta de Trabalho Excel e Adicionar Intervalo Nomeado – Guia Completo em C#
 
 Já precisou **salvar uma pasta de trabalho Excel** depois de espalhar alguns nomes personalizados na planilha? Você não está sozinho. Em muitas ferramentas de relatório ou aplicativos orientados a dados, criamos um intervalo nomeado, o referenciamos em fórmulas e, finalmente, persistimos as alterações no disco.  
@@ -211,8 +207,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Create Save Excel Workbook Aspose Cells Dotnet](/cells/english/net/workbook-operations/create-save-excel-workbook-aspose-cells-dotnet/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [Create Save Excel Workbook Pdf Aspnet Aspose Cells](/cells/english/net/workbook-operations/create-save-excel-workbook-pdf-aspnet-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

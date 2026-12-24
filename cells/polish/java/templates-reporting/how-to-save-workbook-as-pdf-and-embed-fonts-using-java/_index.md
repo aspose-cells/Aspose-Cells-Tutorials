@@ -39,10 +39,6 @@ title: Jak zapisać skoroszyt jako PDF i osadzić czcionki przy użyciu Javy
 url: /pl/java/templates-reporting/how-to-save-workbook-as-pdf-and-embed-fonts-using-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać skoroszyt jako PDF i osadzić czcionki przy użyciu Javy
 
 Jeśli potrzebujesz **zapisać skoroszyt jako PDF** i zapewnić, że powstały plik wyświetla te same czcionki na każdym urządzeniu, ten tutorial pokazuje dokładnie, jak to zrobić. Osadzanie czcionek zapobiega problemom z brakującymi glifami, gdy PDF jest otwierany na systemie, który nie ma zainstalowanych oryginalnych krojów pisma. W tym przewodniku dowiesz się także **jak osadzić czcionki w PDF**, jednocześnie **konwertując skoroszyt Excel na PDF** przy użyciu zaledwie trzech linii kodu.
@@ -246,8 +242,3 @@ Poniższe tutoriale obejmują ściśle powiązane tematy, które rozwijają tech
 - [How to Embed Fonts in PDF – Save Workbook as PDF in C#](/cells/english/net/conversion-to-pdf/how-to-embed-fonts-in-pdf-save-workbook-as-pdf-in-c/)
 - [how to embed fonts when converting Excel to PDF with Java](/cells/english/java/integration-interoperability/how-to-embed-fonts-when-converting-excel-to-pdf-with-java/)
 - [How to Export PDF from Excel – Complete Guide to Save Workbook as PDF](/cells/english/net/conversion-to-pdf/how-to-export-pdf-from-excel-complete-guide-to-save-workbook/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

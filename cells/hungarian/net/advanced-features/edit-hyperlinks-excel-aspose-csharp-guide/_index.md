@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Munkafüzet hiperhivatkozásainak szerkesztése az Aspose.Cells for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -184,12 +177,3 @@ További olvasmányért és támogatásért:
 - **Támogatási fórum:** [Aspose támogató közösség](https://forum.aspose.com/c/cells/9)
 
 Indulj el az Aspose.Cells-szel még ma, és forradalmasítsd az Excel fájlok kezelését a .NET alkalmazásokban!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

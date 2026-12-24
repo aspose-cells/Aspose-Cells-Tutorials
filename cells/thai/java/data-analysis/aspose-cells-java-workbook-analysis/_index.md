@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # เรียนรู้การวิเคราะห์เวิร์กบุ๊กและเวิร์กชีตใน Java ด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -207,11 +200,3 @@ for (int i = 0; i < workbook.getWorksheets().getCount(); i++) {
 
 **คำถามที่ 2: ฉันจะจัดการสมุดงานขนาดใหญ่ได้อย่างมีประสิทธิภาพได้อย่างไร**
 พิจารณาใช้ API สตรีมมิ่งและแบ่งการประมวลผลออกเป็นงานย่อยๆ เพื่อจัดการการใช้หน่วยความจำอย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

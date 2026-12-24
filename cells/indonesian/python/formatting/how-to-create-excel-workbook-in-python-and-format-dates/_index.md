@@ -52,10 +52,6 @@ title: Cara membuat workbook Excel di Python dan memformat tanggal
 url: /id/python/formatting/how-to-create-excel-workbook-in-python-and-format-dates/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Membuat Workbook Excel di Python dan Memformat Tanggal
 
 Jika Anda perlu **membuat Excel workbook Python** dan menerapkan petunjuk visual berdasarkan tanggal, panduan ini menunjukkan langkah‑langkah tepatnya. Anda akan melihat cara menyisipkan tanggal ke dalam sel Excel, memformat sel‑sel tersebut dengan `mm/dd/yyyy`, memberi warna pada sel berdasarkan tanggal, dan akhirnya **menyimpan workbook sebagai XLSX**.
@@ -232,8 +228,3 @@ Tutorial berikut mencakup topik yang sangat terkait dan membangun di atas teknik
 - [Buat Workbook Excel Python dengan Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-with-aspose-cells/)
 - [Buat Workbook Excel Python – Panduan Langkah‑per‑Langkah dengan Aspose.Cells](/cells/english/python/workbook-operations/create-excel-workbook-python-step-by-step-guide-with-aspose/)
 - [Buat Workbook Excel Python – Panduan Lengkap dengan Aspose.Cells](/cells/english/python/formatting/create-excel-workbook-python-full-guide-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

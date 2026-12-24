@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 Excel에서 모든 행의 높이 설정
 
 ## 소개
@@ -95,11 +89,3 @@ Aspose.Cells는 개발자가 .NET 애플리케이션에서 Excel 파일을 만�
 네, Aspose.Cells는 모든 .NET 프레임워크에서 사용할 수 있으므로 다양한 애플리케이션 시나리오에 다양하게 활용할 수 있습니다.
 ### Aspose.Cells에 대한 지원은 어떻게 받을 수 있나요?
 도움을 요청하거나 질문을 할 수 있습니다. [Aspose 포럼](https://forum.aspose.com/c/cells/9) Cells 사용자를 위해 만들어졌습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

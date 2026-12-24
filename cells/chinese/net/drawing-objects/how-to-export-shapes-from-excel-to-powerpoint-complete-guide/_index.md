@@ -62,10 +62,6 @@ title: 如何将 Excel 中的形状导出到 PowerPoint – 完整指南
 url: /zh/net/drawing-objects/how-to-export-shapes-from-excel-to-powerpoint-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何将 Excel 中的形状导出到 PowerPoint – 完整指南
 
 是否曾想过 **如何导出形状** 从 Excel 文件并在 PowerPoint 幻灯片中保持可编辑？你并不是唯一有此需求的人。无论是构建报表流水线，还是仅仅需要一种快速将电子表格转换为演示文稿的方法，能够 **将工作表转换为 PowerPoint** 而不失去形状的可编辑性，都能为你节省大量手动工作时间。
@@ -264,7 +260,6 @@ Exported worksheet with editable shapes.
 
 *如果你觉得这篇 **excel to powerpoint tutorial** 有帮助，请在 GitHub 上给它点星，或分享给仍然把电子表格复制粘贴到幻灯片的同事。祝编码愉快！*
 
-
 ## 接下来你应该学习什么？
 
 以下教程涵盖与本指南技术紧密相关的主题，帮助你在已有技巧的基础上进一步提升。每篇资源都提供完整可运行的代码示例以及逐步解释，帮助你掌握更多 API 功能并探索在项目中的替代实现方式。
@@ -272,8 +267,3 @@ Exported worksheet with editable shapes.
 - [How to Export an Excel Worksheet to PNG Using Aspose.Cells Java](/cells/english/java/workbook-operations/export-excel-to-png-aspose-cells-java/)
 - [How to Export Excel Cells as Images Using Aspose.Cells for Java](/cells/english/java/import-export/export-excel-cells-as-image-aspose-cells-java/)
 - [How to Export Excel Charts as SVG Using Aspose.Cells Java for Scalable Vector Graphics](/cells/english/java/charts-graphs/export-excel-charts-svg-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

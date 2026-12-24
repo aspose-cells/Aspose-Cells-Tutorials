@@ -20,10 +20,6 @@ title: 如何在 GridJs 中插入行 – 高效添加多行
 url: /zh/net/row-and-column-management/how-to-insert-rows-in-gridjs-add-multiple-rows-grid-efficien/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 GridJs 中插入行 – 高效批量添加多行
 
 是否曾经想过 **如何在 GridJs 表格中插入行** 而不导致 UI 卡死？也许你在尝试 **逐行添加** 时遇到瓶颈，性能急剧下降。好消息是，GridJs 提供了批量 API，允许你在一次调用中 **批量添加多行**，即使处理数百万条记录也能保持流畅。
@@ -250,8 +246,3 @@ namespace GridJsDemo
 接下来，你可以进一步探索 **如何删除行**、实现 **批量编辑的撤销/重做**，或将 GridJs 与按需流式传输数据的后端服务集成。这些主题都直接基于本教程中学到的概念。
 
 欢迎大胆实验——更改批量大小、尝试在网格最前端插入，或在一次事务中组合多个批次。实践得越多，你对大规模 GridJs 的驾驭就越得心应手。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

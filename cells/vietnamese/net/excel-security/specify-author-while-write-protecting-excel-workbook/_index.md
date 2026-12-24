@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉ định tác giả trong khi viết bảo vệ sổ làm việc Excel
 
 ## Giới thiệu
@@ -119,11 +113,3 @@ Hoàn toàn có thể! Aspose.Cells hoạt động trơn tru trên cả ứng d�
 
 ### Tôi phải làm gì nếu cần hỗ trợ?  
 Đối với các câu hỏi và khắc phục sự cố, cộng đồng Aspose rất hữu ích. Bạn có thể truy cập [diễn đàn hỗ trợ](https://forum.aspose.com/c/cells/9) để được hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

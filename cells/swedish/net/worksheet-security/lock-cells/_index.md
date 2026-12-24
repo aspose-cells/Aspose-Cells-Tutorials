@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lås celler i kalkylblad med hjälp av Aspose.Cells
 
 ## Introduktion
@@ -31,7 +25,6 @@ Install-Package Aspose.Cells
 2. Utvecklingsmiljö: Den här handledningen förutsätter att du använder en .NET-utvecklingsmiljö (som Visual Studio). Se till att den är konfigurerad och redo att köra C#-kod.
 
 3. Licensinställningar (valfritt): Även om Aspose.Cells kan användas med en gratis provperiod behöver du en licens för full funktionalitet. Du kan få en [tillfällig licens här](https://purchase.aspose.com/temporary-license/) om du vill testa hela funktionsuppsättningen.
-
 
 ## Importera paket
 
@@ -116,11 +109,9 @@ Den här koden:
 - Sparar arbetsboken, med de låsta cellerna, till en ny fil med namnet `output.xlsx` i den angivna katalogen.
 - Om du vill skriva över originalfilen kan du använda det ursprungliga filnamnet istället.
 
-
 ## Slutsats
 
 Och det var allt! Du har lyckats låsa specifika celler i ett kalkylblad med Aspose.Cells för .NET. Genom att följa dessa steg kan du skydda viktig data i dina Excel-filer och säkerställa att endast de celler du väljer är redigerbara. Aspose.Cells gör det enkelt att lägga till den här funktionen med minimal kod, vilket gör dina dokument säkrare och mer professionella.
-
 
 ## Vanliga frågor
 
@@ -138,12 +129,3 @@ Du kan ställa in `IsLocked` till `false` på cellens stil för att låsa upp de
 
 ### Är det möjligt att lösenordsskydda arbetsbladet?
 Ja, Aspose.Cells låter dig lägga till ett lösenord när du skyddar kalkylbladet, vilket ger ett extra säkerhetslager.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

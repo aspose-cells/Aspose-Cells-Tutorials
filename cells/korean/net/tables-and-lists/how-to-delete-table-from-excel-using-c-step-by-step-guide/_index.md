@@ -33,10 +33,6 @@ title: C#를 사용하여 Excel에서 테이블 삭제하는 방법 – 단계�
 url: /ko/net/tables-and-lists/how-to-delete-table-from-excel-using-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel에서 테이블 삭제하기 – 단계별 가이드
 
 프로그램matically **delete table from Excel** 해야 한다면, 이 가이드는 C#로 정확히 수행하는 방법을 보여줍니다. Excel 워크북을 로드하고, 첫 번째 테이블을 제거한 뒤 결과를 저장하는 완전한 실행 가능한 예제를 확인할 수 있습니다. 동일한 패턴은 **read excel file c#** 및 **load excel workbook c#** 도 다루므로, 어떤 자동화 시나리오에도 적용할 수 있습니다.
@@ -241,8 +237,3 @@ C#를 사용하여 **delete table from Excel** 하는 방법을 배웠습니다.
 - [Excel 파일 읽기 C# – Excel 워크북 C# 효율적으로 로드하는 방법](/cells/english/net/loading-and-saving-excel-files-with-options/read-excel-file-c-how-to-load-excel-workbook-c-efficiently/)
 - [C#에서 Excel 테이블의 행 삭제 및 이름 변경 방법](/cells/english/net/tables-and-lists/how-to-delete-rows-from-an-excel-table-and-change-its-name-i/)
 - [C#로 Excel에서 테이블 이름 바꾸기 – 단계별 가이드](/cells/english/net/tables-and-lists/how-to-rename-table-in-excel-with-c-step-by-step-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

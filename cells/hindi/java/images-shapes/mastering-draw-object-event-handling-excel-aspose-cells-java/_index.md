@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java के साथ Excel में ड्रा ऑब्जेक्ट इवेंट हैंडलिंग में महारत हासिल करें
 
 ## परिचय
@@ -190,12 +183,3 @@ void Run() throws Exception {
 - **सहयता मंच:** [प्रश्न पूछें](https://forum.aspose.com/c/cells/9)
 
 आज ही इन सुविधाओं को लागू करना शुरू करें और अपनी एक्सेल हैंडलिंग क्षमताओं में परिवर्तन देखें!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: วิธีโหลด Markdown ไปยัง Excel – คู่ม�
 url: /th/net/conversion-and-rendering/how-to-load-markdown-into-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีโหลด Markdown ไปยัง Excel – คู่มือ C# ฉบับสมบูรณ์
 
 เคยสงสัย **วิธีโหลด markdown** แล้วแปลงเป็นแผ่นงาน Excel ทันทีหรือไม่? คุณไม่ได้เป็นคนเดียวที่เจอปัญหานี้ นักพัฒนาจำนวนมากมักเจออุปสรรคเมื่อจำเป็นต้องแปลงตาราง markdown แบบเอกสารเป็นสเปรดชีตสำหรับงานรายงานหรือการวิเคราะห์ข้อมูล.  
@@ -245,8 +241,3 @@ class MarkdownToExcel
 - **ส่งออกเป็นรูปแบบอื่น** (CSV, PDF) โดยใช้ overload ของ `Workbook.Save` เดียวกัน.
 
 ลองทดลองได้ตามสบาย หากเจอปัญหาใด ๆ สามารถแสดงความคิดเห็นด้านล่างได้ ขอให้สนุกกับการเขียนโค้ดและเพลิดเพลินกับการแปลงตารางข้อความธรรมดาให้เป็นแดชบอร์ด Excel ที่สวยงาม!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

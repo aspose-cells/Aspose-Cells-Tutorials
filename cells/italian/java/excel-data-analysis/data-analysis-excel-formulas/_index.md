@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Formule di Excel per l'analisi dei dati
-
 
 ## Introduzione ad Aspose.Cells per Java
 
@@ -117,11 +110,3 @@ Sì, Aspose.Cells supporta le formule di Excel in varie lingue, rendendolo versa
 ### Dove posso trovare altri tutorial e risorse per Aspose.Cells per Java?
 
 Puoi esplorare ulteriori tutorial e documentazione su Aspose.Cells per Java su [Riferimento API Java di Aspose.Cells](https://reference.aspose.com/cells/java/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

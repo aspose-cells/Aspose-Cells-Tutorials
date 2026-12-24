@@ -34,10 +34,6 @@ title: Java와 Aspose.Cells를 사용하여 수식 계산을 강제로 수행하
 url: /ko/java/calculation-engine/how-to-force-formula-calculation-in-java-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Aspose.Cells를 사용해 수식 계산 강제하기
 
 Java 워크북에서 **수식 계산을 강제**해야 할 때, 이 가이드는 정확한 방법을 보여줍니다. **셀 수식 설정**, **EXPAND** 함수 호출, 그리고 Aspose.Cells를 이용한 **Excel 파일 Java 쓰기**를 몇 단계만에 배울 수 있습니다.
@@ -179,8 +175,3 @@ Aspose.Cells는 대용량 워크북의 성능을 높이기 위해 수식을 지�
 - [Master Aspose Cells Java Interrupt Formula Calculation Workbook](/cells/english/java/calculation-engine/master-aspose-cells-java-interrupt-formula-calculation-workbook/)
 - [Force Formula Calculation in C# – Complete Guide to Excel Automation](/cells/english/net/calculation-engine/force-formula-calculation-in-c-complete-guide-to-excel-autom/)
 - [Implement a Custom Calculation Engine Using Aspose.Cells for .NET | Excel Formula Enhancement](/cells/english/net/calculation-engine/custom-calculation-engine-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

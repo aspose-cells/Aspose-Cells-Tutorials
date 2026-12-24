@@ -33,10 +33,6 @@ title: Wie man benutzerdefinierte Eigenschaften in Excel (Java) hinzufügt – W
 url: /de/java/workbook-operations/how-to-add-custom-property-in-excel-java-retrieve-value-save/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man benutzerdefinierte Eigenschaft in Excel (Java) – Wert abrufen & als XLSB speichern
 
 Das Hinzufügen einer benutzerdefinierten Eigenschaft in Excel mit Java ist ein häufiges Bedürfnis, wenn Sie Arbeitsblätter mit Metadaten versehen möchten. In diesem Tutorial rufen wir außerdem den Wert der benutzerdefinierten Eigenschaft ab und **speichern die Arbeitsmappe als XLSB**, sodass Sie eine vollständige End‑zu‑End‑Lösung erhalten, die Sie in jedes Projekt einbinden können.
@@ -223,8 +219,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Excel‑Arbeitsmappen‑Verwaltung benutzerdefinierter Eigenschaften mit Aspose.Cells .NET](/cells/english/net/workbook-operations/excel-workbook-property-management-aspose-cells-net/)
 - [Wie man benutzerdefinierte Excel‑Eigenschaften mit Aspose.Cells für Java in PDF exportiert](/cells/english/java/workbook-operations/export-excel-custom-properties-pdf-aspose-cells-java/)
 - [Wie man auf benutzerdefinierte Dokumenteigenschaften in Excel mit Aspose.Cells für .NET zugreift](/cells/english/net/workbook-operations/access-custom-excel-properties-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

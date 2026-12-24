@@ -47,10 +47,6 @@ title: Python으로 Excel 워크북 만들기 – 조건부 서식 가이드
 url: /ko/python/formatting/create-excel-workbook-python-conditional-formatting-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 워크북 Python 만들기 – 조건부 서식 가이드
 
 처음부터 **Excel 워크북 Python**을 만들고 UI를 열지 않고도 깔끔하게 보이게 하고 싶으신가요? 혼자가 아닙니다. 많은 개발자들이 **셀 배경 색상 설정**이나 날짜 기반 스타일을 프로그래밍 방식으로 적용해야 할 때 벽에 부딪히곤 합니다.  
@@ -264,8 +260,3 @@ print(f"Workbook saved to: {output_path}")
 - [Master Excel Cell Formatting and Workbook Management with Aspose.Cells for .NET](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [How to Create and Save an Excel Workbook as ODS Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -33,10 +33,6 @@ title: 在 Excel 中使用 ExportAsString 时的自定义 ExportTableOptions
 url: /zh/net/excel-data-export-retrieval/custom-exporttableoptions-when-exportasstrin-for-excel/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Custom ExportTableOptions when ExportAsStrin – 在 C# 中将 Excel 导出为字符串
 
 如果您需要 **Custom ExportTableOptions when ExportAsStrin** 来获取每个单元格的值为纯字符串，本指南将准确展示如何操作。无论您是在构建数据导入管道，还是需要干净的 CSV 准备导出，您都将了解为何以这种方式配置选项可以避免类型转换的意外。
@@ -133,8 +129,6 @@ foreach (DataRow row in dataTable.Rows)
 
 如果您的最终目标是纯文本文件，您可以轻松将 `DataTable` 序列化为 CSV：
 
-
-
 ## 接下来您应该学习什么？
 
 以下教程涵盖与本指南演示的技术密切相关的主题。每个资源都包含完整的可运行代码示例和逐步说明，帮助您掌握更多 API 功能，并在自己的项目中探索替代实现方案。
@@ -142,8 +136,3 @@ foreach (DataRow row in dataTable.Rows)
 - [Export HTML Strings from Excel to DataTable using Aspose.Cells for .NET: A Step‑by‑Step Guide](/cells/english/net/import-export/export-html-strings-excel-datatable-aspose-cells-net/)
 - [Export Custom Properties Excel Pdf Aspose Cells Net](/cells/hongkong/net/workbook-operations/export-custom-properties-excel-pdf-aspose-cells-net/)
 - [Aspose Cells Java Custom Load Filters Excel Export](/cells/hongkong/java/import-export/aspose-cells-java-custom-load-filters-excel-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

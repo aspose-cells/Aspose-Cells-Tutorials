@@ -50,10 +50,6 @@ title: एक्सेल में स्मार्टमार्कर क�
 url: /hi/net/smart-markers-dynamic-data/how-to-link-sheets-in-excel-with-smartmarker-step-by-step-gu/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel में SmartMarker के साथ शीट्स को लिंक कैसे करें – चरण‑दर‑चरण गाइड
 
 क्या आपने कभी सोचा है कि **शीट्स को लिंक कैसे करें** Excel में बिना मैन्युअली पंक्तियों को कॉपी किए या अनंत VBA लूप लिखे? आप अकेले नहीं हैं। अधिकांश डेवलपर्स को तब रुकावट आती है जब उन्हें एक साफ़ मास्टर‑डिटेल रिपोर्ट चाहिए जो डेटा बदलने पर भी सिंक रहे। अच्छी खबर? SmartMarkerProcessor आपके लिए भारी काम कर देता है, कुछ ही C# लाइनों को एक पूरी‑तरह से कार्यशील मास्टर‑डिटेल वर्कबुक में बदल देता है।
@@ -199,8 +195,6 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 
 सब कुछ एक साथ मिलाते हुए, यहाँ एक पूर्ण, कॉपी‑पेस्ट‑रेडी प्रोग्राम है जिसे आप तुरंत चला सकते हैं।
 
-
-
 ## What Should You Learn Next?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में प्रदर्शित तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं, जिससे आप अतिरिक्त API फीचर्स में महारत हासिल कर सकें और अपने प्रोजेक्ट्स में वैकल्पिक इम्प्लीमेंटेशन एप्रोच को एक्सप्लोर कर सकें।
@@ -208,8 +202,3 @@ processor.Map("MasterId", "Id"); // tells the engine that MasterId maps to Id
 - [Master External Link Formulas in Excel Using Aspose.Cells for Java](/cells/english/java/formulas-functions/aspose-cells-java-external-link-formulas-excel/)
 - [Master Dynamic Excel Sheets in Java with Aspose.Cells&#58; A Comprehensive Guide](/cells/english/java/formulas-functions/dynamic-excel-sheets-aspose-cells-java-guide/)
 - [Master Dynamic Excel Reports Using Aspose.Cells Java&#58; Named Ranges & Complex Formulas](/cells/english/java/templates-reporting/dynamic-excel-reports-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

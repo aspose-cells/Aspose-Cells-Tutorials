@@ -46,10 +46,6 @@ title: C#에서 수식 평가하는 방법 – 완전한 Aspose.Cells 가이드
 url: /ko/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 수식 평가하기 – Aspose.Cells 완전 가이드
 
 Ever wondered **how to evaluate formulas** in a spreadsheet without opening Excel? Maybe you need to generate a report on a server, or you’re building a data‑pipeline that spits out Excel files on the fly. In short, you need a reliable way to calculate cells programmatically.  
@@ -297,8 +293,3 @@ Row 5: 2
 - [Aspose.Cells를 사용한 .NET에서 명명된 범위 수식 구현 방법](/cells/english/net/formulas-functions/implement-named-range-formulas-net-aspose-cells/)
 - [Aspose.Cells .NET으로 Excel 워크북 만들기 및 구성하기: 단계별 가이드](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [Aspose.Cells .NET을 사용하여 Excel에서 명명된 범위 만들기 및 스타일 지정하기 | 단계별 가이드](/cells/english/net/range-management/create-style-named-ranges-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

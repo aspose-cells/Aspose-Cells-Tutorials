@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # ضبط ارتفاعات الصفوف في Excel باستخدام Aspose.Cells لـ .NET
 
 يُعد عرض المعلومات بوضوح في Excel أمرًا أساسيًا لإدارة البيانات بفعالية. بالنسبة للمطورين الذين يعملون مع .NET، يُمكن لضبط ارتفاعات صفوف Excel برمجيًا تحسين سهولة القراءة واتساق التنسيق. يقدم هذا الدليل شرحًا تفصيليًا لاستخدام Aspose.Cells لـ .NET لضبط ارتفاع صفوف Excel بكفاءة.
@@ -162,12 +155,3 @@ A4: تنفيذ كتل try-catch لإدارة مشكلات الوصول إلى ا
 - **نسخة تجريبية مجانية**: [ابدأ مع Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**: [اطلب هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

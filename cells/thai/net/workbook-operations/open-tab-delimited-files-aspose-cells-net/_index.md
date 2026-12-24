@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # วิธีการเปิดไฟล์ที่คั่นด้วยแท็บโดยใช้ Aspose.Cells สำหรับ .NET
 
 การเปิดไฟล์ที่คั่นด้วยแท็บอย่างมีประสิทธิภาพอาจเป็นเรื่องท้าทาย โดยเฉพาะอย่างยิ่งเมื่อต้องจัดการกับชุดข้อมูลขนาดใหญ่หรือการกำหนดค่าเฉพาะ คำแนะนำที่ครอบคลุมนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Cells สำหรับ .NET เพื่อเปิดไฟล์เหล่านี้ในแอปพลิเคชัน C# ของคุณได้อย่างราบรื่น
@@ -147,12 +140,3 @@ Aspose.Cells สำหรับ .NET นำเสนอโซลูชันท�
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**- [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/cells/net/) - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 เราหวังว่าบทช่วยสอนนี้จะเป็นประโยชน์ในการช่วยให้คุณเริ่มต้นใช้งาน Aspose.Cells สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

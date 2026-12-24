@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # فتح الملفات من خلال المسار
 
 ## مقدمة
@@ -86,11 +80,3 @@ Aspose.Cells for .NET هي مكتبة .NET تسمح للمطورين بإنشا�
 يمكن لبرنامج Aspose.Cells فتح تنسيقات .xls، و.xlsx، و.csv، وغيرها من تنسيقات Excel.
 ### أين يمكنني العثور على وثائق Aspose.Cells؟
 يمكنك العثور على وثائق شاملة [هنا](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

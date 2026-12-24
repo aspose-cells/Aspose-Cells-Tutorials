@@ -62,10 +62,6 @@ title: Comment déplacer un tableau croisé dynamique vers une autre feuille en 
 url: /fr/net/pivot-tables/how-to-move-pivot-table-to-another-sheet-in-c-using-aspose-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment déplacer un tableau croisé dynamique vers une autre feuille en C# avec Aspose.Cells
 
 Si vous devez **déplacer un tableau croisé dynamique vers une autre feuille** dans un fichier .xlsx, ce guide vous montre les étapes exactes. Vous apprendrez également comment **charger un classeur Excel C#** avec Aspose.Cells, copier le tableau croisé dynamique associé, et enregistrer le résultat sans perdre les connexions de données.
@@ -290,8 +286,3 @@ Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient s
 - [Copier un tableau croisé dynamique vers une autre feuille – Guide complet C#](/cells/english/net/pivot-tables/copy-pivot-table-to-another-sheet-complete-c-guide/)
 - [Comment copier un tableau croisé dynamique dans Excel avec C# et Aspose.Cells](/cells/english/net/pivot-tables/how-to-copy-pivot-table-in-excel-with-c-and-aspose-cells/)
 - [Créer un tableau croisé dynamique dans Excel avec Aspose.Cells pour .NET](/cells/english/net/pivot-tables/create-pivot-table/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

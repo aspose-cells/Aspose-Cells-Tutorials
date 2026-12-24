@@ -7,12 +7,6 @@
 "weight": 30
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pivot Tablo Veri Görüntüleme Biçimi .NET'te Sıralama
 
 ## giriiş
@@ -107,11 +101,3 @@ Evet, Aspose.Cells, Pivot Tabloları programlı olarak oluşturmak ve yönetmek 
 Kapsamlı olana başvurabilirsiniz [Aspose.Cells belgeleri](https://reference.aspose.com/cells/net/) Ayrıntılı rehberlik ve API referansları için.
 ### Ya sorunlarla karşılaşırsam?
 Herhangi bir sorunla karşılaşırsanız, topluluğa ulaşmaktan ve destek almaktan çekinmeyin. [Aspose forumu](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

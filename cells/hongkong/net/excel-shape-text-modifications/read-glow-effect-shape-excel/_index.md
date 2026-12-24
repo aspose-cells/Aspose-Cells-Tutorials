@@ -7,12 +7,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中讀取形狀的發光效果
 
 ## 介紹
@@ -91,11 +85,3 @@ Aspose.Cells for .NET 是一個功能強大的程式庫，使開發人員能夠�
 您可以在 Aspose 支援論壇上尋求協助 [這裡](https://forum。aspose.com/c/cells/9).
 ### 有沒有辦法取得 Aspose.Cells 的臨時授權？  
 是的！您可以獲得臨時駕照 [這裡](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

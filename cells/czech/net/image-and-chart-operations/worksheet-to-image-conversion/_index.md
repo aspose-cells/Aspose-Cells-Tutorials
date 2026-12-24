@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Převod pracovního listu na obrázek v .NET
 
 ## Zavedení
@@ -114,11 +108,3 @@ Aspose.Cells podporuje různé obrazové formáty, včetně JPEG, PNG, BMP a GIF
 Můžete se připojit k fóru podpory pro Aspose.Cells [zde](https://forum.aspose.com/c/cells/9).
 ### Jak získám dočasnou licenci pro Aspose.Cells?
 Dočasné povolení lze získat návštěvou jejich [stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πρόσβαση στις Ιδιότητες Εγγράφου στο .NET
 
 ## Εισαγωγή
@@ -78,11 +72,3 @@ Console.WriteLine(customProperty2.Name + " " + customProperty2.Value);
 Ναι, μπορείτε να έχετε πρόσβαση σε εκτεταμένους πόρους υποστήριξης, συμπεριλαμβανομένων των φόρουμ και της τεκμηρίωσης, που είναι διαθέσιμοι [εδώ](https://forum.aspose.com/c/cells/9).
 ### Πώς μπορώ να λάβω μια προσωρινή άδεια χρήσης για το Aspose.Cells;
 Μπορείτε να υποβάλετε αίτηση για προσωρινή άδεια αξιολόγησης του προϊόντος, μεταβαίνοντας [αυτός ο σύνδεσμος](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

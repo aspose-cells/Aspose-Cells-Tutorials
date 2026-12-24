@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 .NET 中以编程方式实现合并函数
 
 ## 介绍
@@ -99,11 +93,3 @@ Aspose.Cells 是一个 .NET 库，允许开发人员在其应用程序中以编�
 当然！你可以向他们的 [支持论坛](https://forum。aspose.com/c/cells/9).
 ### 我可以在哪里购买 Aspose.Cells 的许可证？
 您可以购买许可证 [这里](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

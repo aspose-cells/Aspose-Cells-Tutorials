@@ -71,10 +71,6 @@ title: Remplir le modèle Excel avec des données – Créer un rapport Excel à
 url: /fr/java/templates-reporting/populate-excel-template-with-data-create-excel-report-from-t/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Remplir un modèle Excel avec des données – Créer un rapport Excel à partir d’un modèle
 
 Vous avez déjà eu besoin de **remplir un modèle Excel avec des données** mais vous ne saviez pas quelle bibliothèque pouvait gérer la tâche lourde ? Vous n’êtes pas seul. Lorsque vous créez des tableaux de bord mensuels, des factures ou tout autre classeur piloté par des données, le faire manuellement devient rapidement un cauchemar.  
@@ -300,17 +296,10 @@ Nous venons de parcourir comment **remplir un modèle Excel avec des données** 
 
 Testez, ajustez les marqueurs, et voyez votre flux de reporting se réduire drastiquement. Vous avez des questions ou un scénario de marqueur complexe ? Laissez un commentaire ci‑dessous—bon codage !
 
-
 ## Que devez‑vous apprendre ensuite ?
-
 
 Les tutoriels suivants couvrent des sujets étroitement liés qui s’appuient sur les techniques démontrées dans ce guide. Chaque ressource comprend des exemples de code complets avec des explications pas à pas pour vous aider à maîtriser des fonctionnalités API supplémentaires et explorer des approches d’implémentation alternatives dans vos propres projets.
 
 - [Populate Excel with Nested Data Using Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-manipulation/populate-excel-nested-data-aspose-cells-java/)
 - [Export XML Data from Excel using Aspose.Cells in Java: Step‑By‑Step Guide](/cells/english/java/import-export/export-excel-xml-data-aspose-cells-java/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

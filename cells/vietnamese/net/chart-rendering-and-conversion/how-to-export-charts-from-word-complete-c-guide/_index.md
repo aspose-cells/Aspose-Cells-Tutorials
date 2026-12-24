@@ -23,10 +23,6 @@ title: Cách xuất biểu đồ từ Word – Hướng dẫn C# đầy đủ
 url: /vi/net/chart-rendering-and-conversion/how-to-export-charts-from-word-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách xuất biểu đồ từ Word – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **cách xuất biểu đồ** từ một tài liệu Word nhưng không biết bắt đầu từ đâu chưa? Bạn không đơn độc; nhiều nhà phát triển gặp khó khăn này khi tự động hoá báo cáo. Trong hướng dẫn này, chúng tôi sẽ trình bày một giải pháp thực tế, từ đầu đến cuối, không chỉ cho bạn **cách xuất biểu đồ**, mà còn giải thích **cách bao gồm biểu đồ** trong tệp xuất. Khi kết thúc, bạn sẽ có thể xuất biểu đồ từ Word chỉ với vài dòng C#.
@@ -155,8 +151,3 @@ Chúng tôi vừa trình bày **cách xuất biểu đồ** từ một tài li�
 Tiếp theo? Hãy thử trích xuất chỉ các biểu đồ được chọn, chuyển chúng sang PNG để dùng trên web, hoặc tự động hoá quy trình batch duyệt qua một thư mục các tệp Word và xuất biểu đồ của chúng trong một lần. Mỗi mở rộng này dựa trên kỹ thuật cốt lõi mà bạn vừa nắm vững.
 
 Hãy thoải mái để lại bình luận nếu bạn gặp bất kỳ khó khăn nào, hoặc chia sẻ cách bạn đã điều chỉnh mô hình này cho dự án của mình. Chúc lập trình vui vẻ, và chúc các biểu đồ của bạn luôn hiển thị hoàn hảo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

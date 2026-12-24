@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells Java を使用して Excel セルを XML マップにリンクする方法
 
 ## 導入
@@ -156,11 +149,3 @@ A5: はい、ライセンスをご購入いただければ可能です。無料�
 - **無料トライアル:** [無料版をダウンロード](https://releases.aspose.com/cells/java/)
 - **一時ライセンス:** [臨時免許証を取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Aspose サポートフォーラム](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

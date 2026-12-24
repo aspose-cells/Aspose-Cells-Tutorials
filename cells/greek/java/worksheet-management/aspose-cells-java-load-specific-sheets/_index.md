@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Αποτελεσματική φόρτωση συγκεκριμένων φύλλων με το Aspose.Cells για Java
 
 ## Εισαγωγή
@@ -203,12 +196,3 @@ Workbook workbook = new Workbook("path/to/your/excel/file.xlsx", loadOptions);
 - **Δωρεάν δοκιμή**: [Ξεκινήστε εδώ](https://releases.aspose.com/cells/java/)
 - **Προσωρινή Άδεια**: [Κάντε αίτηση τώρα](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Κοινότητας](https://forum.aspose.com/c/cells/9)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

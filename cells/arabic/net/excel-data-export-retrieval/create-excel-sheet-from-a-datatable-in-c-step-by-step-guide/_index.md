@@ -35,10 +35,6 @@ title: إنشاء ورقة إكسل من DataTable في C# – دليل خطوة
 url: /ar/net/excel-data-export-retrieval/create-excel-sheet-from-a-datatable-in-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ورقة إكسل من DataTable في C# – دليل خطوة بخطوة
 
 إذا كنت بحاجة إلى **إنشاء ورقة إكسل** من `DataTable` في C#، يوضح لك هذا الدليل بالضبط كيفية القيام بذلك. ستتعرف على كيفية **تصدير DataTable إلى إكسل**، إضافة الصفوف، التعامل مع أسماء الأوراق المكررة، وأخيرًا **حفظ المصنف كملف xlsx**.
@@ -240,8 +236,3 @@ Workbook saved to YOUR_DIRECTORY\DuplicateSheets.xlsx
 - [كيفية إنشاء وحفظ مصنف إكسل بصيغة ODS باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/create-save-excel-ods-aspose-cells-net/)
 - [كيفية إنشاء وحفظ مصنف إكسل بصيغة SVG باستخدام Aspose.Cells لـ Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [كيفية إنشاء وتصدير إكسل إلى HTML باستخدام Aspose.Cells Java | دليل عمليات المصنف](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

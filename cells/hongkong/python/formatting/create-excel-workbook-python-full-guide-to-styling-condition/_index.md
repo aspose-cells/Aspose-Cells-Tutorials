@@ -50,10 +50,6 @@ title: 使用 Python 建立 Excel 工作簿 – 完整樣式與條件格式化�
 url: /zh-hant/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立 Excel 工作簿 Python – 完整樣式與條件格式化指南
 
 有沒有想過如何在不打開 Excel 的情況下，從頭 **create Excel workbook Python**？你並不孤單。許多開發人員需要即時產生報告、儀表板，甚至簡單的資料記錄，透過程式自動化可以節省大量手動工作時間。
@@ -337,7 +333,6 @@ class ConditionalFormatting:
     def get_cell_area_by_name(name:
 ```
 
-
 ## 接下來該學什麼？
 
 以下教學與本指南緊密相關，能進一步深化所學技巧。每篇資源皆提供完整可執行的程式碼範例與逐步說明，協助你掌握更多 API 功能，並在自己的專案中探索替代實作方式。
@@ -345,8 +340,3 @@ class ConditionalFormatting:
 - [使用 Aspose.Cells .NET 進行 Excel 自動化：建立工作簿與設定外部連結](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [精通 Aspose.Cells for .NET 的 Excel 儲存格格式化與工作簿管理](/cells/english/net/formatting/excel-formatting-aspose-cells-net/)
 - [Excel 自動化：使用 Aspose.Cells for .NET 建立工作簿並加入 ListBox](/cells/english/net/automation-batch-processing/excel-automation-create-workbook-add-listbox-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -23,10 +23,6 @@ title: Vytvořte Excel sešit z JSON – kompletní průvodce Aspose.Cells
 url: /cs/net/data-loading-and-parsing/create-excel-workbook-from-json-complete-aspose-cells-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu z JSON – Kompletní průvodce Aspose.Cells
 
 Už jste někdy potřebovali **vytvořit Excel sešit** z kusu JSON, ale nevedeli jste, kde začít? Nejste v tom sami. Mnoho vývojářů narazí na stejný problém, když mají JSON payload a potřebují přehlednou tabulku pro reportování nebo výměnu dat.  
@@ -251,8 +247,3 @@ Jste připraveni na další krok? Zkuste načíst vnořené JSON pole objektů, 
 Máte-li otázky nebo narazíte na problém, zanechte komentář níže. Šťastné kódování a užívejte si převod JSON do krásných tabulek! 
 
 ![Create Excel workbook with JSON data](/images/create-excel-workbook-json.png "Illustration of a JSON array being transformed into an Excel sheet")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

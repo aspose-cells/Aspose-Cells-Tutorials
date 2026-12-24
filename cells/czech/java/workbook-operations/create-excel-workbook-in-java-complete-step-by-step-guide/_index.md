@@ -42,10 +42,6 @@ title: Vytvoření Excel sešitu v Javě – Kompletní krok‑za‑krokem prův
 url: /cs/java/workbook-operations/create-excel-workbook-in-java-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření Excel sešitu v Javě – Kompletní průvodce krok za krokem
 
 Už jste někdy potřebovali **create Excel workbook** od nuly v Javě, ale nevedeli jste, kde začít? Nejste v tom sami. Mnoho vývojářů narazí na problém, když je první požadavek „output cell value“ po aplikaci složitého vzorce. V tomto tutoriálu projdeme reálný příklad, který vám přesně ukáže, jak **set Excel formula**, převést **array to range Excel** a nakonec **output cell value** pomocí výkonné funkce `WRAPROWS`.
@@ -230,8 +226,3 @@ Následující tutoriály pokrývají úzce související témata, která staví
 - [Create Excel Workbook with Aspose.Cells Java - Complete Guide](/cells/english/java/automation-batch-processing/excel-automation-aspose-cells-java-guide/)
 - [How to Set an Active Cell in Excel Using Aspose.Cells for Java: A Complete Guide](/cells/english/java/cell-operations/aspose-cells-java-set-active-cell-excel/)
 - [How to Implement a Named Range with Workbook Scope in Aspose.Cells Java for Enhanced Excel Data Management](/cells/english/java/tables-structured-references/implement-named-range-workbook-scope-aspose-cells-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

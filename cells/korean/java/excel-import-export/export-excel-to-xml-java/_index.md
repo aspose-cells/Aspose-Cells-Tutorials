@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel을 XML Java로 내보내기
-
 
 이 종합 가이드에서는 Aspose.Cells for Java를 사용하여 Excel 데이터를 XML로 내보내는 과정을 안내합니다. 자세한 설명과 소스 코드 예제를 통해 이 필수 작업을 빠르게 익힐 수 있습니다.
 
@@ -124,11 +117,3 @@ public class ExcelToXMLExporter {
 
 ### 5. Java에서 Aspose.Cells를 사용하는 데 라이선스 요구 사항이 있습니까?
    네, 프로덕션 환경에서 라이브러리를 사용하려면 Aspose에서 유효한 라이선스를 취득해야 합니다. 라이선스 관련 자세한 내용은 Aspose 웹사이트를 참조하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,23 +5,12 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte kontingenční tabulku v Excelu pomocí Aspose.Cells
 
 Programové vytváření kontingenčních tabulek v Excelu nebylo nikdy snazší! S Aspose.Cells pro .NET můžete generovat sešit aplikace Excel, přidávat strukturovaná data a vytvářet kontingenční tabulku pro dynamickou analýzu dat. Tento tutoriál vás provede inicializací sešitu, naplněním dat, vložením kontingenční tabulky a konfigurací její struktury – to vše v jazyce C#. Ať už automatizujete reporty nebo analyzujete prodejní data, tento příklad vám pomůže tento proces zefektivnit.  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/pivot-tables/create-pivot-table" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## Pokyny k instalaci
 Chcete-li ve svém projektu použít Aspose.Cells pro .NET, postupujte takto:  
 
@@ -52,11 +41,3 @@ Chcete-li ve svém projektu použít Aspose.Cells pro .NET, postupujte takto:
 Chcete-li zakoupit licenci, přejděte na [Nákupní stránka Aspose](https://purchase.aspose.com/buy).  
 Úplnou dokumentaci naleznete na [Dokumentace k Aspose.Cells pro .NET](https://docs.aspose.com/cells/net/).  
 Chcete-li si prohlédnout kompletní referenci API, podívejte se na [Referenční příručka k Aspose.Cells pro .NET API](https://reference.aspose.com/cells/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,22 +5,11 @@
 "weight": 7700
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Cells for .NET 创建 Excel 图表
 本示例演示如何使用 Aspose.Cells for .NET 创建 Excel 工作簿、填充示例数据并生成柱形图。本分步指南涵盖了创建工作簿、添加数据、设置类别标签以及配置图表的步骤。Aspose.Cells 提供了强大的 API，用于在 .NET 应用程序中自动创建和操作 Excel 文件，从而可以轻松地以编程方式生成动态图表。  
 
 ---
 
-{{< tutorial-widget sourcePath="cells/net/charts/setting-category-data" >}}
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 ## 安装说明  
 
 要使用 Aspose.Cells for .NET，请按照以下步骤操作：  
@@ -46,11 +35,3 @@
      Aspose.Cells.License license = new Aspose.Cells.License();
      license.SetLicense("Aspose.Cells.lic");
      ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

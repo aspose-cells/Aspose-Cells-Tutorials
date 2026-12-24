@@ -7,12 +7,6 @@
 "weight": 36
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Operacje XPS i PDF
 
 ## Wstęp
@@ -54,11 +48,3 @@ Dowiedz się, jak w C# konwertować pliki Excel do formatu XPS, korzystając z p
 Dowiedz się, jak włączyć czcionki przy konwersji plików Excel do XPS, aby zachować ich wygląd, korzystając z praktycznych przykładów kodu.
 ### [Jak konwertować Excel do XPS w C# przy użyciu Aspose.Cells](./how-to-convert-excel-to-xps-in-c-using-aspose-cells/)
 Dowiedz się, jak w C# przy pomocy Aspose.Cells konwertować pliki Excel do formatu XPS krok po kroku.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

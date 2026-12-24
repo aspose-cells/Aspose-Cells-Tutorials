@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pesan Kesalahan Validasi Data
-
 
 ## Pengantar Pesan Kesalahan Validasi Data: Panduan Lengkap
 
@@ -109,11 +102,3 @@ Ya, Anda dapat mengotomatiskan proses pembuatan pesan kesalahan berdasarkan atur
 ### Bagaimana saya dapat menangani kesalahan validasi dengan baik dalam aplikasi saya?
 
 Anda dapat menangkap kesalahan validasi dan menampilkan pesan kesalahan yang disesuaikan kepada pengguna, memandu mereka untuk memperbaiki masukan mereka.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

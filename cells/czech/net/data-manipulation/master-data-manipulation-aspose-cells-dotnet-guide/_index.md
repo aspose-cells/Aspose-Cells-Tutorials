@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Komplexní průvodce: Manipulace s daty pomocí Aspose.Cells .NET
 
 ## Zavedení
@@ -226,11 +219,3 @@ Pro další prozkoumání možností Aspose.Cells zvažte:
 
 4. **Mohu si přizpůsobit výstupní formát svých reportů?**
    - Rozhodně! Aspose.Cells nabízí rozsáhlé možnosti formátování pro přizpůsobení vašich reportů potřebám.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

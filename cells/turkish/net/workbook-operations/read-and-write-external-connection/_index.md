@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # XLSB Dosyasının Harici Bağlantısını Oku ve Yaz
 
 ## giriiş
@@ -131,11 +125,3 @@ Evet! Katılabilirsiniz [Aspose.Cells Destek Forumu](https://forum.aspose.com/c/
 
 ### Aspose.Cells için geçici lisans alabilir miyim?  
 Evet, Aspose bir [geçici lisans](https://purchase.aspose.com/temporary-license/) Yazılımı satın almadan önce değerlendirmek isteyen kullanıcılar için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

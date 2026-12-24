@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Como definir o alinhamento horizontal do texto no Excel usando Aspose.Cells para Java
 
 ## Introdução
@@ -190,11 +183,3 @@ Pronto para dar um passo adiante? Implemente essas técnicas no seu próximo pro
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Comece a explorar estes recursos para aprimorar suas capacidades de processamento do Excel em aplicativos Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -27,10 +27,6 @@ title: Zastosuj format liczbowy w Excelu – Przewodnik krok po kroku po formato
 url: /pl/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # apply number format excel – Jak stylować kolumny Excela w C#
 
 Zastanawiałeś się kiedyś, jak **apply number format excel** podczas iteracji po `DataTable`? Nie jesteś jedyny. Większość programistów napotyka problem, gdy potrzebują nagłówka z niebieską czcionką *oraz* kolumny sformatowanej jako waluta w tej samej operacji importu. Dobre wieści? Dzięki kilku liniom C# i odpowiednim obiektom stylu, możesz to zrobić bez dodatkowego przetwarzania arkusza.
@@ -269,8 +265,3 @@ Właśnie pokazaliśmy czysty, wydajny sposób na **apply number format excel** 
 - Spróbuj **setting column number format** dla dat, procentów lub własnej notacji naukowej.
 
 Masz własny pomysł, który wypróbowałeś? Podziel się nim w komentarzach — utrzymujmy the
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

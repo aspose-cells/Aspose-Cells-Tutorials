@@ -24,10 +24,6 @@ title: Come calcolare la cartella di lavoro in C# – Guida a ordinamento e form
 url: /it/net/calculation-engine/how-to-calculate-workbook-in-c-sort-formula-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come calcolare il workbook in C# – Guida a SORT e Formula
 
 Ti sei mai chiesto **come calcolare il workbook** al volo senza aprire Excel? Non sei il solo. In molti scenari di automazione devi creare un file Excel, inserire alcuni numeri, ordinarli e riportare i risultati nella tua app .NET—tutto in modo programmatico.  
@@ -214,8 +210,3 @@ Qual è il prossimo passo? Prova a combinare questa tecnica con altre funzioni c
 Sentiti libero di sperimentare—sostituisci i numeri, cambia l'intervallo o concatena più formule insieme. L'automazione consiste nel iterare rapidamente, e ora hai una solida base su cui costruire.
 
 Buon coding, e che i tuoi workbook calcolino sempre esattamente come ti aspetti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

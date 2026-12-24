@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Címke hozzáadása munkalaphoz az Excelben
 
 ## Bevezetés
@@ -104,11 +98,3 @@ Igen, bár az Aspose.Cells ingyenesen kipróbálható korlátozásokkal, a telje
 Igen, testreszabhatja a címke szövegének betűtípusát, méretét és színét, valamint a hátterét és a szegélystílusát.
 ### Hogyan kezeljem a hibákat a munkafüzet mentésekor?
 Győződjön meg arról, hogy a mentés célkönyvtára létezik, és hogy rendelkezik írási jogosultságokkal. A kódban kezelheti a kivételeket is, hogy kiszűrje az esetleges problémákat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

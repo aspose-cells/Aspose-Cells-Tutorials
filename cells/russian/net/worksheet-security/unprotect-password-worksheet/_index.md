@@ -7,12 +7,6 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Снимите защиту с защищенного паролем листа с помощью Aspose.Cells
 
 ## Введение
@@ -93,11 +87,3 @@ Aspose.Cells — это мощная библиотека для .NET, кото�
 Вы можете изучить полностью [Документация здесь](https://reference.aspose.com/cells/net/).
 ### Как я могу приобрести Aspose.Cells?
 Вы можете купить Aspose.Cells напрямую на сайте [эта ссылка для покупки](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

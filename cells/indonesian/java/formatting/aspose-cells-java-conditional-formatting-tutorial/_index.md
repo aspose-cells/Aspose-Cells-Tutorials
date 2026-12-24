@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Pemformatan Bersyarat di Aspose.Cells Java: Panduan Lengkap
 
 ## Bevezetés
@@ -182,11 +175,3 @@ Ya, Anda dapat mereferensikan sel di berbagai lembar menggunakan referensi Excel
 
 **Q4: Bagaimana cara memastikan kompatibilitas dengan versi Excel yang lebih lama saat menyimpan buku kerja?**
 Tentukan format penyimpanan yang diinginkan (misalnya, XLS atau XLSX) untuk menjaga kompatibilitas dengan berbagai versi Excel. Aspose.Cells mendukung berbagai format.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

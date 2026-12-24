@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Draaitabellen maken in ODS-bestanden met Aspose.Cells .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -175,12 +168,3 @@ Volgende stappen? Probeer Aspose.Cells te integreren met andere systemen of ontd
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Nu u over de tools en kennis beschikt, kunt u vandaag nog beginnen met het maken van dynamische draaitabellen in ODS-bestanden met Aspose.Cells voor .NET!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

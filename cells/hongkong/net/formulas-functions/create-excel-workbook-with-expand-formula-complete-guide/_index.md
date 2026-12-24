@@ -31,10 +31,6 @@ title: 使用 EXPAND 公式建立 Excel 工作簿 – 完整指南
 url: /zh-hant/net/formulas-functions/create-excel-workbook-with-expand-formula-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 EXPAND 公式建立 Excel 工作簿 – 完整指南
 
 有沒有想過如何以程式方式 **create excel workbook**，並讓單一公式自動填滿整個表格？你並非唯一有此需求的人。在許多報表或資料匯出情境下，你需要將工作簿放入使用者的下載資料夾，於儲存格中灑入公式，並讓它自動計算。
@@ -208,8 +204,3 @@ class Program
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
 - [Excel Automation with Aspose.Cells .NET&#58; Create Workbook & Set External Links](/cells/english/net/automation-batch-processing/excel-automation-aspose-cells-net/)
 - [How to Load an Excel Workbook & Set Printer Sizes Using Aspose.Cells for .NET](/cells/english/net/workbook-operations/load-workbook-set-printer-sizes-aspose-cells-dotnet/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

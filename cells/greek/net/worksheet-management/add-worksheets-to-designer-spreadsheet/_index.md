@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη φύλλων εργασίας σε υπολογιστικό φύλλο σχεδιαστή χρησιμοποιώντας το Aspose.Cells
 
 ## Εισαγωγή
@@ -103,12 +97,3 @@ fstream.Close();
 Απολύτως! Απλώς ρυθμίστε το `Name` ιδιοκτησία του `Worksheet` αντίρρηση για το νέο όνομα.
 ### 5. Απαιτεί το Aspose.Cells την εγκατάσταση του Microsoft Excel;
 Όχι, το Aspose.Cells είναι μια αυτόνομη βιβλιοθήκη, επομένως δεν χρειάζεται να έχετε εγκατεστημένο το Excel στον υπολογιστή σας.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

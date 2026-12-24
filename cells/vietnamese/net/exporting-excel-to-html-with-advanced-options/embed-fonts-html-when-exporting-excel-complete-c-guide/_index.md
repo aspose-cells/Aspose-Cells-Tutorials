@@ -25,10 +25,6 @@ title: Nhúng phông chữ HTML khi xuất Excel – Hướng dẫn C# đầy đ
 url: /vi/net/exporting-excel-to-html-with-advanced-options/embed-fonts-html-when-exporting-excel-complete-c-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # embed fonts html khi xuất Excel – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **embed fonts html** khi chuyển đổi một workbook Excel sang trang web chưa? Bạn không phải là người duy nhất—nhiều nhà phát triển gặp khó khăn khi HTML được tạo ra trông ổn trên máy của họ nhưng mất đi kiểu chữ chính xác trên trình duyệt khác. Tin tốt? Chỉ với vài dòng C# và Aspose.Cells, bạn có thể **export excel html** mang phông chữ gốc ngay trong tệp.
@@ -192,8 +188,3 @@ Bạn giờ đã có một giải pháp toàn diện, đầu‑tới‑cuối ch
 Tiếp theo bạn muốn làm gì? Hãy thử xuất nhiều worksheet vào một trang HTML, thử các tùy chọn xử lý ảnh khác nhau (`HtmlSaveOptions.ImageFormat`), hoặc kết hợp với chuyển đổi PDF để cung cấp cả định dạng web và in. Bầu trời là giới hạn, và giờ bạn đã nắm vững kỹ thuật cốt lõi.
 
 Chúc lập trình vui vẻ, và đừng ngại để lại bình luận nếu gặp bất kỳ khó khăn nào!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

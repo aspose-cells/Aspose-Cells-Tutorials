@@ -7,12 +7,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 儲存為 HTML 時使用「隱藏右側十字」功能隱藏疊加內容
 
 ## 介紹
@@ -88,11 +82,3 @@ Aspose.Cells 是一個功能強大的 .NET 程式庫，專為處理 Excel 檔案
 您可以在 [Aspose 論壇](https://forum.aspose.com/c/cells/9) 您可以在這裡提問並分享經驗。
 ### 如何購買 Aspose.Cells？
 您可以透過造訪購買 Aspose.Cells [購買頁面](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

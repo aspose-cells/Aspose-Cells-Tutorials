@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Een Excel-bestand opslaan als tekstbestand met een aangepast scheidingsteken met Aspose.Cells .NET
 
 ## Invoering
@@ -181,11 +174,3 @@ Klaar om deze oplossing in uw projecten te implementeren? Begin vandaag nog!
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/cells/9)
 
 Door Aspose.Cells voor .NET te gebruiken, kunt u Excel-gegevens efficiënt beheren en naadloos integreren in uw applicaties. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

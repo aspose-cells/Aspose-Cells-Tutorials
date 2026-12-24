@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Jak implementovat Aspose.Cells v Javě pro slučování dat s oznámeními
 
 ## Zavedení
@@ -221,12 +214,3 @@ Zde je několik reálných scénářů, kde lze sloučení dat s oznámeními po
 ## Závěr
 
 Dodržováním tohoto návodu jste se naučili, jak efektivně používat Aspose.Cells pro Javu ke slučování dat do šablon aplikace Excel a zároveň přijímat oznámení v reálném čase. Tato funkce je neocenitelná v situacích vyžadujících dynamické aktualizace obsahu s dohledem nad každým krokem.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

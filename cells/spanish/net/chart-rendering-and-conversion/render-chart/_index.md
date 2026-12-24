@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gráfico de renderizado
 
 ## Introducción
@@ -40,7 +34,6 @@ using Aspose.Cells.Rendering;
 ```
 
 Estos espacios de nombres le proporcionarán acceso a la funcionalidad ofrecida por la biblioteca Aspose.Cells, lo que le permitirá crear y manipular sus gráficos sin problemas.
-
 
 Ahora que hemos cubierto los prerrequisitos y las importaciones, ¡profundicemos en los detalles de la renderización de un gráfico! Lo desglosaremos en pasos claros y fáciles de seguir.
 
@@ -187,11 +180,3 @@ Puede encontrar apoyo y recursos comunitarios en [Foro de soporte de Aspose](htt
 
 ### ¿Necesito una licencia para utilizar Aspose.Cells?
 Sí, se requiere una licencia para el uso continuo después del período de prueba, pero puede solicitar una licencia temporal. [aquí](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

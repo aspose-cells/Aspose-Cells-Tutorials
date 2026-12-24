@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Excel'de Yazdırma Alanı Nasıl Ayarlanır
 
 ## giriiş
@@ -153,11 +146,3 @@ Daha derinlere dalmaya hazır mısınız? Bu teknikleri projelerinize uygulayın
 - **Destek Forumu:** [Aspose Desteği](https://forum.aspose.com/c/cells/9)
 
 Aspose.Cells for .NET'ten yararlanarak Excel çalışma kitaplarındaki yazdırma alanlarını etkin bir şekilde yönetebilir ve belge işleme iş akışlarınızı geliştirebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Wykrywanie typów wartości X i Y na wykresach .NET przy użyciu Aspose.Cells: kompleksowy przewodnik
 ## Wstęp
 Zrozumienie dokładnej natury punktów danych wykresu jest kluczowe w wizualizacji danych. Niezależnie od tego, czy jesteś analitykiem biznesowym, czy programistą, wiedza o tym, czy wartości X i Y wykresu to daty, kategorie czy liczby, może mieć wpływ na procesy analizy i podejmowania decyzji. Ten przewodnik przeprowadzi Cię przez proces używania Aspose.Cells dla .NET w celu efektywnej identyfikacji tych typów wartości na wykresach programu Excel.
@@ -121,11 +114,3 @@ Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/cells/9) Aby uzysk
 - **Kup licencje**:Dowiedz się więcej o zakupie licencji lub uzyskaniu bezpłatnej wersji próbnej na stronie [Zakup Aspose](https://purchase.aspose.com/buy)
 - **Wsparcie i fora**: Aby uzyskać dodatkową pomoc, skorzystaj ze wsparcia społeczności i forów.
 Dzięki tym zasobom będziesz gotowy rozszerzyć możliwości wizualizacji danych za pomocą Aspose.Cells w aplikacjach .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

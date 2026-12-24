@@ -5,13 +5,6 @@ weight: 21
 url: "/net/ole-objects-embedded-content/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Excel OLE Objects & Embedded Content in Aspose.Cells .NET
 
 Working with OLE (Object Linking and Embedding) objects and embedded content is essential for creating rich, interactive Excel documents. Aspose.Cells for .NET provides powerful capabilities to programmatically manage these elements with precision and flexibility. These tutorials will guide you through embedding various file types, extracting OLE objects, managing custom XML parts, and handling ActiveX controls within your Excel workbooks.
@@ -19,7 +12,6 @@ Working with OLE (Object Linking and Embedding) objects and embedded content is 
 OLE technology enables you to incorporate diverse content types—such as audio files, documents, or applications—directly into your spreadsheets while maintaining their original functionality. By mastering these techniques, you'll create more dynamic and interactive Excel documents, enhance data presentation, and streamline document workflows. Whether you need to embed WAV files, extract embedded objects, or manipulate custom XML parts, Aspose.Cells for .NET offers comprehensive solutions to automate these processes without requiring Microsoft Excel installation.
 
 Follow these step-by-step tutorials to learn how to seamlessly work with OLE objects, embedded content, linked files, and attachments in your .NET applications.
-
 
 ## OLE Objects & Embedded Content Tutorials
 
@@ -55,13 +47,3 @@ Learn how to easily remove ActiveX controls from Excel using Aspose.Cells for .N
 
 ### [Update ActiveX ComboBox in Excel Using Aspose.Cells for .NET - A Step-by-Step Guide](./update-active-x-combobox-aspose-cells-dotnet)
 Learn how to update an ActiveX ComboBox control in Excel using Aspose.Cells for .NET with this comprehensive guide. Ideal for developers needing dynamic data solutions.
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup ke všem pojmenovaným oblastem v Excelu
 
 ## Zavedení
@@ -81,11 +75,3 @@ Aspose.Cells nabízí bezplatnou zkušební verzi, ale pro plné využití je vy
 Můžete navštívit [Dokumentace Aspose](https://reference.aspose.com/cells/net/) pro podrobnější informace.
 ### Co mám dělat, když narazím na problémy?
 Pokud narazíte na jakékoli potíže, můžete vyhledat podporu v [Fórum Aspose](https://forum.aspose.com/c/cells/9).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

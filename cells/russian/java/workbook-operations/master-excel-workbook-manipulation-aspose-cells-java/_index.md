@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Мастерство работы с книгами Excel на Java с помощью Aspose.Cells
 
 ## Введение
@@ -237,11 +230,3 @@ Aspose.Cells для Java можно использовать в различны
 
 1. **Как установить Aspose.Cells для Java?**
    - Используйте Maven или Gradle, чтобы включить его в свой проект непосредственно из репозитория.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

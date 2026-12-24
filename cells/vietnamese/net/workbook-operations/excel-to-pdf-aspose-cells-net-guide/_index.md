@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Chuyển đổi Excel sang PDF bằng Aspose.Cells .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -175,11 +168,3 @@ Khám phá các tính năng nâng cao như định dạng ô hoặc quản lý k
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/cells/9)
 
 Bằng cách tích hợp Aspose.Cells vào các dự án của bạn, bạn sẽ mở khóa được khả năng xử lý tài liệu mạnh mẽ. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

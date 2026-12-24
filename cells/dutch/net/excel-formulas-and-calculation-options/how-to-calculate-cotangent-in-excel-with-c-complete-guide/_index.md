@@ -33,10 +33,6 @@ title: Hoe de cotangens te berekenen in Excel met C# – Complete gids
 url: /nl/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe de cotangens te berekenen in Excel met C# – Complete gids
 
 Heb je je ooit afgevraagd **hoe je cotangens** kunt berekenen in een Excel‑blad vanuit C#‑code? Je bent niet de enige—ontwikkelaars die rapportagetools of wetenschappelijke rekenmachines bouwen, lopen hier voortdurend tegenaan. In deze tutorial lopen we een praktisch voorbeeld door dat niet alleen de cotangens‑berekening laat zien, maar ook demonstreert hoe je **een Excel‑werkmap maakt**, **een cel‑formule instelt**, **een array‑formule schrijft**, en uiteindelijk **de celwaarde ophaalt**—alles met Aspose.Cells.
@@ -179,17 +175,10 @@ Vervolgens kun je meer geavanceerde formules verkennen—bijvoorbeeld `SUMPRODUC
 
 ---
 
-
 ## Wat moet je hierna leren?
-
 
 De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de technieken die in deze gids zijn gedemonstreerd. Elke bron bevat volledige werkende code‑voorbeelden met stap‑voor‑stap uitleg om je te helpen extra API‑functies onder de knie te krijgen en alternatieve implementatie‑benaderingen in je eigen projecten te verkennen.
 
 - [How to Access an Excel Cell by Name Using Aspose.Cells for .NET: A Step-by-Step Guide](/cells/english/net/cell-operations/access-cell-by-name-aspose-cells-net/)
 - [How to Adjust Excel Cell Size in Pixels Using Aspose.Cells for .NET](/cells/english/net/cell-operations/adjust-cell-size-pixels-aspose-cells-dotnet/)
 - [How to Create Workbook Scoped Named Ranges in Excel Using Aspose.Cells .NET](/cells/english/net/range-management/excel-workbook-scoped-named-ranges-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

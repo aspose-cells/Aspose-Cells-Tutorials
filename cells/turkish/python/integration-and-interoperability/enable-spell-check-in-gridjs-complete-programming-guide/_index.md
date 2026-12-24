@@ -62,10 +62,6 @@ title: GridJs'te Yazım Denetimini Etkinleştir – Tam Programlama Rehberi
 url: /tr/python/integration-and-interoperability/enable-spell-check-in-gridjs-complete-programming-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # GridJs'te Yazım Denetimini Etkinleştirme – Tam Programlama Kılavuzu
 
 Hiç **GridJs çalışma sayfasında yazım denetimini nasıl etkinleştireceğinizi** sonsuz dokümantasyon içinde kaybolmadan merak ettiniz mi? Tek başınıza değilsiniz. Bu öğreticide, yazım denetimini açma, sözdizimi denetimini etkinleştirme, yazım denetimi için dili ayarlama ve son olarak istemci yapılandırma JSON'unu çekerek ayarları inceleyip kalıcı hale getirme adımlarını adım adım göstereceğiz.
@@ -292,8 +288,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve ek API
 - [Excel Dosyalarında Dil Ayarlama (Aspose.Cells .NET) Çok Dilli Destek İçin](/cells/english/net/formulas-functions/specify-language-excel-aspose-cells-net/)
 - [Excel’de Çalışma Sayfası Parola Korumasını Kontrol Etme (Aspose.Cells for .NET)](/cells/english/net/security-protection/aspose-cells-dotnet-check-excel-worksheet-password-protection/)
 - [Excel Dosyalarında VBA Proje Kilitlerini Kontrol Etme (Aspose.Cells for .NET)](/cells/english/net/security-protection/check-vba-project-locks-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

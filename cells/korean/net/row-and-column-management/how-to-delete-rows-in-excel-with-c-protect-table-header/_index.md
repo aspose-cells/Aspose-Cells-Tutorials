@@ -32,10 +32,6 @@ title: C#로 Excel에서 행 삭제하기 – 테이블 헤더 보호
 url: /ko/net/row-and-column-management/how-to-delete-rows-in-excel-with-c-protect-table-header/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#를 사용하여 Excel에서 행 삭제하기 – 테이블 헤더 보호
 
 Excel 워크시트에서 **행을 삭제하는 방법**을 C#로 알아야 한다면, 이 가이드는 테이블 헤더를 보호하는 안전한 접근 방식을 보여줍니다. 또한 **read excel file c#**를 사용하여 헤더를 데이터 세트에 포함하지 않고 읽는 방법을 확인할 수 있으며, 시트를 처리할 때 **skip header rows**를 효과적으로 수행할 수 있습니다.
@@ -177,15 +173,8 @@ class ExcelRowDeletion
 
 ## 전체 실행 가능한 예제  
 
-
-
 ## 다음에 배워야 할 내용은?
 
 - [Aspose.Cells for .NET를 사용한 Excel 행 삽입 및 삭제: 종합 가이드](/cells/english/net/data-manipulation/aspose-cells-net-insert-delete-excel-rows/)
 - [Aspose.Cells for .NET를 사용한 Excel 행 보호: 완전 가이드](/cells/english/net/security-protection/protect-rows-excel-aspose-cells-net/)
 - [Aspose.Cells .NET를 사용한 Excel 빈 행 삭제: 데이터 정리](/cells/english/net/data-manipulation/delete-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

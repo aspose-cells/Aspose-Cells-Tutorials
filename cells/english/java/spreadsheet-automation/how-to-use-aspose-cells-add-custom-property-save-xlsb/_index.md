@@ -34,10 +34,6 @@ title: 'How to Use Aspose.Cells: Add Custom Property & Save XLSB'
 url: /java/spreadsheet-automation/how-to-use-aspose-cells-add-custom-property-save-xlsb/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Use Aspose.Cells – Add Custom Property & Save XLSB
 
 Ever wondered **how to use Aspose.Cells** to sprinkle a little metadata into your spreadsheets and then ship them off as a compact binary file? You're not the only one. In many enterprise scenarios we need to tag a workbook with a project identifier, then hand it over to a downstream system that only understands the XLSB format.  
@@ -219,17 +215,10 @@ Next steps? Try embedding images, styling cells, or generating multiple workshee
 
 Got questions about licensing, performance tuning, or more advanced property handling? Drop a comment below, and happy coding!
 
-
 ## What Should You Learn Next?
-
 
 The following tutorials cover closely related topics that build on the techniques demonstrated in this guide. Each resource includes complete working code examples with step-by-step explanations to help you master additional API features and explore alternative implementation approaches in your own projects.
 
 - [How to Create and Save an Excel Workbook as SVG using Aspose.Cells for Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [How to Create and Export Excel to HTML Using Aspose.Cells Java | Workbook Operations Guide](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [How to Save Excel Workbook in Java Using Aspose.Cells](/cells/english/java/automation-batch-processing/excel-automation-java-aspose-cells-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

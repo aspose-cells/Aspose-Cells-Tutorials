@@ -25,10 +25,6 @@ title: Cách sao chép phông chữ từ ô Excel sang TextBox – Hướng dẫ
 url: /vi/net/working-with-fonts-in-excel/how-to-copy-font-from-an-excel-cell-to-a-textbox-step-by-ste/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sao chép phông chữ từ ô Excel sang TextBox – Hướng dẫn C# đầy đủ
 
 Bạn đã bao giờ cần **sao chép phông chữ** từ một ô trong bảng tính và làm cho TextBox trong giao diện người dùng trông hoàn toàn giống hệt không? Bạn không phải là người duy nhất. Trong nhiều công cụ báo cáo hoặc bảng điều khiển tùy chỉnh, bạn sẽ phải lấy dữ liệu từ Excel và sau đó cố gắng giữ nguyên độ chính xác về hình ảnh—font family, size và colour—của ô.
@@ -278,8 +274,3 @@ Có câu hỏi nào thêm? Hãy để lại bình luận hoặc khám phá các 
 ---
 
 ![cách sao chép phông chữ ví dụ](placeholder-image.jpg "cách sao chép phông chữ từ ô Excel sang TextBox")
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

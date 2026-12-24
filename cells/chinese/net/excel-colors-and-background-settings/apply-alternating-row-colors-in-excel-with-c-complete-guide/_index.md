@@ -53,10 +53,6 @@ title: 使用 C# 在 Excel 中应用交替行颜色 – 完整指南
 url: /zh/net/excel-colors-and-background-settings/apply-alternating-row-colors-in-excel-with-c-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Excel 中使用 C# 应用交替行颜色 – 完整指南
 
 是否曾经需要在将 C# `DataTable` 导出到 Excel 时 **apply alternating row colors**？你并不是唯一有此需求的开发者——大家经常询问如何让电子表格看起来更专业，而无需在导出后手动在 Excel 中进行繁琐操作。好消息是？只需几行代码即可以编程方式实现。
@@ -298,8 +294,3 @@ Got a twist
 - [如何使用 Aspose.Cells for .NET 将 DataTable 导入 Excel（分步指南）](/cells/english/net/import-export/import-datatable-excel-aspose-cells-net/)
 - [使用 Aspose.Cells for .NET 在 Excel 中应用颜色和背景](/cells/english/net/formatting/colors-and-background/)
 - [使用 Aspose.Cells .NET 自动化 Excel 主题颜色以实现高效格式化](/cells/english/net/formatting/automate-excel-theme-colors-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

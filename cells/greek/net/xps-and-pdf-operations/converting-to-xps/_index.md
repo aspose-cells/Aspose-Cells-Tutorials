@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Μετατροπή σε XPS σε .NET
 
 ## Εισαγωγή
@@ -91,11 +85,3 @@ wr.ToImage(dataDir + "out_whole_printingxps.out.xps");
 Μπορείτε να καθορίσετε τον δείκτη του φύλλου που θέλετε στο `SheetRender` αντικείμενο όπως φαίνεται στα βήματά μας.
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με το Aspose.Cells;
 Μπορείτε να εξερευνήσετε το [απόδειξη με έγγραφα](https://reference.aspose.com/cells/net/) για πιο προηγμένες λειτουργίες και επιλογές που διατίθενται με τη βιβλιοθήκη.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดกลุ่มแถวและคอลัมน์ใน Excel ด้วย Aspose.Cells
 
 ## การแนะนำ
@@ -106,12 +100,3 @@ fstream.Close();
 ใช่ แม้ว่าจะมีเวอร์ชันทดลองใช้งาน แต่คุณต้องมีใบอนุญาตเพื่อปลดล็อกฟังก์ชันทั้งหมด คุณสามารถรับใบอนุญาตชั่วคราวได้ [ที่นี่](https://purchase-aspose.com/temporary-license/).
 ### ฉันสามารถจัดกลุ่มแถวและคอลัมน์ด้วยตรรกะเงื่อนไขได้หรือไม่  
 ใช่! คุณสามารถสร้างการจัดกลุ่มแบบมีเงื่อนไขได้โดยการผสานตรรกะเข้ากับโค้ดของคุณก่อนการจัดกลุ่ม โดยขึ้นอยู่กับข้อมูลในแต่ละแถวหรือคอลัมน์
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

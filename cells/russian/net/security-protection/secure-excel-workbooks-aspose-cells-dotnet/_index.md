@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как защитить книги Excel с помощью Aspose.Cells для .NET: подробное руководство
 Откройте для себя возможности защиты общих книг Excel без усилий с помощью Aspose.Cells для .NET. В этом руководстве вы узнаете, как защищать и снимать защиту с книг, управлять свойствами и оптимизировать производительность.
 
@@ -148,11 +141,3 @@ wb.Save(outputDir + "/WorkbookProperties.xlsx");
 - **Скачать:** Получите доступ к последним версиям Aspose.Cells для .NET [здесь](https://releases.aspose.com/cells/net/).
 - **Лицензия на покупку:** Купите полную лицензию, чтобы разблокировать все функции без ограничений.
 - **Бесплатная пробная версия:** Начните с бесплатной пробной версии, чтобы оценить возможности Aspose.Cells.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

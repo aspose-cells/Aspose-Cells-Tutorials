@@ -58,10 +58,6 @@ title: วิธีคัดลอกเซลล์ระหว่างเว�
 url: /th/java/workbook-operations/how-to-copy-cells-between-excel-workbooks-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีคัดลอกเซลล์ระหว่างเวิร์กบุ๊ก Excel ใน Java
 
 หากคุณต้องการ **คัดลอกเซลล์** จากเวิร์กบุ๊ก Excel หนึ่งไปยังอีกเวิร์กบุ๊กหนึ่งโดยใช้ Java คำแนะนำนี้จะแสดงวิธีที่เชื่อถือได้ คุณจะได้เรียนรู้วิธี **โหลด Excel workbook Java**, คัดลอกช่วงที่อาจมี Pivot Table, และสุดท้าย **บันทึกไฟล์เวิร์กบุ๊ก** พร้อมข้อมูลที่คัดลอกแล้ว
@@ -276,8 +272,3 @@ destWb.save("dest.pdf");
 - [Save New Workbook in Java – Copy Range Between Workbooks Tutorial](/cells/english/java/workbook-operations/save-new-workbook-in-java-copy-range-between-workbooks-tutor/)
 - [How to copy pivot tables between Excel workbooks in Java](/cells/english/java/excel-pivot-tables/how-to-copy-pivot-tables-between-excel-workbooks-in-java/)
 - [How to copy range in Java – Copy Pivot Table with Aspose.Cells](/cells/english/java/excel-pivot-tables/how-to-copy-range-in-java-copy-pivot-table-with-aspose-cells/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

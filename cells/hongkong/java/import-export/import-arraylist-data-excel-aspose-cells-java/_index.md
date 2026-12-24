@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # 如何使用 Aspose.Cells for Java 將 ArrayList 中的資料匯入 Excel
 
 ## 介紹
@@ -175,11 +168,3 @@ workbook.save("YOUR_OUTPUT_DIRECTORY/IFromArrayList_out.xls");
 - **臨時執照：** 透過申請延長評估 [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 
 本指南將協助您在專案中有效地使用 Aspose.Cells for Java，從而增強資料處理能力和生產力。編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

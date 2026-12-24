@@ -30,10 +30,6 @@ title: 'كيفية تصدير إكسل: دليل خطوة بخطوة لتحوي�
 url: /ar/java/excel-import-export/how-to-export-excel-step-by-step-guide-to-csv-conversion/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تصدير Excel: دليل كامل لتحويل CSV
 
 هل تساءلت يومًا **كيف تصدر بيانات Excel** دون فتح المصنف يدويًا؟ لست وحدك—العديد من المطورين يحتاجون إلى طريقة سريعة برمجية لتحويل مصنف *.xlsx* إلى ملف نصي عادي CSV. في هذا الدليل سنستعرض تحويل مصنف Excel إلى CSV، وتصدير نطاق محدد، وأخيرًا كتابة سلسلة CSV إلى ملف. في النهاية ستحصل على مقتطف Java مستقل يقوم بذلك تمامًا.
@@ -192,8 +188,3 @@ public class ExcelToCsvExporter {
 - [تصدير Excel إلى CSV مع صفوف فارغة باستخدام Aspose.Cells لـ .NET](/cells/english/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/german/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
 - [Export Excel Csv Blank Rows Aspose Cells Net](/cells/french/net/workbook-operations/export-excel-csv-blank-rows-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

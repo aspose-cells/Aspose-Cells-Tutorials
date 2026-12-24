@@ -37,10 +37,6 @@ title: Wie man in Excel mit Python bedingte Formatierung erstellt
 url: /de/python/formatting/how-to-create-conditional-formatting-in-excel-with-python/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man bedingte Formatierung in Excel mit Python erstellt
 
 Wenn Sie **bedingte Formatierung** in einer Excel‑Datei erstellen müssen, während Sie in Python arbeiten, zeigt Ihnen dieser Leitfaden genau, wie das geht. Sie lernen, **excel workbook python**‑artig zu erstellen, einen Formatierungsbereich zu definieren und Daten hervorzuheben, ohne die IDE zu verlassen.
@@ -209,8 +205,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Create Excel workbook Python date conditional formatting](/cells/english/python/formatting/create-excel-workbook-python-date-conditional-formatting/)
 - [How to apply time period conditional formatting in Excel using Python](/cells/english/python/formatting/how-to-apply-time-period-conditional-formatting-in-excel-usi/)
 - [Create Excel Workbook Python – Full Guide to Styling & Conditional Formatting](/cells/english/python/formatting/create-excel-workbook-python-full-guide-to-styling-condition/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Как применить цвета темы в серии диаграмм с помощью Aspose.Cells для .NET
 ## Введение
 Создание визуально привлекательных диаграмм имеет решающее значение для эффективного представления данных, а применение цветов темы может значительно улучшить визуальные эффекты Excel. Если вы когда-либо испытывали трудности с подбором эстетики диаграммы к корпоративной или личной цветовой схеме, это руководство поможет вам оптимизировать процесс с помощью Aspose.Cells для .NET.
@@ -131,11 +124,3 @@ A5: Для динамических обновлений рассмотрите 
 - **Бесплатная пробная версия**: [Начните с бесплатной пробной версии](https://releases.aspose.com/cells/net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум сообщества Aspose для поддержки](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

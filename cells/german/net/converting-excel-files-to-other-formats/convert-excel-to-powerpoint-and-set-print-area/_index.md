@@ -37,10 +37,6 @@ title: Excel in PowerPoint konvertieren und Druckbereich festlegen
 url: /de/net/converting-excel-files-to-other-formats/convert-excel-to-powerpoint-and-set-print-area/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel in PowerPoint konvertieren und Druckbereich festlegen
 
 Wenn Sie **Excel in PowerPoint konvertieren** müssen, zeigt Ihnen diese Anleitung genau, wie Sie dies in C# erledigen. Indem Sie zuerst einen Druckbereich festlegen, bestimmen Sie, welche Zellen auf jeder Folie erscheinen, und die endgültige PPTX-Datei entspricht Ihren Layout‑Erwartungen. Die Lösung beantwortet außerdem „how to export Excel“ und „how to set print area“ mit demselben Code‑Grundgerüst.
@@ -247,8 +243,3 @@ Die folgenden Tutorials behandeln eng verwandte Themen, die auf den in diesem Le
 - [Wie man einen Druckbereich in Excel mit Aspose.Cells für .NET festlegt](/cells/english/net/headers-footers/set-print-area-excel-aspose-cells-net/)
 - [Druckbereich in Excel festlegen und nach PowerPoint exportieren – Schritt‑für‑Schritt‑Anleitung](/cells/english/net/converting-excel-files-to-other-formats/set-print-area-in-excel-and-export-to-powerpoint-step-by-ste/)
 - [Druckbereich festlegen Excel Aspose Cells Net](/cells/german/net/headers-footers/set-print-area-excel-aspose-cells-net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

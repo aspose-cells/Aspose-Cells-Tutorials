@@ -49,10 +49,6 @@ title: Excel Çalışma Kitabı Oluşturma C# – Hücrelerden Tarih Okuma Tam K
 url: /tr/net/data-loading-and-parsing/create-excel-workbook-c-full-guide-to-read-dates-from-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel Çalışma Kitabı Oluşturma C# – Hücrelerden Tarih Okuma Tam Kılavuzu
 
 Hiç **create Excel workbook C#** oluşturmanız gerektiğinde, bir hücreden tarihi nasıl geri alacağınızdan emin olmadınız mı? Tek başınıza değilsiniz. İster eski verileri alıyor olun, ister bir raporlama aracı oluşturuyor olun, ya da sadece bir elektronik tabloyu otomatikleştiriyor olun, tarihleri doğru şekilde işlemek gerçek bir baş ağrısı olabilir—özellikle kaynak Gregorian olmayan bir takvim kullandığında.
@@ -276,8 +272,3 @@ Aşağıdaki öğreticiler, bu rehberde gösterilen tekniklere dayanan ve yakın
 - [Master Excel Manipulation with Aspose.Cells for Java: Workbook Operations and Cell Styling Tutorial](/cells/english/java/workbook-operations/excel-manipulation-aspose-cells-java-tutorial/)
 - [Excel Operations Aspose Cells Java Workbook Cell Iteration](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-cell-iteration/)
 - [Excel Operations Aspose Cells Java Workbook Loading Cell Counting](/cells/hindi/java/workbook-operations/excel-operations-aspose-cells-java-workbook-loading-cell-counting/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

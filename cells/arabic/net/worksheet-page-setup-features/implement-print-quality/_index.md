@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تنفيذ جودة طباعة ورقة العمل
 
 ## مقدمة
@@ -78,12 +72,3 @@ Aspose.Cells هي مكتبة .NET مصممة لإنشاء ملفات Excel وم�
 نعم! للاستفسارات والدعم، يمكنك زيارة [منتدى Aspose.Cells](https://forum.aspose.com/c/cells/9).
 ### كيف أحصل على ترخيص مؤقت؟
 يمكنك التقدم بطلب للحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

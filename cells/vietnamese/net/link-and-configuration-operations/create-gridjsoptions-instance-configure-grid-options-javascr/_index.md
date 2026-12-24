@@ -52,10 +52,6 @@ title: Tạo đối tượng GridJsOptions – Cấu hình tùy chọn lưới J
 url: /vi/net/link-and-configuration-operations/create-gridjsoptions-instance-configure-grid-options-javascr/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo GridJsOptions Instance – Cấu hình Grid Options JavaScript
 
 Bạn đã bao giờ tự hỏi làm thế nào để **create GridJsOptions instance** mà không phải mò mẫm qua các tài liệu rải rác? Bạn không phải là người duy nhất. Khi bạn cần một bảng slick, có thể sắp xếp trên trang web, việc nắm vững cách **configure grid options JavaScript** là bước đầu tiên hướng tới một giao diện người dùng tinh tế.
@@ -258,8 +254,3 @@ Có trường hợp sử dụng nào bạn chưa chắc? Hãy để lại bình 
 - [How to Create and Configure Excel Workbooks with Aspose.Cells .NET: A Step‑By‑Step Guide](/cells/english/net/getting-started/create-configure-excel-workbook-aspose-cells-net/)
 - [How to Create and Style Excel Tables Using Aspose.Cells for .NET | Step‑By‑Step Guide](/cells/english/net/tables-structured-references/aspose-cells-net-excel-tables-styling/)
 - [How to Create & Format Excel Cells Using Aspose.Cells for Java: A Step‑By‑Step Guide](/cells/english/java/formatting/aspose-cells-java-excel-automation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Linktypen in der Arbeitsmappe erkennen
 
 ## Einführung
@@ -90,11 +84,3 @@ Ja, Sie können Bereiche erstellen, die ganze Arbeitsblätter, bestimmte Zeilen 
 Stellen Sie sicher, dass Ihre Excel-Datei Hyperlinks enthält und dass Sie auf den richtigen Bereich im Arbeitsblatt verweisen.
 ### Wo finde ich weitere Informationen zu Aspose.Cells?
 Der [Dokumentation](https://reference.aspose.com/cells/net/) ist eine fantastische Ressource, um mehr über seine Funktionen zu erfahren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

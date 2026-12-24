@@ -7,12 +7,6 @@
 "weight": 26
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Especifique o autor ao proteger a pasta de trabalho contra gravação usando Aspose.Cells
 
 ## Introdução
@@ -85,12 +79,3 @@ Você pode solicitar uma licença temporária através do [Site Aspose](https://
 Sim, o Aspose.Cells é compatível com vários aplicativos .NET, incluindo projetos de desktop, web e orientados a serviços.
 ### Onde posso encontrar mais documentação sobre o Aspose.Cells?
 A documentação completa está disponível em [Guia de referência do Aspose.Cells](https://reference.aspose.com/cells/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

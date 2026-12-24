@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Bestandsdetectie en encryptiecontroles beheersen met Aspose.Cells Java
 
 ## Invoering
@@ -187,11 +180,3 @@ Klaar om deze vaardigheden in de praktijk te brengen? Probeer ze eens in je volg
 - **Ondersteuningsforum:** [Aspose.Cells-ondersteuning](https://forum.aspose.com/c/cells/9)
 
 Til je Java-programmering naar een hoger niveau door de kracht van Aspose.Cells te benutten. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

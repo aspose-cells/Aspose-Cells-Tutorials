@@ -7,12 +7,6 @@
 "weight": 25
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление рабочими листами Excel с помощью Aspose.Cells для .NET
 
 ## Введение
@@ -154,11 +148,3 @@
 
 ### [Как создать несколько листов в файле Excel с помощью C#](./how-to-create-multiple-sheets-in-an-excel-file-using-c/)
 Узнайте, как программно создавать несколько листов в файле Excel с помощью Aspose.Cells для .NET и C#.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

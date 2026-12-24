@@ -39,10 +39,6 @@ title: Πώς να αντιγράψετε έναν πίνακα Pivot σε C# μ
 url: /el/net/pivot-tables/how-to-copy-a-pivot-table-in-c-with-aspose-cells/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αντιγράψετε έναν πίνακα Pivot σε C# με το Aspose.Cells
 
 Αν χρειάζεστε **να αντιγράψετε έναν πίνακα pivot** από ένα φύλλο εργασίας σε άλλο, η εκμάθηση **πώς να αντιγράψετε πίνακα pivot** σε C# με το Aspose.Cells μπορεί να σας εξοικονομήσει ώρες χειροκίνητης δουλειάς. Η προσέγγιση επιτρέπει επίσης **να αντιγράψετε γραμμές με μορφοποίηση**, να διατηρήσετε το pivot cache ανέπαφο και ακόμη **να εξάγετε τον πίνακα pivot σε νέο βιβλίο εργασίας** όταν χρειάζεστε ξεχωριστό αρχείο.
@@ -256,8 +252,3 @@ namespace PivotTableCopyDemo
 - [Create New Workbook – How to Copy a Worksheet with a Pivot Table](/cells/english/net/excel-copy-worksheet/create-new-workbook-how-to-copy-a-worksheet-with-a-pivot-tab/)
 - [Copy Pivot Table in C# – Complete Step‑by‑Step Guide](/cells/english/net/pivot-tables/copy-pivot-table-in-c-complete-step-by-step-guide/)
 - [How to copy range with pivot tables in C# – Complete Guide](/cells/english/net/pivot-tables/how-to-copy-range-with-pivot-tables-in-c-complete-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

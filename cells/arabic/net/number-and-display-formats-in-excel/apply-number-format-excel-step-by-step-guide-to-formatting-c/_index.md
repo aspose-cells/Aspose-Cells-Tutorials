@@ -24,10 +24,6 @@ title: تطبيق تنسيق الأرقام في إكسل – دليل خطوة 
 url: /ar/net/number-and-display-formats-in-excel/apply-number-format-excel-step-by-step-guide-to-formatting-c/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تطبيق تنسيق الأرقام في Excel – كيفية تنسيق أعمدة Excel في C#
 
 هل تساءلت يومًا كيف **apply number format excel** بينما تقوم بالفعل بالتكرار عبر `DataTable`؟ أنت لست الوحيد. يواجه معظم المطورين صعوبة عندما يحتاجون إلى رأس بخط أزرق *و* عمود بتنسيق عملة في نفس عملية الاستيراد. الخبر السار؟ ببضع أسطر من C# والكائنات النمطية المناسبة، يمكنك القيام بذلك دون الحاجة إلى معالجة لاحقة للورقة.
@@ -260,8 +256,3 @@ class ExcelStyler
 - جرّب **set column number format** للتواريخ، النسب المئوية، أو الصيغة العلمية المخصصة.
 
 هل جربت تعديلًا مختلفًا؟ شاركه في التعليقات—لنستمر في
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

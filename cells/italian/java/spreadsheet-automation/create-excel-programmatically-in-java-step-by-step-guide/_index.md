@@ -44,10 +44,6 @@ title: Crea Excel programmaticamente in Java – Guida passo passo
 url: /it/java/spreadsheet-automation/create-excel-programmatically-in-java-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creare Excel programmaticamente in Java – Guida completa
 
 Hai mai avuto bisogno di **creare Excel programmaticamente** ma non sapevi da dove cominciare? Secondo la mia esperienza, l'ostacolo più grande è capire come *scrivere valore numerico* con la precisione esatta di cui hai bisogno, mantenendo la possibilità di **salvare workbook Excel** senza problemi.  
@@ -225,8 +221,3 @@ I seguenti tutorial coprono argomenti strettamente correlati che si basano sulle
 - [Come creare e salvare una cartella di lavoro Excel come SVG usando Aspose.Cells per Java](/cells/english/java/workbook-operations/create-save-workbook-svg-aspose-cells-java/)
 - [Come creare ed esportare Excel in HTML usando Aspose.Cells Java | Guida alle operazioni del workbook](/cells/english/java/workbook-operations/aspose-cells-java-excel-html-export/)
 - [Come creare un file Excel in Java e stilizzarlo con Aspose.Cells](/cells/english/java/advanced-features/excel-master-aspose-cells-java-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

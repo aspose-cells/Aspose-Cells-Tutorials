@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells ile Excel'i Otomatikleştirin: Çalışma Kitabı Stili ve Resim Ekleme
 
 ## Aspose.Cells .NET'te Ustalaşma: Çalışma Kitabı Stili ve Resim Ekleme İçin Kapsamlı Bir Kılavuz
@@ -198,11 +191,3 @@ Artık, Aspose.Cells for .NET kullanarak çalışma kitaplarını başlatma, hü
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/cells/9)
 
 Şimdi devam edin ve çözümünüzü Aspose.Cells for .NET kullanarak uygulayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

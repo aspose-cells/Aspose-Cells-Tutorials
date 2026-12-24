@@ -55,10 +55,6 @@ title: Установить полужирный шрифт при экспор�
 url: /ru/java/formatting/set-font-bold-in-java-excel-export-complete-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Установить полужирный шрифт в экспорте Excel на Java – Полное руководство
 
 Когда‑нибудь задумывались **как установить полужирный шрифт** для определённых столбцов при **import datatable excel** файлах? Вы не одиноки. Многие разработчики сталкиваются с проблемой, когда нужен красиво оформленный лист без ручного изменения каждой ячейки. Хорошая новость? С несколькими строками Java вы можете импортировать `DataTable`, применять полужирный шрифт и даже добавить немного **conditional formatting code** — полностью программно.
@@ -220,8 +216,6 @@ Aspose.Cells создаёт лист по умолчанию, но хороша�
 
 ## Сборка всего вместе — полный, готовый к запуску пример
 
-
-
 ## Что вам следует изучить дальше?
 
 Следующие руководства охватывают тесно связанные темы, расширяющие техники, продемонстрированные в этом руководстве. Каждый ресурс включает полностью работающие примеры кода с пошаговыми объяснениями, чтобы помочь вам освоить дополнительные возможности API и исследовать альтернативные подходы в собственных проектах.
@@ -229,8 +223,3 @@ Aspose.Cells создаёт лист по умолчанию, но хороша�
 - [Автоматизация условного форматирования Excel с помощью Aspose.Cells для Java: Полное руководство](/cells/english/java/formatting/automate-conditional-formatting-excel-aspose-cells-java/)
 - [Как реализовать пользовательские настройки шрифта в Aspose.Cells Java для форматирования Excel](/cells/english/java/formatting/aspose-cells-java-custom-fonts/)
 - [Установка размера шрифта в Excel с помощью Aspose.Cells Java – Подробное руководство](/cells/english/java/formatting/aspose-cells-java-set-font-size-excel/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

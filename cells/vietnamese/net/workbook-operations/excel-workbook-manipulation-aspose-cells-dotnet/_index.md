@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Hướng dẫn đầy đủ về thao tác bảng tính Excel bằng Aspose.Cells cho .NET
 ## Giới thiệu
 Trong thế giới dữ liệu ngày nay, việc quản lý và thao tác hiệu quả các sổ làm việc Excel là rất quan trọng đối với các doanh nghiệp và nhà phát triển. Tự động hóa các tác vụ như xử lý các tập dữ liệu lớn hoặc tạo báo cáo có thể tiết kiệm thời gian và giảm lỗi.
@@ -144,11 +137,3 @@ A5: Luôn lưu sổ làm việc vào các thư mục đáng tin cậy và sử d
 - **Dùng thử miễn phí**: [Dùng thử miễn phí Aspose.Cells](https://releases.aspose.com/cells/net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

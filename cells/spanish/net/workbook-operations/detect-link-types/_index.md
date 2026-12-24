@@ -7,12 +7,6 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detectar tipos de enlaces en el libro de trabajo
 
 ## Introducción
@@ -90,11 +84,3 @@ Sí, puede crear rangos que abarquen hojas de cálculo completas, filas específ
 Asegúrese de que su archivo de Excel tenga hipervínculos y que esté apuntando al rango correcto en la hoja de cálculo.
 ### ¿Dónde puedo encontrar más información sobre Aspose.Cells?
 El [documentación](https://reference.aspose.com/cells/net/) Es un recurso fantástico para aprender más sobre sus características.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

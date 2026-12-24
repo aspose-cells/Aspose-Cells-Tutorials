@@ -24,10 +24,6 @@ title: Criar Pasta de Trabalho Excel C# – Guia Passo a Passo
 url: /pt/net/excel-workbook/create-excel-workbook-c-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criar Pasta de Trabalho Excel C# – Guia Passo a Passo
 
 Já precisou de código **create Excel workbook C#** que escreva fórmulas e salve o arquivo, mas não sabia por onde começar? Você não está sozinho. Neste tutorial vamos percorrer um exemplo completo e executável que mostra **how to use expand**, **how to calculate cotangent**, e exatamente **how to write formula to cell** usando a popular biblioteca Aspose.Cells. Ao final você terá um .xlsx que pode abrir no Excel e ver os resultados instantaneamente.
@@ -214,8 +210,3 @@ Em seguida, você pode querer explorar:
 * Exportar a pasta de trabalho para PDF ou CSV para pipelines de relatórios.
 
 Experimente essas ideias, teste outras funções do Excel e deixe a automação fazer o trabalho pesado. Feliz codificação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

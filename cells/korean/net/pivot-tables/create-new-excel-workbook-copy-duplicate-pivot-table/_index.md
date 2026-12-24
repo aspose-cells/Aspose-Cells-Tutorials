@@ -23,10 +23,6 @@ title: 새 Excel 통합 문서 만들기 – 피벗 테이블 복사 및 복제
 url: /ko/net/pivot-tables/create-new-excel-workbook-copy-duplicate-pivot-table/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 새 Excel 워크북 만들기 – 피벗 테이블 복사 및 복제
 
 복잡한 피벗 테이블을 기존 파일에서 가져오는 **새 Excel 워크북 만들기**가 필요했던 적이 있나요? 여러분만 그런 것이 아닙니다—많은 개발자들이 보고 파이프라인을 자동화할 때 이 문제에 부딪힙니다. 좋은 소식은 몇 줄의 C# 코드와 Aspose.Cells 라이브러리를 사용하면 **how to copy pivot**를 빠르게 수행하고, **duplicate pivot table**를 만들며, **save workbook as new**를 Excel을 직접 열지 않고도 할 수 있다는 것입니다.
@@ -198,8 +194,3 @@ class Program
 * 워크북을 PDF 또는 CSV로 내보내어 하위 시스템에 전달
 
 한 번 실행해 보고, 범위를 조정해 보면서 자동화가 보고 워크플로우의 수고를 덜어주는 모습을 확인해 보세요. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Så här tar du bort trådade kommentarer från Excel-arbetsböcker med hjälp av Aspose.Cells för .NET
 
 ## Introduktion
@@ -181,11 +174,3 @@ Redo att testa det? Implementera lösningen i dina projekt och se hur det fören
 - [Supportforum](https://forum.aspose.com/c/cells/9)
 
 Ge dig ut på din resa mot att bemästra Excel-filhantering med Aspose.Cells för .NET och höj din produktivitet idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

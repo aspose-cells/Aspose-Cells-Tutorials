@@ -23,10 +23,6 @@ title: Как дублировать Pivot в C# – Полное пошаго�
 url: /ru/net/pivot-tables/how-to-duplicate-pivot-in-c-complete-step-by-step-guide/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как дублировать сводную таблицу в C# – Полное пошаговое руководство
 
 Когда‑нибудь задавались вопросом, **как дублировать сводную таблицу** программно без ручного перетаскивания в Excel? Вы не одиноки. Во многих конвейерах отчетности тот же макет сводной таблицы нужен на новом наборе строк, а делать это вручную — пустая трата времени.  
@@ -182,8 +178,3 @@ worksheet.Cells.CopyRows(sourceStart, sourceEnd, destStart, new CopyOptions { Co
 - Интегрировать код в API ASP.NET Core, чтобы пользователи могли загружать файл и мгновенно получать версию с дублированной сводкой.
 
 Удачной разработки, и пусть ваша автоматизация Excel будет всегда гладкой!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

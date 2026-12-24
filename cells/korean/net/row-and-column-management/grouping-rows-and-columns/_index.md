@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Cells를 사용하여 Excel에서 행과 열 그룹화
 
 ## 소개
@@ -106,12 +100,3 @@ Aspose.Cells for .NET을 사용하여 Excel에서 행과 열을 그룹화하는 
 네, 체험판은 있지만 모든 기능을 사용하려면 라이선스가 필요합니다. 임시 라이선스를 구매하실 수 있습니다. [여기](https://purchase.aspose.com/temporary-license/).
 ### 조건 논리를 사용하여 행과 열을 그룹화할 수 있나요?  
 네! 각 행이나 열의 데이터에 따라 그룹화하기 전에 코드에 논리를 적용하여 조건부 그룹화를 만들 수 있습니다.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

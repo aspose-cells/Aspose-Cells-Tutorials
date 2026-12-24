@@ -11,13 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Creating and Formatting Excel Charts with Aspose.Cells for Java
 
 ## Introduction
@@ -248,11 +241,3 @@ Ready to take your Excel skills to the next level? Try implementing these soluti
 
 - **Documentation**: [Aspose.Cells for Java Reference](https://reference.aspose.com/cells/java/)
 - **Download**: [Aspose.Cells for Java Download Page](https://downloads.aspose.com/cells/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

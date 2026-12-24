@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # عرض ورقة العمل
 
 ## مقدمة
@@ -80,11 +74,3 @@
 تعرّف على كيفية تقسيم أجزاء ورقة العمل باستخدام Aspose.Cells لـ .NET في دليل خطوة بخطوة. مثالي لتحسين تحليل البيانات وتخصيص العرض.
 ### [تطبيق عامل التكبير على ورقة العمل](./apply-zoom-factor/)
 تعلم كيفية ضبط معامل التكبير/التصغير في جداول بيانات Excel باستخدام Aspose.Cells لـ .NET. دليل خطوة بخطوة لتحسين قابلية القراءة وعرض البيانات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

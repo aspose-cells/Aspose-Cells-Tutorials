@@ -7,12 +7,6 @@
 "weight": 24
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diagram megjelenítése és konvertálása
 
 ## Bevezetés
@@ -52,11 +46,3 @@ Ismerd meg, hogyan exportálhatod a diagramokat PNG képként, és konvertálhat
 ### [Diagram exportálása PNG képként C#‑val](./how-to-export-excel-chart-as-a-png-image-with-c/)
 Ismerd meg, hogyan exportálhatod az Excel-diagramot PNG képként C#‑ban az Aspose.Cells segítségével.
 ### [Excel-diagram exportálása PowerPointba C#‑val – teljes Aspose.Cells útmutató](./export-excel-chart-to-powerpoint-with-c-complete-aspose-cell/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تصدير بيانات XML من Excel باستخدام Aspose.Cells في Java
 
 ## مقدمة
@@ -153,11 +146,3 @@ for (int i = 0; i < wb.getWorksheets().getXmlMaps().getCount(); i++) {
 - **شراء**:الحصول على ترخيص تجاري عن طريق [شراء Aspose](https://purchase.aspose.com/buy) للوصول الكامل إلى المنتج.
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية لتقييم الميزات في [تجارب مجانية لـ Aspose](https://releases.aspose.com/cells/java/).
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت من [تراخيص Aspose المؤقتة](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

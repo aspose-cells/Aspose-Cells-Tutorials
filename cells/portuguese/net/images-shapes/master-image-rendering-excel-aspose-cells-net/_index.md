@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Domine a renderização de imagens no Excel usando Aspose.Cells para .NET
 
 ## Como definir o formato de pixel e renderizar imagens usando Aspose.Cells para .NET
@@ -161,12 +154,3 @@ Agora você domina a configuração do Aspose.Cells para .NET para controlar a r
 - [Fórum de Suporte](https://forum.aspose.com/c/cells/9)
 
 Sinta-se à vontade para experimentar o código e as configurações de acordo com suas necessidades específicas e não hesite em entrar em contato nos fóruns do Aspose se encontrar algum problema. Boa programação!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

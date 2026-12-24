@@ -25,10 +25,6 @@ title: Automatizza la generazione delle fatture – Nominazione dinamica dei fog
 url: /it/net/smart-markers-dynamic-data/automate-invoice-generation-dynamic-worksheet-naming-repeati/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Automatizzare la generazione di fatture – denominazione dinamica dei fogli di lavoro e ripetizione in C#
 
 Ti sei mai chiesto come **automatizzare la generazione di fatture** senza copiare manualmente i fogli per ogni ordine? Non sei l’unico. Molti sviluppatori si trovano in difficoltà quando hanno bisogno di un foglio di lavoro separato per ogni fattura ma vogliono anche che il nome del foglio rifletta il numero dell’ordine. In questo tutorial risolveremo il problema usando `SmartMarkerProcessor` di SmartMarker e ti mostreremo **come denominare i fogli di lavoro** in modo dinamico, coprendo anche **come ripetere un foglio di lavoro** per ogni record. Alla fine avrai un esempio C# pronto all’uso che produce una cartella di lavoro dove ogni fattura vive nella sua scheda, con un nome appropriato.
@@ -295,8 +291,3 @@ Abbiamo appena **automatizzato la generazione di fatture** sfruttando la funzion
 Dall’estrazione dei dati, alla configurazione del modello, alla configurazione di `SmartMarkerOptions` e alla gestione dei casi limite, ora disponi di una soluzione completa e pronta all’uso. Prossimo passo: aggiungi tabelle di dettaglio, applica formattazione condizionale o esporta gli stessi dati in PDF per una pipeline di fatturazione totalmente automatizzata.
 
 Pronto a fare il salto di livello? Esplora argomenti correlati come “esportazione massiva di Excel con Aspose.Cells”, “conversione PDF dei fogli di lavoro” o “invio di fatture generate via email direttamente da C#”. Il cielo è il limite—buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

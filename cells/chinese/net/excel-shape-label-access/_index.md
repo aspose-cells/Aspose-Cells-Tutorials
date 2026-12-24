@@ -7,12 +7,6 @@
 "weight": 23
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Excel 形状和标签访问
 
 ## 介绍
@@ -36,11 +30,3 @@
 了解如何使用 Aspose.Cells for .NET 访问和修改 Excel 中的 OLE 对象标签。包含简单指南和代码示例。
 ### [确定 Excel 中的形状是否为智能艺术](./determine-smart-art-shape-excel/)
 按照本分步指南，轻松学习如何使用 Aspose.Cells for .NET 检查 Excel 中的某个形状是否为 Smart Art。非常适合自动化 Excel 任务。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

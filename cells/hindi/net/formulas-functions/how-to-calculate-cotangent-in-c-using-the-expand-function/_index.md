@@ -66,10 +66,6 @@ title: C# में EXPAND फ़ंक्शन का उपयोग कर�
 url: /hi/net/formulas-functions/how-to-calculate-cotangent-in-c-using-the-expand-function/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में EXPAND फ़ंक्शन का उपयोग करके कोटैन्जेंट कैसे गणना करें
 
 यदि आपको C# से .xlsx फ़ाइल में **कोटैन्जेंट कैसे गणना करें** की आवश्यकता है, तो यह गाइड आपको एक पूर्ण, तैयार‑चलाने योग्य समाधान देता है। आप देखेंगे कि **सेल में फ़ॉर्मूला कैसे जोड़ें**, **EXPAND** फ़ंक्शन का उपयोग करके डायनेमिक एरे कैसे बनाएं, और अंत में **सभी फ़ॉर्मूले का मूल्यांकन कैसे करें** ताकि वर्कबुक में गणना किए गए परिणाम हों।
@@ -234,7 +230,6 @@ Excel में *CotangentAndExpandDemo.xlsx* खोलने पर पुष�
 
 बिना झिझक अन्य गणितीय फ़ंक्शन्स (`SIN`, `COS`, `TAN`, `COT`) के साथ प्रयोग करें और उन्हें `EXPAND` के साथ मिलाकर सीधे C# से शक्तिशाली स्प्रेडशीट‑ड्रिवेन कैलकुलेटर बनाएं। शुभकामनाएँ
 
-
 ## आगे आप क्या सीखें?
 
 निम्नलिखित ट्यूटोरियल्स उन विषयों को कवर करते हैं जो इस गाइड में दिखाए गए तकनीकों पर आधारित हैं। प्रत्येक संसाधन में पूर्ण कार्यशील कोड उदाहरण और चरण‑दर‑चरण व्याख्याएँ शामिल हैं जो आपको अतिरिक्त API फीचर्स में निपुण बनने और अपने प्रोजेक्ट्स में वैकल्पिक कार्यान्वयन दृष्टिकोणों की खोज करने में मदद करती हैं।
@@ -242,8 +237,3 @@ Excel में *CotangentAndExpandDemo.xlsx* खोलने पर पुष�
 - [C# के साथ Excel में कोटैन्जेंट कैसे गणना करें – चरण‑दर‑चरण गाइड](/cells/english/net/excel-formulas-and-calculation-options/how-to-calculate-cotangent-in-excel-with-c-step-by-step-guid/)
 - [C# में फ़ॉर्मूले कैसे मूल्यांकन करें – पूर्ण Aspose.Cells गाइड](/cells/english/net/calculation-engine/how-to-evaluate-formulas-in-c-complete-aspose-cells-guide/)
 - [C# में Aspose.Cells के साथ एरे कैसे विस्तारित करें – चरण‑दर‑चरण गाइड](/cells/english/net/excel-formulas-and-calculation-options/how-to-expand-array-in-c-with-aspose-cells-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

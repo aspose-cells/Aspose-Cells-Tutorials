@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # So heben Sie den Schutz von Excel-Arbeitsblättern mit Aspose.Cells für .NET auf: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -172,11 +165,3 @@ In dieser Anleitung erfahren Sie, wie Sie den Schutz von Excel-Arbeitsblättern 
 - **Kaufen Sie eine Lizenz:** [Jetzt kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion und temporäre Lizenz:** [Erste Schritte](https://releases.aspose.com/cells/net/) Und [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** Bei Fragen besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/cells/9)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

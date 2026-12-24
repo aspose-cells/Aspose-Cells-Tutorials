@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Menguasai Penanganan Peristiwa Objek Gambar di Excel dengan Aspose.Cells Java
 
 ## Bevezetés
@@ -190,12 +183,3 @@ A: Lisensi sementara memungkinkan akses penuh ke fitur Aspose.Cells tanpa batasa
 - **Támogatási fórum:** [Kérdések feltevése](https://forum.aspose.com/c/cells/9)
 
 Mulailah menerapkan fitur-fitur ini hari ini dan lihat transformasi dalam kemampuan penanganan Excel Anda!
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

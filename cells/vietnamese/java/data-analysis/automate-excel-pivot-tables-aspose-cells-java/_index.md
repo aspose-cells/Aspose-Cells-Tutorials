@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Tự động hóa bảng Pivot Excel bằng Aspose.Cells Java để phân tích dữ liệu
 
 ## Giới thiệu
@@ -176,12 +169,3 @@ Sẵn sàng để thử nó? Hãy lặn vào [Tài liệu Aspose.Cells](https://
 - **Mua:** Mua giấy phép tại [Trang mua hàng Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** Kiểm tra các tính năng với một [Giấy phép dùng thử miễn phí](https://releases.aspose.com/cells/java/)
 - **Giấy phép tạm thời:** Nộp đơn xin quyền truy cập tạm thời thông qua [Trang giấy phép tạm thời](https://purchase.aspose.com/temporary)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

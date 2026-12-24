@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # Aspose.Cells for .NET Kullanılarak Excel Dosyaları Yazdırılırken Bir İş Adı Nasıl Belirlenir
 
 ## giriiş
@@ -167,11 +160,3 @@ C5: Büyük veri kümelerini işlemek için parçalar halinde okumayı ve yazdı
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/cells/9)
 
 Bu tekniklere hakim olarak, Aspose.Cells kullanarak .NET uygulamalarınızda karmaşık yazdırma görevlerini halletmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

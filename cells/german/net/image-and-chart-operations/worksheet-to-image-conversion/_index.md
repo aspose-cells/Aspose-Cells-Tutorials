@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertierung von Arbeitsblättern in Bilder in .NET
 
 ## Einführung
@@ -114,11 +108,3 @@ Aspose.Cells unterstützt verschiedene Bildformate, darunter JPEG, PNG, BMP und 
 Sie können auf das Support-Forum für Aspose.Cells zugreifen [Hier](https://forum.aspose.com/c/cells/9).
 ### Wie erhalte ich eine temporäre Lizenz für Aspose.Cells?
 Eine temporäre Lizenz erhalten Sie bei der [Seite mit temporärer Lizenz](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

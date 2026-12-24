@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cellák HTML karakterláncértékének exportálása DataTable-ba Excelben
 
 ## Bevezetés
@@ -142,11 +136,3 @@ Természetesen! Testreszabhatod `ExportTableOptions` hogy megfeleljen az Ön kon
 
 ### Hol találok részletesebb dokumentációt az Aspose.Cells-hez?  
 Bőséges dokumentációt találhat [itt](https://reference.aspose.com/cells/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # एक्सेल ऑटोमेशन में महारत हासिल करना: Aspose.Cells .NET के साथ पिवट टेबल्स को हटाना
 
 आज के तेज़-तर्रार कारोबारी माहौल में, कुशल डेटा प्रबंधन महत्वपूर्ण है। एक्सेल कई पेशेवरों के लिए एक जाना-माना उपकरण बना हुआ है, खासकर जब पिवट टेबल का उपयोग करके बड़े डेटासेट को सारांशित करने और विश्लेषण करने की बात आती है। हालाँकि, इन पिवट टेबल को प्रबंधित करना - चाहे पुरानी पिवट टेबल को अपडेट करना हो या हटाना - बोझिल हो सकता है। यह मार्गदर्शिका आपको दिखाएगी कि ऑब्जेक्ट संदर्भ और स्थिति सूचकांक दोनों द्वारा .NET के लिए Aspose.Cells के साथ Excel फ़ाइल में पिवट टेबल तक पहुँचने और हटाने की प्रक्रिया को कैसे स्वचालित किया जाए।
@@ -164,11 +157,3 @@ workbook.Save(outputDir + "/outputRemovePivotTableByPosition.xlsx");
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/cells/9)
 
 इन चरणों को लागू करके, आप .NET के लिए Aspose.Cells का उपयोग करके Excel में पिवट टेबल को कुशलतापूर्वक प्रबंधित कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

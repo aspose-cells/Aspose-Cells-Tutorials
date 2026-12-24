@@ -73,10 +73,6 @@ title: Como copiar intervalo e preservar uma tabela dinâmica em Java
 url: /pt/java/excel-pivot-tables/how-to-copy-range-and-preserve-a-pivot-table-in-java/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como copiar intervalo e preservar uma tabela dinâmica em Java
 
 Se você precisa **como copiar intervalo** que contém uma tabela dinâmica, este guia mostra uma maneira confiável de manter a pivot intacta. Muitos desenvolvedores enfrentam a perda da pivot ao exportar dados, mas a abordagem abaixo permite **copiar tabela dinâmica** sem quebrar sua funcionalidade. Ao final deste tutorial você será capaz de **preservar a estrutura da tabela dinâmica**, **exportar arquivos de tabela dinâmica** e entender **como preservar a pivot** em diferentes cenários.
@@ -267,8 +263,3 @@ Os tutoriais a seguir abordam tópicos intimamente relacionados que ampliam as t
 - [Copy Pivot Table in Java – Preserve It, Export to PPTX](/cells/english/java/excel-pivot-tables/copy-pivot-table-in-java-preserve-it-export-to-pptx/)
 - [How to Update Excel Pivot Table Source with Aspose.Cells for Java: A Comprehensive Guide](/cells/english/java/data-analysis/update-excel-pivot-table-source-aspose-cells-java/)
 - [How to Export Pivot Table as an Image in C# – Step‑by‑Step Guide](/cells/english/net/pivot-tables/how-to-export-pivot-table-as-an-image-in-c-step-by-step-guid/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

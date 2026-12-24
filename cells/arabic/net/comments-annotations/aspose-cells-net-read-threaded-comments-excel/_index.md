@@ -6,13 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
 # كيفية تنفيذ Aspose.Cells .NET لقراءة التعليقات المترابطة في أوراق عمل Excel
 
 ## مقدمة
@@ -131,11 +124,3 @@ foreach (ThreadedComment comment in threadedComments)
 - **شراء**:للحصول على خيارات الترخيص، قم بزيارة [صفحة شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**:ابدأ بإصدار تجريبي في [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/cells/net/)
 - **رخصة مؤقتة**:تقدم بطلب للحصول على ترخيص مؤقت على [صفحة الترخيص](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

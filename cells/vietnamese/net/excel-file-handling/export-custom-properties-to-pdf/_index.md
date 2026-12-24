@@ -7,12 +7,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xuất Thuộc tính Tùy chỉnh sang PDF từ Excel
 
 ## Giới thiệu
@@ -100,11 +94,3 @@ Cần có giấy phép để sử dụng cho mục đích thương mại, nhưng
 Bạn có thể tìm thấy sự hỗ trợ của cộng đồng và đặt câu hỏi trong diễn đàn Aspose [đây](https://forum.aspose.com/c/cells/9).
 ### Tôi có thể tùy chỉnh đầu ra PDF đã lưu không?
 Chắc chắn rồi! `PdfSaveOptions` Lớp này cung cấp nhiều thuộc tính khác nhau cho phép tùy chỉnh chi tiết đầu ra PDF.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

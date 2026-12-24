@@ -34,10 +34,6 @@ title: Hoe Aspose te gebruiken in Java – maak een Excel‑werkmap met nieuwe f
 url: /nl/java/formulas-functions/how-to-use-aspose-in-java-create-excel-workbook-with-new-fun/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Aspose te gebruiken in Java – maak Excel-werkmap met nieuwe functies
 
 Als je **how to use Aspose** voor Java nodig hebt om Excel‑bestanden te genereren, laat deze gids de volledige workflow zien. Je leert hoe je **create Excel workbook Java** code maakt die de nieuwste Excel‑functies invoegt, inclusief **use lambda function java** binnen een `REDUCE`‑formule en **calculate cot function**.
@@ -226,8 +222,3 @@ De volgende tutorials behandelen nauw verwante onderwerpen die voortbouwen op de
 - [Hoe Aspose Cells te gebruiken – Excel Engine Tutorials voor Java](/cells/english/java/calculation-engine/)
 - [Hoe een aangepaste statische waarde‑functie te maken in Aspose.Cells Java](/cells/english/java/formulas-functions/aspose-cells-java-custom-static-value-function/)
 - [Aspose.Cells voor Java&#58; Hoe Excel‑werkmappen efficiënt te maken en op te maken](/cells/english/java/getting-started/aspose-cells-java-workbook-creation-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/products-backtop-button >}}

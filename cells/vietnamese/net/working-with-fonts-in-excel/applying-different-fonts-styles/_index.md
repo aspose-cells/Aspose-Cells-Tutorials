@@ -7,12 +7,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Áp dụng các kiểu phông chữ khác nhau trong Excel
 
 ## Giới thiệu
@@ -123,11 +117,3 @@ Aspose.Cells cung cấp bản dùng thử miễn phí. Để sử dụng lâu d�
 Aspose.Cells hỗ trợ nhiều định dạng khác nhau, bao gồm XLSX, XLS, CSV, v.v.
 ### Tôi có thể tìm thấy hỗ trợ cho Aspose.Cells ở đâu?  
 Bạn có thể tìm kiếm sự giúp đỡ trên [Diễn đàn Aspose](https://forum.aspose.com/c/cells/9) cho bất kỳ thắc mắc nào liên quan đến thư viện.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

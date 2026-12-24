@@ -48,12 +48,6 @@ url: /sv/java/basic-excel-functions/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Grundläggande Excel-funktioner
 
 ## Introduktion till grundläggande Excel-funktioner
@@ -108,8 +102,6 @@ Lås upp hemligheterna bakom Excel‑textfunktioner med Aspose.Cells for Java. L
 ### [Excel datumfunktioner handledning](./excel-date-functions-tutorial/)
 Lär dig Excel‑datumfunktioner med Aspose.Cells for Java. Utforska steg‑för‑steg‑handledningar med källkod.
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Vanliga frågor
 
 **Q: Vilken grundläggande Excel-funktion bör jag använda för att summera en kolumn med siffror?**  
@@ -138,10 +130,3 @@ A: Nej, Aspose.Cells implementerar sin egen formelmotor, så alla grundläggande
 - [Effektiv Excel-arbetsbokshantering i Java med Aspose.Cells](/cells/java/workbook-operations/excel-workbook-manipulation-java-aspose-cells/)
 - [Excel-datamanipuleringshandledningar för Aspose.Cells Java](/cells/java/data-manipulation/)
 - [Excel-automatisering och batchbearbetningshandledningar för Aspose.Cells Java](/cells/java/automation-batch-processing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
